@@ -2,22 +2,7 @@ import { useState } from 'react'
 import { Eye, EyeOff } from 'lucide-react'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
-import { sanitizeHtml } from '../lib/sanitize'
-
-// Render plain text OR safe HTML (to support images/links inside questions/answers)
-function MaybeHtml({ value, className }) {
-  if (typeof value !== 'string') return null
-  // Quick check: if it looks like HTML, sanitize and render. Otherwise plain text.
-  if (/<\/?[a-z][\s\S]*>/i.test(value)) {
-    return (
-      <div
-        className={`prose-spm ${className || ''}`}
-        dangerouslySetInnerHTML={{ __html: sanitizeHtml(value) }}
-      />
-    )
-  }
-  return <span className={className}>{value}</span>
-}
+import Markdown from './Markdown'
 
 export default function QuizQuestion({ q, a, index }) {
   const [show, setShow] = useState(false)
@@ -32,7 +17,7 @@ export default function QuizQuestion({ q, a, index }) {
           {index + 1}
         </span>
         <div className="font-serif text-lg text-ink-900 dark:text-ink-50 leading-snug min-w-0 flex-1">
-          <MaybeHtml value={q} />
+          <Markdown>{q}</Markdown>
         </div>
       </div>
       <button
@@ -45,7 +30,7 @@ export default function QuizQuestion({ q, a, index }) {
       </button>
       {show && (
         <div className="mt-3 rounded-xl border-l-4 border-accent bg-accent/5 dark:bg-accent/10 p-4 text-sm text-ink-700 dark:text-ink-200 leading-relaxed animate-fade-in">
-          <MaybeHtml value={a} />
+          <Markdown>{a}</Markdown>
         </div>
       )}
     </div>

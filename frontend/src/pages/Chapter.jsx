@@ -9,7 +9,7 @@ import QuizQuestion from '../components/QuizQuestion'
 import Flashcard from '../components/Flashcard'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
-import { sanitizeNotes } from '../lib/sanitize'
+import Markdown from '../components/Markdown'
 
 const TABS = [
   { id: 'notes', label: { bm: 'Nota', en: 'Notes' }, icon: BookOpen },
@@ -94,11 +94,10 @@ export default function Chapter() {
               key={ttab.id}
               data-testid={`tab-${ttab.id}`}
               onClick={() => setTab(ttab.id)}
-              className={`shrink-0 inline-flex items-center gap-2 h-10 px-4 rounded-full text-sm font-semibold transition-all border ${
-                active
+              className={`shrink-0 inline-flex items-center gap-2 h-10 px-4 rounded-full text-sm font-semibold transition-all border ${active
                   ? 'bg-primary-700 text-white border-primary-700 shadow-soft'
                   : 'bg-white dark:bg-surface-dark text-ink-700 dark:text-ink-200 border-ink-200 dark:border-ink-800 hover:border-accent/60'
-              }`}
+                }`}
             >
               <Ic className="w-4 h-4" />
               {ttab.label[lang] || ttab.label.bm}
@@ -157,10 +156,11 @@ export default function Chapter() {
                   <h2 className="mt-1 font-serif text-2xl md:text-3xl font-semibold tracking-tight text-ink-900 dark:text-ink-50">
                     {tp.title}
                   </h2>
-                  <div
-                    className="prose-spm mt-4 text-ink-700 dark:text-ink-300"
-                    dangerouslySetInnerHTML={{ __html: sanitizeNotes(tp.notes) }}
-                  />
+                  <Markdown
+                    className="mt-4 text-ink-700 dark:text-ink-300"
+                  >
+                    {tp.notes}
+                  </Markdown>
                 </article>
               ))}
             </div>

@@ -1,0 +1,33 @@
+import ReactMarkdown from 'react-markdown'
+import remarkGfm from 'remark-gfm'
+
+export default function Markdown({ children, className = '' }) {
+  if (typeof children !== 'string' || !children.trim()) return null
+  return (
+    <div className={`prose-spm ${className}`}>
+      <ReactMarkdown
+        remarkPlugins={[remarkGfm]}
+        components={{
+          a: ({ node, href, children, ...rest }) => (
+            <a
+              href={href}
+              target={href && href.startsWith('http') ? '_blank' : undefined}
+              rel={href && href.startsWith('http') ? 'noreferrer' : undefined}
+              {...rest}
+            >
+              {children}
+            </a>
+          ),
+          img: ({ node, alt, src, title, ...rest }) => (
+            <figure>
+              <img src={src} alt={alt || ''} loading="lazy" {...rest} />
+              {title && <figcaption>{title}</figcaption>}
+            </figure>
+          ),
+        }}
+      >
+        {children}
+      </ReactMarkdown>
+    </div>
+  )
+}
