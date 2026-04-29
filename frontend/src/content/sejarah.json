@@ -1,0 +1,429 @@
+{
+  "subject": "sejarah",
+  "form": "form-5",
+  "language": "bm",
+  "dlp": false,
+  "title": "Sejarah Tingkatan 5 (KSSM)",
+  "description": "Nota lengkap Sejarah Tingkatan 5 mengikut Kurikulum Standard Sekolah Menengah (KSSM). Setiap bab merangkumi nota ringkas, key points, timeline, soalan latihan dan flashcard.",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "bab-1-kemunculan-nasionalisme-asia-tenggara",
+      "title": "Kemunculan dan Perkembangan Nasionalisme di Asia Tenggara",
+      "blurb": "Faktor, pemimpin dan gerakan nasionalisme di Indonesia, Filipina, Vietnam, Myanmar dan Thailand.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Maksud dan Faktor Kemunculan Nasionalisme",
+          "notes": "<p><strong>Nasionalisme</strong> bermaksud perasaan cinta akan bangsa dan tanah air yang mendorong perjuangan ke arah kemerdekaan. Di Asia Tenggara, semangat nasionalisme muncul akibat penjajahan kuasa Barat seperti British, Belanda, Sepanyol, Perancis dan Amerika Syarikat.</p><p>Faktor utama kemunculan nasionalisme:</p><ul><li><strong>Dasar penjajah</strong> yang menindas ekonomi dan politik tempatan.</li><li><strong>Pengaruh agama</strong> – Islam, Buddha dan Kristian menjadi pemangkin perjuangan.</li><li><strong>Sistem pendidikan Barat</strong> melahirkan golongan intelektual.</li><li><strong>Pengaruh media massa</strong> – akhbar dan majalah menyebar idea kemerdekaan.</li><li><strong>Kemenangan Jepun ke atas Rusia (1905)</strong> membuka mata bangsa Asia.</li></ul>"
+        },
+        {
+          "id": "1.2",
+          "title": "Gerakan Nasionalisme di Indonesia, Filipina & Vietnam",
+          "notes": "<p><strong>Indonesia:</strong> Sarekat Islam (1912), Parti Nasional Indonesia (1927) oleh Soekarno. Sumpah Pemuda 1928 menyatukan pemuda Indonesia.</p><p><strong>Filipina:</strong> Dipimpin oleh Jose Rizal melalui novel <em>Noli Me Tangere</em>. Kemudian Andres Bonifacio menubuhkan Katipunan dan Emilio Aguinaldo memimpin Republik Filipina (1898).</p><p><strong>Vietnam:</strong> Phan Boi Chau menubuhkan Vietnam Quang Phuc Hoi. Ho Chi Minh kemudian menubuhkan Parti Komunis Indochina (1930) yang membawa kepada kemerdekaan Vietnam.</p>"
+        },
+        {
+          "id": "1.3",
+          "title": "Gerakan Nasionalisme di Myanmar & Thailand",
+          "notes": "<p><strong>Myanmar:</strong> Persatuan Belia Buddha (1906), Liga Anti Pemisahan, dan gerakan Thakin yang dipimpin Aung San. Myanmar mencapai kemerdekaan pada 4 Januari 1948.</p><p><strong>Thailand:</strong> Tidak pernah dijajah secara langsung. Raja Mongkut & Raja Chulalongkorn melakukan reformasi moden. Revolusi 1932 mengubah sistem ke <strong>Raja Berperlembagaan</strong>.</p>"
+        }
+      ],
+      "keyPoints": [
+        "Nasionalisme = perasaan cinta bangsa dan tanah air.",
+        "Kemenangan Jepun ke atas Rusia (1905) menaikkan semangat anti-penjajah Asia.",
+        "Soekarno (Indonesia), Jose Rizal (Filipina), Ho Chi Minh (Vietnam), Aung San (Myanmar).",
+        "Thailand satu-satunya negara Asia Tenggara yang tidak dijajah.",
+        "Revolusi Thailand 1932 → Raja Berperlembagaan."
+      ],
+      "timeline": [
+        { "year": "1896", "event": "Jose Rizal dihukum mati; pencetus revolusi Filipina." },
+        { "year": "1905", "event": "Jepun mengalahkan Rusia – inspirasi nasionalisme Asia." },
+        { "year": "1912", "event": "Sarekat Islam ditubuhkan di Indonesia." },
+        { "year": "1927", "event": "Parti Nasional Indonesia (PNI) ditubuhkan oleh Soekarno." },
+        { "year": "1928", "event": "Sumpah Pemuda – satu bangsa, satu bahasa, satu tanah air." },
+        { "year": "1930", "event": "Parti Komunis Indochina ditubuhkan oleh Ho Chi Minh." },
+        { "year": "1932", "event": "Revolusi Thailand – sistem Raja Berperlembagaan." },
+        { "year": "1948", "event": "Myanmar mencapai kemerdekaan." }
+      ],
+      "questions": [
+        {
+          "q": "Apakah maksud nasionalisme?",
+          "a": "Perasaan cinta akan bangsa dan tanah air yang mendorong perjuangan ke arah kemerdekaan."
+        },
+        {
+          "q": "Mengapakah kemenangan Jepun ke atas Rusia (1905) penting?",
+          "a": "Ia membuktikan bangsa Asia mampu mengalahkan kuasa Barat dan menaikkan semangat nasionalisme di seluruh Asia."
+        },
+        {
+          "q": "Siapakah pengasas Parti Nasional Indonesia?",
+          "a": "Soekarno pada tahun 1927."
+        },
+        {
+          "q": "Mengapakah Thailand tidak dijajah oleh kuasa Barat?",
+          "a": "Kerana reformasi pentadbiran Raja Mongkut & Chulalongkorn, kedudukan strategik sebagai zon penampan, dan diplomasi yang bijak."
+        }
+      ],
+      "flashcards": [
+        { "front": "Sumpah Pemuda", "back": "1928, Indonesia – satu bangsa, satu bahasa, satu tanah air." },
+        { "front": "Katipunan", "back": "Pertubuhan revolusi Filipina ditubuhkan oleh Andres Bonifacio (1892)." },
+        { "front": "Thakin", "back": "Gerakan nasionalis Myanmar yang dipimpin Aung San." },
+        { "front": "Revolusi Thailand 1932", "back": "Mengubah sistem pemerintahan kepada Raja Berperlembagaan." }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "bab-2-nasionalisme-malaysia-sehingga-perang-dunia-kedua",
+      "title": "Nasionalisme di Malaysia Sehingga Perang Dunia Kedua",
+      "blurb": "Penentangan tokoh tempatan, gerakan Islah, akhbar & majalah, dan kebangkitan nasionalisme Melayu.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Penentangan Pemimpin Tempatan",
+          "notes": "<p>Penentangan terhadap British dipimpin oleh tokoh tempatan seperti <strong>Dol Said (Naning), Dato' Bahaman & Mat Kilau (Pahang), Tok Janggut (Kelantan), Haji Abdul Rahman Limbong (Terengganu) dan Rentap (Sarawak)</strong>. Penentangan ini berasaskan adat, pajak, dan campur tangan British dalam pentadbiran tempatan.</p>"
+        },
+        {
+          "id": "2.2",
+          "title": "Gerakan Islah & Kaum Muda",
+          "notes": "<p><strong>Gerakan Islah</strong> dipelopori oleh Sheikh Tahir Jalaluddin, Syed Sheikh Al-Hadi dan Dr. Burhanuddin Al-Helmy. Mereka menggunakan majalah <em>Al-Imam</em> (1906) untuk menyebar idea pembaharuan Islam dan menentang penjajahan British secara tidak langsung.</p>"
+        },
+        {
+          "id": "2.3",
+          "title": "Akhbar, Majalah & Novel",
+          "notes": "<p>Akhbar seperti <em>Saudara, Warta Malaya, Majlis</em> dan novel seperti <em>Putera Gunung Tahan</em> (Ishak Haji Muhammad) dan <em>Anak Mat Lela Gila</em> menjadi medium penyebaran semangat kebangsaan.</p>"
+        },
+        {
+          "id": "2.4",
+          "title": "Persatuan Melayu & Kesatuan Melayu Muda (KMM)",
+          "notes": "<p><strong>KMM (1938)</strong> dipimpin Ibrahim Yaakob – pertubuhan radikal pertama yang menuntut kemerdekaan dan ide <em>Melayu Raya</em>. Persatuan-persatuan Melayu negeri pula bersifat sederhana, menjaga hak dan kebajikan orang Melayu.</p>"
+        }
+      ],
+      "keyPoints": [
+        "Penentangan tempatan: Tok Janggut, Mat Kilau, Dato' Bahaman, Dol Said, Rentap.",
+        "Gerakan Islah – Al-Imam (1906) oleh Sheikh Tahir Jalaluddin.",
+        "KMM (1938) – pertubuhan radikal pertama, dipimpin Ibrahim Yaakob.",
+        "Akhbar Saudara, Warta Malaya, Majlis menyemarakkan semangat kebangsaan."
+      ],
+      "timeline": [
+        { "year": "1831–1832", "event": "Penentangan Dol Said di Naning." },
+        { "year": "1875", "event": "Pembunuhan J.W.W. Birch – penentangan Dato' Maharaja Lela." },
+        { "year": "1891–1895", "event": "Penentangan Dato' Bahaman & Mat Kilau di Pahang." },
+        { "year": "1906", "event": "Majalah Al-Imam diterbitkan." },
+        { "year": "1915", "event": "Penentangan Tok Janggut di Kelantan." },
+        { "year": "1928", "event": "Penentangan Haji Abdul Rahman Limbong, Terengganu." },
+        { "year": "1938", "event": "Kesatuan Melayu Muda (KMM) ditubuhkan." }
+      ],
+      "questions": [
+        { "q": "Apakah matlamat utama Gerakan Islah?", "a": "Memurnikan ajaran Islam, memajukan ekonomi & pendidikan orang Melayu, dan menentang penjajahan secara tidak langsung." },
+        { "q": "Mengapakah KMM dianggap radikal?", "a": "Kerana ia secara terbuka menuntut kemerdekaan dan idea Melayu Raya, berbeza dengan persatuan negeri yang sederhana." }
+      ],
+      "flashcards": [
+        { "front": "Al-Imam (1906)", "back": "Majalah gerakan Islah – Sheikh Tahir Jalaluddin." },
+        { "front": "KMM (1938)", "back": "Kesatuan Melayu Muda – Ibrahim Yaakob – idea Melayu Raya." },
+        { "front": "Tok Janggut", "back": "Pemimpin penentangan British di Kelantan, 1915." }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "bab-3-kesedaran-pembinaan-negara-dan-bangsa",
+      "title": "Kesedaran Pembinaan Negara dan Bangsa",
+      "blurb": "Idea negara bangsa, penentangan terhadap Malayan Union, dan penubuhan UMNO.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Konsep Negara dan Bangsa",
+          "notes": "<p><strong>Negara</strong> = entiti politik dengan wilayah, rakyat, kerajaan dan kedaulatan. <strong>Bangsa</strong> = sekumpulan manusia yang berkongsi sejarah, bahasa dan kebudayaan. Pembinaan negara bangsa di Tanah Melayu berdasarkan Kesultanan Melayu Melaka, Islam dan Bahasa Melayu sebagai teras.</p>"
+        },
+        {
+          "id": "3.2",
+          "title": "Malayan Union 1946",
+          "notes": "<p>Diperkenalkan British (Sir Harold MacMichael) pada <strong>1 April 1946</strong>. Ciri: kerakyatan jus soli, kuasa Raja-Raja Melayu dilucutkan, Singapura dipisahkan. Ditentang hebat oleh orang Melayu kerana mengancam kedudukan Raja, agama Islam dan bangsa Melayu.</p>"
+        },
+        {
+          "id": "3.3",
+          "title": "Penubuhan UMNO & Persekutuan Tanah Melayu 1948",
+          "notes": "<p><strong>UMNO</strong> ditubuhkan pada <strong>11 Mei 1946</strong> di Johor Bahru oleh Dato' Onn Jaafar. Hasil bantahan, British memansuhkan Malayan Union dan menggantikannya dengan <strong>Persekutuan Tanah Melayu 1948</strong>. Ciri: kuasa Raja dipulihkan, syarat kerakyatan diperketat, Singapura kekal terpisah.</p>"
+        }
+      ],
+      "keyPoints": [
+        "Malayan Union: 1 April 1946 oleh Sir Harold MacMichael.",
+        "UMNO: 11 Mei 1946 oleh Dato' Onn Jaafar.",
+        "Persekutuan Tanah Melayu: 1 Februari 1948 menggantikan Malayan Union.",
+        "Asas pembinaan negara bangsa: Kesultanan Melayu, Islam, Bahasa Melayu."
+      ],
+      "timeline": [
+        { "year": "1 Apr 1946", "event": "Malayan Union dilaksanakan." },
+        { "year": "1–4 Mac 1946", "event": "Kongres Melayu di Kuala Lumpur." },
+        { "year": "11 Mei 1946", "event": "UMNO ditubuhkan di Johor Bahru." },
+        { "year": "1 Feb 1948", "event": "Persekutuan Tanah Melayu dibentuk." }
+      ],
+      "questions": [
+        { "q": "Mengapa orang Melayu menentang Malayan Union?", "a": "Kerana ia melucutkan kuasa Raja-Raja Melayu, mengancam kedudukan Islam & bangsa Melayu, dan memberikan kerakyatan jus soli yang longgar." },
+        { "q": "Siapakah pengasas UMNO?", "a": "Dato' Onn Jaafar pada 11 Mei 1946." }
+      ],
+      "flashcards": [
+        { "front": "Malayan Union", "back": "1 April 1946 – diperkenalkan Sir Harold MacMichael." },
+        { "front": "UMNO", "back": "United Malays National Organisation – 11 Mei 1946, Johor Bahru, Dato' Onn Jaafar." }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "bab-4-pembinaan-negara-bangsa-malaysia-berdaulat",
+      "title": "Pembinaan Negara dan Bangsa ke Arah Kemunculan Negara Malaysia Berdaulat",
+      "blurb": "Sistem Ahli, Pilihan Raya 1955, Suruhanjaya Reid, dan kemerdekaan Tanah Melayu 31 Ogos 1957.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Sistem Ahli (1951)",
+          "notes": "<p><strong>Sistem Ahli</strong> ialah sistem kabinet bayangan yang melibatkan 9 ahli (5 Eropah, 4 tempatan) untuk melatih penduduk tempatan dalam pentadbiran kerajaan – asas kepada sistem kerajaan demokrasi berparlimen.</p>"
+        },
+        {
+          "id": "4.2",
+          "title": "Pilihan Raya Umum 1955 & Parti Perikatan",
+          "notes": "<p>Parti Perikatan (UMNO–MCA–MIC) dipimpin Tunku Abdul Rahman memenangi <strong>51 daripada 52 kerusi</strong>. Tunku menjadi Ketua Menteri pertama. Rundingan kemerdekaan dimulakan di London pada <strong>Januari 1956</strong>.</p>"
+        },
+        {
+          "id": "4.3",
+          "title": "Suruhanjaya Reid & Perlembagaan",
+          "notes": "<p><strong>Suruhanjaya Reid (1956)</strong> diketuai Lord William Reid bertanggungjawab merangka Perlembagaan Persekutuan. Antara peruntukan utama: kedudukan Islam sebagai agama rasmi, Bahasa Melayu sebagai bahasa rasmi, kedudukan istimewa orang Melayu, dan kerakyatan.</p>"
+        },
+        {
+          "id": "4.4",
+          "title": "Kemerdekaan 31 Ogos 1957",
+          "notes": "<p>Kemerdekaan diisytiharkan oleh Tunku Abdul Rahman di Stadium Merdeka, Kuala Lumpur. Tanah Melayu kini mempunyai <strong>Yang di-Pertuan Agong, Perlembagaan Persekutuan, dan kerajaan demokrasi berparlimen</strong>.</p>"
+        }
+      ],
+      "keyPoints": [
+        "Sistem Ahli (1951) – latihan pentadbiran tempatan.",
+        "PRU 1955 – Perikatan menang 51/52 kerusi.",
+        "Suruhanjaya Reid (1956) – rangka Perlembagaan Persekutuan.",
+        "Kemerdekaan: 31 Ogos 1957 – Stadium Merdeka."
+      ],
+      "timeline": [
+        { "year": "1951", "event": "Sistem Ahli diperkenalkan." },
+        { "year": "1954", "event": "Parti Perikatan ditubuhkan." },
+        { "year": "1955", "event": "Pilihan Raya Umum pertama." },
+        { "year": "1956", "event": "Suruhanjaya Reid bersidang; rundingan London." },
+        { "year": "31 Ogos 1957", "event": "Kemerdekaan Persekutuan Tanah Melayu." }
+      ],
+      "questions": [
+        { "q": "Berapa kerusi dimenangi Parti Perikatan dalam PRU 1955?", "a": "51 daripada 52 kerusi yang dipertandingkan." },
+        { "q": "Apakah peranan Suruhanjaya Reid?", "a": "Merangka Perlembagaan Persekutuan Tanah Melayu yang merdeka." }
+      ],
+      "flashcards": [
+        { "front": "31 Ogos 1957", "back": "Tarikh kemerdekaan Persekutuan Tanah Melayu." },
+        { "front": "Suruhanjaya Reid", "back": "Diketuai Lord William Reid – merangka Perlembagaan Persekutuan." }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "bab-5-pembinaan-negara-dan-bangsa-merdeka",
+      "title": "Pembinaan Negara dan Bangsa Merdeka",
+      "blurb": "Pembentukan Malaysia 16 September 1963, peranan Suruhanjaya Cobbold, dan cabaran awal.",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Idea Pembentukan Malaysia",
+          "notes": "<p>Idea Tunku Abdul Rahman pada <strong>27 Mei 1961</strong> di Hotel Adelphi, Singapura. Tujuan: mempercepat kemerdekaan Sabah, Sarawak, Singapura & Brunei; mengimbangi penduduk; menyekat ancaman komunis.</p>"
+        },
+        {
+          "id": "5.2",
+          "title": "Suruhanjaya Cobbold & Jawatankuasa Antara Kerajaan (JAK)",
+          "notes": "<p><strong>Suruhanjaya Cobbold (1962)</strong> mengkaji pandangan rakyat Sabah & Sarawak – majoriti menyokong. <strong>JAK</strong> dipengerusikan Lord Lansdowne menyusun terma rujukan Sabah & Sarawak (Perkara 20 / 20-Point dan 18-Point Agreement).</p>"
+        },
+        {
+          "id": "5.3",
+          "title": "Pembentukan Malaysia 16 September 1963",
+          "notes": "<p>Malaysia dibentuk pada <strong>16 September 1963</strong> menggabungkan Persekutuan Tanah Melayu, Sabah, Sarawak & Singapura. Brunei tidak menyertai. Singapura keluar pada <strong>9 Ogos 1965</strong>.</p>"
+        }
+      ],
+      "keyPoints": [
+        "Idea Malaysia: 27 Mei 1961 oleh Tunku Abdul Rahman.",
+        "Suruhanjaya Cobbold (1962) – pandangan Sabah & Sarawak.",
+        "Pembentukan Malaysia: 16 September 1963.",
+        "Singapura keluar: 9 Ogos 1965."
+      ],
+      "timeline": [
+        { "year": "27 Mei 1961", "event": "Tunku mengumumkan idea Malaysia." },
+        { "year": "1962", "event": "Suruhanjaya Cobbold bersidang." },
+        { "year": "1963", "event": "JAK menyusun Perkara 20 & 18." },
+        { "year": "16 Sep 1963", "event": "Malaysia dibentuk." },
+        { "year": "9 Ogos 1965", "event": "Singapura keluar daripada Malaysia." }
+      ],
+      "questions": [
+        { "q": "Mengapakah Brunei tidak menyertai Malaysia?", "a": "Kerana isu hasil minyak dan kedudukan Sultan Brunei dalam Majlis Raja-Raja." }
+      ],
+      "flashcards": [
+        { "front": "16 September 1963", "back": "Tarikh pembentukan Malaysia." },
+        { "front": "Perkara 20", "back": "20-Point Agreement Sabah; 18-Point untuk Sarawak." }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "bab-6-pengukuhan-negara-dan-bangsa-malaysia",
+      "title": "Pengukuhan Negara dan Bangsa Malaysia",
+      "blurb": "Konfrantasi, Peristiwa 13 Mei, Rukun Negara, dan Dasar Ekonomi Baru.",
+      "topics": [
+        {
+          "id": "6.1",
+          "title": "Konfrantasi (1963–1966)",
+          "notes": "<p>Konfrantasi ialah dasar permusuhan Indonesia di bawah Soekarno terhadap Malaysia. Operasi pencerobohan di Tebedu, Sarawak (1963) dan pendaratan di Labis, Johor (1964). Tamat dengan <strong>Perjanjian Bangkok 1966</strong>.</p>"
+        },
+        {
+          "id": "6.2",
+          "title": "Peristiwa 13 Mei 1969 & MAGERAN",
+          "notes": "<p>Rusuhan kaum berlaku selepas PRU 1969. <strong>Majlis Gerakan Negara (MAGERAN)</strong> diketuai Tun Abdul Razak mengambil alih pentadbiran. Parlimen digantung sehingga 1971.</p>"
+        },
+        {
+          "id": "6.3",
+          "title": "Rukun Negara (31 Ogos 1970) & DEB (1971–1990)",
+          "notes": "<p><strong>Rukun Negara</strong> – 5 prinsip: Kepercayaan kepada Tuhan, Kesetiaan kepada Raja & Negara, Keluhuran Perlembagaan, Kedaulatan Undang-Undang, Kesopanan & Kesusilaan.</p><p><strong>Dasar Ekonomi Baru (DEB)</strong> bertujuan: (i) membasmi kemiskinan tanpa mengira kaum; (ii) menyusun semula masyarakat untuk menghapuskan pengenalan kaum mengikut fungsi ekonomi.</p>"
+        }
+      ],
+      "keyPoints": [
+        "Konfrantasi 1963–1966 berakhir dengan Perjanjian Bangkok.",
+        "13 Mei 1969 → MAGERAN diketuai Tun Razak.",
+        "Rukun Negara: 31 Ogos 1970 – 5 prinsip.",
+        "DEB (1971–1990): basmi kemiskinan + susun semula masyarakat."
+      ],
+      "timeline": [
+        { "year": "1963–1966", "event": "Konfrantasi Indonesia–Malaysia." },
+        { "year": "13 Mei 1969", "event": "Peristiwa rusuhan kaum." },
+        { "year": "1970", "event": "Rukun Negara dilancarkan." },
+        { "year": "1971", "event": "Dasar Ekonomi Baru bermula." }
+      ],
+      "questions": [
+        { "q": "Apakah dua matlamat utama DEB?", "a": "1) Membasmi kemiskinan tanpa mengira kaum, 2) Menyusun semula masyarakat untuk menghapuskan pengenalan kaum mengikut fungsi ekonomi." }
+      ],
+      "flashcards": [
+        { "front": "5 prinsip Rukun Negara", "back": "Kepercayaan Tuhan; Kesetiaan Raja & Negara; Keluhuran Perlembagaan; Kedaulatan Undang-Undang; Kesopanan & Kesusilaan." },
+        { "front": "MAGERAN", "back": "Majlis Gerakan Negara (1969–1971), Tun Abdul Razak." }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "bab-7-sistem-pemerintahan-dan-pentadbiran-malaysia",
+      "title": "Sistem Pemerintahan dan Pentadbiran Negara Malaysia",
+      "blurb": "Demokrasi berparlimen, Yang di-Pertuan Agong, badan eksekutif, perundangan & kehakiman.",
+      "topics": [
+        {
+          "id": "7.1",
+          "title": "Demokrasi Berparlimen & Raja Berperlembagaan",
+          "notes": "<p>Malaysia mengamalkan <strong>Demokrasi Berparlimen Raja Berperlembagaan</strong>. Yang di-Pertuan Agong ialah Ketua Negara, dipilih dalam kalangan 9 Raja Melayu mengikut giliran selama 5 tahun.</p>"
+        },
+        {
+          "id": "7.2",
+          "title": "Tiga Cabang Kerajaan",
+          "notes": "<p><strong>Eksekutif</strong> – Perdana Menteri & Jemaah Menteri menjalankan pentadbiran.</p><p><strong>Perundangan</strong> – Parlimen (YDPA, Dewan Negara, Dewan Rakyat) menggubal undang-undang.</p><p><strong>Kehakiman</strong> – Mahkamah menafsir undang-undang dan menjamin keadilan.</p>"
+        },
+        {
+          "id": "7.3",
+          "title": "Pilihan Raya & Suruhanjaya Pilihan Raya (SPR)",
+          "notes": "<p>Diadakan setiap 5 tahun. SPR bertanggungjawab menjalankan pilihan raya secara bebas dan adil. Warganegara berusia 18 tahun ke atas layak mengundi.</p>"
+        }
+      ],
+      "keyPoints": [
+        "Yang di-Pertuan Agong dipilih daripada 9 Raja Melayu, 5 tahun.",
+        "3 cabang: Eksekutif, Perundangan, Kehakiman.",
+        "Parlimen: YDPA + Dewan Negara + Dewan Rakyat.",
+        "Pilihan raya tiap 5 tahun, dikendalikan SPR."
+      ],
+      "timeline": [
+        { "year": "1957", "event": "Perlembagaan Persekutuan dikuatkuasakan." },
+        { "year": "1959", "event": "Pilihan Raya Umum pertama selepas merdeka." },
+        { "year": "2019", "event": "Umur mengundi dipinda kepada 18 tahun (Undi18)." }
+      ],
+      "questions": [
+        { "q": "Apakah maksud Raja Berperlembagaan?", "a": "Kuasa Raja tertakluk kepada peruntukan Perlembagaan Persekutuan." }
+      ],
+      "flashcards": [
+        { "front": "Dewan Rakyat", "back": "222 ahli, dipilih melalui pilihan raya umum." },
+        { "front": "Dewan Negara", "back": "70 ahli – 26 dipilih DUN, 44 dilantik YDPA." }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "bab-8-pembangunan-dan-perpaduan-untuk-kesejahteraan",
+      "title": "Pembangunan dan Perpaduan untuk Kesejahteraan",
+      "blurb": "Rancangan Malaysia, Wawasan 2020, Dasar Pandang ke Timur, dan dasar perpaduan.",
+      "topics": [
+        {
+          "id": "8.1",
+          "title": "Rancangan Malaysia",
+          "notes": "<p>Rancangan pembangunan 5 tahun bermula RM Pertama (1966–1970). Tujuan: pembangunan ekonomi, sosial dan infrastruktur secara seimbang. Antara dasar penting: <strong>Dasar Ekonomi Baru (1971), Dasar Pembangunan Nasional (1991), Dasar Wawasan Negara (2001), Wawasan Kemakmuran Bersama 2030</strong>.</p>"
+        },
+        {
+          "id": "8.2",
+          "title": "Wawasan 2020 & Dasar Pandang ke Timur",
+          "notes": "<p><strong>Wawasan 2020</strong> dilancarkan oleh Tun Dr. Mahathir pada 28 Februari 1991 – matlamat menjadi negara maju dengan 9 cabaran. <strong>Dasar Pandang ke Timur</strong> (1982) – meniru etika kerja Jepun & Korea.</p>"
+        },
+        {
+          "id": "8.3",
+          "title": "Dasar Perpaduan",
+          "notes": "<p>Antara dasar yang menyumbang kepada perpaduan: Dasar Pendidikan Kebangsaan, Dasar Kebudayaan Kebangsaan, Dasar Bahasa Kebangsaan, dan kempen 1Malaysia / Malaysia MADANI.</p>"
+        }
+      ],
+      "keyPoints": [
+        "RM Pertama: 1966–1970.",
+        "DEB (1971), DPN (1991), DWN (2001), WKB 2030.",
+        "Wawasan 2020 dilancar 28 Feb 1991.",
+        "Dasar Pandang ke Timur: 1982."
+      ],
+      "timeline": [
+        { "year": "1966", "event": "Rancangan Malaysia Pertama." },
+        { "year": "1971", "event": "Dasar Ekonomi Baru." },
+        { "year": "1982", "event": "Dasar Pandang ke Timur." },
+        { "year": "1991", "event": "Wawasan 2020." },
+        { "year": "2019", "event": "Wawasan Kemakmuran Bersama 2030." }
+      ],
+      "questions": [
+        { "q": "Apakah 9 cabaran Wawasan 2020?", "a": "Antaranya: pembentukan bangsa Malaysia bersatu, masyarakat berjiwa bebas, demokratik, bermoral, liberal, saintifik, penyayang, ekonomi adil, dan makmur." }
+      ],
+      "flashcards": [
+        { "front": "Wawasan 2020", "back": "Dilancar 28 Februari 1991 oleh Tun Dr. Mahathir – matlamat negara maju." },
+        { "front": "Dasar Pandang ke Timur", "back": "1982 – meniru etika kerja Jepun dan Korea." }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "bab-9-malaysia-dalam-kerjasama-antarabangsa",
+      "title": "Malaysia dalam Kerjasama Antarabangsa",
+      "blurb": "Dasar luar Malaysia, ASEAN, PBB, OIC, NAM, dan Komanwel.",
+      "topics": [
+        {
+          "id": "9.1",
+          "title": "Dasar Luar Malaysia",
+          "notes": "<p>Dasar luar berkembang melalui 4 tahap: <strong>Pro-Barat (Tunku), Berkecuali (Tun Razak), Pro-Selatan & Islam (Mahathir), Diplomasi Berperinsip & Kemakmuran Bersama (selepas 2003)</strong>.</p>"
+        },
+        {
+          "id": "9.2",
+          "title": "ASEAN (1967)",
+          "notes": "<p>Ditubuhkan pada <strong>8 Ogos 1967</strong> di Bangkok. 5 negara pengasas: Malaysia, Indonesia, Thailand, Filipina, Singapura. Matlamat: kerjasama ekonomi, sosial, budaya & keamanan serantau. Kini 10 anggota (+ Brunei, Vietnam, Laos, Myanmar, Kemboja).</p>"
+        },
+        {
+          "id": "9.3",
+          "title": "PBB, OIC, NAM, Komanwel",
+          "notes": "<p><strong>PBB</strong> (1957) – Malaysia menyertai sejurus merdeka. <strong>OIC</strong> – kerjasama negara Islam. <strong>NAM</strong> (Pergerakan Negara-Negara Berkecuali) – tidak memihak blok Barat/Timur. <strong>Komanwel</strong> – persekutuan bekas tanah jajahan British.</p>"
+        }
+      ],
+      "keyPoints": [
+        "ASEAN: 8 Ogos 1967, Bangkok – 5 pengasas.",
+        "Malaysia menyertai PBB pada 17 September 1957.",
+        "Tahap dasar luar: Pro-Barat → Berkecuali → Pro-Islam → Berperinsip.",
+        "Komanwel, OIC, NAM = forum global Malaysia."
+      ],
+      "timeline": [
+        { "year": "17 Sep 1957", "event": "Malaysia (Tanah Melayu) menyertai PBB." },
+        { "year": "1961", "event": "ASA – pendahulu ASEAN." },
+        { "year": "8 Ogos 1967", "event": "ASEAN ditubuhkan di Bangkok." },
+        { "year": "1969", "event": "Malaysia menjadi ahli OIC." }
+      ],
+      "questions": [
+        { "q": "Siapakah 5 negara pengasas ASEAN?", "a": "Malaysia, Indonesia, Thailand, Filipina, dan Singapura." }
+      ],
+      "flashcards": [
+        { "front": "ASEAN", "back": "Association of Southeast Asian Nations – 8 Ogos 1967." },
+        { "front": "NAM", "back": "Non-Aligned Movement – tidak memihak blok mana-mana." }
+      ]
+    }
+  ]
+}
