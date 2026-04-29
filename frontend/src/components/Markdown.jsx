@@ -19,10 +19,10 @@ export default function Markdown({ children, className = '' }) {
             </a>
           ),
           img: ({ node, alt, src, title, ...rest }) => (
-            <figure>
+            <span className="md-figure">
               <img src={src} alt={alt || ''} loading="lazy" {...rest} />
-              {title && <figcaption>{title}</figcaption>}
-            </figure>
+              {title ? <span className="md-figcaption">{title}</span> : null}
+            </span>
           ),
         }}
       >

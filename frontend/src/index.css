@@ -5,15 +5,21 @@
 :root {
   color-scheme: light;
 }
+
 html.dark {
   color-scheme: dark;
 }
 
 html {
-  scroll-padding-top: 5rem; /* keep headings clear of sticky navbar (h-16) */
+  scroll-padding-top: 5rem;
+  /* keep headings clear of sticky navbar (h-16) */
 }
 
-html, body, #root { height: 100%; }
+html,
+body,
+#root {
+  height: 100%;
+}
 
 body {
   font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
@@ -23,6 +29,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
 }
+
 html.dark body {
   background-color: #0B1120;
   color: #F1F5F9;
@@ -34,16 +41,86 @@ html.dark body {
   color: #ffffff;
 }
 
+/* Images & figures inside notes */
+.prose-spm img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  margin: 0 auto;
+  border: 1px solid #E2E8F0;
+}
+
+html.dark .prose-spm img {
+  border-color: #1E293B;
+}
+
+/* Caption rendered alongside an image (via Markdown title syntax) */
+.prose-spm .md-figure {
+  display: block;
+  margin: 1.5rem 0;
+}
+
+.prose-spm .md-figure img {
+  margin: 0 auto;
+}
+
+.prose-spm .md-figcaption {
+  display: block;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #64748B;
+  margin-top: 0.6rem;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+html.dark .prose-spm .md-figcaption {
+  color: #94A3B8;
+}
+
+/* Native <figure> support too (if user pastes raw HTML somewhere) */
+.prose-spm figure {
+  margin: 1.5rem 0;
+}
+
+.prose-spm figure img {
+  margin: 0 auto;
+}
+
+.prose-spm figcaption {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #64748B;
+  margin-top: 0.6rem;
+  font-style: italic;
+}
+
+html.dark .prose-spm figcaption {
+  color: #94A3B8;
+}
+
 /* Scrollbar (subtle) */
-::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
 ::-webkit-scrollbar-thumb {
-  background: rgba(100,116,139,0.35);
+  background: rgba(100, 116, 139, 0.35);
   border-radius: 8px;
   border: 2px solid transparent;
   background-clip: padding-box;
 }
-::-webkit-scrollbar-thumb:hover { background: rgba(100,116,139,0.55); background-clip: padding-box; }
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.55);
+  background-clip: padding-box;
+}
 
 /* Focus */
 :focus-visible {
@@ -53,78 +130,141 @@ html.dark body {
 }
 
 /* Flashcard 3D flip */
-.flip-card { perspective: 1200px; }
+.flip-card {
+  perspective: 1200px;
+}
+
 .flip-card-inner {
-  transition: transform 0.6s cubic-bezier(.2,.8,.2,1);
+  transition: transform 0.6s cubic-bezier(.2, .8, .2, 1);
   transform-style: preserve-3d;
   position: relative;
   width: 100%;
   height: 100%;
 }
-.flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
+
+.flip-card.flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
 .flip-face {
   position: absolute;
   inset: 0;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
 }
-.flip-back { transform: rotateY(180deg); }
+
+.flip-back {
+  transform: rotateY(180deg);
+}
 
 /* Prose tweaks */
+.prose-spm>*+* {
+  margin-top: 1.25rem;
+}
+
 .prose-spm h2 {
   font-family: 'Fraunces', serif;
   font-weight: 600;
   letter-spacing: -0.01em;
+  font-size: 1.5rem;
+  line-height: 1.3;
+  margin-top: 2.25rem;
+  margin-bottom: 0.5rem;
 }
+
 .prose-spm h3 {
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-weight: 600;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  margin-top: 1.75rem;
+  margin-bottom: 0.5rem;
 }
-.prose-spm p { line-height: 1.75; }
-.prose-spm ul { list-style: disc; padding-left: 1.25rem; }
-.prose-spm ol { list-style: decimal; padding-left: 1.25rem; }
-.prose-spm li { margin: 0.35rem 0; line-height: 1.7; }
-.prose-spm strong { color: #0F172A; }
-html.dark .prose-spm strong { color: #F1F5F9; }
 
-/* Images & figures inside notes */
-.prose-spm img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  border-radius: 0.75rem;
-  margin: 1.25rem 0;
-  border: 1px solid #E2E8F0;
+.prose-spm h4 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
 }
-html.dark .prose-spm img { border-color: #1E293B; }
-.prose-spm figure {
-  margin: 1.25rem 0;
+
+.prose-spm>h2:first-child,
+.prose-spm>h3:first-child,
+.prose-spm>h4:first-child {
+  margin-top: 0;
 }
-.prose-spm figure img { margin: 0; }
-.prose-spm figcaption {
-  text-align: center;
-  font-size: 0.8rem;
-  color: #64748B;
-  margin-top: 0.5rem;
+
+.prose-spm p {
+  line-height: 1.75;
+  margin: 0;
+}
+
+.prose-spm ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin: 0;
+}
+
+.prose-spm ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
+  margin: 0;
+}
+
+.prose-spm li {
+  margin: 0.4rem 0;
+  line-height: 1.7;
+}
+
+.prose-spm li>p {
+  margin: 0;
+}
+
+.prose-spm blockquote {
+  border-left: 4px solid #2563eb;
+  background: rgba(37, 99, 235, 0.05);
+  padding: 0.75rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
   font-style: italic;
+  color: #475569;
 }
-.prose-spm a {
-  color: #2563eb;
-  text-decoration: underline;
-  text-underline-offset: 2px;
+
+html.dark .prose-spm blockquote {
+  background: rgba(37, 99, 235, 0.1);
+  color: #94A3B8;
 }
-.prose-spm a:hover { color: #1d4ed8; }
-.prose-spm table {
-  width: 100%;
-  border-collapse: collapse;
-  margin: 1rem 0;
-  font-size: 0.95rem;
+
+.prose-spm blockquote p {
+  margin: 0;
 }
-.prose-spm th, .prose-spm td {
-  border: 1px solid #E2E8F0;
-  padding: 0.5rem 0.75rem;
-  text-align: left;
+
+.prose-spm hr {
+  border: 0;
+  border-top: 1px solid #E2E8F0;
+  margin: 2rem 0;
 }
-html.dark .prose-spm th, html.dark .prose-spm td { border-color: #1E293B; }
-.prose-spm th { background: #F1F5F9; font-weight: 600; }
-html.dark .prose-spm th { background: #131C2F; }
+
+html.dark .prose-spm hr {
+  border-top-color: #1E293B;
+}
+
+.prose-spm code {
+  background: #F1F5F9;
+  padding: 0.15rem 0.4rem;
+  border-radius: 0.25rem;
+  font-size: 0.9em;
+  font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+}
+
+html.dark .prose-spm code {
+  background: #1E293B;
+}
+
+.prose-spm strong {
+  color: #0F172A;
+}
+
+html.dark .prose-spm strong {
+  color: #F1F5F9;
+}
