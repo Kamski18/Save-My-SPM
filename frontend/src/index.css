@@ -86,3 +86,45 @@ html.dark body {
 .prose-spm li { margin: 0.35rem 0; line-height: 1.7; }
 .prose-spm strong { color: #0F172A; }
 html.dark .prose-spm strong { color: #F1F5F9; }
+
+/* Images & figures inside notes */
+.prose-spm img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  margin: 1.25rem 0;
+  border: 1px solid #E2E8F0;
+}
+html.dark .prose-spm img { border-color: #1E293B; }
+.prose-spm figure {
+  margin: 1.25rem 0;
+}
+.prose-spm figure img { margin: 0; }
+.prose-spm figcaption {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #64748B;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+.prose-spm a {
+  color: #2563eb;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose-spm a:hover { color: #1d4ed8; }
+.prose-spm table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+.prose-spm th, .prose-spm td {
+  border: 1px solid #E2E8F0;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+html.dark .prose-spm th, html.dark .prose-spm td { border-color: #1E293B; }
+.prose-spm th { background: #F1F5F9; font-weight: 600; }
+html.dark .prose-spm th { background: #131C2F; }
