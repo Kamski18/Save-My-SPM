@@ -4,6 +4,6 @@
   ],
   "buildCommand": "yarn build",
   "outputDirectory": "dist",
-  "installCommand": "yarn add false",
+  "installCommand": "yarn install --frozen-lockfile=false",
   "framework": null
 }

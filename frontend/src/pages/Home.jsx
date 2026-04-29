@@ -95,8 +95,8 @@ export default function Home() {
       </section>
 
       {/* Form selector */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-end justify-between flex-wrap gap-4 mb-5">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 md:pt-16">
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-5">
           <div>
             <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
               {t(lang, 'chooseForm')}

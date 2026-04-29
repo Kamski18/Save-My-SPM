@@ -9,6 +9,10 @@ html.dark {
   color-scheme: dark;
 }
 
+html {
+  scroll-padding-top: 5rem; /* keep headings clear of sticky navbar (h-16) */
+}
+
 html, body, #root { height: 100%; }
 
 body {
