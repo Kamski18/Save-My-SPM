@@ -87,7 +87,7 @@ export default function Home() {
                 <BookOpen className="w-3.5 h-3.5" /> KSSM aligned
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Github className="w-3.5 h-3.5" /> Open source
+                <Github className="w-3.5 h-3.5" /> Free to use
               </span>
               <span>· {lang === 'bm' ? 'Tiada login' : 'No login'}</span>
               <span>· {lang === 'bm' ? 'Mobile-first' : 'Responsive'}</span>

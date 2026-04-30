@@ -27,7 +27,7 @@ export const T = {
     inThisChapter: 'Dalam bab ini',
     aboutTitle: 'Tentang Save My SPM',
     aboutBody:
-      'Save My SPM ialah platform nota SPM percuma dan sumber terbuka untuk pelajar Malaysia. Inspirasi daripada Save My Exams, dengan fokus pada kurikulum KSSM.',
+      'Save My SPM ialah platform ulangkaji SPM percuma dan sumber terbuka untuk pelajar Malaysia, dengan fokus pada kurikulum KSSM.',
     contributeTitle: 'Nampak Silap di Nota?',
     contributeBody:
       'Repo ini tertutup di GitHub — anda boleh minta edit nota pada addinzafran1505@gmail.com.',
@@ -68,7 +68,7 @@ export const T = {
     inThisChapter: 'In this chapter',
     aboutTitle: 'About Save My SPM',
     aboutBody:
-      'Save My SPM is a free, open-source SPM notes platform for Malaysian students. Inspired by Save My Exams, focused on the KSSM curriculum.',
+      'Save My SPM is a free, open-source SPM notes platform for Malaysian students, focused on the KSSM curriculum.',
     contributeTitle: 'Found some mistakes?',
     contributeBody:
       'This repo is private on GitHub — you can request edits to the note at addinzafran1505@gmail.com.',
