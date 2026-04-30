@@ -4,7 +4,7 @@ export const T = {
     tagline: 'Nota Revisi SPM. Percuma. Sumber Terbuka.',
     heroTitle: 'Lulus SPM tanpa stress.',
     heroLead:
-      'Nota ringkas, key points, timeline, soalan latihan dan flashcard — semuanya disusun rapi mengikut KSSM. Bermula dengan Sejarah Tingkatan 5.',
+      'Nota Ringkas berdasarkan Buku Teks KSSM. Dilengkapi dengan Soalan setiap bab, Flashcard, dan Banyak lagi dengan Percuma sahaja. - masih lagi belum lengkap.',
     searchPlaceholder: 'Cari topik, bab, atau kata kunci…',
     chooseForm: 'Pilih Tingkatan',
     chooseSubject: 'Pilih Subjek',
@@ -28,9 +28,9 @@ export const T = {
     aboutTitle: 'Tentang Save My SPM',
     aboutBody:
       'Save My SPM ialah platform nota SPM percuma dan sumber terbuka untuk pelajar Malaysia. Inspirasi daripada Save My Exams, dengan fokus pada kurikulum KSSM.',
-    contributeTitle: 'Sumbang nota anda',
+    contributeTitle: 'Nampak Silap di Nota?',
     contributeBody:
-      'Repo ini terbuka di GitHub — anda boleh edit nota, tambah subjek atau bab baharu melalui pull request.',
+      'Repo ini tertutup di GitHub — anda boleh minta edit nota pada addinzafran1505@gmail.com.',
     onlyBM: 'Bahasa Melayu sahaja',
     bmOnlyTooltip: 'Subjek bukan DLP',
     noResults: 'Tiada hasil dijumpai',
@@ -45,7 +45,7 @@ export const T = {
     tagline: 'SPM Revision Notes. Free. Open Source.',
     heroTitle: 'Pass SPM without the stress.',
     heroLead:
-      'Concise notes, key points, timelines, practice questions and flashcards — neatly organised by KSSM. Starting with Form 5 History.',
+      'Brief Notes based on the KSSM textbook. Equipped with Questions for each chapter, Flashcards, and many more for free only. - still not complete.',
     searchPlaceholder: 'Search topics, chapters, or keywords…',
     chooseForm: 'Choose Form',
     chooseSubject: 'Choose Subject',
@@ -69,9 +69,9 @@ export const T = {
     aboutTitle: 'About Save My SPM',
     aboutBody:
       'Save My SPM is a free, open-source SPM notes platform for Malaysian students. Inspired by Save My Exams, focused on the KSSM curriculum.',
-    contributeTitle: 'Contribute notes',
+    contributeTitle: 'Found some mistakes?',
     contributeBody:
-      'The repo is open on GitHub — edit notes, add subjects or chapters via pull request.',
+      'This repo is private on GitHub — you can request edits to the note at addinzafran1505@gmail.com.',
     onlyBM: 'Bahasa Melayu only',
     bmOnlyTooltip: 'Non-DLP subject',
     noResults: 'No results found',
