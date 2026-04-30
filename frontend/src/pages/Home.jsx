@@ -19,9 +19,11 @@ export default function Home() {
   return (
     <div>
       {/* Hero */}
-      <section className="relative overflow-hidden">
-        <div className="absolute inset-0 bg-dot-grid bg-dot-24 opacity-60 dark:opacity-40 pointer-events-none"></div>
-        <div className="absolute -top-40 -right-40 w-[28rem] h-[28rem] rounded-full bg-primary-500/10 blur-3xl pointer-events-none"></div>
+      <section className="relative">
+        <div className="absolute inset-0 overflow-hidden pointer-events-none">
+          <div className="absolute inset-0 bg-dot-grid bg-dot-24 opacity-60 dark:opacity-40"></div>
+          <div className="absolute -top-40 -right-40 w-[28rem] h-[28rem] rounded-full bg-primary-500/10 blur-3xl"></div>
+        </div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-24 pb-12">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 text-xs font-bold uppercase tracking-[0.2em]">
@@ -61,7 +63,7 @@ export default function Home() {
                 {lang === 'bm' ? 'Mula' : 'Start'} <ArrowRight className="w-4 h-4" />
               </Link>
               {q && results.length > 0 && (
-                <div className="absolute mt-2 left-0 right-0 z-30 rounded-2xl bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 shadow-lift overflow-hidden">
+                <div className="absolute mt-2 left-0 right-0 z-50 rounded-2xl bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 shadow-lift overflow-hidden">
                   {results.map((r) => (
                     <button
                       key={r.subjectSlug + r.chapter.slug}
