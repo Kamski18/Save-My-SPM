@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { Search, ArrowRight, Sparkles, BookOpen, Github } from 'lucide-react'
 import FormTabs from '../components/FormTabs'
 import SubjectCard from '../components/SubjectCard'
-import { SUBJECTS } from '../content/subjects'
+import { SUBJECTS, FORMS, formLabel } from '../content/subjects'
 import { CONTENT, searchAll } from '../lib/content'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
@@ -14,6 +14,12 @@ export default function Home() {
   const navigate = useNavigate()
   const [q, setQ] = useState('')
   const [results, setResults] = useState([])
+  // Which form's subjects the grid below shows. Defaults to the newest form
+  // that actually has content, so the grid is never empty on first load.
+  const [form, setForm] = useState(
+    () => [...FORMS].reverse().find((f) => f.active)?.id || 'form-5',
+  )
+  const formSubjects = SUBJECTS.filter((s) => s.form === form)
   useEffect(() => setResults(searchAll(q).slice(0, 5)), [q])
 
   return (
@@ -107,7 +113,7 @@ export default function Home() {
               {lang === 'bm' ? 'Tingkatan' : 'Form'}
             </h2>
           </div>
-          <FormTabs active="form-5" />
+          <FormTabs active={form} onSelect={setForm} />
         </div>
       </section>
 
@@ -118,11 +124,11 @@ export default function Home() {
             {t(lang, 'chooseSubject')}
           </div>
           <h2 className="mt-1 font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-ink-900 dark:text-ink-50">
-            Form 5 · {lang === 'bm' ? 'Subjek' : 'Subjects'}
+            {formLabel(form)} · {lang === 'bm' ? 'Subjek' : 'Subjects'}
           </h2>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-          {SUBJECTS.map((s) => {
+          {formSubjects.map((s) => {
             const ch = (CONTENT[s.slug]?.chapters || []).length
             return <SubjectCard key={s.slug} subject={s} chapterCount={ch} />
           })}

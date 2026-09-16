@@ -3,9 +3,20 @@ import { ArrowLeft, Info } from 'lucide-react'
 import ChapterCard from '../components/ChapterCard'
 import FormTabs from '../components/FormTabs'
 import { getSubjectContent } from '../lib/content'
-import { SUBJECTS } from '../content/subjects'
+import { SUBJECTS, formLabel } from '../content/subjects'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
+
+// The same subject can exist for more than one form (Sejarah T4 / T5), so the
+// form tabs link to the sibling entry when there is one.
+function siblingFor(meta) {
+  return (formId) => {
+    const sib = SUBJECTS.find(
+      (s) => s.active && s.form === formId && s.name.bm === meta.name.bm && s.slug !== meta.slug,
+    )
+    return sib ? `/subject/${sib.slug}` : null
+  }
+}
 
 export default function Subject() {
   const { subjectSlug } = useParams()
@@ -41,7 +52,7 @@ export default function Subject() {
           <div className="mt-5 flex items-end justify-between flex-wrap gap-6">
             <div className="max-w-2xl">
               <div className="text-[11px] uppercase tracking-[0.25em] font-bold text-white/80">
-                {meta.code} · Form 5 · KSSM
+                {meta.code} · {formLabel(meta.form)} · KSSM
               </div>
               <h1 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.05]">
                 {meta.name[lang] || meta.name.bm}
@@ -56,7 +67,7 @@ export default function Subject() {
               </div>
             </div>
             <div className="hidden md:block">
-              <FormTabs active="form-5" />
+              <FormTabs active={meta.form} linkFor={siblingFor(meta)} />
             </div>
           </div>
         </div>

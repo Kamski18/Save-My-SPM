@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import * as Icons from 'lucide-react'
+import { formLabel } from '../content/subjects'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
 
@@ -38,7 +39,7 @@ export default function SubjectCard({ subject, chapterCount = 0 }) {
       </div>
       <div className="flex items-center gap-2 mb-1">
         <span className="text-[10px] uppercase tracking-[0.2em] font-bold text-accent">
-          {subject.code}
+          {subject.code} · {formLabel(subject.form)}
         </span>
         {subject.dlp && (
           <span className="text-[10px] uppercase tracking-[0.15em] font-semibold text-ink-500">

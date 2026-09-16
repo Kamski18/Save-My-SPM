@@ -37,6 +37,11 @@ export default function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/subject/sejarah-t4" className="hover:text-accent">
+                Sejarah Form 4
+              </Link>
+            </li>
+            <li>
               <Link to="/bookmarks" className="hover:text-accent">
                 {t(lang, 'bookmarksTitle')}
               </Link>
