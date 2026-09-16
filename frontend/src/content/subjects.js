@@ -7,7 +7,7 @@ export const FORMS = [
   { id: 'form-2', label: 'Form 2', active: false },
   { id: 'form-3', label: 'Form 3', active: false },
   { id: 'form-4', label: 'Form 4', active: false },
-  { id: 'form-5', label: 'Form 5', active: false },
+  { id: 'form-5', label: 'Form 5', active: true },
 ]
 
 export const SUBJECTS = [
@@ -18,7 +18,7 @@ export const SUBJECTS = [
     icon: 'Landmark',
     form: 'form-5',
     dlp: false, // Sejarah is BM only
-    active: false,
+    active: true,
     accent: 'from-blue-700 to-blue-500',
     cover:
       'https://images.pexels.com/photos/27036752/pexels-photo-27036752.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',

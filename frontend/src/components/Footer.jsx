@@ -6,7 +6,7 @@ import { t } from '../lib/i18n'
 export default function Footer() {
   const { lang } = useLanguage()
   return (
-    <footer className="mt-24 border-t border-ink-200 dark:border-ink-800 bg-white dark:bg-bgapp-dark">
+    <footer className="print:hidden mt-24 border-t border-ink-200 dark:border-ink-800 bg-white dark:bg-bgapp-dark">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
         <div className="md:col-span-2">
           <div className="flex items-center gap-2">

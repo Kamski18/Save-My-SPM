@@ -39,6 +39,11 @@ export const T = {
     noBookmarks: 'Belum ada bab disimpan. Tekan ikon hati untuk simpan.',
     practiceHelp: 'Cuba jawab dahulu, kemudian semak jawapan.',
     flashHelp: 'Klik kad untuk lihat jawapan.',
+    downloadPdf: 'Muat Turun PDF',
+    downloadPdfHint: 'Pilih "Save as PDF" pada tetingkap cetak.',
+    downloadPdfMenu: 'Pilihan tema PDF',
+    downloadPdfLight: 'Cerah (untuk cetak)',
+    downloadPdfDark: 'Gelap (untuk skrin)',
     overlineFreeNotes: 'Nota Percuma · KSSM',
   },
   en: {
@@ -80,6 +85,11 @@ export const T = {
     noBookmarks: 'No saved chapters yet. Tap the heart icon to save.',
     practiceHelp: 'Try answering first, then reveal the answer.',
     flashHelp: 'Click the card to flip.',
+    downloadPdf: 'Download PDF',
+    downloadPdfHint: 'Choose "Save as PDF" in the print window.',
+    downloadPdfMenu: 'PDF theme options',
+    downloadPdfLight: 'Light (for printing)',
+    downloadPdfDark: 'Dark (for screen)',
     overlineFreeNotes: 'Free Notes · KSSM',
   },
 }

@@ -34,7 +34,7 @@ export default function Navbar() {
   }, [])
 
   return (
-    <header className="sticky top-0 z-40 backdrop-blur-xl bg-white/80 dark:bg-bgapp-dark/80 border-b border-ink-200 dark:border-ink-800">
+    <header className="print:hidden sticky top-0 z-40 backdrop-blur-xl bg-white/80 dark:bg-bgapp-dark/80 border-b border-ink-200 dark:border-ink-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center gap-4">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2 group" data-testid="brand-link">

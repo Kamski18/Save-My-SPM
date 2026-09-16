@@ -4,11 +4,13 @@ import { ArrowLeft, ArrowRight, BookOpen, ListChecks, Clock, HelpCircle, Layers,
 import { getSubjectContent, findChapter } from '../lib/content'
 import { SUBJECTS } from '../content/subjects'
 import BookmarkButton from '../components/BookmarkButton'
+import DownloadPdfMenu from '../components/DownloadPdfMenu'
 import Timeline from '../components/Timeline'
 import QuizQuestion from '../components/QuizQuestion'
 import Flashcard from '../components/Flashcard'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
+import { printNotes } from '../lib/print'
 import Markdown from '../components/Markdown'
 
 const TABS = [
@@ -42,6 +44,18 @@ export default function Chapter() {
     }
   }, [subject, chapter])
 
+  // Exports the Nota tab. If the reader is on another tab we switch first and
+  // wait for React to flush — two frames is enough for the notes to be in the
+  // DOM before we start measuring and printing it. `mode` picks the palette:
+  // 'light' for paper, 'dark' for reading on screen.
+  async function handleDownloadPdf(mode = 'light') {
+    if (tab !== 'notes') {
+      setTab('notes')
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
+    }
+    await printNotes(mode)
+  }
+
   if (!subject || !chapter) {
     return (
       <div className="max-w-3xl mx-auto px-4 py-24 text-center">
@@ -56,7 +70,7 @@ export default function Chapter() {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 md:pt-12">
       {/* Breadcrumb */}
-      <div className="text-xs text-ink-500 flex items-center gap-1.5 flex-wrap">
+      <div className="print:hidden text-xs text-ink-500 flex items-center gap-1.5 flex-wrap">
         <Link to="/" className="hover:text-accent">
           Home
         </Link>
@@ -80,12 +94,18 @@ export default function Chapter() {
           <p className="mt-3 text-base md:text-lg text-ink-600 dark:text-ink-400 leading-relaxed">
             {chapter.blurb}
           </p>
+          <div className="print-only mt-3 text-xs text-ink-500">
+            Save My SPM · Bab {String(chapter.id).padStart(2, '0')} · {chapter.title}
+          </div>
         </div>
-        <BookmarkButton subjectSlug={subjectSlug} chapterSlug={chapter.slug} />
+        <div className="print:hidden flex items-center gap-2 shrink-0">
+          <DownloadPdfMenu onSelect={handleDownloadPdf} />
+          <BookmarkButton subjectSlug={subjectSlug} chapterSlug={chapter.slug} />
+        </div>
       </div>
 
       {/* Tabs */}
-      <div className="mt-8 flex gap-1.5 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap">
+      <div className="print:hidden mt-8 flex gap-1.5 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap">
         {TABS.map((ttab) => {
           const Ic = ttab.icon
           const active = tab === ttab.id
@@ -107,9 +127,9 @@ export default function Chapter() {
       </div>
 
       {/* Layout: sidebar + content */}
-      <div className="mt-8 grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-8">
+      <div className="mt-8 grid grid-cols-1 lg:grid-cols-[260px_1fr] gap-8 print:block">
         {/* Sidebar */}
-        <aside className="hidden lg:block">
+        <aside className="print:hidden hidden lg:block">
           <div className="sticky top-24 rounded-2xl bg-white dark:bg-surface-dark border border-ink-200 dark:border-ink-800 p-4">
             <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold mb-3">
               {t(lang, 'inThisChapter')}
@@ -133,7 +153,7 @@ export default function Chapter() {
         {/* Mobile drawer trigger */}
         <button
           onClick={() => setDrawerOpen(true)}
-          className="lg:hidden inline-flex items-center gap-2 self-start px-3 h-9 rounded-full bg-ink-100 dark:bg-ink-800 text-sm font-semibold"
+          className="print:hidden lg:hidden inline-flex items-center gap-2 self-start px-3 h-9 rounded-full bg-ink-100 dark:bg-ink-800 text-sm font-semibold"
           data-testid="open-toc"
         >
           <Menu className="w-4 h-4" /> {t(lang, 'inThisChapter')}
@@ -148,7 +168,7 @@ export default function Chapter() {
                   key={tp.id}
                   id={`topic-${tp.id}`}
                   data-testid={`topic-${tp.id}`}
-                  className="rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-6 md:p-8"
+                  className="topic-card rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-6 md:p-8"
                 >
                   <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
                     Topik {tp.id}
@@ -222,7 +242,7 @@ export default function Chapter() {
           )}
 
           {/* Prev / Next */}
-          <div className="mt-12 flex items-center justify-between gap-3">
+          <div className="print:hidden mt-12 flex items-center justify-between gap-3">
             {prev ? (
               <Link
                 to={`/subject/${subjectSlug}/${prev.slug}`}
@@ -267,7 +287,7 @@ export default function Chapter() {
 
       {/* Mobile drawer */}
       {drawerOpen && (
-        <div className="lg:hidden fixed inset-0 z-50">
+        <div className="print:hidden lg:hidden fixed inset-0 z-50">
           <div
             className="absolute inset-0 bg-black/40"
             onClick={() => setDrawerOpen(false)}

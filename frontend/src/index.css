@@ -268,3 +268,167 @@ html.dark .prose-spm code {
 html.dark .prose-spm strong {
   color: #F1F5F9;
 }
+
+/* ------------------------------------------------------------------
+   Print / "Muat Turun PDF"
+   The notes are exported through the browser's print path so the PDF is
+   the real DOM with the real CSS. These rules strip the site chrome and
+   pick the paper or the dark palette.
+
+   Everything below is scoped on `print-dark`, the class lib/print.js puts
+   on <html> for a dark export. Without the scoping the light rules would
+   win and quietly turn a dark PDF white.
+   ------------------------------------------------------------------ */
+
+/* Shown only on paper (see .print-only usage in Chapter.jsx) */
+.print-only {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm 14mm;
+  }
+
+  /* Full-bleed page, used only by the dark export.
+     Chrome clips everything to the page box and will not let content paint
+     into @page margins (verified: root background, a fixed overlay with
+     negative offsets, and a negative body margin are all clipped). So the
+     only way to fill the sheet is to remove the margin entirely — which has
+     to be per-export, hence a named page rather than a second @page rule the
+     light PDF would also pick up. */
+  @page dark {
+    size: A4;
+    margin: 0;
+  }
+
+  html.print-dark {
+    page: dark;
+  }
+
+  /* Keeps text off the trimmed edge. Horizontal padding repeats on every
+     page, unlike vertical padding — which is why the top edge stays flush
+     from page 2 onward. That is the accepted cost of the full bleed. */
+  html.print-dark body {
+    padding-left: 5mm;
+    padding-right: 5mm;
+  }
+
+  /* ---- Light (the default, and what Ctrl+P gives you) ----
+     A student in dark mode would otherwise print near-white text on white
+     paper. The real fix is dropping the `dark` class before the snapshot
+     (see lib/print.js) — the notes carry dozens of Tailwind `dark:` utilities
+     that cannot sensibly be re-stated one by one here. These rules are a
+     partial fallback for the handful of properties that make a page
+     unreadable, in case `beforeprint` never fires. The values mirror the
+     light declarations above. */
+  html:not(.print-dark),
+  html:not(.print-dark) body {
+    background: #ffffff !important;
+    color: #0F172A !important;
+  }
+
+  html.dark:not(.print-dark) .prose-spm strong {
+    color: #0F172A !important;
+  }
+
+  html.dark:not(.print-dark) .prose-spm blockquote {
+    background: rgba(37, 99, 235, 0.05) !important;
+    color: #475569 !important;
+  }
+
+  html.dark:not(.print-dark) .prose-spm code {
+    background: #F1F5F9 !important;
+  }
+
+  html.dark:not(.print-dark) .prose-spm img {
+    border-color: #E2E8F0 !important;
+  }
+
+  html.dark:not(.print-dark) .prose-spm hr {
+    border-top-color: #E2E8F0 !important;
+  }
+
+  html.dark:not(.print-dark) .prose-spm .md-figcaption,
+  html.dark:not(.print-dark) .prose-spm figcaption {
+    color: #64748B !important;
+  }
+
+  /* ---- Dark (opt-in, for reading on screen) ----
+     The surface colours come free from the app's own Tailwind `dark:`
+     utilities, which stay active because print.js keeps the `dark` class.
+     All that is left here is the page background and telling the browser to
+     actually paint it.
+
+     The background is `surface.dark` (#131C2F) — the colour of the notes
+     cards on the site, which is what actually sits behind the text when you
+     read a chapter. The site's page background (#0B1120, `bgapp.dark`) is
+     darker and only shows in the gutters around the cards, so using it here
+     would make the PDF read darker than the site.
+
+     Note: the dark export uses the full-bleed `dark` named page above, so
+     this background reaches all four paper edges and there is no border.
+     The trade-off is that text starts flush against the top edge from page 2
+     onward, since Chrome does not repeat vertical padding across pages. */
+  html.print-dark,
+  html.print-dark body {
+    background: #131C2F !important;
+    color: #CBD5E1 !important;
+  }
+
+  /* Without this Chrome drops the background entirely and prints a white
+     page carrying the dark palette's light text. */
+  html.print-dark * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  /* Topic cards: the on-screen border, radius and padding are wasted ink,
+     and the card spans pages so its chrome would repeat awkwardly. */
+  .topic-card {
+    border: 0 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+  }
+
+  html:not(.print-dark) .topic-card {
+    background: #ffffff !important;
+  }
+
+  /* Let the page colour show through rather than stacking a second surface */
+  html.print-dark .topic-card {
+    background: transparent !important;
+  }
+
+  .topic-card + .topic-card {
+    break-before: page;
+  }
+
+  /* Keep headings with the content they introduce, and don't split a
+     callout box across pages. Deliberately NOT applied to .md-figure: the
+     tallest diagram fits an A4 content box today, but a future taller one
+     must be free to flow across pages rather than being clipped. */
+  .prose-spm h2,
+  .prose-spm h3,
+  .prose-spm h4 {
+    break-after: avoid;
+  }
+
+  .prose-spm blockquote {
+    break-inside: avoid;
+  }
+
+  .prose-spm img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  a[href]::after {
+    content: none !important;
+  }
+
+  .print-only {
+    display: block;
+  }
+}
