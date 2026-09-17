@@ -50,20 +50,45 @@ if missing: ok = False
 # 3. timeline chronological
 MON = {'januari':1,'februari':2,'mac':3,'april':4,'mei':5,'jun':6,'julai':7,'ogos':8,
        'september':9,'oktober':10,'november':11,'disember':12}
+ORD = {'pertama':1,'kedua':2,'ketiga':3,'keempat':4,'kelima':5,'keenam':6,'ketujuh':7,
+       'kelapan':8,'kesembilan':9,'kesepuluh':10,'kesebelas':11,'kedua belas':12}
 def key(yr):
-    m = re.search(r'(\d{4})', yr)
-    if not m: return (9999, 0)
+    """Chronological sort key, or None when the entry is an era phrase we cannot date.
+
+    Century labels are understood in both forms ("Abad ke-15" and "Abad Ketujuh") and
+    BC entries are negated, so "1000 SM" sorts before everything. Entries we cannot
+    date are returned as None and skipped rather than guessed at -- guessing made
+    "Selepas Peran Dunia Pertama" sort as if it were the year 9999, which produced a
+    bogus out-of-order warning on a correctly ordered timeline.
+    """
+    s = yr.lower().strip()
+    m = re.search(r'abad\s+ke-?\s*(\d{1,2})', s)
+    if m: return (int(m.group(1)) - 1) * 100, 0, 0      # "Abad ke-15" -> 1400
+    m = re.search(r'abad\s+(kedua belas|' + '|'.join(ORD) + r')', s)
+    if m: return (ORD[m.group(1)] - 1) * 100, 0, 0      # "Abad Ketujuh" -> 600
+    m = re.search(r'(\d{4})', s)
+    if not m: return None                               # era phrase, not a date
+    y = int(m.group(1))
+    if re.search(r'\bsm\b', s): y = -y                  # "1000 SM" -> -1000
+    # A span ("1971-1975", i.e. Rancangan Malaysia Kedua) sorts at the END of its
+    # starting year: it is listed after that year's dated events and before the next
+    # year. Treating it as 1 January flagged two correctly ordered timelines.
+    if re.search(r'\d{4}\s*[-–]\s*\d{4}', s): return (y, 12, 32)
     mo = 0
     for name, n in MON.items():
-        if name in yr.lower(): mo = n; break
-    return (int(m.group(1)), mo)
-prev, ooo = None, 0
+        if name in s: mo = n; break
+    if mo == 0: return (y, 0, 0)                        # bare year -> ahead of that year's dates
+    dm = re.match(r'\s*(\d{1,2})\b', s)
+    return (y, mo, int(dm.group(1)) if dm else 0)
+prev, ooo, undated = None, 0, []
 for it in ch['timeline']:
     k = key(it['year'])
+    if k is None: undated.append(it['year']); continue
     if prev is not None and k < prev:
         ooo += 1; print(f"      OUT OF ORDER: {it['year']}")
     prev = k
-print(f"   timeline out-of-order: {ooo}")
+print(f"   timeline out-of-order: {ooo}"
+      + (f" | undated era phrases skipped (check by hand): {undated}" if undated else ""))
 if ooo: ok = False
 
 # 4. topics all non-empty and have a heading
@@ -71,6 +96,25 @@ for t in ch['topics']:
     if not t['notes'].strip():
         print(f"      EMPTY TOPIC {t['id']}"); ok = False
 print(f"   topics with content: {sum(1 for t in ch['topics'] if t['notes'].strip())}/{len(ch['topics'])}")
+
+# 4b. questions must be normal open questions, never objective
+# The user rejected objective questions: a question must not present options, and an
+# answer must not be a bare letter. A short answer is fine for a factual question
+# ("Siapakah tokoh itu?" -> "Jean Bodin"); it is only a problem when an essay-style
+# stem ("Huraikan...", "Jelaskan...") is answered in a handful of words.
+OPT   = re.compile(r'(?m)^\s*\**\s*[A-D]\s*[\.\)]\s+\S')
+ESSAY = re.compile(r'\b(huraikan|jelaskan|terangkan|bandingkan|bincangkan|cadangkan|'
+                   r'rasionalkan|nyatakan|mengapakah|bagaimanakah)\b', re.I)
+qbad = []
+for i, qq in enumerate(ch['questions']):
+    if OPT.search(qq['q']): qbad.append((i, 'stem presents options'))
+    if OPT.search(qq['a']): qbad.append((i, 'answer presents options'))
+    if re.match(r'^\s*\**\s*[A-D]\s*[\.\)]', qq['a']): qbad.append((i, 'answer starts with a letter'))
+    if ESSAY.search(qq['q']) and len(qq['a']) < 80:
+        qbad.append((i, f'essay stem answered in {len(qq["a"])} chars'))
+print(f"   questions: {len(ch['questions'])} | not normal open questions: {len(qbad)}")
+for i, why in qbad: print(f"      q{i}: {why}")
+if qbad: ok = False
 
 # 5. module coverage (optional)
 if MOD and os.path.exists(MOD):
@@ -87,12 +131,35 @@ if MOD and os.path.exists(MOD):
         if re.match(r'^\s*\d{1,3}\s*$', L): continue
         if re.match(r'^\s*(TINGKATAN [45]|BAB \d+.*)\s*$', L): continue
         keep.append(L)
-    mod = '\n'.join(keep)
+    # Terminate a numbered question stem so it does not glue onto its own answer.
+    # The module writes "1. Jelaskan latarbelakang pembentukan Dasar Ekonomi Baru[DEB]"
+    # with no full stop, so the stem and the answer merged into one "sentence" that
+    # could never match the notes (where the stem became a heading).
+    term = []
+    for i, L in enumerate(keep):
+        nxt = keep[i+1] if i+1 < len(keep) else ''
+        if (re.match(r'^\s*\d{1,2}\.\s+\S', L) and not L.rstrip().endswith(('.', '?', '!'))
+                and not nxt.strip()):
+            L = L.rstrip() + ' .'
+        term.append(L)
+    mod = '\n'.join(term)
+    # Some chapters are typeset run-together -- "…wilayah yang sama.Pendekatan terawal…"
+    # with no space after the full stop. Repair that before splitting, otherwise a whole
+    # paragraph becomes one "sentence" that must match verbatim, which scored a chapter
+    # that was in fact verbatim at 28%.
+    mod = re.sub(r'([.?!])(?=[A-Za-z])', r'\1 ', mod)
     notes = '\n'.join(t['notes'] for t in ch['topics'])
     def norm(s):
         s = unicodedata.normalize('NFKC', s)
         for a,b in [('’',"'"),('‘',"'"),('“','"'),('”','"'),('–','-'),('—','-')]: s = s.replace(a,b)
         s = re.sub(r'!\[[^\]]*\]\([^)]*\)',' ',s); s = re.sub(r'\*\*','',s)
+        # Drop short capitalised abbreviations however they are delimited. The module
+        # writes "Dasar Ekonomi Baru[DEB]" and "Majlis Perundingan Negara[MAPEN]", while
+        # the notes spell them "…Baru (DEB)" / "…Negara (MAPEN)". Without this every
+        # such sentence looked like a missing answer (it once reported 23% for a chapter
+        # whose text was verbatim).
+        s = re.sub(r'[\[(]\s*[A-Z][A-Z.]{1,9}\s*[\])]', '', s)
+        s = re.sub(r'\[[^\]]*\]','',s)
         s = re.sub(r'^#+\s*','',s,flags=re.M); s = re.sub(r'^>\s*','',s,flags=re.M)
         s = re.sub(r'^[-*]\s+','',s,flags=re.M); s = re.sub(r'\s+',' ',s)
         s = re.sub(r'\s*([()/,])\s*', r'\1', s); s = s.replace('-','')
@@ -110,9 +177,23 @@ if MOD and os.path.exists(MOD):
     ms = [s for s in sents(mn) if len(s) > 25]
     miss = [s for s in ms if s not in nn]
     art = [s for s in miss if Q.match(s)]
-    real = [s for s in miss if s not in art]
+    rest = [s for s in miss if s not in art]
+    # Separate "the answer is absent" from "the answer is there but the checker cannot
+    # see it because the module's typos were corrected". The brief tells authors to fix
+    # unambiguous misspellings, so an exact-substring test penalises them for doing it
+    # right: one chapter full of typos scored 56% purely on that account. Compare by
+    # shared character 4-grams instead, which is insensitive to a handful of edits.
+    def grams(t, n=4):
+        return {t[i:i+n] for i in range(max(0, len(t)-n+1))} or {t}
+    NG = grams(nn)
+    near, real = [], []
+    for s in rest:
+        g = grams(s)
+        ratio = sum(1 for x in g if x in NG) / len(g)
+        (near if ratio >= 0.85 else real).append((s, ratio))
     print(f"   module coverage {len(ms)-len(miss)}/{len(ms)} ({(len(ms)-len(miss))/len(ms):.0%}) "
-          f"| question-stem artifacts {len(art)} | substantive misses {len(real)}")
-    for s in real: print('      -', s[:150])
+          f"| question-stem artifacts {len(art)} | present modulo typo fixes {len(near)} "
+          f"| substantive misses {len(real)}")
+    for s, _ in real: print('      -', s[:150])
 
 print('   RESULT:', 'PASS' if ok else 'CHECK ABOVE')
