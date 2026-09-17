@@ -157,7 +157,7 @@ export default function Navbar() {
           </button>
 
           <a
-            href="https://github.com"
+            href="https://github.com/Kamski18"
             target="_blank"
             rel="noreferrer"
             data-testid="nav-github"

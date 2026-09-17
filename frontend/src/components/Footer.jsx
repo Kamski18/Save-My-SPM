@@ -54,7 +54,7 @@ export default function Footer() {
           </div>
           <p className="mt-4 text-sm text-ink-600 dark:text-ink-400">{t(lang, 'contributeBody')}</p>
           <a
-            href="https://github.com"
+            href="https://github.com/Kamski18"
             target="_blank"
             rel="noreferrer"
             className="mt-3 inline-flex items-center gap-2 text-sm font-semibold text-primary-700 dark:text-primary-200 hover:text-accent"
@@ -67,7 +67,7 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-ink-500">
           <div>© {new Date().getFullYear()} Save My SPM · MIT License</div>
           <div className="flex items-center gap-1">
-            Made with <Heart className="w-3.5 h-3.5 text-red-500 fill-red-500" /> for SPM students
+            Goodluck SPM korang
           </div>
         </div>
       </div>

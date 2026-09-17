@@ -1,10 +1,10 @@
 // UI strings for BM/EN.
 export const T = {
   bm: {
-    tagline: 'Nota Revisi SPM. Percuma. Sumber Terbuka.',
+    tagline: 'Nota Revisi SPM. Mudah. Percuma.',
     heroTitle: 'Lulus SPM tanpa stress.',
     heroLead:
-      'Nota Ringkas berdasarkan Buku Teks KSSM. Dilengkapi dengan Soalan setiap bab, Flashcard, dan Banyak lagi dengan Percuma sahaja. - masih lagi belum lengkap.',
+      'Nota Ringkas berdasarkan Buku Teks KSSM. Dilengkapi dengan Soalan setiap bab, Flashcard, dan Banyak lagi. - masih lagi belum lengkap.',
     searchPlaceholder: 'Cari topik, bab, atau kata kunci…',
     chooseForm: 'Pilih Tingkatan',
     chooseSubject: 'Pilih Subjek',
@@ -30,7 +30,7 @@ export const T = {
       'Save My SPM ialah platform ulangkaji SPM percuma dan sumber terbuka untuk pelajar Malaysia, dengan fokus pada kurikulum KSSM.',
     contributeTitle: 'Nampak Silap di Nota?',
     contributeBody:
-      'Repo ini tertutup di GitHub — anda boleh minta edit nota pada addinzafran1505@gmail.com.',
+      'Sebarang kesilapan di nota dan lain-lain boleh email addinzafran1505@gmail.com',
     onlyBM: 'Bahasa Melayu sahaja',
     bmOnlyTooltip: 'Subjek bukan DLP',
     noResults: 'Tiada hasil dijumpai',
@@ -47,10 +47,10 @@ export const T = {
     overlineFreeNotes: 'Nota Percuma · KSSM',
   },
   en: {
-    tagline: 'SPM Revision Notes. Free. Open Source.',
+    tagline: 'SPM Revision Notes. Easy. Free.',
     heroTitle: 'Pass SPM without the stress.',
     heroLead:
-      'Brief Notes based on the KSSM textbook. Equipped with Questions for each chapter, Flashcards, and many more for free only. - still not complete.',
+      'Brief Notes based on the KSSM textbook. Equipped with Questions for each chapter, Flashcards, and many more! - still not complete.',
     searchPlaceholder: 'Search topics, chapters, or keywords…',
     chooseForm: 'Choose Form',
     chooseSubject: 'Choose Subject',
@@ -76,7 +76,7 @@ export const T = {
       'Save My SPM is a free, open-source SPM notes platform for Malaysian students, focused on the KSSM curriculum.',
     contributeTitle: 'Found some mistakes?',
     contributeBody:
-      'This repo is private on GitHub — you can request edits to the note at addinzafran1505@gmail.com.',
+      'If there are any errors in the notes or elsewhere, please email addinzafran1505@gmail.com.',
     onlyBM: 'Bahasa Melayu only',
     bmOnlyTooltip: 'Non-DLP subject',
     noResults: 'No results found',
