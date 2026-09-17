@@ -2,7 +2,7 @@
 export const T = {
   bm: {
     tagline: 'Nota Revisi SPM. Mudah. Percuma.',
-    heroTitle: 'Lulus SPM tanpa stress.',
+    heroTitle: 'Lulus SPM dengan mudah',
     heroLead:
       'Nota Ringkas berdasarkan Buku Teks KSSM. Dilengkapi dengan Soalan setiap bab, Flashcard, dan Banyak lagi. - masih lagi belum lengkap.',
     searchPlaceholder: 'Cari topik, bab, atau kata kunci…',
@@ -48,7 +48,7 @@ export const T = {
   },
   en: {
     tagline: 'SPM Revision Notes. Easy. Free.',
-    heroTitle: 'Pass SPM without the stress.',
+    heroTitle: 'Pass SPM with ease.',
     heroLead:
       'Brief Notes based on the KSSM textbook. Equipped with Questions for each chapter, Flashcards, and many more! - still not complete.',
     searchPlaceholder: 'Search topics, chapters, or keywords…',
