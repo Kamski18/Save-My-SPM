@@ -1,7 +1,7 @@
 // UI strings for BM/EN.
 export const T = {
   bm: {
-    tagline: 'Nota Revisi SPM. Mudah. Percuma.',
+    tagline: 'Baca. Hafal. Amal',
     heroTitle: 'Lulus SPM dengan mudah',
     heroLead:
       'Nota Ringkas berdasarkan Buku Teks KSSM. Dilengkapi dengan Soalan setiap bab, Flashcard, dan Banyak lagi. - masih lagi belum lengkap.',
@@ -47,7 +47,7 @@ export const T = {
     overlineFreeNotes: 'Nota Percuma · KSSM',
   },
   en: {
-    tagline: 'SPM Revision Notes. Easy. Free.',
+    tagline: 'Read. Memorize. Practice.',
     heroTitle: 'Pass SPM with ease.',
     heroLead:
       'Brief Notes based on the KSSM textbook. Equipped with Questions for each chapter, Flashcards, and many more! - still not complete.',
