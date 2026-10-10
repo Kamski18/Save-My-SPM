@@ -11,12 +11,12 @@
     "lint": "echo \"no lint configured\""
   },
   "dependencies": {
-    "dompurify": "^3.4.1",
+    "dompurify": "^3.4.16",
     "lucide-react": "^0.469.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^6.28.0",
+    "react-router-dom": "^7.18.4",
     "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
