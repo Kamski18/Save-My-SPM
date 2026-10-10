@@ -39,11 +39,11 @@ export default function Home() {
             <h1 className="mt-5 font-serif font-bold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.05] text-ink-900 dark:text-ink-50">
               {lang === 'bm' ? (
                 <>
-                  Lulus SPM <span className="text-accent italic">dengan mudah.</span>
+                  Save My <span className="text-accent italic">SPM</span>
                 </>
               ) : (
                 <>
-                  Pass SPM <span className="text-accent italic">with ease.</span>
+                  Save My <span className="text-accent italic">SPM</span>
                 </>
               )}
             </h1>

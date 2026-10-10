@@ -4156,7 +4156,7 @@ export function formLabel(formId) {
 export const T = {
   bm: {
     tagline: 'Nota Revisi SPM. Percuma. Sumber Terbuka.',
-    heroTitle: 'Lulus SPM tanpa stress.',
+    heroTitle: 'Save My SPM',
     heroLead:
       'Nota Ringkas berdasarkan Buku Teks KSSM. Dilengkapi dengan Soalan setiap bab, Flashcard, dan Banyak lagi dengan Percuma sahaja. - masih lagi belum lengkap.',
     searchPlaceholder: 'Cari topik, bab, atau kata kunci…',
@@ -4295,11 +4295,11 @@ export default function Home() {
             <h1 className="mt-5 font-serif font-bold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.05] text-ink-900 dark:text-ink-50">
               {lang === 'bm' ? (
                 <>
-                  Lulus SPM <span className="text-accent italic">tanpa stress.</span>
+                  Save My <span className="text-accent italic">SPM</span>
                 </>
               ) : (
                 <>
-                  Pass SPM <span className="text-accent italic">without stress.</span>
+                  Save My <span className="text-accent italic">SPM</span>
                 </>
               )}
             </h1>

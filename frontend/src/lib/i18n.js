@@ -2,7 +2,7 @@
 export const T = {
   bm: {
     tagline: 'Baca. Hafal. Amal',
-    heroTitle: 'Lulus SPM dengan mudah',
+    heroTitle: 'Save My SPM',
     heroLead:
       'Nota Ringkas berdasarkan Buku Teks KSSM. Dilengkapi dengan Soalan setiap bab, Flashcard, dan Banyak lagi. - masih lagi belum lengkap.',
     searchPlaceholder: 'Cari topik, bab, atau kata kunci…',
