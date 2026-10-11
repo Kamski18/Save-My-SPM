@@ -124,6 +124,15 @@ export const SUBJECTS = [
     dlp: true,
     active: false,
   },
+  {
+    slug: 'pendidikan-moral',
+    name: { bm: 'Pendidikan Moral', en: 'Moral Education' },
+    code: 'PM',
+    icon: 'HeartHandshake',
+    form: 'form-5',
+    dlp: false,
+    active: false,
+  },
 ]
 
 // Human label for a form id, e.g. 'form-4' -> 'Form 4'.

@@ -30,6 +30,9 @@ export default function App() {
           {Object.entries(RENAMED).map(([from, to]) => (
             <Route
               key={from}
+              // CHANGED: without this, 'bab-1-Kedaulatan-negara' also matches
+              // 'bab-1-kedaulatan-negara' and redirects to itself forever.
+              caseSensitive
               path={`/subject/sejarah/${from}`}
               element={<Navigate to={`/subject/sejarah/${to}`} replace />}
             />

@@ -176,9 +176,7 @@ export default function Chapter() {
                   <h2 className="mt-1 font-serif text-2xl md:text-3xl font-semibold tracking-tight text-ink-900 dark:text-ink-50">
                     {tp.title}
                   </h2>
-                  <Markdown
-                    className="mt-4 text-ink-700 dark:text-ink-300"
-                  >
+                  <Markdown className="mt-4 text-ink-700 dark:text-ink-300">
                     {tp.notes}
                   </Markdown>
                 </article>
@@ -196,7 +194,7 @@ export default function Chapter() {
               </h2>
               <ul className="mt-5 space-y-3">
                 {(chapter.keyPoints || []).map((kp, i) => (
-                  <li key={`${chapter.slug}-kp-${i}-${kp.slice(0, 24)}`} className="flex items-start gap-3 text-ink-800 dark:text-ink-100">
+                  <li key={`${chapter.slug}-kp-${i}`} className="flex items-start gap-3 text-ink-800 dark:text-ink-100">
                     <span className="mt-1 inline-grid place-items-center w-6 h-6 rounded-full bg-primary-700 text-white text-xs font-bold shrink-0">
                       {i + 1}
                     </span>
@@ -225,7 +223,7 @@ export default function Chapter() {
             <div className="space-y-4">
               <div className="text-sm text-ink-500">{t(lang, 'practiceHelp')}</div>
               {(chapter.questions || []).map((q, i) => (
-                <QuizQuestion key={`${chapter.slug}-q-${q.q.slice(0, 32)}`} q={q.q} a={q.a} index={i} />
+                <QuizQuestion key={`${chapter.slug}-q-${i}`} q={q.q} a={q.a} index={i} />
               ))}
             </div>
           )}
@@ -235,7 +233,7 @@ export default function Chapter() {
               <div className="text-sm text-ink-500 mb-4">{t(lang, 'flashHelp')}</div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {(chapter.flashcards || []).map((f, i) => (
-                  <Flashcard key={`${chapter.slug}-fc-${f.front.slice(0, 24)}`} index={i} front={f.front} back={f.back} />
+                  <Flashcard key={`${chapter.slug}-fc-${i}`} index={i} front={f.front} back={f.back} />
                 ))}
               </div>
             </div>
@@ -295,7 +293,7 @@ export default function Chapter() {
           <aside className="absolute right-0 top-0 h-full w-80 max-w-[85%] bg-white dark:bg-bgapp-dark p-5 overflow-auto">
             <div className="flex items-center justify-between mb-4">
               <div className="font-serif text-lg font-semibold">
-                {t(useLanguage().lang, 'inThisChapter')}
+                {t(lang, 'inThisChapter')}
               </div>
               <button
                 onClick={() => setDrawerOpen(false)}
