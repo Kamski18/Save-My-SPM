@@ -239,6 +239,41 @@ html.dark .prose-spm blockquote {
   margin: 0;
 }
 
+/* ------------------------------------------------------------------
+   Markdown tables (GFM). Without these rules the browser default
+   collapses the borders and the tables are invisible on the page.
+   ------------------------------------------------------------------ */
+.prose-spm table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5rem 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  table-layout: auto;
+}
+
+.prose-spm th,
+.prose-spm td {
+  border: 1px solid #E2E8F0;
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose-spm th {
+  background: #F1F5F9;
+  font-weight: 600;
+}
+
+html.dark .prose-spm th,
+html.dark .prose-spm td {
+  border-color: #334155;
+}
+
+html.dark .prose-spm th {
+  background: #1E293B;
+}
+
 .prose-spm hr {
   border: 0;
   border-top: 1px solid #E2E8F0;
