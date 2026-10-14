@@ -1,11 +1,13 @@
 // Central content registry. Add new subjects here when you create their JSON.
 // To add a subject: 1) create /src/content/<slug>.json, 2) import it, 3) add to CONTENT map.
+// import <name of subject> from "../content/name_of_file.json"
 import sejarah from '../content/sejarah.json'
 import sejarahT4 from '../content/sejarah-t4.json'
 
 export const CONTENT = {
   sejarah,
   'sejarah-t4': sejarahT4,
+  // add the name of subject imported here too
 }
 
 export function getSubjectContent(slug) {
