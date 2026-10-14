@@ -304,6 +304,23 @@ html.dark .prose-spm strong {
   color: #F1F5F9;
 }
 
+/* KaTeX Math Rendering */
+.prose-spm .katex {
+  font-size: 1.1em; /* Slightly larger font for readability */
+  line-height: 1.6; /* Give tall glyphs (integral, fraction) room above/below */
+  overflow: visible; /* Never clip superscripts / integral curls */
+  padding-bottom: 0.2em; /* Add a little padding for descenders */
+}
+
+.prose-spm .katex-display {
+  display: block; /* Ensure block-level equations take full width */
+  margin: 1em 0; /* Add vertical margin for separation */
+  font-size: 1.2em; /* Larger font for block equations */
+  line-height: 1.6; /* Give tall glyphs room above/below */
+  overflow: visible; /* Never clip superscripts / integral curls */
+  padding-bottom: 0.2em;
+}
+
 /* ------------------------------------------------------------------
    Print / "Muat Turun PDF"
    The notes are exported through the browser's print path so the PDF is
