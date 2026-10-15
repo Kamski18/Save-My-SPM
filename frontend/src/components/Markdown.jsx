@@ -7,12 +7,64 @@ import 'katex/dist/katex.min.css'
 
 const customBlockClasses = [
   'md-center-box',
+  'md-center-text',
   'md-note',
   'md-important',
   'md-tip',
   'md-warning',
   'md-info',
 ]
+
+function escapeHtml(text) {
+  return text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#039;')
+}
+
+/**
+ * Convert `![alt](src =Nx)` syntax into HTML.
+ *
+ * Supported formats:
+ *   ![alt](src =2x)              — scale up to 2x
+ *   ![alt](src =0.5x)            — scale down to 0.5x
+ *   ![alt](src =400x400)         — resize to 400x400 (object-fit: cover)
+ *   ![alt](src =400x)            — width only, height auto
+ *   ![alt](src =x400)            — height only, width auto
+ *   ![alt](src =400x400@200,100,400,700) — crop region and resize to 400x400
+ *   ![alt](src =@200,100,400,700)       — crop region only, keep original size
+ *
+ * The `=Nx` syntax scales the image relative to its natural size.
+ * The `=WxH` syntax sets explicit pixel dimensions.
+ * The `@x1,y1,x2,y2` syntax crops the source image to that region.
+ */
+function preprocessImageSizes(text) {
+  if (typeof text !== 'string') return text
+  // Match ![alt](src =Nx) or ![alt](src =WxH@x1,y1,x2,y2) or ![alt](src =WxH) or ![alt](src =@x1,y1,x2,y2)
+  const regex = /!\[([^\]]*)\]\(([^)\s]+)\s*=\s*(?:(\d+\.?\d*)x|(\d+)x(\d+)?|x(\d+))?(@?(\d+),(\d+),(\d+),(\d+)?)?\)/g
+  return text.replace(regex, (match, alt, src, scale, w, h, hOnly, x1, y1, x2, y2) => {
+    // If crop coordinates are specified, wrap in inline SVG with custom viewBox
+    if (x1 && y1 && x2 && y2) {
+      const cropW = x2 - x1
+      const cropH = y2 - y1
+      const width = w ? ` width="${w}"` : 'width="100%"'
+      const height = (h || hOnly) ? ` height="${h || hOnly}"` : ''
+      return `<svg class="md-crop-svg" viewBox="${x1} ${y1} ${cropW} ${cropH}" ${width} ${height} style="display:block;margin:1.5rem auto;max-width:100%;"><image href="${src}" x="${x1}" y="${y1}" width="612" height="792"/></svg>`
+    }
+    // Scale mode: =Nx
+    if (scale) {
+      const factor = parseFloat(scale)
+      return `<img src="${src}" alt="${alt}" style="width:${factor * 100}%;height:auto;display:block;margin:1.5rem auto;max-width:100%;" loading="lazy" />`
+    }
+    // Width/height mode: =WxH or =Wx or =xH
+    const width = w ? ` width="${w}"` : ''
+    const height = (h || hOnly) ? ` height="${h || hOnly}"` : ''
+    const cropStyle = (w && (h || hOnly)) ? ' style="object-fit:cover;"' : ''
+    return `<img src="${src}" alt="${alt}"${width}${height}${cropStyle} loading="lazy" />`
+  })
+}
 
 /**
  * Convert LaTeX-like commands (e.g., \center{...}, \note{...}) into styled <div> blocks.
@@ -22,12 +74,13 @@ function preprocessCustomCommands(text) {
   if (typeof text !== 'string') return text
 
   const commands = [
-    { marker: '\\center',   cls: 'md-center-box' },
-    { marker: '\\note',     cls: 'md-note' },
-    { marker: '\\important',cls: 'md-important' },
-    { marker: '\\tip',      cls: 'md-tip' },
-    { marker: '\\warning',  cls: 'md-warning' },
-    { marker: '\\info',     cls: 'md-info' },
+    { marker: '\\definition', cls: 'md-center-box' },
+    { marker: '\\center',     cls: 'md-center-text' },
+    { marker: '\\note',       cls: 'md-note' },
+    { marker: '\\important',  cls: 'md-important' },
+    { marker: '\\tip',        cls: 'md-tip' },
+    { marker: '\\warning',    cls: 'md-warning' },
+    { marker: '\\info',       cls: 'md-info' },
   ]
 
   let result = ''
@@ -76,7 +129,7 @@ function preprocessCustomCommands(text) {
     }
 
     const inner = text.slice(j + 1, k - 1)
-    result += `<div class="${bestCmd.cls}">${inner}</div>`
+    result += `<div class="${bestCmd.cls}" data-md-content="${escapeHtml(inner)}">${inner}</div>`
     i = k
   }
   return result
@@ -84,7 +137,7 @@ function preprocessCustomCommands(text) {
 
 export default function Markdown({ children, className = '' }) {
   if (typeof children !== 'string' || !children.trim()) return null
-  const processed = preprocessCustomCommands(children)
+  const processed = preprocessCustomCommands(preprocessImageSizes(children))
   try {
     return (
       <div className={`prose-spm ${className}`}>
@@ -94,9 +147,10 @@ export default function Markdown({ children, className = '' }) {
           rehypePlugins={[rehypeRaw, rehypeKatex]}
           components={{
             // Custom renderer for <div> elements with our specific classes
-            div: ({ node, children, className: divClassName, ...rest }) => {
+            div: ({ node, className: divClassName, 'data-md-content': mdContent, ...rest }) => {
               if (divClassName && customBlockClasses.some(cls => divClassName.includes(cls))) {
-                // If it's one of our custom blocks, re-render its children as Markdown
+                // If it's one of our custom blocks, re-render its content as Markdown
+                // Use the data-md-content attribute to get the original string
                 return (
                   <div className={divClassName} {...rest}>
                     <ReactMarkdown
@@ -122,13 +176,13 @@ export default function Markdown({ children, className = '' }) {
                         div: (props) => <div>{props.children}</div>,
                       }}
                     >
-                      {children}
+                      {mdContent}
                     </ReactMarkdown>
                   </div>
                 )
               }
               // For regular <div>s, just render them normally
-              return <div className={divClassName} {...rest}>{children}</div>
+              return <div className={divClassName} {...rest}>{rest.children}</div>
             },
             a: ({ node, href, children, ...rest }) => (
               <a

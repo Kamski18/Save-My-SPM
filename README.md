@@ -76,7 +76,8 @@ These commands are processed before the markdown is parsed and turn into styled 
 
 | Command | Purpose | Visual |
 |---|---|---|
-| `\center{...}` | Centered box (good for definitions) | Dashed border, centered text |
+| `\definition{...}` | Definition box (centered) | Dashed border box, centered text |
+| `\center{...}` | Centered text (no box) | Plain centered text |
 | `\note{...}` | General note | Blue left border |
 | `\important{...}` | Important point | Red left border |
 | `\tip{...}` | Tip / trick | Green left border |
@@ -86,7 +87,9 @@ These commands are processed before the markdown is parsed and turn into styled 
 **Example:**
 
 ```markdown
-\center{This is a centered definition box.}
+\definition{**Resultant force** is the single force that represents the vector sum of two or more forces acting on an object.}
+
+\center{This text is centered with no box.}
 
 \note{This is a general note.}
 

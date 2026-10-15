@@ -88,10 +88,10 @@ export default function Chapter() {
           <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
             Bab {String(chapter.id).padStart(2, '0')} · {meta?.code}
           </div>
-          <h1 className="mt-2 font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight text-ink-900 dark:text-ink-50">
+          <h1 className="mt-2 font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight text-ink-900 dark:text-white">
             {chapter.title}
           </h1>
-          <p className="mt-3 text-base md:text-lg text-ink-600 dark:text-ink-400 leading-relaxed">
+          <p className="mt-3 text-base md:text-lg text-ink-600 dark:text-white leading-relaxed">
             {chapter.blurb}
           </p>
           <div className="print-only mt-3 text-xs text-ink-500">
@@ -168,12 +168,12 @@ export default function Chapter() {
                   key={tp.id}
                   id={`topic-${tp.id}`}
                   data-testid={`topic-${tp.id}`}
-                  className="topic-card rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-6 md:p-8"
+                  className="topic-card rounded-2xl bg-white dark:bg-surface-dark p-6 md:p-8"
                 >
                   <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
                     Topik {tp.id}
                   </div>
-                  <h2 className="mt-1 font-serif text-2xl md:text-3xl font-semibold tracking-tight text-ink-900 dark:text-ink-50">
+                  <h2 className="mt-1 font-serif text-2xl md:text-3xl font-semibold tracking-tight text-ink-900 dark:text-white">
                     {tp.title}
                   </h2>
                   <Markdown className="mt-4 text-ink-700 dark:text-ink-300">
