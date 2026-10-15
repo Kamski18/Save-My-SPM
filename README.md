@@ -66,6 +66,72 @@ Add an entry to the `chapters` array in the relevant JSON file (`sejarah.json` o
 
 ---
 
+## Markdown Formatting Guide
+
+All revision notes are written in **Markdown** and rendered through the `Markdown` component (`frontend/src/components/Markdown.jsx`). The parser supports standard GFM, LaTeX math (via KaTeX), raw HTML, and a set of custom callout commands.
+
+### Custom Callout Commands
+
+These commands are processed before the markdown is parsed and turn into styled boxes:
+
+| Command | Purpose | Visual |
+|---|---|---|
+| `\center{...}` | Centered box (good for definitions) | Dashed border, centered text |
+| `\note{...}` | General note | Blue left border |
+| `\important{...}` | Important point | Red left border |
+| `\tip{...}` | Tip / trick | Green left border |
+| `\warning{...}` | Warning | Orange left border |
+| `\info{...}` | Informational | Light blue left border |
+
+**Example:**
+
+```markdown
+\center{This is a centered definition box.}
+
+\note{This is a general note.}
+
+\important{Pay attention to this important point!}
+
+\tip{A quick trick for solving this problem...}
+
+\warning{Be careful, this is a common mistake.}
+
+\info{This is some additional information.}
+```
+
+### Standard Markdown
+
+- **Bold:** `**text**`
+- **Italic:** `*text*`
+- **Headings:** `### Subtopic` / `#### Smaller heading`
+- **Lists:** `- bullet` or `1. numbered`
+- **Tables:** GFM syntax (no blank lines between header, separator, and rows)
+- **Links:** `[text](https://example.com)`
+- **Images:** `![alt](/images/filename.png "caption")`
+
+### LaTeX Math
+
+- **Inline:** `$E = mc^2$`
+- **Block (centered):**
+  ```markdown
+  $$
+  \int_0^\infty e^{-x^2}\,dx = \frac{\sqrt{\pi}}{2}
+  $$
+  ```
+
+### Raw HTML
+
+Raw HTML is allowed and rendered. Use it for custom styling:
+
+```html
+<div style="text-align: center; font-weight: bold;">
+  This is centered and bold.
+</div>
+```
+
+> **Note:** The `style` attribute must be explicitly allowed in `sanitize.js` (`ALLOWED_ATTR`).
+
+---
 ## Deployment
 
 The frontend is fully static and can be hosted on Vercel, Netlify, or any static hosting provider.

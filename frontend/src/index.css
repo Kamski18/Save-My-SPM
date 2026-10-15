@@ -322,6 +322,92 @@ html.dark .prose-spm strong {
 }
 
 /* ------------------------------------------------------------------
+   Callout boxes for \center, \note, \important, \tip, \warning, \info
+   ------------------------------------------------------------------ */
+
+/* \center{...} — centered box (used for definitions) */
+.prose-spm .md-center-box {
+  text-align: center;
+  margin: 1.5rem auto;
+  max-width: 90%;
+  padding: 1rem 1.25rem;
+  border: 1px dashed #94A3B8;
+  border-radius: 0.5rem;
+  background: rgba(148, 163, 184, 0.06);
+}
+
+/* \note{...} — general note */
+.prose-spm .md-note {
+  border-left: 4px solid #2563eb;
+  background: rgba(37, 99, 235, 0.06);
+  padding: 0.85rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 1.25rem 0;
+}
+
+/* \important{...} — important point */
+.prose-spm .md-important {
+  border-left: 4px solid #dc2626;
+  background: rgba(220, 38, 38, 0.07);
+  padding: 0.85rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 1.25rem 0;
+}
+
+/* \tip{...} — tip / trick */
+.prose-spm .md-tip {
+  border-left: 4px solid #16a34a;
+  background: rgba(22, 163, 74, 0.07);
+  padding: 0.85rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 1.25rem 0;
+}
+
+/* \warning{...} — warning */
+.prose-spm .md-warning {
+  border-left: 4px solid #f59e0b;
+  background: rgba(245, 158, 11, 0.08);
+  padding: 0.85rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 1.25rem 0;
+}
+
+/* \info{...} — informational */
+.prose-spm .md-info {
+  border-left: 4px solid #0ea5e9;
+  background: rgba(14, 165, 233, 0.07);
+  padding: 0.85rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 1.25rem 0;
+}
+
+/* Dark mode variants */
+html.dark .prose-spm .md-note {
+  background: rgba(37, 99, 235, 0.12);
+}
+
+html.dark .prose-spm .md-important {
+  background: rgba(220, 38, 38, 0.14);
+}
+
+html.dark .prose-spm .md-tip {
+  background: rgba(22, 163, 74, 0.14);
+}
+
+html.dark .prose-spm .md-warning {
+  background: rgba(245, 158, 11, 0.16);
+}
+
+html.dark .prose-spm .md-info {
+  background: rgba(14, 165, 233, 0.14);
+}
+
+html.dark .prose-spm .md-center-box {
+  border-color: #475569;
+  background: rgba(71, 85, 105, 0.12);
+}
+
+/* ------------------------------------------------------------------
    Print / "Muat Turun PDF"
    The notes are exported through the browser's print path so the PDF is
    the real DOM with the real CSS. These rules strip the site chrome and

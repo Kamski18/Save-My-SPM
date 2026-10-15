@@ -8,13 +8,14 @@ const ALLOWED_TAGS = [
   'ul', 'ol', 'li',
   'h2', 'h3', 'h4',
   'blockquote', 'code', 'pre',
-  'span', 'small',
+  'span', 'small', 'div',
   'a',
   'img', 'figure', 'figcaption',
   'table', 'thead', 'tbody', 'tr', 'th', 'td',
 ]
 const ALLOWED_ATTR = [
   'class',
+  'style', // Added style for formatting like text-align
   // links
   'href', 'target', 'rel', 'title',
   // images
