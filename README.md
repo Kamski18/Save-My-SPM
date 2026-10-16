@@ -118,7 +118,7 @@ These commands are processed before the markdown is parsed and turn into styled 
 - **Block (centered):**
   ```markdown
   $$
-  \int_0^\infty e^{-x^2}\,dx = \frac{\sqrt{\pi}}{2}
+  \int_0^\infty e^{-x^2}\,dx = \dfrac{\sqrt{\pi}}{2} // must use \dfrac{}{}
   $$
   ```
 

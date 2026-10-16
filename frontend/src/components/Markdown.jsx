@@ -51,18 +51,18 @@ function preprocessImageSizes(text) {
       const cropH = y2 - y1
       const width = w ? ` width="${w}"` : 'width="100%"'
       const height = (h || hOnly) ? ` height="${h || hOnly}"` : ''
-      return `<svg class="md-crop-svg" viewBox="${x1} ${y1} ${cropW} ${cropH}" ${width} ${height} style="display:block;margin:1.5rem auto;max-width:100%;"><image href="${src}" x="${x1}" y="${y1}" width="612" height="792"/></svg>`
+      return `<svg class="md-crop-svg" viewBox="${x1} ${y1} ${cropW} ${cropH}" ${width} ${height} style="display:block;margin:1.5rem auto;max-width:100%;"><image href="${src}" x="${x1}" y="${y1}" width="612" height="792"/></svg>\n\n`
     }
     // Scale mode: =Nx
     if (scale) {
       const factor = parseFloat(scale)
-      return `<img src="${src}" alt="${alt}" style="width:${factor * 100}%;height:auto;display:block;margin:1.5rem auto;max-width:100%;" loading="lazy" />`
+      return `<img src="${src}" alt="${alt}" style="width:${factor * 100}%;height:auto;display:block;margin:1.5rem auto;max-width:100%;" loading="lazy" />\n\n`
     }
     // Width/height mode: =WxH or =Wx or =xH
     const width = w ? ` width="${w}"` : ''
-    const height = (h || hOnly) ? ` height="${h || hOnly}"` : ''
+    const height = (h || hOnly) ? ` height="${h || hOnly}` : ''
     const cropStyle = (w && (h || hOnly)) ? ' style="object-fit:cover;"' : ''
-    return `<img src="${src}" alt="${alt}"${width}${height}${cropStyle} loading="lazy" />`
+    return `<img src="${src}" alt="${alt}"${width}${height}${cropStyle} loading="lazy" />\n\n`
   })
 }
 
@@ -129,15 +129,34 @@ function preprocessCustomCommands(text) {
     }
 
     const inner = text.slice(j + 1, k - 1)
-    result += `<div class="${bestCmd.cls}" data-md-content="${escapeHtml(inner)}">${inner}</div>`
+    // We pass the raw inner text (with Markdown) to the div renderer via data-md-content
+    result += `<div class="${bestCmd.cls}" data-md-content="${escapeHtml(inner)}">${inner}</div>\n\n`
     i = k
   }
   return result
 }
 
+/**
+ * Convert (i), (ii), (iii) markers into styled roman-numeral list items
+ * that preserve the original (i) notation.
+ */
+function preprocessRomanLists(text) {
+  if (typeof text !== 'string') return text
+  return text.replace(/^(\s*)\((i+)\)/gm, (match, indent, roman) => {
+    return `${indent}- <span class="roman-marker">(${roman})</span>`
+  })
+}
+
 export default function Markdown({ children, className = '' }) {
   if (typeof children !== 'string' || !children.trim()) return null
-  const processed = preprocessCustomCommands(preprocessImageSizes(children))
+  // Normalise multiple newlines: 3+ consecutive \n become visible spacing blocks
+  // Also ensure blank lines before $$ block math so it renders as display math
+  const normalized = children
+    .replace(/\n{3,}/g, '\n\n&nbsp;\n\n')
+    .replace(/\n\$\$/g, '\n\n$$')
+  const processed = preprocessRomanLists(
+    preprocessCustomCommands(preprocessImageSizes(normalized))
+  )
   try {
     return (
       <div className={`prose-spm ${className}`}>
@@ -173,10 +192,43 @@ export default function Markdown({ children, className = '' }) {
                             {title ? <span className="md-figcaption">{title}</span> : null}
                           </span>
                         ),
-                        div: (props) => <div>{props.children}</div>,
+                        div: ({ className: nestedClassName, 'data-md-content': nestedMdContent, ...nestedRest }) => {
+                        if (nestedClassName && customBlockClasses.some(cls => nestedClassName.includes(cls))) {
+                          return (
+                            <div className={nestedClassName} {...nestedRest}>
+                              <ReactMarkdown
+                                remarkPlugins={[remarkGfm, remarkMath]}
+                                rehypePlugins={[rehypeRaw, rehypeKatex]}
+                                components={{
+                                  a: ({ node, href, children, ...nestedRest2 }) => (
+                                    <a
+                                      href={href}
+                                      target={href && href.startsWith('http') ? '_blank' : undefined}
+                                      rel={href && href.startsWith('http') ? 'noreferrer' : undefined}
+                                      {...nestedRest2}
+                                    >
+                                      {children}
+                                    </a>
+                                  ),
+                                  img: ({ node, alt, src, title, ...nestedRest2 }) => (
+                                    <span className="md-figure">
+                                      <img src={src} alt={alt || ''} loading="lazy" {...nestedRest2} />
+                                      {title ? <span className="md-figcaption">{title}</span> : null}
+                                    </span>
+                                  ),
+                                  div: (props) => <div>{props.children}</div>,
+                                }}
+                              >
+                                {preprocessCustomCommands(nestedMdContent)}
+                              </ReactMarkdown>
+                            </div>
+                          )
+                        }
+                        return <div className={nestedClassName} {...nestedRest}>{nestedRest.children}</div>
+                      },
                       }}
                     >
-                      {mdContent}
+                      {preprocessCustomCommands(mdContent)}
                     </ReactMarkdown>
                   </div>
                 )
