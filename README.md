@@ -21,12 +21,15 @@ yarn build    # Creates production build in frontend/dist
 .
 ├── frontend/
 │   ├── src/
-│   │   ├── components/    # Reusable UI components (Navbar, Flashcard, Quiz, etc.)
-│   │   ├── content/       # Syllabus content stored as JSON (Sejarah T4 & T5, subjects registry)
-│   │   ├── lib/           # Utility hooks, search engine, storage helpers, i18n
+│   │   ├── components/    # Reusable UI components (Navbar, Markdown, Flashcard, Quiz, …)
+│   │   ├── content/       # Syllabus content (JSON per subject + subjects registry)
+│   │   │   └── notes/     # Long topic notes as Markdown files
+│   │   ├── lib/           # Utility hooks, content registry, search, storage, i18n
 │   │   └── pages/         # Route views (Home, Subject, Chapter, Bookmarks, NotFound)
-│   ├── public/          # Static assets & diagrams
+│   ├── public/            # Static assets & diagrams (served from /)
 │   └── package.json
+├── textbook/              # Source KSSM PDFs (reference only)
+├── verify_chapter.py      # Optional content QA sweep (see "Checking your notes")
 └── README.md
 ```
 
@@ -34,28 +37,30 @@ yarn build    # Creates production build in frontend/dist
 
 ## Content & Notes Management
 
-All revision notes, flashcards, timelines, and practice questions are stored in JSON format under `frontend/src/content/`:
+Every subject is one JSON file under `frontend/src/content/`. Flashcards,
+timelines, key points and practice questions all sit next to the chapters in
+that file, while long topic notes usually live in their own Markdown file.
 
-- **Subjects Registry:** `frontend/src/content/subjects.js`
-- **Sejarah Form 5:** `frontend/src/content/sejarah.json`
-- **Sejarah Form 4:** `frontend/src/content/sejarah-t4.json`
+| File | What it is |
+|---|---|
+| `content/subjects.js` | Subject registry — form, names, icon, accent colour, which subjects are live |
+| `content/sejarah.json` / `sejarah-t4.json` | Sejarah Form 5 / Form 4 |
+| `content/chemistry-form-5.json` / `chemistry-form-4.json` | Kimia |
+| `content/physics.json` | Fizik Form 5 |
+| `content/notes/<subject>/<topic>.md` | Long topic notes (recommended) |
 
-### Adding a New Chapter
+### Chapter shape
 
-Add an entry to the `chapters` array in the relevant JSON file (`sejarah.json` or `sejarah-t4.json`):
+A chapter is an object in the file's `chapters` array:
 
 ```json
 {
   "id": 11,
   "slug": "bab-11-tajuk-baharu",
   "title": "Tajuk Baharu",
-  "blurb": "Ringkasan ringkas bab ini.",
+  "blurb": "One or two sentences shown on the chapter card.",
   "topics": [
-    {
-      "id": "11.1",
-      "title": "Subtopik",
-      "notes": "Nota dalam format Markdown atau HTML."
-    }
+    { "id": "11.1", "title": "Subtopik", "notesFile": "sejarah/11.1-subtopik.md" }
   ],
   "keyPoints": ["Penting 1", "Penting 2"],
   "timeline": [{ "year": "2026", "event": "Peristiwa penting" }],
@@ -64,15 +69,93 @@ Add an entry to the `chapters` array in the relevant JSON file (`sejarah.json` o
 }
 ```
 
+| Field | Notes |
+|---|---|
+| `id` | Chapter number, used for the "Bab 11" label and search. |
+| `slug` | URL fragment, unique within the subject. Keep it lowercase and hyphenated — it is part of `/subject/<subject>/<slug>`. |
+| `title` / `blurb` | Shown on the chapter card. `blurb` is a short teaser, not the notes. |
+| `topics[].notes` / `topics[].notesFile` | The lesson body — see below. |
+| `keyPoints` | Plain text (no Markdown) shown in the Key Points tab. |
+| `timeline` | `year` is free text (e.g. `"1971–1975"`, `"Abad ke-15"`) + `event`. |
+| `questions` | Open questions with worked answers; `q` and `a` accept Markdown and LaTeX. |
+| `flashcards` | `front` / `back` are plain text. |
+
+### Writing topic notes
+
+You have two options, and you can mix them within a subject:
+
+1. **`notesFile` (recommended).** Put the body in
+   `frontend/src/content/notes/<subject>/<topic>.md` and point the topic at it:
+
+   ```json
+   { "id": "11.1", "title": "Subtopik", "notesFile": "sejarah/11.1-subtopik.md" }
+   ```
+
+   The file is real Markdown with real newlines — no `\n` or quote escaping — so
+   long equations and lists stay readable and diff cleanly.
+
+2. **Inline `notes`.** A single JSON string; `\n` becomes a line break. Fine for
+   a couple of sentences, painful for anything long.
+
+`frontend/src/lib/content.js` loads every `.md` under `content/notes/` at build
+time (Vite `?raw`) and exposes it as `topic.notes`, so the rest of the app does
+not care which option you used.
+
+### Adding a new subject
+
+1. Create `frontend/src/content/<slug>.json` (copy an existing file as a template).
+2. Import it in `frontend/src/lib/content.js` and add it to the `CONTENT` map.
+3. Add a matching entry to `SUBJECTS` in `frontend/src/content/subjects.js` and
+   set `active: true`. `icon` is a `lucide-react` icon name; `form` is one of the
+   ids listed in `FORMS`.
+4. Drop any diagrams into `frontend/public/images/` and reference them as
+   `/images/<file>`.
+
+Run `yarn dev` while writing — the chapter appears as soon as the JSON is saved
+(HMR reloads automatically).
+
+### Checking your notes
+
+`verify_chapter.py` is a small QA sweep for one chapter. It flags Markdown
+leaking into plain-text fields, broken image paths, out-of-order timeline years,
+empty topics and objective-style questions (the content standard is open
+questions only). Pass a module text file to also get a coverage score:
+
+```bash
+# usage: python verify_chapter.py <chapter index 0-based> [module txt] [--file <content json>]
+python verify_chapter.py 0 --file frontend/src/content/sejarah-t4.json
+```
+
 ---
 
 ## Markdown Formatting Guide
 
-All revision notes are written in **Markdown** and rendered through the `Markdown` component (`frontend/src/components/Markdown.jsx`). The parser supports standard GFM, LaTeX math (via KaTeX), raw HTML, and a set of custom callout commands.
+Notes are written in **Markdown** and rendered by the `Markdown` component
+(`frontend/src/components/Markdown.jsx`). It supports standard GFM, KaTeX math,
+raw HTML and a few custom helpers. Everything below can be combined — callouts
+may contain lists, tables, images, math, and even other callouts.
 
-### Custom Callout Commands
+### Text & layout
 
-These commands are processed before the markdown is parsed and turn into styled boxes:
+| Syntax | Result |
+|---|---|
+| `**bold**` / `*italic*` | bold / italic |
+| `### Heading` / `#### Heading` | section headings |
+| `- item` | bullet list |
+| `1. item` | numbered list |
+| `(i) item` then `(ii) item` | roman-numbered list (start the line with `(i)`) |
+| `> quote` | block quote |
+| `[text](https://example.com)` | link (external links open in a new tab) |
+| tables | GFM syntax — no blank lines between the header, the separator and the rows |
+| blank line | paragraph break; several blank lines add extra spacing |
+| raw HTML | rendered as-is, e.g. `<div style="text-align:center">…</div>` |
+
+> Raw HTML is sanitised in `frontend/src/lib/sanitize.js`. To use an attribute
+> such as `style`, it must be listed in `ALLOWED_ATTR`.
+
+### Custom callouts
+
+These commands are converted to styled boxes before Markdown is parsed:
 
 | Command | Purpose | Visual |
 |---|---|---|
@@ -102,39 +185,71 @@ These commands are processed before the markdown is parsed and turn into styled 
 \info{This is some additional information.}
 ```
 
-### Standard Markdown
+### Images & diagrams
 
-- **Bold:** `**text**`
-- **Italic:** `*text*`
-- **Headings:** `### Subtopic` / `#### Smaller heading`
-- **Lists:** `- bullet` or `1. numbered`
-- **Tables:** GFM syntax (no blank lines between header, separator, and rows)
-- **Links:** `[text](https://example.com)`
-- **Images:** `![alt](/images/filename.png "caption")`
+Store images in `frontend/public/images/` and reference them with a leading
+slash (images are centered automatically):
 
-### LaTeX Math
+```markdown
+![alt text](/images/zero-resultant.svg)
+```
 
-- **Inline:** `$E = mc^2$`
-- **Block (centered):**
+Add an optional `=…` suffix to control size and a `"title"` to add a caption:
+
+| Syntax | Result |
+|---|---|
+| `![a](/images/x.png =0.5x)` | scale to 50% (use `=2x` for 200%) |
+| `![a](/images/x.png =400x)` | width 400px, height auto |
+| `![a](/images/x.png =x300)` | height 300px, width auto |
+| `![a](/images/x.png =400x300)` | fixed 400×300 |
+| `![a](/images/x.png "Figure 1")` | caption shown under the image |
+
+SVG diagrams are themed automatically (inverted in dark mode), so author them
+with a transparent background and dark strokes. `=400x300@x1,y1,x2,y2` crops a
+region first — intended for the 612×792 textbook page scans.
+
+### LaTeX math
+
+Math is rendered with **KaTeX**.
+
+- **Inline:** `$E = mc^2$` (single `$` signs).
+- **Block (centered):** wrap in `$$` on their own lines:
+
   ```markdown
   $$
-  \int_0^\infty e^{-x^2}\,dx = \dfrac{\sqrt{\pi}}{2} // must use \dfrac{}{}
+  \int_0^\infty e^{-x^2}\,dx = \dfrac{\sqrt{\pi}}{2}
   $$
   ```
 
-### Raw HTML
+- **Multiple lines:** each line inside a `$$…$$` block becomes its own centered
+  line — no `\\` needed:
 
-Raw HTML is allowed and rendered. Use it for custom styling:
+  ```markdown
+  $$
+  \tan\theta = 0.75
+  \theta = \tan^{-1}(0.75)
+  $$
+  ```
 
-```html
-<div style="text-align: center; font-weight: bold;">
-  This is centered and bold.
-</div>
-```
+- **Alignment:** add `&` where the lines should line up:
 
-> **Note:** The `style` attribute must be explicitly allowed in `sanitize.js` (`ALLOWED_ATTR`).
+  ```markdown
+  $$
+  2x + 3y &= 7
+  x - y &= 1
+  $$
+  ```
+
+- `\frac` renders at full display size (it is aliased to `\dfrac`), so you don't
+  have to remember the difference. Wrap multi-character exponents in braces:
+  `\tan^{-1}(x)`, not `\tan^-1(x)`.
+
+> The line-splitting and alignment helpers only run on block math in the body of
+> a topic. Inside a callout (e.g. `\note{…}`), keep math on one line or use the
+> inline `$…$` form.
 
 ---
+
 ## Deployment
 
 The frontend is fully static and can be hosted on Vercel, Netlify, or any static hosting provider.

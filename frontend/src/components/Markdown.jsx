@@ -15,6 +15,14 @@ const customBlockClasses = [
   'md-info',
 ]
 
+// Shared parser config (reused by the top-level render and the nested renders
+// inside callout boxes). KaTeX's text-style fractions — the small inline form
+// \frac falls back to — place the denominator hard against the fraction bar,
+// which reads as "overlapping". Aliasing \frac to \dfrac renders every fraction
+// at display size, so authors get the roomy version without typing \dfrac.
+const REMARK_PLUGINS = [remarkGfm, remarkMath]
+const REHYPE_PLUGINS = [rehypeRaw, [rehypeKatex, { macros: { '\\frac': '\\dfrac' } }]]
+
 function escapeHtml(text) {
   return text
     .replace(/&/g, '&amp;')
@@ -150,10 +158,35 @@ function preprocessRomanLists(text) {
 export default function Markdown({ children, className = '' }) {
   if (typeof children !== 'string' || !children.trim()) return null
   // Normalise multiple newlines: 3+ consecutive \n become visible spacing blocks
-  // Also ensure blank lines before $$ block math so it renders as display math
+  // Also turn $$...$$ into display (block) math even when the user writes it on a
+  // single line. The delimiters must each sit on their own line or micromark parses
+  // the block as inline math; the old code also used the string replacement
+  // '\n\n$$', where '$$' means a literal single '$', which corrupted every $$ that
+  // started a line into '$\tan...$$' and rendered it as raw text. Use functions so
+  // the dollars are inserted verbatim.
   const normalized = children
     .replace(/\n{3,}/g, '\n\n&nbsp;\n\n')
-    .replace(/\n\$\$/g, '\n\n$$')
+    .replace(/\n\$\$/g, () => '\n\n$$')
+    .replace(/\$\$([\s\S]*?)\$\$/g, (m, inner) => {
+      // LaTeX treats a raw newline in math mode as plain whitespace, so a
+      // multi-line $$...$$ block would otherwise collapse onto one line. Render
+      // each source line as its own row. A bare `\\` does work in KaTeX but is
+      // invalid in display mode and logs a strict warning, so multiple lines go
+      // inside a `gathered` environment (centred rows) unless the author already
+      // supplied an environment. A trailing `\\` is stripped first so authors
+      // can use either style.
+      const lines = inner
+        .split('\n')
+        .map((line) => line.trim().replace(/\\+$/, '').trim())
+        .filter(Boolean)
+      let body = lines.join(' \\\\ ')
+      if (lines.length > 1 && !/\\begin\{/.test(inner)) {
+        // `aligned` if the author used & alignment points, otherwise centred rows.
+        const env = /&/.test(inner) ? 'aligned' : 'gathered'
+        body = `\\begin{${env}}\n` + lines.join(' \\\\\n') + `\n\\end{${env}}`
+      }
+      return '\n\n$$\n' + body + '\n$$\n\n'
+    })
   const processed = preprocessRomanLists(
     preprocessCustomCommands(preprocessImageSizes(normalized))
   )
@@ -162,8 +195,8 @@ export default function Markdown({ children, className = '' }) {
       <div className={`prose-spm ${className}`}>
         <ReactMarkdown
           html={true}
-          remarkPlugins={[remarkGfm, remarkMath]}
-          rehypePlugins={[rehypeRaw, rehypeKatex]}
+          remarkPlugins={REMARK_PLUGINS}
+          rehypePlugins={REHYPE_PLUGINS}
           components={{
             // Custom renderer for <div> elements with our specific classes
             div: ({ node, className: divClassName, 'data-md-content': mdContent, ...rest }) => {
@@ -173,8 +206,8 @@ export default function Markdown({ children, className = '' }) {
                 return (
                   <div className={divClassName} {...rest}>
                     <ReactMarkdown
-                      remarkPlugins={[remarkGfm, remarkMath]}
-                      rehypePlugins={[rehypeRaw, rehypeKatex]}
+                      remarkPlugins={REMARK_PLUGINS}
+                      rehypePlugins={REHYPE_PLUGINS}
                       components={{
                         a: ({ node, href, children, ...nestedRest }) => (
                           <a
@@ -197,8 +230,8 @@ export default function Markdown({ children, className = '' }) {
                           return (
                             <div className={nestedClassName} {...nestedRest}>
                               <ReactMarkdown
-                                remarkPlugins={[remarkGfm, remarkMath]}
-                                rehypePlugins={[rehypeRaw, rehypeKatex]}
+                                remarkPlugins={REMARK_PLUGINS}
+                                rehypePlugins={REHYPE_PLUGINS}
                                 components={{
                                   a: ({ node, href, children, ...nestedRest2 }) => (
                                     <a

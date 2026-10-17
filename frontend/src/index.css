@@ -444,12 +444,11 @@ html.dark .prose-spm strong {
   font-size: 0.75em;
 }
 
-/* Push the denominator below the fraction bar so it doesn't overlap
-   with the numerator. transform works on positioned elements even
-   when inline margins are set. */
-.prose-spm .katex .mfrac > span > span:last-child {
-  transform: translateY(0.25em);
-}
+/* Fractions: the cramped text-style form of \frac (small inline fraction with
+   the denominator sitting on the bar) is fixed at the source — see the KaTeX
+   macro that aliases \frac to \dfrac in components/Markdown.jsx. No CSS patch
+   is needed, and the old .mfrac transform here targeted an empty vlist spacer,
+   so it never changed anything. */
 
 /* ------------------------------------------------------------------
    Callout boxes for \center, \note, \important, \tip, \warning, \info
