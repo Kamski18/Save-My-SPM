@@ -1,11 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { ArrowLeft, ArrowRight, BookOpen, ListChecks, Clock, HelpCircle, Layers, Menu, X } from 'lucide-react'
+import { ArrowLeft, ArrowRight, BookOpen, HelpCircle, Layers, Menu, X } from 'lucide-react'
 import { getSubjectContent, findChapter } from '../lib/content'
 import { SUBJECTS } from '../content/subjects'
 import BookmarkButton from '../components/BookmarkButton'
 import DownloadPdfMenu from '../components/DownloadPdfMenu'
-import Timeline from '../components/Timeline'
 import TopicQuiz from '../components/TopicQuiz'
 import ChapterQuestions from '../components/ChapterQuestions'
 import Flashcard from '../components/Flashcard'
@@ -16,8 +15,6 @@ import Markdown from '../components/Markdown'
 
 const TABS = [
   { id: 'notes', label: { bm: 'Nota', en: 'Notes' }, icon: BookOpen },
-  { id: 'key', label: { bm: 'Key Points', en: 'Key Points' }, icon: ListChecks },
-  { id: 'timeline', label: { bm: 'Timeline', en: 'Timeline' }, icon: Clock },
   { id: 'quiz', label: { bm: 'Soalan', en: 'Practice' }, icon: HelpCircle },
   { id: 'flash', label: { bm: 'Flashcard', en: 'Flashcards' }, icon: Layers },
 ]
@@ -207,41 +204,6 @@ export default function Chapter() {
                   </Markdown>
                 </article>
               ))}
-            </div>
-          )}
-
-          {tab === 'key' && (
-            <div className="rounded-2xl border-l-4 border-accent bg-accent/5 dark:bg-accent/10 p-6 md:p-8">
-              <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
-                {t(lang, 'keyPoints')}
-              </div>
-              <h2 className="mt-1 font-serif text-2xl font-semibold text-ink-900 dark:text-ink-50">
-                {lang === 'bm' ? 'Perkara penting' : 'Must-remember'}
-              </h2>
-              <ul className="mt-5 space-y-3">
-                {(chapter.keyPoints || []).map((kp, i) => (
-                  <li key={`${chapter.slug}-kp-${i}`} className="flex items-start gap-3 text-ink-800 dark:text-ink-100">
-                    <span className="mt-1 inline-grid place-items-center w-6 h-6 rounded-full bg-primary-700 text-white text-xs font-bold shrink-0">
-                      {i + 1}
-                    </span>
-                    <span className="leading-relaxed">{kp}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-
-          {tab === 'timeline' && (
-            <div className="rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-6 md:p-8">
-              <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
-                {t(lang, 'timeline')}
-              </div>
-              <h2 className="mt-1 font-serif text-2xl font-semibold text-ink-900 dark:text-ink-50">
-                {lang === 'bm' ? 'Susunan kronologi' : 'Chronology'}
-              </h2>
-              <div className="mt-6">
-                <Timeline items={chapter.timeline || []} />
-              </div>
             </div>
           )}
 

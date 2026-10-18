@@ -30,17 +30,13 @@ def topic_notes(t):
             return f.read()
     return t.get('notes', '')
 print(f"== Bab {ch['id']}: {ch['title']} ==")
-print(f"   topics {len(ch['topics'])} | kp {len(ch['keyPoints'])} | timeline {len(ch['timeline'])} "
+print(f"   topics {len(ch['topics'])} "
       f"| soalan {len(ch['questions'])} | flashcards {len(ch['flashcards'])}")
 
 ok = True
 
 # 1. markdown leaking into plain-text fields
 bad = []
-for k in ch['keyPoints']:
-    if re.search(r'(\*\*|\]\(|^#|^[-*] |^> )', k): bad.append(('kp', k[:60]))
-for t in ch['timeline']:
-    if re.search(r'(\*\*|\]\(|^#|^> )', t['event']): bad.append(('tl', t['event'][:60]))
 for f in ch['flashcards']:
     for kk in ('front', 'back'):
         if '**' in f[kk]: bad.append(('fc', f[kk][:60]))
@@ -56,50 +52,6 @@ for t in ch['topics']:
 n_img = sum(len(re.findall(r'!\[', topic_notes(t))) for t in ch['topics'])
 print(f"   images referenced: {n_img} | missing: {missing or 'none'}")
 if missing: ok = False
-
-# 3. timeline chronological
-MON = {'januari':1,'februari':2,'mac':3,'april':4,'mei':5,'jun':6,'julai':7,'ogos':8,
-       'september':9,'oktober':10,'november':11,'disember':12}
-ORD = {'pertama':1,'kedua':2,'ketiga':3,'keempat':4,'kelima':5,'keenam':6,'ketujuh':7,
-       'kelapan':8,'kesembilan':9,'kesepuluh':10,'kesebelas':11,'kedua belas':12}
-def key(yr):
-    """Chronological sort key, or None when the entry is an era phrase we cannot date.
-
-    Century labels are understood in both forms ("Abad ke-15" and "Abad Ketujuh") and
-    BC entries are negated, so "1000 SM" sorts before everything. Entries we cannot
-    date are returned as None and skipped rather than guessed at -- guessing made
-    "Selepas Peran Dunia Pertama" sort as if it were the year 9999, which produced a
-    bogus out-of-order warning on a correctly ordered timeline.
-    """
-    s = yr.lower().strip()
-    m = re.search(r'abad\s+ke-?\s*(\d{1,2})', s)
-    if m: return (int(m.group(1)) - 1) * 100, 0, 0      # "Abad ke-15" -> 1400
-    m = re.search(r'abad\s+(kedua belas|' + '|'.join(ORD) + r')', s)
-    if m: return (ORD[m.group(1)] - 1) * 100, 0, 0      # "Abad Ketujuh" -> 600
-    m = re.search(r'(\d{4})', s)
-    if not m: return None                               # era phrase, not a date
-    y = int(m.group(1))
-    if re.search(r'\bsm\b', s): y = -y                  # "1000 SM" -> -1000
-    # A span ("1971-1975", i.e. Rancangan Malaysia Kedua) sorts at the END of its
-    # starting year: it is listed after that year's dated events and before the next
-    # year. Treating it as 1 January flagged two correctly ordered timelines.
-    if re.search(r'\d{4}\s*[-–]\s*\d{4}', s): return (y, 12, 32)
-    mo = 0
-    for name, n in MON.items():
-        if name in s: mo = n; break
-    if mo == 0: return (y, 0, 0)                        # bare year -> ahead of that year's dates
-    dm = re.match(r'\s*(\d{1,2})\b', s)
-    return (y, mo, int(dm.group(1)) if dm else 0)
-prev, ooo, undated = None, 0, []
-for it in ch['timeline']:
-    k = key(it['year'])
-    if k is None: undated.append(it['year']); continue
-    if prev is not None and k < prev:
-        ooo += 1; print(f"      OUT OF ORDER: {it['year']}")
-    prev = k
-print(f"   timeline out-of-order: {ooo}"
-      + (f" | undated era phrases skipped (check by hand): {undated}" if undated else ""))
-if ooo: ok = False
 
 # 4. topics all non-empty and have a heading
 for t in ch['topics']:

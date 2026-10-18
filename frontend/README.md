@@ -7,7 +7,7 @@ Open-source revision notes platform for Malaysian SPM students, built with Vite,
 ## Features
 
 - Structured revision notes aligned with KSSM syllabus
-- Key points, timelines, practice questions, and flashcards per chapter
+- Practice questions and flashcards per chapter
 - Dark/light mode with system preference detection
 - Global search across all subjects and chapters
 - Local bookmarks (no account required)
@@ -83,8 +83,6 @@ Edit the `chapters` array in the relevant JSON file. Each chapter requires:
 | `title` | string | Display title |
 | `blurb` | string | Short summary shown on subject page |
 | `topics` | array | Topic objects with `id`, `title`, `notes` (Markdown/HTML) |
-| `keyPoints` | array | Bullet-point summaries |
-| `timeline` | array | `{ year, event }` objects |
 | `questions` | array | `{ q, a }` practice Q&A pairs |
 | `flashcards` | array | `{ front, back }` flip cards |
 

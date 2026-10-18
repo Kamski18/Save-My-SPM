@@ -37,9 +37,9 @@ yarn build    # Creates production build in frontend/dist
 
 ## Content & Notes Management
 
-Every subject is one JSON file under `frontend/src/content/`. Flashcards,
-timelines, key points and practice questions all sit next to the chapters in
-that file, while long topic notes usually live in their own Markdown file.
+Every subject is one JSON file under `frontend/src/content/`. Flashcards and
+practice questions sit next to the chapters in that file, while long topic notes
+usually live in their own Markdown file.
 
 | File | What it is |
 |---|---|
@@ -62,8 +62,6 @@ A chapter is an object in the file's `chapters` array:
   "topics": [
     { "id": "11.1", "title": "Subtopik", "notesFile": "sejarah/11.1-subtopik.md" }
   ],
-  "keyPoints": ["Penting 1", "Penting 2"],
-  "timeline": [{ "year": "2026", "event": "Peristiwa penting" }],
   "questions": [{ "q": "Soalan latihan?", "a": "Jawapan." }],
   "flashcards": [{ "front": "Istilah", "back": "Definisi" }]
 }
@@ -75,8 +73,6 @@ A chapter is an object in the file's `chapters` array:
 | `slug` | URL fragment, unique within the subject. Keep it lowercase and hyphenated — it is part of `/subject/<subject>/<slug>`. |
 | `title` / `blurb` | Shown on the chapter card. `blurb` is a short teaser, not the notes. |
 | `topics[].notes` / `topics[].notesFile` | The lesson body — see below. |
-| `keyPoints` | Plain text (no Markdown) shown in the Key Points tab. |
-| `timeline` | `year` is free text (e.g. `"1971–1975"`, `"Abad ke-15"`) + `event`. |
 | `questions` | Open questions with worked answers; `q` and `a` accept Markdown and LaTeX. |
 | `topics[].quiz` | Optional multiple-choice quiz for the topic (see below). |
 | `flashcards` | `front` / `back` are plain text. |
@@ -152,7 +148,7 @@ Run `yarn dev` while writing — the chapter appears as soon as the JSON is save
 ### Checking your notes
 
 `verify_chapter.py` is a small QA sweep for one chapter. It flags Markdown
-leaking into plain-text fields, broken image paths, out-of-order timeline years,
+leaking into plain-text fields, broken image paths,
 empty topics and objective-style questions (the content standard is open
 questions only). Pass a module text file to also get a coverage score:
 
