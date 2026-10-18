@@ -145,12 +145,17 @@ function preprocessCustomCommands(text) {
 }
 
 /**
- * Convert (i), (ii), (iii) markers into styled roman-numeral list items
- * that preserve the original (i) notation.
+ * Convert (i), (ii), (iii), (iv), (v) … markers into styled roman-numeral list
+ * items that preserve the original notation.
+ *
+ * The numeral is validated rather than matched as `[ivx]+`, which would accept
+ * nonsense like `(iiv)`. The lookahead keeps the group from matching empty, and
+ * the alternation order (ix|iv before v?i{0,3}) is what lets it read "iv" and
+ * "ix" as single numerals instead of stopping at the leading "i".
  */
 function preprocessRomanLists(text) {
   if (typeof text !== 'string') return text
-  return text.replace(/^(\s*)\((i+)\)/gm, (match, indent, roman) => {
+  return text.replace(/^(\s*)\(((?=[ivx])x{0,3}(?:ix|iv|v?i{0,3}))\)/gm, (match, indent, roman) => {
     return `${indent}- <span class="roman-marker">(${roman})</span>`
   })
 }

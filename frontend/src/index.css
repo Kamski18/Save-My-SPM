@@ -66,10 +66,12 @@ html.dark .prose-spm img {
   overflow: visible;
 }
 
-/* On phone screens, scale SVG diagrams 0.2 larger so they don't look tiny.
-   transform:scale(1.2) scales the rendered image up by 20% without fighting
-   inline width attributes set by the =Nx markdown syntax. */
-@media (max-width: 768px) {
+/* On phone screens, let SVG diagrams fill the card so they don't look tiny.
+   Scoped to `screen` on purpose: the print viewport is the A4 content box
+   (~688px), which is under 768px, so a bare `max-width` query would also fire
+   when printing — and its `width:100% !important` would override the =Nx
+   sizing and blow every diagram up in the exported PDF. */
+@media screen and (max-width: 768px) {
   /* Make diagrams wider than the card on phones.
      Changing the real width (instead of transform: scale) keeps the layout
      correct: height follows the width, so the text below is pushed down and
