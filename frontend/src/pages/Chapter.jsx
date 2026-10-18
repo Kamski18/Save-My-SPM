@@ -6,7 +6,8 @@ import { SUBJECTS } from '../content/subjects'
 import BookmarkButton from '../components/BookmarkButton'
 import DownloadPdfMenu from '../components/DownloadPdfMenu'
 import Timeline from '../components/Timeline'
-import QuizQuestion from '../components/QuizQuestion'
+import TopicQuiz from '../components/TopicQuiz'
+import ChapterQuestions from '../components/ChapterQuestions'
 import Flashcard from '../components/Flashcard'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
@@ -29,11 +30,35 @@ export default function Chapter() {
   const { lang } = useLanguage()
   const [tab, setTab] = useState('notes')
   const [drawerOpen, setDrawerOpen] = useState(false)
+  // The topic the reader is currently looking at, so the Practice tab can open
+  // on it. Kept in sync by the IntersectionObserver below.
+  const [activeTopicId, setActiveTopicId] = useState(null)
 
   useEffect(() => {
     setTab('notes')
     window.scrollTo({ top: 0, behavior: 'instant' })
   }, [chapterSlug])
+
+  // Which topic section is in view while reading the notes. Runs only while the
+  // Notes tab is mounted; the last value is kept when switching to Practice.
+  useEffect(() => {
+    if (tab !== 'notes' || !chapter) return
+    const els = (chapter.topics || [])
+      .map((tp) => document.getElementById(`topic-${tp.id}`))
+      .filter(Boolean)
+    if (!els.length) return
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries.filter((e) => e.isIntersecting)
+        if (!visible.length) return
+        visible.sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)
+        setActiveTopicId(visible[0].target.getAttribute('data-topic-id'))
+      },
+      { rootMargin: '0px 0px -70% 0px', threshold: 0 },
+    )
+    els.forEach((el) => observer.observe(el))
+    return () => observer.disconnect()
+  }, [tab, chapter, chapterSlug])
 
   const { prev, next } = useMemo(() => {
     if (!subject || !chapter) return {}
@@ -167,6 +192,7 @@ export default function Chapter() {
                 <article
                   key={tp.id}
                   id={`topic-${tp.id}`}
+                  data-topic-id={String(tp.id)}
                   data-testid={`topic-${tp.id}`}
                   className="topic-card rounded-2xl bg-white dark:bg-surface-dark p-6 md:p-8"
                 >
@@ -219,14 +245,12 @@ export default function Chapter() {
             </div>
           )}
 
-          {tab === 'quiz' && (
-            <div className="space-y-4">
-              <div className="text-sm text-ink-500">{t(lang, 'practiceHelp')}</div>
-              {(chapter.questions || []).map((q, i) => (
-                <QuizQuestion key={`${chapter.slug}-q-${i}`} q={q.q} a={q.a} index={i} />
-              ))}
-            </div>
-          )}
+          {tab === 'quiz' &&
+            (chapter.questions?.length ? (
+              <ChapterQuestions questions={chapter.questions} />
+            ) : (
+              <TopicQuiz topics={chapter.topics || []} activeTopicId={activeTopicId} />
+            ))}
 
           {tab === 'flash' && (
             <div>

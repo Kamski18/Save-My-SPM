@@ -78,6 +78,7 @@ A chapter is an object in the file's `chapters` array:
 | `keyPoints` | Plain text (no Markdown) shown in the Key Points tab. |
 | `timeline` | `year` is free text (e.g. `"1971–1975"`, `"Abad ke-15"`) + `event`. |
 | `questions` | Open questions with worked answers; `q` and `a` accept Markdown and LaTeX. |
+| `topics[].quiz` | Optional multiple-choice quiz for the topic (see below). |
 | `flashcards` | `front` / `back` are plain text. |
 
 ### Writing topic notes
@@ -100,6 +101,40 @@ You have two options, and you can mix them within a subject:
 `frontend/src/lib/content.js` loads every `.md` under `content/notes/` at build
 time (Vite `?raw`) and exposes it as `topic.notes`, so the rest of the app does
 not care which option you used.
+
+### Multiple-choice quizzes
+
+The **Practice** tab is a multiple-choice quiz. Questions live on the topic as
+`quiz`, split into three difficulties. The UI shows one question at a time, the
+reader switches difficulty, and clicking a choice turns it green (correct) or
+red (wrong, with the right answer revealed).
+
+```json
+{
+  "id": "1.1",
+  "title": "Resultant Force",
+  "notesFile": "physics/1.1-resultant-force.md",
+  "quiz": {
+    "easy": [
+      {
+        "q": "Two forces of 6 N and 8 N act in the same direction. Resultant?",
+        "choices": ["2 N", "10 N", "14 N", "48 N"],
+        "answer": 2
+      }
+    ],
+    "medium": [],
+    "hard": []
+  }
+}
+```
+
+- `choices` is the list of options (four is the expected shape; more still render).
+- `answer` is the **0-based index** of the correct choice.
+- `q` and each choice accept Markdown and LaTeX.
+- A difficulty with no questions appears but is disabled, so you can fill them in
+  over time.
+- The quiz opens on the topic the reader is currently viewing; a topic picker
+  appears when a chapter has more than one quiz topic.
 
 ### Adding a new subject
 

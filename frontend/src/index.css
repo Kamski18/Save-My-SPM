@@ -566,9 +566,15 @@ html.dark .prose-spm .md-center-text {
 }
 
 @media print {
+  /* Top/bottom margin deliberately sits under Chrome's ~10mm threshold for its
+     own print "header and footer" (date, page title/URL, page numbers). At
+     10mm+ Chrome reserves the margin for that chrome and draws it; at 8mm there
+     is no room, so the export is clean — verified by printing with the default
+     header/footer enabled (10mm+ emitted the text layer, 8mm emitted none).
+     Left/right margins are unaffected and repeat on every page. */
   @page {
     size: A4;
-    margin: 16mm 14mm;
+    margin: 8mm 14mm;
   }
 
   /* Full-bleed page, used only by the dark export.

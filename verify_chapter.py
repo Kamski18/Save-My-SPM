@@ -19,6 +19,16 @@ MOD = argv[1] if len(argv) > 1 else None
 
 d = json.load(open(FILE, encoding='utf-8'))
 ch = d['chapters'][IDX]
+
+CONTENT_DIR = os.path.dirname(os.path.abspath(FILE))
+
+
+def topic_notes(t):
+    """Topic body: the inline `notes` string, or the file named by `notesFile`."""
+    if t.get('notesFile'):
+        with open(os.path.join(CONTENT_DIR, 'notes', t['notesFile']), encoding='utf-8') as f:
+            return f.read()
+    return t.get('notes', '')
 print(f"== Bab {ch['id']}: {ch['title']} ==")
 print(f"   topics {len(ch['topics'])} | kp {len(ch['keyPoints'])} | timeline {len(ch['timeline'])} "
       f"| soalan {len(ch['questions'])} | flashcards {len(ch['flashcards'])}")
@@ -40,10 +50,10 @@ for b in bad[:6]: print('      ', b); ok = False
 # 2. images resolve
 missing = []
 for t in ch['topics']:
-    for m in re.finditer(r'!\[[^\]]*\]\((/images/[^)\s"]+)', t['notes']):
+    for m in re.finditer(r'!\[[^\]]*\]\((/images/[^)\s"]+)', topic_notes(t)):
         p = 'frontend/public' + m.group(1)
         if not os.path.exists(p): missing.append(p)
-n_img = sum(len(re.findall(r'!\[', t['notes'])) for t in ch['topics'])
+n_img = sum(len(re.findall(r'!\[', topic_notes(t))) for t in ch['topics'])
 print(f"   images referenced: {n_img} | missing: {missing or 'none'}")
 if missing: ok = False
 
@@ -93,9 +103,9 @@ if ooo: ok = False
 
 # 4. topics all non-empty and have a heading
 for t in ch['topics']:
-    if not t['notes'].strip():
+    if not topic_notes(t).strip():
         print(f"      EMPTY TOPIC {t['id']}"); ok = False
-print(f"   topics with content: {sum(1 for t in ch['topics'] if t['notes'].strip())}/{len(ch['topics'])}")
+print(f"   topics with content: {sum(1 for t in ch['topics'] if topic_notes(t).strip())}/{len(ch['topics'])}")
 
 # 4b. questions must be normal open questions, never objective
 # The user rejected objective questions: a question must not present options, and an
@@ -148,7 +158,7 @@ if MOD and os.path.exists(MOD):
     # paragraph becomes one "sentence" that must match verbatim, which scored a chapter
     # that was in fact verbatim at 28%.
     mod = re.sub(r'([.?!])(?=[A-Za-z])', r'\1 ', mod)
-    notes = '\n'.join(t['notes'] for t in ch['topics'])
+    notes = '\n'.join(topic_notes(t) for t in ch['topics'])
     def norm(s):
         s = unicodedata.normalize('NFKC', s)
         for a,b in [('’',"'"),('‘',"'"),('“','"'),('”','"'),('–','-'),('—','-')]: s = s.replace(a,b)
