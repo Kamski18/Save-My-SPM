@@ -4,14 +4,14 @@
   "language": "bm",
   "dlp": false,
   "title": "Sejarah Tingkatan 4 (KSSM)",
-  "description": "Nota lengkap Sejarah Tingkatan 4 mengikut Kurikulum Standard Sekolah Menengah (KSSM). Setiap bab merangkumi nota ringkas, soalan latihan dan flashcard.",
+  "description": "Nota Sejarah Tingkatan 4 ikut sukatan KSSM. Setiap bab ada nota ringkas, soalan latihan dan flashcard.",
   "format": "kssm",
   "chapters": [
     {
       "id": 1,
       "slug": "bab-1-warisan-negara-bangsa",
       "title": "Warisan Negara Bangsa",
-      "blurb": "Latar belakang negara bangsa sebelum kedatangan Barat, ciri-ciri negara bangsa Alam Melayu dan Kesultanan Melayu Melaka, keunggulan sistem pentadbiran dan undang-undang, serta peranan pemerintah dan rakyat.",
+      "blurb": "Negara bangsa Alam Melayu sebelum kedatangan Barat, termasuk ciri Kesultanan Melayu Melaka, sistem pentadbiran dan undang-undang, serta hubungan pemerintah dengan rakyat.",
       "topics": [
         {
           "id": "1.1",
@@ -36,183 +36,183 @@
       ],
       "questions": [
         {
-          "q": "Kerajaan manakah yang mewariskan ciri-ciri negara bangsa kepada Kesultanan Melayu Melaka?",
-          "a": "**Kerajaan Srivijaya**. Kerajaan Srivijaya yang berpusat di Palembang meneruskan ciri-ciri negara bangsa daripada kerajaan **Funan** dan **Champa**, dan ciri-ciri ini kemudiannya diwarisi oleh Kesultanan Melayu Melaka.",
+          "q": "Kerajaan manakah yang mewariskan ciri-ciri **negara bangsa** kepada Kesultanan Melayu Melaka?",
+          "a": "Kerajaan Srivijaya",
           "choices": [
-            "Kerajaan Majapahit",
             "Kerajaan Srivijaya",
-            "Kerajaan Funan",
-            "Kerajaan Siam"
+            "Kerajaan Champa",
+            "Kerajaan Siam",
+            "Kerajaan Majapahit"
           ],
-          "answer": 1,
-          "difficulty": "easy"
+          "answer": 0,
+          "difficulty": "medium"
         },
         {
-          "q": "Apakah sistem pentadbiran yang diamalkan pada zaman Kesultanan Melayu Melaka?",
-          "a": "**Sistem Pembesar Empat Lipatan**, iaitu sistem pentadbiran yang terdiri daripada **Bendahara, Penghulu Bendahari, Temenggung dan Laksamana**.",
+          "q": "Apakah sistem pentadbiran yang diamalkan pada zaman **Kesultanan Melayu Melaka**?",
+          "a": "Sistem Pembesar Empat Lipatan",
           "choices": [
+            "Sistem Birokrasi Barat",
             "Sistem Residen",
-            "Sistem Federal",
-            "Sistem Pembesar Empat Lipatan",
-            "Sistem Demokrasi Berparlimen"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Undang-undang manakah yang digunakan dalam sistem pentadbiran Kesultanan Melayu Melaka?",
-          "a": "**Undang-Undang Laut Melaka** dan **Hukum Kanun Melaka**.",
-          "choices": [
-            "Charter of Justice",
-            "Perlembagaan Persekutuan",
-            "Kanun Keseksaan",
-            "Undang-Undang Laut Melaka dan Hukum Kanun Melaka"
+            "Sistem Ahli",
+            "Sistem Pembesar Empat Lipatan"
           ],
           "answer": 3,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Apakah kepentingan lambang kebesaran kepada raja?",
-          "a": "Lambang kebesaran **menunjukkan kedaulatan raja**. Ia merupakan **identiti sesebuah kerajaan** dan keistimewaan Sultan Melaka, serta menjadi **simbol kedaulatan sultan** yang memerintah.",
+          "q": "Undang-undang manakah yang digunakan dalam sistem pentadbiran **Kesultanan Melayu Melaka**?",
+          "a": "Undang-Undang Laut Melaka dan Hukum Kanun Melaka",
           "choices": [
-            "Menunjukkan kedaulatan raja dan menjadi identiti sesebuah kerajaan",
-            "Menandakan sempadan wilayah",
-            "Menjadi alat pertukaran dalam perdagangan",
-            "Menunjukkan kekayaan rakyat"
+            "Undang-Undang Tubuh Kerajaan Johor",
+            "Undang-Undang Laut Melaka dan Hukum Kanun Melaka",
+            "Perjanjian Persekutuan Tanah Melayu 1957",
+            "Perlembagaan Persekutuan Tanah Melayu 1948"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah **kepentingan lambang kebesaran** kepada raja?",
+          "a": "Menunjukkan kedaulatan raja dan menjadi identiti sesebuah kerajaan",
+          "choices": [
+            "Menjadi alat pertukaran dalam urusan perdagangan",
+            "Menandakan kekayaan peribadi raja dan pembesar",
+            "Menandakan sempadan wilayah pengaruh kerajaan",
+            "Menunjukkan kedaulatan raja dan menjadi identiti sesebuah kerajaan"
+          ],
+          "answer": 3,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Antara berikut, yang manakah **ciri negara bangsa Kesultanan Melayu Melaka**?",
+          "a": "Kerajaan, rakyat, kedaulatan, wilayah pengaruh, undang-undang dan lambang kebesaran",
+          "choices": [
+            "Raja, rakyat, bahasa, agama dan kebudayaan",
+            "Raja, pembesar, hamba, wilayah dan undang-undang",
+            "Kerajaan, rakyat, kedaulatan, wilayah pengaruh, undang-undang dan lambang kebesaran",
+            "Kerajaan, rakyat, cukai, wilayah dan tentera"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah maksud **wilayah pengaruh**?",
+          "a": "Kawasan pemerintahan raja yang diterima dan diakui oleh rakyat",
+          "choices": [
+            "Kawasan pemerintahan raja yang diterima dan diakui oleh rakyat",
+            "Kawasan yang hanya dikuasai oleh pembesar",
+            "Kawasan yang diperoleh melalui peperangan sahaja",
+            "Kawasan yang tidak mempunyai penduduk tetap"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah peranan **Bendahara** dalam pentadbiran Kesultanan Melayu Melaka?",
+          "a": "Menjadi ketua pentadbir dan ketua turus angkatan tentera yang menasihati sultan",
+          "choices": [
+            "Menjadi ketua agama Islam dan penasihat sultan",
+            "Menguruskan hal ehwal istana dan upacara rasmi",
+            "Menjadi ketua pentadbir dan ketua turus angkatan tentera yang menasihati sultan",
+            "Mengetuai pasukan keselamatan di kawasan luar bandar"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah **persamaan** antara Bendahara dengan Perdana Menteri pada hari ini?",
+          "a": "Kedua-duanya ketua pentadbir yang mengetuai jentera pemerintahan dan menasihati pemerintah tertinggi",
+          "choices": [
+            "Kedua-duanya bertanggungjawab menggubal undang-undang negara",
+            "Kedua-duanya mengetuai angkatan tentera secara mutlak",
+            "Kedua-duanya memegang jawatan seumur hidup tanpa pelantikan",
+            "Kedua-duanya ketua pentadbir yang mengetuai jentera pemerintahan dan menasihati pemerintah tertinggi"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Bagaimanakah **kedaulatan dan keselamatan negara** dapat dipelihara daripada ancaman anasir luar?",
+          "a": "Dengan menguatkuasakan undang-undang, memperkukuh pasukan keselamatan dan memupuk semangat patriotisme",
+          "choices": [
+            "Dengan menutup semua hubungan diplomatik dengan negara luar",
+            "Dengan menguatkuasakan undang-undang, memperkukuh pasukan keselamatan dan memupuk semangat patriotisme",
+            "Dengan mengehadkan kebebasan rakyat dan mengawal semua kegiatan ekonomi",
+            "Dengan menyerahkan urusan keselamatan kepada kuasa asing"
+          ],
+          "answer": 1,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Apakah kandungan **Hukum Kanun Melaka**?",
+          "a": "44 fasal yang membincangkan jenayah, bidang kuasa sultan dan pembesar, kekeluargaan dan ekonomi",
+          "choices": [
+            "24 fasal yang membincangkan bidang kuasa pembesar dan hal ehwal maritim",
+            "24 fasal yang membincangkan jenayah, kekeluargaan dan cukai",
+            "44 fasal yang membincangkan jenayah, bidang kuasa sultan dan pembesar, kekeluargaan dan ekonomi",
+            "44 fasal yang membincangkan bidang kuasa sultan, hal ehwal maritim dan perdagangan"
+          ],
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Mengapakah **undang-undang** diperkenalkan dalam Kesultanan Melayu Melaka?",
+          "a": "Bagi melaksanakan pentadbiran untuk menjamin kemakmuran dan kesejahteraan Kesultanan Melayu Melaka",
+          "choices": [
+            "Bagi melaksanakan pentadbiran untuk menjamin kemakmuran dan kesejahteraan Kesultanan Melayu Melaka",
+            "Bagi menambah pendapatan raja melalui denda",
+            "Bagi menghapuskan kuasa pembesar tempatan",
+            "Bagi mengekalkan pengaruh kerajaan Srivijaya di Melaka"
           ],
           "answer": 0,
           "difficulty": "hard"
         },
         {
-          "q": "Antara berikut, yang manakah ciri negara bangsa Kesultanan Melayu Melaka?",
-          "a": "**Kerajaan, rakyat, kedaulatan, wilayah pengaruh, undang-undang dan lambang kebesaran**.",
+          "q": "Apakah yang akan berlaku sekiranya rakyat tidak mematuhi **undang-undang**?",
+          "a": "Akan berlaku kekacauan dan ketidakamanan kerana jenayah berleluasa",
           "choices": [
-            "Parlimen, kabinet, pilihan raya dan parti politik",
-            "Perdana Menteri, Jemaah Menteri, Yang di-Pertua Negeri dan Speaker",
-            "Kerajaan, rakyat, kedaulatan, wilayah pengaruh, undang-undang dan lambang kebesaran",
-            "Suruhanjaya, badan kehakiman, ketua audit dan SPR"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah maksud wilayah pengaruh?",
-          "a": "Wilayah pengaruh ialah **kawasan pemerintahan raja yang diterima dan diakui oleh rakyat**. Kesultanan Melayu Melaka mempunyai wilayah pengaruh yang luas merangkumi **keseluruhan Semenanjung Tanah Melayu dan pantai timur Sumatera**, diperoleh melalui **penaklukan, naungan dan perkahwinan**.",
-          "choices": [
-            "Kawasan pertanian yang diusahakan rakyat",
-            "Kawasan pemerintahan raja yang diterima dan diakui oleh rakyat",
-            "Kawasan perdagangan yang dikenakan cukai",
-            "Kawasan yang dihuni oleh pedagang asing"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah peranan Bendahara dalam pentadbiran Kesultanan Melayu Melaka?",
-          "a": "**Bendahara** ialah ketua pentadbir dan ketua turus angkatan tentera, menasihati sultan dan menjadi pemangku sultan. **Penghulu Bendahari** menguruskan perbendaharaan negara. **Temenggung** menjaga keselamatan kota Melaka. **Laksamana** bertindak sebagai panglima angkatan laut Melaka.",
-          "choices": [
-            "Menjaga keselamatan kota Melaka",
-            "Menguruskan perbendaharaan negara",
-            "Menjadi panglima angkatan laut Melaka",
-            "Menjadi ketua pentadbir dan ketua turus angkatan tentera yang menasihati sultan"
-          ],
-          "answer": 3,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah persamaan antara Bendahara dengan Perdana Menteri pada hari ini?",
-          "a": "Kedua-duanya merupakan **ketua pentadbir** yang mengetuai jentera pemerintahan dan menasihati **pemerintah tertinggi**. Bendahara menasihati **sultan** dan menjadi **pemangku sultan**, manakala Perdana Menteri menasihati **Yang di-Pertuan Agong** dan mengetuai **Kabinet**.",
-          "choices": [
-            "Kedua-duanya ketua pentadbir yang mengetuai jentera pemerintahan dan menasihati pemerintah tertinggi",
-            "Kedua-duanya ketua angkatan tentera",
-            "Kedua-duanya mengetuai badan kehakiman",
-            "Kedua-duanya menjaga keselamatan kota"
-          ],
-          "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bagaimanakah kedaulatan dan keselamatan negara kita dipelihara daripada ancaman anasir luar?",
-          "a": "Dengan **menguatkuasakan undang-undang** secara konsisten, memperkukuh **pasukan keselamatan** seperti polis dan tentera, memupuk **semangat patriotisme** dan perpaduan rakyat, serta memastikan rakyat **taat setia kepada raja dan negara** seperti yang diamalkan sejak zaman Kesultanan Melayu Melaka.",
-          "choices": [
-            "Dengan membenarkan campur tangan kuasa asing",
-            "Dengan menguatkuasakan undang-undang, memperkukuh pasukan keselamatan dan memupuk semangat patriotisme",
-            "Dengan mengabaikan undang-undang negara",
-            "Dengan mengurangkan keupayaan pasukan keselamatan"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah kandungan Hukum Kanun Melaka?",
-          "a": "**Hukum Kanun Melaka** mengandungi **44 Fasal** yang membincangkan **jenayah, bidang kuasa sultan dan pembesar, kekeluargaan dan hal berkaitan dengan ekonomi**. **Undang-Undang Laut Melaka** mengandungi perkara berkaitan dengan **peranan nakhoda, pelayaran, jenayah di atas kapal dan percukaian**.",
-          "choices": [
-            "Peraturan pelayaran dan percukaian kapal",
-            "Peraturan pilihan raya",
-            "44 Fasal yang membincangkan jenayah, bidang kuasa sultan dan pembesar, kekeluargaan dan ekonomi",
-            "Peraturan perdagangan antarabangsa"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah undang-undang tersebut diperkenalkan?",
-          "a": "Kedua-dua undang-undang ini diperkenalkan bagi **melaksanakan pentadbiran** untuk menjamin **kemakmuran dan kesejahteraan** Kesultanan Melayu Melaka. Undang-undang ini digunakan untuk **mengukuhkan kerajaan dan melindungi rakyat** serta menjadikan Melaka sebuah **kerajaan yang unggul**.",
-          "choices": [
-            "Bagi melaksanakan pentadbiran untuk menjamin kemakmuran dan kesejahteraan Kesultanan Melayu Melaka",
-            "Bagi mengurangkan kuasa sultan",
-            "Bagi menyekat perdagangan",
-            "Bagi memusnahkan kerajaan Melaka"
+            "Akan berlaku kekacauan dan ketidakamanan kerana jenayah berleluasa",
+            "Pembesar akan mengambil alih kuasa raja",
+            "Wilayah pengaruh negara akan bertambah luas",
+            "Kerajaan akan terpaksa menaikkan cukai segera"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah yang akan berlaku sekiranya rakyat negara kita tidak mematuhi undang-undang?",
-          "a": "Akan berlaku **kekacauan dan ketidakamanan** kerana **jenayah berleluasa**, **ekonomi negara terjejas**, **imej negara tercemar** di mata dunia, dan **perpaduan kaum tergugat** sehingga **kedaulatan negara** boleh diancam anasir luar.",
+          "q": "Apakah yang anda faham tentang **waadat** antara Sang Sapurba dengan Demang Lebar Daun?",
+          "a": "Perjanjian yang mewujudkan hubungan timbal balik antara golongan pemerintah dengan golongan diperintah",
           "choices": [
-            "Negara akan menjadi lebih aman",
-            "Ekonomi negara akan meningkat pesat",
-            "Perpaduan kaum akan semakin kukuh",
-            "Akan berlaku kekacauan dan ketidakamanan kerana jenayah berleluasa"
+            "Perjanjian yang menetapkan bahasa Melayu sebagai bahasa rasmi",
+            "Perjanjian yang menyerahkan wilayah Melaka kepada Srivijaya",
+            "Perjanjian yang menubuhkan sistem Pembesar Empat Lipatan",
+            "Perjanjian yang mewujudkan hubungan timbal balik antara golongan pemerintah dengan golongan diperintah"
           ],
           "answer": 3,
-          "difficulty": "easy"
+          "difficulty": "hard"
         },
         {
-          "q": "Apakah yang anda faham daripada waadat antara Sang Sapurba dengan Demang Lebar Daun?",
-          "a": "Waadat ialah **perjanjian** antara **Demang Lebar Daun** yang mewakili **golongan diperintah** dengan **Sang Sapurba** yang mewakili **golongan pemerintah**. Ia mewujudkan **hubungan timbal balik** — rakyat **tidak boleh menderhaka** kepada raja, manakala raja **tidak boleh mengubah perjanjian** dengan rakyat.",
+          "q": "Mengapakah rakyat dilarang **menderhaka** kepada raja?",
+          "a": "Kerana raja merupakan tonggak utama kerajaan dan simbol kedaulatan negara",
           "choices": [
-            "Waadat ialah perjanjian perdagangan antara Melaka dan China",
-            "Waadat ialah perjanjian yang mewujudkan hubungan timbal balik antara golongan pemerintah dan golongan diperintah",
-            "Waadat ialah undang-undang yang digubal oleh British",
-            "Waadat ialah upacara melantik Laksamana"
-          ],
-          "answer": 1,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah rakyat dilarang menderhaka kepada raja?",
-          "a": "Kerana raja merupakan **tonggak utama kerajaan** dan **simbol kedaulatan negara**. Rakyat yang menderhaka akan **ditimpa tulah**, iaitu **kecelakaan** kerana melanggar larangan atau titah raja. Larangan ini **menjamin keamanan dan kesejahteraan** serta **memelihara kedaulatan** kerajaan.",
-          "choices": [
-            "Kerana raja tidak mempunyai kuasa",
-            "Kerana raja bukan pemerintah negara",
+            "Kerana raja sahaja yang berkuasa menggubal undang-undang",
+            "Kerana raja merupakan ketua angkatan tentera yang mutlak",
             "Kerana raja merupakan tonggak utama kerajaan dan simbol kedaulatan negara",
-            "Kerana raja tidak diiktiraf rakyat"
+            "Kerana raja memiliki seluruh tanah dan hasil negeri"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah anda menghayati prinsip kedua Rukun Negara, iaitu Kesetiaan kepada Raja dan Negara?",
-          "a": "Dengan **menghormati simbol kedaulatan negara** seperti bendera dan lagu Negaraku, **mematuhi undang-undang**, **mempertahankan kedaulatan negara** daripada ancaman anasir luar, **meningkatkan imej negara** melalui pencapaian diri, serta **memupuk perpaduan** dalam kalangan masyarakat berbilang kaum.",
+          "q": "Bagaimanakah anda menghayati prinsip kedua **Rukun Negara**, iaitu Kesetiaan kepada Raja dan Negara?",
+          "a": "Dengan menghormati simbol kedaulatan negara, mematuhi undang-undang dan mempertahankan kedaulatan negara",
           "choices": [
-            "Dengan menghormati simbol kedaulatan negara, mematuhi undang-undang dan mempertahankan kedaulatan negara",
-            "Dengan menderhaka kepada raja",
-            "Dengan mengabaikan undang-undang negara",
-            "Dengan memusnahkan simbol kedaulatan negara"
+            "Dengan mengutamakan kepentingan kaum sendiri dalam setiap tindakan",
+            "Dengan menyokong mana-mana kerajaan yang memerintah tanpa mengira dasar",
+            "Dengan mengelakkan penyertaan dalam kegiatan kemasyarakatan",
+            "Dengan menghormati simbol kedaulatan negara, mematuhi undang-undang dan mempertahankan kedaulatan negara"
           ],
-          "answer": 0,
+          "answer": 3,
           "difficulty": "medium"
         }
       ],
@@ -351,7 +351,7 @@
       "id": 2,
       "slug": "bab-2-kebangkitan-nasionalisme",
       "title": "Kebangkitan Nasionalisme",
-      "blurb": "Maksud nasionalisme, perkembangan idea nasionalisme di Barat dan di Asia, gerakan nasionalisme di Asia Tenggara, kesedaran serta faktor kemunculan nasionalisme di negara kita, perkembangan nasionalisme melalui golongan intelektual, penulisan dan persatuan, dan kesannya.",
+      "blurb": "Kebangkitan nasionalisme dari Barat dan Asia hingga Asia Tenggara, termasuk faktor kemunculan, peranan golongan intelektual, penulisan dan persatuan, serta kesannya.",
       "topics": [
         {
           "id": "2.1",
@@ -396,112 +396,112 @@
       ],
       "questions": [
         {
-          "q": "Apakah kesan Revolusi Keagungan di England dan Revolusi Perancis terhadap Eropah?",
-          "a": "Kedua-dua revolusi ini menegakkan **kerajaan berperlembagaan** di Eropah. Revolusi Keagungan di England menegakkan kedaulatan parlimen dan hak asasi rakyat kerana pemerintahan Raja James II membelakangkan parlimen semasa menggubal undang-undang. Semasa pemerintahan Mary II dan William of Orange, konsep kedaulatan parlimen dan sistem raja berperlembagaan dimantapkan menerusi penggubalan **Bill of Rights** yang memberikan keutamaan kepada parlimen untuk menggubal undang-undang dan hak mengutip cukai. Revolusi Perancis pula mengakhiri sistem pemerintahan beraja dan memunculkan **Republik Perancis**.",
+          "q": "Apakah kesan **Revolusi Keagungan di England** dan **Revolusi Perancis** terhadap Eropah?",
+          "a": "Kedua-duanya menegakkan kerajaan berperlembagaan di Eropah",
           "choices": [
-            "Kedua-duanya memperkukuh pemerintahan beraja mutlak",
-            "Kedua-duanya menegakkan kerajaan berperlembagaan di Eropah",
-            "Kedua-duanya menghapuskan parlimen",
-            "Kedua-duanya menyekat hak asasi rakyat"
+            "Kedua-duanya menyebarkan fahaman komunis di Eropah",
+            "Kedua-duanya menamatkan pengaruh agama di Eropah",
+            "Kedua-duanya mengukuhkan pemerintahan beraja mutlak di Eropah",
+            "Kedua-duanya menegakkan kerajaan berperlembagaan di Eropah"
           ],
-          "answer": 1,
+          "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah Raja Mongkut dan Raja Chulalongkorn memperkenalkan sistem birokrasi Barat di Thailand?",
-          "a": "Tindakan tersebut bertujuan **mengekalkan kedaulatan negara** Thailand daripada ancaman imperialisme Barat. Raja Mongkut membina hubungan baik dengan kuasa Barat dan membawa masuk 80 orang penasihat Barat untuk melatih pegawai tempatan dalam pentadbiran kewangan, pelabuhan, kastam, ketenteraan dan polis. Raja Chulalongkorn kemudiannya meneruskan dasar tersebut dengan memperkenalkan Majlis Penasihat Rendah, Majlis Mesyuarat Tertinggi dan kabinet Menteri serta sistem Raja Berperlembagaan. Langkah ini menjadikan Thailand negara yang bebas daripada penjajahan kuasa Barat, khususnya British.",
+          "q": "Mengapakah **Raja Mongkut** dan **Raja Chulalongkorn** memperkenalkan sistem birokrasi Barat di Thailand?",
+          "a": "Untuk mengekalkan kedaulatan Thailand daripada ancaman imperialisme Barat",
           "choices": [
-            "Untuk menjadikan Thailand tanah jajahan British",
-            "Untuk menghapuskan sistem beraja Thailand",
+            "Untuk memperluas wilayah jajahan Thailand di Asia Tenggara",
             "Untuk mengekalkan kedaulatan Thailand daripada ancaman imperialisme Barat",
-            "Untuk mengurangkan hubungan dengan Barat"
+            "Untuk menyatukan Thailand dengan negeri Melayu di selatan",
+            "Untuk menyekat pengaruh pedagang Eropah di Thailand"
+          ],
+          "answer": 1,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Apakah kesan penubuhan **Jelutong Press** di Pulau Pinang?",
+          "a": "Menyemarakkan kegiatan nasionalisme melalui penerbitan akhbar",
+          "choices": [
+            "Menyebarkan pengaruh komunis dalam kalangan orang Melayu",
+            "Menyekat kemasukan bahan bacaan dari Timur Tengah",
+            "Menyemarakkan kegiatan nasionalisme melalui penerbitan akhbar",
+            "Menghalang penggunaan bahasa Melayu dalam akhbar"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah kesan penubuhan Jelutong Press di Pulau Pinang?",
-          "a": "Penubuhan Jelutong Press menyuburkan kegiatan penerbitan akhbar pada masa itu sehingga **menyemarakkan kegiatan nasionalisme** di negara kita. Akhbar dan majalah yang diterbitkan menjadi saluran untuk mengetengahkan isu hak dan masa depan bangsa, polemik Kaum Muda dengan Kaum Tua serta isu pentadbiran, ekonomi dan sosial. Melalui penerbitan ini juga kaum yang dijajah disedarkan tentang kepentingan membela nasib bangsa.",
+          "q": "Apakah tema cerpen seperti **Rumah Besar Tiang Sebatang**, **Cerita Awang Putat** dan **Di Sini Kita Bukannya Orang Dagang**?",
+          "a": "Memperjuangkan nasib bangsa",
           "choices": [
-            "Menyemarakkan kegiatan nasionalisme melalui penerbitan akhbar",
-            "Mengurangkan penerbitan akhbar",
-            "Menyekat penyebaran maklumat",
-            "Menghapuskan semangat nasionalisme"
-          ],
-          "answer": 0,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah tema cerpen seperti Rumah Besar Tiang Sebatang, Cerita Awang Putat dan Di Sini Kita Bukannya Orang Dagang?",
-          "a": "Tema cerpen tersebut ialah **memperjuangkan nasib bangsa**. Kebanyakan cerpen yang dihasilkan sebelum Perang Dunia Kedua bertemakan semangat pejuang, nasib bangsa dan cinta akan tanah air. Cerpen seperti Cerita Awang Putat karya Abdul Rahim Kajai digunakan sebagai wadah untuk mengungkap keperitan hidup bangsa yang dijajah serta penderitaan rakyat, sekaligus menaikkan semangat pembaca untuk memahami realiti hidup yang dijajah.",
-          "choices": [
-            "Menggalakkan penjajahan",
-            "Menceritakan kisah cinta semata-mata",
-            "Memuji kehidupan penjajah",
+            "Menceritakan kehidupan golongan bangsawan",
+            "Membandingkan kehidupan di bandar dan luar bandar",
+            "Menghidupkan semula adat istiadat Melayu",
             "Memperjuangkan nasib bangsa"
           ],
           "answer": 3,
-          "difficulty": "easy"
+          "difficulty": "hard"
         },
         {
-          "q": "Apakah tema yang terkandung dalam ikrar Sumpah Pemuda?",
-          "a": "Tema Sumpah Pemuda ialah **satu tanah air, satu bangsa dan satu bahasa** untuk mewujudkan keutuhan negara bangsa. Ikrar tersebut berbunyi: pertama, kami putera dan puteri Indonesia mengaku bertumpah darah yang satu, tanah Indonesia; kedua, kami putera dan puteri Indonesia mengaku berbangsa yang satu, bangsa Indonesia; ketiga, kami putera dan puteri Indonesia menjunjung bahasa persatuan, bahasa Indonesia. Sumpah ini dilafazkan oleh Kongres Pemuda Indonesia pada tahun **1928** kerana nasionalisme Indonesia pada peringkat awal hanya berkisar isu pendidikan dan pertubuhan, lalu perlu disatukan melalui ikrar kebangsaan yang menjadi tonggak nasionalisme.",
+          "q": "Apakah tema yang terkandung dalam ikrar **Sumpah Pemuda**?",
+          "a": "Satu tanah air, satu bangsa dan satu bahasa",
           "choices": [
-            "Satu agama, satu kaum dan satu raja",
             "Satu tanah air, satu bangsa dan satu bahasa",
-            "Kemerdekaan melalui kekerasan",
-            "Penjajahan tidak harus ditentang"
+            "Satu bangsa, satu bahasa dan satu budaya",
+            "Satu agama, satu negara dan satu bahasa",
+            "Satu wilayah, satu pentadbiran dan satu undang-undang"
           ],
-          "answer": 1,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah kesan kelahiran Sumpah Pemuda kepada Indonesia?",
-          "a": "Kelahiran Sumpah Pemuda mengukuhkan perjuangan pertubuhan dan parti politik Indonesia sehingga **Soekarno mempelopori pembentukan Permuafakatan Perhimpunan Politik Kebangsaan Indonesia (PPPKI)**, iaitu gabungan organisasi dan parti politik yang memperjuangkan kemerdekaan Indonesia. Sumpah tersebut juga menjadi tonggak perpaduan yang menyatukan rakyat Indonesia daripada pelbagai pertubuhan. Bagi Malaysia, kandungannya boleh dimanfaatkan dengan menanam semangat **satu tanah air dan satu bangsa** dalam kalangan masyarakat pelbagai kaum, menghormati bahasa kebangsaan sebagai bahasa perpaduan dan memupuk kesetiaan kepada negara demi mengukuhkan pembinaan negara dan bangsa.",
-          "choices": [
-            "Melemahkan perjuangan kemerdekaan Indonesia",
-            "Memisahkan rakyat Indonesia mengikut kaum",
-            "Mengukuhkan perjuangan pertubuhan dan parti politik melalui gabungan PPPKI",
-            "Menghentikan penubuhan parti politik"
-          ],
-          "answer": 2,
+          "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Nasionalis seperti Raja Chulan Raja Abdullah dan Buyong Adil merupakan lepasan institusi manakah?",
-          "a": "Antara nasionalis lepasan **MCKK** ialah Raja Chulan Raja Abdullah, Mahmud Mat, Mohammad Eunos Abdullah dan Raja Uda Raja Muhammad. Lepasan **SITC** yang muncul sebagai tokoh nasionalis termasuklah Buyong Adil dan Abdul Hadi Hassan, manakala guru seperti O.T. Dussek, Abdul Hadi Hassan, Abdul Hadi Abdul Manan dan Harun Aminurrashid meniupkan kesedaran dalam kalangan pelajar. Golongan intelektual ini membangkitkan nasionalisme melalui **penulisan** dalam akhbar seperti Warta Malaya, Lembaga Malaya dan Utusan Melayu, melalui penghasilan buku berkualiti oleh Pejabat Karang Mengarang, serta dengan menyuarakan hak mendapat pendidikan dan memperbaik taraf hidup orang Melayu.",
+          "q": "Apakah kesan kelahiran **Sumpah Pemuda** kepada Indonesia?",
+          "a": "Mengukuhkan perjuangan pertubuhan dan parti politik melalui gabungan PPPKI",
           "choices": [
-            "MCKK dan SITC",
-            "Sekolah Vernakular Cina dan Sekolah Inggeris",
-            "Universiti Malaya dan Universiti Teknologi Malaysia",
-            "Sekolah Melayu dan Sekolah Agama"
+            "Menghapuskan penggunaan bahasa tempatan di Indonesia",
+            "Menamatkan pengaruh Belanda di seluruh Asia Tenggara",
+            "Menyebabkan penggabungan semua wilayah Indonesia dengan Malaysia",
+            "Mengukuhkan perjuangan pertubuhan dan parti politik melalui gabungan PPPKI"
           ],
-          "answer": 0,
-          "difficulty": "easy"
+          "answer": 3,
+          "difficulty": "hard"
         },
         {
-          "q": "Bagaimanakah golongan intelektual boleh memanfaatkan ilmu bagi memartabatkan negara pada hari ini?",
-          "a": "Golongan intelektual boleh memanfaatkan ilmu dengan **menguasai kepakaran dalam pelbagai bidang** seperti sains dan teknologi supaya dapat menyumbang kepada kemajuan negara. Ilmu juga boleh digunakan untuk menyedarkan masyarakat tentang isu semasa melalui penulisan dan media massa, menyertai persatuan atau pertubuhan yang memperjuangkan kepentingan bangsa, serta mendesak pembaharuan yang membawa kebaikan kepada rakyat. Dengan berpegang pada prinsip seperti Sumpah Pemuda, ilmu yang dimiliki perlu disalurkan demi perpaduan kaum dan kedaulatan negara.",
+          "q": "Nasionalis seperti **Raja Chulan**, **Raja Abdullah** dan **Buyong Adil** merupakan lepasan institusi manakah?",
+          "a": "MCKK dan SITC",
           "choices": [
-            "Dengan menyembunyikan ilmu daripada masyarakat",
-            "Dengan menggunakan ilmu untuk kepentingan peribadi semata-mata",
-            "Dengan menghalang kemajuan negara",
+            "Universiti Al-Azhar dan Universiti Kaherah",
+            "Jelutong Press dan Universiti Malaya",
+            "MCKK dan SITC",
+            "Sekolah Melayu dan Sekolah Vernakular"
+          ],
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Bagaimanakah **golongan intelektual** boleh memanfaatkan ilmu bagi memartabatkan negara pada hari ini?",
+          "a": "Dengan menguasai kepakaran dalam pelbagai bidang seperti sains dan teknologi untuk menyumbang kepada kemajuan negara",
+          "choices": [
+            "Dengan menjauhkan diri daripada isu politik dan kemasyarakatan",
+            "Dengan mengutamakan pengajian luar negara berbanding dalam negara",
+            "Dengan mengehadkan ilmu kepada golongan tertentu sahaja",
             "Dengan menguasai kepakaran dalam pelbagai bidang seperti sains dan teknologi untuk menyumbang kepada kemajuan negara"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah yang dapat kita pelajari daripada perjuangan Sultan Mahmud Shah dan tokoh pemimpin setempat dalam menentang kuasa luar?",
-          "a": "Kesedaran nasionalisme di negara kita dapat dikesan sejak zaman **Kesultanan Melayu Melaka** dan berkembang semasa menghadapi ancaman Siam dan British. Sultan Mahmud Shah berundur dari Melaka setelah ditewaskan oleh Portugis dan berusaha untuk mendapatkan kembali Melaka dengan melakukan tiga kali serangan terhadap Portugis, namun serangan tersebut gagal. Begitu juga dengan kesungguhan Penghulu Dol Said, Dato' Maharaja Lela Pandak Lam, Dato' Bahaman, Rentap, Mat Salleh, Tok Janggut dan Haji Abdul Rahman Limbong pada penghujung abad ke-19 dan awal abad ke-20. Perjuangan mereka bersifat setempat namun selari dengan erti nasionalisme, iaitu perjuangan menuntut kebebasan daripada ancaman luar dan mendaulatkan wilayah masing-masing, dan reaksi keras penjajah telah memaksa nasionalis kita bergerak secara sederhana.",
+          "q": "Apakah yang dapat kita pelajari daripada perjuangan **Sultan Mahmud Shah** dan tokoh pemimpin setempat dalam menentang kuasa luar?",
+          "a": "Semangat menentang kuasa luar dan mendaulatkan wilayah masing-masing",
           "choices": [
-            "Sikap menyerah kalah kepada penjajah",
             "Semangat menentang kuasa luar dan mendaulatkan wilayah masing-masing",
-            "Kerjasama dengan penjajah untuk menindas rakyat",
-            "Sikap mementingkan diri sendiri"
+            "Kepentingan mengelakkan pertempuran demi keselamatan diri",
+            "Kepentingan mengadakan pakatan dengan kuasa luar",
+            "Kepentingan menggunakan kekerasan dalam setiap rundingan"
           ],
-          "answer": 1,
-          "difficulty": "easy"
+          "answer": 0,
+          "difficulty": "medium"
         }
       ],
       "flashcards": [
@@ -631,7 +631,7 @@
       "id": 3,
       "slug": "bab-3-konflik-dunia-dan-pendudukan-jepun-di-negara-kita",
       "title": "Konflik Dunia dan Pendudukan Jepun di Negara Kita",
-      "blurb": "Perang Dunia Pertama dan Perang Dunia Kedua, faktor kedatangan dan dasar pendudukan Jepun, perjuangan rakyat menentang pendudukan Jepun, perkembangan nasionalisme tempatan serta keadaan negara kita selepas kekalahan Jepun.",
+      "blurb": "Kedua-dua Perang Dunia, pendudukan Jepun, penentangan rakyat, perkembangan nasionalisme tempatan dan keadaan selepas Jepun menyerah kalah.",
       "topics": [
         {
           "id": "3.2",
@@ -666,76 +666,76 @@
       ],
       "questions": [
         {
-          "q": "Perang Dunia Pertama tercetus pada tahun 1914. Apakah faktor yang menyebabkan perang tersebut?",
-          "a": "Pembunuhan **Archduke Ferdinand**, Putera Mahkota Austria-Hungary dan isterinya Sophie oleh seorang pemuda Serbia menjadi kemuncak **krisis Rantau Balkan** yang menyebabkan Eropah terjerumus dalam Perang Dunia Pertama.",
+          "q": "Perang Dunia Pertama tercetus pada tahun 1914. Apakah **faktor** yang menyebabkan perang tersebut?",
+          "a": "Pembunuhan Archduke Ferdinand, Putera Mahkota Austria-Hungary",
           "choices": [
-            "Penaklukan Poland oleh Jerman",
-            "Pengguguran bom atom di Hiroshima",
+            "Kemaraan tentera Jerman ke atas Poland",
+            "Persaingan antara Jepun dengan Amerika Syarikat di Pasifik",
             "Pembunuhan Archduke Ferdinand, Putera Mahkota Austria-Hungary",
-            "Penubuhan Liga Bangsa-Bangsa"
+            "Kegagalan Liga Bangsa-Bangsa mengekalkan keamanan dunia"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah Benito Mussolini dan Adolf Hitler mengembalikan maruah bangsa dan negara mereka selepas Perang Dunia Pertama?",
-          "a": "Kedua-dua pemimpin **mengukuhkan angkatan tentera** dan meluaskan kuasa; Hitler **membina semula angkatan tentera Jerman** serta **menduduki Rhineland**, manakala Itali **menguasai Habsyah dan Albania** bagi memulihkan imej negaranya.",
+          "q": "Bagaimanakah **Benito Mussolini** dan **Adolf Hitler** mengembalikan maruah bangsa dan negara mereka selepas Perang Dunia Pertama?",
+          "a": "Kedua-duanya mengukuhkan angkatan tentera dan meluaskan kuasa",
           "choices": [
+            "Kedua-duanya menandatangani perjanjian damai dengan kuasa Bersekutu",
             "Kedua-duanya mengukuhkan angkatan tentera dan meluaskan kuasa",
-            "Kedua-duanya mengurangkan saiz angkatan tentera",
-            "Kedua-duanya menyerahkan wilayah kepada pihak lawan",
-            "Kedua-duanya menghentikan pembinaan tentera"
-          ],
-          "answer": 0,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah tindakan kuasa Barat untuk menamatkan kemaraan Jepun dalam Perang Dunia Kedua?",
-          "a": "Amerika Syarikat menggugurkan bom atom **\"Little Boy\" ke atas Hiroshima pada 6 Ogos 1945** dan **\"Fat Man\" ke atas Nagasaki pada 9 Ogos 1945**, menyebabkan Jepun menyerah kalah pada **15 Ogos 1945**.",
-          "choices": [
-            "British menghantar tentera ke Tokyo",
-            "Amerika Syarikat menggugurkan bom atom ke atas Hiroshima dan Nagasaki",
-            "Belanda menyekat pelabuhan Jepun",
-            "China mengisytiharkan perang ke atas Jepun"
+            "Kedua-duanya meminta bantuan ekonomi daripada Liga Bangsa-Bangsa",
+            "Kedua-duanya menyerahkan wilayah mereka kepada negara jiran"
           ],
           "answer": 1,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Apakah matlamat penggunaan slogan Semangat Asia, Asia untuk orang Asia dan Lingkungan Sekemakmuran Asia Timur Raya oleh pihak Jepun?",
-          "a": "Slogan tersebut menanamkan **semangat antipenjajah Barat** dan menonjolkan imej Jepun sebagai pembela negara Asia bagi **melicinkan peluasan kuasa Jepun di Asia Pasifik**.",
+          "q": "Apakah tindakan kuasa Barat untuk menamatkan kemaraan **Jepun** dalam Perang Dunia Kedua?",
+          "a": "Amerika Syarikat menggugurkan bom atom ke atas Hiroshima dan Nagasaki",
           "choices": [
-            "Menyeru rakyat Asia menyokong penjajah Barat",
-            "Menggalakkan rakyat Asia berhijrah ke Jepun",
-            "Menyekat perdagangan Asia",
-            "Menanamkan semangat antipenjajah Barat dan menonjolkan imej Jepun sebagai pembela negara Asia"
-          ],
-          "answer": 3,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bagaimanakah pentadbiran Jepun mengatasi kemerosotan ekonomi Tanah Melayu antara tahun 1942-1945?",
-          "a": "Pentadbiran tentera Jepun **memperkenalkan sistem ekonomi kawalan** — melaksanakan **Rancangan Pengeluaran Lima Tahun** dan **Jawatankuasa Penyelidikan Bahan** untuk mengawal selia pelupusan barangan, serta **Ordinan Kawalan Barangan dan Bahan Penting** bagi mengawal bekalan barangan akibat kekurangan makanan.",
-          "choices": [
-            "Memperkenalkan sistem ekonomi kawalan melalui Rancangan Pengeluaran Lima Tahun dan Ordinan Kawalan Barangan",
-            "Mengurangkan pengeluaran bahan makanan",
-            "Membuka pasaran bebas sepenuhnya",
-            "Menghentikan semua aktiviti pertanian"
+            "Amerika Syarikat menggugurkan bom atom ke atas Hiroshima dan Nagasaki",
+            "Amerika Syarikat mengisytiharkan perang ke atas Jerman",
+            "Britain menghantar tentera ke Tanah Melayu",
+            "Liga Bangsa-Bangsa mengenakan sekatan ekonomi ke atas Jepun"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah masalah kekurangan bekalan makanan berlaku semasa pendudukan Jepun?",
-          "a": "(a) Tujuan poster ini dikeluarkan ialah untuk **menggalakkan penduduk menanam bahan makanan sendiri** melalui kempen **\"Tambah Lebih Banyak Makanan\"** bagi mencukupkan makanan dalam negeri akibat **kekurangan bekalan makanan** semasa pendudukan Jepun.\n\n(b) Kandungan poster bertajuk **\"TAMBAHKANLAH BARANG BARANG MAKANAN\"** ini menyatakan bahawa negeri yang tidak cukup penghasilan makanannya akan terhapus dan menyalahkan pemerintahan Inggeris dahulu. Poster ini menyeru penduduk membuka ladang di tanah yang kosong, menggandakan penghasilan padi, jagung, ubi keledek dan ubi kayu serta memelihara lembu, ayam dan kambing supaya mendatangkan keselamatan, kesenangan dan kemakmuran walaupun peperangan berjalan bertahun-tahun.\n\n(c) Masalah kekurangan bekalan makanan berlaku kerana Jepun mengutamakan keperluan perang, mencetak mata wang tanpa kawalan sehingga berlaku **inflasi**, menguasai dan mengeksploitasi bahan mentah negara kita untuk keperluan perindustrian dan ketenteraan Jepun, serta mengawal bekalan barangan melalui **Ordinan Kawalan Barangan dan Bahan Penting** dan **catuan makanan**.\n\n(d) Wajar, kerana bercucuk tanam dan berdikari menghasilkan makanan menjamin bekalan makanan keluarga, mengurangkan pergantungan kepada import, menjimatkan perbelanjaan dan menggalakkan gaya hidup sihat. Saranan seperti memelihara lembu, ayam dan kambing juga boleh diusahakan sebagai aktiviti ekonomi sampingan, selaras dengan usaha memperkukuh **keterjaminan makanan negara** pada hari ini.",
+          "q": "Apakah matlamat penggunaan slogan **Semangat Asia**, **Asia untuk orang Asia** dan **Lingkungan Sekemakmuran Asia Timur Raya** oleh pihak Jepun?",
+          "a": "Menanamkan semangat antipenjajah Barat dan menonjolkan imej Jepun sebagai pembela negara Asia",
           "choices": [
-            "Kerana penduduk tidak berminat bercucuk tanam",
-            "Kerana Tanah Melayu kekurangan tanah",
-            "Kerana Jepun mengutamakan keperluan perang dan mencetak mata wang tanpa kawalan sehingga berlaku inflasi",
-            "Kerana cuaca yang terlalu sejuk"
+            "Menyebarkan agama Shinto di seluruh Asia Tenggara",
+            "Menggalakkan perdagangan bebas antara negara Asia",
+            "Menanamkan semangat antipenjajah Barat dan menonjolkan imej Jepun sebagai pembela negara Asia",
+            "Menyatukan semua negara Asia di bawah Pertubuhan Bangsa-Bangsa Bersatu"
           ],
           "answer": 2,
           "difficulty": "medium"
+        },
+        {
+          "q": "Bagaimanakah pentadbiran Jepun mengatasi **kemerosotan ekonomi** Tanah Melayu antara tahun 1942–1945?",
+          "a": "Memperkenalkan sistem ekonomi kawalan melalui Rancangan Pengeluaran Lima Tahun dan Ordinan Kawalan Barangan",
+          "choices": [
+            "Meminta bantuan kewangan daripada British",
+            "Membuka pasaran bebas dan mengurangkan cukai rakyat",
+            "Menghapuskan penggunaan mata wang dalam urusan jual beli",
+            "Memperkenalkan sistem ekonomi kawalan melalui Rancangan Pengeluaran Lima Tahun dan Ordinan Kawalan Barangan"
+          ],
+          "answer": 3,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Mengapakah masalah **kekurangan bekalan makanan** berlaku semasa pendudukan Jepun?",
+          "a": "Kerana Jepun mengutamakan keperluan perang dan mencetak mata wang tanpa kawalan sehingga berlaku inflasi",
+          "choices": [
+            "Kerana British menyekat bekalan makanan ke Tanah Melayu",
+            "Kerana Jepun mengutamakan keperluan perang dan mencetak mata wang tanpa kawalan sehingga berlaku inflasi",
+            "Kerana tanaman utama telah dimusnahkan oleh tentera Bersekutu",
+            "Kerana rakyat enggan bekerja di kawasan pertanian"
+          ],
+          "answer": 1,
+          "difficulty": "hard"
         }
       ],
       "flashcards": [
@@ -905,7 +905,7 @@
       "id": 4,
       "slug": "bab-4-era-peralihan-kuasa-british-di-negara-kita",
       "title": "Era Peralihan Kuasa British di Negara Kita",
-      "blurb": "Pentadbiran British Military Administration (BMA), gagasan Malayan Union dan reaksi penduduk tempatan, penyerahan Sarawak oleh Vyner Brooke, serta penyerahan Sabah kepada British dan reaksi penduduknya.",
+      "blurb": "Pentadbiran British Military Administration, Malayan Union dan reaksi penduduk, serta penyerahan Sarawak dan Sabah kepada British.",
       "topics": [
         {
           "id": "4.1",
@@ -940,123 +940,123 @@
       ],
       "questions": [
         {
-          "q": "Mengapakah British menubuhkan pentadbiran British Military Administration (BMA) pada September 1945 hingga Mac 1946?",
-          "a": "BMA ditubuhkan selepas tentera Jepun menyerah kalah untuk **mewujudkan keamanan** — mengembalikan kestabilan dan memulihkan kepercayaan rakyat.",
+          "q": "Mengapakah British menubuhkan pentadbiran **British Military Administration (BMA)** pada September 1945 hingga Mac 1946?",
+          "a": "Untuk mewujudkan keamanan dan memulihkan kepercayaan rakyat selepas Jepun menyerah kalah",
           "choices": [
-            "Untuk menyerahkan Tanah Melayu kepada Jepun",
+            "Untuk melaksanakan dasar dekolonisasi di Tanah Melayu",
             "Untuk mewujudkan keamanan dan memulihkan kepercayaan rakyat selepas Jepun menyerah kalah",
-            "Untuk mengurangkan pengaruh British",
-            "Untuk menghentikan pentadbiran negara"
+            "Untuk memperkenalkan sistem pemerintahan berperlembagaan",
+            "Untuk memindahkan pentadbiran kepada Raja-raja Melayu"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah sistem pentadbiran British yang mewujudkan pentadbiran berpusat, mengekalkan orang asing sebagai tenaga kerja dan memperkenalkan kewarganegaraan terbuka?",
-          "a": "**Malayan Union** — mewujudkan pentadbiran berpusat di bawah **Gabenor British**, mengekalkan orang asing sebagai sumber tenaga kerja dan memperkenalkan syarat kewarganegaraan terbuka melalui prinsip **jus soli**.",
+          "q": "Apakah sistem pentadbiran British yang mewujudkan **pentadbiran berpusat**, mengekalkan orang asing sebagai tenaga kerja dan memperkenalkan kewarganegaraan terbuka?",
+          "a": "Malayan Union",
           "choices": [
-            "Persekutuan Tanah Melayu",
-            "Malaysia",
+            "British Military Administration",
+            "Sistem Ahli",
             "Malayan Union",
-            "Sistem Residen"
+            "Persekutuan Tanah Melayu 1948"
           ],
           "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bagaimanakah Sir Harold MacMichael mendapatkan tandatangan Raja-raja Melayu bagi melaksanakan Malayan Union?",
-          "a": "MacMichael menggunakan **desakan dan ugutan** — antaranya **mengugut untuk tidak mengiktiraf Raja-raja Melayu** yang enggan menurunkan tandatangan.",
-          "choices": [
-            "Dengan memberi wang kepada raja",
-            "Dengan mengadakan referendum",
-            "Dengan membenarkan raja memilih Gabenor",
-            "Dengan desakan dan ugutan, antaranya mengugut tidak mengiktiraf Raja-raja Melayu"
-          ],
-          "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah ciri Malayan Union?",
-          "a": "Kesatuan — Negeri-negeri Melayu Bersekutu, Negeri-negeri Melayu Tidak Bersekutu dan Negeri-negeri Selat kecuali Singapura disatukan menjadi satu unit pentadbiran. Malayan Union diketuai oleh **Gabenor British** yang dilantik oleh Raja England, manakala **Majlis Eksekutif** dan **Majlis Perundangan** dibentuk di bawah kawalan **Pesuruhjaya Tinggi British**. Sultan menjadi ahli **Majlis Raja-Raja** yang hanya membincangkan soal agama Islam dan adat istiadat Melayu. **Kewarganegaraan** pula melalui prinsip **jus soli** — semua yang dilahirkan di Tanah Melayu dan Singapura diiktiraf sebagai warga Malayan Union, mereka yang berumur 18 tahun ke atas serta bermastautin 10 hingga 15 tahun diberi kewarganegaraan, dan mereka yang berumur kurang 18 tahun yang ibu bapanya warganegara juga diberi kewarganegaraan.",
+          "q": "Bagaimanakah **Sir Harold MacMichael** mendapatkan tandatangan Raja-raja Melayu bagi melaksanakan Malayan Union?",
+          "a": "Dengan desakan dan ugutan, antaranya mengugut tidak mengiktiraf Raja-raja Melayu",
+          "choices": [
+            "Melalui pilihan raya yang diadakan di setiap negeri",
+            "Dengan memberikan bayaran wang kepada setiap Raja Melayu",
+            "Dengan desakan dan ugutan, antaranya mengugut tidak mengiktiraf Raja-raja Melayu",
+            "Melalui perjanjian yang dipersetujui oleh semua rakyat"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Antara berikut, yang manakah **ciri Malayan Union**?",
+          "a": "Kewarganegaraan melalui prinsip jus soli",
           "choices": [
             "Kewarganegaraan melalui prinsip jus soli",
-            "Raja-raja Melayu menjadi ketua pentadbiran negeri",
-            "Singapura disatukan dalam Malayan Union",
-            "Sultan berkuasa melantik Gabenor"
+            "Singapura disatukan dalam Persekutuan Tanah Melayu",
+            "Kuasa Raja-raja Melayu dipulihkan sepenuhnya",
+            "Bahasa Melayu dijadikan bahasa rasmi tunggal"
           ],
           "answer": 0,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah cara penduduk tempatan menentang Malayan Union?",
-          "a": "Penentangan dilakukan melalui **akhbar Melayu** seperti Utusan Melayu, Majlis dan Warta Negara, **cendekiawan dan pemimpin Melayu** seperti Dato' Onn Jaafar, Dato' Nik Ahmad Kamil, Za'ba dan Dato' Panglima Bukit Gantang, **persatuan Melayu** seperti SABERKAS dan Persatuan Melayu Johor, **Kongres Melayu** yang menubuhkan UMNO, serta **perhimpunan besar-besaran** di Alor Setar, Pulau Pinang, Ipoh, Seremban, Klang dan Kampung Baru. Raja-raja Melayu pula memulaukan upacara pelantikan Gabenor Malayan Union, Sir Edward Gent, dan Tuanku Permaisuri Perak memimpin perarakan di Kuala Kangsar.",
+          "q": "Antara berikut, yang manakah cara **penduduk tempatan menentang Malayan Union**?",
+          "a": "Melalui akhbar Melayu, persatuan Melayu, Kongres Melayu dan perhimpunan besar-besaran",
           "choices": [
-            "Melalui rundingan dengan Pertubuhan Bangsa-Bangsa Bersatu",
             "Melalui akhbar Melayu, persatuan Melayu, Kongres Melayu dan perhimpunan besar-besaran",
-            "Melalui pilihan raya umum",
-            "Melalui penubuhan Malaysia"
+            "Melalui rundingan rasmi dengan Pertubuhan Bangsa-Bangsa Bersatu",
+            "Melalui penyertaan dalam Majlis Perundangan Persekutuan",
+            "Melalui penghantaran memorandum kepada Raja-raja Melayu sahaja"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah **syor** yang sesuai untuk menambah baik Malayan Union supaya diterima Raja-raja Melayu dan orang Melayu?",
+          "a": "Mengetatkan syarat kewarganegaraan dan mengekalkan kedaulatan Raja-raja Melayu",
+          "choices": [
+            "Membuka kewarganegaraan kepada semua penduduk tanpa syarat",
+            "Mengetatkan syarat kewarganegaraan dan mengekalkan kedaulatan Raja-raja Melayu",
+            "Menyatukan Singapura dalam pentadbiran Malayan Union",
+            "Menghapuskan institusi Raja-raja Melayu"
           ],
           "answer": 1,
-          "difficulty": "easy"
+          "difficulty": "hard"
         },
         {
-          "q": "Apakah syor yang sesuai untuk menambah baik Malayan Union supaya diterima Raja-raja Melayu dan orang Melayu?",
-          "a": "Antara syornya ialah mengekalkan **kedaulatan dan kuasa politik Raja-raja Melayu** serta kedudukan Majlis Raja-Raja, mengetatkan **syarat kewarganegaraan** supaya tidak terlalu terbuka seperti prinsip jus soli, memberikan **orang Melayu peranan yang lebih besar dalam pentadbiran awam**, menjaga **kedudukan istimewa orang Melayu** serta hak kaum lain secara seimbang, dan memastikan setiap negeri diberi kuasa dalam hal agama Islam dan adat istiadat Melayu.",
+          "q": "Mengapakah **Vyner Brooke** membuat penyerahan Sarawak kepada kerajaan British?",
+          "a": "Kerana masalah pewarisan takhta, desakan kerajaan British dan masalah kewangan",
           "choices": [
-            "Membenarkan semua pendatang menjadi warganegara tanpa syarat",
-            "Menghapuskan Majlis Raja-Raja",
-            "Mengetatkan syarat kewarganegaraan dan mengekalkan kedaulatan Raja-raja Melayu",
-            "Menyerahkan kuasa kepada Pesuruhjaya Tinggi"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah Vyner Brooke membuat penyerahan Sarawak kepada kerajaan British?",
-          "a": "Kerana **masalah pewarisan takhta** — beliau tidak mempunyai anak lelaki dan enggan melantik anak saudaranya Anthony Brooke sebagai penggantinya, sedangkan beliau semakin tua dan uzur. Selain itu, **desakan kerajaan British** melalui Pejabat Tanah Jajahan yang mahu British menguasai kekayaan ekonomi dan menjaga kepentingan pelaburan British di Sarawak, serta **masalah kewangan** kerana beliau tidak mampu memulihkan Sarawak selepas Perang Dunia Kedua.",
-          "choices": [
-            "Kerana desakan penduduk Sarawak",
-            "Kerana prinsip kewarganegaraan jus soli",
-            "Kerana kekalahan dalam pilihan raya",
+            "Kerana penduduk Sarawak mengundi menyertai British",
+            "Kerana Sarawak telah kalah dalam peperangan dengan British",
+            "Kerana Sarawak tidak mempunyai hasil ekonomi yang bernilai",
             "Kerana masalah pewarisan takhta, desakan kerajaan British dan masalah kewangan"
           ],
           "answer": 3,
-          "difficulty": "medium"
+          "difficulty": "hard"
         },
         {
-          "q": "Siapakah yang memimpin golongan yang menentang penyerahan Sarawak?",
-          "a": "Penyerahan Sarawak mencetuskan **dua reaksi yang berbeza**. Golongan yang **menentang** dipimpin oleh Datu Patinggi Abang Haji Abdillah kerana tindakan Vyner Brooke bertentangan dengan **Prinsip Kelapan Perlembagaan 1941** yang menjanjikan pemerintahan sendiri kepada rakyat Sarawak, mengetepikan surat wasiat Charles Brooke dan menggunakan muslihat seperti tekanan, desakan, pujukan serta sogokan melalui Gerard T. MacBryan. Golongan yang **menyokong** pula dipimpin oleh Datu Bandar Abang Haji Mustapha dan Datu Amar Abang Haji Suleiman kerana penyerahan dapat memajukan negeri dan penduduk tempatan serta memberikan peluang pekerjaan dalam perkhidmatan awam; golongan ini menubuhkan Young Malay Association (YMA).",
+          "q": "Siapakah yang memimpin golongan yang **menentang penyerahan Sarawak**?",
+          "a": "Datu Patinggi Abang Haji Abdillah",
           "choices": [
             "Datu Patinggi Abang Haji Abdillah",
-            "Datu Bandar Abang Haji Mustapha",
-            "Datu Amar Abang Haji Suleiman",
-            "Gerard T. MacBryan"
+            "Anthony Brooke",
+            "Temenggung Jugah anak Barieng",
+            "Stephen Kalong Ningkan"
           ],
           "answer": 0,
-          "difficulty": "easy"
+          "difficulty": "hard"
         },
         {
-          "q": "Mengapakah British menjadikan Sarawak tanah jajahannya?",
-          "a": "British mahu **menguasai kekayaan ekonomi** Sarawak dan **menjaga kepentingan pelaburan British** di negeri itu, selain meneruskan dasar British dalam hubungan luar. Pejabat Tanah Jajahan mendesak Vyner Brooke memberikan kuasa yang lebih luas kepada British untuk meluaskan penguasaannya di Sarawak, dan taraf Sarawak sebagai negeri naungan British kemudiannya dimansuhkan.",
+          "q": "Mengapakah British menjadikan **Sarawak tanah jajahannya**?",
+          "a": "Untuk menguasai kekayaan ekonomi Sarawak dan menjaga kepentingan pelaburan British",
           "choices": [
-            "Untuk memberi kemerdekaan kepada Sarawak",
+            "Untuk melindungi Sarawak daripada ancaman Indonesia",
+            "Untuk menyebarkan pendidikan moden kepada penduduk Sarawak",
             "Untuk menguasai kekayaan ekonomi Sarawak dan menjaga kepentingan pelaburan British",
-            "Untuk menghapuskan cukai",
-            "Untuk membangunkan Sarawak tanpa faedah"
+            "Untuk mengekalkan pentadbiran Brooke di Sarawak"
           ],
-          "answer": 1,
+          "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah slogan seperti No Cession dan Down With Sarawak Colony digunakan oleh penduduk Sarawak?",
-          "a": "Slogan tersebut digunakan untuk menunjukkan penduduk Sarawak **menolak penjajahan British** dan mahu Sarawak kekal sebagai hak mereka. Penyerahan itu dianggap bertentangan dengan Prinsip Kelapan Perlembagaan 1941 dan menafikan hak rakyat Sarawak mendapatkan pemerintahan sendiri, justeru mereka menuntut supaya penyerahan dibatalkan dan Anthony Brooke serta Dinasti Brooke dipulihkan.",
+          "q": "Mengapakah slogan seperti **No Cession** dan **Down With Sarawak Colony** digunakan oleh penduduk Sarawak?",
+          "a": "Untuk menunjukkan penduduk Sarawak menolak penjajahan British dan mahu Sarawak kekal sebagai hak mereka",
           "choices": [
-            "Untuk menyokong penyerahan Sarawak",
-            "Untuk menggalakkan pelaburan British",
             "Untuk menunjukkan penduduk Sarawak menolak penjajahan British dan mahu Sarawak kekal sebagai hak mereka",
-            "Untuk meminta bantuan Jepun"
+            "Untuk meminta bantuan ekonomi daripada kerajaan British",
+            "Untuk menuntut kemerdekaan Sarawak daripada Malaysia",
+            "Untuk menyokong pembentukan Malaysia bersama Tanah Melayu"
           ],
-          "answer": 2,
+          "answer": 0,
           "difficulty": "medium"
         }
       ],
@@ -1155,7 +1155,7 @@
       "id": 5,
       "slug": "bab-5-persekutuan-tanah-melayu-1948",
       "title": "Persekutuan Tanah Melayu 1948",
-      "blurb": "Persekutuan Tanah Melayu 1948 diperkenalkan oleh British untuk menggantikan Malayan Union yang ditolak oleh penduduk tempatan. Bab ini membincangkan latar belakang penubuhannya melalui Jawatankuasa Kerja, gerakan nasionalis Melayu radikal dan PUTERA-AMCJA, faktor penubuhan, ciri-ciri pentadbiran, kuasa Raja-raja Melayu, perundangan dan kewarganegaraan, serta kesannya kepada negara kita.",
+      "blurb": "Bagaimana Persekutuan Tanah Melayu 1948 menggantikan Malayan Union, termasuk peranan Jawatankuasa Kerja, PUTERA-AMCJA, ciri pentadbiran dan kesannya.",
       "topics": [
         {
           "id": "5.1",
@@ -1180,159 +1180,159 @@
       ],
       "questions": [
         {
-          "q": "Bagaimanakah orang Melayu menangani isu kewarganegaraan jus soli dan kuasa raja yang tergugat?",
-          "a": "Orang Melayu menangani isu tersebut melalui **perundingan** dengan pihak British. Orang Melayu, Raja-raja Melayu, cendekiawan Melayu dan UMNO berganding bahu membantah pelaksanaan Malayan Union, manakala Sultan Perak menulis surat bantahan yang disampaikan di Parlimen British oleh Gammans dan Rees Williams. Raja-raja Melayu dan UMNO kemudiannya mendesak British menerima usul pembentukan persekutuan, dan hasil rundingan itu sebuah **Jawatankuasa Kerja** ditubuhkan pada 25 Julai 1946 untuk membincangkan asas Perjanjian Persekutuan Tanah Melayu 1948. Akhirnya Malayan Union dibubarkan dan digantikan dengan Persekutuan Tanah Melayu 1948 yang mengembalikan kuasa Raja-raja Melayu.",
+          "q": "Bagaimanakah orang Melayu menangani isu **kewarganegaraan jus soli** dan **kuasa raja** yang tergugat?",
+          "a": "Melalui perundingan dengan pihak British sehingga Malayan Union digantikan dengan Persekutuan Tanah Melayu 1948",
           "choices": [
-            "Melalui pemberontakan bersenjata",
             "Melalui perundingan dengan pihak British sehingga Malayan Union digantikan dengan Persekutuan Tanah Melayu 1948",
-            "Melalui kerjasama dengan Parti Komunis Malaya",
-            "Melalui pengisytiharan perang"
+            "Melalui pemberontakan bersenjata menentang pentadbiran British",
+            "Melalui bantahan dalam Majlis Perundangan Persekutuan",
+            "Melalui penghantaran memorandum kepada Pertubuhan Bangsa-Bangsa Bersatu"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Mengapakah orang Melayu **menerima** Perjanjian Persekutuan Tanah Melayu 1948?",
+          "a": "Kerana kedudukan istimewa orang Melayu dilindungi dan kedaulatan Raja-raja Melayu dikembalikan",
+          "choices": [
+            "Kerana British berjanji akan memberikan kemerdekaan segera",
+            "Kerana kedudukan istimewa orang Melayu dilindungi dan kedaulatan Raja-raja Melayu dikembalikan",
+            "Kerana semua penduduk diberikan kewarganegaraan secara automatik",
+            "Kerana pentadbiran berpusat dapat dijalankan dengan lebih cekap"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah orang Melayu menerima Perjanjian Persekutuan Tanah Melayu 1948?",
-          "a": "Orang Melayu menerima perjanjian tersebut kerana **kedudukan istimewa orang Melayu dilindungi**. Perjanjian Persekutuan Tanah Melayu 1948 telah mengembalikan kedaulatan dan kuasa politik Raja-raja Melayu, manakala kedudukan istimewa orang Melayu kembali terpelihara dan orang Melayu diiktiraf sebagai penduduk asal Tanah Melayu. Syarat kewarganegaraan juga telah diperketatkan, dan Tanah Melayu bertaraf naungan, bukan lagi berstatus tanah jajahan British.",
+          "q": "Mengapakah **Jawatankuasa Kerja** ditubuhkan pada tahun 1946?",
+          "a": "Untuk membincangkan asas Perjanjian Persekutuan Tanah Melayu 1948",
           "choices": [
-            "Kerana Malayan Union dikekalkan",
-            "Kerana syarat kewarganegaraan dilonggarkan",
-            "Kerana kedudukan istimewa orang Melayu dilindungi dan kedaulatan Raja-raja Melayu dikembalikan",
-            "Kerana Tanah Melayu menjadi tanah jajahan British"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah Jawatankuasa Kerja ditubuhkan pada tahun 1946?",
-          "a": "Jawatankuasa Kerja ditubuhkan untuk **membentuk perjanjian persekutuan**, iaitu membincangkan asas Perjanjian Persekutuan Tanah Melayu 1948 bagi menggantikan Malayan Union. Jawatankuasa ini ditubuhkan pada 25 Julai 1946 dan memulakan tugasnya pada awal bulan Ogos 1946 sehingga pertengahan bulan November 1946. Antara ahlinya ialah Raja Kamaralzaman Raja Ngah Mansur, Dato' Onn Jaafar dan pegawai British seperti A.T. Newboult.",
-          "choices": [
-            "Untuk mengukuhkan Malayan Union",
-            "Untuk menubuhkan Parti Komunis Malaya",
-            "Untuk merangka Perlembagaan Rakyat",
+            "Untuk menentang penubuhan Malayan Union",
+            "Untuk merangka Perlembagaan Rakyat bersama PUTERA-AMCJA",
+            "Untuk menguruskan pilihan raya Majlis Perundangan Persekutuan",
             "Untuk membincangkan asas Perjanjian Persekutuan Tanah Melayu 1948"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah gabungan PUTERA-AMCJA ditubuhkan pada tahun 1947?",
-          "a": "Gabungan PUTERA-AMCJA ditubuhkan untuk **menentang Perjanjian Persekutuan Tanah Melayu**. PUTERA menolak Jawatankuasa Kerja kerana tindakan British mengetepikan Parti Kebangsaan Melayu Malaya (PKMM) dan tidak melibatkan semua pihak, manakala AMCJA membantah kerana Jawatankuasa Kerja tidak mempunyai wakil bukan Melayu. Kedua-dua golongan ini kemudiannya mengemukakan Perlembagaan Rakyat sebagai alternatif kepada Perjanjian Persekutuan 1948.",
+          "q": "Mengapakah gabungan **PUTERA-AMCJA** ditubuhkan pada tahun 1947?",
+          "a": "Untuk menentang Perjanjian Persekutuan Tanah Melayu",
           "choices": [
+            "Untuk menyokong penubuhan Malayan Union",
+            "Untuk merangka Perjanjian Persekutuan Tanah Melayu 1948",
             "Untuk menentang Perjanjian Persekutuan Tanah Melayu",
-            "Untuk menyokong Perjanjian Persekutuan Tanah Melayu",
-            "Untuk menyokong Malayan Union",
-            "Untuk menubuhkan Persekutuan Tanah Melayu"
+            "Untuk menyertai Jawatankuasa Kerja yang ditubuhkan British"
           ],
-          "answer": 0,
+          "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah perkara yang dicadangkan oleh PUTERA-AMCJA dalam Perlembagaan Rakyat?",
-          "a": "Cadangan PUTERA meliputi kedudukan Bahasa Melayu, pertahanan dan hal ehwal luar negeri, syarat kewarganegaraan Tanah Melayu serta bendera dan lagu kebangsaan. Cadangan AMCJA pula meliputi penyatuan Tanah Melayu dengan Singapura, sebuah kerajaan pusat yang kuat, kedudukan Raja-raja Melayu sebagai Raja Berperlembagaan, kemajuan politik dan ekonomi orang Melayu, adat istiadat dan agama Islam serta syarat kewarganegaraan. Kedua-dua cadangan ini digabungkan pada akhir bulan Mac 1947 untuk membentuk Perlembagaan Rakyat, yang turut mencadangkan Tanah Melayu disatukan dengan Singapura dan Bahasa Melayu menjadi bahasa kebangsaan serta bahasa rasmi yang tunggal.",
+          "q": "Apakah perkara yang dicadangkan oleh PUTERA-AMCJA dalam **Perlembagaan Rakyat**?",
+          "a": "Tanah Melayu disatukan dengan Singapura dan Bahasa Melayu menjadi bahasa kebangsaan serta bahasa rasmi yang tunggal",
           "choices": [
-            "Malayan Union dikekalkan",
+            "Pentadbiran negeri diserahkan sepenuhnya kepada pembesar tempatan",
+            "Raja-raja Melayu diberi kuasa mutlak dalam pentadbiran negeri",
             "Tanah Melayu disatukan dengan Singapura dan Bahasa Melayu menjadi bahasa kebangsaan serta bahasa rasmi yang tunggal",
-            "Raja-raja Melayu dihapuskan",
-            "Bahasa Inggeris dijadikan bahasa rasmi tunggal"
+            "Kewarganegaraan hanya diberikan kepada orang Melayu sahaja"
           ],
-          "answer": 1,
+          "answer": 2,
           "difficulty": "hard"
         },
         {
-          "q": "Mengapakah British menolak rangka Perlembagaan Rakyat?",
-          "a": "British menolak Perlembagaan Rakyat kerana perlembagaan ini dirangka oleh golongan yang menentang British, iaitu golongan nasionalis Melayu radikal (PUTERA) dan golongan bukan Melayu yang menubuhkan AMCJA. Golongan nasionalis Melayu radikal berani menentang British secara terbuka dan membangkitkan perasaan anti-British dalam penulisan seperti buku **Testament Politik API** karya Ahmad Boestamam. AMCJA pula menuduh British tunduk kepada UMNO dan menganggap Perlembagaan Persekutuan sebagai tidak demokratik, bersifat perkauman dan mengukuhkan kuasa British. Tindakan dan idea perjuangan PUTERA-AMCJA dianggap boleh mengancam kedudukan British dan keamanan di Tanah Melayu.",
+          "q": "Mengapakah British **menolak** rangka Perlembagaan Rakyat?",
+          "a": "Kerana ia dirangka oleh golongan yang menentang British dan dianggap mengancam kedudukan British",
           "choices": [
-            "Kerana ia disokong sepenuhnya oleh British",
-            "Kerana ia tidak menyentuh soal kewarganegaraan",
+            "Kerana ia tidak menyentuh soal kewarganegaraan langsung",
+            "Kerana ia tidak mendapat sokongan orang Melayu",
             "Kerana ia dirangka oleh golongan yang menentang British dan dianggap mengancam kedudukan British",
-            "Kerana ia tidak melibatkan kaum Melayu"
+            "Kerana ia bercanggah dengan kehendak Raja-raja Melayu"
+          ],
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Apakah tindakan nasionalis Melayu radikal dan golongan bukan Melayu apabila British menolak **Perlembagaan Rakyat**?",
+          "a": "Menganjurkan hartal di bandar-bandar utama",
+          "choices": [
+            "Menyertai Jawatankuasa Kerja yang ditubuhkan British",
+            "Menubuhkan kerajaan sendiri di kawasan luar bandar",
+            "Menganjurkan hartal di bandar-bandar utama",
+            "Menyerahkan perjuangan kepada Raja-raja Melayu"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah tindakan nasionalis Melayu radikal dan golongan bukan Melayu apabila British menolak Perlembagaan Rakyat?",
-          "a": "Mereka menganjurkan **hartal** yang dilaksanakan di bandar-bandar utama di Tanah Melayu. Pada 20 September 1947, PUTERA-AMCJA meminta semua peniaga menutup kedai, kilang, sekolah, pejabat dan ladang serta memberhentikan semua kegiatan ekonomi, manakala ahli AMCJA berhimpun di Singapura sebagai tanda bantahan. Tindakan protes tanpa keganasan ini turut mendapat sokongan Dewan Perniagaan Cina, dan tarikh 20 Oktober 1947 dipilih sebagai Hari Hartal Se-Malaya.",
+          "q": "Antara berikut, yang manakah persatuan yang ditubuhkan oleh **nasionalis Melayu radikal**?",
+          "a": "Kesatuan Melayu Muda (KMM) dan Parti Kebangsaan Melayu Malaya (PKMM)",
           "choices": [
-            "Mengisytiharkan kemerdekaan",
-            "Menubuhkan kerajaan baharu",
-            "Berhijrah ke luar negara",
-            "Menganjurkan hartal di bandar-bandar utama"
-          ],
-          "answer": 3,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Antara berikut, yang manakah persatuan yang ditubuhkan oleh nasionalis Melayu radikal?",
-          "a": "Golongan nasionalis Melayu radikal telah melaungkan perjuangan kemerdekaan sejak penghujung tahun 1930-an bagi membebaskan tanah air dari penjajahan dan enggan berkompromi dengan penjajah. Mereka menubuhkan persatuan seperti **Kesatuan Melayu Muda (KMM)**, **Parti Kebangsaan Melayu Malaya (PKMM)**, **Angkatan Pemuda Insaf (API)** dan **Angkatan Wanita Sedar (AWAS)** bagi melahirkan kesedaran politik dalam kalangan orang Melayu, sehingga keahlian PKMM melebihi 53 ribu orang. Tokoh seperti Ibrahim Haji Yaakob, Ishak Haji Muhammad dan Ahmad Boestamam menulis dan menerbitkan akhbar serta majalah sehingga mereka ditangkap dan dipenjarakan oleh British kerana dianggap radikal dan anti-British. Perjuangan mereka mencetuskan semangat kebangsaan sehingga mereka digelar tokoh politik nasional.",
-          "choices": [
+            "Malayan Chinese Association (MCA) dan CLC",
             "Kesatuan Melayu Muda (KMM) dan Parti Kebangsaan Melayu Malaya (PKMM)",
-            "UMNO dan MCA",
-            "SABERKAS dan Persatuan Melayu Johor",
-            "Young Malay Association (YMA)"
+            "Independence of Malayan Party (IMP) dan PUTERA",
+            "United Malays National Organisation (UMNO) dan MCA"
           ],
-          "answer": 0,
-          "difficulty": "easy"
+          "answer": 1,
+          "difficulty": "medium"
         },
         {
-          "q": "Bilakah Persekutuan Tanah Melayu ditubuhkan secara rasminya?",
-          "a": "Usaha ini dimulakan dengan pertemuan dan rundingan Malcolm MacDonald, Gabenor Jeneral dan Sir Edward Gent, Gabenor Malayan Union dengan Raja-raja Melayu pada 27 Mei 1946 untuk mengatasi konflik masyarakat Melayu dengan kerajaan British berhubung isu Malayan Union. Pada 18 Julai 1946, satu pertemuan antara British dengan Dato' Onn Jaafar dan Raja-raja Melayu diadakan di King's House, Kuala Lumpur bagi mengemukakan cadangan balas. Pada 25 Julai 1946 rundingan Raja-raja Melayu, UMNO dan British diadakan sebagai persediaan menggubal perjanjian, dan Jawatankuasa Kerja ditubuhkan. Rangka Perjanjian Persekutuan dibentangkan pada 20 November 1946, dan pada 21 Januari 1948 Raja-raja Melayu menandatangani Perjanjian Persekutuan Tanah Melayu 1948. Persekutuan Tanah Melayu ditubuhkan secara rasminya pada 1 Februari 1948.",
+          "q": "Bilakah **Persekutuan Tanah Melayu** ditubuhkan secara rasminya?",
+          "a": "1 Februari 1948",
           "choices": [
-            "25 Julai 1946",
+            "1 April 1946",
+            "16 Jun 1948",
             "1 Februari 1948",
-            "21 Januari 1948",
             "31 Ogos 1957"
           ],
-          "answer": 1,
-          "difficulty": "easy"
+          "answer": 2,
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah ciri Persekutuan Tanah Melayu 1948?",
-          "a": "Dari segi **pentadbiran**, Persekutuan dibentuk menerusi gabungan sembilan buah negeri Melayu dan dua buah Negeri-negeri Selat, manakala Singapura kekal sebagai tanah jajahan British yang berasingan. Kerajaan Persekutuan diketuai oleh seorang Pesuruhjaya Tinggi British yang mempunyai kuasa eksekutif, dan Majlis Mesyuarat Persekutuan serta Majlis Perundangan Persekutuan ditubuhkan bagi membantunya. Dari segi **kuasa Raja-raja Melayu**, sebuah Majlis Raja-Raja dibentuk untuk membolehkan Raja-raja Melayu memberikan pandangan dalam perkara tertentu. Dari segi **perundangan**, rang undang-undang perlu mendapat perkenan Raja-raja Melayu melalui Majlis Raja-Raja, manakala sultan mengesahkan rang undang-undang di peringkat Dewan Perundangan Negeri. Dari segi **kewarganegaraan**, syarat kewarganegaraan diperketatkan melalui kewarganegaraan secara kuat kuasa undang-undang dan kewarganegaraan secara pendaftaran.",
+          "q": "Antara berikut, yang manakah **ciri Persekutuan Tanah Melayu 1948**?",
+          "a": "Singapura kekal sebagai tanah jajahan British yang berasingan",
           "choices": [
-            "Ketua pentadbir ialah Gabenor",
-            "Kewarganegaraan melalui prinsip jus soli",
+            "Kewarganegaraan diberikan mengikut prinsip jus soli",
+            "Kuasa Raja-raja Melayu dihapuskan sepenuhnya",
             "Singapura kekal sebagai tanah jajahan British yang berasingan",
-            "Raja-raja Melayu dihapuskan"
+            "Pentadbiran negara diletakkan di bawah Pesuruhjaya Tinggi sahaja"
           ],
           "answer": 2,
-          "difficulty": "easy"
+          "difficulty": "hard"
         },
         {
-          "q": "Mengapakah orang Melayu menerima pembentukan Persekutuan Tanah Melayu 1948?",
-          "a": "Orang Melayu menerima pembentukan Persekutuan Tanah Melayu 1948 kerana perjanjian itu telah mengembalikan kedaulatan dan kuasa politik Raja-raja Melayu. Kedudukan istimewa orang Melayu kembali terpelihara dan orang Melayu diiktiraf sebagai penduduk asal Tanah Melayu, manakala syarat kewarganegaraan telah diperketatkan. Selain itu, Tanah Melayu bertaraf naungan, bukan lagi berstatus tanah jajahan British.",
+          "q": "Mengapakah orang Melayu menerima pembentukan **Persekutuan Tanah Melayu 1948**?",
+          "a": "Kerana kedaulatan dan kuasa politik Raja-raja Melayu dikembalikan",
           "choices": [
-            "Kerana Tanah Melayu menjadi tanah jajahan British",
-            "Kerana syarat kewarganegaraan dilonggarkan",
-            "Kerana Majlis Raja-Raja dihapuskan",
-            "Kerana kedaulatan dan kuasa politik Raja-raja Melayu dikembalikan"
-          ],
-          "answer": 3,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah kepentingan Persekutuan Tanah Melayu 1948 dalam pembinaan negara dan bangsa Malaysia?",
-          "a": "Kepentingan pembentukan Persekutuan Tanah Melayu 1948 ialah terbentuknya sebuah **negara kekal berdaulat**, kerana perjanjian itu mengembalikan kedudukan Raja-raja Melayu sebagai pemerintah di Tanah Melayu dan penubuhan Majlis Raja-Raja Melayu menguatkan peranan Raja-raja dalam sistem pentadbiran negara. Pembentukan PTM 1948 juga **membuka jalan ke arah perpaduan dan kerjasama antara kaum** melalui penubuhan CLC dan parti Perikatan, dan dianggap perintis kepada pembentukan Perlembagaan Tanah Melayu 1957 yang sekali gus membawa kepada kemerdekaan negara. Selain itu, PTM 1948 mampu **mewujudkan negara yang aman** kerana kedudukan istimewa orang Melayu telah diiktiraf dan amalan tolak ansur antara kaum memelihara kepentingan sah kaum lain.",
-          "choices": [
-            "Terbentuknya sebuah negara kekal berdaulat dan membuka jalan ke arah perpaduan serta kemerdekaan",
-            "Menjadikan Tanah Melayu tanah jajahan British",
-            "Menghapuskan kuasa Raja-raja Melayu",
-            "Menyekat kerjasama antara kaum"
-          ],
-          "answer": 0,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah kesan penubuhan Persekutuan Tanah Melayu 1948 kepada negara kita?",
-          "a": "Kesan penubuhan Persekutuan Tanah Melayu 1948 ialah **kedudukan Raja-raja Melayu dikembalikan** seperti sebelum perang melalui Perjanjian Persekutuan Tanah Melayu 1948, dan sebuah Majlis Raja-Raja diwujudkan untuk membolehkan Raja-raja Melayu memberikan pandangan dalam perkara tertentu. **Kedudukan istimewa orang Melayu** turut diiktiraf bersama kepentingan sah kaum lain, manakala **ruang kewarganegaraan dibuka** kepada orang bukan Melayu dengan orang Melayu diiktiraf sebagai penduduk asal. Penubuhan ini juga **mewujudkan kerjasama kaum** melalui Jawatankuasa Hubungan Antara Kaum (CLC) dan merintis pembentukan Perlembagaan Tanah Melayu 1957 yang membawa kepada kemerdekaan.",
-          "choices": [
-            "Kuasa Raja-raja Melayu dihapuskan",
-            "Kedudukan Raja-raja Melayu dikembalikan dan ruang kewarganegaraan dibuka kepada orang bukan Melayu",
-            "Kewarganegaraan ditutup sepenuhnya",
-            "Sistem pentadbiran menjadi republik"
+            "Kerana Singapura turut disatukan dalam persekutuan",
+            "Kerana kedaulatan dan kuasa politik Raja-raja Melayu dikembalikan",
+            "Kerana semua kaum memperoleh hak yang sama rata",
+            "Kerana British berjanji menamatkan penjajahan segera"
           ],
           "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah **kepentingan Persekutuan Tanah Melayu 1948** dalam pembinaan negara dan bangsa Malaysia?",
+          "a": "Terbentuknya sebuah negara kekal berdaulat dan membuka jalan ke arah perpaduan serta kemerdekaan",
+          "choices": [
+            "Terbentuknya sebuah republik yang bebas sepenuhnya daripada British",
+            "Terhapusnya sistem kewarganegaraan di Tanah Melayu",
+            "Terbentuknya sebuah negara kekal berdaulat dan membuka jalan ke arah perpaduan serta kemerdekaan",
+            "Terwujudnya penyatuan semua wilayah Borneo dengan Tanah Melayu"
+          ],
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Apakah **kesan penubuhan Persekutuan Tanah Melayu 1948** kepada negara kita?",
+          "a": "Kedudukan Raja-raja Melayu dikembalikan dan ruang kewarganegaraan dibuka kepada orang bukan Melayu",
+          "choices": [
+            "Kedudukan Raja-raja Melayu dikembalikan dan ruang kewarganegaraan dibuka kepada orang bukan Melayu",
+            "Kedaulatan Raja-raja Melayu dipindahkan kepada Pesuruhjaya Tinggi",
+            "Sistem pentadbiran berpusat dihapuskan sepenuhnya",
+            "Semua penduduk diberikan kewarganegaraan melalui prinsip jus soli"
+          ],
+          "answer": 0,
           "difficulty": "medium"
         }
       ],
@@ -1447,7 +1447,7 @@
       "id": 6,
       "slug": "bab-6-ancaman-komunis-dan-perisytiharan-darurat",
       "title": "Ancaman Komunis dan Perisytiharan Darurat",
-      "blurb": "Perkembangan pengaruh komunis di negara kita bermula sebelum Perang Dunia Kedua dan memuncak dengan perisytiharan darurat pada tahun 1948. Bab ini merangkumi kemasukan pengaruh komunis dari China dan Indonesia, ancaman komunis terhadap negara, usaha menangani ancaman tersebut, serta kesan zaman darurat terhadap negara kita.",
+      "blurb": "Pengaruh komunis sebelum Perang Dunia Kedua, darurat 1948, ancaman yang timbul dan usaha menanganinya.",
       "topics": [
         {
           "id": "6.1",
@@ -1472,135 +1472,135 @@
       ],
       "questions": [
         {
-          "q": "Bilakah perisytiharan darurat dikuatkuasakan di Tanah Melayu dan apakah peristiwa yang mencetuskan perisytiharan tersebut?",
-          "a": "**Darurat** diisytiharkan oleh **Sir Edward Gent**, Pesuruhjaya Tinggi British di Tanah Melayu, pada **16 Jun 1948** berikutan pembunuhan **tiga orang pengurus ladang Eropah di Sungai Siput, Perak**, iaitu **Arthur Walker** (pengurus Ladang Ephil), **John Allison** (pengurus Ladang Phin Soon) dan pembantunya **Ian Cristian**. Undang-Undang Darurat mula-mula dilaksanakan di kawasan tertentu di **Perak (Ipoh dan Sungai Siput)** serta di **Johor (Muar, Kluang, Kulai dan Plentong)**. Pada **17 Jun 1948**, undang-undang ini diperluas meliputi keseluruhan negeri Perak dan Johor, dan pada **18 Jun 1948** dikuatkuasakan ke seluruh Tanah Melayu.",
+          "q": "Bilakah **perisytiharan darurat** dikuatkuasakan di Tanah Melayu dan apakah peristiwa yang mencetuskannya?",
+          "a": "16 Jun 1948, berikutan pembunuhan tiga orang pengurus ladang Eropah di Sungai Siput, Perak",
           "choices": [
-            "1 Februari 1948, berikutan penubuhan PKM",
-            "31 Ogos 1957, berikutan kemerdekaan",
             "16 Jun 1948, berikutan pembunuhan tiga orang pengurus ladang Eropah di Sungai Siput, Perak",
-            "16 September 1963, berikutan pembentukan Malaysia"
+            "1 Februari 1948, berikutan pembunuhan seorang pegawai British di Ipoh",
+            "16 Jun 1948, berikutan serangan komunis ke atas bandar Kuala Lumpur",
+            "16 Jun 1948, berikutan pengisytiharan kemerdekaan oleh Parti Komunis Malaya"
           ],
-          "answer": 2,
-          "difficulty": "easy"
+          "answer": 0,
+          "difficulty": "medium"
         },
         {
-          "q": "Apakah tujuan pendaftaran kebangsaan dan kad pengenalan diperkenalkan pada tahun 1948?",
-          "a": "Sistem **pendaftaran kebangsaan** dan penggunaan **kad pengenalan** diperkenalkan pada **23 Julai 1948** di bawah Undang-Undang Darurat bagi **mengawal pergerakan penduduk**. Langkah ini diambil untuk **memudahkan pihak keselamatan membezakan orang awam dengan komunis**. Di bawah peraturan tersebut, setiap lelaki, wanita dan kanak-kanak yang berumur **12 tahun ke atas** dikehendaki mendaftarkan diri dengan pihak berkuasa, dan orang awam dikehendaki membawa kad pengenalan ke mana-mana sahaja.",
+          "q": "Apakah tujuan **pendaftaran kebangsaan** dan **kad pengenalan** diperkenalkan pada tahun 1948?",
+          "a": "Untuk mengawal pergerakan penduduk dan membezakan orang awam dengan komunis",
           "choices": [
-            "Untuk menambah hasil cukai negara",
+            "Untuk menyekat kemasukan pendatang dari negara jiran",
             "Untuk mengawal pergerakan penduduk dan membezakan orang awam dengan komunis",
-            "Untuk memudahkan pilihan raya",
-            "Untuk mendaftar pelancong"
+            "Untuk menentukan hak mengundi dalam pilihan raya",
+            "Untuk mengenakan cukai kepada setiap penduduk yang berdaftar"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah kesan pelaksanaan Rancangan Briggs kepada penduduk tempatan?",
-          "a": "**Rancangan Briggs** menyebabkan penduduk setinggan di pinggir hutan **dipaksa berpindah** dari kampung halaman ke sebuah petempatan baharu yang agak asing yang digelar **Kampung Baru**. Kampung Baru dilengkapi dengan kemudahan **tempat tinggal, bekalan elektrik, air paip, sekolah, kemudahan kesihatan, pusat komuniti dan rumah ibadat**, serta mempunyai **jawatankuasa kampung** untuk memelihara dan memperbaik kemudahannya. Petempatan ini juga **dipagari dengan kawat berduri** dan dikawal oleh **Special Constables**. Sehingga bulan **Mac 1952**, lebih daripada **423 ribu orang penduduk** di pinggir hutan dipindahkan ke **410 buah Kampung Baru**.",
+          "q": "Apakah kesan pelaksanaan **Rancangan Briggs** kepada penduduk tempatan?",
+          "a": "Penduduk setinggan di pinggir hutan dipaksa berpindah ke Kampung Baru",
           "choices": [
-            "Penduduk dibenarkan tinggal di pinggir hutan",
-            "Penduduk dihantar ke luar negara",
-            "Penduduk dilarang bekerja",
-            "Penduduk setinggan di pinggir hutan dipaksa berpindah ke Kampung Baru"
+            "Penduduk dikehendaki berkhidmat dalam pasukan keselamatan",
+            "Penduduk setinggan di pinggir hutan dipaksa berpindah ke Kampung Baru",
+            "Penduduk luar bandar dipindahkan ke kawasan bandar utama",
+            "Penduduk dibenarkan memilih kawasan penempatan sendiri"
           ],
-          "answer": 3,
+          "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah kerajaan menyiarkan syarat tawaran pengampunan kepada anggota komunis?",
-          "a": "Pada **6 September 1949**, **Sir Henry Gurney** mengisytiharkan pengampunan kepada komunis supaya menyerah diri. Setiap hari, **Radio Malaya** menyiarkan syarat tawaran pengampunan dan **poster** ditampal di merata-rata tempat. Sebanyak **40 juta risalah dan 12 juta pas pengampunan** diedarkan dalam bahasa **Cina, Melayu dan Tamil**, termasuk melalui **pengangkutan udara**. **Iklan dan wayang gambar** digunakan untuk membantu penduduk memujuk anggota komunis supaya menyerah diri.",
+          "q": "Bagaimanakah kerajaan menyiarkan **syarat tawaran pengampunan** kepada anggota komunis?",
+          "a": "Melalui Radio Malaya, poster, risalah dan pas pengampunan",
           "choices": [
+            "Melalui rundingan terus dengan pemimpin Parti Komunis Malaya",
+            "Melalui akhbar berbahasa Cina di kawasan luar bandar sahaja",
             "Melalui Radio Malaya, poster, risalah dan pas pengampunan",
-            "Melalui sepucuk surat peribadi",
-            "Melalui perbincangan tertutup di Parlimen",
-            "Melalui iklan televisyen sahaja"
-          ],
-          "answer": 0,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah peranan Cawangan Khas dalam membanteras ancaman komunis?",
-          "a": "**Cawangan Khas** menjalankan tugas **risikan** sehingga pihak berkuasa mengetahui operasi PKM, dan terdapat anggotanya yang **menyamar sebagai komunis** untuk mendapatkan maklumat. **Special Constables** yang ditubuhkan pada tahun **1948** seramai **24 ribu orang** mengawal ladang dan kawasan lombong. **Polis Hutan** atau **Flying Squad** memburu komunis dan membuat rondaan di pinggir hutan. **Polis Wanita** ditubuhkan pada **Ogos 1955** dengan **Barbara D.R. Wentworth** sebagai pegawai yang pertama. **Senoi Praaq** atau Urang Perang mengesan tempat persembunyian komunis di dalam hutan, manakala **Auxiliary Police** mempertahankan bandar dan kampung. **Pasukan Askar Melayu**, **Pasukan Askar Komanwel** dan **Sarawak Rangers** membanteras gerila komunis di dalam hutan. **Home Guard** pula membantu menyekat pergerakan bekalan makanan dan ubatan daripada jatuh ke tangan komunis.",
-          "choices": [
-            "Mengawal ladang dan lombong",
-            "Memburu komunis di pinggir hutan",
-            "Menjalankan tugas risikan sehingga pihak berkuasa mengetahui operasi PKM",
-            "Membantu menyekat pergerakan bekalan makanan"
+            "Melalui penyebaran surat kepada keluarga anggota komunis"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah Rundingan Baling 1955 menemui kegagalan?",
-          "a": "**Rundingan Baling** diadakan pada **28 Disember 1955 di Sekolah Inggeris, Baling, Kedah**, antara kerajaan Persekutuan Tanah Melayu dengan PKM. Wakil kerajaan ialah **Tunku Abdul Rahman** yang ditemani **Tan Cheng Lock dan David Marshall**, manakala PKM diwakili **Chin Peng, Chen Tien dan Rashid Maidin**. Tunku Abdul Rahman meminta Chin Peng **membubarkan PKM, meletakkan senjata dan menyerah diri**. Chin Peng pula menetapkan syarat, iaitu peletakan senjata dan penyerahan diri akan dibuat seandainya kerajaan **bersetuju mengakui PKM sebagai sebuah parti politik yang sah**. Tunku Abdul Rahman **enggan menerima syarat tersebut**, oleh hal yang demikian rundingan tersebut telah menemui kegagalan.",
+          "q": "Apakah peranan **Cawangan Khas** dalam membanteras ancaman komunis?",
+          "a": "Menjalankan tugas risikan sehingga pihak berkuasa mengetahui operasi PKM",
           "choices": [
-            "Kerana PKM meletakkan senjata",
-            "Kerana Tunku Abdul Rahman enggan mengakui PKM sebagai parti politik yang sah",
-            "Kerana Chin Peng menyerah diri",
-            "Kerana British tidak hadir"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah kepentingan penubuhan Malayan Chinese Association (MCA) kepada masyarakat Cina?",
-          "a": "**MCA** ditubuhkan oleh **Tan Cheng Lock** di **Kuala Lumpur pada 27 Februari 1949**. Penubuhan MCA **meyakinkan British bahawa bukan semua orang Cina menyokong komunis**, dan MCA bersedia berganding bahu dengan kerajaan memerangi komunis. Sehingga **Februari 1953**, MCA mempunyai **250 ribu orang ahli**. MCA membantu kerajaan dari segi **kewangan** dan **menempatkan 500 ribu orang penduduk semula ke Kampung Baru**. MCA juga menjalankan kutipan derma melalui **jualan loteri kebajikan**, dan sehingga pertengahan tahun **1953** berjaya mengumpulkan sejumlah **$2.5 juta** bagi memperbaik kehidupan penduduk Cina di Kampung Baru.",
-          "choices": [
-            "Menggalakkan masyarakat Cina menyokong komunis",
-            "Menghalang masyarakat Cina menjadi warganegara",
-            "Menutup Kampung Baru",
-            "Meyakinkan British bahawa bukan semua orang Cina menyokong komunis"
+            "Menyediakan bantuan makanan kepada penduduk luar bandar",
+            "Menjaga keselamatan kampung dan ladang getah",
+            "Menjalankan pemindahan penduduk ke Kampung Baru",
+            "Menjalankan tugas risikan sehingga pihak berkuasa mengetahui operasi PKM"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah maksud perang saraf yang diperkenalkan oleh Sir Gerald Templer?",
-          "a": "**Perang saraf** ialah rancangan yang dilaksanakan oleh British untuk **menghapuskan komunis melalui usaha memenangi hati dan fikiran rakyat**. Pada tahun **1952**, **Templer** dilantik menjadi Pesuruhjaya Tinggi British di Tanah Melayu dan bertindak untuk memenangi hati dan fikiran penduduk Persekutuan Tanah Melayu. Beliau ingin menjalinkan **hubungan baik dengan penduduk tempatan** supaya mereka bekerjasama dengan pihak kerajaan dan menyampaikan segala maklumat tentang komunis. Perang saraf berjaya memujuk rakyat berbilang kaum supaya **bersatu dan membanteras ancaman komunis**.",
+          "q": "Mengapakah **Rundingan Baling 1955** menemui kegagalan?",
+          "a": "Kerana Tunku Abdul Rahman enggan mengakui PKM sebagai parti politik yang sah",
           "choices": [
+            "Kerana British menghalang rundingan itu diadakan",
+            "Kerana pemimpin PKM tidak hadir dalam rundingan tersebut",
+            "Kerana kedua-dua pihak berselisih tentang sempadan negeri",
+            "Kerana Tunku Abdul Rahman enggan mengakui PKM sebagai parti politik yang sah"
+          ],
+          "answer": 3,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Apakah **kepentingan penubuhan Malayan Chinese Association (MCA)** kepada masyarakat Cina?",
+          "a": "Meyakinkan British bahawa bukan semua orang Cina menyokong komunis",
+          "choices": [
+            "Mendapatkan kewarganegaraan secara automatik untuk semua orang Cina",
+            "Membolehkan orang Cina menduduki jawatan dalam pentadbiran British",
+            "Meyakinkan British bahawa bukan semua orang Cina menyokong komunis",
+            "Menuntut kemerdekaan Tanah Melayu sebelum tahun 1957"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah maksud **perang saraf** yang diperkenalkan oleh Sir Gerald Templer?",
+          "a": "Rancangan untuk menghapuskan komunis melalui usaha memenangi hati dan fikiran rakyat",
+          "choices": [
+            "Kempen menyekat bekalan makanan kepada pasukan komunis",
+            "Operasi ketenteraan besar-besaran menentang kem komunis",
             "Rancangan untuk menghapuskan komunis melalui usaha memenangi hati dan fikiran rakyat",
-            "Rancangan ketenteraan untuk mengebom hutan",
-            "Rancangan ekonomi untuk meningkatkan cukai",
-            "Rancangan pendidikan untuk tentera"
-          ],
-          "answer": 0,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Bagaimanakah Sir Harold Briggs menyelesaikan masalah bantuan Min Yuen kepada PKM?",
-          "a": "**Rancangan Briggs** dilancarkan oleh **Sir Henry Gurney** pada tahun **1950**, manakala **Leftenan Jeneral Sir Harold Rowdon Briggs** dilantik menjadi **Pengarah Operasi**. Tujuan utama langkah ini adalah untuk **memutuskan hubungan PKM dengan Min Yuen** yang membekalkan makanan, senjata, maklumat dan ubat-ubatan kepada PKM. Antara langkahnya termasuk **pemindahan penduduk pinggir hutan ke Kampung Baru** yang dipagari dengan kawat berduri dan dikawal oleh Special Constables. Rancangan Briggs merupakan langkah yang **berkesan untuk melemahkan pergerakan komunis**.",
-          "choices": [
-            "Dengan memberikan senjata kepada PKM",
-            "Dengan membenarkan Min Yuen membekalkan makanan",
-            "Dengan Rancangan Briggs yang memutuskan hubungan PKM dengan Min Yuen melalui pemindahan penduduk ke Kampung Baru",
-            "Dengan menarik diri daripada Tanah Melayu"
+            "Rancangan untuk memindahkan penduduk dari kawasan hutan ke Kampung Baru"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah Sir Gerald Templer mendapatkan sokongan penduduk dalam perang saraf?",
-          "a": "Antara langkah beliau ialah **melonggarkan syarat kewarganegaraan**; kesannya pada **14 September 1952** seramai lebih kurang **1.2 juta orang Cina dan 180 ribu orang India layak menjadi warganegara**. Beliau juga **mengadakan lawatan** untuk mendampingi rakyat, iaitu sebanyak **122 lawatan** ke sekolah, kampung, hospital, dispensari, bilik operasi, pondok polis, unit pasukan keselamatan, buruh, lombong dan estet, serta **20 lawatan ke Kampung Baru dan Kampung Melayu**. Selain itu, beliau **menawarkan hadiah wang tunai** kepada sesiapa yang dapat menangkap atau memberikan maklumat tentang gerila komunis, **mengadakan Pilihan Raya Majlis Perbandaran Kuala Lumpur** dan **memenangi kepercayaan Orang Asli** dengan mendirikan **14 kubu** yang menyediakan barangan keperluan harian, perubatan, pendidikan dan perlindungan.",
+          "q": "Bagaimanakah **Sir Harold Briggs** menyelesaikan masalah bantuan **Min Yuen** kepada PKM?",
+          "a": "Dengan Rancangan Briggs yang memutuskan hubungan PKM dengan Min Yuen melalui pemindahan penduduk ke Kampung Baru",
           "choices": [
-            "Dengan mengetatkan syarat kewarganegaraan",
+            "Dengan menawarkan pengampunan kepada semua anggota Min Yuen",
+            "Dengan Rancangan Briggs yang memutuskan hubungan PKM dengan Min Yuen melalui pemindahan penduduk ke Kampung Baru",
+            "Dengan menghantar pasukan tentera ke kawasan hutan",
+            "Dengan mengadakan rundingan damai bersama PKM"
+          ],
+          "answer": 1,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Bagaimanakah **Sir Gerald Templer** mendapatkan sokongan penduduk dalam perang saraf?",
+          "a": "Dengan melonggarkan syarat kewarganegaraan, mengadakan lawatan dan menawarkan hadiah wang tunai",
+          "choices": [
+            "Dengan menutup kawasan luar bandar daripada sebarang bantuan kerajaan",
             "Dengan melonggarkan syarat kewarganegaraan, mengadakan lawatan dan menawarkan hadiah wang tunai",
-            "Dengan mengharamkan semua lawatan",
-            "Dengan menghapuskan hadiah"
+            "Dengan mengerahkan tentera untuk mengawal ketat setiap kampung",
+            "Dengan menghapuskan semua bentuk pengampunan kepada komunis"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah kerajaan membelanjakan antara $250 ribu hingga $300 ribu sehari untuk pertahanan negara antara tahun 1948 hingga tahun 1960?",
-          "a": "Perbelanjaan besar itu diperlukan untuk **membanteras ancaman komunis**. Darurat menjejaskan perkembangan ekonomi dan meningkatkan kos perbelanjaan pihak British untuk menangani ancaman komunis, dengan anggaran purata kos sebanyak **$250 ribu hingga $300 ribu sehari**. Dengan itu, kerajaan terpaksa membelanjakan lebih **$10 juta sebulan** atau **$120 juta setahun**. Di samping itu, kerajaan membelanjakan kos yang besar untuk menyelesaikan masalah penempatan semula penduduk di pinggir hutan, iaitu lebih **$7 juta** dari tahun **1950 hingga 1953** untuk pembangunan di **Kampung Baru**.",
+          "q": "Mengapakah kerajaan membelanjakan antara **$250 ribu hingga $300 ribu sehari** untuk pertahanan negara antara tahun 1948 hingga tahun 1960?",
+          "a": "Perbelanjaan besar diperlukan untuk membanteras ancaman komunis",
           "choices": [
-            "Perbelanjaan besar untuk membina sekolah",
-            "Perbelanjaan besar untuk mengadakan pilihan raya",
-            "Perbelanjaan besar untuk membina jambatan",
-            "Perbelanjaan besar diperlukan untuk membanteras ancaman komunis"
+            "Perbelanjaan besar diperlukan untuk membanteras ancaman komunis",
+            "Perbelanjaan itu untuk membiayai pilihan raya umum",
+            "Perbelanjaan itu disalurkan kepada Rancangan Colombo",
+            "Perbelanjaan itu digunakan untuk membangunkan sektor pertanian"
           ],
-          "answer": 3,
+          "answer": 0,
           "difficulty": "medium"
         }
       ],
@@ -1727,7 +1727,7 @@
       "id": 7,
       "slug": "bab-7-usaha-ke-arah-kemerdekaan",
       "title": "Usaha ke Arah Kemerdekaan",
-      "blurb": "Idea negara merdeka yang dicetuskan oleh pelbagai tokoh dan pertubuhan selepas Perang Dunia Kedua, diikuti penubuhan Jawatankuasa Hubungan Antara Kaum (CLC) dan pembentukan Sistem Ahli. Bab ini juga meneliti usaha membentuk sistem pendidikan kebangsaan serta kemunculan dan kerjasama parti politik ke arah kemerdekaan.",
+      "blurb": "Idea merdeka, CLC, Sistem Ahli, pendidikan kebangsaan dan kerjasama parti politik menuju kemerdekaan.",
       "topics": [
         {
           "id": "7.1",
@@ -1752,147 +1752,147 @@
       ],
       "questions": [
         {
-          "q": "Apakah sumbangan Dato' Onn Jaafar, E.E.C. Thuraisingham dan Tan Cheng Lock kepada negara sebelum merdeka?",
-          "a": "Ketiga-tiga tokoh tersebut menganggotai **Jawatankuasa Hubungan Antara Kaum (CLC)** yang ditubuhkan pada Januari 1949. **E.E.C. Thuraisingham** menjadi Pengerusi CLC (wakil orang Ceylon), **Dato' Onn Jaafar** mewakili orang Melayu sebagai Menteri Besar Johor dan Presiden UMNO, manakala **Tan Cheng Lock** mewakili kaum Cina. Selain itu, Dato' Onn Jaafar merupakan Ahli Hal Ehwal Dalam Negeri dalam Sistem Ahli dan pengasas Independence of Malayan Party (IMP) yang memperjuangkan idea \"Tanah Melayu untuk Malayan\".",
+          "q": "Apakah sumbangan **Dato' Onn Jaafar**, **E.E.C. Thuraisingham** dan **Tan Cheng Lock** kepada negara sebelum merdeka?",
+          "a": "Ketiga-tiga tokoh tersebut menganggotai Jawatankuasa Hubungan Antara Kaum (CLC)",
           "choices": [
-            "Ketiga-tiga tokoh tersebut menubuhkan Parti Komunis Malaya",
-            "Ketiga-tiga tokoh tersebut menganggotai Jawatankuasa Hubungan Antara Kaum (CLC)",
-            "Ketiga-tiga tokoh tersebut menandatangani Perjanjian Malaysia 1963",
-            "Ketiga-tiga tokoh tersebut menubuhkan Angkatan Tentera Malaysia"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah Sistem Ahli diperkenalkan di Tanah Melayu pada tahun 1951?",
-          "a": "Sistem Ahli diperkenalkan untuk **melatih penduduk tempatan berkerajaan sendiri** menjelang kemerdekaan. Selepas Perang Dunia Kedua, British menjalankan dasar dekolonisasi, iaitu menyediakan langkah berkerajaan sendiri secara beransur-ansur kepada tanah jajahannya. Kekurangan pegawai tempatan dalam perkhidmatan kerajaan menyebabkan Dato' Onn Jaafar meminta British menambah peluang pentadbiran kepada wakil tempatan dalam usaha menyediakan Tanah Melayu ke arah kemerdekaan.",
-          "choices": [
-            "Untuk mengukuhkan Malayan Union",
-            "Untuk menubuhkan Malaysia",
-            "Untuk melatih penduduk tempatan berkerajaan sendiri menjelang kemerdekaan",
-            "Untuk mengurangkan peluang pentadbiran tempatan"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah Independence of Malayan Party (IMP) ditubuhkan oleh Dato' Onn Jaafar?",
-          "a": "IMP ditubuhkan untuk **melaksanakan idea \"Tanah Melayu untuk Malayan\"** dan **mewujudkan perpaduan kaum** dalam usaha menuntut kemerdekaan. Selepas tahun 1949, pemikiran politik Dato' Onn Jaafar terarah kepada perpaduan kebangsaan kerana bagi beliau tuntutan kemerdekaan tidak boleh dibuat tanpa kerjasama kaum lain yang diterima menjadi rakyat Tanah Melayu. Beliau mahu orang Melayu menjadi pemimpin kepada orang bukan Melayu yang turut mempunyai hak dalam politik dan ekonomi.",
-          "choices": [
-            "Untuk menentang kemerdekaan",
-            "Untuk menyokong penjajahan British",
-            "Untuk menghapuskan hak kaum bukan Melayu",
-            "Untuk melaksanakan idea 'Tanah Melayu untuk Malayan' dan mewujudkan perpaduan kaum"
+            "Ketiga-tiga tokoh tersebut menubuhkan Persatuan Kebangsaan Melayu Malaya",
+            "Ketiga-tiga tokoh tersebut menandatangani Perjanjian Persekutuan Tanah Melayu 1948",
+            "Ketiga-tiga tokoh tersebut mengetuai Sistem Ahli dalam kerajaan",
+            "Ketiga-tiga tokoh tersebut menganggotai Jawatankuasa Hubungan Antara Kaum (CLC)"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah Jawatankuasa Hubungan Antara Kaum ditubuhkan pada tahun 1949 dan Persidangan Kebangsaan dianjurkan pada tahun 1954?",
-          "a": "Kedua-duanya berlaku kerana **perpaduan antara kaum tidak mantap**. Ketegangan hubungan antara kaum yang semakin meningkat selepas Perang Dunia Kedua menimbulkan kesedaran pemimpin kaum dan kerajaan British tentang kepentingan perpaduan, sedangkan British memberikan mesej bahawa kemerdekaan hanya akan diberikan apabila kerjasama antara tiga kaum utama, iaitu Melayu, Cina dan India dapat diwujudkan. Persidangan Kebangsaan pula dianjurkan untuk membincangkan langkah membentuk gabungan parti politik kebangsaan Tanah Melayu yang bersatu.",
+          "q": "Mengapakah **Sistem Ahli** diperkenalkan di Tanah Melayu pada tahun 1951?",
+          "a": "Untuk melatih penduduk tempatan berkerajaan sendiri menjelang kemerdekaan",
           "choices": [
-            "Kerana perpaduan antara kaum tidak mantap",
-            "Kerana ekonomi negara merosot",
-            "Kerana ancaman komunis meningkat",
-            "Kerana British mahu mengekalkan penjajahan"
+            "Untuk menubuhkan sebuah kerajaan republik di Tanah Melayu",
+            "Untuk menggantikan pentadbiran British dengan segera",
+            "Untuk mengekalkan jawatan Pesuruhjaya Tinggi British",
+            "Untuk melatih penduduk tempatan berkerajaan sendiri menjelang kemerdekaan"
           ],
-          "answer": 0,
+          "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah idea negara merdeka yang diperjuangkan oleh Ibrahim Haji Yaakob?",
-          "a": "**Ibrahim Haji Yaakob** memimpin Kesatuan Melayu Muda (KMM) dan memperjuangkan **konsep Melayu Raya**, iaitu penyatuan bangsa dan dunia Melayu berdasarkan persamaan daerah, darah, kebudayaan dan bahasa. **Dr. Burhanuddin al-Helmi** memimpin Parti Kebangsaan Melayu Malaya (PKMM) yang menanam semangat kebangsaan dan bekerjasama dengan kaum lain untuk membentuk perpaduan, serta meneruskan idea negara Islam melalui PAS dengan bahasa Melayu sebagai bahasa kebangsaan dan rasmi yang tunggal. **Dato' Onn Jaafar** memimpin UMNO dengan slogan \"Hidup Melayu\" untuk menyatukan orang Melayu dan mempertahankan hak bangsa Melayu serta kedudukan Raja-raja Melayu, sebelum slogannya diubah kepada \"Merdeka\" pada tahun 1951 untuk memperjuangkan kemerdekaan melalui perundingan.",
+          "q": "Mengapakah **Independence of Malayan Party (IMP)** ditubuhkan oleh Dato' Onn Jaafar?",
+          "a": "Untuk melaksanakan idea 'Tanah Melayu untuk Malayan' dan mewujudkan perpaduan kaum",
           "choices": [
-            "Idea 'Tanah Melayu untuk Malayan'",
-            "Konsep Melayu Raya, iaitu penyatuan bangsa dan dunia Melayu",
-            "Idea negara Islam",
-            "Idea republik sekular"
+            "Untuk menuntut kemerdekaan Tanah Melayu segera daripada British",
+            "Untuk menyokong penubuhan Malayan Union",
+            "Untuk melaksanakan idea 'Tanah Melayu untuk Malayan' dan mewujudkan perpaduan kaum",
+            "Untuk menyatukan semua penduduk Tanah Melayu dalam satu parti Melayu"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Mengapakah **Jawatankuasa Hubungan Antara Kaum** ditubuhkan pada tahun 1949 dan **Persidangan Kebangsaan** dianjurkan pada tahun 1954?",
+          "a": "Kerana perpaduan antara kaum tidak mantap",
+          "choices": [
+            "Kerana Tanah Melayu akan memperoleh kemerdekaan pada tahun 1954",
+            "Kerana perpaduan antara kaum tidak mantap",
+            "Kerana British mengarahkan perpaduan kaum diwujudkan segera",
+            "Kerana PKM mengancam keselamatan penduduk tempatan"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Sejauh manakah idea negara merdeka menyemarakkan nasionalisme di negara kita?",
-          "a": "Idea negara merdeka menyemarakkan nasionalisme dengan **membangkitkan kesedaran politik dan semangat kebangsaan** dalam kalangan penduduk. Idea Melayu Raya, idea negara Islam dan idea \"Tanah Melayu untuk Malayan\" menunjukkan bahawa setiap golongan mempunyai cita-cita tersendiri untuk membebaskan tanah air daripada penjajahan, lalu mendorong penubuhan pelbagai parti politik yang memperjuangkan kemerdekaan. Idea-idea tersebut juga mencetuskan **kerjasama antara kaum** melalui Jawatankuasa Hubungan Antara Kaum, PUTERA-AMCJA, Persidangan Kebangsaan, Konvensyen Kebangsaan dan Parti Perikatan. Walaupun wujud kepelbagaian idea negara merdeka, semuanya menjurus ke arah matlamat yang sama, iaitu mempertahankan kedaulatan negara.",
+          "q": "Apakah idea **negara merdeka** yang diperjuangkan oleh Ibrahim Haji Yaakob?",
+          "a": "Konsep Melayu Raya, iaitu penyatuan bangsa dan dunia Melayu",
           "choices": [
-            "Dengan melemahkan semangat kebangsaan",
-            "Dengan menyekat penubuhan parti politik",
-            "Dengan membangkitkan kesedaran politik dan semangat kebangsaan serta mencetuskan kerjasama antara kaum",
-            "Dengan mengukuhkan penjajahan British"
+            "Konsep penyatuan Singapura dengan Tanah Melayu",
+            "Konsep Tanah Melayu untuk Malayan",
+            "Konsep Melayu Raya, iaitu penyatuan bangsa dan dunia Melayu",
+            "Konsep Persekutuan Tanah Melayu yang merdeka pada tahun 1957"
           ],
           "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Sejauh manakah **idea negara merdeka** menyemarakkan nasionalisme di negara kita?",
+          "a": "Dengan membangkitkan kesedaran politik dan semangat kebangsaan serta mencetuskan kerjasama antara kaum",
+          "choices": [
+            "Dengan memperkenalkan sistem pemerintahan beraja berperlembagaan",
+            "Dengan membangkitkan kesedaran politik dan semangat kebangsaan serta mencetuskan kerjasama antara kaum",
+            "Dengan menamatkan pengaruh British pada tahun 1948",
+            "Dengan menghapuskan sistem pendidikan vernakular"
+          ],
+          "answer": 1,
           "difficulty": "hard"
         },
         {
-          "q": "Apakah iktibar yang diperoleh daripada perjuangan tokoh yang memperjuangkan idea negara merdeka?",
-          "a": "Iktibar yang diperoleh ialah pemikiran tokoh yang berwibawa, berwawasan dan beraspirasi wajar dihayati dan dicontohi untuk menyelesaikan permasalahan yang melanda masyarakat. Pengamalan sikap kepimpinan berwibawa mampu mengukuhkan agenda pembinaan negara dan bangsa, manakala permuafakatan dan kerjasama kaum penting untuk mewujudkan keharmonian masyarakat dan kestabilan negara. Generasi muda juga hendaklah menghargai kegigihan dan kebijaksanaan pemimpin terdahulu yang mewujudkan asas kerjasama dari aspek politik, ekonomi dan sosial, di samping menuntut ilmu demi kemajuan pendidikan negara.",
+          "q": "Apakah **iktibar** yang diperoleh daripada perjuangan tokoh yang memperjuangkan idea negara merdeka?",
+          "a": "Pemikiran tokoh yang berwibawa dan berwawasan wajar dihayati, manakala permuafakatan kaum penting untuk keharmonian negara",
           "choices": [
-            "Generasi muda perlu mengabaikan sejarah",
-            "Generasi muda harus mementingkan diri sendiri",
-            "Generasi muda wajar menolak kerjasama kaum",
+            "Pendidikan bukanlah faktor penting dalam kebangkitan nasionalisme",
+            "Kemerdekaan hanya boleh dicapai melalui pemberontakan bersenjata",
+            "Perjuangan politik perlu dijalankan secara bersendirian tanpa kerjasama kaum lain",
             "Pemikiran tokoh yang berwibawa dan berwawasan wajar dihayati, manakala permuafakatan kaum penting untuk keharmonian negara"
           ],
           "answer": 3,
           "difficulty": "hard"
         },
         {
-          "q": "Adakah pelaksanaan Sistem Ahli memberikan kebaikan kepada penduduk tempatan?",
-          "a": "Ya, pelaksanaan Sistem Ahli memberikan kebaikan kepada penduduk tempatan. Sistem ini **menyediakan asas penting untuk melatih orang tempatan ke arah berkerajaan sendiri** dan memberikan pendedahan yang baik kepada penduduk tempatan untuk mentadbir serta menerajui kerajaan menjelang kemerdekaan, selaras dengan dasar British yang memberikan tempoh peralihan pentadbiran. Sistem Ahli juga merupakan **proses memupuk perpaduan kaum** kerana ahlinya terdiri daripada gabungan pemimpin pelbagai kaum, sekali gus menentukan kemerdekaan yang diperoleh mendapat sokongan seluruh penduduk Persekutuan Tanah Melayu.",
+          "q": "Adakah pelaksanaan **Sistem Ahli** memberikan kebaikan kepada penduduk tempatan?",
+          "a": "Ya, kerana ia melatih orang tempatan ke arah berkerajaan sendiri dan memupuk perpaduan kaum",
           "choices": [
-            "Ya, kerana ia melatih orang tempatan ke arah berkerajaan sendiri dan memupuk perpaduan kaum",
-            "Tidak, kerana ia menyekat penyertaan tempatan",
-            "Tidak, kerana ia menghapuskan pentadbiran tempatan",
-            "Ya, kerana ia mengukuhkan penjajahan British"
-          ],
-          "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah perbezaan antara Sistem Ahli sebelum merdeka dengan sistem kabinet selepas merdeka?",
-          "a": "Sistem Ahli (1951) menggunakan gelaran **Ahli** bagi portfolio seperti Ahli Dalam Negeri, Ahli Hal Ehwal Ekonomi, Ahli Kesihatan, Ahli Pelajaran, Ahli Perumahan dan Kerja Raya, Ahli Pertanian dan Perhutanan, Ahli Perindustrian dan Perhubungan Sosial serta Ahli Tanah, Perlombongan dan Perhubungan. Sistem kabinet Malaysia selepas merdeka pula menggunakan gelaran **Menteri** bagi portfolio yang lebih luas, antaranya Menteri Dalam Negeri, Menteri Pendidikan, Menteri Kesihatan, Menteri Kerja Raya dan Menteri Perdagangan Antarabangsa dan Industri. Perbezaan yang paling ketara ialah Sistem Ahli merupakan **sistem kabinet bayangan** yang ahlinya dilantik oleh Pesuruhjaya Tinggi British dengan persetujuan Majlis Raja-Raja dan diletakkan di bawah kuasa Pesuruhjaya Tinggi British, manakala sistem kabinet selepas merdeka diterajui pemimpin yang bertanggungjawab kepada kerajaan dan rakyat negara yang merdeka.",
-          "choices": [
-            "Kedua-duanya diterajui oleh Pesuruhjaya Tinggi British",
-            "Sistem Ahli merupakan sistem kabinet bayangan di bawah kuasa Pesuruhjaya Tinggi British, manakala sistem kabinet selepas merdeka diterajui pemimpin yang bertanggungjawab kepada kerajaan dan rakyat",
-            "Sistem Ahli bertanggungjawab kepada rakyat, manakala kabinet kepada British",
-            "Kedua-duanya menggunakan gelaran Menteri"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah cabaran yang dihadapi oleh kerajaan hari ini untuk memperkukuh sistem kabinet negara kita?",
-          "a": "Cabaran utama ialah **memastikan perpaduan dan keharmonian masyarakat berbilang kaum terus terpelihara** supaya kestabilan politik negara terjamin. Kerajaan perlu mengekalkan semangat permuafakatan dan kerjasama kaum melalui sikap toleransi dan perundingan seperti yang ditunjukkan oleh Jawatankuasa Hubungan Antara Kaum, di samping mencegah penyalahgunaan media sosial yang berbaur perkauman dan membendung gejala sosial. Selain itu, kerajaan perlu melahirkan modal insan yang berkemahiran melalui pendidikan agar pembangunan negara dan kesejahteraan rakyat terus terjamin.",
-          "choices": [
-            "Memastikan rakyat tidak mendapat pendidikan",
-            "Meningkatkan penyalahgunaan media sosial",
-            "Memastikan perpaduan dan keharmonian masyarakat berbilang kaum terus terpelihara",
-            "Menyekat kerjasama antara kaum"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah bahasa Inggeris menjadi bahasa pengantar utama dalam sistem pendidikan di Sarawak dan Sabah berdasarkan Laporan Woodhead 1955?",
-          "a": "Laporan Woodhead 1955 atau North Borneo Educational Survey mencadangkan **bahasa Inggeris dijadikan bahasa pengantar utama** dalam usaha menyeragamkan sukatan pelajaran dan peperiksaan serta melahirkan perasaan kekitaan dan kebersamaan dalam kalangan penduduk berbilang kaum. Di Sarawak, laporan itu mencadangkan **sekolah menengah berbilang kaum** menggunakan bahasa Inggeris sebagai bahasa pengantar, penyeragaman sukatan pelajaran dan peperiksaan, pengenalan buku teks berlatar belakangkan unsur tempatan serta pendidikan sivik diajar secara formal. Di Sabah, pengajaran bahasa Melayu dan bahasa Inggeris di sekolah Cina dipertingkatkan, bahasa Inggeris diajar di sekolah Melayu dan bahasa Melayu diajar di sekolah Inggeris, manakala peperiksaan sekolah menengah dikendalikan dalam bahasa Inggeris.",
-          "choices": [
-            "Untuk menghapuskan bahasa Melayu sepenuhnya",
-            "Untuk menyekat pendidikan kaum bukan Melayu",
-            "Untuk mengukuhkan sekolah vernakular",
-            "Untuk menyeragamkan sukatan pelajaran dan peperiksaan serta melahirkan perasaan kebersamaan dalam kalangan penduduk berbilang kaum"
+            "Tidak, kerana ia menghapuskan institusi Raja-raja Melayu",
+            "Ya, kerana ia memberikan kemerdekaan segera kepada Tanah Melayu",
+            "Tidak, kerana ia hanya memberi kuasa kepada pegawai British",
+            "Ya, kerana ia melatih orang tempatan ke arah berkerajaan sendiri dan memupuk perpaduan kaum"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Ordinan Pelajaran 1952 mendapat tentangan kaum Melayu dan kaum bukan Melayu. Tafsirkan pernyataan ini.",
-          "a": "Ordinan Pelajaran 1952 ialah **undang-undang pertama** berkaitan pembentukan satu sistem persekolahan rendah berteraskan bahasa Inggeris dan bahasa Melayu sebagai bahasa pengantar. Ordinan ini diluluskan selepas Jawatankuasa Penasihat Pusat Pelajaran meneliti Laporan Barnes dan Laporan Fenn-Wu, dan bertujuan membentuk sistem pendidikan yang menggunakan bahasa rasmi Persekutuan supaya semua murid daripada pelbagai bangsa disatukan dalam satu sistem berorientasikan Tanah Melayu. Walau bagaimanapun, ordinan ini **masih belum dapat memenuhi aspirasi semua kaum** kerana mendapat tentangan daripada semua kaum — kaum Melayu dan kaum bukan Melayu masing-masing mempunyai aspirasi yang berbeza terhadap kedudukan bahasa pengantar dan sekolah vernakular mereka, manakala sekolah Cina dan bahasa Tamil hanya diajar sebagai bahasa ketiga di sekolah rendah sekiranya terdapat 15 orang murid dalam kumpulan yang sama.",
+          "q": "Apakah perbezaan antara **Sistem Ahli** sebelum merdeka dengan **sistem kabinet** selepas merdeka?",
+          "a": "Sistem Ahli merupakan sistem kabinet bayangan di bawah kuasa Pesuruhjaya Tinggi British, manakala sistem kabinet selepas merdeka diterajui pemimpin yang bertanggungjawab kepada kerajaan dan rakyat",
           "choices": [
-            "Ordinan ini bertujuan membentuk satu sistem pendidikan berteraskan bahasa rasmi Persekutuan tetapi belum dapat memenuhi aspirasi semua kaum",
-            "Ordinan ini diterima sepenuhnya oleh semua kaum",
-            "Ordinan ini menghapuskan semua sekolah",
-            "Ordinan ini hanya terpakai di Sarawak dan Sabah"
+            "Sistem Ahli dipilih melalui pilihan raya manakala sistem kabinet dilantik oleh raja",
+            "Sistem Ahli hanya melibatkan pegawai British manakala sistem kabinet hanya melibatkan orang tempatan",
+            "Sistem Ahli merupakan sistem kabinet bayangan di bawah kuasa Pesuruhjaya Tinggi British, manakala sistem kabinet selepas merdeka diterajui pemimpin yang bertanggungjawab kepada kerajaan dan rakyat",
+            "Sistem Ahli bertanggungjawab kepada rakyat manakala sistem kabinet bertanggungjawab kepada Pesuruhjaya Tinggi"
+          ],
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Apakah **cabaran** yang dihadapi oleh kerajaan hari ini untuk memperkukuh sistem kabinet negara kita?",
+          "a": "Memastikan perpaduan dan keharmonian masyarakat berbilang kaum terus terpelihara",
+          "choices": [
+            "Memastikan perpaduan dan keharmonian masyarakat berbilang kaum terus terpelihara",
+            "Mengurangkan bilangan kementerian dalam kerajaan",
+            "Menghapuskan pengaruh parti politik dalam pentadbiran",
+            "Menamatkan amalan amanah dalam kalangan pemimpin"
           ],
           "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Mengapakah bahasa Inggeris menjadi **bahasa pengantar utama** dalam sistem pendidikan di Sarawak dan Sabah berdasarkan Laporan Woodhead 1955?",
+          "a": "Untuk menyeragamkan sukatan pelajaran dan peperiksaan serta melahirkan perasaan kebersamaan dalam kalangan penduduk berbilang kaum",
+          "choices": [
+            "Untuk memenuhi permintaan kerajaan British semata-mata",
+            "Untuk menyeragamkan sukatan pelajaran dan peperiksaan serta melahirkan perasaan kebersamaan dalam kalangan penduduk berbilang kaum",
+            "Untuk menyekat pengaruh bahasa Melayu dalam pentadbiran",
+            "Untuk menghapuskan penggunaan bahasa ibunda semua penduduk"
+          ],
+          "answer": 1,
+          "difficulty": "hard"
+        },
+        {
+          "q": "**Ordinan Pelajaran 1952** mendapat tentangan kaum Melayu dan kaum bukan Melayu. Tafsirkan pernyataan ini.",
+          "a": "Ordinan ini bertujuan membentuk satu sistem pendidikan berteraskan bahasa rasmi Persekutuan tetapi belum dapat memenuhi aspirasi semua kaum",
+          "choices": [
+            "Ordinan ini hanya memberi manfaat kepada murid sekolah vernakular Cina sahaja",
+            "Ordinan ini menghapuskan sepenuhnya pendidikan agama di sekolah",
+            "Ordinan ini bertujuan menamatkan pengaruh bahasa Inggeris di sekolah",
+            "Ordinan ini bertujuan membentuk satu sistem pendidikan berteraskan bahasa rasmi Persekutuan tetapi belum dapat memenuhi aspirasi semua kaum"
+          ],
+          "answer": 3,
           "difficulty": "hard"
         }
       ],
@@ -2027,7 +2027,7 @@
       "id": 8,
       "slug": "bab-8-pilihan-raya",
       "title": "Pilihan Raya",
-      "blurb": "Pilihan raya diadakan untuk membolehkan rakyat memilih wakil dalam membentuk kerajaan. Bab ini merangkumi perkembangan pilihan raya di Persekutuan Tanah Melayu, proses Pilihan Raya Umum pertama, penubuhan Majlis Perundangan Persekutuan dan peranan kabinet pertama Persekutuan Tanah Melayu.",
+      "blurb": "Tujuan pilihan raya, perkembangan di Persekutuan Tanah Melayu, Pilihan Raya Umum pertama, Majlis Perundangan Persekutuan dan kabinet pertama.",
       "topics": [
         {
           "id": "8.1",
@@ -2052,87 +2052,87 @@
       ],
       "questions": [
         {
-          "q": "Apakah pilihan raya yang terawal di negara kita?",
-          "a": "**Pilihan Raya Perbandaran George Town** — diadakan pada tahun **1951** untuk memilih **sembilan orang ahli Pesuruhjaya Perbandaran George Town**.",
+          "q": "Apakah **pilihan raya yang terawal** di negara kita?",
+          "a": "Pilihan Raya Perbandaran George Town yang diadakan pada tahun 1951",
           "choices": [
-            "Pilihan Raya Perbandaran George Town yang diadakan pada tahun 1951",
-            "Pilihan Raya Umum Pertama Persekutuan Tanah Melayu 1955",
-            "Pilihan Raya Majlis Perundangan Persekutuan 1955",
-            "Pilihan Raya Majlis Negeri 1959"
-          ],
-          "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah nilai yang perlu ada pada seorang pengundi apabila menunaikan tanggungjawab mengundi?",
-          "a": "Nilai **bertanggungjawab** — pengundi menunaikan **tanggungjawab mengundi** dengan bijak dan tidak mensia-siakan peluang menegakkan demokrasi di negara kita.",
-          "choices": [
-            "Mementingkan diri sendiri",
-            "Bersikap mementingkan kaum sendiri sahaja",
-            "Bertanggungjawab dengan menunaikan tanggungjawab mengundi secara bijak dan tidak mensia-siakan peluang menegakkan demokrasi",
-            "Mengabaikan tanggungjawab mengundi"
-          ],
-          "answer": 2,
-          "difficulty": "hard"
-        },
-        {
-          "q": "Mengapakah kabinet pertama Kerajaan Persekutuan 1955 penting kepada negara kita?",
-          "a": "Kabinet pertama ini **menunjukkan kompromi antara kaum** — dianggotaan pemimpin pelbagai kaum yang bekerjasama dan **berkongsi kuasa** antara satu sama lain.",
-          "choices": [
-            "Kerana ia menghapuskan pengaruh British sepenuhnya",
-            "Kerana ia menunjukkan kompromi dan perkongsian kuasa antara pemimpin pelbagai kaum",
-            "Kerana ia diketuai oleh Pesuruhjaya Tinggi British",
-            "Kerana ia menghalang penyertaan kaum bukan Melayu"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Bagaimanakah kempen Pilihan Raya Umum 1955 dijalankan?",
-          "a": "(a) Kempen pilihan raya dijalankan dalam tempoh **45 hari** — parti yang bertanding mengadakan **ceramah**, memasang **poster dan bendera** serta menyampaikan **manifesto** kepada pengundi.\n\n(b) Ya, kaedah **poster, bendera dan ceramah** masih digunakan dalam pilihan raya kini, tetapi kini ditambah dengan **kempen melalui media sosial** dan platform digital yang menjangkau pengundi dengan lebih meluas.\n\n(c) Strategi masa depan boleh memanfaatkan **media sosial, teknologi digital dan kandungan video** untuk menyampaikan maklumat kepada pengundi muda, di samping mengekalkan ceramah dan pertemuan bersemuka.",
-          "choices": [
-            "Hanya melalui iklan televisyen dan radio",
-            "Melalui media sosial dan platform digital",
-            "Tanpa sebarang kempen oleh calon",
-            "Melalui ceramah, poster, bendera dan manifesto dalam tempoh kempen"
+            "Pilihan Raya Umum Pertama pada tahun 1959",
+            "Pilihan Raya Majlis Perundangan Persekutuan pada tahun 1955",
+            "Pilihan Raya Perbandaran Kuala Lumpur pada tahun 1952",
+            "Pilihan Raya Perbandaran George Town yang diadakan pada tahun 1951"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah ketiga-tiga proses mengundi, penghantaran peti undi dan pengiraan undi perlu dikawal ketat?",
-          "a": "(a) Ketiga-tiga proses perlu dikawal ketat bagi menjamin **ketelusan dan keadilan** pilihan raya, mengelakkan **penyelewengan dan penipuan**, serta memastikan **keputusan pilihan raya diterima oleh semua pihak**.\n\n(b) Pada masa dahulu urusan mengundi dan pengiraan undi dijalankan secara **manual**, manakala kini diperkemas dengan **dakwat kekal**, saluran pengundian yang teratur dan **penjumlahan rasmi undi**. Perbezaan ini wujud kerana **pertambahan bilangan pengundi**, kemajuan **teknologi** serta keperluan **ketelusan** yang lebih tinggi.\n\n(c) Proses pilihan raya di Malaysia melibatkan **enam peringkat**: **pengeluaran writ** oleh Suruhanjaya Pilihan Raya, **penamaan calon**, **kempen pilihan raya**, **pengundian**, **penjumlahan rasmi undi** dan **pengumuman keputusan pilihan raya**.",
+          "q": "Apakah **nilai** yang perlu ada pada seorang pengundi apabila menunaikan tanggungjawab mengundi?",
+          "a": "Bertanggungjawab dengan menunaikan tanggungjawab mengundi secara bijak dan tidak mensia-siakan peluang menegakkan demokrasi",
           "choices": [
-            "Bagi menjamin ketelusan dan keadilan serta memastikan keputusan pilihan raya diterima semua pihak",
-            "Bagi mempercepatkan kemenangan calon tertentu",
-            "Bagi menghalang pengundi muda mengundi",
-            "Bagi mengurangkan bilangan pengundi"
+            "Memilih calon berdasarkan kepentingan peribadi semata-mata",
+            "Menghindari pilihan raya demi menjaga hubungan sesama jiran",
+            "Mengundi mengikut kehendak keluarga tanpa pertimbangan sendiri",
+            "Bertanggungjawab dengan menunaikan tanggungjawab mengundi secara bijak dan tidak mensia-siakan peluang menegakkan demokrasi"
+          ],
+          "answer": 3,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Mengapakah **kabinet pertama Kerajaan Persekutuan 1955** penting kepada negara kita?",
+          "a": "Kerana ia menunjukkan kompromi dan perkongsian kuasa antara pemimpin pelbagai kaum",
+          "choices": [
+            "Kerana ia menunjukkan kompromi dan perkongsian kuasa antara pemimpin pelbagai kaum",
+            "Kerana ia memperkenalkan sistem pemerintahan beraja berperlembagaan",
+            "Kerana ia menerajui rundingan kemerdekaan di London",
+            "Kerana ia menamatkan pentadbiran British di Tanah Melayu"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Bezakan syarat menjadi pengundi dan calon antara Pilihan Raya 1955 dengan pilihan raya umum kini.",
-          "a": "Pada **Pilihan Raya MPP 1955**, pengundi dan calon mestilah **warganegara Persekutuan Tanah Melayu**, **berumur 21 tahun ke atas** dan telah **tinggal di Tanah Melayu** dalam tempoh tertentu; calon juga mestilah **berpengetahuan dalam bahasa Inggeris dan bahasa Melayu**.\n\nPada **pilihan raya umum kini**, had umur mengundi dan menjadi calon ialah **18 tahun**, pendaftaran pengundi dilakukan **secara automatik**, dan syarat **fasih bahasa Inggeris** tidak lagi dikehendaki.",
+          "q": "Bagaimanakah **kempen Pilihan Raya Umum 1955** dijalankan?",
+          "a": "Melalui ceramah, poster, bendera dan manifesto dalam tempoh kempen",
           "choices": [
-            "Kedua-duanya menggunakan had umur 18 tahun",
-            "Pada tahun 1955 had umur 18 tahun, manakala kini 21 tahun",
-            "Pada tahun 1955 had umur 21 tahun dan fasih bahasa Inggeris diperlukan, manakala kini had umur 18 tahun dan pendaftaran automatik",
-            "Pada tahun 1955 tiada syarat kewarganegaraan"
+            "Melalui ceramah, poster, bendera dan manifesto dalam tempoh kempen",
+            "Melalui perhimpunan besar-besaran tanpa sebarang manifesto",
+            "Melalui penyebaran risalah kepada golongan tertentu sahaja",
+            "Melalui penyiaran radio dan televisyen sahaja"
           ],
-          "answer": 2,
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Mengapakah ketiga-tiga proses **mengundi, penghantaran peti undi dan pengiraan undi** perlu dikawal ketat?",
+          "a": "Bagi menjamin ketelusan dan keadilan serta memastikan keputusan pilihan raya diterima semua pihak",
+          "choices": [
+            "Bagi memastikan hanya calon tertentu dipilih oleh rakyat",
+            "Bagi menjamin ketelusan dan keadilan serta memastikan keputusan pilihan raya diterima semua pihak",
+            "Bagi mengurangkan bilangan petugas pilihan raya",
+            "Bagi mempercepatkan pengumuman keputusan pilihan raya"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Bezakan **syarat menjadi pengundi dan calon** antara Pilihan Raya 1955 dengan pilihan raya umum kini.",
+          "a": "Pada tahun 1955 had umur 21 tahun dan fasih bahasa Inggeris diperlukan, manakala kini had umur 18 tahun dan pendaftaran automatik",
+          "choices": [
+            "Pada tahun 1955 tiada syarat umur, manakala kini had umur 21 tahun",
+            "Pada tahun 1955 syarat umur ialah 25 tahun, manakala kini 21 tahun",
+            "Pada tahun 1955 had umur 18 tahun dan pendaftaran automatik, manakala kini had umur 21 tahun",
+            "Pada tahun 1955 had umur 21 tahun dan fasih bahasa Inggeris diperlukan, manakala kini had umur 18 tahun dan pendaftaran automatik"
+          ],
+          "answer": 3,
           "difficulty": "hard"
         },
         {
-          "q": "Penurunan had umur mengundi daripada 21 tahun kepada 18 tahun merupakan tindakan yang rasional. Ulaskan pernyataan ini.",
-          "a": "Tindakan ini **rasional** kerana golongan **muda** merupakan kelompok pengundi yang besar dan mempunyai **kesedaran politik** yang semakin tinggi. Mereka **layak menentukan masa depan negara** dan **tanggungjawab mengundi** dapat dipupuk lebih awal. Namun begitu, ia perlu disertai **pendidikan sivik** dan pengetahuan politik yang mencukupi supaya pengundi muda membuat pilihan yang **bijak dan bertanggungjawab**.",
+          "q": "**Penurunan had umur mengundi daripada 21 tahun kepada 18 tahun** merupakan tindakan yang rasional. Ulaskan pernyataan ini.",
+          "a": "Rasional kerana golongan muda mempunyai kesedaran politik tinggi untuk menentukan masa depan negara, tetapi perlu disertai pendidikan sivik",
           "choices": [
-            "Tidak rasional kerana golongan muda tidak layak mengundi",
+            "Rasional kerana golongan muda lebih mudah dipengaruhi untuk memilih calon tertentu",
+            "Tidak rasional kerana ia menambah beban urusan pendaftaran pengundi",
             "Rasional kerana golongan muda mempunyai kesedaran politik tinggi untuk menentukan masa depan negara, tetapi perlu disertai pendidikan sivik",
-            "Rasional kerana ia menghapuskan keperluan mendaftar sebagai pengundi",
-            "Tidak rasional kerana ia mengurangkan bilangan pengundi"
+            "Tidak rasional kerana golongan muda kurang mampu menilai calon dengan wajar"
           ],
-          "answer": 1,
+          "answer": 2,
           "difficulty": "hard"
         }
       ],
@@ -2247,7 +2247,7 @@
       "id": 9,
       "slug": "bab-9-perlembagaan-persekutuan-tanah-melayu-1957",
       "title": "Perlembagaan Persekutuan Tanah Melayu 1957",
-      "blurb": "Bab ini merangkumi usaha rundingan kemerdekaan di London, peranan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu (Suruhanjaya Reid), langkah penggubalan Perlembagaan Persekutuan Tanah Melayu yang merdeka dan inti pati Perjanjian Persekutuan Tanah Melayu 1957. Nilai yang diterapkan termasuk menghormati keputusan pemimpin negara, permuafakatan untuk kestabilan negara, sikap keterbukaan untuk kemajuan negara dan menjunjung keluhuran perlembagaan.",
+      "blurb": "Rundingan London, Suruhanjaya Reid, penggubalan Perlembagaan 1957 dan inti Perjanjian Persekutuan Tanah Melayu.",
       "topics": [
         {
           "id": "9.1",
@@ -2292,124 +2292,124 @@
       ],
       "questions": [
         {
-          "q": "Apakah kesan pengenalan Persekutuan Tanah Melayu 1948 dan Pilihan Raya Majlis Perundangan Persekutuan 1955 terhadap negara kita?",
-          "a": "Kedua-dua peristiwa ini membawa negara **menuju ke arah berkerajaan sendiri**. Perjanjian Persekutuan Tanah Melayu 1948 menjadi asas pentadbiran dan membuka ruang kepada pilihan raya, manakala Pilihan Raya Majlis Perundangan Persekutuan 1955 menjadi **asas pembentukan perlembagaan** ke arah berkerajaan sendiri dan seterusnya membuka jalan kepada rundingan kemerdekaan di London.",
+          "q": "Apakah **kesan pengenalan Persekutuan Tanah Melayu 1948 dan Pilihan Raya Majlis Perundangan Persekutuan 1955** terhadap negara kita?",
+          "a": "Kedua-duanya membawa negara menuju ke arah berkerajaan sendiri",
           "choices": [
+            "Kedua-duanya memperkenalkan sistem republik di Tanah Melayu",
+            "Kedua-duanya menghapuskan institusi Raja-raja Melayu",
             "Kedua-duanya membawa negara menuju ke arah berkerajaan sendiri",
-            "Kedua-duanya menamatkan penjajahan British serta-merta",
-            "Kedua-duanya menghalang penyertaan kaum bukan Melayu",
-            "Kedua-duanya mewujudkan Malaysia"
-          ],
-          "answer": 0,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah perkara yang dipersetujui dalam Perjanjian Kemerdekaan 8 Februari 1956?",
-          "a": "British bersetuju memberikan kemerdekaan kepada Tanah Melayu melalui **Perjanjian Kemerdekaan Tanah Melayu**. Kedua-dua pihak juga bersetuju membentuk sebuah **Suruhanjaya Perlembagaan** yang berperanan merangka perlembagaan negara, mengadakan **Perjanjian Pertahanan dan Bantuan Bersama**, memberikan ganti rugi kepada pegawai British yang diberhentikan, dan British serta Komanwel akan memberikan bantuan seperti pertahanan kepada Persekutuan Tanah Melayu.",
-          "choices": [
-            "British bersetuju mengekalkan penjajahan selama 10 tahun",
-            "British bersetuju menyerahkan Sabah dan Sarawak",
-            "British bersetuju memberikan kemerdekaan dan membentuk sebuah Suruhanjaya Perlembagaan",
-            "British bersetuju menghapuskan jawatan Pesuruhjaya Tinggi"
+            "Kedua-duanya menamatkan pengaruh British di Tanah Melayu"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah peranan suruhanjaya bebas yang pembentukannya diumumkan pada 8 Mac 1956?",
-          "a": "Suruhanjaya Perlembagaan Persekutuan Tanah Melayu atau **Suruhanjaya Reid** berperanan **membincangkan, menyusun dan merangka Perlembagaan Persekutuan Tanah Melayu yang merdeka**. Ia juga memeriksa aturan perlembagaan yang wujud di seluruh Tanah Melayu, mengkaji isu-isu dalam merangka perlembagaan, menerima memorandum pelbagai pihak serta menghantar cadangan perlembagaan kepada Parlimen British dan Majlis Perundangan Persekutuan.",
+          "q": "Apakah perkara yang dipersetujui dalam **Perjanjian Kemerdekaan 8 Februari 1956**?",
+          "a": "British bersetuju memberikan kemerdekaan dan membentuk sebuah Suruhanjaya Perlembagaan",
           "choices": [
-            "Menjalankan pilihan raya umum",
-            "Membincangkan, menyusun dan merangka Perlembagaan Persekutuan Tanah Melayu yang merdeka",
-            "Menandatangani perjanjian pertahanan",
-            "Melantik Perdana Menteri pertama"
+            "British bersetuju menyerahkan Singapura kepada Tanah Melayu",
+            "British bersetuju mengekalkan sistem pentadbiran berpusat",
+            "British bersetuju memberikan kemerdekaan dan membentuk sebuah Suruhanjaya Perlembagaan",
+            "British bersetuju menamatkan pentadbiran tentera di Tanah Melayu"
           ],
-          "answer": 1,
+          "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Berikan nama ahli yang menganggotai Suruhanjaya Perlembagaan Persekutuan Tanah Melayu.",
-          "a": "Suruhanjaya ini diketuai **Lord Reid**, Hakim British, dan dianggotai **Sir Ivor Jennings** (England), **Sir William McKell** (bekas Gabenor Jeneral Australia), **Tuan B. Malik** (Hakim Mahkamah Tinggi India) dan **Tuan Abdul Hamid** (Pakistan).",
+          "q": "Apakah peranan **suruhanjaya bebas** yang pembentukannya diumumkan pada 8 Mac 1956?",
+          "a": "Membincangkan, menyusun dan merangka Perlembagaan Persekutuan Tanah Melayu yang merdeka",
           "choices": [
-            "Tunku Abdul Rahman, Dato' Onn Jaafar dan Tan Cheng Lock",
-            "Lord Reid, Cobbold dan Woodhead",
-            "Raja-raja Melayu dan Pesuruhjaya Tinggi British",
+            "Membincangkan, menyusun dan merangka Perlembagaan Persekutuan Tanah Melayu yang merdeka",
+            "Menjalankan pilihan raya Majlis Perundangan Persekutuan",
+            "Mengetuai rundingan kemerdekaan dengan kerajaan British",
+            "Menetapkan tarikh kemerdekaan Persekutuan Tanah Melayu"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Antara berikut, yang manakah ahli **Suruhanjaya Perlembagaan Persekutuan Tanah Melayu**?",
+          "a": "Lord Reid, Sir Ivor Jennings, Sir William McKell, Tuan B. Malik dan Tuan Abdul Hamid",
+          "choices": [
+            "Lord Brassey, Sir Ivor Jennings, Sir Harold Briggs, Tuan B. Malik dan Tunku Abdul Rahman",
+            "Lord Reid, Sir Harold MacMichael, Sir Gerald Templer, Tuan B. Malik dan Tuan Abdul Hamid",
+            "Lord Reid, Sir Edward Gent, Vyner Brooke, Tan Cheng Lock dan Dato' Onn Jaafar",
             "Lord Reid, Sir Ivor Jennings, Sir William McKell, Tuan B. Malik dan Tuan Abdul Hamid"
           ],
           "answer": 3,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Nyatakan peranan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu.",
-          "a": "Peranannya ialah **membincangkan, menyusun dan merangka Perlembagaan Persekutuan Tanah Melayu yang merdeka**. Suruhanjaya juga **memeriksa aturan perlembagaan** yang wujud di seluruh Tanah Melayu, mengkaji isu-isu dalam merangka perlembagaan, menerima memorandum daripada pelbagai pihak, menerbitkan cadangan perlembagaan serta menghantar cadangan tersebut untuk diteliti dan disahkan.",
-          "choices": [
-            "Membincangkan, menyusun dan merangka perlembagaan negara yang bakal merdeka serta menerima memorandum pelbagai pihak",
-            "Menjalankan pentadbiran negara semasa darurat",
-            "Menguruskan pilihan raya umum pertama",
-            "Menetapkan kadar cukai negara"
-          ],
-          "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Pada pendapat anda, mengapakah suruhanjaya ini menerima banyak memorandum daripada pelbagai pihak?",
-          "a": "Suruhanjaya ini merupakan **badan bebas** yang meminta cadangan daripada semua penduduk yang berminat secara bertulis atau lisan, dan sikap **prihatin serta terbuka** yang berterusan dizahirkan dalam penggubalan perlembagaan negara yang merdeka. Pelbagai pihak seperti Raja-raja Melayu, parti politik, badan awam dan orang perseorangan mahu kepentingan mereka dipertimbangkan kerana perlembagaan akan menentukan corak pentadbiran, kewarganegaraan, kedudukan istimewa orang Melayu, bahasa dan pendidikan negara yang merdeka.",
-          "choices": [
-            "Kerana memorandum diwajibkan oleh undang-undang British",
-            "Kerana suruhanjaya ingin mengurangkan kuasa Raja-raja Melayu",
-            "Kerana pelbagai pihak mahu kepentingan mereka dipertimbangkan dalam perlembagaan negara yang merdeka",
-            "Kerana rakyat tidak berminat dengan perlembagaan"
-          ],
-          "answer": 2,
           "difficulty": "hard"
         },
         {
-          "q": "Mengapakah pengumuman tarikh kemerdekaan di Padang Banda Hilir, Melaka penting kepada rakyat di negara kita?",
-          "a": "Pengumuman itu penting kerana ia menjadi **bukti negara mencapai kemerdekaan** dan melambangkan **titik permulaan bagi kemerdekaan dan kedaulatan negara**. Negara kita bebas daripada belenggu penjajah dan bebas menjalankan urusan dalaman dan luaran tanpa campur tangan asing, di samping menandakan **pengiktirafan negara-negara lain** terhadap kedaulatan dan legitimasi negara yang merdeka.",
+          "q": "Apakah peranan utama **Suruhanjaya Perlembagaan Persekutuan Tanah Melayu**?",
+          "a": "Membincangkan, menyusun dan merangka perlembagaan negara yang bakal merdeka serta menerima memorandum pelbagai pihak",
           "choices": [
-            "Kerana ia menandakan tamatnya Pilihan Raya Umum 1955",
-            "Kerana ia menjadi bukti dan titik permulaan kemerdekaan serta kedaulatan negara",
-            "Kerana ia melantik Perdana Menteri pertama",
-            "Kerana ia menyerahkan Sabah dan Sarawak kepada British"
+            "Membincangkan, menyusun dan merangka perlembagaan negara yang bakal merdeka serta menerima memorandum pelbagai pihak",
+            "Menetapkan dasar luar negara yang merdeka",
+            "Menyelia penyerahan kuasa daripada British kepada Raja-raja Melayu",
+            "Menjalankan kempen pilihan raya untuk parti politik yang bertanding"
           ],
-          "answer": 1,
+          "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah nilai yang boleh diteladani daripada tokoh dan peristiwa di Padang Banda Hilir, Melaka?",
-          "a": "Peristiwa sambutan di Padang Banda Hilir, Melaka menunjukkan nilai **permuafakatan** dan **kesungguhan** pemimpin pelbagai kaum seperti Tunku Abdul Rahman, Ghafar Baba, Leong Yew Koh dan V.T. Sambanthan yang bersama-sama rakyat menyambut pengumuman tarikh kemerdekaan. Nilai lain ialah **bersyukur** dan **cinta akan negara** kerana keputusan yang dipilih oleh pemimpin negara harus dihormati supaya keharmonian berkekalan selamanya.",
+          "q": "Pada pendapat anda, mengapakah suruhanjaya ini menerima banyak **memorandum** daripada pelbagai pihak?",
+          "a": "Kerana pelbagai pihak mahu kepentingan mereka dipertimbangkan dalam perlembagaan negara yang merdeka",
           "choices": [
-            "Perpecahan dan sikap mementingkan kaum",
-            "Sikap mementingkan diri sendiri",
-            "Sikap menolak keputusan pemimpin negara",
-            "Permuafakatan, kesungguhan, bersyukur dan cinta akan negara"
+            "Kerana suruhanjaya mewajibkan setiap kumpulan menghantar memorandum",
+            "Kerana British mengarahkan semua pihak berbuat demikian",
+            "Kerana memorandum diperlukan untuk menjalankan pilihan raya",
+            "Kerana pelbagai pihak mahu kepentingan mereka dipertimbangkan dalam perlembagaan negara yang merdeka"
           ],
           "answer": 3,
           "difficulty": "hard"
         },
         {
-          "q": "Bagaimanakah toleransi antara kaum membolehkan negara kita mencapai kemerdekaan tanpa pertumpahan darah?",
-          "a": "Toleransi antara kaum membolehkan wakil Raja-raja Melayu dan wakil Parti Perikatan mendapat **sokongan semua kaum tanpa mengira ideologi politik** semasa membawa misi rundingan ke London. Rundingan kemerdekaan juga melibatkan **penyelesaian isu sensitif** seperti hak istimewa Melayu dan status bahasa Melayu sebagai bahasa kebangsaan secara damai dan bertoleransi, di samping pemimpin pelbagai kaum sanggup **bertolak ansur** demi mencapai kesepakatan yang diterima semua pihak.",
+          "q": "Mengapakah **pengumuman tarikh kemerdekaan di Padang Banda Hilir, Melaka** penting kepada rakyat?",
+          "a": "Kerana ia menjadi bukti dan titik permulaan kemerdekaan serta kedaulatan negara",
           "choices": [
-            "Pemimpin pelbagai kaum sanggup bertolak ansur dan menyelesaikan isu sensitif secara damai demi kesepakatan bersama",
-            "Dengan mengabaikan isu hak istimewa Melayu dan bahasa Melayu",
-            "Dengan menolak rundingan dengan kerajaan British",
-            "Dengan mengadakan pilihan raya umum terlebih dahulu"
+            "Kerana ia menjadi bukti dan titik permulaan kemerdekaan serta kedaulatan negara",
+            "Kerana ia menamatkan pentadbiran tentera British di Tanah Melayu",
+            "Kerana ia memperkenalkan sistem pemerintahan beraja berperlembagaan",
+            "Kerana ia menjadi tempat perisytiharan Perlembagaan Persekutuan Tanah Melayu"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah cadangan yang disuarakan oleh MCA dalam memorandum kepada Suruhanjaya Perlembagaan?",
-          "a": "Dalam soal **kewarganegaraan**, Parti Perikatan menyuarakan cadangan melalui Testament Amanah Politik Perikatan, beberapa pihak dalam UMNO menolak pemberian kewarganegaraan jus soli, Dewan Perniagaan Melayu memohon mengetatkan kewarganegaraan, Persatuan Dewan Perniagaan Cina se-Malaya menggesa peruntukan kewarganegaraan menerusi kelahiran, masyarakat India mahu kedudukan kewarganegaraan diteliti dan masyarakat Serani mahu hak mereka dipertahankan. Dalam isu **bahasa dan pendidikan**, memorandum MCA menuntut supaya semua sekolah aliran bahasa Inggeris atau vernakular diteruskan dan semua sekolah kebangsaan mempelajari bahasa Inggeris, Melayu, Cina dan Tamil.",
+          "q": "Apakah **nilai** yang boleh diteladani daripada tokoh dan peristiwa di Padang Banda Hilir, Melaka?",
+          "a": "Permuafakatan, kesungguhan, bersyukur dan cinta akan negara",
           "choices": [
-            "Menolak pemberian kewarganegaraan jus soli",
-            "Memohon mengetatkan syarat kewarganegaraan",
+            "Permuafakatan, kesungguhan, bersyukur dan cinta akan negara",
+            "Kepentingan menggunakan kekuatan tentera untuk mencapai matlamat",
+            "Kepentingan mengutamakan kepentingan kaum sendiri",
+            "Kepentingan mengekalkan pengaruh kuasa asing dalam pentadbiran"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Bagaimanakah **toleransi antara kaum** membolehkan negara kita mencapai kemerdekaan tanpa pertumpahan darah?",
+          "a": "Pemimpin pelbagai kaum sanggup bertolak ansur dan menyelesaikan isu sensitif secara damai demi kesepakatan bersama",
+          "choices": [
+            "Pemimpin pelbagai kaum sanggup bertolak ansur dan menyelesaikan isu sensitif secara damai demi kesepakatan bersama",
+            "British memaksa semua kaum menerima syarat kemerdekaan tanpa rundingan",
+            "Rakyat bersetuju mengelakkan perbincangan mengenai hal politik",
+            "Golongan raja menyerahkan kedaulatan negeri kepada British"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah **cadangan yang disuarakan oleh MCA** dalam memorandum kepada Suruhanjaya Perlembagaan?",
+          "a": "Semua sekolah aliran bahasa Inggeris atau vernakular diteruskan dan sekolah kebangsaan mempelajari bahasa Inggeris, Melayu, Cina dan Tamil",
+          "choices": [
+            "Pendidikan agama dijadikan mata pelajaran wajib di sekolah vernakular",
+            "Semua sekolah vernakular ditutup dan digantikan dengan sekolah kebangsaan sahaja",
             "Semua sekolah aliran bahasa Inggeris atau vernakular diteruskan dan sekolah kebangsaan mempelajari bahasa Inggeris, Melayu, Cina dan Tamil",
-            "Menggesa peruntukan kewarganegaraan menerusi kelahiran"
+            "Bahasa Melayu dijadikan satu-satunya bahasa pengantar di semua sekolah"
           ],
           "answer": 2,
-          "difficulty": "medium"
+          "difficulty": "hard"
         }
       ],
       "flashcards": [
@@ -2551,7 +2551,7 @@
       "id": 10,
       "slug": "bab-10-pemasyhuran-kemerdekaan",
       "title": "Pemasyhuran Kemerdekaan",
-      "blurb": "Bab ini membincangkan pengertian kemerdekaan, persediaan menyambut pemasyhuran kemerdekaan negara, detik pemasyhuran kemerdekaan pada 31 Ogos 1957, kesan kemerdekaan terhadap negara kita serta prinsip kedaulatan Persekutuan Tanah Melayu.",
+      "blurb": "Erti kemerdekaan, persediaan menyambutnya, detik 31 Ogos 1957, kesannya dan prinsip kedaulatan negara.",
       "topics": [
         {
           "id": "10.1",
@@ -2581,111 +2581,111 @@
       ],
       "questions": [
         {
-          "q": "Apakah takrif kemerdekaan menurut Kamus Dewan?",
-          "a": "Menurut **Kamus Dewan**, kemerdekaan ialah bebas daripada penjajahan, kurungan atau naungan. Negara yang merdeka juga bermakna negara yang berdaulat, iaitu mempunyai kuasa tertinggi. Merdeka turut bererti bebas daripada sebarang cengkaman kuasa asing serta bebas menentukan pemerintahan dan hala tuju negara. Kemerdekaan yang diperjuangkan merupakan rentetan perjuangan yang panjang.",
+          "q": "Apakah **takrif kemerdekaan** menurut Kamus Dewan?",
+          "a": "Bebas daripada penjajahan, kurungan atau naungan serta mempunyai kuasa tertinggi",
           "choices": [
-            "Bebas daripada cukai dan kewajipan",
             "Bebas daripada penjajahan, kurungan atau naungan serta mempunyai kuasa tertinggi",
-            "Bebas bergabung dengan negara lain",
-            "Bebas daripada tanggungjawab terhadap negara"
+            "Kebebasan sepenuhnya daripada sebarang bentuk undang-undang",
+            "Hak sesebuah negara untuk menjajah negara lain",
+            "Kebebasan rakyat daripada membayar cukai kepada kerajaan"
           ],
-          "answer": 1,
-          "difficulty": "easy"
+          "answer": 0,
+          "difficulty": "medium"
         },
         {
-          "q": "Apakah kepentingan lambang kebangsaan seperti Jata Negara kepada negara dan rakyat?",
-          "a": "Lambang kebangsaan seperti **Jata Negara**, lagu kebangsaan, bendera kebangsaan dan bunga kebangsaan merupakan identiti dan jati diri rakyat serta simbol perpaduan. Setiap elemen pada lambang ini mempunyai pengertian berdasarkan sosiobudaya dan sejarah negara. Jata Negara misalnya telah diperkenankan oleh Raja-raja Melayu pada 30 Mei 1957 dan menjadi simbol rasmi negara yang perlu diberikan penghormatan oleh seluruh rakyat.",
+          "q": "Apakah **kepentingan lambang kebangsaan** seperti Jata Negara kepada negara dan rakyat?",
+          "a": "Menjadi identiti, jati diri rakyat dan simbol perpaduan negara",
           "choices": [
-            "Menjadi alat kekuasaan kerajaan semata-mata",
-            "Menjadi hiasan pada bangunan kerajaan",
-            "Menjadi simbol pembahagian kaum",
-            "Menjadi identiti, jati diri rakyat dan simbol perpaduan negara"
+            "Menandakan bahawa negara bebas daripada sebarang ancaman",
+            "Menjadi alat rasmi dalam urusan perdagangan antarabangsa",
+            "Menjadi identiti, jati diri rakyat dan simbol perpaduan negara",
+            "Menandakan kekayaan negara dalam sektor ekonomi"
           ],
-          "answer": 3,
+          "answer": 2,
           "difficulty": "hard"
         },
         {
-          "q": "Mengapakah Bank Negara diwujudkan pada awal kemerdekaan negara kita?",
-          "a": "**Bank Negara** mula beroperasi pada 26 Januari 1959 bagi menggalakkan kestabilan kewangan negara. Penubuhannya menyediakan persekitaran yang kondusif untuk pertumbuhan ekonomi negara. Sebelum itu, institusi kewangan tempatan seperti Malay National Bank atau Bank Kebangsaan Melayu telah ditubuhkan oleh Maarof Zakaria di Klang Street, Kuala Lumpur.",
+          "q": "Mengapakah **Bank Negara** diwujudkan pada awal kemerdekaan negara kita?",
+          "a": "Untuk menggalakkan kestabilan kewangan dan menyediakan persekitaran kondusif untuk pertumbuhan ekonomi",
           "choices": [
             "Untuk menggalakkan kestabilan kewangan dan menyediakan persekitaran kondusif untuk pertumbuhan ekonomi",
-            "Untuk menganjurkan pilihan raya umum",
-            "Untuk mengurus projek pembangunan luar bandar",
-            "Untuk menubuhkan sekolah vernakular"
+            "Untuk menguruskan kutipan cukai bagi pihak kerajaan British",
+            "Untuk mengeluarkan mata wang bagi semua negara Komanwel",
+            "Untuk menyalurkan bantuan kewangan kepada negara jiran"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah tujuan Rancangan Buku Merah?",
-          "a": "**Rancangan Buku Merah** dilancarkan pada 25 Januari 1961 bagi memantau projek pembangunan kemudahan asas untuk penduduk luar bandar. Buku ini mengandungi projek berkaitan kemudahan asas seperti jalan kampung, jambatan, surau, bekalan air dan bekalan elektrik. Pemantauan dan maklum balas berdasarkan rekod yang terdapat dalam Buku Merah diletakkan di dalam Bilik Gerakan Kemajuan Negara pada peringkat daerah, negeri dan pusat.",
+          "q": "Apakah tujuan **Rancangan Buku Merah**?",
+          "a": "Memantau projek pembangunan kemudahan asas untuk penduduk luar bandar",
           "choices": [
-            "Menggalakkan kestabilan kewangan negara",
-            "Memilih lagu kebangsaan negara",
+            "Menghapuskan kemiskinan melalui penubuhan kawasan perindustrian",
+            "Meningkatkan penyertaan bumiputera dalam sektor perniagaan",
             "Memantau projek pembangunan kemudahan asas untuk penduduk luar bandar",
-            "Menyediakan memorandum perlembagaan"
+            "Menggalakkan penanaman bahan makanan di kawasan bandar"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah lagu Negaraku dipilih sebagai lagu kebangsaan negara?",
-          "a": "Tunku Abdul Rahman mencadangkan sebuah lagu rasmi kebangsaan dicipta bagi diperdengarkan semasa upacara Perisytiharan Kemerdekaan pada 31 Ogos 1957. Sebuah Jawatankuasa Pemilihan Lagu Kebangsaan dibentuk dengan dipengerusikan oleh Tunku Abdul Rahman dan dibantu oleh Yaacob Abdul Latiff, lalu memilih **Negaraku** sebagai lagu kebangsaan negara. Lagu ini berasal daripada lagu Terang Bulan, lagu negeri Perak yang liriknya ditulis oleh Saiful Bahari. Lagu kebangsaan penting kepada sesebuah negara kerana ia menjadi lambang kedaulatan, identiti dan jati diri rakyat serta simbol perpaduan negara.",
+          "q": "Bagaimanakah lagu **Negaraku** dipilih sebagai lagu kebangsaan negara?",
+          "a": "Melalui Jawatankuasa Pemilihan Lagu Kebangsaan yang dipengerusikan oleh Tunku Abdul Rahman, yang memilih lagu daripada lagu Terang Bulan",
           "choices": [
-            "Melalui undian rakyat secara langsung",
-            "Melalui Jawatankuasa Pemilihan Lagu Kebangsaan yang dipengerusikan oleh Tunku Abdul Rahman, yang memilih lagu daripada lagu Terang Bulan",
-            "Melalui keputusan Raja-raja Melayu sahaja",
-            "Melalui pertandingan anjuran kerajaan British"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah yang berlaku semasa detik Perisytiharan Kemerdekaan di Stadium Merdeka pada 31 Ogos 1957?",
-          "a": "Sambutan bermula jam 8.15 pagi apabila Tunku Abdul Rahman tiba di perkarangan Stadium Merdeka, disusuli ketibaan Raja-raja Melayu, Yang di-Pertuan Agong dan Permaisuri serta Duke dan Duchess of Gloucester. Duke of Gloucester yang mewakili kerajaan British memberikan ucapan dan menyerahkan Surat Perlembagaan Serahan Kuasa kepada Tunku Abdul Rahman. Tunku Abdul Rahman kemudian membaca Pemasyhuran Kemerdekaan bagi mengisytiharkan bahawa Persekutuan Tanah Melayu mencapai kemerdekaan dan kedaulatan, diikuti laungan “Merdeka” tujuh kali dan laungan azan oleh Ustaz Hassan Azhari. Majlis diteruskan dengan menaikkan bendera Persekutuan Tanah Melayu diiringi lagu Negaraku dan 101 das tembakan dilepaskan.",
-          "choices": [
-            "Duke of Gloucester membaca Pemasyhuran Kemerdekaan",
-            "Pilihan raya umum pertama dijalankan",
-            "Perjanjian Malaysia ditandatangani",
-            "Tunku Abdul Rahman membaca Pemasyhuran Kemerdekaan, diikuti laungan 'Merdeka' tujuh kali dan 101 das tembakan"
+            "Melalui pertandingan mencipta lagu kebangsaan diadakan di Kuala Lumpur",
+            "Melalui pungutan suara rakyat di seluruh negeri",
+            "Melalui cadangan kerajaan British dalam rundingan kemerdekaan",
+            "Melalui Jawatankuasa Pemilihan Lagu Kebangsaan yang dipengerusikan oleh Tunku Abdul Rahman, yang memilih lagu daripada lagu Terang Bulan"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah semua parti politik perlu meraikan Hari Kemerdekaan negara kita tanpa mengira ideologi masing-masing?",
-          "a": "Kemerdekaan negara dicapai melalui perjuangan yang panjang dan diperoleh melalui rundingan secara muafakat tanpa pertumpahan darah. Parti-parti politik walaupun mempunyai fahaman yang berlainan dengan Perikatan, sebenarnya memperjuangkan matlamat yang sama, iaitu kemerdekaan Tanah Melayu. Meraikan Hari Kemerdekaan tanpa mengira ideologi dapat memupuk perpaduan, toleransi dan sayang-menyayangi antara kaum supaya kedaulatan negara terus berkekalan.",
+          "q": "Apakah yang berlaku semasa detik **Perisytiharan Kemerdekaan** di Stadium Merdeka pada 31 Ogos 1957?",
+          "a": "Tunku Abdul Rahman membaca Pemasyhuran Kemerdekaan, diikuti laungan 'Merdeka' tujuh kali dan 101 das tembakan",
           "choices": [
-            "Kerana semua parti memperjuangkan matlamat yang sama, iaitu kemerdekaan Tanah Melayu, yang dicapai secara muafakat tanpa pertumpahan darah",
-            "Kerana semua parti mempunyai ideologi yang sama",
-            "Kerana kemerdekaan dicapai melalui pilihan raya",
-            "Kerana parti-parti politik dikehendaki berbuat demikian oleh British"
+            "Tunku Abdul Rahman mengumumkan pembentukan Suruhanjaya Perlembagaan",
+            "Tunku Abdul Rahman membaca Pemasyhuran Kemerdekaan, diikuti laungan 'Merdeka' tujuh kali dan 101 das tembakan",
+            "Tunku Abdul Rahman menandatangani Perjanjian Kemerdekaan bersama Raja-raja Melayu",
+            "Tunku Abdul Rahman membacakan Perlembagaan Persekutuan Tanah Melayu 1957"
           ],
-          "answer": 0,
+          "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Ulaskan mengapakah gelaran Bapa Kemerdekaan Tanah Air wajar diberikan kepada Tunku Abdul Rahman.",
-          "a": "Tunku Abdul Rahman selaku Ketua Menteri Persekutuan Tanah Melayu memainkan peranan utama dalam rundingan menuju kemerdekaan sehingga negara mencapai kemerdekaan pada 31 Ogos 1957. Beliau mencadangkan penciptaan lagu rasmi kebangsaan, memilih Bunga Raya sebagai bunga kebangsaan dan menjadi Perdana Menteri Persekutuan Tanah Melayu yang pertama. Pada 12.10 tengah malam 31 Ogos 1957, beliau dikalungkan rantai emas bertulis **Bapa Kemerdekaan Tanah Air** oleh Sardon Jubir. Gelaran ini tepat kerana tanpa usaha beliau, rakyat tidak dapat merasai kemakmuran dan kesejahteraan seperti hari ini.",
+          "q": "Mengapakah **semua parti politik** perlu meraikan Hari Kemerdekaan negara kita tanpa mengira ideologi masing-masing?",
+          "a": "Kerana semua parti memperjuangkan matlamat yang sama, iaitu kemerdekaan Tanah Melayu, yang dicapai secara muafakat tanpa pertumpahan darah",
           "choices": [
-            "Kerana beliau menubuhkan Bank Negara",
-            "Kerana beliau mengetuai Suruhanjaya Perlembagaan",
-            "Kerana beliau memainkan peranan utama dalam rundingan kemerdekaan dan menjadi Perdana Menteri pertama negara",
-            "Kerana beliau menulis lirik lagu Negaraku"
+            "Kerana sambutan itu dijadikan syarat untuk menyertai pilihan raya",
+            "Kerana kerajaan mewajibkan semua parti menyertai sambutan tersebut",
+            "Kerana semua parti memperjuangkan matlamat yang sama, iaitu kemerdekaan Tanah Melayu, yang dicapai secara muafakat tanpa pertumpahan darah",
+            "Kerana British mengarahkan semua parti menghadiri sambutan tersebut"
           ],
           "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Ulaskan mengapakah gelaran **Bapa Kemerdekaan Tanah Air** wajar diberikan kepada Tunku Abdul Rahman.",
+          "a": "Kerana beliau memainkan peranan utama dalam rundingan kemerdekaan dan menjadi Perdana Menteri pertama negara",
+          "choices": [
+            "Kerana beliau menubuhkan Suruhanjaya Perlembagaan pada tahun 1956",
+            "Kerana beliau memainkan peranan utama dalam rundingan kemerdekaan dan menjadi Perdana Menteri pertama negara",
+            "Kerana beliau mengetuai pasukan keselamatan menentang komunis",
+            "Kerana beliau merangka Perlembagaan Persekutuan Tanah Melayu 1948"
+          ],
+          "answer": 1,
           "difficulty": "hard"
         },
         {
-          "q": "Buktikan bahawa Perlembagaan Persekutuan Tanah Melayu 1957 merupakan undang-undang tertinggi negara.",
-          "a": "Kedaulatan undang-undang bermaksud kerajaan dan rakyat keseluruhannya tertakluk di bawah undang-undang, dan **Perlembagaan Persekutuan Tanah Melayu 1957** menjadi asas kedaulatan sebuah negara merdeka. Perlembagaan ini menetapkan pembentukan Persekutuan Tanah Melayu yang terdiri daripada Perlis, Kedah, Perak, Pulau Pinang, Selangor, Negeri Sembilan, Melaka, Pahang, Johor, Kelantan dan Terengganu, dengan setiap negeri berdaulat diketuai oleh Sultan atau Raja, Yang di-Pertuan Besar atau Yang Dipertua Negeri. Perlembagaan juga memelihara hak rakyat dan memastikan keamanan negara dapat dikekalkan demi kesejahteraan negara.",
+          "q": "Buktikan bahawa **Perlembagaan Persekutuan Tanah Melayu 1957** merupakan undang-undang tertinggi negara.",
+          "a": "Kerana kerajaan dan rakyat keseluruhannya tertakluk di bawah undang-undang, dan perlembagaan menjadi asas kedaulatan negara merdeka",
           "choices": [
-            "Kerana ia hanya terpakai kepada Raja-raja Melayu",
             "Kerana kerajaan dan rakyat keseluruhannya tertakluk di bawah undang-undang, dan perlembagaan menjadi asas kedaulatan negara merdeka",
-            "Kerana ia digubal oleh kerajaan British",
-            "Kerana ia boleh diubah pada bila-bila masa oleh mana-mana pihak"
+            "Kerana perlembagaan itu hanya berkaitan dengan kuasa Raja-raja Melayu",
+            "Kerana perlembagaan itu mengekalkan pentadbiran berpusat",
+            "Kerana perlembagaan itu dirangka oleh kerajaan British"
           ],
-          "answer": 1,
+          "answer": 0,
           "difficulty": "hard"
         }
       ],

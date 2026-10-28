@@ -1,0 +1,2407 @@
+{
+  "subject": "chemistry",
+  "form": "form-4",
+  "language": "en",
+  "dlp": true,
+  "title": "Chemistry Form 4 (KSSM)",
+  "description": "Form 4 Chemistry notes for KSSM (DLP), with extra material from the Alchemy Booster module. Each chapter has notes, practice questions and flashcards.",
+  "format": "markdown",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "bab-1-introduction-to-chemistry",
+      "title": "Introduction to Chemistry",
+      "blurb": "Chemistry in daily life, scientific investigation, laboratory safety and the handling of chemicals and apparatus.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Development in Chemistry Field and Its Importance in Daily Life",
+          "notesFile": "chemistry-t4/1.1-development-in-chemistry-field-and-its-importance-in-daily-life.md"
+        },
+        {
+          "id": "1.2",
+          "title": "Scientific Investigation in Chemistry",
+          "notesFile": "chemistry-t4/1.2-scientific-investigation-in-chemistry.md"
+        },
+        {
+          "id": "1.3",
+          "title": "Usage, Management and Handling of Apparatus and Materials",
+          "notesFile": "chemistry-t4/1.3-usage-management-and-handling-of-apparatus-and-materials.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is chemistry?",
+          "a": "A field of science that studies the structures, properties, compositions and interactions between matters."
+        },
+        {
+          "q": "From which language does the word 'chemistry' originate?",
+          "a": "Arabic - 'al-kimiya'."
+        },
+        {
+          "q": "State five types of chemicals used in food.",
+          "a": "Preservative, colouring, flavouring, antioxidant and stabiliser."
+        },
+        {
+          "q": "Give three chemicals used in agriculture.",
+          "a": "Herbicide, pesticide, fungicide (also fertiliser and hormone)."
+        },
+        {
+          "q": "What is nanochemistry?",
+          "a": "A field that studies the synthesis and properties of particles in nanoscale (as tiny as 10^-9 m)."
+        },
+        {
+          "q": "Name two careers related to green technology.",
+          "a": "Green technology chemist and engineer."
+        },
+        {
+          "q": "What is a scientific method?",
+          "a": "A systematic method used by scientists to solve problems related to science."
+        },
+        {
+          "q": "What is a hypothesis?",
+          "a": "A general statement about the relationship between a manipulated variable and a responding variable that can be tested."
+        },
+        {
+          "q": "In Experiment 1.1, state the manipulated, responding and fixed variables.",
+          "a": "Manipulated: temperature of water. Responding: solubility of salt. Fixed: volume of water, mass of salt, time."
+        },
+        {
+          "q": "What is the function of safety goggles?",
+          "a": "To prevent dust or splashes of chemicals from getting into the eyes."
+        },
+        {
+          "q": "What is a fume chamber used for?",
+          "a": "To carry out experiments that release toxic vapours, cause combustion or produce pungent smells."
+        },
+        {
+          "q": "Why are sodium and potassium stored in paraffin oil?",
+          "a": "To prevent them from reacting with moisture in the air."
+        },
+        {
+          "q": "Why are concentrated nitric acid and silver nitrate solution stored in dark bottles?",
+          "a": "They decompose easily in the presence of light."
+        },
+        {
+          "q": "How should high-concentration hydrogen peroxide waste be disposed of?",
+          "a": "Dilute with water, add sodium sulphite for decomposition, then pour into the sink."
+        },
+        {
+          "q": "Why can organic solvent wastes not be poured into the sink?",
+          "a": "They are toxic, carcinogenic, volatile and inflammable and would pollute the water source and environment."
+        },
+        {
+          "q": "What should be sprinkled over a mercury spill?",
+          "a": "Sulphur powder."
+        },
+        {
+          "q": "Why should mercury not be touched?",
+          "a": "It can be absorbed into the body through the skin and its vapour is poisonous."
+        },
+        {
+          "q": "What does CSDS stand for and what does it provide?",
+          "a": "Chemical Safety Data Sheet - information on poisoning, storage, handling and emergency management of chemicals."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Definition of chemistry",
+          "back": "Science that studies structures, properties, compositions and interactions between matters"
+        },
+        {
+          "front": "Origin of the word chemistry",
+          "back": "Arabic 'al-kimiya'"
+        },
+        {
+          "front": "Chemicals in food",
+          "back": "Preservative, colouring, flavouring, antioxidant, stabiliser"
+        },
+        {
+          "front": "Chemicals in medicine",
+          "back": "Antibiotic, antiseptic, vitamin, chemotherapy, analgesic"
+        },
+        {
+          "front": "Chemicals in agriculture",
+          "back": "Herbicide, pesticide, fungicide, fertiliser, hormone"
+        },
+        {
+          "front": "Chemicals in industry",
+          "back": "Paint, polymer, glass, ceramic, detergent, colouring, alloy"
+        },
+        {
+          "front": "Nanochemistry",
+          "back": "Synthesis and properties of particles in nanoscale (10^-9 m); combines nanotech, biotech, chemistry, biology, physics, maths"
+        },
+        {
+          "front": "Observation (scientific method)",
+          "back": "Using senses (sight, hearing, touch, taste, smell) to gather information"
+        },
+        {
+          "front": "Inference",
+          "back": "Conclusion/explanation from data and past experience"
+        },
+        {
+          "front": "Hypothesis",
+          "back": "Testable general statement on the relationship between manipulated and responding variables"
+        },
+        {
+          "front": "Manipulated variable",
+          "back": "The variable that is changed deliberately in an experiment"
+        },
+        {
+          "front": "Responding variable",
+          "back": "The variable that is measured/observed as a result"
+        },
+        {
+          "front": "Fixed variable",
+          "back": "Variable kept constant in an experiment"
+        },
+        {
+          "front": "Result of conclusion step",
+          "back": "Hypothesis accepted or rejected"
+        },
+        {
+          "front": "Safety goggles",
+          "back": "Protect eyes from dust/chemical splashes"
+        },
+        {
+          "front": "Face mask",
+          "back": "Protects respiratory organs from powders/fumes"
+        },
+        {
+          "front": "Laboratory coat",
+          "back": "Protects body and clothing from spills of acids, alkalis, organic solvents"
+        },
+        {
+          "front": "Safety shower",
+          "back": "Washes the body after chemical accident; extinguishes fire on clothing"
+        },
+        {
+          "front": "Eyewash",
+          "back": "Washes eyes when chemicals enter the eye"
+        },
+        {
+          "front": "Fume chamber",
+          "back": "For experiments releasing toxic vapours, combustion or pungent smells"
+        },
+        {
+          "front": "Substances used in fume chamber",
+          "back": "Conc. H2SO4, chlorine, ammonia, bromine, alcohol, benzene"
+        },
+        {
+          "front": "Storage of reactive metals",
+          "back": "In paraffin oil (Li, Na, K)"
+        },
+        {
+          "front": "Storage of light-sensitive chemicals",
+          "back": "Dark bottles (conc. HNO3, H2O2, AgNO3, Br2, Cl2)"
+        },
+        {
+          "front": "Corrosive chemicals (pH<5, pH>9)",
+          "back": "Locked special cabinets"
+        },
+        {
+          "front": "Disposal of solid waste (glass, rubber)",
+          "back": "Special containers"
+        },
+        {
+          "front": "Disposal of heavy metal solutions",
+          "back": "Plastic bags, evaporate in fume chamber, put residue in heavy metal waste container"
+        },
+        {
+          "front": "Chemical spill steps",
+          "back": "Inform teacher; prohibit entry; border with sand; clean; dispose properly"
+        },
+        {
+          "front": "Mercury spill steps",
+          "back": "Inform teacher; prohibit area; sprinkle sulphur powder; contact Fire and Rescue Dept"
+        },
+        {
+          "front": "Symptoms of mercury poisoning",
+          "back": "Nausea, coughing, vomiting, diarrhoea, chest pain, sore throat, breathing difficulty, headache, eye irritation, vision problem, high blood pressure"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "bab-2-matter-and-the-atomic-structure",
+      "title": "Matter and the Atomic Structure",
+      "blurb": "Matter, kinetic theory, atomic models, subatomic particles, electron arrangement and isotopes.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Basic Concepts of Matter",
+          "notesFile": "chemistry-t4/2.1-basic-concepts-of-matter.md"
+        },
+        {
+          "id": "2.2",
+          "title": "The Development of the Atomic Model",
+          "notesFile": "chemistry-t4/2.2-the-development-of-the-atomic-model.md"
+        },
+        {
+          "id": "2.3",
+          "title": "Atomic Structure",
+          "notesFile": "chemistry-t4/2.3-atomic-structure.md"
+        },
+        {
+          "id": "2.4",
+          "title": "Isotopes and Its Uses",
+          "notesFile": "chemistry-t4/2.4-isotopes-and-its-uses.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Define matter.",
+          "a": "Anything that has mass and occupies space."
+        },
+        {
+          "q": "What is plasma?",
+          "a": "The fourth state of matter - an ionised gas; most stars exist as plasma."
+        },
+        {
+          "q": "Name the process: solid to gas directly.",
+          "a": "Sublimation."
+        },
+        {
+          "q": "Name the process: gas to solid directly.",
+          "a": "Deposition."
+        },
+        {
+          "q": "Define melting point.",
+          "a": "The constant temperature at which a substance changes from solid to liquid at a specific pressure."
+        },
+        {
+          "q": "Why is the temperature constant during melting?",
+          "a": "Heat absorbed is used to overcome the attraction forces between particles, not to increase kinetic energy."
+        },
+        {
+          "q": "Why is the temperature constant during freezing?",
+          "a": "Heat lost to the surroundings is balanced by heat released as particles attract each other to form solid."
+        },
+        {
+          "q": "Why is naphthalene heated using a water bath?",
+          "a": "For slow, uniform heating and to avoid direct heating of a flammable substance."
+        },
+        {
+          "q": "Why is naphthalene stirred continuously during cooling?",
+          "a": "To ensure uniform cooling and prevent supercooling."
+        },
+        {
+          "q": "State the relative charge and mass of an electron.",
+          "a": "-1 and 1/1840."
+        },
+        {
+          "q": "Who discovered the neutron?",
+          "a": "James Chadwick."
+        },
+        {
+          "q": "Which scientist proposed electrons move in shells around the nucleus?",
+          "a": "Niels Bohr."
+        },
+        {
+          "q": "What did Rutherford's model add?",
+          "a": "A nucleus at the centre containing protons, with most of the mass in the nucleus."
+        },
+        {
+          "q": "Define nucleon number.",
+          "a": "Total number of protons and neutrons in the nucleus."
+        },
+        {
+          "q": "An atom has 13 protons and 14 neutrons. State its proton and nucleon numbers.",
+          "a": "Proton number 13; nucleon number 27."
+        },
+        {
+          "q": "How many neutrons does a potassium atom (A=39, Z=19) have?",
+          "a": "20."
+        },
+        {
+          "q": "Write the electron arrangement of aluminium (Z=13).",
+          "a": "2.8.3 (3 valence electrons)."
+        },
+        {
+          "q": "What are isotopes?",
+          "a": "Atoms of the same element with the same number of protons but different numbers of neutrons."
+        },
+        {
+          "q": "Calculate RAM of chlorine: 75% Cl-35 and 25% Cl-37.",
+          "a": "(75x35 + 25x37)/100 = 35.5."
+        },
+        {
+          "q": "Calculate RAM of magnesium: 79% Mg-24, 10% Mg-25, 11% Mg-26.",
+          "a": "24.32."
+        },
+        {
+          "q": "State two uses of cobalt-60.",
+          "a": "Radiotherapy to kill cancer cells and sterilising surgical tools."
+        },
+        {
+          "q": "Which isotope is used to estimate the age of fossils?",
+          "a": "Carbon-14."
+        },
+        {
+          "q": "Which isotope detects leakage in underground pipes?",
+          "a": "Sodium-24."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Matter",
+          "back": "Anything that has mass and occupies space"
+        },
+        {
+          "front": "Plasma",
+          "back": "Fourth state of matter; ionised gas; most common in the universe"
+        },
+        {
+          "front": "Melting",
+          "back": "Solid to liquid; heat absorbed"
+        },
+        {
+          "front": "Freezing",
+          "back": "Liquid to solid; heat released"
+        },
+        {
+          "front": "Boiling/evaporation",
+          "back": "Liquid to gas; heat absorbed"
+        },
+        {
+          "front": "Condensation",
+          "back": "Gas to liquid; heat released"
+        },
+        {
+          "front": "Sublimation",
+          "back": "Solid to gas; heat absorbed"
+        },
+        {
+          "front": "Deposition",
+          "back": "Gas to solid; heat released"
+        },
+        {
+          "front": "Particle arrangement in solid",
+          "back": "Closely packed, orderly; vibrate/rotate about fixed positions; low KE; strong attraction"
+        },
+        {
+          "front": "Particle arrangement in liquid",
+          "back": "Closely packed, not orderly; move slowly; higher KE"
+        },
+        {
+          "front": "Particle arrangement in gas",
+          "back": "Far apart, random; move freely at high speed; very high KE; weak attraction"
+        },
+        {
+          "front": "Atom",
+          "back": "Smallest neutral particle of an element"
+        },
+        {
+          "front": "Molecule",
+          "back": "Neutral particle of two or more atoms chemically bonded"
+        },
+        {
+          "front": "Ion",
+          "back": "Charged particle formed when an atom gains or loses electrons"
+        },
+        {
+          "front": "Cation / anion",
+          "back": "Positive ion (lost electrons) / negative ion (gained electrons)"
+        },
+        {
+          "front": "Melting point",
+          "back": "Constant temperature at which solid changes to liquid at a specific pressure"
+        },
+        {
+          "front": "Freezing point",
+          "back": "Constant temperature at which liquid changes to solid at a specific pressure"
+        },
+        {
+          "front": "Supercooling",
+          "back": "Liquid cools below freezing point without forming solid (no continuous stirring)"
+        },
+        {
+          "front": "Dalton's model",
+          "back": "Atom = smallest solid sphere, indivisible, same elements have same atoms"
+        },
+        {
+          "front": "Thomson's model",
+          "back": "Positive sphere with electrons embedded; discovered electron"
+        },
+        {
+          "front": "Rutherford's model",
+          "back": "Nucleus with protons at the centre; electrons outside; most mass in nucleus"
+        },
+        {
+          "front": "Bohr's model",
+          "back": "Electrons move in shells around nucleus"
+        },
+        {
+          "front": "Chadwick's model",
+          "back": "Nucleus contains protons and neutrons; discovered neutron"
+        },
+        {
+          "front": "Proton number",
+          "back": "Number of protons in the nucleus"
+        },
+        {
+          "front": "Nucleon number",
+          "back": "Protons + neutrons"
+        },
+        {
+          "front": "Number of neutrons",
+          "back": "Nucleon number - proton number"
+        },
+        {
+          "front": "Max electrons in shells 1, 2, 3",
+          "back": "2, 8, 8 (Z = 1-20)"
+        },
+        {
+          "front": "Valence electrons",
+          "back": "Electrons in the outermost (valence) shell; decide chemical properties"
+        },
+        {
+          "front": "Isotopes",
+          "back": "Same proton number, different nucleon number (neutrons)"
+        },
+        {
+          "front": "Isotopes - same",
+          "back": "Protons, electrons, valence electrons, chemical properties"
+        },
+        {
+          "front": "Isotopes - different",
+          "back": "Neutrons, nucleon number, melting/boiling point, physical properties"
+        },
+        {
+          "front": "Natural abundance",
+          "back": "Percentage of an isotope in a natural sample of the element"
+        },
+        {
+          "front": "Relative atomic mass from isotopes",
+          "back": "Sum(% x isotope mass)/100"
+        },
+        {
+          "front": "Cobalt-60",
+          "back": "Radiotherapy; sterilising surgical tools"
+        },
+        {
+          "front": "Iodine-131",
+          "back": "Treat thyroid disorders"
+        },
+        {
+          "front": "Phosphorus-32",
+          "back": "Study plant metabolism"
+        },
+        {
+          "front": "Uranium-235",
+          "back": "Nuclear power generation"
+        },
+        {
+          "front": "Carbon-14",
+          "back": "Dating fossils/artifacts"
+        },
+        {
+          "front": "Lead-210",
+          "back": "Age of sand and earth layers"
+        },
+        {
+          "front": "Hydrogen-3",
+          "back": "Detector in sewage and liquid wastes"
+        },
+        {
+          "front": "Sodium-24",
+          "back": "Detect leaks in underground pipes"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "bab-3-mole-concept-chemical-formula-and-equation",
+      "title": "The Mole Concept, Chemical Formula and Equation",
+      "blurb": "Relative mass, the mole, Avogadro's constant, chemical formulae and stoichiometry.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Relative Atomic Mass and Relative Molecular Mass",
+          "notesFile": "chemistry-t4/3.1-relative-atomic-mass-and-relative-molecular-mass.md"
+        },
+        {
+          "id": "3.2",
+          "title": "Mole Concept",
+          "notesFile": "chemistry-t4/3.2-mole-concept.md"
+        },
+        {
+          "id": "3.3",
+          "title": "Chemical Formula",
+          "notesFile": "chemistry-t4/3.3-chemical-formula.md"
+        },
+        {
+          "id": "3.4",
+          "title": "Chemical Equation",
+          "notesFile": "chemistry-t4/3.4-chemical-equation.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Define relative atomic mass based on the carbon-12 scale.",
+          "a": "The average mass of one atom of the element compared with 1/12 of the mass of one carbon-12 atom."
+        },
+        {
+          "q": "Why is carbon-12 used as the standard?",
+          "a": "It is a solid at room temperature and easily handled, combines with many elements, and is the major isotope (99%)."
+        },
+        {
+          "q": "Calculate RMM of glucose C6H12O6 (H=1, C=12, O=16).",
+          "a": "180."
+        },
+        {
+          "q": "Calculate RFM of Al2(SO4)3 (Al=27, S=32, O=16).",
+          "a": "342."
+        },
+        {
+          "q": "State the Avogadro constant.",
+          "a": "6.02 x 10^23 mol^-1."
+        },
+        {
+          "q": "How many atoms are in 0.2 mol of Mg?",
+          "a": "1.204 x 10^23 atoms."
+        },
+        {
+          "q": "How many oxygen atoms are in 2 mol of O2?",
+          "a": "2.408 x 10^24 atoms."
+        },
+        {
+          "q": "Define molar mass.",
+          "a": "The mass of one mole of substance (g mol^-1)."
+        },
+        {
+          "q": "What is the mass of 1.5 mol of aluminium (Al=27)?",
+          "a": "40.5 g."
+        },
+        {
+          "q": "How many moles are in 32 g of SO2?",
+          "a": "0.5 mol."
+        },
+        {
+          "q": "Define molar volume and give its values.",
+          "a": "Volume of 1 mol of gas: 22.4 dm3/mol at STP, 24 dm3/mol at room conditions."
+        },
+        {
+          "q": "Define STP and room conditions.",
+          "a": "STP: 0 C and 1 atm. Room conditions: 25 C and 1 atm."
+        },
+        {
+          "q": "Find the volume of 26.4 g CO2 at room conditions.",
+          "a": "14.4 dm3."
+        },
+        {
+          "q": "How many molecules are in 672 cm3 of H2 at STP?",
+          "a": "1.806 x 10^22."
+        },
+        {
+          "q": "Define empirical formula and molecular formula.",
+          "a": "Empirical: simplest ratio of atoms of each element. Molecular: actual number of atoms in a molecule."
+        },
+        {
+          "q": "1.35 g Al combines with 1.2 g O. Find the empirical formula.",
+          "a": "Al2O3."
+        },
+        {
+          "q": "A compound has empirical formula CH2 and RMM 56. Find the molecular formula.",
+          "a": "C4H8."
+        },
+        {
+          "q": "Why is Mg ribbon rubbed with sandpaper before heating?",
+          "a": "To remove the oxide layer on its surface."
+        },
+        {
+          "q": "Why is hydrogen allowed to flow before heating CuO?",
+          "a": "To remove air and prevent an explosion."
+        },
+        {
+          "q": "Why is hydrogen flow continued until the tube cools?",
+          "a": "To prevent hot copper from being oxidised again by air."
+        },
+        {
+          "q": "Why can the empirical formula of CuO not be found by heating copper in air?",
+          "a": "Copper is less reactive towards oxygen, so CuO is heated in hydrogen to remove oxygen."
+        },
+        {
+          "q": "Write the formula of aluminium oxide using cross-change.",
+          "a": "Al2O3."
+        },
+        {
+          "q": "Name Fe2O3 and FeO.",
+          "a": "Iron(III) oxide and iron(II) oxide."
+        },
+        {
+          "q": "Name N2O3.",
+          "a": "Dinitrogen trioxide."
+        },
+        {
+          "q": "Why must chemical equations be balanced?",
+          "a": "Law of conservation of mass: atoms of each element are equal on both sides."
+        },
+        {
+          "q": "Balance: Zn + AgNO3 -> Zn(NO3)2 + Ag.",
+          "a": "Zn + 2AgNO3 -> Zn(NO3)2 + 2Ag."
+        },
+        {
+          "q": "What does delta above an arrow mean?",
+          "a": "Heating is required."
+        },
+        {
+          "q": "What is stoichiometry?",
+          "a": "The quantitative study of the composition of substances in a chemical reaction."
+        },
+        {
+          "q": "What mass of Al2O3 forms from 5.4 g Al (4Al + 3O2 -> 2Al2O3)?",
+          "a": "10.2 g."
+        },
+        {
+          "q": "What volume of O2 is needed to burn 4.8 g Mg completely at room conditions?",
+          "a": "2.4 dm3."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "RAM",
+          "back": "Average mass of an atom / (1/12 mass of C-12 atom); no unit"
+        },
+        {
+          "front": "RMM",
+          "back": "Sum of RAM of atoms in a molecule"
+        },
+        {
+          "front": "RFM",
+          "back": "Sum of RAM in formula of an ionic compound"
+        },
+        {
+          "front": "Mole",
+          "back": "Amount containing 6.02x10^23 particles (as in 12 g of C-12)"
+        },
+        {
+          "front": "Avogadro constant",
+          "back": "6.02 x 10^23 mol^-1"
+        },
+        {
+          "front": "n from particles",
+          "back": "n = number of particles / N_A"
+        },
+        {
+          "front": "n from mass",
+          "back": "n = mass / molar mass"
+        },
+        {
+          "front": "n from gas volume",
+          "back": "n = volume / molar volume"
+        },
+        {
+          "front": "Molar mass",
+          "back": "Mass of 1 mol (g/mol); equals RAM/RMM/RFM numerically"
+        },
+        {
+          "front": "Molar volume at STP",
+          "back": "22.4 dm3/mol"
+        },
+        {
+          "front": "Molar volume at room conditions",
+          "back": "24 dm3/mol"
+        },
+        {
+          "front": "STP",
+          "back": "0 C, 1 atm"
+        },
+        {
+          "front": "Room conditions",
+          "back": "25 C, 1 atm"
+        },
+        {
+          "front": "1 dm3 =",
+          "back": "1000 cm3"
+        },
+        {
+          "front": "Chemical formula",
+          "back": "Symbols + subscripts showing atoms in an entity of a substance"
+        },
+        {
+          "front": "Empirical formula",
+          "back": "Simplest whole-number ratio of atoms"
+        },
+        {
+          "front": "Molecular formula",
+          "back": "Actual number of atoms; (empirical)n"
+        },
+        {
+          "front": "Steps for empirical formula",
+          "back": "Mass -> moles -> divide by smallest -> whole-number ratio"
+        },
+        {
+          "front": "Empirical formula of MgO method",
+          "back": "Heat Mg in crucible, lid lifted occasionally, repeat to constant mass"
+        },
+        {
+          "front": "Empirical formula of CuO method",
+          "back": "Heat CuO in stream of H2 (from Zn + HCl) until black turns brown; constant mass"
+        },
+        {
+          "front": "Reactive metal oxides method",
+          "back": "Mg, Al, Ca, Zn"
+        },
+        {
+          "front": "Less reactive metal oxides method",
+          "back": "CuO, PbO, FeO (reduced by H2)"
+        },
+        {
+          "front": "Cross-change method",
+          "back": "Swap charges to get subscripts of ions; total charge zero"
+        },
+        {
+          "front": "Cations list",
+          "back": "Na+, K+, Al3+, Zn2+, Mg2+, Fe2+, Fe3+, Cu2+, Ca2+, Ag+, Pb2+, NH4+"
+        },
+        {
+          "front": "Anions list",
+          "back": "O2-, Cl-, Br-, I-, OH-, CO3 2-, NO3-, SO4 2-, PO4 3-, MnO4-, S2O3 2-, Cr2O7 2-"
+        },
+        {
+          "front": "Greek prefixes",
+          "back": "mono 1, di 2, tri 3, tetra 4, penta 5, hexa 6, hepta 7"
+        },
+        {
+          "front": "Naming ionic compound",
+          "back": "Cation first, then anion; Roman numeral for variable valency"
+        },
+        {
+          "front": "Reactants / products",
+          "back": "Left side / right side of the equation"
+        },
+        {
+          "front": "State symbols",
+          "back": "(s), (l), (g), (aq)"
+        },
+        {
+          "front": "Why balance equations?",
+          "back": "Law of conservation of mass"
+        },
+        {
+          "front": "Qualitative meaning of an equation",
+          "back": "Identifies reactants, products and states"
+        },
+        {
+          "front": "Quantitative meaning of an equation",
+          "back": "Coefficients = ratio of particles = mole ratio"
+        },
+        {
+          "front": "Stoichiometry steps",
+          "back": "Balanced equation -> moles -> mole ratio -> required quantity"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "bab-4-the-periodic-table-of-elements",
+      "title": "The Periodic Table of Elements",
+      "blurb": "The periodic table, noble gases, alkali metals, halogens, Period 3 trends and transition elements.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "The Development of the Periodic Table of Elements",
+          "notesFile": "chemistry-t4/4.1-the-development-of-the-periodic-table-of-elements.md"
+        },
+        {
+          "id": "4.2",
+          "title": "The Arrangement in the Periodic Table of Elements",
+          "notesFile": "chemistry-t4/4.2-the-arrangement-in-the-periodic-table-of-elements.md"
+        },
+        {
+          "id": "4.3",
+          "title": "Elements in Group 18",
+          "notesFile": "chemistry-t4/4.3-elements-in-group-18.md"
+        },
+        {
+          "id": "4.4",
+          "title": "Elements in Group 1",
+          "notesFile": "chemistry-t4/4.4-elements-in-group-1.md"
+        },
+        {
+          "id": "4.5",
+          "title": "Elements in Group 17",
+          "notesFile": "chemistry-t4/4.5-elements-in-group-17.md"
+        },
+        {
+          "id": "4.6",
+          "title": "Elements in Period 3",
+          "notesFile": "chemistry-t4/4.6-elements-in-period-3.md"
+        },
+        {
+          "id": "4.7",
+          "title": "Transition Elements",
+          "notesFile": "chemistry-t4/4.7-transition-elements.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who classified elements into gases, non-metals, metals and metal oxides?",
+          "a": "Antoine Lavoisier."
+        },
+        {
+          "q": "What is a triad?",
+          "a": "A group of three elements with similar chemical properties (Dobereiner)."
+        },
+        {
+          "q": "State Newlands' Law of Octaves.",
+          "a": "When elements are arranged by increasing atomic mass, properties repeat at every eighth element."
+        },
+        {
+          "q": "How did Mendeleev predict undiscovered elements?",
+          "a": "He left empty spaces and predicted properties from elements above and below."
+        },
+        {
+          "q": "On what basis did Moseley arrange the elements?",
+          "a": "Increasing proton number."
+        },
+        {
+          "q": "How many groups and periods are in the Periodic Table?",
+          "a": "18 groups and 7 periods."
+        },
+        {
+          "q": "How do you determine the group of an element with 3-8 valence electrons?",
+          "a": "Group = number of valence electrons + 10."
+        },
+        {
+          "q": "What determines the period of an element?",
+          "a": "The number of shells filled with electrons."
+        },
+        {
+          "q": "Why are noble gases inert?",
+          "a": "They have a stable duplet/octet electron arrangement, so they do not donate, accept or share electrons."
+        },
+        {
+          "q": "How does the boiling point change down Group 18 and why?",
+          "a": "It increases; larger atoms have stronger attraction forces needing more heat energy."
+        },
+        {
+          "q": "State a use of argon.",
+          "a": "Filling electric bulbs / inert atmosphere for welding."
+        },
+        {
+          "q": "State two physical properties of Group 1 metals.",
+          "a": "Soft, low density (float on water), low melting/boiling points, grey shiny surface."
+        },
+        {
+          "q": "Write the equation for lithium with water.",
+          "a": "2Li + 2H2O -> 2LiOH + H2."
+        },
+        {
+          "q": "Write the equation for sodium with chlorine.",
+          "a": "2Na + Cl2 -> 2NaCl."
+        },
+        {
+          "q": "Explain why potassium is more reactive than lithium.",
+          "a": "K has more shells, bigger atom, valence electron further from nucleus, weaker attraction, so it donates the electron more easily."
+        },
+        {
+          "q": "Why do melting points decrease down Group 1?",
+          "a": "Atomic size increases, attraction between atoms weakens so less heat energy is needed."
+        },
+        {
+          "q": "State the colours of chlorine, bromine and iodine.",
+          "a": "Greenish yellow gas, reddish brown liquid, purplish black solid."
+        },
+        {
+          "q": "Why do boiling points increase down Group 17?",
+          "a": "Larger molecules have stronger intermolecular forces requiring more heat energy."
+        },
+        {
+          "q": "Write the equation for chlorine with water.",
+          "a": "Cl2 + H2O -> HCl + HOCl."
+        },
+        {
+          "q": "Why does reactivity decrease down Group 17?",
+          "a": "The valence shell is further from the nucleus, weaker attraction, harder to receive an electron."
+        },
+        {
+          "q": "Why is astatine not used in the school laboratory?",
+          "a": "It is rare and radioactive (unstable)."
+        },
+        {
+          "q": "State the trend in atomic size across Period 3 and explain.",
+          "a": "Decreases; proton number increases so nuclear attraction on electrons increases."
+        },
+        {
+          "q": "Name the amphoteric oxide in Period 3.",
+          "a": "Aluminium oxide, Al2O3."
+        },
+        {
+          "q": "How do oxide properties change across Period 3?",
+          "a": "Basic -> amphoteric -> acidic."
+        },
+        {
+          "q": "Why is silicon used in microchips?",
+          "a": "It is a semiconductor (metalloid) that conducts electricity better at high temperature and can be controlled."
+        },
+        {
+          "q": "State four special characteristics of transition elements.",
+          "a": "Catalysts; coloured ions/compounds; more than one oxidation number; form complex ions."
+        },
+        {
+          "q": "Name the catalyst in the Haber process.",
+          "a": "Iron."
+        },
+        {
+          "q": "Name the catalyst in the Contact process.",
+          "a": "Vanadium(V) oxide."
+        },
+        {
+          "q": "Give the colour of Fe2+ and Fe3+.",
+          "a": "Green and brown."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Lavoisier",
+          "back": "Classified elements: gases, non-metals, metals, metal oxides"
+        },
+        {
+          "front": "Dobereiner",
+          "back": "Triads (Sr ~ average of Ca and Ba; Cl, Br, I)"
+        },
+        {
+          "front": "Newlands",
+          "back": "Law of Octaves (every 8th element repeats; first 17 only)"
+        },
+        {
+          "front": "Meyer",
+          "back": "Atomic volume vs atomic mass graph"
+        },
+        {
+          "front": "Mendeleev",
+          "back": "Atomic mass order, gaps for undiscovered elements"
+        },
+        {
+          "front": "Moseley",
+          "back": "Proton number order (X-ray spectra); predicted Tc, Pm, Hf, Re"
+        },
+        {
+          "front": "Modern table principle",
+          "back": "Ascending proton number 1-118; similar properties in vertical columns"
+        },
+        {
+          "front": "Group",
+          "back": "Vertical column; 18 groups; determined by valence electrons"
+        },
+        {
+          "front": "Period",
+          "back": "Horizontal row; 7 periods; determined by number of occupied shells"
+        },
+        {
+          "front": "Group for 3-8 valence electrons",
+          "back": "Valence electrons + 10"
+        },
+        {
+          "front": "Noble gases",
+          "back": "Group 18; inert; monoatomic; stable duplet/octet"
+        },
+        {
+          "front": "Trend down Group 18",
+          "back": "Atomic radius, m.p., b.p., density increase"
+        },
+        {
+          "front": "Helium uses",
+          "back": "Weather balloons, divers' tanks"
+        },
+        {
+          "front": "Neon uses",
+          "back": "Advertising lights"
+        },
+        {
+          "front": "Argon uses",
+          "back": "Light bulbs; inert atmosphere for welding"
+        },
+        {
+          "front": "Krypton uses",
+          "back": "Camera flash; retina lasers"
+        },
+        {
+          "front": "Xenon uses",
+          "back": "Lighthouse lamps; anaesthesia"
+        },
+        {
+          "front": "Radon use",
+          "back": "Cancer treatment"
+        },
+        {
+          "front": "Group 1 name",
+          "back": "Alkali metals (Li, Na, K, Rb, Cs, Fr)"
+        },
+        {
+          "front": "Trend down Group 1 (physical)",
+          "back": "Atomic size up; m.p./b.p. down; soft, low density"
+        },
+        {
+          "front": "Alkali metal + water",
+          "back": "Metal hydroxide (alkaline) + hydrogen"
+        },
+        {
+          "front": "Alkali metal + oxygen",
+          "back": "White solid metal oxide (alkaline in water)"
+        },
+        {
+          "front": "Alkali metal + chlorine",
+          "back": "White solid metal chloride"
+        },
+        {
+          "front": "Reactivity trend Group 1",
+          "back": "Increases down the group (easier to donate electron)"
+        },
+        {
+          "front": "Group 17 name",
+          "back": "Halogens; diatomic molecules"
+        },
+        {
+          "front": "Halogen states",
+          "back": "Cl2 gas, Br2 liquid, I2 solid"
+        },
+        {
+          "front": "Halogen colours",
+          "back": "Greenish yellow, reddish brown, purplish black"
+        },
+        {
+          "front": "Trend down Group 17 (physical)",
+          "back": "m.p., b.p., density increase"
+        },
+        {
+          "front": "Halogen + water",
+          "back": "Acidic solution (HX + HOX)"
+        },
+        {
+          "front": "Halogen + iron",
+          "back": "Iron(III) halide, e.g. 2Fe + 3Br2 -> 2FeBr3"
+        },
+        {
+          "front": "Halogen + NaOH",
+          "back": "Halide + halate + water"
+        },
+        {
+          "front": "Reactivity trend Group 17",
+          "back": "Decreases down the group (harder to gain electron)"
+        },
+        {
+          "front": "Fluorine",
+          "back": "Pale yellow poisonous gas, most reactive, explosive with hydrogen"
+        },
+        {
+          "front": "Astatine",
+          "back": "Rare, radioactive"
+        },
+        {
+          "front": "Period 3 atomic size",
+          "back": "Decreases across the period"
+        },
+        {
+          "front": "Period 3 electronegativity",
+          "back": "Increases across the period"
+        },
+        {
+          "front": "Period 3 oxides",
+          "back": "Basic (Na2O, MgO) -> amphoteric (Al2O3) -> acidic (SiO2, P4O10, SO2, Cl2O7)"
+        },
+        {
+          "front": "Amphoteric oxide",
+          "back": "Reacts with both acids and alkalis"
+        },
+        {
+          "front": "Semi-metal use",
+          "back": "Silicon semiconductor in microchips"
+        },
+        {
+          "front": "Transition element position",
+          "back": "Groups 3-12"
+        },
+        {
+          "front": "Transition element characteristics",
+          "back": "Catalyst, coloured compounds, variable oxidation numbers, complex ions"
+        },
+        {
+          "front": "Fe3+ / Fe2+ colour",
+          "back": "Brown / green"
+        },
+        {
+          "front": "Cu2+ colour",
+          "back": "Blue"
+        },
+        {
+          "front": "MnO4- colour",
+          "back": "Purple"
+        },
+        {
+          "front": "Cr2O7 2- colour",
+          "back": "Orange"
+        },
+        {
+          "front": "Haber process catalyst",
+          "back": "Iron"
+        },
+        {
+          "front": "Ostwald process catalyst",
+          "back": "Platinum"
+        },
+        {
+          "front": "Contact process catalyst",
+          "back": "Vanadium(V) oxide"
+        },
+        {
+          "front": "Hydrogenation catalyst",
+          "back": "Nickel or platinum"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "bab-5-chemical-bond",
+      "title": "Chemical Bond",
+      "blurb": "Ionic, covalent, hydrogen, dative and metallic bonds, plus the properties of ionic and covalent compounds.",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Basics of Compound Formation",
+          "notesFile": "chemistry-t4/5.1-basics-of-compound-formation.md"
+        },
+        {
+          "id": "5.2",
+          "title": "Ionic Bond",
+          "notesFile": "chemistry-t4/5.2-ionic-bond.md"
+        },
+        {
+          "id": "5.3",
+          "title": "Covalent Bond",
+          "notesFile": "chemistry-t4/5.3-covalent-bond.md"
+        },
+        {
+          "id": "5.4",
+          "title": "Hydrogen Bond",
+          "notesFile": "chemistry-t4/5.4-hydrogen-bond.md"
+        },
+        {
+          "id": "5.5",
+          "title": "Dative Bond",
+          "notesFile": "chemistry-t4/5.5-dative-bond.md"
+        },
+        {
+          "id": "5.6",
+          "title": "Metallic Bond",
+          "notesFile": "chemistry-t4/5.6-metallic-bond.md"
+        },
+        {
+          "id": "5.7",
+          "title": "Properties of Ionic Compounds and Covalent Compounds",
+          "notesFile": "chemistry-t4/5.7-properties-of-ionic-compounds-and-covalent-compounds.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is a chemical bond?",
+          "a": "A bond formed when atoms transfer or share valence electrons to achieve a stable duplet/octet."
+        },
+        {
+          "q": "Why do noble gases not form compounds?",
+          "a": "They already have a stable duplet/octet electron arrangement."
+        },
+        {
+          "q": "Which electrons are involved in chemical bonds?",
+          "a": "Valence electrons only."
+        },
+        {
+          "q": "How is an ionic bond formed?",
+          "a": "By transfer of electrons from a metal atom to a non-metal atom, forming ions that attract by electrostatic force."
+        },
+        {
+          "q": "Write the half-equation for formation of Na+.",
+          "a": "Na -> Na+ + e-."
+        },
+        {
+          "q": "Write the half-equation for formation of F-.",
+          "a": "F + e- -> F-."
+        },
+        {
+          "q": "Why does Na donate 1 electron rather than accept 7?",
+          "a": "Donating one electron is easier than accepting seven."
+        },
+        {
+          "q": "Name the ions formed by aluminium and fluorine and the formula of the compound.",
+          "a": "Al3+ and F-; AlF3."
+        },
+        {
+          "q": "How is a covalent bond formed?",
+          "a": "By sharing of electrons between non-metal atoms."
+        },
+        {
+          "q": "State the three types of covalent bond with an example each.",
+          "a": "Single (Cl2), double (O2), triple (N2)."
+        },
+        {
+          "q": "What does a Lewis structure show?",
+          "a": "Only the valence electrons; a line represents a shared pair."
+        },
+        {
+          "q": "State one similarity and one difference between ionic and covalent bonds.",
+          "a": "Both involve valence electrons; ionic = transfer, covalent = sharing."
+        },
+        {
+          "q": "Define hydrogen bond.",
+          "a": "Attraction force between H bonded to N, O or F and an N, O or F atom of another molecule."
+        },
+        {
+          "q": "Why does ethanol have a high boiling point?",
+          "a": "Hydrogen bonds plus Van der Waals forces between molecules need much heat to overcome."
+        },
+        {
+          "q": "Why is ethanol soluble in water?",
+          "a": "It forms hydrogen bonds with water molecules."
+        },
+        {
+          "q": "Why does wet hair stick together?",
+          "a": "Protein molecules form hydrogen bonds with water, which also bonds other protein molecules."
+        },
+        {
+          "q": "Why can HCl not form hydrogen bonds?",
+          "a": "Cl is not N, O or F (not sufficiently electronegative small atom)."
+        },
+        {
+          "q": "Define dative bond.",
+          "a": "A covalent bond where the shared pair of electrons comes from one atom only."
+        },
+        {
+          "q": "Explain the formation of NH4+.",
+          "a": "Lone pair on N in NH3 is shared with H+ (no electrons) through a dative bond."
+        },
+        {
+          "q": "Can boron in BF3 form a dative bond with NH3? Why?",
+          "a": "Yes; B has only 6 valence electrons so it accepts N's lone pair to complete octet."
+        },
+        {
+          "q": "Define metallic bond.",
+          "a": "Electrostatic attraction between the sea of delocalised electrons and positively charged metal ions."
+        },
+        {
+          "q": "Why do metals conduct electricity?",
+          "a": "Delocalised electrons move freely and carry charge from the negative to the positive terminal."
+        },
+        {
+          "q": "Why can't solid ionic compounds conduct electricity?",
+          "a": "Ions are held by strong electrostatic forces and cannot move freely."
+        },
+        {
+          "q": "Why can molten ionic compounds conduct electricity?",
+          "a": "Electrostatic forces are overcome so ions move freely."
+        },
+        {
+          "q": "Why do ionic compounds have high melting points?",
+          "a": "Much heat is required to overcome strong electrostatic forces between ions."
+        },
+        {
+          "q": "Why do simple covalent compounds have low melting points?",
+          "a": "Weak Van der Waals forces between molecules need little heat to overcome."
+        },
+        {
+          "q": "Why does SiO2 have a high melting point?",
+          "a": "It is a giant molecule; many strong covalent bonds must be broken."
+        },
+        {
+          "q": "Why do ionic compounds dissolve in water?",
+          "a": "Polar water molecules attract the ions and overcome the electrostatic forces/lattice."
+        },
+        {
+          "q": "Why are covalent compounds insoluble in water but soluble in organic solvents?",
+          "a": "Their neutral molecules are not attracted by polar water but dissolve in organic solvents."
+        },
+        {
+          "q": "Give a use of sodium bicarbonate and of glycerol.",
+          "a": "NaHCO3 in antacids; glycerol to moisturise skin."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Chemical bond",
+          "back": "Formed by transfer or sharing of valence electrons to reach stable duplet/octet"
+        },
+        {
+          "front": "Ionic bond",
+          "back": "Electron transfer, metal + non-metal; electrostatic attraction between ions"
+        },
+        {
+          "front": "Covalent bond",
+          "back": "Electron sharing between non-metal atoms; forms molecules"
+        },
+        {
+          "front": "Single / double / triple bond",
+          "back": "1 / 2 / 3 shared pairs"
+        },
+        {
+          "front": "Cation / anion",
+          "back": "Positive ion / negative ion"
+        },
+        {
+          "front": "Half-equation of Na",
+          "back": "Na -> Na+ + e-"
+        },
+        {
+          "front": "Half-equation of F",
+          "back": "F + e- -> F-"
+        },
+        {
+          "front": "Half-equation of O",
+          "back": "O + 2e- -> O2-"
+        },
+        {
+          "front": "Half-equation of Mg",
+          "back": "Mg -> Mg2+ + 2e-"
+        },
+        {
+          "front": "Lewis structure",
+          "back": "Shows valence electrons; line = shared pair"
+        },
+        {
+          "front": "Hydrogen bond",
+          "back": "H (bonded to N, O, F) attracted to N, O or F in another molecule"
+        },
+        {
+          "front": "Effect of H bonds",
+          "back": "High b.p.; solubility in water (ethanol)"
+        },
+        {
+          "front": "Hydrogen bonds in hair",
+          "back": "Wet hair: proteins bond with water so hair sticks together"
+        },
+        {
+          "front": "Hydrogen bonds in paper",
+          "back": "Water on finger bonds with cellulose; paper sticks to finger"
+        },
+        {
+          "front": "Dative bond",
+          "back": "Covalent bond where both electrons come from one atom (H3O+, NH4+)"
+        },
+        {
+          "front": "Metallic bond",
+          "back": "Attraction between sea of electrons and positive metal ions"
+        },
+        {
+          "front": "Delocalised electron",
+          "back": "Electron moving freely, not owned by any atom/ion"
+        },
+        {
+          "front": "Why metals conduct",
+          "back": "Delocalised electrons carry charge"
+        },
+        {
+          "front": "Ionic compound m.p./b.p.",
+          "back": "High"
+        },
+        {
+          "front": "Ionic compound conductivity",
+          "back": "No in solid; yes in molten and aqueous"
+        },
+        {
+          "front": "Ionic compound solubility",
+          "back": "Soluble in water; insoluble in organic solvents"
+        },
+        {
+          "front": "Covalent compound m.p./b.p.",
+          "back": "Low (simple molecules)"
+        },
+        {
+          "front": "Covalent compound conductivity",
+          "back": "None in any state"
+        },
+        {
+          "front": "Covalent compound solubility",
+          "back": "Insoluble in water; soluble in organic solvents"
+        },
+        {
+          "front": "Van der Waals forces",
+          "back": "Weak attraction between simple molecules"
+        },
+        {
+          "front": "Simple molecule example",
+          "back": "H2O, CO2"
+        },
+        {
+          "front": "Giant molecule example",
+          "back": "SiO2, diamond (high m.p.)"
+        },
+        {
+          "front": "Lattice structure",
+          "back": "Orderly arrangement of particles in a solid crystal"
+        },
+        {
+          "front": "Polar water",
+          "back": "delta- on O, delta+ on H"
+        },
+        {
+          "front": "Ionic uses",
+          "back": "NH4NO3, KCl fertilisers; LiI batteries; NaHCO3 antacid; NaClO3 detergent"
+        },
+        {
+          "front": "Covalent uses",
+          "back": "Pesticides (C2H5Br), paint, paracetamol, glycerol"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "bab-6-acid-base-and-salt",
+      "title": "Acid, Base and Salt",
+      "blurb": "Acids, bases, pH, titration, salts, qualitative analysis and gas tests.",
+      "topics": [
+        {
+          "id": "6.1",
+          "title": "The Role of Water in Showing Acidic and Alkaline Properties",
+          "notesFile": "chemistry-t4/6.1-the-role-of-water-in-showing-acidic-and-alkaline-properties.md"
+        },
+        {
+          "id": "6.2",
+          "title": "pH Value",
+          "notesFile": "chemistry-t4/6.2-ph-value.md"
+        },
+        {
+          "id": "6.3",
+          "title": "Strength of Acids and Alkalis",
+          "notesFile": "chemistry-t4/6.3-strength-of-acids-and-alkalis.md"
+        },
+        {
+          "id": "6.4",
+          "title": "Chemical Properties of Acids and Alkalis",
+          "notesFile": "chemistry-t4/6.4-chemical-properties-of-acids-and-alkalis.md"
+        },
+        {
+          "id": "6.5",
+          "title": "Concentration of Aqueous Solution",
+          "notesFile": "chemistry-t4/6.5-concentration-of-aqueous-solution.md"
+        },
+        {
+          "id": "6.6",
+          "title": "Standard Solution",
+          "notesFile": "chemistry-t4/6.6-standard-solution.md"
+        },
+        {
+          "id": "6.7",
+          "title": "Neutralisation",
+          "notesFile": "chemistry-t4/6.7-neutralisation.md"
+        },
+        {
+          "id": "6.8",
+          "title": "Salts, Crystals and Their Uses in Daily Life",
+          "notesFile": "chemistry-t4/6.8-salts-crystals-and-their-uses-in-daily-life.md"
+        },
+        {
+          "id": "6.9",
+          "title": "Preparation of Salts",
+          "notesFile": "chemistry-t4/6.9-preparation-of-salts.md"
+        },
+        {
+          "id": "6.10",
+          "title": "Effect of Heat on Salts",
+          "notesFile": "chemistry-t4/6.10-effect-of-heat-on-salts.md"
+        },
+        {
+          "id": "6.11",
+          "title": "Qualitative Analysis",
+          "notesFile": "chemistry-t4/6.11-qualitative-analysis.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Define an acid (Arrhenius).",
+          "a": "A substance that ionises in water to produce hydrogen ions, H+."
+        },
+        {
+          "q": "Define an alkali.",
+          "a": "A base soluble in water that ionises to produce hydroxide ions, OH-."
+        },
+        {
+          "q": "What is the basicity of H2SO4 and CH3COOH?",
+          "a": "H2SO4 is diprotic (2); CH3COOH is monoprotic (1)."
+        },
+        {
+          "q": "Why does dry oxalic acid not turn blue litmus red?",
+          "a": "No water so no H+ ions; only molecules are present."
+        },
+        {
+          "q": "Why can solid NaOH not turn red litmus blue?",
+          "a": "OH- ions are fixed in the lattice and cannot move freely without water."
+        },
+        {
+          "q": "Calculate the pH of 0.01 mol dm-3 HCl.",
+          "a": "pH = 2."
+        },
+        {
+          "q": "Calculate the pH of 0.01 mol dm-3 KOH.",
+          "a": "pOH = 2, pH = 12."
+        },
+        {
+          "q": "Why does ammonia have a lower pH than NaOH of the same concentration?",
+          "a": "It is a weak alkali that ionises partially, giving a lower [OH-]."
+        },
+        {
+          "q": "Differentiate strong and weak acid.",
+          "a": "Strong acid ionises completely (high [H+], low pH); weak acid ionises partially (low [H+], higher pH)."
+        },
+        {
+          "q": "State the general equation of acid + metal carbonate.",
+          "a": "Acid + metal carbonate -> salt + water + carbon dioxide."
+        },
+        {
+          "q": "What happens when alkali is added to an ammonium salt and heated?",
+          "a": "Ammonia gas is released, which turns moist red litmus blue."
+        },
+        {
+          "q": "Convert 0.5 mol dm-3 HNO3 to g dm-3.",
+          "a": "31.5 g dm-3."
+        },
+        {
+          "q": "18 g NaOH is dissolved to make 750 cm3 of solution. Find its molarity (M = 40).",
+          "a": "24 g dm-3 = 0.6 mol dm-3."
+        },
+        {
+          "q": "How do you prepare 500 cm3 of 0.1 mol dm-3 CuSO4 from 2.0 mol dm-3 stock?",
+          "a": "Pipette 25 cm3 stock into a 500 cm3 volumetric flask and add distilled water to the mark."
+        },
+        {
+          "q": "Why is NaOH unsuitable for preparing a standard solution?",
+          "a": "It is hygroscopic and absorbs CO2, so its exact mass cannot be determined."
+        },
+        {
+          "q": "Why must the beaker and funnel be rinsed when preparing a standard solution?",
+          "a": "To transfer all solute into the flask so the concentration is accurate."
+        },
+        {
+          "q": "Write the ionic equation for neutralisation.",
+          "a": "H+(aq) + OH-(aq) -> H2O(l)."
+        },
+        {
+          "q": "25 cm3 of 0.2 M NaOH is neutralised by 0.1 M H2SO4. Find the volume of acid.",
+          "a": "25 cm3."
+        },
+        {
+          "q": "What is the end point of a titration with phenolphthalein in alkali?",
+          "a": "The pink colour just turns colourless."
+        },
+        {
+          "q": "State the colours of methyl orange in acid, neutral and alkali.",
+          "a": "Red, orange, yellow."
+        },
+        {
+          "q": "Define salt.",
+          "a": "An ionic compound formed when the H+ of an acid is replaced by a metal ion or NH4+."
+        },
+        {
+          "q": "State two physical properties of salt crystals.",
+          "a": "Specific geometrical shape; flat surfaces and sharp vertices; fixed angles between faces."
+        },
+        {
+          "q": "List the insoluble sulphates and chlorides.",
+          "a": "Sulphates: PbSO4, BaSO4, CaSO4. Chlorides: PbCl2, AgCl, Hg2Cl2."
+        },
+        {
+          "q": "How is potassium chloride prepared?",
+          "a": "Titrate KOH with HCl using indicator, repeat without indicator, evaporate to saturation, cool, filter, rinse and dry."
+        },
+        {
+          "q": "Why is excess CuO used when making Cu(NO3)2?",
+          "a": "To ensure all the acid is used up."
+        },
+        {
+          "q": "Why is copper not suitable for preparing CuSO4 with dilute acid?",
+          "a": "Copper is unreactive and does not react with dilute acids."
+        },
+        {
+          "q": "How is BaSO4 prepared and what is its ionic equation?",
+          "a": "Mix BaCl2 and Na2SO4 solutions, filter and rinse; Ba2+ + SO4 2- -> BaSO4."
+        },
+        {
+          "q": "In the continuous variation method, what does the first test tube with maximum height show?",
+          "a": "The reactants have completely reacted in the exact mole ratio."
+        },
+        {
+          "q": "State the mole ratio of Pb2+ to I- in PbI2.",
+          "a": "1 : 2."
+        },
+        {
+          "q": "How do you test for oxygen?",
+          "a": "A glowing splinter relights."
+        },
+        {
+          "q": "How do you test for hydrogen?",
+          "a": "A lighted splinter gives a pop sound."
+        },
+        {
+          "q": "Which carbonates are not decomposed by heat?",
+          "a": "Na2CO3 and K2CO3."
+        },
+        {
+          "q": "What is the colour change of residue when ZnCO3 is heated?",
+          "a": "Yellow when hot, white when cold (ZnO)."
+        },
+        {
+          "q": "Brown gas turning moist blue litmus red indicates which anion?",
+          "a": "Nitrate (NO2 gas)."
+        },
+        {
+          "q": "Describe the test for sulphate ion.",
+          "a": "Add excess dilute HCl then BaCl2; white precipitate of BaSO4 forms."
+        },
+        {
+          "q": "Why must excess nitric acid be added before AgNO3 in the chloride test?",
+          "a": "To remove carbonate ions that would also give a white precipitate."
+        },
+        {
+          "q": "Describe the brown ring test.",
+          "a": "Add dilute H2SO4 and FeSO4, then slowly pour conc. H2SO4 down the tube; a brown ring forms at the junction."
+        },
+        {
+          "q": "Which cation gives a blue precipitate that dissolves in excess ammonia to form a dark blue solution?",
+          "a": "Cu2+."
+        },
+        {
+          "q": "Which cations give white precipitates soluble in excess NaOH?",
+          "a": "Zn2+, Al3+, Pb2+."
+        },
+        {
+          "q": "How do you distinguish Al3+ from Pb2+?",
+          "a": "Add KI: Pb2+ gives a yellow precipitate; Al3+ gives none."
+        },
+        {
+          "q": "What is the confirmatory test for Fe3+?",
+          "a": "KSCN gives a blood-red solution (or K4Fe(CN)6 gives a dark blue precipitate)."
+        },
+        {
+          "q": "What is the confirmatory test for NH4+?",
+          "a": "Nessler reagent gives a brown precipitate."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Acid",
+          "back": "Ionises in water to give H+"
+        },
+        {
+          "front": "Alkali",
+          "back": "Water-soluble base; ionises to give OH-"
+        },
+        {
+          "front": "Base",
+          "back": "Reacts with acid to give salt and water only (metal oxides/hydroxides)"
+        },
+        {
+          "front": "Basicity",
+          "back": "Number of H+ per acid molecule"
+        },
+        {
+          "front": "Monoprotic / diprotic / triprotic",
+          "back": "HCl / H2SO4 / H3PO4"
+        },
+        {
+          "front": "Hydroxonium ion",
+          "back": "H3O+ (H+ + H2O, dative bond)"
+        },
+        {
+          "front": "pH formula",
+          "back": "pH = -log[H+]"
+        },
+        {
+          "front": "pOH and pH relation",
+          "back": "pOH = -log[OH-]; pH + pOH = 14"
+        },
+        {
+          "front": "Strong acid examples",
+          "back": "HCl, HNO3, H2SO4 (complete ionisation)"
+        },
+        {
+          "front": "Weak acid examples",
+          "back": "CH3COOH, H2CO3, H2C2O4 (partial ionisation)"
+        },
+        {
+          "front": "Strong alkali examples",
+          "back": "NaOH, KOH, Ba(OH)2"
+        },
+        {
+          "front": "Weak alkali example",
+          "back": "NH3 (aq)"
+        },
+        {
+          "front": "Acid + base",
+          "back": "Salt + water"
+        },
+        {
+          "front": "Acid + reactive metal",
+          "back": "Salt + hydrogen"
+        },
+        {
+          "front": "Acid + metal carbonate",
+          "back": "Salt + water + CO2"
+        },
+        {
+          "front": "Alkali + ammonium salt",
+          "back": "Salt + water + NH3 (on heating)"
+        },
+        {
+          "front": "Alkali + metal ion",
+          "back": "Insoluble metal hydroxide + cation from alkali"
+        },
+        {
+          "front": "Molarity",
+          "back": "mol of solute / dm3 of solution"
+        },
+        {
+          "front": "n = ?",
+          "back": "MV/1000 (V in cm3)"
+        },
+        {
+          "front": "g/dm3 to mol/dm3",
+          "back": "Divide by molar mass"
+        },
+        {
+          "front": "Standard solution",
+          "back": "Solution with known concentration"
+        },
+        {
+          "front": "Dilution formula",
+          "back": "M1V1 = M2V2"
+        },
+        {
+          "front": "Why not NaOH as standard?",
+          "back": "Hygroscopic; absorbs CO2"
+        },
+        {
+          "front": "Neutralisation",
+          "back": "Acid + alkali -> salt + water; H+ + OH- -> H2O"
+        },
+        {
+          "front": "Titration formula",
+          "back": "MaVa/MbVb = a/b"
+        },
+        {
+          "front": "Phenolphthalein",
+          "back": "Colourless in acid/neutral; pink in alkali"
+        },
+        {
+          "front": "Methyl orange",
+          "back": "Red (acid), orange (neutral), yellow (alkali)"
+        },
+        {
+          "front": "End point",
+          "back": "Indicator colour change when acid just neutralises alkali"
+        },
+        {
+          "front": "Salt definition",
+          "back": "Ionic compound where H+ of acid replaced by metal ion or NH4+"
+        },
+        {
+          "front": "Mnemonic for soluble salts",
+          "back": "All NO ASaP salts (Nitrate, Ammonium, Sodium, Potassium) dissolve"
+        },
+        {
+          "front": "Insoluble sulphates",
+          "back": "PBC: PbSO4, BaSO4, CaSO4"
+        },
+        {
+          "front": "Insoluble chlorides",
+          "back": "HPA: Hg2Cl2, PbCl2, AgCl"
+        },
+        {
+          "front": "Soluble carbonates",
+          "back": "Na2CO3, K2CO3, (NH4)2CO3 only"
+        },
+        {
+          "front": "Prep of Na/K/NH4 salts",
+          "back": "Titration of acid + alkali"
+        },
+        {
+          "front": "Prep of other soluble salts",
+          "back": "Excess metal/oxide/carbonate + acid, filter, crystallise"
+        },
+        {
+          "front": "Prep of insoluble salts",
+          "back": "Double decomposition (precipitation)"
+        },
+        {
+          "front": "Recrystallisation",
+          "back": "Purify soluble salt: dissolve in hot water, filter, saturate, cool, crystallise"
+        },
+        {
+          "front": "Continuous variation",
+          "back": "Fix volume of A, vary B; max precipitate gives mole ratio"
+        },
+        {
+          "front": "Test for O2",
+          "back": "Glowing splinter relights"
+        },
+        {
+          "front": "Test for H2",
+          "back": "Lighted splinter - pop"
+        },
+        {
+          "front": "Test for CO2",
+          "back": "Limewater turns cloudy"
+        },
+        {
+          "front": "Test for NH3",
+          "back": "Moist red litmus turns blue"
+        },
+        {
+          "front": "Test for Cl2",
+          "back": "Moist blue litmus turns red then bleached"
+        },
+        {
+          "front": "Test for HCl",
+          "back": "White fumes with conc. NH3"
+        },
+        {
+          "front": "Test for SO2",
+          "back": "Acidified KMnO4 purple -> colourless"
+        },
+        {
+          "front": "Test for NO2",
+          "back": "Brown gas; moist blue litmus turns red"
+        },
+        {
+          "front": "Heating carbonates",
+          "back": "Metal oxide + CO2 (Na2CO3, K2CO3 stable)"
+        },
+        {
+          "front": "Heating nitrates",
+          "back": "Metal oxide + NO2 + O2"
+        },
+        {
+          "front": "ZnO residue",
+          "back": "Yellow hot, white cold -> Zn2+"
+        },
+        {
+          "front": "PbO residue",
+          "back": "Brown hot, yellow cold -> Pb2+"
+        },
+        {
+          "front": "CuO residue",
+          "back": "Black -> Cu2+"
+        },
+        {
+          "front": "Test for Cl-",
+          "back": "HNO3 then AgNO3: white ppt"
+        },
+        {
+          "front": "Test for SO4 2-",
+          "back": "HCl then BaCl2: white ppt"
+        },
+        {
+          "front": "Test for CO3 2-",
+          "back": "Acid: effervescence, limewater cloudy"
+        },
+        {
+          "front": "Test for NO3-",
+          "back": "Brown ring test (H2SO4, FeSO4, conc. H2SO4)"
+        },
+        {
+          "front": "Cu2+ with NaOH/NH3",
+          "back": "Blue ppt; with excess NH3 dissolves to dark blue solution"
+        },
+        {
+          "front": "Zn2+",
+          "back": "White ppt soluble in excess NaOH and excess NH3"
+        },
+        {
+          "front": "Al3+",
+          "back": "White ppt soluble in excess NaOH, insoluble in excess NH3"
+        },
+        {
+          "front": "Pb2+",
+          "back": "White ppt soluble in excess NaOH, insoluble in NH3; KI gives yellow ppt"
+        },
+        {
+          "front": "Mg2+",
+          "back": "White ppt insoluble in excess NaOH and NH3"
+        },
+        {
+          "front": "Ca2+",
+          "back": "White ppt with NaOH (insoluble in excess); no ppt with NH3"
+        },
+        {
+          "front": "Fe2+",
+          "back": "Green ppt; K3Fe(CN)6 dark blue ppt"
+        },
+        {
+          "front": "Fe3+",
+          "back": "Brown ppt; KSCN blood red; K4Fe(CN)6 dark blue ppt"
+        },
+        {
+          "front": "NH4+",
+          "back": "No ppt; heat gives NH3; Nessler brown ppt"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "bab-7-rate-of-reaction",
+      "title": "Rate of Reaction",
+      "blurb": "Reaction rates, collision theory, activation energy and the factors that affect rate.",
+      "topics": [
+        {
+          "id": "7.1",
+          "title": "Determining Rate of Reaction",
+          "notesFile": "chemistry-t4/7.1-determining-rate-of-reaction.md"
+        },
+        {
+          "id": "7.2",
+          "title": "Factors Affecting Rate of Reactions",
+          "notesFile": "chemistry-t4/7.2-factors-affecting-rate-of-reactions.md"
+        },
+        {
+          "id": "7.3",
+          "title": "Application of Factors that Affect the Rate of Reaction in Daily Life",
+          "notesFile": "chemistry-t4/7.3-application-of-factors-that-affect-the-rate-of-reaction-in-daily-life.md"
+        },
+        {
+          "id": "7.4",
+          "title": "Collision Theory",
+          "notesFile": "chemistry-t4/7.4-collision-theory.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Define rate of reaction.",
+          "a": "The change in quantity of reactant or product per unit time."
+        },
+        {
+          "q": "State three common units of rate of reaction.",
+          "a": "g s-1, cm3 s-1, mol dm-3 s-1 (or per minute)."
+        },
+        {
+          "q": "Give two fast and two slow reactions.",
+          "a": "Fast: combustion, precipitation. Slow: rusting, decay."
+        },
+        {
+          "q": "How do you measure rate for a reaction producing gas?",
+          "a": "Collect the gas and measure its volume with time, or measure mass loss on a balance."
+        },
+        {
+          "q": "Define average rate and instantaneous rate.",
+          "a": "Average: mean rate over a time interval. Instantaneous: rate at a specific time, found from the tangent gradient."
+        },
+        {
+          "q": "Calculate the overall average rate if 70 cm3 of gas is collected in 7 minutes.",
+          "a": "10 cm3 min-1."
+        },
+        {
+          "q": "How do you determine the rate at 2 minutes from a graph?",
+          "a": "Draw a tangent at 2 min and calculate its gradient (change in volume/change in time)."
+        },
+        {
+          "q": "How does decreasing the size of marble chips affect the rate and why?",
+          "a": "It increases the rate because total surface area increases, giving more effective collisions."
+        },
+        {
+          "q": "State the manipulated, responding and fixed variables for the Na2S2O3 concentration experiment.",
+          "a": "Manipulated: concentration of Na2S2O3; responding: time for X to disappear; fixed: temperature, total volume, volume and concentration of H2SO4."
+        },
+        {
+          "q": "What causes the solution to turn cloudy in Na2S2O3 + acid?",
+          "a": "Formation of sulphur precipitate."
+        },
+        {
+          "q": "How is rate related to time?",
+          "a": "Rate = 1/time (inversely proportional)."
+        },
+        {
+          "q": "How does temperature affect rate according to collision theory?",
+          "a": "Higher temperature raises kinetic energy so more particles reach the activation energy; effective collisions increase."
+        },
+        {
+          "q": "Define catalyst.",
+          "a": "A substance that changes the rate of reaction without being chemically changed at the end."
+        },
+        {
+          "q": "How does a catalyst work?",
+          "a": "Provides an alternative pathway with lower activation energy."
+        },
+        {
+          "q": "Does a catalyst change the amount of product?",
+          "a": "No."
+        },
+        {
+          "q": "How can you show MnO2 is a catalyst for H2O2?",
+          "a": "Glowing splinter relights faster with MnO2; its mass is unchanged after the reaction."
+        },
+        {
+          "q": "How does pressure affect the rate of reactions involving gases?",
+          "a": "Higher pressure increases concentration of gas, so more effective collisions and higher rate."
+        },
+        {
+          "q": "Why should antacid tablets be chewed?",
+          "a": "Smaller pieces have larger surface area and react faster with stomach acid."
+        },
+        {
+          "q": "Why does food stay fresh longer in a refrigerator?",
+          "a": "Low temperature slows the rate of decay/bacterial growth."
+        },
+        {
+          "q": "What does a catalytic converter use?",
+          "a": "Platinum catalyst to convert CO, NOx and hydrocarbons to CO2, N2 and H2O."
+        },
+        {
+          "q": "State the two principles of collision theory.",
+          "a": "Particles must collide; rate depends on the frequency of effective collisions."
+        },
+        {
+          "q": "What is an effective collision?",
+          "a": "A collision with energy at least the activation energy and the correct orientation."
+        },
+        {
+          "q": "Define activation energy.",
+          "a": "The minimum energy that reactant particles must have for a reaction to occur."
+        },
+        {
+          "q": "How are exothermic and endothermic reactions shown on energy profile diagrams?",
+          "a": "Exothermic: products lower than reactants (negative delta H); endothermic: products higher (positive delta H)."
+        },
+        {
+          "q": "Why do different final volumes not result from a higher temperature?",
+          "a": "The quantity of reactants is unchanged so the same amount of product forms; only the rate changes."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Rate of reaction",
+          "back": "Change in quantity of reactant/product per unit time"
+        },
+        {
+          "front": "Units of rate",
+          "back": "g s-1, cm3 s-1, mol dm-3 s-1 (or min-1)"
+        },
+        {
+          "front": "Fast reactions",
+          "back": "Combustion, precipitation, neutralisation, explosion"
+        },
+        {
+          "front": "Slow reactions",
+          "back": "Rusting, decay, photosynthesis, fermentation"
+        },
+        {
+          "front": "Average rate",
+          "back": "Total change / total time, or (V2-V1)/(t2-t1)"
+        },
+        {
+          "front": "Instantaneous rate",
+          "back": "Gradient of tangent at a given time"
+        },
+        {
+          "front": "Reaction ends when",
+          "back": "Graph becomes horizontal (no more change)"
+        },
+        {
+          "front": "CSTP",
+          "back": "Concentration, Size, Temperature, Presence of catalyst"
+        },
+        {
+          "front": "Effect of smaller size",
+          "back": "Larger surface area -> more effective collisions -> faster"
+        },
+        {
+          "front": "Effect of higher concentration",
+          "back": "More particles per unit volume -> more effective collisions"
+        },
+        {
+          "front": "Effect of higher temperature",
+          "back": "Higher KE; more particles with E >= Ea"
+        },
+        {
+          "front": "Catalyst",
+          "back": "Lowers Ea via alternative pathway; unchanged chemically"
+        },
+        {
+          "front": "Pressure",
+          "back": "Affects only gases; higher pressure = higher concentration"
+        },
+        {
+          "front": "Na2S2O3 + acid",
+          "back": "Sulphur precipitate; X mark disappears; rate = 1/time"
+        },
+        {
+          "front": "Experiment 7.1",
+          "back": "Size of marble chips vs rate (CO2 volume)"
+        },
+        {
+          "front": "Experiment 7.4",
+          "back": "MnO2 catalyst for H2O2 decomposition"
+        },
+        {
+          "front": "Collision theory",
+          "back": "Particles must collide; rate depends on frequency of effective collisions"
+        },
+        {
+          "front": "Effective collision",
+          "back": "E >= Ea and correct orientation"
+        },
+        {
+          "front": "Activation energy",
+          "back": "Minimum energy for reaction (energy barrier)"
+        },
+        {
+          "front": "Exothermic profile",
+          "back": "Reactants above products; delta H negative"
+        },
+        {
+          "front": "Endothermic profile",
+          "back": "Products above reactants; delta H positive"
+        },
+        {
+          "front": "Catalytic converter",
+          "back": "Pt converts CO, NOx, hydrocarbons to CO2, N2, H2O"
+        },
+        {
+          "front": "Fermentation catalyst",
+          "back": "Enzyme (zymase) in yeast at about 37 C"
+        },
+        {
+          "front": "Pressure cooker",
+          "back": "High temperature (and pressure) cooks faster"
+        },
+        {
+          "front": "Refrigerator",
+          "back": "Low temperature slows decay"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "bab-8-manufactured-substances-in-industry",
+      "title": "Manufactured Substances in Industry",
+      "blurb": "Alloys, glass, ceramics and composite materials.",
+      "topics": [
+        {
+          "id": "8.1",
+          "title": "Alloy and Its Importance",
+          "notesFile": "chemistry-t4/8.1-alloy-and-its-importance.md"
+        },
+        {
+          "id": "8.2",
+          "title": "Composition of Glass and Its Uses",
+          "notesFile": "chemistry-t4/8.2-composition-of-glass-and-its-uses.md"
+        },
+        {
+          "id": "8.3",
+          "title": "Composition of Ceramics and Its Uses",
+          "notesFile": "chemistry-t4/8.3-composition-of-ceramics-and-its-uses.md"
+        },
+        {
+          "id": "8.4",
+          "title": "Composite Materials and Its Importance",
+          "notesFile": "chemistry-t4/8.4-composite-materials-and-its-importance.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Define alloy.",
+          "a": "A mixture of two or more elements where the main element is a metal."
+        },
+        {
+          "q": "Why are pure metals ductile and malleable?",
+          "a": "Atoms are the same size in orderly layers that slide easily over one another when force is applied."
+        },
+        {
+          "q": "Why are alloys harder than pure metals?",
+          "a": "Foreign atoms of different size disrupt the orderly arrangement so layers cannot slide easily."
+        },
+        {
+          "q": "State the composition of bronze and brass.",
+          "a": "Bronze: 90% Cu + 10% Sn. Brass: 70% Cu + 30% Zn."
+        },
+        {
+          "q": "State the composition and use of duralumin.",
+          "a": "93% Al, 3% Cu, 3% Mg, 1% Mn; body of aeroplanes."
+        },
+        {
+          "q": "State the composition and use of stainless steel.",
+          "a": "73% Fe, 18% Cr, 8% Ni, 1% C; cutlery, sinks, surgical instruments."
+        },
+        {
+          "q": "State the composition and use of pewter.",
+          "a": "95% Sn, 3.5% Sb, 1.5% Cu; ornaments, souvenirs, trophies."
+        },
+        {
+          "q": "What does a larger dent diameter indicate in the hardness experiment?",
+          "a": "A softer substance."
+        },
+        {
+          "q": "Why is copper added to 18 K gold?",
+          "a": "To make gold harder and stronger."
+        },
+        {
+          "q": "How much gold is in 24 g of 18 K gold?",
+          "a": "18 g (75%)."
+        },
+        {
+          "q": "What is a superconductor?",
+          "a": "A material with no electrical resistance at very low temperature; used in Maglev trains."
+        },
+        {
+          "q": "State the basic properties of glass.",
+          "a": "Hard but brittle, chemically inert, transparent, waterproof, heat and electrical insulator."
+        },
+        {
+          "q": "What is fused silica glass made from and used for?",
+          "a": "Silica only; telescope lenses."
+        },
+        {
+          "q": "Why is soda added to soda-lime glass?",
+          "a": "To lower the melting point of silica."
+        },
+        {
+          "q": "Why is borosilicate glass used for laboratory glassware?",
+          "a": "Low expansion coefficient and heat resistance; does not crack with sudden temperature change."
+        },
+        {
+          "q": "Why is lead crystal glass used for prisms?",
+          "a": "It has a high refractive index; it is also denser and softer."
+        },
+        {
+          "q": "Define ceramic.",
+          "a": "A solid made of inorganic, non-metallic substances formed by heating at high temperature."
+        },
+        {
+          "q": "Why are ceramics brittle?",
+          "a": "Strong ionic/covalent bonds prevent atoms sliding; force breaks the bonds."
+        },
+        {
+          "q": "Give two uses each of traditional and advanced ceramics.",
+          "a": "Traditional: bricks, pottery. Advanced: cutting discs, brake discs."
+        },
+        {
+          "q": "Name the ceramics used in dental implants and knee bone.",
+          "a": "Zirconia and alumina."
+        },
+        {
+          "q": "What is a composite material?",
+          "a": "A material from combining a matrix substance and a strengthening substance, with better properties than its components."
+        },
+        {
+          "q": "Name the matrix and strengthening substance in reinforced concrete.",
+          "a": "Matrix: concrete; strengthening: steel bars/wire mesh."
+        },
+        {
+          "q": "Name the matrix and strengthening substance in fibre glass.",
+          "a": "Matrix: plastic; strengthening: glass fibre."
+        },
+        {
+          "q": "State the three layers of an optical fibre.",
+          "a": "Core, cladding and protective jacket."
+        },
+        {
+          "q": "Explain why photochromic glass darkens in sunlight.",
+          "a": "AgCl forms silver atoms which block light; CuCl catalyses the reverse in dim light."
+        },
+        {
+          "q": "What is YBCO used for?",
+          "a": "Superconductor magnets in MRI/NMR machines and particle accelerators."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Alloy",
+          "back": "Mixture of two or more elements with a metal as the main element"
+        },
+        {
+          "front": "Pure metal structure",
+          "back": "Same-size atoms in orderly layers that slide easily"
+        },
+        {
+          "front": "Alloy structure",
+          "back": "Foreign atoms disrupt layers; hard to slide"
+        },
+        {
+          "front": "Duralumin",
+          "back": "93% Al, 3% Cu, 3% Mg, 1% Mn; aeroplanes, cables, racing bikes"
+        },
+        {
+          "front": "Bronze",
+          "back": "90% Cu + 10% Sn; medals, monuments, trophies (GangKuTin)"
+        },
+        {
+          "front": "Brass",
+          "back": "70% Cu + 30% Zn; keys, instruments, doorknobs (YangKuZi)"
+        },
+        {
+          "front": "Steel",
+          "back": "98% Fe + 0.2-2% C; buildings, railways, car bodies"
+        },
+        {
+          "front": "Stainless steel",
+          "back": "73% Fe, 18% Cr, 8% Ni, 1% C; cutlery, sinks, surgical tools"
+        },
+        {
+          "front": "Pewter",
+          "back": "95% Sn, 3.5% Sb, 1.5% Cu; souvenirs, ornaments"
+        },
+        {
+          "front": "Superconductor",
+          "back": "Zero resistance at very low temperature; Maglev train; found 1911"
+        },
+        {
+          "front": "Glass properties",
+          "back": "Hard but brittle, inert, transparent, waterproof, insulator"
+        },
+        {
+          "front": "Fused silica glass",
+          "back": "SiO2 only; high m.p.; low expansion; telescope lenses"
+        },
+        {
+          "front": "Soda-lime glass",
+          "back": "Silica + soda + limestone; low m.p.; bottles; cracks with sudden heat change"
+        },
+        {
+          "front": "Borosilicate glass",
+          "back": "Adds B2O3 and Al2O3; heat resistant; lab glassware"
+        },
+        {
+          "front": "Lead crystal glass",
+          "back": "Silica + soda + PbO; dense; high refractive index; prisms"
+        },
+        {
+          "front": "Ceramic",
+          "back": "Inorganic non-metallic solid made by heating; hard, strong, brittle, inert, insulator"
+        },
+        {
+          "front": "Traditional ceramic",
+          "back": "From clay (kaolin); bricks, pottery, crockery"
+        },
+        {
+          "front": "Advanced ceramic",
+          "back": "Oxides, carbides, nitrides (SiC); cutting/brake discs"
+        },
+        {
+          "front": "Ceramic medical uses",
+          "back": "Zirconia dental implants; alumina knee bone"
+        },
+        {
+          "front": "Composite material",
+          "back": "Matrix substance + strengthening substance"
+        },
+        {
+          "front": "Reinforced concrete",
+          "back": "Concrete + steel bars/mesh; bridges, dams, buildings"
+        },
+        {
+          "front": "Fibre glass",
+          "back": "Plastic + glass fibre; helmets, bumpers, circuit boards"
+        },
+        {
+          "front": "Optical fibre",
+          "back": "Core, cladding, jacket; carries data as light; replaces copper"
+        },
+        {
+          "front": "Photochromic glass",
+          "back": "Glass + AgCl + CuCl; darkens in sunlight; car windows, lenses"
+        },
+        {
+          "front": "YBCO",
+          "back": "Superconductor composite; MRI, NMR, accelerators"
+        }
+      ]
+    }
+  ]
+}

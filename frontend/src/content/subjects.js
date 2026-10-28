@@ -1,13 +1,14 @@
 // Subjects registry for Save My SPM
-// To add a new subject: append an entry below and (if active) create the matching content file in /src/content
-// e.g. for "Bahasa Melayu", create /src/content/bahasa-melayu.json and import it in /src/lib/content.js
+// To add a new subject: append an entry below and (if active) create the
+// matching content file in /src/content, then add it to SUBJECT_FILES in
+// /src/content/files.js.
 
 export const FORMS = [
-  { id: 'form-1', label: 'Form 1', active: false },
-  { id: 'form-2', label: 'Form 2', active: false },
-  { id: 'form-3', label: 'Form 3', active: false },
-  { id: 'form-4', label: 'Form 4', active: true },
-  { id: 'form-5', label: 'Form 5', active: true },
+  { id: 'form-1', label: 'Form 1', bmLabel: 'Tingkatan 1', bmTabLabel: 'Ting. 1', active: false },
+  { id: 'form-2', label: 'Form 2', bmLabel: 'Tingkatan 2', bmTabLabel: 'Ting. 2', active: false },
+  { id: 'form-3', label: 'Form 3', bmLabel: 'Tingkatan 3', bmTabLabel: 'Ting. 3', active: false },
+  { id: 'form-4', label: 'Form 4', bmLabel: 'Tingkatan 4', bmTabLabel: 'Ting. 4', active: true },
+  { id: 'form-5', label: 'Form 5', bmLabel: 'Tingkatan 5', bmTabLabel: 'Ting. 5', active: true },
 ]
 
 export const SUBJECTS = [
@@ -23,8 +24,8 @@ export const SUBJECTS = [
     cover:
       'https://images.pexels.com/photos/27036752/pexels-photo-27036752.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
     blurb: {
-      bm: 'Nota Sejarah Tingkatan 5 berdasarkan KSSM. Bab 1–10 dengan timeline, key points, soalan latihan & flashcard.',
-      en: 'Form 5 History notes (KSSM). 10 chapters with timelines, key points, practice questions & flashcards.',
+      bm: 'Nota Sejarah Tingkatan 5 ikut KSSM. 10 bab, dengan soalan latihan dan flashcard.',
+      en: 'Form 5 History notes for KSSM. Ten chapters, with practice questions and flashcards.',
     },
   },
   {
@@ -39,8 +40,8 @@ export const SUBJECTS = [
     cover:
       'https://images.pexels.com/photos/27036752/pexels-photo-27036752.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940',
     blurb: {
-      bm: 'Nota Sejarah Tingkatan 4 berdasarkan KSSM. Bab 1–10 dengan timeline, key points, soalan latihan & flashcard.',
-      en: 'Form 4 History notes (KSSM). 10 chapters with timelines, key points, practice questions & flashcards.',
+      bm: 'Nota Sejarah Tingkatan 4 ikut KSSM. 10 bab, dengan soalan latihan dan flashcard.',
+      en: 'Form 4 History notes for KSSM. Ten chapters, with practice questions and flashcards.',
     },
   },
   {
@@ -86,7 +87,11 @@ export const SUBJECTS = [
     icon: 'Atom',
     form: 'form-5',
     dlp: true,
-    active: false,
+    active: true,
+    blurb: {
+      bm: 'Nota Fizik Tingkatan 5 ikut KSSM, bermula dengan daya dan gerakan. Ada soalan latihan dan flashcard.',
+      en: 'Form 5 Physics notes for KSSM, starting with force and motion. Includes practice questions and flashcards.',
+    },
   },
   {
     slug: 'chemistry',
@@ -95,7 +100,24 @@ export const SUBJECTS = [
     icon: 'FlaskConical',
     form: 'form-5',
     dlp: true,
-    active: false,
+    active: true,
+    blurb: {
+      bm: 'Nota Kimia Tingkatan 5 ikut KSSM (DLP), dengan bahan tambahan daripada modul Alchemy Booster. Setiap bab ada nota, soalan latihan dan flashcard.',
+      en: 'Form 5 Chemistry notes for KSSM (DLP), with extra material from the Alchemy Booster module. Each chapter has notes, practice questions and flashcards.',
+    },
+  },
+  {
+  slug: 'chemistry-t4',
+  name: { bm: 'Kimia', en: 'Chemistry' },
+  code: 'CHEM',
+  icon: 'FlaskConical',
+  form: 'form-4',
+  dlp: true,
+  active: true,
+  blurb: {
+    bm: 'Nota Kimia Tingkatan 4 ikut KSSM (DLP), dengan bahan tambahan daripada modul Alchemy Booster. Setiap bab ada nota, soalan latihan dan flashcard.',
+    en: 'Form 4 Chemistry notes for KSSM (DLP), with extra material from the Alchemy Booster module. Each chapter has notes, practice questions and flashcards.',
+  },
   },
   {
     slug: 'biology',
@@ -122,7 +144,7 @@ export const SUBJECTS = [
     icon: 'LineChart',
     form: 'form-5',
     dlp: true,
-    active: false,
+    active: true,
   },
   {
     slug: 'pendidikan-moral',
@@ -137,7 +159,8 @@ export const SUBJECTS = [
 
 // Human label for a form id, e.g. 'form-4' -> 'Form 4'.
 // Falls back to the raw id so an unknown form never renders as blank.
-export function formLabel(formId) {
+export function formLabel(formId, lang = 'en') {
   const f = FORMS.find((x) => x.id === formId)
-  return f ? f.label : formId
+  if (!f) return formId
+  return lang === 'bm' ? f.bmLabel : f.label
 }

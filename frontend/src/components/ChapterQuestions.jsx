@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
-import { Check, X, Eye, EyeOff, ChevronRight, RotateCcw, ClipboardCheck } from 'lucide-react'
+import { Check, X, Eye, EyeOff, ChevronRight } from 'lucide-react'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
 import Markdown from './Markdown'
+import QuizResults, { LETTERS, isMcqQuestion, explanationOf } from './QuizResults'
 
 // Practises the questions of a chapter, one at a time.
 //
@@ -19,114 +20,18 @@ import Markdown from './Markdown'
 // After the last question of a set is answered the button becomes "View result"
 // and a summary of every question, the picked answer and the correct answer is
 // shown so the reader can review their mistakes.
-const LETTERS = ['A', 'B', 'C', 'D']
 const DIFFICULTIES = ['easy', 'medium', 'hard']
 
-function isMcqQuestion(q) {
-  return Array.isArray(q?.choices) && q.choices.length > 0 && q.answer != null
-}
-
-// The answer is often just the correct option text; don't repeat it as an
-// explanation panel when it already is the option the reader can see.
-function explanationOf(q) {
-  if (!q?.a) return ''
-  const correct = q.choices?.[q.answer] || ''
-  return q.a.trim() !== correct.trim() ? q.a : ''
-}
-
-function pill(active, disabled = false) {
+function optionClass(active, disabled = false) {
   const base =
-    'inline-flex items-center h-8 px-3 rounded-full text-xs font-semibold border transition-colors'
+    'tap inline-flex h-8 items-center rounded-lg border px-2.5 text-[11px] font-semibold transition-colors'
   if (disabled) {
-    return `${base} border-ink-200 dark:border-ink-800 text-ink-300 dark:text-ink-600 cursor-not-allowed`
+    return `${base} cursor-not-allowed border-rule/60 text-graphite-muted/40 dark:border-rule-dark/60 dark:text-paper/20`
   }
-  if (active) return `${base} bg-primary-700 text-white border-primary-700`
-  return `${base} bg-white dark:bg-surface-dark text-ink-700 dark:text-ink-200 border-ink-200 dark:border-ink-800 hover:border-accent/60`
-}
-
-// One item of the end-of-set summary.
-function ResultCard({ q, index, chosen, lang }) {
-  const mcq = isMcqQuestion(q)
-  const ok = mcq && chosen === q.answer
-  const explanation = explanationOf(q)
-
-  return (
-    <div
-      data-testid={`result-item-${index}`}
-      className="rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-5 md:p-6"
-    >
-      <div className="flex items-center justify-between gap-3">
-        <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
-          {t(lang, 'questionProgress')} {index + 1}
-        </span>
-        <span
-          className={`inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-1 rounded-full ${
-            ok
-              ? 'bg-green-100 text-green-700 dark:bg-green-500/15 dark:text-green-300'
-              : 'bg-red-100 text-red-700 dark:bg-red-500/15 dark:text-red-300'
-          }`}
-        >
-          {ok ? <Check className="w-3.5 h-3.5" /> : <X className="w-3.5 h-3.5" />}
-          {ok ? t(lang, 'correct') : t(lang, 'wrong')}
-        </span>
-      </div>
-
-      <div className="mt-3 font-serif text-base md:text-lg text-ink-900 dark:text-ink-50 leading-snug">
-        <Markdown>{q.q}</Markdown>
-      </div>
-
-      {mcq ? (
-        <div className="mt-4 space-y-2">
-          {q.choices.map((choice, j) => {
-            const isAnswer = j === q.answer
-            const isPicked = j === chosen
-            let cls = 'border-ink-200 dark:border-ink-800 opacity-60'
-            let badge = 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-200'
-            if (isAnswer) {
-              cls = 'border-green-500 bg-green-50 dark:bg-green-500/15'
-              badge = 'bg-green-600 text-white'
-            } else if (isPicked) {
-              cls = 'border-red-500 bg-red-50 dark:bg-red-500/15'
-              badge = 'bg-red-600 text-white'
-            }
-            return (
-              <div
-                key={j}
-                className={`flex items-start gap-3 rounded-xl border px-3 py-2 ${cls}`}
-              >
-                <span
-                  className={`shrink-0 inline-grid place-items-center w-6 h-6 rounded-full text-[11px] font-bold ${badge}`}
-                >
-                  {LETTERS[j]}
-                </span>
-                <div className="min-w-0 flex-1 text-sm text-ink-800 dark:text-ink-100 leading-relaxed">
-                  <Markdown className="!my-0">{choice}</Markdown>
-                </div>
-                {isPicked && (
-                  <span className="shrink-0 text-[10px] uppercase tracking-wide font-bold text-ink-500 dark:text-ink-400 mt-1">
-                    {t(lang, 'yourAnswer')}
-                  </span>
-                )}
-              </div>
-            )
-          })}
-        </div>
-      ) : (
-        <div className="mt-3 rounded-xl border-l-4 border-accent bg-accent/5 dark:bg-accent/10 p-4 text-sm text-ink-700 dark:text-ink-200 leading-relaxed">
-          <Markdown>{q.a}</Markdown>
-        </div>
-      )}
-
-      {mcq && explanation && (
-        <div className="mt-3 rounded-xl border-l-4 border-accent bg-accent/5 dark:bg-accent/10 p-4 text-sm text-ink-700 dark:text-ink-200 leading-relaxed">
-          <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold mb-1.5">
-            {t(lang, 'explanation')}
-          </div>
-          <Markdown>{explanation}</Markdown>
-        </div>
-      )}
-    </div>
-  )
+  if (active) {
+    return `${base} border-school bg-school text-white shadow-sm dark:border-school-light dark:bg-school-light dark:text-graphite`
+  }
+  return `${base} border-rule bg-surface-light text-graphite-soft hover:border-school/40 hover:bg-school-50 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/60 dark:hover:border-school-light/30 dark:hover:bg-school-light/10 dark:hover:text-school-light`
 }
 
 export default function ChapterQuestions({ questions = [] }) {
@@ -139,10 +44,12 @@ export default function ChapterQuestions({ questions = [] }) {
   const [showResult, setShowResult] = useState(false)
 
   // Only offer the picker when at least one question is tagged.
-  const available = DIFFICULTIES.filter((d) => questions.some((q) => q.difficulty === d))
+  const available = DIFFICULTIES.filter((item) =>
+    questions.some((question) => question.difficulty === item),
+  )
   const tagged = available.length > 0
   const active = tagged ? (available.includes(difficulty) ? difficulty : available[0]) : null
-  const list = tagged ? questions.filter((q) => q.difficulty === active) : questions
+  const list = tagged ? questions.filter((question) => question.difficulty === active) : questions
 
   // Restart the run whenever the question set or difficulty changes.
   useEffect(() => {
@@ -155,26 +62,22 @@ export default function ChapterQuestions({ questions = [] }) {
 
   if (!questions.length) {
     return (
-      <div className="rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-6 md:p-8 text-sm text-ink-500">
+      <div className="border border-rule bg-surface-light p-6 text-sm text-graphite-muted dark:border-rule-dark dark:bg-surface-dark dark:text-paper/50 md:p-8">
         {t(lang, 'noQuiz')}
       </div>
     )
   }
 
-  const q = list[index] || list[0]
-  const mcq = isMcqQuestion(q)
+  const question = list[index] || list[0]
+  const mcq = isMcqQuestion(question)
   const answered = mcq ? selected !== null : show
-  const isCorrect = mcq && selected === q.answer
-  const explanation = explanationOf(q)
+  const isCorrect = mcq && selected === question.answer
+  const explanation = explanationOf(question)
   const isLast = index === list.length - 1
-  const correctCount = list.reduce(
-    (n, qq, i) => n + (isMcqQuestion(qq) && answers[i] === qq.answer ? 1 : 0),
-    0,
-  )
 
   function pick(choice) {
     setSelected(choice)
-    setAnswers((prev) => ({ ...prev, [index]: choice }))
+    setAnswers((previous) => ({ ...previous, [index]: choice }))
   }
 
   function next() {
@@ -182,7 +85,7 @@ export default function ChapterQuestions({ questions = [] }) {
       setShowResult(true)
       return
     }
-    setIndex((i) => i + 1)
+    setIndex((current) => current + 1)
     setSelected(null)
     setShow(false)
   }
@@ -200,20 +103,21 @@ export default function ChapterQuestions({ questions = [] }) {
       {/* Difficulty picker — only for questions that carry a difficulty tag */}
       {tagged && (
         <div className="flex flex-wrap items-center gap-2">
-          <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold mr-1">
+          <span className="mr-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
             {t(lang, 'difficulty')}
           </span>
-          {DIFFICULTIES.map((d) => {
-            const empty = !questions.some((qq) => qq.difficulty === d)
+          {DIFFICULTIES.map((item) => {
+            const empty = !questions.some((question) => question.difficulty === item)
             return (
               <button
-                key={d}
+                key={item}
+                type="button"
                 disabled={empty}
-                onClick={() => setDifficulty(d)}
-                data-testid={`quiz-difficulty-${d}`}
-                className={pill(d === active, empty)}
+                onClick={() => setDifficulty(item)}
+                data-testid={`quiz-difficulty-${item}`}
+                className={optionClass(item === active, empty)}
               >
-                {t(lang, d)}
+                {t(lang, item)}
               </button>
             )
           })}
@@ -221,105 +125,97 @@ export default function ChapterQuestions({ questions = [] }) {
       )}
 
       {showResult ? (
-        <>
-          <div
-            data-testid="chapter-results"
-            className="rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-5 md:p-8"
-          >
-            <div className="flex items-center gap-2">
-              <ClipboardCheck className="w-5 h-5 text-accent" />
-              <h3 className="font-serif text-lg md:text-xl text-ink-900 dark:text-ink-50">
-                {t(lang, 'results')}
-              </h3>
-            </div>
-            <p className="mt-2 text-sm text-ink-500">
-              {t(lang, 'score')}:{' '}
-              <span className="font-bold text-ink-900 dark:text-ink-50">
-                {correctCount} / {list.length}
-              </span>
-            </p>
-            <button
-              onClick={restart}
-              data-testid="quiz-try-again"
-              className="mt-4 inline-flex items-center gap-2 h-10 px-4 rounded-full text-sm font-semibold bg-primary-700 text-white hover:bg-primary-hover transition-colors"
-            >
-              <RotateCcw className="w-4 h-4" />
-              {t(lang, 'tryAgain')}
-            </button>
-          </div>
-
-          <div className="space-y-4">
-            {list.map((qq, i) => (
-              <ResultCard key={i} q={qq} index={i} chosen={answers[i]} lang={lang} />
-            ))}
-          </div>
-        </>
+        <QuizResults
+          questions={list}
+          answers={answers}
+          onRestart={restart}
+          testId="chapter-results"
+        />
       ) : (
-        <div className="rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-5 md:p-8">
+        <div className="border border-rule bg-surface-light p-4 shadow-card dark:border-rule-dark dark:bg-surface-dark sm:p-6 md:p-7">
           <div className="flex items-center justify-between gap-3">
-            <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
-              {t(lang, 'questionProgress')} {index + 1} / {list.length}
+            <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+              {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')} /{' '}
+              {String(list.length).padStart(2, '0')}
             </span>
             {tagged && (
-              <span className="text-[10px] uppercase tracking-[0.2em] text-ink-400 font-bold">
+              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
                 {t(lang, active)}
               </span>
             )}
           </div>
 
-          <div className="mt-3 font-serif text-lg md:text-xl text-ink-900 dark:text-ink-50 leading-snug">
-            <Markdown>{q.q}</Markdown>
+          <div className="mt-3 h-1 w-full overflow-hidden rounded-full bg-paper-warm dark:bg-white/10">
+            <div
+              className="h-full rounded-full bg-school transition-[width] duration-300 dark:bg-school-light"
+              style={{ width: `${((index + 1) / list.length) * 100}%` }}
+            />
+          </div>
+
+          <div className="mt-5 font-serif text-xl leading-snug tracking-[-0.01em] text-graphite dark:text-paper sm:text-[1.35rem]">
+            <Markdown>{question.q}</Markdown>
           </div>
 
           {mcq ? (
             <>
-              <div className="mt-5 space-y-2.5">
-                {q.choices.map((choice, i) => {
-                  const isAnswer = i === q.answer
-                  const isPicked = i === selected
-                  let cls =
-                    'border-ink-200 dark:border-ink-800 hover:border-accent hover:bg-accent/5'
-                  let badge = 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-200'
+              <div className="mt-5 space-y-2">
+                {question.choices.map((choice, choiceIndex) => {
+                  const isAnswer = choiceIndex === question.answer
+                  const isPicked = choiceIndex === selected
+                  let choiceClass =
+                    'border-rule bg-surface-light hover:border-school/40 hover:bg-school-50/50 dark:border-rule-dark dark:bg-surface-dark dark:hover:border-school-light/30 dark:hover:bg-school-light/[0.06]'
+                  let badgeClass =
+                    'border-rule bg-paper-warm text-graphite-muted dark:border-rule-dark dark:bg-white/5 dark:text-paper/55'
                   if (answered && isAnswer) {
-                    cls = 'border-green-500 bg-green-50 dark:bg-green-500/15'
-                    badge = 'bg-green-600 text-white'
+                    choiceClass =
+                      'border-emerald-500/40 bg-emerald-50 dark:border-emerald-400/30 dark:bg-emerald-400/10'
+                    badgeClass = 'border-emerald-600 bg-emerald-600 text-white'
                   } else if (answered && isPicked) {
-                    cls = 'border-red-500 bg-red-50 dark:bg-red-500/15'
-                    badge = 'bg-red-600 text-white'
+                    choiceClass =
+                      'border-red-500/40 bg-red-50 dark:border-red-400/30 dark:bg-red-400/10'
+                    badgeClass = 'border-red-600 bg-red-600 text-white'
                   } else if (answered) {
-                    cls = 'border-ink-200 dark:border-ink-800 opacity-55'
+                    choiceClass = 'border-rule/60 opacity-55 dark:border-rule-dark/60'
                   }
                   return (
                     <div
-                      key={i}
+                      key={choiceIndex}
                       role="button"
                       tabIndex={answered ? -1 : 0}
                       aria-disabled={answered}
                       onClick={() => {
-                        if (!answered) pick(i)
+                        if (!answered) pick(choiceIndex)
                       }}
-                      onKeyDown={(e) => {
-                        if (!answered && (e.key === 'Enter' || e.key === ' ')) {
-                          e.preventDefault()
-                          pick(i)
+                      onKeyDown={(event) => {
+                        if (!answered && (event.key === 'Enter' || event.key === ' ')) {
+                          event.preventDefault()
+                          pick(choiceIndex)
                         }
                       }}
-                      data-testid={`quiz-choice-${index}-${i}`}
-                      className={`w-full flex items-start gap-3 rounded-xl border px-4 py-3 transition-colors ${answered ? 'cursor-default' : 'cursor-pointer'} ${cls}`}
+                      data-testid={`quiz-choice-${index}-${choiceIndex}`}
+                      className={`flex w-full items-start gap-3 rounded-xl border px-3.5 py-3 transition-colors ${
+                        answered ? 'cursor-default' : 'cursor-pointer'
+                      } ${choiceClass}`}
                     >
                       <span
-                        className={`shrink-0 inline-grid place-items-center w-7 h-7 rounded-full text-xs font-bold ${badge}`}
+                        className={`inline-grid h-7 w-7 shrink-0 place-items-center rounded-md border text-[10px] font-bold ${badgeClass}`}
                       >
-                        {LETTERS[i]}
+                        {LETTERS[choiceIndex]}
                       </span>
-                      <div className="min-w-0 flex-1 text-sm md:text-base text-ink-800 dark:text-ink-100 leading-relaxed">
+                      <div className="min-w-0 flex-1 text-[13px] leading-relaxed text-graphite-soft dark:text-paper/70 sm:text-sm">
                         <Markdown className="!my-0">{choice}</Markdown>
                       </div>
                       {answered && isAnswer && (
-                        <Check className="w-5 h-5 text-green-600 dark:text-green-400 shrink-0" />
+                        <Check
+                          className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400"
+                          aria-hidden="true"
+                        />
                       )}
                       {answered && isPicked && !isAnswer && (
-                        <X className="w-5 h-5 text-red-600 dark:text-red-400 shrink-0" />
+                        <X
+                          className="h-4 w-4 shrink-0 text-red-600 dark:text-red-400"
+                          aria-hidden="true"
+                        />
                       )}
                     </div>
                   )
@@ -329,39 +225,44 @@ export default function ChapterQuestions({ questions = [] }) {
               {answered && (
                 <div
                   data-testid={`quiz-feedback-${index}`}
-                  className={`mt-4 rounded-xl border-l-4 p-3 text-sm font-semibold ${
+                  className={`mt-3.5 rounded-xl border p-3 text-[13px] font-semibold ${
                     isCorrect
-                      ? 'border-green-500 bg-green-50 dark:bg-green-500/10 text-green-700 dark:text-green-300'
-                      : 'border-red-500 bg-red-50 dark:bg-red-500/10 text-red-700 dark:text-red-300'
+                      ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
+                      : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'
                   }`}
                 >
                   {isCorrect
                     ? t(lang, 'correct')
-                    : `${t(lang, 'wrong')} — ${t(lang, 'correctAnswer')}: ${LETTERS[q.answer]}`}
+                    : `${t(lang, 'wrong')} — ${t(lang, 'correctAnswer')}: ${LETTERS[question.answer]}`}
                 </div>
               )}
             </>
           ) : (
             <>
               <button
-                onClick={() => setShow((v) => !v)}
+                type="button"
+                onClick={() => setShow((value) => !value)}
                 data-testid={`quiz-toggle-${index}`}
-                className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-accent hover:text-primary-hover"
+                className="tap mt-5 inline-flex h-9 items-center gap-2 border border-rule bg-surface-light px-3 text-[12px] font-semibold text-graphite-soft transition-colors hover:border-school/40 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/65 dark:hover:border-school-light/30 dark:hover:text-school-light"
               >
-                {show ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                {show ? (
+                  <EyeOff className="h-4 w-4" aria-hidden="true" />
+                ) : (
+                  <Eye className="h-4 w-4" aria-hidden="true" />
+                )}
                 {show ? t(lang, 'hideAnswer') : t(lang, 'showAnswer')}
               </button>
               {show && (
-                <div className="mt-3 rounded-xl border-l-4 border-accent bg-accent/5 dark:bg-accent/10 p-4 text-sm text-ink-700 dark:text-ink-200 leading-relaxed animate-fade-in">
-                  <Markdown>{q.a}</Markdown>
+                <div className="mt-3 rounded-xl border border-rule bg-paper-warm p-4 text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
+                  <Markdown>{question.a}</Markdown>
                 </div>
               )}
             </>
           )}
 
           {answered && explanation && (
-            <div className="mt-3 rounded-xl border-l-4 border-accent bg-accent/5 dark:bg-accent/10 p-4 text-sm text-ink-700 dark:text-ink-200 leading-relaxed animate-fade-in">
-              <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold mb-1.5">
+            <div className="mt-3.5 rounded-xl border border-rule bg-paper-warm p-4 text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
+              <div className="mb-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
                 {t(lang, 'explanation')}
               </div>
               <Markdown>{explanation}</Markdown>
@@ -370,13 +271,14 @@ export default function ChapterQuestions({ questions = [] }) {
 
           <div className="mt-5 flex justify-end">
             <button
+              type="button"
               onClick={next}
               data-testid="quiz-next"
               disabled={!answered}
-              className="inline-flex items-center gap-2 h-10 px-4 rounded-full text-sm font-semibold bg-primary-700 text-white hover:bg-primary-hover disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+              className="tap inline-flex h-10 items-center gap-2 rounded-lg bg-school px-4 text-[11px] font-semibold text-white transition-colors hover:bg-school-hover disabled:cursor-not-allowed disabled:opacity-40"
             >
               {isLast ? t(lang, 'viewResult') : t(lang, 'nextQuestion')}
-              <ChevronRight className="w-4 h-4" />
+              <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
           </div>
         </div>

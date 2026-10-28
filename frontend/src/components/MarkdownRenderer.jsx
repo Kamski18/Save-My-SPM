@@ -1,0 +1,163 @@
+import ReactMarkdown from 'react-markdown'
+import remarkGfm from 'remark-gfm'
+import rehypeRaw from 'rehype-raw'
+import IMAGE_DIMENSIONS from '../image-dimensions.json'
+import { customBlockClasses, preprocessCustomCommands } from '../lib/markdown-processing'
+
+const REMARK_PLUGINS = [remarkGfm]
+const REHYPE_PLUGINS = [rehypeRaw]
+
+// Wide GFM tables can be wider than the note column. Wrap every table in a
+// horizontal scroller so it stays inside the content area. Do not mark this
+// wrapper as `data-lenis-prevent`: it only overflows horizontally, so Lenis
+// must keep handling the wheel or the page cannot scroll over a table.
+function ScrollTable({ node, children, ...rest }) {
+  return (
+    <div className="md-table-scroll">
+      <table {...rest}>{children}</table>
+    </div>
+  )
+}
+
+// Local note images carry intrinsic dimensions in a generated manifest. Giving
+// the browser width/height (plus an aspect-ratio fallback) reserves the right
+// box before the bitmap arrives, which removes the image-induced CLS on long
+// chapters. Images sized explicitly in Markdown keep their authored size.
+function NoteImage({
+  node,
+  alt,
+  src,
+  title,
+  width,
+  height,
+  style,
+  loading,
+  decoding,
+  ...rest
+}) {
+  const meta = src ? IMAGE_DIMENSIONS[src] : null
+  const authoredSize = width != null || height != null
+  const intrinsic = meta && !authoredSize ? { width: meta.w, height: meta.h } : {}
+  const aspect = meta && !authoredSize ? { aspectRatio: `${meta.w} / ${meta.h}` } : null
+  const srcSet =
+    meta?.s && !authoredSize
+      ? `${meta.s} ${meta.sw || 1000}w, ${src} ${meta.w}w`
+      : undefined
+
+  return (
+    <span className="md-figure">
+      <img
+        src={src}
+        alt={alt || ''}
+        {...intrinsic}
+        width={width ?? intrinsic.width}
+        height={height ?? intrinsic.height}
+        srcSet={srcSet}
+        sizes={srcSet ? '(max-width: 768px) calc(100vw - 32px), 768px' : undefined}
+        loading={loading || 'lazy'}
+        decoding={decoding || 'async'}
+        style={aspect ? { ...aspect, ...style } : style}
+        {...rest}
+      />
+      {title ? <span className="md-figcaption">{title}</span> : null}
+    </span>
+  )
+}
+
+export default function MarkdownRenderer({
+  children,
+  className = '',
+  remarkPlugins = REMARK_PLUGINS,
+  rehypePlugins = REHYPE_PLUGINS,
+}) {
+  if (!children) return null
+
+  try {
+    return (
+      <div className={`prose-spm ${className}`}>
+        <ReactMarkdown
+          remarkPlugins={remarkPlugins}
+          rehypePlugins={rehypePlugins}
+          components={{
+            div: ({ node, className: divClassName, 'data-md-content': mdContent, ...rest }) => {
+              if (divClassName && customBlockClasses.some((cls) => divClassName.includes(cls))) {
+                return (
+                  <div className={divClassName} {...rest}>
+                    <ReactMarkdown
+                      remarkPlugins={remarkPlugins}
+                      rehypePlugins={rehypePlugins}
+                      components={{
+                        a: ({ node, href, children: nestedChildren, ...nestedRest }) => (
+                          <a
+                            href={href}
+                            target={href && href.startsWith('http') ? '_blank' : undefined}
+                            rel={href && href.startsWith('http') ? 'noreferrer' : undefined}
+                            {...nestedRest}
+                          >
+                            {nestedChildren}
+                          </a>
+                        ),
+                        img: NoteImage,
+                        table: ScrollTable,
+                        div: ({ node, className: nestedClassName, 'data-md-content': nestedMdContent, ...nestedRest }) => {
+                          if (nestedClassName && customBlockClasses.some((cls) => nestedClassName.includes(cls))) {
+                            return (
+                              <div className={nestedClassName} {...nestedRest}>
+                                <ReactMarkdown
+                                  remarkPlugins={remarkPlugins}
+                                  rehypePlugins={rehypePlugins}
+                                  components={{
+                                    a: ({ node, href, children: nestedChildren, ...nestedRest2 }) => (
+                                      <a
+                                        href={href}
+                                        target={href && href.startsWith('http') ? '_blank' : undefined}
+                                        rel={href && href.startsWith('http') ? 'noreferrer' : undefined}
+                                        {...nestedRest2}
+                                      >
+                                        {nestedChildren}
+                                      </a>
+                                    ),
+                                    img: NoteImage,
+                                    table: ScrollTable,
+                                    div: (props) => <div>{props.children}</div>,
+                                  }}
+                                >
+                                  {preprocessCustomCommands(nestedMdContent)}
+                                </ReactMarkdown>
+                              </div>
+                            )
+                          }
+                          return <div className={nestedClassName} {...nestedRest}>{nestedRest.children}</div>
+                        },
+                      }}
+                    >
+                      {preprocessCustomCommands(mdContent)}
+                    </ReactMarkdown>
+                  </div>
+                )
+              }
+              return <div className={divClassName} {...rest}>{rest.children}</div>
+            },
+            a: ({ node, href, children: linkChildren, ...rest }) => (
+              <a
+                href={href}
+                target={href && href.startsWith('http') ? '_blank' : undefined}
+                rel={href && href.startsWith('http') ? 'noreferrer' : undefined}
+                {...rest}
+              >
+                {linkChildren}
+              </a>
+            ),
+            img: NoteImage,
+            table: ScrollTable,
+          }}
+        >
+          {children}
+        </ReactMarkdown>
+      </div>
+    )
+  } catch (error) {
+    console.error('Markdown parse error:', error)
+    return <div className="text-red-600">⚠️ {error.message}</div>
+  }
+}

@@ -3,6 +3,7 @@ import { Check, X, ChevronRight } from 'lucide-react'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
 import Markdown from './Markdown'
+import QuizResults from './QuizResults'
 
 // Multiple-choice quiz for the topics of the current chapter.
 //
@@ -17,14 +18,16 @@ function hasQuestions(topic, difficulty) {
   return !!topic?.quiz?.[difficulty]?.length
 }
 
-function pill(active, disabled = false) {
+function optionClass(active, disabled = false) {
   const base =
-    'inline-flex items-center h-8 px-3 rounded-full text-xs font-semibold border transition-colors'
+    'tap inline-flex h-8 items-center rounded-lg border px-2.5 text-[11px] font-semibold transition-colors active:bg-paper-warm dark:active:bg-white/5'
   if (disabled) {
-    return `${base} border-ink-200 dark:border-ink-800 text-ink-300 dark:text-ink-600 cursor-not-allowed`
+    return `${base} cursor-not-allowed border-rule/60 text-graphite-muted/40 dark:border-rule-dark/60 dark:text-paper/20`
   }
-  if (active) return `${base} bg-primary-700 text-white border-primary-700`
-  return `${base} bg-white dark:bg-surface-dark text-ink-700 dark:text-ink-200 border-ink-200 dark:border-ink-800 hover:border-accent/60`
+  if (active) {
+    return `${base} border-school bg-school text-white shadow-sm dark:border-school-light dark:bg-school-light dark:text-graphite`
+  }
+  return `${base} border-rule bg-surface-light text-graphite-soft hover:border-school/40 hover:bg-school-50 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/60 dark:hover:border-school-light/30 dark:hover:bg-school-light/10 dark:hover:text-school-light`
 }
 
 export default function TopicQuiz({ topics = [], activeTopicId = null }) {
@@ -32,7 +35,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
 
   // Only topics that actually carry questions can be practised.
   const quizTopics = useMemo(
-    () => topics.filter((tp) => DIFFICULTIES.some((d) => hasQuestions(tp, d))),
+    () => topics.filter((topic) => DIFFICULTIES.some((difficulty) => hasQuestions(topic, difficulty))),
     [topics],
   )
 
@@ -40,16 +43,20 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
   const [picked, setPicked] = useState('easy')
   const [index, setIndex] = useState(0)
   const [selected, setSelected] = useState(null)
+  const [answers, setAnswers] = useState({})
+  const [showResult, setShowResult] = useState(false)
 
   // Follow the topic the reader is looking at in the Notes tab. They can still
   // pick another topic manually; the observer re-syncs on the next scroll.
   useEffect(() => {
     if (activeTopicId == null) return
     const id = String(activeTopicId)
-    if (!quizTopics.some((tp) => String(tp.id) === id)) return
+    if (!quizTopics.some((topic) => String(topic.id) === id)) return
     setTopicId(id)
     setIndex(0)
     setSelected(null)
+    setAnswers({})
+    setShowResult(false)
   }, [activeTopicId, quizTopics])
 
   // Default to the first quiz topic on first render.
@@ -57,32 +64,42 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
     if (!topicId && quizTopics.length) setTopicId(String(quizTopics[0].id))
   }, [topicId, quizTopics])
 
-  const topic = quizTopics.find((tp) => String(tp.id) === topicId) || quizTopics[0] || null
-  const available = DIFFICULTIES.filter((d) => hasQuestions(topic, d))
+  const topic = quizTopics.find((item) => String(item.id) === topicId) || quizTopics[0] || null
+  const available = DIFFICULTIES.filter((difficulty) => hasQuestions(topic, difficulty))
   // If the picked difficulty is empty for this topic, fall back to one that is.
   const difficulty = available.includes(picked) ? picked : available[0]
   const questions = topic?.quiz?.[difficulty] || []
   const question = questions[index] || null
   const answered = selected !== null && question != null
   const isCorrect = answered && selected === question.answer
+  const isLast = index === questions.length - 1
 
   function reset() {
     setIndex(0)
     setSelected(null)
+    setAnswers({})
+    setShowResult(false)
+  }
+
+  function pick(choice) {
+    setSelected(choice)
+    setAnswers((previous) => ({ ...previous, [index]: choice }))
   }
 
   function next() {
-    if (questions.length < 2) {
-      setSelected(null)
+    // Once the last question of this set is answered, show the result screen
+    // instead of looping back to the first question.
+    if (isLast) {
+      setShowResult(true)
       return
     }
-    setIndex((i) => (i + 1) % questions.length)
+    setIndex((current) => current + 1)
     setSelected(null)
   }
 
   if (!quizTopics.length) {
     return (
-      <div className="rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-6 md:p-8 text-sm text-ink-500">
+      <div className="border border-rule bg-surface-light p-6 text-sm text-graphite-muted dark:border-rule-dark dark:bg-surface-dark dark:text-paper/50 md:p-8">
         {t(lang, 'noQuiz')}
       </div>
     )
@@ -92,145 +109,185 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
     <div data-testid="topic-quiz" className="space-y-4">
       {/* Topic picker — only needed when the chapter has several quiz topics */}
       {quizTopics.length > 1 && (
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold mr-1">
+        <div className="flex flex-wrap items-center gap-1.5">
+          <span className="mr-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
             {t(lang, 'chooseTopic')}
           </span>
-          {quizTopics.map((tp) => (
+          {quizTopics.map((item) => (
             <button
-              key={tp.id}
+              key={item.id}
+              type="button"
               onClick={() => {
-                setTopicId(String(tp.id))
+                setTopicId(String(item.id))
                 reset()
               }}
-              className={pill(String(tp.id) === topicId)}
+              className={`${optionClass(String(item.id) === topicId)} max-w-full`}
             >
-              {tp.id} · {tp.title}
+              <span className="truncate">
+                {item.id} · {item.title}
+              </span>
             </button>
           ))}
         </div>
       )}
 
       {/* Difficulty picker */}
-      <div className="flex flex-wrap items-center gap-2">
-        <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold mr-1">
+      <div className="flex flex-wrap items-center gap-1.5">
+        <span className="mr-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
           {t(lang, 'difficulty')}
         </span>
-        {DIFFICULTIES.map((d) => {
-          const empty = !hasQuestions(topic, d)
+        {DIFFICULTIES.map((item) => {
+          const empty = !hasQuestions(topic, item)
           return (
             <button
-              key={d}
+              key={item}
+              type="button"
               disabled={empty}
               onClick={() => {
-                setPicked(d)
+                setPicked(item)
                 reset()
               }}
-              data-testid={`quiz-difficulty-${d}`}
-              className={pill(d === difficulty, empty)}
+              data-testid={`quiz-difficulty-${item}`}
+              className={optionClass(item === difficulty, empty)}
             >
-              {t(lang, d)}
+              {t(lang, item)}
             </button>
           )
         })}
       </div>
 
-      {/* Question */}
-      <div className="rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-5 md:p-8">
-        <div className="flex items-center justify-between gap-3">
-          <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
-            {t(lang, 'questionProgress')} {index + 1} / {questions.length}
-          </span>
-          <span className="text-[10px] uppercase tracking-[0.2em] text-ink-400 font-bold">
-            {t(lang, difficulty)}
-          </span>
-        </div>
-
-        <div className="mt-3 font-serif text-lg md:text-xl text-ink-900 dark:text-ink-50 leading-snug">
-          <Markdown>{question.q}</Markdown>
-        </div>
-
-        <div className="mt-5 space-y-2.5">
-          {question.choices.map((choice, i) => {
-            const isAnswer = i === question.answer
-            const isPicked = i === selected
-            // Base → correct (green) → wrong pick (red) → untouched (dimmed).
-            let cls =
-              'border-ink-200 dark:border-ink-800 hover:border-accent hover:bg-accent/5'
-            let badge = 'bg-ink-100 dark:bg-ink-800 text-ink-600 dark:text-ink-200'
-            if (answered && isAnswer) {
-              cls = 'border-green-500 bg-green-50 dark:bg-green-500/15'
-              badge = 'bg-green-600 text-white'
-            } else if (answered && isPicked) {
-              cls = 'border-red-500 bg-red-50 dark:bg-red-500/15'
-              badge = 'bg-red-600 text-white'
-            } else if (answered) {
-              cls = 'border-ink-200 dark:border-ink-800 opacity-55'
-            }
-            return (
-              <div
-                key={i}
-                role="button"
-                tabIndex={answered ? -1 : 0}
-                aria-disabled={answered}
-                onClick={() => {
-                  if (!answered) setSelected(i)
-                }}
-                onKeyDown={(e) => {
-                  if (!answered && (e.key === 'Enter' || e.key === ' ')) {
-                    e.preventDefault()
-                    setSelected(i)
-                  }
-                }}
-                data-testid={`quiz-choice-${i}`}
-                className={`w-full flex items-start gap-3 rounded-xl border px-4 py-3 transition-colors ${answered ? 'cursor-default' : 'cursor-pointer'} ${cls}`}
-              >
-                <span
-                  className={`shrink-0 inline-grid place-items-center w-7 h-7 rounded-full text-xs font-bold ${badge}`}
-                >
-                  {LETTERS[i]}
-                </span>
-                <div className="min-w-0 flex-1 text-sm md:text-base text-ink-800 dark:text-ink-100 leading-relaxed">
-                  <Markdown className="!my-0">{choice}</Markdown>
-                </div>
-                {answered && isAnswer && (
-                  <Check className="w-5 h-5 text-green-600 dark:text-green-400 shrink-0" />
-                )}
-                {answered && isPicked && !isAnswer && (
-                  <X className="w-5 h-5 text-red-600 dark:text-red-400 shrink-0" />
-                )}
+      {/* Question / result */}
+      {showResult ? (
+        <QuizResults
+          questions={questions}
+          answers={answers}
+          onRestart={reset}
+          testId="topic-results"
+        />
+      ) : (
+        <div className="border border-rule bg-surface-light p-4 shadow-card dark:border-rule-dark dark:bg-surface-dark sm:p-6 md:p-7">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="min-w-0">
+              <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+                Topic {topic?.id}
               </div>
-            )
-          })}
-        </div>
-
-        {answered && (
-          <div
-            data-testid="quiz-feedback"
-            className={`mt-4 rounded-xl border-l-4 p-3 text-sm font-semibold ${
-              isCorrect
-                ? 'border-green-500 bg-green-50 dark:bg-green-500/10 text-green-700 dark:text-green-300'
-                : 'border-red-500 bg-red-50 dark:bg-red-500/10 text-red-700 dark:text-red-300'
-            }`}
-          >
-            {isCorrect
-              ? t(lang, 'correct')
-              : `${t(lang, 'wrong')} — ${t(lang, 'correctAnswer')}: ${LETTERS[question.answer]}`}
+              <div className="mt-0.5 truncate text-[13px] font-semibold text-graphite dark:text-paper">
+                {topic?.title}
+              </div>
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+                {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')} /{' '}
+                {String(questions.length).padStart(2, '0')}
+              </span>
+              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
+                {t(lang, difficulty)}
+              </span>
+            </div>
           </div>
-        )}
 
-        <div className="mt-5 flex justify-end">
-          <button
-            onClick={next}
-            data-testid="quiz-next"
-            disabled={!answered}
-            className="inline-flex items-center gap-2 h-10 px-4 rounded-full text-sm font-semibold bg-primary-700 text-white hover:bg-primary-hover disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
-          >
-            {t(lang, 'nextQuestion')}
-            <ChevronRight className="w-4 h-4" />
-          </button>
+          <div className="mt-3 h-1 w-full overflow-hidden rounded-full bg-paper-warm dark:bg-white/10">
+            <div
+              className="h-full rounded-full bg-school transition-[width] duration-300 dark:bg-school-light"
+              style={{ width: `${((index + 1) / questions.length) * 100}%` }}
+            />
+          </div>
+
+          <div className="mt-5 font-serif text-xl leading-snug tracking-[-0.01em] text-graphite dark:text-paper sm:text-[1.35rem]">
+            <Markdown>{question.q}</Markdown>
+          </div>
+
+          <div className="mt-5 space-y-2">
+            {question.choices.map((choice, choiceIndex) => {
+              const isAnswer = choiceIndex === question.answer
+              const isPicked = choiceIndex === selected
+              // Base → correct (green) → wrong pick (red) → untouched (dimmed).
+              let choiceClass =
+                'border-rule bg-surface-light hover:border-school/40 hover:bg-school-50/50 dark:border-rule-dark dark:bg-surface-dark dark:hover:border-school-light/30 dark:hover:bg-school-light/[0.06]'
+              let badgeClass =
+                'border-rule bg-paper-warm text-graphite-muted dark:border-rule-dark dark:bg-white/5 dark:text-paper/55'
+              if (answered && isAnswer) {
+                choiceClass =
+                  'border-emerald-500/40 bg-emerald-50 dark:border-emerald-400/30 dark:bg-emerald-400/10'
+                badgeClass = 'border-emerald-600 bg-emerald-600 text-white'
+              } else if (answered && isPicked) {
+                choiceClass =
+                  'border-red-500/40 bg-red-50 dark:border-red-400/30 dark:bg-red-400/10'
+                badgeClass = 'border-red-600 bg-red-600 text-white'
+              } else if (answered) {
+                choiceClass = 'border-rule/60 opacity-55 dark:border-rule-dark/60'
+              }
+              return (
+                <div
+                  key={choiceIndex}
+                  role="button"
+                  tabIndex={answered ? -1 : 0}
+                  aria-disabled={answered}
+                  onClick={() => {
+                    if (!answered) pick(choiceIndex)
+                  }}
+                  onKeyDown={(event) => {
+                    if (!answered && (event.key === 'Enter' || event.key === ' ')) {
+                      event.preventDefault()
+                      pick(choiceIndex)
+                    }
+                  }}
+                  data-testid={`quiz-choice-${choiceIndex}`}
+                  className={`tap-row flex w-full items-start gap-3 rounded-xl border px-3.5 py-3 transition-colors ${
+                    answered ? 'cursor-default' : 'cursor-pointer active:bg-paper-warm dark:active:bg-white/5'
+                  } ${choiceClass}`}
+                >
+                  <span
+                    className={`inline-grid h-7 w-7 shrink-0 place-items-center rounded-md border text-[10px] font-bold ${badgeClass}`}
+                  >
+                    {LETTERS[choiceIndex]}
+                  </span>
+                  <div className="min-w-0 flex-1 text-[13px] leading-relaxed text-graphite-soft dark:text-paper/70 sm:text-sm">
+                    <Markdown className="!my-0">{choice}</Markdown>
+                  </div>
+                  {answered && isAnswer && (
+                    <Check
+                      className="h-4 w-4 shrink-0 text-emerald-600 dark:text-emerald-400"
+                      aria-hidden="true"
+                    />
+                  )}
+                  {answered && isPicked && !isAnswer && (
+                    <X className="h-4 w-4 shrink-0 text-red-600 dark:text-red-400" aria-hidden="true" />
+                  )}
+                </div>
+              )
+            })}
+          </div>
+
+          {answered && (
+            <div
+              data-testid="quiz-feedback"
+              className={`mt-3.5 rounded-xl border p-3 text-[13px] font-semibold ${
+                isCorrect
+                  ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
+                  : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'
+              }`}
+            >
+              {isCorrect
+                ? t(lang, 'correct')
+                : `${t(lang, 'wrong')} — ${t(lang, 'correctAnswer')}: ${LETTERS[question.answer]}`}
+            </div>
+          )}
+
+          <div className="mt-5 flex justify-end">
+            <button
+              type="button"
+              onClick={next}
+              data-testid="quiz-next"
+              disabled={!answered}
+              className="tap inline-flex h-10 items-center gap-2 rounded-lg bg-school px-4 text-[11px] font-semibold text-white transition-colors hover:bg-school-hover disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              {isLast ? t(lang, 'viewResult') : t(lang, 'nextQuestion')}
+              <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </button>
+          </div>
         </div>
-      </div>
+      )}
     </div>
   )
 }

@@ -1,0 +1,34 @@
+\documentclass{article}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta, calc}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+    \begin{tikzpicture}
+        \coordinate (O) at (4,3);
+
+        % Horizontal reference line
+        \draw[cyan, dashed, thick] (0.8,3) -- (7.2,3);
+
+        % The two tensions and the weight
+        \coordinate (TL) at ($(O)+({-2.5*cos(35)},{2.5*sin(35)})$);
+        \coordinate (TR) at ($(O)+({2.5*cos(35)},{2.5*sin(35)})$);
+        \coordinate (W)  at ($(O)+(0,-2.5)$);
+
+        \draw[-{Stealth[length=2.5mm]}, thick, magenta] (O) -- (TL) node[above left, black] {$T$};
+        \draw[-{Stealth[length=2.5mm]}, thick, magenta] (O) -- (TR) node[above right, black] {$T$};
+        \draw[-{Stealth[length=2.5mm]}, thick, magenta] (O) -- (W)  node[below, black] {$W$};
+
+        % 35 degree angle arcs
+        \draw[cyan] ($(O)+(1.1,0)$) arc[start angle=0, end angle=35, radius=1.1];
+        \draw[cyan] ($(O)+(-1.1,0)$) arc[start angle=180, end angle=145, radius=1.1];
+        \node[black] at ($(O)+(1.45,0.28)$) {$35^\circ$};
+        \node[black] at ($(O)+(-1.55,0.28)$) {$35^\circ$};
+
+    \end{tikzpicture}
+\end{center}
+
+\end{document}

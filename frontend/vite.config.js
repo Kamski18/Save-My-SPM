@@ -1,15 +1,294 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { readFileSync, writeFileSync } from 'fs'
 import { fileURLToPath } from 'url'
 import { dirname, join } from 'path'
+import { unified } from 'unified'
+import remarkParse from 'remark-parse'
+import remarkMath from 'remark-math'
+import katex from 'katex'
+import { SUBJECT_FILES } from './src/content/files.js'
+import { SUBJECTS, formLabel } from './src/content/subjects.js'
+import { normalizeMarkdown } from './src/lib/markdown-processing.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
+const contentDir = join(__dirname, 'src', 'content')
+const notesDir = join(contentDir, 'notes')
+
+const catalogId = 'virtual:content-catalog'
+const searchId = 'virtual:content-search'
+const resolvedCatalogId = '\0' + catalogId
+const resolvedSearchId = '\0' + searchId
+
+function readContent(file) {
+  return JSON.parse(readFileSync(join(contentDir, file), 'utf8'))
+}
+
+// Build a tiny metadata module. Pages, the ticker and the hero only need titles
+// and counts, so they never pull the 1.2 MB of notes into the initial bundle.
+function buildCatalog() {
+  const catalog = {}
+  for (const [slug, file] of Object.entries(SUBJECT_FILES)) {
+    const data = readContent(file)
+    const chapters = (data.chapters || []).map((chapter) => {
+      const noteChars = (chapter.topics || []).reduce((total, topic) => {
+        if (topic.notesFile) {
+          try {
+            return total + readFileSync(join(notesDir, topic.notesFile), 'utf8').length
+          } catch {
+            return total
+          }
+        }
+        return total + (topic.notes?.length || 0)
+      }, 0)
+      const topicQuizCount = (chapter.topics || []).reduce(
+        (total, topic) =>
+          total +
+          ['easy', 'medium', 'hard'].reduce(
+            (sum, level) => sum + (topic.quiz?.[level]?.length || 0),
+            0,
+          ),
+        0,
+      )
+      return {
+        id: chapter.id,
+        title: chapter.title,
+        slug: chapter.slug,
+        blurb: chapter.blurb || '',
+        topicCount: chapter.topics?.length || 0,
+        questionCount: chapter.questions?.length || 0,
+        // Chapters without a chapter-wide question bank still have topic
+        // quizzes; keep their count in the catalog so the header does not show
+        // "0 questions" or shift when the chapter chunk arrives.
+        topicQuizCount,
+        flashcardCount: chapter.flashcards?.length || 0,
+        // Computed at build time so the chapter header does not change height
+        // (or shift) when note bodies finish loading later.
+        readingMinutes: noteChars > 0 ? Math.max(2, Math.ceil(noteChars / 950)) : 0,
+      }
+    })
+    catalog[slug] = {
+      title: data.title,
+      description: data.description || '',
+      // Content language belongs to the subject, not the interface. Sejarah is
+      // BM; the DLP subjects are English. The UI only renders a BM badge when
+      // this is 'bm'.
+      language: data.language === 'bm' ? 'bm' : 'en',
+      chapters,
+      chapterCount: chapters.length,
+      questionCount: chapters.reduce((total, chapter) => total + chapter.questionCount, 0),
+      // Used only when a subject has no chapter-wide question bank at all, so
+      // Physics can show its real topic-quiz count without changing the 641
+      // chapter-question site total.
+      topicQuizCount: chapters.reduce((total, chapter) => total + chapter.topicQuizCount, 0),
+      flashcardCount: chapters.reduce((total, chapter) => total + chapter.flashcardCount, 0),
+    }
+  }
+  return `export const CATALOG = ${JSON.stringify(catalog)}`
+}
+
+// Search is deliberately its own lazy chunk. It contains only normalized text,
+// not the nested content objects, so opening it never re-parses every note.
+function buildSearchIndex() {
+  const entries = []
+  const plain = (value = '') =>
+    value
+      .replace(/<[^>]*>/g, ' ')
+      .replace(/[#>*_`~[\]()]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase()
+
+  for (const [slug, file] of Object.entries(SUBJECT_FILES)) {
+    const data = readContent(file)
+    const meta = SUBJECTS.find((subject) => subject.slug === slug)
+    const subjectTitle = meta
+      ? `${meta.name.en || meta.name.bm} · ${formLabel(meta.form, 'en')}`
+      : data.title
+    for (const chapter of data.chapters || []) {
+      const topicText = (chapter.topics || [])
+        .map((topic) => {
+          const note = topic.notesFile
+            ? readFileSync(join(notesDir, topic.notesFile), 'utf8').replace(/<[^>]*>/g, ' ')
+            : topic.notes || ''
+          // Index the opening of each note (where definitions live) instead of
+          // the entire chapter. Keeps the lazy search chunk small on phones.
+          return `${topic.title} ${note.slice(0, 800)}`
+        })
+        .join(' ')
+      entries.push({
+        s: slug,
+        st: subjectTitle,
+        id: chapter.id,
+        t: chapter.title,
+        sl: chapter.slug,
+        h: plain(`${chapter.title} ${chapter.blurb || ''} ${topicText}`),
+      })
+    }
+  }
+  return `export const SEARCH_INDEX = ${JSON.stringify(entries)}`
+}
+
+// LaTeX is rendered at build time. KaTeX is a large runtime dependency, and
+// without this every Physics/Chemistry note would have to parse + render the
+// formulas on the main thread after the page had already painted. The output
+// is plain HTML that rehype-raw can hydrate alongside the rest of the note.
+const noteParser = unified().use(remarkParse).use(remarkMath)
+
+function collectMathNodes(node, math) {
+  if (node.type === 'inlineMath' || node.type === 'math') {
+    math.push(node)
+    return
+  }
+  for (const child of node.children || []) collectMathNodes(child, math)
+}
+
+function renderNoteSource(source) {
+  const normalized = normalizeMarkdown(source)
+  const tree = noteParser.parse(normalized)
+  const math = []
+  collectMathNodes(tree, math)
+  if (!math.length) return source
+
+  let output = normalized
+  for (const node of math.sort((a, b) => b.position.start.offset - a.position.start.offset)) {
+    const html = katex.renderToString(node.value, {
+      displayMode: node.type === 'math',
+      throwOnError: false,
+      strict: false,
+      macros: { '\\frac': '\\dfrac' },
+    })
+    let start = node.position.start.offset
+    let end = node.position.end.offset
+    let replacement = html
+    if (node.type === 'math') {
+      // normalizeMarkdown pads display math with blank lines. A blank line
+      // inside a custom block ends the raw HTML block and rehype-raw then
+      // escapes the generated KaTeX markup. Keep the expression inline with
+      // the block content instead.
+      while (start > 0 && /\s/.test(output[start - 1])) start--
+      while (end < output.length && /\s/.test(output[end])) end++
+      replacement = ` ${html} `
+    }
+    output = output.slice(0, start) + replacement + output.slice(end)
+  }
+  return output
+}
+
+function noteSource() {
+  return {
+    name: 'note-source',
+    enforce: 'pre',
+    load(id) {
+      const [file, query] = id.split('?')
+      if (query !== 'note') return null
+      const source = readFileSync(file, 'utf8').replace(/^\uFEFF/, '')
+      return `export default ${JSON.stringify(renderNoteSource(source))}`
+    },
+  }
+}
+
+// Content is plain JSON/Markdown. These virtual modules are generated at build
+// time so the same data never has to be duplicated by hand.
+function contentModules() {
+  return {
+    name: 'content-modules',
+    resolveId(id) {
+      if (id === catalogId) return resolvedCatalogId
+      if (id === searchId) return resolvedSearchId
+      return null
+    },
+    load(id) {
+      if (id === resolvedCatalogId) return buildCatalog()
+      if (id === resolvedSearchId) return buildSearchIndex()
+      return null
+    },
+    configureServer(server) {
+      const invalidate = (file) => {
+        if (!file.startsWith(contentDir)) return
+        for (const id of [resolvedCatalogId, resolvedSearchId]) {
+          const mod = server.moduleGraph.getModuleById(id)
+          if (mod) server.moduleGraph.invalidateModule(mod)
+        }
+      }
+      server.watcher.on('change', invalidate)
+      server.watcher.on('add', invalidate)
+      server.watcher.on('unlink', invalidate)
+    },
+  }
+}
+
+// The chapter route is a dynamic import, so its JS chunk normally starts only
+// after the main bundle has parsed. That puts the chapter header (the LCP
+// element on notes pages) behind two serial downloads. Inject a tiny route
+// map into index.html so the browser can start the Chapter chunk, the subject
+// JSON and the first note file while the main bundle is still loading.
+function routePreload() {
+  return {
+    name: 'route-preload',
+    enforce: 'post',
+    writeBundle(options, bundle) {
+      const htmlPath = join(options.dir, 'index.html')
+      let html = ''
+      try {
+        html = readFileSync(htmlPath, 'utf8')
+      } catch {
+        return
+      }
+      if (!html.includes('<!--route-chunk-preload-->')) return
+
+      const chunks = Object.values(bundle).filter((item) => item.type === 'chunk')
+      const facade = (chunk) => (chunk.facadeModuleId || '').replace(/\\/g, '/')
+
+      const chapter = chunks.find((chunk) => chunk.name === 'Chapter' && chunk.isDynamicEntry)
+      if (!chapter) return
+
+      const chapterFiles = [
+        chapter,
+        ...chapter.imports.map((file) => bundle[file]).filter(Boolean),
+      ]
+      const chapterHrefs = [
+        ...new Set(
+          chapterFiles
+            .filter((chunk) => chunk && !chunk.isEntry && !facade(chunk).includes('src/main.jsx'))
+            .map((chunk) => `/${chunk.fileName}`),
+        ),
+      ]
+
+      const landing = chunks.find((chunk) => chunk.name === 'Landing' && chunk.isDynamicEntry)
+      const landingHrefs = landing
+        ? [
+            ...new Set(
+              [landing, ...landing.imports.map((file) => bundle[file]).filter(Boolean)]
+                .filter(
+                  (chunk) => chunk && !chunk.isEntry && !facade(chunk).includes('src/main.jsx'),
+                )
+                .map((chunk) => `/${chunk.fileName}`),
+            ),
+          ]
+        : []
+
+      const routeData = { '/': landingHrefs }
+      for (const [slug, file] of Object.entries(SUBJECT_FILES)) {
+        const data = readContent(file)
+        for (const item of data.chapters || []) {
+          routeData[`/subject/${slug}/${item.slug}`] = chapterHrefs
+        }
+      }
+
+      const script = `<script>(function(){try{var p=location.pathname.replace(/\\/+$/,"")||"/";var f=${JSON.stringify(routeData)}[p];if(!f)return;for(var i=0;i<f.length;i++){var l=document.createElement("link");l.rel="modulepreload";l.crossOrigin="anonymous";l.href=f[i];document.head.appendChild(l)}}catch(e){}})();</script>`
+
+      writeFileSync(htmlPath, html.replace('<!--route-chunk-preload-->', script))
+    },
+  }
+}
+
 const katexFontsPath = join(__dirname, 'node_modules', 'katex', 'dist', 'fonts')
 // Global user-level KaTeX fonts (outside the project folder)
 const globalKatexFontsPath = join('C:', 'Users', 'User', 'node_modules', 'katex', 'dist', 'fonts')
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [noteSource(), contentModules(), react(), routePreload()],
   server: {
     host: '0.0.0.0',
     port: 3000,

@@ -1,0 +1,29 @@
+\documentclass{article}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta, calc}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+    \begin{tikzpicture}
+        \coordinate (A) at (0,0);
+        \coordinate (B) at (0,3);
+        \coordinate (C) at (4,0);
+
+        % Three forces drawn head-to-tail, closing the triangle
+        \draw[-{Stealth[length=2.5mm]}, thick, magenta] (A) -- (B)
+            node[midway, left, black] {$W$};
+        \draw[-{Stealth[length=2.5mm]}, thick, magenta] (B) -- (C)
+            node[midway, above right, black] {$T$};
+        \draw[-{Stealth[length=2.5mm]}, thick, magenta] (C) -- (A)
+            node[midway, below, black] {$P$};
+
+        % Right angle at A
+        \draw[cyan, thick] (0,0.4) -- (0.4,0.4) -- (0.4,0);
+
+    \end{tikzpicture}
+\end{center}
+
+\end{document}

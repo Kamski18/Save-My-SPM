@@ -1,84 +1,142 @@
 import { Link } from 'react-router-dom'
-import * as Icons from 'lucide-react'
+import {
+  Landmark,
+  BookOpenText,
+  Languages,
+  Sigma,
+  FunctionSquare,
+  Atom,
+  FlaskConical,
+  Dna,
+  Moon,
+  LineChart,
+  HeartHandshake,
+  BookOpen,
+  ArrowUpRight,
+} from 'lucide-react'
 import { formLabel } from '../content/subjects'
-import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
+import ContentLanguageBadge from './ui/content-language-badge'
+import SpotlightCard from './ui/spotlight-card'
 
-export default function SubjectCard({ subject, chapterCount = 0 }) {
-  const { lang } = useLanguage()
-  const Icon = Icons[subject.icon] || Icons.BookOpen
-  const isActive = subject.active
+// Explicit imports keep the icon package tree-shakeable. A namespace import
+// (`import * as Icons`) shipped every Lucide icon in the Home route.
+const ICONS = {
+  Landmark,
+  BookOpenText,
+  Languages,
+  Sigma,
+  FunctionSquare,
+  Atom,
+  FlaskConical,
+  Dna,
+  Moon,
+  LineChart,
+  HeartHandshake,
+}
+
+export default function SubjectCard({
+  subject,
+  chapterCount = 0,
+  index = 0,
+  language = 'en',
+}) {
+  const Icon = ICONS[subject.icon] || BookOpen
+  const isActive = subject.active && chapterCount > 0
+  const name = subject.name.en || subject.name.bm
 
   const content = (
     <div
       data-testid={`subject-card-${subject.slug}`}
-      className={`group relative h-full rounded-2xl border p-6 md:p-7 transition-all duration-300 ease-out flex flex-col ${
-        isActive
-          ? 'bg-white dark:bg-surface-dark border-ink-200 dark:border-ink-800 hover:-translate-y-1 hover:shadow-lift hover:border-accent/60 cursor-pointer'
-          : 'bg-ink-50/50 dark:bg-ink-900/40 border-ink-200/70 dark:border-ink-800/70 opacity-70 cursor-not-allowed'
+      aria-disabled={!isActive}
+      className={`group relative grid h-full grid-cols-[2.25rem_minmax(0,1fr)_auto] items-start gap-4 border-t border-rule py-5 pr-2 transition-colors dark:border-rule-dark sm:grid-cols-[3.25rem_minmax(0,1fr)_auto] sm:gap-5 sm:py-6 ${
+        isActive ? '' : 'cursor-not-allowed opacity-50'
       }`}
     >
-      {isActive && (
-        <span className="absolute top-0 left-6 -translate-y-1/2 inline-flex items-center px-2.5 py-1 rounded-full bg-accent text-white text-[10px] font-bold uppercase tracking-wider shadow-soft">
-          Available
-        </span>
-      )}
-      {!isActive && (
-        <span className="absolute top-0 left-6 -translate-y-1/2 inline-flex items-center px-2.5 py-1 rounded-full bg-ink-300 dark:bg-ink-700 text-ink-700 dark:text-ink-200 text-[10px] font-bold uppercase tracking-wider">
-          {t(lang, 'comingSoon')}
-        </span>
-      )}
-      <div
-        className={`w-12 h-12 rounded-xl grid place-items-center mb-5 ${
-          isActive
-            ? 'bg-primary-700 text-white group-hover:scale-110'
-            : 'bg-ink-200 dark:bg-ink-800 text-ink-500'
-        } transition-transform`}
+      <span
+        className={`font-serif text-[1.65rem] leading-none tabular-nums sm:text-[2rem] ${
+          isActive ? 'text-school dark:text-school-light' : 'text-graphite-muted'
+        }`}
       >
-        <Icon className="w-6 h-6" />
-      </div>
-      <div className="flex items-center gap-2 mb-1">
-        <span className="text-[10px] uppercase tracking-[0.2em] font-bold text-accent">
-          {subject.code} · {formLabel(subject.form)}
-        </span>
-        {subject.dlp && (
-          <span className="text-[10px] uppercase tracking-[0.15em] font-semibold text-ink-500">
-            DLP
-          </span>
-        )}
-      </div>
-      <h3 className="font-serif text-2xl font-semibold tracking-tight text-ink-900 dark:text-ink-50 leading-tight">
-        {subject.name[lang] || subject.name.bm}
-      </h3>
-      {isActive && subject.blurb ? (
-        <p className="mt-3 text-sm text-ink-600 dark:text-ink-400 leading-relaxed">
-          {subject.blurb[lang] || subject.blurb.bm}
+        {String(index + 1).padStart(2, '0')}
+      </span>
+
+      <div className="min-w-0">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+          <Icon className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
+          <span>{subject.code}</span>
+          <span aria-hidden="true">·</span>
+          <span>{formLabel(subject.form, 'en')}</span>
+          {subject.dlp ? (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>DLP</span>
+            </>
+          ) : null}
+          {isActive && language === 'bm' ? (
+            <ContentLanguageBadge showLabel={false} />
+          ) : null}
+        </div>
+
+        <h3 className="mt-2 font-serif text-[1.55rem] leading-[1.1] tracking-[-0.02em] text-graphite transition-colors group-hover:text-school dark:text-paper dark:group-hover:text-school-light sm:text-[1.75rem]">
+          {name}
+        </h3>
+
+        <p className="mt-2 line-clamp-2 max-w-xl text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
+          {isActive && subject.blurb
+            ? subject.blurb.en || subject.blurb.bm
+            : "Notes for this subject aren't available yet."}
         </p>
-      ) : (
-        <p className="mt-3 text-sm text-ink-500">
-          {lang === 'bm'
-            ? 'Nota untuk subjek ini akan dimuat naik tidak lama lagi.'
-            : 'Notes for this subject will be added soon.'}
-        </p>
-      )}
-      <div className="mt-auto pt-5 flex items-center justify-between text-xs">
-        <span className="text-ink-500">
-          {isActive ? `${chapterCount} ${t(lang, 'chapters')}` : '—'}
-        </span>
-        {isActive && (
-          <span className="font-semibold text-primary-700 dark:text-primary-200 group-hover:text-accent inline-flex items-center gap-1 transition-colors">
-            {lang === 'bm' ? 'Mula belajar' : 'Start learning'}
-            <Icons.ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+          <span>
+            {isActive
+              ? `${chapterCount} ${t('en', chapterCount === 1 ? 'chapter' : 'chapters')}`
+              : t('en', 'comingSoon')}
           </span>
-        )}
+          {isActive ? (
+            <span className="inline-flex items-center gap-1 text-school dark:text-school-light">
+              {t('en', 'open')}
+              <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+            </span>
+          ) : null}
+        </div>
       </div>
+
+      <ArrowUpRight
+        className={`mt-1 h-4 w-4 shrink-0 transition-transform ${
+          isActive
+            ? 'text-school group-hover:-translate-y-0.5 group-hover:translate-x-0.5 dark:text-school-light'
+            : 'text-graphite-muted/40'
+        }`}
+        aria-hidden="true"
+      />
     </div>
   )
 
   if (!isActive) return content
+
   return (
-    <Link to={`/subject/${subject.slug}`} className="block h-full">
-      {content}
+    <Link to={`/subject/${subject.slug}`} className="tap-card block h-full">
+      <SpotlightCard
+        className="subject-spotlight h-full !rounded-none !p-0 !shadow-none"
+        style={{
+          '--spotlight-card-surface': 'transparent',
+          '--spotlight-card-border': 'transparent',
+          '--spotlight-card-shadow': 'none',
+        }}
+        spotlightColor="var(--subject-spotlight)"
+        intensity={0.38}
+        spotlightSize={180}
+        softness={0.85}
+        borderGlow={0}
+        proximity={80}
+        smoothing={0.34}
+        theme="light"
+        flare={false}
+      >
+        {content}
+      </SpotlightCard>
     </Link>
   )
 }

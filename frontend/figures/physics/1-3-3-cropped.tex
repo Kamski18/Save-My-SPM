@@ -1,0 +1,41 @@
+\documentclass{article}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta, calc}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+    \begin{tikzpicture}
+        \pgfmathsetmacro{\ang}{atan2(3,6)}
+
+        % Inclined plane
+        \coordinate (A) at (0,1);
+        \coordinate (B) at (0,4);
+        \coordinate (C) at (6,1);
+        \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+        % Angle theta at C
+        \draw[cyan] ($(C)+(-1.5,0)$) arc[start angle=180, end angle={180-\ang}, radius=1.5];
+        \node[black] at ($(C)+(-1.85,0.32)$) {$\theta$};
+
+        % Block resting on the slope
+        \coordinate (P) at (3,2.72);
+        \begin{scope}[rotate around={-\ang:(P)}]
+            \draw[thick, fill=cyan!20] ($(P)+(-0.45,-0.22)$) rectangle ($(P)+(0.45,0.22)$);
+        \end{scope}
+
+        % Free body diagram: weight, normal reaction, friction
+        \coordinate (W)  at ($(P)+(0,-2.2)$);
+        \coordinate (R)  at ($(P)+({2.0*sin(\ang)},{2.0*cos(\ang)})$);
+        \coordinate (FR) at ($(P)+({-1.6*cos(\ang)},{1.6*sin(\ang)})$);
+
+        \draw[-{Stealth[length=2.5mm]}, thick, magenta] (P) -- (W)  node[below, black] {$W$};
+        \draw[-{Stealth[length=2.5mm]}, thick, magenta] (P) -- (R)  node[right, black] {$R$};
+        \draw[-{Stealth[length=2.5mm]}, thick, magenta] (P) -- (FR) node[left, black]  {$F_R$};
+
+    \end{tikzpicture}
+\end{center}
+
+\end{document}

@@ -2,8 +2,43 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Variable fonts are self-hosted (public/fonts) and preloaded in index.html.
+   The Latin subset keeps the critical font payload small while covering the
+   English interface and the Malay/English note copy, punctuation and arrows. */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/fraunces-latin-var.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-latin-var.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* The footer is part of the app shell and renders before route content. Keep
+   it below the first viewport while a page chunk loads, otherwise it shifts by
+   thousands of pixels once the chapter/landing content arrives (a large CLS). */
+.app-main {
+  min-height: calc(100vh - 4rem);
+  min-height: calc(100svh - 4rem);
+}
+
 :root {
   color-scheme: light;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
 }
 
 html.dark {
@@ -11,8 +46,11 @@ html.dark {
 }
 
 html {
-  scroll-padding-top: 5rem;
-  /* keep headings clear of sticky navbar (h-16) */
+  /* Keep in-page anchors clear of the sticky navbar, including the notch. */
+  scroll-padding-top: calc(5rem + env(safe-area-inset-top, 0px));
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
 }
 
 html,
@@ -23,21 +61,97 @@ body,
 
 body {
   font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
-  background-color: #F8FAFC;
-  color: #0F172A;
+  background-color: #f6f0e4;
+  color: #14202b;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
+  overscroll-behavior-x: none;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Fraunces', ui-serif, Georgia, serif;
+  font-variation-settings: 'SOFT' 0, 'WONK' 1;
+}
+
+/* Touch devices: remove the 300ms tap delay, stop long-press selection on
+   controls, and make inputs large enough that iOS never zooms the page. */
+@media (pointer: coarse) {
+  a,
+  button,
+  [role='button'],
+  [role='tab'] {
+    touch-action: manipulation;
+  }
+
+  button,
+  [role='button'],
+  [role='tab'],
+  .tap,
+  .tap-card {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  /* Utility classes such as text-sm would otherwise win on specificity. */
+  input:not([type='checkbox']):not([type='radio']):not([type='range']),
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+
+  html {
+    scroll-padding-top: calc(4.5rem + env(safe-area-inset-top, 0px));
+  }
+}
+
+/* Press feedback works for touch, mouse and pen. Hover-only polish is gated
+   by Tailwind's hoverOnlyWhenSupported and by the media queries below. */
+.tap,
+.tap-card {
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition-property: transform, background-color, border-color, color, box-shadow, opacity;
+  transition-duration: 150ms;
+  transition-timing-function: var(--ease-out);
+}
+
+.tap:active {
+  transform: scale(0.96);
+}
+
+.tap-card:active {
+  transform: scale(0.988);
+}
+
+.tap-row:active {
+  transform: translateY(1px);
+}
+
+/* Safe areas for phones in landscape and installed/standalone mode. */
+.site-header {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+}
+
+.site-footer {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
 }
 
 html.dark body {
-  background-color: #0B1120;
-  color: #F1F5F9;
+  background-color: #0f1418;
+  color: #f3ebdd;
 }
 
 /* Selection */
 ::selection {
-  background: #2563eb;
+  background: #1d4ed8;
   color: #ffffff;
 }
 
@@ -46,13 +160,13 @@ html.dark body {
   display: block;
   max-width: 100%;
   height: auto;
-  border-radius: 0.75rem;
+  border-radius: 2px;
   margin: 0 auto;
-  border: 1px solid #E2E8F0;
+  border: 1px solid #d9ccb7;
 }
 
 html.dark .prose-spm img {
-  border-color: #1E293B;
+  border-color: #2c3436;
 }
 
 /* SVG images: no border (diagrams should render cleanly).
@@ -139,14 +253,14 @@ html.dark .prose-spm svg.md-crop-svg {
   display: block;
   text-align: center;
   font-size: 0.85rem;
-  color: #64748B;
+  color: #5f6b66;
   margin-top: 0.6rem;
   font-style: italic;
   line-height: 1.5;
 }
 
 html.dark .prose-spm .md-figcaption {
-  color: #94A3B8;
+  color: rgba(243, 235, 221, 0.55);
 }
 
 /* Native <figure> support too (if user pastes raw HTML somewhere) */
@@ -161,13 +275,13 @@ html.dark .prose-spm .md-figcaption {
 .prose-spm figcaption {
   text-align: center;
   font-size: 0.85rem;
-  color: #64748B;
+  color: #5f6b66;
   margin-top: 0.6rem;
   font-style: italic;
 }
 
 html.dark .prose-spm figcaption {
-  color: #94A3B8;
+  color: rgba(243, 235, 221, 0.55);
 }
 
 /* Scrollbar (subtle) */
@@ -181,22 +295,26 @@ html.dark .prose-spm figcaption {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(100, 116, 139, 0.35);
+  background: rgba(95, 107, 102, 0.32);
   border-radius: 8px;
   border: 2px solid transparent;
   background-clip: padding-box;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(100, 116, 139, 0.55);
+  background: rgba(95, 107, 102, 0.52);
   background-clip: padding-box;
 }
 
 /* Focus */
 :focus-visible {
-  outline: 2px solid #2563eb;
-  outline-offset: 2px;
-  border-radius: 4px;
+  outline: 2px solid #1d4ed8;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+html.dark :focus-visible {
+  outline-color: #9db8ff;
 }
 
 /* Flashcard 3D flip */
@@ -207,7 +325,7 @@ html.dark .prose-spm figcaption {
 .flip-card-inner {
   transition: transform 0.6s cubic-bezier(.2, .8, .2, 1);
   transform-style: preserve-3d;
-  position: relative;
+  display: grid;
   width: 100%;
   height: 100%;
 }
@@ -217,8 +335,7 @@ html.dark .prose-spm figcaption {
 }
 
 .flip-face {
-  position: absolute;
-  inset: 0;
+  grid-area: 1 / 1;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
 }
@@ -290,19 +407,21 @@ html.dark .prose-spm figcaption {
 }
 
 .prose-spm h2 {
-  font-family: 'Fraunces', serif;
+  font-family: 'Fraunces', ui-serif, Georgia, serif;
+  font-variation-settings: 'SOFT' 0, 'WONK' 1;
   font-weight: 600;
-  letter-spacing: -0.01em;
-  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+  font-size: 1.45rem;
   line-height: 1.3;
   margin-top: 2.25rem;
   margin-bottom: 0.5rem;
 }
 
 .prose-spm h3 {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Fraunces', ui-serif, Georgia, serif;
+  font-variation-settings: 'SOFT' 0, 'WONK' 1;
   font-weight: 600;
-  font-size: 1.15rem;
+  font-size: 1.2rem;
   line-height: 1.4;
   margin-top: 1.75rem;
   margin-bottom: 0.5rem;
@@ -310,7 +429,7 @@ html.dark .prose-spm figcaption {
 
 .prose-spm h4 {
   font-family: 'Plus Jakarta Sans', sans-serif;
-  font-weight: 600;
+  font-weight: 700;
   font-size: 1rem;
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
@@ -349,17 +468,28 @@ html.dark .prose-spm figcaption {
 }
 
 .prose-spm blockquote {
-  border-left: 4px solid #2563eb;
-  background: rgba(37, 99, 235, 0.05);
-  padding: 0.75rem 1rem;
-  border-radius: 0 0.5rem 0.5rem 0;
-  font-style: italic;
-  color: #475569;
+  border-left: 3px solid #1d4ed8;
+  background: #edf2ff;
+  padding: 0.85rem 1rem;
+  border-radius: 0;
+  font-style: normal;
+  color: #27322f;
 }
 
 html.dark .prose-spm blockquote {
-  background: rgba(37, 99, 235, 0.1);
-  color: #94A3B8;
+  border-left-color: #9db8ff;
+  background: rgba(157, 184, 255, 0.08);
+  color: rgba(243, 235, 221, 0.74);
+}
+
+.prose-spm a {
+  color: #173fb0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+html.dark .prose-spm a {
+  color: #9db8ff;
 }
 
 .prose-spm blockquote p {
@@ -370,6 +500,23 @@ html.dark .prose-spm blockquote {
    Markdown tables (GFM). Without these rules the browser default
    collapses the borders and the tables are invisible on the page.
    ------------------------------------------------------------------ */
+/* Wide tables (several long columns, fractions, etc.) can be wider than the
+   note column. The wrapper keeps them inside the content area and scrolls
+   horizontally instead of spilling out of it. */
+.md-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 1.5rem 0;
+  scrollbar-width: thin;
+}
+
+.md-table-scroll > table {
+  width: max-content;
+  min-width: 100%;
+  margin: 0;
+}
+
 .prose-spm table {
   border-collapse: collapse;
   width: 100%;
@@ -379,56 +526,62 @@ html.dark .prose-spm blockquote {
   table-layout: auto;
 }
 
+/* Long code lines scroll rather than stretching the page. */
+.prose-spm pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
 .prose-spm th,
 .prose-spm td {
-  border: 1px solid #E2E8F0;
+  border: 1px solid #d9ccb7;
   padding: 0.5rem 0.75rem;
   text-align: left;
   vertical-align: top;
 }
 
 .prose-spm th {
-  background: #F1F5F9;
+  background: #efe5d3;
   font-weight: 600;
 }
 
 html.dark .prose-spm th,
 html.dark .prose-spm td {
-  border-color: #334155;
+  border-color: #2c3436;
 }
 
 html.dark .prose-spm th {
-  background: #1E293B;
+  background: #151b1f;
 }
 
 .prose-spm hr {
   border: 0;
-  border-top: 1px solid #E2E8F0;
+  border-top: 1px solid #d9ccb7;
   margin: 2rem 0;
 }
 
 html.dark .prose-spm hr {
-  border-top-color: #1E293B;
+  border-top-color: #2c3436;
 }
 
 .prose-spm code {
-  background: #F1F5F9;
+  background: #efe5d3;
   padding: 0.15rem 0.4rem;
-  border-radius: 0.25rem;
+  border-radius: 2px;
   font-size: 0.9em;
   font-family: ui-monospace, 'SF Mono', Menlo, monospace;
 }
 
 html.dark .prose-spm code {
-  background: #1E293B;
+  background: #151b1f;
 }
 
 .prose-spm strong {
-  color: #0F172A;
+  color: #14202b;
 }
 
 html.dark .prose-spm strong {
-  color: #F1F5F9;
+  color: #f3ebdd;
 }
 
 /* KaTeX Math Rendering */
@@ -463,59 +616,59 @@ html.dark .prose-spm strong {
   max-width: 90%;
 }
 
-/* \definition{...} — centered box with dashed border (used for definitions) */
+/* \definition{...} — centered box with a hairline border (used for definitions) */
 .prose-spm .md-center-box {
   text-align: center;
   margin: 1.5rem auto;
   max-width: 90%;
   padding: 1rem 1.25rem;
-  border: 1px dashed #94A3B8;
-  border-radius: 0.5rem;
-  background: rgba(148, 163, 184, 0.06);
+  border: 1px solid #d9ccb7;
+  border-radius: 2px;
+  background: #fbf7ef;
 }
 
 /* \note{...} — general note */
 .prose-spm .md-note {
-  border-left: 4px solid #2563eb;
-  background: rgba(37, 99, 235, 0.06);
+  border: 1px solid rgba(29, 78, 216, 0.2);
+  background: #edf2ff;
   padding: 0.85rem 1rem;
-  border-radius: 0 0.5rem 0.5rem 0;
+  border-radius: 2px;
   margin: 1.25rem 0;
 }
 
 /* \important{...} — important point */
 .prose-spm .md-important {
-  border-left: 4px solid #dc2626;
-  background: rgba(220, 38, 38, 0.07);
+  border: 1px solid rgba(185, 28, 28, 0.22);
+  background: rgba(185, 28, 28, 0.055);
   padding: 0.85rem 1rem;
-  border-radius: 0 0.5rem 0.5rem 0;
+  border-radius: 2px;
   margin: 1.25rem 0;
 }
 
 /* \tip{...} — tip / trick */
 .prose-spm .md-tip {
-  border-left: 4px solid #16a34a;
-  background: rgba(22, 163, 74, 0.07);
+  border: 1px solid rgba(21, 128, 61, 0.24);
+  background: rgba(21, 128, 61, 0.06);
   padding: 0.85rem 1rem;
-  border-radius: 0 0.5rem 0.5rem 0;
+  border-radius: 2px;
   margin: 1.25rem 0;
 }
 
 /* \warning{...} — warning */
 .prose-spm .md-warning {
-  border-left: 4px solid #f59e0b;
-  background: rgba(245, 158, 11, 0.08);
+  border: 1px solid rgba(180, 83, 9, 0.28);
+  background: rgba(180, 83, 9, 0.07);
   padding: 0.85rem 1rem;
-  border-radius: 0 0.5rem 0.5rem 0;
+  border-radius: 2px;
   margin: 1.25rem 0;
 }
 
 /* \info{...} — informational */
 .prose-spm .md-info {
-  border-left: 4px solid #0ea5e9;
-  background: rgba(14, 165, 233, 0.07);
+  border: 1px solid rgba(14, 116, 144, 0.24);
+  background: rgba(14, 116, 144, 0.06);
   padding: 0.85rem 1rem;
-  border-radius: 0 0.5rem 0.5rem 0;
+  border-radius: 2px;
   margin: 1.25rem 0;
 }
 
@@ -541,16 +694,16 @@ html.dark .prose-spm .md-info {
 }
 
 html.dark .prose-spm .md-center-box {
-  border-color: #475569;
-  background: rgba(71, 85, 105, 0.12);
+  border-color: #2c3436;
+  background: #151b1f;
 }
 
 html.dark .prose-spm .md-center-text {
-  color: #F1F5F9;
+  color: #f3ebdd;
 }
 
 /* ------------------------------------------------------------------
-   Print / "Muat Turun PDF"
+   Print / "Download PDF"
    The notes are exported through the browser's print path so the PDF is
    the real DOM with the real CSS. These rules strip the site chrome and
    pick the paper or the dark palette.
@@ -589,6 +742,17 @@ html.dark .prose-spm .md-center-text {
     margin: 0;
   }
 
+  /* On paper the horizontal scroller would clip the overflow, so let wide
+     tables shrink back to the page width instead. */
+  .md-table-scroll {
+    overflow: visible;
+  }
+
+  .md-table-scroll > table {
+    width: 100%;
+    min-width: 0;
+  }
+
   html.print-dark {
     page: dark;
   }
@@ -599,6 +763,21 @@ html.dark .prose-spm .md-center-text {
   html.print-dark body {
     padding-left: 5mm;
     padding-right: 5mm;
+  }
+
+  /* ---- Backgrounds, in both directions ----
+     Browsers drop background colours when printing unless the page opts in,
+     and the "Background graphics" switch that fixes it on desktop Chrome does
+     not exist in Chrome's phone print sheet. A light export made from a phone
+     therefore printed the \note / \important / \warning boxes as bare
+     outlines while the same export from a laptop kept the tint. `exact`
+     forces them in either mode; the dark branch used to opt in per element,
+     which is why only that path looked right on mobile. */
+  html,
+  html body,
+  html * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
   }
 
   /* ---- Light (the default, and what Ctrl+P gives you) ----
@@ -612,11 +791,11 @@ html.dark .prose-spm .md-center-text {
   html:not(.print-dark),
   html:not(.print-dark) body {
     background: #ffffff !important;
-    color: #0F172A !important;
+    color: #14202b !important;
   }
 
   html.dark:not(.print-dark) .prose-spm strong {
-    color: #0F172A !important;
+    color: #14202b !important;
   }
 
   html.dark:not(.print-dark) .prose-spm blockquote {
@@ -647,27 +826,30 @@ html.dark .prose-spm .md-center-text {
      All that is left here is the page background and telling the browser to
      actually paint it.
 
-     The background is `surface.dark` (#131C2F) — the colour of the notes
-     cards on the site, which is what actually sits behind the text when you
-     read a chapter. The site's page background (#0B1120, `bgapp.dark`) is
-     darker and only shows in the gutters around the cards, so using it here
-     would make the PDF read darker than the site.
-
-     Note: the dark export uses the full-bleed `dark` named page above, so
-     this background reaches all four paper edges and there is no border.
-     The trade-off is that text starts flush against the top edge from page 2
-     onward, since Chrome does not repeat vertical padding across pages. */
+     The background is the same cool navy as the site's dark page canvas, so
+     the PDF matches the reading surface. */
   html.print-dark,
   html.print-dark body {
-    background: #131C2F !important;
-    color: #CBD5E1 !important;
+    background: #0f1418 !important;
+    color: #f3ebdd !important;
   }
 
   /* Without this Chrome drops the background entirely and prints a white
-     page carrying the dark palette's light text. */
-  html.print-dark * {
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
+     page carrying the dark palette's light text. (The shared rule above
+     already covers both modes, so nothing extra is needed here.) */
+
+  /* The print-only chapter header uses fixed light-page ink, so a dark
+     export came out with a near-invisible title. Restate its three tones. */
+  html.print-dark .print-title {
+    color: #f3ebdd !important;
+  }
+
+  html.print-dark .print-meta {
+    color: rgba(243, 235, 221, 0.5) !important;
+  }
+
+  html.print-dark .print-blurb {
+    color: rgba(243, 235, 221, 0.62) !important;
   }
 
   /* Topic cards: the on-screen border, radius and padding are wasted ink,
@@ -687,14 +869,33 @@ html.dark .prose-spm .md-center-text {
     background: transparent !important;
   }
 
+  /* The notes panel's on-screen sheet is cream. On paper it stops at the last
+     bit of content and leaves a tinted block behind, which reads as a printing
+     fault next to the white page margins. Print on plain paper instead. */
+  html:not(.print-dark) .chapter-panel {
+    background: #ffffff !important;
+  }
+
+  html.print-dark .chapter-panel {
+    background: transparent !important;
+  }
+
+  /* Topics flow on from each other. Forcing every topic onto a fresh page
+     left mostly-empty sheets behind whenever the previous topic ended early
+     (a single callout on its own page, for example). A margin keeps them
+     distinct now that the on-screen card padding is stripped. */
   .topic-card + .topic-card {
-    break-before: page;
+    break-before: auto;
+    margin-top: 9mm;
   }
 
   /* Keep headings with the content they introduce, and don't split a
-     callout box across pages. Deliberately NOT applied to .md-figure: the
-     tallest diagram fits an A4 content box today, but a future taller one
-     must be free to flow across pages rather than being clipped. */
+     callout box across pages. */
+  .topic-head {
+    break-inside: avoid;
+    break-after: avoid;
+  }
+
   .prose-spm h2,
   .prose-spm h3,
   .prose-spm h4 {
@@ -705,9 +906,32 @@ html.dark .prose-spm .md-center-text {
     break-inside: avoid;
   }
 
-  .prose-spm img {
+  /* Figures should not be separated from their caption. */
+  .prose-spm .md-figure,
+  .prose-spm figure {
+    break-inside: avoid;
+  }
+
+  /* Note images are authored at the width of the reading column, which on
+     A4 makes a portrait diagram almost a full page tall. It then cannot share
+     a page with the text around it and pushes a near-empty sheet. Capping the
+     printed height keeps diagrams beside their explanation; `object-fit`
+     keeps any explicitly sized image from being squashed. */
+  .prose-spm img,
+  .prose-spm svg.md-crop-svg {
     max-width: 100%;
+    max-height: 150mm;
     height: auto;
+    object-fit: contain;
+  }
+
+  /* Tables that run past a page break repeat their header row. */
+  .prose-spm thead {
+    display: table-header-group;
+  }
+
+  .prose-spm tr {
+    break-inside: avoid;
   }
 
   a[href]::after {
@@ -716,5 +940,458 @@ html.dark .prose-spm .md-center-text {
 
   .print-only {
     display: block;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Landing motion
+   Small, compositor-friendly pieces: opacity + transform, strong
+   ease-out, and a reduced-motion fallback for every one of them.
+   ------------------------------------------------------------------ */
+
+@keyframes enter-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.enter-up {
+  animation: enter-up 0.6s var(--ease-out) both;
+}
+
+.panel-in {
+  animation: panel-in 0.35s var(--ease-out) both;
+}
+
+/* Chapter reading chrome -------------------------------------------------- */
+
+.chapter-tabs {
+  position: sticky;
+  top: calc(4rem + env(safe-area-inset-top, 0px));
+}
+
+.chapter-panel[hidden] {
+  display: none !important;
+}
+
+.chapter-panel[data-active='true'] {
+  animation: panel-in 0.26s var(--ease-out) backwards;
+}
+
+@keyframes note-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.note-body-in {
+  animation: note-in 0.24s var(--ease-out) backwards;
+}
+
+.page-in {
+  animation: page-in 0.32s var(--ease-out) backwards;
+}
+
+@keyframes blank-caret {
+  0%,
+  49% {
+    opacity: 1;
+  }
+
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+.blank-caret {
+  animation: blank-caret 1.06s steps(1, end) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blank-caret {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+.lift-card {
+  transition:
+    transform 200ms var(--ease-out),
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 200ms var(--ease-out);
+}
+
+.lift-card:active {
+  transform: scale(0.994);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .lift-card:hover {
+    transform: translate3d(0, -2px, 0);
+    border-color: rgba(95, 107, 102, 0.48);
+    box-shadow: 0 14px 32px -26px rgba(20, 32, 43, 0.5);
+  }
+
+  html.dark .lift-card:hover {
+    border-color: rgba(243, 235, 221, 0.26);
+    box-shadow: 0 14px 32px -24px rgba(0, 0, 0, 0.7);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 0.55s var(--ease-out),
+    transform 0.55s var(--ease-out);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal-left {
+  transform: translate3d(-12px, 0, 0);
+}
+
+.reveal-right {
+  transform: translate3d(12px, 0, 0);
+}
+
+.reveal-scale {
+  transform: translate3d(0, 10px, 0) scale(0.985);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* A short rule that draws itself when its Reveal parent comes into view. */
+.reveal-line {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.7s var(--ease-out) 0.12s;
+}
+
+.reveal.is-visible .reveal-line {
+  transform: scaleX(1);
+}
+
+/* ------------------------------------------------------------------
+   Landing motion
+   The landing page gets a little more theatre than the reading pages:
+   masked headline lines, a paper preview that settles into place, and
+   content that swaps with a small page-turn rather than blinking.
+   ------------------------------------------------------------------ */
+
+@keyframes hero-line-in {
+  from {
+    transform: translate3d(0, 112%, 0);
+  }
+
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-line-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+
+.hero-line-in {
+  display: block;
+  animation: hero-line-in 0.78s var(--ease-out) backwards;
+  animation-delay: var(--hero-delay, 0ms);
+}
+
+@keyframes hero-rule-in {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.hero-rule-in {
+  transform-origin: left;
+  animation: hero-rule-in 0.7s var(--ease-out) 0.1s backwards;
+}
+
+@keyframes hero-stack-in {
+  from {
+    opacity: 0;
+    transform: translate3d(20px, 20px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(8px, 8px, 0);
+  }
+}
+
+.hero-stack {
+  animation: hero-stack-in 0.7s var(--ease-out) 0.24s backwards;
+}
+
+@keyframes hero-preview-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0) rotate(1.1deg) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+}
+
+.hero-preview-in {
+  animation: hero-preview-in 0.72s var(--ease-out) 0.24s backwards;
+}
+
+@keyframes preview-swap {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.preview-swap {
+  animation: preview-swap 0.34s var(--ease-out) backwards;
+}
+
+@keyframes cta-ghost-float {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-10px, 8px, 0);
+  }
+}
+
+.cta-ghost {
+  animation: cta-ghost-float 9s ease-in-out infinite alternate;
+}
+
+/* The subject index is a reading surface, so the hover light is the same
+   cobalt as the rest of the editorial chrome. The React Bits SpotlightCard
+   reads this variable through color-mix(). */
+.subject-spotlight {
+  --subject-spotlight: #1d4ed8;
+}
+
+html.dark .subject-spotlight {
+  --subject-spotlight: #9db8ff;
+}
+
+/* Faint ruled-paper grid behind the hero. Masked so it fades out
+   before it can compete with the note preview. */
+.hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(26, 68, 128, 0.075) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 68, 128, 0.075) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 82%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 82%);
+}
+
+html.dark .hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(155, 184, 217, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(155, 184, 217, 0.08) 1px, transparent 1px);
+}
+
+.hero-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 34rem;
+  height: 34rem;
+  pointer-events: none;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(26, 68, 128, 0.14), transparent 66%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  transform: translate3d(-999px, -999px, 0);
+  will-change: transform;
+}
+
+html.dark .hero-glow {
+  background: radial-gradient(circle, rgba(155, 184, 217, 0.13), transparent 66%);
+}
+
+.landing-cta-grid {
+  background-image:
+    linear-gradient(to right, rgba(253, 251, 247, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(253, 251, 247, 0.1) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 88%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 88%);
+}
+
+/* ------------------------------------------------------------------
+   Touch / tablet motion
+   Short CSS entrances for the menus and drawers that phones use most.
+   ------------------------------------------------------------------ */
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes drawer-in {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.mobile-menu-in {
+  animation: menu-in 220ms var(--ease-out) both;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.drawer-backdrop {
+  animation: overlay-in 180ms ease-out both;
+}
+
+.drawer-panel {
+  animation: drawer-in 260ms var(--ease-out) both;
+}
+
+/* The preview panel owns horizontal swipes; vertical scrolling still belongs
+   to the browser. Text isn't selected while a finger is dragging. */
+.swipe-panel {
+  touch-action: pan-y;
+}
+
+@media (pointer: coarse) {
+  .swipe-panel {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .flip-card-inner {
+    transition: none;
+  }
+
+  .animate-fade-up,
+  .animate-fade-in {
+    animation: none !important;
+  }
+
+  .enter-up,
+  .panel-in,
+  .page-in,
+  .chapter-panel[data-active='true'],
+  .note-body-in,
+  .hero-line-in,
+  .hero-rule-in,
+  .hero-stack,
+  .hero-preview-in,
+  .preview-swap,
+  .cta-ghost,
+  .mobile-menu-in,
+  .drawer-backdrop,
+  .drawer-panel {
+    animation: none !important;
+  }
+
+  .lift-card {
+    transition: none;
+  }
+
+  .lift-card:hover {
+    transform: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .reveal-line {
+    transform: none;
+    transition: none;
+  }
+
+  .tap:active,
+  .tap-card:active,
+  .tap-row:active {
+    transform: none;
   }
 }

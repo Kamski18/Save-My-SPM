@@ -1,11 +1,24 @@
-import { Routes, Route, Navigate } from 'react-router-dom'
+import { lazy, Suspense, useEffect, useLayoutEffect } from 'react'
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
+import { ReactLenis, useLenis } from 'lenis/react'
+import 'lenis/dist/lenis.css'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
-import Home from './pages/Home'
-import Subject from './pages/Subject'
-import Chapter from './pages/Chapter'
-import Bookmarks from './pages/Bookmarks'
-import NotFound from './pages/NotFound'
+import { gsap, ScrollTrigger } from './lib/gsap'
+
+// Each page is its own chunk. The landing route preloads its chunk in the
+// generated HTML, so it still starts immediately without inflating the bundle
+// that chapter visitors download.
+const Landing = lazy(() => import('./pages/Landing'))
+const Home = lazy(() => import('./pages/Home'))
+const Subject = lazy(() => import('./pages/Subject'))
+const Chapter = lazy(() => import('./pages/Chapter'))
+const Bookmarks = lazy(() => import('./pages/Bookmarks'))
+const Trials = lazy(() => import('./pages/Trials'))
+const Trial = lazy(() => import('./pages/Trial'))
+const TrialPaper = lazy(() => import('./pages/TrialPaper'))
+const TopicalTopic = lazy(() => import('./pages/TopicalTopic'))
+const NotFound = lazy(() => import('./pages/NotFound'))
 
 // Four Form 5 chapters shipped with KBSM-era placeholder slugs that matched
 // nothing in the KSSM textbook. The titles and slugs are now correct, so the
@@ -17,30 +30,123 @@ const RENAMED = {
   'bab-9-malaysia-dalam-kerjasama-antarabangsa': 'bab-9-dasar-luar-malaysia',
 }
 
+function RouteLoading() {
+  return (
+    <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8" aria-busy="true">
+      <div className="h-2 w-24 rounded-full bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
+      <div className="mt-6 h-12 w-2/3 bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
+      <div className="mt-4 h-4 w-1/2 rounded-full bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
+      <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {[0, 1, 2].map((item) => (
+          <div
+            key={item}
+            className="h-28 border border-rule bg-surface-light/60 motion-safe:animate-pulse dark:border-rule-dark dark:bg-white/[0.03]"
+          />
+        ))}
+      </div>
+    </div>
+  )
+}
+
+// BrowserRouter keeps its own history but does not reset the window scroll
+// position. Without this, opening a chapter from a button near the footer
+// drops the reader at the same offset on the new page — usually its footer.
+function ScrollToTop() {
+  const { pathname, search, hash } = useLocation()
+
+  useLayoutEffect(() => {
+    if (hash) {
+      const target = document.getElementById(hash.slice(1))
+      if (target) {
+        target.scrollIntoView()
+        return
+      }
+    }
+
+    // `html { scroll-behavior: smooth }` also applies to programmatic scrolls,
+    // which makes every route change animate slowly from the old offset. Turn
+    // it off for this one jump, then restore it for in-page anchors.
+    const root = document.documentElement
+    const previous = root.style.scrollBehavior
+    root.style.scrollBehavior = 'auto'
+    window.scrollTo(0, 0)
+    root.style.scrollBehavior = previous
+  }, [pathname, search, hash])
+
+  return null
+}
+
+// Lenis owns the scroll loop; GSAP's ticker advances it once per frame and
+// ScrollTrigger re-reads the position from the same loop. Keeping both on one
+// clock is what stops pinned/revealed content from lagging behind the page.
+function ScrollSync() {
+  const lenis = useLenis()
+
+  useEffect(() => {
+    if (!lenis) return undefined
+
+    const update = (time) => lenis.raf(time * 1000)
+    const onScroll = () => ScrollTrigger.update()
+
+    lenis.on('scroll', onScroll)
+    gsap.ticker.add(update)
+    gsap.ticker.lagSmoothing(0)
+
+    return () => {
+      lenis.off('scroll', onScroll)
+      gsap.ticker.remove(update)
+      gsap.ticker.lagSmoothing(500, 33)
+    }
+  }, [lenis])
+
+  return null
+}
+
 export default function App() {
   return (
-    <div className="min-h-full flex flex-col">
-      <Navbar />
-      <main className="flex-1">
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/subject/:subjectSlug" element={<Subject />} />
-          <Route path="/subject/:subjectSlug/:chapterSlug" element={<Chapter />} />
-          <Route path="/bookmarks" element={<Bookmarks />} />
-          {Object.entries(RENAMED).map(([from, to]) => (
-            <Route
-              key={from}
-              // CHANGED: without this, 'bab-1-Kedaulatan-negara' also matches
-              // 'bab-1-kedaulatan-negara' and redirects to itself forever.
-              caseSensitive
-              path={`/subject/sejarah/${from}`}
-              element={<Navigate to={`/subject/sejarah/${to}`} replace />}
-            />
-          ))}
-          <Route path="*" element={<NotFound />} />
-        </Routes>
-      </main>
-      <Footer />
-    </div>
+    <ReactLenis
+      root
+      options={{
+        autoRaf: false,
+        smoothWheel: true,
+        lerp: 0.095,
+        wheelMultiplier: 0.9,
+        respectReducedMotion: true,
+        stopInertiaOnNavigate: true,
+      }}
+    >
+      <div className="min-h-full flex flex-col">
+        <ScrollSync />
+        <ScrollToTop />
+        <Navbar />
+        <main className="app-main flex-1">
+          <Suspense fallback={<RouteLoading />}>
+            <Routes>
+              <Route path="/" element={<Landing />} />
+              <Route path="/home" element={<Home />} />
+              <Route path="/subject/:subjectSlug" element={<Subject />} />
+              <Route path="/subject/:subjectSlug/:chapterSlug" element={<Chapter />} />
+              <Route path="/bookmarks" element={<Bookmarks />} />
+              <Route path="/trials" element={<Trials />} />
+              <Route path="/trials/:trialId" element={<Trial />} />
+              <Route path="/trials/:trialId/paper/:paperId" element={<TrialPaper />} />
+              <Route path="/trials/:trialId/topical/:topicId" element={<TopicalTopic />} />
+              {Object.entries(RENAMED).map(([from, to]) => (
+                <Route
+                  key={from}
+                  // CHANGED: without this, 'bab-1-Kedaulatan-negara' also matches
+                  // 'bab-1-kedaulatan-negara' and redirects to itself forever.
+                  caseSensitive
+                  path={`/subject/sejarah/${from}`}
+                  element={<Navigate to={`/subject/sejarah/${to}`} replace />}
+                />
+              ))}
+              <Route path="*" element={<NotFound />} />
+            </Routes>
+          </Suspense>
+        </main>
+        <Footer />
+      </div>
+    </ReactLenis>
   )
 }

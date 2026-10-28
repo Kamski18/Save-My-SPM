@@ -1,23 +1,22 @@
 import { useEffect, useRef, useState } from 'react'
 import { ChevronDown, Download, Moon, Sun } from 'lucide-react'
-import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
 
 // Split button: the main part exports the printable (light) PDF, the caret
 // opens the theme choice. Light stays the one-click default so nobody
 // accidentally prints a black page.
-export default function DownloadPdfMenu({ onSelect }) {
-  const { lang } = useLanguage()
+export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
   const [open, setOpen] = useState(false)
   const wrapRef = useRef(null)
+  const dark = tone === 'dark'
 
   useEffect(() => {
     if (!open) return
-    const onPointerDown = (e) => {
-      if (wrapRef.current && !wrapRef.current.contains(e.target)) setOpen(false)
+    const onPointerDown = (event) => {
+      if (wrapRef.current && !wrapRef.current.contains(event.target)) setOpen(false)
     }
-    const onKey = (e) => {
-      if (e.key === 'Escape') setOpen(false)
+    const onKey = (event) => {
+      if (event.key === 'Escape') setOpen(false)
     }
     document.addEventListener('mousedown', onPointerDown)
     document.addEventListener('keydown', onKey)
@@ -32,36 +31,55 @@ export default function DownloadPdfMenu({ onSelect }) {
     onSelect(mode)
   }
 
-  const shell =
-    'inline-flex items-center h-10 border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark hover:border-accent/60 transition-all'
-
   const options = [
-    { mode: 'light', icon: Sun, label: t(lang, 'downloadPdfLight'), testid: 'download-pdf-light' },
-    { mode: 'dark', icon: Moon, label: t(lang, 'downloadPdfDark'), testid: 'download-pdf-dark' },
+    { mode: 'light', icon: Sun, label: t('en', 'downloadPdfLight'), testid: 'download-pdf-light' },
+    { mode: 'dark', icon: Moon, label: t('en', 'downloadPdfDark'), testid: 'download-pdf-dark' },
   ]
 
   return (
-    <div ref={wrapRef} className="print:hidden relative inline-flex">
-      <div className={shell}>
+    <div ref={wrapRef} className="relative inline-flex print:hidden">
+      <div
+        className={`inline-flex h-10 items-center border transition-colors ${
+          dark
+            ? 'border-white/15 bg-transparent hover:border-white/30'
+            : 'border-rule bg-surface-light hover:border-school/40 dark:border-rule-dark dark:bg-surface-dark dark:hover:border-school-light/30'
+        }`}
+      >
         <button
+          type="button"
           onClick={() => pick('light')}
           data-testid="download-pdf"
-          title={t(lang, 'downloadPdfHint')}
-          className="inline-flex items-center gap-2 h-full pl-4 pr-3 rounded-l-full text-sm font-semibold text-ink-700 dark:text-ink-200"
+          title={t('en', 'downloadPdfHint')}
+          className={`tap inline-flex h-full items-center gap-2 pl-3 pr-2.5 text-[11px] font-semibold transition-colors ${
+            dark
+              ? 'text-white/65 hover:text-white'
+              : 'text-graphite-soft hover:text-graphite dark:text-paper/65 dark:hover:text-paper'
+          }`}
         >
-          <Download className="w-4 h-4" />
-          {t(lang, 'downloadPdf')}
+          <Download className="h-3.5 w-3.5" aria-hidden="true" />
+          {t('en', 'downloadPdf')}
         </button>
-        <span className="w-px h-5 bg-ink-200 dark:bg-ink-800" aria-hidden="true" />
+        <span
+          className={`h-5 w-px ${dark ? 'bg-white/15' : 'bg-rule dark:bg-rule-dark'}`}
+          aria-hidden="true"
+        />
         <button
-          onClick={() => setOpen((v) => !v)}
+          type="button"
+          onClick={() => setOpen((value) => !value)}
           data-testid="download-pdf-menu"
           aria-haspopup="menu"
           aria-expanded={open}
-          aria-label={t(lang, 'downloadPdfMenu')}
-          className="inline-flex items-center h-full pl-1.5 pr-3 rounded-r-full text-ink-500 hover:text-accent"
+          aria-label={t('en', 'downloadPdfMenu')}
+          className={`tap inline-flex h-full items-center pl-1.5 pr-2.5 transition-colors ${
+            dark
+              ? 'text-white/45 hover:text-white'
+              : 'text-graphite-muted hover:text-school dark:text-paper/55 dark:hover:text-school-light'
+          }`}
         >
-          <ChevronDown className={`w-4 h-4 transition-transform ${open ? 'rotate-180' : ''}`} />
+          <ChevronDown
+            className={`h-3.5 w-3.5 transition-transform ${open ? 'rotate-180' : ''}`}
+            aria-hidden="true"
+          />
         </button>
       </div>
 
@@ -69,20 +87,21 @@ export default function DownloadPdfMenu({ onSelect }) {
         <div
           role="menu"
           data-testid="download-pdf-options"
-          className="absolute right-0 top-full mt-2 z-50 w-56 py-1.5 rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-ink-900 shadow-lift animate-fade-in"
+          className="panel-in absolute left-0 top-full z-50 mt-2 w-56 overflow-hidden border border-rule bg-surface-light py-1 shadow-menu dark:border-rule-dark dark:bg-surface-dark sm:left-auto sm:right-0"
         >
-          {options.map((opt) => {
-            const Ic = opt.icon
+          {options.map((option) => {
+            const OptionIcon = option.icon
             return (
               <button
-                key={opt.mode}
+                key={option.mode}
+                type="button"
                 role="menuitem"
-                onClick={() => pick(opt.mode)}
-                data-testid={opt.testid}
-                className="w-full flex items-center gap-2.5 px-4 py-2.5 text-left text-sm text-ink-700 dark:text-ink-200 hover:bg-ink-50 dark:hover:bg-ink-800/60"
+                onClick={() => pick(option.mode)}
+                data-testid={option.testid}
+                className="tap-row flex w-full items-center gap-2.5 px-3 py-2.5 text-left text-sm text-graphite-soft transition-colors hover:bg-paper-warm hover:text-graphite active:bg-paper-warm dark:text-paper/65 dark:hover:bg-white/5 dark:hover:text-paper dark:active:bg-white/5"
               >
-                <Ic className="w-4 h-4 text-accent shrink-0" />
-                {opt.label}
+                <OptionIcon className="h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
+                {option.label}
               </button>
             )
           })}

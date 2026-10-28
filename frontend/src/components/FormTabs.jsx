@@ -1,47 +1,60 @@
 import { Link } from 'react-router-dom'
 import { FORMS } from '../content/subjects'
-import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
 
 // `active` marks the form being viewed. Two ways to make the others usable:
 //   linkFor(formId) -> href   navigates (used on a subject page)
 //   onSelect(formId)          switches local state (used on the home grid)
 // With neither, the tabs render as plain buttons.
-export default function FormTabs({ active = 'form-5', linkFor = null, onSelect = null }) {
-  const { lang } = useLanguage()
+export default function FormTabs({
+  active = 'form-5',
+  linkFor = null,
+  onSelect = null,
+  tone = 'light',
+}) {
+  const dark = tone === 'dark'
+
   return (
     <div
       data-testid="form-tabs"
-      className="w-full sm:w-auto overflow-x-auto sm:overflow-visible -mx-4 px-4 sm:mx-0 sm:px-0 scrollbar-thin"
+      className="w-full min-w-0 overflow-x-auto scrollbar-thin sm:w-auto sm:overflow-visible"
     >
-      <div className="inline-flex gap-1.5 p-1.5 rounded-2xl bg-white dark:bg-surface-dark border border-ink-200 dark:border-ink-800 shadow-soft whitespace-nowrap">
-        {FORMS.map((f) => {
-          const isActive = f.id === active
-          const href = !isActive && linkFor && f.active ? linkFor(f.id) : null
-          const disabled = !f.active
+      <div className="inline-flex items-end gap-1 sm:gap-2">
+        {FORMS.map((form) => {
+          const isActive = form.id === active
+          const href = !isActive && linkFor && form.active ? linkFor(form.id) : null
+          const disabled = !form.active
 
-          const shell = `shrink-0 inline-flex items-center gap-1.5 px-3 sm:px-4 h-9 text-sm font-semibold rounded-xl transition-all ${
+          const shell = `tap inline-flex h-9 shrink-0 items-center border-b-2 px-1.5 text-[11px] font-semibold transition-colors sm:px-2 ${
             isActive
-              ? 'bg-primary-700 text-white shadow-soft'
+              ? dark
+                ? 'border-school-light text-white'
+                : 'border-school text-graphite dark:border-school-light dark:text-paper'
               : disabled
-              ? 'text-ink-400 dark:text-ink-600 cursor-not-allowed'
-              : 'text-ink-700 dark:text-ink-200 hover:bg-ink-100 dark:hover:bg-ink-800'
+                ? 'cursor-not-allowed border-transparent opacity-35'
+                : dark
+                  ? 'border-transparent text-white/50 hover:border-white/30 hover:text-white'
+                  : 'border-transparent text-graphite-muted hover:border-school/40 hover:text-graphite dark:text-paper/55 dark:hover:border-school-light/40 dark:hover:text-paper'
           }`
 
+          // The coming-soon note is intentionally kept out of the tab label:
+          // five full labels plus the note cannot fit the subject header column.
           const inner = (
             <>
-              {f.label}
-              {disabled && (
-                <span className="text-[9px] uppercase tracking-wider font-bold opacity-70">
-                  {t(lang, 'comingSoon')}
-                </span>
-              )}
+              {form.label}
+              {disabled && <span className="sr-only">, {t('en', 'comingSoon')}</span>}
             </>
           )
 
           if (href) {
             return (
-              <Link key={f.id} to={href} data-testid={`form-tab-${f.id}`} className={shell}>
+              <Link
+                key={form.id}
+                to={href}
+                data-testid={`form-tab-${form.id}`}
+                aria-label={form.label}
+                className={shell}
+              >
                 {inner}
               </Link>
             )
@@ -49,10 +62,18 @@ export default function FormTabs({ active = 'form-5', linkFor = null, onSelect =
 
           return (
             <button
-              key={f.id}
+              key={form.id}
+              type="button"
               disabled={disabled}
-              onClick={!disabled && onSelect && !isActive ? () => onSelect(f.id) : undefined}
-              data-testid={`form-tab-${f.id}`}
+              title={
+                disabled ? `${form.label} — ${t('en', 'comingSoon')}` : form.label
+              }
+              onClick={!disabled && onSelect && !isActive ? () => onSelect(form.id) : undefined}
+              data-testid={`form-tab-${form.id}`}
+              aria-label={
+                disabled ? `${form.label} — ${t('en', 'comingSoon')}` : form.label
+              }
+              aria-pressed={isActive}
               className={shell}
             >
               {inner}

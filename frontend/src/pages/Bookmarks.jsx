@@ -1,62 +1,81 @@
 import { Link } from 'react-router-dom'
-import { Heart } from 'lucide-react'
+import { BookMarked, Bookmark } from 'lucide-react'
 import { useBookmarks } from '../lib/hooks'
-import { CONTENT } from '../lib/content'
-import { SUBJECTS } from '../content/subjects'
-import { useLanguage } from '../lib/hooks'
-import { t } from '../lib/i18n'
+import { CATALOG } from 'virtual:content-catalog'
+import { SUBJECTS, formLabel } from '../content/subjects'
 import ChapterCard from '../components/ChapterCard'
+import SectionLabel from '../components/ui/section-label'
+
+const COPY = {
+  overline: 'Saved chapters',
+  title: 'Your saved chapters.',
+  lead: 'This list is stored in your browser. No account needed.',
+  count: 'saved chapters',
+  countOne: 'saved chapter',
+  emptyTitle: 'No saved chapters yet.',
+  emptyLead:
+    'Open any chapter and tap the heart to keep it here. The list stays in this browser.',
+  browse: 'Browse subjects',
+}
 
 export default function Bookmarks() {
   const { list } = useBookmarks()
-  const { lang } = useLanguage()
 
   const items = list
     .map((id) => {
       const [subjectSlug, chapterSlug] = id.split('/')
-      const data = CONTENT[subjectSlug]
-      const ch = data?.chapters.find((c) => c.slug === chapterSlug)
-      const meta = SUBJECTS.find((s) => s.slug === subjectSlug)
-      return ch ? { subjectSlug, chapter: ch, meta } : null
+      const data = CATALOG[subjectSlug]
+      const chapter = data?.chapters.find((item) => item.slug === chapterSlug)
+      const meta = SUBJECTS.find((subject) => subject.slug === subjectSlug)
+      return chapter ? { subjectSlug, chapter, meta } : null
     })
     .filter(Boolean)
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-8">
-      <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold flex items-center gap-2">
-        <Heart className="w-3.5 h-3.5 text-red-500 fill-red-500" />
-        {t(lang, 'bookmarksTitle')}
-      </div>
-      <h1 className="mt-2 font-serif text-3xl sm:text-4xl font-bold tracking-tight">
-        {lang === 'bm' ? 'Bab disimpan' : 'Saved chapters'}
-      </h1>
-      <p className="mt-2 text-ink-600 dark:text-ink-400">
-        {lang === 'bm'
-          ? 'Bab yang anda tandakan disimpan dalam pelayar anda (tiada login).'
-          : 'Bookmarks are saved in your browser (no account needed).'}
-      </p>
+    <div className="page-in bg-paper dark:bg-paper-dark">
+      <header className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark">
+        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+          <SectionLabel>{COPY.overline}</SectionLabel>
+          <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
+            {COPY.title}
+          </h1>
+          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">
+            {COPY.lead}
+          </p>
+          <div className="mt-5 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+            <BookMarked className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
+            {items.length} {items.length === 1 ? COPY.countOne : COPY.count}
+          </div>
+        </div>
+      </header>
 
-      <div className="mt-8">
+      <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8 lg:py-10">
         {items.length === 0 ? (
-          <div className="rounded-2xl border-2 border-dashed border-ink-200 dark:border-ink-800 p-10 text-center text-ink-500">
-            {t(lang, 'noBookmarks')}
-            <div className="mt-4">
-              <Link
-                to="/"
-                className="inline-flex items-center px-4 h-10 rounded-full bg-primary-700 text-white text-sm font-semibold"
-              >
-                {lang === 'bm' ? 'Layari subjek' : 'Browse subjects'}
-              </Link>
-            </div>
+          <div className="border-t border-rule pt-8 dark:border-rule-dark">
+            <span className="grid h-10 w-10 place-items-center border border-rule text-school dark:border-rule-dark dark:text-school-light">
+              <Bookmark className="h-4 w-4" aria-hidden="true" />
+            </span>
+            <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
+              {COPY.emptyTitle}
+            </h2>
+            <p className="mt-2 max-w-md text-sm leading-7 text-graphite-soft dark:text-paper/55">
+              {COPY.emptyLead}
+            </p>
+            <Link
+              to="/home"
+              className="tap mt-5 inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            >
+              {COPY.browse}
+            </Link>
           </div>
         ) : (
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-5">
-            {items.map((it, i) => (
+          <div className="grid gap-x-10 border-b border-rule dark:border-rule-dark lg:grid-cols-2">
+            {items.map((item) => (
               <ChapterCard
-                key={it.subjectSlug + it.chapter.slug}
-                subjectSlug={it.subjectSlug}
-                chapter={it.chapter}
-                index={i}
+                key={item.subjectSlug + item.chapter.slug}
+                subjectSlug={item.subjectSlug}
+                chapter={item.chapter}
+                eyebrow={`${item.meta?.code || ''} · ${formLabel(item.meta?.form, 'en')}`}
               />
             ))}
           </div>

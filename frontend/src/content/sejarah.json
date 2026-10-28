@@ -4,14 +4,14 @@
   "language": "bm",
   "dlp": false,
   "title": "Sejarah Tingkatan 5 (KSSM)",
-  "description": "Nota lengkap Sejarah Tingkatan 5 mengikut Kurikulum Standard Sekolah Menengah (KSSM). Setiap bab merangkumi nota ringkas, soalan latihan dan flashcard.",
+  "description": "Nota Sejarah Tingkatan 5 ikut sukatan KSSM. Setiap bab ada nota ringkas, soalan latihan dan flashcard.",
   "format": "markdown",
   "chapters": [
     {
       "id": 1,
       "slug": "bab-1-Kedaulatan-negara",
       "title": "Kedaulatan Negara",
-      "blurb": "Konsep kedaulatan, Ciri negara berdaulat, kepentingan mewujudkan negara berdaulat, Langkah mempertahankan kedaulatan",
+      "blurb": "Maksud kedaulatan, ciri negara berdaulat dan cara mempertahankannya.",
       "topics": [
         {
           "id": "1.1",
@@ -31,88 +31,88 @@
       ],
       "questions": [
         {
-          "q": "Apakah maksud kedaulatan dalam bahasa Yunani?",
-          "a": "Supernuus atau superanus",
+          "q": "Kedaulatan berasal daripada perkataan Yunani **supernuus** atau **superanus** yang bermaksud agung atau tertinggi. Apakah yang boleh disimpulkan tentang maksud kedaulatan daripada perkataan tersebut?",
+          "a": "Kedaulatan merujuk kepada kuasa tertinggi sesebuah negara yang bebas daripada kongkongan kuasa luar",
           "choices": [
-            "Daulah, iaitu kuasa pemerintahan sesebuah kerajaan",
-            "Supernuus atau superanus, iaitu agung atau tertinggi",
-            "Daulat, iaitu kekuasaan tertinggi terhadap pemerintahan negara",
-            "Sovereignty, iaitu negara mempunyai kuasa penuh terhadap pemerintahan"
+            "Kedaulatan merujuk kepada kuasa tertinggi sesebuah negara yang bebas daripada kongkongan kuasa luar",
+            "Kedaulatan hanya merujuk kepada pengiktirafan Pertubuhan Bangsa-Bangsa Bersatu",
+            "Kedaulatan bermaksud hak sesebuah negara untuk campur tangan dalam urusan dalaman negara lain",
+            "Kedaulatan bermaksud kebebasan sesebuah negara daripada membayar cukai kepada negara jiran"
           ],
-          "answer": 1,
+          "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Siapakah tokoh yang mentafsirkan kedaulatan sebagai \"kuasa tertinggi yang mempunyai sifat kekal dan kuasa tidak terbatas untuk membuat undang-undang\"?",
-          "a": "Jean Bodin",
+          "q": "Tafsiran kedaulatan sebagai \"kuasa tertinggi yang mempunyai sifat kekal dan kuasa tidak terbatas untuk membuat undang-undang\" dikemukakan oleh **Jean Bodin**. Apakah yang dapat disimpulkan daripada tafsiran tersebut?",
+          "a": "Kedaulatan berkait rapat dengan kuasa tertinggi menggubal undang-undang",
           "choices": [
-            "Aristotle",
-            "Ibnu Khaldun",
-            "Jean Bodin",
-            "Tun Mohd Salleh Abas"
+            "Kedaulatan bergantung kepada keluasan wilayah sesebuah negara",
+            "Kedaulatan berkait rapat dengan kuasa tertinggi menggubal undang-undang",
+            "Kedaulatan hanya berkaitan dengan kekuatan ketenteraan sesebuah negara",
+            "Kedaulatan sepenuhnya bergantung pada pengiktirafan negara luar"
           ],
-          "answer": 2,
+          "answer": 1,
           "difficulty": "hard"
         },
         {
-          "q": "Apakah jenis kedaulatan yang merujuk sistem pemerintahan berkuasa mutlak raja?",
+          "q": "Pada zaman Kesultanan Melayu Melaka, Sultan memiliki kuasa mutlak dalam urusan pemerintahan dan rakyat memberikan taat setia kepada baginda. Apakah jenis kedaulatan yang diamalkan pada zaman tersebut?",
           "a": "Kedaulatan tradisional",
           "choices": [
-            "Kedaulatan moden",
-            "Kedaulatan tradisional",
+            "Kedaulatan antarabangsa",
             "Kedaulatan undang-undang",
-            "Kedaulatan antarabangsa"
-          ],
-          "answer": 1,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bilakah Persekutuan Tanah Melayu diterima sebagai anggota PBB?",
-          "a": "17 September 1957",
-          "choices": [
-            "31 Ogos 1957",
-            "16 September 1963",
-            "17 September 1957",
-            "17 September 1963"
+            "Kedaulatan tradisional",
+            "Kedaulatan moden"
           ],
           "answer": 2,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah ciri sebuah negara berdaulat dari aspek pemerintahan?",
-          "a": "- Menjaga kestabilan politik dan keselamatan negara, mempertahankan negara, serta kemakmuran ekonomi.\n- Pentadbiran dijalankan secara teratur.\n- Sistem Raja Berperlembagaan dan Demokrasi Berparlimen.\n- Yang di-Pertuan Agong merupakan ketua negara.\n- Perdana Menteri merupakan ketua kerajaan.",
+          "q": "Persekutuan Tanah Melayu diterima sebagai anggota Pertubuhan Bangsa-Bangsa Bersatu (PBB) pada **17 September 1957**. Mengapakah tarikh ini penting kepada negara?",
+          "a": "Ia melambangkan pengiktirafan antarabangsa terhadap kedaulatan dan kemerdekaan negara",
           "choices": [
-            "Diperintah oleh raja yang berkuasa mutlak tanpa batasan undang-undang",
-            "Diketuai oleh Presiden sebagai ketua negara dan Perdana Menteri sebagai ketua kerajaan",
-            "Mengamalkan sistem Raja Berperlembagaan dan Demokrasi Berparlimen, dengan Yang di-Pertuan Agong sebagai Ketua Utama Negara",
-            "Ketua kerajaan ialah Yang di-Pertuan Agong dan ketua negara ialah Perdana Menteri"
+            "Ia menandakan tarikh rasmi pembentukan Persekutuan Malaysia",
+            "Ia menandakan pemansuhan Perlembagaan Persekutuan Tanah Melayu 1957",
+            "Ia melambangkan pengiktirafan antarabangsa terhadap kedaulatan dan kemerdekaan negara",
+            "Ia menandakan tarikh pilihan raya umum yang pertama diadakan"
           ],
           "answer": 2,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah kepentingan mewujudkan sebuah negara yang berdaulat?",
-          "a": "- Keberkesanan Pentadbiran\n- Kemakmuran Ekonomi\n- Kesejahteraan Sosial\n- Kecemerlangan Hubungan Luar",
+          "q": "Malaysia mengamalkan sistem Raja Berperlembagaan dan Demokrasi Berparlimen. Pernyataan manakah yang **BETUL** tentang kedudukan ketua negara dan ketua kerajaan?",
+          "a": "Yang di-Pertuan Agong ialah Ketua Utama Negara manakala Perdana Menteri ialah Ketua Kerajaan",
           "choices": [
-            "Keberkesanan pentadbiran",
-            "Pencerobohan sempadan oleh negara lain",
-            "Ketidakstabilan politik dan ekonomi",
-            "Penindasan rakyat oleh kuasa asing"
+            "Yang di-Pertuan Agong ialah Ketua Kerajaan manakala Perdana Menteri ialah Ketua Utama Negara",
+            "Perdana Menteri memegang kedua-dua jawatan ketua negara dan ketua kerajaan",
+            "Yang di-Pertuan Agong mengetuai Jemaah Menteri manakala Perdana Menteri ialah Ketua Utama Negara",
+            "Yang di-Pertuan Agong ialah Ketua Utama Negara manakala Perdana Menteri ialah Ketua Kerajaan"
           ],
-          "answer": 0,
-          "difficulty": "easy"
+          "answer": 3,
+          "difficulty": "medium"
         },
         {
-          "q": "Negara manakah yang TIDAK berkongsi sempadan dengan Malaysia?",
-          "a": "**Vietnam** (negara yang berkongsi sempadan: Singapura, Thailand, Indonesia, Brunei, Filipina)",
+          "q": "Antara berikut, yang manakah **BUKAN** kepentingan mewujudkan sebuah negara yang berdaulat?",
+          "a": "Kebergantungan kepada kuasa asing dalam urusan pentadbiran negara",
           "choices": [
-            "Singapura",
+            "Mewujudkan kemakmuran ekonomi dan kesejahteraan sosial",
+            "Mewujudkan kecemerlangan hubungan luar negara",
+            "Memastikan keberkesanan pentadbiran negara",
+            "Kebergantungan kepada kuasa asing dalam urusan pentadbiran negara"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Sempadan Malaysia diakui oleh masyarakat antarabangsa. Antara negara berikut, yang manakah **TIDAK** berkongsi sempadan darat dengan Malaysia?",
+          "a": "Vietnam",
+          "choices": [
             "Thailand",
-            "Vietnam",
-            "Filipina"
+            "Indonesia",
+            "Brunei",
+            "Vietnam"
           ],
-          "answer": 2,
-          "difficulty": "easy"
+          "answer": 3,
+          "difficulty": "medium"
         }
       ],
       "flashcards": [
@@ -198,7 +198,7 @@
       "id": 2,
       "slug": "bab-2-perlembagaan-persekutuan",
       "title": "Perlembagaan Persekutuan",
-      "blurb": "Latar belakang sejarah, Sejarah penggubalan, Ciri utama, Pindaan Perlembagaan Persekutuan 1963 dan 1965, Kepentingan perlembagaan kepada negara, Mengapakah perlembagaan perlu dipinda",
+      "blurb": "Sejarah penggubalan Perlembagaan Persekutuan, ciri utamanya, pindaan 1963 dan 1965, serta sebab ia dipinda.",
       "topics": [
         {
           "id": "2.1",
@@ -233,171 +233,171 @@
       ],
       "questions": [
         {
-          "q": "Apakah maksud Perlembagaan Persekutuan?",
-          "a": "Dokumen **undang-undang bertulis** yang menjadi **teras pada sistem pemerintahan negara**. Ia digubal berasaskan **undang-undang negeri Melayu** yang sedia ada dan juga **tambahan unsur baharu**, dan berkuat kuasa seiring kemerdekaan pada **31 Ogos 1957**.",
+          "q": "Apakah yang dimaksudkan dengan **Perlembagaan Persekutuan**?",
+          "a": "Dokumen undang-undang bertulis yang menjadi teras kepada sistem pemerintahan negara",
           "choices": [
-            "Kumpulan adat istiadat dan pantang larang masyarakat Melayu",
+            "Dokumen yang menyenaraikan hak dan tanggungjawab raja sahaja",
             "Dokumen undang-undang bertulis yang menjadi teras kepada sistem pemerintahan negara",
-            "Perjanjian antara Raja-raja Melayu dengan kerajaan British",
-            "Dokumen yang menyenaraikan hak dan tanggungjawab raja sahaja"
+            "Kumpulan adat istiadat dan pantang larang masyarakat Melayu",
+            "Himpunan perjanjian antara Raja-raja Melayu dengan kerajaan British"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah undang-undang bertulis yang wujud di negara kita sebelum kedatangan British?",
-          "a": "- Hukum Kanun Melaka\n- Undang-Undang Laut Melaka\n- Hukum Kanun Pahang\n- Undang-Undang Kedah\n- Undang-Undang Johor\n- Undang-Undang 99 Perak",
+          "q": "Perlembagaan Persekutuan digubal berasaskan undang-undang negeri Melayu yang sedia ada. Antara berikut, yang manakah undang-undang bertulis yang telah wujud **sebelum** kedatangan British?",
+          "a": "Hukum Kanun Melaka",
           "choices": [
+            "Sabah Application of Laws Ordinance 1951",
             "Charter of Justice",
-            "Hukum Kanun Melaka",
-            "Perlembagaan Persekutuan 1957",
-            "Kanun Keseksaan Malaysia"
+            "Perjanjian Persekutuan Tanah Melayu 1948",
+            "Hukum Kanun Melaka"
           ],
-          "answer": 1,
-          "difficulty": "easy"
+          "answer": 3,
+          "difficulty": "medium"
         },
         {
-          "q": "Apakah matlamat Charter of Justice yang diperkenalkan British di Negeri-negeri Selat?",
-          "a": "Charter of Justice ialah undang-undang yang diperkenalkan British di **Negeri-negeri Selat**, diambil daripada undang-undang yang digubal di England. Matlamatnya adalah untuk **melindungi penduduk asal daripada penindasan dan ketidakadilan**.",
+          "q": "**Charter of Justice** diperkenalkan oleh British di Negeri-negeri Selat. Apakah tujuan utama piagam tersebut?",
+          "a": "Melindungi penduduk asal daripada penindasan dan ketidakadilan",
           "choices": [
-            "Melindungi penduduk asal daripada penindasan dan ketidakadilan",
-            "Menghapuskan kuasa Raja-raja Melayu",
             "Menggalakkan perdagangan bebas di Selat Melaka",
-            "Memperkenalkan bahasa Inggeris dalam pentadbiran"
+            "Memperkenalkan bahasa Inggeris sebagai bahasa pentadbiran",
+            "Melindungi penduduk asal daripada penindasan dan ketidakadilan",
+            "Menghapuskan kuasa Raja-raja Melayu di Negeri-negeri Selat"
           ],
-          "answer": 0,
-          "difficulty": "easy"
+          "answer": 2,
+          "difficulty": "medium"
         },
         {
-          "q": "Bilakah Mesyuarat pertama Majlis Negeri Perak diadakan dan siapakah yang mempengerusikannya?",
-          "a": "Pada tahun **1877**, dipengerusikan oleh **Raja Muda Yusuf**. Mesyuarat ini menjadi **titik tolak kepada pembentukan undang-undang negara**.",
+          "q": "British memperkenalkan undang-undang yang berbeza mengikut wilayah. Pasangan wilayah dengan undang-undang manakah yang **BETUL**?",
+          "a": "Sarawak — The Sarawak Application of Laws Ordinance 1949",
           "choices": [
+            "Sarawak — The Common Law of England 1951",
+            "Negeri-negeri Selat — Sabah Application of Laws Ordinance 1951",
+            "Sarawak — The Sarawak Application of Laws Ordinance 1949",
+            "Sabah — Charter of Justice"
+          ],
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Bilakah **Majlis Negeri Perak** mengadakan mesyuarat pertamanya dan siapakah yang mempengerusikannya?",
+          "a": "1877, dipengerusikan oleh Raja Muda Yusuf",
+          "choices": [
+            "1946, dipengerusikan oleh Sultan Perak",
+            "1877, dipengerusikan oleh Sir Hugh Low",
             "1877, dipengerusikan oleh Raja Muda Yusuf",
-            "1807, dipengerusikan oleh Sir Hugh Low",
-            "1826, dipengerusikan oleh Sultan Perak",
-            "1950, dipengerusikan oleh Gabenor British"
+            "1957, dipengerusikan oleh Gabenor British"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Majlis yang ditubuhkan di Sabah pada tahun **1950** dan memberikan kuasa kepada Gabenor untuk menggubal undang-undang ialah...",
+          "a": "Majlis Undangan",
+          "choices": [
+            "Majlis Undangan",
+            "Majlis Kerja",
+            "Majlis Mesyuarat Negeri",
+            "Majlis Tertinggi"
           ],
           "answer": 0,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Majlis di Sabah yang memberikan kuasa kepada Gabenor untuk menggubal undang-undang ialah…",
-          "a": "**Majlis Undangan**. Majlis Undangan dan Majlis Kerja ditubuhkan di Sabah pada tahun **1950**, dan Majlis Undangan memberikan kuasa kepada Gabenor untuk menggubal undang-undang dalam pemerintahannya.",
+          "q": "**Perjanjian Persekutuan Tanah Melayu 1948** merupakan titik penting dalam pembentukan sebuah persekutuan. Mengapakah perjanjian ini dianggap penting?",
+          "a": "Ia menyatukan negeri-negeri Melayu, Melaka dan Pulau Pinang dalam satu persekutuan serta memperkenalkan kewarganegaraan persekutuan",
           "choices": [
-            "Majlis Kerja",
-            "Majlis Tertinggi",
-            "Majlis Undangan",
-            "Majlis Mesyuarat Negeri"
+            "Ia membolehkan Sarawak dan Sabah menyertai Persekutuan Tanah Melayu",
+            "Ia menghapuskan kuasa Raja-raja Melayu dalam pentadbiran negeri",
+            "Ia menyatukan negeri-negeri Melayu, Melaka dan Pulau Pinang dalam satu persekutuan serta memperkenalkan kewarganegaraan persekutuan",
+            "Ia menubuhkan Suruhanjaya Reid untuk menggubal perlembagaan negara"
           ],
           "answer": 2,
-          "difficulty": "easy"
+          "difficulty": "hard"
         },
         {
-          "q": "Antara berikut, yang manakah ciri tradisional dalam Perlembagaan Persekutuan?",
-          "a": "1. Kesultanan atau Pemerintahan Beraja\n2. Agama Islam\n3. Bahasa Melayu\n4. Kedudukan Orang Melayu dan Bumiputera",
+          "q": "Antara berikut, yang manakah terma rujukan utama dalam **Perjanjian Persekutuan 1957**?",
+          "a": "Parlimen hendaklah mengandungi dua Dewan, iaitu Dewan Rakyat dan Dewan Negara",
           "choices": [
-            "Kewarganegaraan",
-            "Sistem Demokrasi Berparlimen",
-            "Pemerintahan Beraja",
-            "Kerajaan Persekutuan"
+            "Parlimen hendaklah mengandungi dua Dewan, iaitu Dewan Rakyat dan Dewan Negara",
+            "Bahasa Melayu dijadikan satu-satunya bahasa rasmi tanpa sebarang pengecualian",
+            "Raja-raja Melayu dikehendaki melepaskan takhta masing-masing",
+            "Sarawak dan Sabah diberi autonomi dalam pentadbiran negeri"
+          ],
+          "answer": 0,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Perlembagaan Persekutuan Tanah Melayu 1957 disesuaikan dengan **model Westminster** yang diambil dari Britain. Siapakah yang menggubal perlembagaan tersebut?",
+          "a": "Suruhanjaya Reid",
+          "choices": [
+            "Jawatankuasa Hubungan Antara Kaum",
+            "Suruhanjaya Cobbold",
+            "Suruhanjaya Reid",
+            "Majlis Persekutuan"
           ],
           "answer": 2,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah ciri moden dalam Perlembagaan Persekutuan?",
-          "a": "1. **Kerajaan Persekutuan**\n2. **Sistem Demokrasi Berparlimen**\n3. **Kewarganegaraan**",
+          "q": "Antara berikut, yang manakah ciri **TRADISIONAL** dalam Perlembagaan Persekutuan?",
+          "a": "Kesultanan atau pemerintahan beraja",
           "choices": [
-            "Agama Islam",
-            "Bahasa Melayu",
-            "Kedudukan Orang Melayu dan Bumiputera",
+            "Kewarganegaraan persekutuan",
+            "Kesultanan atau pemerintahan beraja",
+            "Kerajaan Persekutuan",
             "Sistem Demokrasi Berparlimen"
           ],
-          "answer": 3,
-          "difficulty": "easy"
+          "answer": 1,
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah termaktub dalam pindaan Perlembagaan 1963?",
-          "a": "1. **Struktur Mahkamah Atasan**\n2. **Pembentukan Mahkamah Tinggi Borneo**\n3. **Jawatan Yang di-Pertua Negeri**",
+          "q": "Antara berikut, yang manakah ciri **MODEN** dalam Perlembagaan Persekutuan?",
+          "a": "Sistem Demokrasi Berparlimen",
           "choices": [
-            "Penubuhan Suruhanjaya Cobbold",
-            "Pembentukan Mahkamah Tinggi Borneo",
-            "Pengenalan dwibahasa dalam Parlimen",
-            "Penghapusan jawatan Yang di-Pertua Negeri"
+            "Bahasa Melayu",
+            "Sistem Demokrasi Berparlimen",
+            "Agama Islam",
+            "Kedudukan orang Melayu dan bumiputera"
           ],
           "answer": 1,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah kuasa Yang di-Pertuan Agong di bawah Perlembagaan Persekutuan?",
-          "a": "- Baginda diperuntukkan melalui perlembagaan **kuasa pemerintahan sebagai pemerintah tertinggi negara**.\n- Berkuasa **mengampun dan menangguhkan hukuman** orang yang disabitkan kesalahan oleh mahkamah.\n- Berkuasa **membuat pelantikan** bagi jawatan utama negara.\n- Bertanggungjawab **memelihara kedudukan istimewa orang Melayu dan bumiputera Sarawak dan Sabah** serta **kepentingan sah kaum lain**.",
+          "q": "Antara berikut, yang manakah termaktub dalam pindaan Perlembagaan Persekutuan tahun **1963**?",
+          "a": "Pembentukan Mahkamah Tinggi Borneo untuk Sarawak dan Sabah",
           "choices": [
-            "Menggubal undang-undang tanpa persetujuan Parlimen",
-            "Mengetuai kerajaan sebagai Perdana Menteri",
-            "Berkuasa mengampun dan menangguhkan hukuman",
-            "Menjadi Yang di-Pertua Negeri setiap negeri"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bagaimanakah pemerintahan beraja dapat menyumbang kepada kestabilan dan kemakmuran negara?",
-          "a": "- **Yang di-Pertuan Agong** menjadi pemerintah tertinggi negara dan **lambang perpaduan** rakyat berbilang kaum.\n- Raja dan Yang di-Pertuan Agong menjadi **tonggak kehormatan dan keadilan** serta mengurniakan anugerah dan penghormatan kepada individu terpilih.\n- Kuasa **mengampun** dan **melantik jawatan utama negara** membolehkan pentadbiran berjalan lancar.\n- Keunggulan pemerintahan beraja yang diwarisi berperanan **mengukuhkan keharmonian kaum dan kedaulatan negara**.",
-          "choices": [
-            "Yang di-Pertuan Agong menjadi lambang perpaduan rakyat berbilang kaum",
-            "Raja berkuasa menetapkan cukai tanpa perlembagaan",
-            "Raja memilih sendiri ahli Jemaah Menteri",
-            "Raja menguasai sepenuhnya pasukan keselamatan"
+            "Pembentukan Mahkamah Tinggi Borneo untuk Sarawak dan Sabah",
+            "Pembentukan Suruhanjaya Pilihan Raya",
+            "Penghapusan jawatan Yang di-Pertua Negeri",
+            "Penubuhan Suruhanjaya Cobbold"
           ],
           "answer": 0,
-          "difficulty": "medium"
+          "difficulty": "hard"
         },
         {
-          "q": "Antara berikut, yang manakah peranan rakyat untuk mempertahankan pemerintahan beraja?",
-          "a": "- Memberikan **taat setia kepada raja dan negara**.\n- **Menghormati institusi beraja** serta adat istiadat dan lambang kebangsaan.\n- **Mematuhi undang-undang** dan peraturan yang ditetapkan.\n- **Memupuk perpaduan** dalam masyarakat pelbagai kaum, budaya dan agama.\n- **Menghayati warisan tradisional** kerajaan Melayu dan memahami sejarah pemerintahan beraja.",
+          "q": "Pindaan Perlembagaan Persekutuan **1965** dikenali sebagai **pindaan Singapura**. Apakah kesan pindaan tersebut?",
+          "a": "Singapura keluar daripada Malaysia dan semua perkara berkaitan Singapura dimansuhkan",
           "choices": [
-            "Menuntut raja melepaskan takhta",
-            "Memberikan taat setia kepada raja dan negara",
-            "Mengabaikan undang-undang yang ditetapkan",
-            "Menghina adat istiadat dan lambang kebangsaan"
-          ],
-          "answer": 1,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah Perlembagaan penting bagi menjamin kedaulatan negara?",
-          "a": "- Perlembagaan merupakan **undang-undang tertinggi** dan panduan dalam sistem pemerintahan negara.\n- Ia menjadi **teras kepada sistem pemerintahan** dan menjelaskan kuasa dalam setiap perkara, sama ada di peringkat Persekutuan atau negeri.\n- Ciri **tradisional** seperti pemerintahan beraja, agama Islam, bahasa Melayu dan kedudukan orang Melayu **mengukuhkan keharmonian kaum dan kedaulatan negara**.\n- Ciri **moden** seperti Kerajaan Persekutuan, demokrasi berparlimen dan kewarganegaraan yang sama **menjamin kestabilan serta kemajuan negara**.\n- Rakyat yang mematuhi undang-undang dapat menjamin **keamanan negara** dan **kesejahteraan hidup**.",
-          "choices": [
-            "Perlembagaan membolehkan raja memerintah secara mutlak",
-            "Perlembagaan menghapuskan hak rakyat",
-            "Perlembagaan merupakan undang-undang tertinggi dan panduan sistem pemerintahan negara",
-            "Perlembagaan hanya terpakai di peringkat negeri"
+            "Singapura diberi perwakilan tambahan dalam Parlimen",
+            "Singapura diberi autonomi yang lebih luas dalam pentadbiran",
+            "Singapura keluar daripada Malaysia dan semua perkara berkaitan Singapura dimansuhkan",
+            "Singapura diletakkan di bawah pemerintahan Yang di-Pertua Negeri"
           ],
           "answer": 2,
-          "difficulty": "medium"
+          "difficulty": "hard"
         },
         {
-          "q": "Antara berikut, yang manakah kepentingan perlembagaan kepada negara?",
-          "a": "- **Menjamin kestabilan politik** — perlembagaan menjadi panduan yang menjelaskan kuasa dalam setiap perkara. Misalnya, Yang di-Pertuan Agong berkuasa melantik Perdana Menteri yang pada budi bicara baginda mendapat kepercayaan sebilangan besar ahli Dewan Rakyat. Kesannya, pentadbiran negara dapat berjalan dengan lancar.\n- **Menjamin kebebasan dan hak asasi rakyat** — bagi memastikan rakyat menikmati hidup dengan sebaiknya. Misalnya, perlembagaan menjamin hak rakyat menerima pendidikan. Kesannya, taraf hidup rakyat akan meningkat.",
+          "q": "Mengapakah Perlembagaan Persekutuan perlu dipinda dari semasa ke semasa?",
+          "a": "Untuk memastikan peruntukannya kekal relevan dengan keadaan semasa serta memperkukuh keselamatan negara",
           "choices": [
-            "Membolehkan kerajaan menukar undang-undang sesuka hati",
-            "Mengehadkan hak rakyat untuk mendapat pendidikan",
-            "Mengurangkan kuasa Yang di-Pertuan Agong dalam pentadbiran",
-            "Menjamin kestabilan politik dan melancarkan pentadbiran negara"
+            "Untuk membolehkan rakyat bebas daripada mematuhi undang-undang negara",
+            "Untuk membolehkan kuasa Raja-raja Melayu dihapuskan sepenuhnya",
+            "Untuk memastikan peruntukannya kekal relevan dengan keadaan semasa serta memperkukuh keselamatan negara",
+            "Untuk membolehkan pilihan raya umum tidak perlu diadakan lagi"
           ],
-          "answer": 3,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah Perlembagaan Persekutuan perlu dipinda?",
-          "a": "- **Supaya sesuai dengan keadaan semasa negara** dan bagi mengelakkan pertikaian antara kaum. Sebagai contoh, perlembagaan dipinda untuk mengawal penyebaran berita palsu. Kesannya, kestabilan negara dapat dipertahankan.\n- **Memperkukuh keselamatan negara** — pindaan akan menambah baik pertahanan negara. Misalnya, pindaan perlembagaan dibuat untuk memperkukuh bidang kuasa Angkatan Tentera Malaysia (ATM). Kesannya, kedaulatan negara dapat dipelihara.",
-          "choices": [
-            "Supaya kuasa Raja-raja Melayu dapat dihapuskan",
-            "Supaya kekal relevan dengan keadaan semasa dan memperkukuh keselamatan negara",
-            "Supaya rakyat tidak perlu mematuhi undang-undang",
-            "Supaya pilihan raya tidak perlu diadakan lagi"
-          ],
-          "answer": 1,
+          "answer": 2,
           "difficulty": "medium"
         }
       ],
@@ -504,7 +504,7 @@
       "id": 3,
       "slug": "bab-3-raja-berperlembagaan-dan-demokrasi-berparlimen",
       "title": "Raja Berperlembagaan dan Demokrasi Berparlimen",
-      "blurb": "Latar belakang pemerintahan beraja, Sejarah dan kedudukan Majlis Raja-Raja, Yang di-Pertuan Agong dan Raja dalam Perlembagaan Persekutuan, Amalan demokrasi dan pengasingan kuasa, Keunikan amalan Demokrasi Berparlimen",
+      "blurb": "Raja Berperlembagaan, Majlis Raja-Raja, peranan Yang di-Pertuan Agong dan amalan demokrasi berparlimen di Malaysia.",
       "topics": [
         {
           "id": "3.1",
@@ -534,148 +534,148 @@
       ],
       "questions": [
         {
-          "q": "Nyatakan ciri pemerintahan beraja Kesultanan Melayu Melaka.",
-          "a": "Raja ialah **pemerintah berkuasa mutlak**. Contohnya, raja berkuasa dalam hal **pentadbiran dan perundangan**. Pemerintahan pula berdasarkan **Hukum Kanun Melaka** dan **Undang-Undang Laut Melaka**.",
+          "q": "Apakah yang dimaksudkan dengan **Durbar**?",
+          "a": "Perjumpaan atau persidangan umum antara Raja Melayu dengan British",
           "choices": [
-            "Raja memerintah mengikut perlembagaan bertulis",
-            "Raja ialah pemerintah berkuasa mutlak",
-            "Raja dipilih secara bergilir-gilir",
-            "Raja hanya menjadi lambang tanpa kuasa"
-          ],
-          "answer": 1,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah yang dimaksudkan dengan Durbar?",
-          "a": "Durbar bermaksud **perjumpaan atau persidangan umum** yang diadakan oleh **Raja Melayu dengan British**. Ahlinya ialah **Pesuruhjaya Tinggi British** sebagai pengerusi, **Raja-raja Melayu** negeri Perak, Selangor, Negeri Sembilan dan Pahang, **Residen British** dan **Setiausaha Negeri-Negeri Melayu Bersekutu**.",
-          "choices": [
-            "Majlis yang menggubal undang-undang Persekutuan",
-            "Nama lain bagi Majlis Raja-Raja",
-            "Perjumpaan atau persidangan umum antara Raja Melayu dengan British",
-            "Perjanjian antara negeri Melayu Bersekutu"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah maksud Mohor Besar Raja-Raja dan siapakah yang menyimpannya?",
-          "a": "Mohor Besar Raja-Raja merupakan **lambang kekuasaan dan kedaulatan Raja-raja Melayu**. Ia disimpan oleh **Penyimpan Mohor Besar Raja-Raja** yang juga merupakan **Setiausaha Majlis Raja-Raja**.",
-          "choices": [
-            "Lambang kekuasaan British, disimpan oleh Pesuruhjaya Tinggi",
-            "Cap rasmi Parlimen, disimpan oleh Speaker Dewan Rakyat",
-            "Simbol kedaulatan negara, disimpan oleh Perdana Menteri",
-            "Lambang kekuasaan Raja-raja Melayu, disimpan oleh Penyimpan Mohor Besar Raja-Raja"
+            "Majlis yang menggubal undang-undang bagi negeri Melayu",
+            "Majlis tertinggi yang menasihati Sultan dalam pentadbiran negeri",
+            "Badan yang melantik Yang di-Pertuan Agong",
+            "Perjumpaan atau persidangan umum antara Raja Melayu dengan British"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Bilakah corak Mohor Besar Raja-Raja yang digunakan sehingga hari ini diterima?",
-          "a": "Pada mesyuarat Majlis Raja-Raja **31 Ogos 1948**.",
+          "q": "Apakah maksud **Mohor Besar Raja-Raja** dan siapakah yang menyimpannya?",
+          "a": "Lambang kekuasaan Raja-raja Melayu, disimpan oleh Penyimpan Mohor Besar Raja-Raja",
           "choices": [
-            "31 Ogos 1948",
-            "31 Ogos 1957",
-            "16 September 1963",
-            "1 April 1946"
-          ],
-          "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bagaimanakah Yang di-Pertuan Agong dipilih?",
-          "a": "Yang di-Pertuan Agong dipilih dalam kalangan **raja yang memerintah di sembilan buah negeri** iaitu Perlis, Kedah, Perak, Selangor, Negeri Sembilan, Johor, Pahang, Terengganu dan Kelantan. Pemilihan dilaksanakan oleh **Majlis Raja-Raja** menurut Perlembagaan Persekutuan dan Peraturan-peraturan Majlis Raja-Raja, dan dilantik secara **bergilir-gilir bagi tempoh lima tahun**.",
-          "choices": [
-            "Dipilih oleh rakyat melalui pilihan raya umum",
-            "Dipilih oleh Jemaah Menteri",
-            "Dipilih dalam kalangan raja yang memerintah sembilan negeri oleh Majlis Raja-Raja secara bergilir-gilir",
-            "Dipilih oleh Pesuruhjaya Tinggi British"
+            "Lambang kedaulatan negara, disimpan oleh Perdana Menteri",
+            "Lambang kuasa Parlimen, disimpan oleh Yang di-Pertua Dewan Negara",
+            "Lambang kekuasaan Raja-raja Melayu, disimpan oleh Penyimpan Mohor Besar Raja-Raja",
+            "Lambang perpaduan kaum, disimpan oleh Ketua Setiausaha Negara"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah maksud Raja Berperlembagaan?",
-          "a": "Sistem pemerintahan beraja yang **kedudukan, kuasa dan tugas raja ditentukan oleh Perlembagaan Persekutuan** dan **Undang-Undang Tubuh Kerajaan Negeri**. Raja diiktiraf sebagai **pemerintah tertinggi negara**, manakala rakyat diberi hak **memilih wakil mereka melalui pilihan raya** untuk membentuk kerajaan.",
+          "q": "Bilakah corak **Mohor Besar Raja-Raja** yang digunakan sehingga hari ini diterima?",
+          "a": "31 Ogos 1948",
           "choices": [
-            "Pemerintahan beraja yang kedudukan, kuasa dan tugas raja ditentukan oleh Perlembagaan Persekutuan",
-            "Pemerintahan raja yang berkuasa mutlak tanpa perlembagaan",
-            "Pemerintahan yang diketuai oleh Presiden",
-            "Pemerintahan tentera yang mengawal negara"
+            "31 Ogos 1948",
+            "31 Ogos 1957",
+            "1 Julai 1971",
+            "16 September 1963"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah kepentingan cap Mohor Besar Raja-Raja?",
-          "a": "**Cap Mohor Besar Raja-Raja melambangkan kedaulatan Raja-raja Melayu**. Selain itu, cap Mohor Besar digunakan untuk **mengiktiraf kerajaan yang dipilih rakyat**, **mengesahkan pelantikan Jemaah Menteri** dan **meluluskan undang-undang yang digubal Parlimen**.",
+          "q": "Bagaimanakah **Yang di-Pertuan Agong** dipilih?",
+          "a": "Dipilih dalam kalangan raja yang memerintah sembilan negeri oleh Majlis Raja-Raja secara bergilir-gilir",
           "choices": [
-            "Menjadi mata wang rasmi negara",
-            "Melambangkan kedaulatan Raja-raja Melayu dan mengesahkan pelantikan Jemaah Menteri serta meluluskan undang-undang Parlimen",
-            "Menandakan sempadan antara negeri",
-            "Menjadi lambang pasukan keselamatan negara"
+            "Dipilih dalam kalangan raja yang memerintah sembilan negeri oleh Majlis Raja-Raja secara bergilir-gilir",
+            "Dipilih oleh rakyat melalui pilihan raya umum",
+            "Dilantik oleh Parlimen melalui undi majoriti dua pertiga",
+            "Dipilih oleh Perdana Menteri daripada kalangan pembesar negeri"
           ],
-          "answer": 1,
+          "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah peranan Jemaah Menteri sebagai badan eksekutif peringkat Kerajaan Persekutuan?",
-          "a": "Jemaah Menteri berperanan **melaksanakan dasar-dasar negara**. Jemaah Menteri terdiri daripada **Perdana Menteri** dan menteri, dan tugas utamanya ialah **menggubal dasar negara serta melaksanakan pembangunan**.",
+          "q": "Apakah maksud **Raja Berperlembagaan**?",
+          "a": "Pemerintahan beraja yang kedudukan, kuasa dan tugas raja ditentukan oleh Perlembagaan Persekutuan",
           "choices": [
-            "Menggubal undang-undang di Dewan Rakyat",
-            "Menjadi ketua badan kehakiman",
-            "Mengetuai pilihan raya umum",
+            "Pemerintahan beraja yang dipilih oleh rakyat melalui pilihan raya",
+            "Pemerintahan beraja yang memberikan kuasa mutlak kepada raja",
+            "Pemerintahan beraja yang hanya bersifat istiadat tanpa sebarang kuasa",
+            "Pemerintahan beraja yang kedudukan, kuasa dan tugas raja ditentukan oleh Perlembagaan Persekutuan"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah kepentingan **cap Mohor Besar Raja-Raja**?",
+          "a": "Melambangkan kedaulatan Raja-raja Melayu serta mengesahkan pelantikan Jemaah Menteri dan kelulusan undang-undang Parlimen",
+          "choices": [
+            "Melambangkan kedaulatan Raja-raja Melayu serta mengesahkan pelantikan Jemaah Menteri dan kelulusan undang-undang Parlimen",
+            "Menandakan sempadan antara negeri beraja dengan negeri tidak beraja",
+            "Menjadi alat pembayaran cukai kepada kerajaan negeri",
+            "Mengesahkan pelantikan Yang di-Pertua Negeri sahaja"
+          ],
+          "answer": 0,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Apakah peranan **Jemaah Menteri** sebagai badan eksekutif peringkat Kerajaan Persekutuan?",
+          "a": "Melaksanakan dasar-dasar negara serta menggubal dasar dan melaksanakan pembangunan",
+          "choices": [
+            "Menafsirkan undang-undang dan menjatuhkan hukuman",
+            "Mengetuai pasukan keselamatan dan pertahanan negara",
+            "Menggubal undang-undang dan meluluskan rang undang-undang",
             "Melaksanakan dasar-dasar negara serta menggubal dasar dan melaksanakan pembangunan"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah yang dimaksudkan dengan kebebasan asasi?",
-          "a": "**Kebebasan asasi** atau **hak asasi** merupakan hak yang dimiliki oleh seseorang **di sisi undang-undang**. Perlembagaan Persekutuan memperuntukkan hak asasi, antaranya **kebebasan diri**, **kebebasan beragama**, **hak berkenaan dengan pendidikan** serta **kebebasan bersuara, berhimpun dan berpersatuan**.",
+          "q": "Dalam amalan **pengasingan kuasa**, badan manakah yang bertanggungjawab menafsirkan undang-undang dan menjatuhkan hukuman?",
+          "a": "Badan Kehakiman",
           "choices": [
-            "Hak yang dimiliki seseorang di sisi undang-undang",
-            "Kebebasan raja daripada mematuhi undang-undang",
-            "Kebebasan kerajaan menukar perlembagaan",
-            "Hak anggota Parlimen daripada dikenakan cukai"
-          ],
-          "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah tiga komponen Parlimen?",
-          "a": "**Yang di-Pertuan Agong, Dewan Rakyat dan Dewan Negara**.",
-          "choices": [
-            "Perdana Menteri, Jemaah Menteri dan Parlimen",
-            "Dewan Rakyat, Mahkamah dan Majlis Raja-Raja",
-            "Yang di-Pertuan Agong, Dewan Rakyat dan Dewan Negara",
-            "Yang di-Pertuan Agong, Kabinet dan Suruhanjaya"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bilakah had umur mengundi diturunkan kepada 18 tahun?",
-          "a": "Melalui **Rang Undang-Undang Perlembagaan (Pindaan) 2019** yang diluluskan di Dewan Rakyat dan Dewan Negara pada tahun **2019**. Pindaan ini membolehkan pengundi berumur **18 tahun** mengundi dan menjadi calon, berbanding **21 tahun** sebelum ini, serta **pendaftaran pengundi secara automatik**.",
-          "choices": [
-            "Melalui pindaan Perlembagaan 1993",
-            "Melalui Rang Undang-Undang Perlembagaan (Pindaan) 2019",
-            "Melalui pindaan Perlembagaan 1963",
-            "Melalui Akta Dewan Negara 1959"
-          ],
-          "answer": 1,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bilakah jawatan Yang di-Pertuan Agong diwujudkan?",
-          "a": "Jawatan Yang di-Pertuan Agong **diwujudkan selepas negara mencapai kemerdekaan pada tahun 1957**. Seiring dengan itu, jawatan **Timbalan Yang di-Pertuan Agong** turut diperkenalkan berdasarkan Perlembagaan Persekutuan.",
-          "choices": [
-            "Semasa penubuhan Malaysia pada 1963",
-            "Semasa pendudukan Jepun",
-            "Semasa penubuhan Persekutuan Tanah Melayu 1948",
-            "Selepas negara mencapai kemerdekaan pada tahun 1957"
+            "Badan Eksekutif",
+            "Majlis Raja-Raja",
+            "Badan Perundangan",
+            "Badan Kehakiman"
           ],
           "answer": 3,
-          "difficulty": "easy"
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah yang dimaksudkan dengan **kebebasan asasi**?",
+          "a": "Hak yang dimiliki seseorang di sisi undang-undang",
+          "choices": [
+            "Kebebasan raja daripada diadili di mahkamah",
+            "Kebebasan ahli Parlimen daripada mematuhi perlembagaan",
+            "Hak yang dimiliki seseorang di sisi undang-undang",
+            "Hak kerajaan negeri untuk keluar daripada persekutuan"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah **tiga komponen Parlimen**?",
+          "a": "Yang di-Pertuan Agong, Dewan Rakyat dan Dewan Negara",
+          "choices": [
+            "Yang di-Pertuan Agong, Perdana Menteri dan Jemaah Menteri",
+            "Perdana Menteri, Jemaah Menteri dan Parlimen",
+            "Dewan Rakyat, Dewan Negara dan Majlis Raja-Raja",
+            "Yang di-Pertuan Agong, Dewan Rakyat dan Dewan Negara"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Bilakah had umur mengundi di Malaysia diturunkan kepada **18 tahun**?",
+          "a": "Melalui Rang Undang-Undang Perlembagaan (Pindaan) 2019",
+          "choices": [
+            "Melalui Rang Undang-Undang Perlembagaan (Pindaan) 2019",
+            "Melalui Perjanjian Persekutuan Tanah Melayu 1957",
+            "Melalui Akta Bahasa Kebangsaan 1971",
+            "Melalui Pindaan Perlembagaan 1963"
+          ],
+          "answer": 0,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Selepas negara mencapai kemerdekaan pada tahun 1957, jawatan **Yang di-Pertuan Agong** diwujudkan. Mengapakah jawatan ini diwujudkan?",
+          "a": "Untuk mengetuai negara sebagai pemerintah tertinggi pada peringkat persekutuan",
+          "choices": [
+            "Untuk mengetuai negara sebagai pemerintah tertinggi pada peringkat persekutuan",
+            "Untuk mengetuai Jemaah Menteri dalam pentadbiran harian negara",
+            "Untuk menggantikan kuasa Parlimen dalam menggubal undang-undang",
+            "Untuk menggantikan Sultan sebagai ketua negeri masing-masing"
+          ],
+          "answer": 0,
+          "difficulty": "hard"
         }
       ],
       "flashcards": [
@@ -789,7 +789,7 @@
       "id": 4,
       "slug": "bab-4-sistem-persekutuan",
       "title": "Sistem Persekutuan",
-      "blurb": "Latar belakang sistem Persekutuan, kuasa Kerajaan Persekutuan dan Kerajaan Negeri, bentuk kerjasama, serta faktor yang mengukuhkannya.",
+      "blurb": "Pembahagian kuasa antara Kerajaan Persekutuan dan Kerajaan Negeri, bentuk kerjasama mereka, dan faktor yang mengukuhkan sistem persekutuan.",
       "topics": [
         {
           "id": "4.1",
@@ -814,169 +814,169 @@
       ],
       "questions": [
         {
-          "q": "Antara berikut, yang manakah kuasa Kerajaan Persekutuan?",
-          "a": "Antaranya **hal ehwal luar negeri**, **pertahanan**, **keselamatan dalam negeri**, **pentadbiran keadilan**, **kewangan** serta **pelajaran**.",
+          "q": "Antara berikut, yang manakah kuasa **Kerajaan Persekutuan**?",
+          "a": "Pertahanan dan hal ehwal luar negeri",
           "choices": [
-            "Undang-undang Islam dan tanah",
-            "Pertahanan dan hal ehwal luar negeri",
-            "Kerajaan tempatan dan hari kelepasan negeri",
-            "Pertanian dan perhutanan"
+            "Kebudayaan dan sukan peringkat negeri",
+            "Pembersihan dan pembuangan sampah",
+            "Undang-undang Islam dan hal ehwal tanah",
+            "Pertahanan dan hal ehwal luar negeri"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Antara berikut, yang manakah kuasa **Kerajaan Negeri**?",
+          "a": "Undang-undang Islam dan hal ehwal tanah",
+          "choices": [
+            "Pertahanan dan keselamatan negara",
+            "Undang-undang Islam dan hal ehwal tanah",
+            "Dasar luar negara dan hubungan diplomatik",
+            "Mata wang dan perbankan negara"
           ],
           "answer": 1,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah kuasa Kerajaan Negeri?",
-          "a": "**Undang-undang Islam**, **tanah**, serta **pertanian dan perhutanan** (termasuk juga **kerajaan tempatan** dan **hari kelepasan negeri**).",
+          "q": "Kerajaan manakah yang **paling hampir** dengan rakyat?",
+          "a": "Kerajaan Tempatan",
           "choices": [
-            "Pertahanan negara",
-            "Hal ehwal luar negeri",
-            "Undang-undang Islam dan tanah",
-            "Kewangan Persekutuan"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Kerajaan manakah yang paling hampir dengan rakyat?",
-          "a": "**Kerajaan Tempatan**. Ia merupakan perantara antara Kerajaan Negeri dengan rakyat dan bertanggungjawab menyediakan perkhidmatan harian seperti pembersihan, kemudahan awam dan perkhidmatan kecemasan di kawasan setempat.",
-          "choices": [
-            "Kerajaan Persekutuan",
-            "Kerajaan Negeri",
             "Kerajaan Tempatan",
-            "Majlis Raja-Raja"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bagaimanakah Sistem Persekutuan mewujudkan pentadbiran yang kukuh dan stabil?",
-          "a": "Pembahagian kuasa yang jelas antara Kerajaan Persekutuan, Kerajaan Negeri dan Kerajaan Tempatan mengelakkan pertembungan kuasa, manakala keluhuran Perlembagaan dan penyelarasan melalui pelbagai majlis menjamin kestabilan serta kemajuan negara.",
-          "choices": [
-            "Kerajaan Persekutuan menguasai semua kuasa negeri",
-            "Setiap negeri bebas menggubal dasar luar sendiri",
-            "Pembahagian kuasa yang jelas antara Kerajaan Persekutuan, Kerajaan Negeri dan Kerajaan Tempatan",
-            "Kerajaan Negeri diberi kuasa pertahanan negara"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah Perlembagaan Persekutuan memperuntukkan kuasa yang lebih banyak kepada Kerajaan Persekutuan?",
-          "a": "Bagi mewujudkan **Kerajaan Persekutuan yang kuat** untuk menjamin **kestabilan dan kemajuan negara**, terutamanya dalam hal kepentingan nasional seperti pertahanan, keselamatan dan hal ehwal luar.",
-          "choices": [
-            "Bagi mengurangkan peranan Kerajaan Negeri",
-            "Bagi menjamin kestabilan dan kemajuan negara, terutamanya dalam hal kepentingan nasional seperti pertahanan dan keselamatan",
-            "Bagi membolehkan negeri keluar dari Persekutuan",
-            "Bagi menghapuskan kuasa Majlis Raja-Raja"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah peruntukan tambahan diberikan dalam Senarai Negeri dan Senarai Bersama bagi Sarawak dan Sabah?",
-          "a": "Bagi **menyesuaikan kemasukan negeri berkenaan ke dalam Persekutuan Malaysia**, termasuk kuasa kawalan imigresen di bawah Akta Imigresen 1963, undang-undang serta adat anak negeri dan Mahkamah Anak Negeri.",
-          "choices": [
-            "Bagi mengurangkan perwakilan mereka di Parlimen",
-            "Bagi menghapuskan adat anak negeri",
-            "Bagi memberi kuasa pertahanan kepada negeri",
-            "Bagi menyesuaikan kemasukan negeri berkenaan ke dalam Persekutuan Malaysia, termasuk kawalan imigresen"
-          ],
-          "answer": 3,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Negeri dan wilayah manakah yang terlibat dalam rancangan pembangunan Wilayah Ekonomi Koridor Utara (NCER)?",
-          "a": "**Perlis, Kedah, Pulau Pinang dan Utara Perak**.",
-          "choices": [
-            "Johor, Melaka dan Negeri Sembilan",
-            "Perlis, Kedah, Pulau Pinang dan Utara Perak",
-            "Sabah, Sarawak dan Labuan",
-            "Kelantan, Terengganu dan Pahang"
-          ],
-          "answer": 1,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah rancangan Pembangunan Koridor Wilayah diwujudkan di seluruh Malaysia?",
-          "a": "Ia perancangan strategik jangka panjang bagi memberi tumpuan kepada pembangunan di **negeri dan wilayah yang kurang pesat**, untuk mewujudkan **keseimbangan pembangunan** negeri dan wilayah.",
-          "choices": [
-            "Bagi menambah bilangan negeri dalam Persekutuan",
-            "Bagi memindahkan penduduk ke Pantai Barat",
-            "Bagi mewujudkan keseimbangan pembangunan negeri dan wilayah yang kurang pesat",
-            "Bagi mengurangkan hasil ekonomi negara"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah negeri di Pantai Barat Semenanjung Malaysia tidak termasuk dalam Rancangan Pembangunan Koridor Wilayah?",
-          "a": "Kerana negeri di Pantai Barat sudah **lebih maju** dari segi ekonomi, infrastruktur dan pelaburan, menjadi pusat pentadbiran, pusat pengumpulan bahan mentah serta hub pendidikan dengan kepadatan penduduk yang tinggi.",
-          "choices": [
-            "Kerana negeri Pantai Barat tidak mempunyai penduduk",
-            "Kerana negeri Pantai Barat sudah lebih maju dari segi ekonomi, infrastruktur dan pelaburan",
-            "Kerana negeri Pantai Barat menolak pembangunan",
-            "Kerana negeri Pantai Barat berada di bawah kerajaan asing"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah Tun Abdul Razak Hussein diberi gelaran Bapa Pembangunan?",
-          "a": "Kerana beliau memainkan peranan utama dalam pembangunan negara, termasuk mengasaskan **Segitiga Jengka** — rancangan pembangunan wilayah pertama FELDA (1966) — serta memperluas kerjasama sosioekonomi antara Kerajaan Persekutuan dan Kerajaan Negeri.",
-          "choices": [
-            "Kerana beliau menubuhkan Pertubuhan Bangsa-Bangsa Bersatu",
-            "Kerana beliau mengetuai perjuangan menentang British",
-            "Kerana beliau menjadi Yang di-Pertuan Agong pertama",
-            "Kerana beliau mengasaskan Segitiga Jengka, rancangan pembangunan wilayah pertama FELDA (1966)"
-          ],
-          "answer": 3,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Bagaimanakah Kerajaan Tempatan merupakan kerajaan yang paling rapat dengan rakyat?",
-          "a": "Kerajaan Tempatan menyediakan perkhidmatan harian yang terus dirasai rakyat seperti **pembersihan, pembuangan sampah, penyenggaraan jalan raya dan sistem saliran, kemudahan awam** serta **perkhidmatan kecemasan**.",
-          "choices": [
-            "Kerana ia menggubal dasar luar negara",
-            "Kerana ia menyediakan perkhidmatan harian seperti pembersihan, pembuangan sampah dan kemudahan awam",
-            "Kerana ia mengawal Angkatan Tentera Malaysia",
-            "Kerana ia melantik Yang di-Pertuan Agong"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Antara berikut, yang manakah benar tentang RASCOM dan ESSCOM?",
-          "a": "**RASCOM** (26 Mac 1972) menangani **ancaman komunis** di Bahagian Ketiga Sarawak dan dibubarkan pada 1995. **ESSCOM** (1 April 2013) ditubuhkan ekoran **pencerobohan pengganas Kepulauan Sulu** di Lahad Datu dan mengawasi 10 daerah di Pantai Timur Sabah (ESSZONE).",
-          "choices": [
-            "RASCOM menjaga sempadan Sabah manakala ESSCOM menangani ancaman komunis",
-            "Kedua-duanya ditubuhkan untuk menguruskan pilihan raya",
-            "RASCOM menangani ancaman komunis di Sarawak manakala ESSCOM ditubuhkan ekoran pencerobohan pengganas di Lahad Datu",
-            "Kedua-duanya ditubuhkan pada tahun 1957"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Antara berikut, yang manakah benar tentang pembahagian kuasa dalam Sistem Persekutuan?",
-          "a": "**Pertahanan** dan **pendidikan** berada di bawah **Senarai Persekutuan**, manakala **hal ehwal tanah** serta **undang-undang Islam** berada di bawah **Senarai Negeri**.",
-          "choices": [
-            "Pertahanan dan pendidikan di bawah Senarai Persekutuan; hal ehwal tanah dan undang-undang Islam di bawah Senarai Negeri",
-            "Pertahanan dan pendidikan di bawah Senarai Negeri; tanah dan undang-undang Islam di bawah Senarai Persekutuan",
-            "Semua perkara berada di bawah Senarai Bersama",
-            "Semua perkara berada di bawah Senarai Negeri"
+            "Majlis Raja-Raja",
+            "Kerajaan Persekutuan",
+            "Kerajaan Negeri"
           ],
           "answer": 0,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Mengapakah kerjasama perumahan antara Kerajaan Persekutuan dan Kerajaan Negeri dilakukan?",
-          "a": "Kerjasama tersebut bertujuan **membantu golongan pertengahan memiliki kediaman** — program ini menawarkan harga rumah yang mampu dibeli oleh golongan berpendapatan sederhana (perumahan mampu milik di bawah Majlis Perumahan Negara, 2014).",
+          "q": "Bagaimanakah **Sistem Persekutuan** mewujudkan pentadbiran yang kukuh dan stabil?",
+          "a": "Melalui pembahagian kuasa yang jelas antara Kerajaan Persekutuan, Kerajaan Negeri dan Kerajaan Tempatan",
           "choices": [
-            "Bagi menghapuskan program perumahan swasta",
-            "Bagi menaikkan harga rumah secara mendadak",
+            "Melalui penghapusan kuasa Kerajaan Negeri dalam pentadbiran",
+            "Melalui pemberian semua kuasa kepada Kerajaan Persekutuan sahaja",
+            "Melalui pelantikan Gabenor untuk mentadbir setiap negeri",
+            "Melalui pembahagian kuasa yang jelas antara Kerajaan Persekutuan, Kerajaan Negeri dan Kerajaan Tempatan"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Mengapakah Perlembagaan Persekutuan memperuntukkan **lebih banyak kuasa** kepada Kerajaan Persekutuan?",
+          "a": "Bagi menjamin kestabilan dan kemajuan negara, terutamanya dalam perkara kepentingan nasional seperti pertahanan dan keselamatan",
+          "choices": [
+            "Bagi menjamin kestabilan dan kemajuan negara, terutamanya dalam perkara kepentingan nasional seperti pertahanan dan keselamatan",
+            "Bagi mengurangkan tanggungjawab Kerajaan Negeri terhadap rakyat",
+            "Bagi menghapuskan keperluan kerjasama antara Kerajaan Persekutuan dan Kerajaan Negeri",
+            "Bagi membolehkan Kerajaan Persekutuan campur tangan dalam adat resam setiap negeri"
+          ],
+          "answer": 0,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Mengapakah peruntukan tambahan diberikan dalam **Senarai Negeri dan Senarai Bersama** bagi Sarawak dan Sabah?",
+          "a": "Bagi menyesuaikan kemasukan negeri tersebut ke dalam Persekutuan Malaysia, termasuk kawalan imigresen",
+          "choices": [
+            "Bagi mengurangkan jumlah kerusi kedua-dua negeri dalam Parlimen",
+            "Bagi membolehkan kedua-dua negeri mengeluarkan mata wang sendiri",
+            "Bagi menyesuaikan kemasukan negeri tersebut ke dalam Persekutuan Malaysia, termasuk kawalan imigresen",
+            "Bagi membolehkan kedua-dua negeri menguruskan pertahanan sendiri"
+          ],
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Negeri dan wilayah manakah yang terlibat dalam rancangan pembangunan **Wilayah Ekonomi Koridor Utara (NCER)**?",
+          "a": "Perlis, Kedah, Pulau Pinang dan utara Perak",
+          "choices": [
+            "Kelantan, Terengganu dan Pahang",
+            "Johor, Melaka dan Negeri Sembilan",
+            "Sarawak, Sabah dan Labuan",
+            "Perlis, Kedah, Pulau Pinang dan utara Perak"
+          ],
+          "answer": 3,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Mengapakah **Rancangan Pembangunan Koridor Wilayah** diwujudkan di seluruh Malaysia?",
+          "a": "Bagi mewujudkan keseimbangan pembangunan antara negeri dan wilayah yang kurang pesat",
+          "choices": [
+            "Bagi mewujudkan keseimbangan pembangunan antara negeri dan wilayah yang kurang pesat",
+            "Bagi mengehadkan pelaburan asing di negeri-negeri tertentu",
+            "Bagi memindahkan penduduk dari kawasan bandar ke kawasan luar bandar",
+            "Bagi mengurangkan jumlah penduduk di negeri yang terlalu maju"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Mengapakah negeri di **Pantai Barat Semenanjung Malaysia** tidak termasuk dalam Rancangan Pembangunan Koridor Wilayah?",
+          "a": "Kerana negeri Pantai Barat sudah lebih maju dari segi ekonomi, infrastruktur dan pelaburan",
+          "choices": [
+            "Kerana negeri Pantai Barat tidak terletak dalam Persekutuan Malaysia",
+            "Kerana negeri Pantai Barat sudah lebih maju dari segi ekonomi, infrastruktur dan pelaburan",
+            "Kerana negeri Pantai Barat menolak tawaran Kerajaan Persekutuan",
+            "Kerana negeri Pantai Barat tidak mempunyai penduduk yang ramai"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Mengapakah **Tun Abdul Razak Hussein** diberi gelaran **Bapa Pembangunan**?",
+          "a": "Kerana beliau mengasaskan Segitiga Jengka, iaitu rancangan pembangunan wilayah pertama FELDA (1966)",
+          "choices": [
+            "Kerana beliau mengasaskan Segitiga Jengka, iaitu rancangan pembangunan wilayah pertama FELDA (1966)",
+            "Kerana beliau menubuhkan Suruhanjaya Reid",
+            "Kerana beliau mengetuai rombongan kemerdekaan ke London",
+            "Kerana beliau menjadi Setiausaha Agung pertama OIC"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Bagaimanakah **Kerajaan Tempatan** merupakan kerajaan yang paling rapat dengan rakyat?",
+          "a": "Kerana ia menyediakan perkhidmatan harian seperti pembersihan, pembuangan sampah dan kemudahan awam",
+          "choices": [
+            "Kerana ia mengetuai hubungan diplomatik dengan negara luar",
+            "Kerana ia menguruskan pertahanan dan keselamatan negara",
+            "Kerana ia menggubal undang-undang negara",
+            "Kerana ia menyediakan perkhidmatan harian seperti pembersihan, pembuangan sampah dan kemudahan awam"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Antara berikut, yang manakah **BENAR** tentang RASCOM dan ESSCOM?",
+          "a": "RASCOM menangani ancaman komunis di Sarawak manakala ESSCOM ditubuhkan ekoran pencerobohan pengganas di Lahad Datu",
+          "choices": [
+            "RASCOM menangani ancaman komunis di Sarawak manakala ESSCOM ditubuhkan ekoran pencerobohan pengganas di Lahad Datu",
+            "Kedua-duanya ditubuhkan untuk menguruskan pembangunan koridor wilayah",
+            "Kedua-duanya merupakan agensi yang menguruskan hal ehwal imigresen",
+            "RASCOM menangani pencerobohan di Sabah manakala ESSCOM menangani ancaman komunis di Sarawak"
+          ],
+          "answer": 0,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Antara berikut, yang manakah pembahagian kuasa yang **BETUL** dalam Sistem Persekutuan?",
+          "a": "Pertahanan dan pendidikan di bawah Senarai Persekutuan; hal ehwal tanah dan undang-undang Islam di bawah Senarai Negeri",
+          "choices": [
+            "Semua perkara diletakkan di bawah Senarai Bersama tanpa pembahagian",
+            "Pendidikan dan undang-undang Islam di bawah Senarai Persekutuan; pertahanan di bawah Senarai Negeri",
+            "Pertahanan dan hal ehwal tanah di bawah Senarai Persekutuan; pendidikan dan undang-undang Islam di bawah Senarai Negeri",
+            "Pertahanan dan pendidikan di bawah Senarai Persekutuan; hal ehwal tanah dan undang-undang Islam di bawah Senarai Negeri"
+          ],
+          "answer": 3,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Mengapakah kerjasama **perumahan** antara Kerajaan Persekutuan dan Kerajaan Negeri dilakukan?",
+          "a": "Bagi membantu golongan pertengahan memiliki kediaman pada harga mampu milik",
+          "choices": [
+            "Bagi membolehkan Kerajaan Persekutuan memiliki semua tanah di negeri",
+            "Bagi mengurangkan jumlah penduduk di kawasan bandar",
             "Bagi membantu golongan pertengahan memiliki kediaman pada harga mampu milik",
-            "Bagi memindahkan penduduk ke kawasan luar bandar"
+            "Bagi membolehkan Kerajaan Negeri mengawal harga tanah sepenuhnya"
           ],
           "answer": 2,
           "difficulty": "medium"
@@ -1117,7 +1117,7 @@
       "id": 5,
       "slug": "bab-5-pembentukan-malaysia",
       "title": "Pembentukan Malaysia",
-      "blurb": "Konsep gagasan Malaysia, idea dan usaha pembentukan, reaksi tempatan dan negara jiran, langkah pembentukan, Perjanjian Julai 1963 serta konfrontasi Indonesia.",
+      "blurb": "Jalan pembentukan Malaysia: idea awal, reaksi dalam dan luar negara, Perjanjian Julai 1963, dan konfrontasi Indonesia.",
       "topics": [
         {
           "id": "5.1",
@@ -1152,196 +1152,196 @@
       ],
       "questions": [
         {
-          "q": "Apakah matlamat Sir Malcolm MacDonald mencadangkan penggabungan semua tanah jajahan British di Asia Tenggara?",
-          "a": "Beliau mencadangkan penggabungan bagi **melaksanakan dekolonisasi** — membentuk satu entiti politik dan ekonomi, dan langkah ini bertujuan **menyesuaikannya dengan rancangan dekolonisasi**.",
+          "q": "Apakah **matlamat utama** Sir Malcolm MacDonald semasa menjadi Pesuruhjaya Tinggi British di Asia Tenggara?",
+          "a": "Mewujudkan kerjasama ekonomi dan politik bagi menyatukan negeri di Asia Tenggara",
           "choices": [
-            "Menyatukan Asia Tenggara di bawah pengaruh komunis",
-            "Melaksanakan dekolonisasi dengan membentuk satu entiti politik dan ekonomi",
-            "Mengembalikan kuasa Sultan di Negeri-negeri Selat",
-            "Menggalakkan kemerdekaan Vietnam"
+            "Menubuhkan pangkalan tentera British di Singapura",
+            "Menguruskan hal ehwal imigresen di Borneo",
+            "Mewujudkan kerjasama ekonomi dan politik bagi menyatukan negeri di Asia Tenggara",
+            "Menguasai semula negeri Melayu yang telah mencapai kemerdekaan"
           ],
-          "answer": 1,
+          "answer": 2,
           "difficulty": "hard"
         },
         {
-          "q": "Apakah matlamat Lord Brassey mencadangkan penggabungan Sarawak, Sabah, negeri Melayu dan Negeri-negeri Selat pada tahun 1887?",
-          "a": "Kerana pegawai British melihat **potensi ekonomi** melalui penggabungan wilayah ini supaya menjadi **tanah jajahan yang besar**.",
+          "q": "Apakah cadangan **Lord Brassey** pada tahun 1887 berhubung pembentukan Malaysia?",
+          "a": "Mencadangkan supaya Negeri-negeri Melayu, Borneo, Labuan dan Sarawak disatukan di bawah satu pemerintahan",
           "choices": [
-            "Kerana pegawai British melihat potensi ekonomi supaya menjadi tanah jajahan yang besar",
-            "Kerana ingin memberi kemerdekaan kepada wilayah tersebut",
-            "Kerana mahu menyatukan rakyat berbilang kaum",
-            "Kerana desakan Pertubuhan Bangsa-Bangsa Bersatu"
+            "Mencadangkan supaya Negeri-negeri Melayu, Borneo, Labuan dan Sarawak disatukan di bawah satu pemerintahan",
+            "Mencadangkan supaya Brunei menjadi pusat pentadbiran British di Borneo",
+            "Mencadangkan supaya Singapura dikeluarkan daripada Persekutuan Tanah Melayu",
+            "Mencadangkan supaya Sabah dan Sarawak diserahkan kepada Indonesia"
           ],
           "answer": 0,
           "difficulty": "hard"
         },
         {
-          "q": "Mengapakah Indonesia melancarkan konfrontasi terhadap Malaysia?",
-          "a": "**Dr. Subandrio**, Menteri Luar Indonesia mengumumkan dasar konfrontasi terhadap Malaysia dengan alasan Malaysia **mengancam kedudukan Indonesia**.",
+          "q": "Mengapakah **Indonesia** menentang pembentukan Malaysia dan melancarkan konfrontasi?",
+          "a": "Kerana menganggap Malaysia sebagai projek neokolonialisme British dan ancaman kepada keselamatan Indonesia",
           "choices": [
-            "Kerana Malaysia menyerang Jakarta",
-            "Kerana Malaysia menyekat perdagangan Indonesia",
-            "Kerana Malaysia mengancam kedudukan Indonesia",
-            "Kerana Malaysia menuntut Kalimantan"
+            "Kerana Malaysia menuntut wilayah Kalimantan daripada Indonesia",
+            "Kerana Malaysia menghalang perdagangan Indonesia dengan Singapura",
+            "Kerana Malaysia enggan menyertai Pertubuhan Bangsa-Bangsa Bersatu",
+            "Kerana menganggap Malaysia sebagai projek neokolonialisme British dan ancaman kepada keselamatan Indonesia"
           ],
-          "answer": 2,
+          "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah faktor yang menamatkan konfrontasi Indonesia terhadap Malaysia?",
-          "a": "**Peralihan kepimpinan di Indonesia** — peralihan kepimpinan pada **30 September 1965** menamatkan konfrontasi apabila **Jeneral Suharto** melantik Jeneral Ali Moertopo dan Adam Malik berunding.",
+          "q": "Apakah faktor utama yang menamatkan **konfrontasi Indonesia** terhadap Malaysia?",
+          "a": "Peralihan kuasa di Indonesia melalui Perjanjian New York pada 30 September 1965",
           "choices": [
-            "Penyerahan Sarawak kepada Indonesia",
-            "Peralihan kepimpinan di Indonesia pada 30 September 1965",
-            "Kekalahan Malaysia dalam pertempuran",
-            "Pembubaran Pertubuhan Bangsa-Bangsa Bersatu"
+            "Kemasukan Indonesia ke dalam ASEAN pada tahun 1963",
+            "Peralihan kuasa di Indonesia melalui Perjanjian New York pada 30 September 1965",
+            "Penarikan tentera British dari Malaysia",
+            "Kemenangan tentera Malaysia dalam semua pertempuran"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah tokoh di Sarawak atau Sabah yang menyokong pembentukan Malaysia?",
-          "a": "**Sarawak** — Datuk Patinggi Abdul Rahman Ya'kub dan Datu Tuanku Haji Bujang Tuanku Othman (BARJASA), Datu Bandar Abang Haji Mustapha (PANAS), Temenggung Jugah anak Barieng (PESAKA). **Sabah** — Datu Mustapha Datu Harun (USNO) dan Donald Stephens (UNKO).",
+          "q": "Apakah bukti sokongan pemimpin **Sarawak** terhadap pembentukan Malaysia?",
+          "a": "Donald Stephens mengadakan persidangan di Jesselton dan menyokong gagasan Malaysia",
           "choices": [
+            "Temenggung Jugah menubuhkan Parti Rakyat Bersatu Sarawak",
+            "A.M. Azahari mengusulkan gagasan Malaysia dalam Majlis Perundangan",
+            "Donald Stephens mengadakan persidangan di Jesselton dan menyokong gagasan Malaysia",
+            "Ong Kee Hui mengetuai rombongan menyokong Malaysia ke London"
+          ],
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Apakah parti yang menentang pembentukan Malaysia di **Sabah**?",
+          "a": "Parti Pasok Momogun",
+          "choices": [
+            "United National Kadazan Organisation (UNKO)",
+            "Sabah Alliance",
+            "Parti Pasok Momogun",
+            "United Sabah National Organisation (USNO)"
+          ],
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Siapakah yang mengetuai penentangan terhadap pembentukan Malaysia di **Brunei**?",
+          "a": "A.M. Azahari daripada Parti Rakyat Brunei",
+          "choices": [
+            "Donald Stephens daripada UNKO",
+            "Temenggung Jugah daripada Parti Pesaka Anak Sarawak",
+            "Lee Kuan Yew daripada Parti Tindakan Rakyat",
+            "A.M. Azahari daripada Parti Rakyat Brunei"
+          ],
+          "answer": 3,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Mengapakah **pedagang Singapura** menyokong pembentukan Malaysia?",
+          "a": "Kerana penggabungan membuka peluang pasaran yang lebih luas dengan Tanah Melayu dan Borneo",
+          "choices": [
+            "Kerana penggabungan membuka peluang pasaran yang lebih luas dengan Tanah Melayu dan Borneo",
+            "Kerana Singapura ingin menguruskan hal ehwal imigresen Borneo",
+            "Kerana Singapura akan memperoleh kawalan ke atas pertahanan Malaysia",
+            "Kerana Singapura berhasrat mengetuai Majlis Raja-Raja"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah **kepentingan lawatan pemimpin** Persekutuan Tanah Melayu ke Sabah dan Sarawak?",
+          "a": "Dapat memberi penerangan dan meninjau pendapat penduduk tentang gagasan Malaysia",
+          "choices": [
+            "Dapat menutup perdagangan Indonesia dengan Borneo",
+            "Dapat memberi penerangan dan meninjau pendapat penduduk tentang gagasan Malaysia",
+            "Dapat memaksa penduduk menerima pembentukan Malaysia",
+            "Dapat memperoleh sempadan yang baharu bagi Persekutuan Tanah Melayu"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah peranan **Suruhanjaya Cobbold** dalam pembentukan Malaysia?",
+          "a": "Menyiasat dan meninjau pendapat penduduk Sabah dan Sarawak tentang gagasan Malaysia",
+          "choices": [
+            "Menetapkan sempadan antara Sabah dengan Kalimantan",
+            "Menyiasat dan meninjau pendapat penduduk Sabah dan Sarawak tentang gagasan Malaysia",
+            "Menggubal Perlembagaan Persekutuan Tanah Melayu",
+            "Menerajui rundingan damai dengan Indonesia"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah **Jawatankuasa Antara Kerajaan (JAK)** dalam proses pembentukan Malaysia?",
+          "a": "Jawatankuasa yang mengukuhkan jaminan hak dan kepentingan Sabah dan Sarawak serta merangka perlembagaan baharu",
+          "choices": [
+            "Jawatankuasa yang menamatkan penentangan A.M. Azahari di Brunei",
+            "Jawatankuasa yang mengesahkan pembentukan Malaysia dengan undi majoriti Manoriti",
+            "Jawatankuasa yang menguruskan peralihan pentadbiran British di Singapura",
+            "Jawatankuasa yang mengukuhkan jaminan hak dan kepentingan Sabah dan Sarawak serta merangka perlembagaan baharu"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Siapakah tokoh yang mewakili **Sarawak** dalam menandatangani Perjanjian Malaysia 1963 di London?",
+          "a": "Temenggung Jugah anak Barieng",
+          "choices": [
+            "Donald Stephens",
+            "Ong Kee Hui",
             "A.M. Azahari",
-            "Dr. Subandrio",
-            "Sukarno",
-            "Donald Stephens (UNKO)"
+            "Temenggung Jugah anak Barieng"
           ],
           "answer": 3,
-          "difficulty": "easy"
+          "difficulty": "hard"
         },
         {
-          "q": "Parti politik manakah yang menubuhkan Sabah Alliance?",
-          "a": "**UNKO, USNO, United Pasok Momogun (UPKO), Democratic Party dan Sabah Indian Congress** — Sabah Alliance ditubuhkan pada **Oktober 1962**.",
+          "q": "Antara berikut, yang manakah **inti pati Perjanjian Malaysia 1963**?",
+          "a": "Pembentukan Malaysia pada 16 September 1963 yang menggabungkan Persekutuan Tanah Melayu, Singapura, Sabah dan Sarawak",
           "choices": [
-            "UNKO, USNO, UPKO, Democratic Party dan Sabah Indian Congress",
-            "PESAKA, PANAS dan BARJASA",
-            "Parti Komunis Indonesia dan PKI",
-            "UMNO, MCA dan MIC"
-          ],
-          "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah A.M. Azahari menentang cadangan pembentukan Malaysia?",
-          "a": "Kerana beliau lebih berminat untuk menggabungkan **Brunei, Sarawak, Sabah dan Kalimantan Utara** dalam satu kesatuan. Beliau juga berpendapat pembentukan Malaysia ialah cara British **mengekalkan pengaruh** untuk menguasai ekonomi, dan khuatir Brunei akan **kehilangan sebahagian besar kekayaan**.",
-          "choices": [
-            "Kerana beliau mahu Sarawak menjadi milik Indonesia",
-            "Kerana beliau mahu British terus menjajah",
-            "Kerana beliau ingin menggabungkan Brunei, Sarawak, Sabah dan Kalimantan Utara dalam satu kesatuan",
-            "Kerana beliau tidak mendapat jawatan dalam kerajaan"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah pedagang dan pengusaha industri di Singapura menyokong pembentukan Malaysia?",
-          "a": "Kerana pembentukan Malaysia **membuka peluang pasaran yang lebih besar** kepada industri mereka — mereka boleh mengembangkan perniagaan, memasarkan barangan dan mendapatkan bahan mentah dengan mudah dalam satu negara yang sama.",
-          "choices": [
-            "Kerana mereka mahu Singapura keluar dari Persekutuan",
-            "Kerana pembentukan Malaysia membuka peluang pasaran yang lebih besar",
-            "Kerana mereka tidak suka berdagang",
-            "Kerana mereka mahu menyekat imigresen"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah kepentingan siri lawatan para pemimpin negara dalam proses pembentukan Malaysia?",
-          "a": "Lawatan membolehkan pemimpin **menerangkan rancangan pembentukan Malaysia** kepada penduduk dan **meninjau pandangan pemimpin tempatan**, sekali gus **menyakinkan** penduduk Sarawak dan Sabah serta menunjukkan **kesepakatan** ahli politik Tanah Melayu.",
-          "choices": [
-            "Membolehkan pemimpin menerangkan rancangan dan meninjau pandangan pemimpin tempatan",
-            "Untuk melancong ke luar negara",
-            "Untuk menandatangani perjanjian pertahanan",
-            "Untuk mengutip cukai daripada penduduk"
+            "Pembentukan Malaysia pada 16 September 1963 yang menggabungkan Persekutuan Tanah Melayu, Singapura, Sabah dan Sarawak",
+            "Pemberian kemerdekaan kepada Persekutuan Tanah Melayu pada 31 Ogos 1957",
+            "Pengiktirafan kedaulatan Brunei sebagai negeri merdeka",
+            "Penubuhan Suruhanjaya Reid untuk menggubal perlembagaan"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah peranan Suruhanjaya Cobbold?",
-          "a": "**JSKM** menyakinkan penduduk Sarawak dan Sabah, menyediakan ruang perbincangan untuk kata sepakat, mengumpulkan pandangan, menyebarkan maklumat serta mempercepat pembentukan Malaysia. **Suruhanjaya Cobbold** meninjau pendapat penduduk Sarawak dan Sabah dan melaporkan bahawa **dua pertiga penduduk menyokong** pembentukan Malaysia.",
+          "q": "Apakah **kepentingan Perjanjian Malaysia 1963**?",
+          "a": "Menjadi asas perlembagaan dan jaminan hak negeri anggota dalam Persekutuan Malaysia",
           "choices": [
-            "Menggubal Perlembagaan Persekutuan",
-            "Menandatangani Perjanjian Malaysia 1963",
-            "Mengetuai pilihan raya di Sarawak dan Sabah",
-            "Meninjau pendapat penduduk Sarawak dan Sabah dan melaporkan bahawa dua pertiga penduduk menyokong pembentukan Malaysia"
+            "Menamatkan semua pertikaian sempadan di Asia Tenggara",
+            "Menghapuskan pengaruh British di Asia Tenggara",
+            "Menetapkan mata wang baharu bagi Malaysia",
+            "Menjadi asas perlembagaan dan jaminan hak negeri anggota dalam Persekutuan Malaysia"
           ],
           "answer": 3,
-          "difficulty": "medium"
+          "difficulty": "hard"
         },
         {
-          "q": "Apakah jawatankuasa kecil yang ditubuhkan di bawah Jawatankuasa Antara Kerajaan (JAK)?",
-          "a": "**Perlembagaan, Kewangan, Perkhidmatan Awam, Perundangan dan Kehakiman, serta Organisasi Jabatan.**",
+          "q": "Mengapakah Indonesia menganggap pembentukan Malaysia sebagai **neokolonialisme**?",
+          "a": "Kerana menganggapnya sebagai usaha British mengekalkan pengaruhnya secara tidak langsung di rantau ini",
           "choices": [
-            "Pendidikan, Kesihatan, Sukan, Belia dan Kebudayaan",
-            "Perlembagaan, Kewangan, Perkhidmatan Awam, Perundangan dan Kehakiman, serta Organisasi Jabatan",
-            "Pertahanan, Keselamatan, Imigresen, Tanah dan Hutan",
-            "Ekonomi, Sosial, Politik, Agama dan Bahasa"
+            "Kerana Malaysia telah menyekat hubungan perdagangan Indonesia dengan China",
+            "Kerana menganggapnya sebagai usaha British mengekalkan pengaruhnya secara tidak langsung di rantau ini",
+            "Kerana Malaysia telah menyertai NATO",
+            "Kerana Malaysia telah meluaskan wilayahnya hingga ke Kalimantan"
           ],
           "answer": 1,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah peranan penting yang dimainkan oleh wakil dari Sarawak dalam Perjanjian Malaysia?",
-          "a": "Wakil Sarawak bersama wakil Sabah, PTM, Singapura dan British **berunding dan menandatangani Perjanjian Malaysia 1963** yang menjamin **hak serta kepentingan** Sarawak, termasuk kuasa autonomi, kerusi Parlimen, penggunaan bahasa Inggeris dan kawalan imigresen.",
-          "choices": [
-            "Menuntut Sarawak keluar daripada Persekutuan",
-            "Menghalang penyertaan Sabah dalam Persekutuan",
-            "Berunding dan menandatangani Perjanjian Malaysia 1963 yang menjamin hak serta kepentingan Sarawak, termasuk kuasa autonomi, kerusi Parlimen, penggunaan bahasa Inggeris dan kawalan imigresen",
-            "Menyerahkan Sarawak kepada Indonesia"
-          ],
-          "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah inti pati Perjanjian Malaysia 1963?",
-          "a": "Tarikh pembentukan Malaysia pada **31 Ogos 1963**; Sarawak, Sabah dan Singapura menjadi ahli Persekutuan; British mengiktiraf kedaulatan mereka; Sarawak dan Sabah boleh menubuhkan kabinet negeri; tempoh peralihan pentadbiran awam dan pendidikan; kerusi Parlimen 15 (Singapura), 24 (Sarawak), 16 (Sabah); bumiputera Sarawak dan Sabah diiktiraf sama seperti orang Melayu.",
+          "q": "Apakah pengajaran yang dapat diambil daripada kejayaan Malaysia menghadapi konfrontasi Indonesia?",
+          "a": "Perpaduan dan kerjasama penduduk menjadi benteng utama menghadapi ancaman luar",
           "choices": [
-            "Sarawak, Sabah dan Singapura menjadi ahli Persekutuan Malaysia",
-            "Singapura kekal sebagai tanah jajahan British",
-            "Bahasa Inggeris dijadikan bahasa rasmi tunggal Persekutuan",
-            "Sarawak dan Sabah tidak diberi kerusi Parlimen"
+            "Perpaduan dan kerjasama penduduk menjadi benteng utama menghadapi ancaman luar",
+            "Kekuatan ketenteraan semata-mata menjamin kedaulatan negara",
+            "Penentangan luar boleh diredakan dengan menyerahkan wilayah",
+            "Bantuan kuasa besar perlu dijadikan sandaran utama negara"
           ],
           "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah kepentingan Perjanjian Malaysia 1963?",
-          "a": "Ia **mempercepatkan kemerdekaan** Sarawak, Sabah dan Singapura serta memperoleh **pengiktirafan kedaulatan** daripada British; memberi **keistimewaan kepada bumiputera** Sarawak dan Sabah; mengangkat **Bahasa Melayu** sebagai bahasa rasmi Persekutuan; dan menjamin **suara wakil wilayah** dalam Parlimen.",
-          "choices": [
-            "Mengurangkan kerusi Parlimen Sarawak dan Sabah",
-            "Menghapuskan kedudukan bumiputera Sarawak dan Sabah",
-            "Mengembalikan kuasa British sepenuhnya di Borneo",
-            "Mempercepatkan kemerdekaan Sarawak, Sabah dan Singapura serta memperoleh pengiktirafan kedaulatan daripada British"
-          ],
-          "answer": 3,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Mengapakah Indonesia menentang pembentukan Malaysia?",
-          "a": "Indonesia menganggap pembentukan Malaysia sebagai **neokolonialisme** (diungkit Partai Komunis Indonesia), **kemarahan** ekoran kenyataan Tunku Abdul Rahman bahawa Indonesia membantu pemberontakan Tentera Kalimantan Utara, dan anggapan Malaysia **mengancam kedudukan Indonesia**.",
-          "choices": [
-            "Indonesia ingin menyertai Persekutuan Malaysia",
-            "Indonesia menganggap pembentukan Malaysia sebagai neokolonialisme",
-            "Indonesia ingin melindungi Singapura",
-            "Indonesia ingin membantu British"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Bagaimanakah Malaysia menghadapi konfrontasi Indonesia?",
-          "a": "Malaysia menggunakan **pendekatan diplomatik** melalui Kementerian Luar Negeri pimpinan **Muhammad Ghazali Shafie** untuk mematahkan kempen propaganda dan mendapatkan sokongan negara luar. Rundingan dijalankan melalui **C.V. Narasimhan (PBB)**, rundingan peringkat pegawai di Manila, pertemuan di Tokyo, mesyuarat Menteri Luar dan mesyuarat Manila bersama Soekarno dan Macapagal. Konfrontasi tamat apabila berlaku **peralihan kepimpinan di Indonesia** pada 30 September 1965 dan Indonesia mengumumkan penamatan pada **4 Ogos 1966**.",
-          "choices": [
-            "Malaysia mengisytiharkan perang terhadap Indonesia",
-            "Malaysia menyerahkan Sarawak kepada Indonesia",
-            "Malaysia menggunakan pendekatan diplomatik melalui Kementerian Luar Negeri untuk mematahkan propaganda dan mendapatkan sokongan negara luar",
-            "Malaysia memutuskan hubungan dengan PBB"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
+          "difficulty": "hard"
         }
       ],
       "flashcards": [
@@ -1499,7 +1499,7 @@
       "id": 6,
       "slug": "bab-6-cabaran-selepas-pembentukan-malaysia",
       "title": "Cabaran Selepas Pembentukan Malaysia",
-      "blurb": "Cabaran dalaman Malaysia, pemisahan Singapura, ancaman komunis, isu pembangunan dan ekonomi, serta tragedi hubungan antara kaum.",
+      "blurb": "Cabaran selepas Malaysia dibentuk: pemisahan Singapura, ancaman komunis, isu ekonomi dan tragedi hubungan antara kaum.",
       "topics": [
         {
           "id": "6.1",
@@ -1529,172 +1529,172 @@
       ],
       "questions": [
         {
-          "q": "Apakah langkah yang diambil oleh Malaysia untuk mengatasi masalah Peristiwa 13 Mei 1969?",
-          "a": "Malaysia **membentuk Majlis Gerakan Negara (MAGERAN)** — ditubuhkan dan dipengerusikan oleh **Tun Abdul Razak Hussein**, diberi kuasa memerintah semasa darurat dari **16 Mei 1969 hingga 23 Februari 1971** bagi mengawal ketenteraman negara.",
+          "q": "Apakah langkah yang diambil oleh kerajaan untuk mengatasi masalah selepas **Peristiwa 13 Mei 1969**?",
+          "a": "Membentuk Majlis Gerakan Negara (MAGERAN) yang dipengerusikan oleh Tun Abdul Razak Hussein",
           "choices": [
-            "Menyerahkan pentadbiran kepada British",
+            "Menubuhkan Suruhanjaya Cobbold untuk meninjau pendapat rakyat",
+            "Meminda Perlembagaan Persekutuan bagi menghapuskan pilihan raya",
             "Membentuk Majlis Gerakan Negara (MAGERAN) yang dipengerusikan oleh Tun Abdul Razak Hussein",
-            "Membubarkan Parlimen selama-lamanya",
-            "Menghapuskan semua parti politik"
+            "Menyerahkan pentadbiran negara kepada Majlis Raja-Raja"
           ],
-          "answer": 1,
+          "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah yang berlaku dalam krisis perlembagaan di Sarawak sehingga darurat diisytiharkan pada bulan September 1966?",
-          "a": "Pada **Jun 1966**, **21 orang ahli Council Negri** tidak berpuas hati dengan kepimpinan **Stephen Kalong Ningkan** sebagai Ketua Menteri Sarawak lalu beliau **dipecat oleh Gabenor**. Beliau mencabar tindakan itu di **Mahkamah Tinggi Sarawak** dan menang pada **September 1966**, kembali menjadi Ketua Menteri, tetapi mendapat **undi tidak percaya**. Krisis ini mengancam keselamatan dan keamanan, menyebabkan **darurat diisytiharkan** dan beliau digantikan dengan **Tawi Sli**.",
+          "q": "Apakah yang berlaku dalam krisis perlembagaan di **Sarawak** sehingga darurat diisytiharkan pada bulan September 1966?",
+          "a": "Stephen Kalong Ningkan dipecat oleh Gabenor Sarawak lalu mencabar tindakan itu di Mahkamah Tinggi dan menang, tetapi akhirnya mendapat undi tidak percaya",
           "choices": [
-            "Stephen Kalong Ningkan disokong sepenuhnya oleh Council Negri",
-            "Gabenor Sarawak meletakkan jawatan pada Jun 1966",
-            "Mahkamah Tinggi Sarawak mengisytiharkan darurat",
-            "Stephen Kalong Ningkan dipecat oleh Gabenor Sarawak lalu mencabar tindakan itu di Mahkamah Tinggi dan menang, tetapi akhirnya mendapat undi tidak percaya"
+            "Stephen Kalong Ningkan dipecat oleh Gabenor Sarawak lalu mencabar tindakan itu di Mahkamah Tinggi dan menang, tetapi akhirnya mendapat undi tidak percaya",
+            "Temenggung Jugah menubuhkan kerajaan negeri yang berasingan daripada Malaysia",
+            "Donald Stephens meletak jawatan Ketua Menteri kerana bantahan pembentukan Malaysia",
+            "A.M. Azahari mengisytiharkan kemerdekaan Sarawak daripada Malaysia"
           ],
-          "answer": 3,
-          "difficulty": "medium"
+          "answer": 0,
+          "difficulty": "hard"
         },
         {
-          "q": "Mengapakah kerajaan perlu memelihara kestabilan politik dalam sesebuah negara?",
-          "a": "Kestabilan politik membolehkan **pembangunan dan ekonomi negara dilaksanakan dengan lancar**, **mengelakkan pertumpahan darah dan kerosakan infrastruktur**, serta **mengekalkan keamanan dan keharmonian** supaya rakyat dapat hidup aman dan makmur.",
+          "q": "Mengapakah kerajaan perlu memelihara **kestabilan politik** dalam sesebuah negara?",
+          "a": "Kestabilan politik membolehkan pembangunan dan ekonomi negara dilaksanakan dengan lancar",
           "choices": [
-            "Kestabilan politik hanya menguntungkan golongan kaya",
-            "Kestabilan politik menyebabkan cukai meningkat",
+            "Kestabilan politik membolehkan undang-undang digubal tanpa persetujuan Parlimen",
+            "Kestabilan politik membolehkan kerajaan mengekalkan kuasa tanpa pilihan raya",
             "Kestabilan politik membolehkan pembangunan dan ekonomi negara dilaksanakan dengan lancar",
-            "Kestabilan politik menghalang pelaburan asing"
+            "Kestabilan politik membolehkan rakyat menuntut hak secara bebas tanpa batasan"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah tugas Ahli Majlis Gerakan Negara (MAGERAN)?",
-          "a": "MAGERAN bertanggungjawab **mengawal ketenteraman negara** semasa darurat (**16 Mei 1969 hingga 23 Februari 1971**) dan menyelesaikan dua fokus utama, iaitu **masalah perpaduan kaum** dan **ketidakseimbangan ekonomi antara kaum**. Tugasnya termasuk menapis berita palsu, menggantung sementara penerbitan akhbar, menguatkuasakan **Akta Hasutan 1948**, serta mengembalikan keamanan dan undang-undang.",
+          "q": "Apakah tugas utama **Majlis Gerakan Negara (MAGERAN)**?",
+          "a": "Mengawal ketenteraman negara semasa darurat serta menyelesaikan masalah perpaduan kaum dan ketidakseimbangan ekonomi",
           "choices": [
-            "Mengawal ketenteraman negara semasa darurat dan menyelesaikan masalah perpaduan kaum serta ketidakseimbangan ekonomi",
-            "Menggubal dasar luar negara",
-            "Menjalankan pilihan raya umum",
-            "Menguruskan hal ehwal tentera"
-          ],
-          "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah usaha memulihkan hubungan antara kaum menjadi agenda penting kerajaan ketika itu?",
-          "a": "Kerana **Peristiwa 13 Mei 1969** telah menyebabkan ketegangan hubungan antara kaum. Tanpa pemulihan hubungan kaum, negara akan menghadapi **ketidakstabilan politik**, **ancaman keselamatan** dan **kegagalan usaha pembangunan** bagi menangani ketidakseimbangan ekonomi antara kaum.",
-          "choices": [
-            "Kerana Peristiwa 13 Mei 1969 menyebabkan ketegangan hubungan antara kaum",
-            "Kerana kerajaan ingin menambah cukai",
-            "Kerana hubungan kaum tidak berkaitan dengan pembangunan",
-            "Kerana rakyat meminta pemisahan negeri"
+            "Mengawal ketenteraman negara semasa darurat serta menyelesaikan masalah perpaduan kaum dan ketidakseimbangan ekonomi",
+            "Menjalankan pilihan raya umum bagi memulihkan sistem demokrasi",
+            "Menggubal perlembagaan baharu bagi menggantikan Perlembagaan Persekutuan",
+            "Menguruskan hubungan diplomatik dengan negara Komanwel"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah faktor ekonomi yang mendorong pemisahan Singapura daripada Malaysia?",
-          "a": "Singapura menuntut **pembukaan pasaran bersama (common market) disegerakan**, **tidak berpuas hati dengan cadangan tambahan cukai** kepada Kerajaan Persekutuan, dan mahu **mengenakan kadar faedah** terhadap sebahagian daripada **pinjaman RM150 juta** kepada Kerajaan Persekutuan untuk pembangunan Sarawak dan Sabah.",
+          "q": "Mengapakah usaha memulihkan **hubungan antara kaum** menjadi agenda penting kerajaan selepas tahun 1969?",
+          "a": "Kerana Peristiwa 13 Mei 1969 menyebabkan ketegangan hubungan antara kaum yang boleh menjejaskan keamanan negara",
           "choices": [
-            "Singapura mahu menambah kerusi Parlimennya",
-            "Singapura menuntut bahasa Melayu dihapuskan",
-            "Singapura ingin menyertai Indonesia",
-            "Singapura menuntut pembukaan pasaran bersama disegerakan dan tidak berpuas hati dengan cadangan tambahan cukai"
+            "Kerana kerajaan perlu memenuhi syarat Pertubuhan Bangsa-Bangsa Bersatu",
+            "Kerana Peristiwa 13 Mei 1969 menyebabkan ketegangan hubungan antara kaum yang boleh menjejaskan keamanan negara",
+            "Kerana kerajaan ingin mengurangkan bilangan penduduk bukan Melayu",
+            "Kerana hubungan kaum yang tegang membolehkan kerajaan menaikkan cukai"
           ],
-          "answer": 3,
+          "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Secara kronologi, bilakah Parlimen meluluskan rang undang-undang pemisahan Singapura?",
-          "a": "**29 Jun 1965** — rundingan Tun Abdul Razak Hussein dengan Lee Kuan Yew gagal. **1 Julai 1965** — Tun Abdul Razak bermesyuarat dengan Dr. Ismail Abdul Rahman, Tan Siew Sin dan V.T. Sambanthan. **Awal Ogos 1965** — Mesyuarat Khas Kabinet Malaysia bersetuju dengan pemisahan. **7 Ogos 1965** — Tunku Abdul Rahman dan Lee Kuan Yew menandatangani persetujuan. **9 Ogos 1965** — Parlimen meluluskan rang undang-undang pemisahan Singapura.",
+          "q": "Apakah faktor ekonomi yang mendorong **pemisahan Singapura** daripada Malaysia?",
+          "a": "Singapura menuntut pembukaan pasaran bersama disegerakan dan tidak berpuas hati dengan cadangan tambahan cukai",
           "choices": [
-            "29 Jun 1965",
-            "7 Ogos 1965",
+            "Singapura enggan menyertai Rancangan Malaysia Pertama",
+            "Singapura menuntut pembukaan pasaran bersama disegerakan dan tidak berpuas hati dengan cadangan tambahan cukai",
+            "Singapura gagal memperoleh kerusi dalam Parlimen Malaysia",
+            "Singapura menolak penggunaan mata wang Ringgit Malaysia"
+          ],
+          "answer": 1,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Bilakah Parlimen Malaysia meluluskan rang undang-undang **pemisahan Singapura** daripada Malaysia?",
+          "a": "9 Ogos 1965",
+          "choices": [
+            "13 Mei 1969",
             "9 Ogos 1965",
-            "16 September 1963"
+            "16 September 1963",
+            "31 Ogos 1957"
           ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Bagaimanakah kerajaan menangani ancaman komunis selepas pembentukan Malaysia?",
-          "a": "Kerajaan melaksanakan **dua kaedah**. Pertama, **perang saraf** — perhimpunan awam, penyebaran risalah, pengisytiharan **kawasan putih** dan tawaran **program pengampunan**. Kedua, **operasi ketenteraan** — **Operasi Hammer 1965** (Bahagian Pertama), **RASCOM** (Bahagian Ketiga), **Operasi Seri Aman** (Bahagian Kedua), Letter Box, Jala Raja, Ngayau. Semua operasi ini **berjaya melemahkan gerakan komunis** dan tamat dengan **perjanjian damai 17 Oktober 1990**.",
-          "choices": [
-            "Kerajaan melaksanakan perang saraf dan operasi ketenteraan seperti Operasi Hammer dan RASCOM",
-            "Kerajaan menyerahkan negeri kepada komunis",
-            "Kerajaan membenarkan komunis menubuhkan kerajaan",
-            "Kerajaan menghentikan semua operasi keselamatan"
-          ],
-          "answer": 0,
+          "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah fokus utama Rancangan Malaysia Pertama (1966-1970)?",
-          "a": "Antara matlamatnya termasuklah **keharmonian kaum, perkembangan ekonomi, pekerjaan dan kepelbagaian ekonomi**. Rancangan ini menangani isu seperti **kedudukan sosioekonomi penduduk berpendapatan rendah**, **taraf pendidikan yang rendah**, **kurangnya bantuan kewangan kepada pengusaha bumiputera**, serta **kemudahan pengangkutan dan perhubungan** di luar bandar yang perlu ditambah baik.",
+          "q": "Bagaimanakah kerajaan menangani **ancaman komunis** selepas pembentukan Malaysia?",
+          "a": "Kerajaan melaksanakan perang saraf dan operasi ketenteraan seperti Operasi Hammer serta menubuhkan RASCOM",
           "choices": [
-            "Hanya menumpukan pembangunan bandar",
-            "Menekankan keharmonian kaum, perkembangan ekonomi dan kepelbagaian ekonomi",
-            "Menghapuskan bantuan kepada bumiputera",
-            "Memansuhkan pengangkutan luar bandar"
+            "Kerajaan membenarkan kawasan hutan dijadikan kubu komunis untuk mengelakkan pertumpahan darah",
+            "Kerajaan mengarahkan rakyat berpindah ke bandar tanpa bantuan kerajaan",
+            "Kerajaan melaksanakan perang saraf dan operasi ketenteraan seperti Operasi Hammer serta menubuhkan RASCOM",
+            "Kerajaan menyerahkan kawasan sempadan Sarawak kepada komunis melalui rundingan damai"
           ],
-          "answer": 1,
-          "difficulty": "easy"
+          "answer": 2,
+          "difficulty": "hard"
         },
         {
-          "q": "Apakah objektif Rancangan Malaysia Pertama yang memberikan kesan positif kepada Sarawak dan Sabah?",
-          "a": "Sarawak dan Sabah **dimasukkan dalam Rancangan Malaysia Pertama bermula tahun 1966** bagi **menyeimbangkan pembangunan** antara negeri, terutama dalam **perhubungan dan pengangkutan** kepada penduduk di kawasan pedalaman, serta **mempelbagaikan kegiatan ekonomi** seperti kelapa sawit, getah dan koko.",
+          "q": "Apakah **fokus utama Rancangan Malaysia Pertama (1966–1970)**?",
+          "a": "Menekankan keharmonian kaum, perkembangan ekonomi dan kepelbagaian ekonomi",
           "choices": [
-            "Sarawak dan Sabah dikecualikan daripada Rancangan Malaysia Pertama",
-            "Sarawak dan Sabah hanya diberi bantuan ketenteraan",
-            "Sarawak dan Sabah diminta keluar daripada Persekutuan",
-            "Sarawak dan Sabah dimasukkan dalam Rancangan Malaysia Pertama bermula tahun 1966 bagi menyeimbangkan pembangunan"
+            "Menekankan pengurangan bilangan penduduk luar bandar",
+            "Menumpukan sepenuhnya kepada pembangunan industri berat",
+            "Membasmi kemiskinan tegar melalui penubuhan FELDA sahaja",
+            "Menekankan keharmonian kaum, perkembangan ekonomi dan kepelbagaian ekonomi"
           ],
           "answer": 3,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Apakah faktor yang menyebabkan rakyat menentang komunis?",
-          "a": "Kerana komunis melakukan **serangan hendap dan pembunuhan** terhadap anggota pasukan keselamatan dan orang awam, **memusnahkan kemudahan awam** seperti jalan raya dan jambatan kereta api, memasang **periuk api**, serta **meletupkan Tugu Negara** pada 26 Ogos 1975.",
+          "q": "Mengapakah **Sarawak dan Sabah** dimasukkan dalam Rancangan Malaysia Pertama bermula tahun 1966?",
+          "a": "Bagi menyeimbangkan pembangunan antara wilayah serta mengurangkan jurang dengan negeri di Semenanjung",
           "choices": [
+            "Bagi mengurangkan kuasa Kerajaan Persekutuan di Borneo",
+            "Bagi menyeimbangkan pembangunan antara wilayah serta mengurangkan jurang dengan negeri di Semenanjung",
+            "Bagi membolehkan kedua-dua negeri menubuhkan kerajaan sendiri",
+            "Bagi memenuhi tuntutan dalam Perjanjian Malaysia untuk pengasingan kuasa"
+          ],
+          "answer": 1,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Apakah faktor yang menyebabkan rakyat menentang **komunis**?",
+          "a": "Kerana komunis melakukan serangan hendap, membunuh orang awam dan memusnahkan kemudahan awam",
+          "choices": [
+            "Kerana komunis menyokong pembangunan ekonomi negara",
+            "Kerana komunis ingin mengurangkan cukai rakyat",
             "Kerana komunis melakukan serangan hendap, membunuh orang awam dan memusnahkan kemudahan awam",
-            "Kerana komunis membantu membina jalan raya",
-            "Kerana komunis menyokong kerajaan",
-            "Kerana komunis menubuhkan sekolah"
-          ],
-          "answer": 0,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah punca utama berlakunya rusuhan kaum pada tahun 1969?",
-          "a": "Punca utamanya ialah **ketidakseimbangan dalam ekonomi dan sosial**. Sebab utama tercetusnya peristiwa ialah **keadaan dan keputusan Pilihan Raya Umum Ketiga 1969** — parti politik **mengeksploitasi isu sensitiviti kaum** semasa berkempen, **PKM mengambil kesempatan** mempengaruhi penduduk supaya bermusuhan antara kaum, kempen menggunakan **sentimen perkauman dan keagamaan**, serta **perarakan kemenangan yang tidak terkawal**.",
-          "choices": [
-            "Punca utamanya ialah bencana alam",
-            "Punca utamanya ialah kekurangan pasaran saham",
-            "Punca utamanya ialah ketidakseimbangan dalam ekonomi dan sosial",
-            "Punca utamanya ialah pengenalan cukai baharu"
+            "Kerana komunis memerlukan wilayah baharu untuk pertanian"
           ],
           "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Mengapakah persefahaman antara kaum menjadi unsur penting di Malaysia?",
-          "a": "Kerana ia **mewujudkan masyarakat yang harmoni**, membentuk **perpaduan yang kuat** dan **kestabilan politik**, **menjamin keselamatan negara** daripada pengaruh luar, serta **meningkatkan imej negara** di mata dunia — Malaysia menjadi **suri teladan dan penanda aras** kepada negara lain yang sedang membangun.",
+          "q": "Apakah **punca utama** berlakunya rusuhan kaum pada tahun 1969?",
+          "a": "Ketidakseimbangan dalam ekonomi dan sosial antara kaum",
           "choices": [
-            "Kerana ia meningkatkan cukai negara",
-            "Kerana ia mewujudkan masyarakat yang harmoni dan kestabilan politik",
-            "Kerana ia menyekat pelaburan asing",
-            "Kerana ia mengurangkan penduduk"
+            "Ketidakseimbangan dalam ekonomi dan sosial antara kaum",
+            "Pertikaian sempadan antara negeri",
+            "Pengaruh komunis dalam pasukan keselamatan",
+            "Penentangan rakyat terhadap penubuhan MAGERAN"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah usaha yang dilakukan oleh kerajaan bagi meredakan tragedi hubungan kaum pada tahun 1969?",
+          "a": "Kerajaan mengisytiharkan perintah darurat pada 16 Mei 1969 dan menubuhkan MAGERAN",
+          "choices": [
+            "Kerajaan membatalkan Perlembagaan Persekutuan sementara",
+            "Kerajaan mengisytiharkan perintah darurat pada 16 Mei 1969 dan menubuhkan MAGERAN",
+            "Kerajaan mengadakan pilihan raya umum yang baharu dengan segera",
+            "Kerajaan menyerahkan pentadbiran kepada tentera British"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah usaha yang dilakukan oleh kerajaan bagi meredakan tragedi hubungan kaum?",
-          "a": "Kerajaan **mengisytiharkan perintah darurat pada 16 Mei 1969**, **menggantung Perlembagaan** dan **menangguhkan Parlimen**, membuka **pusat perlindungan** (Stadium Merdeka dan Tiong Nam Settlement), menguatkuasakan **perintah berkurung**, menapis berita media, menubuhkan **MAGERAN** di bawah Tun Abdul Razak Hussein, serta **memagar kawasan Kampung Baru** dengan bantuan tentera.",
+          "q": "Apakah pengajaran utama yang dapat diambil daripada **Peristiwa 13 Mei 1969**?",
+          "a": "Kestabilan politik dan perpaduan kaum perlu dipelihara oleh semua pihak untuk menjamin kemakmuran negara",
           "choices": [
-            "Kerajaan membenarkan Parlimen bersidang seperti biasa",
-            "Kerajaan menghapuskan semua pusat perlindungan",
-            "Kerajaan menamatkan perintah berkurung serta-merta",
-            "Kerajaan mengisytiharkan perintah darurat pada 16 Mei 1969 dan menubuhkan MAGERAN"
+            "Pilihan raya harus dihapuskan bagi mengelakkan persaingan politik",
+            "Angkatan tentera perlu mengambil alih pentadbiran negara secara berkala",
+            "Satu kaum harus diberi kelebihan untuk menjamin keamanan",
+            "Kestabilan politik dan perpaduan kaum perlu dipelihara oleh semua pihak untuk menjamin kemakmuran negara"
           ],
           "answer": 3,
-          "difficulty": "medium"
+          "difficulty": "hard"
         }
       ],
       "flashcards": [
@@ -1852,7 +1852,7 @@
       "id": 7,
       "slug": "bab-7-membina-kesejahteraan-negara",
       "title": "Membina Kesejahteraan Negara",
-      "blurb": "Perpaduan dan integrasi nasional, Dasar Pendidikan Kebangsaan, Bahasa Melayu sebagai bahasa ilmu, Dasar Kebudayaan Kebangsaan, sukan sebagai alat perpaduan serta Rukun Negara.",
+      "blurb": "Usaha membina perpaduan melalui pendidikan, bahasa, kebudayaan, sukan dan Rukun Negara.",
       "topics": [
         {
           "id": "7.1",
@@ -1887,171 +1887,171 @@
       ],
       "questions": [
         {
-          "q": "Apakah maksud integrasi nasional?",
-          "a": "**Perpaduan kaum** ialah keadaan rakyat dari pelbagai etnik, agama dan wilayah hidup **aman dalam masyarakat yang bersatu**, memberi komitmen penuh kepada **identiti kebangsaan** berlandaskan **Perlembagaan Persekutuan dan Rukun Negara**. **Integrasi nasional** ialah proses dinamik yang **merapatkan hubungan masyarakat antara negeri dan wilayah** bagi membentuk satu bangsa.",
+          "q": "Apakah maksud **integrasi nasional**?",
+          "a": "Proses dinamik yang merapatkan hubungan masyarakat antara negeri dan wilayah bagi membentuk satu bangsa",
           "choices": [
-            "Keadaan rakyat hidup aman dalam masyarakat yang bersatu",
+            "Proses memindahkan penduduk dari satu negeri ke negeri yang lain",
             "Proses dinamik yang merapatkan hubungan masyarakat antara negeri dan wilayah bagi membentuk satu bangsa",
-            "Dasar membahagikan rakyat mengikut kaum",
-            "Proses memisahkan wilayah mengikut etnik"
+            "Proses menggabungkan semua negeri menjadi satu kawasan pentadbiran",
+            "Proses menyeragamkan kebudayaan semua kaum menjadi satu budaya sahaja"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah punca masalah perpaduan kaum semasa pentadbiran British?",
-          "a": "**Pentadbiran** — British memperkenalkan **sistem residen**; dasar mengutamakan sektor ekonomi menyebabkan **pekerja dibawa masuk dari luar**. **Kegiatan ekonomi dan petempatan** — tumpuan kepada bijih timah dan getah menyebabkan **pemisahan petempatan** dan jurang ekonomi tidak seimbang. **Sistem pendidikan** — muncul **sekolah vernakular** Melayu, Cina, India dan Inggeris. **Fahaman politik** — parti politik **berasaskan kaum** memperjuangkan kepentingan kaum masing-masing.",
+          "q": "Antara berikut, yang manakah **punca masalah perpaduan kaum** semasa pentadbiran British?",
+          "a": "Pengenalan sekolah vernakular Melayu, Cina, India dan Inggeris",
           "choices": [
-            "Pengenalan bahasa Melayu sebagai bahasa rasmi",
-            "Penubuhan Suruhanjaya Cobbold",
+            "Penubuhan Majlis Perundingan Negara",
+            "Pelaksanaan Dasar Pendidikan Kebangsaan",
             "Pengenalan sekolah vernakular Melayu, Cina, India dan Inggeris",
-            "Pelaksanaan Dasar Ekonomi Baru"
+            "Pengenalan bahasa Melayu sebagai bahasa pengantar"
           ],
           "answer": 2,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah usaha memperkasa perpaduan dan integrasi nasional?",
-          "a": "**Politik** — Jabatan Perpaduan Negara bawah MAGERAN yang mendraf Rukun Negara, Majlis Muhibah Negara (18 Julai 1969), Majlis Perundingan Negara (29 Januari 1970), gabungan parti pelbagai kaum. **Ekonomi** — Rancangan Pembangunan Lima Tahun, DEB, DPN, Zon Perindustrian Bebas seperti Bayan Lepas dan Pasir Gudang. **Sosial** — Akta Pendidikan 1996, Akta Bahasa Kebangsaan, UKM, DBP, satu kebudayaan kebangsaan, sukan dan Rukun Negara.",
+          "q": "Apakah yang diusulkan oleh **Majlis Perundingan Negara** yang ditubuhkan pada 29 Januari 1970?",
+          "a": "Prinsip Rukun Negara yang menjadi asas perpaduan rakyat",
           "choices": [
-            "Penubuhan Parti Komunis Malaya",
-            "Pengenalan sekolah vernakular",
-            "Pembentukan Malayan Union",
-            "Penubuhan Majlis Perundingan Negara (29 Januari 1970)"
+            "Dasar Ekonomi Baru bagi membasmi kemiskinan",
+            "Akta Bahasa Kebangsaan bagi memperkasa bahasa Melayu",
+            "Prinsip Rukun Negara yang menjadi asas perpaduan rakyat",
+            "Penyata Razak sebagai asas pendidikan kebangsaan"
           ],
-          "answer": 3,
-          "difficulty": "easy"
+          "answer": 2,
+          "difficulty": "hard"
         },
         {
-          "q": "Apakah dokumen yang menjadi asas Dasar Pendidikan Kebangsaan yang termaktub dalam Ordinan Pelajaran 1957?",
-          "a": "Dasar ini dibentuk untuk **memupuk perpaduan kaum**, dilaksanakan melalui **Penyata Jawatankuasa Pelajaran 1956 (Penyata Razak 1956)** yang termaktub dalam **Ordinan Pelajaran 1957**. Pada **1960** semua dasar disemak semula menghasilkan **Laporan Rahman Talib** dan **Laporan Jawatankuasa Kabinet 1979**. Matlamatnya **menyatupadukan rakyat** dan menyediakan **tenaga kerja mahir** bagi melahirkan masyarakat **berilmu, seimbang dan harmoni**.",
+          "q": "Apakah dokumen yang menjadi asas **Dasar Pendidikan Kebangsaan**?",
+          "a": "Penyata Jawatankuasa Pelajaran 1956 (Penyata Razak 1956)",
           "choices": [
             "Penyata Jawatankuasa Pelajaran 1956 (Penyata Razak 1956)",
-            "Laporan Barnes 1951",
-            "Laporan Fenn-Wu 1951",
-            "Penyata Woodhead 1955"
+            "Laporan Jawatankuasa Kabinet 1979",
+            "Perjanjian Malaysia 1963",
+            "Penyata Barnes 1951"
           ],
           "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah cadangan utama Laporan Jawatankuasa Kabinet 1979?",
-          "a": "Jawatankuasa Kabinet ditubuhkan pada **September 1974** untuk **mengkaji semula pelaksanaan sistem pelajaran kebangsaan** dengan matlamat **mengukuhkan perpaduan**. Kandungan laporannya: **Bahasa Melayu dijadikan mata pelajaran wajib** dalam peperiksaan awam, **penegasan pendidikan kerohanian** melalui Pendidikan Islam dan Pendidikan Moral, serta **penekanan aktiviti kokurikulum** yang melibatkan semua kaum.",
-          "choices": [
-            "Bahasa Inggeris dijadikan bahasa pengantar utama",
-            "Sekolah vernakular diperbanyakkan",
-            "Bahasa Melayu dijadikan mata pelajaran wajib dalam peperiksaan awam",
-            "Kokurikulum dimansuhkan"
-          ],
-          "answer": 2,
           "difficulty": "medium"
         },
         {
-          "q": "Bilakah Akta Bahasa Kebangsaan dikuatkuasakan?",
-          "a": "**Akta Bahasa Kebangsaan** dikuatkuasakan **1 Julai 1971** menjadikan Bahasa Melayu alat perpaduan dan bahasa rasmi pentadbiran; ia digunakan **sepenuhnya dalam urusan mahkamah pada 1990**. Bahasa Melayu **diperkasakan dalam sistem pendidikan** melalui sekolah menengah kebangsaan seperti Sekolah Alam Shah dan Kolej Sultan Abdul Halim. **UKM** ditubuhkan sebagai pusat keilmuan Bahasa Melayu dengan **IBKKM** sebagai pusat penyelidikan. **DBP** (22 Jun 1956) menyebar luas penggunaan bahasa kebangsaan melalui slogan **'Bahasa Jiwa Bangsa'**.",
+          "q": "Apakah cadangan utama **Laporan Jawatankuasa Kabinet 1979**?",
+          "a": "Bahasa Melayu dijadikan mata pelajaran wajib dalam peperiksaan awam",
           "choices": [
-            "31 Ogos 1957",
-            "1 Julai 1971",
-            "16 September 1963",
-            "22 Jun 1956"
+            "Pendidikan agama dijadikan mata pelajaran wajib di semua sekolah",
+            "Sekolah vernakular dihidupkan semula sebagai pilihan utama",
+            "Bahasa Melayu dijadikan mata pelajaran wajib dalam peperiksaan awam",
+            "Bahasa Melayu digantikan dengan bahasa Inggeris sebagai bahasa pengantar"
           ],
-          "answer": 1,
-          "difficulty": "easy"
+          "answer": 2,
+          "difficulty": "hard"
         },
         {
-          "q": "Apakah salah satu prinsip utama Dasar Kebudayaan Kebangsaan?",
-          "a": "Dasar ini digubal melalui **Kongres Kebudayaan Kebangsaan 1971**, lanjutan **Kongres Rakyat 1956**, dirasmikan **Tun Abdul Razak Hussein**. **Tiga prinsip utama**: berteraskan **kebudayaan rakyat asal rantau Melayu**, **unsur kebudayaan lain yang sesuai dan wajar diterima**, dan **Islam sebagai unsur penting**. Matlamatnya **mengukuhkan perpaduan bangsa dan negara melalui kebudayaan**, memupuk keperibadian kebangsaan serta memperkaya kualiti kehidupan. Program utamanya **Citrawarna Malaysia** di Dataran Merdeka setiap bulan Mei.",
+          "q": "Bilakah **Akta Bahasa Kebangsaan** dikuatkuasakan?",
+          "a": "1 Julai 1971",
           "choices": [
-            "Menolak semua unsur kebudayaan lain",
-            "Bahasa Inggeris sebagai teras kebudayaan",
-            "Menghapuskan Islam sebagai unsur kebudayaan",
+            "1 Julai 1971",
+            "16 September 1963",
+            "29 Januari 1970",
+            "31 Ogos 1957"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah prinsip utama **Dasar Kebudayaan Kebangsaan**?",
+          "a": "Berteraskan kebudayaan rakyat asal rantau Melayu",
+          "choices": [
+            "Berteraskan kebudayaan satu kaum sahaja di Malaysia",
+            "Berteraskan kebudayaan luar yang diiktiraf dunia",
+            "Berteraskan kebudayaan negara Barat yang lebih moden",
             "Berteraskan kebudayaan rakyat asal rantau Melayu"
           ],
           "answer": 3,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah kepentingan menjaga perpaduan dan keharmonian?",
-          "a": "Ia **mewujudkan negara yang stabil** tanpa pergaduhan antara kaum supaya **peristiwa 13 Mei tidak berulang**; **meningkatkan imej negara** sehingga dipandang tinggi dan menjadi contoh kepada negara lain serta menambah kemasukan pelancong; **menstabilkan ekonomi negara** dengan peluang pekerjaan, peningkatan taraf hidup dan kemasukan pelabur luar; serta **menjamin keselamatan negara** daripada anasir luar, seperti kejayaan mematahkan **serangan ke atas Lahad Datu**.",
-          "choices": [
-            "Mewujudkan negara yang stabil supaya peristiwa 13 Mei tidak berulang",
-            "Meningkatkan kadar jenayah",
-            "Menyebabkan kemasukan pelabur luar berkurang",
-            "Melemahkan keselamatan negara"
-          ],
-          "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah peranan pemimpin dan rakyat dalam memastikan kemakmuran negara?",
-          "a": "Pemimpin perlu **memastikan keamanan negara** dengan mewujudkan **politik yang stabil** bagi mengelakkan pergaduhan antara kaum. Pemimpin dan rakyat perlu **memastikan imej negara tidak tercemar** supaya negara menjadi contoh dan menarik pelancong dari **China dan Timur Tengah**, yang seterusnya **meningkatkan ekonomi** dan **taraf hidup rakyat** serta menarik **pelabur luar**. Mereka juga perlu **memastikan keselamatan negara terjamin** daripada anasir luar, seperti dalam peristiwa **pencerobohan Lahad Datu**.",
+          "q": "Antara berikut, yang manakah **BUKAN** prinsip **Rukun Negara**?",
+          "a": "Mengutamakan kepentingan kaum sendiri",
           "choices": [
-            "Mengabaikan keselamatan negara",
-            "Mencemarkan imej negara",
-            "Memastikan keamanan negara dengan mewujudkan politik yang stabil",
-            "Menghalang pelaburan luar"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah kepentingan menghayati Rukun Negara?",
-          "a": "Rukun Negara **mengukuhkan perpaduan kaum** dan memastikan keharmonian antara Melayu, Cina dan India seterusnya mengelakkan **peristiwa 13 Mei berulang**; memastikan **rakyat cinta akan negara** dan sanggup berkorban demi kedaulatan seperti **pasukan keselamatan** menentang ancaman komunis; memastikan **rakyat taat setia kepada raja dan negara** kerana raja simbol perpaduan; serta memastikan **rakyat mematuhi undang-undang** bagi mewujudkan keamanan dan mengurangkan kadar jenayah.",
-          "choices": [
-            "Membolehkan rakyat mengabaikan undang-undang",
-            "Mengukuhkan perpaduan kaum dan mengelakkan peristiwa 13 Mei berulang",
-            "Mengurangkan taat setia kepada raja",
-            "Menyebabkan kadar jenayah meningkat"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Antara berikut, yang manakah merupakan prinsip Rukun Negara?",
-          "a": "**Kepercayaan kepada Tuhan, Kesetiaan kepada Raja dan Negara, Keluhuran Perlembagaan, Kedaulatan Undang-undang**, dan **Kesopanan dan Kesusilaan**.",
-          "choices": [
-            "Kebebasan Mutlak",
-            "Keluhuran Bahasa Inggeris",
-            "Kesetiaan kepada Parti",
+            "Keluhuran Perlembagaan",
+            "Kepercayaan kepada Tuhan",
+            "Mengutamakan kepentingan kaum sendiri",
             "Kedaulatan Undang-undang"
           ],
-          "answer": 3,
-          "difficulty": "easy"
+          "answer": 2,
+          "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah kurikulum yang sama dapat memupuk semangat perpaduan?",
-          "a": "Kurikulum yang sama dan **berorientasikan negara kita** bagi semua sekolah mewujudkan **perasaan cinta akan negara** dalam kalangan murid pelbagai kaum. Ia dijalankan bersama **Bahasa Melayu sebagai bahasa pengantar**, penekanan mata pelajaran **Sejarah** untuk menanam cinta dan kesetiaan kepada negara, serta mata pelajaran **Tatarakyat** untuk membentuk sikap **toleransi, bekerjasama dan persefahaman antara kaum**.",
+          "q": "Mengapakah **penghayatan Rukun Negara** penting dalam kalangan rakyat Malaysia?",
+          "a": "Mengukuhkan perpaduan kaum dan mengelakkan peristiwa 13 Mei daripada berulang",
           "choices": [
+            "Menjamin setiap rakyat memperoleh pekerjaan yang tetap",
+            "Membolehkan kerajaan mengurangkan perbelanjaan pendidikan",
+            "Membolehkan rakyat menghapuskan cukai yang dikenakan",
+            "Mengukuhkan perpaduan kaum dan mengelakkan peristiwa 13 Mei daripada berulang"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Bagaimanakah **kurikulum yang sama** dapat memupuk semangat perpaduan?",
+          "a": "Dengan mewujudkan perasaan cinta akan negara dalam kalangan murid pelbagai kaum melalui mata pelajaran seperti Sejarah dan Tatarakyat",
+          "choices": [
+            "Dengan memisahkan murid mengikut kaum dalam setiap kelas",
             "Dengan mewujudkan perasaan cinta akan negara dalam kalangan murid pelbagai kaum melalui mata pelajaran seperti Sejarah dan Tatarakyat",
-            "Dengan menggunakan bahasa pengantar yang berbeza bagi setiap kaum",
-            "Dengan memansuhkan mata pelajaran Sejarah",
-            "Dengan memisahkan murid mengikut kaum"
+            "Dengan menghapuskan penggunaan bahasa Melayu di sekolah",
+            "Dengan mengehadkan pengambilan murid daripada kaum tertentu"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Antara berikut, yang manakah **kejayaan sukan** hasil perpaduan kaum dalam pasukan negara?",
+          "a": "Kejuaraan Piala Thomas 1992",
+          "choices": [
+            "Kejuaraan Sukan SEA pertama pada tahun 1959",
+            "Kejuaraan Piala Dunia FIFA 1982",
+            "Kejuaraan Piala Thomas 1992",
+            "Kejayaan meraih Pingat Emas Olimpik pertama pada tahun 1956"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Mengapakah potensi individu perlu dikembangkan secara **menyeluruh dan bersepadu**?",
+          "a": "Untuk melahirkan insan yang seimbang dan harmonis dari segi intelek, rohani, emosi dan jasmani",
+          "choices": [
+            "Untuk memastikan setiap individu menguasai semua bidang pekerjaan",
+            "Untuk melahirkan insan yang seimbang dan harmonis dari segi intelek, rohani, emosi dan jasmani",
+            "Untuk mengurangkan keperluan rakyat bergantung pada kerajaan",
+            "Untuk memastikan setiap individu memperoleh pendapatan yang sama"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah kepentingan utama **menjaga perpaduan dan keharmonian** kaum di Malaysia?",
+          "a": "Mewujudkan negara yang stabil supaya peristiwa 13 Mei tidak berulang",
+          "choices": [
+            "Mewujudkan negara yang stabil supaya peristiwa 13 Mei tidak berulang",
+            "Membolehkan kerajaan mengenakan cukai tambahan kepada rakyat",
+            "Membolehkan setiap kaum bersaing untuk menguasai politik",
+            "Membolehkan Malaysia mengekalkan pengaruh British dalam pentadbiran"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah kejayaan sukan hasil perpaduan kaum dalam pasukan?",
-          "a": "Dalam pasukan seperti **bola sepak, hoki, badminton, renang, boling dan olahraga**, pemain dan jurulatih **bekerjasama tanpa mengira kaum**. Kejayaan seperti **Piala Thomas 1967**, kelayakan ke **Sukan Olimpik Moscow 1980** dan kejuaraan **Piala Thomas 1992** merupakan hasil **kerjasama serta kesungguhan pelbagai pihak** dan menjadi **harapan seluruh rakyat Malaysia**.",
+          "q": "Apakah peranan utama **pemimpin dan rakyat** dalam memastikan kemakmuran negara?",
+          "a": "Memastikan keamanan negara dengan mewujudkan politik yang stabil",
           "choices": [
-            "Kemenangan Piala Dunia 1990",
-            "Kejuaraan Sukan Olimpik 2008",
-            "Kejuaraan Piala Thomas 1992",
-            "Kejuaraan Piala Asia 2000"
+            "Memastikan rakyat tidak terlibat dalam sebarang kegiatan politik",
+            "Memastikan semua keputusan dibuat oleh pemimpin tanpa penglibatan rakyat",
+            "Memastikan keamanan negara dengan mewujudkan politik yang stabil",
+            "Memastikan setiap kumpulan menuntut hak masing-masing tanpa rundingan"
           ],
           "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah potensi individu perlu dikembangkan secara menyeluruh dan bersepadu?",
-          "a": "Potensi individu ialah **keupayaan atau kebolehan yang ada dalam diri seseorang**. Ia perlu dikembangkan secara **menyeluruh dan bersepadu** untuk melahirkan **insan yang seimbang dan harmonis** dari segi **intelek, rohani, emosi dan jasmani** — seperti terkandung dalam **Falsafah Pendidikan Kebangsaan**.",
-          "choices": [
-            "Untuk melahirkan tenaga kerja yang murah",
-            "Untuk melahirkan insan yang seimbang dan harmonis dari segi intelek, rohani, emosi dan jasmani",
-            "Untuk mengurangkan bilangan sekolah",
-            "Untuk menambah beban pelajaran"
-          ],
-          "answer": 1,
           "difficulty": "medium"
         }
       ],
@@ -2186,7 +2186,7 @@
       "id": 8,
       "slug": "bab-8-membina-kemakmuran-negara",
       "title": "Membina Kemakmuran Negara",
-      "blurb": "Latar belakang dan pelaksanaan Dasar Ekonomi Baru (DEB) serta Dasar Pembangunan Nasional (DPN), termasuk Rancangan Buku Hijau, peranan agensi kerajaan, FELDA, pembangunan wilayah, penyusunan semula modal saham dan pencapaian kedua-dua dasar dari aspek sosial dan ekonomi.",
+      "blurb": "DEB dan DPN, termasuk FELDA, pembangunan wilayah, penyusunan semula pemilikan saham dan kesan sosial serta ekonominya.",
       "topics": [
         {
           "id": "8.1",
@@ -2216,136 +2216,136 @@
       ],
       "questions": [
         {
-          "q": "Apakah strategi utama Dasar Ekonomi Baru (DEB)?",
-          "a": "Matlamat DEB dicapai melalui strategi bersifat serampang dua mata. Pertama, membasmi kemiskinan dengan menambahkan pendapatan dan memperbanyak peluang pekerjaan kepada rakyat tanpa mengira kaum. Kedua, menyusun semula masyarakat untuk mengurangkan dan menghapuskan pengenalan kaum mengikut fungsi ekonomi.",
+          "q": "Apakah **strategi utama Dasar Ekonomi Baru (DEB)**?",
+          "a": "Membasmi kemiskinan dan menyusun semula masyarakat",
           "choices": [
-            "Menghapuskan semua perusahaan swasta",
-            "Mengurangkan peluang pekerjaan",
+            "Mengurangkan penyertaan bumiputera dalam sektor moden",
             "Membasmi kemiskinan dan menyusun semula masyarakat",
-            "Memindahkan penduduk ke bandar"
-          ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah kerajaan memperkenalkan Rancangan Buku Hijau?",
-          "a": "Rancangan Buku Hijau diperkenalkan untuk menambahkan pendapatan rakyat dan pengeluaran bahan makanan supaya cukup untuk keperluan negara. Rancangan ini memberikan tumpuan kepada penggunaan tanah secara sepenuhnya dengan mengusahakan tanah bagi tanaman jangka pendek, perkebunan berkelompok, penternakan, pemasaran yang baik dan projek kecil yang lain.",
-          "choices": [
-            "Untuk mengurangkan pengeluaran bahan makanan",
-            "Untuk menambahkan pendapatan rakyat dan pengeluaran bahan makanan supaya cukup untuk keperluan negara",
-            "Untuk memindahkan petani ke bandar",
-            "Untuk menghapuskan sektor pertanian"
+            "Menghapuskan sektor pertanian dan menumpukan sektor industri",
+            "Menghapuskan pelaburan asing di Malaysia"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah kemudahan yang disediakan oleh FELDA untuk peneroka?",
-          "a": "Peneroka FELDA diberi tanah seluas 10 ekar untuk diusahakan dengan tanaman kelapa sawit dan getah serta rumah kediaman. Selain itu, disediakan kemudahan lain seperti klinik, sekolah, pengangkutan dan koperasi FELDA yang dapat mengubah taraf hidup mereka. FELDA juga menjalinkan kerjasama dengan kerajaan negeri, Yayasan Sabah dan SALCRA bagi membuka tanah baharu untuk pertanian.",
+          "q": "Mengapakah kerajaan memperkenalkan **Rancangan Buku Hijau**?",
+          "a": "Untuk menambahkan pendapatan rakyat dan pengeluaran bahan makanan supaya cukup untuk keperluan negara",
           "choices": [
-            "Tanah seluas 1 ekar dan rumah pangsa",
-            "Saham syarikat dan kereta",
-            "Biasiswa ke luar negara",
+            "Untuk menambahkan pendapatan rakyat dan pengeluaran bahan makanan supaya cukup untuk keperluan negara",
+            "Untuk memindahkan peneroka dari kawasan luar bandar ke bandar",
+            "Untuk menghapuskan sektor pertanian tradisional",
+            "Untuk menyekat kemasukan bahan makanan dari luar negara"
+          ],
+          "answer": 0,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah kemudahan yang disediakan oleh **FELDA** kepada peneroka?",
+          "a": "Tanah seluas 10 ekar untuk kelapa sawit dan getah serta rumah kediaman",
+          "choices": [
+            "Tanah seluas 5 ekar untuk tanaman sayur dan kemudahan kredit",
+            "Tanah seluas 20 ekar untuk ternakan dan modal permulaan",
+            "Tanah seluas 100 ekar untuk penanaman padi dan rumah sewa",
             "Tanah seluas 10 ekar untuk kelapa sawit dan getah serta rumah kediaman"
           ],
           "answer": 3,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah kemiskinan tegar dalam kalangan rakyat Malaysia dapat dihapuskan?",
-          "a": "Kerajaan meneruskan pemberian subsidi dan sokongan kepada golongan penanam padi dan nelayan dengan tumpuan ke arah mempertingkatkan produktiviti pengeluaran mereka. Golongan belia pula diberi latihan di agensi kerajaan seperti Pusat Latihan Kemahiran Giatmara dan Institut Latihan Perindustrian (ILP) bagi membolehkan mereka mendapatkan kerja yang berkaitan dengan kemahiran dan berpendapatan tinggi.",
+          "q": "Bagaimanakah **kemiskinan tegar** dalam kalangan rakyat dapat dihapuskan?",
+          "a": "Dengan pemberian subsidi dan sokongan kepada penanam padi serta nelayan, dan latihan kemahiran kepada belia",
           "choices": [
-            "Dengan pemberian subsidi dan sokongan kepada penanam padi dan nelayan serta latihan kemahiran kepada belia",
-            "Dengan menghentikan semua bantuan kerajaan",
-            "Dengan menaikkan cukai pendapatan",
-            "Dengan menghalang belia bekerja"
+            "Dengan mengurangkan bantuan kerajaan kepada golongan miskin",
+            "Dengan pemberian subsidi dan sokongan kepada penanam padi serta nelayan, dan latihan kemahiran kepada belia",
+            "Dengan menaikkan kadar cukai kepada golongan berpendapatan rendah",
+            "Dengan memindahkan semua penduduk miskin ke negeri lain"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah yang dimaksudkan dengan **Zon Perindustrian Bebas**?",
+          "a": "Kawasan perdagangan yang diberi pelepasan cukai atau tarif sebagai insentif untuk menarik pelaburan",
+          "choices": [
+            "Kawasan perdagangan yang diberi pelepasan cukai atau tarif sebagai insentif untuk menarik pelaburan",
+            "Kawasan yang mengenakan cukai paling tinggi bagi mengelakkan pelaburan",
+            "Kawasan yang hanya dibenarkan menjalankan kegiatan pertanian",
+            "Kawasan yang dilarang sepenuhnya daripada sebarang kegiatan ekonomi"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah yang dimaksudkan dengan Zon Perindustrian Bebas?",
-          "a": "Taman Teknologi Perindustrian merupakan pusat penyelidikan dan pembangunan industri di bawah Kementerian Sains, Teknologi dan Inovasi Malaysia, yang dipertanggungjawabkan menjalankan penyelidikan dan inovasi bagi membangunkan teknologi perindustrian. Estet perindustrian pula dibangunkan oleh Perbadanan Kemajuan Ekonomi Negeri (PKEN), Pihak Berkuasa Pembangunan Wilayah dan pihak swasta sebagai bandar terancang yang mengandungi kawasan perumahan, pusat perniagaan dan perindustrian serta pusat rekreasi. Zon Perindustrian Bebas ialah kawasan perdagangan yang diberi pelepasan cukai atau tarif sebagai insentif untuk menarik pengusaha melabur dan merangsang ekonomi kawasan sekitarnya.",
+          "q": "Mengapakah **insentif** diberikan kepada Masyarakat Perdagangan dan Perindustrian Bumiputera?",
+          "a": "Untuk meningkatkan tenaga kerja dan penyertaan bumiputera dalam sektor moden",
           "choices": [
-            "Kawasan pertanian yang diberi subsidi",
-            "Kawasan perdagangan yang diberi pelepasan cukai atau tarif sebagai insentif untuk menarik pelaburan",
-            "Kawasan perumahan pekerja",
-            "Kawasan hutan simpan"
-          ],
-          "answer": 1,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Mengapakah insentif diberikan kepada Masyarakat Perdagangan dan Perindustrian Bumiputera?",
-          "a": "Insentif diberikan untuk meningkatkan tenaga kerja dan penyertaan bumiputera dalam pengurusan sektor moden seperti pembuatan dan perkhidmatan. Pemberian kontrak, kuota dan lesen kepada perniagaan milik bumiputera serta syarikat usaha sama dengan bukan bumiputera dapat membolehkan syarikat bumiputera bersaing dalam perniagaan moden. Langkah ini bertepatan dengan Perlembagaan Persekutuan, Perkara 153.",
-          "choices": [
-            "Untuk mengurangkan penyertaan bumiputera dalam ekonomi",
-            "Untuk menghapuskan syarikat bumiputera",
-            "Untuk meningkatkan tenaga kerja dan penyertaan bumiputera dalam sektor moden",
-            "Untuk menyekat kontrak kepada bumiputera"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah peranan institusi yang menyediakan latihan kemahiran kepada golongan belia?",
-          "a": "Pusat Latihan Kemahiran Giatmara dan Institut Latihan Perindustrian (ILP) memberi latihan kemahiran kepada golongan belia dalam bidang seperti teknologi kimpalan arka dan gas serta kursus kulinari. Latihan ini membolehkan mereka mendapatkan kerja yang berkaitan dengan kemahiran dan berpendapatan tinggi, seterusnya membantu usaha membasmi kemiskinan tegar dalam kalangan pelbagai kaum.",
-          "choices": [
-            "Memberi pinjaman perumahan",
-            "Menjalankan pilihan raya",
-            "Menguruskan keselamatan negara",
-            "Memberi latihan kemahiran dalam bidang seperti teknologi kimpalan dan kursus kulinari"
+            "Untuk mengurangkan pembangunan sektor industri di negara ini",
+            "Untuk menghapuskan penglibatan kaum lain dalam bidang perniagaan",
+            "Untuk menyekat kemasukan modal daripada pelabur asing",
+            "Untuk meningkatkan tenaga kerja dan penyertaan bumiputera dalam sektor moden"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah golongan profesional dapat membantu usaha membasmi kemiskinan rakyat?",
-          "a": "Golongan profesional, pemodal, teknikal, pentadbiran dan pengurusan merupakan golongan pertengahan yang muncul akibat perkembangan ekonomi negara. Kemunculan golongan ini memberikan faedah kepada peningkatan taraf hidup golongan miskin melalui tawaran pekerjaan dalam syarikat dan industri yang dimiliki oleh mereka, di samping memberikan sumbangan yang besar kepada pendapatan dan kemakmuran negara.",
+          "q": "Apakah peranan **institusi latihan kemahiran** kepada golongan belia?",
+          "a": "Memberi latihan kemahiran dalam bidang seperti teknologi kimpalan dan kursus kulinari",
           "choices": [
-            "Dengan menawarkan pekerjaan dalam syarikat dan industri yang dimiliki oleh mereka",
-            "Dengan mengurangkan peluang pekerjaan",
-            "Dengan menutup syarikat mereka",
-            "Dengan menghalang pelaburan"
+            "Memberi latihan kemahiran dalam bidang seperti teknologi kimpalan dan kursus kulinari",
+            "Memberikan bantuan kewangan tanpa sebarang syarat",
+            "Menawarkan pinjaman perniagaan tanpa melibatkan latihan",
+            "Menyediakan pekerjaan segera tanpa sebarang latihan"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah pembasmian kemiskinan dan penyusunan semula masyarakat boleh mewujudkan perpaduan kaum?",
-          "a": "Pembasmian kemiskinan menambahkan pendapatan dan peluang pekerjaan kepada rakyat tanpa mengira kaum, manakala penyusunan semula masyarakat mengurangkan dan menghapuskan pengenalan kaum mengikut fungsi ekonomi. Kedua-duanya menjadikan kegiatan ekonomi meningkatkan interaksi antara pelbagai kaum di Malaysia. Sepanjang tahun 1970 hingga tahun 2000, pertumbuhan pesat ekonomi Malaysia berjaya mengurangkan kadar kemiskinan dan meningkatkan taraf hidup rakyat, sekali gus menyumbang kepada perpaduan kaum.",
+          "q": "Bagaimanakah **golongan profesional** dapat membantu usaha membasmi kemiskinan rakyat?",
+          "a": "Dengan menawarkan pekerjaan dalam syarikat dan industri yang dimiliki oleh mereka",
           "choices": [
-            "Kerana ia menyekat interaksi antara kaum",
-            "Kerana ia mengurangkan taraf hidup rakyat",
-            "Kerana kegiatan ekonomi meningkatkan interaksi antara pelbagai kaum",
-            "Kerana ia memisahkan petempatan mengikut kaum"
+            "Dengan menuntut gaji yang lebih tinggi daripada kerajaan",
+            "Dengan mengehadkan peluang pekerjaan kepada golongan berpendidikan tinggi",
+            "Dengan mengurangkan jumlah pekerja dalam syarikat mereka",
+            "Dengan menawarkan pekerjaan dalam syarikat dan industri yang dimiliki oleh mereka"
           ],
-          "answer": 2,
+          "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Bagaimanakah sistem pendidikan yang berteraskan kemahiran menjamin masa hadapan remaja?",
-          "a": "Kemajuan pendidikan melahirkan golongan cerdik pandai dan tenaga mahir dalam bidang sains, teknologi dan teknikal. Asas latihan kemahiran diberikan sejak di bangku sekolah melalui mata pelajaran Kemahiran Hidup, manakala pendidikan menengah atas dibahagikan kepada jurusan akademik dan vokasional. Sekolah teknik dan vokasional, Maktab Perguruan Teknik, politeknik, Universiti Teknologi Malaysia dan Universiti (Institut) Teknologi Mara ditubuhkan untuk menampung permintaan terhadap tenaga kerja mahir. Kesannya, pekerja mahir dapat meningkatkan taraf hidup dan pendapatan melalui kemahiran yang dimiliki.",
+          "q": "Bagaimanakah **pembasmian kemiskinan dan penyusunan semula masyarakat** boleh mewujudkan perpaduan kaum?",
+          "a": "Kerana kegiatan ekonomi meningkatkan interaksi antara pelbagai kaum",
           "choices": [
-            "Kerana ia mengurangkan pendapatan pekerja",
-            "Kerana pekerja mahir dapat meningkatkan taraf hidup dan pendapatan melalui kemahiran yang dimiliki",
-            "Kerana ia menutup sekolah teknik dan vokasional",
-            "Kerana ia menghalang kemajuan sains dan teknologi"
+            "Kerana setiap kaum terpaksa tinggal di kawasan yang sama",
+            "Kerana kegiatan ekonomi meningkatkan interaksi antara pelbagai kaum",
+            "Kerana aktiviti ekonomi menghapuskan perbezaan budaya setiap kaum",
+            "Kerana semua kaum akan memperoleh pendapatan yang sama rata"
           ],
           "answer": 1,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Bagaimanakah **sistem pendidikan yang berteraskan kemahiran** menjamin masa hadapan remaja?",
+          "a": "Kerana pekerja mahir dapat meningkatkan taraf hidup dan pendapatan melalui kemahiran yang dimiliki",
+          "choices": [
+            "Kerana pekerja mahir dapat meningkatkan taraf hidup dan pendapatan melalui kemahiran yang dimiliki",
+            "Kerana pendidikan kemahiran menghapuskan keperluan pendidikan tinggi",
+            "Kerana pendidikan kemahiran membolehkan remaja terus bekerja di luar negara",
+            "Kerana pendidikan kemahiran menjamin setiap remaja menjadi usahawan"
+          ],
+          "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah latar belakang pembentukan Dasar Pembangunan Nasional (DPN)?",
-          "a": "DPN dilancarkan oleh Tun Dr. Mahathir Mohamad, Perdana Menteri Malaysia keempat pada 17 Jun 1991. DPN merupakan kesinambungan DEB yang dirangka untuk tempoh 10 tahun (1991 hingga 2000) melalui Rangka Rancangan Jangka Panjang Kedua (RRJP2) dan dilaksanakan melalui Rancangan Malaysia Keenam serta Rancangan Malaysia Ketujuh. Matlamatnya ialah mencapai perpaduan negara melalui pengagihan kekayaan dan pembangunan yang seimbang antara negeri dan antara bandar dengan luar bandar.",
+          "q": "Apakah latar belakang pembentukan **Dasar Pembangunan Nasional (DPN)**?",
+          "a": "DPN dilancarkan oleh Tun Dr. Mahathir Mohamad pada 17 Jun 1991 sebagai kesinambungan DEB",
           "choices": [
-            "DPN dilancarkan oleh Tunku Abdul Rahman pada 1957",
-            "DPN dilaksanakan melalui Rancangan Malaysia Pertama",
-            "DPN adalah kesinambungan Dasar Kebudayaan Kebangsaan",
+            "DPN dilancarkan oleh Tun Abdullah Ahmad Badawi pada 17 Jun 1991 bagi menyokong DEB",
+            "DPN dilancarkan oleh Tun Abdul Razak pada 29 Januari 1970 bagi menggantikan DEB",
+            "DPN dilancarkan oleh Tunku Abdul Rahman pada 1 Julai 1971 selepas DEB ditamatkan",
             "DPN dilancarkan oleh Tun Dr. Mahathir Mohamad pada 17 Jun 1991 sebagai kesinambungan DEB"
           ],
           "answer": 3,
-          "difficulty": "easy"
+          "difficulty": "hard"
         }
       ],
       "flashcards": [
@@ -2459,7 +2459,7 @@
       "id": 9,
       "slug": "bab-9-dasar-luar-malaysia",
       "title": "Dasar Luar Malaysia",
-      "blurb": "Bab ini membincangkan latar belakang dan asas penggubalan dasar luar Malaysia, cabaran untuk mengukuhkannya, serta pelibatan Malaysia dalam Pertubuhan Bangsa-Bangsa Bersatu (PBB), Komanwel, ASEAN, NAM dan OIC.",
+      "blurb": "Asas dasar luar Malaysia dan penyertaan negara dalam PBB, Komanwel, ASEAN, NAM dan OIC.",
       "topics": [
         {
           "id": "9.2",
@@ -2489,123 +2489,123 @@
       ],
       "questions": [
         {
-          "q": "Apakah bentuk dasar luar Malaysia pada zaman pentadbiran Tunku Abdul Rahman Putra al-Haj?",
-          "a": "Semasa tempoh pentadbiran Tunku Abdul Rahman Putra al-Haj, dasar luar Malaysia berbentuk **probarat dan antikomunis**. Perkembangan kedua bermula ketika pentadbiran Tun Abdul Razak Hussein apabila Malaysia lebih bersikap **tidak memihak** dan menjalinkan hubungan dengan negara lain tanpa mengira ideologi. Perubahan ini membolehkan Malaysia menjalinkan hubungan dengan negara China melalui lawatan Tun Abdul Razak Hussein ke negara tersebut pada tahun 1974.",
+          "q": "Apakah bentuk dasar luar Malaysia pada zaman pentadbiran **Tunku Abdul Rahman Putra al-Haj**?",
+          "a": "Probarat dan antikomunis",
           "choices": [
-            "Berkecuali sepenuhnya",
-            "Prokomunis dan antikapitalis",
-            "Probarat dan antikomunis",
-            "Proindonesia dan antibarat"
+            "Berpihak kepada blok Soviet",
+            "Berkecuali dan prokomunis",
+            "Menutup hubungan dengan semua negara Barat",
+            "Probarat dan antikomunis"
           ],
-          "answer": 2,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah usaha yang dilaksanakan untuk menangani masalah kemiskinan dalam kalangan anggota Komanwel?",
-          "a": "Usaha tersebut ialah **Rancangan Colombo**, iaitu rancangan pembangunan ekonomi dan sosial di bawah Komanwel yang dilaksanakan sejak tahun 1951. Rancangan ini bertujuan menangani masalah kemiskinan dalam kalangan anggota Komanwel. Malaysia menyertai rancangan ini dan memperoleh khidmat nasihat berkaitan dengan pendidikan, pertanian, teknikal dan kesihatan, serta terlibat dalam program latihan untuk kakitangan awam dan pembangunan sektor swasta sejak tahun 1995. Malaysia turut memberikan bantuan dalam pelbagai bidang kepada negara anggota yang belum membangun.",
-          "choices": [
-            "Rancangan Colombo",
-            "Rancangan Marshall",
-            "Dasar Ekonomi Baru",
-            "Perjanjian AFTA"
-          ],
-          "answer": 0,
+          "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Siapakah yang dilantik sebagai Setiausaha Agung pertama Pertubuhan Kerjasama Islam (OIC) dan apakah tugas utamanya?",
-          "a": "**Tunku Abdul Rahman Putra al-Haj** telah dilantik sebagai Setiausaha Agung OIC yang pertama dan memegang jawatan tersebut antara tahun 1970 hingga tahun 1974. Tugas utama beliau adalah untuk mengukuhkan OIC dan memastikan masyarakat Islam di seluruh dunia mendapat pembelaan yang sewajarnya. Pelantikan ini memperlihatkan kewibawaan Malaysia dalam kalangan negara Islam.",
+          "q": "Apakah usaha yang dilaksanakan untuk menangani masalah kemiskinan dalam kalangan anggota **Komanwel**?",
+          "a": "Rancangan Colombo",
           "choices": [
-            "Tun Abdul Razak Hussein, untuk menubuhkan ASEAN",
-            "Tunku Abdul Rahman Putra al-Haj, untuk mengukuhkan OIC dan membela masyarakat Islam",
-            "Tun Dr. Mahathir Mohamad, untuk menubuhkan NAM",
-            "Tun Hussein Onn, untuk menubuhkan PETRONAS"
+            "Perjanjian Kawasan Perdagangan Bebas ASEAN (AFTA)",
+            "Rancangan Colombo",
+            "Zon Aman, Bebas dan Berkecuali (ZOPFAN)",
+            "Perjanjian Zon Bebas Senjata Nuklear Asia Tenggara"
           ],
           "answer": 1,
-          "difficulty": "easy"
+          "difficulty": "hard"
         },
         {
-          "q": "Antara berikut, yang manakah faktor yang mempengaruhi penggubalan dasar luar Malaysia?",
-          "a": "Terdapat empat faktor yang mempengaruhi penggubalan dasar luar Malaysia. Pertama, **ikatan sejarah**, iaitu hubungan sejarah dan budaya dengan negara serantau seperti Singapura, Indonesia, Brunei, Filipina, Thailand, Burma, China dan India, manakala hubungan dengan Arab Saudi, Mesir, Yaman dan Turki dipengaruhi ikatan keagamaan. Kedua, **keperluan nasional**, iaitu memberikan keutamaan kepada kepentingan negara untuk menjaga kedaulatan dan hubungan baik dengan negara luar. Ketiga, **kepimpinan**, iaitu kebijaksanaan pemimpin negara yang perlu peka akan perkembangan peringkat antarabangsa. Keempat, **persekitaran luar**, iaitu penyesuaian dasar dengan perkembangan politik, ekonomi dan sosial antarabangsa seperti ketika era Perang Dingin.",
+          "q": "Siapakah yang dilantik sebagai **Setiausaha Agung pertama OIC**?",
+          "a": "Tunku Abdul Rahman Putra al-Haj",
           "choices": [
-            "Jumlah penduduk, cuaca, bahasa dan agama",
-            "Harga barang, inflasi, cukai dan subsidi",
-            "Undang-undang negeri, adat resam dan pantang larang",
-            "Ikatan sejarah, keperluan nasional, kepimpinan dan persekitaran luar"
+            "Tun Abdul Razak Hussein",
+            "Tun Hussein Onn",
+            "Tun Dr. Mahathir Mohamad",
+            "Tunku Abdul Rahman Putra al-Haj"
           ],
           "answer": 3,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah misi pengaman PBB yang disertai Malaysia?",
-          "a": "Malaysia memberikan sumbangan besar dalam menjayakan misi pengaman anjuran PBB di negara yang berkonflik. Disiplin dan kemampuan pasukan tentera Malaysia sememangnya diakui oleh PBB. Antara misi pengaman yang disertai Malaysia termasuklah di **Congo** (UNOC, 1960-1964), **Namibia** (UNTAG, 1989-1990), **Somalia** (UNOSOM II, 1992-1995), **Bosnia dan Herzegovina** (UNPROFOR, 1992-1995), **Kemboja** (UNTAC, 1992-1993), **Timor Leste** (INTERFET dan UNTAET, 1999-2002), **Ethiopia** (UNMEE, 2000-2008) dan **Lubnan** (UNIFIL, 2007 hingga kini). Malaysia turut terlibat dalam misi pegawai pemerhati di Sierra Leone, Chad-Libya, Iraq, Liberia, Angola dan Mozambique. Tugas pasukan pengaman termasuklah memastikan keselamatan penduduk, mengawasi gencatan senjata dalam perang saudara dan mendaulatkan undang-undang negara yang terlibat. Kejayaan ini memuncak apabila Tan Sri Aboo Samah Aboo Bakar dilantik sebagai Pemerintah Tertinggi UNOSOM II pada tahun 1994.",
+          "q": "Antara berikut, yang manakah **BUKAN** faktor yang mempengaruhi penggubalan dasar luar Malaysia?",
+          "a": "Jumlah penduduk negara yang ramai",
           "choices": [
-            "Perang Teluk 1991",
-            "Perjanjian ZOPFAN",
-            "UNOC di Congo",
-            "Rancangan Colombo"
+            "Ikatan sejarah",
+            "Jumlah penduduk negara yang ramai",
+            "Kepimpinan dan persekitaran luar",
+            "Keperluan nasional"
           ],
-          "answer": 2,
-          "difficulty": "easy"
+          "answer": 1,
+          "difficulty": "medium"
         },
         {
-          "q": "Mengapakah Malaysia perlu mengukuhkan dasar luar yang diamalkan sejak dahulu hingga kini?",
-          "a": "Malaysia perlu mengukuhkan dasar luar kerana dasar ini mempengaruhi tindakan negara dalam menghadapi suasana perkembangan politik wilayah, serantau dan antarabangsa. Dasar luar yang kukuh membolehkan Malaysia **mempertahankan kemerdekaan dan kedaulatan negara**, **melindungi kepentingan nasional**, memupuk hubungan baik dengan negara luar, serta bersedia menghadapi perkembangan dan cabaran politik, ekonomi dan sosial. Kejayaan dasar luar Malaysia dapat diukur dengan wujudnya hubungan berbaik-baik serta kerjasama yang erat dalam bidang ekonomi, politik, pertahanan dan kebudayaan pada peringkat antarabangsa. Dasar yang bersifat berbaik-baik dengan semua negara juga membolehkan pandangan Malaysia dihormati oleh negara lain dan kedaulatan negara terpelihara.",
+          "q": "Antara berikut, yang manakah **misi pengaman PBB** yang disertai Malaysia?",
+          "a": "UNOC di Congo",
+          "choices": [
+            "RASCOM di Sarawak",
+            "Operasi Hammer di Sarawak",
+            "ESSCOM di Sabah",
+            "UNOC di Congo"
+          ],
+          "answer": 3,
+          "difficulty": "hard"
+        },
+        {
+          "q": "Mengapakah Malaysia perlu mengukuhkan **dasar luar** yang diamalkan sejak dahulu hingga kini?",
+          "a": "Untuk mempertahankan kemerdekaan dan kedaulatan negara serta melindungi kepentingan nasional",
           "choices": [
             "Untuk mempertahankan kemerdekaan dan kedaulatan negara serta melindungi kepentingan nasional",
-            "Untuk menambah bilangan penduduk",
-            "Untuk menyekat perdagangan antarabangsa",
-            "Untuk mengurangkan hubungan diplomatik"
+            "Untuk menyekat kemasukan pelaburan asing ke negara",
+            "Untuk mengurangkan hubungan dengan negara jiran",
+            "Untuk mengekalkan pengaruh kuasa Barat dalam pentadbiran negara"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah sumbangan utama Tun Abdul Razak Hussein dalam perkembangan dasar luar Malaysia?",
-          "a": "Tun Abdul Razak Hussein memulakan perkembangan kedua dalam dasar luar Malaysia apabila negara lebih bersikap tidak memihak dan menjalinkan hubungan dengan negara lain tanpa mengira ideologi. Beliau mengamalkan dasar berkecuali dan melawat negara China pada tahun 1974 sehingga membuka hubungan diplomatik dengan negara komunis tersebut. Pada zaman beliau juga, Malaysia menandatangani Five Power Defence Arrangements (FPDA) pada tahun 1971 selepas AMDA ditamatkan, menubuhkan PETRONAS pada tahun 1974, dan menggerakkan usaha menyokong Sidang Kemuncak ASEAN di Bali pada tahun 1976. Hasrat baginda menjalinkan hubungan persahabatan dengan semua negara tanpa mengira ideologi politik adalah kerana Malaysia perlu bebas daripada campur tangan kuasa asing, menjaga kedaulatan negara, serta membuka lebih banyak peluang kerjasama ekonomi dan pembangunan demi kemakmuran rakyat.",
+          "q": "Apakah sumbangan utama **Tun Abdul Razak Hussein** dalam perkembangan dasar luar Malaysia?",
+          "a": "Mengamalkan dasar berkecuali dan membuka hubungan diplomatik dengan China pada tahun 1974",
           "choices": [
-            "Menubuhkan ASEAN pada tahun 1957",
-            "Mengamalkan dasar berkecuali dan membuka hubungan diplomatik dengan China pada tahun 1974",
-            "Menandatangani Perjanjian Malaysia 1963",
-            "Mengetuai misi pengaman di Congo"
-          ],
-          "answer": 1,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah maksud ZOPFAN?",
-          "a": "ZOPFAN ialah **Zone of Peace, Freedom and Neutrality** atau **Zon Aman, Bebas dan Berkecuali** yang diumumkan pada tahun 1971 di Kuala Lumpur. Deklarasi ini menjadi subjek penting yang dikemukakan oleh Malaysia dalam ASEAN. Langkah Malaysia menjalinkan hubungan dengan China turut dilihat sebagai sebahagian daripada pengisian konsep ZOPFAN tersebut. Kepentingannya ialah meminta agar rantau Asia Tenggara diterima sebagai sebuah kawasan berkecuali serta mendesak kuasa besar seperti China, Rusia dan Amerika Syarikat tidak campur tangan atau memberikan tekanan kepada negara di rantau ini. Malaysia juga menjadikan ASEAN sebagai platform terpenting untuk mengisytiharkan perubahan dasar luar negara pada peringkat serantau dan global termasuklah mendapatkan pengiktirafan daripada kuasa besar.",
-          "choices": [
-            "Zon Perdagangan Bebas ASEAN",
-            "Zon Bebas Senjata Nuklear",
-            "Zon Ekonomi Eksklusif",
-            "Zone of Peace, Freedom and Neutrality (Zon Aman, Bebas dan Berkecuali)"
+            "Menjadi Setiausaha Agung pertama OIC",
+            "Menubuhkan ASEAN pada tahun 1967",
+            "Mengetuai misi pengaman UNOC di Congo",
+            "Mengamalkan dasar berkecuali dan membuka hubungan diplomatik dengan China pada tahun 1974"
           ],
           "answer": 3,
           "difficulty": "medium"
         },
         {
-          "q": "Bilakah PETRONAS ditubuhkan dan mengapa?",
-          "a": "PETRONAS ditubuhkan pada tahun 1974 untuk membangunkan sektor minyak dan gas negara. Penubuhannya berkait rapat dengan cabaran pembangunan ekonomi Malaysia, iaitu wujudnya dominasi negara maju bagi menentukan harga komoditi bijih timah, getah, hasil minyak dan gas negara. Selain menubuhkan PETRONAS, Malaysia menjadi anggota pertubuhan antarabangsa seperti International Tin Council (ITC) dan General Agreement on Tariffs and Trade (GATT) bagi menyuarakan desakan agar harga barangan dapat dikawal. Melalui usaha ini Malaysia dapat memperoleh hasil daripada minyak dan gas, dan pada 8 Disember 1976 Malaysia menandatangani Perjanjian Berkongsi Pengeluaran Carigali dan Kemajuan Perusahaan Minyak antara PETRONAS dengan ESSO di Kuala Lumpur.",
+          "q": "Apakah maksud **ZOPFAN**?",
+          "a": "Zone of Peace, Freedom and Neutrality (Zon Aman, Bebas dan Berkecuali)",
+          "choices": [
+            "Zone of Peace, Freedom and Nation (Zon Aman, Bebas dan Negara)",
+            "Zone of Peace, Freedom and Neutrality (Zon Aman, Bebas dan Berkecuali)",
+            "Zone of Prosperity, Freedom and Neutrality (Zon Makmur, Bebas dan Berkecuali)",
+            "Zone of Peace, Friendship and Neutrality (Zon Aman, Persahabatan dan Berkecuali)"
+          ],
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Bilakah **PETRONAS** ditubuhkan dan mengapa?",
+          "a": "1974, untuk membangunkan sektor minyak dan gas negara",
           "choices": [
             "1974, untuk membangunkan sektor minyak dan gas negara",
-            "1957, untuk menguruskan bijih timah",
-            "1963, untuk menguruskan getah",
-            "1991, untuk menguruskan pelancongan"
+            "1991, untuk melaksanakan Dasar Pembangunan Nasional",
+            "1971, untuk melaksanakan Akta Bahasa Kebangsaan",
+            "1967, untuk menyokong penubuhan ASEAN"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah langkah yang boleh dilakukan oleh rakyat untuk menyumbang dalam pembangunan ekonomi negara?",
-          "a": "Rakyat boleh menyumbang dalam pembangunan ekonomi negara dengan memanfaatkan pelibatan Malaysia dalam pertubuhan serantau dan antarabangsa sebagai platform pasaran produk keluaran negara. Contohnya, usahawan tempatan boleh mempromosikan dan memasarkan produk Malaysia ke negara anggota ASEAN seperti yang dilakukan oleh jenama rempah Baba's yang telah menembusi pasaran Asia Tenggara. Selain itu, rakyat perlu meningkatkan pengetahuan dan kemahiran dalam bidang sains dan teknologi bagi menyediakan lebih ramai tenaga pakar dan mahir yang menjadi aspek penting kepada negara maju. Rakyat juga hendaklah menyokong dasar kerajaan, bekerjasama dengan pemimpin bagi memastikan Malaysia dihormati oleh negara lain, dan mengamalkan sikap ambil tahu serta bertanggungjawab dalam menjaga keamanan dan keharmonian negara supaya usaha membangunkan ekonomi dapat berjalan lancar.",
+          "q": "Apakah langkah yang boleh dilakukan oleh **rakyat** untuk menyumbang dalam pembangunan ekonomi negara?",
+          "a": "Memasarkan produk Malaysia ke negara ASEAN dan meningkatkan kemahiran dalam sains serta teknologi",
           "choices": [
-            "Mengelak daripada membayar cukai",
-            "Menghalang pelaburan asing",
-            "Memasarkan produk Malaysia ke negara ASEAN dan meningkatkan kemahiran dalam sains dan teknologi",
-            "Menolak kerjasama dengan kerajaan"
+            "Menuntut kerajaan mengehadkan hubungan perdagangan dengan negara jiran",
+            "Mengurangkan penggunaan produk tempatan untuk menyokong import",
+            "Menghalang kemasukan pelabur asing ke negara",
+            "Memasarkan produk Malaysia ke negara ASEAN dan meningkatkan kemahiran dalam sains serta teknologi"
           ],
-          "answer": 2,
+          "answer": 3,
           "difficulty": "medium"
         }
       ],
@@ -2756,7 +2756,7 @@
       "id": 10,
       "slug": "bab-10-kecemerlangan-malaysia-di-persada-dunia",
       "title": "Kecemerlangan Malaysia di Persada Dunia",
-      "blurb": "Malaysia dalam isu global kontemporari, peranan dalam hubungan ekonomi antarabangsa, pelibatan rakyat dalam isu kemanusiaan dan keamanan, usaha mengekalkan kelestarian global serta wawasan Malaysia menuju masa hadapan.",
+      "blurb": "Peranan Malaysia dalam isu global, ekonomi antarabangsa, bantuan kemanusiaan dan kelestarian, serta hala tuju negara.",
       "topics": [
         {
           "id": "10.1",
@@ -2786,124 +2786,124 @@
       ],
       "questions": [
         {
-          "q": "Mengapakah Malaysia menjadi lokasi transit bagi pemerdagangan orang ke negara lain?",
-          "a": "**Kedudukan Malaysia yang strategik** di Asia Tenggara menjadikannya sebagai lokasi transit bagi pemerdagangan orang ke negara lain. Perkembangan ekonomi dan kemakmuran Malaysia juga menarik kehadiran warga asing, termasuk yang masuk melalui sindiket pemerdagangan orang.",
+          "q": "Mengapakah Malaysia menjadi lokasi **transit** bagi pemerdagangan orang ke negara lain?",
+          "a": "Kerana kedudukan Malaysia yang strategik di Asia Tenggara dan perkembangan ekonomi yang menarik kehadiran warga asing",
           "choices": [
-            "Kerana Malaysia kekurangan penduduk",
+            "Kerana Malaysia tidak mempunyai undang-undang imigresen",
+            "Kerana Malaysia terletak berhampiran dengan Kutub Utara",
             "Kerana kedudukan Malaysia yang strategik di Asia Tenggara dan perkembangan ekonomi yang menarik kehadiran warga asing",
-            "Kerana Malaysia tidak mempunyai undang-undang",
-            "Kerana Malaysia menyekat imigresen"
+            "Kerana Malaysia mengamalkan dasar pintu terbuka tanpa syarat"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah agensi PBB yang mengiktiraf kejayaan Malaysia dalam menangani penularan wabak **AIDS** di Asia?",
+          "a": "WHO",
+          "choices": [
+            "UNICEF",
+            "WHO",
+            "INTERPOL",
+            "UNESCO"
           ],
           "answer": 1,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah agensi PBB yang mengiktiraf kejayaan Malaysia dalam menangani penularan wabak AIDS di Asia?",
-          "a": "**WHO** memperakukan pencapaian Malaysia sebagai antara negara di Asia yang berjaya mengurangkan masalah penularan wabak daripada ibu kepada anak pada tahun 2018.",
+          "q": "Antara berikut, yang manakah **BENAR** tentang sumbangan Malaysia kepada pelarian Syria?",
+          "a": "Kerajaan bersedia menerima 3000 orang pelarian Syria mulai 1 Oktober 2015",
           "choices": [
-            "WHO",
-            "UNESCO",
-            "UNICEF",
-            "FAO"
-          ],
-          "answer": 0,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Antara berikut, yang manakah benar tentang sumbangan Malaysia kepada pelarian Syria?",
-          "a": "**(i) Palestin**\n\n- Perjuangan menegakkan isu Palestin disuarakan oleh semua Perdana Menteri Malaysia sejak zaman Tunku Abdul Rahman Putra al-Haj.\n- NGO seperti **Aman Palestin**, **Cinta Gaza Malaysia (CGM)**, **MAPIM** dan **Muslim Care Malaysia** membantu secara kolektif dan sistematik.\n- Rakyat Malaysia mengadakan demonstrasi, menubuhkan Tabung Palestin serta menghantar bantuan makanan dan perubatan menerusi program **Freedom Flotilla**.\n- Sukarelawan Malaysia turut ditawan dan dipenjarakan, contohnya 12 sukarelawan di kapal Mavi Marmara pada Mei 2010.\n\n**(ii) Syria**\n\n- Pada **1 Oktober 2015**, kerajaan mengumumkan kesediaan menerima **3000 orang pelarian Syria** dalam tempoh tiga tahun atas dasar kemanusiaan.\n- NGO yang terlibat termasuklah **MyCare**, **Cinta Syria Malaysia (CSM)** dan **Global Peace Mission (GPM)**.\n- CSM melancarkan **Sekolah KITA**, iaitu program pendidikan percuma untuk anak-anak pelarian Syria.\n- Rakyat Malaysia menyumbang melalui **Tabung Kemanusiaan Program Penempatan Migran Syria** (20 Mei 2016) dan menghantar memorandum bantahan kepada Kedutaan Syria pada tahun 2017.",
-          "choices": [
+            "Kerajaan bersedia menerima 300 orang pelarian Syria mulai 1 Oktober 2015",
+            "Kerajaan bersedia menerima 30 000 orang pelarian Syria mulai 1 Oktober 2015",
             "Kerajaan bersedia menerima 3000 orang pelarian Syria mulai 1 Oktober 2015",
-            "Malaysia menghantar tentera ke Syria",
-            "Malaysia menutup sempadan kepada semua pelarian",
-            "Malaysia mengiktiraf kerajaan Syria"
+            "Kerajaan bersedia menerima 3000 orang pelarian Syria mulai 1 Oktober 2005"
           ],
-          "answer": 0,
-          "difficulty": "easy"
+          "answer": 2,
+          "difficulty": "medium"
         },
         {
-          "q": "Nyatakan punca utama berlakunya jerebu di Malaysia.",
-          "a": "Punca utama berlakunya jerebu ialah **pembakaran terbuka yang tidak terkawal**, terutamanya pembakaran hutan. Jerebu merupakan fenomena atau pencemaran udara yang menjejaskan jarak penglihatan dan kesihatan.",
+          "q": "Nyatakan **punca utama** berlakunya jerebu di Malaysia.",
+          "a": "Pembakaran terbuka yang tidak terkawal, terutamanya pembakaran hutan",
           "choices": [
-            "Kenaikan paras air laut",
-            "Pembinaan kilang di bandar",
-            "Peningkatan penggunaan kenderaan elektrik",
-            "Pembakaran terbuka yang tidak terkawal, terutamanya pembakaran hutan"
+            "Pembinaan kilang di kawasan perindustrian",
+            "Penggunaan kenderaan yang terlalu banyak di bandar",
+            "Pembakaran terbuka yang tidak terkawal, terutamanya pembakaran hutan",
+            "Penggunaan bahan api fosil dalam penjanaan tenaga"
+          ],
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "q": "Apakah kepentingan **Perjanjian Zon Bebas Senjata Nuklear Asia Tenggara**?",
+          "a": "Memastikan negara yang terlibat tidak mengembangkan, mengeluarkan atau memiliki senjata nuklear",
+          "choices": [
+            "Membenarkan negara anggota menyimpan senjata nuklear untuk tujuan pertahanan",
+            "Menggalakkan negara anggota membangunkan teknologi nuklear untuk tujuan ketenteraan",
+            "Menghalang negara anggota daripada menjalankan penyelidikan tenaga nuklear",
+            "Memastikan negara yang terlibat tidak mengembangkan, mengeluarkan atau memiliki senjata nuklear"
           ],
           "answer": 3,
-          "difficulty": "easy"
-        },
-        {
-          "q": "Apakah kepentingan Perjanjian Zon Bebas Senjata Nuklear Asia Tenggara?",
-          "a": "- Memastikan negara yang terlibat **tidak mengembangkan, mengeluarkan, memperoleh, memiliki atau mengawal senjata nuklear**.\n- Menjamin perairan **Selat Melaka dan Laut China Selatan** bebas daripada senjata nuklear yang digunakan atau dibawa oleh kapal perang asing.\n- Mengelakkan konflik buruk kepada rantau Asia Tenggara berikutan kedudukan Asia Tenggara yang strategik dalam persaingan kuasa besar seperti China dan Amerika Syarikat.\n- Malaysia tidak membenarkan kapal yang membawa senjata nuklear berlabuh di pelabuhan negara atau mengadakan latihan di perairan negara.",
-          "choices": [
-            "Memastikan negara yang terlibat tidak mengembangkan, mengeluarkan atau memiliki senjata nuklear",
-            "Membenarkan kapal perang asing membawa senjata nuklear ke perairan negara",
-            "Menggalakkan pembangunan senjata nuklear di Asia Tenggara",
-            "Menghapuskan kerjasama pertahanan serantau"
-          ],
-          "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah manfaat Perjanjian Kawasan Perdagangan Bebas ASEAN (AFTA) kepada Malaysia?",
-          "a": "- **AFTA** yang dilahirkan pada tahun **1992** mempermudah dan meningkatkan perdagangan sesama anggota ASEAN.\n- Perjanjian AFTA menjadikan kawasan ASEAN sebagai tempat produksi yang **kompetitif** bagi hasil keluaran negara ASEAN.\n- Kerjasama ekonomi ini dapat **mengurangkan tarif dan cukai** barangan.\n- Malaysia terlibat sepenuhnya dalam AFTA dan pelibatan ini membawa kebaikan kepada perkembangan ekonomi negara.\n- Negara kita turut dapat mengurangkan **monopoli pasaran barangan dalam ASEAN** daripada negara maju.",
+          "q": "Apakah manfaat **Perjanjian Kawasan Perdagangan Bebas ASEAN (AFTA)** kepada Malaysia?",
+          "a": "Mengurangkan tarif dan cukai barangan serta menjadikan ASEAN tempat produksi yang kompetitif",
           "choices": [
-            "Menaikkan tarif import secara mendadak",
-            "Mengurangkan tarif dan cukai barangan serta menjadikan ASEAN tempat produksi yang kompetitif",
-            "Menyekat perdagangan sesama ASEAN",
-            "Menghapuskan pasaran serantau"
+            "Menaikkan cukai bagi barangan dari negara ASEAN",
+            "Menghalang kemasukan barangan dari negara ASEAN",
+            "Mengehadkan pelaburan dalam kalangan negara ASEAN",
+            "Mengurangkan tarif dan cukai barangan serta menjadikan ASEAN tempat produksi yang kompetitif"
           ],
-          "answer": 1,
-          "difficulty": "easy"
+          "answer": 3,
+          "difficulty": "medium"
         },
         {
-          "q": "Apakah langkah yang perlu diambil bagi mencegah penyalahgunaan dadah dalam kalangan masyarakat?",
-          "a": "**(a)** Visi ini bermaksud Agensi Antidadah Kebangsaan menyasarkan sebuah masyarakat Malaysia yang **bebas daripada penyalahgunaan dadah**. Malaysia antara negara yang mengisytiharkan perang terhadap penyalahgunaan dadah dan menjatuhkan hukuman berat kepada pesalah dadah.\n\n**(b)**\n- Memperkukuh **penguatkuasaan undang-undang** dan hukuman berat kepada pesalah dadah.\n- Meningkatkan **kerjasama antarabangsa** seperti INTERPOL dan IDEC dalam memerangi dadah.\n- Menggubal **strategi operasi** bersama negara lain bagi menangani masalah dadah.\n- Melaksanakan **kempen kesedaran** dan program pencegahan dalam kalangan masyarakat, khususnya generasi muda.",
+          "q": "Apakah langkah yang perlu diambil bagi mencegah **penyalahgunaan dadah** dalam kalangan masyarakat?",
+          "a": "Memperkukuh penguatkuasaan undang-undang dan meningkatkan kerjasama antarabangsa seperti INTERPOL",
           "choices": [
-            "Menghalang penguatkuasaan undang-undang",
-            "Mengurangkan hukuman kepada pesalah dadah",
             "Memperkukuh penguatkuasaan undang-undang dan meningkatkan kerjasama antarabangsa seperti INTERPOL",
-            "Menamatkan kempen kesedaran"
-          ],
-          "answer": 2,
-          "difficulty": "medium"
-        },
-        {
-          "q": "Apakah maksud AIDS?",
-          "a": "**(a)** AIDS ialah **Acquired Immune Deficiency Syndrome**, iaitu **Sindrom Kurang Daya Tahan Melawan Penyakit**. Penyakit ini dikesan di Malaysia pada tahun **1986** dan merebak disebabkan gaya hidup yang tidak sihat serta penyalahgunaan dadah.\n\n**(b)**\n- Meragut nyawa rakyat; sehingga tahun 2014 lebih **16 000 kematian** dilaporkan.\n- Menjejaskan pembangunan negara kerana rakyat yang terjangkit tidak dapat melaksanakan pekerjaan dengan baik.\n- Meningkatkan perbelanjaan sumber kewangan dalam sektor kesihatan.\n- Menyebabkan rakyat hidup berprasangka atau takut sehingga hubungan masyarakat menjadi renggang.\n\n**(c)**\n- **Kementerian Kesihatan** mengadakan pemeriksaan kesihatan secara berterusan dan memberikan rawatan kepada mangsa.\n- Melaksanakan **National Strategic Plan for Ending AIDS (NSPEA)** sejak tahun 2011 bagi menjadikan dunia bebas AIDS pada tahun 2030.\n- Menyambut **Hari AIDS Sedunia** pada 1 Disember setiap tahun bagi meningkatkan kesedaran.\n- Menggalakkan gaya hidup sihat dan kempen anti-dadah.",
-          "choices": [
-            "Acquired Immune Deficiency Syndrome, iaitu Sindrom Kurang Daya Tahan Melawan Penyakit",
-            "Acute Infectious Disease Syndrome",
-            "Advanced Immune Defence System",
-            "Anti Infection Drug Syndrome"
+            "Mengurangkan kerjasama dengan agensi antarabangsa",
+            "Membenarkan penyalahguna dadah terus tanpa hukuman",
+            "Menghapuskan program kesedaran tentang bahaya dadah"
           ],
           "answer": 0,
           "difficulty": "medium"
         },
         {
-          "q": "Apakah pengiktirafan yang diterima oleh Langkawi pada tahun 2006?",
-          "a": "**(a)** Gambar tersebut menunjukkan usaha **pemeliharaan dan pengekalan kelestarian alam sekitar**, seperti pengisytiharan **Langkawi sebagai geopark** pada tahun 2006 dan pengiktirafan Langkawi sebagai **UNESCO geopark pertama di Asia Tenggara**.\n\n**(b)**\n- Mengekalkan serta memelihara **keaslian alam sekitar** untuk diwarisi oleh generasi akan datang.\n- Memastikan kesejahteraan bersama dan mengawal **perubahan iklim**.\n- Mematuhi komitmen antarabangsa seperti **Deklarasi Langkawi**, **Agenda 21**, **Protokol Kyoto 1997** dan persidangan alam sekitar di Bali.\n- Melindungi habitat haiwan liar dan mengelakkan pencemaran yang disebabkan aktiviti manusia yang tidak terkawal.",
+          "q": "Apakah maksud **AIDS**?",
+          "a": "Acquired Immune Deficiency Syndrome, iaitu Sindrom Kurang Daya Tahan Melawan Penyakit",
           "choices": [
-            "Diisytiharkan sebagai ibu negara",
-            "Diisytiharkan sebagai zon bebas cukai",
-            "Diisytiharkan sebagai geopark dan menjadi UNESCO geopark pertama di Asia Tenggara",
-            "Diisytiharkan sebagai tapak warisan dunia pertama Malaysia"
+            "Acquired Infection Deficiency Syndrome, iaitu Sindrom Kekurangan Jangkitan Penyakit",
+            "Acute Immune Deficiency Syndrome, iaitu Sindrom Kekurangan Imun Akut",
+            "Acquired Immune Deficiency Syndrome, iaitu Sindrom Kurang Daya Tahan Melawan Penyakit",
+            "Acquired Immunity Defence Syndrome, iaitu Sindrom Pertahanan Imun Diperoleh"
           ],
           "answer": 2,
-          "difficulty": "easy"
+          "difficulty": "medium"
         },
         {
-          "q": "Antara berikut, yang manakah langkah rakyat Malaysia untuk membantu kerajaan menangani isu Palestin?",
-          "a": "**(a)** Petikan tersebut menunjukkan **pendirian tegas Malaysia** menyokong perjuangan rakyat Palestin, iaitu Parlimen Malaysia menggesa penyingkiran Israel daripada keahlian PBB dan membantah rancangan Israel menceroboh Tebing Barat. Tindakan ini dibuat **tanpa mengira perbezaan parti politik**, sama ada kerajaan atau pembangkang.\n\n**(b)**\n- Menyumbang melalui **Tabung Palestin** dan agensi seperti Aman Palestin, MAPIM, CGM dan Muslim Care Malaysia.\n- Menyertai program kesukarelawanan dan misi kemanusiaan seperti **Freedom Flotilla**.\n- Menyebarkan kesedaran dan menyokong kempen solidariti rakyat Palestin.\n- Memboikot produk yang menyokong rejim Zionis Israel.\n\n**(c)** Pelibatan Malaysia amat meluas. **Isu Palestin** disuarakan oleh semua Perdana Menteri sejak zaman Tunku Abdul Rahman Putra al-Haj, manakala **isu Syria** ditangani melalui NGO seperti MyCare, CSM dan GPM dengan kerajaan bersedia menerima 3000 orang pelarian Syria mulai 1 Oktober 2015. Malaysia juga melancarkan bantuan segera kepada mangsa **tsunami di Aceh dan Sri Lanka** pada tahun 2004 melalui MERCY Malaysia, ABIM dan Yayasan Restu.",
+          "q": "Apakah pengiktirafan yang diterima oleh **Langkawi** pada tahun 2006?",
+          "a": "Diisytiharkan sebagai geopark dan menjadi UNESCO geopark pertama di Asia Tenggara",
           "choices": [
-            "Menyokong rejim Zionis Israel",
-            "Menyumbang melalui Tabung Palestin dan menyertai misi kemanusiaan seperti Freedom Flotilla",
-            "Memboikot bantuan kemanusiaan",
-            "Menentang pendirian Malaysia"
+            "Diisytiharkan sebagai Zon Bebas Senjata Nuklear Asia Tenggara",
+            "Diisytiharkan sebagai geopark dan menjadi UNESCO geopark pertama di Asia Tenggara",
+            "Diisytiharkan sebagai Tapak Warisan Dunia UNESCO yang pertama di Malaysia",
+            "Diisytiharkan sebagai ibu negara ASEAN"
           ],
           "answer": 1,
-          "difficulty": "easy"
+          "difficulty": "medium"
+        },
+        {
+          "q": "Antara berikut, yang manakah langkah rakyat Malaysia untuk membantu kerajaan menangani **isu Palestin**?",
+          "a": "Menyumbang melalui Tabung Palestin dan menyertai misi kemanusiaan seperti Freedom Flotilla",
+          "choices": [
+            "Memulaukan rakyat Palestin yang datang ke Malaysia",
+            "Menghantar bantuan ketenteraan secara persendirian ke Palestin",
+            "Mengisytiharkan perang terhadap negara yang menceroboh Palestin",
+            "Menyumbang melalui Tabung Palestin dan menyertai misi kemanusiaan seperti Freedom Flotilla"
+          ],
+          "answer": 3,
+          "difficulty": "medium"
         }
       ],
       "flashcards": [

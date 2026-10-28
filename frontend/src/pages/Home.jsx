@@ -1,138 +1,162 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Search, ArrowRight, Sparkles, BookOpen, Github } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
+import SectionLabel from '../components/ui/section-label'
 import FormTabs from '../components/FormTabs'
 import SubjectCard from '../components/SubjectCard'
+import Reveal from '../components/ui/reveal'
 import { SUBJECTS, FORMS, formLabel } from '../content/subjects'
-import { CONTENT, searchAll } from '../lib/content'
-import { useLanguage } from '../lib/hooks'
-import { t } from '../lib/i18n'
-import { useNavigate } from 'react-router-dom'
+import { CATALOG } from 'virtual:content-catalog'
+
+const COPY = {
+  overline: 'Subject index',
+  title: 'Subjects by form.',
+  lead: 'Every chapter has notes, practice questions and flashcards. Choose a form to begin.',
+  chooseForm: 'Form',
+  subject: 'subject',
+  subjects: 'subjects',
+  chapter: 'chapter',
+  chapters: 'chapters',
+  available: 'Available now',
+  comingSoon: 'Coming soon',
+  empty: 'No subjects for this form yet.',
+}
 
 export default function Home() {
-  const { lang } = useLanguage()
-  const navigate = useNavigate()
-  const [q, setQ] = useState('')
-  const [results, setResults] = useState([])
-  // Which form's subjects the grid below shows. Defaults to the newest form
-  // that actually has content, so the grid is never empty on first load.
   const [form, setForm] = useState(
-    () => [...FORMS].reverse().find((f) => f.active)?.id || 'form-5',
+    () => [...FORMS].reverse().find((item) => item.active)?.id || 'form-5',
   )
-  const formSubjects = SUBJECTS.filter((s) => s.form === form)
-  useEffect(() => setResults(searchAll(q).slice(0, 5)), [q])
+
+  const formSubjects = SUBJECTS.filter(
+    (subject) => subject.form === form && CATALOG[subject.slug],
+  )
+  const comingSoon = SUBJECTS.filter(
+    (subject) => subject.form === form && !CATALOG[subject.slug],
+  )
+  const chapterCount = formSubjects.reduce(
+    (total, subject) => total + (CATALOG[subject.slug]?.chapterCount || 0),
+    0,
+  )
+  const subjectWord = formSubjects.length === 1 ? COPY.subject : COPY.subjects
+  const chapterWord = chapterCount === 1 ? COPY.chapter : COPY.chapters
+  const comingSoonNames = comingSoon
+    .map((subject) => subject.name.en || subject.name.bm)
+    .join(', ')
 
   return (
-    <div>
-      {/* Hero */}
-      <section className="relative">
-        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute inset-0 bg-dot-grid bg-dot-24 opacity-60 dark:opacity-40"></div>
-          <div className="absolute -top-40 -right-40 w-[28rem] h-[28rem] rounded-full bg-primary-500/10 blur-3xl"></div>
-        </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 md:pt-24 pb-12">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 text-xs font-bold uppercase tracking-[0.2em]">
-              <Sparkles className="w-3.5 h-3.5" />
-              {t(lang, 'overlineFreeNotes')}
-            </div>
-            <h1 className="mt-5 font-serif font-bold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.05] text-ink-900 dark:text-ink-50">
-              {lang === 'bm' ? (
-                <>
-                  Save My <span className="text-accent italic">SPM</span>
-                </>
-              ) : (
-                <>
-                  Save My <span className="text-accent italic">SPM</span>
-                </>
-              )}
+    <div className="page-in bg-paper dark:bg-paper-dark">
+      <section
+        aria-labelledby="subjects-heading"
+        className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark"
+      >
+        <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+          <SectionLabel>{COPY.overline}</SectionLabel>
+          <div className="mt-4 grid gap-5 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-12">
+            <h1
+              id="subjects-heading"
+              className="max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl lg:text-[3.8rem]"
+            >
+              {COPY.title}
             </h1>
-            <p className="mt-5 text-lg md:text-xl text-ink-600 dark:text-ink-300 leading-relaxed max-w-2xl">
-              {t(lang, 'heroLead')}
+            <p className="max-w-xl text-sm leading-7 text-graphite-soft dark:text-paper/60 lg:pb-1">
+              {COPY.lead}
             </p>
+          </div>
 
-            {/* Search box */}
-            <div className="mt-8 relative max-w-xl">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-ink-400" />
-              <input
-                data-testid="hero-search"
-                value={q}
-                onChange={(e) => setQ(e.target.value)}
-                placeholder={t(lang, 'searchPlaceholder')}
-                className="w-full h-14 pl-12 pr-32 rounded-full bg-white dark:bg-surface-dark border border-ink-200 dark:border-ink-800 shadow-soft focus:border-accent focus:shadow-lift outline-none text-base transition-all"
-              />
-              <Link
-                to="/subject/sejarah"
-                data-testid="hero-cta"
-                className="absolute right-2 top-1/2 -translate-y-1/2 inline-flex items-center gap-1.5 h-10 px-4 rounded-full bg-primary-700 hover:bg-primary-hover text-white text-sm font-semibold shadow-soft"
-              >
-                {lang === 'bm' ? 'Mula' : 'Start'} <ArrowRight className="w-4 h-4" />
-              </Link>
-              {q && results.length > 0 && (
-                <div className="absolute mt-2 left-0 right-0 z-50 rounded-2xl bg-white dark:bg-ink-900 border border-ink-200 dark:border-ink-800 shadow-lift overflow-hidden">
-                  {results.map((r) => (
-                    <button
-                      key={r.subjectSlug + r.chapter.slug}
-                      onClick={() => navigate(`/subject/${r.subjectSlug}/${r.chapter.slug}`)}
-                      className="w-full text-left px-4 py-3 hover:bg-ink-50 dark:hover:bg-ink-800/60 flex items-center gap-3 border-b last:border-b-0 border-ink-100 dark:border-ink-800"
-                    >
-                      <span className="w-7 h-7 grid place-items-center rounded-md bg-primary-50 dark:bg-primary-900/40 text-primary-700 dark:text-primary-200 text-xs font-bold">
-                        {r.chapter.id}
-                      </span>
-                      <span className="text-sm font-medium text-ink-800 dark:text-ink-100">
-                        {r.chapter.title}
-                      </span>
-                    </button>
-                  ))}
-                </div>
-              )}
+          <div className="mt-8 flex flex-col gap-5 border-t border-rule pt-5 dark:border-rule-dark sm:flex-row sm:items-end sm:justify-between">
+            <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/45">
+              <span>
+                {formSubjects.length} {subjectWord}
+              </span>
+              <span aria-hidden className="h-3 w-px bg-rule dark:bg-rule-dark" />
+              <span>
+                {chapterCount} {chapterWord}
+              </span>
+              <span aria-hidden className="h-3 w-px bg-rule dark:bg-rule-dark" />
+              <span className="text-school dark:text-school-light">
+                {formLabel(form, 'en')}
+              </span>
             </div>
 
-            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-ink-500">
-              <span className="inline-flex items-center gap-1.5">
-                <BookOpen className="w-3.5 h-3.5" /> KSSM aligned
+            <div className="flex shrink-0 flex-col gap-2">
+              <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+                {COPY.chooseForm}
               </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Github className="w-3.5 h-3.5" /> Free to use
-              </span>
-              <span>· {lang === 'bm' ? 'Tiada login' : 'No login'}</span>
-              <span>· {lang === 'bm' ? 'Mobile-first' : 'Responsive'}</span>
+              <FormTabs active={form} onSelect={setForm} />
             </div>
           </div>
         </div>
       </section>
 
-      {/* Form selector */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 md:pt-16">
-        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-5">
+      <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+        <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
-              {t(lang, 'chooseForm')}
-            </div>
-            <h2 className="mt-1 font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-ink-900 dark:text-ink-50">
-              {lang === 'bm' ? 'Tingkatan' : 'Form'}
+            <SectionLabel>{COPY.available}</SectionLabel>
+            <h2 className="mt-2 font-serif text-3xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
+              {formLabel(form, 'en')}
             </h2>
           </div>
-          <FormTabs active={form} onSelect={setForm} />
+          <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/45">
+            {formSubjects.length} {subjectWord}
+          </span>
         </div>
+
+        {formSubjects.length ? (
+          <div className="mt-5 grid gap-x-10 border-b border-rule dark:border-rule-dark sm:grid-cols-2">
+            {formSubjects.map((subject, index) => (
+              <Reveal key={subject.slug} className="h-full" delay={index * 45}>
+                <SubjectCard
+                  subject={subject}
+                  index={index}
+                  chapterCount={CATALOG[subject.slug]?.chapterCount || 0}
+                  language={CATALOG[subject.slug]?.language}
+                />
+              </Reveal>
+            ))}
+          </div>
+        ) : (
+          <div className="mt-5 border-t border-rule py-10 text-sm text-graphite-muted dark:border-rule-dark dark:text-paper/50">
+            {COPY.empty}
+          </div>
+        )}
+
+        {comingSoon.length > 0 && (
+          <div className="mt-8 border-t border-rule pt-4 dark:border-rule-dark">
+            <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+              {COPY.comingSoon}
+            </div>
+            <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1.5 text-[12px] font-medium text-graphite-muted dark:text-paper/45">
+              {comingSoonNames}
+            </div>
+          </div>
+        )}
       </section>
 
-      {/* Subjects grid */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
-        <div className="mb-6">
-          <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
-            {t(lang, 'chooseSubject')}
+      <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
+        <Link
+          to="/trials"
+          className="tap-card group grid gap-5 border border-rule bg-surface-light p-5 shadow-soft transition-[border-color,box-shadow] hover:border-graphite/35 hover:shadow-lift dark:border-rule-dark dark:bg-surface-dark dark:hover:border-paper/25 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end sm:p-6"
+        >
+          <div className="min-w-0">
+            <SectionLabel>Trial papers</SectionLabel>
+            <h2 className="mt-2 font-serif text-2xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper sm:text-3xl">
+              Sit a real trial paper.
+            </h2>
+            <p className="mt-2 max-w-xl text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
+              2026 Johor · Batu Pahat Sejarah, Paper 1 and Paper 2, built around the official
+              marking scheme.
+            </p>
           </div>
-          <h2 className="mt-1 font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-ink-900 dark:text-ink-50">
-            {formLabel(form)} · {lang === 'bm' ? 'Subjek' : 'Subjects'}
-          </h2>
-        </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-          {formSubjects.map((s) => {
-            const ch = (CONTENT[s.slug]?.chapters || []).length
-            return <SubjectCard key={s.slug} subject={s} chapterCount={ch} />
-          })}
-        </div>
+          <div className="flex items-center justify-between gap-4 border-t border-rule pt-3 dark:border-rule-dark sm:flex-col sm:items-end sm:border-t-0 sm:pt-0">
+            <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+              2 papers · 140 marks
+            </span>
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-graphite transition-colors group-hover:text-school dark:text-paper/75 dark:group-hover:text-school-light">
+              Open trials
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </span>
+          </div>
+        </Link>
       </section>
     </div>
   )

@@ -13,6 +13,9 @@ yarn dev      # Starts development server at http://localhost:3000
 yarn build    # Creates production build in frontend/dist
 ```
 
+> Setting up from scratch on macOS? See **[SETUP.md](SETUP.md)** for a complete
+> step-by-step guide (Homebrew, Node, Yarn, clone, install, run, and troubleshooting).
+
 ---
 
 ## Project Structure
@@ -288,9 +291,3 @@ The frontend is fully static and can be hosted on Vercel, Netlify, or any static
 1. Set build command: `yarn build`
 2. Set output directory: `dist`
 3. Ensure SPA routing redirects all requests to `index.html`.
-
----
-
-## License
-
-MIT License. Free to use, modify, and distribute.

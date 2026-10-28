@@ -1,0 +1,475 @@
+{
+  "subject": "physics-f5",
+  "form": "form-5",
+  "language": "eng",
+  "dlp": true,
+  "title": "Physics Form 5 (KSSM)",
+  "description": "Form 5 Physics notes for KSSM, covering elasticity, forces and motion. The chapter includes notes, practice questions and flashcards.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "chapter-1-force-and-motion-II",
+      "title": "Force and Motion II",
+      "blurb": "Elasticity, Hooke's Law, spring constants, resultant forces, Newton's Second Law and equilibrium.",
+      "topics": [
+        {
+          "id": 1.1,
+          "title": "Resultant Force",
+          "notesFile": "physics/1.1-resultant-force.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is meant by the **resultant force** acting on an object?",
+                "choices": [
+                  "The largest force acting on the object",
+                  "The single force that has the same effect as two or more forces acting together",
+                  "The force that balances friction on the object",
+                  "The total of all the forces added together regardless of their directions"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Two forces of **9 N and 12 N** act on an object in the **same direction**. What is the magnitude of the resultant force?",
+                "choices": [
+                  "3 N",
+                  "15 N",
+                  "21 N",
+                  "108 N"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Two equal forces act on a stationary object in **opposite directions**. What can be deduced about the resultant force?",
+                "choices": [
+                  "It is equal to one of the forces",
+                  "It is zero, so the object remains stationary",
+                  "It is twice the magnitude of one force",
+                  "It cannot be determined without knowing the mass"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "A force of **8 N** acts to the **left** and a force of **6 N** acts to the **right**. Taking right as positive, what is the resultant force?",
+                "choices": [
+                  "2 N to the right",
+                  "14 N to the left",
+                  "14 N to the right",
+                  "2 N to the left"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "Two **perpendicular** forces of **8 N and 15 N** act on an object. What is the magnitude of the resultant force?",
+                "choices": [
+                  "23 N",
+                  "120 N",
+                  "7 N",
+                  "17 N"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "Two perpendicular forces of **3 N and 4 N** act on an object. What is the angle between the resultant force and the **4 N** force?",
+                "choices": [
+                  "53.1°",
+                  "36.9°",
+                  "41.4°",
+                  "48.6°"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "Two perpendicular forces of **6 N and 8 N** act at a point. What is the angle of the resultant force with the **6 N** force?",
+                "choices": [
+                  "36.9°",
+                  "41.4°",
+                  "53.1°",
+                  "48.6°"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "A resultant force of **13 N** is produced by two perpendicular forces. If one of the forces is **5 N**, what is the magnitude of the other force?",
+                "choices": [
+                  "18 N",
+                  "9 N",
+                  "8 N",
+                  "12 N"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "Two forces of **10 N** each act at a point at **90°** to each other. What is the magnitude of the resultant force?",
+                "choices": [
+                  "10.0 N",
+                  "17.3 N",
+                  "14.1 N",
+                  "20.0 N"
+                ],
+                "answer": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": 1.2,
+          "title": "Resolution of Force",
+          "notesFile": "physics/1.2-resolution-of-force.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What does **resolving a force** mean?",
+                "choices": [
+                  "Adding it to another force to obtain a resultant",
+                  "Measuring the angle it makes with the vertical only",
+                  "Replacing it with a single larger force",
+                  "Splitting it into two perpendicular components"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "A force **F** acts at an angle **θ** above the horizontal. Which expression gives its **horizontal component**?",
+                "choices": [
+                  "F sin θ",
+                  "F / cos θ",
+                  "F cos θ",
+                  "F tan θ"
+                ],
+                "answer": 2
+              }
+            ],
+            "medium": [
+              {
+                "q": "A force of **10 N** acts at **30°** above the horizontal. What is its **horizontal** component?",
+                "choices": [
+                  "11.5 N",
+                  "5.0 N",
+                  "10.0 N",
+                  "8.7 N"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "A force of **10 N** acts at **30°** above the horizontal. What is its **vertical** component?",
+                "choices": [
+                  "10.0 N",
+                  "5.0 N",
+                  "8.7 N",
+                  "5.8 N"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "A force of **20 N** acts at **60°** above the horizontal. What is its **vertical** component?",
+                "choices": [
+                  "17.3 N",
+                  "40.0 N",
+                  "10.0 N",
+                  "11.5 N"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A force has a **horizontal component of 12 N** and makes an angle of **30°** with the horizontal. What is the magnitude of the force?",
+                "choices": [
+                  "10.4 N",
+                  "6.0 N",
+                  "24.0 N",
+                  "13.9 N"
+                ],
+                "answer": 3
+              }
+            ]
+          }
+        },
+        {
+          "id": 1.3,
+          "title": "Forces in Equilibrium",
+          "notesFile": "physics/1.3-forces-in-equilibrium.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is meant by **forces in equilibrium**?",
+                "choices": [
+                  "The forces acting on the object all act in the same direction",
+                  "The object is moving with increasing acceleration",
+                  "The forces acting on the object are all equal in magnitude",
+                  "The forces acting on the object produce a zero resultant force"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "Which of the following describes an object that is in **equilibrium**?",
+                "choices": [
+                  "It is stationary or moves with a uniform velocity",
+                  "It moves with increasing velocity",
+                  "It changes direction at a constant speed",
+                  "It accelerates in the direction of the resultant force"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Two forces act on a stationary object and it stays at rest. What must be true about the two forces?",
+                "choices": [
+                  "They are equal in magnitude and opposite in direction",
+                  "They are unequal in magnitude but opposite in direction",
+                  "They are equal in magnitude and in the same direction",
+                  "They are perpendicular to each other"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "A **5 kg** object hangs at rest from a single vertical string. Taking g = 9.8 m s⁻², what is the tension in the string?",
+                "choices": [
+                  "24.5 N",
+                  "5.0 N",
+                  "49 N",
+                  "9.8 N"
+                ],
+                "answer": 2
+              },
+              {
+                "q": "Three forces in equilibrium are drawn head-to-tail. What shape do they form?",
+                "choices": [
+                  "A square",
+                  "An open triangle",
+                  "A straight line",
+                  "A closed triangle"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "A box is stationary on an inclined plane with an incline angle of **40°**. The weight of the box is **50 N**. What is the frictional force, F_R?",
+                "choices": [
+                  "50.0 N",
+                  "42.0 N",
+                  "38.3 N",
+                  "32.1 N"
+                ],
+                "answer": 3
+              }
+            ],
+            "hard": [
+              {
+                "q": "A lamp hangs from two strings. The tension T is **8 N** and the string is inclined at **60°** above the horizontal. What is the weight of the lamp?",
+                "choices": [
+                  "6.93 N",
+                  "9.24 N",
+                  "4.00 N",
+                  "16.0 N"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "For the same lamp, the tension T is **8 N** at **60°** above the horizontal. What is the magnitude of the horizontal tension, P?",
+                "choices": [
+                  "13.9 N",
+                  "8.00 N",
+                  "6.93 N",
+                  "4.00 N"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "A poster of weight **12 N** hangs from two strings so that each string makes an angle of **40°** with the vertical. What is the tension in each string?",
+                "choices": [
+                  "7.83 N",
+                  "6.00 N",
+                  "15.66 N",
+                  "9.19 N"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": 1.4,
+          "title": "Elasticity",
+          "notesFile": "physics/1.4-elasticity.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is **elasticity**?",
+                "choices": [
+                  "The property of a material that enables it to return to its original shape and size after the force is removed",
+                  "The ability of a material to conduct heat when stretched",
+                  "The property of a material that increases its mass when a force is applied",
+                  "The property of a material that makes it permanently deform when stretched"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "Which statement correctly states **Hooke's law**?",
+                "choices": [
+                  "The force applied to a spring is always equal to its weight",
+                  "The extension of a spring is independent of the force applied",
+                  "The extension of a spring is inversely proportional to the force applied, provided the elastic limit is not exceeded",
+                  "The extension of a spring is directly proportional to the force applied, provided the elastic limit is not exceeded"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "What is the formula for **Hooke's law**?",
+                "choices": [
+                  "F = kx",
+                  "F = x / k",
+                  "F = kx²",
+                  "F = k / x"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "A spring has an original length of **15 cm** and extends to **21 cm**. What is the extension, x?",
+                "choices": [
+                  "6 cm",
+                  "36 cm",
+                  "21 cm",
+                  "1.4 cm"
+                ],
+                "answer": 0
+              },
+              {
+                "q": "A spring extends by **3 cm** when a force of **12 N** is applied. What is the spring constant, k?",
+                "choices": [
+                  "15 N cm⁻¹",
+                  "4 N cm⁻¹",
+                  "0.25 N cm⁻¹",
+                  "36 N cm⁻¹"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "On the graph of force, F, against extension, x, what does the **gradient** of the straight-line region represent?",
+                "choices": [
+                  "The original length of the spring",
+                  "The elastic potential energy stored",
+                  "The spring constant, k",
+                  "The elastic limit of the spring"
+                ],
+                "answer": 2
+              }
+            ],
+            "hard": [
+              {
+                "q": "A spring has a spring constant of **0.5 N mm⁻¹** and is stretched by **30 mm**. What is the force applied?",
+                "choices": [
+                  "60 N",
+                  "1.5 N",
+                  "0.017 N",
+                  "15 N"
+                ],
+                "answer": 3
+              },
+              {
+                "q": "A spring with a spring constant of **200 N m⁻¹** is stretched by **0.05 m**. What is the elastic potential energy stored in the spring?",
+                "choices": [
+                  "0.50 J",
+                  "0.25 J",
+                  "5.0 J",
+                  "10 J"
+                ],
+                "answer": 1
+              },
+              {
+                "q": "Two identical springs, each with spring constant k, are arranged in **parallel** and share a load F equally. What is the total extension of the system?",
+                "choices": [
+                  "F / (2k)",
+                  "F / k",
+                  "F k / 2",
+                  "2F / k"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Resultant force",
+          "back": "The single force that represents the vector sum of two or more forces acting on an object."
+        },
+        {
+          "front": "Two forces in the same direction",
+          "back": "Add them: F = F₁ + F₂. The resultant acts in the same direction as both forces."
+        },
+        {
+          "front": "Two forces in opposite directions",
+          "back": "Subtract them: F = F₁ − F₂. The resultant acts in the direction of the larger force."
+        },
+        {
+          "front": "Two perpendicular forces",
+          "back": "F = √(F₁² + F₂²) using Pythagoras' Theorem; find the angle with tan θ = opposite / adjacent."
+        },
+        {
+          "front": "Resolution of forces",
+          "back": "The process of resolving a single force into two perpendicular components."
+        },
+        {
+          "front": "Components of a force F at angle θ",
+          "back": "Horizontal: Fx = F cos θ (adjacent). Vertical: Fy = F sin θ (opposite)."
+        },
+        {
+          "front": "Weight components on an inclined plane (angle θ)",
+          "back": "Parallel to plane: Wx = W sin θ. Perpendicular to plane: Wy = W cos θ."
+        },
+        {
+          "front": "Forces in equilibrium",
+          "back": "The forces produce a zero resultant force, so the object is stationary or moves with uniform velocity."
+        },
+        {
+          "front": "Triangle of forces",
+          "back": "Three forces in equilibrium, drawn head-to-tail in sequence, form a closed triangle."
+        },
+        {
+          "front": "Elasticity",
+          "back": "The property of a material that enables it to return to its original shape and size after the force is removed."
+        },
+        {
+          "front": "Extension of a spring",
+          "back": "x = l − l₀ (extended length minus original length)."
+        },
+        {
+          "front": "Hooke's law",
+          "back": "The extension of a spring is directly proportional to the force applied, provided the elastic limit is not exceeded: F = kx."
+        },
+        {
+          "front": "Spring constant, k",
+          "back": "k = F / x = gradient of the F–x graph. It measures the stiffness of the spring."
+        },
+        {
+          "front": "Elastic limit",
+          "back": "The maximum force that can be applied on a spring such that it still returns to its original length when the force is removed."
+        },
+        {
+          "front": "Elastic potential energy",
+          "back": "EP = ½Fx = ½kx², equal to the area under the graph of F against x."
+        },
+        {
+          "front": "Two identical springs in series",
+          "back": "The same force F acts on each spring; the extensions add up (total extension = 2x)."
+        },
+        {
+          "front": "Two identical springs in parallel",
+          "back": "The force is shared equally (each spring carries F/2); the total extension is halved (x/2)."
+        },
+        {
+          "front": "Factors affecting the spring constant",
+          "back": "Material, length (shorter → higher k), diameter (smaller → higher k) and thickness of the spring wire (thicker → higher k)."
+        }
+      ]
+    }
+  ]
+}

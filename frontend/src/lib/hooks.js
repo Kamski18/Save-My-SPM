@@ -65,17 +65,56 @@ export function useTheme() {
   return { theme, toggle, setTheme: apply }
 }
 
-export function useLanguage() {
-  const [lang, setLangState] = useState(() => localStorage.getItem('sms-lang') || 'bm')
-  const setLang = useCallback((l) => {
-    localStorage.setItem('sms-lang', l)
-    setLangState(l)
-    window.dispatchEvent(new Event('sms-lang-changed'))
-  }, [])
+// Search lives in its own chunk. Focus preloads it, typing debounces the query,
+// so keystrokes never block on parsing the search index.
+let searchModulePromise
+
+export function preloadSearch() {
+  if (!searchModulePromise) searchModulePromise = import('./search')
+  return searchModulePromise
+}
+
+export function useContentSearch(query, limit = 6) {
+  const [results, setResults] = useState([])
+  const [searching, setSearching] = useState(false)
+
   useEffect(() => {
-    const sync = () => setLangState(localStorage.getItem('sms-lang') || 'bm')
-    window.addEventListener('sms-lang-changed', sync)
-    return () => window.removeEventListener('sms-lang-changed', sync)
-  }, [])
-  return { lang, setLang }
+    const q = query.trim()
+    if (!q) {
+      setResults([])
+      setSearching(false)
+      return undefined
+    }
+
+    let live = true
+    setSearching(true)
+    const timer = setTimeout(() => {
+      preloadSearch()
+        .then((mod) => {
+          if (!live) return
+          setResults(mod.searchAll(q).slice(0, limit))
+        })
+        .catch(() => {
+          if (live) setResults([])
+        })
+        .finally(() => {
+          if (live) setSearching(false)
+        })
+    }, 120)
+
+    return () => {
+      live = false
+      clearTimeout(timer)
+    }
+  }, [query, limit])
+
+  return { results, searching }
+}
+
+// The interface is English-only. Content language is a property of each
+// subject (Sejarah is BM; Physics and Chemistry are English), not a UI switch.
+// Keeping the hook's return shape avoids threading a new prop through every
+// copy call, while making the single interface language explicit.
+export function useLanguage() {
+  return { lang: 'en' }
 }

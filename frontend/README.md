@@ -128,14 +128,7 @@ export const CONTENT = {
 
 ---
 
-## License
-
-MIT — free to fork, modify, and re-host. Attribution appreciated but not required.
-
----
-
 ## Credits
 
 - Inspired by [Save My Exams](https://www.savemyexams.com)
 - Content follows the **KSSM** (Kurikulum Standard Sekolah Menengah) syllabus
-- Built with open-source tools by the community

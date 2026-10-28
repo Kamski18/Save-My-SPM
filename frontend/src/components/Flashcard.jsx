@@ -1,38 +1,52 @@
 import { useState } from 'react'
 import { RotateCw } from 'lucide-react'
-import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
 
 export default function Flashcard({ front, back, index }) {
   const [flipped, setFlipped] = useState(false)
-  const { lang } = useLanguage()
+  const flipLabel = t('en', 'flip')
+
   return (
     <button
       type="button"
-      onClick={() => setFlipped((v) => !v)}
+      onClick={() => setFlipped((value) => !value)}
       data-testid={`flashcard-${index}`}
-      className={`flip-card ${flipped ? 'flipped' : ''} block w-full text-left h-56 sm:h-60`}
+      className={`flip-card tap-card ${flipped ? 'flipped' : ''} block min-h-[14rem] w-full text-left sm:min-h-[15rem]`}
       aria-pressed={flipped}
+      aria-label={flipped ? flipLabel : `${flipLabel}: ${front}`}
     >
       <div className="flip-card-inner h-full">
-        <div className="flip-face rounded-2xl border border-ink-200 dark:border-ink-800 bg-white dark:bg-surface-dark p-6 flex flex-col justify-between shadow-soft hover:border-accent/60 transition-colors">
-          <div className="flex items-center justify-between">
-            <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
+        <div className="flip-face flex flex-col justify-between border border-rule bg-surface-light p-5 text-graphite shadow-soft transition-colors hover:border-school/35 dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:hover:border-school-light/30 sm:p-6">
+          <div className="flex items-center justify-between gap-3">
+            <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
               Card {String(index + 1).padStart(2, '0')}
             </span>
-            <RotateCw className="w-4 h-4 text-ink-400" />
+            <span className="grid h-7 w-7 place-items-center border border-rule text-graphite-muted dark:border-rule-dark dark:text-paper/45">
+              <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
+            </span>
           </div>
-          <div className="font-serif text-xl sm:text-2xl text-ink-900 dark:text-ink-50 leading-snug">
+          <div className="font-serif text-xl leading-snug tracking-[-0.01em] text-graphite dark:text-paper sm:text-[1.35rem]">
             {front}
           </div>
-          <div className="text-xs text-ink-500">{t(lang, 'flip')}</div>
+          <div className="inline-flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+            <span className="h-px w-4 bg-school dark:bg-school-light" aria-hidden="true" />
+            {flipLabel}
+          </div>
         </div>
-        <div className="flip-face flip-back rounded-2xl border border-accent/40 bg-primary-700 text-white p-6 flex flex-col justify-between shadow-lift">
-          <span className="text-[10px] uppercase tracking-[0.2em] text-white/80 font-bold">
-            Answer
-          </span>
-          <div className="font-serif text-lg sm:text-xl leading-snug">{back}</div>
-          <div className="text-xs text-white/70">{t(lang, 'flip')}</div>
+
+        <div className="flip-face flip-back flex flex-col justify-between border border-navy-line bg-navy p-5 text-paper shadow-card sm:p-6">
+          <div className="flex items-center justify-between gap-3">
+            <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-white/55">
+              Answer
+            </span>
+            <span className="grid h-7 w-7 place-items-center border border-white/15 bg-white/[0.06] text-white/65">
+              <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
+            </span>
+          </div>
+          <div className="text-[15px] font-medium leading-relaxed text-white/90 sm:text-base">{back}</div>
+          <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-white/45">
+            {flipLabel}
+          </div>
         </div>
       </div>
     </button>

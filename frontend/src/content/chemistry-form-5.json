@@ -1,0 +1,1681 @@
+{
+  "subject": "chemistry",
+  "form": "form-5",
+  "language": "en",
+  "dlp": true,
+  "title": "Chemistry Form 5 (KSSM)",
+  "description": "Form 5 Chemistry notes for KSSM (DLP), with extra material from the Alchemy Booster module. Each chapter has notes, practice questions and flashcards.",
+  "format": "markdown",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "bab-1-redox-equilibrium",
+      "title": "Redox Equilibrium",
+      "blurb": "Redox reactions, oxidation numbers, IUPAC naming, electrode potential, voltaic and electrolytic cells, metal extraction and rusting.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Oxidation and Reduction",
+          "notesFile": "chemistry/1.1-oxidation-and-reduction.md"
+        },
+        {
+          "id": "1.2",
+          "title": "Standard Electrode Potential",
+          "notesFile": "chemistry/1.2-standard-electrode-potential.md"
+        },
+        {
+          "id": "1.3",
+          "title": "Voltaic Cell",
+          "notesFile": "chemistry/1.3-voltaic-cell.md"
+        },
+        {
+          "id": "1.4",
+          "title": "Electrolytic Cell",
+          "notesFile": "chemistry/1.4-electrolytic-cell.md"
+        },
+        {
+          "id": "1.5",
+          "title": "Extraction of Metal from Its Ore",
+          "notesFile": "chemistry/1.5-extraction-of-metal-from-its-ore.md"
+        },
+        {
+          "id": "1.6",
+          "title": "Rusting",
+          "notesFile": "chemistry/1.6-rusting.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Define redox reaction.",
+          "a": "A reaction in which oxidation and reduction occur simultaneously."
+        },
+        {
+          "q": "State four definitions of oxidation.",
+          "a": "Gain of oxygen, loss of hydrogen, loss of electrons, increase in oxidation number."
+        },
+        {
+          "q": "Identify the oxidising and reducing agents in 2Mg + CO2 -> 2MgO + C.",
+          "a": "Oxidising agent: CO2; reducing agent: Mg."
+        },
+        {
+          "q": "What is an oxidising agent?",
+          "a": "A substance that oxidises others and is itself reduced (accepts electrons)."
+        },
+        {
+          "q": "Determine the oxidation number of S in SO3, Mn in MnO4-, Cr in Cr2O7 2-.",
+          "a": "+6, +7, +6."
+        },
+        {
+          "q": "State the oxidation number of O in H2O2 and H in NaH.",
+          "a": "-1 and -1."
+        },
+        {
+          "q": "Name Fe2O3, Cu2O and K2Cr2O7 using IUPAC.",
+          "a": "Iron(III) oxide, copper(I) oxide, potassium dichromate(VI)."
+        },
+        {
+          "q": "Write the half equations for acidified KMnO4 and KI reacting.",
+          "a": "MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O; 2I- -> I2 + 2e-."
+        },
+        {
+          "q": "What colour changes occur in KMnO4 and KI in the U-tube experiment?",
+          "a": "KMnO4 purple to colourless; KI colourless to brown."
+        },
+        {
+          "q": "How is Fe2+ converted to Fe3+ and confirmed?",
+          "a": "Add bromine water; add NaOH to get a brown precipitate."
+        },
+        {
+          "q": "How is Fe3+ converted to Fe2+?",
+          "a": "Add zinc powder; NaOH gives a green precipitate."
+        },
+        {
+          "q": "What happens when zinc is placed in copper(II) nitrate?",
+          "a": "Blue colour fades, brown copper deposited, zinc becomes thinner: Zn + Cu2+ -> Zn2+ + Cu."
+        },
+        {
+          "q": "What is observed when chlorine water is added to KBr?",
+          "a": "Solution turns brown (Br2 formed); Cl2 is reduced."
+        },
+        {
+          "q": "What colour is iodine in 1,1,1-trichloroethane?",
+          "a": "Purple."
+        },
+        {
+          "q": "Define electrode potential.",
+          "a": "Potential difference when an equilibrium is established between metal M and its aqueous Mn+ ions in a half-cell."
+        },
+        {
+          "q": "State the standard conditions for E0.",
+          "a": "1.0 mol/dm3 ions, 1 atm gas pressure, 25 C (298 K), Pt inert electrode where needed."
+        },
+        {
+          "q": "What is the value of E0 for the standard hydrogen electrode?",
+          "a": "0.00 V."
+        },
+        {
+          "q": "Why is the Pt electrode coated with PtO2/platinum black in the SHE?",
+          "a": "To increase the surface area to adsorb hydrogen gas."
+        },
+        {
+          "q": "Which has a stronger reducing agent: Mg (-2.38 V) or Cu (+0.34 V)?",
+          "a": "Magnesium."
+        },
+        {
+          "q": "Does Cu displace Ag from AgNO3? Why?",
+          "a": "Yes, Cu is a stronger reducing agent (more negative E0) than Ag."
+        },
+        {
+          "q": "Calculate E0cell for Zn/Cu Daniell cell.",
+          "a": "+0.34 - (-0.76) = +1.10 V."
+        },
+        {
+          "q": "Write the cell notation of the Daniell cell.",
+          "a": "Zn(s) | Zn2+(aq) || Cu2+(aq) | Cu(s)."
+        },
+        {
+          "q": "What is the function of a salt bridge?",
+          "a": "Allows movement of ions to complete the circuit and keeps solutions neutral."
+        },
+        {
+          "q": "Define electrolyte.",
+          "a": "A substance that conducts electricity in molten or aqueous state and undergoes chemical change."
+        },
+        {
+          "q": "Why can solid ionic compounds not conduct?",
+          "a": "Ions are fixed in the lattice and cannot move freely."
+        },
+        {
+          "q": "State products of electrolysis of molten PbBr2.",
+          "a": "Anode: bromine gas; cathode: lead metal."
+        },
+        {
+          "q": "List factors affecting the discharge of ions in aqueous electrolysis.",
+          "a": "E0 value, concentration of ions (halide), type of electrode."
+        },
+        {
+          "q": "What is produced at the anode when 1.0 mol/dm3 and 0.0001 mol/dm3 HCl are electrolysed?",
+          "a": "Chlorine (1.0 M); oxygen (0.0001 M)."
+        },
+        {
+          "q": "Why does the blue colour not change when copper electrodes are used in CuSO4?",
+          "a": "Rate of copper ionising at the anode equals rate of Cu2+ discharged at the cathode."
+        },
+        {
+          "q": "State three differences between voltaic and electrolytic cells.",
+          "a": "Chemical to electrical vs electrical to chemical; different metals vs same/inert; anode negative vs anode positive."
+        },
+        {
+          "q": "Describe electroplating an iron ring with copper.",
+          "a": "Iron ring is cathode, copper is anode, CuSO4 is electrolyte; Cu2+ deposited on the ring."
+        },
+        {
+          "q": "How is copper purified by electrolysis?",
+          "a": "Impure copper anode, pure copper cathode, copper salt electrolyte; anode dissolves and pure copper deposits."
+        },
+        {
+          "q": "Why is cryolite added in aluminium extraction?",
+          "a": "To lower the melting point of aluminium oxide."
+        },
+        {
+          "q": "Why is carbon dioxide produced in aluminium extraction?",
+          "a": "Oxygen reacts with the carbon anode."
+        },
+        {
+          "q": "Write the half equations at the anode and cathode in aluminium extraction.",
+          "a": "Anode: 2O2- -> O2 + 4e-; cathode: Al3+ + 3e- -> Al."
+        },
+        {
+          "q": "State the three zone reactions in the blast furnace.",
+          "a": "C + O2 -> CO2; C + CO2 -> 2CO; Fe2O3 + 3CO -> 2Fe + 3CO2."
+        },
+        {
+          "q": "What is the function of limestone in the blast furnace?",
+          "a": "Decomposes to CaO that reacts with SiO2 to form slag, removing impurities."
+        },
+        {
+          "q": "Write the thermite reaction.",
+          "a": "Fe2O3 + 2Al -> Al2O3 + 2Fe."
+        },
+        {
+          "q": "Why is Al not extracted by carbon reduction?",
+          "a": "Al is more reactive than carbon."
+        },
+        {
+          "q": "Describe the rusting mechanism.",
+          "a": "Anode Fe -> Fe2+ + 2e-; cathode O2 + 2H2O + 4e- -> 4OH-; Fe(OH)2 oxidised to Fe2O3.xH2O."
+        },
+        {
+          "q": "Why does rust cause continuous rusting?",
+          "a": "Rust is brittle and permeable so water and oxygen penetrate to the iron below."
+        },
+        {
+          "q": "What is the effect of magnesium and tin on rusting of iron?",
+          "a": "Magnesium slows rusting (more electropositive); tin speeds it up (less electropositive)."
+        },
+        {
+          "q": "What is the function of K3Fe(CN)6 and phenolphthalein in the rusting experiment?",
+          "a": "K3Fe(CN)6 gives blue with Fe2+; phenolphthalein turns pink with OH-."
+        },
+        {
+          "q": "Why are dented tin cans avoided?",
+          "a": "Exposed iron rusts faster because tin is less electropositive than iron."
+        },
+        {
+          "q": "What is sacrificial protection?",
+          "a": "Attaching a more electropositive metal (Mg/Zn) to iron so the metal corrodes instead."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Oxidation (4 ways)",
+          "back": "Gain O; lose H; lose e-; oxidation number increases"
+        },
+        {
+          "front": "Reduction (4 ways)",
+          "back": "Lose O; gain H; gain e-; oxidation number decreases"
+        },
+        {
+          "front": "OIL RIG",
+          "back": "Oxidation Is Loss, Reduction Is Gain (of electrons)"
+        },
+        {
+          "front": "AnOx RedCat",
+          "back": "Anode - Oxidation; Reduction - Cathode"
+        },
+        {
+          "front": "Oxidising agent",
+          "back": "Gets reduced; accepts electrons"
+        },
+        {
+          "front": "Reducing agent",
+          "back": "Gets oxidised; donates electrons"
+        },
+        {
+          "front": "Oxidation number of free element",
+          "back": "0"
+        },
+        {
+          "front": "Oxidation number of H / O",
+          "back": "+1 (hydrides -1) / -2 (peroxides -1)"
+        },
+        {
+          "front": "Oxidation number of Group 1, 2, 13",
+          "back": "+1, +2, +3"
+        },
+        {
+          "front": "Roman numerals",
+          "back": "Show oxidation number of transition metals, e.g. iron(III)"
+        },
+        {
+          "front": "Acidified KMnO4 change",
+          "back": "Purple to colourless (Mn2+)"
+        },
+        {
+          "front": "Acidified K2Cr2O7 change",
+          "back": "Orange to green (Cr3+)"
+        },
+        {
+          "front": "KI as reducing agent",
+          "back": "Colourless to brown (I2)"
+        },
+        {
+          "front": "Fe2+ / Fe3+ colours",
+          "back": "Green / brown (yellow)"
+        },
+        {
+          "front": "Displacement of metals",
+          "back": "More electropositive metal displaces less electropositive from its salt"
+        },
+        {
+          "front": "Displacement of halogens",
+          "back": "More reactive halogen displaces less reactive halide"
+        },
+        {
+          "front": "Halogens in organic solvent",
+          "back": "Cl2 pale yellow/colourless, Br2 orange/brown, I2 purple"
+        },
+        {
+          "front": "Standard conditions",
+          "back": "1.0 mol/dm3, 1 atm, 25 C (298 K)"
+        },
+        {
+          "front": "SHE",
+          "back": "H2 (1 atm) over Pt in 1.0 mol/dm3 H+; E0 = 0.00 V"
+        },
+        {
+          "front": "Stronger reducing agent",
+          "back": "More negative E0"
+        },
+        {
+          "front": "Stronger oxidising agent",
+          "back": "More positive E0"
+        },
+        {
+          "front": "E0cell",
+          "back": "E0(cathode) - E0(anode) = E0(positive) - E0(negative)"
+        },
+        {
+          "front": "Daniell cell",
+          "back": "Zn | Zn2+ || Cu2+ | Cu; +1.10 V"
+        },
+        {
+          "front": "Salt bridge function",
+          "back": "Allows ion movement to complete circuit"
+        },
+        {
+          "front": "Voltaic cell",
+          "back": "Chemical -> electrical; anode negative"
+        },
+        {
+          "front": "Electrolytic cell",
+          "back": "Electrical -> chemical; anode positive"
+        },
+        {
+          "front": "Electrolyte",
+          "back": "Conducts in molten/aqueous state and decomposes"
+        },
+        {
+          "front": "Electrolysis of molten PbBr2",
+          "back": "Anode Br2 (brown); cathode Pb (grey)"
+        },
+        {
+          "front": "Selective discharge factors",
+          "back": "E0, concentration, electrode type"
+        },
+        {
+          "front": "Active electrode",
+          "back": "Copper/silver anode dissolves instead of anions discharging"
+        },
+        {
+          "front": "Electroplating",
+          "back": "Object cathode, plating metal anode, electrolyte of plating metal ions"
+        },
+        {
+          "front": "Purification of copper",
+          "back": "Impure Cu anode, pure Cu cathode, copper salt solution"
+        },
+        {
+          "front": "Aluminium extraction",
+          "back": "Electrolysis of molten Al2O3 + cryolite; carbon electrodes"
+        },
+        {
+          "front": "Blast furnace reducing agents",
+          "back": "Coke (C) and carbon monoxide (CO)"
+        },
+        {
+          "front": "Slag",
+          "back": "CaSiO3 from CaO + SiO2; floats on molten iron"
+        },
+        {
+          "front": "Thermite",
+          "back": "Fe2O3 + 2Al -> Al2O3 + 2Fe; welding rails"
+        },
+        {
+          "front": "Rusting conditions",
+          "back": "Water and oxygen; faster with acid or salt"
+        },
+        {
+          "front": "Rusting anode / cathode",
+          "back": "Fe -> Fe2+ + 2e- / O2 + 2H2O + 4e- -> 4OH-"
+        },
+        {
+          "front": "Rust formula",
+          "back": "Fe2O3.xH2O"
+        },
+        {
+          "front": "Metals that slow rusting",
+          "back": "Mg, Al, Zn (more electropositive)"
+        },
+        {
+          "front": "Metals that speed rusting",
+          "back": "Sn, Pb, Cu (less electropositive)"
+        },
+        {
+          "front": "Galvanising",
+          "back": "Zinc coating on iron"
+        },
+        {
+          "front": "Stainless steel",
+          "back": "Fe + C, Cr, Ni; protective oxide layer"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "bab-2-carbon-compounds",
+      "title": "Carbon Compounds",
+      "blurb": "Carbon compounds, petroleum, homologous series, isomerism, IUPAC naming and their uses.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Types of Carbon Compounds",
+          "notesFile": "chemistry/2.1-types-of-carbon-compounds.md"
+        },
+        {
+          "id": "2.2",
+          "title": "Homologous Series",
+          "notesFile": "chemistry/2.2-homologous-series.md"
+        },
+        {
+          "id": "2.3",
+          "title": "Chemical Properties and Interconversion of Compounds Between Homologous Series",
+          "notesFile": "chemistry/2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md"
+        },
+        {
+          "id": "2.4",
+          "title": "Isomers and Naming Based on IUPAC Nomenclature",
+          "notesFile": "chemistry/2.4-isomers-and-naming-based-on-iupac-nomenclature.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Define organic compounds.",
+          "a": "Compounds from living things containing carbon bonded covalently with other elements such as H, N, S and P."
+        },
+        {
+          "q": "Name three inorganic carbon compounds.",
+          "a": "Carbon dioxide (oxides of carbon), carbonates, cyanides."
+        },
+        {
+          "q": "Define hydrocarbon and saturated hydrocarbon.",
+          "a": "Hydrocarbon: contains only C and H. Saturated: only single bonds between carbon atoms."
+        },
+        {
+          "q": "How is petroleum separated?",
+          "a": "By fractional distillation according to boiling points."
+        },
+        {
+          "q": "What is cracking and why is it important?",
+          "a": "Breaking long-chain hydrocarbons into smaller ones using catalyst, heat and pressure; meets demand for petrol and gives alkenes for petrochemicals."
+        },
+        {
+          "q": "What catalysts are used in cracking?",
+          "a": "Aluminium oxide and silicon(IV) oxide (or porcelain chips)."
+        },
+        {
+          "q": "Why are porcelain chips added in fractional distillation?",
+          "a": "To ensure smooth boiling."
+        },
+        {
+          "q": "How does boiling point change down the fractionating tower?",
+          "a": "Increases with larger molecules; fractions become darker, more viscous and less flammable."
+        },
+        {
+          "q": "State five characteristics of a homologous series.",
+          "a": "Same general formula, same functional group, same chemical properties, differ by CH2, gradual physical property change."
+        },
+        {
+          "q": "Write the general formulae of alkane, alkene, alkyne, alcohol, carboxylic acid.",
+          "a": "CnH2n+2; CnH2n; CnH2n-2; CnH2n+1OH; CnH2n+1COOH."
+        },
+        {
+          "q": "Name C5H12, C4H8, C3H7OH, CH3COOH.",
+          "a": "Pentane, butene, propanol, ethanoic acid."
+        },
+        {
+          "q": "Why does n start at 0 for carboxylic acids?",
+          "a": "The carboxyl group already contains one carbon; HCOOH is the first member."
+        },
+        {
+          "q": "Why does boiling point increase down a homologous series?",
+          "a": "Larger molecules have stronger van der Waals forces needing more heat energy."
+        },
+        {
+          "q": "State physical properties of alkanes.",
+          "a": "Insoluble in water, soluble in organic solvents, no electrical conductivity, low m.p./b.p., less dense than water."
+        },
+        {
+          "q": "Why are alkanes unreactive?",
+          "a": "Strong C-C and C-H single bonds need much energy to break."
+        },
+        {
+          "q": "Write the equation for complete combustion of propane.",
+          "a": "C3H8 + 5O2 -> 3CO2 + 4H2O."
+        },
+        {
+          "q": "What is produced in incomplete combustion of alkane?",
+          "a": "Soot (carbon), carbon monoxide and water."
+        },
+        {
+          "q": "What conditions are needed for the substitution reaction of methane with chlorine?",
+          "a": "Sunlight or UV light."
+        },
+        {
+          "q": "Name the products formed when methane reacts with chlorine in stages.",
+          "a": "Chloromethane, dichloromethane, trichloromethane, tetrachloromethane (with HCl each time)."
+        },
+        {
+          "q": "Why do alkenes burn with a sootier flame than alkanes?",
+          "a": "They have a higher percentage of carbon by mass per molecule."
+        },
+        {
+          "q": "Calculate %C in propane and propene.",
+          "a": "81.82% and 85.71%."
+        },
+        {
+          "q": "State the conditions for hydrogenation of ethene.",
+          "a": "Nickel (or platinum) catalyst at 180 C."
+        },
+        {
+          "q": "What is observed when ethene is bubbled through bromine water?",
+          "a": "Brown colour decolourised; 1,2-dibromoethane forms."
+        },
+        {
+          "q": "State the conditions for hydration of ethene.",
+          "a": "Steam, H3PO4 catalyst, 300 C, 60 atm."
+        },
+        {
+          "q": "What is the product of ethene with acidified KMnO4?",
+          "a": "Ethane-1,2-diol; purple colour decolourised."
+        },
+        {
+          "q": "Write the equation for polymerisation of ethene and give conditions.",
+          "a": "n C2H4 -> (-C2H4-)n at 200 C and 1200 atm."
+        },
+        {
+          "q": "How do you distinguish hexane and hexene?",
+          "a": "Add bromine water or acidified KMnO4; hexene decolourises them, hexane does not."
+        },
+        {
+          "q": "Give the equation for fermentation of glucose.",
+          "a": "C6H12O6 -> 2C2H5OH + 2CO2 (zymase)."
+        },
+        {
+          "q": "Why is the distillate collected at 78 C?",
+          "a": "78 C is the boiling point of ethanol."
+        },
+        {
+          "q": "What is the colour change when ethanol is oxidised by acidified K2Cr2O7?",
+          "a": "Orange to green."
+        },
+        {
+          "q": "Write the equation for dehydration of ethanol.",
+          "a": "C2H5OH -> C2H4 + H2O (porcelain chips)."
+        },
+        {
+          "q": "Why can methanol not be dehydrated?",
+          "a": "It has only one carbon atom so no adjacent carbon to remove H from."
+        },
+        {
+          "q": "What is the purpose of reflux?",
+          "a": "To condense vapours back so the alcohol reacts completely with the oxidising agent."
+        },
+        {
+          "q": "Write the equations of ethanoic acid with Mg, Na2CO3 and CuO.",
+          "a": "2CH3COOH + Mg -> (CH3COO)2Mg + H2; 2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2; 2CH3COOH + CuO -> (CH3COO)2Cu + H2O."
+        },
+        {
+          "q": "What is esterification? Give an example.",
+          "a": "Carboxylic acid + alcohol -> ester + water with conc. H2SO4; CH3COOH + C2H5OH -> CH3COOC2H5 + H2O."
+        },
+        {
+          "q": "Name the ester from methanol and propanoic acid.",
+          "a": "Methyl propanoate."
+        },
+        {
+          "q": "State physical properties of esters.",
+          "a": "Sweet fruity smell, insoluble in water, less dense, volatile colourless liquids."
+        },
+        {
+          "q": "Define isomers.",
+          "a": "Compounds with the same molecular formula but different structural formulae."
+        },
+        {
+          "q": "Name the isomers of butane and butene.",
+          "a": "Butane and 2-methylpropane; but-1-ene, but-2-ene and 2-methylpropene."
+        },
+        {
+          "q": "Why do isomers have different physical properties?",
+          "a": "Different structures (branching) give different intermolecular forces; more branches lower m.p./b.p."
+        },
+        {
+          "q": "Name the structure CH3-CH(CH3)-CH3.",
+          "a": "2-methylpropane."
+        },
+        {
+          "q": "State two uses each of ethanol and ethanoic acid.",
+          "a": "Ethanol: fuel, solvent, antiseptic. Ethanoic acid: food preservative (vinegar), raw material for plastics/paints."
+        },
+        {
+          "q": "State harmful effects of alcohol misuse.",
+          "a": "Addiction, impaired cognition and reflexes, birth defects, liver cirrhosis, heart failure, cancer."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Organic compound",
+          "back": "From living things; C bonded covalently with H, N, S, P"
+        },
+        {
+          "front": "Inorganic carbon compounds",
+          "back": "Oxides of carbon, carbonates, cyanides"
+        },
+        {
+          "front": "Hydrocarbon",
+          "back": "Only C and H"
+        },
+        {
+          "front": "Saturated / unsaturated",
+          "back": "Single bonds only / at least one double or triple bond"
+        },
+        {
+          "front": "Fractional distillation",
+          "back": "Separates petroleum fractions by boiling point"
+        },
+        {
+          "front": "Cracking",
+          "back": "Long-chain to small hydrocarbons; Al2O3/SiO2, heat, pressure"
+        },
+        {
+          "front": "Fraction uses",
+          "back": "LPG cooking; petrol cars; naphtha petrochemicals; kerosene aircraft; diesel buses; lubricating oil; fuel oil ships; bitumen roads"
+        },
+        {
+          "front": "Homologous series",
+          "back": "Same general formula and functional group; differ by CH2"
+        },
+        {
+          "front": "Alkane",
+          "back": "CnH2n+2; single bond; -ane"
+        },
+        {
+          "front": "Alkene",
+          "back": "CnH2n; C=C; -ene"
+        },
+        {
+          "front": "Alkyne",
+          "back": "CnH2n-2; C≡C; -yne"
+        },
+        {
+          "front": "Alcohol",
+          "back": "CnH2n+1OH; -OH; -ol"
+        },
+        {
+          "front": "Carboxylic acid",
+          "back": "CnH2n+1COOH; -COOH; -oic acid"
+        },
+        {
+          "front": "Ester",
+          "back": "CmH2m+1COOCnH2n+1; -COO-; -oate"
+        },
+        {
+          "front": "Root names 1-10",
+          "back": "meth, eth, prop, but, pent, hex, hept, oct, non, dec"
+        },
+        {
+          "front": "Alkane reactions",
+          "back": "Combustion and substitution (UV light)"
+        },
+        {
+          "front": "Alkene reactions",
+          "back": "Combustion, addition, addition polymerisation"
+        },
+        {
+          "front": "Hydrogenation",
+          "back": "Alkene + H2, Ni, 180 C -> alkane (margarine)"
+        },
+        {
+          "front": "Halogenation",
+          "back": "Alkene + Br2 -> dibromoalkane; decolourises bromine water"
+        },
+        {
+          "front": "Hydration",
+          "back": "Alkene + steam, H3PO4, 300 C, 60 atm -> alcohol"
+        },
+        {
+          "front": "Alkene + acidified KMnO4",
+          "back": "Diol; purple decolourised"
+        },
+        {
+          "front": "Polymerisation of ethene",
+          "back": "200 C, 1200 atm -> polythene"
+        },
+        {
+          "front": "Test for unsaturation",
+          "back": "Decolourises bromine water/acidified KMnO4"
+        },
+        {
+          "front": "Fermentation",
+          "back": "Glucose -> 2 ethanol + 2 CO2 (zymase)"
+        },
+        {
+          "front": "Ethanol distillation",
+          "back": "78 C"
+        },
+        {
+          "front": "Alcohol oxidation",
+          "back": "-> carboxylic acid; KMnO4 purple->colourless; K2Cr2O7 orange->green"
+        },
+        {
+          "front": "Alcohol dehydration",
+          "back": "-> alkene + water; porcelain chips/Al2O3/conc H2SO4"
+        },
+        {
+          "front": "Alcohol combustion",
+          "back": "Blue flame, no soot"
+        },
+        {
+          "front": "Reflux",
+          "back": "Vertical condenser returns vapour so reaction goes to completion"
+        },
+        {
+          "front": "Carboxylic acid + base/carbonate/metal",
+          "back": "Salt + water / salt + water + CO2 / salt + H2"
+        },
+        {
+          "front": "Esterification",
+          "back": "Acid + alcohol -> ester + water (conc. H2SO4, heat)"
+        },
+        {
+          "front": "Ester naming",
+          "back": "Alcohol -yl + acid -oate (ethyl ethanoate)"
+        },
+        {
+          "front": "Ester properties",
+          "back": "Fruity smell, insoluble, less dense than water"
+        },
+        {
+          "front": "Isomers",
+          "back": "Same molecular formula, different structure"
+        },
+        {
+          "front": "Chain isomerism",
+          "back": "Different carbon chain arrangement (branching)"
+        },
+        {
+          "front": "Position isomerism",
+          "back": "Different position of functional group"
+        },
+        {
+          "front": "IUPAC naming steps",
+          "back": "Longest chain; lowest numbers; branches as prefix; suffix for series"
+        },
+        {
+          "front": "Alkyl groups",
+          "back": "Methyl CH3, ethyl C2H5, propyl C3H7"
+        },
+        {
+          "front": "Butanol isomers",
+          "back": "Butan-1-ol, butan-2-ol, 2-methylpropan-1-ol, 2-methylpropan-2-ol"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "bab-3-thermochemistry",
+      "title": "Thermochemistry",
+      "blurb": "Exothermic and endothermic reactions, energy level diagrams, bond energy, heats of reaction and fuel value.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Heat Change in Reactions",
+          "notesFile": "chemistry/3.1-heat-change-in-reactions.md"
+        },
+        {
+          "id": "3.2",
+          "title": "Heat of Reaction",
+          "notesFile": "chemistry/3.2-heat-of-reaction.md"
+        },
+        {
+          "id": "3.3",
+          "title": "Application of Exothermic and Endothermic Reactions in Daily Life",
+          "notesFile": "chemistry/3.3-application-of-exothermic-and-endothermic-reactions-in-daily-life.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Differentiate exothermic and endothermic reactions.",
+          "a": "Exothermic releases heat (temperature rises, ΔH negative); endothermic absorbs heat (temperature drops, ΔH positive)."
+        },
+        {
+          "q": "Give three examples each of exothermic and endothermic reactions.",
+          "a": "Exo: respiration, neutralisation, combustion; Endo: photosynthesis, decomposition of carbonates, dissolving ammonium salts."
+        },
+        {
+          "q": "Which substances release heat when dissolved in water in Activity 3A?",
+          "a": "NaOH and anhydrous CaCl2 (exothermic); NH4NO3 and Na2S2O3 absorb heat."
+        },
+        {
+          "q": "Define heat of reaction.",
+          "a": "The heat change when one mole of reactant reacts or one mole of product is formed."
+        },
+        {
+          "q": "What is the sign of ΔH for exothermic and endothermic reactions?",
+          "a": "Negative for exothermic; positive for endothermic."
+        },
+        {
+          "q": "Describe the energy level diagram for an exothermic reaction.",
+          "a": "Products at a lower energy level than reactants with a downward arrow labelled ΔH negative."
+        },
+        {
+          "q": "Explain exothermic reaction in terms of bond energy.",
+          "a": "Heat released during bond formation in products is greater than heat absorbed to break bonds in reactants."
+        },
+        {
+          "q": "Calculate ΔH for H2 + Cl2 -> 2HCl given H-H 436, Cl-Cl 243, H-Cl 432.",
+          "a": "-185 kJ/mol."
+        },
+        {
+          "q": "State the formula for heat change in solutions.",
+          "a": "Q = mcθ."
+        },
+        {
+          "q": "State the assumptions in calculating heat of reaction.",
+          "a": "Solution density 1 g/cm3, c = 4.2 J/g/°C, no heat loss to surroundings, no heat absorbed by apparatus."
+        },
+        {
+          "q": "Define heat of precipitation.",
+          "a": "Heat change when 1 mole of precipitate is formed from its ions in aqueous solution."
+        },
+        {
+          "q": "Calculate ΔH when 100 cm3 1.0 M Pb(NO3)2 + 100 cm3 1.0 M Na2SO4 rises 3.0 °C.",
+          "a": "-25.2 kJ/mol."
+        },
+        {
+          "q": "Why is the experimental heat of precipitation of AgCl lower than -65.5?",
+          "a": "Heat is lost to the surroundings and absorbed by apparatus."
+        },
+        {
+          "q": "Define heat of displacement.",
+          "a": "Heat change when 1 mole of metal is displaced from its salt solution by a more electropositive metal."
+        },
+        {
+          "q": "Why is metal used in excess in heat of displacement experiments?",
+          "a": "To ensure all the metal ions are displaced."
+        },
+        {
+          "q": "Why is the heat of displacement of Cu by Mg higher than by Zn?",
+          "a": "Mg is more electropositive than Zn."
+        },
+        {
+          "q": "Will replacing CuSO4 with Cu(NO3)2 change the heat of displacement?",
+          "a": "No; the ionic equation Cu2+ is the same."
+        },
+        {
+          "q": "Define heat of neutralisation.",
+          "a": "Heat change when one mole of water is formed from the reaction of an acid and an alkali."
+        },
+        {
+          "q": "State heat of neutralisation for strong/strong, weak/strong, strong/weak, weak/weak.",
+          "a": "-57, -55, -52, -50 kJ/mol."
+        },
+        {
+          "q": "Why is heat of neutralisation lower with weak acids?",
+          "a": "Some heat released is used to ionise the weak acid completely."
+        },
+        {
+          "q": "Why is the heat of neutralisation of H2SO4 and NaOH -57 and not -114?",
+          "a": "Defined per mole of water; 2 mol water forms (-114 kJ) but per mole = -57."
+        },
+        {
+          "q": "Calculate ΔH: 60 cm3 2.0 M NaOH + 60 cm3 2.0 M CH3COOH, 28.0 to 40.5 °C.",
+          "a": "-52.5 kJ/mol."
+        },
+        {
+          "q": "Define heat of combustion.",
+          "a": "Heat released when 1 mole of a substance is completely burnt in excess oxygen."
+        },
+        {
+          "q": "How does heat of combustion of alcohols vary with carbon number?",
+          "a": "Increases; each CH2 adds nearly the same amount."
+        },
+        {
+          "q": "Why is a copper can used?",
+          "a": "Copper is a good conductor of heat."
+        },
+        {
+          "q": "What is the black substance under the copper can?",
+          "a": "Soot (carbon) from incomplete combustion."
+        },
+        {
+          "q": "State precautions in the alcohol combustion experiment.",
+          "a": "Use a wind shield, flame touches the can, stir water, weigh lamp immediately, cover lamp."
+        },
+        {
+          "q": "Calculate the mass of ethanol to raise 200 cm3 water by 50 °C (ΔH = -1376, M = 46).",
+          "a": "1.38 g."
+        },
+        {
+          "q": "Define fuel value.",
+          "a": "Heat released when 1 g of fuel is completely burnt in excess oxygen (kJ/g)."
+        },
+        {
+          "q": "Calculate fuel value of octane (ΔH = -5500, M = 114).",
+          "a": "48.2 kJ/g."
+        },
+        {
+          "q": "State factors in choosing a fuel.",
+          "a": "Fuel value, cost, availability/source, effects on environment."
+        },
+        {
+          "q": "Why is hydrogen an attractive fuel?",
+          "a": "Highest fuel value and produces only water; but expensive and hard to store."
+        },
+        {
+          "q": "Give two applications of exothermic reactions.",
+          "a": "Hot Can, thermite welding of rails, hot packs."
+        },
+        {
+          "q": "Give two applications of endothermic reactions.",
+          "a": "Cold packs, self-cooling cans, sorbet, gel pads."
+        },
+        {
+          "q": "Why can sodium not be used in hot packs?",
+          "a": "It reacts violently with water producing flammable hydrogen."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Exothermic reaction",
+          "back": "Releases heat; temperature rises; ΔH negative"
+        },
+        {
+          "front": "Endothermic reaction",
+          "back": "Absorbs heat; temperature falls; ΔH positive"
+        },
+        {
+          "front": "ΔH",
+          "back": "H(products) - H(reactants), kJ/mol"
+        },
+        {
+          "front": "Thermochemical equation",
+          "back": "Balanced equation with ΔH value"
+        },
+        {
+          "front": "Energy level diagram exo",
+          "back": "Products below reactants"
+        },
+        {
+          "front": "Energy level diagram endo",
+          "back": "Products above reactants"
+        },
+        {
+          "front": "Bond breaking / forming",
+          "back": "Absorbs energy / releases energy"
+        },
+        {
+          "front": "H-H, Cl-Cl, H-Cl bond energies",
+          "back": "436, 243, 432 kJ/mol"
+        },
+        {
+          "front": "Q formula",
+          "back": "Q = mcθ"
+        },
+        {
+          "front": "c of solution",
+          "back": "4.2 J/g/°C"
+        },
+        {
+          "front": "Density of solution",
+          "back": "1 g/cm3"
+        },
+        {
+          "front": "n formula",
+          "back": "n = MV/1000"
+        },
+        {
+          "front": "ΔH per mole",
+          "back": "ΔH = -/+ Q(kJ)/n"
+        },
+        {
+          "front": "Heat of precipitation",
+          "back": "1 mol precipitate formed from ions"
+        },
+        {
+          "front": "Heat of displacement",
+          "back": "1 mol metal displaced by more electropositive metal"
+        },
+        {
+          "front": "Heat of neutralisation",
+          "back": "1 mol water formed from acid + alkali"
+        },
+        {
+          "front": "Heat of combustion",
+          "back": "1 mol substance burnt completely in excess O2"
+        },
+        {
+          "front": "Strong acid + strong alkali",
+          "back": "-57 kJ/mol"
+        },
+        {
+          "front": "Weak acid + weak alkali",
+          "back": "-50 kJ/mol (lowest)"
+        },
+        {
+          "front": "Why weak electrolytes lower ΔH",
+          "back": "Heat used to ionise them completely"
+        },
+        {
+          "front": "H2SO4 + 2NaOH",
+          "back": "-114 kJ (2 mol water) but ΔH neutralisation = -57"
+        },
+        {
+          "front": "Alcohol heat of combustion trend",
+          "back": "Increases with carbon number; CH2 increments constant"
+        },
+        {
+          "front": "Copper can",
+          "back": "Good heat conductor"
+        },
+        {
+          "front": "Fuel value",
+          "back": "Heat per gram of fuel burnt (kJ/g) = ΔH/M"
+        },
+        {
+          "front": "Octane fuel value",
+          "back": "48.2 kJ/g"
+        },
+        {
+          "front": "Factors for fuel choice",
+          "back": "Fuel value, cost, availability, environmental effects"
+        },
+        {
+          "front": "Hot Can",
+          "back": "Exothermic self-heating can"
+        },
+        {
+          "front": "Cold pack",
+          "back": "Endothermic dissolving (e.g. NH4NO3)"
+        },
+        {
+          "front": "Thermite",
+          "back": "Exothermic; welds railway tracks"
+        },
+        {
+          "front": "Hydrogen fuel",
+          "back": "Highest fuel value; clean; expensive; hard to store"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "bab-4-polymer",
+      "title": "Polymer",
+      "blurb": "Polymers and polymerisation, natural and synthetic rubber, vulcanisation and their environmental effects.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Polymer",
+          "notesFile": "chemistry/4.1-polymer.md"
+        },
+        {
+          "id": "4.2",
+          "title": "Natural Rubber",
+          "notesFile": "chemistry/4.2-natural-rubber.md"
+        },
+        {
+          "id": "4.3",
+          "title": "Synthetic Rubber",
+          "notesFile": "chemistry/4.3-synthetic-rubber.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Define polymer and monomer.",
+          "a": "Polymer: long-chain molecule from many repeating units; monomer: the basic unit."
+        },
+        {
+          "q": "Give examples of natural and synthetic polymers with their monomers.",
+          "a": "Starch (glucose), protein (amino acids), natural rubber (isoprene); polyethene (ethene), PVC (vinyl chloride)."
+        },
+        {
+          "q": "What is a thermoplastic? Give examples.",
+          "a": "A polymer that melts when heated and can be remoulded and recycled; polyethene, PVC, nylon."
+        },
+        {
+          "q": "What is a thermoset? Give examples.",
+          "a": "A polymer that cannot be remoulded after heating and disintegrates/burns; melamine, Bakelite."
+        },
+        {
+          "q": "What is an elastomer?",
+          "a": "A polymer that can be stretched and returns to its original shape; polyurethane, SBR."
+        },
+        {
+          "q": "What type of monomer undergoes addition polymerisation?",
+          "a": "A monomer with a C=C double bond."
+        },
+        {
+          "q": "Write the equation for the polymerisation of ethene.",
+          "a": "n CH2=CH2 -> (-CH2-CH2-)n."
+        },
+        {
+          "q": "How does condensation polymerisation differ from addition polymerisation?",
+          "a": "Needs at least two monomers with two functional groups and releases a small molecule such as water or HCl."
+        },
+        {
+          "q": "Name the monomers of terylene and nylon.",
+          "a": "Terylene: 1,2-ethanediol and terephthalic acid; nylon: 1,6-hexanediamine and decanedioyl dichloride."
+        },
+        {
+          "q": "Why is the nylon experiment done in a fume chamber and with gloves?",
+          "a": "The chemicals are harmful/toxic and volatile."
+        },
+        {
+          "q": "State characteristics of synthetic polymers.",
+          "a": "Lightweight, strong, hard, inert, heat insulator and resistant to high heat."
+        },
+        {
+          "q": "How can plastic pollution be reduced?",
+          "a": "Recycling, reuse, degradable additives (biodegradable/photodegradable), using paper or woven bags."
+        },
+        {
+          "q": "What is the monomer of natural rubber?",
+          "a": "Isoprene (2-methylbut-1,3-diene)."
+        },
+        {
+          "q": "Why do rubber particles in latex not coagulate?",
+          "a": "Their negatively charged protein membranes repel each other."
+        },
+        {
+          "q": "How does acid coagulate latex?",
+          "a": "H+ neutralises the negative charge on the protein membrane, particles collide, membrane breaks and polymers combine."
+        },
+        {
+          "q": "How does ammonia prevent coagulation?",
+          "a": "OH- neutralises the acid from bacteria so the membrane stays negatively charged."
+        },
+        {
+          "q": "What happens in beaker C (control) in the coagulation experiment?",
+          "a": "Latex coagulates slowly over time due to bacteria producing lactic acid."
+        },
+        {
+          "q": "Why are weak acids used to coagulate latex?",
+          "a": "Strong acids are corrosive and damage the rubber; weak acids give controlled coagulation."
+        },
+        {
+          "q": "What is vulcanisation?",
+          "a": "Producing more elastic, better quality rubber by forming sulphur cross-links between polymer chains."
+        },
+        {
+          "q": "Who discovered vulcanisation and when?",
+          "a": "Charles Goodyear in 1844."
+        },
+        {
+          "q": "Why is vulcanised rubber more elastic?",
+          "a": "Sulphur cross-links prevent chains sliding so rubber returns to its shape."
+        },
+        {
+          "q": "State differences between vulcanised and unvulcanised rubber.",
+          "a": "Vulcanised: more elastic, harder, stronger, more heat and oxidation resistant."
+        },
+        {
+          "q": "Name three alternative vulcanisation methods.",
+          "a": "Peroxide, metal oxide, irradiation."
+        },
+        {
+          "q": "Which strip snaps first when the weight increases: vulcanised or unvulcanised?",
+          "a": "Unvulcanised."
+        },
+        {
+          "q": "What is synthetic rubber?",
+          "a": "A synthetic polymer that is elastic (elastomer), mostly from petroleum by-products."
+        },
+        {
+          "q": "Name two uses of SBR and neoprene.",
+          "a": "SBR: tyres, shoe soles; neoprene: conveyor belts, petrol hoses."
+        },
+        {
+          "q": "Why is synthetic rubber widely used?",
+          "a": "Mass production independent of weather/disease, and heat, chemical and oxidation resistance."
+        },
+        {
+          "q": "Compare the environmental impact of natural and synthetic rubber.",
+          "a": "Natural rubber decomposes fast; synthetic rubber takes very long to decompose."
+        },
+        {
+          "q": "How can discarded tyres be managed?",
+          "a": "Recycle or reuse them, e.g. as fuel for electricity generation."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Polymer",
+          "back": "Long-chain molecule from many repeating monomers"
+        },
+        {
+          "front": "Monomer",
+          "back": "Basic repeating unit of a polymer"
+        },
+        {
+          "front": "Natural polymers",
+          "back": "Starch, cellulose, protein, cotton, natural rubber"
+        },
+        {
+          "front": "Synthetic polymers",
+          "back": "Polyethene, polystyrene, PVC, nylon"
+        },
+        {
+          "front": "Starch / cellulose monomer",
+          "back": "Glucose"
+        },
+        {
+          "front": "Protein monomer",
+          "back": "Amino acid"
+        },
+        {
+          "front": "Thermoplastic",
+          "back": "Remoulded by heat; recyclable (polyethene, PVC, nylon)"
+        },
+        {
+          "front": "Thermoset",
+          "back": "Cannot be remoulded; burns (melamine, Bakelite)"
+        },
+        {
+          "front": "Elastomer",
+          "back": "Stretches and returns (polyurethane, SBR)"
+        },
+        {
+          "front": "Addition polymerisation",
+          "back": "Monomers with C=C add together; no by-product"
+        },
+        {
+          "front": "Condensation polymerisation",
+          "back": "Two monomers with 2 functional groups; water/HCl eliminated"
+        },
+        {
+          "front": "Polyethene uses",
+          "back": "Plastic bags, bottles, packaging"
+        },
+        {
+          "front": "PVC uses",
+          "back": "Water pipes, electrical insulators"
+        },
+        {
+          "front": "Polystyrene uses",
+          "back": "Heat insulation, food packaging"
+        },
+        {
+          "front": "Polypropene uses",
+          "back": "Toys, textiles, medical apparatus"
+        },
+        {
+          "front": "Terylene",
+          "back": "Polyester from 1,2-ethanediol + terephthalic acid"
+        },
+        {
+          "front": "Nylon",
+          "back": "Polyamide from 1,6-hexanediamine + decanedioyl dichloride (+HCl)"
+        },
+        {
+          "front": "Reducing polymer pollution",
+          "back": "Recycle; biodegradable/photodegradable additives"
+        },
+        {
+          "front": "Natural rubber polymer",
+          "back": "Polyisoprene (monomer isoprene, 2-methylbut-1,3-diene)"
+        },
+        {
+          "front": "Latex",
+          "back": "Colloid from rubber trees; particles with negative protein membrane"
+        },
+        {
+          "front": "Coagulants",
+          "back": "Ethanoic acid, methanoic acid, vinegar"
+        },
+        {
+          "front": "Anti-coagulant",
+          "back": "Ammonia (alkali)"
+        },
+        {
+          "front": "Coagulation mechanism",
+          "back": "H+ neutralises membrane charge -> collision -> membrane breaks -> polymers combine"
+        },
+        {
+          "front": "Vulcanisation",
+          "back": "Sulphur cross-links between rubber chains (Goodyear 1844)"
+        },
+        {
+          "front": "Vulcanised rubber",
+          "back": "More elastic, harder, stronger, heat/oxidation resistant"
+        },
+        {
+          "front": "Alternative vulcanisation",
+          "back": "Peroxide, metal oxide, irradiation"
+        },
+        {
+          "front": "Synthetic rubber examples",
+          "back": "Neoprene, SBR, silicone, thiokol, nitrile"
+        },
+        {
+          "front": "SBR uses",
+          "back": "Tyres, shoe soles"
+        },
+        {
+          "front": "Silicone rubber uses",
+          "back": "Medical implants, cooking utensils, sealants"
+        },
+        {
+          "front": "Neoprene uses",
+          "back": "Conveyor belts, hoses, gloves"
+        },
+        {
+          "front": "Rubber and environment",
+          "back": "Recycle/reuse; synthetic rubber decomposes slowly"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "bab-5-consumer-and-industrial-chemistry",
+      "title": "Consumer and Industrial Chemistry",
+      "blurb": "Oils and fats, soap and detergent, food additives, medicines, cosmetics, nanotechnology and green technology.",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Oils and Fats",
+          "notesFile": "chemistry/5.1-oils-and-fats.md"
+        },
+        {
+          "id": "5.2",
+          "title": "Cleaning Agents",
+          "notesFile": "chemistry/5.2-cleaning-agents.md"
+        },
+        {
+          "id": "5.3",
+          "title": "Food Additives",
+          "notesFile": "chemistry/5.3-food-additives.md"
+        },
+        {
+          "id": "5.4",
+          "title": "Medicines and Cosmetics",
+          "notesFile": "chemistry/5.4-medicines-and-cosmetics.md"
+        },
+        {
+          "id": "5.5",
+          "title": "Application of Nanotechnology in Industry",
+          "notesFile": "chemistry/5.5-application-of-nanotechnology-in-industry.md"
+        },
+        {
+          "id": "5.6",
+          "title": "Application of Green Technology in Industrial Waste Management",
+          "notesFile": "chemistry/5.6-application-of-green-technology-in-industrial-waste-management.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What are oils and fats?",
+          "a": "Esters formed from the reaction of fatty acids and glycerol."
+        },
+        {
+          "q": "How many fatty acid molecules react with one glycerol?",
+          "a": "Three, forming one triglyceride and 3 water molecules."
+        },
+        {
+          "q": "State differences between oils and fats.",
+          "a": "Oils: plants, liquid, low m.p., unsaturated; fats: animals, solid, high m.p., saturated."
+        },
+        {
+          "q": "Why do unsaturated fats have low melting points?",
+          "a": "C=C double bonds prevent close packing; they exist as liquids."
+        },
+        {
+          "q": "How are unsaturated fats converted into saturated fats?",
+          "a": "Hydrogenation: H2 with Ni catalyst in hot oil."
+        },
+        {
+          "q": "Why is margarine solid although made from oil?",
+          "a": "Hydrogenation increases molecular mass and melting point."
+        },
+        {
+          "q": "Which fat easily becomes rancid and why?",
+          "a": "Unsaturated fats, because C=C bonds are easily oxidised."
+        },
+        {
+          "q": "State the uses of oils and fats.",
+          "a": "Biofuel, nutrition (energy, vitamins), soap and personal care, animal feeds."
+        },
+        {
+          "q": "Define soap.",
+          "a": "Sodium or potassium salt of a fatty acid, RCOO-Na+ or RCOO-K+."
+        },
+        {
+          "q": "Define detergent.",
+          "a": "A non-soap cleaning agent: sodium salt of a sulphonic acid."
+        },
+        {
+          "q": "What is saponification?",
+          "a": "Alkaline hydrolysis of oils or fats to produce soap and glycerol."
+        },
+        {
+          "q": "Write the general equation for saponification.",
+          "a": "Oil/fat + concentrated alkali -> soap + glycerol."
+        },
+        {
+          "q": "Which alkali is used for potassium palmitate soap?",
+          "a": "Potassium hydroxide, KOH."
+        },
+        {
+          "q": "Name the two stages of detergent preparation.",
+          "a": "Sulphonation (or sulphation) and neutralisation."
+        },
+        {
+          "q": "Describe the hydrophilic and hydrophobic parts of soap anion.",
+          "a": "Hydrophilic carboxylate head dissolves in water; hydrophobic hydrocarbon tail dissolves in grease."
+        },
+        {
+          "q": "Explain the cleansing action of soap.",
+          "a": "Reduces surface tension; tails dissolve in grease, heads in water; agitation breaks grease into droplets that repel each other and form an emulsion removed by rinsing."
+        },
+        {
+          "q": "Why does soap form scum in hard water?",
+          "a": "Soap anions react with Ca2+ and Mg2+ to form insoluble calcium/magnesium stearate."
+        },
+        {
+          "q": "Why is detergent effective in hard water?",
+          "a": "Detergent anions form soluble salts with Ca2+ and Mg2+."
+        },
+        {
+          "q": "Why is soap ineffective in acidic water?",
+          "a": "It forms insoluble organic (fatty) acid."
+        },
+        {
+          "q": "State the functions of enzymes and optical whitener in detergent.",
+          "a": "Enzymes remove protein stains; optical whiteners make clothes whiter and brighter."
+        },
+        {
+          "q": "What are food additives?",
+          "a": "Natural or synthetic ingredients added to food to prevent damage or improve appearance, taste or texture."
+        },
+        {
+          "q": "List the seven types of food additives.",
+          "a": "Preservatives, antioxidants, flavourings, stabilisers, emulsifiers, thickeners, dyes."
+        },
+        {
+          "q": "Give examples of preservatives and antioxidants.",
+          "a": "Preservatives: sodium benzoate, sodium nitrite, salt; antioxidants: ascorbic acid, tocopherol."
+        },
+        {
+          "q": "State harmful effects of excess food additives.",
+          "a": "Allergies, asthma, hyperactivity, nerve disorders and cancer."
+        },
+        {
+          "q": "Name examples of traditional medicines and their uses.",
+          "a": "Ginger (colds), aloe vera (burns), ginseng (immunity), tamarind (cough)."
+        },
+        {
+          "q": "State five types of modern medicines.",
+          "a": "Analgesics, antimicrobials, psychotic drugs, anti-allergies, corticosteroids."
+        },
+        {
+          "q": "Why must antibiotics be fully consumed?",
+          "a": "To kill all bacteria; otherwise they become resistant and the disease recurs."
+        },
+        {
+          "q": "State the side effects of aspirin and paracetamol overdose.",
+          "a": "Aspirin: stomach ulcer; paracetamol overdose: liver damage."
+        },
+        {
+          "q": "What is a cosmetic?",
+          "a": "A product used externally to cleanse, protect or enhance appearance."
+        },
+        {
+          "q": "Name the three types of cosmetics.",
+          "a": "Makeup cosmetics, treatment cosmetics, fragrances."
+        },
+        {
+          "q": "Name harmful chemicals illegally added to cosmetics.",
+          "a": "Mercury, hydroquinone, betamethasone valerate, tretinoin."
+        },
+        {
+          "q": "Define nanoscience and nanotechnology.",
+          "a": "Nanoscience studies substances at 1-100 nm; nanotechnology develops materials/devices using nanoparticle properties."
+        },
+        {
+          "q": "Give four applications of nanotechnology.",
+          "a": "Smaller semiconductors, longer-lasting batteries, water/fire-resistant fabrics, targeted drug delivery, antimicrobial packaging."
+        },
+        {
+          "q": "What is graphene?",
+          "a": "A single-layer carbon allotrope with covalently bonded atoms in a hexagonal sheet."
+        },
+        {
+          "q": "State properties of graphene.",
+          "a": "Strong, hard, transparent, impermeable, elastic, good conductor of heat and electricity."
+        },
+        {
+          "q": "Who isolated graphene and when?",
+          "a": "Andre Geim and Konstantin Novoselov in 2004."
+        },
+        {
+          "q": "State uses of graphene.",
+          "a": "Electronics, sensors, composites, biomedical, membranes for filtration, batteries/supercapacitors."
+        },
+        {
+          "q": "Define green technology.",
+          "a": "Technology developed to minimise the negative effects of harmful human activities."
+        },
+        {
+          "q": "What is leachate and why is it treated?",
+          "a": "Contaminated liquid from water leaching through solid waste; it pollutes water and soil."
+        },
+        {
+          "q": "Describe electrocoagulation.",
+          "a": "Electrolysis of wastewater using carbon or copper electrodes; pollutants form flocs removed as sludge."
+        },
+        {
+          "q": "How can sludge benefit mankind?",
+          "a": "It can be used as fertiliser in agriculture."
+        },
+        {
+          "q": "State the importance of green technology.",
+          "a": "Cleaner energy, mitigating global warming, innovation, effective waste management, better living standards."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Oils and fats",
+          "back": "Esters of fatty acids + glycerol (propane-1,2,3-triol)"
+        },
+        {
+          "front": "Oils vs fats",
+          "back": "Oils: plants, liquid, low m.p., unsaturated; fats: animals, solid, high m.p., saturated"
+        },
+        {
+          "front": "Saturated fatty acids",
+          "back": "Palmitic, lauric, stearic (single bonds)"
+        },
+        {
+          "front": "Unsaturated fatty acids",
+          "back": "Oleic, linoleic, linolenic (C=C)"
+        },
+        {
+          "front": "Hydrogenation of oil",
+          "back": "H2 + Ni catalyst -> saturated fat; margarine"
+        },
+        {
+          "front": "Rancid",
+          "back": "Unsaturated fats oxidise easily"
+        },
+        {
+          "front": "Soap",
+          "back": "RCOO-Na+ / RCOO-K+ (R = 12-20 C)"
+        },
+        {
+          "front": "Detergent",
+          "back": "Sodium alkyl sulphate or sodium alkylbenzene sulphonate"
+        },
+        {
+          "front": "Saponification",
+          "back": "Fat/oil + conc. alkali -> soap + glycerol"
+        },
+        {
+          "front": "Detergent preparation",
+          "back": "Sulphonation/sulphation with conc. H2SO4, then neutralisation with NaOH"
+        },
+        {
+          "front": "Hydrophilic part",
+          "back": "Head; soluble in water"
+        },
+        {
+          "front": "Hydrophobic part",
+          "back": "Tail; soluble in oil/grease"
+        },
+        {
+          "front": "Cleansing steps",
+          "back": "Lower surface tension; anions surround grease; agitation; droplets repel; emulsion; rinse"
+        },
+        {
+          "front": "Hard water",
+          "back": "Contains Ca2+ and Mg2+; soap forms scum"
+        },
+        {
+          "front": "Scum",
+          "back": "Insoluble calcium/magnesium stearate"
+        },
+        {
+          "front": "Soap in acidic water",
+          "back": "Forms insoluble fatty acid; ineffective"
+        },
+        {
+          "front": "Biological enzymes",
+          "back": "Remove protein stains (protease, lipase, amylase)"
+        },
+        {
+          "front": "Food additives (7)",
+          "back": "Preservatives, antioxidants, flavourings, stabilisers, emulsifiers, thickeners, dyes"
+        },
+        {
+          "front": "Preservative examples",
+          "back": "Salt, sugar, vinegar, sodium benzoate, sodium nitrite, SO2"
+        },
+        {
+          "front": "Antioxidant examples",
+          "back": "Ascorbic acid, citric acid, tocopherol"
+        },
+        {
+          "front": "Emulsifier examples",
+          "back": "Lecithin, monoglycerides"
+        },
+        {
+          "front": "Dyes",
+          "back": "Azo (yellow/red), triphenyl (green/blue), caramel (brown)"
+        },
+        {
+          "front": "Analgesics",
+          "back": "Pain relief: aspirin, paracetamol, codeine"
+        },
+        {
+          "front": "Antimicrobials",
+          "back": "Antibiotics, antiseptics, disinfectants"
+        },
+        {
+          "front": "Psychotic drugs",
+          "back": "Treat psychosis: haloperidol, chlorpromazine, clozapine"
+        },
+        {
+          "front": "Anti-allergies",
+          "back": "Antihistamines; cause drowsiness"
+        },
+        {
+          "front": "Corticosteroids",
+          "back": "Reduce inflammation; moon face with long use"
+        },
+        {
+          "front": "Antibiotic misuse",
+          "back": "Resistance"
+        },
+        {
+          "front": "Cosmetic types",
+          "back": "Makeup, treatment, fragrances"
+        },
+        {
+          "front": "Harmful cosmetic chemicals",
+          "back": "Mercury, hydroquinone, betamethasone valerate, tretinoin"
+        },
+        {
+          "front": "Nanoscale",
+          "back": "1-100 nm"
+        },
+        {
+          "front": "Nanotechnology coined",
+          "back": "Norio Taniguchi, 1974"
+        },
+        {
+          "front": "Graphene",
+          "back": "Single-layer carbon allotrope; strong, transparent, conductive; isolated 2004"
+        },
+        {
+          "front": "Green technology",
+          "back": "Technology minimising negative effects of human activities"
+        },
+        {
+          "front": "Leachate",
+          "back": "Contaminated liquid from water leached through solid waste"
+        },
+        {
+          "front": "Electrocoagulation",
+          "back": "Electrolysis of wastewater; flocs removed as sludge"
+        },
+        {
+          "front": "Sludge use",
+          "back": "Fertiliser"
+        },
+        {
+          "front": "GreenTech Malaysia",
+          "back": "Agency promoting green technology; policy 2009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,82 +1,107 @@
-// Central content registry. Add new subjects here when you create their JSON.
-// To add a subject: 1) create /src/content/<slug>.json, 2) import it, 3) add to CONTENT map.
-import sejarah from '../content/sejarah.json'
-import sejarahT4 from '../content/sejarah-t4.json'
+// Content is loaded on demand, one chapter at a time. The build-time catalog
+// (virtual:content-catalog) covers titles and counts for list pages, so the
+// full notes never sit in the landing bundle.
+import { SUBJECT_FILES } from '../content/files'
 
-
-// Long notes live in their own Markdown files (src/content/notes/**), referenced
-// from a topic by `notesFile` instead of a single escaped `notes` string, so the
-// text is a real multi-line file that is easy to read, diff and edit. Vite
-// inlines them at build time via `?raw`; there is no runtime fetch.
+const SUBJECT_JSON = import.meta.glob('../content/*.json', { import: 'default' })
 const NOTE_FILES = import.meta.glob('../content/notes/**/*.md', {
-  query: '?raw',
+  query: '?note',
   import: 'default',
-  eager: true,
 })
 
-// Vite returns glob keys relative to this module ('../content/notes/x.md') but
-// the exact prefix can differ, so match on the tail rather than the whole path.
-function notesFor(notesFile) {
+const subjectCache = new Map()
+const chapterCache = new Map()
+const noteCache = new Map()
+
+function subjectLoader(slug) {
+  const file = SUBJECT_FILES[slug]
+  return file ? SUBJECT_JSON[`../content/${file}`] : null
+}
+
+function noteLoader(notesFile) {
   const suffix = `notes/${notesFile}`
-  const key = Object.keys(NOTE_FILES).find((k) => k.endsWith(suffix))
+  const key = Object.keys(NOTE_FILES).find((path) => path.split('?')[0].endsWith(suffix))
   return key ? NOTE_FILES[key] : null
 }
 
-// Turn every `notesFile` reference into the `notes` string the rest of the app
-// already expects, so chapter views and search keep working untouched.
-function withNotes(data) {
-  for (const chapter of data.chapters || []) {
-    for (const topic of chapter.topics || []) {
-      if (!topic.notesFile) continue
-      const text = notesFor(topic.notesFile)
-      if (typeof text === 'string') {
-        topic.notes = text
-      } else {
-        console.warn(`[content] missing notes file: ${topic.notesFile}`)
-      }
-    }
+async function loadSubjectData(slug) {
+  const loader = subjectLoader(slug)
+  if (!loader) return null
+  if (!subjectCache.has(slug)) {
+    const promise = loader()
+    subjectCache.set(slug, promise)
+    // Drop a rejected promise so a retry can actually retry.
+    promise.catch(() => {
+      if (subjectCache.get(slug) === promise) subjectCache.delete(slug)
+    })
   }
-  return data
+  return subjectCache.get(slug)
 }
 
-export const CONTENT = {
-  sejarah: withNotes(sejarah),
-  'sejarah-t4': withNotes(sejarahT4),
+// Notes are loaded per topic, not as one chapter-wide Promise.all. Previously
+// opening a chapter waited for every Markdown file before the header and first
+// topic could paint; on a phone that turned one small request into a waterfall.
+// The chapter now renders as soon as its metadata arrives, and each topic pulls
+// its own note when it approaches the viewport.
+function loadNoteFile(notesFile) {
+  if (!notesFile) return Promise.resolve('')
+  if (noteCache.has(notesFile)) return noteCache.get(notesFile)
 
-}
-
-export function getSubjectContent(slug) {
-  return CONTENT[slug] || null
-}
-
-export function findChapter(slug, chapterSlug) {
-  const subject = CONTENT[slug]
-  if (!subject) return null
-  return subject.chapters.find((c) => c.slug === chapterSlug) || null
-}
-
-export function searchAll(query) {
-  const q = (query || '').trim().toLowerCase()
-  if (!q) return []
-  const results = []
-  for (const [slug, data] of Object.entries(CONTENT)) {
-    for (const chapter of data.chapters || []) {
-      const haystack = [
-        chapter.title,
-        chapter.blurb,
-        ...(chapter.keyPoints || []),
-        ...(chapter.topics || []).map((t) => t.title + ' ' + (t.notes || '').replace(/<[^>]+>/g, ' ')),
-      ]
-        .join(' ')
-        .toLowerCase()
-      if (haystack.includes(q)) {
-        results.push({
-          subjectSlug: slug,
-          subjectTitle: data.title,
-          chapter,
-        })
-      }
-    }
+  const loader = noteLoader(notesFile)
+  if (!loader) {
+    console.warn(`[content] missing notes file: ${notesFile}`)
+    return Promise.resolve('')
   }
-  return results
+
+  const promise = loader()
+  noteCache.set(notesFile, promise)
+  promise.catch(() => {
+    if (noteCache.get(notesFile) === promise) noteCache.delete(notesFile)
+  })
+  return promise
+}
+
+export function loadTopicNotes(topic) {
+  if (!topic) return Promise.resolve('')
+  if (typeof topic.notes === 'string') return Promise.resolve(topic.notes)
+  if (!topic.notesFile) return Promise.resolve('')
+
+  return loadNoteFile(topic.notesFile).then((text) => {
+    topic.notes = text
+    return text
+  })
+}
+
+export function preloadTopicNotes(topic) {
+  loadTopicNotes(topic).catch(() => {})
+}
+
+// Used by Print / PDF export, which needs every note body in the DOM. All
+// requests share the same per-file cache, so a topic the reader already opened
+// costs nothing extra.
+export async function hydrateChapterNotes(chapter) {
+  if (!chapter?.topics?.length) return chapter
+  await Promise.allSettled(chapter.topics.map((topic) => loadTopicNotes(topic)))
+  return chapter
+}
+
+export function loadChapter(subjectSlug, chapterSlug) {
+  const key = `${subjectSlug}/${chapterSlug}`
+  if (!chapterCache.has(key)) {
+    const promise = (async () => {
+      const data = await loadSubjectData(subjectSlug)
+      return data?.chapters?.find((item) => item.slug === chapterSlug) || null
+    })()
+    chapterCache.set(key, promise)
+    promise.catch(() => {
+      if (chapterCache.get(key) === promise) chapterCache.delete(key)
+    })
+  }
+  return chapterCache.get(key)
+}
+
+// Warm the chapter metadata on touch-down/hover. A failed prefetch is harmless:
+// the real navigation will try again and show its normal loading state.
+export function preloadChapter(subjectSlug, chapterSlug) {
+  loadChapter(subjectSlug, chapterSlug).catch(() => {})
 }

@@ -1,105 +1,147 @@
 import { Link, useParams } from 'react-router-dom'
-import { ArrowLeft, Info } from 'lucide-react'
+import { ArrowLeft, BookOpen, HelpCircle, Layers } from 'lucide-react'
 import ChapterCard from '../components/ChapterCard'
 import FormTabs from '../components/FormTabs'
-import { getSubjectContent } from '../lib/content'
+import SectionLabel from '../components/ui/section-label'
+import StatChip from '../components/ui/stat-chip'
+import ContentLanguageBadge from '../components/ui/content-language-badge'
+import { CATALOG } from 'virtual:content-catalog'
 import { SUBJECTS, formLabel } from '../content/subjects'
-import { useLanguage } from '../lib/hooks'
-import { t } from '../lib/i18n'
 
 // The same subject can exist for more than one form (Sejarah T4 / T5), so the
 // form tabs link to the sibling entry when there is one.
 function siblingFor(meta) {
   return (formId) => {
-    const sib = SUBJECTS.find(
-      (s) => s.active && s.form === formId && s.name.bm === meta.name.bm && s.slug !== meta.slug,
+    const sibling = SUBJECTS.find(
+      (subject) =>
+        subject.active &&
+        subject.form === formId &&
+        subject.name.bm === meta.name.bm &&
+        subject.slug !== meta.slug,
     )
-    return sib ? `/subject/${sib.slug}` : null
+    return sibling ? `/subject/${sibling.slug}` : null
   }
 }
 
 export default function Subject() {
   const { subjectSlug } = useParams()
-  const data = getSubjectContent(subjectSlug)
-  const meta = SUBJECTS.find((s) => s.slug === subjectSlug)
-  const { lang } = useLanguage()
+  const data = CATALOG[subjectSlug]
+  const meta = SUBJECTS.find((subject) => subject.slug === subjectSlug)
 
   if (!data || !meta) {
     return (
-      <div className="max-w-3xl mx-auto px-4 py-24 text-center">
-        <h1 className="font-serif text-3xl">Subject not found</h1>
-        <Link to="/" className="mt-4 inline-flex text-accent">
-          ← Home
+      <div className="mx-auto max-w-3xl px-4 py-24">
+        <SectionLabel>404</SectionLabel>
+        <h1 className="mt-3 font-serif text-5xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper">
+          Subject not found.
+        </h1>
+        <Link
+          to="/home"
+          className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-school dark:text-school-light"
+        >
+          <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+          Back to notes
         </Link>
       </div>
     )
   }
 
-  return (
-    <div>
-      {/* Subject hero */}
-      <section className="relative">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary-700 to-primary-500"></div>
-        <div className="absolute inset-0 bg-dot-grid bg-dot-24 opacity-15"></div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 md:pt-20 pb-14 text-white">
-          <Link
-            to="/"
-            data-testid="back-home"
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-white/80 hover:text-white"
-          >
-            <ArrowLeft className="w-4 h-4" /> Home
-          </Link>
-          <div className="mt-5 flex items-end justify-between flex-wrap gap-6">
-            <div className="max-w-2xl">
-              <div className="text-[11px] uppercase tracking-[0.25em] font-bold text-white/80">
-                {meta.code} · {formLabel(meta.form)} · KSSM
-              </div>
-              <h1 className="mt-3 font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.05]">
-                {meta.name[lang] || meta.name.bm}
-              </h1>
-              <p className="mt-4 text-base md:text-lg text-white/85 leading-relaxed">
-                {data.description}
-              </p>
-              <div className="mt-5 inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/15 backdrop-blur text-xs font-semibold">
-                <Info className="w-3.5 h-3.5" />
-                {meta.dlp ? 'BM / EN (DLP)' : t(lang, 'onlyBM')} · {data.chapters.length}{' '}
-                {t(lang, 'chapters')}
-              </div>
-            </div>
-            <div className="hidden md:block">
-              <FormTabs active={meta.form} linkFor={siblingFor(meta)} />
-            </div>
-          </div>
-        </div>
-      </section>
+  const { chapters = [], chapterCount, questionCount, topicQuizCount, flashcardCount } = data
+  const practiceCount = questionCount || topicQuizCount || 0
+  const chapterWord = chapterCount === 1 ? 'chapter' : 'chapters'
+  const questionWord = practiceCount === 1 ? 'question' : 'questions'
+  const flashcardWord = flashcardCount === 1 ? 'flashcard' : 'flashcards'
 
-      {/* Chapters list */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-10">
-        <div className="rounded-2xl bg-white dark:bg-surface-dark border border-ink-200 dark:border-ink-800 p-4 md:p-6 shadow-lift">
-          <div className="flex items-center justify-between mb-4">
-            <div>
-              <div className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">
-                {lang === 'bm' ? 'Bab' : 'Chapters'}
+  return (
+    <div className="page-in bg-paper dark:bg-paper-dark">
+      <header className="relative overflow-hidden border-b border-navy-line bg-navy text-paper">
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-3 top-10 hidden select-none font-serif text-[9rem] leading-none tracking-[-0.06em] text-white/[0.035] sm:block sm:text-[13rem]"
+        >
+          {meta.code}
+        </span>
+
+        <div className="relative mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
+          <Link
+            to="/home"
+            data-testid="back-home"
+            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-white/45 transition-colors hover:text-white"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+            All subjects
+          </Link>
+
+          <div className="mt-8 grid gap-9 lg:grid-cols-[minmax(0,1fr)_300px] lg:items-end lg:gap-14">
+            <div className="min-w-0">
+              <SectionLabel light>
+                {meta.code} · {formLabel(meta.form, 'en')} · KSSM
+              </SectionLabel>
+              <h1 className="mt-3 max-w-3xl text-balance font-serif text-[3.2rem] leading-[0.94] tracking-[-0.04em] text-white sm:text-6xl lg:text-[4.5rem]">
+                {meta.name.en || meta.name.bm}
+              </h1>
+              <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
+                {meta.blurb?.en || meta.blurb?.bm || data.description}
+              </p>
+
+              <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-4">
+                <StatChip tone="dark" icon={BookOpen} value={chapterCount} label={chapterWord} />
+                <StatChip tone="dark" icon={HelpCircle} value={practiceCount} label={questionWord} />
+                <StatChip tone="dark" icon={Layers} value={flashcardCount} label={flashcardWord} />
               </div>
-              <h2 className="mt-0.5 font-serif text-2xl font-semibold tracking-tight text-ink-900 dark:text-ink-50">
-                {lang === 'bm' ? 'Pilih bab untuk mula' : 'Pick a chapter to begin'}
-              </h2>
             </div>
-            <span className="text-sm text-ink-500">
-              {data.chapters.length} {t(lang, 'chapters')}
-            </span>
-          </div>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-5">
-            {data.chapters.map((ch, i) => (
-              <ChapterCard
-                key={ch.slug}
-                subjectSlug={subjectSlug}
-                chapter={ch}
-                index={i}
-              />
-            ))}
+
+            <div className="w-full border-t border-white/15 pt-4 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
+              <div className="flex items-center justify-between gap-3">
+                <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-white/40">
+                  Form
+                </span>
+                <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-school-light">
+                  {meta.code} · KSSM
+                </span>
+              </div>
+              <div className="mt-2 min-w-0">
+                <FormTabs tone="dark" active={meta.form} linkFor={siblingFor(meta)} />
+              </div>
+              <div className="mt-4">
+                {data.language === 'bm' ? (
+                  <ContentLanguageBadge tone="dark" showLabel={false} />
+                ) : meta.dlp ? (
+                  <span className="inline-flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.14em] text-white/45">
+                    <span className="h-px w-5 bg-white/25" aria-hidden="true" />
+                    English · DLP
+                  </span>
+                ) : null}
+              </div>
+            </div>
           </div>
         </div>
+      </header>
+
+      <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+        <div className="flex items-end justify-between gap-4">
+          <div>
+            <SectionLabel>Chapters</SectionLabel>
+            <h2 className="mt-2 font-serif text-3xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper sm:text-4xl">
+              Choose a chapter.
+            </h2>
+          </div>
+          <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/45">
+            {chapterCount} {chapterWord}
+          </span>
+        </div>
+
+        <div className="mt-5 border-b border-rule dark:border-rule-dark">
+          {chapters.map((chapter) => (
+            <ChapterCard key={chapter.slug} subjectSlug={subjectSlug} chapter={chapter} />
+          ))}
+        </div>
+
+        {!chapterCount && (
+          <div className="mt-5 border-t border-rule py-10 text-sm text-graphite-muted dark:border-rule-dark dark:text-paper/50">
+            No chapters for this subject yet.
+          </div>
+        )}
       </section>
     </div>
   )

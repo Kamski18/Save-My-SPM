@@ -1,29 +1,50 @@
 <!doctype html>
-<html lang="ms" class="scroll-smooth">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Save My SPM — Nota lengkap untuk pelajar SPM. Free, open-source revision notes for Malaysian SPM students." />
-    <meta name="theme-color" content="#123063" />
-    <title>Save My SPM</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Free KSSM revision notes for Form 4 and Form 5, chapter by chapter. Read the notes, answer practice questions and revise with flashcards."
     />
+    <meta name="theme-color" content="#F6F0E4" />
+    <title>Save My SPM — KSSM notes, chapter by chapter</title>
     <script>
-      // Apply theme before paint to avoid flash
-      (function () {
+      ;(() => {
         try {
-          var t = localStorage.getItem('sms-theme');
-          if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-            document.documentElement.classList.add('dark');
+          const stored = localStorage.getItem('sms-theme')
+          if (
+            stored === 'dark' ||
+            (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          ) {
+            document.documentElement.classList.add('dark')
           }
-        } catch (e) {}
-      })();
+        } catch {
+          // Storage can be unavailable in private or locked-down contexts.
+        }
+      })()
     </script>
+    <!-- Self-hosted variable fonts: preloading removes the third-party
+         stylesheet round-trip from the critical path. The Latin subsets cover
+         the English interface and the Malay/English note copy; missing glyphs
+         fall back to the system stack. -->
+    <link
+      rel="preload"
+      href="/fonts/fraunces-latin-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      fetchpriority="low"
+    />
+    <link
+      rel="preload"
+      href="/fonts/plus-jakarta-sans-latin-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <!--route-chunk-preload-->
   </head>
   <body>
     <div id="root"></div>
