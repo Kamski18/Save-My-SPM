@@ -1,0 +1,292 @@
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { Check, RotateCcw, X } from 'lucide-react'
+import {
+  blankValues,
+  isPartFilled,
+  partScore,
+  shuffleWithSeed,
+} from '../../lib/trials'
+
+const PLACEHOLDER = /(\{\{\d+\}\})/g
+
+function Blank({ index, value, answer, checked, active, disabled, onTap }) {
+  const correct = checked && value === answer
+  const wrong = checked && value && value !== answer
+
+  let tone =
+    'border-graphite/30 bg-transparent text-graphite dark:border-paper/25 dark:text-paper'
+  if (!checked) {
+    if (active) {
+      tone =
+        'border-school bg-school-50 text-graphite ring-2 ring-school/20 dark:border-school-light dark:bg-school-light/15 dark:text-paper dark:ring-school-light/20'
+    } else if (value) {
+      tone =
+        'border-graphite/40 bg-paper-warm/80 text-graphite dark:border-paper/30 dark:bg-white/[0.06] dark:text-paper'
+    }
+  } else if (correct) {
+    tone =
+      'border-emerald-600 bg-emerald-50 text-emerald-800 dark:border-emerald-400 dark:bg-emerald-400/10 dark:text-emerald-200'
+  } else {
+    tone = 'border-red-500 bg-red-50 text-red-700 dark:border-red-400 dark:bg-red-400/10 dark:text-red-200'
+  }
+
+  return (
+    <span className="inline-flex max-w-full items-baseline">
+      <button
+        type="button"
+        onClick={onTap}
+        disabled={disabled}
+        data-blank={index}
+        data-active={active || undefined}
+        aria-label={`Blank ${index + 1}${value ? `: ${value}` : ''}`}
+        className={`mx-0.5 inline-flex min-h-[1.9rem] min-w-[6rem] max-w-full translate-y-[2px] items-center justify-center border-b-2 px-2 text-[13px] font-semibold leading-tight transition-colors ${tone} ${
+          disabled ? 'cursor-default' : 'cursor-pointer'
+        }`}
+      >
+        <span className="truncate">{value || '\u00a0'}</span>
+        {active && !value && !checked && (
+          <span
+            aria-hidden="true"
+            className="blank-caret ml-0.5 h-4 w-[2px] shrink-0 bg-school dark:bg-school-light"
+          />
+        )}
+      </button>
+      {checked && !correct && (
+        <span className="ml-1 inline-flex items-center gap-1 align-baseline text-[10px] font-semibold text-emerald-700 dark:text-emerald-300">
+          <Check className="h-3 w-3" aria-hidden="true" />
+          {answer}
+        </span>
+      )}
+    </span>
+  )
+}
+
+export default function ClozePart({
+  part,
+  values,
+  checked,
+  locked = false,
+  onChange,
+  onCheck,
+  onReset,
+}) {
+  const current = blankValues(part, values)
+  const [active, setActive] = useState(null)
+  const rootRef = useRef(null)
+  const filled = isPartFilled(part, values)
+  const score = partScore(part, values)
+  const bank = useMemo(() => shuffleWithSeed(part.bank, `${part.id}-bank`), [part])
+  const disabled = checked || locked
+
+  // Keep the active blank in view when a tap advances to a blank that is
+  // outside the viewport. Only this part owns the cursor, so the page does
+  // not jump while another question is being read.
+  useEffect(() => {
+    if (active == null) return
+    const el = rootRef.current?.querySelector(`[data-blank="${active}"]`)
+    if (!el) return
+    const rect = el.getBoundingClientRect()
+    const top = 88
+    const bottom = window.innerHeight - 24
+    if (rect.top < top || rect.bottom > bottom) {
+      const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
+      el.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' })
+    }
+  }, [active])
+
+  function place(word) {
+    if (disabled) return
+
+    const next = blankValues(part, values)
+    let target = active
+    if (target == null || next[target]) target = next.findIndex((value) => !value)
+    if (target === -1) return
+
+    next[target] = word
+    onChange(next)
+
+    const after = next.findIndex((value, index) => index > target && !value)
+    setActive(after === -1 ? null : after)
+  }
+
+  function tapBlank(index) {
+    if (disabled) return
+    const next = blankValues(part, values)
+    if (next[index]) {
+      next[index] = null
+      onChange(next)
+    }
+    setActive(index)
+  }
+
+  function reset() {
+    onChange([])
+    setActive(0)
+    onReset?.()
+  }
+
+  const tokens = part.text.split(PLACEHOLDER)
+  let blankIndex = -1
+
+  return (
+    <div ref={rootRef} className="py-6 first:pt-0 last:pb-0">
+      <div className="flex items-start justify-between gap-4">
+        <div className="min-w-0">
+          <div className="text-[10px] font-semibold tracking-[0.12em] text-school dark:text-school-light">
+            {part.label}
+          </div>
+          <p className="mt-1 font-serif text-[1.05rem] leading-snug tracking-[-0.005em] text-graphite dark:text-paper sm:text-[1.15rem]">
+            {part.prompt}
+          </p>
+        </div>
+        <span className="mt-0.5 shrink-0 border border-rule px-2 py-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:border-rule-dark dark:text-paper/45">
+          {part.marks} {part.marks === 1 ? 'mark' : 'marks'}
+        </span>
+      </div>
+
+      {part.context && (
+        <div className="mt-3 border-l-2 border-rule bg-paper-warm/55 px-3.5 py-3 text-[12.5px] leading-6 text-graphite-soft dark:border-rule-dark dark:bg-white/[0.03] dark:text-paper/60">
+          {part.context.split('\n').map((line, index) => (
+            <p key={index} className={index > 0 ? 'mt-1' : ''}>
+              {line.replace(/^>\s?/, '')}
+            </p>
+          ))}
+        </div>
+      )}
+
+      <div className="mt-4 text-[14px] leading-[2.15] text-graphite-soft dark:text-paper/70">
+        {tokens.map((token, index) => {
+          const match = token.match(/^\{\{(\d+)\}\}$/)
+          if (!match) return <span key={index}>{token}</span>
+
+          blankIndex += 1
+          const position = blankIndex
+          return (
+            <Blank
+              key={index}
+              index={position}
+              value={current[position]}
+              answer={part.answers[position]}
+              checked={checked}
+              active={active === position}
+              disabled={disabled}
+              onTap={() => tapBlank(position)}
+            />
+          )
+        })}
+      </div>
+
+      <div className="mt-4 border-t border-dashed border-rule pt-3 dark:border-rule-dark">
+        <div className="flex items-center justify-between gap-3">
+          <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+            Word bank
+          </span>
+          <span className="text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/30">
+            {checked ? 'Marked' : filled ? 'Ready' : `${part.answers.length} blanks`}
+          </span>
+        </div>
+
+        <div className="mt-2 flex flex-wrap gap-1.5">
+          {bank.map((word) => {
+            const used = current.includes(word)
+            return (
+              <button
+                key={word}
+                type="button"
+                onClick={() => place(word)}
+                disabled={used || disabled}
+                className={`tap inline-flex min-h-[2rem] items-center border px-2.5 text-[12px] font-medium transition-colors ${
+                  used
+                    ? 'cursor-default border-rule/40 bg-transparent text-graphite-muted/30 dark:border-rule-dark/40 dark:text-paper/15'
+                    : 'border-rule bg-surface-light text-graphite shadow-soft hover:border-school/45 hover:bg-school-50 hover:text-school active:translate-y-px dark:border-rule-dark dark:bg-surface-dark dark:text-paper/75 dark:hover:border-school-light/35 dark:hover:bg-school-light/[0.08] dark:hover:text-school-light'
+                } ${disabled && !used ? 'opacity-50' : ''}`}
+              >
+                {word}
+              </button>
+            )
+          })}
+        </div>
+      </div>
+
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+        <div aria-live="polite" className="min-h-[1.25rem]">
+          {checked ? (
+            <span
+              className={`inline-flex items-center gap-1.5 text-[11px] font-semibold ${
+                score === part.marks
+                  ? 'text-emerald-700 dark:text-emerald-300'
+                  : 'text-red-700 dark:text-red-300'
+              }`}
+            >
+              {score === part.marks ? (
+                <Check className="h-3.5 w-3.5" aria-hidden="true" />
+              ) : (
+                <X className="h-3.5 w-3.5" aria-hidden="true" />
+              )}
+              {score} / {part.marks} marks
+            </span>
+          ) : locked ? (
+            <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+              Not checked · 0 marks
+            </span>
+          ) : (
+            <span className="text-[10px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
+              Tap a blank, then a word
+            </span>
+          )}
+        </div>
+
+        {checked ? (
+          <button
+            type="button"
+            onClick={reset}
+            disabled={locked}
+            className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-default disabled:opacity-40 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
+          >
+            <RotateCcw className="h-3 w-3" aria-hidden="true" />
+            Try part again
+          </button>
+        ) : (
+          <button
+            type="button"
+            onClick={onCheck}
+            disabled={!filled || locked}
+            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school disabled:cursor-not-allowed disabled:border-rule disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light dark:disabled:border-rule-dark dark:disabled:bg-transparent dark:disabled:text-paper/30"
+          >
+            <Check className="h-3 w-3" aria-hidden="true" />
+            Check
+          </button>
+        )}
+      </div>
+
+      {checked && (
+        <details
+          open={score < part.marks}
+          className="mt-3 border border-rule bg-paper-warm/45 dark:border-rule-dark dark:bg-white/[0.025]"
+        >
+          <summary className="cursor-pointer px-3 py-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted marker:text-school dark:text-paper/45 dark:marker:text-school-light">
+            Marking scheme
+          </summary>
+          <div className="border-t border-rule px-3 pb-3 pt-2.5 dark:border-rule-dark">
+            <ul className="space-y-1.5">
+              {part.scheme.map((point) => (
+                <li
+                  key={point}
+                  className="flex gap-2 text-[12px] leading-5 text-graphite-soft dark:text-paper/60"
+                >
+                  <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 bg-school dark:bg-school-light" />
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
+            {part.schemeNote && (
+              <p className="mt-2.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
+                {part.schemeNote}
+              </p>
+            )}
+          </div>
+        </details>
+      )}
+    </div>
+  )
+}
