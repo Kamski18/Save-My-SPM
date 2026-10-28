@@ -1,0 +1,538 @@
+{
+  "id": "sejarah-batu-pahat-2026",
+  "paperId": "paper-2",
+  "intro": "Complete each marking point with the words from the scheme. Every blank is worth one mark.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A",
+      "instruction": "Answer all questions.",
+      "marks": 40,
+      "questions": [
+        {
+          "n": 1,
+          "stimulus": "Kesultanan Melayu Melaka mempunyai sistem pentadbiran, peraturan dan masyarakat yang tersusun serta corak politiknya tersendiri bagi membentuk negara bangsa.",
+          "parts": [
+            {
+              "id": "1a",
+              "label": "1 (a)",
+              "prompt": "Nyatakan dua ciri-ciri negara bangsa Kesultanan Melayu Melaka.",
+              "marks": 2,
+              "text": "Dua ciri negara bangsa Kesultanan Melayu Melaka ialah {{1}} yang berkuasa memerintah dan {{2}} yang mendiami wilayahnya.",
+              "answers": ["Kerajaan", "Rakyat"],
+              "bank": ["Kerajaan", "Rakyat", "Kedaulatan", "Wilayah pengaruh", "Undang-undang", "Lambang kebesaran"],
+              "scheme": ["Kerajaan", "Rakyat", "Kedaulatan", "Wilayah pengaruh", "Undang-undang", "Lambang kebesaran"],
+              "schemeNote": "Any two."
+            },
+            {
+              "id": "1b",
+              "label": "1 (b)",
+              "prompt": "Bagaimanakah Hukum Kanun Melaka dapat menjamin kemakmuran dan kesejahteraan Kesultanan Melayu Melaka?",
+              "marks": 4,
+              "text": "Hukum Kanun Melaka menjamin kemakmuran dan kesejahteraan melalui peruntukan berkaitan {{1}}, peranan {{2}}, kekeluargaan dan {{3}}. Contohnya, Fasal 5.1 mengenakan hukuman {{4}} kepada sesiapa yang membunuh orang lain tanpa pengetahuan raja.",
+              "answers": ["jenayah", "sultan dan pembesar", "ekonomi", "bunuh"],
+              "bank": ["jenayah", "sultan dan pembesar", "ekonomi", "bunuh", "pernikahan", "riba", "saksi", "cukai"],
+              "scheme": [
+                "Jenayah: perbuatan jenayah menggugat ketenteraman; hukuman setimpal, termasuk hukuman bunuh.",
+                "Peranan Sultan dan Pembesar: pembesar mentadbir dan arif dalam pelaksanaan undang-undang.",
+                "Kekeluargaan: Fasal 26 menetapkan empat saksi dalam pernikahan.",
+                "Ekonomi: Fasal 30 mengharamkan riba dan mengawal urus niaga."
+              ],
+              "schemeNote": "Any four points."
+            },
+            {
+              "id": "1c",
+              "label": "1 (c)",
+              "prompt": "Teliti petikan berikut. Berikan ulasan anda.",
+              "context": "> Setiap individu perlu mengenal asas undang-undang kerana ia mempengaruhi setiap aspek kehidupan kita daripada cara kita berinteraksi dengan orang lain hingga keputusan yang kita buat setiap hari.",
+              "marks": 4,
+              "text": "Undang-undang menjamin keamanan dan ketenteraman masyarakat kerana masyarakat yang memahaminya akan {{1}} peraturan, sekali gus mengurangkan kadar {{2}}. Undang-undang juga melindungi {{3}} individu dan memastikan setiap orang dilayan secara {{4}} tanpa mengira kaum, agama atau kedudukan.",
+              "answers": ["mematuhi", "jenayah", "hak dan kebebasan", "adil"],
+              "bank": ["mematuhi", "jenayah", "hak dan kebebasan", "adil", "perpaduan", "pembangunan", "disiplin", "eksploitasi"],
+              "scheme": [
+                "Menjamin keamanan dan ketenteraman masyarakat.",
+                "Mengurangkan kadar jenayah apabila masyarakat mematuhi peraturan.",
+                "Melindungi hak dan kebebasan individu daripada ditindas atau dieksploitasi.",
+                "Meningkatkan keadilan tanpa mengira kaum, agama, pangkat atau kedudukan.",
+                "Mengukuhkan perpaduan dan menyokong pembangunan negara."
+              ],
+              "schemeNote": "Any four reasonable points."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "stimulus": "Penubuhan Malayan Union pada 1 April 1946 telah mengubah status Tanah Melayu daripada negeri naungan kepada negeri jajahan.",
+          "parts": [
+            {
+              "id": "2a",
+              "label": "2 (a)",
+              "prompt": "Nyatakan ciri pelembagaan Malayan Union.",
+              "marks": 3,
+              "text": "Malayan Union menyatukan negeri-negeri Melayu menjadi satu {{1}} pentadbiran, diketuai oleh seorang {{2}} British, dan mengamalkan kewarganegaraan melalui prinsip {{3}}.",
+              "answers": ["unit", "Gabenor", "jus soli"],
+              "bank": ["unit", "Gabenor", "jus soli", "Pesuruhjaya Tinggi", "persekutuan", "raja", "undang-undang"],
+              "scheme": [
+                "Kesatuan: negeri-negeri Melayu dan Negeri-negeri Selat kecuali Singapura disatukan.",
+                "Raja-raja Melayu: Sultan menjadi ahli Majlis Raja-Raja.",
+                "Ketua pentadbir: Gabenor British dilantik oleh Raja England.",
+                "Kewarganegaraan: prinsip jus soli menjadi asas.",
+                "Pentadbiran: Majlis Eksekutif dan Majlis Perundangan di bawah Pesuruhjaya Tinggi."
+              ],
+              "schemeNote": "Any three points."
+            },
+            {
+              "id": "2b",
+              "label": "2 (b)",
+              "prompt": "Jelaskan penentangan raja-raja Melayu terhadap Malayan Union.",
+              "marks": 3,
+              "text": "Raja-raja Melayu membawa kes Malayan Union ke {{1}} England, menghantar {{2}} bantahan ke London, dan memulaukan upacara pelantikan {{3}}.",
+              "answers": ["Mahkamah Tinggi", "surat", "Gabenor"],
+              "bank": ["Mahkamah Tinggi", "surat", "Gabenor", "Parlimen", "Kongres", "pembesar", "Pesuruhjaya Tinggi"],
+              "scheme": [
+                "Membawa kes Malayan Union ke Mahkamah Tinggi England.",
+                "Menghantar surat bantahan kepada George Henry Hall di London.",
+                "Menyokong Kongres Melayu.",
+                "Permaisuri Perak memimpin gerakan menentang Malayan Union.",
+                "Memulaukan upacara pelantikan Gabenor Malayan Union."
+              ],
+              "schemeNote": "Any three points."
+            },
+            {
+              "id": "2c",
+              "label": "2 (c)",
+              "prompt": "Terangkan kepentingan mempertahankan kedaulatan negara dan bangsa.",
+              "context": "> Perjuangan menentang Malayan Union memaparkan kekentalan semangat juang dan penyatuan orang Melayu.",
+              "marks": 4,
+              "text": "Mempertahankan kedaulatan negara memperkukuh {{1}} rakyat, menyemai semangat {{2}}, menjamin {{3}} negara dan mengekalkan {{4}} negara.",
+              "answers": ["perpaduan", "patriotisme", "keamanan", "kemerdekaan"],
+              "bank": ["perpaduan", "patriotisme", "keamanan", "kemerdekaan", "kemakmuran", "hak", "generasi", "perpecahan"],
+              "scheme": [
+                "Memperkukuh perpaduan rakyat.",
+                "Menyemai semangat patriotisme.",
+                "Menjamin keamanan negara.",
+                "Melindungi hak dan kepentingan rakyat.",
+                "Mengekalkan kemerdekaan negara.",
+                "Menjadi teladan kepada generasi muda."
+              ],
+              "schemeNote": "Any four reasonable points."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "stimulus": "Rajah berikut berkaitan pengasingan kuasa yang diamalkan di negara kita.",
+          "parts": [
+            {
+              "id": "3a",
+              "label": "3 (a)",
+              "prompt": "Apakah X dan Y?",
+              "context": "Yang di-Pertuan Agong menaungi Majlis Raja-Raja, Badan Kehakiman, X dan Y.",
+              "marks": 2,
+              "text": "Dalam rajah pengasingan kuasa, X ialah {{1}} dan Y ialah {{2}}.",
+              "answers": ["Badan Eksekutif", "Badan Perundangan"],
+              "bank": ["Badan Eksekutif", "Badan Perundangan", "Badan Kehakiman", "Majlis Raja-Raja", "Yang di-Pertuan Agong", "Parlimen"],
+              "scheme": ["X: Badan Eksekutif / Badan Pelaksana", "Y: Badan Perundangan"],
+              "schemeNote": "Follow the order printed in the scheme."
+            },
+            {
+              "id": "3b",
+              "label": "3 (b)",
+              "prompt": "Jelaskan fungsi badan pemerintahan di soalan 3 (a).",
+              "marks": 4,
+              "text": "Badan Perundangan menggubal {{1}}, Badan Eksekutif melaksanakan {{2}} negara, manakala Badan Kehakiman mentafsir dan mempertahankan {{3}} serta mengadili pertikaian antara {{4}} dengan rakyat.",
+              "answers": ["undang-undang", "pembangunan", "Perlembagaan", "pemerintah"],
+              "bank": ["undang-undang", "pembangunan", "Perlembagaan", "pemerintah", "kewangan", "Parlimen", "keadilan", "menteri"],
+              "scheme": [
+                "Badan Perundangan menggubal undang-undang; Parlimen dan DUN ialah badan perundangan.",
+                "Badan Eksekutif melaksanakan dasar dan pembangunan negara.",
+                "Badan Kehakiman mentafsir undang-undang dan mempertahankan Perlembagaan.",
+                "Badan Kehakiman mengadili pertikaian antara pemerintah dengan rakyat."
+              ],
+              "schemeNote": "Any four functions."
+            },
+            {
+              "id": "3c",
+              "label": "3 (c)",
+              "prompt": "Mengapakah amalan demokrasi berparlimen di negara kita unik?",
+              "marks": 4,
+              "text": "Demokrasi berparlimen kita unik kerana menggabungkan unsur {{1}} dan moden, mengekalkan institusi {{2}}, mengamalkan mekanisme {{3}} dan menjamin {{4}} politik.",
+              "answers": ["tradisional", "Raja Berperlembagaan", "semak dan imbang", "kestabilan"],
+              "bank": ["tradisional", "Raja Berperlembagaan", "semak dan imbang", "kestabilan", "Westminster", "persekutuan", "kehakiman", "perpaduan"],
+              "scheme": [
+                "Menggabungkan unsur tradisional dan moden.",
+                "Mengekalkan institusi Raja Berperlembagaan.",
+                "Mengamalkan model Westminster serta mekanisme semak dan imbang.",
+                "Menjamin kestabilan politik dan perpaduan negara."
+              ],
+              "schemeNote": "Any four reasonable points."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "stimulus": "Pendidikan merupakan usaha bagi merealisasikan matlamat untuk membina perpaduan kaum dan integrasi nasional berdasarkan Dasar Pendidikan Kebangsaan.",
+          "parts": [
+            {
+              "id": "4a",
+              "label": "4 (a)",
+              "prompt": "Nyatakan dua cara untuk mencapai matlamat di atas.",
+              "marks": 2,
+              "text": "Dua langkah awal yang tercatat dalam skema ialah Laporan {{1}} dan Laporan {{2}}.",
+              "answers": ["Rahman Talib", "Jawatankuasa Kabinet"],
+              "bank": ["Rahman Talib", "Jawatankuasa Kabinet", "Aminuddin Baki", "KBSR", "KBSM", "Akta Pendidikan 1996", "Falsafah Pendidikan Kebangsaan", "Pendidikan Negara"],
+              "scheme": [
+                "Laporan Rahman Talib",
+                "Kajian Aminuddin Baki",
+                "Laporan Jawatankuasa Kabinet",
+                "KBSR dan KBSM",
+                "Falsafah Pendidikan Kebangsaan",
+                "Akta Pendidikan 1996"
+              ],
+              "schemeNote": "Any two of the seven in the scheme; this exercise rebuilds one valid pair."
+            },
+            {
+              "id": "4b",
+              "label": "4 (b)",
+              "prompt": "Jelaskan usaha-usaha memupuk perpaduan melalui Dasar Pendidikan Kebangsaan.",
+              "marks": 4,
+              "text": "Laporan Rahman Talib menjadikan bahasa {{1}} sebagai bahasa pengantar dan mewajibkan mata pelajaran {{2}}. Kajian Aminuddin Baki memperkenalkan sistem persekolahan {{3}}, manakala Akta Pendidikan 1996 memperkukuh kedudukan bahasa kebangsaan dalam {{4}}.",
+              "answers": ["Melayu", "Tatarakyat", "aneka jurusan", "peperiksaan awam"],
+              "bank": ["Melayu", "Tatarakyat", "aneka jurusan", "peperiksaan awam", "Inggeris", "kokurikulum", "agama", "kemahiran"],
+              "scheme": [
+                "Bahasa Melayu sebagai bahasa pengantar pada semua peringkat pendidikan.",
+                "Mata pelajaran Sejarah dan Tatarakyat diwajibkan.",
+                "Kajian Aminuddin Baki memperkenalkan sistem persekolahan aneka jurusan.",
+                "Akta Pendidikan 1996 memperkukuh bahasa kebangsaan dan mata pelajaran wajib.",
+                "Aktiviti kokurikulum melibatkan semua kaum."
+              ],
+              "schemeNote": "Any four points."
+            },
+            {
+              "id": "4c",
+              "label": "4 (c)",
+              "prompt": "Beri ulasan anda tentang poster berikut.",
+              "context": "**PERPADUAN TERAS KEUTAMAAN NEGARA**\n\n**PENDIDIKAN BERMULA DI SEKOLAH**\n\n**HORMAT MENGHORMATI · SENTIASA BEKERJASAMA · HIDUP HARMONI**",
+              "marks": 4,
+              "text": "Poster menegaskan bahawa perpaduan ialah {{1}} negara dan pendidikan bermula di {{2}}. Murid pelbagai kaum belajar dalam suasana {{3}} serta mengamalkan sikap {{4}} antara satu sama lain.",
+              "answers": ["teras keutamaan", "sekolah", "mesra", "hormat-menghormati"],
+              "bank": ["teras keutamaan", "sekolah", "mesra", "hormat-menghormati", "keamanan", "ekonomi", "persaingan", "teknologi"],
+              "scheme": [
+                "Perpaduan ialah teras keutamaan negara.",
+                "Pendidikan bermula di sekolah.",
+                "Murid pelbagai kaum belajar dalam suasana mesra.",
+                "Hormat-menghormati dan kerjasama mengeratkan hubungan antara kaum."
+              ],
+              "schemeNote": "Any four reasonable points."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B",
+      "instruction": "Answer three questions only.",
+      "marks": 60,
+      "choose": 3,
+      "questions": [
+        {
+          "n": 5,
+          "stimulus": "Persekutuan Tanah Melayu 1948 telah diperkenalkan oleh British untuk menggantikan Malayan Union.",
+          "parts": [
+            {
+              "id": "5a",
+              "label": "5 (a)",
+              "prompt": "Jelaskan faktor pembentukan Persekutuan Tanah Melayu 1948.",
+              "marks": 6,
+              "text": "Penentangan orang Melayu terhadap Malayan Union disertai oleh {{1}} dan cendekiawan. Rundingan antara Raja-raja Melayu, UMNO dan British menghasilkan persekutuan bertaraf {{2}}, dengan jawatan {{3}} menggantikan Gabenor. British menyokong kerana dapat mewujudkan {{4}} dan kemajuan ekonomi. Cadangan itu juga mengekalkan kuasa raja dalam {{5}}, selaras dengan dasar {{6}} yang disarankan oleh PBB.",
+              "answers": ["raja-raja Melayu", "naungan", "Pesuruhjaya Tinggi", "keamanan", "perundangan", "dekolonisasi"],
+              "bank": ["raja-raja Melayu", "naungan", "Pesuruhjaya Tinggi", "keamanan", "perundangan", "dekolonisasi", "Gabenor", "jajahan", "republik", "ekonomi"],
+              "scheme": [
+                "Penentangan orang Melayu, Raja-raja Melayu, cendekiawan dan UMNO terhadap Malayan Union.",
+                "Cadangan Raja-raja Melayu dan UMNO: persekutuan bertaraf naungan, Pesuruhjaya Tinggi menggantikan Gabenor.",
+                "Sokongan pentadbir British kerana dapat mewujudkan keamanan dan kemajuan ekonomi.",
+                "Peluang kepada penduduk tempatan dan raja mengemukakan cadangan balas.",
+                "Melaksanakan dasar dekolonisasi yang disarankan PBB."
+              ],
+              "schemeNote": "Any six points."
+            },
+            {
+              "id": "5b",
+              "label": "5 (b)",
+              "prompt": "Huraikan ciri-ciri Persekutuan Tanah Melayu 1948.",
+              "marks": 6,
+              "text": "PTM 1948 menggabungkan sembilan negeri Melayu dan dua Negeri-negeri Selat, dengan Singapura kekal sebagai {{1}} British. Kerajaan Persekutuan diketuai oleh {{2}} Tinggi dan dibantu oleh Majlis Mesyuarat serta Majlis {{3}} Persekutuan. Raja-raja Melayu membentuk {{4}} Raja-Raja. Kewarganegaraan terbuka kepada rakyat Raja dan rakyat British melalui prinsip {{5}}, manakala pemohon lain boleh mendaftar selepas bermastautin selama {{6}} tahun.",
+              "answers": ["tanah jajahan", "Pesuruhjaya", "Perundangan", "Majlis", "jus soli", "15"],
+              "bank": ["tanah jajahan", "Pesuruhjaya", "Perundangan", "Majlis", "jus soli", "15", "10", "20", "Gabenor", "Eksekutif"],
+              "scheme": [
+                "Gabungan sembilan negeri Melayu dan dua Negeri-negeri Selat; Singapura kekal tanah jajahan British.",
+                "Kerajaan Persekutuan diketuai Pesuruhjaya Tinggi British.",
+                "Majlis Mesyuarat Persekutuan dan Majlis Perundangan Persekutuan ditubuhkan.",
+                "Majlis Raja-Raja dibentuk untuk memberikan pandangan.",
+                "Kewarganegaraan melalui kuat kuasa undang-undang (jus soli) dan pendaftaran.",
+                "Pendaftaran memerlukan mastautin 15 daripada 20 tahun, tingkah laku baik dan taat setia."
+              ],
+              "schemeNote": "Any six points."
+            },
+            {
+              "id": "5c",
+              "label": "5 (c)",
+              "prompt": "Bincangkan kesan penubuhan Persekutuan Tanah Melayu 1948 kepada negara kita.",
+              "marks": 8,
+              "text": "PTM 1948 mengembalikan kedudukan {{1}}, memelihara hak istimewa orang {{2}}, menjamin kestabilan {{3}} dan keharmonian antara kaum, serta menjadi asas kepada {{4}} negara. Ia juga memberikan peluang kepada penduduk tempatan terlibat dalam {{5}} dan mengukuhkan {{6}} rakyat. Pembahagian kuasa antara kerajaan {{7}} dan negeri diperkenalkan, dan sistem ini terus diamalkan dalam pentadbiran {{8}} hingga kini.",
+              "answers": ["Raja-raja Melayu", "Melayu", "sosial", "kemerdekaan", "pentadbiran", "perpaduan", "pusat", "Malaysia"],
+              "bank": ["Raja-raja Melayu", "Melayu", "sosial", "kemerdekaan", "pentadbiran", "perpaduan", "pusat", "Malaysia", "ekonomi", "persekutuan"],
+              "scheme": [
+                "Mengembalikan kedudukan Raja-raja Melayu sebagai pemerintah negeri.",
+                "Memelihara kedudukan istimewa orang Melayu.",
+                "Menjamin kestabilan sosial dan keharmonian antara kaum.",
+                "Menjadi asas kepada kemerdekaan negara.",
+                "Memberikan peluang kepada penduduk tempatan dalam pentadbiran.",
+                "Mengukuhkan perpaduan rakyat.",
+                "Menjadi asas pembentukan sistem Persekutuan dan pembahagian kuasa pusat–negeri."
+              ],
+              "schemeNote": "Any eight points, using the band descriptors in the scheme."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "stimulus": "Kemerdekaan negara pada 31 Ogos 1957 merupakan detik bersejarah kepada negara kita.",
+          "parts": [
+            {
+              "id": "6a",
+              "label": "6 (a)",
+              "prompt": "Apakah maksud kemerdekaan?",
+              "marks": 4,
+              "text": "Kemerdekaan bermaksud bebas daripada cengkaman kuasa {{1}}, bebas menentukan {{2}} dan hala tuju negara, serta mempunyai {{3}} tertinggi sebagai negara berdaulat. Ia merupakan rentetan {{4}} yang panjang.",
+              "answers": ["asing", "pemerintahan", "kuasa", "perjuangan"],
+              "bank": ["asing", "pemerintahan", "kuasa", "perjuangan", "penjajahan", "naungan", "undang-undang", "ekonomi"],
+              "scheme": [
+                "Bebas daripada cengkaman kuasa asing.",
+                "Bebas menentukan pemerintahan dan hala tuju negara.",
+                "Rentetan perjuangan yang panjang.",
+                "Negara berdaulat yang mempunyai kuasa tertinggi."
+              ],
+              "schemeNote": "Any four points."
+            },
+            {
+              "id": "6b",
+              "label": "6 (b)",
+              "prompt": "Nyatakan persediaan pemasyhuran kemerdekaan.",
+              "marks": 8,
+              "text": "Jawatankuasa {{1}} membina stadium dan istana untuk Yang di-Pertuan Agong. Lagu kebangsaan {{2}} berasal daripada lagu {{3}} dan liriknya ditulis oleh Saiful Bahari, manakala bendera Persekutuan Tanah Melayu direka oleh {{4}}. Bunga raya dipilih sebagai bunga kebangsaan. Jawatankuasa {{5}} pula menghiasi jalan raya dan Padang Kelab Selangor serta menempah {{6}} ribu bendera daripada kilang kain di {{7}}. Pakaian khas menteri ialah Baju {{8}}.",
+              "answers": ["Fizikal", "Negaraku", "Terang Bulan", "Mohamed Hamzah", "Sambutan", "75", "Jepun", "Muskat"],
+              "bank": ["Fizikal", "Negaraku", "Terang Bulan", "Mohamed Hamzah", "Sambutan", "75", "Jepun", "Muskat", "26 Mei", "Saiful Bahari"],
+              "scheme": [
+                "Jawatankuasa Persediaan Fizikal membina stadium dan istana.",
+                "Lagu Negaraku berasal daripada lagu Terang Bulan; lirik oleh Saiful Bahari.",
+                "Bendera Persekutuan Tanah Melayu direka oleh Mohamed Hamzah.",
+                "Bunga raya dipilih sebagai bunga kebangsaan.",
+                "Jawatankuasa Sambutan menghiasi jalan raya dan menempah 75 ribu bendera dari Jepun.",
+                "Baju Muskat menjadi pakaian khas menteri dan pegawai tinggi."
+              ],
+              "schemeNote": "Any eight points."
+            },
+            {
+              "id": "6c",
+              "label": "6 (c)",
+              "prompt": "Beri ulasan anda tentang lirik lagu berikut.",
+              "context": "> **Bahtera Merdeka**\n>\n> Bonda senyum riang  \n> Menerima bahtera merdeka  \n> Putra putri sayang  \n> Sedang berjuang  \n> Jiwa dan raga  \n> Buktikanlah pada nusa bangsa  \n> Supaya negara maju jaya  \n> Aman merdeka\n>\n> Karya: Kassim Masdor",
+              "marks": 8,
+              "text": "Lirik lagu menggambarkan semangat {{1}} rakyat untuk mencapai kemerdekaan dan kesanggupan berkorban {{2}}. Sokongan rakyat serta kerjasama dengan pemimpin menjamin kestabilan {{3}} dan keharmonian pelbagai {{4}}. Kemerdekaan juga membolehkan pendidikan yang {{5}}, taraf hidup yang lebih baik dan ekonomi negara yang semakin {{6}}. Rakyat dapat hidup dengan {{7}} dan mempunyai {{8}} utama negara.",
+              "answers": ["perjuangan", "nyawa", "politik", "kaum", "seragam", "maju", "aman", "ketua"],
+              "bank": ["perjuangan", "nyawa", "politik", "kaum", "seragam", "maju", "aman", "ketua", "ekonomi", "pendidikan"],
+              "scheme": [
+                "Semangat perjuangan rakyat mencapai kemerdekaan.",
+                "Sanggup berkorban nyawa untuk mempertahankan negara.",
+                "Sokongan rakyat dan kerjasama dengan pemimpin.",
+                "Menjamin kestabilan politik, keharmonian kaum dan ketua utama negara.",
+                "Pendidikan seragam, taraf hidup lebih baik dan ekonomi maju.",
+                "Rakyat hidup aman dan harmoni."
+              ],
+              "schemeNote": "Any eight points, using the band descriptors in the scheme."
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "stimulus": "Kerjasama antara Kerajaan Persekutuan dengan Kerajaan Negeri penting untuk memastikan segala usaha pembangunan dapat memberi manfaat demi kesejahteraan rakyat.",
+          "parts": [
+            {
+              "id": "7a",
+              "label": "7 (a)",
+              "prompt": "Jelaskan kerjasama sosioekonomi.",
+              "marks": 6,
+              "text": "Kerajaan Persekutuan menubuhkan {{1}} yang memberikan bantuan kewangan dan kepakaran kepada kerajaan negeri, menyediakan {{2}} untuk pembangunan, dan melaksanakan pembangunan tanah melalui {{3}} serta FELCRA. Pembangunan wilayah dijalankan oleh agensi seperti {{4}}, manakala pembangunan koridor wilayah merangkumi {{5}} dan ECER. Semua usaha ini mewujudkan {{6}} pembangunan antara negeri.",
+              "answers": ["agensi", "tanah", "FELDA", "KEDA", "NCER", "keseimbangan"],
+              "bank": ["agensi", "tanah", "FELDA", "KEDA", "NCER", "keseimbangan", "FELCRA", "PERDA", "SJER", "wilayah"],
+              "scheme": [
+                "Menubuhkan agensi yang memberikan bantuan kewangan dan kepakaran.",
+                "Menyediakan tanah untuk pembangunan.",
+                "Pembangunan tanah melalui FELDA dan FELCRA.",
+                "Pembangunan wilayah melalui KEDA, PERDA, KEJORA, KESEDAR, KETENGAH dan DARA.",
+                "Pembangunan koridor wilayah seperti SJER, NCER, ECER, SCORE dan SDC.",
+                "Mewujudkan keseimbangan pembangunan negeri dan wilayah."
+              ],
+              "schemeNote": "Any six points."
+            },
+            {
+              "id": "7b",
+              "label": "7 (b)",
+              "prompt": "Bagaimanakah kerajaan mengatasi masalah rakyat untuk memiliki rumah sendiri?",
+              "marks": 6,
+              "text": "Kerajaan menubuhkan Kementerian Kerajaan Tempatan dan Perumahan untuk menyediakan perumahan {{1}}. Program Perumahan Rakyat (PPR) membina perumahan {{2}} di seluruh negara, manakala kerajaan negeri menubuhkan agensi seperti {{3}}. Majlis Perumahan Negara merangka strategi perumahan {{4}}, dan program seperti {{5}} serta Rumah Selangorku membantu golongan pertengahan. Kerajaan negeri juga memperkenalkan PAKR melalui peruntukan daripada Kerajaan {{6}}.",
+              "answers": ["kos rendah", "awam", "PKNS", "mampu milik", "PRIMA", "Persekutuan"],
+              "bank": ["kos rendah", "awam", "PKNS", "mampu milik", "PRIMA", "Persekutuan", "PAKR", "Johor", "swasta", "FELDA"],
+              "scheme": [
+                "Kementerian Kerajaan Tempatan dan Perumahan menyediakan perumahan kos rendah.",
+                "Program Perumahan Rakyat (PPR) membina perumahan awam.",
+                "Agensi negeri seperti PKNS dan Perbadanan Kemajuan Ekonomi Negeri Perak.",
+                "Program Perumahan Awam Kos Rendah (PAKR) dengan peruntukan Persekutuan.",
+                "Majlis Perumahan Negara merangka strategi perumahan mampu milik.",
+                "Program PRIMA, Rumah Mesra Rakyat, Rumah Selangorku dan Rumah Mampu Milik Johor."
+              ],
+              "schemeNote": "Any six points."
+            },
+            {
+              "id": "7c",
+              "label": "7 (c)",
+              "prompt": "Terangkan kesan sekiranya amalan ini terus dilaksanakan dalam pentadbiran negara.",
+              "context": "**MALAYSIA MADANI**\n\n**BERBEZA PANDANGAN BUKAN PENGHALANG**\n\n**PERKUKUH KERJASAMA KERAJAAN NEGERI DAN KERAJAAN PERSEKUTUAN**",
+              "marks": 8,
+              "text": "Kerjasama ini meningkatkan kestabilan {{1}} kerana kerajaan dapat bekerjasama walaupun berbeza {{2}}. Ia mempercepatkan {{3}} negara, mengukuhkan perpaduan {{4}} dan meningkatkan keyakinan {{5}}. Rakyat menikmati kemudahan {{6}} yang lebih baik, manakala penyampaian perkhidmatan yang cekap meningkatkan {{7}} hidup. Konflik dan perpecahan dapat dikurangkan, sekali gus mewujudkan suasana aman dan {{8}}.",
+              "answers": ["politik", "pandangan", "pembangunan", "nasional", "pelabur", "awam", "kesejahteraan", "harmoni"],
+              "bank": ["politik", "pandangan", "pembangunan", "nasional", "pelabur", "awam", "kesejahteraan", "harmoni", "ekonomi", "keselamatan"],
+              "scheme": [
+                "Meningkatkan kestabilan politik walaupun terdapat perbezaan pandangan.",
+                "Mempercepatkan pembangunan negara melalui projek yang berkesan.",
+                "Mengukuhkan perpaduan nasional.",
+                "Meningkatkan keyakinan pelabur.",
+                "Rakyat menikmati kemudahan awam yang lebih baik.",
+                "Meningkatkan kesejahteraan hidup dan mengurangkan konflik."
+              ],
+              "schemeNote": "Any eight points, using the band descriptors in the scheme."
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "stimulus": "Selepas pembentukan Malaysia pada tahun 1963, negara berhadapan dengan pelbagai cabaran bagi memastikan kestabilan politik, ekonomi dan sosial dapat dikekalkan.",
+          "parts": [
+            {
+              "id": "8a",
+              "label": "8 (a)",
+              "prompt": "Jelaskan cabaran yang dihadapi di Sarawak dan Sabah selepas pembentukan Malaysia.",
+              "marks": 6,
+              "text": "Sarawak dan Sabah menghadapi pembangunan sosioekonomi yang tidak {{1}}, dengan banyak kawasan masih mengamalkan pertanian {{2}}. Sistem perhubungan dan pengangkutan terhad kerana bentuk muka bumi yang {{3}} dan pergantungan pada sungai serta laut. Kemudahan {{4}} juga terhad dan banyak sekolah tertumpu di kawasan {{5}}. Selain itu, perpaduan kaum menjadi cabaran kerana jarak yang jauh antara Semenanjung dengan Sarawak dan Sabah menyukarkan {{6}} nasional.",
+              "answers": ["seimbang", "sara diri", "mencabar", "pendidikan", "bandar", "integrasi"],
+              "bank": ["seimbang", "sara diri", "mencabar", "pendidikan", "bandar", "integrasi", "komersial", "moden", "luar bandar", "politik"],
+              "scheme": [
+                "Pembangunan sosioekonomi tidak seimbang; pertanian sara diri masih diamalkan.",
+                "Sistem perhubungan dan pengangkutan terhad kerana bentuk muka bumi mencabar.",
+                "Kemudahan pendidikan terhad dan sekolah tertumpu di bandar.",
+                "Cabaran perpaduan kaum kerana jarak jauh menyukarkan integrasi nasional.",
+                "Cabaran politik Sarawak: krisis perlembagaan 1966 dan pemecatan Stephen Kalong Ningkan."
+              ],
+              "schemeNote": "Any six points."
+            },
+            {
+              "id": "8b",
+              "label": "8 (b)",
+              "prompt": "Mengapakah Singapura dipisahkan daripada Malaysia?",
+              "marks": 6,
+              "text": "Faktor politik berlaku apabila Lee Kuan Yew melancarkan kempen {{1}} yang menuntut hak sama rata, mencetuskan keresahan penduduk. Dari segi ekonomi, Singapura menuntut pembukaan {{2}} bersama dan tidak bersetuju dengan cadangan tambahan {{3}}. Hubungan semakin tegang apabila berlaku rusuhan kaum di Singapura pada 21 Julai {{4}}. Lee Kuan Yew juga tidak berpuas hati kerana peranan kerajaan Singapura {{5}}, dan isu perkauman semakin {{6}}.",
+              "answers": ["Malaysian Malaysia", "pasaran", "cukai", "1964", "terhad", "meruncing"],
+              "bank": ["Malaysian Malaysia", "pasaran", "cukai", "1964", "terhad", "meruncing", "1963", "1965", "pendidikan", "undang-undang"],
+              "scheme": [
+                "Faktor politik: konflik PAP–Parti Perikatan dan kempen Malaysian Malaysia.",
+                "Faktor ekonomi: tuntutan pasaran bersama dan bantahan terhadap tambahan cukai.",
+                "Masalah perkauman: rusuhan kaum di Singapura pada 21 Julai 1964.",
+                "Kepercayaan bahawa peranan kerajaan Singapura terlalu terhad."
+              ],
+              "schemeNote": "Any six points."
+            },
+            {
+              "id": "8c",
+              "label": "8 (c)",
+              "prompt": "Jelaskan maklumat yang terkandung dalam petikan tersebut.",
+              "context": "> KUALA LUMPUR: Majlis Keselamatan Negara (MKN) mengenal pasti 66 isu, cabaran dan ancaman baharu kepada keselamatan negara yang bakal ditangani menerusi dasar keselamatan negara yang akan dilancarkan tidak lama lagi.\n>\n> Pemangku Ketua Pengarah MKN, Datuk Rodzi Md Saad, berkata ia merangkumi pelbagai perkara, termasuklah aspek ketenteraman, jenayah, ekonomi, sosial, kestabilan politik dan hal ehwal antarabangsa.\n>\n> Katanya, antara ancaman keselamatan yang amat membimbangkan selain isu keselamatan siber dan perpaduan rakyat Malaysia. Apabila berlaku kebanjiran PATI, tentu rakyat akan rasa tak selesa dan selamat di negara sendiri, selain mereka boleh mengambil hak kita sebagai rakyat Malaysia.",
+              "marks": 8,
+              "text": "MKN mengenal pasti 66 isu, cabaran dan ancaman baharu kepada {{1}} negara yang akan ditangani melalui Dasar Keselamatan Negara. Cabaran merangkumi aspek ketenteraan, {{2}}, ekonomi, sosial, kestabilan politik dan hal ehwal {{3}}. Ancaman yang membimbangkan termasuk keselamatan {{4}}, perpaduan rakyat dan kebanjiran {{5}} tanpa izin (PATI). Kerajaan perlu mengenal pasti ancaman lebih awal supaya langkah {{6}} dapat diambil, manakala kemasukan pelarian tanpa kawalan memberi tekanan kepada kemudahan {{7}}. PATI juga boleh mengambil {{8}} rakyat Malaysia.",
+              "answers": ["keselamatan", "jenayah", "antarabangsa", "siber", "pendatang", "pencegahan", "awam", "hak"],
+              "bank": ["keselamatan", "jenayah", "antarabangsa", "siber", "pendatang", "pencegahan", "awam", "hak", "sempadan", "ekonomi"],
+              "scheme": [
+                "MKN mengenal pasti 66 isu, cabaran dan ancaman baharu kepada keselamatan negara.",
+                "Cabaran merangkumi ketenteraan, jenayah, ekonomi, sosial, politik dan hal ehwal antarabangsa.",
+                "Ancaman membimbangkan termasuk keselamatan siber, perpaduan rakyat dan kebanjiran PATI.",
+                "Pencerobohan PATI menjejaskan keselamatan sempadan dan boleh mengambil hak rakyat.",
+                "Kerajaan perlu mengenal pasti ancaman awal supaya pencegahan dapat diambil."
+              ],
+              "schemeNote": "Any eight points."
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "stimulus": "Malaysia memainkan peranan penting dalam pelbagai bidang menyebabkan negara kita disegani oleh negara lain.",
+          "parts": [
+            {
+              "id": "9a",
+              "label": "9 (a)",
+              "prompt": "Jelaskan usaha Malaysia dalam menangani gerakan kempen antiminyak sawit.",
+              "marks": 6,
+              "text": "Melalui {{1}} (RSPO), kempen secara {{2}}, serta skim pensijilan {{3}} (MPSO) sejak tahun 2019, Malaysia menghasilkan minyak sawit secara {{4}} dan melaksanakan amalan baik seperti {{5}} (GAP). Malaysia juga bertindak secara {{6}} untuk mengelakkan konflik dengan negara lain.",
+              "answers": ["Roundtable on Sustainable Palm Oil", "berterusan", "Malaysian Sustainable Palm Oil", "mampan", "Good Agricultural Practices", "berhemah"],
+              "bank": ["Roundtable on Sustainable Palm Oil", "berterusan", "Malaysian Sustainable Palm Oil", "mampan", "Good Agricultural Practices", "berhemah", "Eropah", "eksport", "subsidi", "teknologi hijau"],
+              "scheme": [
+                "Melalui Roundtable on Sustainable Palm Oil (RSPO).",
+                "Kempen secara berterusan dan skim pensijilan MPSO sejak 2019.",
+                "Pengeluaran minyak sawit secara mampan.",
+                "Amalan Pertanian Baik (GAP).",
+                "Tindakan berhemah untuk mengelakkan konflik dengan negara lain."
+              ],
+              "schemeNote": "Any six points."
+            },
+            {
+              "id": "9b",
+              "label": "9 (b)",
+              "prompt": "Bagaimanakah Malaysia memainkan peranan dalam hubungan ekonomi antarabangsa?",
+              "marks": 6,
+              "text": "Malaysia mengamalkan ekonomi pasaran {{1}} dan terlibat dalam perjanjian seperti {{2}} (AFTA). Malaysia menyuarakan ketidakadilan ekonomi yang disebabkan dominasi negara {{3}} dan meminta layanan {{4}} dalam forum seperti PBB dan {{5}}. Malaysia juga mengantarabangsakan sistem kewangan {{6}}.",
+              "answers": ["bebas", "AFTA", "maju", "saksama", "APEC", "Islam"],
+              "bank": ["bebas", "AFTA", "maju", "saksama", "APEC", "Islam", "ASEAN", "perdagangan", "IMF", "sukuk"],
+              "scheme": [
+                "Mengamalkan ekonomi pasaran bebas.",
+                "Terlibat dalam AFTA dan perjanjian perdagangan ASEAN.",
+                "Menyuarakan ketidakadilan ekonomi dan dominasi negara maju.",
+                "Meminta layanan saksama di PBB dan APEC.",
+                "Mengantarabangsakan sistem kewangan Islam."
+              ],
+              "schemeNote": "Any six points."
+            },
+            {
+              "id": "9c",
+              "label": "9 (c)",
+              "prompt": "Jelaskan mesej yang terkandung dalam poster tersebut.",
+              "context": "**HUBUNGAN ERAT MALAYSIA–TÜRKİYE**\n\n**ASAS UNTUK MEMPERLUAS KERJASAMA**\n\nEKSPORT · IMPORT · PELABURAN · TEKNOLOGI · PENDIDIKAN · PERTAHANAN\n\n**MEMPERKUKUH DAYA TAHAN EKONOMI SERANTAU**\n\n**NILAI BERSAMA, MASA DEPAN BERSAMA**",
+              "marks": 8,
+              "text": "Hubungan erat Malaysia dengan Türkiye menjadi asas untuk memperluas {{1}} dua hala dalam sektor perdagangan, pelaburan, teknologi, pendidikan dan {{2}}. Aktiviti eksport dan import diperkukuh untuk meningkatkan {{3}} negara dan mengurangkan kebergantungan kepada satu {{4}}. Hubungan diplomatik yang kukuh mewujudkan kestabilan {{5}} dan meningkatkan imej Malaysia di persada {{6}}. Kerjasama ini merancakkan pertumbuhan ekonomi, mewujudkan peluang {{7}} dan meningkatkan daya saing Malaysia. Negara juga perlu mengamalkan sikap saling {{8}}.",
+              "answers": ["kerjasama", "pertahanan", "pendapatan", "pasaran", "politik", "antarabangsa", "pekerjaan", "menghormati"],
+              "bank": ["kerjasama", "pertahanan", "pendapatan", "pasaran", "politik", "antarabangsa", "pekerjaan", "menghormati", "ekonomi", "teknologi"],
+              "scheme": [
+                "Hubungan erat menjadi asas memperluas kerjasama dua hala.",
+                "Kerjasama dalam perdagangan, pelaburan, teknologi, pendidikan dan pertahanan.",
+                "Eksport dan import meningkatkan pendapatan serta mengurangkan kebergantungan pada satu pasaran.",
+                "Hubungan diplomatik mengukuhkan kestabilan politik dan imej Malaysia.",
+                "Kerjasama merancakkan pertumbuhan ekonomi dan peluang pekerjaan.",
+                "Sikap saling menghormati mengekalkan keamanan dan pembangunan mampan."
+              ],
+              "schemeNote": "Any eight points, using the band descriptors in the scheme."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
