@@ -66,6 +66,7 @@ export default function ClozePart({
   values,
   checked,
   locked = false,
+  hideRetry = false,
   onChange,
   onCheck,
   onReset,
@@ -237,15 +238,22 @@ export default function ClozePart({
         </div>
 
         {checked ? (
-          <button
-            type="button"
-            onClick={reset}
-            disabled={locked}
-            className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-default disabled:opacity-40 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
-          >
-            <RotateCcw className="h-3 w-3" aria-hidden="true" />
-            Try part again
-          </button>
+          hideRetry ? (
+            <span className="inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted dark:border-rule-dark dark:text-paper/50">
+              <Check className="h-3 w-3" aria-hidden="true" />
+              Checked
+            </span>
+          ) : (
+            <button
+              type="button"
+              onClick={reset}
+              disabled={locked}
+              className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-default disabled:opacity-40 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
+            >
+              <RotateCcw className="h-3 w-3" aria-hidden="true" />
+              Try part again
+            </button>
+          )
         ) : (
           <button
             type="button"

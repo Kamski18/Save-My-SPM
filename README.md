@@ -1,293 +1,338 @@
 # Save My SPM
 
-Open-source revision notes platform for Malaysian SPM students, built with Vite, React, and Tailwind CSS.
+Save My SPM is a static KSSM revision site for SPM students. It provides chapter notes, practice questions, flashcards, trial papers, and topical trial study in one interface.
+
+The interface is in English. Subject content may be in Bahasa Melayu and is marked with a `BM` badge. The site has no backend and no account system; bookmarks, theme, and trial progress are stored in the browser.
+
+**Stack:** React 18, Vite 5, Tailwind CSS, React Router, GSAP, Lenis.
 
 ---
 
-## Quick Start
+## At a glance
+
+| Item | Current content |
+| --- | --- |
+| Subjects | Sejarah Form 4 and Form 5, Physics Form 5, Chemistry Form 4 and Form 5 |
+| Chapters | 34 |
+| Chapter question bank | 641 questions |
+| Flashcards | 1,086 |
+| Topic quiz questions | 33 |
+| Trial papers | 2026 Johor Batu Pahat Sejarah, Paper 1 and Paper 2 |
+| Topical study sets | 20 topics covering all 49 trial question groups |
+
+---
+
+## Quick start
+
+Requirements: Node.js 18 or newer and npm.
 
 ```bash
 cd frontend
-yarn install
-yarn dev      # Starts development server at http://localhost:3000
-yarn build    # Creates production build in frontend/dist
+npm ci
+npm run dev
 ```
 
-> Setting up from scratch on macOS? See **[SETUP.md](SETUP.md)** for a complete
-> step-by-step guide (Homebrew, Node, Yarn, clone, install, run, and troubleshooting).
+Open <http://localhost:3000>.
+
+Other commands:
+
+```bash
+npm run build      # production build in frontend/dist
+npm run preview    # preview the production build on port 3000
+```
+
+The development and preview servers bind to `0.0.0.0` on port `3000`.
 
 ---
 
-## Project Structure
+## Routes
 
-```
-.
-├── frontend/
-│   ├── src/
-│   │   ├── components/    # Reusable UI components (Navbar, Markdown, Flashcard, Quiz, …)
-│   │   ├── content/       # Syllabus content (JSON per subject + subjects registry)
-│   │   │   └── notes/     # Long topic notes as Markdown files
-│   │   ├── lib/           # Utility hooks, content registry, search, storage, i18n
-│   │   └── pages/         # Route views (Home, Subject, Chapter, Bookmarks, NotFound)
-│   ├── public/            # Static assets & diagrams (served from /)
-│   └── package.json
-├── textbook/              # Source KSSM PDFs (reference only)
-├── verify_chapter.py      # Optional content QA sweep (see "Checking your notes")
-└── README.md
-```
+| Route | Purpose |
+| --- | --- |
+| `/` | Landing page |
+| `/home` | Form and subject browser |
+| `/subject/:subjectSlug` | Chapter list for a subject |
+| `/subject/:subjectSlug/:chapterSlug` | Notes, practice questions, flashcards, and PDF export |
+| `/bookmarks` | Chapters saved on this device |
+| `/trials` | Trial archive and the Topical section |
+| `/trials/:trialId` | Trial overview and the Topical section |
+| `/trials/:trialId/paper/:paperId` | Paper 1 or Paper 2 runner |
+| `/trials/:trialId/topical/:topicId` | Read-only study set for one topic |
+
+`frontend/vercel.json` rewrites all paths to `index.html`, so direct links work on a static host.
 
 ---
 
-## Content & Notes Management
+## Project structure
 
-Every subject is one JSON file under `frontend/src/content/`. Flashcards and
-practice questions sit next to the chapters in that file, while long topic notes
-usually live in their own Markdown file.
+```text
+Save-My-SPM/
+  frontend/
+    src/
+      components/
+        trials/              Trial paper and topical study components
+        ui/                  Shared small UI components
+        ...                  Notes, quiz, flashcard, search, and chapter components
+      content/
+        notes/<subject>/     Topic notes as Markdown
+        trials/              Trial registry, paper JSON, and topic map
+        *.json               One subject content file per subject
+        files.js             Subject slug to content file map
+        subjects.js          Subject registry and form metadata
+      lib/                   Content loading, search, storage, theme, print, trials
+      pages/                 Route-level pages
+    public/images/           Diagrams and other static images
+    scripts/                 Image optimisation helpers
+    package.json
+    vite.config.js
+    vercel.json
+  textbook/                  Local reference PDFs, ignored by Git
+  trials/sejarah/            Local trial source PDFs, ignored by Git
+  verify_chapter.py          Optional content QA script
+  README.md
+```
 
-| File | What it is |
-|---|---|
-| `content/subjects.js` | Subject registry — form, names, icon, accent colour, which subjects are live |
-| `content/sejarah.json` / `sejarah-t4.json` | Sejarah Form 5 / Form 4 |
-| `content/chemistry-form-5.json` / `chemistry-form-4.json` | Kimia |
-| `content/physics.json` | Fizik Form 5 |
-| `content/notes/<subject>/<topic>.md` | Long topic notes (recommended) |
+The build creates a small metadata catalogue and a lazy search index from the subject files. Full notes and paper JSON are loaded only when a route needs them.
 
-### Chapter shape
+---
 
-A chapter is an object in the file's `chapters` array:
+## Content workflow
+
+### Subject files
+
+Each subject is one JSON file under `frontend/src/content/`:
+
+| File | Subject |
+| --- | --- |
+| `sejarah.json` | Sejarah Form 5 |
+| `sejarah-t4.json` | Sejarah Form 4 |
+| `physics.json` | Physics Form 5 |
+| `chemistry-form-5.json` | Chemistry Form 5 |
+| `chemistry-form-4.json` | Chemistry Form 4 |
+
+`subjects.js` holds the public subject registry. `files.js` maps each active subject slug to its JSON file. Every active subject in `subjects.js` must have a matching entry in `files.js`.
+
+A chapter uses this shape:
 
 ```json
 {
   "id": 11,
   "slug": "bab-11-tajuk-baharu",
   "title": "Tajuk Baharu",
-  "blurb": "One or two sentences shown on the chapter card.",
+  "blurb": "One or two sentences for the chapter card.",
   "topics": [
-    { "id": "11.1", "title": "Subtopik", "notesFile": "sejarah/11.1-subtopik.md" }
+    {
+      "id": "11.1",
+      "title": "Subtopik",
+      "notesFile": "sejarah/11.1-subtopik.md"
+    }
   ],
-  "questions": [{ "q": "Soalan latihan?", "a": "Jawapan." }],
-  "flashcards": [{ "front": "Istilah", "back": "Definisi" }]
+  "questions": [
+    {
+      "q": "Soalan latihan?",
+      "choices": ["Pilihan A", "Pilihan B", "Pilihan C", "Pilihan D"],
+      "answer": 0,
+      "difficulty": "medium",
+      "a": "Penjelasan jawapan."
+    }
+  ],
+  "flashcards": [
+    { "front": "Istilah", "back": "Definisi" }
+  ]
 }
 ```
 
-| Field | Notes |
-|---|---|
-| `id` | Chapter number, used for the "Bab 11" label and search. |
-| `slug` | URL fragment, unique within the subject. Keep it lowercase and hyphenated — it is part of `/subject/<subject>/<slug>`. |
-| `title` / `blurb` | Shown on the chapter card. `blurb` is a short teaser, not the notes. |
-| `topics[].notes` / `topics[].notesFile` | The lesson body — see below. |
-| `questions` | Open questions with worked answers; `q` and `a` accept Markdown and LaTeX. |
-| `topics[].quiz` | Optional multiple-choice quiz for the topic (see below). |
-| `flashcards` | `front` / `back` are plain text. |
+Chapter questions may be multiple choice (`choices` and a zero-based `answer`) or open response (`q` and `a`). Difficulty tags are `easy`, `medium`, and `hard`; the interface shows a difficulty picker when a chapter uses them.
 
-### Writing topic notes
+Topic quizzes live on the topic as `quiz.easy`, `quiz.medium`, and `quiz.hard`. Each question uses `{ "q": "...", "choices": [...], "answer": 0 }`.
 
-You have two options, and you can mix them within a subject:
+### Notes
 
-1. **`notesFile` (recommended).** Put the body in
-   `frontend/src/content/notes/<subject>/<topic>.md` and point the topic at it:
+Long notes live in `frontend/src/content/notes/<subject>/` and are referenced with `notesFile`. A topic may keep its note inline in `notes` instead, but `notesFile` is the preferred form.
 
-   ```json
-   { "id": "11.1", "title": "Subtopik", "notesFile": "sejarah/11.1-subtopik.md" }
-   ```
+Notes support:
 
-   The file is real Markdown with real newlines — no `\n` or quote escaping — so
-   long equations and lists stay readable and diff cleanly.
+- Markdown with tables, task lists, and raw HTML.
+- Raw HTML where a layout needs it.
+- LaTeX math. Formulas are rendered to HTML at build time.
+- Images stored in `frontend/public/images/` and referenced as `/images/<file>`.
 
-2. **Inline `notes`.** A single JSON string; `\n` becomes a line break. Fine for
-   a couple of sentences, painful for anything long.
+### Images
 
-`frontend/src/lib/content.js` loads every `.md` under `content/notes/` at build
-time (Vite `?raw`) and exposes it as `topic.notes`, so the rest of the app does
-not care which option you used.
+Place source images in `frontend/public/images/`. Optional image pipeline helpers are in `frontend/scripts/optimize-images.py` and `frontend/scripts/responsive-images.py`. The site serves images from `/images/...`.
 
-### Multiple-choice quizzes
+### Adding a subject
 
-The **Practice** tab is a multiple-choice quiz. Questions live on the topic as
-`quiz`, split into three difficulties. The UI shows one question at a time, the
-reader switches difficulty, and clicking a choice turns it green (correct) or
-red (wrong, with the right answer revealed).
+1. Add an entry to `SUBJECTS` in `frontend/src/content/subjects.js`.
+2. Create `frontend/src/content/<subject>.json`.
+3. Add the slug and file name to `SUBJECT_FILES` in `frontend/src/content/files.js`.
+4. Run `npm run build` and check the subject, chapter, search, and flashcard routes.
 
-```json
-{
-  "id": "1.1",
-  "title": "Resultant Force",
-  "notesFile": "physics/1.1-resultant-force.md",
-  "quiz": {
-    "easy": [
-      {
-        "q": "Two forces of 6 N and 8 N act in the same direction. Resultant?",
-        "choices": ["2 N", "10 N", "14 N", "48 N"],
-        "answer": 2
-      }
-    ],
-    "medium": [],
-    "hard": []
-  }
-}
-```
+### Checking content
 
-- `choices` is the list of options (four is the expected shape; more still render).
-- `answer` is the **0-based index** of the correct choice.
-- `q` and each choice accept Markdown and LaTeX.
-- A difficulty with no questions appears but is disabled, so you can fill them in
-  over time.
-- The quiz opens on the topic the reader is currently viewing; a topic picker
-  appears when a chapter has more than one quiz topic.
-
-### Adding a new subject
-
-1. Create `frontend/src/content/<slug>.json` (copy an existing file as a template).
-2. Import it in `frontend/src/lib/content.js` and add it to the `CONTENT` map.
-3. Add a matching entry to `SUBJECTS` in `frontend/src/content/subjects.js` and
-   set `active: true`. `icon` is a `lucide-react` icon name; `form` is one of the
-   ids listed in `FORMS`.
-4. Drop any diagrams into `frontend/public/images/` and reference them as
-   `/images/<file>`.
-
-Run `yarn dev` while writing — the chapter appears as soon as the JSON is saved
-(HMR reloads automatically).
-
-### Checking your notes
-
-`verify_chapter.py` is a small QA sweep for one chapter. It flags Markdown
-leaking into plain-text fields, broken image paths,
-empty topics and objective-style questions (the content standard is open
-questions only). Pass a module text file to also get a coverage score:
+`verify_chapter.py` runs a focused check on one chapter: note file resolution, image paths, flashcard fields, and related content issues.
 
 ```bash
-# usage: python verify_chapter.py <chapter index 0-based> [module txt] [--file <content json>]
 python verify_chapter.py 0 --file frontend/src/content/sejarah-t4.json
 ```
 
----
-
-## Markdown Formatting Guide
-
-Notes are written in **Markdown** and rendered by the `Markdown` component
-(`frontend/src/components/Markdown.jsx`). It supports standard GFM, KaTeX math,
-raw HTML and a few custom helpers. Everything below can be combined — callouts
-may contain lists, tables, images, math, and even other callouts.
-
-### Text & layout
-
-| Syntax | Result |
-|---|---|
-| `**bold**` / `*italic*` | bold / italic |
-| `### Heading` / `#### Heading` | section headings |
-| `- item` | bullet list |
-| `1. item` | numbered list |
-| `(i) item` then `(ii) item` | roman-numbered list (start the line with `(i)`) |
-| `> quote` | block quote |
-| `[text](https://example.com)` | link (external links open in a new tab) |
-| tables | GFM syntax — no blank lines between the header, the separator and the rows |
-| blank line | paragraph break; several blank lines add extra spacing |
-| raw HTML | rendered as-is, e.g. `<div style="text-align:center">…</div>` |
-
-> Raw HTML is sanitised in `frontend/src/lib/sanitize.js`. To use an attribute
-> such as `style`, it must be listed in `ALLOWED_ATTR`.
-
-### Custom callouts
-
-These commands are converted to styled boxes before Markdown is parsed:
-
-| Command | Purpose | Visual |
-|---|---|---|
-| `\definition{...}` | Definition box (centered) | Dashed border box, centered text |
-| `\center{...}` | Centered text (no box) | Plain centered text |
-| `\note{...}` | General note | Blue left border |
-| `\important{...}` | Important point | Red left border |
-| `\tip{...}` | Tip / trick | Green left border |
-| `\warning{...}` | Warning | Orange left border |
-| `\info{...}` | Informational | Light blue left border |
-
-**Example:**
-
-```markdown
-\definition{**Resultant force** is the single force that represents the vector sum of two or more forces acting on an object.}
-
-\center{This text is centered with no box.}
-
-\note{This is a general note.}
-
-\important{Pay attention to this important point!}
-
-\tip{A quick trick for solving this problem...}
-
-\warning{Be careful, this is a common mistake.}
-
-\info{This is some additional information.}
-```
-
-### Images & diagrams
-
-Store images in `frontend/public/images/` and reference them with a leading
-slash (images are centered automatically):
-
-```markdown
-![alt text](/images/zero-resultant.svg)
-```
-
-Add an optional `=…` suffix to control size and a `"title"` to add a caption:
-
-| Syntax | Result |
-|---|---|
-| `![a](/images/x.png =0.5x)` | scale to 50% (use `=2x` for 200%) |
-| `![a](/images/x.png =400x)` | width 400px, height auto |
-| `![a](/images/x.png =x300)` | height 300px, width auto |
-| `![a](/images/x.png =400x300)` | fixed 400×300 |
-| `![a](/images/x.png "Figure 1")` | caption shown under the image |
-
-SVG diagrams are themed automatically (inverted in dark mode), so author them
-with a transparent background and dark strokes. `=400x300@x1,y1,x2,y2` crops a
-region first — intended for the 612×792 textbook page scans.
-
-### LaTeX math
-
-Math is rendered with **KaTeX**.
-
-- **Inline:** `$E = mc^2$` (single `$` signs).
-- **Block (centered):** wrap in `$$` on their own lines:
-
-  ```markdown
-  $$
-  \int_0^\infty e^{-x^2}\,dx = \dfrac{\sqrt{\pi}}{2}
-  $$
-  ```
-
-- **Multiple lines:** each line inside a `$$…$$` block becomes its own centered
-  line — no `\\` needed:
-
-  ```markdown
-  $$
-  \tan\theta = 0.75
-  \theta = \tan^{-1}(0.75)
-  $$
-  ```
-
-- **Alignment:** add `&` where the lines should line up:
-
-  ```markdown
-  $$
-  2x + 3y &= 7
-  x - y &= 1
-  $$
-  ```
-
-- `\frac` renders at full display size (it is aliased to `\dfrac`), so you don't
-  have to remember the difference. Wrap multi-character exponents in braces:
-  `\tan^{-1}(x)`, not `\tan^-1(x)`.
-
-> The line-splitting and alignment helpers only run on block math in the body of
-> a topic. Inside a callout (e.g. `\note{…}`), keep math on one line or use the
-> inline `$…$` form.
+Run it from the repository root. The first argument is the zero-based chapter index.
 
 ---
 
-## Deployment
+## Trial papers
 
-The frontend is fully static and can be hosted on Vercel, Netlify, or any static hosting provider.
+Trial content is separated from the chapter content so a paper can be loaded only when opened.
 
-1. Set build command: `yarn build`
-2. Set output directory: `dist`
-3. Ensure SPA routing redirects all requests to `index.html`.
+| File | Purpose |
+| --- | --- |
+| `frontend/src/content/trials/index.js` | Trial registry, paper metadata, and dynamic paper loaders |
+| `frontend/src/content/trials/<trial>.paper1.json` | Paper 1 questions |
+| `frontend/src/content/trials/<trial>.paper2.json` | Paper 2 sections, questions, and marking scheme |
+| `frontend/src/content/trials/topics.js` | Topic-to-question map for topical study |
+
+### Paper 1
+
+Paper 1 is a multiple-choice paper:
+
+```json
+{
+  "n": 1,
+  "stem": "Question text in Bahasa Melayu.",
+  "choices": ["A", "B", "C", "D"],
+  "answer": 0,
+  "a": "Optional explanation."
+}
+```
+
+The runner marks the paper after all questions are answered. The best score is kept when a paper is retaken; a draft answer set survives a refresh.
+
+### Paper 2
+
+Paper 2 is rebuilt from the official marking scheme. Each section contains questions, and each question contains parts:
+
+```json
+{
+  "id": "A",
+  "title": "Bahagian A",
+  "instruction": "Answer all questions.",
+  "marks": 40,
+  "questions": [
+    {
+      "n": 1,
+      "stimulus": "Optional source or context.",
+      "parts": [
+        {
+          "id": "1a",
+          "label": "1 (a)",
+          "prompt": "Nyatakan dua ciri...",
+          "marks": 2,
+          "text": "Dua ciri ialah {{1}} dan {{2}}.",
+          "answers": ["Kerajaan", "Rakyat"],
+          "bank": ["Kerajaan", "Rakyat", "Kedaulatan"],
+          "scheme": ["Kerajaan", "Rakyat", "Kedaulatan"],
+          "schemeNote": "Accept any two."
+        }
+      ]
+    }
+  ]
+}
+```
+
+Rules for Paper 2:
+
+- `text` uses `{{1}}`, `{{2}}`, and so on. Each marker is one blank and one mark.
+- `answers` lists the accepted words in marker order.
+- `bank` is the word bank shown to the student. It may contain more words than the answer list.
+- `scheme` lists the marking points. `schemeNote` is optional guidance.
+- `context` and `stimulus` are optional and accept the same content formatting as the paper.
+
+### Adding a trial
+
+1. Add the trial and its papers to `TRIALS` in `frontend/src/content/trials/index.js`.
+2. Add the paper loaders to `LOADERS` in the same file.
+3. Create the Paper 1 and Paper 2 JSON files.
+4. Add the topic map to `frontend/src/content/trials/topics.js`.
+5. Run the build and open the trial overview, both papers, and each topical study set.
+
+### Trial progress
+
+Trial progress is stored under `sms-trials-v1` in `localStorage`. Draft answers and best scores stay on the device. Clearing site data removes them.
+
+---
+
+## Topical study
+
+The Topical section groups trial questions by the KSSM chapter they test. A student can open one chapter, read every tagged question, and reveal the answer or marking scheme when ready.
+
+The mapping lives in `frontend/src/content/trials/topics.js`:
+
+```js
+{
+  id: 't4-bab-1',
+  form: 'Form 4',
+  chapter: 1,
+  title: 'Warisan Negara Bangsa',
+  subjectSlug: 'sejarah-t4',
+  chapterSlug: 'bab-1-warisan-negara-bangsa',
+  paper1: [1],
+  paper2: [1]
+}
+```
+
+`paper1` and `paper2` hold the question numbers from the corresponding paper JSON. The helper functions in the same file group topics by form, count questions, and resolve one topic for the study route.
+
+Rules for adding or changing topics:
+
+- Map every Paper 1 and Paper 2 question group exactly once.
+- Keep question numbers in paper order.
+- Use the exact chapter slug from the subject JSON.
+- Do not edit a paper JSON just to add a topic; the topic map is the study layer.
+- The study page is deliberately read-only. It does not score, save, or change a paper attempt.
+
+Topical links appear on `/trials` and on each trial overview. A study set uses `/trials/:trialId/topical/:topicId`.
+
+---
+
+## Local data
+
+Bookmarks, answers, and trial progress are not sent to a server. The browser stores:
+
+| Key | Data |
+| --- | --- |
+| `sms-bookmarks` | Saved chapter identifiers |
+| `sms-theme` | Light or dark theme |
+| `sms-trials-v1` | Trial drafts and best scores |
+
+The site respects `prefers-reduced-motion`. The PDF export uses the browser print dialog so the printed page uses the real note layout and styles.
+
+---
+
+## Build and deploy
+
+```bash
+cd frontend
+npm ci
+npm run build
+```
+
+The static output is `frontend/dist`. Serve it from any static host. If the host does not rewrite unknown paths to `index.html`, direct links to chapter, paper, and topical routes will return a 404.
+
+`frontend/vercel.json` contains the SPA rewrite, cache headers, and the npm build settings used for deployment.
+
+Before deploying, check:
+
+- `npm run build` completes without errors.
+- `/`, `/home`, a subject page, and a chapter page load.
+- `/trials`, the trial overview, Paper 1, Paper 2, and a topical study set load.
+- The theme toggle and reduced-motion setting work.
+- A 390 px wide viewport has no horizontal overflow.
+
+---
+
+## Repository notes
+
+- Source PDFs in `textbook/` and `trials/sejarah/` are local references. They are ignored and are not required to build or run the site.
+- Generated screenshots, repository bundles, and content snapshots are ignored.
+- Local developer tooling configuration is ignored so it does not enter application commits.
+- `verify_chapter.py` is kept in the repository as a content QA helper.

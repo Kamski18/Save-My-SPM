@@ -86,7 +86,7 @@ export default function TopicalTopic() {
     <div className="page-in bg-paper dark:bg-paper-dark">
       <TrialCover
         trial={trial}
-        backTo={`/trials/${trial.id}`}
+        backTo={`/trials/${trial.id}#topical`}
         backLabel="Trial overview"
         eyebrow={`Topical · ${topic.form} · Chapter ${chapterLabel}`}
         title={topic.title}
@@ -181,7 +181,7 @@ export default function TopicalTopic() {
 
         <div className="mt-9 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
           <Link
-            to={`/trials/${trial.id}`}
+            to={`/trials/${trial.id}#topical`}
             className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
           >
             <ArrowLeft className="h-3 w-3" aria-hidden="true" />

@@ -1,11 +1,28 @@
-frontend/tmp/
-frontend/tmp/
-temp/
-nulls
-tmp/
-trials/sejarah/
-.agents/
+# Dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local environment and developer tooling
+.env.local
 .venv/
+.agents/
+.opencode/
+opencode.json
+frontend/skills-lock.json
+
+# Local source material (not required to run the app)
 textbook/
+trials/sejarah/
 SETUP.md
-verify_chapter.py
+
+# Scratch files
+temp/
+tmp/
+nulls
+frontend/tmp/
+
+# Generated artifacts
+.playwright-mcp/
+repomix-output.xml
+served.json
+*.log
