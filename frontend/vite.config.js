@@ -108,9 +108,16 @@ function buildSearchIndex() {
     for (const chapter of data.chapters || []) {
       const topicText = (chapter.topics || [])
         .map((topic) => {
-          const note = topic.notesFile
-            ? readFileSync(join(notesDir, topic.notesFile), 'utf8').replace(/<[^>]*>/g, ' ')
-            : topic.notes || ''
+          let note = topic.notes || ''
+          if (topic.notesFile) {
+            try {
+              note = readFileSync(join(notesDir, topic.notesFile), 'utf8').replace(/<[^>]*>/g, ' ')
+            } catch {
+              // A note file that has not been written yet must not break the
+              // whole build; the chapter simply contributes no note text.
+              note = ''
+            }
+          }
           // Index the opening of each note (where definitions live) instead of
           // the entire chapter. Keeps the lazy search chunk small on phones.
           return `${topic.title} ${note.slice(0, 800)}`

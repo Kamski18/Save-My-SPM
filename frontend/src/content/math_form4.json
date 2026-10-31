@@ -1,0 +1,4866 @@
+{
+  "subject": "math-f4",
+  "form": "form-4",
+  "language": "eng",
+  "dlp": true,
+  "title": "Mathematics Form 4 (KSSM)",
+  "description": "KSSM Form 4 Mathematics revision guide covering Chapters 1 to 10: quadratic functions, number bases, logical reasoning, sets, networks, inequalities, motion graphs, dispersion, probability and financial management. Each chapter has topic quizzes, practice questions and flashcards.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "chapter-1-quadratic-functions-and-equations-in-one-variable",
+      "title": "Quadratic Functions and Equations in One Variable",
+      "blurb": "Quadratic expressions, the shape and vertex of a quadratic graph, sketching, forming and solving quadratic equations.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Quadratic Expressions",
+          "notesFile": "math-f4/1.1-quadratic-expressions.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which of these is a quadratic expression in one variable?",
+                "choices": [
+                  "3x + 5",
+                  "x³ - 2x",
+                  "2x² - 7x + 1",
+                  "1/x² + 4"
+                ],
+                "answer": 2
+              }
+            ],
+            "medium": [
+              {
+                "q": "Factorise x² + 7x + 12.",
+                "choices": [
+                  "(x + 3)(x + 4)",
+                  "(x + 2)(x + 6)",
+                  "(x + 1)(x + 12)",
+                  "(x - 3)(x - 4)"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "1.2",
+          "title": "Quadratic Functions",
+          "notesFile": "math-f4/1.2-quadratic-functions.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "For f(x) = ax² + bx + c with a < 0, what shape is the graph?",
+                "choices": [
+                  "∪-shaped with a minimum point",
+                  "∩-shaped with a maximum point",
+                  "A straight line",
+                  "A circle"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Find the vertex of f(x) = x² - 4x + 3.",
+                "choices": [
+                  "(2, -1)",
+                  "(-2, 15)",
+                  "(2, 3)",
+                  "(4, 3)"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "1.3",
+          "title": "Sketching the Graph of a Quadratic Function",
+          "notesFile": "math-f4/1.3-sketching-the-graph-of-a-quadratic-function.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the y-intercept of f(x) = x² - 4x + 3?",
+                "choices": [
+                  "(0, 3)",
+                  "(0, -3)",
+                  "(3, 0)",
+                  "(0, 1)"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "For f(x) = x² - 4x + 3, what is the axis of symmetry?",
+                "choices": [
+                  "x = 1",
+                  "x = 2",
+                  "x = 3",
+                  "x = 4"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "1.4",
+          "title": "Quadratic Equations",
+          "notesFile": "math-f4/1.4-quadratic-equations.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the general form of a quadratic equation?",
+                "choices": [
+                  "ax + b = 0",
+                  "ax² + bx + c = 0, a ≠ 0",
+                  "ax³ + b = 0",
+                  "a/x + b = 0"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "A rectangle's length is 3 cm more than its width x cm and its area is 28 cm². Which equation models this?",
+                "choices": [
+                  "x² + 3x - 28 = 0",
+                  "x² + 3x + 28 = 0",
+                  "2x + 3 = 28",
+                  "x² - 3x - 28 = 0"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "1.5",
+          "title": "Solving Quadratic Equations",
+          "notesFile": "math-f4/1.5-solving-quadratic-equations.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What does the zero product property state?",
+                "choices": [
+                  "If mn = 0 then m = 0 or n = 0",
+                  "If m + n = 0 then m = n",
+                  "If mn = 1 then m = n = 1",
+                  "If m = n then mn = 0"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Solve 2x² + 5x - 3 = 0.",
+                "choices": [
+                  "x = 1/2 or x = -3",
+                  "x = -1/2 or x = 3",
+                  "x = 3 or x = 1/2",
+                  "x = -3 or x = -1/2"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "A rectangular garden's length is 2 m more than its width, and the area is 24 m². Which value satisfies the resulting equation?",
+          "choices": [
+            "3",
+            "4",
+            "6",
+            "8"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "x(x + 2) = 24 ⇒ x² + 2x - 24 = 0 ⇒ (x + 6)(x - 4) = 0, so the width is 4 m (length 6 m)."
+        },
+        {
+          "q": "Factorise x² + 7x + 12.",
+          "choices": [
+            "(x + 3)(x + 4)",
+            "(x + 2)(x + 6)",
+            "(x + 1)(x + 12)",
+            "(x - 3)(x - 4)"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The numbers 3 and 4 multiply to 12 and add to 7."
+        },
+        {
+          "q": "Solve x² - 9 = 0.",
+          "choices": [
+            "x = 3 only",
+            "x = ±3",
+            "x = ±9",
+            "x = 9 or x = -1"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "x² = 9, so x = 3 or x = -3."
+        },
+        {
+          "q": "Find the minimum point of f(x) = x² - 6x + 5.",
+          "choices": [
+            "(3, -4)",
+            "(-3, 32)",
+            "(3, 5)",
+            "(6, 5)"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "f(x) = (x - 3)² - 4, so the minimum point is (3, -4)."
+        },
+        {
+          "q": "Where does the graph of f(x) = x² + 2x - 3 cross the y-axis?",
+          "choices": [
+            "(0, -3)",
+            "(0, 3)",
+            "(0, 2)",
+            "(-3, 0)"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Set x = 0: f(0) = -3, so the y-intercept is (0, -3)."
+        },
+        {
+          "q": "The graph of f(x) = -2x² + 5x - 1 has what shape?",
+          "choices": [
+            "∪-shaped with a minimum point",
+            "∩-shaped with a maximum point",
+            "A straight line",
+            "A vertical parabola"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Since a = -2 < 0, the parabola opens downwards and has a maximum point."
+        },
+        {
+          "q": "What is the value of b² - 4ac for x² + 4x + 4 = 0, and how many real roots does it have?",
+          "choices": [
+            "0 and one repeated root",
+            "4 and two roots",
+            "16 and two roots",
+            "-16 and no roots"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "b² - 4ac = 16 - 16 = 0, so there is one repeated root (x = -2)."
+        },
+        {
+          "q": "Solve 2x² = 8.",
+          "choices": [
+            "x = 2 only",
+            "x = ±2",
+            "x = ±4",
+            "x = 4 only"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "x² = 4, so x = 2 or x = -2."
+        },
+        {
+          "q": "Find the axis of symmetry of f(x) = x² - 8x + 1.",
+          "choices": [
+            "x = 4",
+            "x = -4",
+            "x = 8",
+            "x = 1"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "x = -b/(2a) = 8/2 = 4."
+        },
+        {
+          "q": "Solve x² + x = 0.",
+          "choices": [
+            "x = 0 or x = -1",
+            "x = 0 or x = 1",
+            "x = 1 only",
+            "x = -1 only"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "x(x + 1) = 0, so x = 0 or x = -1."
+        },
+        {
+          "q": "Write x² + 6x + 5 in completed-square form.",
+          "choices": [
+            "(x + 3)² - 4",
+            "(x + 3)² + 4",
+            "(x + 6)² - 31",
+            "(x - 3)² - 4"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x² + 6x + 5 = (x + 3)² - 9 + 5 = (x + 3)² - 4."
+        },
+        {
+          "q": "Solve 2x² - 7x + 3 = 0.",
+          "choices": [
+            "x = 1/2 or x = 3",
+            "x = -1/2 or x = -3",
+            "x = 3 or x = 1",
+            "x = 1/3 or x = 2"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "2x² - 7x + 3 = (2x - 1)(x - 3) = 0, so x = 1/2 or x = 3."
+        },
+        {
+          "q": "Form the quadratic equation whose roots are 3 and -2.",
+          "choices": [
+            "x² - x - 6 = 0",
+            "x² + x - 6 = 0",
+            "x² - 5x + 6 = 0",
+            "x² + 5x + 6 = 0"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Sum = 1 and product = -6, so the equation is x² - (sum)x + product = x² - x - 6 = 0."
+        },
+        {
+          "q": "A rectangle's length is 3 cm more than its width and its area is 28 cm². Find its dimensions.",
+          "choices": [
+            "4 cm by 7 cm",
+            "2 cm by 14 cm",
+            "5 cm by 8 cm",
+            "3 cm by 9 cm"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x(x + 3) = 28 ⇒ x² + 3x - 28 = 0 ⇒ (x + 7)(x - 4) = 0, so width 4 cm and length 7 cm."
+        },
+        {
+          "q": "Find the minimum value of f(x) = x² - 4x + 7.",
+          "choices": [
+            "3",
+            "7",
+            "2",
+            "-3"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "f(x) = (x - 2)² + 3, so the minimum value is 3."
+        },
+        {
+          "q": "The equation x² + kx + 9 = 0 has two equal roots. Find the possible values of k.",
+          "choices": [
+            "k = ±6",
+            "k = ±3",
+            "k = 6 only",
+            "k = ±9"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Equal roots require k² - 36 = 0, so k = 6 or k = -6."
+        },
+        {
+          "q": "Solve x² - 2x - 15 = 0.",
+          "choices": [
+            "x = 5 or x = -3",
+            "x = -5 or x = 3",
+            "x = 15 or x = -1",
+            "x = 5 or x = 3"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "(x - 5)(x + 3) = 0, so x = 5 or x = -3."
+        },
+        {
+          "q": "Solve 2x² + 3x - 2 = 0 using the quadratic formula.",
+          "choices": [
+            "x = 1/2 or x = -2",
+            "x = -1/2 or x = 2",
+            "x = 2 or x = -2",
+            "x = 1/2 or x = 2"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x = (-3 ± √(9 + 16))/4 = (-3 ± 5)/4, giving x = 1/2 or x = -2."
+        },
+        {
+          "q": "One root of x² - 5x + k = 0 is 2. Find k.",
+          "choices": [
+            "6",
+            "4",
+            "10",
+            "-6"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Substitute x = 2: 4 - 10 + k = 0, so k = 6."
+        },
+        {
+          "q": "State the minimum point of f(x) = (x - 1)² + 2.",
+          "choices": [
+            "(1, 2)",
+            "(-1, 2)",
+            "(1, -2)",
+            "(2, 1)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "In the form a(x - h)² + k, the vertex is (h, k) = (1, 2), and a = 1 > 0 so it is a minimum."
+        },
+        {
+          "q": "Find the maximum value of f(x) = -x² + 4x + 5.",
+          "choices": [
+            "9",
+            "5",
+            "4",
+            "13"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "f(x) = -(x - 2)² + 9, so the maximum value is 9 at x = 2."
+        },
+        {
+          "q": "Solve 3x² - 5x - 2 = 0.",
+          "choices": [
+            "x = -1/3 or x = 2",
+            "x = 1/3 or x = -2",
+            "x = 2 or x = 1/3",
+            "x = -1 or x = 2/3"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "3x² - 5x - 2 = (3x + 1)(x - 2) = 0, so x = -1/3 or x = 2."
+        },
+        {
+          "q": "The roots of x² - 5x + 6 = 0 are α and β. Find α² + β².",
+          "choices": [
+            "13",
+            "11",
+            "25",
+            "7"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "α + β = 5 and αβ = 6, so α² + β² = 25 - 12 = 13."
+        },
+        {
+          "q": "Two consecutive positive integers have a product of 156. Find the smaller integer.",
+          "choices": [
+            "12",
+            "11",
+            "13",
+            "14"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "x(x + 1) = 156 ⇒ x² + x - 156 = 0 ⇒ (x - 12)(x + 13) = 0, so x = 12."
+        },
+        {
+          "q": "For what values of k does x² + kx + 4 = 0 have two distinct real roots?",
+          "choices": [
+            "k < -4 or k > 4",
+            "-4 < k < 4",
+            "k > 4 only",
+            "k = ±4"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Two distinct roots need k² - 16 > 0, so k < -4 or k > 4."
+        },
+        {
+          "q": "Find the minimum value of f(x) = 2x² - 8x + 3.",
+          "choices": [
+            "-5",
+            "3",
+            "-3",
+            "-8"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "f(x) = 2(x - 2)² - 5, so the minimum value is -5."
+        },
+        {
+          "q": "Solve the inequality x² - 5x + 6 < 0.",
+          "choices": [
+            "2 < x < 3",
+            "x < 2 or x > 3",
+            "x < 3",
+            "x > 2"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The roots are 2 and 3; the parabola opens upwards, so it is negative between the roots."
+        },
+        {
+          "q": "A square photograph of side 10 cm is mounted on a square card with a border of uniform width x cm. The card's area is 144 cm². Find x.",
+          "choices": [
+            "1 cm",
+            "2 cm",
+            "3 cm",
+            "6 cm"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "(10 + 2x)² = 144 ⇒ 10 + 2x = 12 (length positive) ⇒ x = 1 cm."
+        },
+        {
+          "q": "The roots of 2x² - 4x + 1 = 0 are α and β. Find α² + β².",
+          "choices": [
+            "3",
+            "4",
+            "2",
+            "5"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "α + β = 2 and αβ = 1/2, so α² + β² = 4 - 1 = 3."
+        },
+        {
+          "q": "A rectangle has a perimeter of 20 m. What is the largest possible area?",
+          "choices": [
+            "25 m²",
+            "20 m²",
+            "24 m²",
+            "16 m²"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Let the sides be x and 10 - x. Area = x(10 - x) is a maximum at x = 5, giving 25 m²."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Quadratic Expression",
+          "back": "An expression of the form ax² + bx + c where a, b and c are constants and a ≠ 0."
+        },
+        {
+          "front": "Shape of a Quadratic Graph",
+          "back": "a > 0 gives a ∪-shaped curve with a minimum point. a < 0 gives a ∩-shaped curve with a maximum point."
+        },
+        {
+          "front": "Axis of Symmetry and Vertex",
+          "back": "x = -b/(2a). Substituting this x into f(x) gives the maximum or minimum value (the vertex)."
+        },
+        {
+          "front": "Completing the Square",
+          "back": "x² + bx = (x + b/2)² - (b/2)². It rewrites f(x) as a(x - h)² + k, exposing the vertex (h, k)."
+        },
+        {
+          "front": "Solving by Factorisation",
+          "back": "Write ax² + bx + c = 0, factorise, then use the zero product property: each factor equals zero gives one root."
+        },
+        {
+          "front": "Quadratic Formula",
+          "back": "x = (-b ± √(b² - 4ac)) / 2a, used when factorisation is not obvious."
+        },
+        {
+          "front": "Number of Roots",
+          "back": "b² - 4ac > 0 gives two roots, = 0 gives one repeated root, < 0 gives no real roots. A quadratic has at most two roots."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "chapter-2-number-bases",
+      "title": "Number Bases",
+      "blurb": "Base-2, base-8 and base-5 numbers, converting between bases, and arithmetic in a given base.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "What Is a Number Base?",
+          "notesFile": "math-f4/2.1-what-is-a-number-base.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "In base 5, which digits are allowed?",
+                "choices": [
+                  "0 to 9",
+                  "0 to 4",
+                  "1 to 5",
+                  "0 to 5"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "What is the place value of the digit 3 in 2314₅?",
+                "choices": [
+                  "3",
+                  "15",
+                  "75",
+                  "375"
+                ],
+                "answer": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "2.2",
+          "title": "Converting Between Bases",
+          "notesFile": "math-f4/2.2-converting-between-bases.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Convert 1101₂ to base 10.",
+                "choices": [
+                  "11",
+                  "13",
+                  "15",
+                  "26"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Convert 47₁₀ to base 5.",
+                "choices": [
+                  "142",
+                  "124",
+                  "241",
+                  "402"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "2.3",
+          "title": "Operations on Numbers in Base n",
+          "notesFile": "math-f4/2.3-operations-on-numbers-in-base-n.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Calculate 1011₂ + 110₂.",
+                "choices": [
+                  "10001₂",
+                  "1101₂",
+                  "1111₂",
+                  "10101₂"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Calculate 24₅ + 13₅.",
+                "choices": [
+                  "37₅",
+                  "42₅",
+                  "43₅",
+                  "32₅"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "2.4",
+          "title": "Problem Solving",
+          "notesFile": "math-f4/2.4-problem-solving.md",
+          "quiz": {
+            "medium": [
+              {
+                "q": "A number written as 101ₓ has value 26 in base 10. Find x.",
+                "choices": [
+                  "3",
+                  "5",
+                  "6",
+                  "25"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "A computer stores the value 1101₂. What is this value in base 10?",
+          "choices": [
+            "11",
+            "13",
+            "15",
+            "26"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "1×8 + 1×4 + 0×2 + 1×1 = 13."
+        },
+        {
+          "q": "Write 47₁₀ in base 5.",
+          "choices": [
+            "142₅",
+            "124₅",
+            "241₅",
+            "402₅"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "47 ÷ 5 = 9 r2; 9 ÷ 5 = 1 r4; 1 ÷ 5 = 0 r1. Reading remainders upwards: 142₅."
+        },
+        {
+          "q": "Which digits may be used in base 8?",
+          "choices": [
+            "0 to 9",
+            "0 to 7",
+            "1 to 8",
+            "0 to 8"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Base n uses digits 0 to n - 1, so base 8 uses 0 to 7."
+        },
+        {
+          "q": "Calculate 101₂ + 11₂.",
+          "choices": [
+            "1000₂",
+            "110₂",
+            "111₂",
+            "1001₂"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "101₂ = 5 and 11₂ = 3, giving 8 = 1000₂."
+        },
+        {
+          "q": "Calculate 24₅ + 13₅.",
+          "choices": [
+            "37₅",
+            "42₅",
+            "43₅",
+            "32₅"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "4 + 3 = 7, which is 12₅, so write 2 and carry 1. Then 2 + 1 + 1 = 4, giving 42₅."
+        },
+        {
+          "q": "In the base-5 number 234₅, what is the value of the digit 2?",
+          "choices": [
+            "2",
+            "10",
+            "50",
+            "100"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "The digit 2 sits in the 5² place, so it is worth 2 × 25 = 50."
+        },
+        {
+          "q": "Convert 1111₂ to base 10.",
+          "choices": [
+            "14",
+            "15",
+            "16",
+            "31"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "8 + 4 + 2 + 1 = 15."
+        },
+        {
+          "q": "Convert 1001₂ to base 10.",
+          "choices": [
+            "8",
+            "9",
+            "10",
+            "17"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "8 + 0 + 0 + 1 = 9."
+        },
+        {
+          "q": "Convert 12₁₀ to base 2.",
+          "choices": [
+            "1010₂",
+            "1100₂",
+            "1110₂",
+            "1001₂"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "12 = 8 + 4, which is 1100₂."
+        },
+        {
+          "q": "What is the largest digit that can appear in a base-5 number?",
+          "choices": [
+            "4",
+            "5",
+            "9",
+            "1"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Base 5 allows 0 to 4, so the largest digit is 4."
+        },
+        {
+          "q": "The number 101ₓ equals 26 in base 10. Find x.",
+          "choices": [
+            "3",
+            "5",
+            "6",
+            "25"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "x² + 1 = 26 ⇒ x² = 25 ⇒ x = 5."
+        },
+        {
+          "q": "Convert 45₁₀ to base 2.",
+          "choices": [
+            "101101₂",
+            "110101₂",
+            "101011₂",
+            "111001₂"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "45 = 32 + 8 + 4 + 1, so the binary form is 101101₂."
+        },
+        {
+          "q": "Convert 12₈ to base 10.",
+          "choices": [
+            "10",
+            "12",
+            "14",
+            "20"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "1×8 + 2 = 10."
+        },
+        {
+          "q": "Calculate 1101₂ + 1011₂.",
+          "choices": [
+            "11000₂",
+            "10100₂",
+            "11001₂",
+            "11110₂"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "13 + 11 = 24, and 24 = 16 + 8 = 11000₂."
+        },
+        {
+          "q": "Convert 36₇ to base 10.",
+          "choices": [
+            "27",
+            "25",
+            "30",
+            "45"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "3×7 + 6 = 27."
+        },
+        {
+          "q": "Convert 234₅ to base 10.",
+          "choices": [
+            "69",
+            "59",
+            "119",
+            "129"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "2×25 + 3×5 + 4 = 50 + 15 + 4 = 69."
+        },
+        {
+          "q": "Convert 10110₂ to base 10.",
+          "choices": [
+            "22",
+            "20",
+            "26",
+            "44"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "16 + 4 + 2 = 22."
+        },
+        {
+          "q": "Calculate 1000₂ - 11₂.",
+          "choices": [
+            "101₂",
+            "111₂",
+            "1001₂",
+            "110₂"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "8 - 3 = 5, which is 101₂."
+        },
+        {
+          "q": "The number 132ₓ equals 42 in base 10. Find x.",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "x² + 3x + 2 = 42 ⇒ x² + 3x - 40 = 0 ⇒ (x + 8)(x - 5) = 0, so x = 5."
+        },
+        {
+          "q": "What is the largest 3-digit number in base b, expressed in base 10?",
+          "choices": [
+            "b³ - 1",
+            "b³",
+            "3b",
+            "b² - 1"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The largest 3-digit base-b number is (b - 1)b² + (b - 1)b + (b - 1) = b³ - 1."
+        },
+        {
+          "q": "The base-x number 45ₓ equals 29 in base 10. Find x.",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "4x + 5 = 29 ⇒ 4x = 24 ⇒ x = 6."
+        },
+        {
+          "q": "The base-x number 110ₓ equals 30 in base 10. Find x.",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "10"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "x² + x = 30 ⇒ x² + x - 30 = 0 ⇒ (x + 6)(x - 5) = 0, so x = 5."
+        },
+        {
+          "q": "Calculate 111₂ + 111₂ + 111₂.",
+          "choices": [
+            "10101₂",
+            "10011₂",
+            "11001₂",
+            "11111₂"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Each 111₂ is 7, so the sum is 21 = 16 + 4 + 1 = 10101₂."
+        },
+        {
+          "q": "Convert 231₄ to base 8.",
+          "choices": [
+            "45₈",
+            "55₈",
+            "53₈",
+            "65₈"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "231₄ = 2×16 + 3×4 + 1 = 45; then 45 = 5×8 + 5 = 55₈."
+        },
+        {
+          "q": "Calculate 3 × 12₅ in base 5.",
+          "choices": [
+            "41₅",
+            "36₅",
+            "42₅",
+            "31₅"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "12₅ = 7, and 3 × 7 = 21 = 4×5 + 1 = 41₅."
+        },
+        {
+          "q": "Calculate 1000₂ ÷ 10₂.",
+          "choices": [
+            "100₂",
+            "101₂",
+            "110₂",
+            "10₂"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "1000₂ = 8 and 10₂ = 2; 8 ÷ 2 = 4 = 100₂."
+        },
+        {
+          "q": "The base-x number 121ₓ equals 64 in base 10. Find x.",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "x² + 2x + 1 = 64 ⇒ (x + 1)² = 64 ⇒ x + 1 = 8 ⇒ x = 7."
+        },
+        {
+          "q": "Express 1101₂ in base 5.",
+          "choices": [
+            "23₅",
+            "31₅",
+            "32₅",
+            "13₅"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "1101₂ = 13, and 13 = 2×5 + 3 = 23₅."
+        },
+        {
+          "q": "Find the base x for which 11ₓ + 11ₓ = 110ₓ.",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "10"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "2(x + 1) = x² + x ⇒ x² - x - 2 = 0 ⇒ (x - 2)(x + 1) = 0, so x = 2."
+        },
+        {
+          "q": "How many different single-digit symbols does a base-x number system need?",
+          "choices": [
+            "x",
+            "x + 1",
+            "x - 1",
+            "10"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Digits run from 0 to x - 1, giving exactly x symbols."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Number Base",
+          "back": "In base n, the digits are 0 to n - 1 and each place value is a power of n."
+        },
+        {
+          "front": "Base 10 Place Values",
+          "back": "…, 10³, 10², 10¹, 10⁰. For 1101₂ the place values are 2³, 2², 2¹, 2⁰."
+        },
+        {
+          "front": "Base 10 to Another Base",
+          "back": "Repeatedly divide by the target base and read the remainders from the bottom up."
+        },
+        {
+          "front": "Another Base to Base 10",
+          "back": "Write each digit × its place value (a power of the base) and add."
+        },
+        {
+          "front": "Adding in Base n",
+          "back": "Add digit by digit; whenever a column reaches n, write 0 and carry 1 to the next place value."
+        },
+        {
+          "front": "Common Bases in KSSM",
+          "back": "Base 2 (binary), base 5, base 8 (octal) and base 10. Bases 5 and 8 use digits 0-4 and 0-7."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "chapter-3-logical-reasoning",
+      "title": "Logical Reasoning",
+      "blurb": "Statements, quantifiers, negations, implications, and the difference between deductive and inductive arguments.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Statements",
+          "notesFile": "math-f4/3.1-statements.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which of these is a statement?",
+                "choices": [
+                  "Is it raining?",
+                  "Please close the door.",
+                  "7 is a prime number.",
+                  "x + 3 = 9"
+                ],
+                "answer": 2
+              }
+            ],
+            "medium": [
+              {
+                "q": "What is the negation of 'All students passed'?",
+                "choices": [
+                  "No students passed",
+                  "Some students did not pass",
+                  "All students failed",
+                  "Some students passed"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "3.2",
+          "title": "Arguments",
+          "notesFile": "math-f4/3.2-arguments.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "An argument that goes from specific examples to a general conclusion is called…",
+                "choices": [
+                  "Deductive",
+                  "Inductive",
+                  "Invalid",
+                  "Contradictory"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "'All mammals are warm-blooded. A whale is a mammal. Therefore a whale is warm-blooded.' This argument is…",
+                "choices": [
+                  "Deductive and valid",
+                  "Inductive and strong",
+                  "Deductive but invalid",
+                  "Inductive but weak"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which of these sentences is a statement?",
+          "choices": [
+            "Is the answer correct?",
+            "Please show your working.",
+            "7 is a prime number.",
+            "Let x be 4."
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "A statement can be judged true or false. '7 is a prime number' is true; the others are questions, instructions or definitions."
+        },
+        {
+          "q": "What is the negation of 'All students passed the test'?",
+          "choices": [
+            "No student passed",
+            "Some students did not pass",
+            "All students failed",
+            "Some students passed"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The negation of 'all are' is 'some are not'."
+        },
+        {
+          "q": "What is the negation of 'Some cats are black'?",
+          "choices": [
+            "All cats are black",
+            "No cats are black",
+            "Some cats are not black",
+            "All cats are not black"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The negation of 'some are' is 'none are'."
+        },
+        {
+          "q": "Which sentence is NOT a statement?",
+          "choices": [
+            "5 + 4 = 10",
+            "Kuala Lumpur is in Malaysia",
+            "Close the window",
+            "9 is a square number"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "A command cannot be true or false, so it is not a statement."
+        },
+        {
+          "q": "Reasoning from a general rule to a specific case is called…",
+          "choices": [
+            "Inductive reasoning",
+            "Deductive reasoning",
+            "Estimation",
+            "Contradiction"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Deduction applies a general rule to reach a particular conclusion."
+        },
+        {
+          "q": "Reasoning from specific observations to a general conclusion is called…",
+          "choices": [
+            "Deductive reasoning",
+            "Inductive reasoning",
+            "Direct proof",
+            "Negation"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Induction generalises from observed cases, so its conclusion is only probable."
+        },
+        {
+          "q": "For the implication 'If it rains, then the ground is wet', what is the converse?",
+          "choices": [
+            "If the ground is wet, then it rains",
+            "If it does not rain, the ground is not wet",
+            "If the ground is not wet, it does not rain",
+            "It rains and the ground is dry"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The converse swaps premise and conclusion."
+        },
+        {
+          "q": "For the same implication, what is the contrapositive?",
+          "choices": [
+            "If the ground is not wet, then it does not rain",
+            "If the ground is wet, then it rains",
+            "If it does not rain, then the ground is not wet",
+            "It rains and the ground is not wet"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The contrapositive negates both parts and reverses them: ¬q ⇒ ¬p."
+        },
+        {
+          "q": "Which value is a counterexample to 'All prime numbers are odd'?",
+          "choices": [
+            "2",
+            "3",
+            "5",
+            "9"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "2 is prime but even, so it disproves the statement."
+        },
+        {
+          "q": "What is the truth value of '2 + 2 = 5'?",
+          "choices": [
+            "True",
+            "False",
+            "Neither true nor false",
+            "Undetermined"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The equation is false, but it is still a statement because it has a definite truth value."
+        },
+        {
+          "q": "Write the inverse of 'If a number is divisible by 6, then it is divisible by 3'.",
+          "choices": [
+            "If a number is not divisible by 6, then it is not divisible by 3",
+            "If a number is not divisible by 3, then it is not divisible by 6",
+            "If a number is divisible by 3, then it is divisible by 6",
+            "A number is divisible by 6 and not by 3"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The inverse negates both parts without reversing: ¬p ⇒ ¬q."
+        },
+        {
+          "q": "Write the contrapositive of 'If a number is divisible by 6, then it is divisible by 3'.",
+          "choices": [
+            "If a number is not divisible by 3, then it is not divisible by 6",
+            "If a number is not divisible by 6, then it is not divisible by 3",
+            "If a number is divisible by 3, then it is divisible by 6",
+            "All numbers divisible by 3 are divisible by 6"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The contrapositive is ¬q ⇒ ¬p, and it is always logically equivalent to the original implication."
+        },
+        {
+          "q": "Which argument is valid?",
+          "choices": [
+            "All birds have feathers; a penguin is a bird; therefore a penguin has feathers",
+            "All cats are mammals; a dog is a mammal; therefore a dog is a cat",
+            "If it rains the ground is wet; the ground is wet; therefore it rained",
+            "Most students like maths; Ali is a student; therefore Ali likes maths"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Only the first applies a general rule to a case that satisfies the rule, which is valid deduction."
+        },
+        {
+          "q": "Which is an example of inductive reasoning?",
+          "choices": [
+            "Every swan seen so far is white, so all swans are white",
+            "All squares are rectangles; ABCD is a square; so ABCD is a rectangle",
+            "All primes above 2 are odd; 7 is prime; so 7 is odd",
+            "A triangle has 180°; so the angles here sum to 180°"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Generalising from observations is induction; the conclusion is probable, not certain."
+        },
+        {
+          "q": "Which is an example of deductive reasoning?",
+          "choices": [
+            "All multiples of 10 end in 0; 70 is a multiple of 10; so 70 ends in 0",
+            "The last three Tuesdays were rainy, so next Tuesday will be rainy",
+            "This shop was cheap yesterday, so it is cheap today",
+            "Five classmates like football, so everyone likes football"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "It applies a general rule to a specific number, giving a certain conclusion."
+        },
+        {
+          "q": "What is the negation of 'All multiples of 4 are even'?",
+          "choices": [
+            "Some multiples of 4 are odd",
+            "No multiples of 4 are even",
+            "All even numbers are multiples of 4",
+            "Some even numbers are multiples of 4"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The negation of 'all are' is 'some are not'."
+        },
+        {
+          "q": "When is the compound statement 'p and q' true?",
+          "choices": [
+            "When at least one is true",
+            "Only when both are true",
+            "Only when both are false",
+            "When p is true and q is false"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "'And' requires both components to be true."
+        },
+        {
+          "q": "'All quadrilaterals are squares.' Which statement shows this is false?",
+          "choices": [
+            "A rectangle with unequal sides is a quadrilateral but not a square",
+            "A square is a rectangle",
+            "Some squares are quadrilaterals",
+            "All squares have four sides"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "A single counterexample disproves a universal statement."
+        },
+        {
+          "q": "An argument has true premises and a valid form. What can be concluded about its conclusion?",
+          "choices": [
+            "It must be true",
+            "It may be false",
+            "It is unrelated to the premises",
+            "It is a definition"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "With true premises and valid reasoning the argument is sound, so the conclusion is true."
+        },
+        {
+          "q": "Which statement is logically equivalent to 'If a shape is a square, then it has four equal sides'?",
+          "choices": [
+            "If a shape does not have four equal sides, then it is not a square",
+            "If a shape has four equal sides, then it is a square",
+            "If a shape is not a square, then it does not have four equal sides",
+            "All four-sided shapes are squares"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "An implication is equivalent to its contrapositive."
+        },
+        {
+          "q": "Which is the contrapositive of 'If a number is divisible by 4, then it is even'?",
+          "choices": [
+            "If a number is not even, then it is not divisible by 4",
+            "If a number is even, then it is divisible by 4",
+            "If a number is not divisible by 4, then it is odd",
+            "All even numbers are divisible by 4"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Contrapositive: ¬even ⇒ ¬divisible by 4."
+        },
+        {
+          "q": "An argument is valid but one premise is false. What can be said about the argument?",
+          "choices": [
+            "It is sound",
+            "It is valid but not sound",
+            "It is invalid",
+            "The conclusion must be true"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Soundness requires both validity and true premises; a false premise means it is not sound."
+        },
+        {
+          "q": "Which reasoning is invalid?",
+          "choices": [
+            "If it rains the ground is wet; the ground is wet; therefore it rained",
+            "All humans are mortal; Siti is human; therefore Siti is mortal",
+            "All primes above 2 are odd; 11 is prime; therefore 11 is odd",
+            "No fish has lungs; a tuna is a fish; therefore a tuna has no lungs"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Concluding the premise from the conclusion is the fallacy of affirming the consequent; something else could have wet the ground."
+        },
+        {
+          "q": "What is the negation of 'Every even number greater than 2 can be written as the sum of two primes'?",
+          "choices": [
+            "Some even number greater than 2 cannot be written as the sum of two primes",
+            "Every odd number greater than 2 can be written as the sum of two primes",
+            "No even number greater than 2 can be written as the sum of two primes",
+            "Some odd number is the sum of two primes"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "'Every' negates to 'some … not'; the rest of the statement stays intact."
+        },
+        {
+          "q": "From 'All A are B' and 'All B are C', what follows deductively?",
+          "choices": [
+            "All A are C",
+            "All C are A",
+            "Some A are not C",
+            "No A is C"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Chaining implications gives A ⇒ B ⇒ C, so all A are C."
+        },
+        {
+          "q": "Which pair of statements are logically equivalent?",
+          "choices": [
+            "p ⇒ q and ¬q ⇒ ¬p",
+            "p ⇒ q and q ⇒ p",
+            "p ⇒ q and ¬p ⇒ ¬q",
+            "p ⇒ q and p ∧ q"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "An implication and its contrapositive always share the same truth value."
+        },
+        {
+          "q": "A statement is disproved by one example. What is that example called?",
+          "choices": [
+            "A counterexample",
+            "A hypothesis",
+            "A corollary",
+            "A definition"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "One case where the statement fails is enough to disprove a universal claim."
+        },
+        {
+          "q": "Which conclusion is justified by induction only?",
+          "choices": [
+            "Every test so far shows improvement, so the next test will improve",
+            "All squares have equal sides, so this square has equal sides",
+            "All primes above 2 are odd, so 13 is odd",
+            "Angles in a triangle sum to 180°, so these three angles sum to 180°"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "It generalises from past observations, so the conclusion is probable rather than certain."
+        },
+        {
+          "q": "How many rows are needed in a truth table for the compound statement involving p, q and r?",
+          "choices": [
+            "3",
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Each variable doubles the rows: 2³ = 8."
+        },
+        {
+          "q": "Which statement about 'If x = 3, then x² = 9' is true?",
+          "choices": [
+            "Its converse is true but not always reversible in general",
+            "Its converse 'if x² = 9 then x = 3' is always true",
+            "Its inverse is always true",
+            "It has no contrapositive"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The converse is false in general because x could be -3; the original implication is still true."
+        },
+        {
+          "q": "A pupil shows the rule holds for n = 1, 2, 3 and concludes it holds for all n. What is the weakness of this reasoning?",
+          "choices": [
+            "It is inductive; a counterexample could exist for larger n",
+            "It is deductive and therefore certain",
+            "It uses too many examples",
+            "The rule cannot be tested"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Checking finitely many cases is induction; without proof or all cases covered, the general conclusion is not guaranteed."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Statement",
+          "back": "A sentence that is either true or false, but not both. Questions and commands are not statements."
+        },
+        {
+          "front": "Quantifiers",
+          "back": "'All' (universal) negates to 'some do not'. 'Some' (existential) negates to 'none'."
+        },
+        {
+          "front": "Implication, Converse, Inverse, Contrapositive",
+          "back": "Statement: p ⇒ q. Converse: q ⇒ p. Inverse: ¬p ⇒ ¬q. Contrapositive: ¬q ⇒ ¬p."
+        },
+        {
+          "front": "Deductive Argument",
+          "back": "Reasons from a general rule to a specific conclusion. If the premises are true and the form is valid, the conclusion must be true."
+        },
+        {
+          "front": "Inductive Argument",
+          "back": "Reasons from specific observations to a general conclusion. It is strong or weak, never strictly valid."
+        },
+        {
+          "front": "Valid vs Sound",
+          "back": "An argument is valid when the conclusion follows from the premises. It is sound when it is valid and the premises are actually true."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "chapter-4-operations-on-sets",
+      "title": "Operations on Sets",
+      "blurb": "Intersection, union, complement, set difference and combined operations, including Venn diagram problems.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Intersection of Sets",
+          "notesFile": "math-f4/4.1-intersection-of-sets.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "A ∩ B contains…",
+                "choices": [
+                  "elements in A or B",
+                  "elements in both A and B",
+                  "elements not in A",
+                  "all elements"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "If n(A) = 12, n(B) = 9 and n(A ∩ B) = 4, find n(A ∪ B).",
+                "choices": [
+                  "21",
+                  "17",
+                  "13",
+                  "25"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "4.2",
+          "title": "Union of Sets",
+          "notesFile": "math-f4/4.2-union-of-sets.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "A ∪ B contains…",
+                "choices": [
+                  "only elements in both sets",
+                  "elements in A or B or both",
+                  "elements in neither set",
+                  "nothing"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "For ξ = {1,2,3,4,5,6}, A = {1,3,5}, B = {2,4,6}, find A ∪ B.",
+                "choices": [
+                  "{ }",
+                  "{1,2,3,4,5,6}",
+                  "{1,3,5}",
+                  "{2,4,6}"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "4.3",
+          "title": "Combined Operations on Sets",
+          "notesFile": "math-f4/4.3-combined-operations-on-sets.md",
+          "quiz": {
+            "medium": [
+              {
+                "q": "In a class of 30, 18 like maths, 15 like science and 8 like both. How many like neither?",
+                "choices": [
+                  "5",
+                  "7",
+                  "3",
+                  "12"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Simplify (A ∪ B)'.",
+                "choices": [
+                  "A' ∩ B'",
+                  "A' ∪ B'",
+                  "A ∩ B",
+                  "A ∪ B"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "A club's members who play both chess and draughts belong to which set?",
+          "choices": [
+            "C ∪ D",
+            "C ∩ D",
+            "C'",
+            "C - D"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Intersection C ∩ D contains members in both sets."
+        },
+        {
+          "q": "The set of pupils who play at least one of chess or draughts is…",
+          "choices": [
+            "C ∩ D",
+            "C ∪ D",
+            "C - D",
+            "C'"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Union combines all members of both sets without double counting in the count formula."
+        },
+        {
+          "q": "What does A' represent?",
+          "choices": [
+            "Elements in A only",
+            "Elements in the universal set but not in A",
+            "Elements in both A and ξ",
+            "The empty set"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The complement A' contains everything in ξ that is not in A."
+        },
+        {
+          "q": "Which formula counts the elements in A ∪ B correctly?",
+          "choices": [
+            "n(A) + n(B)",
+            "n(A) + n(B) - n(A ∩ B)",
+            "n(A) - n(B)",
+            "n(A) × n(B)"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The intersection is counted twice by simple addition, so it is subtracted once."
+        },
+        {
+          "q": "What is the universal set ξ in a survey of a class?",
+          "choices": [
+            "The pupils who answered yes",
+            "All pupils in the class",
+            "The pupils who answered no",
+            "The questions asked"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The universal set contains every element under discussion."
+        },
+        {
+          "q": "If every element of B is also in A, then B is…",
+          "choices": [
+            "A subset of A",
+            "The complement of A",
+            "Disjoint from A",
+            "Equal to ξ"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "B ⊂ A when all of B's elements belong to A."
+        },
+        {
+          "q": "In a universal set of 20 elements, n(A') = 8. Find n(A).",
+          "choices": [
+            "8",
+            "12",
+            "20",
+            "28"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "n(A) = 20 - 8 = 12."
+        },
+        {
+          "q": "What is A ∩ B when A and B are disjoint?",
+          "choices": [
+            "A",
+            "B",
+            "The empty set",
+            "The universal set"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Disjoint sets share no elements, so their intersection is empty."
+        },
+        {
+          "q": "Which set represents elements in A but not in B?",
+          "choices": [
+            "A ∩ B",
+            "A ∪ B",
+            "A - B",
+            "A'"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Set difference A - B removes the common elements from A."
+        },
+        {
+          "q": "Which statement is true?",
+          "choices": [
+            "3 ∈ {1, 3, 5}",
+            "3 ⊂ {1, 3, 5}",
+            "{3} ∈ {1, 3, 5}",
+            "3 ∉ {1, 3, 5}"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "3 is an element of the set, written 3 ∈ {1, 3, 5}."
+        },
+        {
+          "q": "If n(A) = 12, n(B) = 9 and n(A ∩ B) = 4, find n(A ∪ B).",
+          "choices": [
+            "13",
+            "17",
+            "21",
+            "25"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "n(A ∪ B) = 12 + 9 - 4 = 17."
+        },
+        {
+          "q": "For ξ = {1, 2, 3, 4, 5, 6, 7, 8} and A = {2, 4, 6, 8}, list A'.",
+          "choices": [
+            "{1, 3, 5, 7}",
+            "{2, 4, 6, 8}",
+            "{1, 2, 3, 4}",
+            "{ }"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "A' contains the odd numbers in ξ."
+        },
+        {
+          "q": "In a class of 30 pupils, 18 like mathematics, 15 like science and 8 like both. How many like neither?",
+          "choices": [
+            "3",
+            "5",
+            "7",
+            "12"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "At least one subject: 18 + 15 - 8 = 25, so neither = 30 - 25 = 5."
+        },
+        {
+          "q": "Which expression equals (A ∪ B)'?",
+          "choices": [
+            "A' ∩ B'",
+            "A' ∪ B'",
+            "A ∩ B",
+            "A ∪ B"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "De Morgan's law: complement of a union is the intersection of complements."
+        },
+        {
+          "q": "A and B are disjoint with n(A) = 10 and n(B) = 7. Find n(A ∪ B).",
+          "choices": [
+            "3",
+            "10",
+            "17",
+            "70"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "With no overlap, the counts add directly: 17."
+        },
+        {
+          "q": "n(A ∪ B) = 25, n(A) = 14 and n(B) = 15. Find n(A ∩ B).",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "11"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "25 = 14 + 15 - x ⇒ x = 4."
+        },
+        {
+          "q": "n(A) = 18 and n(A ∩ B) = 6. Find n(A - B).",
+          "choices": [
+            "6",
+            "12",
+            "18",
+            "24"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "n(A - B) = n(A) - n(A ∩ B) = 18 - 6 = 12."
+        },
+        {
+          "q": "In a universal set of 40 elements, n(A ∪ B) = 28. Find n((A ∪ B)').",
+          "choices": [
+            "12",
+            "28",
+            "40",
+            "68"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The complement has 40 - 28 = 12 elements."
+        },
+        {
+          "q": "For A = {1, 2, 3} and B = {3, 4, 5}, find A ∪ B.",
+          "choices": [
+            "{3}",
+            "{1, 2, 3, 4, 5}",
+            "{1, 2, 4, 5}",
+            "{1, 2}"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The union lists every element of either set once: {1, 2, 3, 4, 5}."
+        },
+        {
+          "q": "Which statement is always true for sets A and B?",
+          "choices": [
+            "A - B = A ∩ B'",
+            "A - B = A' ∩ B",
+            "A ⊂ B",
+            "A ∪ B = A ∩ B"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Elements of A that are not in B are exactly those in A and in B'."
+        },
+        {
+          "q": "In a survey of 40 students, 22 own a laptop, 20 own a tablet and 6 own neither. How many own both?",
+          "choices": [
+            "6",
+            "8",
+            "12",
+            "14"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Owning at least one = 40 - 6 = 34. Then 34 = 22 + 20 - x ⇒ x = 8."
+        },
+        {
+          "q": "For three sets, n(A) = 25, n(B) = 20, n(C) = 15, n(A ∩ B) = 10, n(A ∩ C) = 8, n(B ∩ C) = 6 and n(A ∩ B ∩ C) = 4. Find n(A ∪ B ∪ C).",
+          "choices": [
+            "36",
+            "40",
+            "44",
+            "48"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "25 + 20 + 15 - 10 - 8 - 6 + 4 = 40."
+        },
+        {
+          "q": "A universal set has 20 elements, with n(A) = 10 and n(B) = 12. What is the smallest possible value of n(A ∩ B)?",
+          "choices": [
+            "0",
+            "2",
+            "8",
+            "10"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "n(A ∪ B) = 22 - x cannot exceed 20, so x ≥ 2."
+        },
+        {
+          "q": "In the same situation (n(ξ) = 20, n(A) = 10, n(B) = 12), what is the largest possible value of n(A ∩ B)?",
+          "choices": [
+            "2",
+            "8",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The overlap cannot exceed the smaller set, n(A) = 10."
+        },
+        {
+          "q": "Of 50 people, 30 read newspaper P, 25 read Q and 10 read both. How many read neither?",
+          "choices": [
+            "5",
+            "10",
+            "15",
+            "20"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "At least one: 30 + 25 - 10 = 45, so neither = 50 - 45 = 5."
+        },
+        {
+          "q": "A survey of 100 people found 60 use app A, 45 use app B and 20 use both. How many use exactly one app?",
+          "choices": [
+            "65",
+            "85",
+            "40",
+            "105"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A only = 60 - 20 = 40; B only = 45 - 20 = 25. Exactly one = 65."
+        },
+        {
+          "q": "Which region contains elements in A but in neither B nor C?",
+          "choices": [
+            "A ∩ B' ∩ C'",
+            "A ∩ B ∩ C",
+            "A' ∩ B ∩ C",
+            "A ∪ B ∪ C"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Being in A while outside both B and C is A ∩ B' ∩ C'."
+        },
+        {
+          "q": "n(A') = 15, n(ξ) = 32 and n(A ∩ B) = 4 with B ⊂ A. Find n(A).",
+          "choices": [
+            "15",
+            "17",
+            "21",
+            "32"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "n(A) = 32 - 15 = 17; the fact that B ⊂ A does not change n(A)."
+        },
+        {
+          "q": "In a class of 35, 20 like tea, 18 like coffee and 7 like neither. How many like both?",
+          "choices": [
+            "5",
+            "7",
+            "10",
+            "13"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "At least one = 28. Then 28 = 20 + 18 - x ⇒ x = 10."
+        },
+        {
+          "q": "For sets A and B, n(A) = 24, n(B) = 18 and n(A ∪ B) = 30. Find n(A - B).",
+          "choices": [
+            "12",
+            "6",
+            "18",
+            "24"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "n(A ∩ B) = 24 + 18 - 30 = 12, so n(A - B) = 24 - 12 = 12."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Intersection",
+          "back": "A ∩ B = elements in both A and B."
+        },
+        {
+          "front": "Union",
+          "back": "A ∪ B = elements in A, in B, or in both."
+        },
+        {
+          "front": "Complement",
+          "back": "A' = elements of the universal set ξ that are not in A."
+        },
+        {
+          "front": "Counting Formula",
+          "back": "n(A ∪ B) = n(A) + n(B) - n(A ∩ B)."
+        },
+        {
+          "front": "De Morgan's Laws",
+          "back": "(A ∪ B)' = A' ∩ B' and (A ∩ B)' = A' ∪ B'."
+        },
+        {
+          "front": "Set Difference",
+          "back": "A - B (or A \\ B) = elements in A that are not in B."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "chapter-5-network-in-graph-theory",
+      "title": "Network in Graph Theory",
+      "blurb": "Vertices, edges, degrees, simple graphs, multigraphs, weighted graphs, subgraphs and trees.",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Graphs and Networks",
+          "notesFile": "math-f4/5.1-graphs-and-networks.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "The degree of a vertex is…",
+                "choices": [
+                  "the number of edges meeting it",
+                  "the number of vertices",
+                  "its label",
+                  "its position"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "A graph has 6 edges. What is the sum of the degrees of all its vertices?",
+                "choices": [
+                  "6",
+                  "12",
+                  "3",
+                  "36"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "5.2",
+          "title": "Types of Graphs",
+          "notesFile": "math-f4/5.2-types-of-graphs.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "A graph with no loops and no multiple edges is called…",
+                "choices": [
+                  "a simple graph",
+                  "a multigraph",
+                  "a tree",
+                  "a weighted graph"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "What distinguishes a weighted graph?",
+                "choices": [
+                  "It has loops",
+                  "Its edges carry numerical values",
+                  "It has no vertices",
+                  "All degrees are equal"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "5.3",
+          "title": "Subgraphs and Trees",
+          "notesFile": "math-f4/5.3-subgraphs-and-trees.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "How many edges does a tree with 7 vertices have?",
+                "choices": [
+                  "6",
+                  "7",
+                  "8",
+                  "14"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Which statement about a tree is TRUE?",
+                "choices": [
+                  "It contains a cycle",
+                  "It is connected and has no cycle",
+                  "Every vertex has degree 1",
+                  "It must have an even number of vertices"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "In a network, what is the degree of a vertex?",
+          "choices": [
+            "The number of edges meeting it",
+            "The number of vertices in the network",
+            "Its label",
+            "The total weight of the network"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The degree counts the edges incident to the vertex; a loop adds 2."
+        },
+        {
+          "q": "A network has 7 edges. What is the sum of the degrees of all its vertices?",
+          "choices": [
+            "7",
+            "14",
+            "21",
+            "49"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Each edge contributes 2 to the degree sum, so the sum is 14."
+        },
+        {
+          "q": "How many edges does a tree with 10 vertices have?",
+          "choices": [
+            "9",
+            "10",
+            "11",
+            "20"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A tree with n vertices always has n - 1 edges."
+        },
+        {
+          "q": "Which feature is absent from a simple graph?",
+          "choices": [
+            "Vertices",
+            "Loops and multiple edges",
+            "Edges",
+            "Paths"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A simple graph has at most one edge between two vertices and no loop."
+        },
+        {
+          "q": "What is special about a weighted graph?",
+          "choices": [
+            "Its edges carry numerical values",
+            "It has no vertices",
+            "Every vertex has the same degree",
+            "It must be a tree"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Weights represent quantities such as distance, cost or time."
+        },
+        {
+          "q": "How much does a loop contribute to the degree of its vertex?",
+          "choices": [
+            "0",
+            "1",
+            "2",
+            "It depends on the weight"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "A loop starts and ends at the same vertex, so it adds 2."
+        },
+        {
+          "q": "What is a subgraph?",
+          "choices": [
+            "A graph formed from some vertices and edges of another graph",
+            "A graph with no edges",
+            "A graph with only loops",
+            "A complete graph"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A subgraph uses a subset of the original vertices and edges."
+        },
+        {
+          "q": "What is a cycle in a graph?",
+          "choices": [
+            "A path that starts and ends at the same vertex without repeating edges",
+            "A vertex with degree 1",
+            "A weighted edge",
+            "A single isolated vertex"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A cycle returns to its starting vertex without reusing an edge."
+        },
+        {
+          "q": "A graph has 6 edges. What is the sum of all its vertex degrees?",
+          "choices": [
+            "3",
+            "6",
+            "12",
+            "36"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Sum of degrees = 2 × number of edges = 12."
+        },
+        {
+          "q": "A tree has 9 vertices. How many edges does it have?",
+          "choices": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "n - 1 = 8."
+        },
+        {
+          "q": "Four vertices have degrees 3, 3, 2 and 2. How many edges does the graph have?",
+          "choices": [
+            "5",
+            "10",
+            "4",
+            "12"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Degree sum 10 = 2E, so E = 5."
+        },
+        {
+          "q": "How many edges does a tree with 12 vertices have?",
+          "choices": [
+            "10",
+            "11",
+            "12",
+            "24"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "11 edges, since a tree always has n - 1."
+        },
+        {
+          "q": "One extra edge is added to a tree without adding a vertex. What must appear?",
+          "choices": [
+            "A second component",
+            "Exactly one cycle",
+            "A loop",
+            "An isolated vertex"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A tree has n - 1 edges; adding a 12th edge to a 12-vertex tree joins two vertices already connected, creating a cycle."
+        },
+        {
+          "q": "A road network has edges AB = 3 km, BC = 2 km and AC = 7 km. Find the shortest distance from A to C.",
+          "choices": [
+            "5 km",
+            "6 km",
+            "7 km",
+            "10 km"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The route A-B-C gives 3 + 2 = 5 km, shorter than the direct 7 km."
+        },
+        {
+          "q": "Which graph allows two different edges between the same pair of vertices?",
+          "choices": [
+            "Simple graph",
+            "Multigraph",
+            "Tree",
+            "Path"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A multigraph permits multiple edges and loops."
+        },
+        {
+          "q": "A graph has vertex degrees 4, 3, 3 and 1. Why can this not be a valid graph?",
+          "choices": [
+            "The degree sum is odd",
+            "It has too few vertices",
+            "One vertex has degree 1",
+            "The degrees are too small"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The sum of degrees must be even because it equals twice the number of edges. Here the sum is 11."
+        },
+        {
+          "q": "What does it mean for a graph to be connected?",
+          "choices": [
+            "Every pair of vertices is joined by a path",
+            "Every vertex has degree 2",
+            "It has no weights",
+            "It has no cycles"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "In a connected graph you can travel from any vertex to any other."
+        },
+        {
+          "q": "How many edges does the complete graph on 4 vertices have?",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Each of the 4 vertices joins the other 3, giving 4 × 3/2 = 6 edges."
+        },
+        {
+          "q": "In a tree, what is true of a vertex of degree 1?",
+          "choices": [
+            "It is a leaf",
+            "It is the root only",
+            "It creates a cycle",
+            "It does not exist"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Degree-1 vertices are the leaves of the tree."
+        },
+        {
+          "q": "A path has edges with weights 2, 5 and 4. Find its total weight.",
+          "choices": [
+            "4",
+            "5",
+            "9",
+            "11"
+          ],
+          "answer": 3,
+          "difficulty": "medium",
+          "a": "Total weight = 2 + 5 + 4 = 11."
+        },
+        {
+          "q": "A connected graph has 6 vertices and 6 edges. Why can it not be a tree?",
+          "choices": [
+            "A tree with 6 vertices must have exactly 5 edges",
+            "It has an even number of vertices",
+            "Trees cannot have 6 vertices",
+            "It must contain a loop"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "With n - 1 = 5 expected edges, the sixth edge creates a cycle, so it is not a tree."
+        },
+        {
+          "q": "The degrees of all vertices in a graph add up to 18. How many edges does the graph have?",
+          "choices": [
+            "9",
+            "18",
+            "36",
+            "8"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "2E = 18, so E = 9."
+        },
+        {
+          "q": "A network has roads AB = 4 km, BC = 5 km, AC = 6 km and CD = 2 km. Find the shortest distance from A to D.",
+          "choices": [
+            "8 km",
+            "9 km",
+            "11 km",
+            "12 km"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Route A-C-D = 6 + 2 = 8 km, shorter than A-B-C-D = 11 km."
+        },
+        {
+          "q": "A tree has exactly two vertices of degree 3 and all others of degree 1 or 2. How many leaves does it have?",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Degree sum = L + 6 + 2m and also 2(n - 1). Solving for this tree gives L = 4 leaves."
+        },
+        {
+          "q": "How many edges does the complete graph on 5 vertices have?",
+          "choices": [
+            "8",
+            "10",
+            "12",
+            "20"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "5 × 4/2 = 10."
+        },
+        {
+          "q": "What is the minimum number of edges needed to connect 8 separate vertices into one connected graph?",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A tree on 8 vertices is the minimum connected structure, needing 8 - 1 = 7 edges."
+        },
+        {
+          "q": "Which degree sequence cannot belong to any graph?",
+          "choices": [
+            "2, 2, 2, 2",
+            "3, 3, 2, 2",
+            "1, 1, 1, 1, 1",
+            "4, 1, 1, 2"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The sum 5 is odd, but the sum of all degrees must be twice the number of edges."
+        },
+        {
+          "q": "A weighted network offers A-C = 6, A-B = 2, B-C = 3, C-D = 5 and B-D = 9. Find the minimum cost from A to D.",
+          "choices": [
+            "10",
+            "11",
+            "14",
+            "17"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A-B-C-D costs 2 + 3 + 5 = 10, cheaper than A-C-D = 11 or A-B-D = 11."
+        },
+        {
+          "q": "A connected graph with 10 vertices is reduced to a spanning tree. How many edges does the spanning tree have?",
+          "choices": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A spanning tree keeps all vertices and uses n - 1 = 9 edges."
+        },
+        {
+          "q": "In a tree with 7 vertices, how many edges must be removed to leave 3 separate components?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Removing one edge from a tree splits it into 2 components; removing 2 edges gives 3 components."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Vertex and Edge",
+          "back": "A vertex is a point (node); an edge is a line joining two vertices."
+        },
+        {
+          "front": "Degree of a Vertex",
+          "back": "The number of edges meeting that vertex. A loop counts twice."
+        },
+        {
+          "front": "Handshake Lemma",
+          "back": "The sum of all vertex degrees equals twice the number of edges."
+        },
+        {
+          "front": "Simple Graph vs Multigraph",
+          "back": "A simple graph has no loops and at most one edge between two vertices; a multigraph may have both."
+        },
+        {
+          "front": "Tree",
+          "back": "A connected graph with no cycles. A tree with n vertices has n - 1 edges."
+        },
+        {
+          "front": "Weighted Graph",
+          "back": "A graph whose edges carry values such as distances, costs or times, used in shortest-path problems."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "chapter-6-linear-inequalities-in-two-variables",
+      "title": "Linear Inequalities in Two Variables",
+      "blurb": "Reading and sketching linear inequalities on a Cartesian plane, and solving systems of linear inequalities.",
+      "topics": [
+        {
+          "id": "6.1",
+          "title": "Linear Inequalities in Two Variables",
+          "notesFile": "math-f4/6.1-linear-inequalities-in-two-variables.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which of these is a linear inequality in two variables?",
+                "choices": [
+                  "2x + 3y < 6",
+                  "x² + y > 1",
+                  "3x = 5",
+                  "y = 2x²"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Which point satisfies y ≥ 2x - 1?",
+                "choices": [
+                  "(0, 0)",
+                  "(2, 0)",
+                  "(0, -2)",
+                  "(1, -1)"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "6.2",
+          "title": "Systems of Linear Inequalities in Two Variables",
+          "notesFile": "math-f4/6.2-systems-of-linear-inequalities-in-two-variables.md",
+          "quiz": {
+            "medium": [
+              {
+                "q": "The solution region of a system of linear inequalities is…",
+                "choices": [
+                  "the overlap of the individual regions",
+                  "the union of the boundary lines",
+                  "always unbounded",
+                  "a single point"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Given x ≥ 0, y ≥ 0 and x + y ≤ 5, how many integer points satisfy all three?",
+                "choices": [
+                  "21",
+                  "15",
+                  "25",
+                  "10"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which of these is a linear inequality in two variables?",
+          "choices": [
+            "2x + 3y < 6",
+            "x² + y > 1",
+            "3x = 5",
+            "y = 2x²"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "2x + 3y < 6 is linear in x and y; the others involve a square or an equation in one variable."
+        },
+        {
+          "q": "Does the origin (0, 0) satisfy y ≥ 2x - 1?",
+          "choices": [
+            "Yes, because 0 ≥ -1",
+            "No, because 0 < -1",
+            "Only if x > 0",
+            "Cannot be checked"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Substitute: 0 ≥ 2(0) - 1 = -1, which is true."
+        },
+        {
+          "q": "Which boundary line is drawn for the inequality y ≤ 3x + 2?",
+          "choices": [
+            "A dashed line, because the boundary is excluded",
+            "A solid line, because the boundary is included",
+            "No line",
+            "A dotted curve"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The symbol ≤ includes equality, so the boundary is solid."
+        },
+        {
+          "q": "For the inequality y < x + 4, which side of the line is shaded?",
+          "choices": [
+            "Above the line",
+            "Below the line",
+            "Both sides",
+            "Neither side"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "y less than the line means the region below it."
+        },
+        {
+          "q": "The inequality x ≥ 0 describes which region?",
+          "choices": [
+            "The right half-plane including the y-axis",
+            "The left half-plane",
+            "The upper half-plane",
+            "The whole plane"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "x ≥ 0 is the region on and to the right of the y-axis."
+        },
+        {
+          "q": "Which point satisfies x + y ≤ 5?",
+          "choices": [
+            "(2, 2)",
+            "(4, 3)",
+            "(5, 2)",
+            "(3, 3)"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "2 + 2 = 4 ≤ 5; the others give 7, 7 and 6."
+        },
+        {
+          "q": "A bag can hold at most 20 kg. Which inequality models this?",
+          "choices": [
+            "x < 20",
+            "x ≤ 20",
+            "x > 20",
+            "x ≥ 20"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "'At most' means less than or equal to."
+        },
+        {
+          "q": "A team needs at least 5 players. Which inequality models this?",
+          "choices": [
+            "p ≤ 5",
+            "p ≥ 5",
+            "p < 5",
+            "p = 5"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "'At least' means greater than or equal to."
+        },
+        {
+          "q": "What is the boundary line of 3x + 2y = 12?",
+          "choices": [
+            "3x + 2y = 12",
+            "3x - 2y = 12",
+            "x + y = 12",
+            "6xy = 12"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The boundary is the equality form of the given inequality."
+        },
+        {
+          "q": "Which point lies in the region x ≥ 2 and y ≤ 3?",
+          "choices": [
+            "(3, 2)",
+            "(1, 2)",
+            "(3, 5)",
+            "(0, 0)"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "(3, 2) has x ≥ 2 and y ≤ 3; the others fail at least one condition."
+        },
+        {
+          "q": "Which point satisfies 3x + 2y ≤ 12?",
+          "choices": [
+            "(2, 3)",
+            "(4, 1)",
+            "(5, 0)",
+            "(3, 2)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "3(2) + 2(3) = 12 ≤ 12. The others give 14, 15 and 13."
+        },
+        {
+          "q": "Which point satisfies both x + y ≤ 6 and y ≥ 2x?",
+          "choices": [
+            "(1, 3)",
+            "(4, 1)",
+            "(3, 4)",
+            "(5, 2)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "(1, 3): 4 ≤ 6 and 3 ≥ 2. Check others: (4,1) fails y ≥ 2x, (3,4) fails x + y ≤ 6, (5,2) fails y ≥ 2x."
+        },
+        {
+          "q": "How many integer coordinate points satisfy x ≥ 0, y ≥ 0 and x + y ≤ 4?",
+          "choices": [
+            "10",
+            "12",
+            "15",
+            "20"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Count by x: 5 + 4 + 3 + 2 + 1 = 15."
+        },
+        {
+          "q": "For y < 2x + 1, how is the boundary drawn and which side is shaded?",
+          "choices": [
+            "Dashed line, shade below",
+            "Solid line, shade below",
+            "Dashed line, shade above",
+            "Solid line, shade above"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The strict inequality gives a dashed boundary and the smaller y values are below the line."
+        },
+        {
+          "q": "A stall sells x small packs and y large packs with x + y ≤ 20, x ≥ 5 and y ≥ 0. What is the maximum number of packs sold?",
+          "choices": [
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The total is capped by x + y ≤ 20, and 20 is achievable with 5 small and 15 large packs."
+        },
+        {
+          "q": "How many integer points satisfy x ≥ 0, y ≥ 0 and x + y ≤ 3?",
+          "choices": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "4 + 3 + 2 + 1 = 10."
+        },
+        {
+          "q": "What is the feasible region of a system of linear inequalities?",
+          "choices": [
+            "The overlap of all the individual solution regions",
+            "The union of the boundary lines",
+            "Always a single point",
+            "The area outside all lines"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "A point must satisfy every inequality, so the solution is the common region."
+        },
+        {
+          "q": "Which point satisfies x ≥ 1, y ≥ 1 and x + y ≤ 4?",
+          "choices": [
+            "(2, 2)",
+            "(1, 4)",
+            "(3, 2)",
+            "(0, 2)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "(2,2): 4 ≤ 4 and both coordinates at least 1. (1,4) and (3,2) exceed the sum, (0,2) fails x ≥ 1."
+        },
+        {
+          "q": "A factory makes x chairs and y tables, with 2x + 3y ≤ 60 hours of labour. Which point is feasible?",
+          "choices": [
+            "(15, 10)",
+            "(20, 10)",
+            "(30, 5)",
+            "(0, 25)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "2(15) + 3(10) = 60 ≤ 60. The others give 70, 75 and 75."
+        },
+        {
+          "q": "Which inequality represents 'the number of adults a is more than twice the number of children c'?",
+          "choices": [
+            "a > 2c",
+            "a < 2c",
+            "a ≥ 2c",
+            "a = 2c"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "'More than twice' is strict: a > 2c."
+        },
+        {
+          "q": "How many integer coordinate points satisfy x ≥ 0, y ≥ 0 and x + y ≤ 5?",
+          "choices": [
+            "15",
+            "21",
+            "25",
+            "30"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "6 + 5 + 4 + 3 + 2 + 1 = 21."
+        },
+        {
+          "q": "Maximise x + y subject to x ≥ 5, y ≥ 0 and x + y ≤ 20. What is the maximum value?",
+          "choices": [
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The constraint caps the sum at 20, and x = 5, y = 15 attains it."
+        },
+        {
+          "q": "How many integer points satisfy x ≥ 0, y ≥ 0 and x + 2y ≤ 8?",
+          "choices": [
+            "20",
+            "25",
+            "30",
+            "36"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "For y = 0 to 4 the counts are 9, 7, 5, 3, 1, totalling 25."
+        },
+        {
+          "q": "A workshop earns RM3 profit per unit of X and RM2 per unit of Y, with x + y ≤ 10. How should it produce to maximise profit?",
+          "choices": [
+            "10 units of X only",
+            "5 units of each",
+            "10 units of Y only",
+            "0 units"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Profit 3x + 2y is largest when the higher-profit item fills the limit: 10 X gives RM30, versus RM25 for 5 each."
+        },
+        {
+          "q": "A minibus must carry x adults and y children with x + y ≤ 14, x ≥ 4 and y ≥ 3. What is the smallest possible number of passengers?",
+          "choices": [
+            "7",
+            "10",
+            "14",
+            "17"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The minimum is x = 4 and y = 3, giving 7 passengers."
+        },
+        {
+          "q": "Which point is a vertex of the region bounded by x ≥ 0, y ≥ 0 and x + y ≤ 6?",
+          "choices": [
+            "(6, 0)",
+            "(3, 3)",
+            "(0, 6) only",
+            "(6, 6)"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "(6, 0) is where the line x + y = 6 meets the x-axis; (6, 6) is outside and (3, 3) is interior."
+        },
+        {
+          "q": "How many integer points satisfy x ≥ 0, y ≥ 0 and x + y ≤ 6?",
+          "choices": [
+            "21",
+            "28",
+            "36",
+            "42"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "7 + 6 + 5 + 4 + 3 + 2 + 1 = 28."
+        },
+        {
+          "q": "A student buys x pens at RM2 and y books at RM5 with at most RM40. Which inequality models the budget?",
+          "choices": [
+            "2x + 5y ≤ 40",
+            "2x + 5y ≥ 40",
+            "5x + 2y ≤ 40",
+            "x + y ≤ 40"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Each pen costs RM2 and each book RM5, and the total cannot exceed RM40."
+        },
+        {
+          "q": "A factory must produce at least 30 items with x ≥ 10 and y ≥ 5, and x + y ≤ 50. What is the largest number of items possible?",
+          "choices": [
+            "30",
+            "40",
+            "50",
+            "60"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The cap x + y ≤ 50 allows up to 50 items, and this is achievable with x = 10 and y = 40."
+        },
+        {
+          "q": "The region defined by x ≥ 0, y ≥ 0 and 2x + y ≤ 8 has a point with y = 4. What is the largest possible x there?",
+          "choices": [
+            "0",
+            "2",
+            "4",
+            "8"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "2x + 4 ≤ 8 ⇒ 2x ≤ 4 ⇒ x ≤ 2."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Solution of a Linear Inequality",
+          "back": "The set of all (x, y) points that make the inequality true, drawn as a shaded half-plane."
+        },
+        {
+          "front": "Solid vs Dashed Boundary",
+          "back": "Use a solid line for ≤ or ≥ (boundary included) and a dashed line for < or > (boundary excluded)."
+        },
+        {
+          "front": "Choosing the Shaded Region",
+          "back": "Test a convenient point such as (0, 0). If it satisfies the inequality, shade the side containing it."
+        },
+        {
+          "front": "System of Linear Inequalities",
+          "back": "The solution is the intersection of all the individual half-planes, called the feasible region."
+        },
+        {
+          "front": "Non-negativity Constraints",
+          "back": "x ≥ 0 and y ≥ 0 restrict the solution to the first quadrant, common in real-life packing problems."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "chapter-7-graphs-of-motion",
+      "title": "Graphs of Motion",
+      "blurb": "Distance-time and speed-time graphs, gradients as speed and acceleration, and area under a speed-time graph as distance.",
+      "topics": [
+        {
+          "id": "7.1",
+          "title": "Distance-Time Graphs",
+          "notesFile": "math-f4/7.1-distance-time-graphs.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "On a distance-time graph, the gradient represents…",
+                "choices": [
+                  "speed",
+                  "acceleration",
+                  "distance",
+                  "time"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "A horizontal line on a distance-time graph means the object is…",
+                "choices": [
+                  "stationary",
+                  "accelerating",
+                  "moving backwards",
+                  "at maximum speed"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "7.2",
+          "title": "Speed-Time Graphs",
+          "notesFile": "math-f4/7.2-speed-time-graphs.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "On a speed-time graph, the area under the graph represents…",
+                "choices": [
+                  "distance",
+                  "acceleration",
+                  "speed",
+                  "time"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "A car accelerates uniformly from 0 to 20 m s⁻¹ in 8 s, then travels at 20 m s⁻¹ for 12 s. Find the total distance.",
+                "choices": [
+                  "320 m",
+                  "240 m",
+                  "160 m",
+                  "400 m"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "On a distance-time graph, what does the gradient of the line represent?",
+          "choices": [
+            "Speed",
+            "Acceleration",
+            "Distance",
+            "Time"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Gradient = change in distance ÷ change in time = speed."
+        },
+        {
+          "q": "On a speed-time graph, what does the area under the graph represent?",
+          "choices": [
+            "Acceleration",
+            "Distance travelled",
+            "Speed",
+            "Time taken"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Speed × time gives distance, which is the area under the curve."
+        },
+        {
+          "q": "A horizontal line on a distance-time graph means the object is…",
+          "choices": [
+            "Stationary",
+            "Accelerating",
+            "Moving backwards",
+            "At maximum speed"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Distance is not changing, so the object is not moving."
+        },
+        {
+          "q": "A horizontal line on a speed-time graph means the object moves with…",
+          "choices": [
+            "Constant speed",
+            "Zero speed",
+            "Increasing acceleration",
+            "Decreasing speed"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The speed stays the same, so the acceleration is zero."
+        },
+        {
+          "q": "A cyclist covers 120 m in 15 s. Find the average speed.",
+          "choices": [
+            "8 m s⁻¹",
+            "1.8 m s⁻¹",
+            "0.125 m s⁻¹",
+            "30 m s⁻¹"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Average speed = 120/15 = 8 m s⁻¹."
+        },
+        {
+          "q": "A car slows from 30 m s⁻¹ to 10 m s⁻¹ in 5 s. Find its deceleration.",
+          "choices": [
+            "2 m s⁻²",
+            "4 m s⁻²",
+            "8 m s⁻²",
+            "20 m s⁻²"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Deceleration = (30 - 10)/5 = 4 m s⁻²."
+        },
+        {
+          "q": "A bus travels at a constant 20 m s⁻¹ for 12 s. How far does it go?",
+          "choices": [
+            "32 m",
+            "120 m",
+            "240 m",
+            "320 m"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Distance = speed × time = 20 × 12 = 240 m."
+        },
+        {
+          "q": "On a speed-time graph, the gradient represents…",
+          "choices": [
+            "Distance",
+            "Acceleration",
+            "Average speed",
+            "Time"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Gradient = change in speed ÷ change in time = acceleration."
+        },
+        {
+          "q": "How is zero speed shown on a speed-time graph?",
+          "choices": [
+            "The line lies on the time axis",
+            "The line is vertical",
+            "The line is horizontal above the axis",
+            "There is no line"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Zero speed is the horizontal axis itself."
+        },
+        {
+          "q": "A car travels at 60 km h⁻¹ for 2 hours. How far does it travel?",
+          "choices": [
+            "30 km",
+            "60 km",
+            "120 km",
+            "180 km"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Distance = 60 × 2 = 120 km."
+        },
+        {
+          "q": "A speed-time graph shows speed rising uniformly from 0 to 20 m s⁻¹ in 8 s. Find the distance travelled.",
+          "choices": [
+            "80 m",
+            "160 m",
+            "120 m",
+            "40 m"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Area of the triangle = ½ × 8 × 20 = 80 m."
+        },
+        {
+          "q": "A car accelerates uniformly from 0 to 20 m s⁻¹ in 8 s, then keeps 20 m s⁻¹ for 12 s. Find the total distance.",
+          "choices": [
+            "240 m",
+            "320 m",
+            "360 m",
+            "400 m"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Acceleration phase 80 m plus constant phase 240 m gives 320 m."
+        },
+        {
+          "q": "A speed-time graph is a trapezium: speed rises from 10 to 20 m s⁻¹ over 6 s. Find the distance.",
+          "choices": [
+            "60 m",
+            "90 m",
+            "120 m",
+            "180 m"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Area = ½(10 + 20) × 6 = 90 m."
+        },
+        {
+          "q": "A motorbike reaches 20 m s⁻¹ from rest in 8 s. Find its acceleration.",
+          "choices": [
+            "1.25 m s⁻²",
+            "2.5 m s⁻²",
+            "8 m s⁻²",
+            "20 m s⁻²"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Acceleration = 20/8 = 2.5 m s⁻²."
+        },
+        {
+          "q": "On a distance-time graph the line slopes downward toward the time axis. What does this indicate?",
+          "choices": [
+            "The object is returning toward the starting point",
+            "The object is accelerating",
+            "The object is stationary",
+            "The object has stopped permanently"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Decreasing distance from the starting point means motion back toward it."
+        },
+        {
+          "q": "A car covers 100 km in 2 hours. Find its average speed.",
+          "choices": [
+            "25 km h⁻¹",
+            "50 km h⁻¹",
+            "100 km h⁻¹",
+            "200 km h⁻¹"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Average speed = 100/2 = 50 km h⁻¹."
+        },
+        {
+          "q": "A train accelerates at 2 m s⁻² from rest. How long does it take to reach 30 m s⁻¹?",
+          "choices": [
+            "10 s",
+            "15 s",
+            "30 s",
+            "60 s"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "t = 30/2 = 15 s."
+        },
+        {
+          "q": "A lorry travels at 15 m s⁻¹ for 10 s, then decelerates uniformly to rest in 6 s. Find the distance during deceleration.",
+          "choices": [
+            "45 m",
+            "90 m",
+            "150 m",
+            "180 m"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Area of the triangle = ½ × 6 × 15 = 45 m."
+        },
+        {
+          "q": "At t = 0 a drone is at rest, accelerating at 3 m s⁻². What is its speed at t = 4 s?",
+          "choices": [
+            "7 m s⁻¹",
+            "12 m s⁻¹",
+            "0.75 m s⁻¹",
+            "3 m s⁻¹"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "v = at = 3 × 4 = 12 m s⁻¹."
+        },
+        {
+          "q": "A van goes 5 m s⁻¹ for 4 s, then 15 m s⁻¹ for 6 s. Find the total distance.",
+          "choices": [
+            "80 m",
+            "110 m",
+            "120 m",
+            "150 m"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "5 × 4 = 20 m and 15 × 6 = 90 m, giving 110 m."
+        },
+        {
+          "q": "A car accelerates from rest to 20 m s⁻¹ in 10 s, travels at 20 m s⁻¹ for 15 s, then stops in 5 s. Find the total distance.",
+          "choices": [
+            "400 m",
+            "450 m",
+            "500 m",
+            "550 m"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "100 + 300 + 50 = 450 m."
+        },
+        {
+          "q": "A bus covers 120 km in 2 hours including a 30-minute stop. Find its average speed for the whole journey.",
+          "choices": [
+            "40 km h⁻¹",
+            "48 km h⁻¹",
+            "60 km h⁻¹",
+            "80 km h⁻¹"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Average speed = total distance ÷ total time = 120/2 = 60 km h⁻¹, with the stop counted in the time."
+        },
+        {
+          "q": "A car moving at 30 m s⁻¹ brakes uniformly to rest in 6 s. Find its deceleration and the braking distance.",
+          "choices": [
+            "5 m s⁻² and 90 m",
+            "6 m s⁻² and 180 m",
+            "5 m s⁻² and 45 m",
+            "3 m s⁻² and 90 m"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Deceleration = 30/6 = 5 m s⁻². Distance = ½ × 6 × 30 = 90 m."
+        },
+        {
+          "q": "Car A moves at a constant 20 m s⁻¹. Car B starts from rest at the same point with acceleration 4 m s⁻². When does B catch A?",
+          "choices": [
+            "4 s",
+            "5 s",
+            "10 s",
+            "20 s"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "20t = ½(4)t² ⇒ 20t = 2t² ⇒ t = 10 s (t > 0)."
+        },
+        {
+          "q": "A speed-time graph rises from 4 to 12 m s⁻¹ over 8 s. Find the distance travelled.",
+          "choices": [
+            "32 m",
+            "64 m",
+            "96 m",
+            "128 m"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Area of the trapezium = ½(4 + 12) × 8 = 64 m."
+        },
+        {
+          "q": "A runner completes 400 m in 50 s and then rests for 25 s. Find the average speed for the whole 75 s.",
+          "choices": [
+            "5.33 m s⁻¹",
+            "8.00 m s⁻¹",
+            "5.00 m s⁻¹",
+            "16.00 m s⁻¹"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Average speed = 400/75 ≈ 5.33 m s⁻¹, because the resting time counts."
+        },
+        {
+          "q": "An object's speed-time graph has a negative gradient. What does this mean physically?",
+          "choices": [
+            "It is slowing down",
+            "It is moving backwards",
+            "It is stationary",
+            "It is accelerating forward"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Speed decreasing at a constant rate is uniform deceleration."
+        },
+        {
+          "q": "A lorry travels 180 km in 3 hours and a van travels 200 km in 4 hours. Which has the higher average speed?",
+          "choices": [
+            "The lorry, at 60 km h⁻¹",
+            "The van, at 60 km h⁻¹",
+            "Both are equal",
+            "The van, at 50 km h⁻¹"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Lorry: 60 km h⁻¹; van: 50 km h⁻¹. The lorry is faster."
+        },
+        {
+          "q": "A car's speed-time graph shows 20 m s⁻¹ for 10 s, then a straight line down to 0 over 4 s. Find the distance in the second phase and the deceleration.",
+          "choices": [
+            "40 m and 5 m s⁻²",
+            "80 m and 5 m s⁻²",
+            "40 m and 4 m s⁻²",
+            "20 m and 4 m s⁻²"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Distance = ½ × 4 × 20 = 40 m; deceleration = 20/4 = 5 m s⁻²."
+        },
+        {
+          "q": "A student walks 100 m east then 60 m west. What are the total distance and the displacement from the start?",
+          "choices": [
+            "160 m and 40 m east",
+            "40 m and 160 m",
+            "160 m and 160 m",
+            "40 m and 40 m"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Distance counts both parts (160 m); displacement is the net change (40 m east)."
+        },
+        {
+          "q": "A train covers 120 km at 60 km h⁻¹ and then 90 km at 90 km h⁻¹. Find its average speed for the whole journey.",
+          "choices": [
+            "70 km h⁻¹",
+            "75 km h⁻¹",
+            "72 km h⁻¹",
+            "80 km h⁻¹"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Times are 2 h and 1 h, so average = (120 + 90)/(2 + 1) = 70 km h⁻¹."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Distance-Time Graph Gradient",
+          "back": "Gradient = speed. A steeper line means a faster object; a horizontal line means stationary."
+        },
+        {
+          "front": "Speed-Time Graph Gradient",
+          "back": "Gradient = acceleration. Positive gradient accelerates, negative gradient decelerates, zero means constant speed."
+        },
+        {
+          "front": "Area Under a Speed-Time Graph",
+          "back": "Area = distance travelled. Split the shape into triangles, rectangles or trapeziums."
+        },
+        {
+          "front": "Average Speed",
+          "back": "Average speed = total distance ÷ total time, not the mean of the individual speeds."
+        },
+        {
+          "front": "Interpreting a Return Journey",
+          "back": "On a distance-time graph the line turns back toward the axis when the object returns to the starting point."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "chapter-8-measures-of-dispersion-for-ungrouped-data",
+      "title": "Measures of Dispersion for Ungrouped Data",
+      "blurb": "Range, interquartile range, variance and standard deviation for ungrouped data, and how outliers and constants change them.",
+      "topics": [
+        {
+          "id": "8.1",
+          "title": "Dispersion",
+          "notesFile": "math-f4/8.1-dispersion.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What does dispersion measure?",
+                "choices": [
+                  "The spread of data",
+                  "The middle value",
+                  "The most frequent value",
+                  "The total of the data"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Which measure of dispersion is most affected by an extreme value?",
+                "choices": [
+                  "Range",
+                  "Interquartile range",
+                  "Median",
+                  "Mode"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "8.2",
+          "title": "Measures of Dispersion",
+          "notesFile": "math-f4/8.2-measures-of-dispersion.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "The interquartile range is…",
+                "choices": [
+                  "Q3 - Q1",
+                  "Q1 - Q3",
+                  "Q2 - Q1",
+                  "maximum - minimum"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "For the data 2, 4, 4, 6, 9, 10, 12, find the interquartile range.",
+                "choices": [
+                  "5",
+                  "6",
+                  "10",
+                  "4"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "8.3",
+          "title": "Effects of Changing the Data",
+          "notesFile": "math-f4/8.3-effects-of-changing-the-data.md",
+          "quiz": {
+            "medium": [
+              {
+                "q": "If every value in a data set is multiplied by 3, the standard deviation becomes…",
+                "choices": [
+                  "3 times larger",
+                  "9 times larger",
+                  "unchanged",
+                  "one third"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "If 10 is added to every value in a data set, what happens to the variance?",
+                "choices": [
+                  "It is unchanged",
+                  "It increases by 10",
+                  "It increases by 100",
+                  "It doubles"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Find the range of the data 4, 7, 9, 12, 15.",
+          "choices": [
+            "9",
+            "11",
+            "12",
+            "15"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Range = 15 - 4 = 11."
+        },
+        {
+          "q": "Find the mean of 2, 4, 6, 8, 10.",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Total 30 ÷ 5 = 6."
+        },
+        {
+          "q": "Find the median of 3, 5, 7, 9, 11.",
+          "choices": [
+            "5",
+            "6",
+            "7",
+            "9"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "The middle value of the ordered list is 7."
+        },
+        {
+          "q": "Find the mode of 2, 3, 3, 5, 8.",
+          "choices": [
+            "3",
+            "5",
+            "4",
+            "2"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "3 appears most often."
+        },
+        {
+          "q": "How is the interquartile range calculated?",
+          "choices": [
+            "Q3 - Q1",
+            "Q1 - Q3",
+            "Q2 - Q1",
+            "maximum - minimum"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "IQR measures the spread of the middle half: Q3 - Q1."
+        },
+        {
+          "q": "A data set has a standard deviation of 0. What does this mean?",
+          "choices": [
+            "All values are equal",
+            "All values are zero",
+            "The data are widely spread",
+            "There is only one value"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Zero spread means every value equals the mean."
+        },
+        {
+          "q": "What does variance measure?",
+          "choices": [
+            "The average of the squared deviations from the mean",
+            "The middle value",
+            "The difference between the largest and smallest values",
+            "The most frequent value"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Variance is the mean of the squared deviations from the mean."
+        },
+        {
+          "q": "If 5 is added to every value in a data set, what happens to the mean?",
+          "choices": [
+            "It stays the same",
+            "It increases by 5",
+            "It becomes five times larger",
+            "It decreases by 5"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A constant shift moves the mean by the same amount."
+        },
+        {
+          "q": "If every value is multiplied by 4, what happens to the standard deviation?",
+          "choices": [
+            "It stays the same",
+            "It doubles",
+            "It becomes four times larger",
+            "It becomes sixteen times larger"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Standard deviation scales by the same factor as the data; variance scales by the square."
+        },
+        {
+          "q": "Which measure is unchanged when a constant is added to every value?",
+          "choices": [
+            "Mean",
+            "Median",
+            "Standard deviation",
+            "Total"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Adding a constant shifts the data but does not change the spread, so σ is unchanged."
+        },
+        {
+          "q": "For 2, 4, 4, 6, 9, 10, 12, find the interquartile range.",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "10"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Q1 = 4 and Q3 = 9, so IQR = 5."
+        },
+        {
+          "q": "Find the variance of 2, 4, 6, 8, 10.",
+          "choices": [
+            "6",
+            "8",
+            "10",
+            "40"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Mean 6; squared deviations 16, 4, 0, 4, 16 total 40, divided by 5 gives 8."
+        },
+        {
+          "q": "For the same data (variance 8), find the standard deviation correct to two decimal places.",
+          "choices": [
+            "2.83",
+            "2.00",
+            "4.00",
+            "8.00"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "σ = √8 ≈ 2.83."
+        },
+        {
+          "q": "A data set has variance 8. Every value is multiplied by 2. Find the new variance.",
+          "choices": [
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Variance scales by k²: 4 × 8 = 32."
+        },
+        {
+          "q": "A data set has mean 6. If 5 is added to every value, find the new mean.",
+          "choices": [
+            "6",
+            "11",
+            "30",
+            "1"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "6 + 5 = 11."
+        },
+        {
+          "q": "For the data 1, 2, 3, 4, 5, 6, 7, find Q1 and Q3.",
+          "choices": [
+            "2 and 6",
+            "1 and 7",
+            "3 and 5",
+            "2.5 and 5.5"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Q1 is the median of 1,2,3 = 2 and Q3 is the median of 5,6,7 = 6."
+        },
+        {
+          "q": "Set P has σ = 3 and set Q has σ = 7 with the same mean. Which set is more spread out?",
+          "choices": [
+            "Set P",
+            "Set Q",
+            "They are equal",
+            "Cannot tell"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A larger standard deviation means greater dispersion about the mean."
+        },
+        {
+          "q": "The sum of 12 values is 84. Find the mean.",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "12"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Mean = 84/12 = 7."
+        },
+        {
+          "q": "A data set 2, 4, 6, 8 has range 6. If the value 40 is added, what is the new range?",
+          "choices": [
+            "6",
+            "34",
+            "38",
+            "40"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "The new range is 40 - 2 = 38; the range is very sensitive to outliers."
+        },
+        {
+          "q": "A data set is skewed by a few very large values. Which average best represents the typical value?",
+          "choices": [
+            "Mean",
+            "Median",
+            "Range",
+            "Mode"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The median resists extreme values, while the mean is pulled toward them."
+        },
+        {
+          "q": "A data set has mean 6 and variance 4. Every value is multiplied by 2. Find the new mean and variance.",
+          "choices": [
+            "12 and 16",
+            "12 and 8",
+            "6 and 16",
+            "8 and 16"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Mean becomes 12; variance becomes 2² × 4 = 16."
+        },
+        {
+          "q": "The values 4, 6, k and 10 have a mean of 7. Find k.",
+          "choices": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Total = 28, so k = 28 - 20 = 8."
+        },
+        {
+          "q": "Find the variance of 3, 5, 7, 9, 11.",
+          "choices": [
+            "4",
+            "8",
+            "16",
+            "40"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Mean 7; squared deviations 16 + 4 + 0 + 4 + 16 = 40; 40/5 = 8."
+        },
+        {
+          "q": "A value equal to the mean is added to a data set. What happens to the variance?",
+          "choices": [
+            "It increases",
+            "It decreases",
+            "It stays exactly the same",
+            "It becomes zero"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The new value adds no deviation but increases n, so the mean squared deviation falls slightly."
+        },
+        {
+          "q": "Set A has mean 12 and σ = 3; set B has mean 20 and σ = 4. Which set has the larger coefficient of variation?",
+          "choices": [
+            "Set A",
+            "Set B",
+            "They are equal",
+            "Cannot be compared"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A: 3/12 = 25%; B: 4/20 = 20%. Set A is relatively more dispersed."
+        },
+        {
+          "q": "The data 2, 4, 6, 8, 10 has Q1 = 4 and Q3 = 8. The value 100 is added. What happens to the interquartile range?",
+          "choices": [
+            "It stays 4",
+            "It becomes 96",
+            "It doubles",
+            "It becomes 8"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The IQR depends on the middle values, which are unaffected by the new extreme value."
+        },
+        {
+          "q": "A data set of 10 values has mean 5 and variance 9. Find the sum of the squares of the values.",
+          "choices": [
+            "340",
+            "90",
+            "250",
+            "590"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "σ² = Σx²/n - x̄² ⇒ 9 = Σx²/10 - 25 ⇒ Σx² = 10 × 34 = 340."
+        },
+        {
+          "q": "A data set has σ = 2. Every value is multiplied by 3 and then 5 is added. Find the new standard deviation.",
+          "choices": [
+            "2",
+            "6",
+            "11",
+            "15"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Multiplication scales σ by 3; adding a constant leaves it unchanged: 3 × 2 = 6."
+        },
+        {
+          "q": "Class X has mean 50 and σ = 5; class Y has mean 40 and σ = 8. Which class is more consistent?",
+          "choices": [
+            "Class X",
+            "Class Y",
+            "Both equal",
+            "Cannot tell"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Coefficients of variation: X is 5/50 = 10%, Y is 8/40 = 20%, so X is more consistent."
+        },
+        {
+          "q": "Five values have a mean of 10. One value, 20, is removed. Find the mean of the remaining four values.",
+          "choices": [
+            "7.5",
+            "8.5",
+            "10",
+            "12.5"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Total was 50; removing 20 leaves 30 over 4 values, giving 7.5."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Range",
+          "back": "Range = largest value - smallest value. Simple, but easily distorted by outliers."
+        },
+        {
+          "front": "Quartiles and IQR",
+          "back": "Q1, Q2 (median) and Q3 split the ordered data into four parts. IQR = Q3 - Q1."
+        },
+        {
+          "front": "Variance",
+          "back": "The mean of the squared deviations from the mean: σ² = Σ(x - x̄)²/n."
+        },
+        {
+          "front": "Standard Deviation",
+          "back": "σ = √variance. It is in the same units as the data, so it is easier to interpret than variance."
+        },
+        {
+          "front": "Adding a Constant",
+          "back": "Adding k to every value shifts the mean by k but leaves range, IQR, variance and standard deviation unchanged."
+        },
+        {
+          "front": "Multiplying by a Constant",
+          "back": "Multiplying every value by k multiplies the mean, range, IQR and standard deviation by k and the variance by k²."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "chapter-9-probability-of-combined-events",
+      "title": "Probability of Combined Events",
+      "blurb": "Combined events, dependent and independent events, mutually exclusive events, and solving probability problems.",
+      "topics": [
+        {
+          "id": "9.1",
+          "title": "Combined Events",
+          "notesFile": "math-f4/9.1-combined-events.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "A die is rolled twice. How many outcomes are in the sample space?",
+                "choices": [
+                  "12",
+                  "36",
+                  "6",
+                  "24"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "A fair coin is tossed and a die is rolled. P(head and a 4) = ?",
+                "choices": [
+                  "1/12",
+                  "1/6",
+                  "1/2",
+                  "1/24"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "9.2",
+          "title": "Dependent and Independent Events",
+          "notesFile": "math-f4/9.2-dependent-and-independent-events.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "For independent events A and B, P(A ∩ B) = ?",
+                "choices": [
+                  "P(A) × P(B)",
+                  "P(A) + P(B)",
+                  "P(A) - P(B)",
+                  "P(A) / P(B)"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "A bag has 5 red and 3 blue balls. Two are drawn without replacement. Find P(both red).",
+                "choices": [
+                  "5/14",
+                  "25/64",
+                  "5/8",
+                  "3/14"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "9.3",
+          "title": "Mutually Exclusive and Non-Mutually Exclusive Events",
+          "notesFile": "math-f4/9.3-mutually-exclusive-and-non-mutually-exclusive-events.md",
+          "quiz": {
+            "medium": [
+              {
+                "q": "For mutually exclusive events A and B, P(A ∪ B) = ?",
+                "choices": [
+                  "P(A) + P(B)",
+                  "P(A) × P(B)",
+                  "P(A) + P(B) - P(A ∩ B)",
+                  "1"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "A die is rolled once. P(even or greater than 3) = ?",
+                "choices": [
+                  "2/3",
+                  "1/2",
+                  "5/6",
+                  "1/3"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "9.4",
+          "title": "Applications",
+          "notesFile": "math-f4/9.4-applications.md",
+          "quiz": {
+            "medium": [
+              {
+                "q": "Two shirts and three ties give how many shirt-and-tie combinations?",
+                "choices": [
+                  "6",
+                  "5",
+                  "9",
+                  "8"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "A die is rolled twice. How many outcomes are in the sample space?",
+          "choices": [
+            "12",
+            "24",
+            "36",
+            "64"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "6 × 6 = 36 ordered outcomes."
+        },
+        {
+          "q": "A fair coin is tossed and a die is rolled. Find P(head and a 4).",
+          "choices": [
+            "1/12",
+            "1/8",
+            "1/6",
+            "1/24"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The events are independent: 1/2 × 1/6 = 1/12."
+        },
+        {
+          "q": "For independent events A and B, P(A ∩ B) equals…",
+          "choices": [
+            "P(A) + P(B)",
+            "P(A) × P(B)",
+            "P(A) - P(B)",
+            "P(A) ÷ P(B)"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Independent events multiply."
+        },
+        {
+          "q": "For mutually exclusive events A and B, P(A ∪ B) equals…",
+          "choices": [
+            "P(A) + P(B)",
+            "P(A) × P(B)",
+            "P(A) + P(B) - P(A ∩ B)",
+            "1"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "They cannot occur together, so the probabilities simply add."
+        },
+        {
+          "q": "A fair die is rolled once. Find P(not a 6).",
+          "choices": [
+            "1/6",
+            "5/6",
+            "1/2",
+            "1"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "P(not 6) = 1 - 1/6 = 5/6."
+        },
+        {
+          "q": "A pupil has 2 shirts and 3 ties. How many different shirt-and-tie combinations are possible?",
+          "choices": [
+            "5",
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "2 × 3 = 6 combinations."
+        },
+        {
+          "q": "A fair die is rolled. Find P(an even number).",
+          "choices": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Even outcomes are 2, 4, 6: 3/6 = 1/2."
+        },
+        {
+          "q": "Which formula applies to events that can happen together?",
+          "choices": [
+            "P(A ∪ B) = P(A) + P(B)",
+            "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)",
+            "P(A ∪ B) = P(A) × P(B)",
+            "P(A ∪ B) = 1"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The overlap is counted twice by simple addition, so it is subtracted."
+        },
+        {
+          "q": "Two events are dependent when…",
+          "choices": [
+            "One event affects the probability of the other",
+            "They cannot occur together",
+            "They always occur together",
+            "Their probabilities add to 1"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Dependence means the first outcome changes the second probability, as in drawing without replacement."
+        },
+        {
+          "q": "A coin is tossed and a die is rolled. How many outcomes are in the sample space?",
+          "choices": [
+            "6",
+            "8",
+            "12",
+            "36"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "2 × 6 = 12."
+        },
+        {
+          "q": "A bag has 5 red and 3 blue balls. Two are drawn without replacement. Find P(both red).",
+          "choices": [
+            "5/14",
+            "25/64",
+            "5/8",
+            "3/14"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "5/8 × 4/7 = 20/56 = 5/14."
+        },
+        {
+          "q": "Two fair dice are rolled. Find P(the sum is 8).",
+          "choices": [
+            "1/9",
+            "5/36",
+            "1/6",
+            "7/36"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The pairs (2,6), (3,5), (4,4), (5,3), (6,2) give 5 out of 36."
+        },
+        {
+          "q": "A die is rolled once. Find P(even or greater than 3).",
+          "choices": [
+            "1/2",
+            "2/3",
+            "5/6",
+            "1/3"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Even: {2,4,6}; greater than 3: {4,5,6}. Union {2,4,5,6} gives 4/6 = 2/3."
+        },
+        {
+          "q": "P(A) = 1/4 and P(B) = 1/2, with A and B independent. Find P(A ∩ B).",
+          "choices": [
+            "1/8",
+            "3/4",
+            "1/4",
+            "1/2"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "1/4 × 1/2 = 1/8."
+        },
+        {
+          "q": "A bag has 5 red and 3 blue balls. Two are drawn with replacement. Find P(both red).",
+          "choices": [
+            "5/14",
+            "25/64",
+            "5/8",
+            "10/16"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "With replacement the draws are independent: 5/8 × 5/8 = 25/64."
+        },
+        {
+          "q": "Two fair coins are tossed. Find P(at least one head).",
+          "choices": [
+            "1/4",
+            "1/2",
+            "3/4",
+            "1"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "P(no head) = 1/4, so P(at least one) = 3/4."
+        },
+        {
+          "q": "P(A) = 0.5, P(B) = 0.4 and P(A ∪ B) = 0.7. Find P(A ∩ B).",
+          "choices": [
+            "0.1",
+            "0.2",
+            "0.3",
+            "0.9"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "0.5 + 0.4 - 0.7 = 0.2."
+        },
+        {
+          "q": "P(A) = 0.6 and P(B) = 0.3 with A and B mutually exclusive. Find P(A ∪ B).",
+          "choices": [
+            "0.18",
+            "0.9",
+            "0.3",
+            "1.0"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Mutually exclusive events add: 0.6 + 0.3 = 0.9."
+        },
+        {
+          "q": "A bag has 5 red and 3 blue balls. The first ball drawn is red and is not replaced. Find P(the second is blue).",
+          "choices": [
+            "3/8",
+            "3/7",
+            "2/7",
+            "5/7"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "After removing a red, 4 red and 3 blue remain, so P(blue) = 3/7."
+        },
+        {
+          "q": "Two fair coins are tossed. How many outcomes are in the sample space?",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "8"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "HH, HT, TH, TT give 4 outcomes."
+        },
+        {
+          "q": "Two fair dice are rolled. Find P(at least one 6).",
+          "choices": [
+            "1/6",
+            "11/36",
+            "1/3",
+            "25/36"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "P(no 6) = 25/36, so P(at least one 6) = 11/36."
+        },
+        {
+          "q": "Three fair coins are tossed. Find P(exactly two heads).",
+          "choices": [
+            "1/8",
+            "3/8",
+            "1/2",
+            "5/8"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "HHT, HTH, THH give 3 of 8 outcomes."
+        },
+        {
+          "q": "A bag has 5 red and 3 blue balls. Two are drawn without replacement. Find P(one of each colour).",
+          "choices": [
+            "15/28",
+            "15/32",
+            "5/8",
+            "9/28"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "P(R then B) + P(B then R) = (5/8)(3/7) + (3/8)(5/7) = 30/56 = 15/28."
+        },
+        {
+          "q": "P(A) = 0.6, P(B) = 0.5 and P(A ∩ B) = 0.3. Find P(A ∪ B).",
+          "choices": [
+            "0.8",
+            "0.9",
+            "1.1",
+            "0.3"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "0.6 + 0.5 - 0.3 = 0.8."
+        },
+        {
+          "q": "Three fair dice are rolled. How many outcomes are in the sample space?",
+          "choices": [
+            "18",
+            "36",
+            "216",
+            "729"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "6³ = 216."
+        },
+        {
+          "q": "Two fair dice are rolled. Find P(the sum is 9).",
+          "choices": [
+            "1/9",
+            "5/36",
+            "1/6",
+            "1/12"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Pairs (3,6), (4,5), (5,4), (6,3) give 4/36 = 1/9."
+        },
+        {
+          "q": "Three fair coins are tossed. Find P(at least one head).",
+          "choices": [
+            "1/8",
+            "3/8",
+            "7/8",
+            "1"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "P(no head) = 1/8, so P(at least one) = 7/8."
+        },
+        {
+          "q": "A bag has 5 red and 3 blue balls. Two are drawn without replacement. Find P(both blue).",
+          "choices": [
+            "3/28",
+            "9/64",
+            "3/8",
+            "6/28"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "3/8 × 2/7 = 6/56 = 3/28."
+        },
+        {
+          "q": "A box has 10 items, 2 of them defective. Two are drawn without replacement. Find P(at least one is defective).",
+          "choices": [
+            "17/45",
+            "2/10",
+            "8/45",
+            "1/5"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "P(neither defective) = (8/10)(7/9) = 56/90, so P(at least one) = 34/90 = 17/45."
+        },
+        {
+          "q": "A bag has 3 red and 2 green balls. Two are drawn without replacement. Find P(both are the same colour).",
+          "choices": [
+            "2/5",
+            "3/10",
+            "7/10",
+            "1/2"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "(3/5)(2/4) + (2/5)(1/4) = 6/20 + 2/20 = 8/20 = 2/5."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Sample Space",
+          "back": "The set of all possible outcomes. Rolling two dice gives 6 × 6 = 36 outcomes."
+        },
+        {
+          "front": "Independent Events",
+          "back": "One event does not affect the other. P(A ∩ B) = P(A) × P(B). Replacing an item keeps events independent."
+        },
+        {
+          "front": "Dependent Events",
+          "back": "The first outcome changes the second probability. Without replacement reduces both numerator and denominator."
+        },
+        {
+          "front": "Mutually Exclusive Events",
+          "back": "Events that cannot happen together, so P(A ∩ B) = 0 and P(A ∪ B) = P(A) + P(B)."
+        },
+        {
+          "front": "Non-Mutually Exclusive Events",
+          "back": "Events that can happen together: P(A ∪ B) = P(A) + P(B) - P(A ∩ B)."
+        },
+        {
+          "front": "Complement Rule",
+          "back": "P(not A) = 1 - P(A). Often easier than adding many cases."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "chapter-10-consumer-mathematics-financial-management",
+      "title": "Consumer Mathematics: Financial Management",
+      "blurb": "Financial goals, net worth, cash flow, budgeting, and reviewing a personal financial plan.",
+      "topics": [
+        {
+          "id": "10.1",
+          "title": "Financial Planning and Management",
+          "notesFile": "math-f4/10.1-financial-planning-and-management.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Net worth is calculated as…",
+                "choices": [
+                  "assets - liabilities",
+                  "income - expenses",
+                  "assets + liabilities",
+                  "savings + expenses"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "A person earns RM4,000 and spends RM3,200 a month. What is the cash flow?",
+                "choices": [
+                  "RM800 surplus",
+                  "RM800 deficit",
+                  "RM7,200 surplus",
+                  "RM200 surplus"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is a person's net worth calculated?",
+          "choices": [
+            "Assets - liabilities",
+            "Income - expenses",
+            "Assets + liabilities",
+            "Savings × months"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Net worth is what you own minus what you owe."
+        },
+        {
+          "q": "Which of these is a liability?",
+          "choices": [
+            "A savings account",
+            "A housing loan",
+            "Shares",
+            "A car owned outright"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A loan is money owed, so it is a liability; the others are assets."
+        },
+        {
+          "q": "Which of these is an asset?",
+          "choices": [
+            "Credit card debt",
+            "Fixed deposit",
+            "Unpaid utility bill",
+            "Car loan"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A fixed deposit has value that the owner controls."
+        },
+        {
+          "q": "Monthly income is RM4,500 and expenses are RM3,600. Find the monthly cash flow.",
+          "choices": [
+            "RM900 surplus",
+            "RM900 deficit",
+            "RM8,100 surplus",
+            "RM450 surplus"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Cash flow = 4,500 - 3,600 = RM900 surplus."
+        },
+        {
+          "q": "What does the 'M' in a SMART financial goal stand for?",
+          "choices": [
+            "Motivating",
+            "Measurable",
+            "Manageable",
+            "Monthly"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "SMART = Specific, Measurable, Achievable, Relevant, Time-bound."
+        },
+        {
+          "q": "What is the first step in financial planning?",
+          "choices": [
+            "Setting goals",
+            "Reviewing the plan",
+            "Investing savings",
+            "Buying insurance"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Goals determine what the plan must achieve."
+        },
+        {
+          "q": "How is monthly savings calculated?",
+          "choices": [
+            "Income - expenses",
+            "Income + expenses",
+            "Expenses - income",
+            "Assets - liabilities"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Whatever is left after spending from income is savings."
+        },
+        {
+          "q": "What is a personal budget?",
+          "choices": [
+            "A plan for income and spending",
+            "A list of loans only",
+            "A bank statement",
+            "A tax form"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A budget plans how income will be spent and saved."
+        },
+        {
+          "q": "A positive monthly cash flow is called…",
+          "choices": [
+            "A deficit",
+            "A surplus",
+            "A liability",
+            "An asset"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Income greater than expenses gives a surplus."
+        },
+        {
+          "q": "What is the main purpose of an emergency fund?",
+          "choices": [
+            "To invest in shares",
+            "To cover unexpected expenses",
+            "To pay taxes",
+            "To increase liabilities"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "An emergency fund protects the household from sudden costs or loss of income."
+        },
+        {
+          "q": "Assets total RM180,000 and liabilities RM65,000. Find the net worth.",
+          "choices": [
+            "RM115,000",
+            "RM245,000",
+            "RM125,000",
+            "RM180,000"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "180,000 - 65,000 = RM115,000."
+        },
+        {
+          "q": "Monthly income is RM5,000 and expenses are RM4,200. Find the monthly cash flow.",
+          "choices": [
+            "RM800 surplus",
+            "RM800 deficit",
+            "RM9,200 surplus",
+            "RM400 surplus"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "5,000 - 4,200 = RM800 surplus."
+        },
+        {
+          "q": "A RM15,000 loan is repaid using savings. What happens to net worth?",
+          "choices": [
+            "It falls by RM15,000",
+            "It rises by RM15,000",
+            "It stays the same",
+            "It doubles"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Both assets (savings) and liabilities fall by the same amount, so net worth is unchanged."
+        },
+        {
+          "q": "A student saves RM600 from a RM3,000 monthly allowance. Find the savings rate.",
+          "choices": [
+            "5%",
+            "15%",
+            "20%",
+            "25%"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "600/3,000 × 100 = 20%."
+        },
+        {
+          "q": "A pupil saves RM500 a month. How many months are needed to save RM6,000?",
+          "choices": [
+            "6",
+            "10",
+            "12",
+            "15"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "6,000 ÷ 500 = 12 months."
+        },
+        {
+          "q": "Monthly debt repayments are RM1,200 from an income of RM4,000. Find the debt ratio.",
+          "choices": [
+            "20%",
+            "30%",
+            "33.3%",
+            "40%"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "1,200/4,000 × 100 = 30%."
+        },
+        {
+          "q": "Which is a well-formed SMART goal?",
+          "choices": [
+            "Save RM6,000 in 12 months by setting aside RM500 monthly",
+            "Save more money someday",
+            "Be rich",
+            "Spend less"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Only the first has a specific amount, a deadline and a measurable plan."
+        },
+        {
+          "q": "Why must a financial plan be reviewed regularly?",
+          "choices": [
+            "To adjust for changes in income, prices and goals",
+            "To make it longer",
+            "Because budgets expire legally",
+            "To increase expenses"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Circumstances change, so the plan must be revised to stay realistic."
+        },
+        {
+          "q": "What role does insurance play in financial planning?",
+          "choices": [
+            "It increases income",
+            "It transfers the risk of large losses",
+            "It replaces savings",
+            "It removes the need for a budget"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Insurance protects the plan from catastrophic costs by transferring risk to the insurer."
+        },
+        {
+          "q": "What is the main difference between saving and investing?",
+          "choices": [
+            "Saving keeps money safe for short-term needs; investing seeks returns with higher risk",
+            "Saving always earns more",
+            "Investing is risk-free",
+            "They are identical"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Savings prioritise safety and liquidity; investments accept risk for potential growth."
+        },
+        {
+          "q": "Assets are RM180,000 and liabilities RM65,000. A RM15,000 loan is repaid from savings. Find the new net worth.",
+          "choices": [
+            "RM100,000",
+            "RM115,000",
+            "RM130,000",
+            "RM165,000"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Assets become 165,000 and liabilities 50,000, so net worth stays RM115,000."
+        },
+        {
+          "q": "A saver puts aside RM500 a month. How long is needed to reach RM60,000?",
+          "choices": [
+            "5 years",
+            "8 years",
+            "10 years",
+            "12 years"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "60,000 ÷ 500 = 120 months = 10 years."
+        },
+        {
+          "q": "Total debts are RM40,000 and annual income is RM96,000. Find the debt-to-income ratio.",
+          "choices": [
+            "24.0%",
+            "41.7%",
+            "58.3%",
+            "240%"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "40,000/96,000 × 100 ≈ 41.7%."
+        },
+        {
+          "q": "A family cuts RM300 from monthly expenses and adds it to savings. If they previously saved RM200 a month, what is the percentage increase in savings?",
+          "choices": [
+            "50%",
+            "100%",
+            "150%",
+            "250%"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Savings rise from 200 to 500, an increase of 300/200 = 150%."
+        },
+        {
+          "q": "A car bought for RM80,000 depreciates to RM60,000. How does this affect net worth?",
+          "choices": [
+            "It falls by RM20,000",
+            "It rises by RM20,000",
+            "It is unchanged",
+            "It falls by RM60,000"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The asset lost RM20,000 of value, so net worth falls by that amount."
+        },
+        {
+          "q": "A student wants to buy a RM4,200 laptop in 7 months. How much must be saved each month?",
+          "choices": [
+            "RM500",
+            "RM600",
+            "RM700",
+            "RM840"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "4,200 ÷ 7 = RM600 per month."
+        },
+        {
+          "q": "A household spends 45% on necessities, 20% on debt and 10% on leisure. What percentage is left for savings?",
+          "choices": [
+            "15%",
+            "20%",
+            "25%",
+            "35%"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "100 - (45 + 20 + 10) = 25%."
+        },
+        {
+          "q": "A family takes a RM60,000 loan to buy a car worth RM60,000. What happens to net worth?",
+          "choices": [
+            "It rises by RM60,000",
+            "It falls by RM60,000",
+            "It is unchanged",
+            "It doubles"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The asset and the liability increase by the same amount, so net worth is unchanged."
+        },
+        {
+          "q": "Which action best manages the risk of a sudden large medical bill?",
+          "choices": [
+            "Keeping cash at home",
+            "Buying medical insurance",
+            "Borrowing from friends",
+            "Ignoring the risk"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Insurance transfers the financial risk to the insurer for a known premium."
+        },
+        {
+          "q": "A student has three goals: pay school fees in 2 months, buy a phone in 6 months, save for university in 5 years. Which should be funded first?",
+          "choices": [
+            "School fees",
+            "The phone",
+            "University savings",
+            "All equally"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Prioritise the nearest deadline and essential need: fees are due in 2 months."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Financial Management",
+          "back": "Managing income into savings, expenses, protection and investment to achieve financial goals."
+        },
+        {
+          "front": "The Five Steps",
+          "back": "Set goals, evaluate financial status, create a plan, carry out the plan, review and revise."
+        },
+        {
+          "front": "Net Worth",
+          "back": "Net worth = total assets - total liabilities. A negative value means debts exceed what is owned."
+        },
+        {
+          "front": "Cash Flow",
+          "back": "Cash flow = income - expenses. A positive result is a surplus, a negative result is a deficit."
+        },
+        {
+          "front": "SMART Goals",
+          "back": "Specific, Measurable, Achievable, Relevant, Time-bound. 'Save RM500 a month for 12 months' is SMART."
+        },
+        {
+          "front": "Assets vs Liabilities",
+          "back": "Assets are things owned with value (savings, property, shares). Liabilities are amounts owed (loans, credit card debt)."
+        }
+      ]
+    }
+  ]
+}

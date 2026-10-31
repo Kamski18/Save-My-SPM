@@ -6,4 +6,9 @@ export const SUBJECT_FILES = {
   physics: 'physics.json',
   chemistry: 'chemistry-form-5.json',
   'chemistry-t4': 'chemistry-form-4.json',
+  mathematics: 'math_form5.json',
+  'mathematics-t4': 'math_form4.json',
+  'add-math-t4': 'addmath_form4.json',
+  ekonomi: 'ekonomi.json',
+  'ekonomi-t4': 'ekonomi-t4.json',
 }

@@ -1,0 +1,1795 @@
+{
+  "subject": "ekonomi-t4",
+  "form": "form-4",
+  "language": "bm",
+  "dlp": false,
+  "title": "Ekonomi Tingkatan 4 (KSSM)",
+  "description": "Nota Ekonomi Tingkatan 4 mengikut KSSM: pengenalan kepada ekonomi, pasaran, wang dan bank, serta pengeluaran. Setiap bab disertai soalan latihan dan flashcard.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "bab-1-pengenalan-kepada-ekonomi",
+      "title": "Pengenalan kepada Ekonomi",
+      "blurb": "Konsep kekurangan, pilihan dan kos lepas, unit-unit ekonomi, masalah asas ekonomi dan keluk kemungkinan pengeluaran.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Konsep Kekurangan, Pilihan dan Kos Lepas",
+          "notesFile": "ekonomi/f4-bab-1.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Apakah maksud kos lepas?",
+                "choices": [
+                  "Nilai alternatif terbaik yang terpaksa dilepaskan",
+                  "Jumlah kos pengeluaran",
+                  "Harga barang di pasaran",
+                  "Jumlah wang yang disimpan"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Mengapakah masalah kekurangan wujud?",
+                "choices": [
+                  "Kerana sumber ekonomi terhad manakala kehendak manusia tidak terhad",
+                  "Kerana kerajaan mengawal harga",
+                  "Kerana teknologi semakin maju",
+                  "Kerana penduduk berkurang"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Sebuah firma boleh menghasilkan 200 unit X atau 100 unit Y. Berapakah kos lepas bagi setiap unit X?",
+                "choices": [
+                  "0.5 unit Y",
+                  "2 unit Y",
+                  "100 unit Y",
+                  "200 unit Y"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Sebuah keluarga memilih pergi berkelah di pantai pada hujung minggu dan terpaksa melepaskan tiket wayang yang sudah dirancang. Apakah yang diwakili oleh nilai tiket wayang itu?",
+          "choices": [
+            "Kos lepas",
+            "Kos tetap",
+            "Kos marginal",
+            "Kos sosial"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Kos lepas ialah nilai alternatif terbaik yang dilepaskan, iaitu tiket wayang dalam situasi ini."
+        },
+        {
+          "q": "Sebuah kilang menambah sebuah mesin baharu untuk menggandakan keluaran. Mesin itu tergolong dalam faktor pengeluaran yang mana?",
+          "choices": [
+            "Modal",
+            "Tanah",
+            "Buruh",
+            "Usahawan"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Mesin ialah alat ciptaan manusia yang digunakan untuk pengeluaran, iaitu modal, dan ganjarannya faedah."
+        },
+        {
+          "q": "Petani membuka tanah baru untuk menanam sayur. Ganjaran bagi faktor pengeluaran yang digunakan ialah…",
+          "choices": [
+            "Sewa",
+            "Upah",
+            "Faedah",
+            "Untung"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Tanah memberi ganjaran sewa kepada pemiliknya."
+        },
+        {
+          "q": "Puan Lim menguruskan kedai rotinya sendiri, menanggung risiko kerugian dan mencari idea resipi baharu. Ganjaran bagi peranannya ialah…",
+          "choices": [
+            "Untung",
+            "Upah",
+            "Sewa",
+            "Faedah"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Usahawan menggabungkan faktor pengeluaran dan menanggung risiko, jadi ganjarannya untung."
+        },
+        {
+          "q": "Udara yang kita sedut dan air hujan tidak memerlukan bayaran serta penawarannya tidak terhad. Barang ini dikelaskan sebagai…",
+          "choices": [
+            "Barang percuma",
+            "Barang awam",
+            "Barang ekonomi",
+            "Barang modal"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Barang percuma dianugerahkan alam, tidak terhad dan tiada kos lepas."
+        },
+        {
+          "q": "Jalan raya, sekolah kerajaan dan kemudahan pertahanan disediakan oleh kerajaan dan boleh digunakan bersama tanpa bersaing. Barang ini ialah…",
+          "choices": [
+            "Barang awam",
+            "Barang percuma",
+            "Barang mewah",
+            "Barang pengganti"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Barang awam disediakan kerajaan, tidak eksklusif dan tidak bersaing, tetapi tetap mempunyai kos lepas."
+        },
+        {
+          "q": "Sebuah ekonomi mengeluarkan pada titik di dalam keluk kemungkinan pengeluarannya. Apakah yang ditunjukkan oleh titik itu?",
+          "choices": [
+            "Sumber tidak digunakan sepenuhnya",
+            "Pengeluaran tidak boleh dicapai",
+            "Guna tenaga penuh telah dicapai",
+            "Teknologi telah meningkat"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Titik di dalam KKP menunjukkan pembaziran atau pengangguran sumber."
+        },
+        {
+          "q": "Sebuah negara ingin mengeluarkan kombinasi barang yang terletak di luar keluk kemungkinan pengeluarannya. Apakah yang berlaku?",
+          "choices": [
+            "Kombinasi itu tidak boleh dicapai dengan sumber semasa",
+            "Kombinasi itu paling cekap",
+            "Kombinasi itu menunjukkan pembaziran",
+            "Kombinasi itu menunjukkan kos lepas sifar"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Titik di luar KKP hanya boleh dicapai jika sumber atau teknologi bertambah."
+        },
+        {
+          "q": "Keluk kemungkinan pengeluaran yang berbentuk cembung ke luar menunjukkan bahawa…",
+          "choices": [
+            "Kos lepas semakin meningkat",
+            "Kos lepas malar",
+            "Kos lepas sifar",
+            "Kos lepas menurun"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Kecerunan yang semakin curam bermakna setiap unit tambahan memerlukan lebih banyak barang lain dilepaskan."
+        },
+        {
+          "q": "Kerajaan perlu menentukan sama ada hasil cukai digunakan untuk biasiswa atau untuk membaiki jalan. Persoalan ini merujuk kepada masalah asas ekonomi yang mana?",
+          "choices": [
+            "Untuk siapa hendak dikeluarkan",
+            "Apa yang hendak dikeluarkan",
+            "Bagaimana hendak dikeluarkan",
+            "Berapa harga hendak ditetapkan"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Persoalan agihan kepada kumpulan penerima merujuk kepada 'untuk siapa'."
+        },
+        {
+          "q": "Sebuah firma boleh mengeluarkan sama ada 200 unit X atau 100 unit Y dengan sumber yang sama. Berapakah kos lepas bagi setiap unit X?",
+          "choices": [
+            "0.5 unit Y",
+            "2 unit Y",
+            "100 unit Y",
+            "200 unit Y"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Kos lepas X = ΔY/ΔX = 100/200 = 0.5 unit Y."
+        },
+        {
+          "q": "Daripada kombinasi A (10 ribu helai pakaian, 0 tan makanan) kepada B (8 ribu helai, 1 tan), berapakah kos lepas bagi 1 tan makanan?",
+          "choices": [
+            "2 ribu helai pakaian",
+            "1 ribu helai pakaian",
+            "8 ribu helai pakaian",
+            "4 ribu helai pakaian"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Untuk menambah 1 tan makanan, pengeluaran pakaian berkurang daripada 10 ribu kepada 8 ribu, iaitu kos lepas 2 ribu helai."
+        },
+        {
+          "q": "Dalam sistem ekonomi pasaran bebas, masalah asas ekonomi diselesaikan melalui…",
+          "choices": [
+            "Mekanisme harga",
+            "Arahan kerajaan pusat",
+            "Keputusan kesatuan sekerja",
+            "Kuota import"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Harga yang dibentuk oleh permintaan dan penawaran menentukan apa, berapa, bagaimana dan untuk siapa barang dikeluarkan."
+        },
+        {
+          "q": "Sebuah negara menetapkan semua keputusan pengeluaran melalui agensi kerajaan dan menetapkan harga setiap barang. Negara ini mengamalkan sistem ekonomi…",
+          "choices": [
+            "Perancangan pusat",
+            "Pasaran bebas",
+            "Campuran",
+            "Islam"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Kuasa ekonomi terpusat pada kerajaan dalam sistem perancangan pusat."
+        },
+        {
+          "q": "Malaysia membenarkan syarikat swasta beroperasi tetapi kerajaan masih menyediakan pendidikan, kesihatan dan mengawal selia harga barang tertentu. Sistem ini ialah…",
+          "choices": [
+            "Ekonomi campuran",
+            "Ekonomi pasaran tulen",
+            "Ekonomi perancangan pusat",
+            "Ekonomi tertutup"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Ekonomi campuran menggabungkan mekanisme pasaran dengan campur tangan kerajaan."
+        },
+        {
+          "q": "Sekolah menambah 3 orang guru baharu dan keluaran (bilangan kelas yang diajar) meningkat daripada 100 kepada 130 unit. Berapakah keluaran marginal setiap guru?",
+          "choices": [
+            "10 unit",
+            "30 unit",
+            "43 unit",
+            "3 unit"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "MP = ΔTP/ΔL = 30/3 = 10 unit bagi setiap tambahan guru."
+        },
+        {
+          "q": "Sebuah negara menemui teknologi pengeluaran baharu yang menjimatkan kos. Apakah kesannya pada keluk kemungkinan pengeluaran?",
+          "choices": [
+            "Keluk beralih ke kanan",
+            "Keluk beralih ke kiri",
+            "Keluk menjadi garis lurus",
+            "Keluk tidak berubah"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Teknologi yang lebih baik meningkatkan kapasiti pengeluaran, jadi KKP beralih keluar."
+        },
+        {
+          "q": "Telefon bimbit perlu dibeli dan penggunaannya terhad kepada pemilik. Barang ini dikelaskan sebagai…",
+          "choices": [
+            "Barang ekonomi",
+            "Barang percuma",
+            "Barang awam",
+            "Barang modal"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Barang ekonomi terhad, perlu bayaran dan bersaing dalam penggunaan."
+        },
+        {
+          "q": "Kerajaan mempunyai bajet terhad dan memilih membina hospital daripada membina stadium. Kos lepas keputusan ini ialah…",
+          "choices": [
+            "Kebajikan yang boleh diperoleh daripada stadium",
+            "Kos pembinaan hospital",
+            "Hasil cukai yang dikutip",
+            "Bilangan pesakit yang dirawat"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Kos lepas ialah alternatif kedua terbaik yang dilepaskan, iaitu faedah stadium."
+        },
+        {
+          "q": "Seorang pelajar perlu memilih antara bekerja sambilan atau menyertai kelas tambahan. Jika dia memilih kelas tambahan, apakah kos lepasnya?",
+          "choices": [
+            "Gaji yang tidak dapat diperoleh daripada kerja sambilan",
+            "Bayaran kelas tambahan",
+            "Masa lapang semata-mata",
+            "Kos pengangkutan ke kolej"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Alternatif terbaik yang dilepaskan ialah pendapatan daripada kerja sambilan."
+        },
+        {
+          "q": "Kombinasi pengeluaran A(0, 100), B(20, 90) dan C(40, 70) berada pada KKP. Apakah bentuk keluk ini dan mengapa?",
+          "choices": [
+            "Cembung, kerana kos lepas 20 unit pertama ialah 10 unit Y tetapi 20 unit berikutnya kosnya 20 unit Y",
+            "Garis lurus, kerana kos lepas malar",
+            "Cekung, kerana kos lepas menurun",
+            "Tidak dapat ditentukan"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kos lepas meningkat daripada 0.5 kepada 1 unit Y bagi setiap unit X, jadi keluk semakin curam (cembung)."
+        },
+        {
+          "q": "Sebuah ekonomi beroperasi pada titik di dalam KKP. Apakah tindakan yang paling tepat untuk meningkatkan pengeluaran kedua-dua barang?",
+          "choices": [
+            "Menggunakan sumber yang menganggur tanpa perlu melepaskan barang lain",
+            "Menambah teknologi sambil mengekalkan sumber sedia ada",
+            "Mengurangkan pengeluaran satu barang",
+            "Mengalihkan pengeluaran ke luar keluk"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Titik di dalam keluk bermakna wujud sumber terbiar, jadi keluaran boleh ditambah tanpa kos lepas barang lain."
+        },
+        {
+          "q": "Kadar pengangguran sesebuah negara melebihi 4% dan keluaran berada jauh di dalam KKP. Apakah tafsiran paling tepat?",
+          "choices": [
+            "Ekonomi belum mencapai guna tenaga penuh",
+            "Ekonomi telah mencapai kecekapan peruntukan",
+            "Keluk KKP telah beralih ke kiri",
+            "Kos lepas pengeluaran ialah sifar"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Pengangguran yang tinggi menunjukkan sumber buruh tidak digunakan sepenuhnya, iaitu titik di dalam KKP."
+        },
+        {
+          "q": "Sebuah negara mengalami pertambahan penduduk dan penemuan sumber mineral baharu. Bagaimanakah KKP berubah?",
+          "choices": [
+            "Beralih ke kanan kerana kedua-dua faktor pengeluaran bertambah",
+            "Beralih ke kiri kerana kehendak bertambah",
+            "Tidak berubah kerana teknologi tetap",
+            "Menjadi garis lurus kerana kos lepas malar"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Pertambahan buruh dan sumber mengembangkan kapasiti pengeluaran, jadi KKP beralih keluar."
+        },
+        {
+          "q": "Mengapakah barang awam yang 'percuma' kepada pengguna masih mempunyai kos lepas?",
+          "choices": [
+            "Kerana sumber terhad digunakan untuk menyediakannya dan boleh digunakan untuk projek lain",
+            "Kerana pengguna membayar cukai secara langsung di kaunter",
+            "Kerana barang awam tidak terhad",
+            "Kerana kosnya ditanggung oleh pengguna individu"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Walaupun tiada bayaran langsung, kerajaan menggunakan sumber terhad yang mempunyai kegunaan alternatif."
+        },
+        {
+          "q": "Sebuah firma beralih daripada kaedah intensif buruh kepada intensif modal. Apakah pertimbangan utama di sebalik keputusan ini?",
+          "choices": [
+            "Kos pengeluaran dapat diminimumkan dengan teknologi yang lebih cekap",
+            "Bilangan pekerja bertambah",
+            "Kos lepas menjadi sifar",
+            "Keluk KKP beralih ke kiri"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Masalah 'bagaimana hendak dikeluarkan' diselesaikan dengan memilih teknik yang paling cekap dan meminimumkan kos."
+        },
+        {
+          "q": "Dua projek pembangunan mempunyai faedah RM5 juta dan RM4 juta. Jika bajet hanya cukup untuk satu projek dan kerajaan memilih projek RM5 juta, kos lepasnya ialah…",
+          "choices": [
+            "RM4 juta",
+            "RM5 juta",
+            "RM9 juta",
+            "RM1 juta"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kos lepas ialah faedah projek kedua terbaik yang dilepaskan, iaitu RM4 juta."
+        },
+        {
+          "q": "Sebuah kilang mengeluarkan 500 unit dengan 10 pekerja. Selepas menambah 2 pekerja, keluaran menjadi 560 unit. Apakah yang berlaku kepada keluaran purata?",
+          "choices": [
+            "Menurun daripada 50 kepada 46.7 unit",
+            "Meningkat daripada 50 kepada 56 unit",
+            "Kekal pada 50 unit",
+            "Menurun daripada 56 kepada 50 unit"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "AP = 500/10 = 50, kemudian 560/12 = 46.7; tambahan pekerja memberi sumbangan kecil, tanda pulangan berkurangan."
+        },
+        {
+          "q": "Mengapakah KKP berbentuk garis lurus dalam sesetengah analisis?",
+          "choices": [
+            "Kerana faktor pengeluaran dianggap sama cekap, jadi kos lepas malar",
+            "Kerana sumber bertambah",
+            "Kerana teknologi berubah",
+            "Kerana hanya satu barang dikeluarkan"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kos lepas malar menghasilkan keluk garis lurus, bukan cembung."
+        },
+        {
+          "q": "Sebuah negara mengeluarkan hanya dua barang dan berada pada KKP. Untuk menambah 10 unit barang Y, ia terpaksa melepaskan 5 unit barang X. Apakah kos lepas bagi setiap unit Y dan apakah maksudnya?",
+          "choices": [
+            "0.5 unit X; setiap unit Y memerlukan pengorbanan separuh unit X",
+            "5 unit X; setiap unit Y memerlukan 5 unit X",
+            "2 unit X; setiap unit Y memerlukan 2 unit X",
+            "10 unit X; kos lepas malar"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kos lepas Y = 5/10 = 0.5 unit X."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Ilmu Ekonomi",
+          "back": "Sains sosial yang mengkaji cara manusia mengagihkan sumber ekonomi yang terhad untuk memenuhi kehendak yang tidak terhad."
+        },
+        {
+          "front": "Kekurangan",
+          "back": "Keadaan apabila sumber ekonomi terhad berbanding kehendak manusia yang tidak terhad. Ia menyebabkan keperluan membuat pilihan."
+        },
+        {
+          "front": "Kos Lepas",
+          "back": "Nilai alternatif kedua terbaik yang terpaksa dilepaskan. Kos Lepas X = ΔBarang Y / ΔBarang X."
+        },
+        {
+          "front": "Unit-Unit Ekonomi",
+          "back": "Isi rumah (memaksimumkan kepuasan), firma (memaksimumkan untung) dan kerajaan (memaksimumkan kebajikan masyarakat)."
+        },
+        {
+          "front": "Masalah Asas Ekonomi",
+          "back": "Apa yang hendak dikeluarkan, bagaimana hendak dikeluarkan, dan untuk siapa dikeluarkan."
+        },
+        {
+          "front": "Keluk Kemungkinan Pengeluaran",
+          "back": "Menunjukkan gabungan maksimum dua barang yang boleh dikeluarkan dengan sumber penuh. Titik di dalam keluk = sumber tidak digunakan sepenuhnya."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "bab-2-pasaran",
+      "title": "Pasaran",
+      "blurb": "Hukum permintaan dan penawaran, keseimbangan pasaran, serta keanjalan harga permintaan dan penawaran.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Keseimbangan Pasaran dan Keanjalan Harga",
+          "notesFile": "ekonomi/f4-bab-2.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Apakah hukum permintaan?",
+                "choices": [
+                  "Apabila harga naik, kuantiti diminta berkurang",
+                  "Apabila harga naik, kuantiti diminta bertambah",
+                  "Harga tidak mempengaruhi kuantiti diminta",
+                  "Kuantiti diminta sentiasa tetap"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Apakah yang berlaku pada keseimbangan pasaran apabila penawaran bertambah?",
+                "choices": [
+                  "Harga keseimbangan turun dan kuantiti keseimbangan naik",
+                  "Harga dan kuantiti keseimbangan naik",
+                  "Harga naik dan kuantiti turun",
+                  "Tiada perubahan"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Harga naik 10% dan kuantiti diminta turun 25%. Hitung keanjalan harga permintaan.",
+                "choices": [
+                  "2.5",
+                  "0.4",
+                  "2.0",
+                  "25"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Penjual menaikkan harga kopi daripada RM5 kepada RM7 dan jualan hariannya menurun. Hubungan ini menggambarkan…",
+          "choices": [
+            "Hukum permintaan",
+            "Hukum penawaran",
+            "Keseimbangan pasaran",
+            "Keanjalan penawaran"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Harga naik dan kuantiti diminta turun menunjukkan hubungan songsang, iaitu hukum permintaan."
+        },
+        {
+          "q": "Apabila harga getah naik, pekebun kecil menambah jumlah getah yang dijual. Keadaan ini menggambarkan…",
+          "choices": [
+            "Hukum penawaran",
+            "Hukum permintaan",
+            "Barang pengganti",
+            "Lebihan permintaan"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Harga naik mendorong penjual menawarkan lebih banyak barang, iaitu hubungan langsung."
+        },
+        {
+          "q": "Pada harga RM8, kuantiti ditawarkan melebihi kuantiti diminta. Keadaan ini dipanggil…",
+          "choices": [
+            "Lebihan penawaran",
+            "Lebihan permintaan",
+            "Keseimbangan pasaran",
+            "Kekurangan barang"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Harga melebihi harga keseimbangan menyebabkan lebihan penawaran."
+        },
+        {
+          "q": "Pada harga RM2, pengguna berebut membeli barang sehingga stok habis. Keadaan ini ialah…",
+          "choices": [
+            "Lebihan permintaan",
+            "Lebihan penawaran",
+            "Keseimbangan pasaran",
+            "Keanjalan seunit"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Harga di bawah harga keseimbangan menyebabkan kuantiti diminta melebihi kuantiti ditawarkan."
+        },
+        {
+          "q": "Apabila pasaran berada pada keseimbangan, hubungan antara kuantiti diminta dan kuantiti ditawarkan ialah…",
+          "choices": [
+            "Kuantiti diminta sama dengan kuantiti ditawarkan",
+            "Kuantiti diminta melebihi kuantiti ditawarkan",
+            "Kuantiti ditawarkan melebihi kuantiti diminta",
+            "Kedua-duanya sifar"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Keseimbangan berlaku apabila Qd = Qs."
+        },
+        {
+          "q": "Kenaikan harga teh menyebabkan permintaan terhadap kopi meningkat. Teh dan kopi ialah…",
+          "choices": [
+            "Barang pengganti",
+            "Barang penggenap",
+            "Barang percuma",
+            "Barang awam"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Barang pengganti boleh menggantikan satu sama lain; harga teh naik mendorong pengguna beralih ke kopi."
+        },
+        {
+          "q": "Kenaikan harga petrol menyebabkan permintaan terhadap kereta menurun. Petrol dan kereta ialah…",
+          "choices": [
+            "Barang penggenap",
+            "Barang pengganti",
+            "Barang bebas",
+            "Barang modal"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Barang penggenap digunakan bersama, jadi permintaan bergerak searah."
+        },
+        {
+          "q": "Nilai keanjalan harga permintaan yang lebih daripada 1 menunjukkan permintaan…",
+          "choices": [
+            "Anjal",
+            "Tak anjal",
+            "Anjal sempurna",
+            "Tak anjal sempurna"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "% perubahan kuantiti melebihi % perubahan harga apabila E > 1."
+        },
+        {
+          "q": "Apakah kesan kenaikan harga input pengeluaran terhadap keluk penawaran?",
+          "choices": [
+            "Keluk penawaran beralih ke kiri",
+            "Keluk penawaran beralih ke kanan",
+            "Keluk penawaran tidak berubah",
+            "Kuantiti ditawarkan bertambah"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Kos yang lebih tinggi mengurangkan penawaran pada setiap tingkat harga."
+        },
+        {
+          "q": "Musim perayaan yang meningkatkan cita rasa pengguna terhadap kuih tradisional akan menyebabkan…",
+          "choices": [
+            "Keluk permintaan beralih ke kanan",
+            "Keluk permintaan beralih ke kiri",
+            "Keluk penawaran beralih ke kanan",
+            "Tiada perubahan pada permintaan"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Peningkatan cita rasa atau musim menambah permintaan pada setiap tingkat harga."
+        },
+        {
+          "q": "Harga sesuatu barang naik daripada RM10 kepada RM12 dan kuantiti diminta turun daripada 100 kepada 80 unit. Hitung keanjalan harga permintaan.",
+          "choices": [
+            "1.0",
+            "0.8",
+            "1.25",
+            "2.0"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "%ΔQ = -20%, %ΔP = 20%, jadi E = 1.0 (anjal seunit)."
+        },
+        {
+          "q": "Kenaikan harga 10% menyebabkan kuantiti diminta turun 25%. Permintaan barang ini ialah…",
+          "choices": [
+            "Anjal",
+            "Tak anjal",
+            "Anjal sempurna",
+            "Tak anjal sempurna"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "E = 2.5 > 1, jadi permintaan anjal."
+        },
+        {
+          "q": "Harga barang keperluan naik 20% tetapi kuantiti diminta hanya turun 4%. Nilai keanjalan ialah…",
+          "choices": [
+            "0.2",
+            "5.0",
+            "0.8",
+            "4.0"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "E = 4/20 = 0.2, iaitu permintaan tak anjal."
+        },
+        {
+          "q": "Penawaran bertambah manakala permintaan kekal. Apakah kesan terhadap harga dan kuantiti keseimbangan?",
+          "choices": [
+            "Harga turun, kuantiti naik",
+            "Harga naik, kuantiti naik",
+            "Harga naik, kuantiti turun",
+            "Harga dan kuantiti tidak berubah"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Keluk penawaran beralih ke kanan, menurunkan harga dan menaikkan kuantiti keseimbangan."
+        },
+        {
+          "q": "Permintaan bertambah manakala penawaran kekal. Apakah kesan terhadap pasaran?",
+          "choices": [
+            "Harga dan kuantiti keseimbangan naik",
+            "Harga dan kuantiti keseimbangan turun",
+            "Harga naik, kuantiti turun",
+            "Harga turun, kuantiti naik"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Keluk permintaan beralih ke kanan, jadi harga dan kuantiti keseimbangan meningkat."
+        },
+        {
+          "q": "Sebuah firma mengeluarkan barang mewah dengan banyak pengganti. Jika ia menaikkan harga, hasilnya akan…",
+          "choices": [
+            "Menurun kerana permintaan anjal",
+            "Meningkat kerana permintaan anjal",
+            "Tidak berubah",
+            "Meningkat kerana permintaan tak anjal"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Barang mewah dengan banyak pengganti mempunyai permintaan anjal, jadi kenaikan harga mengurangkan hasil."
+        },
+        {
+          "q": "Pengeluar beras (barang keperluan) ingin menambah jumlah hasil. Strategi yang sesuai ialah…",
+          "choices": [
+            "Menaikkan harga kerana permintaan tak anjal",
+            "Menurunkan harga kerana permintaan anjal",
+            "Mengurangkan pengeluaran",
+            "Menurunkan kualiti barang"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Bagi permintaan tak anjal, kenaikan harga tidak banyak mengurangkan kuantiti, jadi hasil meningkat."
+        },
+        {
+          "q": "Harga minimum yang ditetapkan kerajaan di atas harga keseimbangan akan menyebabkan…",
+          "choices": [
+            "Lebihan penawaran",
+            "Lebihan permintaan",
+            "Keseimbangan baharu pada harga lebih rendah",
+            "Kuantiti diminta meningkat"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Harga minimum yang mengikat menyebabkan Qs > Qd."
+        },
+        {
+          "q": "Harga maksimum yang ditetapkan kerajaan di bawah harga keseimbangan akan menyebabkan…",
+          "choices": [
+            "Lebihan permintaan dan kekurangan barang",
+            "Lebihan penawaran",
+            "Harga naik melebihi keseimbangan",
+            "Penawaran bertambah"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Pada harga di bawah keseimbangan, Qd > Qs sehingga berlaku kekurangan."
+        },
+        {
+          "q": "Pendapatan pengguna meningkat dan barang itu ialah barang normal. Apakah kesan pada pasaran barang tersebut?",
+          "choices": [
+            "Permintaan bertambah, harga dan kuantiti keseimbangan naik",
+            "Permintaan berkurang, harga turun",
+            "Penawaran bertambah, harga turun",
+            "Tiada kesan"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Barang normal mengalami kenaikan permintaan apabila pendapatan naik."
+        },
+        {
+          "q": "Harga minyak masak naik 20% dan kuantiti diminta turun 30%. Apakah kesan terhadap jumlah hasil pengeluar?",
+          "choices": [
+            "Hasil menurun kerana permintaan anjal",
+            "Hasil meningkat kerana permintaan anjal",
+            "Hasil tidak berubah",
+            "Hasil meningkat kerana permintaan tak anjal"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "E = 1.5 > 1; penurunan kuantiti melebihi kenaikan harga, jadi hasil menurun."
+        },
+        {
+          "q": "Kerajaan mengenakan cukai ke atas pengeluar gula. Apakah kesan rantai dalam pasaran?",
+          "choices": [
+            "Penawaran berkurang, harga keseimbangan naik dan kuantiti turun",
+            "Penawaran bertambah, harga turun",
+            "Permintaan berkurang, harga turun",
+            "Harga dan kuantiti tidak berubah"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Cukai menambah kos pengeluar, jadi keluk penawaran beralih ke kiri."
+        },
+        {
+          "q": "Sebuah pasar raya menaikkan harga susu 5% dan hasil jualannya naik 8%. Apakah kesimpulan yang paling tepat?",
+          "choices": [
+            "Permintaan tak anjal",
+            "Permintaan anjal",
+            "Permintaan anjal seunit",
+            "Barang itu barang mewah"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Hasil naik apabila harga dinaikkan menandakan kuantiti diminta kurang responsif, iaitu tak anjal."
+        },
+        {
+          "q": "Sebuah firma menjual 200 unit pada RM10. Apabila harga dinaikkan kepada RM12, jualan menjadi 160 unit. Apakah nilai keanjalan dan tafsirannya?",
+          "choices": [
+            "1.0, anjal seunit",
+            "1.25, anjal",
+            "0.8, tak anjal",
+            "2.0, anjal"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "%ΔQ = -20% dan %ΔP = 20%, jadi E = 1.0."
+        },
+        {
+          "q": "Dua barang mempunyai keanjalan -0.3 dan -2.4. Barang manakah lebih sesuai untuk strategi menurunkan harga dan mengapa?",
+          "choices": [
+            "Barang dengan E = -2.4 kerana permintaan anjal, penurunan harga menambah hasil",
+            "Barang dengan E = -0.3 kerana permintaan tak anjal",
+            "Kedua-duanya sama sesuai",
+            "Tiada barang sesuai"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Permintaan anjal bertindak balas besar terhadap penurunan harga, jadi hasil meningkat."
+        },
+        {
+          "q": "Permintaan dan penawaran kedua-duanya bertambah serentak. Apakah kesan yang pasti terhadap harga keseimbangan?",
+          "choices": [
+            "Harga mungkin naik, turun atau kekal bergantung pada magnitud perubahan",
+            "Harga pasti naik",
+            "Harga pasti turun",
+            "Harga tidak berubah"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kuantiti keseimbangan pasti naik, tetapi arah harga bergantung pada peralihan mana yang lebih besar."
+        },
+        {
+          "q": "Sebuah kerajaan menetapkan harga siling beras di bawah harga keseimbangan untuk membantu pengguna. Apakah kesan sampingan yang mungkin berlaku?",
+          "choices": [
+            "Kekurangan beras, giliran panjang dan pasaran gelap",
+            "Lebihan beras dan pembaziran",
+            "Harga beras naik melebihi keseimbangan",
+            "Penawaran beras bertambah"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Harga siling di bawah keseimbangan mengurangkan penawaran dan menaikkan permintaan, mencetuskan kekurangan."
+        },
+        {
+          "q": "Pengeluar mengenakan harga yang jauh lebih tinggi daripada harga keseimbangan. Apakah tindakan pasaran seterusnya?",
+          "choices": [
+            "Harga cenderung turun kerana lebihan penawaran",
+            "Harga terus naik kerana permintaan bertambah",
+            "Kuantiti diminta bertambah",
+            "Penawaran berkurang"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Lebihan penawaran mendorong penjual menurunkan harga sehingga keseimbangan tercapai."
+        },
+        {
+          "q": "Sebuah barang mempunyai E = 0.4. Jika firma ingin menaikkan jumlah hasil sebanyak 12%, apakah tindakan paling sesuai?",
+          "choices": [
+            "Menaikkan harga kerana penurunan kuantiti kecil",
+            "Menurunkan harga kerana permintaan tak anjal",
+            "Mengekalkan harga dan menambah pengeluaran",
+            "Mengurangkan kualiti barang"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Dengan permintaan tak anjal, kenaikan harga meningkatkan jumlah hasil kerana kuantiti tidak banyak berkurang."
+        },
+        {
+          "q": "Bencana alam memusnahkan ladang sayur. Apakah kesan jangka pendek pada pasaran sayur?",
+          "choices": [
+            "Penawaran berkurang, harga naik dan kuantiti turun",
+            "Penawaran bertambah, harga turun",
+            "Permintaan berkurang, harga turun",
+            "Harga dan kuantiti tidak berubah"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kemusnahan tanaman mengurangkan penawaran, jadi keluk penawaran beralih ke kiri dan harga naik."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Hukum Permintaan",
+          "back": "Hubungan songsang antara harga dan kuantiti diminta: harga naik, kuantiti diminta turun."
+        },
+        {
+          "front": "Hukum Penawaran",
+          "back": "Hubungan langsung antara harga dan kuantiti ditawarkan: harga naik, kuantiti ditawarkan bertambah."
+        },
+        {
+          "front": "Keseimbangan Pasaran",
+          "back": "Berlaku apabila kuantiti diminta sama dengan kuantiti ditawarkan. Titik persilangan keluk permintaan dan penawaran menentukan harga dan kuantiti keseimbangan."
+        },
+        {
+          "front": "Keanjalan Harga Permintaan",
+          "back": "E = %ΔKuantiti diminta ÷ %ΔHarga. E > 1 anjal, E < 1 tidak anjal, E = 1 anjal satu."
+        },
+        {
+          "front": "Faktor Keanjalan",
+          "back": "Kewujudan barang pengganti, bahagian pendapatan yang dibelanjakan dan tempoh masa. Lebih banyak pengganti bermakna lebih anjal."
+        },
+        {
+          "front": "Beralih Keluk vs Pergerakan Sepanjang Keluk",
+          "back": "Perubahan harga barang itu sendiri menyebabkan pergerakan sepanjang keluk; perubahan faktor lain (pendapatan, cita rasa) mengalihkan keluk."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "bab-3-wang-bank-dan-pendapatan-individu",
+      "title": "Wang, Bank dan Pendapatan Individu",
+      "blurb": "Fungsi wang, jenis bank dan peranan bank pusat, serta pendapatan individu dan pendapatan boleh guna.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Wang, Bank dan Pendapatan Individu",
+          "notesFile": "ekonomi/f4-bab-3.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Antara berikut, yang manakah fungsi wang?",
+                "choices": [
+                  "Alat perantaraan pertukaran",
+                  "Alat pengeluaran barang",
+                  "Sumber tenaga",
+                  "Alat pertanian"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Apakah peranan utama bank pusat?",
+                "choices": [
+                  "Mengawal bekalan wang dan mengekalkan kestabilan sistem kewangan",
+                  "Memberi pinjaman peribadi kepada pengguna",
+                  "Menjual barang pengguna",
+                  "Mengutip cukai pendapatan"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Pendapatan RM4,000, cukai RM300, KWSP RM440 dan PERKESO RM20. Hitung pendapatan boleh guna.",
+                "choices": [
+                  "RM3,240",
+                  "RM3,560",
+                  "RM3,680",
+                  "RM2,240"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pengawal keselamatan menerima gaji bulanan daripada majikannya. Gaji itu tergolong dalam jenis pendapatan yang mana?",
+          "choices": [
+            "Upah",
+            "Sewa",
+            "Faedah",
+            "Dividen"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Upah ialah ganjaran kepada faktor buruh."
+        },
+        {
+          "q": "Encik Amir menyewakan rumah kedainya kepada penyewa. Pendapatan yang diterimanya ialah…",
+          "choices": [
+            "Sewa",
+            "Upah",
+            "Dividen",
+            "Biasiswa"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Sewa ialah ganjaran kepada faktor tanah."
+        },
+        {
+          "q": "Seorang pesara menerima wang pencen setiap bulan tanpa bekerja. Pendapatan ini dikenali sebagai…",
+          "choices": [
+            "Bayaran pindahan",
+            "Upah",
+            "Faedah",
+            "Untung"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Pencen, biasiswa dan bantuan ialah bayaran pindahan, iaitu pembayaran tanpa sumbangan pengeluaran semasa."
+        },
+        {
+          "q": "Apabila seseorang membeli barang dengan wang dan bukannya menukar barang dengan barang, wang berfungsi sebagai…",
+          "choices": [
+            "Alat perantaraan pertukaran",
+            "Penyimpan nilai",
+            "Unit akaun",
+            "Bayaran tertunda"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Wang menghapuskan masalah pertukaran barang (barter)."
+        },
+        {
+          "q": "Seorang pemilik kedai menyimpan wang dalam akaun bank untuk digunakan tiga tahun akan datang. Fungsi wang yang terlibat ialah…",
+          "choices": [
+            "Penyimpan nilai",
+            "Alat pertukaran",
+            "Unit akaun",
+            "Bayaran tertunda"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Simpanan mengekalkan nilai untuk kegunaan masa depan."
+        },
+        {
+          "q": "Bank Negara Malaysia bertanggungjawab mengeluarkan wang kertas dan syiling bagi negara. Fungsi ini menunjukkan bank pusat sebagai…",
+          "choices": [
+            "Pengeluar mata wang",
+            "Pemberi pinjaman peribadi",
+            "Penjual saham",
+            "Pengutip cukai"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Bank pusat mempunyai kuasa tunggal mengeluarkan mata wang negara."
+        },
+        {
+          "q": "Apabila bank perdagangan menghadapi kekurangan tunai, ia boleh meminjam daripada Bank Negara Malaysia. Peranan ini ialah…",
+          "choices": [
+            "Sumber pinjaman terakhir",
+            "Pengeluar mata wang",
+            "Jurubank kepada kerajaan",
+            "Penjamin saham"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Bank pusat berperanan sebagai pemberi pinjaman pilihan terakhir kepada bank perdagangan."
+        },
+        {
+          "q": "Potongan wajib daripada pendapatan pekerja bagi simpanan hari tua dikenali sebagai…",
+          "choices": [
+            "KWSP",
+            "SST",
+            "Duti eksais",
+            "Cukai korporat"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "KWSP ialah potongan wajib untuk simpanan persaraan."
+        },
+        {
+          "q": "Pendapatan boleh guna seseorang pekerja bermakna…",
+          "choices": [
+            "Pendapatan yang tinggal selepas potongan wajib",
+            "Jumlah pendapatan sebelum sebarang potongan",
+            "Jumlah simpanan tetap bulanan",
+            "Jumlah hutang individu"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Yd = jumlah pendapatan - potongan wajib."
+        },
+        {
+          "q": "Faedah simpanan diterima oleh pemegang akaun simpanan bank. Faedah itu tergolong sebagai…",
+          "choices": [
+            "Pendapatan daripada faktor modal",
+            "Bayaran pindahan",
+            "Upah",
+            "Sewa"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Faedah ialah ganjaran kepada faktor modal."
+        },
+        {
+          "q": "Pendapatan bulanan seorang pekerja ialah RM4,000. Cukai pendapatan RM300, KWSP RM440 dan PERKESO RM20. Hitung pendapatan boleh gunanya.",
+          "choices": [
+            "RM3,240",
+            "RM3,560",
+            "RM3,680",
+            "RM2,240"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Yd = 4,000 - (300 + 440 + 20) = RM3,240."
+        },
+        {
+          "q": "Encik Tan menerima gaji RM5,000, sewa RM800 dan dividen RM200 sebulan. Potongan wajibnya ialah RM1,100. Hitung pendapatan boleh gunanya.",
+          "choices": [
+            "RM4,900",
+            "RM4,800",
+            "RM5,000",
+            "RM4,700"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Jumlah pendapatan = 6,000; Yd = 6,000 - 1,100 = RM4,900."
+        },
+        {
+          "q": "Seorang pekerja menyimpan RM600 daripada pendapatan boleh guna RM3,000. Berapakah kecenderungan mengguna purata (APC) untuk pendapatan itu?",
+          "choices": [
+            "0.8",
+            "0.2",
+            "1.2",
+            "5.0"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Perbelanjaan = 3,000 - 600 = 2,400; APC = 2,400/3,000 = 0.8."
+        },
+        {
+          "q": "Pendapatan seseorang meningkat daripada RM3,000 kepada RM3,500 dan simpanannya naik daripada RM300 kepada RM500. Hitung kecenderungan mengguna marginal (MPC).",
+          "choices": [
+            "0.6",
+            "0.4",
+            "0.15",
+            "1.0"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "ΔY = 500, penggunaan tambahan = 500 - 200 = 300; MPC = 300/500 = 0.6."
+        },
+        {
+          "q": "Seorang pengusaha kedai menerima untung perniagaan RM8,000 dan zakat RM200. Potongan wajib lain ialah cukai RM500. Hitung pendapatan boleh gunanya.",
+          "choices": [
+            "RM7,300",
+            "RM7,500",
+            "RM7,800",
+            "RM8,200"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Yd = 8,000 - 700 = RM7,300."
+        },
+        {
+          "q": "Mengapakah bank pusat menyimpan rizab berkanun bagi bank perdagangan?",
+          "choices": [
+            "Untuk memastikan bank mempunyai simpanan yang mencukupi dan mengawal bekalan wang",
+            "Untuk memberi faedah kepada penyimpan",
+            "Untuk membayar gaji kakitangan bank",
+            "Untuk menetapkan harga barang"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Rizab berkanun menjaga kestabilan bank dan menjadi alat dasar kewangan."
+        },
+        {
+          "q": "Seorang pelajar menerima biasiswa RM500 sebulan daripada kerajaan. Bagaimanakah bayaran ini dikelaskan?",
+          "choices": [
+            "Bayaran pindahan",
+            "Upah",
+            "Faedah",
+            "Sewa"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Biasiswa ialah bayaran pindahan kerana penerima tidak menyumbang faktor pengeluaran."
+        },
+        {
+          "q": "Encik Ravi giat menabung 25% daripada pendapatan boleh gunanya. Jika Yd-nya RM4,000, berapakah perbelanjaan penggunaan bulanannya?",
+          "choices": [
+            "RM3,000",
+            "RM1,000",
+            "RM3,500",
+            "RM2,500"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Simpanan = 25% × 4,000 = 1,000; penggunaan = 4,000 - 1,000 = RM3,000."
+        },
+        {
+          "q": "Wang kertas yang rosak ditukar dengan yang baharu di Bank Negara Malaysia. Peranan bank pusat yang terlibat ialah…",
+          "choices": [
+            "Menguruskan mata wang negara",
+            "Menjadi jurubank kepada bank perdagangan",
+            "Mengawal selia harga barang",
+            "Memberi pinjaman kepada isi rumah"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Bank pusat bertanggungjawab mengedarkan dan menukar mata wang negara."
+        },
+        {
+          "q": "Seorang pekerja menerima bonus tahunan sekali setahun. Bagaimanakah pendapatan ini mempengaruhi pendapatan individu beliau?",
+          "choices": [
+            "Menambah jumlah pendapatan dan mungkin meningkatkan Yd selepas potongan wajib",
+            "Mengurangkan potongan wajib",
+            "Tidak menjejaskan pendapatan individu",
+            "Menukar jenis pendapatan kepada bayaran pindahan"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Bonus menambah jumlah pendapatan, jadi Yd meningkat selepas potongan wajib."
+        },
+        {
+          "q": "Pendapatan bulanan RM6,000. Cukai RM600, KWSP RM660, PERKESO RM30 dan zakat RM100. Berapakah pendapatan boleh guna dan potongan wajibnya?",
+          "choices": [
+            "Yd RM4,610 dengan potongan RM1,390",
+            "Yd RM4,510 dengan potongan RM1,490",
+            "Yd RM5,400 dengan potongan RM600",
+            "Yd RM4,900 dengan potongan RM1,100"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Potongan = 600 + 660 + 30 + 100 = 1,390; Yd = 6,000 - 1,390 = RM4,610."
+        },
+        {
+          "q": "Seorang pekerja menerima kenaikan gaji RM500 dan menambah penggunaan sebanyak RM400. Berapakah MPC dan MPS beliau?",
+          "choices": [
+            "MPC 0.8, MPS 0.2",
+            "MPC 0.2, MPS 0.8",
+            "MPC 0.4, MPS 0.6",
+            "MPC 1.0, MPS 0"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "MPC = 400/500 = 0.8 dan MPS = 100/500 = 0.2."
+        },
+        {
+          "q": "Sebuah bank perdagangan menerima deposit RM1 juta dan nisbah rizab berkanun ialah 10%. Berapakah jumlah yang boleh dipinjamkan?",
+          "choices": [
+            "RM900,000",
+            "RM100,000",
+            "RM1,000,000",
+            "RM800,000"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Rizab = 10% × 1,000,000 = 100,000, jadi pinjaman boleh dibuat RM900,000."
+        },
+        {
+          "q": "Encik Ahmad mempunyai Yd RM3,500 dan menyimpan 20%. Jika inflasi 4%, apakah kesan kepada nilai sebenar simpanannya?",
+          "choices": [
+            "Kuasa beli simpanan susut kerana kadar inflasi melebihi faedah simpanan biasa",
+            "Kuasa beli simpanan bertambah",
+            "Simpanan tidak terjejas",
+            "Simpanan bertambah sebanyak 4%"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Inflasi mengurangkan nilai sebenar wang yang disimpan jika faedah tidak melebihi inflasi."
+        },
+        {
+          "q": "Bank pusat menaikkan kadar faedah. Apakah kesan jangka pendek kepada isi rumah dan pasaran wang?",
+          "choices": [
+            "Kos pinjaman naik, simpanan lebih menarik, perbelanjaan penggunaan cenderung berkurang",
+            "Kos pinjaman turun dan permintaan pinjaman bertambah",
+            "Faedah simpanan turun",
+            "Perbelanjaan pengguna terus meningkat"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kadar faedah yang lebih tinggi mengurangkan pinjaman dan menggalakkan simpanan."
+        },
+        {
+          "q": "Wanita bekerja dengan Yd RM4,000 menyimpan RM800 setiap bulan. Berapakah tempoh minimum untuk mengumpul simpanan RM9,600 tanpa faedah?",
+          "choices": [
+            "12 bulan",
+            "10 bulan",
+            "15 bulan",
+            "24 bulan"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "9,600 ÷ 800 = 12 bulan."
+        },
+        {
+          "q": "Encik Lee menerima pendapatan daripada upah, sewa dan dividen berjumlah RM7,200. Potongan wajibnya ialah 20% daripada jumlah pendapatan. Hitung Yd dan perbelanjaannya jika MPS ialah 0.25.",
+          "choices": [
+            "Yd RM5,760 dengan perbelanjaan RM4,320",
+            "Yd RM5,760 dengan perbelanjaan RM1,440",
+            "Yd RM6,000 dengan perbelanjaan RM4,500",
+            "Yd RM5,400 dengan perbelanjaan RM4,050"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Yd = 7,200 × 0.8 = 5,760; simpanan = 25% × 5,760 = 1,440, jadi penggunaan = RM4,320."
+        },
+        {
+          "q": "Sebuah keluarga mempunyai Yd RM5,000 dengan MPC 0.75. Jika pendapatannya bertambah kepada RM6,000, berapakah penggunaan baharu dan simpanannya?",
+          "choices": [
+            "Penggunaan RM4,500 dan simpanan RM1,500",
+            "Penggunaan RM4,500 dan simpanan RM500",
+            "Penggunaan RM5,750 dan simpanan RM250",
+            "Penggunaan RM5,250 dan simpanan RM750"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Penggunaan asal = 0.75 × 5,000 = 3,750; tambahan penggunaan = 750, jadi penggunaan = 4,500 dan simpanan = 6,000 - 4,500 = RM1,500."
+        },
+        {
+          "q": "Seorang peniaga menerima bayaran secara ansuran enam bulan kemudian. Fungsi wang yang membolehkan urusan ini berlaku ialah…",
+          "choices": [
+            "Bayaran tertunda",
+            "Penyimpan nilai",
+            "Unit akaun",
+            "Alat pertukaran"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Bayaran tertunda membolehkan hutang dan ansuran dijelaskan pada masa hadapan."
+        },
+        {
+          "q": "Mengapakah wang diperlukan sebagai unit akaun dalam perniagaan?",
+          "choices": [
+            "Kerana ia menyediakan ukuran nilai sepunya untuk merekod dan membandingkan harga",
+            "Kerana ia boleh disimpan lama",
+            "Kerana ia digunakan untuk membayar hutang",
+            "Kerana ia mudah dibawa"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Unit akaun membolehkan nilai setiap barang dinyatakan dengan ukuran yang sama."
+        },
+        {
+          "q": "Sebuah negara mengalami inflasi 5% setahun manakala faedah simpanan ialah 3%. Apakah tindakan yang munasabah bagi seorang penyimpan?",
+          "choices": [
+            "Mencari pelaburan yang memberi pulangan melebihi inflasi",
+            "Menyimpan wang tunai di rumah",
+            "Menambah penggunaan secara maksimum",
+            "Mengurangkan pendapatan boleh guna"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Pulangan yang melebihi inflasi diperlukan untuk mengekalkan atau menambah kuasa beli simpanan."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Fungsi Wang",
+          "back": "Alat perantaraan pertukaran, ukuran nilai, penyimpan nilai dan alat bayaran tertunda."
+        },
+        {
+          "front": "Bank Perdagangan",
+          "back": "Menerima deposit, memberi pinjaman dan menyediakan perkhidmatan pembayaran kepada orang awam."
+        },
+        {
+          "front": "Peranan Bank Pusat",
+          "back": "Mengawal bekalan wang, mengeluarkan mata wang, menjadi jurubank kerajaan dan jurubank kepada bank perdagangan, serta menjaga kestabilan kewangan."
+        },
+        {
+          "front": "Pendapatan Boleh Guna",
+          "back": "Yd = jumlah pendapatan - (cukai + KWSP + PERKESO + zakat)."
+        },
+        {
+          "front": "Pendapatan Nominal vs Benar",
+          "back": "Pendapatan nominal ialah nilai wang diterima; pendapatan benar mengambil kira kuasa beli, dipengaruhi inflasi."
+        },
+        {
+          "front": "Jenis Simpanan",
+          "back": "Simpanan tetap, akaun simpanan dan pelaburan. Faedah dan risiko berbeza antara instrumen."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "bab-4-pengeluaran",
+      "title": "Pengeluaran",
+      "blurb": "Konsep pengeluaran, kos dan hasil, hukum pulangan berkurangan, produktiviti dan eksternaliti.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Konsep Pengeluaran, Kos, Hasil dan Produktiviti",
+          "notesFile": "ekonomi/f4-bab-4.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Apakah formula kos berjumlah?",
+                "choices": [
+                  "TC = TFC + TVC",
+                  "TC = TFC - TVC",
+                  "TC = AC ÷ Q",
+                  "TC = MC × AC"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Jumlah kos ialah RM600 untuk keluaran 20 unit. Hitung kos purata.",
+                "choices": [
+                  "RM30",
+                  "RM20",
+                  "RM600",
+                  "RM12,000"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "TP meningkat daripada 40 kepada 100 unit apabila buruh ditambah daripada 4 kepada 5 orang. Hitung keluaran marginal.",
+                "choices": [
+                  "60 unit",
+                  "20 unit",
+                  "140 unit",
+                  "15 unit"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Sebuah kilang menyewa bangunan RM3,000 sebulan tanpa mengira jumlah keluarannya. Kos sewa ini ialah…",
+          "choices": [
+            "Kos tetap",
+            "Kos berubah",
+            "Kos marginal",
+            "Kos sosial"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Sewa dibayar walaupun keluaran sifar, jadi ia kos tetap."
+        },
+        {
+          "q": "Kos bahan mentah meningkat setiap kali pengeluaran ditambah. Kos ini dikelaskan sebagai…",
+          "choices": [
+            "Kos berubah",
+            "Kos tetap",
+            "Kos purata",
+            "Kos implisit"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Kos berubah berubah mengikut tingkat keluaran."
+        },
+        {
+          "q": "Jumlah kos pengeluaran sebanyak 20 unit ialah RM600. Kos purata seunit ialah…",
+          "choices": [
+            "RM30",
+            "RM20",
+            "RM600",
+            "RM12,000"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "AC = TC/Q = 600/20 = RM30."
+        },
+        {
+          "q": "Kos tetap berjumlah RM200 dan kos berubah berjumlah RM300. Jumlah kosnya ialah…",
+          "choices": [
+            "RM500",
+            "RM100",
+            "RM600",
+            "RM300"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "TC = TFC + TVC = 200 + 300 = RM500."
+        },
+        {
+          "q": "Sebuah firma menjual 100 unit pada harga RM5 seunit. Jumlah hasilnya ialah…",
+          "choices": [
+            "RM500",
+            "RM105",
+            "RM20",
+            "RM1,000"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "TR = P × Q = 5 × 100 = RM500."
+        },
+        {
+          "q": "Untung firma dikira dengan formula…",
+          "choices": [
+            "TR - TC",
+            "TC - TR",
+            "TR + TC",
+            "TFC + TVC"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Untung = jumlah hasil tolak jumlah kos."
+        },
+        {
+          "q": "Input yang kuantitinya tetap dalam jangka pendek seperti mesin dan bangunan dipanggil…",
+          "choices": [
+            "Input tetap",
+            "Input berubah",
+            "Input awam",
+            "Input lepas"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Input tetap tidak berubah dalam jangka pendek."
+        },
+        {
+          "q": "Produktiviti firma dikira dengan membahagikan…",
+          "choices": [
+            "Output dengan input",
+            "Input dengan output",
+            "Kos dengan harga",
+            "Hasil dengan kos"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Produktiviti = output/input; nilai lebih tinggi bermakna lebih cekap."
+        },
+        {
+          "q": "Asap kilang yang mencemarkan udara di kawasan perumahan berdekatan ialah contoh…",
+          "choices": [
+            "Eksternaliti negatif",
+            "Eksternaliti positif",
+            "Kos implisit",
+            "Kos tetap"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Kesan sampingan buruk kepada pihak ketiga ialah eksternaliti negatif."
+        },
+        {
+          "q": "Apabila kos purata berada pada nilai minimum, hubungan antara MC dan AC ialah…",
+          "choices": [
+            "MC = AC",
+            "MC > AC",
+            "MC < AC",
+            "MC = 0"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "MC memotong AC pada titik minimum AC."
+        },
+        {
+          "q": "Jumlah kos meningkat daripada RM400 kepada RM520 apabila keluaran naik daripada 40 kepada 60 unit. Hitung kos marginal.",
+          "choices": [
+            "RM6",
+            "RM2",
+            "RM20",
+            "RM120"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "MC = ΔTC/ΔQ = 120/20 = RM6."
+        },
+        {
+          "q": "TVC ialah RM900 untuk keluaran 30 unit. Hitung kos berubah purata (AVC).",
+          "choices": [
+            "RM30",
+            "RM27",
+            "RM9",
+            "RM90"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "AVC = TVC/Q = 900/30 = RM30."
+        },
+        {
+          "q": "Firma menghasilkan 200 unit pada harga RM8 dengan TC RM1,200. Berapakah untungnya?",
+          "choices": [
+            "RM400",
+            "RM1,600",
+            "RM200",
+            "RM800"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "TR = 1,600 dan untung = 1,600 - 1,200 = RM400."
+        },
+        {
+          "q": "Keluaran keseluruhan naik daripada 40 kepada 100 unit apabila buruh ditambah daripada 4 kepada 5 orang. Keluaran marginal ialah…",
+          "choices": [
+            "60 unit",
+            "15 unit",
+            "25 unit",
+            "140 unit"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "MP = (100 - 40)/(5 - 4) = 60 unit."
+        },
+        {
+          "q": "Keluaran purata 5 orang pekerja ialah 24 unit. Berapakah keluaran keseluruhan?",
+          "choices": [
+            "120 unit",
+            "29 unit",
+            "48 unit",
+            "4.8 unit"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "TP = AP × L = 24 × 5 = 120 unit."
+        },
+        {
+          "q": "Sebuah kilang menghasilkan 600 unit dengan 15 pekerja. Berapakah produktiviti buruhnya?",
+          "choices": [
+            "40 unit per pekerja",
+            "9,000 unit",
+            "15 unit",
+            "600 unit"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Produktiviti = 600/15 = 40 unit per pekerja."
+        },
+        {
+          "q": "Sebuah kilang membuang sisa ke sungai dan menyebabkan nelayan mengalami kerugian RM20,000. Kos sosial bagi kilang yang menanggung kos peribadi RM50,000 ialah…",
+          "choices": [
+            "RM70,000",
+            "RM50,000",
+            "RM20,000",
+            "RM30,000"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Kos sosial = kos peribadi + kos luaran = 50,000 + 20,000 = RM70,000."
+        },
+        {
+          "q": "Program vaksinasi kerajaan memberi perlindungan kepada penduduk sekitar tanpa kos langsung. Ini ialah contoh…",
+          "choices": [
+            "Eksternaliti positif",
+            "Eksternaliti negatif",
+            "Kos implisit",
+            "Kos malar"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Faedah yang dinikmati pihak ketiga tanpa bayaran ialah eksternaliti positif."
+        },
+        {
+          "q": "Sebuah firma mengalami penurunan keluaran marginal tetapi keluaran keseluruhan masih bertambah. Firma ini berada pada…",
+          "choices": [
+            "Tahap II hukum pulangan berkurangan",
+            "Tahap I",
+            "Tahap III",
+            "Tahap kos malar"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Tahap II bermula apabila MP = AP sehingga MP = 0, dan ia tahap paling cekap."
+        },
+        {
+          "q": "TFC ialah RM500 dan Q ialah 25 unit. Berapakah kos tetap purata?",
+          "choices": [
+            "RM20",
+            "RM25",
+            "RM500",
+            "RM12,500"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "AFC = TFC/Q = 500/25 = RM20."
+        },
+        {
+          "q": "Sebuah firma menghasilkan 100 unit dengan TC RM2,000 dan menjual pada RM25 seunit. Apakah untung ekonomi jika kos implisitnya RM200?",
+          "choices": [
+            "RM300",
+            "RM500",
+            "RM2,500",
+            "RM1,800"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Untung ekonomi = TR - (kos eksplisit + kos implisit) = 2,500 - (2,000 + 200) = RM300."
+        },
+        {
+          "q": "Keluaran marginal sebuah firma menjadi negatif apabila tambahan pekerja ditambah. Apakah implikasi keputusan ini?",
+          "choices": [
+            "Firma berada pada Tahap III yang tidak cekap dan patut mengurangkan input berubah",
+            "Firma paling cekap",
+            "Firma patut menambah pekerja lagi",
+            "Kos marginal menjadi sifar"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "MP negatif bermakna tambahan input mengurangkan keluaran keseluruhan, iaitu pembaziran input berubah."
+        },
+        {
+          "q": "AC firma ialah RM40 pada Q = 50 dan MC ialah RM30. Apakah yang berlaku kepada AC apabila keluaran ditambah sedikit?",
+          "choices": [
+            "AC menurun kerana MC lebih rendah daripada AC",
+            "AC meningkat kerana MC lebih rendah daripada AC",
+            "AC kekal kerana MC tidak berkaitan",
+            "AC menjadi sifar"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Apabila MC < AC, kos purata masih menurun."
+        },
+        {
+          "q": "Sebuah kilang mengeluarkan 1,000 unit dengan kos berjumlah RM8,000. Selepas menambah pengeluaran kepada 1,200 unit, kos menjadi RM9,000. Hitung MC dan jelaskan pulangannya.",
+          "choices": [
+            "MC RM5; kos tambahan setiap unit masih rendah",
+            "MC RM7.5; kos meningkat",
+            "MC RM1,000; kos malar",
+            "MC RM9; kos meningkat"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "MC = (9,000 - 8,000)/(1,200 - 1,000) = 1,000/200 = RM5."
+        },
+        {
+          "q": "Sebuah projek pembangunan memberi faedah peribadi RM500,000 dan faedah luaran RM80,000. Berapakah faedah sosialnya?",
+          "choices": [
+            "RM580,000",
+            "RM420,000",
+            "RM500,000",
+            "RM80,000"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Faedah sosial = faedah peribadi + faedah luaran = RM580,000."
+        },
+        {
+          "q": "Sebuah firma memaksimumkan untung apabila…",
+          "choices": [
+            "MC = MR",
+            "MC > MR",
+            "MC < MR pada semua tingkat keluaran",
+            "TR = 0"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Untung maksimum apabila kos tambahan sama dengan hasil tambahan."
+        },
+        {
+          "q": "Seorang pemilik menggunakan bangunan sendiri untuk perniagaan dan melepaskan sewa RM2,000 sebulan. Kos ini dikelaskan sebagai…",
+          "choices": [
+            "Kos implisit",
+            "Kos eksplisit",
+            "Kos tetap purata",
+            "Kos sosial"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kos implisit ialah nilai sumber sendiri yang digunakan, walaupun tiada bayaran tunai."
+        },
+        {
+          "q": "Produktiviti buruh sebuah kilang menurun walaupun bilangan pekerja bertambah. Apakah penjelasan paling munasabah?",
+          "choices": [
+            "Input berubah ditambah tanpa input tetap yang mencukupi, jadi MP menurun",
+            "Kos tetap telah berkurang",
+            "Firma berada pada Tahap I",
+            "Teknologi telah bertambah baik"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Ini ialah hukum pulangan berkurangan: input tetap yang terhad menyekat sumbangan tambahan buruh."
+        },
+        {
+          "q": "Kerajaan ingin mengurangkan pencemaran sungai akibat kilang. Apakah instrumen ekonomi yang paling sesuai?",
+          "choices": [
+            "Mengenakan cukai pencemaran atau denda kepada kilang",
+            "Memberi subsidi kepada kilang supaya mengeluarkan lebih banyak",
+            "Menurunkan cukai kilang",
+            "Membiarkan pasaran menyesuaikan diri"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Cukai pencemaran menginternalisasi kos luaran supaya firma menanggung kos sosialnya."
+        },
+        {
+          "q": "Sebuah firma mempunyai TR RM10,000 dan TC RM9,500 termasuk kos implisit RM800. Apakah untung perakaunan dan untung ekonominya?",
+          "choices": [
+            "Untung perakaunan RM1,300 dan untung ekonomi RM500",
+            "Kedua-duanya RM500",
+            "Untung perakaunan RM500 dan untung ekonomi RM1,300",
+            "Untung perakaunan RM1,300 dan untung ekonomi RM1,300"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kos eksplisit = 9,500 - 800 = 8,700; untung perakaunan = 1,300 dan untung ekonomi = 10,000 - 9,500 = RM500."
+        },
+        {
+          "q": "Sebuah kilang menambah 2 mesin dan produktivitinya meningkat daripada 50 kepada 75 unit per pekerja. Apakah kesannya kepada kos purata dalam jangka panjang?",
+          "choices": [
+            "Kos purata menurun kerana produktiviti meningkat",
+            "Kos purata meningkat",
+            "Kos purata tidak berubah",
+            "Kos marginal menjadi sifar"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Produktiviti yang lebih tinggi mengurangkan kos seunit keluaran."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Pengeluaran",
+          "back": "Proses mengubah input (faktor pengeluaran) menjadi output (barang dan perkhidmatan)."
+        },
+        {
+          "front": "Kos Tetap dan Kos Berubah",
+          "back": "Kos tetap tidak berubah dengan keluaran (sewa, insurans). Kos berubah berubah dengan keluaran (bahan mentah, upah harian)."
+        },
+        {
+          "front": "Formula Kos dan Hasil",
+          "back": "TC = TFC + TVC, AC = TC/Q, MC = ΔTC/ΔQ, TR = P × Q, untung π = TR - TC."
+        },
+        {
+          "front": "Keluaran Purata dan Marginal",
+          "back": "AP = TP/L dan MP = ΔTP/ΔL. MP memotong AP pada titik maksimum AP."
+        },
+        {
+          "front": "Hukum Pulangan Berkurangan",
+          "back": "Apabila lebih banyak input berubah ditambah kepada input tetap, tambahan keluaran (MP) akhirnya menurun."
+        },
+        {
+          "front": "Produktiviti",
+          "back": "Keluaran per unit input. Produktiviti meningkat apabila teknologi, kemahiran atau pengurusan bertambah baik."
+        },
+        {
+          "front": "Eksternaliti",
+          "back": "Kesan sampingan pengeluaran terhadap pihak ketiga. Positif (pendidikan, kebersihan) menambah faedah sosial; negatif (pencemaran) menambah kos sosial."
+        }
+      ]
+    }
+  ]
+}

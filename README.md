@@ -12,11 +12,11 @@ The interface is in English. Subject content may be in Bahasa Melayu and is mark
 
 | Item | Current content |
 | --- | --- |
-| Subjects | Sejarah Form 4 and Form 5, Physics Form 5, Chemistry Form 4 and Form 5 |
-| Chapters | 34 |
-| Chapter question bank | 641 questions |
-| Flashcards | 1,086 |
-| Topic quiz questions | 33 |
+| Subjects | Sejarah, Mathematics, Additional Mathematics, Physics, Chemistry and Ekonomi across Forms 4 and 5 |
+| Chapters | 62 |
+| Chapter question bank | 1,492 questions (at least 10 per difficulty per chapter) |
+| Flashcards | 1,262 |
+| Topic quiz questions | 194 |
 | Trial papers | 2026 Johor Batu Pahat Sejarah, Paper 1 and Paper 2 |
 | Topical study sets | 20 topics covering all 49 trial question groups |
 
@@ -109,6 +109,11 @@ Each subject is one JSON file under `frontend/src/content/`:
 | `physics.json` | Physics Form 5 |
 | `chemistry-form-5.json` | Chemistry Form 5 |
 | `chemistry-form-4.json` | Chemistry Form 4 |
+| `math_form5.json` | Mathematics Form 5 |
+| `math_form4.json` | Mathematics Form 4 |
+| `addmath_form4.json` | Additional Mathematics Form 4 |
+| `ekonomi.json` | Ekonomi Form 5 |
+| `ekonomi-t4.json` | Ekonomi Form 4 |
 
 `subjects.js` holds the public subject registry. `files.js` maps each active subject slug to its JSON file. Every active subject in `subjects.js` must have a matching entry in `files.js`.
 

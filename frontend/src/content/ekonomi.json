@@ -1,0 +1,941 @@
+{
+  "subject": "ekonomi",
+  "form": "form-5",
+  "language": "bm",
+  "dlp": false,
+  "title": "Ekonomi Tingkatan 5 (KSSM)",
+  "description": "Nota Ekonomi Tingkatan 5 mengikut KSSM: peranan dan dasar kerajaan, penunjuk ekonomi, globalisasi, perdagangan antarabangsa, imbangan pembayaran dan kadar pertukaran asing. Setiap bab disertai soalan latihan dan flashcard.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "bab-1-ekonomi-dan-kerajaan",
+      "title": "Ekonomi dan Kerajaan",
+      "blurb": "Peranan kerajaan dalam ekonomi, penunjuk ekonomi seperti IHP, inflasi, pengangguran dan KDNK, serta dasar fiskal dan dasar kewangan.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Peranan Kerajaan, Penunjuk Ekonomi dan Dasar Ekonomi",
+          "notesFile": "ekonomi/f5-bab-1.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Antara berikut, yang manakah barang awam?",
+                "choices": [
+                  "Kereta persendirian",
+                  "Lampu jalan raya",
+                  "Telefon bimbit",
+                  "Rumah kediaman"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "IHP naik daripada 110 kepada 115. Hitung kadar inflasi.",
+                "choices": [
+                  "4.55%",
+                  "5.00%",
+                  "4.35%",
+                  "10.00%"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Seramai 600,000 orang penganggur daripada 15 juta tenaga buruh. Hitung kadar pengangguran.",
+                "choices": [
+                  "4%",
+                  "2.5%",
+                  "6%",
+                  "40%"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kerajaan membina jalan raya dan menyediakan pertahanan negara yang tidak dapat disediakan oleh firma swasta secara berbayar. Peranan kerajaan ini ialah…",
+          "choices": [
+            "Pengeluar barang awam",
+            "Pengawal selia harga",
+            "Pengguna akhir",
+            "Pengeksport barang"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Barang awam tidak eksklusif, jadi kerajaan menyediakannya."
+        },
+        {
+          "q": "TNB dan syarikat air ialah contoh kerajaan melaksanakan…",
+          "choices": [
+            "Monopoli semula jadi",
+            "Perdagangan bebas",
+            "Kuota import",
+            "Cukai progresif"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Bekalan air dan elektrik memerlukan rangkaian besar, sesuai sebagai monopoli semula jadi."
+        },
+        {
+          "q": "Antara berikut, yang manakah alat dasar fiskal?",
+          "choices": [
+            "Kadar cukai dan perbelanjaan kerajaan",
+            "Kadar faedah dan nisbah rizab berkanun",
+            "Kadar pertukaran asing",
+            "Harga barang di pasaran"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Dasar fiskal menggunakan cukai (T) dan perbelanjaan kerajaan (G)."
+        },
+        {
+          "q": "Nisbah rizab berkanun dan kadar faedah ialah alat bagi…",
+          "choices": [
+            "Dasar kewangan",
+            "Dasar fiskal",
+            "Dasar harga",
+            "Dasar perdagangan"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Bank pusat mengawal bekalan wang dan kadar faedah melalui dasar kewangan."
+        },
+        {
+          "q": "Cukai pendapatan individu yang kadarnya meningkat apabila pendapatan meningkat ialah cukai…",
+          "choices": [
+            "Progresif",
+            "Regresif",
+            "Berkadar malar",
+            "Tak langsung"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Cukai progresif mengenakan kadar lebih tinggi kepada pendapatan lebih tinggi."
+        },
+        {
+          "q": "SST yang dikenakan ke atas barang penggunaan memberi beban lebih besar kepada golongan berpendapatan rendah. Cukai ini bersifat…",
+          "choices": [
+            "Regresif",
+            "Progresif",
+            "Berkadar malar",
+            "Langsung"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Cukai penggunaan mengambil bahagian lebih besar daripada pendapatan golongan miskin."
+        },
+        {
+          "q": "IHP tahun semasa 115 dan IHP tahun dasar 110. Kadar inflasinya ialah…",
+          "choices": [
+            "4.55%",
+            "5.00%",
+            "4.35%",
+            "10.00%"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Kadar inflasi = (115 - 110)/110 × 100 = 4.55%."
+        },
+        {
+          "q": "Seramai 600,000 orang penganggur daripada 15 juta tenaga buruh. Kadar penganggurannya ialah…",
+          "choices": [
+            "4%",
+            "2.5%",
+            "6%",
+            "40%"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Kadar = 600,000/15,000,000 × 100 = 4%."
+        },
+        {
+          "q": "Pekerja kehilangan kerja kerana kilang beralih kepada mesin automatik. Jenis pengangguran ini ialah…",
+          "choices": [
+            "Pengangguran berstruktur",
+            "Pengangguran kitaran",
+            "Pengangguran geseran",
+            "Pengangguran bermusim"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Perubahan struktur dan teknologi menyebabkan pengangguran berstruktur."
+        },
+        {
+          "q": "Antara berikut, yang manakah tujuan dasar fiskal mengembang?",
+          "choices": [
+            "Mengurangkan pengangguran semasa kemelesetan",
+            "Mengurangkan inflasi",
+            "Mengurangkan bekalan wang",
+            "Menaikkan cukai"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Dasar mengembang menambah G dan mengurangkan T untuk merangsang ekonomi."
+        },
+        {
+          "q": "KDNK benar naik daripada RM1,000 juta kepada RM1,080 juta. Kadar pertumbuhan ekonominya ialah…",
+          "choices": [
+            "8%",
+            "80%",
+            "7.4%",
+            "1.08%"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Kadar pertumbuhan = 80/1,000 × 100 = 8%."
+        },
+        {
+          "q": "IHP naik daripada 120 kepada 126. Jika gaji pekerja kekal, apakah kesannya kepada kuasa beli?",
+          "choices": [
+            "Kuasa beli menurun kira-kira 5%",
+            "Kuasa beli meningkat 6%",
+            "Kuasa beli tidak berubah",
+            "Kuasa beli meningkat 5%"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Inflasi 5% tanpa kenaikan gaji mengurangkan kuasa beli."
+        },
+        {
+          "q": "Kerajaan ingin mengurangkan inflasi yang tinggi. Tindakan dasar fiskal yang sesuai ialah…",
+          "choices": [
+            "Mengurangkan perbelanjaan kerajaan dan menaikkan cukai",
+            "Menambah perbelanjaan dan menurunkan cukai",
+            "Menurunkan kadar faedah",
+            "Meningkatkan gaji penjawat awam"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Dasar fiskal menguncup mengurangkan permintaan agregat."
+        },
+        {
+          "q": "Bank pusat menaikkan nisbah rizab berkanun. Apakah kesannya?",
+          "choices": [
+            "Kebolehan bank memberi pinjaman berkurang dan bekalan wang menurun",
+            "Bekalan wang bertambah",
+            "Kadar faedah menurun",
+            "Pinjaman bertambah"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Rizab yang lebih tinggi mengurangkan dana untuk dipinjamkan, jadi bekalan wang berkurang."
+        },
+        {
+          "q": "Semasa kemelesetan, bank pusat membeli surat jaminan kerajaan. Tujuannya ialah…",
+          "choices": [
+            "Menambah bekalan wang dan merangsang perbelanjaan",
+            "Mengurangkan bekalan wang",
+            "Menaikkan kadar faedah",
+            "Mengurangkan pinjaman bank"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Pembelian surat jaminan menyuntik wang ke dalam sistem perbankan."
+        },
+        {
+          "q": "Duti import yang dikenakan ke atas barangan luar dikelaskan sebagai cukai…",
+          "choices": [
+            "Tak langsung",
+            "Langsung",
+            "Progresif",
+            "Berkadar malar"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Beban cukai tak langsung boleh dipindahkan kepada pengguna."
+        },
+        {
+          "q": "Sebuah negara mengalami pengangguran kitaran yang tinggi. Dasar yang paling sesuai ialah…",
+          "choices": [
+            "Dasar fiskal mengembang dan dasar kewangan mengembang",
+            "Dasar fiskal menguncup",
+            "Menaikkan cukai dan kadar faedah",
+            "Mengurangkan perbelanjaan kerajaan"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Kemelesetan memerlukan rangsangan melalui perbelanjaan kerajaan dan bekalan wang."
+        },
+        {
+          "q": "Encik Wong berhenti kerja dan sedang mencari pekerjaan baharu dalam tempoh singkat. Jenis penganggurannya ialah…",
+          "choices": [
+            "Geseran",
+            "Berstruktur",
+            "Kitaran",
+            "Teknologi"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Pengangguran geseran berlaku semasa peralihan antara pekerjaan."
+        },
+        {
+          "q": "KDNK nominal naik 10% tetapi inflasi 6%. Apakah tafsiran paling tepat tentang KDNK benar?",
+          "choices": [
+            "KDNK benar meningkat kira-kira 4%",
+            "KDNK benar meningkat 16%",
+            "KDNK benar menurun 4%",
+            "KDNK benar tidak berubah"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Pertumbuhan benar ≈ pertumbuhan nominal - inflasi = 4%."
+        },
+        {
+          "q": "Kerajaan menaikkan cukai pendapatan golongan berpendapatan tinggi untuk membiayai bantuan tunai. Tujuan utama langkah ini ialah…",
+          "choices": [
+            "Merapatkan jurang agihan pendapatan",
+            "Meningkatkan inflasi",
+            "Mengurangkan pengangguran berstruktur",
+            "Menaikkan kadar faedah"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Cukai progresif dan bayaran pindahan mengagihkan semula pendapatan."
+        },
+        {
+          "q": "Dasar kewangan menguncup semasa inflasi akan menyebabkan…",
+          "choices": [
+            "Pinjaman lebih mahal dan perbelanjaan agregat berkurang",
+            "Pinjaman lebih murah dan perbelanjaan bertambah",
+            "Bekalan wang bertambah",
+            "Harga barang terus naik"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kadar faedah naik, jadi pinjaman dan perbelanjaan berkurang serta tekanan harga menurun."
+        },
+        {
+          "q": "Sebuah ekonomi mempunyai 12 juta tenaga buruh dan 11.4 juta bekerja. Kadar pengangguran dan tafsirannya ialah…",
+          "choices": [
+            "5%, lebih tinggi daripada kadar guna tenaga penuh 4%",
+            "5%, sudah guna tenaga penuh",
+            "6%, guna tenaga penuh",
+            "4%, masalah serius"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Penganggur = 0.6 juta; kadar = 5%, melebihi 4% yang menandakan guna tenaga penuh."
+        },
+        {
+          "q": "Kerajaan menambah perbelanjaan infrastruktur semasa kemelesetan. Kesan berantai yang dijangka ialah…",
+          "choices": [
+            "Pendapatan isi rumah naik, permintaan agregat bertambah dan pengangguran berkurang",
+            "Harga terus turun dan pengangguran naik",
+            "Cukai meningkat dan perbelanjaan berkurang",
+            "Bekalan wang menurun"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Perbelanjaan kerajaan mencipta pekerjaan dan pendapatan, merangsang permintaan agregat."
+        },
+        {
+          "q": "Sebuah negara mencatat inflasi tolakan kos yang tinggi akibat kenaikan harga bahan mentah import. Dasar yang paling sesuai ialah…",
+          "choices": [
+            "Mengurangkan pergantungan import dan meningkatkan produktiviti",
+            "Menambah bekalan wang secara besar-besaran",
+            "Menurunkan kadar faedah",
+            "Menaikkan gaji pekerja secara menyeluruh"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Inflasi tolakan kos perlu ditangani dari segi kos pengeluaran dan produktiviti, bukan sekadar rangsangan permintaan."
+        },
+        {
+          "q": "Bank pusat menjual surat jaminan kerajaan dalam pasaran terbuka. Apakah urutan kesan yang betul?",
+          "choices": [
+            "Bekalan wang berkurang, kadar faedah naik, pelaburan berkurang",
+            "Bekalan wang bertambah, kadar faedah turun, pelaburan bertambah",
+            "Bekalan wang berkurang, kadar faedah turun, pelaburan bertambah",
+            "Bekalan wang bertambah, kadar faedah naik"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Penjualan surat jaminan menyerap wang, menaikkan kadar faedah dan menyejukkan pelaburan."
+        },
+        {
+          "q": "Cukai berkadar malar 24% ke atas keuntungan syarikat bermakna…",
+          "choices": [
+            "Kadar cukai sama untuk semua tingkat keuntungan syarikat",
+            "Kadar cukai meningkat dengan keuntungan",
+            "Syarikat kecil membayar kadar lebih tinggi",
+            "Cukai hanya dikenakan kepada syarikat besar"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Cukai berkadar malar mengenakan kadar yang sama tanpa mengira tingkat pendapatan."
+        },
+        {
+          "q": "IHP naik daripada 100 kepada 110 dalam tempoh tiga tahun. Jika pendapatan pekerja naik daripada RM3,000 kepada RM3,200, apakah kesan kepada taraf hidup?",
+          "choices": [
+            "Taraf hidup menurun kerana kenaikan harga melebihi kenaikan pendapatan",
+            "Taraf hidup meningkat kerana pendapatan naik",
+            "Taraf hidup tidak berubah",
+            "Taraf hidup meningkat 10%"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Harga naik 10% tetapi pendapatan hanya naik 6.7%, jadi kuasa beli menurun."
+        },
+        {
+          "q": "Kerajaan memberi subsidi kepada pengeluar barang keperluan. Apakah kesan yang dijangka kepada pasaran dan inflasi?",
+          "choices": [
+            "Kos pengeluaran turun, penawaran bertambah dan harga cenderung turun",
+            "Penawaran berkurang dan harga naik",
+            "Permintaan berkurang",
+            "Inflasi terus meningkat"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Subsidi menurunkan kos, jadi keluk penawaran beralih ke kanan dan harga menurun."
+        },
+        {
+          "q": "Sebuah negara mengalami pengangguran berstruktur dalam sektor pertanian akibat peralihan ke sektor teknologi. Dasar paling sesuai ialah…",
+          "choices": [
+            "Program latihan semula kemahiran dan mobiliti pekerjaan",
+            "Menambah bekalan wang",
+            "Menurunkan cukai penggunaan",
+            "Memberi subsidi kepada sektor yang pupus"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Pengangguran berstruktur memerlukan penyesuaian kemahiran supaya pekerja dapat berpindah ke sektor baharu."
+        },
+        {
+          "q": "Kerajaan mengurangkan perbelanjaan dan menaikkan cukai serentak. Apakah kesan gabungan dasar fiskal ini?",
+          "choices": [
+            "Permintaan agregat berkurang, inflasi menurun tetapi pengangguran mungkin naik",
+            "Permintaan agregat bertambah dan inflasi naik",
+            "Pengangguran berkurang serta-merta",
+            "Bekalan wang bertambah"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Dasar menguncup mengurangkan permintaan agregat, dengan kos kemungkinan pengangguran meningkat."
+        },
+        {
+          "q": "Mengapakah kerajaan perlu mengawal selia eksternaliti negatif seperti pencemaran?",
+          "choices": [
+            "Kerana kos sosial melebihi kos peribadi firma dan pasaran gagal memperhitungkannya",
+            "Kerana firma tidak dapat mengeluarkan barang",
+            "Kerana harga barang terlalu rendah",
+            "Kerana cukai perlu dikurangkan"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Tanpa pengawalan, firma tidak menanggung kos luaran yang ditanggung masyarakat."
+        },
+        {
+          "q": "Sebuah ekonomi mencapai pertumbuhan KDNK 6% tetapi kadar pengangguran kekal 8%. Apakah penjelasan paling munasabah?",
+          "choices": [
+            "Pertumbuhan mungkin didorong oleh sektor intensif modal yang tidak banyak mencipta pekerjaan",
+            "Pengangguran tidak berkaitan dengan pertumbuhan",
+            "KDNK benar telah dikira salah",
+            "Inflasi telah menurun"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Pertumbuhan berasaskan modal boleh meningkatkan keluaran tanpa menambah guna tenaga yang setara."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Barang Awam",
+          "back": "Barang yang boleh digunakan semua orang tanpa bersaing dan sukar menghalang pengguna yang tidak membayar, contohnya jalan raya dan pertahanan negara."
+        },
+        {
+          "front": "Monopoli Semula Jadi",
+          "back": "Pengeluaran oleh kerajaan atau GLC dalam industri yang kos tetapnya sangat tinggi, seperti bekalan air dan elektrik (TNB, Syabas)."
+        },
+        {
+          "front": "Indeks Harga Pengguna (IHP)",
+          "back": "Ukuran perubahan harga barang dan perkhidmatan dalam bakul barangan pengguna, digunakan untuk mengira inflasi."
+        },
+        {
+          "front": "Kadar Inflasi",
+          "back": "(IHP₁ - IHP₀)/IHP₀ × 100. Inflasi menurunkan kuasa beli wang."
+        },
+        {
+          "front": "Kadar Pengangguran",
+          "back": "Jumlah penganggur ÷ tenaga buruh × 100."
+        },
+        {
+          "front": "KDNK",
+          "back": "Nilai pasaran semua barang dan perkhidmatan akhir yang dikeluarkan dalam sesebuah negara dalam satu tahun. KDNK benar mengambil kira perubahan harga."
+        },
+        {
+          "front": "Dasar Fiskal vs Dasar Kewangan",
+          "back": "Fiskal: cukai dan perbelanjaan kerajaan. Kewangan: kadar faedah, nisbah rizab berkanun dan operasi pasaran terbuka oleh bank pusat."
+        },
+        {
+          "front": "Cukai Langsung vs Tidak Langsung",
+          "back": "Langsung ditanggung terus oleh pembayar (cukai pendapatan, cukai tanah). Tidak langsung dibayar melalui harga barang (cukai jualan, cukai perkhidmatan)."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "bab-2-malaysia-dan-ekonomi-global",
+      "title": "Malaysia dan Ekonomi Global",
+      "blurb": "Globalisasi, perdagangan antarabangsa dan tarif, imbangan pembayaran, kadar pertukaran asing, serta rumusan formula Ekonomi SPM.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Globalisasi, Perdagangan Antarabangsa dan Kadar Pertukaran Asing",
+          "notesFile": "ekonomi/f5-bab-2.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Apakah kesan tarif import terhadap barang import?",
+                "choices": [
+                  "Harga import naik dan kuantiti import berkurang",
+                  "Harga import turun",
+                  "Kuantiti import bertambah",
+                  "Tiada kesan"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Apakah yang dimaksudkan dengan lebihan akaun semasa?",
+                "choices": [
+                  "Eksport melebihi import",
+                  "Import melebihi eksport",
+                  "Aliran keluar modal melebihi aliran masuk",
+                  "Kadar pertukaran meningkat"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Ringgit Malaysia mengukuh berbanding dolar AS. Apakah kesannya?",
+                "choices": [
+                  "Eksport Malaysia menjadi lebih mahal dan import menjadi lebih murah",
+                  "Eksport dan import menjadi lebih murah",
+                  "Eksport menjadi lebih murah dan import lebih mahal",
+                  "Tiada kesan kepada perdagangan"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Sebuah syarikat elektronik dari Jepun membuka kilang di Johor dan mengawal operasinya dari Jepun. Syarikat ini ialah…",
+          "choices": [
+            "Syarikat multinasional",
+            "Koperasi tempatan",
+            "Monopoli semula jadi",
+            "Firma awam"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "MNC beroperasi di beberapa negara dan dikawal oleh firma induk di negara asal."
+        },
+        {
+          "q": "Malaysia mengeksport sarung tangan getah dan mengimport mesin pertanian. Urusan ini dipanggil…",
+          "choices": [
+            "Perdagangan antarabangsa",
+            "Perniagaan entrepot",
+            "Pelaburan langsung asing",
+            "Imbangan pembayaran"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Jual beli barang dan perkhidmatan antara negara ialah perdagangan antarabangsa."
+        },
+        {
+          "q": "Kerajaan mengenakan cukai ke atas sarang burung walit yang diimport. Sekatan perdagangan ini ialah…",
+          "choices": [
+            "Tarif",
+            "Kuota",
+            "Embargo",
+            "Subsidi"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Tarif ialah cukai ke atas barang import."
+        },
+        {
+          "q": "Kerajaan menetapkan bahawa hanya 500 tan beras import dibenarkan masuk setiap tahun. Sekatan ini ialah…",
+          "choices": [
+            "Kuota",
+            "Tarif",
+            "Subsidi",
+            "Kawalan pertukaran asing"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Kuota mengehadkan kuantiti import dalam tempoh tertentu."
+        },
+        {
+          "q": "Kerajaan mengharamkan sepenuhnya perdagangan dengan sesebuah negara atas alasan keselamatan. Tindakan ini dipanggil…",
+          "choices": [
+            "Embargo",
+            "Tarif",
+            "Kuota",
+            "Subsidi"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Embargo ialah larangan atau pemulauan perdagangan dengan negara tertentu."
+        },
+        {
+          "q": "Kerajaan memberi bantuan kewangan kepada pengeluar tempatan supaya kos pengeluarannya berkurang. Bantuan ini ialah…",
+          "choices": [
+            "Subsidi",
+            "Tarif",
+            "Kuota",
+            "Embargo"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Subsidi mengurangkan kos pengeluar dan meningkatkan daya saing."
+        },
+        {
+          "q": "Jika eksport barangan melebihi import barangan, akaun barangan mencatat…",
+          "choices": [
+            "Lebihan",
+            "Defisit",
+            "Seimbang",
+            "Sifar"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Eksport melebihi import menghasilkan lebihan akaun barangan."
+        },
+        {
+          "q": "Pelancongan, pengangkutan dan perkhidmatan kewangan direkodkan dalam…",
+          "choices": [
+            "Akaun perkhidmatan",
+            "Akaun barangan",
+            "Akaun pendapatan sekunder",
+            "Akaun pendapatan primer"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Perkhidmatan seperti pelancongan dan pengangkutan berada dalam akaun perkhidmatan."
+        },
+        {
+          "q": "Bantuan kewangan luar negara dan biasiswa daripada luar negara direkodkan dalam akaun…",
+          "choices": [
+            "Pendapatan sekunder",
+            "Pendapatan primer",
+            "Barangan",
+            "Perkhidmatan"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Pindahan semasa seperti bantuan dan biasiswa ialah pendapatan sekunder."
+        },
+        {
+          "q": "Ringgit Malaysia mengukuh berbanding dolar Amerika. Apakah kesan yang dijangka?",
+          "choices": [
+            "Eksport Malaysia menjadi lebih mahal dan import lebih murah",
+            "Eksport dan import menjadi lebih murah",
+            "Eksport lebih murah dan import lebih mahal",
+            "Perdagangan tidak terjejas"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "RM yang mengukuh bermakna pembeli asing perlu membayar lebih banyak, manakala import menjadi murah."
+        },
+        {
+          "q": "RM1 = USD 0.22 sebelum ini dan kini RM1 = USD 0.20. Apakah kesan kepada eksport Malaysia?",
+          "choices": [
+            "Eksport bertambah kerana barang Malaysia lebih murah dalam dolar",
+            "Eksport berkurang kerana barang Malaysia lebih mahal",
+            "Eksport tidak berubah",
+            "Import bertambah dan eksport berkurang"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Ringgit menyusut, jadi harga barang Malaysia lebih murah bagi pembeli asing dan eksport bertambah."
+        },
+        {
+          "q": "Sebuah syarikat asing melabur RM500 juta membina kilang di Malaysia. Apakah kesan positif FDI ini?",
+          "choices": [
+            "Pindahan teknologi dan penciptaan pekerjaan",
+            "Kemusnahan alam sekitar sahaja",
+            "Aliran keluar untung sahaja",
+            "Peningkatan cukai import"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "FDI membawa teknologi, kemahiran dan pekerjaan walaupun ia juga boleh membawa kesan negatif."
+        },
+        {
+          "q": "Tarif dikenakan ke atas import besi. Apakah kesan kepada pengeluar tempatan?",
+          "choices": [
+            "Pengeluaran tempatan bertambah dan import berkurang",
+            "Pengeluaran tempatan berkurang",
+            "Import bertambah",
+            "Harga barang tempatan turun"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Harga import naik, jadi pengguna beralih kepada barang tempatan."
+        },
+        {
+          "q": "Hasil kerajaan daripada tarif dikira dengan (P2 - P1) × (Q3 - Q2). Jika (P2 - P1) = RM2 dan (Q3 - Q2) = 500 unit, hasilnya ialah…",
+          "choices": [
+            "RM1,000",
+            "RM502",
+            "RM250",
+            "RM2,500"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Hasil tarif = 2 × 500 = RM1,000."
+        },
+        {
+          "q": "Akaun semasa imbangan pembayaran Malaysia mencatat defisit. Apakah maksudnya?",
+          "choices": [
+            "Bayaran kepada luar negara melebihi terimaan daripada luar negara",
+            "Terimaan melebihi bayaran",
+            "Kerajaan mengutip lebih banyak cukai",
+            "Eksport meningkat melebihi import"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Defisit akaun semasa bermakna aliran keluar melebihi aliran masuk."
+        },
+        {
+          "q": "Pekerja Malaysia yang bekerja di Singapura menghantar pulang sebahagian gajinya. Pendapatan ini direkodkan dalam…",
+          "choices": [
+            "Akaun pendapatan primer",
+            "Akaun barangan",
+            "Akaun pendapatan sekunder",
+            "Akaun perkhidmatan"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Pampasan pekerja dan pendapatan pelaburan direkodkan dalam pendapatan primer."
+        },
+        {
+          "q": "Ringgit menyusut berbanding dolar Amerika. Apakah kesan kepada pengimport Malaysia?",
+          "choices": [
+            "Kos import naik dan kuantiti import berkurang",
+            "Kos import turun dan import bertambah",
+            "Kos import tidak berubah",
+            "Import menjadi percuma"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Mata wang tempatan yang lemah menjadikan barang import lebih mahal."
+        },
+        {
+          "q": "Sebuah negara mengenakan kuota import ayam. Apakah kesan jangka pendek kepada pasaran tempatan?",
+          "choices": [
+            "Harga ayam cenderung naik kerana penawaran import terhad",
+            "Harga ayam turun kerana import bertambah",
+            "Permintaan ayam turun",
+            "Pengeluar tempatan berhenti beroperasi"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Kuota mengurangkan penawaran, jadi harga cenderung meningkat."
+        },
+        {
+          "q": "Mengapakah sesetengah negara masih mengenakan sekatan perdagangan walaupun perdagangan bebas lebih cekap?",
+          "choices": [
+            "Untuk melindungi industri muda tempatan dan mengurangkan defisit dagangan",
+            "Untuk menaikkan harga barang tempatan sahaja",
+            "Untuk mengurangkan hasil kerajaan",
+            "Untuk menambah import"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Perlindungan membantu industri baharu berkembang dan memperbaiki imbangan dagangan."
+        },
+        {
+          "q": "Syarikat multinasional memindahkan sebahagian besar keuntungannya ke negara asal. Apakah kesan negatifnya kepada Malaysia?",
+          "choices": [
+            "Aliran keluar untung mengurangkan pendapatan primer negara",
+            "Pertumbuhan ekonomi meningkat serta-merta",
+            "Kemahiran pekerja menurun",
+            "Import berkurang"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Pemindahan untung keluar negara mengurangkan pendapatan primer dan merugikan jauh kegunaan FDI."
+        },
+        {
+          "q": "Harga keseimbangan sebelum tarif ialah RM10 dengan import 4,000 unit. Selepas tarif harga naik RM2 dan import berkurang kepada 2,500 unit. Hitung hasil tarif kerajaan.",
+          "choices": [
+            "RM5,000",
+            "RM3,000",
+            "RM2,000",
+            "RM1,500"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Hasil = (P2 - P1) × kuantiti diimport selepas tarif = 2 × 2,500 = RM5,000."
+        },
+        {
+          "q": "Ringgit jatuh daripada RM4.00 kepada RM4.40 bagi setiap USD. Berapakah peratus susut nilai ringgit?",
+          "choices": [
+            "10%",
+            "4%",
+            "40%",
+            "9.1%"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "(4.40 - 4.00)/4.00 × 100 = 10%."
+        },
+        {
+          "q": "Sebuah negara mengalami defisit akaun semasa yang berterusan. Apakah kesan yang mungkin kepada kadar pertukaran mata wangnya?",
+          "choices": [
+            "Permintaan mata wang asing meningkat, mata wang tempatan cenderung menyusut",
+            "Mata wang tempatan cenderung mengukuh",
+            "Kadar pertukaran tidak berubah",
+            "Bekalan mata wang asing bertambah"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Defisit berterusan memerlukan lebih banyak mata wang asing, jadi mata wang tempatan menyusut."
+        },
+        {
+          "q": "Kerajaan menaikkan tarif untuk melindungi industri muda tempatan. Apakah kos ekonomi jangka panjangnya?",
+          "choices": [
+            "Pengguna membayar harga lebih tinggi dan industri tempatan kurang berdaya saing",
+            "Pengguna mendapat harga lebih murah",
+            "Hasil kerajaan berkurang",
+            "Import bertambah"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Perlindungan berpanjangan melemahkan kecekapan dan membebankan pengguna."
+        },
+        {
+          "q": "FDI dalam sektor pembuatan menambah pekerjaan tetapi menyebabkan pencemaran. Bagaimanakah kerajaan seharusnya bertindak?",
+          "choices": [
+            "Menetapkan peraturan alam sekitar dan mengenakan kos pencemaran kepada pelabur",
+            "Mengharamkan semua FDI",
+            "Membiarkan pelabur menanggung kos luar secara bebas",
+            "Menurunkan cukai pencemaran"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Pengawalan membolehkan faedah FDI dinikmati sambil kos luaran diinternalisasi."
+        },
+        {
+          "q": "Eksport barangan Malaysia mencatat RM80 bilion, import barangan RM70 bilion dan defisit akaun perkhidmatan RM15 bilion. Berapakah imbangan akaun barangan dan perkhidmatan?",
+          "choices": [
+            "Defisit RM5 bilion",
+            "Lebihan RM10 bilion",
+            "Lebihan RM5 bilion",
+            "Defisit RM15 bilion"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Lebihan barangan RM10 bilion ditolak defisit perkhidmatan RM15 bilion memberi defisit RM5 bilion."
+        },
+        {
+          "q": "Kuota import lebih merugikan pengguna berbanding tarif dalam sesetengah keadaan kerana…",
+          "choices": [
+            "Kerajaan tidak memperoleh hasil cukai manakala harga barang import tetap naik",
+            "Kuota menurunkan harga barang",
+            "Kuota menambah hasil kerajaan",
+            "Kuota tidak mengehadkan kuantiti"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kuota menaikkan harga tanpa memberi hasil sepertimana tarif."
+        },
+        {
+          "q": "Mengapakah negara membangun boleh memperoleh faedah besar daripada perdagangan antarabangsa?",
+          "choices": [
+            "Setiap negara boleh mengkhusus dalam pengeluaran yang paling cekap dan menikmati skala ekonomi",
+            "Negara kecil tidak perlu mengimport",
+            "Perdagangan menghapuskan kos lepas",
+            "Perdagangan mengurangkan teknologi"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Pengkhususan dan dagangan meningkatkan keluaran keseluruhan dan pilihan pengguna."
+        },
+        {
+          "q": "Harga eksport getah Malaysia turun di pasaran dunia manakala kos pengeluaran tempatan tetap. Apakah kesan kepada petani kecil?",
+          "choices": [
+            "Pendapatan menurun dan sebahagian mungkin keluar daripada sektor itu",
+            "Pendapatan meningkat",
+            "Kos pengeluaran menurun",
+            "Permintaan eksport terus meningkat"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Harga yang lebih rendah dengan kos tetap mengurangkan keuntungan dan mendorong penyesuaian pengeluaran."
+        },
+        {
+          "q": "Sebuah firma tempatan mahu menembusi pasaran ASEAN. Apakah kelebihan utama penyertaan dalam pasaran serantau ini?",
+          "choices": [
+            "Akses pasaran lebih luas dengan halangan perdagangan yang lebih rendah",
+            "Kos pengeluaran terus meningkat",
+            "Bilangan pengguna berkurang",
+            "Peluang eksport ditutup"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Liberalisasi serantau membuka pasaran yang lebih luas dan mengurangkan halangan perdagangan."
+        },
+        {
+          "q": "Kerajaan mengenakan kawalan pertukaran asing ke atas pengimport. Apakah kesan langsungnya?",
+          "choices": [
+            "Keupayaan pengimport membeli mata wang asing terhad dan import berkurang",
+            "Import bertambah",
+            "Harga mata wang asing turun",
+            "Eksport berkurang"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Kawalan pertukaran asing mengehadkan pembelian mata wang asing oleh pengimport."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Globalisasi",
+          "back": "Saling bergantungan ekonomi dan sosial antara negara melalui perdagangan, pelaburan, teknologi dan migrasi."
+        },
+        {
+          "front": "Tarif",
+          "back": "Cukai yang dikenakan ke atas barang import. Ia menaikkan harga import dan melindungi pengeluar tempatan."
+        },
+        {
+          "front": "Imbangan Pembayaran",
+          "back": "Rekod semua urus niaga ekonomi sesebuah negara dengan negara lain, terdiri daripada akaun semasa dan akaun kewangan."
+        },
+        {
+          "front": "Akaun Semasa",
+          "back": "Merangkumi dagangan barangan, perkhidmatan, pendapatan utama dan pindahan semasa. Lebihan bermakna terimaan melebihi bayaran."
+        },
+        {
+          "front": "Kadar Pertukaran Asing",
+          "back": "Harga mata wang sesebuah negara dalam mata wang negara lain, ditentukan oleh permintaan dan penawaran mata wang itu."
+        },
+        {
+          "front": "RM Mengukuh vs Menyusut",
+          "back": "Mengukuh: eksport lebih mahal, import lebih murah. Menyusut: eksport lebih murah, import lebih mahal."
+        },
+        {
+          "front": "Kos Lepas",
+          "back": "Kos Lepas X = ΔBarang Y / ΔBarang X, iaitu nilai alternatif terbaik yang dilepaskan."
+        },
+        {
+          "front": "Formula Kos dan Hasil",
+          "back": "TC = TFC + TVC, AC = TC/Q, MC = ΔTC/ΔQ, TR = P × Q, untung π = TR - TC."
+        }
+      ]
+    }
+  ]
+}

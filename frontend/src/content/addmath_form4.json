@@ -1,0 +1,1871 @@
+{
+  "subject": "addmath-f4",
+  "form": "form-4",
+  "language": "eng",
+  "dlp": true,
+  "title": "Additional Mathematics Form 4 (KSSM)",
+  "description": "A condensed KSSM Form 4 Additional Mathematics guide with worked examples: functions and quadratic functions, simultaneous equations and logarithms, coordinate geometry, and an early look at differentiation and integration. Each chapter has practice questions and flashcards.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "chapter-1-functions-and-quadratic-functions",
+      "title": "Functions and Quadratic Functions",
+      "blurb": "Function notation, composite and inverse functions, the sum and product of roots, and finding the vertex by completing the square.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Functions and Composite Functions",
+          "notesFile": "addmath-f4/1.1-functions-and-composite-functions.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Given f(x) = 2x + 3, find f(4).",
+                "choices": [
+                  "7",
+                  "11",
+                  "8",
+                  "14"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "Given f(x) = 2x + 3, find f⁻¹(x).",
+                "choices": [
+                  "(x - 3)/2",
+                  "(x + 3)/2",
+                  "2x - 3",
+                  "1/(2x + 3)"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "1.2",
+          "title": "Quadratic Equations and Roots",
+          "notesFile": "addmath-f4/1.2-quadratic-equations-and-roots.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "For ax² + bx + c = 0 with roots α and β, what is α + β?",
+                "choices": [
+                  "-b/a",
+                  "b/a",
+                  "c/a",
+                  "-c/a"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Find the sum of the roots of 2x² - 5x + 3 = 0.",
+                "choices": [
+                  "5/2",
+                  "2/5",
+                  "-5/2",
+                  "3/2"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "1.3",
+          "title": "Finding the Vertex and Maximum or Minimum Points",
+          "notesFile": "addmath-f4/1.3-finding-vertex-and-maximum-minimum-points.md",
+          "quiz": {
+            "medium": [
+              {
+                "q": "Find the minimum point of y = x² - 6x + 5.",
+                "choices": [
+                  "(3, -4)",
+                  "(-3, -4)",
+                  "(3, 4)",
+                  "(6, 5)"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Given f(x) = 3x - 2, find f(4).",
+          "choices": [
+            "10",
+            "12",
+            "14",
+            "8"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "f(4) = 3(4) - 2 = 10."
+        },
+        {
+          "q": "Given f(x) = x + 5, find fg(2) where g(x) = 2x.",
+          "choices": [
+            "9",
+            "7",
+            "12",
+            "14"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "g(2) = 4, then f(4) = 9."
+        },
+        {
+          "q": "What is the sum of the roots of x² - 7x + 10 = 0?",
+          "choices": [
+            "-7",
+            "7",
+            "10",
+            "-10"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "SOR = -b/a = 7."
+        },
+        {
+          "q": "What is the product of the roots of x² - 7x + 10 = 0?",
+          "choices": [
+            "7",
+            "-10",
+            "10",
+            "-7"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "POR = c/a = 10."
+        },
+        {
+          "q": "Find the vertex of f(x) = (x - 2)² + 3.",
+          "choices": [
+            "(2, 3)",
+            "(-2, 3)",
+            "(2, -3)",
+            "(3, 2)"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Vertex form (x - h)² + k gives (h, k) = (2, 3)."
+        },
+        {
+          "q": "If a > 0 in f(x) = ax² + bx + c, the graph has a…",
+          "choices": [
+            "minimum point",
+            "maximum point",
+            "straight line",
+            "vertical asymptote"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A positive leading coefficient opens upwards, giving a minimum."
+        },
+        {
+          "q": "Which relation is NOT a function?",
+          "choices": [
+            "{(1,2),(2,3),(3,4)}",
+            "{(1,2),(1,3),(2,4)}",
+            "y = x²",
+            "y = 2x + 1"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The input 1 has two outputs, so it fails the function test."
+        },
+        {
+          "q": "Given g(x) = x², find g(-3).",
+          "choices": [
+            "-9",
+            "9",
+            "6",
+            "-6"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "(-3)² = 9."
+        },
+        {
+          "q": "What is the discriminant of x² + 4x + 4 = 0?",
+          "choices": [
+            "0",
+            "8",
+            "16",
+            "-16"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "b² - 4ac = 16 - 16 = 0."
+        },
+        {
+          "q": "The inverse of f(x) = x + 7 is…",
+          "choices": [
+            "f⁻¹(x) = x - 7",
+            "f⁻¹(x) = 7 - x",
+            "f⁻¹(x) = 7x",
+            "f⁻¹(x) = x/7"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Swap and solve: y = x + 7 ⟹ x = y - 7."
+        },
+        {
+          "q": "Given f(x) = 2x + 3 and g(x) = x² - 1, find fg(3).",
+          "choices": [
+            "19",
+            "17",
+            "35",
+            "21"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "g(3) = 8, then f(8) = 19."
+        },
+        {
+          "q": "Given f(x) = 2x + 3 and g(x) = x² - 1, find gf(2).",
+          "choices": [
+            "48",
+            "24",
+            "20",
+            "36"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "f(2) = 7, then g(7) = 48."
+        },
+        {
+          "q": "Roots of x² - 5x + 6 = 0 are α and β. Find the equation whose roots are 2α and 2β.",
+          "choices": [
+            "x² - 10x + 24 = 0",
+            "x² - 10x + 12 = 0",
+            "x² - 5x + 24 = 0",
+            "x² - 20x + 24 = 0"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "New SOR = 10, new POR = 4(6) = 24, giving x² - 10x + 24 = 0."
+        },
+        {
+          "q": "Express f(x) = x² - 6x + 11 in the form (x - h)² + k.",
+          "choices": [
+            "(x - 3)² + 2",
+            "(x - 3)² + 11",
+            "(x - 6)² + 2",
+            "(x + 3)² + 2"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x² - 6x + 9 + 2 = (x - 3)² + 2."
+        },
+        {
+          "q": "Find the range of values of p for which x² + px + 9 = 0 has two distinct real roots.",
+          "choices": [
+            "p < -6 or p > 6",
+            "-6 < p < 6",
+            "p > 6 only",
+            "p = ±6"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "p² - 36 > 0 ⟹ p < -6 or p > 6."
+        },
+        {
+          "q": "Given f(x) = 4x - 5, find f⁻¹(7).",
+          "choices": [
+            "3",
+            "23",
+            "2",
+            "12"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Solve 4x - 5 = 7 ⟹ x = 3."
+        },
+        {
+          "q": "If α + β = 4 and αβ = -3, form the quadratic equation.",
+          "choices": [
+            "x² - 4x - 3 = 0",
+            "x² + 4x - 3 = 0",
+            "x² - 4x + 3 = 0",
+            "x² + 4x + 3 = 0"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x² - (SOR)x + POR = 0 gives x² - 4x - 3 = 0."
+        },
+        {
+          "q": "Find the minimum value of f(x) = 2x² - 8x + 1.",
+          "choices": [
+            "-7",
+            "-15",
+            "1",
+            "7"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "f(x) = 2(x - 2)² - 7, so the minimum is -7."
+        },
+        {
+          "q": "Given f(x) = x/(x - 2), state the value not in the domain.",
+          "choices": [
+            "2",
+            "0",
+            "-2",
+            "1"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x = 2 makes the denominator zero."
+        },
+        {
+          "q": "Given f(x) = 3x + 1 and g(x) = x², find the value of x if fg(x) = 28.",
+          "choices": [
+            "±3",
+            "3 only",
+            "±9",
+            "9 only"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "3x² + 1 = 28 ⟹ x² = 9 ⟹ x = ±3."
+        },
+        {
+          "q": "The roots of 2x² - 3x + 1 = 0 are α and β. Find 1/α + 1/β.",
+          "choices": [
+            "3",
+            "1.5",
+            "0.5",
+            "-3"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "(α + β)/αβ = (3/2)/(1/2) = 3."
+        },
+        {
+          "q": "Given f(x) = 2x + 1 and g(x) = x - 3, find the value of (fg)⁻¹(5).",
+          "choices": [
+            "5",
+            "3",
+            "7",
+            "9"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "fg(x) = 2x - 5, so (fg)⁻¹(x) = (x + 5)/2 and (fg)⁻¹(5) = 5."
+        },
+        {
+          "q": "A quadratic has roots α and β with α + β = 6 and αβ = 4. Find α² + β².",
+          "choices": [
+            "28",
+            "36",
+            "20",
+            "44"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "α² + β² = (α + β)² - 2αβ = 36 - 8 = 28."
+        },
+        {
+          "q": "Given f⁻¹(x) = (x - 3)/2, find the value of f(7).",
+          "choices": [
+            "17",
+            "11",
+            "5",
+            "2"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "f(x) = 2x + 3, so f(7) = 17."
+        },
+        {
+          "q": "Find the range of k for which the line y = kx + 2 does not intersect the curve y = x² + 3.",
+          "choices": [
+            "-2 < k < 2",
+            "k < -2 or k > 2",
+            "k > 2",
+            "All real k"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "x² - kx + 1 = 0 with no real roots needs k² - 4 < 0, so -2 < k < 2."
+        },
+        {
+          "q": "Given f(x) = x² - 4x + 7, find the range of f for x ≥ 2.",
+          "choices": [
+            "f ≥ 3",
+            "f ≥ 7",
+            "f ≥ 2",
+            "All real f"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "f(x) = (x - 2)² + 3, minimum 3 at x = 2, so f ≥ 3."
+        },
+        {
+          "q": "The quadratic x² + (m + 2)x + 9 = 0 has equal roots. Find the positive value of m.",
+          "choices": [
+            "4",
+            "2",
+            "6",
+            "8"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "(m + 2)² = 36 ⟹ m + 2 = 6 ⟹ m = 4."
+        },
+        {
+          "q": "Given f(x) = 5/(x - 2), find f⁻¹(1).",
+          "choices": [
+            "7",
+            "3",
+            "5",
+            "-3"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "5/(x - 2) = 1 ⟹ x - 2 = 5 ⟹ x = 7."
+        },
+        {
+          "q": "The roots of 3x² - 7x + 2 = 0 are α and β. Form the equation with roots α² and β².",
+          "choices": [
+            "9x² - 37x + 4 = 0",
+            "9x² + 37x + 4 = 0",
+            "9x² - 37x - 4 = 0",
+            "x² - 37x + 4 = 0"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "SOR = 7/3, POR = 2/3; α² + β² = 49/9 - 4/3 = 37/9 and α²β² = 4/9, giving 9x² - 37x + 4 = 0."
+        },
+        {
+          "q": "A rectangular field has perimeter 40 m. Find the maximum possible area.",
+          "choices": [
+            "100 m²",
+            "80 m²",
+            "120 m²",
+            "160 m²"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Area = x(20 - x) = -(x - 10)² + 100, maximum 100 m² when it is a 10 m square."
+        },
+        {
+          "q": "Given g(x) = 2x + 1 and fg(x) = 6x + 5, find f(x).",
+          "choices": [
+            "f(x) = 3x + 2",
+            "f(x) = 3x + 5",
+            "f(x) = 6x + 1",
+            "f(x) = 2x + 3"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Let u = 2x + 1, then x = (u - 1)/2 and f(u) = 3(u - 1) + 5 = 3u + 2."
+        },
+        {
+          "q": "A quadratic f(x) = -x² + 4x - 1 reaches a maximum at x = 2. State the maximum value.",
+          "choices": [
+            "3",
+            "1",
+            "-1",
+            "4"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "f(2) = -4 + 8 - 1 = 3."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Function Notation",
+          "back": "f : x ↦ 2x + 3 means the rule sends x to 2x + 3. Domain = allowed inputs, range = resulting outputs."
+        },
+        {
+          "front": "Composite Function",
+          "back": "fg(x) means apply g first, then f: fg(x) = f(g(x)). In general fg ≠ gf."
+        },
+        {
+          "front": "Inverse Function",
+          "back": "f⁻¹ reverses f: let y = f(x), make x the subject, then swap the letters. ff⁻¹(x) = x."
+        },
+        {
+          "front": "Sum and Product of Roots",
+          "back": "For ax² + bx + c = 0: α + β = -b/a and αβ = c/a."
+        },
+        {
+          "front": "Forming a Quadratic Equation",
+          "back": "From roots α and β: x² - (α + β)x + αβ = 0."
+        },
+        {
+          "front": "Vertex by Completing the Square",
+          "back": "Write y = a(x - h)² + k. The vertex is (h, k), a maximum when a < 0 and a minimum when a > 0."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "chapter-2-systems-of-equations-and-logarithms",
+      "title": "Systems of Equations and Logarithms",
+      "blurb": "Solving simultaneous linear and non-linear equations by substitution, and the laws of logarithms with their applications.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Simultaneous Linear and Non-Linear Equations",
+          "notesFile": "addmath-f4/2.1-simultaneous-linear-and-non-linear-equations.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which method is usually best for solving y = x + 1 and y = x² - 1?",
+                "choices": [
+                  "Substitution",
+                  "Matrix inverse",
+                  "Graph paper only",
+                  "Estimation"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Solve y = x + 1 and y = x² - 1.",
+                "choices": [
+                  "(2, 3) and (-1, 0)",
+                  "(1, 2) and (-2, -1)",
+                  "(3, 4) only",
+                  "(0, 1) and (1, 2)"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "2.2",
+          "title": "Laws of Logarithms",
+          "notesFile": "addmath-f4/2.2-laws-of-logarithms.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Express 2³ = 8 in logarithmic form.",
+                "choices": [
+                  "log₂ 8 = 3",
+                  "log₃ 8 = 2",
+                  "log₈ 2 = 3",
+                  "log₂ 3 = 8"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "Simplify log₂ 4 + log₂ 8.",
+                "choices": [
+                  "5",
+                  "6",
+                  "32",
+                  "2"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Solve the pair x + y = 7, x - y = 3.",
+          "choices": [
+            "x = 5, y = 2",
+            "x = 2, y = 5",
+            "x = 4, y = 3",
+            "x = 6, y = 1"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Adding gives 2x = 10, so x = 5 and y = 2."
+        },
+        {
+          "q": "Express log₂ 8 = 3 in exponential form.",
+          "choices": [
+            "2³ = 8",
+            "3² = 8",
+            "8² = 3",
+            "2⁸ = 3"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "log_b A = c means b^c = A."
+        },
+        {
+          "q": "Find log₃ 81.",
+          "choices": [
+            "4",
+            "3",
+            "9",
+            "27"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "3⁴ = 81."
+        },
+        {
+          "q": "Simplify log 2 + log 5 (base 10).",
+          "choices": [
+            "1",
+            "7",
+            "log 7",
+            "10"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "log 2 + log 5 = log 10 = 1."
+        },
+        {
+          "q": "What is logₐ 1?",
+          "choices": [
+            "0",
+            "1",
+            "a",
+            "Undefined"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Any base raised to 0 equals 1."
+        },
+        {
+          "q": "Which of these is a non-linear equation?",
+          "choices": [
+            "x² + y = 4",
+            "2x + y = 4",
+            "x - y = 1",
+            "3x = 9"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Only the first contains a squared term."
+        },
+        {
+          "q": "Simplify logₐ m³.",
+          "choices": [
+            "3 logₐ m",
+            "logₐ m + 3",
+            "(logₐ m)³",
+            "3 + logₐ m"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "logₐ (m^k) = k logₐ m."
+        },
+        {
+          "q": "Solve log₅ x = 2.",
+          "choices": [
+            "25",
+            "10",
+            "32",
+            "7"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "x = 5² = 25."
+        },
+        {
+          "q": "In the substitution method, which equation should be rearranged first?",
+          "choices": [
+            "The linear one",
+            "The quadratic one",
+            "Either one",
+            "Neither"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Rearranging the linear equation is simplest."
+        },
+        {
+          "q": "Simplify logₐ 12 - logₐ 3.",
+          "choices": [
+            "logₐ 4",
+            "logₐ 9",
+            "logₐ 36",
+            "4"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Subtracting logs divides: 12/3 = 4."
+        },
+        {
+          "q": "Solve the simultaneous equations x - y = 2 and x² + y² = 10.",
+          "choices": [
+            "(3, 1) and (-1, -3)",
+            "(3, 1) only",
+            "(1, 3) and (-3, -1)",
+            "(4, 2) and (0, -2)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Substituting x = y + 2 gives 2y² + 4y - 6 = 0 ⟹ y = 1 or -3."
+        },
+        {
+          "q": "Solve log₂ (x + 3) + log₂ (x - 1) = 5.",
+          "choices": [
+            "x = 5",
+            "x = -7",
+            "x = 3",
+            "x = 9"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "(x + 3)(x - 1) = 32 ⟹ x² + 2x - 35 = 0 ⟹ x = 5 (x = -7 is rejected)."
+        },
+        {
+          "q": "Solve 3ˣ = 20, giving x in log form.",
+          "choices": [
+            "log 20 / log 3",
+            "log 3 / log 20",
+            "log 23",
+            "20/3"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Taking logs: x log 3 = log 20."
+        },
+        {
+          "q": "Solve the pair y = x + 1 and x² + y² = 25.",
+          "choices": [
+            "(3, 4) and (-4, -3)",
+            "(4, 5) and (-5, -4)",
+            "(3, 4) only",
+            "(1, 2) and (-2, -1)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x² + (x + 1)² = 25 ⟹ 2x² + 2x - 24 = 0 ⟹ x = 3 or -4."
+        },
+        {
+          "q": "Given logₐ 2 = p, express logₐ 8 in terms of p.",
+          "choices": [
+            "3p",
+            "p³",
+            "p + 3",
+            "8p"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "logₐ 8 = logₐ 2³ = 3 logₐ 2 = 3p."
+        },
+        {
+          "q": "Solve 2ˣ⁺¹ = 32.",
+          "choices": [
+            "x = 4",
+            "x = 5",
+            "x = 3",
+            "x = 16"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "2ˣ⁺¹ = 2⁵, so x + 1 = 5 and x = 4."
+        },
+        {
+          "q": "Find the value of log₂ 16 + log₂ (1/4).",
+          "choices": [
+            "2",
+            "6",
+            "-4",
+            "20"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "4 + (-2) = 2."
+        },
+        {
+          "q": "Solve xy = 6 and x + y = 5.",
+          "choices": [
+            "(2, 3) and (3, 2)",
+            "(1, 6) and (6, 1)",
+            "(2, 3) only",
+            "(1, 5) and (5, 0)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The pairs solve t² - 5t + 6 = 0."
+        },
+        {
+          "q": "Simplify (log 27 + log 3) / log 9.",
+          "choices": [
+            "2",
+            "1.5",
+            "3",
+            "4"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "log 81 / log 9 = log₉ 81 = 2."
+        },
+        {
+          "q": "A straight line y = 2x + k is tangent to y = x². Find k.",
+          "choices": [
+            "-1",
+            "0",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x² - 2x - k = 0 has equal roots: 4 + 4k = 0 ⟹ k = -1."
+        },
+        {
+          "q": "Solve x² + y² = 20 and y = x + 2.",
+          "choices": [
+            "(2, 4) and (-4, -2)",
+            "(4, 6) and (-6, -4)",
+            "(2, 4) only",
+            "(1, 3) and (-3, -1)"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "2x² + 4x - 16 = 0 ⟹ x² + 2x - 8 = 0 ⟹ x = 2 or -4."
+        },
+        {
+          "q": "Solve log₃ (2x + 1) = log₃ (x + 7) - 1.",
+          "choices": [
+            "x = 0.8",
+            "x = 4",
+            "x = 2",
+            "x = 1"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "log₃ (2x + 1) + 1 = log₃ (x + 7) ⟹ 3(2x + 1) = x + 7 ⟹ 6x + 3 = x + 7 ⟹ x = 0.8."
+        },
+        {
+          "q": "The curve y = x² - 4x + 6 meets the line y = x + 2 at two points. Find both points.",
+          "choices": [
+            "(1, 3) and (4, 6)",
+            "(2, 4) and (3, 5)",
+            "(1, 3) only",
+            "(0, 2) and (5, 7)"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "x² - 5x + 4 = 0 ⟹ x = 1 or 4, giving (1, 3) and (4, 6)."
+        },
+        {
+          "q": "Given log₂ 3 = 1.585, find log₂ 48 without a calculator.",
+          "choices": [
+            "5.585",
+            "4.585",
+            "6.585",
+            "5.170"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "log₂ 48 = log₂ 16 + log₂ 3 = 4 + 1.585 = 5.585."
+        },
+        {
+          "q": "Solve 4ˣ - 5(2ˣ) + 4 = 0.",
+          "choices": [
+            "x = 0 or x = 2",
+            "x = 1 or x = 4",
+            "x = 0 only",
+            "x = 2 only"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Let u = 2ˣ: u² - 5u + 4 = 0 ⟹ u = 1 or 4 ⟹ x = 0 or 2."
+        },
+        {
+          "q": "A rectangle has perimeter 30 cm and area 50 cm². Find its dimensions.",
+          "choices": [
+            "10 cm by 5 cm",
+            "15 cm by 3.3 cm",
+            "25 cm by 2 cm",
+            "9 cm by 6 cm"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "x + y = 15 and xy = 50 give t² - 15t + 50 = 0, so the sides are 10 and 5."
+        },
+        {
+          "q": "Given logₐ 3 = m and logₐ 5 = n, express logₐ 45 in terms of m and n.",
+          "choices": [
+            "2m + n",
+            "m + 2n",
+            "m + n",
+            "3mn"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "45 = 9 × 5 = 3² × 5, so logₐ 45 = 2m + n."
+        },
+        {
+          "q": "Solve 3^(x+1) = 5^(x-1) for x.",
+          "choices": [
+            "x = (log 5 + log 3)/(log 3 - log 5)",
+            "x = (log 5 - log 3)/(log 3 + log 5)",
+            "x = log 15",
+            "x = 2"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Take logs: (x + 1) log 3 = (x - 1) log 5, then collect x."
+        },
+        {
+          "q": "The line y = mx + 2 is a tangent to x² + y² = 4. Find m.",
+          "choices": [
+            "0",
+            "1",
+            "2",
+            "±2"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "y = 2 is horizontal, tangent at (0, 2), so m = 0."
+        },
+        {
+          "q": "Solve 2 log₃ x - log₃ (x - 2) = 2.",
+          "choices": [
+            "x = 3 or x = 6",
+            "x = 6 only",
+            "x = 3 only",
+            "x = 9"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "x²/(x - 2) = 9 ⟹ x² - 9x + 18 = 0 ⟹ x = 3 or 6, and both satisfy x > 2."
+        },
+        {
+          "q": "The sum of two numbers is 9 and the sum of their squares is 45. Find the numbers.",
+          "choices": [
+            "6 and 3",
+            "7 and 2",
+            "8 and 1",
+            "5 and 4"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "xy = ((9)² - 45)/2 = 18, so t² - 9t + 18 = 0 gives 6 and 3."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Solving by Substitution",
+          "back": "Make one variable the subject in the linear equation, substitute into the non-linear equation, solve, then find the paired values."
+        },
+        {
+          "front": "Definition of Logarithm",
+          "back": "logₐ c = b means aᵇ = c, where a > 0, a ≠ 1 and c > 0."
+        },
+        {
+          "front": "Product and Quotient Laws",
+          "back": "logₐ (xy) = logₐ x + logₐ y and logₐ (x/y) = logₐ x - logₐ y."
+        },
+        {
+          "front": "Power Law",
+          "back": "logₐ (xⁿ) = n logₐ x."
+        },
+        {
+          "front": "Special Values",
+          "back": "logₐ 1 = 0 and logₐ a = 1."
+        },
+        {
+          "front": "Solving Logarithmic Equations",
+          "back": "Combine terms with the laws, convert to index form, solve, and reject values that would make a logarithm's argument non-positive."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "chapter-3-coordinate-geometry",
+      "title": "Coordinate Geometry",
+      "blurb": "Dividing a line segment in a given ratio and using the section formula to find the coordinates of an internal division point.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Division of a Line Segment",
+          "notesFile": "addmath-f4/3.1-division-of-a-line-segment.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "The midpoint of (2, 1) and (6, 5) is…",
+                "choices": [
+                  "(4, 3)",
+                  "(8, 6)",
+                  "(2, 2)",
+                  "(3, 4)"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "The point dividing (2, 1) and (8, 7) internally in the ratio 1 : 2 is…",
+                "choices": [
+                  "(4, 3)",
+                  "(5, 4)",
+                  "(6, 5)",
+                  "(3, 2)"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Find the distance between A(1, 2) and B(4, 6).",
+          "choices": [
+            "5",
+            "7",
+            "25",
+            "3"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "√(3² + 4²) = 5."
+        },
+        {
+          "q": "Find the midpoint of A(2, 3) and B(6, 9).",
+          "choices": [
+            "(4, 6)",
+            "(8, 12)",
+            "(3, 4)",
+            "(2, 3)"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Midpoint = ((2+6)/2, (3+9)/2) = (4, 6)."
+        },
+        {
+          "q": "Point P divides AB with A(1, 2) and B(6, 7) in the ratio 2:3. Find the x-coordinate of P.",
+          "choices": [
+            "3",
+            "3.5",
+            "4",
+            "2"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "x = (3·1 + 2·6)/5 = 15/5 = 3."
+        },
+        {
+          "q": "Two lines are parallel when their gradients are…",
+          "choices": [
+            "Equal",
+            "Negative reciprocals",
+            "Zero",
+            "Undefined"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Parallel lines share the same gradient."
+        },
+        {
+          "q": "Two lines are perpendicular when the product of their gradients is…",
+          "choices": [
+            "-1",
+            "1",
+            "0",
+            "Undefined"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "m₁m₂ = -1 for perpendicular lines."
+        },
+        {
+          "q": "Find the gradient of the line joining (1, 2) and (3, 8).",
+          "choices": [
+            "3",
+            "2",
+            "6",
+            "1/3"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "(8 - 2)/(3 - 1) = 3."
+        },
+        {
+          "q": "The point dividing AB in the ratio m:n has the formula…",
+          "choices": [
+            "((nx₁ + mx₂)/(m+n), (ny₁ + my₂)/(m+n))",
+            "((mx₁ + nx₂)/(m+n), (my₁ + ny₂)/(m+n))",
+            "((x₁ + x₂)/2, (y₁ + y₂)/2)",
+            "(x₂ - x₁, y₂ - y₁)"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The side with ratio n goes with the first point."
+        },
+        {
+          "q": "Find the area of the triangle with vertices (0, 0), (4, 0) and (0, 3).",
+          "choices": [
+            "6",
+            "12",
+            "7",
+            "3"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Area = ½ × 4 × 3 = 6."
+        },
+        {
+          "q": "What is the y-intercept of the line y = 3x - 5?",
+          "choices": [
+            "-5",
+            "5",
+            "3",
+            "-3"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "At x = 0, y = -5."
+        },
+        {
+          "q": "Find the equation of the horizontal line through (2, 7).",
+          "choices": [
+            "y = 7",
+            "x = 2",
+            "y = 2x + 7",
+            "x + y = 9"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Horizontal lines have y = constant."
+        },
+        {
+          "q": "Point P divides A(1, 2) and B(6, 7) in the ratio 2:3. Find P.",
+          "choices": [
+            "(3, 4)",
+            "(4, 3)",
+            "(2, 3)",
+            "(3.5, 4.5)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x = 15/5 = 3 and y = (3·2 + 2·7)/5 = 4."
+        },
+        {
+          "q": "Find the equation of the line through (2, 1) parallel to y = 3x - 4.",
+          "choices": [
+            "y = 3x - 5",
+            "y = 3x + 5",
+            "y = -x/3 + 1",
+            "y = 3x + 1"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Same gradient 3: 1 = 6 + c ⟹ c = -5."
+        },
+        {
+          "q": "Find the equation of the line through (4, 1) perpendicular to y = 2x + 3.",
+          "choices": [
+            "y = -x/2 + 3",
+            "y = 2x - 7",
+            "y = -2x + 9",
+            "y = x/2 - 1"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Gradient -1/2: 1 = -2 + c ⟹ c = 3."
+        },
+        {
+          "q": "Find the distance from (0, 0) to (5, 12).",
+          "choices": [
+            "13",
+            "17",
+            "12",
+            "7"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "√(25 + 144) = 13."
+        },
+        {
+          "q": "A(2, 1), B(6, 3), C(4, 7) are vertices of a triangle. Find the area.",
+          "choices": [
+            "10",
+            "20",
+            "8",
+            "12"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Shoelace: ½|2(3-7) + 6(7-1) + 4(1-3)| = ½(20) = 10."
+        },
+        {
+          "q": "The midpoint of AB is (4, 5). If A is (1, 2), find B.",
+          "choices": [
+            "(7, 8)",
+            "(5, 7)",
+            "(3, 3)",
+            "(8, 10)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "B = (2·4 - 1, 2·5 - 2) = (7, 8)."
+        },
+        {
+          "q": "Find the gradient of a line perpendicular to 2y = 4x + 1.",
+          "choices": [
+            "-1/2",
+            "2",
+            "1/2",
+            "-2"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The given line has gradient 2, so the perpendicular gradient is -1/2."
+        },
+        {
+          "q": "Point P(3, k) is equidistant from A(1, 2) and B(5, 6). Find k.",
+          "choices": [
+            "4",
+            "1",
+            "3",
+            "5"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "(k - 2)² = (k - 6)² ⟹ k - 2 = 6 - k ⟹ k = 4."
+        },
+        {
+          "q": "A line passes through (1, 2) and (4, 8). Find its equation in the form y = mx + c.",
+          "choices": [
+            "y = 2x",
+            "y = 2x + 1",
+            "y = 3x - 1",
+            "y = x + 1"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "m = 2, and 2 = 2(1) + c ⟹ c = 0."
+        },
+        {
+          "q": "Find the coordinates of the point that divides A(-2, 4) and B(4, 1) in the ratio 1:2.",
+          "choices": [
+            "(0, 3)",
+            "(2, 2)",
+            "(-1, 3)",
+            "(1, 2.5)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x = (2(-2) + 1(4))/3 = 0 and y = (2·4 + 1·1)/3 = 3."
+        },
+        {
+          "q": "A(1, 1), B(5, 1) and C(3, k) form an isosceles triangle with AC = BC and area 6. Find k.",
+          "choices": [
+            "4",
+            "2",
+            "3",
+            "5"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "AC = BC is automatic on x = 3; area = ½ × 4 × (k - 1) = 6 ⟹ k = 4."
+        },
+        {
+          "q": "The area of the triangle with vertices (0, 0), (5, 0) and (3, h) is 10. Find h.",
+          "choices": [
+            "4",
+            "2",
+            "5",
+            "8"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "½ × 5 × h = 10 ⟹ h = 4."
+        },
+        {
+          "q": "Find the equation of the perpendicular bisector of A(2, 1) and B(8, 5).",
+          "choices": [
+            "3x + 2y = 21",
+            "2x + 3y = 21",
+            "3x - 2y = 5",
+            "x + y = 8"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Midpoint (5, 3), gradient AB = 2/3, so perpendicular gradient -3/2: y - 3 = -3/2(x - 5) ⟹ 3x + 2y = 21."
+        },
+        {
+          "q": "A point moves so that its distance from (0, 0) equals its distance from (6, 0). Find the locus.",
+          "choices": [
+            "x = 3",
+            "y = 3",
+            "x = 6",
+            "y = 0"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The locus is the perpendicular bisector of the two points, x = 3."
+        },
+        {
+          "q": "The points A(1, 2), B(4, 6) and C(7, k) are collinear. Find k.",
+          "choices": [
+            "10",
+            "8",
+            "12",
+            "9"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Gradient AB = 4/3, so (k - 6)/3 = 4/3 ⟹ k = 10."
+        },
+        {
+          "q": "A(0, 0), B(4, 0), C(4, 3) and D(0, 3) form a rectangle. Find the distance from A to C.",
+          "choices": [
+            "5",
+            "7",
+            "4",
+            "3"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "AC = √(16 + 9) = 5."
+        },
+        {
+          "q": "Find the shortest distance from the origin to the line 3x + 4y = 20.",
+          "choices": [
+            "4",
+            "5",
+            "3",
+            "2.5"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Distance = |3(0) + 4(0) - 20|/√(9 + 16) = 20/5 = 4."
+        },
+        {
+          "q": "Point P divides AB internally in ratio 3:1 with A(-1, 2) and B(7, 6). Find P.",
+          "choices": [
+            "(5, 5)",
+            "(4, 4)",
+            "(3, 3)",
+            "(6, 5.5)"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "x = (1(-1) + 3(7))/4 = 5 and y = (1·2 + 3·6)/4 = 5."
+        },
+        {
+          "q": "The gradient of AB is -2 and A is (3, 1). Find where AB cuts the x-axis.",
+          "choices": [
+            "(3.5, 0)",
+            "(2, 0)",
+            "(4, 0)",
+            "(0, 7)"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "y - 1 = -2(x - 3); set y = 0: -1 = -2(x - 3) ⟹ x = 3.5."
+        },
+        {
+          "q": "A(1, 2), B(5, 3) and C(4, 7) are three consecutive vertices of a parallelogram. Find the fourth vertex D.",
+          "choices": [
+            "(0, 6)",
+            "(8, 8)",
+            "(2, 6)",
+            "(6, 5)"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Opposite vertices of a parallelogram sum to the same value, so D = A + C - B = (0, 6)."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Distance Formula",
+          "back": "Distance between (x₁, y₁) and (x₂, y₂) = √((x₂ - x₁)² + (y₂ - y₁)²)."
+        },
+        {
+          "front": "Midpoint Formula",
+          "back": "Midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
+        },
+        {
+          "front": "Section Formula",
+          "back": "For ratio m : n internally, P = ((nx₁ + mx₂)/(m + n), (ny₁ + my₂)/(m + n))."
+        },
+        {
+          "front": "Gradient of a Line",
+          "back": "m = (y₂ - y₁)/(x₂ - x₁). Parallel lines share the same gradient; perpendicular gradients multiply to -1."
+        },
+        {
+          "front": "External Division",
+          "back": "For external division the difference (m - n) replaces the sum (m + n) in the section formula denominators."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "chapter-4-calculus-differentiation-and-integration",
+      "title": "Calculus: Differentiation and Integration",
+      "blurb": "Gradients by differentiation and the area under a curve by integration. This chapter previews Form 5 calculus to bridge into the next year.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Differentiation: Finding Gradients",
+          "notesFile": "addmath-f4/4.1-differentiation-finding-gradients.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Differentiate y = x³.",
+                "choices": [
+                  "3x²",
+                  "x²",
+                  "3x",
+                  "x⁴/4"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Find the gradient of y = 3x² + 2x at x = 1.",
+                "choices": [
+                  "8",
+                  "6",
+                  "5",
+                  "9"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "4.2",
+          "title": "Integration: Finding Area Under a Curve",
+          "notesFile": "addmath-f4/4.2-integration-finding-area-under-curve.md",
+          "quiz": {
+            "medium": [
+              {
+                "q": "∫ 3x² dx = ?",
+                "choices": [
+                  "x³ + c",
+                  "6x + c",
+                  "x³/3 + c",
+                  "3x³ + c"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Evaluate ∫₀² 3x² dx.",
+                "choices": [
+                  "8",
+                  "12",
+                  "4",
+                  "24"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Differentiate y = x³.",
+          "choices": [
+            "3x²",
+            "x²",
+            "3x",
+            "x⁴/4"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Power rule: multiply by 3 and reduce the power by 1."
+        },
+        {
+          "q": "Differentiate y = 5x.",
+          "choices": [
+            "5",
+            "5x",
+            "x",
+            "0"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The gradient of a straight line y = 5x is 5."
+        },
+        {
+          "q": "Differentiate y = 7.",
+          "choices": [
+            "0",
+            "7",
+            "1",
+            "7x"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A constant has zero gradient."
+        },
+        {
+          "q": "Integrate ∫2x dx.",
+          "choices": [
+            "x² + C",
+            "2x² + C",
+            "x²/2 + C",
+            "2 + C"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "2 × x²/2 = x²."
+        },
+        {
+          "q": "Integrate ∫x² dx.",
+          "choices": [
+            "x³/3 + C",
+            "2x + C",
+            "x³ + C",
+            "3x² + C"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Add 1 to the power and divide by the new power."
+        },
+        {
+          "q": "What does dy/dx represent?",
+          "choices": [
+            "The gradient of the curve",
+            "The area under the curve",
+            "The y-intercept",
+            "The turning point"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The derivative gives the gradient at a point."
+        },
+        {
+          "q": "State the equation of the tangent to y = x² at (1, 1).",
+          "choices": [
+            "y = 2x - 1",
+            "y = x",
+            "y = 2x + 1",
+            "y = x + 1"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "dy/dx = 2x = 2 at x = 1; y - 1 = 2(x - 1) ⟹ y = 2x - 1."
+        },
+        {
+          "q": "Differentiate y = 4x² + 3x.",
+          "choices": [
+            "8x + 3",
+            "4x + 3",
+            "8x",
+            "8x² + 3"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Differentiate term by term: 8x + 3."
+        },
+        {
+          "q": "At a maximum point, dy/dx equals…",
+          "choices": [
+            "0",
+            "1",
+            "-1",
+            "Undefined"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Turning points have zero gradient."
+        },
+        {
+          "q": "Evaluate ∫₀¹ 2x dx.",
+          "choices": [
+            "1",
+            "2",
+            "0.5",
+            "0"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "[x²]₀¹ = 1."
+        },
+        {
+          "q": "Find the gradient of y = x³ - 3x at x = 2.",
+          "choices": [
+            "9",
+            "6",
+            "3",
+            "12"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "dy/dx = 3x² - 3 = 12 - 3 = 9."
+        },
+        {
+          "q": "Find the equation of the tangent to y = 2x² - 3x + 1 at (2, 3).",
+          "choices": [
+            "y = 5x - 7",
+            "y = 5x + 7",
+            "y = 2x - 1",
+            "y = x + 1"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "dy/dx = 4x - 3 = 5; y - 3 = 5(x - 2) ⟹ y = 5x - 7."
+        },
+        {
+          "q": "Find the coordinates of the turning point of y = x² - 6x + 5.",
+          "choices": [
+            "(3, -4)",
+            "(3, 4)",
+            "(-3, 32)",
+            "(2, -3)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "dy/dx = 2x - 6 = 0 ⟹ x = 3 and y = -4."
+        },
+        {
+          "q": "Evaluate ∫₁² 3x² dx.",
+          "choices": [
+            "7",
+            "9",
+            "8",
+            "6"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "[x³]₁² = 8 - 1 = 7."
+        },
+        {
+          "q": "Find the area under y = x + 2 from x = 0 to x = 3.",
+          "choices": [
+            "10.5",
+            "9",
+            "12",
+            "7.5"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "[x²/2 + 2x]₀³ = 4.5 + 6 = 10.5."
+        },
+        {
+          "q": "Find the equation of the normal to y = x² at x = 2.",
+          "choices": [
+            "y = -x/4 + 4.5",
+            "y = 4x - 4",
+            "y = -4x + 12",
+            "y = x/4 + 3"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Gradient 4, so the normal has gradient -1/4 through (2, 4)."
+        },
+        {
+          "q": "If dy/dx = 2x + 1 and y = 3 when x = 0, find y.",
+          "choices": [
+            "y = x² + x + 3",
+            "y = x² + 3",
+            "y = 2x² + 3",
+            "y = x² + x"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Integrating gives y = x² + x + C and C = 3."
+        },
+        {
+          "q": "Find the rate of change of y = 3x² when x = 4.",
+          "choices": [
+            "24",
+            "12",
+            "48",
+            "16"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "dy/dx = 6x = 24."
+        },
+        {
+          "q": "Find the area bounded by y = x², the x-axis, x = 0 and x = 2.",
+          "choices": [
+            "8/3",
+            "4",
+            "2",
+            "16/3"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "[x³/3]₀² = 8/3."
+        },
+        {
+          "q": "The curve y = x³ + ax has gradient 7 at x = 2. Find a.",
+          "choices": [
+            "-5",
+            "5",
+            "3",
+            "-3"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "dy/dx = 3x² + a = 12 + a = 7 ⟹ a = -5."
+        },
+        {
+          "q": "A curve has dy/dx = 6x² - 4x and passes through (1, 2). Find its equation.",
+          "choices": [
+            "y = 2x³ - 2x² + 2",
+            "y = 2x³ - 2x²",
+            "y = 2x³ - 4x² + 4",
+            "y = 6x³ - 2x² + 2"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "y = 2x³ - 2x² + C; at x = 1, 2 = 2 - 2 + C ⟹ C = 2."
+        },
+        {
+          "q": "Find the maximum value of y = 6x - x².",
+          "choices": [
+            "9",
+            "6",
+            "12",
+            "3"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "dy/dx = 6 - 2x = 0 ⟹ x = 3 and y = 9."
+        },
+        {
+          "q": "Find the area enclosed between y = x² and y = x.",
+          "choices": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "∫₀¹ (x - x²) dx = 1/2 - 1/3 = 1/6."
+        },
+        {
+          "q": "The gradient of the curve y = x³ - 3x² + 5 is zero at x = 0 and x = k. Find k.",
+          "choices": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "dy/dx = 3x² - 6x = 3x(x - 2), so k = 2."
+        },
+        {
+          "q": "A ball's height is h = 20t - 5t². Find its maximum height.",
+          "choices": [
+            "20 m",
+            "15 m",
+            "25 m",
+            "10 m"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "dh/dt = 20 - 10t = 0 ⟹ t = 2 and h = 40 - 20 = 20 m."
+        },
+        {
+          "q": "Find the area under y = 4 - x² from x = -2 to x = 2.",
+          "choices": [
+            "32/3",
+            "16/3",
+            "8",
+            "16"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "[4x - x³/3] from -2 to 2 gives 2(8 - 8/3) = 32/3."
+        },
+        {
+          "q": "Find the y-intercept of the tangent to y = x² - 4x + 3 at x = 1.",
+          "choices": [
+            "2",
+            "0",
+            "3",
+            "1"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Gradient -2 at (1, 0): y = -2x + 2, so the y-intercept is 2."
+        },
+        {
+          "q": "The volume of a cube increases at 3 cm³/s. How fast is the side increasing when s = 2 cm?",
+          "choices": [
+            "1/4 cm/s",
+            "1/2 cm/s",
+            "3/4 cm/s",
+            "3/2 cm/s"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "dV/ds = 3s² = 12, so ds/dt = 3/12 = 1/4."
+        },
+        {
+          "q": "Find the value of k if ∫₁² (kx) dx = 6.",
+          "choices": [
+            "4",
+            "3",
+            "6",
+            "2"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "k[x²/2]₁² = k(2 - 0.5) = 1.5k = 6 ⟹ k = 4."
+        },
+        {
+          "q": "A rectangle has perimeter 20 cm. Find the maximum area.",
+          "choices": [
+            "25 cm²",
+            "20 cm²",
+            "24 cm²",
+            "30 cm²"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A = x(10 - x) = -(x - 5)² + 25, maximum 25 cm²."
+        },
+        {
+          "q": "Find the area between y = x³ and the x-axis from x = 0 to x = 2.",
+          "choices": [
+            "4",
+            "8",
+            "2",
+            "16"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "[x⁴/4]₀² = 16/4 = 4."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Power Rule for Differentiation",
+          "back": "d/dx (axⁿ) = anxⁿ⁻¹. Constants differentiate to zero."
+        },
+        {
+          "front": "Gradient of a Curve",
+          "back": "dy/dx at a point gives the gradient of the tangent, i.e. the instantaneous rate of change."
+        },
+        {
+          "front": "Stationary Points",
+          "back": "Set dy/dx = 0 and solve for x, then substitute back to find the y-coordinate."
+        },
+        {
+          "front": "Integration as Antidifferentiation",
+          "back": "∫ axⁿ dx = axⁿ⁺¹/(n + 1) + c for n ≠ -1. Always add the constant c."
+        },
+        {
+          "front": "Definite Integral as Area",
+          "back": "∫ₐᵇ f(x) dx gives the area between the curve and the x-axis from x = a to x = b."
+        }
+      ]
+    }
+  ]
+}

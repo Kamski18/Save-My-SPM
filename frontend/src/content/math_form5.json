@@ -1,0 +1,4235 @@
+{
+  "subject": "math-f5",
+  "form": "form-5",
+  "language": "eng",
+  "dlp": true,
+  "title": "Mathematics Form 5 (KSSM)",
+  "description": "KSSM Form 5 Mathematics revision guide covering Chapters 1 to 8: variation, matrices, consumer mathematics, transformations, trigonometry, dispersion and mathematical modeling. Each chapter has topic quizzes, HOTS practice questions and flashcards.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "chapter-1-variation",
+      "title": "Variation",
+      "blurb": "Direct, inverse, joint and combined variation, the constant of variation, graph relationships and real-world proportional modeling.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Direct Variation",
+          "notesFile": "math/1.1-direct-variation.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "If y varies directly as x³, which equation represents the relationship where k is the constant of variation?",
+                "choices": [
+                  "y = k/x³",
+                  "y = kx³",
+                  "y = k + x³",
+                  "yx³ = k"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "It is given that y varies directly as x². If y = 50 when x = 5, find the value of x when y = 128 (for x > 0).",
+                "choices": [
+                  "x = 6",
+                  "x = 8",
+                  "x = 10",
+                  "x = 16"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "The mass, M kg, of a solid metal sphere varies directly as the cube of its radius, r cm. A sphere of radius 3 cm has a mass of 0.54 kg. Calculate the radius of a sphere of the same metal with a mass of 4.32 kg.",
+                "choices": [
+                  "4 cm",
+                  "5 cm",
+                  "6 cm",
+                  "8 cm"
+                ],
+                "answer": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "1.2",
+          "title": "Inverse Variation",
+          "notesFile": "math/1.2-inverse-variation.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which graph represents the inverse variation relationship y ∝ 1/x?",
+                "choices": [
+                  "A straight line passing through the origin",
+                  "A straight line with a negative y-intercept",
+                  "A curve that decreases without touching the axes",
+                  "A horizontal straight line"
+                ],
+                "answer": 2
+              }
+            ],
+            "medium": [
+              {
+                "q": "The time, t minutes, required to fill a reservoir varies inversely as the number of active pumps, n. If 3 pumps take 12 minutes, how long do 4 pumps take?",
+                "choices": [
+                  "8 minutes",
+                  "9 minutes",
+                  "10 minutes",
+                  "16 minutes"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "The force of attraction, F, between two magnetic poles varies inversely as the square of the distance, d, between them. When the distance is halved, by what factor does F increase?",
+                "choices": [
+                  "2 times",
+                  "3 times",
+                  "4 times",
+                  "8 times"
+                ],
+                "answer": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "1.3",
+          "title": "Combined Variation",
+          "notesFile": "math/1.3-combined-variation.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "If y varies directly as x² and inversely as √z, what is the variation equation?",
+                "choices": [
+                  "y = kx²√z",
+                  "y = (kx²)/√z",
+                  "y = k/(x²√z)",
+                  "y = (k√z)/x²"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Given y ∝ x²/z, and y = 18 when x = 3 and z = 2. Find y when x = 6 and z = 8.",
+                "choices": [
+                  "y = 9",
+                  "y = 12",
+                  "y = 18",
+                  "y = 24"
+                ],
+                "answer": 2
+              }
+            ],
+            "hard": [
+              {
+                "q": "The maximum load, L tonnes, a wooden beam supports varies directly as its width w cm and the square of its depth d cm, and inversely as its length x m. A beam with w = 10, d = 20, x = 4 supports 10 tonnes. Find the load supported by a beam with w = 12, d = 15, x = 3.",
+                "choices": [
+                  "6.75 tonnes",
+                  "9.00 tonnes",
+                  "12.00 tonnes",
+                  "13.50 tonnes"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "A factory's daily output y is directly proportional to the number of machines x in use. Six machines produce 18,000 units a day. How many units will ten machines produce at the same rate?",
+          "choices": [
+            "24,000",
+            "30,000",
+            "36,000",
+            "54,000"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "y = kx ⇒ 18,000 = 6k ⇒ k = 3,000. Then y = 3,000 × 10 = 30,000."
+        },
+        {
+          "q": "The value y of a painting grows directly as the square of its age x years. After 4 years it is worth RM32,000. What is it worth after 2 years?",
+          "choices": [
+            "RM4,000",
+            "RM8,000",
+            "RM16,000",
+            "RM64,000"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "y = kx² ⇒ 32,000 = 16k ⇒ k = 2,000. Then y = 2,000 × 4 = RM8,000."
+        },
+        {
+          "q": "The volume of a cube varies directly as the cube of its edge. A cube of edge 2 cm is melted down and recast into a similar cube of edge 3 cm. If the 2 cm cube held 16 g of metal, what mass does the 3 cm cube hold?",
+          "choices": [
+            "24 g",
+            "36 g",
+            "54 g",
+            "81 g"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "m = ke³ ⇒ 16 = 8k ⇒ k = 2. Then m = 2 × 27 = 54 g."
+        },
+        {
+          "q": "Five identical taps fill a tank in 8 hours. How long would ten identical taps take?",
+          "choices": [
+            "2 hours",
+            "4 hours",
+            "8 hours",
+            "16 hours"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "t = k/n ⇒ 8 = k/5 ⇒ k = 40. Then t = 40/10 = 4 hours."
+        },
+        {
+          "q": "The brightness y of a lamp on a wall varies inversely as the distance x from the wall. At 4 m the brightness reading is 7.5 units. What is the reading at 10 m?",
+          "choices": [
+            "1.875",
+            "3",
+            "4",
+            "30"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "y = k/x ⇒ 7.5 = k/4 ⇒ k = 30. Then y = 30/10 = 3."
+        },
+        {
+          "q": "The distance s a dropped stone falls varies directly as the square of the time t. It falls 45 m in 3 s. How far does it fall in 5 s?",
+          "choices": [
+            "75 m",
+            "100 m",
+            "125 m",
+            "225 m"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "s = kt² ⇒ 45 = 9k ⇒ k = 5. Then s = 5 × 25 = 125 m."
+        },
+        {
+          "q": "The intensity y of light through tinted glass varies inversely as the square of the glass thickness x. A 2 mm pane lets through an intensity of 9. What intensity passes through a 3 mm pane?",
+          "choices": [
+            "1",
+            "4",
+            "6",
+            "12"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "y = k/x² ⇒ 9 = k/4 ⇒ k = 36. Then y = 36/9 = 4."
+        },
+        {
+          "q": "A tiling job costs RM96 for 12 boxes of tiles. Assuming the cost is directly proportional to the number of boxes, what does a 20-box job cost?",
+          "choices": [
+            "RM120",
+            "RM144",
+            "RM160",
+            "RM192"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Cost per box = 96/12 = RM8, so 20 boxes cost 20 × 8 = RM160."
+        },
+        {
+          "q": "An 8 cm³ block of an alloy has a mass of 64 g. A second block of the same alloy has a volume of 5 cm³. Find its mass.",
+          "choices": [
+            "32 g",
+            "40 g",
+            "45 g",
+            "60 g"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Mass is directly proportional to volume: 64/8 = 8 g per cm³, so 5 cm³ has mass 40 g."
+        },
+        {
+          "q": "For a pendulum, the period y varies directly as the square root of its length x. A pendulum of length 9 cm has a period of 6 units. Find the period for a length of 25 cm.",
+          "choices": [
+            "8",
+            "10",
+            "12",
+            "15"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "y = k√x ⇒ 6 = 3k ⇒ k = 2. Then y = 2 × 5 = 10."
+        },
+        {
+          "q": "A courier's charge C varies directly as the mass and inversely as the delivery speed. A 8 kg parcel at speed 2 costs RM12. Find the charge for a 10 kg parcel delivered at speed 5.",
+          "choices": [
+            "RM3",
+            "RM6",
+            "RM12",
+            "RM18"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "C = km/v ⇒ 12 = 8k/2 ⇒ k = 3. Then C = 3 × 10/5 = RM6."
+        },
+        {
+          "q": "The quantity y varies directly as the square of x and inversely as z. When x = 3 and z = 4, y = 9. Find z when x = 6 and y = 36.",
+          "choices": [
+            "2",
+            "4",
+            "8",
+            "16"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "y = kx²/z ⇒ 9 = 9k/4 ⇒ k = 4. Then 36 = 4(36)/z ⇒ z = 4."
+        },
+        {
+          "q": "The cost of a road repair is directly proportional to the number of workers and the number of days worked. Six workers over 10 days cost RM9,000. Find the cost of nine workers over 8 days.",
+          "choices": [
+            "RM9,600",
+            "RM10,800",
+            "RM12,000",
+            "RM13,500"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "C = kwd ⇒ 9,000 = 60k ⇒ k = 150. Then C = 150 × 9 × 8 = RM10,800."
+        },
+        {
+          "q": "The kinetic energy of a moving body varies directly as the square of its speed. At 2 m s⁻¹ the energy reading is 8 J. At what positive speed is the energy 50 J?",
+          "choices": [
+            "4 m s⁻¹",
+            "5 m s⁻¹",
+            "10 m s⁻¹",
+            "25 m s⁻¹"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "E = kv² ⇒ 8 = 4k ⇒ k = 2. Then 50 = 2v² ⇒ v² = 25 ⇒ v = 5 m s⁻¹."
+        },
+        {
+          "q": "The volume of a cylinder varies directly as the square of its radius and its height. A cylinder with radius 5 cm and height 4 cm has volume 100π cm³. Find the volume of a cylinder with radius 3 cm and height 10 cm.",
+          "choices": [
+            "60π cm³",
+            "90π cm³",
+            "120π cm³",
+            "180π cm³"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "V = kr²h ⇒ 100π = k(25)(4) ⇒ k = π. Then V = π(9)(10) = 90π cm³."
+        },
+        {
+          "q": "Four workers are hired to clear a site in 6 hours. After 2 hours, two more workers join and all work at the same rate. How long in total does the job take?",
+          "choices": [
+            "4 hours",
+            "4 hours 40 minutes",
+            "5 hours",
+            "5 hours 20 minutes"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The job needs 4 × 6 = 24 worker-hours. In the first 2 hours 8 worker-hours are done, leaving 16. With 6 workers that takes 16/6 = 2⅔ h, so the total is 4 h 40 min."
+        },
+        {
+          "q": "For a falling object, speed varies directly as the square root of the height fallen. It reaches 10 m s⁻¹ after falling 5 m. Find its speed after falling 20 m.",
+          "choices": [
+            "14.1 m s⁻¹",
+            "20 m s⁻¹",
+            "40 m s⁻¹",
+            "80 m s⁻¹"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "v = k√h. Four times the height gives twice the speed: √(20/5) = 2, so v = 20 m s⁻¹."
+        },
+        {
+          "q": "The pressure of a fixed mass of gas varies inversely as its volume. At 200 cm³ the pressure is 150 kPa. Find the pressure when the gas is compressed to 120 cm³.",
+          "choices": [
+            "90 kPa",
+            "200 kPa",
+            "250 kPa",
+            "300 kPa"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "P = k/V ⇒ 150 = k/200 ⇒ k = 30,000. Then P = 30,000/120 = 250 kPa."
+        },
+        {
+          "q": "The yield y of a crop varies directly as the square of (x + 1), where x is the amount of fertiliser in kg. With 2 kg the yield is 36 kg. Find the yield with 4 kg.",
+          "choices": [
+            "64 kg",
+            "81 kg",
+            "100 kg",
+            "121 kg"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "y = k(x + 1)² ⇒ 36 = 9k ⇒ k = 4. Then y = 4(25) = 100 kg."
+        },
+        {
+          "q": "A shop's electricity bill is directly proportional to the number of bulbs and the hours they run. Five bulbs running 6 hours a day for 30 days cost RM45. Find the bill for eight bulbs running 4 hours a day for 30 days.",
+          "choices": [
+            "RM36",
+            "RM45",
+            "RM48",
+            "RM60"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Bulb-hours: 5 × 6 = 30 cost RM45, so the rate is RM1.50 per bulb-hour. New usage 8 × 4 = 32 bulb-hours ⇒ 32 × 1.50 = RM48."
+        },
+        {
+          "q": "For a quantity y that varies directly as xⁿ, doubling x multiplies y by 8. Find n.",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "8"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "y = kxⁿ, so 2ⁿ = 8 ⇒ n = 3."
+        },
+        {
+          "q": "For a quantity y that varies directly as xᵐ, tripling x multiplies y by 9. Find m.",
+          "choices": [
+            "2",
+            "3",
+            "4.5",
+            "9"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "3ᵐ = 9 ⇒ m = 2."
+        },
+        {
+          "q": "y varies directly as x and inversely as the square of z. When x = 6 and z = 3, y = 8. Find x when y = 27 and z = 2.",
+          "choices": [
+            "6",
+            "9",
+            "12",
+            "18"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "y = kx/z² ⇒ 8 = 6k/9 ⇒ k = 12. Then 27 = 12x/4 ⇒ 12x = 108 ⇒ x = 9."
+        },
+        {
+          "q": "The energy E of a moving object varies directly as its mass and the square of its speed. A 2 kg object at 5 m s⁻¹ has 100 J. What speed gives a 5 kg object 250 J?",
+          "choices": [
+            "2.5 m s⁻¹",
+            "5 m s⁻¹",
+            "10 m s⁻¹",
+            "12.5 m s⁻¹"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "E = kmv² ⇒ 100 = k(2)(25) ⇒ k = 2. Then 250 = 2(5)v² ⇒ v² = 25 ⇒ v = 5 m s⁻¹."
+        },
+        {
+          "q": "The safe load L of a beam varies directly as its width w and the square of its depth d, and inversely as its length x. A beam with w = 10 cm, d = 6 cm and x = 9 m carries 20 kg. Find the width of a beam of the same material that carries 45 kg when d = 9 cm and x = 9 m.",
+          "choices": [
+            "5 cm",
+            "8 cm",
+            "10 cm",
+            "12 cm"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "L = kwd²/x ⇒ 20 = k(10)(36)/9 ⇒ k = 0.5. Then 45 = 0.5(w)(81)/9 = 4.5w ⇒ w = 10 cm."
+        },
+        {
+          "q": "Three identical machines finish a print run in 8 hours. Two older machines work at only 75% of that speed. How long do the two older machines take for the same run?",
+          "choices": [
+            "12 hours",
+            "14 hours",
+            "16 hours",
+            "18 hours"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The run needs 3 × 8 = 24 machine-hours at full speed. Two machines at 0.75 speed give 1.5 machine-units, so the time is 24/1.5 = 16 hours."
+        },
+        {
+          "q": "y varies directly as the square of x. If x is increased by 20%, by what percentage does y increase?",
+          "choices": [
+            "20%",
+            "40%",
+            "44%",
+            "144%"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "y ∝ x². The new y is (1.2)² = 1.44 times the old value, an increase of 44%."
+        },
+        {
+          "q": "y varies inversely as the cube of x. If x is decreased by 20%, by approximately what percentage does y increase?",
+          "choices": [
+            "25%",
+            "60%",
+            "95%",
+            "125%"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "x becomes 0.8x, so y is multiplied by 1/0.8³ = 1/0.512 ≈ 1.95, an increase of about 95%."
+        },
+        {
+          "q": "A varies directly as the square of x and y, and inversely as z. When x = 2, y = 3 and z = 1, A = 24. Find z when A = 48, x = 3 and y = 2.",
+          "choices": [
+            "0.75",
+            "1.5",
+            "3",
+            "6"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A = kx²y/z ⇒ 24 = k(4)(3)/1 ⇒ k = 2. Then 48 = 2(9)(2)/z ⇒ 48 = 36/z ⇒ z = 0.75."
+        },
+        {
+          "q": "The pressure of a gas varies directly as its absolute temperature and inversely as its volume. At 300 K and 2 m³ the pressure is 200 kPa. Find the pressure at 450 K and 3 m³.",
+          "choices": [
+            "150 kPa",
+            "200 kPa",
+            "300 kPa",
+            "400 kPa"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "P = kT/V ⇒ 200 = 300k/2 ⇒ k = 4/3. Then P = (4/3)(450)/3 = 200 kPa."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Direct Variation",
+          "back": "y = kxⁿ (k ≠ 0). The graph of y against xⁿ is a straight line through the origin, and y/xⁿ is constant."
+        },
+        {
+          "front": "Inverse Variation",
+          "back": "y = k/xⁿ, equivalently xⁿy = k. The product xⁿy is constant, and the graph is a curve that never touches the axes."
+        },
+        {
+          "front": "Joint Variation",
+          "back": "One quantity varies directly as the product of two or more quantities: y = kxz."
+        },
+        {
+          "front": "Combined Variation",
+          "back": "Direct and inverse variation together: y = kx²/√z etc. Powers in the words must appear in the equation."
+        },
+        {
+          "front": "Order of Solving Variation Problems",
+          "back": "1) Write the relationship. 2) Write the equation with k. 3) Substitute the known pair to find k. 4) Rewrite the equation with k. 5) Substitute to find the unknown."
+        },
+        {
+          "front": "Comparing Two Situations",
+          "back": "Direct: y₁/x₁ⁿ = y₂/x₂ⁿ. Inverse: x₁ⁿy₁ = x₂ⁿy₂. Find k once, then reuse the equation."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "chapter-2-matrices",
+      "title": "Matrices",
+      "blurb": "Matrix notation and order, addition, subtraction and multiplication, identity and inverse matrices, and solving simultaneous linear equations with matrices.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Matrices",
+          "notesFile": "math/2.1-matrices.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the order of a matrix with 2 rows and 3 columns?",
+                "choices": [
+                  "3 × 2",
+                  "2 × 3",
+                  "6",
+                  "2 × 2"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Given [[x, 3], [2, y + 1]] = [[5, 3], [2, 9]], find x + y.",
+                "choices": [
+                  "11",
+                  "12",
+                  "13",
+                  "14"
+                ],
+                "answer": 2
+              }
+            ],
+            "hard": [
+              {
+                "q": "If A is 2 × 3, B is 3 × 4 and C is 4 × 2, what is the order of (A × B) × C?",
+                "choices": [
+                  "2 × 2",
+                  "3 × 3",
+                  "2 × 4",
+                  "4 × 4"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "2.2",
+          "title": "Basic Operations on Matrices",
+          "notesFile": "math/2.2-basic-operations-on-matrices.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "For matrix addition to be valid, what condition must the matrices satisfy?",
+                "choices": [
+                  "They must be square matrices",
+                  "They must have the same order",
+                  "Columns of the first equal rows of the second",
+                  "The determinant must not be zero"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Calculate [[2, 1], [3, 4]] × [[1, 0], [5, 2]].",
+                "choices": [
+                  "[[7, 2], [23, 8]]",
+                  "[[2, 0], [15, 8]]",
+                  "[[3, 1], [8, 6]]",
+                  "[[7, 8], [23, 2]]"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Given M = [[4, 3], [2, 2]], find M⁻¹.",
+                "choices": [
+                  "[[1, -1.5], [-1, 2]]",
+                  "[[2, -3], [-2, 4]]",
+                  "[[-2, 3], [2, -4]]",
+                  "[[0.5, -0.75], [-0.5, 1]]"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "2.3",
+          "title": "Solving Simultaneous Linear Equations Using Matrices",
+          "notesFile": "math/2.3-solving-simultaneous-linear-equations-using-matrices.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the determinant of a 2 × 2 matrix [[a, b], [c, d]]?",
+                "choices": [
+                  "ad + bc",
+                  "ad - bc",
+                  "ab - cd",
+                  "ac - bd"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Solve [[3, 2], [1, 1]] [[x], [y]] = [[12], [5]]. Find (x, y).",
+                "choices": [
+                  "(2, 3)",
+                  "(3, 2)",
+                  "(4, 0)",
+                  "(1, 4.5)"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "A bookshop sells 3 notebooks and 2 pens for RM12. Another customer buys 1 notebook and 2 pens for RM8. Write this as AX = B and solve for the price of one notebook and one pen.",
+                "choices": [
+                  "Notebook = RM2, Pen = RM3",
+                  "Notebook = RM3, Pen = RM1.50",
+                  "Notebook = RM2.50, Pen = RM2.25",
+                  "Notebook = RM4, Pen = RM0"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "A scoreboard stores marks as a grid with 2 rows of pupils and 3 columns of tests. What is the order of this matrix?",
+          "choices": [
+            "3 × 2",
+            "2 × 3",
+            "6",
+            "2 × 2"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Order is rows × columns = 2 × 3."
+        },
+        {
+          "q": "The matrices [[a, 5], [7, b]] and [[3, 5], [7, -2]] describe the same table of values. Find a + b.",
+          "choices": [
+            "-1",
+            "1",
+            "5",
+            "9"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Equal matrices have equal corresponding entries: a = 3 and b = -2, so a + b = 1."
+        },
+        {
+          "q": "A shop records Monday sales as [[2, -1], [0, 3]] and Tuesday sales as [[1, 4], [-2, 5]]. Find the two-day total.",
+          "choices": [
+            "[[3, 3], [-2, 8]]",
+            "[[3, 5], [-2, 8]]",
+            "[[1, -5], [2, -2]]",
+            "[[3, 3], [2, 8]]"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Add corresponding entries: [[2+1, -1+4], [0+(-2), 3+5]] = [[3, 3], [-2, 8]]."
+        },
+        {
+          "q": "Triple the inventory matrix [[1, -2], [2, 0]] to represent three identical branches.",
+          "choices": [
+            "[[3, -6], [6, 0]]",
+            "[[3, -2], [2, 0]]",
+            "[[1, -6], [2, 0]]",
+            "[[3, -6], [2, 3]]"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Scalar multiplication multiplies every entry by 3: [[3, -6], [6, 0]]."
+        },
+        {
+          "q": "Find the determinant of [[6, 4], [3, 2]].",
+          "choices": [
+            "0",
+            "6",
+            "12",
+            "24"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "det = (6)(2) - (4)(3) = 12 - 12 = 0."
+        },
+        {
+          "q": "Find the determinant of [[7, 2], [1, 5]].",
+          "choices": [
+            "33",
+            "37",
+            "35",
+            "9"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "det = (7)(5) - (2)(1) = 35 - 2 = 33."
+        },
+        {
+          "q": "A is a 2 × 3 matrix of pupil marks and B is a 3 × 4 matrix of weightings. What is the order of the product AB?",
+          "choices": [
+            "2 × 4",
+            "3 × 3",
+            "2 × 3",
+            "4 × 2"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The inner dimensions agree (3 = 3), so AB has order rows of A × columns of B = 2 × 4."
+        },
+        {
+          "q": "Which matrix, when multiplied with any 2 × 2 matrix, leaves it unchanged?",
+          "choices": [
+            "[[1, 1], [1, 1]]",
+            "[[1, 0], [0, 1]]",
+            "[[0, 0], [0, 0]]",
+            "[[0, 1], [1, 0]]"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The identity matrix I = [[1, 0], [0, 1]] satisfies AI = IA = A."
+        },
+        {
+          "q": "The matrix [[2, k], [4, 6]] has no inverse. Find k.",
+          "choices": [
+            "2",
+            "3",
+            "4",
+            "12"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "No inverse means determinant 0: 12 - 4k = 0 ⇒ k = 3."
+        },
+        {
+          "q": "Why does [[1, 2], [2, 4]] have no inverse?",
+          "choices": [
+            "It is not square",
+            "Its determinant is zero",
+            "It has negative entries",
+            "Its entries are too large"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "det = 4 - 4 = 0, so the matrix is singular and no inverse exists."
+        },
+        {
+          "q": "Given A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]], find AB.",
+          "choices": [
+            "[[2, 1], [4, 3]]",
+            "[[3, 4], [1, 2]]",
+            "[[1, 2], [3, 4]]",
+            "[[0, 2], [3, 0]]"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Row 1: (1,2)·(0,1)=2 and (1,2)·(1,0)=1. Row 2: (3,4)·(0,1)=4 and (3,4)·(1,0)=3."
+        },
+        {
+          "q": "Using A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]], find BA and compare it with AB.",
+          "choices": [
+            "[[3, 4], [1, 2]], so BA ≠ AB",
+            "[[2, 1], [4, 3]], so BA = AB",
+            "BA is not defined",
+            "BA = I"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Row 1: (0,1)·(1,3)=3 and (0,1)·(2,4)=4. Row 2: (1,0)·(1,3)=1 and (1,0)·(2,4)=2. BA = [[3, 4], [1, 2]] ≠ AB."
+        },
+        {
+          "q": "Find the inverse of [[2, 5], [1, 3]].",
+          "choices": [
+            "[[3, -5], [-1, 2]]",
+            "[[3, 5], [1, 2]]",
+            "[[-3, 5], [1, -2]]",
+            "[[2, -5], [-1, 3]]"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "det = 6 - 5 = 1, so the inverse is (1/1)[[3, -5], [-1, 2]]."
+        },
+        {
+          "q": "A school buys x pens and y files such that x + 2y = 8 and 3x - y = 3. Find x and y.",
+          "choices": [
+            "x = 2, y = 3",
+            "x = 3, y = 2",
+            "x = 4, y = 2",
+            "x = 1, y = 3.5"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "From x = 8 - 2y: 3(8 - 2y) - y = 3 ⇒ 24 - 7y = 3 ⇒ y = 3, so x = 2. Check 2 + 6 = 8 ✔."
+        },
+        {
+          "q": "The matrix [[4, k], [2, 3]] cannot be inverted. Find k.",
+          "choices": [
+            "2",
+            "4",
+            "6",
+            "12"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "det = 12 - 2k = 0 ⇒ k = 6."
+        },
+        {
+          "q": "Given A = [[2, 1], [5, 3]], find A⁻¹.",
+          "choices": [
+            "[[3, -1], [-5, 2]]",
+            "[[2, -1], [-5, 3]]",
+            "[[1/6, -1/6], [-5/6, 1/3]]",
+            "[[3, 1], [5, 2]]"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "det = 6 - 5 = 1, so A⁻¹ = [[3, -1], [-5, 2]]."
+        },
+        {
+          "q": "For which values of x is [[x, 2], [3, x]] singular?",
+          "choices": [
+            "x = ±√6",
+            "x = ±6",
+            "x = 6 only",
+            "x = ±√5"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "det = x² - 6 = 0 ⇒ x = ±√6."
+        },
+        {
+          "q": "A is 3 × 2 and B is 2 × 2. What is the order of AB?",
+          "choices": [
+            "3 × 2",
+            "2 × 2",
+            "3 × 3",
+            "AB is undefined"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The inner dimensions match (2 = 2), so AB is 3 × 2."
+        },
+        {
+          "q": "A 2 × 2 matrix has determinant 5. What is the determinant of the matrix formed by doubling every entry?",
+          "choices": [
+            "5",
+            "10",
+            "20",
+            "25"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Multiplying a 2 × 2 matrix by scalar k multiplies its determinant by k². Here k = 2, so det = 4 × 5 = 20."
+        },
+        {
+          "q": "Solve [[1, 2], [0, 1]] [[x], [y]] = [[5], [3]].",
+          "choices": [
+            "x = -1, y = 3",
+            "x = 1, y = 3",
+            "x = 5, y = 3",
+            "x = 2, y = 1"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The second row gives y = 3. Then x + 2(3) = 5 ⇒ x = -1."
+        },
+        {
+          "q": "Given A = [[2, 3], [1, 2]], find A².",
+          "choices": [
+            "[[7, 12], [4, 7]]",
+            "[[4, 9], [1, 4]]",
+            "[[7, 6], [2, 7]]",
+            "[[5, 12], [4, 5]]"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Row 1: (2,3)·(2,1)=7 and (2,3)·(3,2)=12. Row 2: (1,2)·(2,1)=4 and (1,2)·(3,2)=7."
+        },
+        {
+          "q": "For A = [[2, 3], [1, 2]], calculate A² - 4A.",
+          "choices": [
+            "[[-1, 0], [0, -1]]",
+            "[[0, 0], [0, 0]]",
+            "[[1, 0], [0, 1]]",
+            "[[-2, 0], [0, -2]]"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A² = [[7, 12], [4, 7]] and 4A = [[8, 12], [4, 8]], so A² - 4A = [[-1, 0], [0, -1]] = -I."
+        },
+        {
+          "q": "AB = [[6, 0], [0, 6]] and A = [[2, 1], [1, 1]]. Find B.",
+          "choices": [
+            "[[6, -6], [-6, 12]]",
+            "[[6, 6], [6, 12]]",
+            "[[2, -1], [-1, 1]]",
+            "[[12, -6], [-6, 6]]"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "B = A⁻¹(6I). A⁻¹ = [[1, -1], [-1, 2]], so B = [[6, -6], [-6, 12]]."
+        },
+        {
+          "q": "Using M = [[3, -1], [-2, 1]], solve the simultaneous equations 3x - y = 5 and -2x + y = -3.",
+          "choices": [
+            "x = 2, y = 1",
+            "x = 1, y = 2",
+            "x = 2, y = 3",
+            "x = -2, y = -1"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "det(M) = 1 and M⁻¹ = [[1, 1], [2, 3]]. Then X = M⁻¹B = [[1(5)+1(-3)], [2(5)+3(-3)]] = [[2], [1]]."
+        },
+        {
+          "q": "Find k so that [[k, 6], [2, 3]] has no inverse.",
+          "choices": [
+            "3",
+            "4",
+            "6",
+            "9"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "det = 3k - 12 = 0 ⇒ k = 4."
+        },
+        {
+          "q": "A and B are invertible 2 × 2 matrices. Which expression equals (AB)⁻¹?",
+          "choices": [
+            "A⁻¹B⁻¹",
+            "B⁻¹A⁻¹",
+            "AB",
+            "B⁻¹A"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The inverse of a product reverses the order: (AB)⁻¹ = B⁻¹A⁻¹."
+        },
+        {
+          "q": "A = [[1, 2], [3, 4]] and A[[x], [y]] = [[5], [11]]. Find x and y.",
+          "choices": [
+            "x = 1, y = 2",
+            "x = 2, y = 1",
+            "x = 3, y = 1",
+            "x = 1, y = 3"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The rows give x + 2y = 5 and 3x + 4y = 11. Solving gives y = 2 and x = 1."
+        },
+        {
+          "q": "Find all values of k for which [[k + 1, 2], [3, k]] is singular.",
+          "choices": [
+            "k = 2 or k = -3",
+            "k = 3 or k = -2",
+            "k = 1 or k = -6",
+            "k = 6 only"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "det = k(k + 1) - 6 = k² + k - 6 = (k - 2)(k + 3) = 0 ⇒ k = 2 or k = -3."
+        },
+        {
+          "q": "P = [[0, 1], [1, 0]]. What is P¹⁰⁰?",
+          "choices": [
+            "P",
+            "I",
+            "[[0, 0], [0, 0]]",
+            "-P"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "P² = I, so every even power returns the identity matrix: P¹⁰⁰ = I."
+        },
+        {
+          "q": "Two kilograms of apples and three kilograms of oranges cost RM31. One kilogram of apples and two kilograms of oranges cost RM18. Find the price per kilogram of each.",
+          "choices": [
+            "Apples RM8, oranges RM5",
+            "Apples RM5, oranges RM8",
+            "Apples RM7, oranges RM5.50",
+            "Apples RM9, oranges RM4"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Solve 2a + 3o = 31 and a + 2o = 18. From the second, a = 18 - 2o, so 36 - 4o + 3o = 31 ⇒ o = 5 and a = 8."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Order of a Matrix",
+          "back": "Rows × columns. A matrix with 2 rows and 3 columns has order 2 × 3."
+        },
+        {
+          "front": "Equality of Matrices",
+          "back": "Two matrices are equal only when they have the same order and every corresponding element is equal."
+        },
+        {
+          "front": "Matrix Multiplication Condition",
+          "back": "AB is defined only when columns of A = rows of B. If A is m × n and B is n × p, then AB is m × p. In general AB ≠ BA."
+        },
+        {
+          "front": "Identity Matrix",
+          "back": "The square matrix I with 1s on the main diagonal and 0s elsewhere. AI = IA = A."
+        },
+        {
+          "front": "Inverse of a 2 × 2 Matrix",
+          "back": "For A = [[a, b], [c, d]], A⁻¹ = (1/(ad - bc)) [[d, -b], [-c, a]], provided ad - bc ≠ 0."
+        },
+        {
+          "front": "Singular Matrix",
+          "back": "A square matrix whose determinant is zero. It has no inverse."
+        },
+        {
+          "front": "Solving AX = B with Matrices",
+          "back": "Multiply both sides by A⁻¹: X = A⁻¹B. A must be a square matrix with det ≠ 0."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "chapter-3-consumer-mathematics-insurance",
+      "title": "Consumer Mathematics: Insurance",
+      "blurb": "Risk and risk management, life and motor insurance premiums, No Claim Discount, deductibles, co-insurance and claim compensation.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Risk and Insurance Coverage",
+          "notesFile": "math/3.1-risk-and-insurance-coverage.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the core principle of indemnity in general insurance?",
+                "choices": [
+                  "To let policyholders profit from claims",
+                  "To restore the policyholder to the pre-loss financial position without profit",
+                  "To guarantee full payment regardless of policy limits",
+                  "To double compensation for accidental damage"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Which motor policy covers loss or damage to your own vehicle from accident, fire and theft, plus third-party liability?",
+                "choices": [
+                  "Act policy",
+                  "Third party policy",
+                  "Third party, fire & theft policy",
+                  "Comprehensive policy"
+                ],
+                "answer": 3
+              }
+            ],
+            "hard": [
+              {
+                "q": "Mr Guan (39, non-smoker) buys a RM100,000 life policy at RM2.49 per RM1,000 face value. Calculate his annual premium.",
+                "choices": [
+                  "RM249.00",
+                  "RM2,490.00",
+                  "RM124.50",
+                  "RM498.00"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "3.2",
+          "title": "Calculating Premiums",
+          "notesFile": "math/3.2-calculating-premiums.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "How is the basic premium for third party, fire & theft motor insurance calculated relative to the comprehensive basic premium?",
+                "choices": [
+                  "50%",
+                  "75%",
+                  "80%",
+                  "100%"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "A Peninsular Malaysia vehicle has a sum insured of RM60,000 (1,600 cc). The tariff is RM305.50 for the first RM1,000 and RM26 per extra RM1,000. Calculate the basic comprehensive premium.",
+                "choices": [
+                  "RM1,839.50",
+                  "RM1,534.00",
+                  "RM1,379.62",
+                  "RM2,145.00"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Encik Ramli's basic comprehensive premium is RM1,839.50. He has a 25% No Claim Discount. Calculate his gross premium.",
+                "choices": [
+                  "RM459.88",
+                  "RM1,379.62",
+                  "RM1,450.00",
+                  "RM1,534.00"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "3.3",
+          "title": "Deductible and Co-insurance",
+          "notesFile": "math/3.3-deductible-and-co-insurance.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "A policy has a deductible of RM500 and the loss is RM350. How much does the insurer pay?",
+                "choices": [
+                  "RM0",
+                  "RM150",
+                  "RM350",
+                  "RM500"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "A house with an insurable value of RM350,000 has an 80% co-insurance clause and a RM2,000 deductible. It is insured for RM280,000 and suffers a RM25,000 loss. Calculate the compensation.",
+                "choices": [
+                  "RM23,000",
+                  "RM25,000",
+                  "RM20,000",
+                  "RM11,392.86"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "A house with an insurable value of RM350,000 has an 80% co-insurance requirement and a RM2,000 deductible, but is insured for only RM150,000. Following a RM25,000 fire loss, calculate the co-insurance penalty borne by the owner.",
+                "choices": [
+                  "RM11,607.14",
+                  "RM13,392.86",
+                  "RM11,392.86",
+                  "RM10,000.00"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "A policy carries a RM800 deductible. A minor accident causes RM500 of damage. How much does the insurer pay?",
+          "choices": [
+            "RM0",
+            "RM300",
+            "RM500",
+            "RM800"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The loss is below the deductible, so the policyholder bears all of it and the insurer pays nothing."
+        },
+        {
+          "q": "A life policy is priced at RM2 per RM1,000 of face value. Find the annual premium for RM80,000 of cover.",
+          "choices": [
+            "RM80",
+            "RM160",
+            "RM400",
+            "RM1,600"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Premium = (80,000/1,000) × 2 = RM160."
+        },
+        {
+          "q": "The basic comprehensive premium for a car is RM2,000. What is the basic premium if the owner switches to third party, fire and theft cover?",
+          "choices": [
+            "RM1,000",
+            "RM1,500",
+            "RM1,600",
+            "RM2,000"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Third party, fire and theft basic premium is 75% of the comprehensive basic premium: 0.75 × 2,000 = RM1,500."
+        },
+        {
+          "q": "A driver's basic premium is RM2,400 and he qualifies for a 25% No Claim Discount. How much does the discount save him?",
+          "choices": [
+            "RM240",
+            "RM480",
+            "RM600",
+            "RM1,800"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Discount = 0.25 × 2,400 = RM600."
+        },
+        {
+          "q": "A house insured with a RM1,000 deductible suffers RM5,000 of fire damage. Find the compensation paid.",
+          "choices": [
+            "RM1,000",
+            "RM4,000",
+            "RM5,000",
+            "RM6,000"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Compensation = loss - deductible = 5,000 - 1,000 = RM4,000."
+        },
+        {
+          "q": "Which of these situations is suitable for insurance?",
+          "choices": [
+            "Betting on a football match",
+            "A delivery van being damaged in an accident",
+            "Buying shares hoping for a rise",
+            "Opening a new branch"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Insurance covers pure risk, where there is only a chance of loss. Gambling and speculation carry a chance of gain, so they are not insurable."
+        },
+        {
+          "q": "A 25-year-old pays RM1.50 per RM1,000 for a RM200,000 life policy. Find the annual premium.",
+          "choices": [
+            "RM150",
+            "RM200",
+            "RM300",
+            "RM3,000"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Premium = (200,000/1,000) × 1.50 = RM300."
+        },
+        {
+          "q": "A building is worth RM500,000 and the policy requires 80% co-insurance. How much cover must the owner carry to avoid a penalty?",
+          "choices": [
+            "RM80,000",
+            "RM400,000",
+            "RM500,000",
+            "RM900,000"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Required cover = 0.80 × 500,000 = RM400,000."
+        },
+        {
+          "q": "A policy has a RM2,500 deductible. A theft causes exactly RM2,500 of loss. Find the compensation.",
+          "choices": [
+            "RM0",
+            "RM1,250",
+            "RM2,500",
+            "RM5,000"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Loss - deductible = 2,500 - 2,500 = RM0."
+        },
+        {
+          "q": "Encik Lim's basic premium is RM1,200 and he has earned a 30% No Claim Discount. Find his gross premium.",
+          "choices": [
+            "RM360",
+            "RM840",
+            "RM1,080",
+            "RM1,560"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Gross premium = basic - NCD = 1,200 - 0.30(1,200) = RM840."
+        },
+        {
+          "q": "A RM250,000 life policy costs RM1.20 per RM1,000. The buyer adds critical illness cover worth 30% of the face value at RM1.80 per RM1,000. Find the total annual premium.",
+          "choices": [
+            "RM435",
+            "RM450",
+            "RM507",
+            "RM570"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Main cover: 250 × 1.20 = RM300. Critical illness: 0.30 × 250,000 = RM75,000, so 75 × 1.80 = RM135. Total RM435."
+        },
+        {
+          "q": "A Peninsular Malaysia car has a sum insured of RM80,000. The tariff is RM305.50 for the first RM1,000 plus RM26 per additional RM1,000. Find the basic comprehensive premium.",
+          "choices": [
+            "RM2,054.00",
+            "RM2,359.50",
+            "RM2,385.50",
+            "RM2,410.50"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Remaining cover 79,000 gives 79 units: 79 × 26 = 2,054. Basic premium = 305.50 + 2,054 = RM2,359.50."
+        },
+        {
+          "q": "A motorist with a basic premium of RM2,359.50 earns a 38.33% No Claim Discount. Find the gross premium.",
+          "choices": [
+            "RM904.40",
+            "RM1,254.00",
+            "RM1,455.10",
+            "RM1,632.00"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Gross premium = 2,359.50 × (1 - 0.3833) ≈ RM1,455.10."
+        },
+        {
+          "q": "A warehouse is insured for RM180,000 against an insurable value of RM300,000 with an 80% co-insurance clause. A fire causes RM60,000 of loss. Find the compensation before any deductible.",
+          "choices": [
+            "RM33,750",
+            "RM45,000",
+            "RM54,000",
+            "RM60,000"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Required cover = 0.80 × 300,000 = RM240,000. Compensation = (180,000/240,000) × 60,000 = RM45,000."
+        },
+        {
+          "q": "In the warehouse case above (insured RM180,000, required RM240,000, loss RM60,000), a RM1,500 deductible applies. Find the compensation paid.",
+          "choices": [
+            "RM43,500",
+            "RM45,000",
+            "RM46,500",
+            "RM58,500"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Compensation = 45,000 - 1,500 = RM43,500."
+        },
+        {
+          "q": "The comprehensive basic premium is RM2,359.50. Find the gross third party, fire and theft premium after a 25% No Claim Discount.",
+          "choices": [
+            "RM1,327.22",
+            "RM1,455.10",
+            "RM1,769.63",
+            "RM2,359.50"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "TPFT basic = 0.75 × 2,359.50 = RM1,769.63; gross = 1,769.63 × 0.75 = RM1,327.22."
+        },
+        {
+          "q": "A premium rate is RM3.20 per RM1,000 of cover. Find the annual premium for RM125,000 of cover.",
+          "choices": [
+            "RM320",
+            "RM400",
+            "RM420",
+            "RM4,000"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Premium = 125 × 3.20 = RM400."
+        },
+        {
+          "q": "A medical policy has a RM1,000 deductible followed by 90/10 co-insurance. A covered bill is RM12,000. How much does the patient pay in total?",
+          "choices": [
+            "RM1,000",
+            "RM2,100",
+            "RM2,200",
+            "RM3,000"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Deductible RM1,000 leaves RM11,000; the patient's 10% share is RM1,100. Total = RM2,100, so the insurer pays RM9,900."
+        },
+        {
+          "q": "A car has a sum insured of RM45,500. The tariff is RM305.50 for the first RM1,000 plus RM26 for each RM1,000 or part thereof. Find the basic premium.",
+          "choices": [
+            "RM1,462.50",
+            "RM1,475.50",
+            "RM1,501.50",
+            "RM1,527.50"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The balance of RM44,500 counts as 45 units (part thereof rounds up): 45 × 26 = 1,170. Basic = 305.50 + 1,170 = RM1,475.50."
+        },
+        {
+          "q": "A driver has made no claims for three years. What No Claim Discount has he earned?",
+          "choices": [
+            "25%",
+            "30%",
+            "38.33%",
+            "45%"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "The NCD scale runs 0%, 25%, 30%, 38.33%, 45%, 55%. After three claim-free years it is 38.33%."
+        },
+        {
+          "q": "A factory worth RM420,000 is insured for RM210,000 under an 80% co-insurance clause. A fire causes RM84,000 of damage and the policy has a RM2,000 deductible. Find the compensation paid.",
+          "choices": [
+            "RM48,500",
+            "RM50,500",
+            "RM52,500",
+            "RM82,000"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Required cover = 336,000. Compensation = (210,000/336,000) × 84,000 = 52,500; less the 2,000 deductible gives RM50,500."
+        },
+        {
+          "q": "For the same RM84,000 fire loss with RM210,000 cover against a RM336,000 requirement, how much of the loss is the owner's co-insurance penalty?",
+          "choices": [
+            "RM21,000",
+            "RM31,500",
+            "RM42,000",
+            "RM52,500"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The insurer pays only half of the loss (210,000/336,000 = 0.625). The shortfall 84,000 - 52,500 = RM31,500 is the penalty."
+        },
+        {
+          "q": "A car with a sum insured of RM120,000 has a first-band tariff rate of RM305.50 plus RM26 per extra RM1,000, and a 45% No Claim Discount. Find the gross premium.",
+          "choices": [
+            "RM1,529.78",
+            "RM1,869.73",
+            "RM2,039.70",
+            "RM3,399.50"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Basic = 305.50 + 119 × 26 = 3,399.50. Gross = 3,399.50 × 0.55 = RM1,869.73."
+        },
+        {
+          "q": "Using the RM3,399.50 basic premium and a 45% NCD, how much does the owner save by choosing third party, fire and theft cover instead of comprehensive cover?",
+          "choices": [
+            "RM467.44",
+            "RM566.58",
+            "RM850.00",
+            "RM1,022.75"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "TPFT basic = 0.75 × 3,399.50 = 2,549.63; gross = 1,402.29. Comprehensive gross = 1,869.73, so the saving is RM467.44."
+        },
+        {
+          "q": "A hospital bill of RM32,000 is covered by a policy with a RM1,000 deductible and 80/20 co-insurance after the deductible. Find the patient's total out-of-pocket payment.",
+          "choices": [
+            "RM6,400",
+            "RM7,200",
+            "RM7,400",
+            "RM8,000"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "After the deductible, RM31,000 is shared. The patient pays 1,000 + 0.20 × 31,000 = RM7,200."
+        },
+        {
+          "q": "A RM300,000 life policy is charged RM2.10 per RM1,000. Critical illness cover of 40% of the face value is added at RM2.60 per RM1,000. Find the total annual premium.",
+          "choices": [
+            "RM630",
+            "RM888",
+            "RM942",
+            "RM1,080"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Main cover 300 × 2.10 = RM630. Critical illness 120,000 ⇒ 120 × 2.60 = RM312. Total RM942."
+        },
+        {
+          "q": "A policy has a RM500 deductible and 90/10 co-insurance applied to the amount above the deductible. A loss of RM15,000 occurs. Find the amount the owner bears.",
+          "choices": [
+            "RM1,450",
+            "RM1,950",
+            "RM2,000",
+            "RM2,450"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The insurer pays 0.90 × (15,000 - 500) = 13,050. The owner bears 15,000 - 13,050 = RM1,950."
+        },
+        {
+          "q": "Over 10 years a driver expects one claim of RM10,000. Policy A costs RM1,200 a year with a RM2,000 deductible; policy B costs RM2,000 a year with a RM500 deductible. Which is cheaper overall and by how much?",
+          "choices": [
+            "A, by RM6,500",
+            "B, by RM6,500",
+            "A, by RM1,500",
+            "They cost the same"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A: 12,000 + 2,000 = RM14,000. B: 20,000 + 500 = RM20,500. A is cheaper by RM6,500."
+        },
+        {
+          "q": "A car with a sum insured of RM250,000 attracts RM305.50 for the first RM1,000 plus RM26 per additional RM1,000, and a 55% No Claim Discount. Find the gross premium.",
+          "choices": [
+            "RM3,050.78",
+            "RM3,389.75",
+            "RM5,330.78",
+            "RM6,779.50"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Basic = 305.50 + 249 × 26 = 6,779.50. Gross = 6,779.50 × 0.45 = RM3,050.78."
+        },
+        {
+          "q": "A building worth RM250,000 is insured for exactly the 90% co-insurance requirement. A fire loss of RM50,000 is subject to a RM1,000 deductible. Find the compensation and state whether a penalty applies.",
+          "choices": [
+            "RM49,000, no penalty",
+            "RM45,000, penalty applies",
+            "RM50,000, no penalty",
+            "RM44,000, penalty applies"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Required cover = 0.90 × 250,000 = RM225,000, which is exactly the cover held, so there is no penalty. Compensation = 50,000 - 1,000 = RM49,000."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Risk and Risk Management",
+          "back": "Risk is the chance of a loss from an uncertain event. Risk management reduces or transfers that chance: avoid, control, retain or transfer (insure)."
+        },
+        {
+          "front": "Principle of Indemnity",
+          "back": "Insurance restores the insured to the financial position before the loss. It is not a source of profit."
+        },
+        {
+          "front": "Life Insurance Premium",
+          "back": "Annual premium = (face value / RM1,000) × rate per RM1,000. Rates rise with age and are higher for smokers."
+        },
+        {
+          "front": "Comprehensive Motor Basic Premium",
+          "back": "Tariff rate for the first RM1,000 + RM26 for each RM1,000 (or part thereof) of the remaining sum insured. Sabah and Sarawak use RM20.30."
+        },
+        {
+          "front": "No Claim Discount (NCD)",
+          "back": "A percentage discount on the basic premium that grows each claim-free year (25%, 30%, 38.33%, 45%, 55%). Gross premium = basic - NCD."
+        },
+        {
+          "front": "Deductible",
+          "back": "The fixed amount the policyholder bears first. Compensation = loss - deductible (zero if the loss is below the deductible)."
+        },
+        {
+          "front": "Co-insurance / Under-insurance",
+          "back": "The insured must carry a set percentage (e.g. 80%) of insurable value. Compensation = (insured / required) × loss - deductible."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "chapter-4-consumer-mathematics-taxation",
+      "title": "Consumer Mathematics: Taxation",
+      "blurb": "Income tax, exemptions, reliefs and rebates, road tax, property assessment tax, quit rent, and sales and service tax.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Taxation",
+          "notesFile": "math/4.1-taxation.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which tax is collected by the state government on land ownership, based on land area?",
+                "choices": [
+                  "Assessment tax",
+                  "Quit rent",
+                  "Sales tax",
+                  "Income tax"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "How is property assessment tax calculated?",
+                "choices": [
+                  "Land area × rate per unit area",
+                  "Annual value (estimated annual rent) × tax rate",
+                  "Engine capacity × base rate",
+                  "Total annual income × tax rate"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "Calculate the annual assessment tax for a house with an estimated monthly rent of RM650 at a 5% rate.",
+                "choices": [
+                  "RM329.00",
+                  "RM390.00",
+                  "RM195.00",
+                  "RM32.50"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "4.2",
+          "title": "Income Tax",
+          "notesFile": "math/4.2-income-tax.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the correct formula for chargeable income?",
+                "choices": [
+                  "Total income - tax relief - tax rebate",
+                  "Total income - tax exemption - tax relief",
+                  "Taxable income + tax relief",
+                  "Gross income - zakat"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Chargeable income is RM62,000. Tax on the first RM50,000 is RM1,800 and the next band is taxed at 14%. Calculate the income tax before rebates.",
+                "choices": [
+                  "RM3,480.00",
+                  "RM1,680.00",
+                  "RM8,680.00",
+                  "RM3,080.00"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Encik Hafiz has chargeable income of RM47,531. Tax on the first RM35,000 is RM600 and the next band is 8%. He paid RM280 zakat. Calculate his net tax payable.",
+                "choices": [
+                  "RM1,322.48",
+                  "RM1,602.48",
+                  "RM922.48",
+                  "RM1,202.48"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "4.3",
+          "title": "Other Taxes",
+          "notesFile": "math/4.3-other-taxes.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the service tax rate used in the textbook?",
+                "choices": [
+                  "5%",
+                  "6%",
+                  "10%",
+                  "8%"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "For a 1,997 cc private car in Peninsular Malaysia the base rate is RM280 plus RM0.50 per cc above 1,800 cc. Calculate the road tax.",
+                "choices": [
+                  "RM378.50",
+                  "RM379.00",
+                  "RM98.50",
+                  "RM280.00"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "A guest stays 2 nights at RM240 per night with 6% service tax. Calculate the service tax on the stay alone.",
+                "choices": [
+                  "RM28.80",
+                  "RM53.80",
+                  "RM14.40",
+                  "RM30.00"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "An employee's total income is RM58,000, with RM3,000 of exempted allowances and RM14,000 of reliefs. What is her chargeable income?",
+          "choices": [
+            "RM38,000",
+            "RM41,000",
+            "RM44,000",
+            "RM47,000"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Chargeable income = 58,000 - 3,000 - 14,000 = RM41,000."
+        },
+        {
+          "q": "Which tax is collected by the state government on land, based on its area?",
+          "choices": [
+            "Assessment tax",
+            "Quit rent",
+            "Sales tax",
+            "Income tax"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Quit rent goes to the state government and depends on land area; assessment tax goes to the local authority and depends on annual value."
+        },
+        {
+          "q": "A house has an annual rental value of RM12,000. The local authority charges 5% assessment tax. Find the annual tax.",
+          "choices": [
+            "RM240",
+            "RM600",
+            "RM1,200",
+            "RM6,000"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Assessment tax = 0.05 × 12,000 = RM600."
+        },
+        {
+          "q": "Road tax for a private car is RM280 plus RM0.50 for each cc above 1,800 cc. Find the road tax for a 1,900 cc car.",
+          "choices": [
+            "RM280",
+            "RM305",
+            "RM330",
+            "RM380"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Excess capacity 100 cc: 100 × 0.50 = RM50. Total = 280 + 50 = RM330."
+        },
+        {
+          "q": "A hotel bill before tax is RM150. Service tax is charged at 6%. Find the tax.",
+          "choices": [
+            "RM6",
+            "RM9",
+            "RM15",
+            "RM90"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Service tax = 0.06 × 150 = RM9."
+        },
+        {
+          "q": "Which of these is a direct tax?",
+          "choices": [
+            "Service tax on a restaurant bill",
+            "Sales tax on a television",
+            "Income tax on a salary",
+            "Import duty on a car"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Direct tax is paid by the person who bears it. Income tax is assessed on the taxpayer directly; the others are passed on through prices."
+        },
+        {
+          "q": "A chargeable income of RM30,000 falls in a band where the first RM20,000 is taxed RM150 and the next RM10,000 at 3%. Find the tax.",
+          "choices": [
+            "RM300",
+            "RM450",
+            "RM600",
+            "RM900"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Tax = 150 + 0.03 × 10,000 = RM450."
+        },
+        {
+          "q": "A taxpayer's chargeable income is RM34,000. What rebate can be claimed against the tax charged?",
+          "choices": [
+            "RM0",
+            "RM200",
+            "RM400",
+            "RM600"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "The RM400 rebate applies when chargeable income does not exceed RM35,000."
+        },
+        {
+          "q": "A taxpayer has RM1,500 of tax charged and paid RM500 zakat. How is the zakat treated?",
+          "choices": [
+            "It is added to the tax",
+            "It is deducted from the tax payable",
+            "It is ignored",
+            "It is a relief that reduces chargeable income"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Zakat is a rebate: tax payable = 1,500 - 500 = RM1,000."
+        },
+        {
+          "q": "Which item reduces chargeable income rather than the tax itself?",
+          "choices": [
+            "RM400 rebate",
+            "Zakat payment",
+            "A tax relief for books",
+            "A tax rebate for being a taxpayer"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Reliefs are subtracted from total income to find chargeable income. Rebates are subtracted from the tax after it is calculated."
+        },
+        {
+          "q": "Chargeable income is RM45,000. Tax on the first RM35,000 is RM600 and the next band is 8%. Find the tax.",
+          "choices": [
+            "RM1,000",
+            "RM1,200",
+            "RM1,400",
+            "RM1,800"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Tax = 600 + 0.08 × (45,000 - 35,000) = 600 + 800 = RM1,400."
+        },
+        {
+          "q": "Chargeable income is RM62,000. Tax on the first RM50,000 is RM1,800 and the next band is 14%. Find the tax before rebates.",
+          "choices": [
+            "RM3,480",
+            "RM1,680",
+            "RM4,600",
+            "RM8,680"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Tax = 1,800 + 0.14 × 12,000 = RM3,480."
+        },
+        {
+          "q": "A taxpayer's chargeable income is RM33,000. Tax is RM150 plus 3% of the amount above RM20,000, and the RM400 rebate applies. Find the tax payable.",
+          "choices": [
+            "RM140",
+            "RM400",
+            "RM540",
+            "RM600"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Tax = 150 + 0.03 × 13,000 = 540. Payable = 540 - 400 = RM140."
+        },
+        {
+          "q": "Chargeable income is RM88,000. Tax on the first RM70,000 is RM4,600 and the next band is 21%. Find the tax.",
+          "choices": [
+            "RM7,380",
+            "RM8,380",
+            "RM11,080",
+            "RM12,880"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Tax = 4,600 + 0.21 × 18,000 = 4,600 + 3,780 = RM8,380."
+        },
+        {
+          "q": "Total annual income is RM96,000, including RM6,000 of tax-exempt allowance, and RM18,000 of reliefs are claimed. Find the chargeable income.",
+          "choices": [
+            "RM66,000",
+            "RM72,000",
+            "RM78,000",
+            "RM90,000"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Chargeable income = 96,000 - 6,000 - 18,000 = RM72,000."
+        },
+        {
+          "q": "An apartment rents for RM900 a month and assessment tax is charged at 6% of the annual rental value. Find the annual assessment tax.",
+          "choices": [
+            "RM540",
+            "RM648",
+            "RM1,080",
+            "RM6,480"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Annual value = 900 × 12 = 10,800. Tax = 0.06 × 10,800 = RM648."
+        },
+        {
+          "q": "A family stays three nights at RM180 per night. Service tax of 6% is charged on the room rate. Find the service tax.",
+          "choices": [
+            "RM10.80",
+            "RM21.60",
+            "RM32.40",
+            "RM64.80"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Room charge = 540. Tax = 0.06 × 540 = RM32.40."
+        },
+        {
+          "q": "A car has a 2,200 cc engine. Road tax is RM280 plus RM0.50 per cc above 1,800 cc. Find the road tax.",
+          "choices": [
+            "RM400",
+            "RM480",
+            "RM500",
+            "RM560"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Excess = 400 cc ⇒ 400 × 0.50 = RM200. Total = RM480."
+        },
+        {
+          "q": "Encik Hafiz has chargeable income of RM47,531. Tax on the first RM35,000 is RM600 and the next band is 8%; he paid RM280 zakat. Find his net tax payable.",
+          "choices": [
+            "RM1,322.48",
+            "RM1,602.48",
+            "RM1,822.48",
+            "RM922.48"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Tax = 600 + 0.08 × 12,531 = 1,602.48. Payable = 1,602.48 - 280 = RM1,322.48 (no RM400 rebate above RM35,000)."
+        },
+        {
+          "q": "A taxpayer's chargeable income is RM28,000. Tax is RM150 plus 3% of the amount above RM20,000, with a RM400 rebate and RM150 zakat paid. Find the tax payable.",
+          "choices": [
+            "RM0",
+            "RM50",
+            "RM140",
+            "RM240"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Tax = 150 + 240 = 390. Rebates total 550, which exceeds the tax, so payable = RM0 (the excess is not refunded)."
+        },
+        {
+          "q": "Chargeable income is RM120,000. Tax on the first RM100,000 is RM10,900 and the next band is 24%. Find the tax.",
+          "choices": [
+            "RM13,700",
+            "RM15,700",
+            "RM16,900",
+            "RM28,800"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Tax = 10,900 + 0.24 × 20,000 = 10,900 + 4,800 = RM15,700."
+        },
+        {
+          "q": "Chargeable income is exactly RM250,000. Tax on the first RM100,000 is RM10,900 and the next RM150,000 is taxed at 24%. Find the tax.",
+          "choices": [
+            "RM36,000",
+            "RM46,900",
+            "RM60,000",
+            "RM70,900"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Tax = 10,900 + 0.24 × 150,000 = 10,900 + 36,000 = RM46,900."
+        },
+        {
+          "q": "Chargeable income is RM74,000. Tax on the first RM70,000 is RM4,600 and the next band is 21%. Find the tax.",
+          "choices": [
+            "RM4,840",
+            "RM5,440",
+            "RM5,740",
+            "RM15,540"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Tax = 4,600 + 0.21 × 4,000 = RM5,440."
+        },
+        {
+          "q": "A taxpayer's chargeable income is RM34,000. Tax is RM150 plus 3% of the amount above RM20,000, the RM400 rebate applies, and RM100 zakat was paid. Find the tax payable.",
+          "choices": [
+            "RM70",
+            "RM170",
+            "RM570",
+            "RM670"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Tax = 150 + 420 = 570. Rebates = 500, so payable = RM70."
+        },
+        {
+          "q": "An employee earns a salary of RM84,000 and rental income of RM12,000. Exemptions are RM4,000 and reliefs total RM16,000. Tax on the first RM70,000 is RM4,600 and the next band is 21%. Find the tax.",
+          "choices": [
+            "RM5,440",
+            "RM5,860",
+            "RM6,700",
+            "RM7,120"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Chargeable income = 96,000 - 4,000 - 16,000 = 76,000. Tax = 4,600 + 0.21 × 6,000 = RM5,860."
+        },
+        {
+          "q": "A 2,500 cc car pays road tax of RM280 plus RM0.50 per cc above 1,800 cc, and its comprehensive basic premium of RM1,200 is reduced by a 25% No Claim Discount. Find the total annual road tax and gross premium.",
+          "choices": [
+            "RM1,430",
+            "RM1,530",
+            "RM1,830",
+            "RM1,930"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Road tax = 280 + 0.50 × 700 = RM630. Gross premium = 0.75 × 1,200 = RM900. Total RM1,530."
+        },
+        {
+          "q": "A customer buys goods priced RM450 subject to 10% sales tax and a service priced RM200 subject to 6% service tax. Find the total tax charged.",
+          "choices": [
+            "RM45",
+            "RM57",
+            "RM65",
+            "RM71"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Sales tax = 45; service tax = 12. Total = RM57."
+        },
+        {
+          "q": "A residential property has an annual value of RM9,600 taxed at 4%, while a commercial lot has an annual value of RM24,000 taxed at 7%. Find the total annual assessment tax.",
+          "choices": [
+            "RM1,680",
+            "RM2,064",
+            "RM2,304",
+            "RM3,360"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Residential: 0.04 × 9,600 = 384. Commercial: 0.07 × 24,000 = 1,680. Total RM2,064."
+        },
+        {
+          "q": "A taxpayer with chargeable income RM32,000 has tax of RM510, a RM400 rebate and RM300 zakat. What happens to the RM190 excess of rebates over tax?",
+          "choices": [
+            "It is refunded in cash",
+            "It is carried forward as a rebate",
+            "It is forfeited, so payable is RM0",
+            "It is added to next year's income"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Rebates cannot create a negative tax. Payable is RM0 and the excess is not refunded."
+        },
+        {
+          "q": "A taxpayer's chargeable income is RM50,000, on which tax is RM1,800. An additional relief of RM2,000 is later approved. Find the tax saving.",
+          "choices": [
+            "RM140",
+            "RM160",
+            "RM280",
+            "RM400"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "New chargeable income = 48,000. Tax = 600 + 0.08 × 13,000 = 1,640. Saving = 1,800 - 1,640 = RM160."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Direct vs Indirect Tax",
+          "back": "Direct tax is paid by the person who bears it (income tax, quit rent). Indirect tax is collected by an intermediary and passed on (sales tax, service tax, import duty)."
+        },
+        {
+          "front": "Chargeable Income",
+          "back": "Chargeable income = total income - tax exemptions - tax reliefs. Tax rates are applied to this amount."
+        },
+        {
+          "front": "Progressive Tax Rates",
+          "back": "Each band is taxed at its own rate: tax = tax on the first band + rate × (income above that band's start). Never apply one rate to the whole income."
+        },
+        {
+          "front": "Tax Rebate",
+          "back": "A direct deduction from the tax charged: RM400 when chargeable income ≤ RM35,000, and zakat or fitrah paid."
+        },
+        {
+          "front": "Quit Rent vs Assessment Tax",
+          "back": "Quit rent goes to the state government and is based on land area. Assessment tax goes to the local authority and is based on annual rental value."
+        },
+        {
+          "front": "Road Tax (Private Car, Peninsular)",
+          "back": "Base rate by engine capacity + progressive rate per cc above 1,800 cc (RM0.50 in the textbook table)."
+        },
+        {
+          "front": "Sales Tax vs Service Tax",
+          "back": "Sales tax is charged on taxable goods at the point of sale. Service tax is charged on taxable services (e.g. hotel stays) at 6% in the textbook."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "chapter-5-congruency-enlargement-combined-transformations",
+      "title": "Congruency, Enlargement and Combined Transformations",
+      "blurb": "Congruence criteria, enlargement scale factors and centres, the area ratio k², combined transformations and tessellation.",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Congruency",
+          "notesFile": "math/5.1-congruency.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which of the following is NOT a valid triangle congruence criterion?",
+                "choices": [
+                  "SSS",
+                  "SAS",
+                  "AAA",
+                  "ASA"
+                ],
+                "answer": 2
+              }
+            ],
+            "medium": [
+              {
+                "q": "What is the main difference between congruent and similar shapes?",
+                "choices": [
+                  "Congruent shapes are equal in size and shape; similar shapes have equal shape but proportional size",
+                  "Congruent shapes are larger",
+                  "Similar shapes have different corresponding angles",
+                  "Isometries only produce similar shapes"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Triangle ABC is mapped onto A'B'C' by an isometry. ABC has perimeter 24 cm and area 20 cm². Find the perimeter and area of A'B'C'.",
+                "choices": [
+                  "24 cm, 20 cm²",
+                  "48 cm, 40 cm²",
+                  "24 cm, 40 cm²",
+                  "12 cm, 10 cm²"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "5.2",
+          "title": "Enlargement",
+          "notesFile": "math/5.2-enlargement.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the scale factor k of an enlargement?",
+                "choices": [
+                  "k = image length / object length",
+                  "k = object length / image length",
+                  "k = image area / object area",
+                  "k = distance to object / distance to image"
+                ],
+                "answer": 0
+              }
+            ],
+            "medium": [
+              {
+                "q": "An object of area 12 cm² is enlarged with scale factor k = 3. Calculate the area of the image.",
+                "choices": [
+                  "36 cm²",
+                  "108 cm²",
+                  "72 cm²",
+                  "144 cm²"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "P(2, 3) is enlarged with centre (1, 1) and scale factor k = -2. Find P'.",
+                "choices": [
+                  "(-1, -3)",
+                  "(4, 7)",
+                  "(-2, -4)",
+                  "(3, 5)"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "5.3",
+          "title": "Combined Transformations",
+          "notesFile": "math/5.3-combined-transformations.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "For the combined transformation AB, which transformation is performed first?",
+                "choices": [
+                  "A",
+                  "B",
+                  "Both at once",
+                  "Whichever is written first"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Which transformation is an isometry?",
+                "choices": [
+                  "Translation",
+                  "Enlargement with k = 2",
+                  "Enlargement with k = -1.5",
+                  "None of these"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "P(2, 3) is reflected in the y-axis (R) and then translated by [5, -1] (T). Find the image under TR.",
+                "choices": [
+                  "(3, 2)",
+                  "(-7, 2)",
+                  "(7, 2)",
+                  "(3, -2)"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "5.4",
+          "title": "Tessellation",
+          "notesFile": "math/5.4-tessellation.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What condition must the interior angle of a regular polygon satisfy to tessellate on its own?",
+                "choices": [
+                  "The angle must be acute",
+                  "360° must divide exactly by the interior angle",
+                  "The angle must be 108°",
+                  "Two interior angles must sum to 180°"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Which regular polygons can tessellate a plane on their own?",
+                "choices": [
+                  "Equilateral triangle, square, regular hexagon",
+                  "Square, regular pentagon, regular hexagon",
+                  "Any regular polygon",
+                  "Only the square"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "A tessellation uses regular octagons and squares. How many squares meet at each vertex?",
+                "choices": [
+                  "1",
+                  "2",
+                  "3",
+                  "4"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "A pupil measures two triangles and finds all three pairs of angles equal but the sides of one are twice as long. Which statement is correct?",
+          "choices": [
+            "The triangles are congruent by AAA",
+            "The triangles are similar but not congruent",
+            "The triangles are congruent by SSS",
+            "The triangles cannot be compared"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "AAA fixes shape only. Equal angles with different side lengths give similar triangles, not congruent ones."
+        },
+        {
+          "q": "Which pair of properties must two shapes share to be congruent?",
+          "choices": [
+            "Same shape and same size",
+            "Same shape but any size",
+            "Same area only",
+            "Same perimeter only"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Congruent shapes are identical in both shape and size; similar shapes share shape but not necessarily size."
+        },
+        {
+          "q": "A logo 5 cm wide is enlarged with scale factor 2. How wide is the image?",
+          "choices": [
+            "2.5 cm",
+            "7 cm",
+            "10 cm",
+            "25 cm"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Image length = k × object length = 2 × 5 = 10 cm."
+        },
+        {
+          "q": "A shape of area 5 cm² is enlarged with scale factor 3. Find the area of its image.",
+          "choices": [
+            "15 cm²",
+            "30 cm²",
+            "45 cm²",
+            "90 cm²"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Area of image = k² × area of object = 9 × 5 = 45 cm²."
+        },
+        {
+          "q": "Which regular polygon can tile a floor completely on its own?",
+          "choices": [
+            "Regular pentagon",
+            "Regular hexagon",
+            "Regular octagon",
+            "Regular decagon"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A regular hexagon has interior angle 120°, and 360 ÷ 120 = 3, so three meet exactly at each vertex."
+        },
+        {
+          "q": "A regular hexagon has an interior angle of 120°. Why does it tessellate?",
+          "choices": [
+            "Because 360 ÷ 120 = 3 exactly",
+            "Because 120 is even",
+            "Because 120 × 2 = 240 < 360",
+            "Because all polygons tessellate"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Tessellation needs interior angles that sum exactly to 360° at each vertex; three 120° angles do that."
+        },
+        {
+          "q": "Which transformation is an isometry?",
+          "choices": [
+            "Translation",
+            "Enlargement with k = 2",
+            "Enlargement with k = 0.5",
+            "Enlargement with k = -3"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "An isometry preserves length and angle. Translations, rotations and reflections qualify; enlargements do not."
+        },
+        {
+          "q": "A shape is enlarged with scale factor -1 about the origin. What happens to it?",
+          "choices": [
+            "It disappears",
+            "It stays the same size but is rotated 180°",
+            "It doubles in size",
+            "It is reflected only in the x-axis"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "|k| = 1 keeps the size, and the negative sign places the image on the opposite side of the centre, equivalent to a half-turn."
+        },
+        {
+          "q": "Point (3, 2) is reflected in the x-axis. Find its image.",
+          "choices": [
+            "(3, -2)",
+            "(-3, 2)",
+            "(-3, -2)",
+            "(2, 3)"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Reflection in the x-axis changes the sign of the y-coordinate: (3, -2)."
+        },
+        {
+          "q": "An object 4 cm long produces an image 12 cm long under an enlargement. Find the scale factor.",
+          "choices": [
+            "1/3",
+            "3",
+            "4",
+            "8"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "k = image length / object length = 12/4 = 3."
+        },
+        {
+          "q": "Point (3, 4) is enlarged with centre (1, 1) and scale factor 2. Find the image.",
+          "choices": [
+            "(5, 7)",
+            "(6, 8)",
+            "(7, 9)",
+            "(4, 5)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "x' = 1 + 2(3 - 1) = 5 and y' = 1 + 2(4 - 1) = 7."
+        },
+        {
+          "q": "Point (-2, 1) is enlarged about the origin with scale factor 3. Find the image.",
+          "choices": [
+            "(-6, 3)",
+            "(-6, 1)",
+            "(6, 3)",
+            "(-2, 3)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Multiply each coordinate by 3: (-6, 3)."
+        },
+        {
+          "q": "An object of area 12 cm² produces an image of area 108 cm² under an enlargement. Find the scale factor.",
+          "choices": [
+            "3",
+            "6",
+            "9",
+            "√12"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "k² = 108/12 = 9, so k = 3."
+        },
+        {
+          "q": "Point P(3, -1) is enlarged with centre (0, 0) and scale factor -2. Find P'.",
+          "choices": [
+            "(-6, 2)",
+            "(6, -2)",
+            "(-6, -2)",
+            "(6, 2)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Multiply by -2: (3)(-2) = -6 and (-1)(-2) = 2."
+        },
+        {
+          "q": "Two similar triangles have corresponding sides in the ratio 1 : 4. Find the ratio of their areas.",
+          "choices": [
+            "1 : 2",
+            "1 : 4",
+            "1 : 8",
+            "1 : 16"
+          ],
+          "answer": 3,
+          "difficulty": "medium",
+          "a": "Areas scale as the square of the length ratio: 1² : 4² = 1 : 16."
+        },
+        {
+          "q": "Point (1, 4) is translated by [3, -2] and then reflected in the y-axis. Find the final position.",
+          "choices": [
+            "(-4, 2)",
+            "(4, 2)",
+            "(-4, -2)",
+            "(4, -2)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Translation gives (4, 2); reflection in the y-axis changes the sign of x: (-4, 2)."
+        },
+        {
+          "q": "Point (2, 5) is reflected in the line y = x. Find its image.",
+          "choices": [
+            "(5, 2)",
+            "(-2, 5)",
+            "(2, -5)",
+            "(-5, -2)"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Reflection in y = x swaps the coordinates: (5, 2)."
+        },
+        {
+          "q": "A shape of area 40 cm² is enlarged with scale factor 1/2. Find the area of the image.",
+          "choices": [
+            "10 cm²",
+            "20 cm²",
+            "40 cm²",
+            "80 cm²"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Area of image = (1/2)² × 40 = 10 cm²."
+        },
+        {
+          "q": "A regular pentagon has an interior angle of 108°. Why can it not tessellate on its own?",
+          "choices": [
+            "360 cannot be divided exactly by 108",
+            "108 is greater than 90",
+            "It has five sides",
+            "It has no lines of symmetry"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "360 ÷ 108 = 3.33…, so pentagons leave gaps or overlap at a vertex."
+        },
+        {
+          "q": "Which combined transformation AB is performed by first applying B and then A?",
+          "choices": [
+            "AB",
+            "BA",
+            "Only A",
+            "Only B"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "For AB the transformation nearest the object, B, is applied first, then A."
+        },
+        {
+          "q": "An object of area 3 cm² is enlarged with k = 4, then the image is enlarged again with k = -1/2. Find the final area.",
+          "choices": [
+            "12 cm²",
+            "24 cm²",
+            "48 cm²",
+            "96 cm²"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "First area = 16 × 3 = 48. Second area = (-1/2)² × 48 = 12 cm²."
+        },
+        {
+          "q": "Point P(2, 3) is reflected in the y-axis and then enlarged with centre (0, 0) and scale factor 2. Find the final image.",
+          "choices": [
+            "(-4, 6)",
+            "(4, 6)",
+            "(-4, -6)",
+            "(4, -6)"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Reflection gives (-2, 3); doubling gives (-4, 6)."
+        },
+        {
+          "q": "An object of area 3 cm² is enlarged to an image of area 75 cm². Find the possible scale factors.",
+          "choices": [
+            "k = 5 only",
+            "k = ±5",
+            "k = ±25",
+            "k = √75"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "k² = 75/3 = 25 ⇒ k = ±5. A negative scale factor still gives the same area ratio."
+        },
+        {
+          "q": "Point P(4, 7) is enlarged with centre (1, 1) and scale factor 3. Find P'.",
+          "choices": [
+            "(10, 19)",
+            "(12, 21)",
+            "(7, 13)",
+            "(9, 18)"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "x' = 1 + 3(4 - 1) = 10 and y' = 1 + 3(7 - 1) = 19."
+        },
+        {
+          "q": "In a tessellation of regular octagons and squares, the octagon angle is 135°. How many squares meet each vertex?",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Two octagons supply 270°, leaving 90° for exactly one square (the 4.8.8 tiling)."
+        },
+        {
+          "q": "Point P(6, 9) is enlarged with centre (2, 3) and scale factor 1/2. Find P'.",
+          "choices": [
+            "(4, 6)",
+            "(3, 4.5)",
+            "(5, 7.5)",
+            "(8, 12)"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "x' = 2 + 0.5(6 - 2) = 4 and y' = 3 + 0.5(9 - 3) = 6."
+        },
+        {
+          "q": "An object of area 8 cm² is enlarged with k = 5, and the image is then enlarged with k = -0.5. Find the final area.",
+          "choices": [
+            "10 cm²",
+            "20 cm²",
+            "50 cm²",
+            "100 cm²"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "First area = 25 × 8 = 200 cm². Second area = 0.25 × 200 = 50 cm²."
+        },
+        {
+          "q": "P(1, 1) maps to P'(-1, -1) under an enlargement with centre (3, 3). Find the scale factor.",
+          "choices": [
+            "-2",
+            "2",
+            "1/2",
+            "3"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "k = (x' - cx)/(x - cx) = (-1 - 3)/(1 - 3) = -4/-2 = 2."
+        },
+        {
+          "q": "At a vertex of a tessellation two regular octagons (135° each) are already placed. What interior angle must the third regular polygon have?",
+          "choices": [
+            "60°",
+            "90°",
+            "108°",
+            "120°"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "360 - 270 = 90°, which is the interior angle of a square."
+        },
+        {
+          "q": "A design repeats a shape using the combined transformation RT, where T is a translation and R is a reflection. If the order were changed to TR instead, what would differ?",
+          "choices": [
+            "Nothing, because transformation order never matters",
+            "The final position, because translation and reflection do not commute",
+            "Only the shape's area",
+            "Only the shape's orientation, never its position"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Reflecting after translating and translating after reflecting generally give different positions, so RT ≠ TR."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Congruence Criteria",
+          "back": "SSS, SAS and ASA prove congruence, together with AAS. AAA proves similarity only, and SSA is not a valid criterion."
+        },
+        {
+          "front": "Enlargement Scale Factor",
+          "back": "k = distance of image from centre / distance of object from centre = image length / object length."
+        },
+        {
+          "front": "Area Under Enlargement",
+          "back": "Area of image = k² × area of object. A negative scale factor still squares to a positive area ratio."
+        },
+        {
+          "front": "Image Coordinates for Enlargement",
+          "back": "x' = cx + k(x - cx) and y' = cy + k(y - cy), where (cx, cy) is the centre of enlargement."
+        },
+        {
+          "front": "Order of Combined Transformations",
+          "back": "AB means perform B first, then A on the result. The order matters unless the transformations commute."
+        },
+        {
+          "front": "Isometry",
+          "back": "A transformation that preserves length and angle: translation, rotation, reflection. Enlargement is not an isometry."
+        },
+        {
+          "front": "Regular Polygons That Tessellate",
+          "back": "Only the equilateral triangle (60°), square (90°) and regular hexagon (120°), because each interior angle divides 360° exactly."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "chapter-6-ratios-and-graphs-of-trigonometric-functions",
+      "title": "Ratios and Graphs of Trigonometric Functions",
+      "blurb": "Sine, cosine and tangent for 0° to 360°, reference angles, quadrants, exact values, and the graphs of the trigonometric functions.",
+      "topics": [
+        {
+          "id": "6.1",
+          "title": "Values of Sine, Cosine and Tangent (0° to 360°)",
+          "notesFile": "math/6.1-trigonometric-ratios-in-four-quadrants.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which trigonometric ratio is positive in Quadrant 3 (180° < θ < 270°)?",
+                "choices": [
+                  "Sine only",
+                  "Cosine only",
+                  "Tangent only",
+                  "All three"
+                ],
+                "answer": 2
+              }
+            ],
+            "medium": [
+              {
+                "q": "What is the exact value of cos 210°?",
+                "choices": [
+                  "-√3/2",
+                  "-1/2",
+                  "1/2",
+                  "√3/2"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Solve tan θ = -1 for 0° ≤ θ ≤ 360°.",
+                "choices": [
+                  "135° and 315°",
+                  "45° and 225°",
+                  "135° and 225°",
+                  "225° and 315°"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "6.2",
+          "title": "Graphs of Sine, Cosine and Tangent Functions",
+          "notesFile": "math/6.2-graphs-of-sine-cosine-and-tangent-functions.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the period of y = tan θ?",
+                "choices": [
+                  "90°",
+                  "180°",
+                  "270°",
+                  "360°"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Where are the vertical asymptotes of y = tan θ for 0° ≤ θ ≤ 360°?",
+                "choices": [
+                  "0° and 180°",
+                  "90° and 270°",
+                  "180° and 360°",
+                  "45° and 135°"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "How many solutions does sin θ = θ/180° - 1 have for 0° ≤ θ ≤ 360°?",
+                "choices": [
+                  "0",
+                  "1",
+                  "2",
+                  "3"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "In which quadrant is sin θ positive while cos θ is negative?",
+          "choices": [
+            "Quadrant 1",
+            "Quadrant 2",
+            "Quadrant 3",
+            "Quadrant 4"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "In quadrant 2, sine is positive and cosine is negative (the ASTC rule)."
+        },
+        {
+          "q": "Find the exact value of cos 120°.",
+          "choices": [
+            "-1/2",
+            "1/2",
+            "-√3/2",
+            "√3/2"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "120° is in quadrant 2 with reference angle 60°, and cosine is negative there: -cos 60° = -1/2."
+        },
+        {
+          "q": "Find the exact value of tan 45°.",
+          "choices": [
+            "0",
+            "1/2",
+            "1",
+            "√3"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "tan 45° = sin 45°/cos 45° = 1."
+        },
+        {
+          "q": "Find the value of sin 180°.",
+          "choices": [
+            "-1",
+            "0",
+            "1",
+            "undefined"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "At 180° the point on the unit circle is (-1, 0), so sin 180° = 0."
+        },
+        {
+          "q": "Find the value of cos 0°.",
+          "choices": [
+            "0",
+            "1",
+            "-1",
+            "undefined"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "At 0° the point is (1, 0), so cos 0° = 1."
+        },
+        {
+          "q": "What happens to tan θ as θ approaches 90°?",
+          "choices": [
+            "It approaches 0",
+            "It approaches 1",
+            "It becomes undefined",
+            "It equals -1"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "cos 90° = 0, so tan 90° = sin 90°/cos 90° is undefined; the graph has a vertical asymptote there."
+        },
+        {
+          "q": "What is the period of y = tan θ?",
+          "choices": [
+            "90°",
+            "180°",
+            "270°",
+            "360°"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The tangent graph repeats every 180°."
+        },
+        {
+          "q": "What is the amplitude of y = 2 sin θ?",
+          "choices": [
+            "1",
+            "2",
+            "4",
+            "360°"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The amplitude is the coefficient of sin θ, so it is 2."
+        },
+        {
+          "q": "In which quadrants is cos θ negative?",
+          "choices": [
+            "1 and 2",
+            "2 and 3",
+            "3 and 4",
+            "1 and 4"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Cosine is the x-coordinate, which is negative on the left of the y-axis: quadrants 2 and 3."
+        },
+        {
+          "q": "Find the value of sin 270°.",
+          "choices": [
+            "-1",
+            "0",
+            "1",
+            "undefined"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "At 270° the point is (0, -1), so sin 270° = -1."
+        },
+        {
+          "q": "Find the exact value of cos 210°.",
+          "choices": [
+            "-√3/2",
+            "-1/2",
+            "1/2",
+            "√3/2"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "210° lies in quadrant 3 with reference angle 30°. Cosine is negative there: -cos 30° = -√3/2."
+        },
+        {
+          "q": "Find the exact value of sin 150°.",
+          "choices": [
+            "-1/2",
+            "1/2",
+            "√3/2",
+            "-√3/2"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Reference angle 30° in quadrant 2, where sine is positive: sin 150° = 1/2."
+        },
+        {
+          "q": "Find the exact value of tan 135°.",
+          "choices": [
+            "-1",
+            "1",
+            "-√3",
+            "√3"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Reference angle 45° in quadrant 2, where tangent is negative: tan 135° = -1."
+        },
+        {
+          "q": "Solve 2 sin θ = 1 for 0° ≤ θ ≤ 360°.",
+          "choices": [
+            "30° and 150°",
+            "30° and 330°",
+            "60° and 120°",
+            "150° and 210°"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "sin θ = 0.5, so θ = 30° in quadrant 1 and 180° - 30° = 150° in quadrant 2."
+        },
+        {
+          "q": "Solve cos θ = 1/2 for 0° ≤ θ ≤ 360°.",
+          "choices": [
+            "60° and 300°",
+            "60° and 120°",
+            "30° and 330°",
+            "120° and 240°"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Cosine is positive in quadrants 1 and 4: θ = 60° and 360° - 60° = 300°."
+        },
+        {
+          "q": "Solve tan θ = √3 for 0° ≤ θ ≤ 360°.",
+          "choices": [
+            "60° and 240°",
+            "60° and 120°",
+            "30° and 210°",
+            "120° and 300°"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Tangent is positive in quadrants 1 and 3: θ = 60° and 180° + 60° = 240°."
+        },
+        {
+          "q": "Find the reference angle of 200°.",
+          "choices": [
+            "20°",
+            "70°",
+            "160°",
+            "200°"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "200° is in quadrant 3, so the reference angle is 200° - 180° = 20°."
+        },
+        {
+          "q": "θ is in quadrant 2 and sin θ = 3/5. Find cos θ.",
+          "choices": [
+            "4/5",
+            "-4/5",
+            "-3/5",
+            "-5/4"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Using a 3-4-5 triangle, cos θ has magnitude 4/5 and is negative in quadrant 2."
+        },
+        {
+          "q": "For 0° ≤ θ ≤ 360°, where does the graph of y = cos θ cross the θ-axis?",
+          "choices": [
+            "90° and 270°",
+            "0° and 180°",
+            "180° and 360°",
+            "0° and 360°"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "cos θ = 0 at 90° and 270°, which are the zeros of the cosine curve."
+        },
+        {
+          "q": "Solve sin θ = 0 for 0° ≤ θ ≤ 360°.",
+          "choices": [
+            "0°, 180°, 360°",
+            "90°, 270°",
+            "0°, 90°, 180°",
+            "180° only"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The sine graph meets the axis at 0°, 180° and 360°."
+        },
+        {
+          "q": "Solve sin θ = -0.5 for 0° ≤ θ ≤ 360° and find the sum of the solutions.",
+          "choices": [
+            "480°",
+            "540°",
+            "600°",
+            "660°"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Reference angle 30°; sine is negative in quadrants 3 and 4: 210° and 330°. Sum = 540°."
+        },
+        {
+          "q": "Solve 2 sin θ = -√3 for 0° ≤ θ ≤ 360°.",
+          "choices": [
+            "240° and 300°",
+            "210° and 330°",
+            "120° and 240°",
+            "60° and 300°"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "sin θ = -√3/2 with reference angle 60°. Sine is negative in quadrants 3 and 4: 240° and 300°."
+        },
+        {
+          "q": "Solve tan θ = -1 for 0° ≤ θ ≤ 360°.",
+          "choices": [
+            "135° and 315°",
+            "45° and 225°",
+            "135° and 225°",
+            "45° and 135°"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Tangent is negative in quadrants 2 and 4 with reference angle 45°: 135° and 315°."
+        },
+        {
+          "q": "Solve sin 2θ = 0.5 for 0° ≤ θ ≤ 360°.",
+          "choices": [
+            "15°, 75°, 195°, 255°",
+            "30°, 150° only",
+            "15°, 75° only",
+            "30°, 150°, 210°, 330°"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "2θ ranges from 0° to 720°. Solving gives 2θ = 30°, 150°, 390°, 510°, so θ = 15°, 75°, 195°, 255°."
+        },
+        {
+          "q": "How many solutions does sin θ = θ/180° - 1 have for 0° ≤ θ ≤ 360°?",
+          "choices": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The line and the sine curve meet only at θ = 180°, where both give 0, so there is one solution."
+        },
+        {
+          "q": "θ is in quadrant 3 and cos θ = -5/13. Find tan θ.",
+          "choices": [
+            "12/5",
+            "-12/5",
+            "5/12",
+            "-5/12"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A 5-12-13 triangle gives sin θ = -12/13. Then tan θ = sin/cos = 12/5, positive as expected in quadrant 3."
+        },
+        {
+          "q": "For 0° ≤ θ ≤ 360°, solve sin θ = cos θ.",
+          "choices": [
+            "45° and 225°",
+            "45° and 135°",
+            "135° and 315°",
+            "45° only"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "sin θ = cos θ means tan θ = 1, so θ = 45° and 180° + 45° = 225°."
+        },
+        {
+          "q": "Find the maximum value of y = 3 - 2 cos θ.",
+          "choices": [
+            "1",
+            "3",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "cos θ is at least -1, so the maximum is 3 - 2(-1) = 5."
+        },
+        {
+          "q": "Solve 2 sin(θ - 30°) = 1 for 0° ≤ θ ≤ 360°.",
+          "choices": [
+            "60° and 180°",
+            "30° and 150°",
+            "90° and 270°",
+            "60° and 240°"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "sin(θ - 30°) = 0.5 ⇒ θ - 30° = 30° or 150° ⇒ θ = 60° or 180°."
+        },
+        {
+          "q": "θ is in quadrant 4 and tan θ = -4/3. Find sin θ.",
+          "choices": [
+            "-4/5",
+            "4/5",
+            "-3/5",
+            "3/5"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "With opposite 4 and adjacent 3, the hypotenuse is 5. Sine is negative in quadrant 4: sin θ = -4/5."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "ASTC Rule",
+          "back": "Quadrant 1: all positive. Quadrant 2: sine positive. Quadrant 3: tangent positive. Quadrant 4: cosine positive."
+        },
+        {
+          "front": "Reference Angle Formulas",
+          "back": "Q1: α = θ. Q2: α = 180° - θ. Q3: α = θ - 180°. Q4: α = 360° - θ. The reference angle is always acute."
+        },
+        {
+          "front": "Exact Values at 30° and 60°",
+          "back": "sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3. sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3."
+        },
+        {
+          "front": "Exact Values at 45°",
+          "back": "sin 45° = cos 45° = 1/√2 and tan 45° = 1."
+        },
+        {
+          "front": "Sine vs Cosine Graph",
+          "back": "y = sin θ starts at (0, 0). y = cos θ starts at (0, 1). Both have period 360°, amplitude 1, maximum 1 and minimum -1."
+        },
+        {
+          "front": "Tangent Graph",
+          "back": "Period 180°. Vertical asymptotes at 90° and 270° (where cos θ = 0). The curve is not defined at those angles."
+        },
+        {
+          "front": "Solving Trigonometric Equations Graphically",
+          "back": "Sketch both sides and read off the intersections inside the required domain. The number of intersections is the number of solutions."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "chapter-7-measures-of-dispersion-for-grouped-data",
+      "title": "Measures of Dispersion for Grouped Data",
+      "blurb": "Class intervals and boundaries, histograms, frequency polygons, ogives, and the mean, variance and standard deviation of grouped data.",
+      "topics": [
+        {
+          "id": "7.1",
+          "title": "Dispersion",
+          "notesFile": "math/7.1-dispersion.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "For the class interval 21 - 30 (whole numbers), what are the lower and upper boundaries?",
+                "choices": [
+                  "21 and 30",
+                  "20.5 and 30.5",
+                  "20 and 31",
+                  "25.5 and 30.5"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Which graph plots cumulative frequency against upper boundaries and is used to find quartiles?",
+                "choices": [
+                  "Histogram",
+                  "Frequency polygon",
+                  "Ogive",
+                  "Bar chart"
+                ],
+                "answer": 2
+              }
+            ],
+            "hard": [
+              {
+                "q": "For a total frequency N = 80, at what cumulative frequencies do you read Q1 and Q3 from an ogive?",
+                "choices": [
+                  "20 and 60",
+                  "25 and 75",
+                  "40 and 80",
+                  "10 and 30"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "7.2",
+          "title": "Measures of Dispersion",
+          "notesFile": "math/7.2-measures-of-dispersion.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "For grouped data, which x value represents each class in the mean and variance formulas?",
+                "choices": [
+                  "Lower limit",
+                  "Upper limit",
+                  "Midpoint",
+                  "Class boundary"
+                ],
+                "answer": 2
+              }
+            ],
+            "medium": [
+              {
+                "q": "Given ∑f = 20 and ∑fx = 300, calculate the mean.",
+                "choices": [
+                  "15",
+                  "20",
+                  "240",
+                  "12"
+                ],
+                "answer": 0
+              }
+            ],
+            "hard": [
+              {
+                "q": "Given ∑f = 20, ∑fx = 300 and ∑fx² = 4,800, calculate the standard deviation.",
+                "choices": [
+                  "3.87",
+                  "15.00",
+                  "225.00",
+                  "4.00"
+                ],
+                "answer": 0
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "A frequency table gives ∑fx = 300 for ∑f = 20. Find the mean.",
+          "choices": [
+            "12",
+            "15",
+            "20",
+            "240"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Mean = ∑fx/∑f = 300/20 = 15."
+        },
+        {
+          "q": "For whole-number data in the class 21 - 30, what are the lower and upper boundaries?",
+          "choices": [
+            "21 and 30",
+            "20.5 and 30.5",
+            "20 and 31",
+            "25.5 and 30.5"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Boundaries are limits ± 0.5: 20.5 and 30.5."
+        },
+        {
+          "q": "Find the midpoint of the class interval 10 - 14.",
+          "choices": [
+            "11",
+            "12",
+            "12.5",
+            "14"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Midpoint = (10 + 14)/2 = 12."
+        },
+        {
+          "q": "The smallest value in a data set is 12 and the largest is 45. Find the range.",
+          "choices": [
+            "33",
+            "45",
+            "12",
+            "57"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Range = 45 - 12 = 33."
+        },
+        {
+          "q": "An ogive is drawn by plotting cumulative frequency against which values?",
+          "choices": [
+            "Class midpoints",
+            "Upper class boundaries",
+            "Lower class limits",
+            "Frequencies"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "An ogive plots cumulative frequency against the upper boundary of each class."
+        },
+        {
+          "q": "For N = 60, at what cumulative frequency is Q1 read from an ogive?",
+          "choices": [
+            "15",
+            "30",
+            "45",
+            "60"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Q1 is read at N/4 = 15."
+        },
+        {
+          "q": "A distribution has variance 25. Find its standard deviation.",
+          "choices": [
+            "5",
+            "12.5",
+            "25",
+            "625"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "σ = √25 = 5."
+        },
+        {
+          "q": "A data set has 50 values. At which cumulative frequency is the median read from its ogive?",
+          "choices": [
+            "20",
+            "25",
+            "30",
+            "50"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The median is read at N/2 = 25."
+        },
+        {
+          "q": "How is a frequency polygon drawn?",
+          "choices": [
+            "Bars on class boundaries",
+            "Straight lines joining the midpoints of adjacent classes",
+            "A smooth curve of cumulative frequency",
+            "A pie chart"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The polygon joins class midpoints (or bar tops) with straight lines, starting and ending on the axis."
+        },
+        {
+          "q": "Every value in a data set is increased by 3. What happens to the mean?",
+          "choices": [
+            "It stays the same",
+            "It increases by 3",
+            "It triples",
+            "It increases by 9"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Adding a constant to every value shifts the mean by that constant."
+        },
+        {
+          "q": "Given ∑f = 20, ∑fx = 300 and ∑fx² = 4,800, find the variance.",
+          "choices": [
+            "15",
+            "225",
+            "240",
+            "3.87"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Mean = 15, so σ² = 4,800/20 - 15² = 240 - 225 = 15."
+        },
+        {
+          "q": "For the same data (variance 15), find the standard deviation correct to two decimal places.",
+          "choices": [
+            "3.87",
+            "3.46",
+            "7.75",
+            "15.00"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "σ = √15 ≈ 3.87."
+        },
+        {
+          "q": "Find the class width of the interval 15 - 19.",
+          "choices": [
+            "4",
+            "5",
+            "6",
+            "19"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Class width = upper limit - lower limit + 1 = 19 - 15 + 1 = 5 (or 19.5 - 14.5)."
+        },
+        {
+          "q": "An ogive gives Q1 = 20 and Q3 = 60. Find the interquartile range.",
+          "choices": [
+            "20",
+            "40",
+            "60",
+            "80"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "IQR = Q3 - Q1 = 60 - 20 = 40."
+        },
+        {
+          "q": "Every value in a data set is multiplied by 2. What happens to the variance?",
+          "choices": [
+            "It doubles",
+            "It becomes four times larger",
+            "It stays the same",
+            "It halves"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Multiplying by k multiplies variance by k²: 2² = 4."
+        },
+        {
+          "q": "Every value in a data set is increased by 5. What happens to the standard deviation?",
+          "choices": [
+            "It increases by 5",
+            "It stays the same",
+            "It increases by 25",
+            "It becomes five times larger"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A shift changes the mean but not the spread, so σ is unchanged."
+        },
+        {
+          "q": "A data set has mean 8 and standard deviation 2. Every value is increased by 5. Find the new mean and standard deviation.",
+          "choices": [
+            "13 and 2",
+            "13 and 7",
+            "8 and 2",
+            "13 and 25"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The mean increases by 5 to 13; the standard deviation is unchanged at 2."
+        },
+        {
+          "q": "A cumulative frequency table shows 12 at the end of one class and 20 at the end of the next. Find the frequency of the second class.",
+          "choices": [
+            "8",
+            "12",
+            "20",
+            "32"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Frequency = 20 - 12 = 8."
+        },
+        {
+          "q": "Group A has 10 values with mean 6; group B has 20 values with mean 9. Find the combined mean.",
+          "choices": [
+            "7.5",
+            "8",
+            "8.5",
+            "9"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Combined mean = (10×6 + 20×9)/30 = 240/30 = 8."
+        },
+        {
+          "q": "Set A has σ = 2 and mean 10; set B has σ = 2 and mean 50. Which set is relatively more dispersed?",
+          "choices": [
+            "Set A",
+            "Set B",
+            "They are equally dispersed",
+            "Cannot be determined"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Compare coefficients of variation: A is 2/10 = 20%, B is 2/50 = 4%, so A is relatively more dispersed."
+        },
+        {
+          "q": "Marks of 40 pupils give ∑fx = 1,090 and ∑fx² = 34,480. Find the standard deviation, correct to two decimal places.",
+          "choices": [
+            "10.93",
+            "7.61",
+            "119.44",
+            "27.25"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Mean = 27.25 and σ² = 862 - 742.5625 = 119.4375, so σ ≈ 10.93."
+        },
+        {
+          "q": "A data set has mean 16 and variance 25. Every value is multiplied by 3 and then 2 is added. Find the new mean and variance.",
+          "choices": [
+            "50 and 225",
+            "50 and 75",
+            "48 and 225",
+            "50 and 625"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Mean = 3(16) + 2 = 50. Variance = 3² × 25 = 225 (adding 2 does not change it)."
+        },
+        {
+          "q": "A data set of 25 values has mean 12 and variance 16. Find ∑fx².",
+          "choices": [
+            "4,000",
+            "3,600",
+            "400",
+            "4,800"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "σ² = ∑fx²/n - x̄² ⇒ 16 = ∑fx²/25 - 144 ⇒ ∑fx² = 25 × 160 = 4,000."
+        },
+        {
+          "q": "Ten values have mean 7. One value of 15 is replaced by 25. Find the new mean.",
+          "choices": [
+            "7.5",
+            "8",
+            "8.5",
+            "9"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Total rises from 70 to 80, so the new mean is 8."
+        },
+        {
+          "q": "For N = 80, at which cumulative frequencies are Q1 and Q3 read from an ogive?",
+          "choices": [
+            "20 and 60",
+            "25 and 75",
+            "40 and 80",
+            "10 and 30"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Q1 at N/4 = 20 and Q3 at 3N/4 = 60."
+        },
+        {
+          "q": "Which measure of dispersion is unaffected by a single extremely large value?",
+          "choices": [
+            "Range",
+            "Interquartile range",
+            "Standard deviation",
+            "Variance"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The IQR depends only on the middle 50% of the data, so it resists outliers; range, σ and variance are all affected."
+        },
+        {
+          "q": "The values 2, 4, 6, 8, 10 have variance 8. Find the variance after every value is multiplied by 3.",
+          "choices": [
+            "24",
+            "48",
+            "72",
+            "96"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Variance scales by k²: 9 × 8 = 72."
+        },
+        {
+          "q": "Two classes have the same mean mark of 60, but class X has σ = 4 and class Y has σ = 12. What can be concluded?",
+          "choices": [
+            "Class Y's marks are more spread out from the mean",
+            "Class X performed better overall",
+            "Class Y has a higher total",
+            "Both classes have identical distributions"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Equal means with a larger standard deviation means the values in class Y are more dispersed around 60."
+        },
+        {
+          "q": "A grouped distribution has ∑f = 25, ∑fx = 500 and variance 36. Find ∑fx².",
+          "choices": [
+            "10,900",
+            "10,000",
+            "11,536",
+            "13,600"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Mean = 500/25 = 20. Using σ² = ∑fx²/∑f - x̄²: 36 = ∑fx²/25 - 400, so ∑fx² = 25 × 436 = 10,900."
+        },
+        {
+          "q": "A new value exactly equal to the mean is added to a data set. What happens to the variance?",
+          "choices": [
+            "It increases",
+            "It decreases",
+            "It stays exactly the same",
+            "It becomes zero"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The added value contributes no deviation but raises n, so the average squared deviation (variance) falls slightly."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Class Boundaries",
+          "back": "Lower boundary = lower limit - 0.5, upper boundary = upper limit + 0.5 (for whole-number data)."
+        },
+        {
+          "front": "Grouped Data Mean",
+          "back": "x̄ = ∑fx / ∑f, where x is the class midpoint and f is the class frequency."
+        },
+        {
+          "front": "Grouped Data Variance and Standard Deviation",
+          "back": "σ² = ∑fx²/∑f - x̄² and σ = √σ²."
+        },
+        {
+          "front": "Ogive Plotting Points",
+          "back": "Plot (upper boundary, cumulative frequency) and start at (lower boundary of the first class, 0)."
+        },
+        {
+          "front": "Quartiles from an Ogive",
+          "back": "Q1 at cumulative frequency N/4, Q3 at 3N/4. IQR = Q3 - Q1."
+        },
+        {
+          "front": "Effect of Adding a Constant",
+          "back": "Adding a constant to every value changes the mean but not the variance, standard deviation or IQR."
+        },
+        {
+          "front": "Effect of Multiplying by a Constant",
+          "back": "Multiplying every value by k multiplies the mean and standard deviation by k and the variance by k²."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "chapter-8-mathematical-modeling",
+      "title": "Mathematical Modeling",
+      "blurb": "What a mathematical model is, the six steps of the modeling process, worked examples and how to write a modeling report.",
+      "topics": [
+        {
+          "id": "8.1",
+          "title": "What Is Mathematical Modeling?",
+          "notesFile": "math/8.1-what-is-mathematical-modeling.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "What is the main purpose of a mathematical model?",
+                "choices": [
+                  "To make problems more complicated",
+                  "To simplify reality so we can predict and make informed decisions",
+                  "To remove the need for assumptions",
+                  "To guarantee an exact answer"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "What is an assumption in a mathematical model?",
+                "choices": [
+                  "A proven fact",
+                  "A condition accepted as true to simplify the model",
+                  "A calculation error",
+                  "The final answer"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "Which statement about models is TRUE?",
+                "choices": [
+                  "A model must match reality exactly",
+                  "A useful model can still be imperfect and needs validation",
+                  "Models never need to be refined",
+                  "Assumptions can be ignored once the model is built"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "8.2",
+          "title": "The Six Steps of the Modeling Process",
+          "notesFile": "math/8.2-the-six-steps-of-the-modeling-process.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which step comes immediately after validating and interpreting the solution?",
+                "choices": [
+                  "Reporting the findings",
+                  "Refining the model",
+                  "Making assumptions",
+                  "Applying mathematics"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "In which step do you identify the variables and state the assumptions?",
+                "choices": [
+                  "Step 1",
+                  "Step 2",
+                  "Step 4",
+                  "Step 6"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "A model's predictions differ greatly from real data. What should you do?",
+                "choices": [
+                  "Report the model as correct",
+                  "Refine the assumptions and equations, then validate again",
+                  "Delete the data",
+                  "Skip validation"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "8.3",
+          "title": "Worked Example: Choosing the Cheaper Ride",
+          "notesFile": "math/8.3-worked-example-choosing-the-cheaper-ride.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Service A charges RM3 plus RM1.50 per km. Which expression gives the total fare for x km?",
+                "choices": [
+                  "3x + 1.5",
+                  "3 + 1.5x",
+                  "1.5 + 3x",
+                  "4.5x"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Service A: C = 3 + 1.5x. Service B: C = 6 + x. At what distance are the fares equal?",
+                "choices": [
+                  "4 km",
+                  "6 km",
+                  "8 km",
+                  "10 km"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "Using C_A = 3 + 1.5x and C_B = 6 + x, which service is cheaper for a 20 km trip and by how much?",
+                "choices": [
+                  "A, by RM4",
+                  "B, by RM4",
+                  "A, by RM2",
+                  "They are equal"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "8.4",
+          "title": "Writing a Modeling Report",
+          "notesFile": "math/8.4-writing-a-modeling-report.md",
+          "quiz": {
+            "easy": [
+              {
+                "q": "Which item belongs in a modeling report?",
+                "choices": [
+                  "Only the final answer",
+                  "Assumptions, model, results and conclusion",
+                  "Personal opinions only",
+                  "Raw data with no explanation"
+                ],
+                "answer": 1
+              }
+            ],
+            "medium": [
+              {
+                "q": "Why should limitations be stated in a modeling report?",
+                "choices": [
+                  "To make the report longer",
+                  "So readers know when the model may fail",
+                  "Because the model is wrong",
+                  "They should not be stated"
+                ],
+                "answer": 1
+              }
+            ],
+            "hard": [
+              {
+                "q": "A report recommends the cheaper service for all trips. Which refinement makes the recommendation more useful?",
+                "choices": [
+                  "Remove the assumptions",
+                  "Include the distance range where each service is cheaper",
+                  "Delete the fare formulas",
+                  "Round all answers to whole ringgit"
+                ],
+                "answer": 1
+              }
+            ]
+          }
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why do we build a mathematical model instead of working with the real situation directly?",
+          "choices": [
+            "To make the problem harder",
+            "To simplify reality so predictions and decisions become possible",
+            "To remove the need for data",
+            "To guarantee exact answers"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A model is a simplified representation that captures the essential features, making the situation analysable and predictable."
+        },
+        {
+          "q": "What is the first step of the mathematical modeling process?",
+          "choices": [
+            "Report the findings",
+            "Identify the problem",
+            "Validate the solution",
+            "Refine the model"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The process begins by identifying and defining the real-world problem."
+        },
+        {
+          "q": "Which step comes immediately after validating and interpreting the solution?",
+          "choices": [
+            "Reporting the findings",
+            "Refining the model",
+            "Making assumptions",
+            "Applying mathematics"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Validation is followed by refinement if the model does not match reality."
+        },
+        {
+          "q": "A model of a taxi fare ignores waiting time. What is this simplification called?",
+          "choices": [
+            "An assumption",
+            "A conclusion",
+            "A validation",
+            "A report"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "An assumption is a condition accepted as true to keep the model workable, such as ignoring waiting time."
+        },
+        {
+          "q": "Which item must a modeling report include?",
+          "choices": [
+            "Only the final number",
+            "Assumptions, model, results and limitations",
+            "Personal opinions only",
+            "The raw data with no explanation"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A report states the problem, assumptions, model, working, validation, limitations and conclusion."
+        },
+        {
+          "q": "How does a mathematical model relate to the real world?",
+          "choices": [
+            "It is an exact copy",
+            "It is a simplified representation",
+            "It is unrelated",
+            "It replaces the real world"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A model is deliberately simpler than reality, built on assumptions that keep it useful."
+        },
+        {
+          "q": "At which step do you use equations, graphs or tables to solve the problem?",
+          "choices": [
+            "Step 1",
+            "Step 2",
+            "Step 3",
+            "Step 5"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Step 3 applies mathematics to the assumptions and variables identified in step 2."
+        },
+        {
+          "q": "What does validating a model involve?",
+          "choices": [
+            "Comparing its predictions with real data",
+            "Deleting the assumptions",
+            "Writing the report",
+            "Choosing the variables"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Validation checks how closely the model's output matches observed reality."
+        },
+        {
+          "q": "Which of these is a mathematical model of a phone bill?",
+          "choices": [
+            "A written description of the company",
+            "The equation C = 40 + 0.2m",
+            "A photo of a phone",
+            "A list of customers"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "An equation relating cost to usage is a mathematical model."
+        },
+        {
+          "q": "What is the purpose of the final step, reporting the findings?",
+          "choices": [
+            "To hide the assumptions",
+            "To communicate the model, results and limitations to others",
+            "To repeat the calculation",
+            "To collect more data"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The report lets others understand, check and use the model and its conclusions."
+        },
+        {
+          "q": "Which sequence is the correct order of the six modeling steps?",
+          "choices": [
+            "Identify problem → assumptions and variables → apply mathematics → validate → refine → report",
+            "Assumptions → report → validate → identify problem → refine → apply mathematics",
+            "Apply mathematics → identify problem → report → validate → assumptions → refine",
+            "Validate → refine → report → assumptions → apply mathematics → identify problem"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The KSSM sequence is identify, assume and define variables, apply mathematics, validate and interpret, refine, then report."
+        },
+        {
+          "q": "A ride-hailing app charges C = 3 + 1.5x ringgit for x km. What is the fare for an 8 km trip?",
+          "choices": [
+            "RM11.50",
+            "RM12.00",
+            "RM15.00",
+            "RM19.50"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "C = 3 + 1.5(8) = 3 + 12 = RM15."
+        },
+        {
+          "q": "Service A charges C = 3 + 1.5x and service B charges C = 6 + x. At what distance are the fares equal?",
+          "choices": [
+            "4 km",
+            "6 km",
+            "8 km",
+            "10 km"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Set 3 + 1.5x = 6 + x ⇒ 0.5x = 3 ⇒ x = 6 km."
+        },
+        {
+          "q": "Using C = 3 + 1.5x and C = 6 + x, which service is cheaper for a 4 km trip?",
+          "choices": [
+            "The first, by RM1",
+            "The second, by RM1",
+            "The first, by RM2",
+            "They cost the same"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "First: RM9; second: RM10. The first is cheaper by RM1 because it wins below 6 km."
+        },
+        {
+          "q": "At 10 km, how do the two fares C = 3 + 1.5x and C = 6 + x compare?",
+          "choices": [
+            "The first is RM2 more",
+            "The second is RM2 more",
+            "They are equal",
+            "The first is RM1 less"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "First: RM18; second: RM16. Beyond 6 km the first service costs more, here by RM2."
+        },
+        {
+          "q": "In the fare model C = 3 + 1.5x, which is the independent variable?",
+          "choices": [
+            "C",
+            "x",
+            "3",
+            "1.5"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The distance x is chosen freely, and the fare C depends on it."
+        },
+        {
+          "q": "A model predicts 50 customers but the actual figure is 45. By how much does it overestimate?",
+          "choices": [
+            "5",
+            "10%",
+            "5%",
+            "11.1%"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The prediction is 5 customers above the actual value."
+        },
+        {
+          "q": "Which assumption is most likely to fail in a model of a car's fuel use based on distance alone?",
+          "choices": [
+            "Fuel is sold by the litre",
+            "Traffic and driving speed stay constant",
+            "Distance is measured in km",
+            "The car has four wheels"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Real traffic and speed vary, changing fuel use; the other options are units or fixed facts, not modeling assumptions."
+        },
+        {
+          "q": "Which item does NOT belong in a modeling report?",
+          "choices": [
+            "The assumptions used",
+            "The equations and working",
+            "The limitations",
+            "The author's unrelated personal opinions"
+          ],
+          "answer": 3,
+          "difficulty": "medium",
+          "a": "A report is evidence-based; unrelated opinions are not part of the model or its validation."
+        },
+        {
+          "q": "A model predicts 120 customers but 90 arrive. What is the next sensible step?",
+          "choices": [
+            "Report the model as correct",
+            "Refine the assumptions or equations, then validate again",
+            "Discard the data",
+            "Skip validation"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A large gap signals that the model needs refinement before it can be trusted."
+        },
+        {
+          "q": "Plan A is C = 5 + 1.20x and plan B is C = 2 + 1.70x, where x is the number of km. Find the distance where the costs are equal.",
+          "choices": [
+            "4 km",
+            "6 km",
+            "8 km",
+            "10 km"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "5 + 1.2x = 2 + 1.7x ⇒ 3 = 0.5x ⇒ x = 6 km."
+        },
+        {
+          "q": "A model predicts 120 visitors but the actual figure is 90. What is the percentage error relative to the actual value?",
+          "choices": [
+            "25%",
+            "30%",
+            "33.3%",
+            "75%"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Error = (120 - 90)/90 × 100 = 33.3% overestimate."
+        },
+        {
+          "q": "Phone plan A costs RM40 plus RM0.20 per minute; plan B costs RM60 plus RM0.10 per minute. At how many minutes do the plans cost the same?",
+          "choices": [
+            "100",
+            "200",
+            "300",
+            "400"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "40 + 0.2m = 60 + 0.1m ⇒ 0.1m = 20 ⇒ m = 200 minutes."
+        },
+        {
+          "q": "For the same plans (A: RM40 + RM0.20/min, B: RM60 + RM0.10/min), which is cheaper for 300 minutes and by how much?",
+          "choices": [
+            "A, by RM10",
+            "B, by RM10",
+            "A, by RM20",
+            "B, by RM20"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A = 40 + 60 = RM100; B = 60 + 30 = RM90. B is cheaper by RM10 above the 200-minute break-even."
+        },
+        {
+          "q": "A fare model is C = 3 + 1.5x with C in ringgit. A student has RM100. What is the greatest whole number of kilometres affordable?",
+          "choices": [
+            "63 km",
+            "64 km",
+            "65 km",
+            "66 km"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "100 = 3 + 1.5x ⇒ x = 64.67, so the greatest whole kilometre is 64."
+        },
+        {
+          "q": "A linear model fitted to data from 0-10 km is used to predict the fare for 100 km. What is the main risk?",
+          "choices": [
+            "The gradient will change sign",
+            "The model may not be valid outside the range of the data",
+            "The units will change",
+            "The fare will be negative"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Extrapolating far beyond the fitted range can be unreliable because the real relationship may stop being linear."
+        },
+        {
+          "q": "In the model C = 3 + 1.5x, what does the coefficient 1.5 represent?",
+          "choices": [
+            "The fixed charge",
+            "The cost per additional kilometre",
+            "The total fare",
+            "The number of trips"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "It is the gradient: each extra kilometre adds RM1.50, while 3 is the fixed base charge."
+        },
+        {
+          "q": "Model A is within 10% of the actual values and model B is within 20%. Which is preferred, and why?",
+          "choices": [
+            "A, because it predicts more accurately",
+            "B, because a larger error is safer",
+            "A, because it uses fewer variables",
+            "Neither, because all models are invalid"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Both models may be valid, but A is more accurate and therefore more useful for decisions."
+        },
+        {
+          "q": "A model assumes no traffic delays when estimating delivery time. Deliveries are often late. What does this indicate?",
+          "choices": [
+            "The assumption is too strong and must be refined",
+            "The model is perfect",
+            "The data are wrong",
+            "Time cannot be modeled"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Systematic lateness shows the assumption fails in reality, so the model needs refinement, such as adding a delay factor."
+        },
+        {
+          "q": "A car park charges RM2 for the first hour and RM1.50 for each additional hour. Which model gives the charge C for t hours (t ≥ 1, whole hours)?",
+          "choices": [
+            "C = 2t",
+            "C = 2 + 1.5(t - 1)",
+            "C = 1.5t + 2",
+            "C = 3.5t"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The first hour costs RM2 and the remaining (t - 1) hours cost RM1.50 each: C = 2 + 1.5(t - 1)."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Mathematical Model",
+          "back": "A mathematical representation (equation, graph, table or function) of a real situation, built on simplifying assumptions."
+        },
+        {
+          "front": "Six Steps of Modeling",
+          "back": "1) Identify the problem. 2) Make assumptions and identify variables. 3) Apply mathematics. 4) Validate and interpret. 5) Refine the model. 6) Report the findings."
+        },
+        {
+          "front": "Assumption",
+          "back": "A condition accepted as true to make the model workable, e.g. constant speed or no traffic delays."
+        },
+        {
+          "front": "Validation",
+          "back": "Comparing the model's predictions with real data. If they differ greatly, the model must be refined."
+        },
+        {
+          "front": "Refinement",
+          "back": "Improving assumptions, variables or equations after validation, then validating again."
+        },
+        {
+          "front": "Contents of a Modeling Report",
+          "back": "Problem, assumptions, variables, model and equations, working, validation, limitations, conclusion and recommendation."
+        }
+      ]
+    }
+  ]
+}
