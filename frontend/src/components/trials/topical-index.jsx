@@ -16,7 +16,7 @@ function TopicRow({ trial, topic }) {
     <Link
       to={`/trials/${trial.id}/topical/${topic.id}`}
       data-testid={`topical-topic-${topic.id}`}
-      className="tap-row group flex items-start gap-3 border-b border-rule/80 py-3.5 transition-colors hover:bg-surface-light/70 dark:border-rule-dark/80 dark:hover:bg-white/[0.025]"
+      className="tap-row group flex items-start gap-3 border-b border-rule/80 py-4 transition-colors hover:bg-surface-light/70 dark:border-rule-dark/80 dark:hover:bg-white/[0.025]"
     >
       <span
         className="w-7 shrink-0 pt-0.5 font-serif text-lg leading-none tabular-nums text-graphite-muted/45 dark:text-paper/25"

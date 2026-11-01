@@ -30,7 +30,7 @@ export function ResultCard({ q, index, chosen, lang }) {
   return (
     <div
       data-testid={`result-item-${index}`}
-      className="border border-rule bg-surface-light p-4 shadow-soft dark:border-rule-dark dark:bg-surface-dark sm:p-5"
+      className="border border-rule bg-surface-light card-inset shadow-soft dark:border-rule-dark dark:bg-surface-dark"
     >
       <div className="flex items-center justify-between gap-3">
         <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
@@ -53,7 +53,7 @@ export function ResultCard({ q, index, chosen, lang }) {
       </div>
 
       {mcq ? (
-        <div className="mt-3.5 space-y-1.5">
+        <div className="mt-3 space-y-1.5">
           {q.choices.map((choice, choiceIndex) => {
             const isAnswer = choiceIndex === q.answer
             const isPicked = choiceIndex === chosen
@@ -92,13 +92,13 @@ export function ResultCard({ q, index, chosen, lang }) {
           })}
         </div>
       ) : (
-        <div className="mt-3.5 rounded-lg border border-rule bg-paper-warm p-3.5 text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
+        <div className="mt-3 rounded-lg border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
           <Markdown>{q.a}</Markdown>
         </div>
       )}
 
       {mcq && explanation && (
-        <div className="mt-3.5 rounded-lg border border-rule bg-paper-warm p-3.5 text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
+        <div className="mt-3 rounded-lg border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
           <div className="mb-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
             {t(lang, 'explanation')}
           </div>
@@ -174,7 +174,7 @@ export default function QuizResults({
           </button>
         </div>
 
-        <div className="px-5 pb-5 pt-5 sm:px-6">
+        <div className="card-region py-5">
           <div className="grid gap-5 sm:grid-cols-[auto_minmax(0,1fr)] sm:items-center sm:gap-7">
             <div>
               <div className="flex items-baseline gap-1">

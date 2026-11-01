@@ -49,7 +49,7 @@ export default function Home() {
         aria-labelledby="subjects-heading"
         className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark"
       >
-        <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+        <div className="page-container page-pad-hero">
           <SectionLabel>{COPY.overline}</SectionLabel>
           <div className="mt-4 grid gap-5 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-12">
             <h1
@@ -88,7 +88,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section className="page-container page-pad">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <SectionLabel>{COPY.available}</SectionLabel>
@@ -115,7 +115,7 @@ export default function Home() {
             ))}
           </div>
         ) : (
-          <div className="mt-5 border-t border-rule py-10 text-sm text-graphite-muted dark:border-rule-dark dark:text-paper/50">
+          <div className="mt-5 border-t border-rule py-8 text-sm text-graphite-muted dark:border-rule-dark dark:text-paper/50">
             {COPY.empty}
           </div>
         )}
@@ -132,7 +132,7 @@ export default function Home() {
         )}
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
+      <section className="page-container page-pad-tail">
         <Link
           to="/trials"
           className="tap-card group grid gap-5 border border-rule bg-surface-light p-5 shadow-soft transition-[border-color,box-shadow] hover:border-graphite/35 hover:shadow-lift dark:border-rule-dark dark:bg-surface-dark dark:hover:border-paper/25 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end sm:p-6"

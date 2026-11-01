@@ -4,7 +4,7 @@ import { t } from '../lib/i18n'
 export default function Footer() {
   return (
     <footer className="site-footer border-t border-white/10 bg-navy text-white print:hidden">
-      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-12 sm:px-6 md:grid-cols-12 lg:px-8">
+      <div className="page-container grid grid-cols-1 gap-10 page-pad md:grid-cols-12">
         <div className="md:col-span-5">
           <Link to="/" className="inline-flex items-center gap-2.5">
             <span className="grid h-9 w-9 place-items-center border border-white/20 bg-paper font-serif text-lg leading-none text-graphite">
@@ -67,7 +67,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-[10px] uppercase tracking-[0.14em] text-white/30 sm:flex-row sm:px-6 lg:px-8">
+        <div className="page-container flex flex-col items-center justify-between gap-2 py-4 text-[10px] uppercase tracking-[0.14em] text-white/30 sm:flex-row">
           <div>© {new Date().getFullYear()} Save My SPM</div>
           <div>For SPM students</div>
         </div>

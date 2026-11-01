@@ -16,7 +16,7 @@ function PaperCard({ trial, paper, best }) {
       data-testid={`paper-card-${paper.id}`}
       className="tap-card group flex h-full flex-col border border-rule bg-surface-light shadow-soft transition-[border-color,box-shadow] hover:border-graphite/35 hover:shadow-lift dark:border-rule-dark dark:bg-surface-dark dark:hover:border-paper/25"
     >
-      <div className="flex items-center justify-between gap-3 border-b border-rule px-5 py-3 dark:border-rule-dark">
+      <div className="flex items-center justify-between gap-3 border-b border-rule card-region py-4 dark:border-rule-dark">
         <span className="text-[9px] font-semibold uppercase tracking-[0.18em] text-school dark:text-school-light">
           {paper.name}
         </span>
@@ -25,7 +25,7 @@ function PaperCard({ trial, paper, best }) {
         </span>
       </div>
 
-      <div className="flex flex-1 flex-col px-5 pb-5 pt-4">
+      <div className="flex flex-1 flex-col card-region py-5">
         <div className="flex items-baseline gap-2">
           <span className="font-serif text-[3.6rem] leading-[0.8] tracking-[-0.05em] text-graphite dark:text-paper">
             {paper.marks}
@@ -39,7 +39,7 @@ function PaperCard({ trial, paper, best }) {
           {paper.description}
         </p>
 
-        <div className="mt-4 space-y-2 border-t border-rule pt-3.5 dark:border-rule-dark">
+        <div className="mt-4 space-y-2 border-t border-rule pt-4 dark:border-rule-dark">
           <div className="flex items-center justify-between gap-3 text-[11px]">
             <span className="inline-flex items-center gap-1.5 text-graphite-muted dark:text-paper/40">
               <Clock3 className="h-3 w-3" aria-hidden="true" />
@@ -91,17 +91,19 @@ export default function Trial() {
 
   if (!trial) {
     return (
-      <div className="mx-auto max-w-3xl px-4 py-24">
-        <SectionLabel>404</SectionLabel>
-        <h1 className="mt-3 font-serif text-5xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper">
-          Trial not found.
-        </h1>
-        <Link
-          to="/trials"
-          className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-school dark:text-school-light"
-        >
-          Back to trial papers
-        </Link>
+      <div className="page-in flex min-h-[65vh] items-center bg-paper dark:bg-paper-dark">
+        <div className="page-container-narrow page-pad">
+          <SectionLabel>404</SectionLabel>
+          <h1 className="mt-3 font-serif text-5xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper">
+            Trial not found.
+          </h1>
+          <Link
+            to="/trials"
+            className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-school dark:text-school-light"
+          >
+            Back to trial papers
+          </Link>
+        </div>
       </div>
     )
   }
@@ -126,7 +128,7 @@ export default function Trial() {
         ]}
       />
 
-      <section className="mx-auto max-w-6xl px-4 py-9 sm:px-6 lg:px-8 lg:py-11">
+      <section className="page-container-trial page-pad">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <SectionLabel>The papers</SectionLabel>
@@ -139,7 +141,7 @@ export default function Trial() {
           </span>
         </div>
 
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <div className="mt-5 grid gap-5 sm:grid-cols-2">
           {trial.papers.map((paper) => (
             <PaperCard
               key={paper.id}
@@ -204,8 +206,8 @@ export default function Trial() {
             </div>
 
             <p className="mt-3 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
-              Pull every question on one chapter into a single set. Read the question first,
-              then reveal the answer or the marking scheme. Nothing is scored, so studying
+              Pull every question on one chapter into a single set. Answer each question first;
+              the explanation or marking scheme follows. Marks stay in the session, so studying
               here never changes a saved paper attempt.
             </p>
 

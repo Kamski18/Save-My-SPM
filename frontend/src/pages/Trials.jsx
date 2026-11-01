@@ -69,7 +69,7 @@ export default function Trials() {
         ]}
       />
 
-      <section className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section className="page-container-trial page-pad">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <SectionLabel>Archive</SectionLabel>
@@ -82,7 +82,7 @@ export default function Trials() {
           </span>
         </div>
 
-        <div className="mt-4 border-t border-rule dark:border-rule-dark">
+        <div className="mt-5 border-t border-rule dark:border-rule-dark">
           {TRIALS.map((trial, index) => {
             const best = bestOf(records, trial)
             return (
@@ -159,7 +159,7 @@ export default function Trials() {
           id="topical"
           className="border-t border-rule bg-paper-warm/40 dark:border-rule-dark dark:bg-white/[0.015]"
         >
-          <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+          <div className="page-container-trial page-pad">
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div>
                 <SectionLabel>Topical</SectionLabel>
@@ -173,12 +173,12 @@ export default function Trials() {
             </div>
 
             <p className="mt-3 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
-              Pull every trial question on one chapter into a single set. Read the question
-              first, then reveal the answer or the marking scheme. Nothing is scored, so a
-              study set never disturbs a paper attempt.
+              Pull every trial question on one chapter into a single set. Answer each question
+              first; the explanation or marking scheme follows. Marks stay in the session and
+              never touch a saved paper attempt.
             </p>
 
-            <div className="mt-7 space-y-9">
+            <div className="mt-8 space-y-10">
               {TRIALS.map((trial) => {
                 const totals = trialTopicTotals(trial.id)
                 if (!totals.topics) return null
@@ -203,7 +203,7 @@ export default function Trials() {
                       </Link>
                     </div>
 
-                    <TopicalIndex trial={trial} className="mt-4" />
+                    <TopicalIndex trial={trial} className="mt-5" />
                   </div>
                 )
               })}
@@ -213,7 +213,7 @@ export default function Trials() {
       )}
 
       <section className="border-t border-rule bg-paper-warm/45 dark:border-rule-dark dark:bg-white/[0.02]">
-        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+        <div className="page-container-trial page-pad">
           <SectionLabel>How it works</SectionLabel>
           <div className="mt-5 grid gap-6 sm:grid-cols-3 sm:gap-8">
             {HOW.map((item) => (

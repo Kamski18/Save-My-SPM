@@ -16,7 +16,7 @@ export default function Flashcard({ front, back, index }) {
       aria-label={flipped ? flipLabel : `${flipLabel}: ${front}`}
     >
       <div className="flip-card-inner h-full">
-        <div className="flip-face flex flex-col justify-between border border-rule bg-surface-light p-5 text-graphite shadow-soft transition-colors hover:border-school/35 dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:hover:border-school-light/30 sm:p-6">
+        <div className="flip-face flex flex-col justify-between border border-rule bg-surface-light card-inset-lg text-graphite shadow-soft transition-colors hover:border-school/35 dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:hover:border-school-light/30">
           <div className="flex items-center justify-between gap-3">
             <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
               Card {String(index + 1).padStart(2, '0')}
@@ -34,7 +34,7 @@ export default function Flashcard({ front, back, index }) {
           </div>
         </div>
 
-        <div className="flip-face flip-back flex flex-col justify-between border border-navy-line bg-navy p-5 text-paper shadow-card sm:p-6">
+        <div className="flip-face flip-back flex flex-col justify-between border border-navy-line bg-navy card-inset-lg text-paper shadow-card">
           <div className="flex items-center justify-between gap-3">
             <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-white/55">
               Answer

@@ -471,7 +471,7 @@ function Hero() {
         className="pointer-events-none absolute inset-y-0 left-[45%] hidden w-px bg-rule/70 dark:bg-rule-dark/70 lg:block"
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 pb-14 pt-10 sm:px-6 lg:px-8 lg:pb-20 lg:pt-16">
+      <div className="page-container relative page-pad-hero">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_430px] lg:items-center lg:gap-16">
           <div>
             <div
@@ -568,7 +568,7 @@ function Catalogue() {
       aria-labelledby="catalogue-heading"
       className="border-y border-rule bg-paper-warm/55 dark:border-rule-dark dark:bg-paper-dark"
     >
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+      <div className="page-container page-pad">
         <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
           <div>
             <SectionLabel>{COPY.catalogue.eyebrow}</SectionLabel>
@@ -848,7 +848,7 @@ function InsideChapter() {
       aria-labelledby="inside-heading"
       className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark"
     >
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+      <div className="page-container page-pad">
         <div className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-7">
             <SectionLabel>{copy.eyebrow}</SectionLabel>
@@ -944,8 +944,8 @@ function InsideChapter() {
 function ClosingCTA() {
   return (
     <section className="bg-navy text-paper">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-        <div className="border-y border-white/10 py-9">
+      <div className="page-container page-pad">
+        <div className="border-y border-white/10 py-8">
           <div className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-school-light">
             <span className="h-px w-8 bg-school-light" aria-hidden="true" />
             {COPY.closing.eyebrow}

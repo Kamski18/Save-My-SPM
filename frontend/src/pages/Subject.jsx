@@ -30,18 +30,20 @@ export default function Subject() {
 
   if (!data || !meta) {
     return (
-      <div className="mx-auto max-w-3xl px-4 py-24">
-        <SectionLabel>404</SectionLabel>
-        <h1 className="mt-3 font-serif text-5xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper">
-          Subject not found.
-        </h1>
-        <Link
-          to="/home"
-          className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-school dark:text-school-light"
-        >
-          <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-          Back to notes
-        </Link>
+      <div className="page-in flex min-h-[65vh] items-center bg-paper dark:bg-paper-dark">
+        <div className="page-container-narrow page-pad">
+          <SectionLabel>404</SectionLabel>
+          <h1 className="mt-3 font-serif text-5xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper">
+            Subject not found.
+          </h1>
+          <Link
+            to="/home"
+            className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-school dark:text-school-light"
+          >
+            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+            Back to notes
+          </Link>
+        </div>
       </div>
     )
   }
@@ -62,7 +64,7 @@ export default function Subject() {
           {meta.code}
         </span>
 
-        <div className="relative mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
+        <div className="page-container page-pad-hero relative">
           <Link
             to="/home"
             data-testid="back-home"
@@ -118,7 +120,7 @@ export default function Subject() {
         </div>
       </header>
 
-      <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
+      <section className="page-container page-pad">
         <div className="flex items-end justify-between gap-4">
           <div>
             <SectionLabel>Chapters</SectionLabel>

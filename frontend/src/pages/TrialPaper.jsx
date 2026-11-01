@@ -8,8 +8,8 @@ import { getTrial, getTrialPaper, loadTrialPaper } from '../content/trials'
 
 function PaperMessage({ eyebrow, title, body, children }) {
   return (
-    <div className="page-in flex min-h-[65vh] flex-col justify-center bg-paper px-4 py-20 dark:bg-paper-dark sm:px-6 lg:px-8">
-      <div className="mx-auto w-full max-w-2xl">
+    <div className="page-in flex min-h-[65vh] items-center bg-paper dark:bg-paper-dark">
+      <div className="page-container-narrow page-pad">
         <SectionLabel>{eyebrow}</SectionLabel>
         <h1 className="mt-3 font-serif text-4xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper sm:text-5xl">
           {title}
@@ -99,7 +99,7 @@ export default function TrialPaper() {
     return (
       <div className="page-in bg-paper dark:bg-paper-dark">
         <div className="border-b border-navy-line bg-navy">
-          <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
+          <div className="page-container-trial page-pad-hero">
             <div className="h-2 w-24 bg-white/10" />
             <div className="mt-6 h-10 w-80 max-w-full bg-white/10 motion-reduce:animate-none" />
             <div className="mt-4 h-3 w-[28rem] max-w-full bg-white/[0.06]" />
@@ -113,7 +113,7 @@ export default function TrialPaper() {
             </div>
           </div>
         </div>
-        <div className="mx-auto max-w-6xl px-4 py-9 sm:px-6 lg:px-8">
+        <div className="page-container-trial page-pad-compact">
           <div className="h-16 animate-pulse border border-rule bg-surface-light motion-reduce:animate-none dark:border-rule-dark dark:bg-surface-dark" />
           <div className="mt-5 h-72 animate-pulse border border-rule bg-surface-light motion-reduce:animate-none dark:border-rule-dark dark:bg-surface-dark" />
           <p className="sr-only" role="status">

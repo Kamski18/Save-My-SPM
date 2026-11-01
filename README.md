@@ -57,7 +57,7 @@ The development and preview servers bind to `0.0.0.0` on port `3000`.
 | `/trials` | Trial archive and the Topical section |
 | `/trials/:trialId` | Trial overview and the Topical section |
 | `/trials/:trialId/paper/:paperId` | Paper 1 or Paper 2 runner |
-| `/trials/:trialId/topical/:topicId` | Read-only study set for one topic |
+| `/trials/:trialId/topical/:topicId` | Answer-first practice set for one topic |
 
 `frontend/vercel.json` rewrites all paths to `index.html`, so direct links work on a static host.
 
@@ -268,7 +268,7 @@ Trial progress is stored under `sms-trials-v1` in `localStorage`. Draft answers 
 
 ## Topical study
 
-The Topical section groups trial questions by the KSSM chapter they test. A student can open one chapter, read every tagged question, and reveal the answer or marking scheme when ready.
+The Topical section groups trial questions by the KSSM chapter they test. A student opens one chapter, answers every tagged question in the same format as the paper, then checks the explanation or marking scheme. The set is marked as they go, but the score stays in the session and never changes a saved paper attempt.
 
 The mapping lives in `frontend/src/content/trials/topics.js`:
 
@@ -293,7 +293,7 @@ Rules for adding or changing topics:
 - Keep question numbers in paper order.
 - Use the exact chapter slug from the subject JSON.
 - Do not edit a paper JSON just to add a topic; the topic map is the study layer.
-- The study page is deliberately read-only. It does not score, save, or change a paper attempt.
+- The study page is session-only. It does not save or change a paper attempt.
 
 Topical links appear on `/trials` and on each trial overview. A study set uses `/trials/:trialId/topical/:topicId`.
 

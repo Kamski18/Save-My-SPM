@@ -12,8 +12,8 @@ import {
 
 function Message({ eyebrow, title, body, children }) {
   return (
-    <div className="page-in flex min-h-[65vh] flex-col justify-center bg-paper px-4 py-20 dark:bg-paper-dark sm:px-6 lg:px-8">
-      <div className="mx-auto w-full max-w-2xl">
+    <div className="page-in flex min-h-[65vh] items-center bg-paper dark:bg-paper-dark">
+      <div className="page-container-narrow page-pad">
         <SectionLabel>{eyebrow}</SectionLabel>
         <h1 className="mt-3 font-serif text-4xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper sm:text-5xl">
           {title}
@@ -90,7 +90,7 @@ export default function TopicalTopic() {
         backLabel="Trial overview"
         eyebrow={`Topical · ${topic.form} · Chapter ${chapterLabel}`}
         title={topic.title}
-        lead="Every trial question tagged to this chapter, from both papers. Read the question first, then reveal the answer or the marking scheme."
+        lead="Answer every question tagged to this chapter, from both papers. Each answer is marked instantly, then you can check the explanation or marking scheme."
         meta={[
           { label: 'Form', value: topic.form },
           { label: 'Chapter', value: chapterLabel },
@@ -114,10 +114,10 @@ export default function TopicalTopic() {
 
       <main
         id="topical-start"
-        className="mx-auto max-w-6xl px-4 py-7 sm:px-6 lg:px-8 lg:py-9"
+        className="page-container-trial page-pad"
       >
         {error ? (
-          <div className="border border-rule bg-paper-warm/55 px-4 py-5 dark:border-rule-dark dark:bg-white/[0.03]">
+          <div className="border border-rule bg-paper-warm/55 card-region py-5 dark:border-rule-dark dark:bg-white/[0.03]">
             <SectionLabel>Study set</SectionLabel>
             <h2 className="mt-2 font-serif text-2xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
               The questions did not load.
@@ -129,7 +129,7 @@ export default function TopicalTopic() {
             <button
               type="button"
               onClick={() => setReloadKey((value) => value + 1)}
-              className="tap mt-4 inline-flex min-h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+              className="tap mt-5 inline-flex min-h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
             >
               <RotateCw className="h-3 w-3" aria-hidden="true" />
               Try again
@@ -138,7 +138,7 @@ export default function TopicalTopic() {
         ) : !data ? (
           <div aria-busy="true">
             <div className="h-2 w-24 animate-pulse bg-rule motion-reduce:animate-none dark:bg-rule-dark" />
-            <div className="mt-5 space-y-4">
+            <div className="mt-5 space-y-5">
               <div className="h-40 animate-pulse border border-rule bg-surface-light motion-reduce:animate-none dark:border-rule-dark dark:bg-surface-dark" />
               <div className="h-40 animate-pulse border border-rule bg-surface-light motion-reduce:animate-none dark:border-rule-dark dark:bg-surface-dark" />
             </div>
@@ -148,15 +148,15 @@ export default function TopicalTopic() {
           </div>
         ) : (
           <>
-            <div className="mb-6 flex flex-wrap items-start justify-between gap-3 border border-rule bg-paper-warm/55 px-4 py-3 dark:border-rule-dark dark:bg-white/[0.025]">
+            <div className="mb-8 flex flex-wrap items-start justify-between gap-3 border border-rule bg-paper-warm/55 card-region py-4 dark:border-rule-dark dark:bg-white/[0.025]">
               <div className="flex min-w-0 items-start gap-2.5">
                 <Info
                   className="mt-0.5 h-3.5 w-3.5 shrink-0 text-school dark:text-school-light"
                   aria-hidden="true"
                 />
                 <p className="text-[12px] leading-6 text-graphite-soft dark:text-paper/60">
-                  Reveal answers at your own pace. This study set is not scored and does not
-                  change any saved paper attempt.
+                  Answers are marked instantly. This session is not saved and does not change
+                  any saved paper attempt.
                 </p>
               </div>
               <Link
@@ -179,7 +179,7 @@ export default function TopicalTopic() {
           </>
         )}
 
-        <div className="mt-9 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
           <Link
             to={`/trials/${trial.id}#topical`}
             className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"

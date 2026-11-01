@@ -80,7 +80,7 @@ export default function Navbar() {
         <div ref={progressRef} className="h-full origin-left scale-x-0 bg-school dark:bg-school-light" />
       </div>
 
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-3 px-4 sm:px-6 lg:px-8">
+      <div className="page-container flex h-16 items-center gap-3">
         <Link
           to="/"
           className="group flex shrink-0 items-center gap-2.5"
@@ -228,7 +228,7 @@ export default function Navbar() {
 
       {mobileOpen && (
         <div className="mobile-menu-in border-t border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark md:hidden">
-          <div className="space-y-4 px-4 py-4">
+          <div className="space-y-4 p-4">
             <div className="relative">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-graphite-muted dark:text-paper/40" />
               <input

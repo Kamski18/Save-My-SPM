@@ -99,7 +99,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
 
   if (!quizTopics.length) {
     return (
-      <div className="border border-rule bg-surface-light p-6 text-sm text-graphite-muted dark:border-rule-dark dark:bg-surface-dark dark:text-paper/50 md:p-8">
+      <div className="border border-rule bg-surface-light panel-inset text-sm text-graphite-muted dark:border-rule-dark dark:bg-surface-dark dark:text-paper/50">
         {t(lang, 'noQuiz')}
       </div>
     )
@@ -165,7 +165,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
           testId="topic-results"
         />
       ) : (
-        <div className="border border-rule bg-surface-light p-4 shadow-card dark:border-rule-dark dark:bg-surface-dark sm:p-6 md:p-7">
+        <div className="border border-rule bg-surface-light card-inset-lg shadow-card dark:border-rule-dark dark:bg-surface-dark">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="min-w-0">
               <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
@@ -233,7 +233,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
                     }
                   }}
                   data-testid={`quiz-choice-${choiceIndex}`}
-                  className={`tap-row flex w-full items-start gap-3 rounded-xl border px-3.5 py-3 transition-colors ${
+                  className={`tap-row flex w-full items-start gap-3 rounded-xl border px-4 py-3 transition-colors ${
                     answered ? 'cursor-default' : 'cursor-pointer active:bg-paper-warm dark:active:bg-white/5'
                   } ${choiceClass}`}
                 >
@@ -262,7 +262,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
           {answered && (
             <div
               data-testid="quiz-feedback"
-              className={`mt-3.5 rounded-xl border p-3 text-[13px] font-semibold ${
+              className={`mt-3 rounded-xl border callout-inset text-[13px] font-semibold ${
                 isCorrect
                   ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
                   : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'

@@ -47,7 +47,7 @@ export default function TrialSummary({
       aria-labelledby="trial-summary-title"
       className="scroll-mt-24 border border-rule bg-surface-light shadow-card outline-none focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark"
     >
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-rule px-5 py-3 dark:border-rule-dark">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-rule card-region py-3 dark:border-rule-dark">
         <SectionLabel>Paper result</SectionLabel>
         <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/35">
           {paper.name} · {paper.code}
@@ -55,7 +55,7 @@ export default function TrialSummary({
       </div>
 
       <div className="grid md:grid-cols-[minmax(0,1fr)_15rem]">
-        <div className="px-5 pb-6 pt-5 sm:px-6">
+        <div className="card-region py-5">
           <div className="flex items-baseline gap-1.5">
             <span className="font-serif text-[5rem] leading-[0.8] tracking-[-0.06em] text-graphite dark:text-paper">
               {percentage}
@@ -89,7 +89,7 @@ export default function TrialSummary({
           </div>
         </div>
 
-        <div className="border-t border-rule px-5 py-5 dark:border-rule-dark md:border-l md:border-t-0 md:px-5">
+        <div className="border-t border-rule card-region py-5 dark:border-rule-dark md:border-l md:border-t-0">
           <div className="flex items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
             <Trophy className="h-3 w-3 text-school dark:text-school-light" aria-hidden="true" />
             Section marks
@@ -119,7 +119,7 @@ export default function TrialSummary({
       </div>
 
       {breakdown.length > 0 && (
-        <div className="border-t border-rule px-5 py-4 dark:border-rule-dark">
+        <div className="border-t border-rule card-region py-4 dark:border-rule-dark">
           <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
             By question
           </div>
@@ -144,7 +144,7 @@ export default function TrialSummary({
         </div>
       )}
 
-      <div className="flex flex-wrap items-center justify-between gap-3 border-t border-rule px-5 py-4 dark:border-rule-dark">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-t border-rule card-region py-4 dark:border-rule-dark">
         <span className="text-[10px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
           Review the marking schemes below, then try the paper again.
         </span>

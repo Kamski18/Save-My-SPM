@@ -32,7 +32,7 @@ const RENAMED = {
 
 function RouteLoading() {
   return (
-    <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8" aria-busy="true">
+    <div className="page-container page-pad" aria-busy="true">
       <div className="h-2 w-24 rounded-full bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
       <div className="mt-6 h-12 w-2/3 bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
       <div className="mt-4 h-4 w-1/2 rounded-full bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />

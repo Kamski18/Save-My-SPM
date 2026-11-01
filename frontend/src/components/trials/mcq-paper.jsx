@@ -174,7 +174,7 @@ export default function McqPaper({ trial, paper, questions }) {
         aria-label="Paper progress"
         className="sticky top-16 z-30 border-b border-rule bg-paper/95 backdrop-blur dark:border-rule-dark dark:bg-paper-dark/95"
       >
-        <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <div className="page-container-trial flex h-14 items-center justify-between gap-4">
           <div className="flex min-w-0 items-center gap-4 sm:gap-6">
             <span className="hidden text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35 sm:inline">
               {paper.name}
@@ -244,7 +244,7 @@ export default function McqPaper({ trial, paper, questions }) {
         </div>
       </div>
 
-      <main id="paper-start" className="mx-auto max-w-6xl px-4 py-7 sm:px-6 lg:px-8 lg:py-9">
+      <main id="paper-start" className="page-container-trial page-pad-compact">
         {finished ? (
           <section
             id="mcq-result"
@@ -290,7 +290,7 @@ export default function McqPaper({ trial, paper, questions }) {
               id="mcq-question"
               className="scroll-mt-36 border border-rule bg-surface-light shadow-soft dark:border-rule-dark dark:bg-surface-dark"
             >
-              <div className="flex items-start justify-between gap-3 border-b border-rule px-5 py-4 dark:border-rule-dark">
+              <div className="flex items-start justify-between gap-3 border-b border-rule card-region py-4 dark:border-rule-dark">
                 <div>
                   <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35">
                     Question {String(index + 1).padStart(2, '0')} / {questions.length}
@@ -304,7 +304,7 @@ export default function McqPaper({ trial, paper, questions }) {
                 </span>
               </div>
 
-              <div className="px-5 py-6 sm:px-6">
+              <div className="card-region py-5">
                 <div className="font-serif text-xl leading-snug tracking-[-0.01em] text-graphite dark:text-paper sm:text-[1.35rem]">
                   <Markdown>{question.stem}</Markdown>
                 </div>
@@ -318,7 +318,7 @@ export default function McqPaper({ trial, paper, questions }) {
                         type="button"
                         onClick={() => choose(choiceIndex)}
                         aria-pressed={selected}
-                        className={`tap flex w-full items-start gap-3 border px-3.5 py-3 text-left transition-colors ${
+                        className={`tap flex w-full items-start gap-3 border px-4 py-3 text-left transition-colors ${
                           selected
                             ? 'border-school bg-school-50 dark:border-school-light/45 dark:bg-school-light/[0.09]'
                             : 'border-rule bg-surface-light hover:border-graphite/30 hover:bg-paper-warm/60 dark:border-rule-dark dark:bg-surface-dark dark:hover:border-paper/25 dark:hover:bg-white/[0.03]'
@@ -348,7 +348,7 @@ export default function McqPaper({ trial, paper, questions }) {
                 </div>
               </div>
 
-              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-rule px-5 py-4 dark:border-rule-dark">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-rule card-region py-4 dark:border-rule-dark">
                 <button
                   type="button"
                   onClick={() => setIndex((current) => Math.max(0, current - 1))}
@@ -376,7 +376,7 @@ export default function McqPaper({ trial, paper, questions }) {
             </article>
 
             <aside className="lg:sticky lg:top-24">
-              <details className="border border-rule bg-surface-light p-4 dark:border-rule-dark dark:bg-surface-dark lg:hidden">
+              <details className="border border-rule bg-surface-light card-inset dark:border-rule-dark dark:bg-surface-dark lg:hidden">
                 <summary className="flex cursor-pointer items-center justify-between gap-3 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite dark:text-paper">
                   <span>Answer sheet</span>
                   <span className="text-graphite-muted dark:text-paper/40">
@@ -388,7 +388,7 @@ export default function McqPaper({ trial, paper, questions }) {
                 </div>
               </details>
 
-              <div className="hidden border border-rule bg-surface-light p-4 dark:border-rule-dark dark:bg-surface-dark lg:block">
+              <div className="hidden border border-rule bg-surface-light card-inset dark:border-rule-dark dark:bg-surface-dark lg:block">
                 <div className="flex items-center justify-between gap-3">
                   <SectionLabel>Answer sheet</SectionLabel>
                   <span className="text-[10px] font-semibold tabular-nums text-graphite-muted dark:text-paper/40">

@@ -146,7 +146,7 @@ export default function ClozePart({
       </div>
 
       {part.context && (
-        <div className="mt-3 border-l-2 border-rule bg-paper-warm/55 px-3.5 py-3 text-[12.5px] leading-6 text-graphite-soft dark:border-rule-dark dark:bg-white/[0.03] dark:text-paper/60">
+        <div className="mt-3 border-l-2 border-rule bg-paper-warm/55 callout-inset text-[12.5px] leading-6 text-graphite-soft dark:border-rule-dark dark:bg-white/[0.03] dark:text-paper/60">
           {part.context.split('\n').map((line, index) => (
             <p key={index} className={index > 0 ? 'mt-1' : ''}>
               {line.replace(/^>\s?/, '')}

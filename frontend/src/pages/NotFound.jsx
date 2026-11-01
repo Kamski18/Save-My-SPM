@@ -4,10 +4,10 @@ import SectionLabel from '../components/ui/section-label'
 
 export default function NotFound() {
   return (
-    <div className="page-in flex min-h-[65vh] flex-col justify-center bg-paper px-4 py-20 dark:bg-paper-dark sm:px-6 lg:px-8">
-      <div className="mx-auto w-full max-w-3xl">
+    <div className="page-in flex min-h-[65vh] items-center bg-paper dark:bg-paper-dark">
+      <div className="page-container-narrow page-pad">
         <SectionLabel>404</SectionLabel>
-        <div className="relative mt-4">
+        <div className="relative mt-3">
           <span
             aria-hidden="true"
             className="pointer-events-none absolute -top-8 right-0 hidden select-none font-serif text-[9rem] leading-none tracking-[-0.08em] text-graphite/[0.035] dark:text-paper/[0.035] sm:block"

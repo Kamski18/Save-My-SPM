@@ -52,7 +52,7 @@ export default function TrialCover({
         className="pointer-events-none absolute inset-y-0 right-[18%] hidden w-px bg-white/[0.06] lg:block"
       />
 
-      <div className="relative mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8 lg:py-11">
+      <div className="page-container-trial page-pad-hero relative">
         <Link
           to={backTo}
           className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-white/45 transition-colors hover:text-white"
@@ -61,7 +61,7 @@ export default function TrialCover({
           {backLabel}
         </Link>
 
-        <div className="mt-7 grid gap-8 sm:grid-cols-[minmax(0,1fr)_8rem] sm:items-end">
+        <div className="mt-8 grid gap-8 sm:grid-cols-[minmax(0,1fr)_8rem] sm:items-end">
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-3">
               <SectionLabel light>{eyebrow}</SectionLabel>

@@ -74,7 +74,7 @@ const COPY = {
 function ChapterLoading({ error, onRetry }) {
   if (error) {
     return (
-      <div className="panel-in border border-rule bg-surface-light p-8 shadow-card dark:border-rule-dark dark:bg-surface-dark">
+      <div className="panel-in border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark">
         <p className="text-sm text-graphite-soft dark:text-paper/65">{COPY.loadError}</p>
         <button
           type="button"
@@ -89,7 +89,7 @@ function ChapterLoading({ error, onRetry }) {
 
   return (
     <div
-      className="panel-in border border-rule bg-surface-light p-6 shadow-card dark:border-rule-dark dark:bg-surface-dark sm:p-8"
+      className="panel-in border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark"
       aria-busy="true"
     >
       <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
@@ -450,18 +450,20 @@ export default function Chapter() {
 
   if (!catalog || !catalogChapter || !meta) {
     return (
-      <div className="mx-auto max-w-3xl px-4 py-24">
-        <SectionLabel>404</SectionLabel>
-        <h1 className="mt-3 font-serif text-5xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper">
-          Chapter not found.
-        </h1>
-        <Link
-          to="/home"
-          className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-school dark:text-school-light"
-        >
-          <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-          Back to notes
-        </Link>
+      <div className="page-in flex min-h-[65vh] items-center bg-paper dark:bg-paper-dark">
+        <div className="page-container-narrow page-pad">
+          <SectionLabel>404</SectionLabel>
+          <h1 className="mt-3 font-serif text-5xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper">
+            Chapter not found.
+          </h1>
+          <Link
+            to="/home"
+            className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-school dark:text-school-light"
+          >
+            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+            Back to notes
+          </Link>
+        </div>
       </div>
     )
   }
@@ -504,7 +506,7 @@ export default function Chapter() {
   return (
     <div className="page-in bg-paper dark:bg-paper-dark">
       <header className="relative overflow-hidden border-b border-navy-line bg-navy text-paper print:hidden">
-        <div className="relative mx-auto max-w-7xl px-4 pb-8 pt-6 sm:px-6 lg:px-8 lg:pb-10 lg:pt-8">
+        <div className="page-container relative page-pad-hero">
           <nav
             aria-label="Breadcrumb"
             className="flex flex-wrap items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-white/40"
@@ -571,7 +573,7 @@ export default function Chapter() {
         id="chapter-tabs"
         className="sticky top-16 z-30 border-b border-rule bg-paper/95 backdrop-blur dark:border-rule-dark dark:bg-paper-dark/95 print:hidden"
       >
-        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 sm:px-6 lg:px-8">
+        <div className="page-container flex items-center gap-3">
           <div
             className="grid w-full max-w-xl grid-cols-3 gap-1 py-1.5 sm:gap-2"
             role="tablist"
@@ -634,7 +636,7 @@ export default function Chapter() {
 
       <div
         id="chapter-content"
-        className="mx-auto max-w-7xl px-4 pb-14 pt-6 sm:px-6 lg:px-8 lg:pt-8 print:px-0 print:pt-0"
+        className="page-container page-pad print:px-0 print:pt-0"
       >
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[220px_minmax(0,1fr)] xl:grid-cols-[220px_minmax(0,1fr)_250px] print:block">
           <aside className="hidden lg:block print:hidden">
@@ -677,7 +679,7 @@ export default function Chapter() {
                     tabIndex={0}
                     hidden={tab !== 'notes'}
                     data-active={tab === 'notes'}
-                    className="chapter-panel border border-rule bg-surface-light p-5 shadow-card dark:border-rule-dark dark:bg-surface-dark sm:p-7 lg:p-9 print:border-0 print:p-0 print:shadow-none"
+                    className="chapter-panel border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark print:border-0 print:p-0 print:shadow-none"
                   >
                     <div className="print-only mb-6">
                       <div className="print-meta text-xs font-semibold uppercase tracking-[0.14em] text-graphite-muted">

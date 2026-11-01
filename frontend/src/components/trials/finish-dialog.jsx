@@ -69,7 +69,7 @@ export default function FinishDialog({
         role="dialog"
         aria-modal="true"
         aria-labelledby="finish-dialog-title"
-        className="w-full max-w-md border border-rule bg-paper p-5 shadow-lift dark:border-rule-dark dark:bg-paper-dark sm:p-6"
+        className="w-full max-w-md border border-rule bg-paper card-inset-lg shadow-lift dark:border-rule-dark dark:bg-paper-dark"
       >
         <SectionLabel>Before you finish</SectionLabel>
         <div className="mt-3 flex items-start gap-3">
@@ -99,7 +99,7 @@ export default function FinishDialog({
           <button
             type="button"
             onClick={onConfirm}
-            className="tap inline-flex h-9 items-center border border-graphite bg-graphite px-3.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            className="tap inline-flex h-9 items-center border border-graphite bg-graphite px-4 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
           >
             {confirmLabel}
           </button>

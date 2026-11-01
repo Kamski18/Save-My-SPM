@@ -35,6 +35,69 @@
   min-height: calc(100svh - 4rem);
 }
 
+/* Shared page rhythm. Every route uses one horizontal container and one
+   vertical band so headers, sections and footers line up across the site.
+   Spacing is decided here, not per page: pages compose these tokens and only
+   add component-level spacing (stack offsets, control insets) on top. */
+@layer components {
+  .page-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .page-container-trial {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .page-container-narrow {
+    @apply mx-auto w-full max-w-3xl px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Vertical bands. Every page-level section picks exactly one, and all of
+     them grow at the same breakpoint (lg) so section spacing never steps at
+     a different width from one page to the next. */
+  .page-pad {
+    @apply py-10 lg:py-12;
+  }
+
+  .page-pad-hero {
+    @apply py-10 lg:py-14;
+  }
+
+  .page-pad-compact {
+    @apply py-7 lg:py-9;
+  }
+
+  /* Closing band: the section above already paid its own top padding, so this
+     one only supplies the bottom half of the page-pad rhythm. */
+  .page-pad-tail {
+    @apply pb-10 lg:pb-12;
+  }
+
+  /* Surface insets. One value per kind of box, so the same box is padded the
+     same way on every page. */
+  .card-inset {
+    @apply p-4 sm:p-5;
+  }
+
+  .card-inset-lg {
+    @apply p-5 sm:p-6;
+  }
+
+  .panel-inset {
+    @apply p-6 sm:p-8;
+  }
+
+  .callout-inset {
+    @apply p-3 sm:p-4;
+  }
+
+  /* Horizontal inset for regions inside a card (rows, headers, sub-sections).
+     Vertical padding stays explicit because a row and a block differ. */
+  .card-region {
+    @apply px-5 sm:px-6;
+  }
+}
+
 :root {
   color-scheme: light;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);

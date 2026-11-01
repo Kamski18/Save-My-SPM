@@ -34,7 +34,7 @@ export default function Bookmarks() {
   return (
     <div className="page-in bg-paper dark:bg-paper-dark">
       <header className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark">
-        <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+        <div className="page-container page-pad-hero">
           <SectionLabel>{COPY.overline}</SectionLabel>
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
             {COPY.title}
@@ -49,7 +49,7 @@ export default function Bookmarks() {
         </div>
       </header>
 
-      <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:px-8 lg:py-10">
+      <div className="page-container page-pad">
         {items.length === 0 ? (
           <div className="border-t border-rule pt-8 dark:border-rule-dark">
             <span className="grid h-10 w-10 place-items-center border border-rule text-school dark:border-rule-dark dark:text-school-light">

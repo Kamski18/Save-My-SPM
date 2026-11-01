@@ -62,7 +62,7 @@ export default function ChapterQuestions({ questions = [] }) {
 
   if (!questions.length) {
     return (
-      <div className="border border-rule bg-surface-light p-6 text-sm text-graphite-muted dark:border-rule-dark dark:bg-surface-dark dark:text-paper/50 md:p-8">
+      <div className="border border-rule bg-surface-light panel-inset text-sm text-graphite-muted dark:border-rule-dark dark:bg-surface-dark dark:text-paper/50">
         {t(lang, 'noQuiz')}
       </div>
     )
@@ -132,7 +132,7 @@ export default function ChapterQuestions({ questions = [] }) {
           testId="chapter-results"
         />
       ) : (
-        <div className="border border-rule bg-surface-light p-4 shadow-card dark:border-rule-dark dark:bg-surface-dark sm:p-6 md:p-7">
+        <div className="border border-rule bg-surface-light card-inset-lg shadow-card dark:border-rule-dark dark:bg-surface-dark">
           <div className="flex items-center justify-between gap-3">
             <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
               {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')} /{' '}
@@ -193,7 +193,7 @@ export default function ChapterQuestions({ questions = [] }) {
                         }
                       }}
                       data-testid={`quiz-choice-${index}-${choiceIndex}`}
-                      className={`flex w-full items-start gap-3 rounded-xl border px-3.5 py-3 transition-colors ${
+                      className={`flex w-full items-start gap-3 rounded-xl border px-4 py-3 transition-colors ${
                         answered ? 'cursor-default' : 'cursor-pointer'
                       } ${choiceClass}`}
                     >
@@ -225,7 +225,7 @@ export default function ChapterQuestions({ questions = [] }) {
               {answered && (
                 <div
                   data-testid={`quiz-feedback-${index}`}
-                  className={`mt-3.5 rounded-xl border p-3 text-[13px] font-semibold ${
+                  className={`mt-3 rounded-xl border callout-inset text-[13px] font-semibold ${
                     isCorrect
                       ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
                       : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'
@@ -253,7 +253,7 @@ export default function ChapterQuestions({ questions = [] }) {
                 {show ? t(lang, 'hideAnswer') : t(lang, 'showAnswer')}
               </button>
               {show && (
-                <div className="mt-3 rounded-xl border border-rule bg-paper-warm p-4 text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
+                <div className="mt-3 rounded-xl border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
                   <Markdown>{question.a}</Markdown>
                 </div>
               )}
@@ -261,7 +261,7 @@ export default function ChapterQuestions({ questions = [] }) {
           )}
 
           {answered && explanation && (
-            <div className="mt-3.5 rounded-xl border border-rule bg-paper-warm p-4 text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
+            <div className="mt-3 rounded-xl border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
               <div className="mb-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
                 {t(lang, 'explanation')}
               </div>

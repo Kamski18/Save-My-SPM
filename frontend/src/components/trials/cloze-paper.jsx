@@ -201,7 +201,7 @@ export default function ClozePaper({ trial, paper, data }) {
         aria-label="Paper progress"
         className="sticky top-16 z-30 border-b border-rule bg-paper/95 backdrop-blur dark:border-rule-dark dark:bg-paper-dark/95"
       >
-        <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <div className="page-container-trial flex h-14 items-center justify-between gap-4">
           <div className="flex min-w-0 items-center gap-4 sm:gap-6">
             <span className="hidden text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35 sm:inline">
               {paper.name}
@@ -249,7 +249,7 @@ export default function ClozePaper({ trial, paper, data }) {
         </div>
       </div>
 
-      <main id="paper-start" className="mx-auto max-w-6xl px-4 py-7 sm:px-6 lg:px-8 lg:py-9">
+      <main id="paper-start" className="page-container-trial page-pad-compact">
         {finished && (
           <div className="mb-7">
             <TrialSummary
@@ -301,7 +301,7 @@ export default function ClozePaper({ trial, paper, data }) {
                 id={`question-${question.n}`}
                 className="scroll-mt-36 border border-rule bg-surface-light shadow-soft dark:border-rule-dark dark:bg-surface-dark"
               >
-                <div className="flex flex-wrap items-start justify-between gap-3 border-b border-rule px-5 py-4 dark:border-rule-dark">
+                <div className="flex flex-wrap items-start justify-between gap-3 border-b border-rule card-region py-4 dark:border-rule-dark">
                   <div className="flex min-w-0 items-start gap-3">
                     <span className="mt-[-0.15rem] font-serif text-[2rem] leading-none tabular-nums text-graphite-muted/30 dark:text-paper/20">
                       {String(question.n).padStart(2, '0')}
@@ -322,7 +322,7 @@ export default function ClozePaper({ trial, paper, data }) {
                   </span>
                 </div>
 
-                <div className="divide-y divide-rule/70 px-5 dark:divide-rule-dark/70">
+                <div className="card-region divide-y divide-rule/70 dark:divide-rule-dark/70">
                   {question.parts.map((part) => (
                     <ClozePart
                       key={part.id}
@@ -381,7 +381,7 @@ export default function ClozePaper({ trial, paper, data }) {
                       : 'border-dashed border-rule/80 bg-transparent shadow-none dark:border-rule-dark/80'
                   }`}
                 >
-                  <div className="flex flex-wrap items-start justify-between gap-3 border-b border-rule px-5 py-4 dark:border-rule-dark">
+                  <div className="flex flex-wrap items-start justify-between gap-3 border-b border-rule card-region py-4 dark:border-rule-dark">
                     <div className="flex min-w-0 items-start gap-3">
                       <span className="mt-[-0.15rem] font-serif text-[2rem] leading-none tabular-nums text-graphite-muted/30 dark:text-paper/20">
                         {String(question.n).padStart(2, '0')}
@@ -433,7 +433,7 @@ export default function ClozePaper({ trial, paper, data }) {
                   </div>
 
                   {included ? (
-                    <div className="divide-y divide-rule/70 px-5 dark:divide-rule-dark/70">
+                    <div className="card-region divide-y divide-rule/70 dark:divide-rule-dark/70">
                       {question.parts.map((part) => (
                         <ClozePart
                           key={part.id}
@@ -448,7 +448,7 @@ export default function ClozePaper({ trial, paper, data }) {
                       ))}
                     </div>
                   ) : (
-                    <div className="px-5 py-4">
+                    <div className="card-region py-4">
                       <ul className="space-y-2">
                         {question.parts.map((part) => (
                           <li
