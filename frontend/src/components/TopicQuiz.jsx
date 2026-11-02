@@ -4,6 +4,7 @@ import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
 import Markdown from './Markdown'
 import QuizResults from './QuizResults'
+import { shuffleQuestions } from '../lib/quiz-choices'
 
 // Multiple-choice quiz for the topics of the current chapter.
 //
@@ -68,7 +69,12 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
   const available = DIFFICULTIES.filter((difficulty) => hasQuestions(topic, difficulty))
   // If the picked difficulty is empty for this topic, fall back to one that is.
   const difficulty = available.includes(picked) ? picked : available[0]
-  const questions = topic?.quiz?.[difficulty] || []
+  // Options are reordered per question (see lib/quiz-choices). Shuffle the whole
+  // set here so the indexes stored in `answers` and shown in the review match.
+  const questions = useMemo(
+    () => shuffleQuestions(topic?.quiz?.[difficulty] || [], `quiz-${topic?.id}-${difficulty}`),
+    [topic, difficulty],
+  )
   const question = questions[index] || null
   const answered = selected !== null && question != null
   const isCorrect = answered && selected === question.answer

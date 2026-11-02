@@ -1,9 +1,10 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Check, X, Eye, EyeOff, ChevronRight } from 'lucide-react'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
 import Markdown from './Markdown'
 import QuizResults, { LETTERS, isMcqQuestion, explanationOf } from './QuizResults'
+import { shuffleQuestions } from '../lib/quiz-choices'
 
 // Practises the questions of a chapter, one at a time.
 //
@@ -49,7 +50,17 @@ export default function ChapterQuestions({ questions = [] }) {
   )
   const tagged = available.length > 0
   const active = tagged ? (available.includes(difficulty) ? difficulty : available[0]) : null
-  const list = tagged ? questions.filter((question) => question.difficulty === active) : questions
+  // Options are reordered per question (see lib/quiz-choices) so the correct
+  // letter is not always the same one. The set order stays stable, which keeps
+  // the `answers` indexes valid in the end-of-set review.
+  const list = useMemo(
+    () =>
+      shuffleQuestions(
+        tagged ? questions.filter((question) => question.difficulty === active) : questions,
+        `chapter-${active || 'all'}`,
+      ),
+    [questions, tagged, active],
+  )
 
   // Restart the run whenever the question set or difficulty changes.
   useEffect(() => {

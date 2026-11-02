@@ -14,15 +14,13 @@
 
 \definition{**Perdagangan Antarabangsa (PAB)** ialah urusan jual beli barang dan perkhidmatan antara sebuah negara dengan negara lain (Eksport, Import, Entrepot).}
 
-```
-                    ┌──────────────────────────────┐
-                    │      SEKATAN PERDAGANGAN     │
-                    └──────────────┬───────────────┘
-         ┌──────────────────┬──────┴──────────┬──────────────────┐
-         ▼                  ▼                 ▼                  ▼
-   ┌───────────┐      ┌───────────┐     ┌───────────┐      ┌───────────┐
-   │   Tarif   │      │   Kuota   │     │  Subsidi  │      │ Embargo   │
-   └───────────┘      └───────────┘     └───────────┘      └───────────┘
+```tree
+Sekatan Perdagangan
+  Tarif
+  Kuota
+  Subsidi
+  Kawalan Pertukaran Asing
+  Embargo
 ```
 
 1. **Tarif:** Cukai atas barang import (Tarif spesifik & Tarif ad-valorem).
@@ -33,19 +31,10 @@
 
 ### Analisis Graf Kesan Tarif Import
 
+```chart
+tarif-import
 ```
-    Harga (RM)
-        ^            Sd (Penawaran Domestik)
-        │           /
-        │          /
-     P2 ┼─────────┼───────-─-─-─-─-── E2  (Sd + Tarif)
-        │        /|            |       \
-     P1 ┼───────┼─┼──────-─-─-─┼─-──-─── E1 (Penawaran Luar Negeri/Import)
-        │      /  |            |         \
-        │     /   |            |          \ Dd (Permintaan Domestik)
-      0 ┴────┴────┴────────────┴───────────┴──────> Kuantiti (unit)
-            Q1   Q2           Q3          Q4
-```
+
 
 - **Sebelum Tarif ($P_1$):** Kuantiti diminta $= Q_4$, Pengeluaran tempatan $= Q_1$, Kuantiti Import $= Q_1 Q_4$.
 - **Selepas Tarif ($P_2$):**
@@ -63,19 +52,21 @@
 \center{$\text{Imbangan Akaun Semasa} = \text{Akaun Barangan} + \text{Akaun Perkhidmatan} + \text{Akaun Pendapatan Primer} + \text{Akaun Pendapatan Sekunder}$}
 }
 
-```
-                          ┌──────────────────────────────┐
-                          │         AKAUN SEMASA         │
-                          └──────────────┬───────────────┘
-         ┌──────────────────────┬────────┴──────────────┬──────────────────────┐
-         ▼                      ▼                       ▼                      ▼
-┌──────────────────┐   ┌──────────────────┐    ┌──────────────────┐   ┌──────────────────┐
-│  Akaun Barangan  │   │Akaun Perkhidmatan│    │Pendapatan Primer │   │Pendapatan Sekunder│
-├──────────────────┤   ├──────────────────┤    ├──────────────────┤   ├──────────────────┤
-│ Eksport / Import │   │ Pelancongan,     │    │ Pampasan pekerja,│   │ Pindahan semasa, │
-│ barang nampak    │   │ Pengangkutan,    │    │ Pendapatan       │   │ Bantuan kewangan,│
-│ (Dagangan)       │   │ Kewangan         │    │ Pelaburan/Untung │   │ Biasiswa         │
-└──────────────────┘   └──────────────────┘    └──────────────────┘   └──────────────────┘
+```tree
+Akaun Semasa
+  Akaun Barangan
+    Eksport / import barang nampak (dagangan)
+  Akaun Perkhidmatan
+    Pelancongan
+    Pengangkutan
+    Kewangan
+  Pendapatan Primer
+    Pampasan pekerja
+    Pendapatan pelaburan / untung
+  Pendapatan Sekunder
+    Pindahan semasa
+    Bantuan kewangan
+    Biasiswa
 ```
 
 ---
@@ -84,18 +75,10 @@
 
 ### Graf Penentuan Kadar Pertukaran Asing
 
+```chart
+kadar-pertukaran-asing
 ```
-  RM / USD
-      ^           D            S
-  5.00┼───────────\───────────/──── (Lebihan Penawaran USD)
-      │            \         /
-  4.50┼─────────────\-─ E ─-/────── Keseimbangan (USD 1 = RM 4.50)
-      │              \     /
-  4.00┼───────────────\───/──────── (Lebihan Permintaan USD)
-      │                \ /
-    0 ┴─────────────────┴──────────> Kuantiti USD
-                       Q0
-```
+
 
 \important{
 - **RM Mengukuh / Naik Nilai:** Eksport Malaysia jadi lebih mahal ($Q_{\text{eksport}} \downarrow$), Import jadi lebih murah ($Q_{\text{import}} \uparrow$).
@@ -104,7 +87,7 @@
 
 ---
 
-### 💡 RUMUSAN FORMULA EKONOMI SPM
+###   RUMUSAN FORMULA EKONOMI SPM
 
 \definition{
 \center{**1. Kos Lepas $X$**}

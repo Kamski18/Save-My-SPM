@@ -21,27 +21,10 @@
 
 ### Tahap Pengeluaran Paling Cekap (Hukum Pulangan Berkurangan)
 
+```chart
+pulangan-berkurangan
 ```
-Keluaran (Unit)
-   ^
-   │               TP (Jumlah Keluaran)
-   │             ./ \
-   │           ./    \
-   │         ./       \
-   │       ./          \
- 0 ┼───────┼────────────┼───────────> Buruh (Input Berubah)
-   │      / \           │
-   │    ./   \          │  AP (Keluaran Purata)
-   │   /      '\._______│________
-   │  /          '\.    │        \
- 0 ┼─┴──────────────┴───┴─────────┴──>
-   │   TAHAP I   │  TAHAP II  │ TAHAP III
-   │  (Tidak     │  (CEKAP/   │ (Tidak
-   │   Cekap)    │  RASIONAL) │  Cekap)
-   │             │            │
-   └─────────────┼────────────┼────────> MP (Keluaran Marginal)
-                 │ MP = AP    │ MP = 0
-```
+
 
 - **Tahap I:** $MP > AP$ (Pengeluaran tidak cekap, pembaziran input tetap).
 - **Tahap II:** Bermula apabila $MP = AP$ sehingga $MP = 0$ (Tahap paling cekap & rasional).

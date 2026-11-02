@@ -3,9 +3,25 @@ import remarkGfm from 'remark-gfm'
 import rehypeRaw from 'rehype-raw'
 import IMAGE_DIMENSIONS from '../image-dimensions.json'
 import { customBlockClasses, preprocessCustomCommands } from '../lib/markdown-processing'
+import TreeDiagram from './TreeDiagram'
+import EconChart from './EconChart'
 
 const REMARK_PLUGINS = [remarkGfm]
 const REHYPE_PLUGINS = [rehypeRaw]
+
+// ```tree and ```chart fences are note diagrams, not code. Every other fence
+// keeps the browser's <pre> so existing notes do not change.
+function CodeBlock({ node, children, ...rest }) {
+  const child = Array.isArray(children) ? children[0] : children
+  const language = child?.props?.className || ''
+  if (/\blanguage-tree\b/.test(language)) {
+    return <TreeDiagram source={String(child.props.children ?? '')} />
+  }
+  if (/\blanguage-chart\b/.test(language)) {
+    return <EconChart name={String(child.props.children ?? '').trim()} />
+  }
+  return <pre {...rest}>{children}</pre>
+}
 
 // Wide GFM tables can be wider than the note column. Wrap every table in a
 // horizontal scroller so it stays inside the content area. Do not mark this
@@ -99,6 +115,7 @@ export default function MarkdownRenderer({
                         ),
                         img: NoteImage,
                         table: ScrollTable,
+                        pre: CodeBlock,
                         div: ({ node, className: nestedClassName, 'data-md-content': nestedMdContent, ...nestedRest }) => {
                           if (nestedClassName && customBlockClasses.some((cls) => nestedClassName.includes(cls))) {
                             return (
@@ -119,6 +136,7 @@ export default function MarkdownRenderer({
                                     ),
                                     img: NoteImage,
                                     table: ScrollTable,
+                                    pre: CodeBlock,
                                     div: (props) => <div>{props.children}</div>,
                                   }}
                                 >
@@ -150,6 +168,7 @@ export default function MarkdownRenderer({
             ),
             img: NoteImage,
             table: ScrollTable,
+            pre: CodeBlock,
           }}
         >
           {children}

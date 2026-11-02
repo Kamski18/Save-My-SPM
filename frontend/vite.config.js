@@ -159,12 +159,18 @@ function renderNoteSource(source) {
 
   let output = normalized
   for (const node of math.sort((a, b) => b.position.start.offset - a.position.start.offset)) {
-    const html = katex.renderToString(node.value, {
-      displayMode: node.type === 'math',
-      throwOnError: false,
-      strict: false,
-      macros: { '\\frac': '\\dfrac' },
-    })
+    const html = katex
+      .renderToString(node.value, {
+        displayMode: node.type === 'math',
+        throwOnError: false,
+        strict: false,
+        macros: { '\\frac': '\\dfrac' },
+      })
+      // KaTeX wraps long SVG path data (√, overline, arrows) onto several
+      // lines. A newline inside a GFM table row ends the table, so the path
+      // leaks out as text and the cell empties. Collapse it; whitespace inside
+      // an attribute value is harmless.
+      .replace(/\s*\n\s*/g, ' ')
     let start = node.position.start.offset
     let end = node.position.end.offset
     let replacement = html

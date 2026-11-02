@@ -22,21 +22,14 @@
 \center{$\text{Kadar Inflasi} = \dfrac{\text{IHP}_1 - \text{IHP}_0}{\text{IHP}_0} \times 100$}
 }
 
-```
-                        ┌──────────────────────────────┐
-                        │        JENIS INFLASI         │
-                        └──────────────┬───────────────┘
-         ┌─────────────────────────────┼─────────────────────────────┐
-         ▼                             ▼                             ▼
-┌──────────────────┐          ┌──────────────────┐          ┌──────────────────┐
-│ Tarikan Permintaan│          │   Tolakan Kos    │          │     Diimport     │
-├──────────────────┤          ├──────────────────┤          ├──────────────────┤
-│ Permintaan       │          │ Kos pengeluaran  │          │ Harga barang     │
-│ melebihi         │          │ meningkat (gaji/ │          │ import naik /    │
-│ penawaran pada   │          │ bahan mentah),   │          │ kejatuhan nilai  │
-│ guna tenaga penuh│          │ pengeluar naikkan│          │ mata wang        │
-│                  │          │ harga jualan.    │          │ tempatan.        │
-└──────────────────┘          └──────────────────┘          └──────────────────┘
+```tree
+Jenis Inflasi
+  Tarikan Permintaan
+    Permintaan melebihi penawaran pada guna tenaga penuh
+  Tolakan Kos
+    Kos pengeluaran meningkat (gaji / bahan mentah), pengeluar naikkan harga jualan
+  Diimport
+    Harga barang import naik / kejatuhan nilai mata wang tempatan
 ```
 
 ### 2. Pengangguran
@@ -65,23 +58,18 @@
 ### 1. Dasar Fiskal
 Dasar kerajaan mengawal ekonomi melalui perubahan **cukai ($T$)** dan **perbelanjaan kerajaan ($G$)**.
 
-```
-                        ┌──────────────────────────────┐
-                        │         DASAR FISKAL         │
-                        └──────────────┬───────────────┘
-            ┌──────────────────────────┴──────────────────────────┐
-            ▼                                                     ▼
-┌──────────────────────────┐                          ┌──────────────────────────┐
-│ Dasar Fiskal Mengembang  │                          │  Dasar Fiskal Menguncup  │
-├──────────────────────────┤                          ├──────────────────────────┤
-│ • Masalah: Pengangguran/ │                          │ • Masalah: Inflasi       │
-│   Kemelesetan            │                          │ • Tindakan:              │
-│ • Tindakan:              │                          │   - Kurangkan Perbelanjaan│
-│   - Tambah Perbelanjaan  │                          │     Kerajaan (G ↓)       │
-│     Kerajaan (G ↑)       │                          │   - Naikkan Kadar Cukai  │
-│   - Turunkan Kadar Cukai │                          │     (T ↑)                │
-│     (T ↓)                │                          │                          │
-└──────────────────────────┘                          └──────────────────────────┘
+```tree
+Dasar Fiskal
+  Dasar Fiskal Mengembang
+    Masalah: Pengangguran / Kemelesetan
+    Tindakan:
+      Tambah perbelanjaan kerajaan (G ↑)
+      Turunkan kadar cukai (T ↓)
+  Dasar Fiskal Menguncup
+    Masalah: Inflasi
+    Tindakan:
+      Kurangkan perbelanjaan kerajaan (G ↓)
+      Naikkan kadar cukai (T ↑)
 ```
 
 ### Jenis Cukai & Agihan Pendapatan

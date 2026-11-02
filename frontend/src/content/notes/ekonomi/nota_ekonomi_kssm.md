@@ -83,20 +83,10 @@
 | **D** | 4 | 3 | 2 ribu helai pakaian |
 | **E** | 0 | 4 | 4 ribu helai pakaian |
 
+```chart
+kkp
 ```
-Pakaian (ribu)
-    ^
- 10 ┼ A
-    │  \
-  8 ┼───- B
-    │     │ \
-  6 ┼─────┼── C
-    │     │   │ \  ● G (Tidak boleh dicapai / Kekurangan)
-  4 ┼─ ● F│   │   D
-    │(Ketidakcekap/ │ \
-  0 ┼─┴───┴───┴───┴───E────> Makanan (tan)
-    0     1   2   3   4
-```
+
 
 - **Titik A, B, C, D, E (Atas KKP):** Capai kecekapan peruntukan sumber (Guna tenaga penuh).
 - **Titik F (Dalam KKP):** Ketidakcekapan pengeluaran / pembaziran sumber / pengangguran.
@@ -198,18 +188,10 @@ Pakaian (ribu)
 
 ## Rajah Keseimbangan Pasaran
 
+```chart
+keseimbangan-pasaran
 ```
-    Harga (RM)
-        ^          S
-     P1 ┼───-─-─-─-─-─-─-─-─-─-─- (Lebihan Penawaran)
-        │    \       │       /
-     Pe ┼─────-─-─-─ E ─-─-─-─-─
-        │        \   │   /
-     P2 ┼─-─-─-─-─-─-┴-─-─-─-─-─- (Lebihan Permintaan)
-        │            │ \ /
-      0 ┴────────────┴──┴───────────> Kuantiti (unit)
-                    Qe
-```
+
 
 - **Titik Keseimbangan ($E_0$):** Pertemuan keluk permintaan ($D_D$) dan keluk penawaran ($S_S$) di mana $Q_d = Q_s$.
 - **Lebihan Penawaran ($P_1 > P_e$):** $Q_s > Q_d$. Harga akan cenderung **turun** menuju $P_e$.
@@ -286,27 +268,10 @@ Pakaian (ribu)
 
 ## Tahap Pengeluaran Paling Cekap (Hukum Pulangan Berkurangan)
 
+```chart
+pulangan-berkurangan
 ```
-Keluaran (Unit)
-   ^
-   │               TP (Jumlah Keluaran)
-   │             ./ \
-   │           ./    \
-   │         ./       \
-   │       ./          \
- 0 ┼───────┼────────────┼───────────> Buruh (Input Berubah)
-   │      / \           │
-   │    ./   \          │  AP (Keluaran Purata)
-   │   /      '\._______│________
-   │  /          '\.    │        \
- 0 ┼─┴──────────────┴───┴─────────┴──>
-   │   TAHAP I   │  TAHAP II  │ TAHAP III
-   │  (Tidak     │  (CEKAP/   │ (Tidak
-   │   Cekap)    │  RASIONAL) │  Cekap)
-   │             │            │
-   └─────────────┼────────────┼────────> MP (Keluaran Marginal)
-                 │ MP = AP    │ MP = 0
-```
+
 
 - **Tahap I:** $MP > AP$ (Pengeluaran tidak cekap, pembaziran input tetap).
 - **Tahap II:** Bermula apabila $MP = AP$ sehingga $MP = 0$ (Tahap paling cekap & rasional).
@@ -477,19 +442,10 @@ Dasar bank pusat mengawal ekonomi melalui kawalan **bekalan wang** dan **kadar f
 
 ## Analisis Graf Kesan Tarif Import
 
+```chart
+tarif-import
 ```
-    Harga (RM)
-        ^            Sd (Penawaran Domestik)
-        │           /
-        │          /
-     P2 ┼─────────┼───────-─-─-─-─-── E2  (Sd + Tarif)
-        │        /|            |       \
-     P1 ┼───────┼─┼──────-─-─-─┼─-──-─── E1 (Penawaran Luar Negeri/Import)
-        │      /  |            |         \
-        │     /   |            |          \ Dd (Permintaan Domestik)
-      0 ┴────┴────┴────────────┴───────────┴──────> Kuantiti (unit)
-            Q1   Q2           Q3          Q4
-```
+
 
 - **Sebelum Tarif ($P_1$):** Kuantiti diminta $= Q_4$, Pengeluaran tempatan $= Q_1$, Kuantiti Import $= Q_1 Q_4$.
 - **Selepas Tarif ($P_2$):**
@@ -528,18 +484,10 @@ Dasar bank pusat mengawal ekonomi melalui kawalan **bekalan wang** dan **kadar f
 
 ## Graf Penentuan Kadar Pertukaran Asing
 
+```chart
+kadar-pertukaran-asing
 ```
-  RM / USD
-      ^           D            S
-  5.00┼───────────\───────────/──── (Lebihan Penawaran USD)
-      │            \         /
-  4.50┼─────────────\-─ E ─-/────── Keseimbangan (USD 1 = RM 4.50)
-      │              \     /
-  4.00┼───────────────\───/──────── (Lebihan Permintaan USD)
-      │                \ /
-    0 ┴─────────────────┴──────────> Kuantiti USD
-                       Q0
-```
+
 
 \important{
 - **RM Mengukuh / Naik Nilai:** Eksport Malaysia jadi lebih mahal ($Q_{\text{eksport}} \downarrow$), Import jadi lebih murah ($Q_{\text{import}} \uparrow$).

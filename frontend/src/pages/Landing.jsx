@@ -20,7 +20,7 @@ import SectionLabel from '../components/ui/section-label'
 import ContentLanguageBadge from '../components/ui/content-language-badge'
 import SubjectCard from '../components/SubjectCard'
 import BookmarkButton from '../components/BookmarkButton'
-import { SUBJECTS, formLabel } from '../content/subjects'
+import { SUBJECTS, FORMS, formLabel } from '../content/subjects'
 import { CATALOG } from 'virtual:content-catalog'
 import { useBookmarks, useContentSearch, preloadSearch } from '../lib/hooks'
 import { gsap, ScrollTrigger } from '../lib/gsap'
@@ -40,6 +40,53 @@ const subjectRows = activeSubjects.map((subject) => {
     language: catalog.language || 'en',
   }
 })
+
+// One catalogue card per subject, not per form. Subjects taught in both forms
+// are grouped by their subject code; clicking the card opens the form picker.
+// Subjects with a single active form keep the direct link.
+const formOrder = (id) => FORMS.findIndex((form) => form.id === id)
+
+const subjectGroups = (() => {
+  const byCode = new Map()
+  for (const row of subjectRows) {
+    if (!byCode.has(row.subject.code)) byCode.set(row.subject.code, [])
+    byCode.get(row.subject.code).push(row)
+  }
+
+  return [...byCode.entries()].map(([code, rows]) => {
+    const forms = [...rows].sort(
+      (a, b) => formOrder(a.subject.form) - formOrder(b.subject.form),
+    )
+    const chapterCount = forms.reduce((total, row) => total + row.chapterCount, 0)
+    const language = forms.some((row) => row.language === 'bm') ? 'bm' : forms[0].language
+    const multiple = forms.length > 1
+    const formNames = {
+      en: forms.map((row) => formLabel(row.subject.form, 'en')).join(' and '),
+      bm: forms.map((row) => formLabel(row.subject.form, 'bm')).join(' dan '),
+    }
+    // The Form 5 entry supplies the card's identity (slug, test id);
+    // `form: null` keeps the meta line from naming a single form.
+    const subject = multiple
+      ? {
+          ...forms[forms.length - 1].subject,
+          form: null,
+          blurb: {
+            en: `${chapterCount} chapters across ${formNames.en}, with practice questions and flashcards.`,
+            bm: `${chapterCount} bab merentas ${formNames.bm}, dengan soalan latihan dan flashcard.`,
+          },
+        }
+      : forms[0].subject
+
+    return {
+      code,
+      subject,
+      forms,
+      chapterCount,
+      language,
+      multiple,
+    }
+  })
+})()
 
 const totals = Object.values(CATALOG).reduce(
   (acc, subject) => ({
@@ -110,8 +157,9 @@ const COPY = {
   catalogue: {
     eyebrow: 'Subject index',
     title: 'Choose a subject.',
-    lead: `${activeSubjects.length} subjects, ${totals.chapters} chapters. Every chapter has notes, practice and flashcards.`,
+    lead: `${subjectGroups.length} subjects, ${totals.chapters} chapters. Pick a subject to choose your form.`,
     all: 'All subjects',
+    chooseForm: 'Choose a form',
   },
   inside: {
     eyebrow: 'Inside each chapter',
@@ -538,7 +586,7 @@ function Hero() {
               className="mt-10 grid max-w-2xl grid-cols-2 gap-x-6 gap-y-4 border-t border-rule pt-5 dark:border-rule-dark sm:grid-cols-4"
             >
               {[
-                [COPY.hero.stats.subjects, activeSubjects.length],
+                [COPY.hero.stats.subjects, subjectGroups.length],
                 [COPY.hero.stats.chapters, totals.chapters],
                 [COPY.hero.stats.questions, totals.questions],
                 [COPY.hero.stats.flashcards, totals.flashcards],
@@ -562,7 +610,46 @@ function Hero() {
   )
 }
 
+function SubjectFormChoice({ group }) {
+  return (
+    <div
+      id={`subject-forms-${group.code.toLowerCase()}`}
+      data-testid={`subject-forms-${group.code.toLowerCase()}`}
+      className="panel-in border-t border-rule px-2 pb-4 pt-4 dark:border-rule-dark"
+    >
+      <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+        {COPY.catalogue.chooseForm}
+      </div>
+      <div className="mt-2 grid grid-cols-2 gap-2">
+        {group.forms.map((row) => (
+          <Link
+            key={row.subject.slug}
+            to={`/subject/${row.subject.slug}`}
+            data-testid={`subject-form-${row.subject.slug}`}
+            className="tap-row group/form flex min-w-0 items-center justify-between gap-2 border border-rule bg-surface-light px-3 py-2.5 transition-colors hover:border-school hover:bg-school-50 dark:border-rule-dark dark:bg-white/[0.03] dark:hover:border-school-light/50 dark:hover:bg-white/[0.06]"
+          >
+            <span className="min-w-0">
+              <span className="block font-serif text-[1.05rem] leading-tight text-graphite dark:text-paper">
+                {formLabel(row.subject.form, 'en')}
+              </span>
+              <span className="mt-0.5 block text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/45">
+                {row.chapterCount} {row.chapterCount === 1 ? 'chapter' : 'chapters'}
+              </span>
+            </span>
+            <ArrowRight
+              className="h-3.5 w-3.5 shrink-0 text-school transition-transform group-hover/form:translate-x-0.5 dark:text-school-light"
+              aria-hidden="true"
+            />
+          </Link>
+        ))}
+      </div>
+    </div>
+  )
+}
+
 function Catalogue() {
+  const [openCode, setOpenCode] = useState(null)
+
   return (
     <section
       aria-labelledby="catalogue-heading"
@@ -592,16 +679,34 @@ function Catalogue() {
         </div>
 
         <div className="mt-6 grid gap-x-10 border-b border-rule dark:border-rule-dark sm:grid-cols-2 xl:grid-cols-3">
-          {subjectRows.map((row, index) => (
-            <Reveal key={row.subject.slug} delay={Math.min(index * 45, 180)} className="h-full">
-              <SubjectCard
-                subject={row.subject}
-                index={index}
-                chapterCount={row.chapterCount}
-                language={row.language}
-              />
-            </Reveal>
-          ))}
+          {subjectGroups.map((group, index) => {
+            const open = openCode === group.code
+            return (
+              <Reveal key={group.code} delay={Math.min(index * 45, 180)} className="h-full">
+                {/* Column flex, not a stacked block: the card's own h-full must
+                    stop at the picker instead of resolving to the whole cell
+                    and pushing the picker over the next row. */}
+                <div className="flex h-full flex-col">
+                  <div className="min-h-0 flex-1">
+                    <SubjectCard
+                      subject={group.subject}
+                      index={index}
+                      chapterCount={group.chapterCount}
+                      language={group.language}
+                      formCount={group.multiple ? group.forms.length : 0}
+                      expanded={open}
+                      onSelect={
+                        group.multiple
+                          ? () => setOpenCode(open ? null : group.code)
+                          : null
+                      }
+                    />
+                  </div>
+                  {group.multiple && open ? <SubjectFormChoice group={group} /> : null}
+                </div>
+              </Reveal>
+            )
+          })}
         </div>
       </div>
     </section>

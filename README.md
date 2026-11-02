@@ -161,6 +161,21 @@ Notes support:
 - Raw HTML where a layout needs it.
 - LaTeX math. Formulas are rendered to HTML at build time.
 - Images stored in `frontend/public/images/` and referenced as `/images/<file>`.
+- Tree diagrams in a `tree` fence. Indent children with two spaces; bullet markers are optional.
+
+### Tree diagrams
+
+Use a `tree` fence for hierarchy. The site renders it as a themed tree (light, dark, mobile and print) instead of monospace ASCII:
+
+```tree
+Dasar Fiskal
+  Mengembang
+    Tambah perbelanjaan kerajaan (G ↑)
+  Menguncup
+    Naikkan kadar cukai (T ↑)
+```
+
+Keep the root to one or two words and the tree to about three levels deep so it stays readable on a phone.
 
 ### Images
 

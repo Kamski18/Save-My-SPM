@@ -104,22 +104,4 @@ export function partScore(part, values) {
   }, 0)
 }
 
-export function shuffleWithSeed(list, seed) {
-  const result = [...list]
-  let state = hash(seed) || 1
-  for (let index = result.length - 1; index > 0; index -= 1) {
-    state = (Math.imul(state, 1664525) + 1013904223) >>> 0
-    const swap = state % (index + 1)
-    ;[result[index], result[swap]] = [result[swap], result[index]]
-  }
-  return result
-}
-
-function hash(value) {
-  let result = 2166136261
-  for (let index = 0; index < value.length; index += 1) {
-    result ^= value.charCodeAt(index)
-    result = Math.imul(result, 16777619)
-  }
-  return result >>> 0
-}
+export { shuffleWithSeed } from './shuffle.js'

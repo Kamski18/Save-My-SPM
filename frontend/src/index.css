@@ -669,6 +669,150 @@ html.dark .prose-spm strong {
    so it never changed anything. */
 
 /* ------------------------------------------------------------------
+   Tree diagrams (```tree fences). The hierarchy comes from hairline
+   elbow connectors, not from boxing every label. One cobalt plaque marks
+   the root; branches and leaves stay as quiet type.
+   ------------------------------------------------------------------ */
+.prose-spm .md-tree {
+  margin: 1.75rem 0;
+  padding: 1.15rem 1.25rem 1.2rem;
+  border: 1px solid #d9ccb7;
+  border-radius: 2px;
+  background: #fbf7ef;
+}
+
+.prose-spm .md-tree-list {
+  list-style: none !important;
+  margin: 0;
+  padding: 0;
+}
+
+.prose-spm .md-tree-node {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.prose-spm .md-tree-node > .md-tree-list {
+  margin-top: 0.15rem;
+  padding-left: 1.15rem;
+}
+
+/* Every descendant hangs off a hairline spine. The last child's spine
+   stops at its elbow so the group reads as closed. */
+.prose-spm .md-tree-node .md-tree-node {
+  position: relative;
+  padding: 0.22rem 0 0.22rem 0.95rem;
+}
+
+.prose-spm .md-tree-node .md-tree-node::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(20, 32, 43, 0.2);
+}
+
+.prose-spm .md-tree-node .md-tree-node:last-child::before {
+  bottom: auto;
+  height: 0.97rem;
+}
+
+.prose-spm .md-tree-node .md-tree-node::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.97rem;
+  width: 0.95rem;
+  height: 1px;
+  background: rgba(20, 32, 43, 0.2);
+}
+
+.prose-spm .md-tree-label {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #3e4a4f;
+}
+
+.prose-spm .md-tree > .md-tree-list > .md-tree-node > .md-tree-label {
+  display: inline-block;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid rgba(29, 78, 216, 0.28);
+  border-radius: 2px;
+  background: #edf2ff;
+  color: #102b6e;
+  font-family: 'Fraunces', ui-serif, Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.prose-spm .md-tree > .md-tree-list > .md-tree-node > .md-tree-list > .md-tree-node > .md-tree-label {
+  color: #14202b;
+  font-weight: 600;
+}
+
+.prose-spm .md-tree-node .md-tree-node .md-tree-node > .md-tree-label {
+  color: #5f6b66;
+}
+
+html.dark .prose-spm .md-tree {
+  border-color: #2c3436;
+  background: #151b1f;
+}
+
+html.dark .prose-spm .md-tree-node .md-tree-node::before,
+html.dark .prose-spm .md-tree-node .md-tree-node::after {
+  background: rgba(243, 235, 221, 0.16);
+}
+
+html.dark .prose-spm .md-tree-label {
+  color: #b4ada1;
+}
+
+html.dark .prose-spm .md-tree > .md-tree-list > .md-tree-node > .md-tree-label {
+  border-color: rgba(157, 184, 255, 0.3);
+  background: rgba(29, 78, 216, 0.18);
+  color: #dbe5ff;
+}
+
+html.dark .prose-spm .md-tree > .md-tree-list > .md-tree-node > .md-tree-list > .md-tree-node > .md-tree-label {
+  color: #f3ebdd;
+}
+
+html.dark .prose-spm .md-tree-node .md-tree-node .md-tree-node > .md-tree-label {
+  color: #9c9488;
+}
+
+@media (max-width: 640px) {
+  .prose-spm .md-tree {
+    padding: 0.9rem;
+  }
+
+  .prose-spm .md-tree-node > .md-tree-list {
+    padding-left: 0.85rem;
+  }
+
+  .prose-spm .md-tree-node .md-tree-node {
+    padding-left: 0.8rem;
+  }
+
+  .prose-spm .md-tree-node .md-tree-node::after {
+    width: 0.8rem;
+  }
+
+  .prose-spm .md-tree-label {
+    font-size: 0.82rem;
+  }
+
+  .prose-spm .md-tree > .md-tree-list > .md-tree-node > .md-tree-label {
+    font-size: 0.88rem;
+  }
+}
+
+/* ------------------------------------------------------------------
    Callout boxes for \center, \note, \important, \tip, \warning, \info
    ------------------------------------------------------------------ */
 
@@ -921,6 +1065,12 @@ html.dark .prose-spm .md-center-text {
     border: 0 !important;
     border-radius: 0 !important;
     padding: 0 !important;
+  }
+
+  /* Keep a note-sized diagram on one sheet. Browsers ignore this when the
+     tree is taller than a page, so nothing is lost. */
+  .prose-spm .md-tree {
+    break-inside: avoid;
   }
 
   html:not(.print-dark) .topic-card {

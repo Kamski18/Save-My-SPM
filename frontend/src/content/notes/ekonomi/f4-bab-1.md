@@ -4,17 +4,10 @@
 
 - **Asal Usul Perkataan:** Berasal daripada bahasa Yunani iaitu *'oikou'* (rumah tangga) dan *'nomos'* (aturan), yang bermaksud **peraturan rumah tangga**.
 
-```
-                       ┌─────────────────────────┐
-                       │   ILMU EKONOMI (Sains)  │
-                       └────────────┬────────────┘
-                                    │
-           ┌────────────────────────┴────────────────────────┐
-           ▼                                                 ▼
-┌──────────────────────┐                          ┌──────────────────────┐
-│    Sumber Ekonomi    │                          │   Kehendak Manusia   │
-│       (TERHAD)       │                          │    (TIDAK TERHAD)    │
-└──────────────────────┘                          └──────────────────────┘
+```tree
+Ilmu Ekonomi (Sains)
+  Sumber Ekonomi (TERHAD)
+  Kehendak Manusia (TIDAK TERHAD)
 ```
 
 ### Unit-Unit Ekonomi dan Masalah Ekonomi
@@ -33,15 +26,12 @@
 
 \definition{**Faktor pengeluaran** ialah sumber ekonomi yang digunakan dalam proses pengeluaran untuk menghasilkan barang dan perkhidmatan.}
 
-```
-                    ┌──────────────────────────────┐
-                    │      FAKTOR PENGELUARAN      │
-                    └──────────────┬───────────────┘
-         ┌──────────────────┬──────┴──────────┬──────────────────┐
-         ▼                  ▼                 ▼                  ▼
-   ┌───────────┐      ┌───────────┐     ┌───────────┐      ┌───────────┐
-   │   Tanah   │      │   Buruh   │     │   Modal   │      │ Usahawan  │
-   └───────────┘      └───────────┘     └───────────┘      └───────────┘
+```tree
+Faktor Pengeluaran
+  Tanah
+  Buruh
+  Modal
+  Usahawan
 ```
 
 | Faktor | Maksud | Ganjaran | Ciri-ciri & Contoh |
@@ -73,20 +63,10 @@
 | **D** | 4 | 3 | 2 ribu helai pakaian |
 | **E** | 0 | 4 | 4 ribu helai pakaian |
 
+```chart
+kkp
 ```
-Pakaian (ribu)
-    ^
- 10 ┼ A
-    │  \
-  8 ┼───- B
-    │     │ \
-  6 ┼─────┼── C
-    │     │   │ \  ● G (Tidak boleh dicapai / Kekurangan)
-  4 ┼─ ● F│   │   D
-    │(Ketidakcekap/ │ \
-  0 ┼─┴───┴───┴───┴───E────> Makanan (tan)
-    0     1   2   3   4
-```
+
 
 - **Titik A, B, C, D, E (Atas KKP):** Capai kecekapan peruntukan sumber (Guna tenaga penuh).
 - **Titik F (Dalam KKP):** Ketidakcekapan pengeluaran / pembaziran sumber / pengangguran.
@@ -118,16 +98,12 @@ Pakaian (ribu)
 
 #### 1.5 Masalah Asas Ekonomi
 
-```
-                         ┌─────────────────────────────┐
-                         │    MASALAH ASAS EKONOMI     │
-                         └──────────────┬──────────────┘
-         ┌──────────────────────┬───────┴──────────────┬──────────────────────┐
-         ▼                      ▼                      ▼                      ▼
-┌──────────────────┐   ┌──────────────────┐   ┌──────────────────┐   ┌──────────────────┐
-│ Apa Yang Hendak  │   │Berapa Yang Hendak│   │ Bagaimanakah     │   │Untuk Siapa Hendak│
-│   Dikeluarkan?   │   │   Dikeluarkan?   │   │   Dikeluarkan?   │   │   Dikeluarkan?   │
-└──────────────────┘   └──────────────────┘   └──────────────────┘   └──────────────────┘
+```tree
+Masalah Asas Ekonomi
+  Apa yang hendak dikeluarkan?
+  Berapa yang hendak dikeluarkan?
+  Bagaimanakah hendak dikeluarkan?
+  Untuk siapa hendak dikeluarkan?
 ```
 
 1. **Apa yang hendak dikeluarkan:** Penentuan jenis barang mengikut corak permintaan pengguna.

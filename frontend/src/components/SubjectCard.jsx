@@ -13,6 +13,7 @@ import {
   HeartHandshake,
   BookOpen,
   ArrowUpRight,
+  ChevronDown,
 } from 'lucide-react'
 import { formLabel } from '../content/subjects'
 import { t } from '../lib/i18n'
@@ -40,10 +41,18 @@ export default function SubjectCard({
   chapterCount = 0,
   index = 0,
   language = 'en',
+  // A subject taught in both forms is one card. Clicking it reveals the form
+  // picker instead of navigating; single-form subjects stay plain links.
+  onSelect = null,
+  expanded = false,
+  formCount = 0,
 }) {
   const Icon = ICONS[subject.icon] || BookOpen
   const isActive = subject.active && chapterCount > 0
   const name = subject.name.en || subject.name.bm
+  const choosesForm = typeof onSelect === 'function'
+  const metaForm =
+    formCount > 1 ? `${formCount} forms` : formLabel(subject.form, 'en')
 
   const content = (
     <div
@@ -66,7 +75,7 @@ export default function SubjectCard({
           <Icon className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
           <span>{subject.code}</span>
           <span aria-hidden="true">·</span>
-          <span>{formLabel(subject.form, 'en')}</span>
+          <span>{metaForm}</span>
           {subject.dlp ? (
             <>
               <span aria-hidden="true">·</span>
@@ -96,25 +105,70 @@ export default function SubjectCard({
           </span>
           {isActive ? (
             <span className="inline-flex items-center gap-1 text-school dark:text-school-light">
-              {t('en', 'open')}
-              <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+              {choosesForm ? 'Choose form' : t('en', 'open')}
+              {choosesForm ? null : (
+                <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+              )}
             </span>
           ) : null}
         </div>
       </div>
 
-      <ArrowUpRight
-        className={`mt-1 h-4 w-4 shrink-0 transition-transform ${
-          isActive
-            ? 'text-school group-hover:-translate-y-0.5 group-hover:translate-x-0.5 dark:text-school-light'
-            : 'text-graphite-muted/40'
-        }`}
-        aria-hidden="true"
-      />
+      {choosesForm ? (
+        <ChevronDown
+          className={`mt-1 h-4 w-4 shrink-0 text-school transition-transform duration-200 dark:text-school-light ${
+            expanded ? 'rotate-180' : ''
+          }`}
+          aria-hidden="true"
+        />
+      ) : (
+        <ArrowUpRight
+          className={`mt-1 h-4 w-4 shrink-0 transition-transform ${
+            isActive
+              ? 'text-school group-hover:-translate-y-0.5 group-hover:translate-x-0.5 dark:text-school-light'
+              : 'text-graphite-muted/40'
+          }`}
+          aria-hidden="true"
+        />
+      )}
     </div>
   )
 
   if (!isActive) return content
+
+  if (choosesForm) {
+    return (
+      <button
+        type="button"
+        onClick={onSelect}
+        aria-expanded={expanded}
+        aria-controls={
+          expanded ? `subject-forms-${subject.code.toLowerCase()}` : undefined
+        }
+        className="tap-card block h-full w-full text-left"
+      >
+        <SpotlightCard
+          className="subject-spotlight h-full !rounded-none !p-0 !shadow-none"
+          style={{
+            '--spotlight-card-surface': 'transparent',
+            '--spotlight-card-border': 'transparent',
+            '--spotlight-card-shadow': 'none',
+          }}
+          spotlightColor="var(--subject-spotlight)"
+          intensity={0.38}
+          spotlightSize={180}
+          softness={0.85}
+          borderGlow={0}
+          proximity={80}
+          smoothing={0.34}
+          theme="light"
+          flare={false}
+        >
+          {content}
+        </SpotlightCard>
+      </button>
+    )
+  }
 
   return (
     <Link to={`/subject/${subject.slug}`} className="tap-card block h-full">
