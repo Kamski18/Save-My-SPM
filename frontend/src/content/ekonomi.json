@@ -13,50 +13,60 @@
       "title": "Ekonomi dan Kerajaan",
       "blurb": "Peranan kerajaan dalam ekonomi, penunjuk ekonomi seperti IHP, inflasi, pengangguran dan KDNK, serta dasar fiskal dan dasar kewangan.",
       "topics": [
+  {
+    "id": "1.1",
+    "title": "Peranan Kerajaan dalam Ekonomi",
+    "notesFile": "ekonomi/f5-bab-1-1.md",
+    "quiz": {
+      "easy": [
         {
-          "id": "1.1",
-          "title": "Peranan Kerajaan, Penunjuk Ekonomi dan Dasar Ekonomi",
-          "notesFile": "ekonomi/f5-bab-1.md",
-          "quiz": {
-            "easy": [
-              {
-                "q": "Antara berikut, yang manakah barang awam?",
-                "choices": [
-                  "Kereta persendirian",
-                  "Lampu jalan raya",
-                  "Telefon bimbit",
-                  "Rumah kediaman"
-                ],
-                "answer": 1
-              }
-            ],
-            "medium": [
-              {
-                "q": "IHP naik daripada 110 kepada 115. Hitung kadar inflasi.",
-                "choices": [
-                  "4.55%",
-                  "5.00%",
-                  "4.35%",
-                  "10.00%"
-                ],
-                "answer": 0
-              }
-            ],
-            "hard": [
-              {
-                "q": "Seramai 600,000 orang penganggur daripada 15 juta tenaga buruh. Hitung kadar pengangguran.",
-                "choices": [
-                  "4%",
-                  "2.5%",
-                  "6%",
-                  "40%"
-                ],
-                "answer": 0
-              }
-            ]
-          }
+          "q": "Antara berikut, yang manakah barang awam?",
+          "choices": [
+            "Kereta persendirian",
+            "Lampu jalan raya",
+            "Telefon bimbit",
+            "Rumah kediaman"
+          ],
+          "answer": 1
         }
       ],
+      "medium": [
+        {
+          "q": "IHP naik daripada 110 kepada 115. Hitung kadar inflasi.",
+          "choices": [
+            "4.55%",
+            "5.00%",
+            "4.35%",
+            "10.00%"
+          ],
+          "answer": 0
+        }
+      ],
+      "hard": [
+        {
+          "q": "Seramai 600,000 orang penganggur daripada 15 juta tenaga buruh. Hitung kadar pengangguran.",
+          "choices": [
+            "4%",
+            "2.5%",
+            "6%",
+            "40%"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "1.2",
+    "title": "Penunjuk Ekonomi",
+    "notesFile": "ekonomi/f5-bab-1-2.md"
+  },
+  {
+    "id": "1.3",
+    "title": "Alat Dasar Ekonomi",
+    "notesFile": "ekonomi/f5-bab-1-3.md"
+  }
+],
       "questions": [
         {
           "q": "Kerajaan membina jalan raya dan menyediakan pertahanan negara yang tidak dapat disediakan oleh firma swasta secara berbayar. Peranan kerajaan ini ialah…",
@@ -484,50 +494,65 @@
       "title": "Malaysia dan Ekonomi Global",
       "blurb": "Globalisasi, perdagangan antarabangsa dan tarif, imbangan pembayaran, kadar pertukaran asing, serta rumusan formula Ekonomi SPM.",
       "topics": [
+  {
+    "id": "2.1",
+    "title": "Globalisasi",
+    "notesFile": "ekonomi/f5-bab-2-1.md",
+    "quiz": {
+      "easy": [
         {
-          "id": "2.1",
-          "title": "Globalisasi, Perdagangan Antarabangsa dan Kadar Pertukaran Asing",
-          "notesFile": "ekonomi/f5-bab-2.md",
-          "quiz": {
-            "easy": [
-              {
-                "q": "Apakah kesan tarif import terhadap barang import?",
-                "choices": [
-                  "Harga import naik dan kuantiti import berkurang",
-                  "Harga import turun",
-                  "Kuantiti import bertambah",
-                  "Tiada kesan"
-                ],
-                "answer": 0
-              }
-            ],
-            "medium": [
-              {
-                "q": "Apakah yang dimaksudkan dengan lebihan akaun semasa?",
-                "choices": [
-                  "Eksport melebihi import",
-                  "Import melebihi eksport",
-                  "Aliran keluar modal melebihi aliran masuk",
-                  "Kadar pertukaran meningkat"
-                ],
-                "answer": 0
-              }
-            ],
-            "hard": [
-              {
-                "q": "Ringgit Malaysia mengukuh berbanding dolar AS. Apakah kesannya?",
-                "choices": [
-                  "Eksport Malaysia menjadi lebih mahal dan import menjadi lebih murah",
-                  "Eksport dan import menjadi lebih murah",
-                  "Eksport menjadi lebih murah dan import lebih mahal",
-                  "Tiada kesan kepada perdagangan"
-                ],
-                "answer": 0
-              }
-            ]
-          }
+          "q": "Apakah kesan tarif import terhadap barang import?",
+          "choices": [
+            "Harga import naik dan kuantiti import berkurang",
+            "Harga import turun",
+            "Kuantiti import bertambah",
+            "Tiada kesan"
+          ],
+          "answer": 0
         }
       ],
+      "medium": [
+        {
+          "q": "Apakah yang dimaksudkan dengan lebihan akaun semasa?",
+          "choices": [
+            "Eksport melebihi import",
+            "Import melebihi eksport",
+            "Aliran keluar modal melebihi aliran masuk",
+            "Kadar pertukaran meningkat"
+          ],
+          "answer": 0
+        }
+      ],
+      "hard": [
+        {
+          "q": "Ringgit Malaysia mengukuh berbanding dolar AS. Apakah kesannya?",
+          "choices": [
+            "Eksport Malaysia menjadi lebih mahal dan import menjadi lebih murah",
+            "Eksport dan import menjadi lebih murah",
+            "Eksport menjadi lebih murah dan import lebih mahal",
+            "Tiada kesan kepada perdagangan"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "2.2",
+    "title": "Perdagangan Antarabangsa",
+    "notesFile": "ekonomi/f5-bab-2-2.md"
+  },
+  {
+    "id": "2.3",
+    "title": "Imbangan Pembayaran",
+    "notesFile": "ekonomi/f5-bab-2-3.md"
+  },
+  {
+    "id": "2.4",
+    "title": "Kadar Pertukaran Asing",
+    "notesFile": "ekonomi/f5-bab-2-4.md"
+  }
+],
       "questions": [
         {
           "q": "Sebuah syarikat elektronik dari Jepun membuka kilang di Johor dan mengawal operasinya dari Jepun. Syarikat ini ialah…",
@@ -928,12 +953,12 @@
           "back": "Mengukuh: eksport lebih mahal, import lebih murah. Menyusut: eksport lebih murah, import lebih mahal."
         },
         {
-          "front": "Kos Lepas",
-          "back": "Kos Lepas X = ΔBarang Y / ΔBarang X, iaitu nilai alternatif terbaik yang dilepaskan."
+          "front": "Sekatan Perdagangan",
+          "back": "Halangan kepada aliran barang antara negara seperti tarif, kuota, subsidi, embargo dan kawalan pertukaran asing. Tujuannya melindungi industri tempatan dan memperbaiki imbangan pembayaran."
         },
         {
-          "front": "Formula Kos dan Hasil",
-          "back": "TC = TFC + TVC, AC = TC/Q, MC = ΔTC/ΔQ, TR = P × Q, untung π = TR - TC."
+          "front": "Blok Ekonomi",
+          "back": "Kumpulan negara yang bergabung untuk mengurangkan halangan perdagangan, contohnya AFTA/AEC, RCEP, CPTPP, APEC dan WTO. Kesan: pasaran lebih luas tetapi persaingan lebih sengit."
         }
       ]
     }

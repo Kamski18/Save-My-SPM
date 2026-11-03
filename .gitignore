@@ -1,28 +1,52 @@
-# Dependencies and build output
-frontend/node_modules/
-frontend/dist/
+# --- OS / editor noise -------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
 
-# Local environment and developer tooling
-.env.local
-.venv/
+# --- Secrets and local environment ------------------------------------------
+# Real env files stay on disk but never leave the machine. Commit an
+# .env.example instead if a variable has to be documented.
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+
+# --- Dependencies and build output ------------------------------------------
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vercel/
+
+# --- Local tooling and agent scratch ----------------------------------------
 .agents/
+.claude/
+frontend/.claude/
 .opencode/
 opencode.json
+opencode.jsonc
+.mcp.json
+.freebuff/
+.venv/
 frontend/skills-lock.json
 
-# Local source material (not required to run the app)
+# --- Scratch space and generated artifacts ----------------------------------
+temp/
+tmp/
+frontend/tmp/
+.cloud-attachments/
+.playwright-mcp/
+*.log
+nulls
+served.json
+repomix-output.xml
+
+# --- Local source material (not required to run the app) --------------------
 textbook/
 trials/sejarah/
 SETUP.md
-
-# Scratch files
-temp/
-tmp/
-nulls
-frontend/tmp/
-
-# Generated artifacts
-.playwright-mcp/
-repomix-output.xml
-served.json
-*.log

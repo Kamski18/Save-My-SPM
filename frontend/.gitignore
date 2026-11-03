@@ -1,7 +1,18 @@
-node_modules
-dist
+# Dependencies and build output
+node_modules/
+dist/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Editor / OS noise
 .DS_Store
-.env.local
-.vercel
-*.log
+Thumbs.db
+.vercel/
+
+# Agent tooling and scratch space
+.claude/
 tmp/
+*.log

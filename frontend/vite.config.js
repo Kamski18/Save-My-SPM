@@ -172,16 +172,17 @@ function renderNoteSource(source) {
       // an attribute value is harmless.
       .replace(/\s*\n\s*/g, ' ')
     let start = node.position.start.offset
-    let end = node.position.end.offset
+    const end = node.position.end.offset
     let replacement = html
     if (node.type === 'math') {
-      // normalizeMarkdown pads display math with blank lines. A blank line
-      // inside a custom block ends the raw HTML block and rehype-raw then
-      // escapes the generated KaTeX markup. Keep the expression inline with
-      // the block content instead.
+      // Re-add the leading blank line, but never consume the whitespace that
+      // follows: consuming it pulls the next block (heading, table or fence)
+      // onto the KaTeX line, and rehype-raw then swallows that block as part of
+      // the HTML node.
       while (start > 0 && /\s/.test(output[start - 1])) start--
-      while (end < output.length && /\s/.test(output[end])) end++
-      replacement = ` ${html} `
+      replacement = `
+
+${html}`
     }
     output = output.slice(0, start) + replacement + output.slice(end)
   }

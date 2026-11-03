@@ -13,50 +13,55 @@
       "title": "Pengenalan kepada Ekonomi",
       "blurb": "Konsep kekurangan, pilihan dan kos lepas, unit-unit ekonomi, masalah asas ekonomi dan keluk kemungkinan pengeluaran.",
       "topics": [
+  {
+    "id": "1.1",
+    "title": "Konsep Kekurangan, Pilihan dan Kos Lepas",
+    "notesFile": "ekonomi/f4-bab-1-1.md",
+    "quiz": {
+      "easy": [
         {
-          "id": "1.1",
-          "title": "Konsep Kekurangan, Pilihan dan Kos Lepas",
-          "notesFile": "ekonomi/f4-bab-1.md",
-          "quiz": {
-            "easy": [
-              {
-                "q": "Apakah maksud kos lepas?",
-                "choices": [
-                  "Nilai alternatif terbaik yang terpaksa dilepaskan",
-                  "Jumlah kos pengeluaran",
-                  "Harga barang di pasaran",
-                  "Jumlah wang yang disimpan"
-                ],
-                "answer": 0
-              }
-            ],
-            "medium": [
-              {
-                "q": "Mengapakah masalah kekurangan wujud?",
-                "choices": [
-                  "Kerana sumber ekonomi terhad manakala kehendak manusia tidak terhad",
-                  "Kerana kerajaan mengawal harga",
-                  "Kerana teknologi semakin maju",
-                  "Kerana penduduk berkurang"
-                ],
-                "answer": 0
-              }
-            ],
-            "hard": [
-              {
-                "q": "Sebuah firma boleh menghasilkan 200 unit X atau 100 unit Y. Berapakah kos lepas bagi setiap unit X?",
-                "choices": [
-                  "0.5 unit Y",
-                  "2 unit Y",
-                  "100 unit Y",
-                  "200 unit Y"
-                ],
-                "answer": 0
-              }
-            ]
-          }
+          "q": "Apakah maksud kos lepas?",
+          "choices": [
+            "Nilai alternatif terbaik yang terpaksa dilepaskan",
+            "Jumlah kos pengeluaran",
+            "Harga barang di pasaran",
+            "Jumlah wang yang disimpan"
+          ],
+          "answer": 0
         }
       ],
+      "medium": [
+        {
+          "q": "Mengapakah masalah kekurangan wujud?",
+          "choices": [
+            "Kerana sumber ekonomi terhad manakala kehendak manusia tidak terhad",
+            "Kerana kerajaan mengawal harga",
+            "Kerana teknologi semakin maju",
+            "Kerana penduduk berkurang"
+          ],
+          "answer": 0
+        }
+      ],
+      "hard": [
+        {
+          "q": "Sebuah firma boleh menghasilkan 200 unit X atau 100 unit Y. Berapakah kos lepas bagi setiap unit X?",
+          "choices": [
+            "0.5 unit Y",
+            "2 unit Y",
+            "100 unit Y",
+            "200 unit Y"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "1.2",
+    "title": "Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi",
+    "notesFile": "ekonomi/f4-bab-1-2.md"
+  }
+],
       "questions": [
         {
           "q": "Sebuah keluarga memilih pergi berkelah di pantai pada hujung minggu dan terpaksa melepaskan tiket wayang yang sudah dirancang. Apakah yang diwakili oleh nilai tiket wayang itu?",
@@ -452,50 +457,55 @@
       "title": "Pasaran",
       "blurb": "Hukum permintaan dan penawaran, keseimbangan pasaran, serta keanjalan harga permintaan dan penawaran.",
       "topics": [
+  {
+    "id": "2.1",
+    "title": "Keseimbangan Pasaran",
+    "notesFile": "ekonomi/f4-bab-2-1.md",
+    "quiz": {
+      "easy": [
         {
-          "id": "2.1",
-          "title": "Keseimbangan Pasaran dan Keanjalan Harga",
-          "notesFile": "ekonomi/f4-bab-2.md",
-          "quiz": {
-            "easy": [
-              {
-                "q": "Apakah hukum permintaan?",
-                "choices": [
-                  "Apabila harga naik, kuantiti diminta berkurang",
-                  "Apabila harga naik, kuantiti diminta bertambah",
-                  "Harga tidak mempengaruhi kuantiti diminta",
-                  "Kuantiti diminta sentiasa tetap"
-                ],
-                "answer": 0
-              }
-            ],
-            "medium": [
-              {
-                "q": "Apakah yang berlaku pada keseimbangan pasaran apabila penawaran bertambah?",
-                "choices": [
-                  "Harga keseimbangan turun dan kuantiti keseimbangan naik",
-                  "Harga dan kuantiti keseimbangan naik",
-                  "Harga naik dan kuantiti turun",
-                  "Tiada perubahan"
-                ],
-                "answer": 0
-              }
-            ],
-            "hard": [
-              {
-                "q": "Harga naik 10% dan kuantiti diminta turun 25%. Hitung keanjalan harga permintaan.",
-                "choices": [
-                  "2.5",
-                  "0.4",
-                  "2.0",
-                  "25"
-                ],
-                "answer": 0
-              }
-            ]
-          }
+          "q": "Apakah hukum permintaan?",
+          "choices": [
+            "Apabila harga naik, kuantiti diminta berkurang",
+            "Apabila harga naik, kuantiti diminta bertambah",
+            "Harga tidak mempengaruhi kuantiti diminta",
+            "Kuantiti diminta sentiasa tetap"
+          ],
+          "answer": 0
         }
       ],
+      "medium": [
+        {
+          "q": "Apakah yang berlaku pada keseimbangan pasaran apabila penawaran bertambah?",
+          "choices": [
+            "Harga keseimbangan turun dan kuantiti keseimbangan naik",
+            "Harga dan kuantiti keseimbangan naik",
+            "Harga naik dan kuantiti turun",
+            "Tiada perubahan"
+          ],
+          "answer": 0
+        }
+      ],
+      "hard": [
+        {
+          "q": "Harga naik 10% dan kuantiti diminta turun 25%. Hitung keanjalan harga permintaan.",
+          "choices": [
+            "2.5",
+            "0.4",
+            "2.0",
+            "25"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "2.2",
+    "title": "Keanjalan Harga",
+    "notesFile": "ekonomi/f4-bab-2-2.md"
+  }
+],
       "questions": [
         {
           "q": "Penjual menaikkan harga kopi daripada RM5 kepada RM7 dan jualan hariannya menurun. Hubungan ini menggambarkan…",
@@ -891,50 +901,60 @@
       "title": "Wang, Bank dan Pendapatan Individu",
       "blurb": "Fungsi wang, jenis bank dan peranan bank pusat, serta pendapatan individu dan pendapatan boleh guna.",
       "topics": [
+  {
+    "id": "3.1",
+    "title": "Wang dan Bank",
+    "notesFile": "ekonomi/f4-bab-3-1.md",
+    "quiz": {
+      "easy": [
         {
-          "id": "3.1",
-          "title": "Wang, Bank dan Pendapatan Individu",
-          "notesFile": "ekonomi/f4-bab-3.md",
-          "quiz": {
-            "easy": [
-              {
-                "q": "Antara berikut, yang manakah fungsi wang?",
-                "choices": [
-                  "Alat perantaraan pertukaran",
-                  "Alat pengeluaran barang",
-                  "Sumber tenaga",
-                  "Alat pertanian"
-                ],
-                "answer": 0
-              }
-            ],
-            "medium": [
-              {
-                "q": "Apakah peranan utama bank pusat?",
-                "choices": [
-                  "Mengawal bekalan wang dan mengekalkan kestabilan sistem kewangan",
-                  "Memberi pinjaman peribadi kepada pengguna",
-                  "Menjual barang pengguna",
-                  "Mengutip cukai pendapatan"
-                ],
-                "answer": 0
-              }
-            ],
-            "hard": [
-              {
-                "q": "Pendapatan RM4,000, cukai RM300, KWSP RM440 dan PERKESO RM20. Hitung pendapatan boleh guna.",
-                "choices": [
-                  "RM3,240",
-                  "RM3,560",
-                  "RM3,680",
-                  "RM2,240"
-                ],
-                "answer": 0
-              }
-            ]
-          }
+          "q": "Antara berikut, yang manakah fungsi wang?",
+          "choices": [
+            "Alat perantaraan pertukaran",
+            "Alat pengeluaran barang",
+            "Sumber tenaga",
+            "Alat pertanian"
+          ],
+          "answer": 0
         }
       ],
+      "medium": [
+        {
+          "q": "Apakah peranan utama bank pusat?",
+          "choices": [
+            "Mengawal bekalan wang dan mengekalkan kestabilan sistem kewangan",
+            "Memberi pinjaman peribadi kepada pengguna",
+            "Menjual barang pengguna",
+            "Mengutip cukai pendapatan"
+          ],
+          "answer": 0
+        }
+      ],
+      "hard": [
+        {
+          "q": "Pendapatan RM4,000, cukai RM300, KWSP RM440 dan PERKESO RM20. Hitung pendapatan boleh guna.",
+          "choices": [
+            "RM3,240",
+            "RM3,560",
+            "RM3,680",
+            "RM2,240"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "3.2",
+    "title": "Pendapatan Individu",
+    "notesFile": "ekonomi/f4-bab-3-2.md"
+  },
+  {
+    "id": "3.3",
+    "title": "Penggunaan Pendapatan Individu",
+    "notesFile": "ekonomi/f4-bab-3-3.md"
+  }
+],
       "questions": [
         {
           "q": "Pengawal keselamatan menerima gaji bulanan daripada majikannya. Gaji itu tergolong dalam jenis pendapatan yang mana?",
@@ -1342,50 +1362,55 @@
       "title": "Pengeluaran",
       "blurb": "Konsep pengeluaran, kos dan hasil, hukum pulangan berkurangan, produktiviti dan eksternaliti.",
       "topics": [
+  {
+    "id": "4.1",
+    "title": "Konsep Pengeluaran, Kos dan Hasil",
+    "notesFile": "ekonomi/f4-bab-4-1.md",
+    "quiz": {
+      "easy": [
         {
-          "id": "4.1",
-          "title": "Konsep Pengeluaran, Kos, Hasil dan Produktiviti",
-          "notesFile": "ekonomi/f4-bab-4.md",
-          "quiz": {
-            "easy": [
-              {
-                "q": "Apakah formula kos berjumlah?",
-                "choices": [
-                  "TC = TFC + TVC",
-                  "TC = TFC - TVC",
-                  "TC = AC ÷ Q",
-                  "TC = MC × AC"
-                ],
-                "answer": 0
-              }
-            ],
-            "medium": [
-              {
-                "q": "Jumlah kos ialah RM600 untuk keluaran 20 unit. Hitung kos purata.",
-                "choices": [
-                  "RM30",
-                  "RM20",
-                  "RM600",
-                  "RM12,000"
-                ],
-                "answer": 0
-              }
-            ],
-            "hard": [
-              {
-                "q": "TP meningkat daripada 40 kepada 100 unit apabila buruh ditambah daripada 4 kepada 5 orang. Hitung keluaran marginal.",
-                "choices": [
-                  "60 unit",
-                  "20 unit",
-                  "140 unit",
-                  "15 unit"
-                ],
-                "answer": 0
-              }
-            ]
-          }
+          "q": "Apakah formula kos berjumlah?",
+          "choices": [
+            "TC = TFC + TVC",
+            "TC = TFC - TVC",
+            "TC = AC ÷ Q",
+            "TC = MC × AC"
+          ],
+          "answer": 0
         }
       ],
+      "medium": [
+        {
+          "q": "Jumlah kos ialah RM600 untuk keluaran 20 unit. Hitung kos purata.",
+          "choices": [
+            "RM30",
+            "RM20",
+            "RM600",
+            "RM12,000"
+          ],
+          "answer": 0
+        }
+      ],
+      "hard": [
+        {
+          "q": "TP meningkat daripada 40 kepada 100 unit apabila buruh ditambah daripada 4 kepada 5 orang. Hitung keluaran marginal.",
+          "choices": [
+            "60 unit",
+            "20 unit",
+            "140 unit",
+            "15 unit"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "4.2",
+    "title": "Produktiviti dan Eksternaliti",
+    "notesFile": "ekonomi/f4-bab-4-2.md"
+  }
+],
       "questions": [
         {
           "q": "Sebuah kilang menyewa bangunan RM3,000 sebulan tanpa mengira jumlah keluarannya. Kos sewa ini ialah…",
