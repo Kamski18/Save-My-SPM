@@ -1,6 +1,9 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom' // CHANGED
 import { ChevronDown, Download, Moon, Sun } from 'lucide-react'
 import { t } from '../lib/i18n'
+
+const MENU_WIDTH = 224 // CHANGED: matches w-56
 
 // Split button: the main part exports the printable (light) PDF, the caret
 // opens the theme choice. Light stays the one-click default so nobody
@@ -8,13 +11,40 @@ import { t } from '../lib/i18n'
 // the page masthead, which is navy only in dark mode.
 export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
   const [open, setOpen] = useState(false)
+  const [pos, setPos] = useState({ top: 0, left: 0 }) // CHANGED
   const wrapRef = useRef(null)
+  const menuRef = useRef(null) // CHANGED
   const dark = tone === 'dark'
+
+  // CHANGED: place the menu under the button, and keep it there on scroll/resize.
+  // The menu lives in <body>, so it is positioned from the button's screen position.
+  useLayoutEffect(() => {
+    if (!open) return undefined
+    const place = () => {
+      const el = wrapRef.current
+      if (!el) return
+      const r = el.getBoundingClientRect()
+      const wide = window.innerWidth >= 640
+      let left = wide ? r.right - MENU_WIDTH : r.left // right-aligned on sm+, left-aligned on phones
+      left = Math.max(8, Math.min(left, window.innerWidth - MENU_WIDTH - 8))
+      setPos({ top: r.bottom + 8, left })
+    }
+    place()
+    window.addEventListener('resize', place)
+    window.addEventListener('scroll', place, true)
+    return () => {
+      window.removeEventListener('resize', place)
+      window.removeEventListener('scroll', place, true)
+    }
+  }, [open])
 
   useEffect(() => {
     if (!open) return
     const onPointerDown = (event) => {
-      if (wrapRef.current && !wrapRef.current.contains(event.target)) setOpen(false)
+      // CHANGED: the menu is no longer inside wrapRef, so check both
+      const inside =
+        wrapRef.current?.contains(event.target) || menuRef.current?.contains(event.target)
+      if (!inside) setOpen(false)
     }
     const onKey = (event) => {
       if (event.key === 'Escape') setOpen(false)
@@ -84,30 +114,36 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
         </button>
       </div>
 
-      {open && (
-        <div
-          role="menu"
-          data-testid="download-pdf-options"
-          className="panel-in absolute left-0 top-full z-50 mt-2 w-56 overflow-hidden border border-rule bg-surface-light py-1 shadow-menu dark:border-rule-dark dark:bg-surface-dark sm:left-auto sm:right-0"
-        >
-          {options.map((option) => {
-            const OptionIcon = option.icon
-            return (
-              <button
-                key={option.mode}
-                type="button"
-                role="menuitem"
-                onClick={() => pick(option.mode)}
-                data-testid={option.testid}
-                className="tap-row flex w-full items-center gap-2.5 px-3 py-2.5 text-left text-sm text-graphite-soft transition-colors hover:bg-paper-warm hover:text-graphite active:bg-paper-warm dark:text-paper/65 dark:hover:bg-white/5 dark:hover:text-paper dark:active:bg-white/5"
-              >
-                <OptionIcon className="h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
-                {option.label}
-              </button>
-            )
-          })}
-        </div>
-      )}
+      {/* CHANGED: rendered in <body> with fixed positioning so no parent can cover it.
+          z-[9000] keeps it above the page but below the custom cursor (z-index 9999). */}
+      {open &&
+        createPortal(
+          <div
+            ref={menuRef}
+            role="menu"
+            data-testid="download-pdf-options"
+            style={{ position: 'fixed', top: pos.top, left: pos.left, width: MENU_WIDTH }}
+            className="panel-in print:hidden z-[9000] overflow-hidden border border-rule bg-surface-light py-1 shadow-menu dark:border-rule-dark dark:bg-surface-dark"
+          >
+            {options.map((option) => {
+              const OptionIcon = option.icon
+              return (
+                <button
+                  key={option.mode}
+                  type="button"
+                  role="menuitem"
+                  onClick={() => pick(option.mode)}
+                  data-testid={option.testid}
+                  className="tap-row flex w-full items-center gap-2.5 px-3 py-2.5 text-left text-sm text-graphite-soft transition-colors hover:bg-paper-warm hover:text-graphite active:bg-paper-warm dark:text-paper/65 dark:hover:bg-white/5 dark:hover:text-paper dark:active:bg-white/5"
+                >
+                  <OptionIcon className="h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
+                  {option.label}
+                </button>
+              )
+            })}
+          </div>,
+          document.body,
+        )}
     </div>
   )
 }
