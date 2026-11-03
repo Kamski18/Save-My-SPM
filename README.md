@@ -151,35 +151,228 @@ Chapter questions may be multiple choice (`choices` and a zero-based `answer`) o
 
 Topic quizzes live on the topic as `quiz.easy`, `quiz.medium`, and `quiz.hard`. Each question uses `{ "q": "...", "choices": [...], "answer": 0 }`.
 
-### Notes
+### Writing notes
 
-Long notes live in `frontend/src/content/notes/<subject>/` and are referenced with `notesFile`. A topic may keep its note inline in `notes` instead, but `notesFile` is the preferred form.
+A chapter page is a list of topics. Each topic points at one Markdown file, and the page loads a topic only when it scrolls close to the viewport. That is why notes are split by section (1.1, 1.2, …) instead of one giant chapter file.
 
-Notes support:
+| Level | Where it lives | Heading in the file |
+| --- | --- | --- |
+| Chapter | `topics` array in the subject JSON | not in the note |
+| Section (1.1) | one `.md` file per topic | not in the note — the page prints the topic title |
+| Sub-section (1.1.1) | inside that same file | `## 1.1.1 …` |
+| Deeper detail | inside that same file | `### …` |
 
-- Markdown with tables, task lists, and raw HTML.
-- Raw HTML where a layout needs it.
-- LaTeX math. Formulas are rendered to HTML at build time.
-- Images stored in `frontend/public/images/` and referenced as `/images/<file>`.
-- Tree diagrams in a `tree` fence. Indent children with two spaces; bullet markers are optional.
+So `1.1.1` and `1.1.2` stay together, while `1.1` and `1.2` are separate files:
 
-### Tree diagrams
-
-Use a `tree` fence for hierarchy. The site renders it as a themed tree (light, dark, mobile and print) instead of monospace ASCII:
-
-```tree
-Dasar Fiskal
-  Mengembang
-    Tambah perbelanjaan kerajaan (G ↑)
-  Menguncup
-    Naikkan kadar cukai (T ↑)
+```text
+frontend/src/content/notes/ekonomi/
+  f4-bab-1-1.md     -> topic 1.1  Konsep Kekurangan, Pilihan dan Kos Lepas
+  f4-bab-1-2.md     -> topic 1.2  Sistem Ekonomi dan Penyelesaian Masalah Asas
 ```
 
-Keep the root to one or two words and the tree to about three levels deep so it stays readable on a phone.
+Do not start a note file with `#`. The chapter page already renders the topic title, so an `#` line shows up as a duplicate heading.
 
-### Images
+#### Checklist for a new topic
 
-Place source images in `frontend/public/images/`. Optional image pipeline helpers are in `frontend/scripts/optimize-images.py` and `frontend/scripts/responsive-images.py`. The site serves images from `/images/...`.
+1. Create `frontend/src/content/notes/<subject>/<name>.md`.
+2. Add the topic to the chapter in the subject JSON:
+
+```json
+{
+  "id": "1.3",
+  "title": "Alat Dasar Ekonomi",
+  "notesFile": "ekonomi/f5-bab-1-3.md"
+}
+```
+
+3. Start the file at the first sub-section heading (`## 1.3.1 …`). Do not repeat the chapter title or a topic introduction: the page already prints both.
+4. Run `npm run dev` and open the chapter route. The new topic must appear in the outline and its text must render.
+5. Run `npm run build` before committing.
+
+A topic may carry its note inline as a `notes` string instead of `notesFile`, but that is only useful for very short stubs.
+
+#### Markdown the site supports
+
+Plain GFM plus a few site extras. Everything below is rendered by `MarkdownRenderer`.
+
+| You write | You get |
+| --- | --- |
+| `## 1.1.1 Tajuk` / `### Tajuk` | Section heading (`##`) and sub-heading (`###`) |
+| `**tebal**`, `*condong*`, `` `kod` `` | Bold, italic, inline code |
+| `- item` | Bullet list |
+| `1. item` | Numbered list |
+| `(i) item` at the start of a line | Styled roman-numeral list, notation kept |
+| `> petikan` | Block quote (used for a chapter-level scope note) |
+| `---` | Horizontal rule between sections |
+| `[teks](https://…)` | Link; external links open in a new tab |
+| `$…$` | Inline formula |
+| `$$…$$` | Display formula on its own line |
+| Pipe table | Table inside a horizontal scroller |
+| `- [ ] tugas` | Task list |
+| Raw HTML | Passed through (`rehype-raw`), use sparingly |
+
+Tables are wrapped in a scroll container, so keep to three or four columns with short headers. Align a column by putting `:---`, `:---:`, or `---:` in the separator row:
+
+```markdown
+| Keadaan | Harga | Kuantiti |
+| :--- | :---: | ---: |
+| Lebihan | Turun | Naik |
+```
+
+#### Callout blocks
+
+Seven brace commands turn a paragraph into a themed box. They work in light, dark, mobile, and print.
+
+| Command | Class | Use it for |
+| --- | --- | --- |
+| `\definition{…}` | `md-center-box` | The one-sentence definition of a term |
+| `\center{…}` | `md-center-text` | A centred label or worked-example preamble |
+| `\note{…}` | `md-note` | A summary line at the end of a section |
+| `\important{…}` | `md-important` | The rule the examiner looks for |
+| `\tip{…}` | `md-tip` | A shortcut, mnemonic, or exam technique |
+| `\warning{…}` | `md-warning` | A common mistake or a trap |
+| `\info{…}` | `md-info` | Context, a source link, or extra reading |
+
+```markdown
+\definition{**Kos lepas** ialah nilai alternatif terbaik yang terpaksa dilepaskan.}
+
+\warning{Jangan keliru antara peralihan keluk dengan pergerakan sepanjang keluk.}
+
+\info{Untuk kadar pertukaran semasa, rujuk [Bank Negara Malaysia](https://www.bnm.gov.my).}
+```
+
+Rules of thumb:
+
+- Put each block on one line, with a blank line before and after it.
+- Braces must balance. One stray `{` or `}` swallows the rest of the file.
+- Markdown inside the braces still works: bold, italics, links, `$math$`.
+- Blocks can nest, for example `\info{\center{…}}`.
+- Do not use a command without braces; the literal text will show up in the note.
+
+#### Math
+
+Formulas are rendered to HTML at build time with KaTeX, so they are sharp in print and cost nothing at runtime.
+
+```markdown
+Keanjalan harga permintaan ialah $E_d = \dfrac{\%\,\Delta Q_d}{\%\,\Delta P}$.
+
+$$
+\text{Yd} = \text{Jumlah Pendapatan} - \text{Potongan Wajib}
+$$
+```
+
+- Use `$…$` inside a sentence, `$$…$$` for a formula that stands alone on its own line.
+- Leave a blank line before and after display math, and never put a table, list, or fence on the line directly below the closing `$$`.
+- Wrap words inside a formula in `\text{…}` or they render as italic variables.
+- `\frac` is rendered as `\dfrac` for display math, so fractions stay readable at note width.
+- The site never renders maths at runtime; a typo shows as red KaTeX output, not an exception.
+
+#### Tree diagrams
+
+A `tree` fence becomes a themed hierarchy, not monospace art. Depth comes from indentation, so two spaces, four spaces, and tabs all work. Leading `-`, `*`, or `+` is optional.
+
+````markdown
+```tree
+Dasar fiskal
+  Mengembang
+    Tambah perbelanjaan kerajaan
+    Turunkan cukai
+  Menguncup
+    Kurangkan perbelanjaan
+    Naikkan cukai
+```
+````
+
+Keep the root to one or two words and stop at about three levels; the tree is laid out for a phone column, not a slide.
+
+#### Charts
+
+A `chart` fence draws one of the diagrams registered in `frontend/src/lib/econ-charts.js`. The fence body is only the spec name:
+
+````markdown
+```chart
+harga-siling
+```
+````
+
+The figure is inline SVG that inherits the site palette through `currentColor`, so it follows the light/dark toggle and stays sharp when printed. An unknown name renders nothing at all — no error, no placeholder — so check the name against the registry.
+
+Available names:
+
+| Group | Names |
+| --- | --- |
+| Permintaan dan penawaran | `keluk-permintaan-individu`, `permintaan-pasaran`, `pergerakan-keluk-permintaan`, `peralihan-permintaan`, `keluk-penawaran-firma`, `penawaran-pasaran`, `pergerakan-keluk-penawaran`, `peralihan-penawaran`, `pertambahan-permintaan`, `pengurangan-permintaan`, `pertambahan-penawaran`, `pengurangan-penawaran`, `keseimbangan-pasaran`, `keseimbangan-seluar-sukan`, `keanjalan-permintaan`, `keanjalan-penawaran` |
+| Campur tangan kerajaan | `harga-siling`, `harga-dasar`, `cukai-permintaan-anjal`, `cukai-permintaan-tak-anjal`, `subsidi-permintaan-anjal`, `subsidi-permintaan-tak-anjal`, `tarif-import` |
+| Kos dan hasil | `kos-purata-marginal`, `pulangan-berkurangan`, `hasil-dan-kos` |
+| Makro dan lain-lain | `kkp`, `risiko-pulangan`, `kadar-pertukaran-asing` |
+
+To add a diagram, append a spec to `CHART_SPECS` in `econ-charts.js`. Do not reuse an existing key: the later definition silently wins.
+
+```js
+'harga-siling': {
+  title: 'Harga Siling (Harga Maksimum)',      // figure caption
+  x: { label: 'Kuantiti', min: 0, max: 10, ticks: [0, 2, 4, 6, 8, 10] },
+  y: { label: 'Harga (RM)', min: 0, max: 6, ticks: [0, 1.5, 3, 4.5, 6] },
+  series: [
+    { label: 'D (Permintaan)', tone: 'demand', points: [[0, 6], [10, 0]] },
+    { label: 'S (Penawaran)', tone: 'supply', points: [[0, 0], [10, 6]] },
+  ],
+  rules: [{ y: 1.5, label: 'Pmax', tone: 'muted' }],
+  marks: [{ x: 2, y: 1.5, label: 'A', place: 'above', guide: true }],
+}
+```
+
+| Field | Meaning |
+| --- | --- |
+| `title` | Caption above the figure and the accessible name of the SVG |
+| `x`, `y` | Axis label, `min`, `max`, and the tick values to label |
+| `y2` | Optional right-hand axis for a second scale; a series opts in with `axis: 'right'` |
+| `series` | One entry per curve: `label`, `tone`, and `points` as `[x, y]` pairs |
+| `rules` | Horizontal reference lines such as `P1`, `Pmin`, `RM4.50` |
+| `marks` | Labelled dots: `x`, `y`, `label`, `place` (`above`, `below`, `left`, `right`), optional `guide` line and `tone` |
+
+Allowed `tone` values are `demand`, `supply`, `tariff`, `marginal`, and `muted`. Each maps to a Tailwind token pair, so never hard-code a colour in a spec.
+
+#### Images
+
+Put the file in `frontend/public/images/` and reference it by URL. The build also records intrinsic dimensions in `src/image-dimensions.json`, which reserves the right box before the bitmap loads.
+
+```markdown
+![Carta perlembagaan](/images/carta-perlembagaan-1957.webp)
+```
+
+Size and crop straight from the alt-text bracket:
+
+| Syntax | Result |
+| --- | --- |
+| `![alt](/images/x.webp =2x)` | Scaled to 200% |
+| `![alt](/images/x.webp =0.5x)` | Scaled to 50% |
+| `![alt](/images/x.webp =400x)` | 400 px wide, height auto |
+| `![alt](/images/x.webp =x400)` | 400 px tall, width auto |
+| `![alt](/images/x.webp =400x300)` | Fixed 400 × 300, cropped to fit |
+| `![alt](/images/x.webp =400x300@120,80,900,700)` | Crop the region then resize |
+
+`frontend/scripts/optimize-images.py` and `responsive-images.py` generate the `-1000.webp` variants used for the responsive `srcset`. Every image in `public/images` must be referenced by a note or a JSON file; nothing is trimmed automatically.
+
+#### Style guide
+
+- **Language:** match the subject. Sejarah, Ekonomi, and the BM Mathematics track are written in Bahasa Melayu; Physics and Chemistry are English and carry the `dlp` flag in the subject JSON.
+- **Numbers and units:** write `RM4.50`, `10 unit`, `20%` — a space between the number and the unit, no space after the currency code.
+- **Definitions:** one `\definition` per term, at the term's first appearance, and use the same wording in the flashcard that covers it.
+- **Length:** a section file should read in three to six minutes. If it grows past that, it is really two sections.
+- **Diagrams:** every curve chart gets one sentence that says what the figure shows, plus the point it proves. A figure with no text around it does not teach anything.
+- **English filenames:** lower case with hyphens, matching the topic id, for example `f5-bab-2-3.md`.
+
+#### Common mistakes
+
+| Symptom | Cause |
+| --- | --- |
+| The rest of the file disappeared | An unbalanced `{` or `}` in a callout block |
+| A heading or table shows as plain text | No blank line before the `##`, table, or fence |
+| A chart is missing but the note is fine | The name in the fence is not a key in `CHART_SPECS` |
+| The topic is empty on the page | `notesFile` path is wrong; the console warns `missing notes file` |
+| The title appears twice | The note file starts with its own `#` heading |
+| Formula shows raw `$$` | Display maths not alone on its own line, or the closing `$$` is missing |
 
 ### Adding a subject
 
