@@ -56,10 +56,10 @@ export default function Subject() {
 
   return (
     <div className="page-in bg-paper dark:bg-paper-dark">
-      <header className="relative overflow-hidden border-b border-navy-line bg-navy text-paper">
+      <header className="relative overflow-hidden border-b border-rule bg-surface-light text-graphite dark:border-navy-line dark:bg-navy dark:text-paper">
         <span
           aria-hidden="true"
-          className="pointer-events-none absolute -right-3 top-10 hidden select-none font-serif text-[9rem] leading-none tracking-[-0.06em] text-white/[0.035] sm:block sm:text-[13rem]"
+          className="pointer-events-none absolute -right-3 top-10 hidden select-none font-serif text-[9rem] leading-none tracking-[-0.06em] text-graphite/[0.05] dark:text-white/[0.035] sm:block sm:text-[13rem]"
         >
           {meta.code}
         </span>
@@ -68,7 +68,7 @@ export default function Subject() {
           <Link
             to="/home"
             data-testid="back-home"
-            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-white/45 transition-colors hover:text-white"
+            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted transition-colors hover:text-graphite dark:text-white/45 dark:hover:text-white"
           >
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             All subjects
@@ -79,26 +79,26 @@ export default function Subject() {
               <SectionLabel light>
                 {meta.code} · {formLabel(meta.form, 'en')} · KSSM
               </SectionLabel>
-              <h1 className="mt-3 max-w-3xl text-balance font-serif text-[3.2rem] leading-[0.94] tracking-[-0.04em] text-white sm:text-6xl lg:text-[4.5rem]">
+              <h1 className="mt-3 max-w-3xl text-balance font-serif text-[3.2rem] leading-[0.94] tracking-[-0.04em] text-graphite dark:text-white sm:text-6xl lg:text-[4.5rem]">
                 {meta.name.en || meta.name.bm}
               </h1>
-              <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
+              <p className="mt-4 max-w-2xl text-[15px] leading-7 text-graphite-soft dark:text-white/60">
                 {meta.blurb?.en || meta.blurb?.bm || data.description}
               </p>
 
-              <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-4">
+              <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3 border-t border-rule pt-4 dark:border-white/10">
                 <StatChip tone="dark" icon={BookOpen} value={chapterCount} label={chapterWord} />
                 <StatChip tone="dark" icon={HelpCircle} value={practiceCount} label={questionWord} />
                 <StatChip tone="dark" icon={Layers} value={flashcardCount} label={flashcardWord} />
               </div>
             </div>
 
-            <div className="w-full border-t border-white/15 pt-4 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
+            <div className="w-full border-t border-rule pt-4 dark:border-white/15 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
               <div className="flex items-center justify-between gap-3">
-                <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-white/40">
+                <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-white/40">
                   Form
                 </span>
-                <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-school-light">
+                <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-school dark:text-school-light">
                   {meta.code} · KSSM
                 </span>
               </div>
@@ -109,8 +109,8 @@ export default function Subject() {
                 {data.language === 'bm' ? (
                   <ContentLanguageBadge tone="dark" showLabel={false} />
                 ) : meta.dlp ? (
-                  <span className="inline-flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.14em] text-white/45">
-                    <span className="h-px w-5 bg-white/25" aria-hidden="true" />
+                  <span className="inline-flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-white/45">
+                    <span className="h-px w-5 bg-graphite/25 dark:bg-white/25" aria-hidden="true" />
                     English · DLP
                   </span>
                 ) : null}

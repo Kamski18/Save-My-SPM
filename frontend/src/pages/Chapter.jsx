@@ -505,24 +505,24 @@ export default function Chapter() {
 
   return (
     <div className="page-in bg-paper dark:bg-paper-dark">
-      <header className="relative overflow-hidden border-b border-navy-line bg-navy text-paper print:hidden">
+      <header className="relative overflow-hidden border-b border-rule bg-surface-light text-graphite dark:border-navy-line dark:bg-navy dark:text-paper print:hidden">
         <div className="page-container relative page-pad-hero">
           <nav
             aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-white/40"
+            className="flex flex-wrap items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-white/40"
           >
-            <Link to="/home" className="transition-colors hover:text-white">
+            <Link to="/home" className="transition-colors hover:text-graphite dark:hover:text-white">
               {copy.allSubjects}
             </Link>
             <span aria-hidden>/</span>
             <Link
               to={`/subject/${subjectSlug}`}
-              className="transition-colors hover:text-white"
+              className="transition-colors hover:text-graphite dark:hover:text-white"
             >
               {subjectName}
             </Link>
             <span aria-hidden>/</span>
-            <span className="text-white/65">
+            <span className="text-graphite dark:text-white/65">
               {copy.chapter} {String(view.id).padStart(2, '0')}
             </span>
           </nav>
@@ -536,20 +536,20 @@ export default function Chapter() {
                 {catalog.language === 'bm' ? (
                   <ContentLanguageBadge tone="dark" showLabel={false} />
                 ) : null}
-                <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-white/35">
+                <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-white/35">
                   KSSM
                 </span>
               </div>
 
-              <h1 className="mt-3 text-balance font-serif text-[2.4rem] leading-[1.02] tracking-[-0.035em] text-white sm:text-4xl lg:text-5xl">
+              <h1 className="mt-3 text-balance font-serif text-[2.4rem] leading-[1.02] tracking-[-0.035em] text-graphite dark:text-white sm:text-4xl lg:text-5xl">
                 {view.title}
               </h1>
-              <p className="mt-3 max-w-2xl text-[15px] leading-7 text-white/60">
+              <p className="mt-3 max-w-2xl text-[15px] leading-7 text-graphite-soft dark:text-white/60">
                 {view.blurb}
               </p>
 
               <div
-                className="mt-5 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/10 pt-4"
+                className="mt-5 flex flex-wrap gap-x-6 gap-y-3 border-t border-rule pt-4 dark:border-white/10"
                 aria-label={copy.chapterSummary}
               >
                 <StatChip tone="dark" icon={BookOpen} value={topicCount} label={copy.topics} />

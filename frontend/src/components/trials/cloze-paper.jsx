@@ -185,7 +185,7 @@ export default function ClozePaper({ trial, paper, data }) {
         title={
           <>
             {trial.subject}{' '}
-            <span className="text-white/40">{paper.name}</span>
+            <span className="text-graphite-muted dark:text-white/40">{paper.name}</span>
           </>
         }
         lead={paper.note}

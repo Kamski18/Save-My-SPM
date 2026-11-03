@@ -101,12 +101,12 @@ export default function TopicalTopic() {
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           <Link
             to={`/subject/${topic.subjectSlug}/${topic.chapterSlug}`}
-            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-white/65 transition-colors hover:text-white"
+            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-soft transition-colors hover:text-graphite dark:text-white/65 dark:hover:text-white"
           >
             <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
             Read the chapter
           </Link>
-          <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-white/30">
+          <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-white/30">
             {total} {total === 1 ? 'question' : 'questions'} in this set
           </span>
         </div>

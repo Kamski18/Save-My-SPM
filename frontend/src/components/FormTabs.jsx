@@ -28,12 +28,12 @@ export default function FormTabs({
           const shell = `tap inline-flex h-9 shrink-0 items-center border-b-2 px-1.5 text-[11px] font-semibold transition-colors sm:px-2 ${
             isActive
               ? dark
-                ? 'border-school-light text-white'
+                ? 'border-school text-graphite dark:border-school-light dark:text-white'
                 : 'border-school text-graphite dark:border-school-light dark:text-paper'
               : disabled
                 ? 'cursor-not-allowed border-transparent opacity-35'
                 : dark
-                  ? 'border-transparent text-white/50 hover:border-white/30 hover:text-white'
+                  ? 'border-transparent text-graphite-muted hover:border-school/40 hover:text-graphite dark:text-white/50 dark:hover:border-white/30 dark:hover:text-white'
                   : 'border-transparent text-graphite-muted hover:border-school/40 hover:text-graphite dark:text-paper/55 dark:hover:border-school-light/40 dark:hover:text-paper'
           }`
 

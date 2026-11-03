@@ -4,7 +4,8 @@ import { t } from '../lib/i18n'
 
 // Split button: the main part exports the printable (light) PDF, the caret
 // opens the theme choice. Light stays the one-click default so nobody
-// accidentally prints a black page.
+// accidentally prints a black page. `tone="dark"` means the control sits on
+// the page masthead, which is navy only in dark mode.
 export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
   const [open, setOpen] = useState(false)
   const wrapRef = useRef(null)
@@ -41,7 +42,7 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
       <div
         className={`inline-flex h-10 items-center border transition-colors ${
           dark
-            ? 'border-white/15 bg-transparent hover:border-white/30'
+            ? 'border-rule bg-surface-light hover:border-school/40 dark:border-white/15 dark:bg-transparent dark:hover:border-white/30'
             : 'border-rule bg-surface-light hover:border-school/40 dark:border-rule-dark dark:bg-surface-dark dark:hover:border-school-light/30'
         }`}
       >
@@ -52,7 +53,7 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
           title={t('en', 'downloadPdfHint')}
           className={`tap inline-flex h-full items-center gap-2 pl-3 pr-2.5 text-[11px] font-semibold transition-colors ${
             dark
-              ? 'text-white/65 hover:text-white'
+              ? 'text-graphite-soft hover:text-graphite dark:text-white/65 dark:hover:text-white'
               : 'text-graphite-soft hover:text-graphite dark:text-paper/65 dark:hover:text-paper'
           }`}
         >
@@ -60,7 +61,7 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
           {t('en', 'downloadPdf')}
         </button>
         <span
-          className={`h-5 w-px ${dark ? 'bg-white/15' : 'bg-rule dark:bg-rule-dark'}`}
+          className={`h-5 w-px ${dark ? 'bg-rule dark:bg-white/15' : 'bg-rule dark:bg-rule-dark'}`}
           aria-hidden="true"
         />
         <button
@@ -72,7 +73,7 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
           aria-label={t('en', 'downloadPdfMenu')}
           className={`tap inline-flex h-full items-center pl-1.5 pr-2.5 transition-colors ${
             dark
-              ? 'text-white/45 hover:text-white'
+              ? 'text-graphite-muted hover:text-school dark:text-white/45 dark:hover:text-white'
               : 'text-graphite-muted hover:text-school dark:text-paper/55 dark:hover:text-school-light'
           }`}
         >

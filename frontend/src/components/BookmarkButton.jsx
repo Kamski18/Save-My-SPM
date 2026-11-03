@@ -17,11 +17,11 @@ export default function BookmarkButton({
   const dark = tone === 'dark'
 
   const idle = dark
-    ? 'border-white/15 bg-transparent text-white/55 hover:border-white/35 hover:bg-white/[0.06] hover:text-white'
+    ? 'border-rule bg-surface-light text-graphite-muted hover:border-school/40 hover:bg-school-50 hover:text-school dark:border-white/15 dark:bg-transparent dark:text-white/55 dark:hover:border-white/35 dark:hover:bg-white/[0.06] dark:hover:text-white'
     : 'border-rule bg-surface-light text-graphite-muted hover:border-school/40 hover:bg-school-50 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/50 dark:hover:border-school-light/40 dark:hover:bg-school-light/10 dark:hover:text-school-light'
 
   const selected = dark
-    ? 'border-school-light bg-school-light text-navy'
+    ? 'border-school bg-school text-white dark:border-school-light dark:bg-school-light dark:text-navy'
     : 'border-school bg-school text-white dark:border-school-light dark:bg-school-light dark:text-graphite'
 
   return (

@@ -158,7 +158,8 @@ export default function McqPaper({ trial, paper, questions }) {
         eyebrow={`${trial.state} · ${trial.district} · ${trial.year}`}
         title={
           <>
-            {trial.subject} <span className="text-white/40">{paper.name}</span>
+            {trial.subject}{' '}
+            <span className="text-graphite-muted dark:text-white/40">{paper.name}</span>
           </>
         }
         lead={paper.note}

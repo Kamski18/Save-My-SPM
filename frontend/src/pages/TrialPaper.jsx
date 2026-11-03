@@ -98,16 +98,16 @@ export default function TrialPaper() {
   if (!data) {
     return (
       <div className="page-in bg-paper dark:bg-paper-dark">
-        <div className="border-b border-navy-line bg-navy">
+        <div className="border-b border-rule bg-surface-light dark:border-navy-line dark:bg-navy">
           <div className="page-container-trial page-pad-hero">
-            <div className="h-2 w-24 bg-white/10" />
-            <div className="mt-6 h-10 w-80 max-w-full bg-white/10 motion-reduce:animate-none" />
-            <div className="mt-4 h-3 w-[28rem] max-w-full bg-white/[0.06]" />
-            <div className="mt-8 grid grid-cols-2 gap-6 border-t border-white/10 pt-4 sm:grid-cols-4">
+            <div className="h-2 w-24 bg-graphite/10 dark:bg-white/10" />
+            <div className="mt-6 h-10 w-80 max-w-full bg-graphite/10 dark:bg-white/10 motion-reduce:animate-none" />
+            <div className="mt-4 h-3 w-[28rem] max-w-full bg-graphite/[0.06] dark:bg-white/[0.06]" />
+            <div className="mt-8 grid grid-cols-2 gap-6 border-t border-rule pt-4 dark:border-white/10 sm:grid-cols-4">
               {[0, 1, 2, 3].map((item) => (
                 <div key={item}>
-                  <div className="h-2 w-12 bg-white/10" />
-                  <div className="mt-2 h-3 w-20 bg-white/[0.07]" />
+                  <div className="h-2 w-12 bg-graphite/10 dark:bg-white/10" />
+                  <div className="mt-2 h-3 w-20 bg-graphite/[0.07] dark:bg-white/[0.07]" />
                 </div>
               ))}
             </div>
