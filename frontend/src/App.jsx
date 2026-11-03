@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useLayoutEffect } from 'react'
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
+import AdaptiveCursor from './components/AdaptiveCursor'
 import { ReactLenis, useLenis } from 'lenis/react'
 import 'lenis/dist/lenis.css'
 import Navbar from './components/Navbar'
@@ -116,6 +117,7 @@ export default function App() {
       }}
     >
       <div className="min-h-full flex flex-col">
+        <AdaptiveCursor />
         <ScrollSync />
         <ScrollToTop />
         <Navbar />
@@ -134,8 +136,8 @@ export default function App() {
               {Object.entries(RENAMED).map(([from, to]) => (
                 <Route
                   key={from}
-                  // CHANGED: without this, 'bab-1-Kedaulatan-negara' also matches
-                  // 'bab-1-kedaulatan-negara' and redirects to itself forever.
+                  // Keep the redirect case-sensitive so an old slug can never
+                  // match its own new, differently-cased slug and loop forever.
                   caseSensitive
                   path={`/subject/sejarah/${from}`}
                   element={<Navigate to={`/subject/sejarah/${to}`} replace />}
