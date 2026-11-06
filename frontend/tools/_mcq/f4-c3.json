@@ -1,0 +1,332 @@
+[
+  {
+    "q": "Define **relative atomic mass** based on the carbon-12 scale.",
+    "choices": [
+      "The mass of one atom of the element in grams",
+      "The average mass of one atom of the element compared with $\\tfrac{1}{12}$ of the mass of one carbon-12 atom",
+      "The total mass of all the isotopes of the element",
+      "The mass of one mole of the element compared with one mole of carbon-12"
+    ],
+    "answer": 1,
+    "a": "Relative atomic mass is the average mass of one atom of the element compared with $\\tfrac{1}{12}$ of the mass of one carbon-12 atom."
+  },
+  {
+    "q": "Why was **carbon-12** chosen as the standard for relative atomic mass?",
+    "choices": [
+      "It is the lightest element that forms compounds",
+      "It is a solid at room temperature that is easily handled, combines with many elements and is the major isotope (about 99%)",
+      "It is the only element with a whole-number atomic mass",
+      "It is easily obtained as a gas and can be weighed accurately"
+    ],
+    "answer": 1,
+    "a": "Carbon-12 is easy to handle, reacts with many elements and makes up about 99% of natural carbon, which is why chemists agreed on it in 1961."
+  },
+  {
+    "q": "What is the **relative molecular mass** of glucose, C₆H₁₂O₆? (H = 1, C = 12, O = 16)",
+    "choices": [
+      "144",
+      "168",
+      "180",
+      "192"
+    ],
+    "answer": 2,
+    "a": "(6 × 12) + (12 × 1) + (6 × 16) = 72 + 12 + 96 = 180"
+  },
+  {
+    "q": "What is the **relative formula mass** of Al₂(SO₄)₃? (Al = 27, S = 32, O = 16)",
+    "choices": [
+      "246",
+      "294",
+      "310",
+      "342"
+    ],
+    "answer": 3,
+    "a": "(2 × 27) + 3 × (32 + 4 × 16) = 54 + 288 = 342"
+  },
+  {
+    "q": "What is the value of the **Avogadro constant**?",
+    "choices": [
+      "6.02 × 10²³ mol⁻¹",
+      "6.02 × 10⁻²³ mol⁻¹",
+      "3.01 × 10²³ mol⁻¹",
+      "6.02 × 10²³ g mol⁻¹"
+    ],
+    "answer": 0,
+    "a": "The Avogadro constant is 6.02 × 10²³ mol⁻¹ — the number of particles in one mole of a substance."
+  },
+  {
+    "q": "How many **atoms** are there in 0.2 mol of magnesium?",
+    "choices": [
+      "1.204 × 10²²",
+      "1.204 × 10²³",
+      "6.02 × 10²³",
+      "1.204 × 10²⁴"
+    ],
+    "answer": 1,
+    "a": "0.2 × 6.02 × 10²³ = 1.204 × 10²³ atoms."
+  },
+  {
+    "q": "How many **oxygen atoms** are there in 2 mol of O₂?",
+    "choices": [
+      "1.204 × 10²⁴",
+      "2.408 × 10²⁴",
+      "6.02 × 10²⁴",
+      "2.408 × 10²³"
+    ],
+    "answer": 1,
+    "a": "2 mol of O₂ contains 4 mol of oxygen atoms: 4 × 6.02 × 10²³ = 2.408 × 10²⁴ atoms."
+  },
+  {
+    "q": "Define **molar mass**.",
+    "choices": [
+      "The mass of one atom of a substance in grams",
+      "The mass of one mole of a substance, in g mol⁻¹",
+      "The volume occupied by one mole of a gas",
+      "The mass of 6.02 × 10²³ atoms of carbon-12"
+    ],
+    "answer": 1,
+    "a": "Molar mass is the mass of one mole of a substance, measured in g mol⁻¹."
+  },
+  {
+    "q": "What is the mass of 1.5 mol of aluminium? (Al = 27)",
+    "choices": [
+      "18.0 g",
+      "27.0 g",
+      "40.5 g",
+      "54.0 g"
+    ],
+    "answer": 2,
+    "a": "1.5 × 27 = 40.5 g."
+  },
+  {
+    "q": "How many moles are there in 32 g of SO₂? (S = 32, O = 16)",
+    "choices": [
+      "0.25 mol",
+      "0.5 mol",
+      "1.0 mol",
+      "2.0 mol"
+    ],
+    "answer": 1,
+    "a": "Molar mass of SO₂ = 64 g mol⁻¹, so n = 32 ÷ 64 = 0.5 mol."
+  },
+  {
+    "q": "Which statement gives the **molar volume** of a gas correctly?",
+    "choices": [
+      "The volume of one mole of gas: 22.4 dm³ at STP and 24 dm³ at room conditions",
+      "The volume of one gram of gas: 22.4 dm³ at STP and 24 dm³ at room conditions",
+      "The volume of one mole of gas: 24 dm³ at STP and 22.4 dm³ at room conditions",
+      "The volume of one mole of gas, which is the same at all temperatures and pressures"
+    ],
+    "answer": 0,
+    "a": "One mole of any gas occupies 22.4 dm³ at STP and 24 dm³ at room conditions."
+  },
+  {
+    "q": "Which pair correctly states **STP** and **room conditions**?",
+    "choices": [
+      "STP: 0 °C and 1 atm; room conditions: 25 °C and 1 atm",
+      "STP: 25 °C and 1 atm; room conditions: 0 °C and 1 atm",
+      "STP: 0 °C and 2 atm; room conditions: 25 °C and 2 atm",
+      "STP: 273 °C and 1 atm; room conditions: 298 °C and 1 atm"
+    ],
+    "answer": 0,
+    "a": "STP is 0 °C and 1 atm; room conditions are 25 °C and 1 atm."
+  },
+  {
+    "q": "What is the volume of 26.4 g of CO₂ at room conditions? (C = 12, O = 16)",
+    "choices": [
+      "12.0 dm³",
+      "13.2 dm³",
+      "14.4 dm³",
+      "24.0 dm³"
+    ],
+    "answer": 2,
+    "a": "n = 26.4 ÷ 44 = 0.6 mol, so V = 0.6 × 24 = 14.4 dm³."
+  },
+  {
+    "q": "How many **molecules** are there in 672 cm³ of H₂ at STP?",
+    "choices": [
+      "1.806 × 10²²",
+      "1.806 × 10²³",
+      "6.02 × 10²²",
+      "3.612 × 10²²"
+    ],
+    "answer": 0,
+    "a": "672 cm³ = 0.672 dm³, so n = 0.672 ÷ 22.4 = 0.03 mol and the number of molecules is 0.03 × 6.02 × 10²³ = 1.806 × 10²²."
+  },
+  {
+    "q": "Which statement correctly distinguishes **empirical formula** from **molecular formula**?",
+    "choices": [
+      "Empirical formula is the actual number of atoms in a molecule; molecular formula is the simplest ratio",
+      "Empirical formula is the simplest ratio of the atoms of each element; molecular formula is the actual number of atoms in a molecule",
+      "Empirical formula is used for ionic compounds only; molecular formula is used for covalent compounds only",
+      "Empirical formula gives the mass of one mole; molecular formula gives the mass of one molecule"
+    ],
+    "answer": 1,
+    "a": "The empirical formula is the simplest whole-number ratio of atoms of each element; the molecular formula is the actual number of atoms of each element in one molecule."
+  },
+  {
+    "q": "1.35 g of aluminium combines with 1.2 g of oxygen. What is the empirical formula? (Al = 27, O = 16)",
+    "choices": [
+      "AlO",
+      "Al₂O",
+      "AlO₂",
+      "Al₂O₃"
+    ],
+    "answer": 3,
+    "a": "Al: 1.35 ÷ 27 = 0.05 mol; O: 1.2 ÷ 16 = 0.075 mol. Ratio = 0.05 : 0.075 = 2 : 3, so the empirical formula is Al₂O₃."
+  },
+  {
+    "q": "A compound has the empirical formula CH₂ and a relative molecular mass of 56. What is its molecular formula? (C = 12, H = 1)",
+    "choices": [
+      "C₂H₄",
+      "C₃H₆",
+      "C₄H₈",
+      "C₅H₁₀"
+    ],
+    "answer": 2,
+    "a": "CH₂ has a mass of 14. 56 ÷ 14 = 4, so the molecular formula is (CH₂)₄ = C₄H₈."
+  },
+  {
+    "q": "Why is a **magnesium ribbon rubbed with sandpaper** before it is heated?",
+    "choices": [
+      "To make it burn more brightly",
+      "To remove the oxide layer on its surface",
+      "To increase its mass before weighing",
+      "To prevent it from reacting with oxygen"
+    ],
+    "answer": 1,
+    "a": "Sandpaper removes the magnesium oxide layer so that the clean metal can react with oxygen."
+  },
+  {
+    "q": "Why is **hydrogen allowed to flow** through the combustion tube before the copper(II) oxide is heated?",
+    "choices": [
+      "To heat the tube evenly first",
+      "To remove air from the tube and prevent an explosion",
+      "To keep the copper(II) oxide from melting",
+      "To cool the apparatus before heating"
+    ],
+    "answer": 1,
+    "a": "Hydrogen is passed through first to drive out the air; heating a mixture of hydrogen and air can cause an explosion."
+  },
+  {
+    "q": "Why is the **flow of hydrogen continued until the tube has cooled**?",
+    "choices": [
+      "To prevent the hot copper from being oxidised again by air",
+      "To make the copper shiny",
+      "To remove unreacted copper(II) oxide",
+      "To stop the water formed from evaporating"
+    ],
+    "answer": 0,
+    "a": "Hot copper reacts readily with oxygen in the air. Keeping hydrogen flowing while the tube cools prevents the copper from being oxidised again."
+  },
+  {
+    "q": "Why is the empirical formula of copper(II) oxide found by **heating copper(II) oxide in hydrogen** instead of by heating copper in air?",
+    "choices": [
+      "Copper is less reactive towards oxygen, so the oxide is reduced in hydrogen and the oxygen removed is measured",
+      "Copper does not react with oxygen at all",
+      "Heating copper in air produces copper(I) oxide only",
+      "Hydrogen gives a more colourful reaction that is easier to observe"
+    ],
+    "answer": 0,
+    "a": "Copper is not reactive enough for a clean, complete reaction with oxygen in air. Instead, a known mass of copper(II) oxide is reduced by hydrogen and the mass of oxygen removed is found from the loss in mass."
+  },
+  {
+    "q": "Use the **cross-change method** to write the formula of aluminium oxide. (Al ion 3+, O ion 2−)",
+    "choices": [
+      "AlO",
+      "Al₂O₃",
+      "Al₃O₂",
+      "AlO₃"
+    ],
+    "answer": 1,
+    "a": "Cross-changing the charges gives Al₂O₃: two Al³⁺ ions balance three O²⁻ ions."
+  },
+  {
+    "q": "What are the names of Fe₂O₃ and FeO?",
+    "choices": [
+      "Iron(II) oxide and iron(III) oxide",
+      "Iron(III) oxide and iron(II) oxide",
+      "Diiron trioxide and iron oxide",
+      "Iron oxide and iron(II) trioxide"
+    ],
+    "answer": 1,
+    "a": "Fe₂O₃ is iron(III) oxide and FeO is iron(II) oxide — the Roman numeral shows the oxidation state of the iron."
+  },
+  {
+    "q": "What is the name of N₂O₃?",
+    "choices": [
+      "Nitrogen oxide",
+      "Nitrogen(III) oxide",
+      "Dinitrogen trioxide",
+      "Nitrogen trioxide"
+    ],
+    "answer": 2,
+    "a": "For two non-metals the prefixes show the number of atoms: di- = 2 nitrogen, tri- = 3 oxygen, so N₂O₃ is dinitrogen trioxide."
+  },
+  {
+    "q": "Why must **chemical equations be balanced**?",
+    "choices": [
+      "Because the number of atoms of each element is the same before and after a reaction (law of conservation of mass)",
+      "Because the number of molecules must stay the same",
+      "Because the total mass of the reactants is always greater than that of the products",
+      "Because each compound must appear only once in the equation"
+    ],
+    "answer": 0,
+    "a": "The law of conservation of mass says matter is neither created nor destroyed, so the number of atoms of each element must be equal on both sides of the equation."
+  },
+  {
+    "q": "Balance the equation Zn + AgNO₃ → Zn(NO₃)₂ + Ag.",
+    "choices": [
+      "Zn + AgNO₃ → Zn(NO₃)₂ + Ag",
+      "Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag",
+      "2Zn + AgNO₃ → 2Zn(NO₃)₂ + Ag",
+      "Zn + 2AgNO₃ → Zn(NO₃)₂ + Ag"
+    ],
+    "answer": 1,
+    "a": "Two nitrate groups and two silver atoms are needed on the left to match the products: Zn + 2AgNO₃ → Zn(NO₃)₂ + 2Ag."
+  },
+  {
+    "q": "What does the symbol Δ written above the arrow in a chemical equation mean?",
+    "choices": [
+      "A catalyst is needed",
+      "The reaction gives out heat",
+      "Heating is required",
+      "The product is a gas"
+    ],
+    "answer": 2,
+    "a": "Δ above the arrow means the reaction needs heating. A formula above the arrow would name a catalyst."
+  },
+  {
+    "q": "What is **stoichiometry**?",
+    "choices": [
+      "The quantitative study of the composition of substances in a chemical reaction",
+      "The study of the speed of a chemical reaction",
+      "The study of the energy changes in a reaction",
+      "The naming of chemical compounds"
+    ],
+    "answer": 0,
+    "a": "Stoichiometry is the quantitative study of the composition of substances in a chemical reaction — the mole ratios between reactants and products."
+  },
+  {
+    "q": "What mass of Al₂O₃ is formed when 5.4 g of aluminium burns completely? 4Al + 3O₂ → 2Al₂O₃ (Al = 27, O = 16)",
+    "choices": [
+      "5.1 g",
+      "10.2 g",
+      "20.4 g",
+      "40.8 g"
+    ],
+    "answer": 1,
+    "a": "n(Al) = 5.4 ÷ 27 = 0.2 mol. From 4 mol Al : 2 mol Al₂O₃, n(Al₂O₃) = 0.1 mol. Mass = 0.1 × 102 = 10.2 g."
+  },
+  {
+    "q": "What volume of oxygen is needed to burn 4.8 g of magnesium completely at room conditions? 2Mg + O₂ → 2MgO (Mg = 24, molar volume = 24 dm³)",
+    "choices": [
+      "1.2 dm³",
+      "2.4 dm³",
+      "4.8 dm³",
+      "9.6 dm³"
+    ],
+    "answer": 1,
+    "a": "n(Mg) = 4.8 ÷ 24 = 0.2 mol. From 2 mol Mg : 1 mol O₂, n(O₂) = 0.1 mol, so V = 0.1 × 24 = 2.4 dm³."
+  }
+]

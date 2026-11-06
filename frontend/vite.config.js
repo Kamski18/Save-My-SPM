@@ -202,6 +202,51 @@ function noteSource() {
   }
 }
 
+// Quiz and flashcard text lives in the chapter JSON, not in note files, so it
+// never passes through noteSource. Render its LaTeX here too; otherwise the
+// practice cards show the raw $...$ source instead of the formula.
+function quizMath() {
+  return {
+    name: 'quiz-math',
+    enforce: 'pre',
+    transform(code, id) {
+      if (!/[\\/]content[\\/][^\\/]+\.json$/.test(id) || !code.includes('$')) return null
+      const data = JSON.parse(code)
+      const questions = (data.chapters || []).flatMap((chapter) => chapter.questions || [])
+      const cards = (data.chapters || []).flatMap((chapter) => chapter.flashcards || [])
+      const fields = []
+      for (const question of questions) {
+        fields.push(question.q, question.a)
+        if (Array.isArray(question.choices)) fields.push(...question.choices)
+      }
+      for (const card of cards) fields.push(card.front, card.back)
+      // `$` is also a currency symbol. A parsed LaTeX field still carries its
+      // backslash commands (`\rho`, `\times`, ...); "$250 ribu" does not.
+      if (!fields.some((value) => typeof value === 'string' && value.includes('\\'))) {
+        return null
+      }
+
+      let changed = false
+      const render = (value) => {
+        if (typeof value !== 'string' || !value.includes('$')) return value
+        const output = renderNoteSource(value)
+        if (output !== value) changed = true
+        return output
+      }
+      for (const question of questions) {
+        question.q = render(question.q)
+        question.a = render(question.a)
+        if (Array.isArray(question.choices)) question.choices = question.choices.map(render)
+      }
+      for (const card of cards) {
+        card.front = render(card.front)
+        card.back = render(card.back)
+      }
+      return changed ? JSON.stringify(data) : null
+    },
+  }
+}
+
 // Content is plain JSON/Markdown. These virtual modules are generated at build
 // time so the same data never has to be duplicated by hand.
 function contentModules() {
@@ -302,7 +347,7 @@ const katexFontsPath = join(__dirname, 'node_modules', 'katex', 'dist', 'fonts')
 const globalKatexFontsPath = join('C:', 'Users', 'User', 'node_modules', 'katex', 'dist', 'fonts')
 
 export default defineConfig({
-  plugins: [noteSource(), contentModules(), react(), routePreload()],
+  plugins: [noteSource(), contentModules(), quizMath(), react(), routePreload()],
   server: {
     host: '0.0.0.0',
     port: 3000,

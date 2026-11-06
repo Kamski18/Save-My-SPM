@@ -61,8 +61,20 @@ function loadNoteFile(notesFile) {
   return promise
 }
 
-export function loadTopicNotes(topic) {
+// `lang` picks which note body a topic resolves to: 'en' reads the English
+// file, 'bm' reads the parallel Malay mirror (topic.notesFileBm) when the topic
+// has one. Each language caches onto its own field — `notes` must stay the
+// untouched English text, because the loading skeleton and hydration both
+// measure against it. Topics without a Malay mirror always resolve to English.
+export function loadTopicNotes(topic, lang = 'en') {
   if (!topic) return Promise.resolve('')
+  if (lang === 'bm' && topic.notesFileBm) {
+    if (typeof topic.notesBm === 'string') return Promise.resolve(topic.notesBm)
+    return loadNoteFile(topic.notesFileBm).then((text) => {
+      topic.notesBm = text
+      return text
+    })
+  }
   if (typeof topic.notes === 'string') return Promise.resolve(topic.notes)
   if (!topic.notesFile) return Promise.resolve('')
 
@@ -79,9 +91,9 @@ export function preloadTopicNotes(topic) {
 // Used by Print / PDF export, which needs every note body in the DOM. All
 // requests share the same per-file cache, so a topic the reader already opened
 // costs nothing extra.
-export async function hydrateChapterNotes(chapter) {
+export async function hydrateChapterNotes(chapter, lang = 'en') {
   if (!chapter?.topics?.length) return chapter
-  await Promise.allSettled(chapter.topics.map((topic) => loadTopicNotes(topic)))
+  await Promise.allSettled(chapter.topics.map((topic) => loadTopicNotes(topic, lang)))
   return chapter
 }
 

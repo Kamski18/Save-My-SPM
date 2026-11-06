@@ -4,7 +4,7 @@
   "language": "eng",
   "dlp": true,
   "title": "Physics Form 5 (KSSM)",
-  "description": "Form 5 Physics notes for KSSM, covering elasticity, forces and motion. The chapter includes notes, practice questions and flashcards.",
+  "description": "Form 5 Physics notes for KSSM, covering force and motion, pressure, electricity, electromagnetism, electronics, nuclear physics and quantum physics. Each chapter includes notes, practice questions and flashcards.",
   "format": "kssm",
   "chapters": [
     {
@@ -16,6 +16,7 @@
         {
           "id": 1.1,
           "title": "Resultant Force",
+          "notesFileBm": "physics/bm/1.1-daya-paduan.md",
           "notesFile": "physics/1.1-resultant-force.md",
           "quiz": {
             "easy": [
@@ -119,6 +120,7 @@
         {
           "id": 1.2,
           "title": "Resolution of Force",
+          "notesFileBm": "physics/bm/1.2-penguraian-daya.md",
           "notesFile": "physics/1.2-resolution-of-force.md",
           "quiz": {
             "easy": [
@@ -192,6 +194,7 @@
         {
           "id": 1.3,
           "title": "Forces in Equilibrium",
+          "notesFileBm": "physics/bm/1.3-daya-dalam-keseimbangan.md",
           "notesFile": "physics/1.3-forces-in-equilibrium.md",
           "quiz": {
             "easy": [
@@ -295,6 +298,7 @@
         {
           "id": 1.4,
           "title": "Elasticity",
+          "notesFileBm": "physics/bm/1.4-keanjalan.md",
           "notesFile": "physics/1.4-elasticity.md",
           "quiz": {
             "easy": [
@@ -419,11 +423,11 @@
         },
         {
           "front": "Components of a force F at angle θ",
-          "back": "Horizontal: Fx = F cos θ (adjacent). Vertical: Fy = F sin θ (opposite)."
+          "back": "Horizontal component = F cos θ (adjacent); vertical component = F sin θ (opposite)."
         },
         {
           "front": "Weight components on an inclined plane (angle θ)",
-          "back": "Parallel to plane: Wx = W sin θ. Perpendicular to plane: Wy = W cos θ."
+          "back": "Parallel to plane: W sin θ. Perpendicular to plane: W cos θ."
         },
         {
           "front": "Forces in equilibrium",
@@ -455,7 +459,7 @@
         },
         {
           "front": "Elastic potential energy",
-          "back": "EP = ½Fx = ½kx², equal to the area under the graph of F against x."
+          "back": "E = ½Fx = ½kx², equal to the area under the graph of F against x."
         },
         {
           "front": "Two identical springs in series",
@@ -468,6 +472,3094 @@
         {
           "front": "Factors affecting the spring constant",
           "back": "Material, length (shorter → higher k), diameter (smaller → higher k) and thickness of the spring wire (thicker → higher k)."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is meant by the **resultant force** acting on an object?",
+          "choices": [
+            "The largest force acting on the object",
+            "The single force that represents the vector sum of all the forces acting on the object",
+            "The total of all the forces added together regardless of their directions",
+            "The force that balances friction on the object"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The resultant force is the single force that has the same effect as all the forces acting together. It is found by adding the forces as vectors."
+        },
+        {
+          "q": "Two forces of $6\\,N$ and $4\\,N$ act on an object in the **same direction**. What is the magnitude of the resultant force?",
+          "choices": [
+            "$2\\,N$",
+            "$4\\,N$",
+            "$10\\,N$",
+            "$24\\,N$"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Forces in the same direction add: $F = 6 + 4 = 10\\,N$."
+        },
+        {
+          "q": "Two forces of $10\\,N$ and $6\\,N$ act in **opposite directions**. What is the resultant force?",
+          "choices": [
+            "$4\\,N$ in the direction of the $10\\,N$ force",
+            "$16\\,N$ in the direction of the $10\\,N$ force",
+            "$4\\,N$ in the direction of the $6\\,N$ force",
+            "Zero"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Opposite forces subtract: $10 - 6 = 4\\,N$, in the direction of the larger force."
+        },
+        {
+          "q": "Two **perpendicular** forces of $3\\,N$ and $4\\,N$ act on a point. What is the magnitude of the resultant force?",
+          "choices": [
+            "$1\\,N$",
+            "$5\\,N$",
+            "$7\\,N$",
+            "$12\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Use Pythagoras' theorem: $F = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5\\,N$."
+        },
+        {
+          "q": "A force $F$ acts at an angle $\\theta$ above the horizontal. Which expression gives the **horizontal component**?",
+          "choices": [
+            "$F \\sin \\theta$",
+            "$F \\cos \\theta$",
+            "$F \\tan \\theta$",
+            "$\\dfrac{F}{\\cos \\theta}$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The horizontal component is adjacent to the angle, so it is $F \\cos \\theta$."
+        },
+        {
+          "q": "A block of weight $W$ rests on a smooth inclined plane of angle $\\theta$. Which expression gives the component of weight **parallel** to the plane?",
+          "choices": [
+            "$W \\cos \\theta$",
+            "$W \\sin \\theta$",
+            "$W \\tan \\theta$",
+            "$\\dfrac{W}{\\sin \\theta}$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The component along the plane is opposite the angle, so it is $W \\sin \\theta$."
+        },
+        {
+          "q": "An object is in **equilibrium of forces**. What is the resultant force on the object?",
+          "choices": [
+            "Equal to its weight",
+            "Zero",
+            "Equal to the normal reaction",
+            "Constant but non-zero"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Equilibrium means the forces balance, so the resultant force is zero and the acceleration is zero."
+        },
+        {
+          "q": "Which condition must **two forces** satisfy for an object to be in equilibrium under their action alone?",
+          "choices": [
+            "Equal magnitude and same direction",
+            "Equal magnitude and opposite direction",
+            "Different magnitude and opposite direction",
+            "Perpendicular to each other"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Two forces are in equilibrium when they are equal in magnitude and act in opposite directions."
+        },
+        {
+          "q": "Which statement correctly describes **Hooke's law**?",
+          "choices": [
+            "The extension of a spring is directly proportional to the applied force, provided the elastic limit is not exceeded",
+            "The extension of a spring is inversely proportional to the applied force",
+            "The force on a spring is proportional to the square of its extension",
+            "The extension of a spring is independent of the applied force"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Hooke's law: $F = kx$, so extension is directly proportional to force up to the elastic limit."
+        },
+        {
+          "q": "What is the SI unit of the **spring constant**, $k$?",
+          "choices": [
+            "$N$",
+            "$N\\,m^{-1}$",
+            "$J$",
+            "$N\\,m$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "From $F = kx$, $k = F/x$, so the unit is $N\\,m^{-1}$."
+        },
+        {
+          "q": "Forces of $8\\,N$ east and $6\\,N$ north act on a point. What is the magnitude and direction of the resultant force?",
+          "choices": [
+            "$10\\,N$ at $37^\\circ$ north of east",
+            "$14\\,N$ at $37^\\circ$ north of east",
+            "$10\\,N$ at $53^\\circ$ north of east",
+            "$2\\,N$ at $37^\\circ$ north of east"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$F = \\sqrt{8^2 + 6^2} = 10\\,N$, and $\\tan \\theta = 6/8$, so $\\theta = 37^\\circ$ north of east."
+        },
+        {
+          "q": "A force of $20\\,N$ acts at $30^\\circ$ above the horizontal. What is its **horizontal component**?",
+          "choices": [
+            "$10\\,N$",
+            "$17.3\\,N$",
+            "$20\\,N$",
+            "$23.1\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$F_x = F \\cos 30^\\circ = 20(0.866) = 17.3\\,N$."
+        },
+        {
+          "q": "A block of weight $100\\,N$ is on a smooth plane inclined at $30^\\circ$. What is the component of weight **parallel** to the plane?",
+          "choices": [
+            "$50\\,N$",
+            "$86.6\\,N$",
+            "$100\\,N$",
+            "$0\\,N$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$W_x = W \\sin 30^\\circ = 100(0.5) = 50\\,N$."
+        },
+        {
+          "q": "Three forces act on a stationary object. Which statement is true?",
+          "choices": [
+            "The forces must be equal in magnitude",
+            "The forces form a closed triangle when drawn head-to-tail",
+            "The forces must be perpendicular to each other",
+            "The sum of the forces is non-zero"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Three forces in equilibrium form a closed triangle of forces, so their vector sum is zero."
+        },
+        {
+          "q": "A lamp of weight $20\\,N$ hangs from two strings, each making $45^\\circ$ with the horizontal. What is the tension in each string?",
+          "choices": [
+            "$10\\,N$",
+            "$14.1\\,N$",
+            "$20\\,N$",
+            "$28.3\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The vertical components balance the weight: $2T \\sin 45^\\circ = 20$, so $T = 14.1\\,N$."
+        },
+        {
+          "q": "A spring of original length $10\\,cm$ extends to $14\\,cm$ when a force is applied. If $k = 50\\,N\\,m^{-1}$, what is the applied force?",
+          "choices": [
+            "$0.5\\,N$",
+            "$2\\,N$",
+            "$20\\,N$",
+            "$200\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Extension $x = 14 - 10 = 4\\,cm = 0.04\\,m$. Then $F = kx = 50(0.04) = 2\\,N$."
+        },
+        {
+          "q": "The graph of force against extension for a spring is a straight line through the origin. What does the **gradient** represent?",
+          "choices": [
+            "Elastic potential energy",
+            "Spring constant",
+            "Extension",
+            "Work done"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The gradient of the $F$–$x$ graph is $F/x = k$, the spring constant."
+        },
+        {
+          "q": "A spring of spring constant $200\\,N\\,m^{-1}$ is extended by $0.10\\,m$. What is the elastic potential energy stored?",
+          "choices": [
+            "$1\\,J$",
+            "$2\\,J$",
+            "$10\\,J$",
+            "$20\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$E_P = \\frac{1}{2}kx^2 = \\frac{1}{2}(200)(0.10)^2 = 1\\,J$."
+        },
+        {
+          "q": "Two identical springs, each of spring constant $k$, are connected in **series**. What is the effective spring constant?",
+          "choices": [
+            "$k/2$",
+            "$k$",
+            "$2k$",
+            "$4k$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "In series, the same force produces twice the extension, so the effective spring constant is $k/2$."
+        },
+        {
+          "q": "Two identical springs of spring constant $k$ are connected in **parallel**. What is the effective spring constant?",
+          "choices": [
+            "$k/2$",
+            "$k$",
+            "$2k$",
+            "$4k$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "In parallel, the load is shared, so the same force produces half the extension. The effective spring constant is $2k$."
+        },
+        {
+          "q": "Forces of $5\\,N$ and $12\\,N$ act at right angles. What is the angle of the resultant with the $12\\,N$ force?",
+          "choices": [
+            "$22.6^\\circ$",
+            "$45^\\circ$",
+            "$67.4^\\circ$",
+            "$90^\\circ$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$\\tan \\theta = 5/12$, so $\\theta = 22.6^\\circ$ from the $12\\,N$ force."
+        },
+        {
+          "q": "A force of $10\\,N$ acts at $60^\\circ$ above the horizontal. What are its horizontal and vertical components?",
+          "choices": [
+            "$5\\,N$ and $8.66\\,N$",
+            "$8.66\\,N$ and $5\\,N$",
+            "$10\\,N$ and $5\\,N$",
+            "$5\\,N$ and $10\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$F_x = 10 \\cos 60^\\circ = 5\\,N$ and $F_y = 10 \\sin 60^\\circ = 8.66\\,N$. The order in the correct choice is vertical then horizontal, so the pair is $8.66\\,N$ and $5\\,N$."
+        },
+        {
+          "q": "A $5\\,kg$ block is on a **smooth** plane inclined at $30^\\circ$. What is its acceleration down the plane? [$g = 9.81\\,m\\,s^{-2}$]",
+          "choices": [
+            "$4.9\\,m\\,s^{-2}$",
+            "$8.5\\,m\\,s^{-2}$",
+            "$9.81\\,m\\,s^{-2}$",
+            "$0$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The force down the plane is $mg \\sin 30^\\circ$, so $a = g \\sin 30^\\circ = 4.9\\,m\\,s^{-2}$."
+        },
+        {
+          "q": "A spring of spring constant $200\\,N\\,m^{-1}$ is compressed by $5\\,cm$. How much energy is stored?",
+          "choices": [
+            "$0.25\\,J$",
+            "$0.5\\,J$",
+            "$5\\,J$",
+            "$10\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$x = 0.05\\,m$, so $E_P = \\frac{1}{2}(200)(0.05)^2 = 0.25\\,J$."
+        },
+        {
+          "q": "A spring extends by $4\\,cm$ under a force of $20\\,N$. What force is needed to extend it by $10\\,cm$, within the elastic limit?",
+          "choices": [
+            "$8\\,N$",
+            "$20\\,N$",
+            "$50\\,N$",
+            "$200\\,N$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$k = 20/0.04 = 500\\,N\\,m^{-1}$. Then $F = kx = 500(0.10) = 50\\,N$."
+        },
+        {
+          "q": "A $12\\,N$ force acts at $40^\\circ$ above the horizontal. What is its **vertical component**?",
+          "choices": [
+            "$7.7\\,N$",
+            "$9.2\\,N$",
+            "$10.0\\,N$",
+            "$15.7\\,N$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$F_y = 12 \\sin 40^\\circ = 7.7\\,N$."
+        },
+        {
+          "q": "A $100\\,N$ sign is hung from two strings making $30^\\circ$ with the horizontal. What is the tension in each string?",
+          "choices": [
+            "$50\\,N$",
+            "$86.6\\,N$",
+            "$100\\,N$",
+            "$173\\,N$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$2T \\sin 30^\\circ = 100$, so $T = 100\\,N$."
+        },
+        {
+          "q": "Three forces of $6\\,N$, $8\\,N$ and $10\\,N$ act on a point and are in equilibrium. Which statement is correct?",
+          "choices": [
+            "They cannot be in equilibrium",
+            "They form a right-angled triangle when drawn head-to-tail",
+            "They are all in the same direction",
+            "The resultant is $24\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$6^2 + 8^2 = 10^2$, so the forces form a right-angled closed triangle and their resultant is zero."
+        },
+        {
+          "q": "A spring of original length $20\\,cm$ is stretched to $26\\,cm$. If $k = 150\\,N\\,m^{-1}$, what is the elastic potential energy?",
+          "choices": [
+            "$0.27\\,J$",
+            "$0.54\\,J$",
+            "$2.7\\,J$",
+            "$5.4\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$x = 0.06\\,m$, so $E_P = \\frac{1}{2}(150)(0.06)^2 = 0.27\\,J$."
+        },
+        {
+          "q": "Two springs, each of spring constant $100\\,N\\,m^{-1}$, are connected in series. This combination is then connected in parallel with a third identical spring. What is the effective spring constant?",
+          "choices": [
+            "$50\\,N\\,m^{-1}$",
+            "$100\\,N\\,m^{-1}$",
+            "$150\\,N\\,m^{-1}$",
+            "$300\\,N\\,m^{-1}$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Two in series give $50\\,N\\,m^{-1}$. In parallel with the third: $50 + 100 = 150\\,N\\,m^{-1}$."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "chapter-2-pressure",
+      "title": "Pressure",
+      "blurb": "Liquid pressure, atmospheric pressure, gas pressure, Pascal's principle, Archimedes' principle and Bernoulli's principle.",
+      "topics": [
+        {
+          "id": 2.1,
+          "title": "Pressure in Liquids",
+          "notesFileBm": "physics/bm/2.1-tekanan-dalam-cecair.md",
+          "notesFile": "physics/2.1-pressure-in-liquids.md"
+        },
+        {
+          "id": 2.2,
+          "title": "Atmospheric Pressure",
+          "notesFileBm": "physics/bm/2.2-tekanan-atmosfera.md",
+          "notesFile": "physics/2.2-atmospheric-pressure.md"
+        },
+        {
+          "id": 2.3,
+          "title": "Gas Pressure",
+          "notesFileBm": "physics/bm/2.3-tekanan-gas.md",
+          "notesFile": "physics/2.3-gas-pressure.md"
+        },
+        {
+          "id": 2.4,
+          "title": "Pascal's Principle",
+          "notesFileBm": "physics/bm/2.4-prinsip-pascal.md",
+          "notesFile": "physics/2.4-pascals-principle.md"
+        },
+        {
+          "id": 2.5,
+          "title": "Archimedes' Principle",
+          "notesFileBm": "physics/bm/2.5-prinsip-archimedes.md",
+          "notesFile": "physics/2.5-archimedes-principle.md"
+        },
+        {
+          "id": 2.6,
+          "title": "Bernoulli's Principle",
+          "notesFileBm": "physics/bm/2.6-prinsip-bernoulli.md",
+          "notesFile": "physics/2.6-bernoullis-principle.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which formula gives the pressure at a depth $h$ in a liquid of density $\\rho$?",
+          "choices": [
+            "$P = hg$",
+            "$P = h\\rho g$",
+            "$P = \\rho g/h$",
+            "$P = h\\rho/g$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Liquid pressure is caused by the weight of the liquid column: $P = h\\rho g$."
+        },
+        {
+          "q": "What is the SI unit of pressure?",
+          "choices": [
+            "Newton, $N$",
+            "Pascal, $Pa$",
+            "Joule, $J$",
+            "Watt, $W$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Pressure is force per unit area, so the unit is $N\\,m^{-2}$, also called the pascal, $Pa$."
+        },
+        {
+          "q": "The pressure at a point in a liquid depends on:",
+          "choices": [
+            "The depth, the density of the liquid and $g$",
+            "The shape of the container only",
+            "The total volume of liquid only",
+            "The surface area of the liquid only"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "$P = h\\rho g$, so pressure depends on depth, density and gravitational field strength, not on the shape of the container."
+        },
+        {
+          "q": "What is the approximate atmospheric pressure at sea level?",
+          "choices": [
+            "$1.01 \\times 10^{3}\\,Pa$",
+            "$1.01 \\times 10^{5}\\,Pa$",
+            "$1.01 \\times 10^{7}\\,Pa$",
+            "$1.01 \\times 10^{2}\\,Pa$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "At sea level, atmospheric pressure is about $1.01 \\times 10^{5}\\,Pa$, equal to $760\\,mm\\,Hg$."
+        },
+        {
+          "q": "Which instrument is used to measure **atmospheric pressure**?",
+          "choices": [
+            "Manometer",
+            "Barometer",
+            "Thermometer",
+            "Hydrometer"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A barometer measures atmospheric pressure. A manometer measures the pressure of a gas."
+        },
+        {
+          "q": "Which instrument is used to measure the pressure of a **gas supply**?",
+          "choices": [
+            "Barometer",
+            "Manometer",
+            "Ammeter",
+            "Altimeter"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A manometer uses a U-tube of liquid to compare the gas pressure with atmospheric pressure."
+        },
+        {
+          "q": "Which statement is **Pascal's principle**?",
+          "choices": [
+            "Pressure applied to an enclosed fluid is transmitted equally in all directions",
+            "The pressure of a fluid decreases as its speed increases",
+            "The buoyant force on an object equals the weight of fluid displaced",
+            "The volume of a gas is inversely proportional to its pressure"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Pascal's principle: pressure applied to an enclosed fluid is transmitted equally throughout the fluid."
+        },
+        {
+          "q": "Which statement is **Archimedes' principle**?",
+          "choices": [
+            "The buoyant force on an object equals the weight of the fluid displaced",
+            "Pressure increases with depth in a liquid",
+            "Pressure applied to a fluid is transmitted equally",
+            "Fast-moving fluids have lower pressure"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Archimedes' principle: the buoyant force equals the weight of the fluid displaced by the object."
+        },
+        {
+          "q": "According to Bernoulli's principle, what happens to the pressure of a fluid when it moves faster at the same height?",
+          "choices": [
+            "The pressure increases",
+            "The pressure decreases",
+            "The pressure stays the same",
+            "The pressure becomes zero"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Faster fluid has lower pressure, provided the fluid is at the same height."
+        },
+        {
+          "q": "The buoyant force on a floating object is equal to:",
+          "choices": [
+            "The weight of the object",
+            "The volume of the object",
+            "The density of the object",
+            "The pressure at the bottom of the container"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A floating object is in equilibrium, so the buoyant force equals its weight."
+        },
+        {
+          "q": "Calculate the pressure due to water at a depth of $5\\,m$. [$\\rho = 1000\\,kg\\,m^{-3}$; $g = 9.81\\,N\\,kg^{-1}$]",
+          "choices": [
+            "$4.91 \\times 10^{4}\\,Pa$",
+            "$5.00 \\times 10^{4}\\,Pa$",
+            "$9.81 \\times 10^{4}\\,Pa$",
+            "$4.91 \\times 10^{5}\\,Pa$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$P = h\\rho g = 5(1000)(9.81) = 4.91 \\times 10^{4}\\,Pa$."
+        },
+        {
+          "q": "A mercury barometer reads $75\\,cm\\,Hg$. Calculate the atmospheric pressure. [$\\rho_{Hg} = 1.36 \\times 10^{4}\\,kg\\,m^{-3}$; $g = 9.81\\,N\\,kg^{-1}$]",
+          "choices": [
+            "$1.00 \\times 10^{5}\\,Pa$",
+            "$7.50 \\times 10^{4}\\,Pa$",
+            "$1.36 \\times 10^{5}\\,Pa$",
+            "$1.02 \\times 10^{3}\\,Pa$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$P = h\\rho g = 0.75(1.36 \\times 10^{4})(9.81) = 1.00 \\times 10^{5}\\,Pa$."
+        },
+        {
+          "q": "A water manometer shows the liquid $10\\,cm$ lower on the gas side. If atmospheric pressure is $1.01 \\times 10^{5}\\,Pa$, what is the gas pressure? [$\\rho = 1000\\,kg\\,m^{-3}$; $g = 9.81\\,N\\,kg^{-1}$]",
+          "choices": [
+            "$1.00 \\times 10^{5}\\,Pa$",
+            "$1.02 \\times 10^{5}\\,Pa$",
+            "$1.11 \\times 10^{5}\\,Pa$",
+            "$9.91 \\times 10^{4}\\,Pa$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$P_{gas} = P_{atm} + h\\rho g = 1.01 \\times 10^{5} + (0.10)(1000)(9.81) = 1.02 \\times 10^{5}\\,Pa$."
+        },
+        {
+          "q": "A hydraulic press has a small piston of area $2\\,cm^{2}$ and a large piston of area $50\\,cm^{2}$. A force of $100\\,N$ is applied to the small piston. What force is produced on the large piston?",
+          "choices": [
+            "$250\\,N$",
+            "$1000\\,N$",
+            "$2500\\,N$",
+            "$5000\\,N$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$F_2 = F_1(A_2/A_1) = 100(50/2) = 2500\\,N$."
+        },
+        {
+          "q": "A block of volume $0.003\\,m^{3}$ is fully submerged in water. What is the buoyant force? [$\\rho = 1000\\,kg\\,m^{-3}$; $g = 9.81\\,N\\,kg^{-1}$]",
+          "choices": [
+            "$2.94\\,N$",
+            "$29.4\\,N$",
+            "$294\\,N$",
+            "$0.003\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$F_B = \\rho V g = 1000(0.003)(9.81) = 29.4\\,N$."
+        },
+        {
+          "q": "An object weighs $20\\,N$ in air and $15\\,N$ when fully immersed in water. What is the buoyant force?",
+          "choices": [
+            "$5\\,N$",
+            "$15\\,N$",
+            "$20\\,N$",
+            "$35\\,N$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Buoyant force $= W - \\text{apparent weight} = 20 - 15 = 5\\,N$."
+        },
+        {
+          "q": "A block floats in water with $80\\%$ of its volume submerged. What is the density of the block? [$\\rho_{water} = 1000\\,kg\\,m^{-3}$]",
+          "choices": [
+            "$200\\,kg\\,m^{-3}$",
+            "$800\\,kg\\,m^{-3}$",
+            "$1000\\,kg\\,m^{-3}$",
+            "$1250\\,kg\\,m^{-3}$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "For a floating object, $\\rho_{object}/\\rho_{fluid} = V_{submerged}/V_{object} = 0.80$, so $\\rho_{object} = 800\\,kg\\,m^{-3}$."
+        },
+        {
+          "q": "Why is a dam built thicker at the bottom?",
+          "choices": [
+            "Because the water pressure is greater at greater depth",
+            "Because the water is colder at the bottom",
+            "Because the water flows faster at the bottom",
+            "Because the dam is heavier at the bottom"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Liquid pressure increases with depth ($P = h\\rho g$), so the base must withstand a much larger pressure."
+        },
+        {
+          "q": "What produces the lift force on an aerofoil?",
+          "choices": [
+            "The pressure difference between the upper and lower surfaces",
+            "The weight of the air above the wing",
+            "The temperature difference between the two surfaces",
+            "The magnetic field of the Earth"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Air moves faster over the curved upper surface, so the pressure there is lower. The greater pressure below produces lift."
+        },
+        {
+          "q": "What is the total pressure at a depth of $20\\,m$ in water? [$P_{atm} = 1.01 \\times 10^{5}\\,Pa$; $\\rho = 1000\\,kg\\,m^{-3}$; $g = 9.81\\,N\\,kg^{-1}$]",
+          "choices": [
+            "$1.96 \\times 10^{5}\\,Pa$",
+            "$2.97 \\times 10^{5}\\,Pa$",
+            "$1.01 \\times 10^{5}\\,Pa$",
+            "$3.97 \\times 10^{5}\\,Pa$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$P = P_{atm} + h\\rho g = 1.01 \\times 10^{5} + (20)(1000)(9.81) = 2.97 \\times 10^{5}\\,Pa$."
+        },
+        {
+          "q": "A hydraulic jack has $A_1 = 4\\,cm^{2}$, $A_2 = 300\\,cm^{2}$ and $F_1 = 50\\,N$. What is $F_2$?",
+          "choices": [
+            "$375\\,N$",
+            "$1500\\,N$",
+            "$3750\\,N$",
+            "$6000\\,N$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$F_2 = F_1(A_2/A_1) = 50(300/4) = 3750\\,N$."
+        },
+        {
+          "q": "A mercury manometer shows the liquid $15\\,cm$ lower on the gas side. If $P_{atm} = 1.01 \\times 10^{5}\\,Pa$, what is the gas pressure? [$\\rho_{Hg} = 1.36 \\times 10^{4}\\,kg\\,m^{-3}$; $g = 9.81\\,N\\,kg^{-1}$]",
+          "choices": [
+            "$1.21 \\times 10^{5}\\,Pa$",
+            "$1.01 \\times 10^{5}\\,Pa$",
+            "$8.09 \\times 10^{4}\\,Pa$",
+            "$1.31 \\times 10^{5}\\,Pa$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$P_{gas} = 1.01 \\times 10^{5} + (0.15)(1.36 \\times 10^{4})(9.81) = 1.21 \\times 10^{5}\\,Pa$."
+        },
+        {
+          "q": "Calculate the buoyant force on a $0.50\\,m^{3}$ object fully submerged in sea water. [$\\rho = 1025\\,kg\\,m^{-3}$; $g = 9.81\\,N\\,kg^{-1}$]",
+          "choices": [
+            "$513\\,N$",
+            "$1025\\,N$",
+            "$5028\\,N$",
+            "$9810\\,N$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$F_B = \\rho V g = 1025(0.50)(9.81) = 5028\\,N$."
+        },
+        {
+          "q": "An object of density $800\\,kg\\,m^{-3}$ and volume $0.002\\,m^{3}$ floats in water. What fraction of its volume is submerged?",
+          "choices": [
+            "$0.2$",
+            "$0.5$",
+            "$0.8$",
+            "$1.0$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$V_{sub}/V = \\rho_{object}/\\rho_{water} = 800/1000 = 0.8$."
+        },
+        {
+          "q": "In a hydraulic press, $A_1 = 10\\,cm^{2}$, $A_2 = 200\\,cm^{2}$ and the small piston moves $20\\,cm$. How far does the large piston move?",
+          "choices": [
+            "$1\\,cm$",
+            "$2\\,cm$",
+            "$10\\,cm$",
+            "$20\\,cm$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$A_1 s_1 = A_2 s_2$, so $s_2 = s_1(A_1/A_2) = 20(10/200) = 1\\,cm$."
+        },
+        {
+          "q": "Air flows at $30\\,m\\,s^{-1}$ above a wing and $20\\,m\\,s^{-1}$ below it. What is the pressure difference? [$\\rho_{air} = 1.2\\,kg\\,m^{-3}$]",
+          "choices": [
+            "$120\\,Pa$",
+            "$300\\,Pa$",
+            "$600\\,Pa$",
+            "$900\\,Pa$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$\\Delta P = \\frac{1}{2}\\rho(v_{above}^2 - v_{below}^2) = 0.6(900 - 400) = 300\\,Pa$."
+        },
+        {
+          "q": "A barometer reads $70\\,cm\\,Hg$ on a mountain and $76\\,cm\\,Hg$ at sea level. What is the pressure difference? [$\\rho_{Hg} = 1.36 \\times 10^{4}\\,kg\\,m^{-3}$; $g = 9.81\\,N\\,kg^{-1}$]",
+          "choices": [
+            "$6\\,Pa$",
+            "$8000\\,Pa$",
+            "$1.01 \\times 10^{5}\\,Pa$",
+            "$9.81 \\times 10^{4}\\,Pa$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$\\Delta P = \\Delta h \\rho g = (0.06)(1.36 \\times 10^{4})(9.81) = 8.0 \\times 10^{3}\\,Pa$."
+        },
+        {
+          "q": "A block of volume $0.004\\,m^{3}$ weighs $30\\,N$ in air. What is the buoyant force on it when fully submerged in water? [$\\rho = 1000\\,kg\\,m^{-3}$; $g = 9.81\\,N\\,kg^{-1}$]",
+          "choices": [
+            "$30\\,N$",
+            "$39.2\\,N$",
+            "$9.2\\,N$",
+            "$0\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$F_B = \\rho V g = 1000(0.004)(9.81) = 39.2\\,N$. This is greater than the weight, so the block rises."
+        },
+        {
+          "q": "A hydraulic system multiplies force by $20$. If the input force is $80\\,N$ and the input piston moves $30\\,cm$, what is the output force and output distance?",
+          "choices": [
+            "$1600\\,N$ and $1.5\\,cm$",
+            "$1600\\,N$ and $30\\,cm$",
+            "$80\\,N$ and $1.5\\,cm$",
+            "$400\\,N$ and $60\\,cm$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$F_2 = 20(80) = 1600\\,N$. By conservation of work, $s_2 = s_1/20 = 1.5\\,cm$."
+        },
+        {
+          "q": "Why does a ship made of steel float even though steel is denser than water?",
+          "choices": [
+            "The ship is hollow, so its average density is less than that of water",
+            "Steel becomes less dense in water",
+            "The ship displaces no water",
+            "The buoyant force is always greater than the weight of any object"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "A hollow ship contains air, so its average density is less than the density of water. It floats when the buoyant force equals its weight."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Pressure",
+          "back": "Force per unit area: P = F/A, measured in pascal (Pa)."
+        },
+        {
+          "front": "Liquid pressure",
+          "back": "P = hρg, where h is depth, ρ is liquid density and g is gravitational field strength."
+        },
+        {
+          "front": "Factors affecting liquid pressure",
+          "back": "Depth, density of the liquid and gravitational field strength. The shape of the container does not matter."
+        },
+        {
+          "front": "Atmospheric pressure at sea level",
+          "back": "About 1.01 × 10⁵ Pa = 760 mm Hg = 10.3 m H₂O = 1013 mbar."
+        },
+        {
+          "front": "Mercury barometer",
+          "back": "Measures atmospheric pressure using P = hρg; the space above the mercury is a vacuum."
+        },
+        {
+          "front": "Aneroid barometer",
+          "back": "A liquid-free barometer using a sealed metal capsule; can be used as an altimeter."
+        },
+        {
+          "front": "Manometer",
+          "back": "Measures gas pressure. If the gas pushes the liquid down on its side, gas pressure = atmospheric pressure + hρg."
+        },
+        {
+          "front": "Pascal's principle",
+          "back": "Pressure applied to an enclosed fluid is transmitted equally in all directions."
+        },
+        {
+          "front": "Hydraulic press",
+          "back": "F₁/A₁ = F₂/A₂. A larger piston gives a larger force but moves a smaller distance."
+        },
+        {
+          "front": "Archimedes' principle",
+          "back": "The buoyant force on an object equals the weight of the fluid it displaces."
+        },
+        {
+          "front": "Buoyant force",
+          "back": "F = ρVg, where ρ is the fluid density and V is the displaced volume."
+        },
+        {
+          "front": "Floating and sinking",
+          "back": "W > F_B: sink; W = F_B: float; W < F_B: rise."
+        },
+        {
+          "front": "Plimsoll line",
+          "back": "A mark on a ship's hull showing the maximum safe load; it differs for fresh water and sea water."
+        },
+        {
+          "front": "Bernoulli's principle",
+          "back": "In a flowing fluid, faster motion means lower pressure at the same height."
+        },
+        {
+          "front": "Aerofoil lift",
+          "back": "Air travels faster over the curved top, lowering the pressure there. The higher pressure below produces lift."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "chapter-3-electricity",
+      "title": "Electricity",
+      "blurb": "Electric fields, current, potential difference, resistance, e.m.f., internal resistance, electrical energy and power.",
+      "topics": [
+        {
+          "id": 3.1,
+          "title": "Current and Potential Difference",
+          "notesFileBm": "physics/bm/3.1-arus-dan-beza-keupayaan.md",
+          "notesFile": "physics/3.1-current-and-potential-difference.md"
+        },
+        {
+          "id": 3.2,
+          "title": "Resistance",
+          "notesFileBm": "physics/bm/3.2-rintangan.md",
+          "notesFile": "physics/3.2-resistance.md"
+        },
+        {
+          "id": 3.3,
+          "title": "Electromotive Force and Internal Resistance",
+          "notesFileBm": "physics/bm/3.3-daya-gerak-elektrik-dan-rintangan-dalam.md",
+          "notesFile": "physics/3.3-electromotive-force-and-internal-resistance.md"
+        },
+        {
+          "id": 3.4,
+          "title": "Electrical Energy and Power",
+          "notesFileBm": "physics/bm/3.4-tenaga-elektrik-dan-kuasa.md",
+          "notesFile": "physics/3.4-electrical-energy-and-power.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which formula gives electric current?",
+          "choices": [
+            "$I = Q t$",
+            "$I = Q/t$",
+            "$I = t/Q$",
+            "$I = Q^2/t$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Current is the rate of flow of charge: $I = Q/t$."
+        },
+        {
+          "q": "What is the SI unit of electric charge?",
+          "choices": [
+            "Ampere, $A$",
+            "Coulomb, $C$",
+            "Volt, $V$",
+            "Ohm, $\\Omega$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Charge is measured in coulombs, $C$. One coulomb is the charge that flows when one ampere flows for one second."
+        },
+        {
+          "q": "Potential difference is defined as:",
+          "choices": [
+            "The work done per unit charge",
+            "The charge per unit time",
+            "The force per unit charge",
+            "The power per unit current"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "$V = W/Q$, so potential difference is the work done to move one coulomb of charge between two points."
+        },
+        {
+          "q": "Electric field strength is given by:",
+          "choices": [
+            "$E = Q/F$",
+            "$E = F/Q$",
+            "$E = FQ$",
+            "$E = Q/t$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Electric field strength is the force per unit charge: $E = F/Q$."
+        },
+        {
+          "q": "Between two parallel plates separated by a distance $d$ and connected to a potential difference $V$, the electric field strength is:",
+          "choices": [
+            "$E = Vd$",
+            "$E = V/d$",
+            "$E = d/V$",
+            "$E = V^2/d$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The field is uniform, so $E = V/d$."
+        },
+        {
+          "q": "Which statement is **Ohm's law**?",
+          "choices": [
+            "The current through a conductor is directly proportional to the potential difference across it, provided its temperature is constant",
+            "The resistance of a wire is directly proportional to its area",
+            "The current through any conductor is always constant",
+            "The potential difference across a conductor is always zero"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Ohm's law: $V \\propto I$ at constant temperature, so $V/I$ is constant."
+        },
+        {
+          "q": "What is the SI unit of resistance?",
+          "choices": [
+            "Volt, $V$",
+            "Ampere, $A$",
+            "Ohm, $\\Omega$",
+            "Watt, $W$"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Resistance is measured in ohms, $\\Omega$, where $1\\,\\Omega = 1\\,V\\,A^{-1}$."
+        },
+        {
+          "q": "Three resistors of $2\\,\\Omega$, $3\\,\\Omega$ and $5\\,\\Omega$ are connected in **series**. What is the total resistance?",
+          "choices": [
+            "$1\\,\\Omega$",
+            "$5\\,\\Omega$",
+            "$10\\,\\Omega$",
+            "$30\\,\\Omega$"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "In series, resistances add: $2 + 3 + 5 = 10\\,\\Omega$."
+        },
+        {
+          "q": "Which formula gives the total resistance of two resistors in **parallel**?",
+          "choices": [
+            "$R = R_1 + R_2$",
+            "$1/R = 1/R_1 + 1/R_2$",
+            "$R = R_1 R_2$",
+            "$R = R_1 - R_2$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "For parallel resistors, the reciprocal of the total resistance is the sum of the reciprocals: $1/R = 1/R_1 + 1/R_2$."
+        },
+        {
+          "q": "Which formula gives electrical power?",
+          "choices": [
+            "$P = VI$",
+            "$P = V/I$",
+            "$P = I/V$",
+            "$P = VIt$"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Power is the rate of energy transfer: $P = VI$."
+        },
+        {
+          "q": "A current of $2\\,A$ flows for $30\\,s$. Calculate the charge that passes.",
+          "choices": [
+            "$15\\,C$",
+            "$30\\,C$",
+            "$60\\,C$",
+            "$120\\,C$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$Q = It = 2(30) = 60\\,C$."
+        },
+        {
+          "q": "A charge of $5\\,C$ passes through a $12\\,V$ supply. Calculate the energy transferred.",
+          "choices": [
+            "$2.4\\,J$",
+            "$17\\,J$",
+            "$60\\,J$",
+            "$120\\,J$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$W = QV = 5(12) = 60\\,J$."
+        },
+        {
+          "q": "Two parallel plates are $3\\,cm$ apart and connected to a $12\\,V$ supply. Calculate the electric field strength.",
+          "choices": [
+            "$4\\,V\\,m^{-1}$",
+            "$36\\,V\\,m^{-1}$",
+            "$400\\,V\\,m^{-1}$",
+            "$4000\\,V\\,m^{-1}$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$d = 0.03\\,m$, so $E = V/d = 12/0.03 = 400\\,V\\,m^{-1}$."
+        },
+        {
+          "q": "A resistor carries $0.5\\,A$ when the potential difference across it is $12\\,V$. Calculate its resistance.",
+          "choices": [
+            "$6\\,\\Omega$",
+            "$12\\,\\Omega$",
+            "$24\\,\\Omega$",
+            "$60\\,\\Omega$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$R = V/I = 12/0.5 = 24\\,\\Omega$."
+        },
+        {
+          "q": "Two resistors of $4\\,\\Omega$ and $6\\,\\Omega$ are connected in series. What is the total resistance?",
+          "choices": [
+            "$2.4\\,\\Omega$",
+            "$5\\,\\Omega$",
+            "$10\\,\\Omega$",
+            "$24\\,\\Omega$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "In series, $R = 4 + 6 = 10\\,\\Omega$."
+        },
+        {
+          "q": "Two resistors of $4\\,\\Omega$ and $6\\,\\Omega$ are connected in parallel. What is the total resistance?",
+          "choices": [
+            "$2.4\\,\\Omega$",
+            "$5\\,\\Omega$",
+            "$10\\,\\Omega$",
+            "$24\\,\\Omega$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$1/R = 1/4 + 1/6 = 5/12$, so $R = 12/5 = 2.4\\,\\Omega$."
+        },
+        {
+          "q": "A lamp is connected to a $240\\,V$ supply and carries a current of $2\\,A$. Calculate its power.",
+          "choices": [
+            "$120\\,W$",
+            "$240\\,W$",
+            "$480\\,W$",
+            "$960\\,W$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$P = VI = 240(2) = 480\\,W$."
+        },
+        {
+          "q": "A $100\\,W$ appliance is used for $5\\,h$. How much energy does it use in kWh?",
+          "choices": [
+            "$0.05\\,kWh$",
+            "$0.5\\,kWh$",
+            "$5\\,kWh$",
+            "$500\\,kWh$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$100\\,W = 0.1\\,kW$, so energy $= 0.1 \\times 5 = 0.5\\,kWh$."
+        },
+        {
+          "q": "An appliance uses $0.5\\,kWh$ of energy. If electricity costs $RM\\,0.30$ per kWh, what is the cost?",
+          "choices": [
+            "$RM\\,0.15$",
+            "$RM\\,0.30$",
+            "$RM\\,1.50$",
+            "$RM\\,3.00$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Cost $= 0.5 \\times 0.30 = RM\\,0.15$."
+        },
+        {
+          "q": "Which equation gives the terminal voltage of a battery with e.m.f. $\\varepsilon$ and internal resistance $r$?",
+          "choices": [
+            "$V = \\varepsilon + Ir$",
+            "$V = \\varepsilon - Ir$",
+            "$V = \\varepsilon/r$",
+            "$V = Ir - \\varepsilon$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The terminal voltage is the e.m.f. minus the lost volts: $V = \\varepsilon - Ir$."
+        },
+        {
+          "q": "A wire of resistance $R$ is replaced by another wire of the same material that is twice as long and has half the cross-sectional area. What is the new resistance?",
+          "choices": [
+            "$R/4$",
+            "$R/2$",
+            "$2R$",
+            "$4R$"
+          ],
+          "answer": 3,
+          "difficulty": "hard",
+          "a": "$R = \\rho l/A$. Doubling $l$ doubles $R$; halving $A$ doubles it again. The new resistance is $4R$."
+        },
+        {
+          "q": "Three resistors of $2\\,\\Omega$, $3\\,\\Omega$ and $6\\,\\Omega$ are connected in parallel. What is the total resistance?",
+          "choices": [
+            "$1\\,\\Omega$",
+            "$2\\,\\Omega$",
+            "$3\\,\\Omega$",
+            "$11\\,\\Omega$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$1/R = 1/2 + 1/3 + 1/6 = 1$, so $R = 1\\,\\Omega$."
+        },
+        {
+          "q": "A $6\\,\\Omega$ resistor is connected in series with a parallel combination of two $6\\,\\Omega$ resistors. What is the total resistance?",
+          "choices": [
+            "$6\\,\\Omega$",
+            "$8\\,\\Omega$",
+            "$9\\,\\Omega$",
+            "$18\\,\\Omega$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The parallel pair has resistance $3\\,\\Omega$. Total $= 6 + 3 = 9\\,\\Omega$."
+        },
+        {
+          "q": "A $12\\,V$ battery of internal resistance $2\\, \\Omega$ is connected to two $4\\, \\Omega$ resistors in parallel. Calculate the current from the battery.",
+          "choices": [
+            "$1.5\\,A$",
+            "$2.0\\,A$",
+            "$3.0\\,A$",
+            "$6.0\\,A$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The parallel pair has resistance $2\\,\\Omega$. Total resistance $= 2 + 2 = 4\\,\\Omega$, so $I = 12/4 = 3\\,A$."
+        },
+        {
+          "q": "A battery of e.m.f. $12\\,V$ and internal resistance $1\\, \\Omega$ is connected to a $5\\, \\Omega$ resistor. Calculate the current.",
+          "choices": [
+            "$1\\,A$",
+            "$2\\,A$",
+            "$2.4\\,A$",
+            "$12\\,A$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$I = \\varepsilon/(R + r) = 12/(5 + 1) = 2\\,A$."
+        },
+        {
+          "q": "For the circuit in the previous question, what is the terminal voltage?",
+          "choices": [
+            "$10\\,V$",
+            "$11\\,V$",
+            "$12\\,V$",
+            "$13\\,V$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$V = \\varepsilon - Ir = 12 - (2)(1) = 10\\,V$."
+        },
+        {
+          "q": "The graph of terminal voltage $V$ against current $I$ for a cell has a $V$-intercept of $1.5\\,V$ and a gradient of $-0.5\\,V\\,A^{-1}$. What are the e.m.f. and internal resistance?",
+          "choices": [
+            "$\\varepsilon = 0.5\\,V$, $r = 1.5\\, \\Omega$",
+            "$\\varepsilon = 1.5\\,V$, $r = 0.5\\, \\Omega$",
+            "$\\varepsilon = 1.5\\,V$, $r = 2.0\\, \\Omega$",
+            "$\\varepsilon = 0.5\\,V$, $r = 0.5\\, \\Omega$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The intercept is the e.m.f. ($1.5\\,V$) and the negative gradient is the internal resistance ($0.5\\, \\Omega$)."
+        },
+        {
+          "q": "An appliance takes $500\\,W$ of electrical power and produces $400\\,W$ of useful power. What is its efficiency?",
+          "choices": [
+            "$20\\%$",
+            "$80\\%$",
+            "$100\\%$",
+            "$125\\%$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Efficiency $= 400/500 \\times 100\\% = 80\\%$."
+        },
+        {
+          "q": "Two cells, each of e.m.f. $1.5\\,V$ and internal resistance $0.5\\, \\Omega$, are connected in series with a $5\\, \\Omega$ resistor. Calculate the current.",
+          "choices": [
+            "$0.25\\,A$",
+            "$0.50\\,A$",
+            "$0.55\\,A$",
+            "$0.60\\,A$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Total e.m.f. $= 3.0\\,V$; total internal resistance $= 1.0\\, \\Omega$. $I = 3.0/(5 + 1) = 0.50\\,A$."
+        },
+        {
+          "q": "A $6\\, \\Omega$ resistor and a $3\\, \\Omega$ resistor are connected in parallel across a $12\\,V$ supply. What is the total current from the supply?",
+          "choices": [
+            "$2\\,A$",
+            "$4\\,A$",
+            "$6\\,A$",
+            "$12\\,A$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$R = (6 \\times 3)/(6 + 3) = 2\\, \\Omega$, so $I = 12/2 = 6\\,A$."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Electric field strength",
+          "back": "Force per unit charge: E = F/Q, measured in N C⁻¹ or V m⁻¹."
+        },
+        {
+          "front": "Electric field between parallel plates",
+          "back": "Uniform field: E = V/d."
+        },
+        {
+          "front": "Electric current",
+          "back": "Rate of flow of charge: I = Q/t, measured in ampere (A)."
+        },
+        {
+          "front": "Potential difference",
+          "back": "Work done per unit charge: V = W/Q, measured in volt (V)."
+        },
+        {
+          "front": "Ohm's law",
+          "back": "V ∝ I at constant temperature, so V/I is constant for an ohmic conductor."
+        },
+        {
+          "front": "Resistance",
+          "back": "R = V/I, measured in ohm (Ω)."
+        },
+        {
+          "front": "Resistivity",
+          "back": "R = ρl/A. Resistivity is a property of the material."
+        },
+        {
+          "front": "Resistors in series",
+          "back": "R = R₁ + R₂ + …; the same current flows through each resistor."
+        },
+        {
+          "front": "Resistors in parallel",
+          "back": "1/R = 1/R₁ + 1/R₂ + …; the same voltage is across each resistor."
+        },
+        {
+          "front": "Electromotive force",
+          "back": "Energy supplied per unit charge by a source: ε = E/Q."
+        },
+        {
+          "front": "Terminal voltage",
+          "back": "V = ε − Ir, where r is the internal resistance."
+        },
+        {
+          "front": "Electrical power",
+          "back": "P = VI = I²R = V²/R."
+        },
+        {
+          "front": "Kilowatt-hour",
+          "back": "1 kWh = 3.6 × 10⁶ J. It is the energy used by a 1 kW appliance in 1 hour."
+        },
+        {
+          "front": "Cost of electricity",
+          "back": "Cost = energy used in kWh × cost per kWh."
+        },
+        {
+          "front": "Efficiency",
+          "back": "Useful output power ÷ input power × 100%."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "chapter-4-electromagnetism",
+      "title": "Electromagnetism",
+      "blurb": "Force on a current-carrying conductor, electromagnetic induction, generators and transformers.",
+      "topics": [
+        {
+          "id": 4.1,
+          "title": "Force on a Current-carrying Conductor",
+          "notesFileBm": "physics/bm/4.1-daya-pada-konduktor-zum.md",
+          "notesFile": "physics/4.1-force-on-current-carrying-conductor.md"
+        },
+        {
+          "id": 4.2,
+          "title": "Electromagnetic Induction",
+          "notesFileBm": "physics/bm/4.2-aruhan-elektromagnet.md",
+          "notesFile": "physics/4.2-electromagnetic-induction.md"
+        },
+        {
+          "id": 4.3,
+          "title": "Transformer",
+          "notesFileBm": "physics/bm/4.3-transformer.md",
+          "notesFile": "physics/4.3-transformer.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "In **Fleming's left-hand rule**, what does the thumb represent?",
+          "choices": [
+            "Direction of the magnetic field",
+            "Direction of the current",
+            "Direction of the force",
+            "Direction of the induced current"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Thumb = force, first finger = magnetic field, second finger = current."
+        },
+        {
+          "q": "Which formula gives the force on a current-carrying conductor in a magnetic field?",
+          "choices": [
+            "$F = BIl$",
+            "$F = BIl \\sin \\theta$",
+            "$F = B/I l$",
+            "$F = BIl \\cos \\theta$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The general formula is $F = BIl \\sin \\theta$, where $\\theta$ is the angle between the conductor and the field."
+        },
+        {
+          "q": "What is the SI unit of magnetic flux density?",
+          "choices": [
+            "Weber, $Wb$",
+            "Tesla, $T$",
+            "Henry, $H$",
+            "Farad, $F$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Magnetic flux density is measured in tesla, $T$."
+        },
+        {
+          "q": "The force on a current-carrying conductor is **maximum** when the conductor is:",
+          "choices": [
+            "Parallel to the magnetic field",
+            "Perpendicular to the magnetic field",
+            "At $45^\\circ$ to the field",
+            "Outside the magnetic field"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "$F = BIl \\sin \\theta$ is maximum when $\\theta = 90^\\circ$, so the conductor is perpendicular to the field."
+        },
+        {
+          "q": "The force on a current-carrying conductor is **zero** when the conductor is:",
+          "choices": [
+            "Perpendicular to the field",
+            "At $30^\\circ$ to the field",
+            "Parallel to the field",
+            "At $60^\\circ$ to the field"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "When the conductor is parallel to the field, $\\theta = 0^\\circ$ and $\\sin 0^\\circ = 0$, so the force is zero."
+        },
+        {
+          "q": "What is **electromagnetic induction**?",
+          "choices": [
+            "The production of an e.m.f. when there is a change in magnetic flux through a conductor",
+            "The production of a magnetic field by a current",
+            "The force on a current-carrying conductor",
+            "The heating of a conductor by a current"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Electromagnetic induction is the production of an e.m.f. due to a changing magnetic flux."
+        },
+        {
+          "q": "Which statement is **Faraday's law**?",
+          "choices": [
+            "The induced e.m.f. is proportional to the rate of change of magnetic flux",
+            "The induced current opposes the change that produced it",
+            "The force on a conductor is proportional to the current",
+            "The resistance of a wire is proportional to its length"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Faraday's law: the magnitude of the induced e.m.f. is proportional to the rate of change of magnetic flux."
+        },
+        {
+          "q": "Which statement is **Lenz's law**?",
+          "choices": [
+            "The induced current flows in a direction that opposes the change producing it",
+            "The induced e.m.f. is proportional to the rate of change of flux",
+            "The force on a conductor is perpendicular to the field",
+            "The voltage ratio equals the turns ratio"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Lenz's law gives the direction of the induced current: it opposes the change that caused it."
+        },
+        {
+          "q": "Which rule is used to find the direction of the induced current in a generator?",
+          "choices": [
+            "Fleming's left-hand rule",
+            "Fleming's right-hand rule",
+            "Right-hand grip rule",
+            "Ohm's law"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Fleming's right-hand rule is used for generators; the left-hand rule is used for motors."
+        },
+        {
+          "q": "A transformer works only with:",
+          "choices": [
+            "Direct current",
+            "Alternating current",
+            "Static charge",
+            "A constant magnetic field"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A transformer needs a changing magnetic flux, which is produced by an alternating current."
+        },
+        {
+          "q": "A wire of length $0.30\\,m$ carries a current of $2\\,A$ perpendicular to a magnetic field of $0.50\\,T$. Calculate the force.",
+          "choices": [
+            "$0.15\\,N$",
+            "$0.30\\,N$",
+            "$0.60\\,N$",
+            "$3.0\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$F = BIl \\sin 90^\\circ = 0.50(2)(0.30) = 0.30\\,N$."
+        },
+        {
+          "q": "A wire of length $0.20\\,m$ carries $5\\,A$ at $30^\\circ$ to a field of $0.40\\,T$. Calculate the force.",
+          "choices": [
+            "$0.10\\,N$",
+            "$0.20\\,N$",
+            "$0.35\\,N$",
+            "$0.40\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$F = BIl \\sin 30^\\circ = 0.40(5)(0.20)(0.5) = 0.20\\,N$."
+        },
+        {
+          "q": "A transformer has $100$ primary turns and $500$ secondary turns. If the primary voltage is $12\\,V$, what is the secondary voltage?",
+          "choices": [
+            "$2.4\\,V$",
+            "$12\\,V$",
+            "$60\\,V$",
+            "$600\\,V$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$V_s = V_p(N_s/N_p) = 12(500/100) = 60\\,V$."
+        },
+        {
+          "q": "A step-down transformer has $1000$ primary turns and is connected to $240\\,V$. If the output is $12\\,V$, how many secondary turns are needed?",
+          "choices": [
+            "$50$",
+            "$100$",
+            "$500$",
+            "$20\\,000$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$N_s = N_p(V_s/V_p) = 1000(12/240) = 50$ turns."
+        },
+        {
+          "q": "An ideal transformer has a primary voltage of $120\\,V$ and a primary current of $2\\,A$. If the secondary voltage is $240\\,V$, what is the secondary current?",
+          "choices": [
+            "$0.5\\,A$",
+            "$1\\,A$",
+            "$2\\,A$",
+            "$4\\,A$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$V_pI_p = V_sI_s$, so $I_s = (120)(2)/240 = 1\\,A$."
+        },
+        {
+          "q": "A transformer has an input power of $200\\,W$ and an efficiency of $95\\%$. What is its output power?",
+          "choices": [
+            "$5\\,W$",
+            "$95\\,W$",
+            "$190\\,W$",
+            "$200\\,W$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Output power $= 0.95 \\times 200 = 190\\,W$."
+        },
+        {
+          "q": "A current of $10\\,A$ flows through a transmission cable of resistance $2\\, \\Omega$. Calculate the power lost in the cable.",
+          "choices": [
+            "$20\\,W$",
+            "$100\\,W$",
+            "$200\\,W$",
+            "$400\\,W$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$P_{loss} = I^2R = (10)^2(2) = 200\\,W$."
+        },
+        {
+          "q": "Why is electricity transmitted at **high voltage**?",
+          "choices": [
+            "To reduce the current and therefore reduce $I^2R$ heat loss in the cables",
+            "To make the current travel faster",
+            "To increase the resistance of the cables",
+            "To make the cables lighter"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "For the same power, a higher voltage means a lower current. Since $P_{loss} = I^2R$, a lower current greatly reduces heat loss."
+        },
+        {
+          "q": "Which component is used in an **a.c. generator** to connect the rotating coil to the external circuit?",
+          "choices": [
+            "Split-ring commutator",
+            "Slip rings",
+            "Brushes only",
+            "Diodes"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Slip rings allow the coil to rotate while the output current reverses every half turn."
+        },
+        {
+          "q": "Which component is used in a **d.c. generator** to produce direct current?",
+          "choices": [
+            "Slip rings",
+            "Split-ring commutator",
+            "Transformer",
+            "Capacitor"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A split-ring commutator reverses the connections every half turn so the output current always flows in the same direction."
+        },
+        {
+          "q": "A wire of length $0.50\\,m$ carries $4\\,A$ at $30^\\circ$ to a field of $0.80\\,T$. Calculate the force.",
+          "choices": [
+            "$0.40\\,N$",
+            "$0.80\\,N$",
+            "$1.60\\,N$",
+            "$3.20\\,N$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$F = BIl \\sin 30^\\circ = 0.80(4)(0.50)(0.5) = 0.80\\,N$."
+        },
+        {
+          "q": "A transformer has $V_p = 240\\,V$, $I_p = 0.50\\,A$, $V_s = 12\\,V$ and $I_s = 8\\,A$. Calculate its efficiency.",
+          "choices": [
+            "$60\\%$",
+            "$80\\%$",
+            "$90\\%$",
+            "$96\\%$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$P_{in} = 240(0.50) = 120\\,W$; $P_{out} = 12(8) = 96\\,W$. Efficiency $= 96/120 \\times 100\\% = 80\\%$."
+        },
+        {
+          "q": "An ideal step-up transformer has $200$ primary turns, $1000$ secondary turns and a primary voltage of $240\\,V$. If the output power is $600\\,W$, what are the secondary current and primary current?",
+          "choices": [
+            "$0.50\\,A$ and $2.5\\,A$",
+            "$2.5\\,A$ and $0.50\\,A$",
+            "$0.50\\,A$ and $0.50\\,A$",
+            "$5.0\\,A$ and $2.5\\,A$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$V_s = 240(1000/200) = 1200\\,V$. $I_s = 600/1200 = 0.50\\,A$; $I_p = 600/240 = 2.5\\,A$."
+        },
+        {
+          "q": "A power station supplies $50\\,kW$ at $10\\,kV$ through cables of resistance $10\\, \\Omega$. Calculate the power lost in the cables.",
+          "choices": [
+            "$5\\,W$",
+            "$50\\,W$",
+            "$250\\,W$",
+            "$500\\,W$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$I = 50\\,000/10\\,000 = 5\\,A$. $P_{loss} = I^2R = (5)^2(10) = 250\\,W$."
+        },
+        {
+          "q": "A coil of $100$ turns experiences a change of magnetic flux of $0.020\\,Wb$ in $0.10\\,s$. Calculate the average induced e.m.f.",
+          "choices": [
+            "$0.20\\,V$",
+            "$2.0\\,V$",
+            "$20\\,V$",
+            "$200\\,V$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$\\varepsilon = N(\\Delta\\Phi/\\Delta t) = 100(0.020/0.10) = 20\\,V$."
+        },
+        {
+          "q": "A straight wire of length $0.40\\,m$ moves at $10\\,m\\,s^{-1}$ perpendicular to a magnetic field of $0.50\\,T$. Calculate the induced e.m.f.",
+          "choices": [
+            "$0.20\\,V$",
+            "$2.0\\,V$",
+            "$5.0\\,V$",
+            "$20\\,V$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$\\varepsilon = Blv = 0.50(0.40)(10) = 2.0\\,V$."
+        },
+        {
+          "q": "A motor coil has $20$ turns, each of length $0.15\\,m$, carrying $2\\,A$ in a field of $0.50\\,T$. Calculate the total force on one side of the coil.",
+          "choices": [
+            "$0.15\\,N$",
+            "$0.30\\,N$",
+            "$3.0\\,N$",
+            "$30\\,N$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Force per turn $= BIl = 0.50(2)(0.15) = 0.15\\,N$. For $20$ turns, $F = 20(0.15) = 3.0\\,N$."
+        },
+        {
+          "q": "A transformer has an input of $240\\,V$ and $0.25\\,A$, and an output of $12\\,V$ and $4.5\\,A$. Calculate its efficiency.",
+          "choices": [
+            "$75\\%$",
+            "$80\\%$",
+            "$90\\%$",
+            "$95\\%$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$P_{in} = 240(0.25) = 60\\,W$; $P_{out} = 12(4.5) = 54\\,W$. Efficiency $= 54/60 \\times 100\\% = 90\\%$."
+        },
+        {
+          "q": "A power station supplies $100\\,kW$ at $20\\,kV$ through cables of resistance $2\\, \\Omega$. Calculate the power lost.",
+          "choices": [
+            "$10\\,W$",
+            "$50\\,W$",
+            "$100\\,W$",
+            "$500\\,W$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$I = 100\\,000/20\\,000 = 5\\,A$. $P_{loss} = (5)^2(2) = 50\\,W$."
+        },
+        {
+          "q": "A magnet is pushed into a coil. According to **Lenz's law**, what is the direction of the induced current?",
+          "choices": [
+            "It produces a magnetic field that repels the magnet",
+            "It produces a magnetic field that attracts the magnet",
+            "It produces no magnetic field",
+            "It reverses the magnet's poles"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The induced current opposes the change. As the magnet approaches, the coil repels it."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Catapult field",
+          "back": "The resultant field when the field of a current-carrying conductor combines with an external magnetic field; the conductor is pushed toward the weaker field."
+        },
+        {
+          "front": "Fleming's left-hand rule",
+          "back": "Thumb = force, first finger = magnetic field, second finger = current. Used for motors."
+        },
+        {
+          "front": "Force on a current-carrying conductor",
+          "back": "F = BIl sinθ; maximum when perpendicular to the field, zero when parallel."
+        },
+        {
+          "front": "Commutator",
+          "back": "A split ring that reverses the current in a motor coil every half turn so it keeps rotating."
+        },
+        {
+          "front": "Electromagnetic induction",
+          "back": "Production of an e.m.f. when the magnetic flux through a conductor changes."
+        },
+        {
+          "front": "Faraday's law",
+          "back": "The induced e.m.f. is proportional to the rate of change of magnetic flux."
+        },
+        {
+          "front": "Lenz's law",
+          "back": "The induced current opposes the change that produced it."
+        },
+        {
+          "front": "Fleming's right-hand rule",
+          "back": "Thumb = motion, first finger = field, second finger = induced current. Used for generators."
+        },
+        {
+          "front": "A.c. generator",
+          "back": "Uses slip rings; output current reverses every half turn."
+        },
+        {
+          "front": "D.c. generator",
+          "back": "Uses a split-ring commutator; output current flows in one direction."
+        },
+        {
+          "front": "Transformer",
+          "back": "Changes a.c. voltage by mutual induction between two coils on a laminated soft-iron core."
+        },
+        {
+          "front": "Ideal transformer",
+          "back": "Vₛ/Vₚ = Nₛ/Nₚ and VₚIₚ = VₛIₛ; efficiency is 100%."
+        },
+        {
+          "front": "Transformer efficiency",
+          "back": "η = (output power ÷ input power) × 100%."
+        },
+        {
+          "front": "Eddy current",
+          "back": "Circulating current induced in a bulk conductor; reduced by laminating the core."
+        },
+        {
+          "front": "High-voltage transmission",
+          "back": "High voltage reduces current, so I²R heat loss in the cables is reduced."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "chapter-5-electronics",
+      "title": "Electronics",
+      "blurb": "Thermionic emission, cathode rays, semiconductor diodes, rectification and transistors.",
+      "topics": [
+        {
+          "id": 5.1,
+          "title": "Electron",
+          "notesFileBm": "physics/bm/5.1-elektron.md",
+          "notesFile": "physics/5.1-electron.md"
+        },
+        {
+          "id": 5.2,
+          "title": "Semiconductor Diode",
+          "notesFileBm": "physics/bm/5.2-diod-semikonduktor.md",
+          "notesFile": "physics/5.2-semiconductor-diode.md"
+        },
+        {
+          "id": 5.3,
+          "title": "Transistor",
+          "notesFileBm": "physics/bm/5.3-transistor.md",
+          "notesFile": "physics/5.3-transistor.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is **thermionic emission**?",
+          "choices": [
+            "The emission of electrons from a heated metal surface",
+            "The emission of light from a hot object",
+            "The emission of alpha particles from a nucleus",
+            "The emission of electrons from a cold metal surface"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Thermionic emission is the emission of free electrons from a metal when it is heated to a high temperature."
+        },
+        {
+          "q": "Cathode rays are:",
+          "choices": [
+            "Beams of protons",
+            "Beams of high-speed electrons",
+            "Electromagnetic waves",
+            "Beams of alpha particles"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Cathode rays are beams of high-speed electrons moving in a vacuum."
+        },
+        {
+          "q": "In the absence of electric and magnetic fields, cathode rays travel:",
+          "choices": [
+            "In curved paths",
+            "In straight lines",
+            "In circles",
+            "Only downward"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Cathode rays travel in straight lines; the Maltese cross experiment shows a sharp shadow."
+        },
+        {
+          "q": "In an electric field, cathode rays are deflected toward the:",
+          "choices": [
+            "Negative plate",
+            "Positive plate",
+            "Magnetic north pole",
+            "Cathode"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Cathode rays are negatively charged, so they are attracted toward the positive plate."
+        },
+        {
+          "q": "Which equation relates the energy gained by an electron to the accelerating voltage?",
+          "choices": [
+            "$eV = \\frac{1}{2}mv^2$",
+            "$eV = mv^2$",
+            "$eV = mgh$",
+            "$eV = IR$"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The electrical potential energy $eV$ is converted into kinetic energy $\\frac{1}{2}mv^2$."
+        },
+        {
+          "q": "A semiconductor diode allows current to flow:",
+          "choices": [
+            "In both directions",
+            "In one direction only",
+            "Only when reverse biased",
+            "Only when heated"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A diode is a one-way valve for current. It conducts when forward biased and blocks when reverse biased."
+        },
+        {
+          "q": "A diode is **forward biased** when:",
+          "choices": [
+            "The p-type side is connected to the positive terminal",
+            "The p-type side is connected to the negative terminal",
+            "The n-type side is connected to the positive terminal",
+            "No voltage is applied"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Forward bias: p-type to positive, n-type to negative. The depletion layer becomes thinner and current flows."
+        },
+        {
+          "q": "A diode is **reverse biased**. What happens?",
+          "choices": [
+            "The depletion layer becomes thicker and almost no current flows",
+            "The depletion layer becomes thinner and current flows",
+            "The diode emits light",
+            "The diode becomes a conductor"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "In reverse bias, the depletion layer widens and the diode blocks current."
+        },
+        {
+          "q": "What is **rectification**?",
+          "choices": [
+            "Converting alternating current into direct current",
+            "Converting direct current into alternating current",
+            "Increasing the voltage of an alternating current",
+            "Reducing the resistance of a circuit"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Rectification converts a.c. to d.c. using one or more diodes."
+        },
+        {
+          "q": "Which three terminals does a transistor have?",
+          "choices": [
+            "Anode, cathode and grid",
+            "Emitter, base and collector",
+            "Source, drain and gate",
+            "Positive, negative and earth"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A transistor has an emitter (E), a base (B) and a collector (C)."
+        },
+        {
+          "q": "An electron is accelerated by a potential difference of $100\\,V$. Calculate the kinetic energy gained. [$e = 1.6 \\times 10^{-19}\\,C$]",
+          "choices": [
+            "$1.6 \\times 10^{-21}\\,J$",
+            "$1.6 \\times 10^{-19}\\,J$",
+            "$1.6 \\times 10^{-17}\\,J$",
+            "$1.6 \\times 10^{-15}\\,J$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$K = eV = (1.6 \\times 10^{-19})(100) = 1.6 \\times 10^{-17}\\,J$."
+        },
+        {
+          "q": "For the electron in the previous question, calculate its maximum speed. [$m_e = 9.11 \\times 10^{-31}\\,kg$]",
+          "choices": [
+            "$5.9 \\times 10^{5}\\,m\\,s^{-1}$",
+            "$5.9 \\times 10^{6}\\,m\\,s^{-1}$",
+            "$5.9 \\times 10^{7}\\,m\\,s^{-1}$",
+            "$5.9 \\times 10^{8}\\,m\\,s^{-1}$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$\\frac{1}{2}mv^2 = 1.6 \\times 10^{-17}$, so $v = \\sqrt{2(1.6 \\times 10^{-17})/(9.11 \\times 10^{-31})} = 5.9 \\times 10^{6}\\,m\\,s^{-1}$."
+        },
+        {
+          "q": "How many diodes are used in **half-wave** rectification?",
+          "choices": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Half-wave rectification uses one diode, so only one half of each cycle is allowed through."
+        },
+        {
+          "q": "How many diodes are used in a **full-wave bridge** rectifier?",
+          "choices": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 3,
+          "difficulty": "medium",
+          "a": "A bridge rectifier uses four diodes so that both half cycles flow through the load in the same direction."
+        },
+        {
+          "q": "What is the function of the capacitor in a rectification circuit?",
+          "choices": [
+            "It smooths the output voltage by charging and discharging",
+            "It converts a.c. into d.c.",
+            "It increases the frequency of the output",
+            "It reverses the direction of the current"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The capacitor charges when the voltage rises and discharges when it falls, smoothing the output."
+        },
+        {
+          "q": "A transistor has a base current of $20\\,\\mu A$ and a collector current of $2.0\\,mA$. Calculate $\\beta$.",
+          "choices": [
+            "$10$",
+            "$50$",
+            "$100$",
+            "$200$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$\\beta = I_C/I_B = 2000\\,\\mu A/20\\,\\mu A = 100$."
+        },
+        {
+          "q": "A transistor with $\\beta = 50$ has a base current of $40\\,\\mu A$. Calculate the collector current.",
+          "choices": [
+            "$0.8\\,mA$",
+            "$2.0\\,mA$",
+            "$5.0\\,mA$",
+            "$20\\,mA$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$I_C = \\beta I_B = 50(40\\,\\mu A) = 2000\\,\\mu A = 2.0\\,mA$."
+        },
+        {
+          "q": "How does the resistance of an **LDR** change in the dark?",
+          "choices": [
+            "It becomes very high",
+            "It becomes very low",
+            "It stays the same",
+            "It becomes zero"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "An LDR has a high resistance in the dark and a low resistance in bright light."
+        },
+        {
+          "q": "How does the resistance of a **thermistor** change when it is heated?",
+          "choices": [
+            "It increases",
+            "It decreases",
+            "It stays the same",
+            "It becomes infinite"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "For the thermistor used in the syllabus, resistance decreases as temperature increases."
+        },
+        {
+          "q": "How does a transistor act as a **current amplifier**?",
+          "choices": [
+            "A small base current controls a large collector current",
+            "A large base current controls a small collector current",
+            "It converts current into voltage",
+            "It stores charge like a capacitor"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "A small change in base current produces a much larger change in collector current, so the transistor amplifies current."
+        },
+        {
+          "q": "An electron is accelerated by $500\\,V$. Calculate its kinetic energy. [$e = 1.6 \\times 10^{-19}\\,C$]",
+          "choices": [
+            "$8.0 \\times 10^{-19}\\,J$",
+            "$8.0 \\times 10^{-17}\\,J$",
+            "$8.0 \\times 10^{-15}\\,J$",
+            "$8.0 \\times 10^{-13}\\,J$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$K = eV = (1.6 \\times 10^{-19})(500) = 8.0 \\times 10^{-17}\\,J$."
+        },
+        {
+          "q": "A transistor has $\\beta = 150$ and a base current of $20\\,\\mu A$. Calculate the collector current.",
+          "choices": [
+            "$0.3\\,mA$",
+            "$3.0\\,mA$",
+            "$30\\,mA$",
+            "$300\\,mA$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$I_C = 150(20\\,\\mu A) = 3000\\,\\mu A = 3.0\\,mA$."
+        },
+        {
+          "q": "A potential divider consists of $R_1 = 10\\,k\\Omega$ and $R_2 = 5\\,k\\Omega$ across a $12\\,V$ supply. Calculate the voltage across $R_2$.",
+          "choices": [
+            "$3\\,V$",
+            "$4\\,V$",
+            "$6\\,V$",
+            "$8\\,V$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$V_{out} = \\frac{R_2}{R_1 + R_2} \\times V_{in} = \\frac{5}{15} \\times 12 = 4\\,V$."
+        },
+        {
+          "q": "In a light-controlled switch, the LDR is in the dark. What happens?",
+          "choices": [
+            "Its resistance is high, the voltage across it is high, and the transistor turns on",
+            "Its resistance is low, the voltage across it is low, and the transistor turns off",
+            "Its resistance is zero, so the transistor is destroyed",
+            "Its resistance is high, so the transistor turns off"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "In the dark, the LDR has high resistance. The voltage across it rises above $V_{BE}$, the transistor turns on and the bulb lights."
+        },
+        {
+          "q": "In a heat-controlled alarm, the thermistor is heated. What happens?",
+          "choices": [
+            "Its resistance falls, the voltage across the fixed resistor rises, and the alarm turns on",
+            "Its resistance rises, the voltage across the fixed resistor rises, and the alarm turns on",
+            "Its resistance falls, the voltage across the fixed resistor falls, and the alarm turns off",
+            "Its resistance does not change"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Heating lowers the thermistor resistance. The voltage across the fixed resistor in the potential divider rises and turns the transistor on."
+        },
+        {
+          "q": "In a full-wave bridge rectifier, how many diodes conduct during **each half cycle**?",
+          "choices": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Two diodes conduct in each half cycle, directing the current through the load in the same direction."
+        },
+        {
+          "q": "When the base current of a transistor is zero, the collector current is:",
+          "choices": [
+            "Zero",
+            "Maximum",
+            "Equal to the base current",
+            "Equal to $\\beta$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "With no base current, the transistor is off and no collector current flows."
+        },
+        {
+          "q": "What happens to the speed of electrons in a cathode ray tube when the accelerating voltage is increased?",
+          "choices": [
+            "It decreases",
+            "It increases",
+            "It stays the same",
+            "It becomes zero"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A larger voltage gives more electrical potential energy, which becomes more kinetic energy: $eV = \\frac{1}{2}mv^2$."
+        },
+        {
+          "q": "What happens to the depletion layer of a diode in **forward bias**?",
+          "choices": [
+            "It becomes thinner",
+            "It becomes thicker",
+            "It disappears completely",
+            "It becomes an insulator"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "In forward bias, the applied voltage opposes the barrier, so the depletion layer becomes thinner and current flows."
+        },
+        {
+          "q": "A full-wave rectifier is supplied with a $50\\,Hz$ alternating current. What is the frequency of the ripple in the output?",
+          "choices": [
+            "$25\\,Hz$",
+            "$50\\,Hz$",
+            "$100\\,Hz$",
+            "$200\\,Hz$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Full-wave rectification uses both half cycles, so there are two output pulses per input cycle: $2 \\times 50 = 100\\,Hz$."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Thermionic emission",
+          "back": "Emission of free electrons from a heated metal surface."
+        },
+        {
+          "front": "Cathode rays",
+          "back": "Beams of high-speed electrons in a vacuum; they travel in straight lines and are negatively charged."
+        },
+        {
+          "front": "Energy of an accelerated electron",
+          "back": "eV = ½mv²ₘₐₓ, where V is the accelerating voltage."
+        },
+        {
+          "front": "p-type semiconductor",
+          "back": "Doped semiconductor with holes as the majority charge carriers."
+        },
+        {
+          "front": "n-type semiconductor",
+          "back": "Doped semiconductor with electrons as the majority charge carriers."
+        },
+        {
+          "front": "Depletion layer",
+          "back": "Thin region at a p-n junction with no free charge carriers; it acts as a barrier."
+        },
+        {
+          "front": "Forward bias",
+          "back": "p-type to positive, n-type to negative; the depletion layer thins and current flows."
+        },
+        {
+          "front": "Reverse bias",
+          "back": "p-type to negative, n-type to positive; the depletion layer thickens and current is blocked."
+        },
+        {
+          "front": "Rectification",
+          "back": "Conversion of alternating current into direct current using diodes."
+        },
+        {
+          "front": "Half-wave rectification",
+          "back": "One diode; only one half of each a.c. cycle reaches the load."
+        },
+        {
+          "front": "Full-wave rectification",
+          "back": "Four diodes in a bridge; both half cycles flow through the load in the same direction."
+        },
+        {
+          "front": "Capacitor smoothing",
+          "back": "The capacitor charges when the voltage rises and discharges when it falls, smoothing the d.c. output."
+        },
+        {
+          "front": "Transistor terminals",
+          "back": "Emitter (E), base (B) and collector (C)."
+        },
+        {
+          "front": "Current amplification factor",
+          "back": "β = collector current ÷ base current; a small base current controls a large collector current."
+        },
+        {
+          "front": "LDR",
+          "back": "Light-dependent resistor: high resistance in the dark, low resistance in bright light."
+        },
+        {
+          "front": "Thermistor",
+          "back": "Resistor whose resistance decreases as temperature increases."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "chapter-6-nuclear-physics",
+      "title": "Nuclear Physics",
+      "blurb": "Radioactive decay, alpha beta and gamma radiation, half-life, nuclear fission, fusion and nuclear energy.",
+      "topics": [
+        {
+          "id": 6.1,
+          "title": "Radioactive Decay",
+          "notesFileBm": "physics/bm/6.1-pereputan-radioaktif.md",
+          "notesFile": "physics/6.1-radioactive-decay.md"
+        },
+        {
+          "id": 6.2,
+          "title": "Nuclear Energy",
+          "notesFileBm": "physics/bm/6.2-tenaga-nuklear.md",
+          "notesFile": "physics/6.2-nuclear-energy.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is **radioactive decay**?",
+          "choices": [
+            "The spontaneous disintegration of an unstable nucleus with the emission of radiation",
+            "The splitting of a molecule into atoms",
+            "The gain of electrons by an atom",
+            "The heating of a nucleus by a chemical reaction"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Radioactive decay is the spontaneous breakdown of an unstable nucleus, emitting alpha, beta or gamma radiation."
+        },
+        {
+          "q": "An alpha particle is identical to:",
+          "choices": [
+            "A helium nucleus",
+            "An electron",
+            "A proton",
+            "A neutron"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "An alpha particle is a helium nucleus, $^{4}_{2}He$, with 2 protons and 2 neutrons."
+        },
+        {
+          "q": "A beta particle is:",
+          "choices": [
+            "A fast electron",
+            "A helium nucleus",
+            "A gamma ray",
+            "A proton"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A beta particle is a fast electron emitted from the nucleus when a neutron changes into a proton."
+        },
+        {
+          "q": "Gamma radiation is:",
+          "choices": [
+            "An electromagnetic wave",
+            "A beam of electrons",
+            "A beam of helium nuclei",
+            "A beam of neutrons"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Gamma radiation is a high-frequency electromagnetic wave with no charge and no mass."
+        },
+        {
+          "q": "Which material can stop **alpha particles**?",
+          "choices": [
+            "A sheet of paper",
+            "A few millimetres of aluminium",
+            "Thick lead",
+            "A magnetic field"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Alpha particles have low penetrating power and are stopped by a sheet of paper or a few centimetres of air."
+        },
+        {
+          "q": "Which material is needed to stop **gamma rays**?",
+          "choices": [
+            "Paper",
+            "Aluminium foil",
+            "Thick lead or concrete",
+            "Water"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Gamma rays are highly penetrating and need thick lead or concrete to absorb them."
+        },
+        {
+          "q": "What is **half-life**?",
+          "choices": [
+            "The time taken for half of the radioactive nuclei in a sample to decay",
+            "The time taken for one nucleus to decay completely",
+            "Half the total time of radioactivity",
+            "The time taken for the activity to reach zero"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Half-life is the time for half the nuclei in a sample to decay, or for the activity to halve."
+        },
+        {
+          "q": "Which equation relates mass defect to nuclear energy?",
+          "choices": [
+            "$E = mc^2$",
+            "$E = mgh$",
+            "$E = \\frac{1}{2}mv^2$",
+            "$E = hf$"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Einstein's equation $E = mc^2$ shows that a mass defect is converted into energy."
+        },
+        {
+          "q": "What is **nuclear fission**?",
+          "choices": [
+            "The splitting of a heavy nucleus into lighter nuclei with the release of energy",
+            "The joining of two light nuclei",
+            "The emission of an electron from an atom",
+            "The capture of an electron by a nucleus"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Fission is the splitting of a heavy nucleus, such as uranium-235, into lighter nuclei and neutrons, releasing energy."
+        },
+        {
+          "q": "What is **nuclear fusion**?",
+          "choices": [
+            "The joining of light nuclei to form a heavier nucleus with the release of energy",
+            "The splitting of a heavy nucleus",
+            "The decay of a nucleus by alpha emission",
+            "The absorption of a neutron by a nucleus"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Fusion is the joining of light nuclei, such as hydrogen isotopes, to form a heavier nucleus."
+        },
+        {
+          "q": "When a nucleus emits an **alpha particle**, how do its nucleon number and proton number change?",
+          "choices": [
+            "Nucleon number decreases by 4, proton number decreases by 2",
+            "Nucleon number decreases by 2, proton number decreases by 4",
+            "Nucleon number stays the same, proton number increases by 1",
+            "Nucleon number increases by 4, proton number increases by 2"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "An alpha particle is $^{4}_{2}He$, so $A$ decreases by 4 and $Z$ decreases by 2."
+        },
+        {
+          "q": "When a nucleus emits a **beta particle**, how do its nucleon number and proton number change?",
+          "choices": [
+            "Nucleon number stays the same, proton number increases by 1",
+            "Nucleon number decreases by 4, proton number decreases by 2",
+            "Nucleon number increases by 1, proton number stays the same",
+            "Both nucleon number and proton number decrease by 1"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "In beta decay, a neutron becomes a proton and an electron. $A$ is unchanged and $Z$ increases by 1."
+        },
+        {
+          "q": "Complete the equation: $^{238}_{92}U \\rightarrow ^{234}_{90}Th + X$.",
+          "choices": [
+            "$X = ^{4}_{2}He$",
+            "$X = ^{0}_{-1}e$",
+            "$X = ^{1}_{0}n$",
+            "$X = ^{1}_{1}H$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The missing particle has $A = 238 - 234 = 4$ and $Z = 92 - 90 = 2$, so it is an alpha particle."
+        },
+        {
+          "q": "Complete the equation: $^{14}_{6}C \\rightarrow ^{14}_{7}N + X$.",
+          "choices": [
+            "$X = ^{4}_{2}He$",
+            "$X = ^{0}_{-1}e$",
+            "$X = ^{1}_{0}n$",
+            "$X = \\gamma$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The proton number increases by 1 while the nucleon number stays the same, so a beta particle is emitted."
+        },
+        {
+          "q": "A radioactive sample has decayed for **two half-lives**. What percentage of the original nuclei remains?",
+          "choices": [
+            "$75\\%$",
+            "$50\\%$",
+            "$25\\%$",
+            "$12.5\\%$"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "After two half-lives, $\\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4}$, so $25\\%$ remains."
+        },
+        {
+          "q": "The half-life of a substance is $5$ days. What fraction of the original sample remains after $20$ days?",
+          "choices": [
+            "$1/2$",
+            "$1/4$",
+            "$1/8$",
+            "$1/16$"
+          ],
+          "answer": 3,
+          "difficulty": "medium",
+          "a": "$n = 20/5 = 4$ half-lives, so the fraction remaining is $(1/2)^4 = 1/16$."
+        },
+        {
+          "q": "What is **mass defect**?",
+          "choices": [
+            "The difference between the mass of the reactants and the mass of the products in a nuclear reaction",
+            "The mass of an electron",
+            "The total mass of a nucleus",
+            "The mass lost when an object is heated"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Mass defect is the small difference in mass that is converted into energy during a nuclear reaction."
+        },
+        {
+          "q": "What is the value of $1\\,amu$ in kilograms?",
+          "choices": [
+            "$1.66 \\times 10^{-27}\\,kg$",
+            "$1.66 \\times 10^{-31}\\,kg$",
+            "$6.02 \\times 10^{23}\\,kg$",
+            "$9.11 \\times 10^{-31}\\,kg$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$1\\,amu = 1.66 \\times 10^{-27}\\,kg$."
+        },
+        {
+          "q": "What is a **chain reaction**?",
+          "choices": [
+            "A self-sustaining series of fissions caused by the neutrons released in each fission",
+            "A reaction that stops after one fission",
+            "A reaction between two different chemicals",
+            "A reaction that produces no neutrons"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Neutrons released by one fission trigger further fissions, so the reaction can continue by itself."
+        },
+        {
+          "q": "What is the function of the **control rods** in a nuclear reactor?",
+          "choices": [
+            "They absorb neutrons to control the rate of the chain reaction",
+            "They slow down the neutrons",
+            "They carry heat to the boiler",
+            "They shield the reactor from radiation"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Control rods made of boron or cadmium absorb neutrons, controlling the rate of fission."
+        },
+        {
+          "q": "The activity of a sample falls from $800\\,s^{-1}$ to $100\\,s^{-1}$ in $15$ days. Calculate its half-life.",
+          "choices": [
+            "$3$ days",
+            "$5$ days",
+            "$7.5$ days",
+            "$10$ days"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$800 \\rightarrow 400 \\rightarrow 200 \\rightarrow 100$ is 3 half-lives, so $T_{1/2} = 15/3 = 5$ days."
+        },
+        {
+          "q": "A radioactive substance has a half-life of $10$ days. How long does it take for its activity to fall to $25\\%$ of its initial value?",
+          "choices": [
+            "$5$ days",
+            "$10$ days",
+            "$20$ days",
+            "$40$ days"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$25\\%$ remains after 2 half-lives, so the time is $2 \\times 10 = 20$ days."
+        },
+        {
+          "q": "A nuclear reaction has a mass defect of $0.020\\,amu$. Calculate the energy released. [$1\\,amu = 1.66 \\times 10^{-27}\\,kg$; $c = 3.00 \\times 10^8\\,m\\,s^{-1}$]",
+          "choices": [
+            "$2.99 \\times 10^{-12}\\,J$",
+            "$2.99 \\times 10^{-10}\\,J$",
+            "$5.98 \\times 10^{-12}\\,J$",
+            "$1.49 \\times 10^{-10}\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$m = 0.020(1.66 \\times 10^{-27}) = 3.32 \\times 10^{-29}\\,kg$. $E = mc^2 = 2.99 \\times 10^{-12}\\,J$."
+        },
+        {
+          "q": "Convert $1.60 \\times 10^{-13}\\,J$ into MeV.",
+          "choices": [
+            "$0.5\\,MeV$",
+            "$1.0\\,MeV$",
+            "$1.6\\,MeV$",
+            "$10\\,MeV$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$1\\,MeV = 1.60 \\times 10^{-13}\\,J$, so the energy is $1.0\\,MeV$."
+        },
+        {
+          "q": "Complete the fission equation: $^{235}_{92}U + ^{1}_{0}n \\rightarrow ^{141}_{56}Ba + ^{92}_{36}Kr + X$. What is $X$?",
+          "choices": [
+            "$3^{1}_{0}n$",
+            "$2^{1}_{0}n$",
+            "$^{4}_{2}He$",
+            "$^{0}_{-1}e$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Nucleon number: $235 + 1 = 141 + 92 + A$, so $A = 3$. The missing particles are three neutrons."
+        },
+        {
+          "q": "Why does nuclear fusion require extremely high temperature and pressure?",
+          "choices": [
+            "To overcome the electrostatic repulsion between the positively charged nuclei",
+            "To slow down the neutrons",
+            "To absorb the released energy",
+            "To prevent the nuclei from joining"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The nuclei are positively charged and repel each other. High temperature gives them enough kinetic energy to get close enough to fuse."
+        },
+        {
+          "q": "What is the function of the **moderator** in a nuclear reactor?",
+          "choices": [
+            "To slow down fast neutrons so they can cause further fission",
+            "To absorb all the neutrons",
+            "To carry heat to the turbine",
+            "To shield the reactor from radiation"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A moderator such as graphite or water slows fast neutrons to thermal speeds, making fission more likely."
+        },
+        {
+          "q": "What is the function of the **coolant** in a nuclear reactor?",
+          "choices": [
+            "To carry heat from the reactor core to the boiler",
+            "To absorb neutrons",
+            "To slow down neutrons",
+            "To block radiation"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The coolant carries heat from the core to a heat exchanger, where steam is produced to drive the turbine."
+        },
+        {
+          "q": "Carbon-14 has a half-life of $5730$ years. What fraction of the original carbon-14 remains in a sample after $17\\,190$ years?",
+          "choices": [
+            "$1/2$",
+            "$1/4$",
+            "$1/8$",
+            "$1/16$"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$17\\,190/5730 = 3$ half-lives, so the fraction remaining is $(1/2)^3 = 1/8$."
+        },
+        {
+          "q": "A nuclear reaction has a mass defect of $0.10\\,amu$. Calculate the energy released. [$1\\,amu = 1.66 \\times 10^{-27}\\,kg$; $c = 3.00 \\times 10^8\\,m\\,s^{-1}$]",
+          "choices": [
+            "$1.49 \\times 10^{-11}\\,J$",
+            "$1.49 \\times 10^{-13}\\,J$",
+            "$2.98 \\times 10^{-11}\\,J$",
+            "$4.98 \\times 10^{-11}\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$m = 0.10(1.66 \\times 10^{-27}) = 1.66 \\times 10^{-28}\\,kg$. $E = mc^2 = 1.49 \\times 10^{-11}\\,J$."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Radioactive decay",
+          "back": "Spontaneous disintegration of an unstable nucleus, emitting alpha, beta or gamma radiation."
+        },
+        {
+          "front": "Alpha particle",
+          "back": "A helium nucleus, ⁴₂He, with charge +2 and mass 4 u."
+        },
+        {
+          "front": "Beta particle",
+          "back": "A fast electron, ⁰₋₁e, with charge −1 and negligible mass."
+        },
+        {
+          "front": "Gamma ray",
+          "back": "A high-frequency electromagnetic wave with no charge and no mass."
+        },
+        {
+          "front": "Penetrating power",
+          "back": "Gamma > beta > alpha. Alpha is stopped by paper; gamma needs thick lead."
+        },
+        {
+          "front": "Ionising power",
+          "back": "Alpha > beta > gamma. Alpha is the most ionising."
+        },
+        {
+          "front": "Decay equation conservation",
+          "back": "The total nucleon number and total proton number must be equal on both sides."
+        },
+        {
+          "front": "Half-life",
+          "back": "The time taken for half the radioactive nuclei in a sample to decay."
+        },
+        {
+          "front": "Half-life formula",
+          "back": "N = N₀(1/2)ⁿ, where n = t/T½."
+        },
+        {
+          "front": "Nuclear energy",
+          "back": "Energy released in nuclear reactions due to a mass defect: E = mc²."
+        },
+        {
+          "front": "Mass defect",
+          "back": "The difference between the mass of reactants and products, converted into energy."
+        },
+        {
+          "front": "Nuclear fission",
+          "back": "A heavy nucleus splits into lighter nuclei, releasing energy and neutrons."
+        },
+        {
+          "front": "Nuclear fusion",
+          "back": "Light nuclei join to form a heavier nucleus, releasing energy; needs very high temperature and pressure."
+        },
+        {
+          "front": "Chain reaction",
+          "back": "Neutrons from one fission cause further fissions, sustaining the reaction."
+        },
+        {
+          "front": "Moderator",
+          "back": "Slows down fast neutrons so they can cause further fission; e.g. graphite or water."
+        },
+        {
+          "front": "Control rods",
+          "back": "Absorb neutrons to control the rate of the chain reaction; e.g. boron or cadmium."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "chapter-7-quantum-physics",
+      "title": "Quantum Physics",
+      "blurb": "Quantum theory of light, photons, wave-particle duality, the photoelectric effect and Einstein's photoelectric equation.",
+      "topics": [
+        {
+          "id": 7.1,
+          "title": "The Quantum Theory of Light",
+          "notesFileBm": "physics/bm/7.1-teori-kuantum-cahaya.md",
+          "notesFile": "physics/7.1-quantum-theory-of-light.md"
+        },
+        {
+          "id": 7.2,
+          "title": "The Photoelectric Effect",
+          "notesFileBm": "physics/bm/7.2-kesan-fotoelektrik.md",
+          "notesFile": "physics/7.2-photoelectric-effect.md"
+        },
+        {
+          "id": 7.3,
+          "title": "Einstein's Photoelectric Theory",
+          "notesFileBm": "physics/bm/7.3-teori-fotoelektrik-einstein.md",
+          "notesFile": "physics/7.3-einsteins-photoelectric-theory.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is a **quantum**?",
+          "choices": [
+            "A continuous wave of energy",
+            "A discrete packet of energy",
+            "A type of subatomic particle with charge",
+            "The smallest possible atom"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A quantum is a discrete packet of energy. Planck proposed that energy is emitted or absorbed in quanta, not continuously."
+        },
+        {
+          "q": "Which formula gives the energy of a quantum of radiation?",
+          "choices": [
+            "$E = hf$",
+            "$E = h/f$",
+            "$E = f/h$",
+            "$E = hf^2$"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The energy of a quantum is directly proportional to frequency: $E = hf$."
+        },
+        {
+          "q": "What is a **photon**?",
+          "choices": [
+            "A quantum of light energy",
+            "An electron emitted from a metal",
+            "A negatively charged particle in an atom",
+            "A type of electromagnetic wave with zero energy"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A photon is a quantum of light energy. Each photon carries energy $E = hf = hc/\\lambda$."
+        },
+        {
+          "q": "What is the value of **Planck's constant**, $h$?",
+          "choices": [
+            "$6.63 \\times 10^{-34}\\,J\\,s$",
+            "$6.63 \\times 10^{-31}\\,J\\,s$",
+            "$3.00 \\times 10^{8}\\,J\\,s$",
+            "$1.60 \\times 10^{-19}\\,J\\,s$"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Planck's constant is $h = 6.63 \\times 10^{-34}\\,J\\,s$."
+        },
+        {
+          "q": "What is the speed of light in a vacuum?",
+          "choices": [
+            "$3.00 \\times 10^{6}\\,m\\,s^{-1}$",
+            "$3.00 \\times 10^{8}\\,m\\,s^{-1}$",
+            "$3.00 \\times 10^{10}\\,m\\,s^{-1}$",
+            "$9.81 \\times 10^{8}\\,m\\,s^{-1}$"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Light travels at $c = 3.00 \\times 10^{8}\\,m\\,s^{-1}$ in a vacuum."
+        },
+        {
+          "q": "What is a **black body**?",
+          "choices": [
+            "An object that reflects all light falling on it",
+            "An idealised object that absorbs all radiation falling on it",
+            "An object that emits no radiation at any temperature",
+            "An object that only emits visible light"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A black body absorbs all electromagnetic radiation falling on it and emits a continuous spectrum that depends only on its temperature."
+        },
+        {
+          "q": "What is **wave-particle duality**?",
+          "choices": [
+            "Light behaves only as a wave",
+            "Light and matter can behave as both waves and particles",
+            "Particles can never behave as waves",
+            "A wave and a particle cannot exist in the same universe"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Wave-particle duality means light and matter can show both wave properties (diffraction, interference) and particle properties (photoelectric effect)."
+        },
+        {
+          "q": "Which formula gives the **de Broglie wavelength** of a particle?",
+          "choices": [
+            "$\\lambda = hf$",
+            "$\\lambda = hc$",
+            "$\\lambda = \\dfrac{h}{mv}$",
+            "$\\lambda = \\dfrac{mv}{h}$"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "The de Broglie wavelength is $\\lambda = h/p = h/(mv)$."
+        },
+        {
+          "q": "What is the **photoelectric effect**?",
+          "choices": [
+            "The emission of electrons from a metal surface when light of sufficiently high frequency shines on it",
+            "The emission of light when a metal is heated",
+            "The splitting of a nucleus into two lighter nuclei",
+            "The production of a magnetic field by an electric current"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The photoelectric effect is the emission of electrons (photoelectrons) from a metal surface when light above the threshold frequency shines on it."
+        },
+        {
+          "q": "What is the **threshold frequency**?",
+          "choices": [
+            "The maximum frequency of light a metal can reflect",
+            "The minimum frequency of light needed to emit electrons from a metal surface",
+            "The frequency of light emitted by a heated metal",
+            "The frequency at which light becomes a wave"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The threshold frequency $f_0$ is the minimum frequency that can cause photoelectric emission from a given metal."
+        },
+        {
+          "q": "Calculate the energy of a photon of frequency $5.0 \\times 10^{14}\\,Hz$. [$h = 6.63 \\times 10^{-34}\\,J\\,s$]",
+          "choices": [
+            "$1.33 \\times 10^{-19}\\,J$",
+            "$3.32 \\times 10^{-19}\\,J$",
+            "$3.32 \\times 10^{-34}\\,J$",
+            "$5.00 \\times 10^{-19}\\,J$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$E = hf = (6.63 \\times 10^{-34})(5.0 \\times 10^{14}) = 3.32 \\times 10^{-19}\\,J$."
+        },
+        {
+          "q": "Calculate the energy of a photon of wavelength $500\\,nm$. [$h = 6.63 \\times 10^{-34}\\,J\\,s$; $c = 3.00 \\times 10^{8}\\,m\\,s^{-1}$]",
+          "choices": [
+            "$3.98 \\times 10^{-19}\\,J$",
+            "$3.98 \\times 10^{-28}\\,J$",
+            "$1.33 \\times 10^{-19}\\,J$",
+            "$6.63 \\times 10^{-19}\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$E = \\dfrac{hc}{\\lambda} = \\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})}{500 \\times 10^{-9}} = 3.98 \\times 10^{-19}\\,J$."
+        },
+        {
+          "q": "A lamp emits $60\\,W$ of light of wavelength $600\\,nm$. How many photons are emitted per second? [$h = 6.63 \\times 10^{-34}\\,J\\,s$; $c = 3.00 \\times 10^{8}\\,m\\,s^{-1}$]",
+          "choices": [
+            "$1.81 \\times 10^{18}\\,s^{-1}$",
+            "$1.81 \\times 10^{20}\\,s^{-1}$",
+            "$3.32 \\times 10^{-19}\\,s^{-1}$",
+            "$6.63 \\times 10^{20}\\,s^{-1}$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$n = \\dfrac{P\\lambda}{hc} = \\dfrac{60(600 \\times 10^{-9})}{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})} = 1.81 \\times 10^{20}\\,s^{-1}$."
+        },
+        {
+          "q": "The work function of a metal is $2.0\\,eV$. What is this energy in joules? [$1\\,eV = 1.60 \\times 10^{-19}\\,J$]",
+          "choices": [
+            "$1.60 \\times 10^{-19}\\,J$",
+            "$3.20 \\times 10^{-19}\\,J$",
+            "$2.00 \\times 10^{-19}\\,J$",
+            "$3.20 \\times 10^{-16}\\,J$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$W = 2.0(1.60 \\times 10^{-19}) = 3.20 \\times 10^{-19}\\,J$."
+        },
+        {
+          "q": "A metal has a work function of $3.0 \\times 10^{-19}\\,J$. Calculate its threshold frequency. [$h = 6.63 \\times 10^{-34}\\,J\\,s$]",
+          "choices": [
+            "$2.21 \\times 10^{14}\\,Hz$",
+            "$4.52 \\times 10^{14}\\,Hz$",
+            "$6.63 \\times 10^{14}\\,Hz$",
+            "$3.00 \\times 10^{14}\\,Hz$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$f_0 = \\dfrac{W}{h} = \\dfrac{3.0 \\times 10^{-19}}{6.63 \\times 10^{-34}} = 4.52 \\times 10^{14}\\,Hz$."
+        },
+        {
+          "q": "A photon of energy $4.0 \\times 10^{-19}\\,J$ strikes a metal with work function $2.5 \\times 10^{-19}\\,J$. Calculate the maximum kinetic energy of the emitted electron.",
+          "choices": [
+            "$1.5 \\times 10^{-19}\\,J$",
+            "$6.5 \\times 10^{-19}\\,J$",
+            "$1.5 \\times 10^{-38}\\,J$",
+            "$0\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$K_{max} = hf - W = 4.0 \\times 10^{-19} - 2.5 \\times 10^{-19} = 1.5 \\times 10^{-19}\\,J$."
+        },
+        {
+          "q": "The maximum kinetic energy of a photoelectron is $1.6 \\times 10^{-19}\\,J$. What is the stopping potential? [$e = 1.60 \\times 10^{-19}\\,C$]",
+          "choices": [
+            "$0.5\\,V$",
+            "$1.0\\,V$",
+            "$1.6\\,V$",
+            "$3.2\\,V$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$eV_a = K_{max}$, so $V_a = \\dfrac{1.6 \\times 10^{-19}}{1.60 \\times 10^{-19}} = 1.0\\,V$."
+        },
+        {
+          "q": "The graph of maximum kinetic energy $K_{max}$ against frequency $f$ for a metal is a straight line. What does the **gradient** of this graph represent?",
+          "choices": [
+            "The work function",
+            "Planck's constant",
+            "The threshold frequency",
+            "The stopping potential"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$K_{max} = hf - W$, so the graph has gradient $h$ (Planck's constant) and intercept on the frequency axis $f_0$."
+        },
+        {
+          "q": "Calculate the de Broglie wavelength of an electron moving at $1.0 \\times 10^{6}\\,m\\,s^{-1}$. [$h = 6.63 \\times 10^{-34}\\,J\\,s$; $m_e = 9.11 \\times 10^{-31}\\,kg$]",
+          "choices": [
+            "$7.28 \\times 10^{-10}\\,m$",
+            "$7.28 \\times 10^{-13}\\,m$",
+            "$1.37 \\times 10^{-9}\\,m$",
+            "$6.63 \\times 10^{-34}\\,m$"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$\\lambda = \\dfrac{h}{mv} = \\dfrac{6.63 \\times 10^{-34}}{(9.11 \\times 10^{-31})(1.0 \\times 10^{6})} = 7.28 \\times 10^{-10}\\,m$."
+        },
+        {
+          "q": "Why does a hot gas produce a **line spectrum** instead of a continuous spectrum?",
+          "choices": [
+            "Its electrons can only occupy discrete energy levels, so only certain photon energies are emitted",
+            "Its atoms are too far apart to emit continuous light",
+            "It is too hot to emit visible light",
+            "Its electrons are stationary"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Electrons in an atom have discrete energy levels. A transition between two levels emits a photon of one specific energy, producing a bright line at one wavelength."
+        },
+        {
+          "q": "Calculate the energy of a photon of wavelength $400\\,nm$ in electronvolts. [$h = 6.63 \\times 10^{-34}\\,J\\,s$; $c = 3.00 \\times 10^{8}\\,m\\,s^{-1}$; $1\\,eV = 1.60 \\times 10^{-19}\\,J$]",
+          "choices": [
+            "$1.55\\,eV$",
+            "$3.11\\,eV$",
+            "$4.97\\,eV$",
+            "$6.63\\,eV$"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$E = \\dfrac{hc}{\\lambda} = 4.97 \\times 10^{-19}\\,J$. In eV: $E = \\dfrac{4.97 \\times 10^{-19}}{1.60 \\times 10^{-19}} = 3.11\\,eV$."
+        },
+        {
+          "q": "Light of wavelength $450\\,nm$ shines on a metal of work function $2.2\\,eV$. Calculate the maximum kinetic energy of the emitted electrons. [$h = 6.63 \\times 10^{-34}\\,J\\,s$; $c = 3.00 \\times 10^{8}\\,m\\,s^{-1}$; $1\\,eV = 1.60 \\times 10^{-19}\\,J$]",
+          "choices": [
+            "$9.0 \\times 10^{-20}\\,J$",
+            "$3.5 \\times 10^{-19}\\,J$",
+            "$4.4 \\times 10^{-19}\\,J$",
+            "$7.7 \\times 10^{-19}\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$E = hc/\\lambda = 4.42 \\times 10^{-19}\\,J$ and $W = 2.2(1.60 \\times 10^{-19}) = 3.52 \\times 10^{-19}\\,J$. So $K_{max} = 4.42 \\times 10^{-19} - 3.52 \\times 10^{-19} = 9.0 \\times 10^{-20}\\,J$."
+        },
+        {
+          "q": "The work function of a metal is $4.0 \\times 10^{-19}\\,J$. Calculate its threshold wavelength. [$h = 6.63 \\times 10^{-34}\\,J\\,s$; $c = 3.00 \\times 10^{8}\\,m\\,s^{-1}$]",
+          "choices": [
+            "$497\\,nm$",
+            "$663\\,nm$",
+            "$400\\,nm$",
+            "$1.66 \\times 10^{-6}\\,m$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$\\lambda_0 = \\dfrac{hc}{W} = \\dfrac{(6.63 \\times 10^{-34})(3.00 \\times 10^{8})}{4.0 \\times 10^{-19}} = 4.97 \\times 10^{-7}\\,m = 497\\,nm$."
+        },
+        {
+          "q": "A photoelectron has a maximum kinetic energy of $8.0 \\times 10^{-20}\\,J$. Calculate its maximum speed. [$m_e = 9.11 \\times 10^{-31}\\,kg$]",
+          "choices": [
+            "$4.19 \\times 10^{5}\\,m\\,s^{-1}$",
+            "$4.19 \\times 10^{6}\\,m\\,s^{-1}$",
+            "$1.76 \\times 10^{11}\\,m\\,s^{-1}$",
+            "$8.79 \\times 10^{10}\\,m\\,s^{-1}$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$\\dfrac{1}{2}mv^2 = K_{max}$, so $v = \\sqrt{\\dfrac{2(8.0 \\times 10^{-20})}{9.11 \\times 10^{-31}}} = 4.19 \\times 10^{5}\\,m\\,s^{-1}$."
+        },
+        {
+          "q": "An electron is accelerated through a potential difference of $100\\,V$. Calculate its de Broglie wavelength. [$h = 6.63 \\times 10^{-34}\\,J\\,s$; $m_e = 9.11 \\times 10^{-31}\\,kg$; $e = 1.60 \\times 10^{-19}\\,C$]",
+          "choices": [
+            "$1.23 \\times 10^{-10}\\,m$",
+            "$1.23 \\times 10^{-8}\\,m$",
+            "$6.63 \\times 10^{-10}\\,m$",
+            "$3.32 \\times 10^{-10}\\,m$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$\\dfrac{1}{2}mv^2 = eV$, so $v = \\sqrt{2eV/m} = 5.93 \\times 10^{6}\\,m\\,s^{-1}$. Then $\\lambda = h/(mv) = 1.23 \\times 10^{-10}\\,m$."
+        },
+        {
+          "q": "In an experiment on the photoelectric effect, the graph of stopping potential $V_a$ against $1/\\lambda$ has a gradient of $1.25 \\times 10^{-6}\\,V\\,m$. Calculate Planck's constant. [$e = 1.60 \\times 10^{-19}\\,C$; $c = 3.00 \\times 10^{8}\\,m\\,s^{-1}$]",
+          "choices": [
+            "$6.67 \\times 10^{-34}\\,J\\,s$",
+            "$6.63 \\times 10^{-31}\\,J\\,s$",
+            "$3.75 \\times 10^{-34}\\,J\\,s$",
+            "$1.25 \\times 10^{-34}\\,J\\,s$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The gradient is $hc/e$, so $h = \\dfrac{e \\times \\text{gradient}}{c} = \\dfrac{(1.60 \\times 10^{-19})(1.25 \\times 10^{-6})}{3.00 \\times 10^{8}} = 6.67 \\times 10^{-34}\\,J\\,s$."
+        },
+        {
+          "q": "A source emits $2.0 \\times 10^{18}$ photons of wavelength $600\\,nm$. Calculate the total energy emitted. [$h = 6.63 \\times 10^{-34}\\,J\\,s$; $c = 3.00 \\times 10^{8}\\,m\\,s^{-1}$]",
+          "choices": [
+            "$0.66\\,J$",
+            "$1.33 \\times 10^{-19}\\,J$",
+            "$6.63 \\times 10^{-16}\\,J$",
+            "$3.32 \\times 10^{-19}\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Energy of one photon $= hc/\\lambda = 3.32 \\times 10^{-19}\\,J$. Total energy $= (2.0 \\times 10^{18})(3.32 \\times 10^{-19}) = 0.66\\,J$."
+        },
+        {
+          "q": "Light above the threshold frequency shines on a metal. The **intensity** of the light is doubled while its frequency is unchanged. What happens?",
+          "choices": [
+            "The number of photoelectrons emitted per second doubles, but their maximum kinetic energy stays the same",
+            "The maximum kinetic energy of the photoelectrons doubles, but their number stays the same",
+            "Both the number of photoelectrons and their maximum kinetic energy double",
+            "No photoelectrons are emitted"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Intensity determines the number of photons arriving per second, so the photocurrent doubles. The energy of each photon depends only on frequency, so $K_{max}$ is unchanged."
+        },
+        {
+          "q": "A metal has a threshold wavelength of $600\\,nm$. Light of wavelength $500\\,nm$ shines on it. Calculate the maximum kinetic energy of the emitted electrons. [$h = 6.63 \\times 10^{-34}\\,J\\,s$; $c = 3.00 \\times 10^{8}\\,m\\,s^{-1}$]",
+          "choices": [
+            "$6.63 \\times 10^{-20}\\,J$",
+            "$3.32 \\times 10^{-19}\\,J$",
+            "$3.98 \\times 10^{-19}\\,J$",
+            "$0\\,J$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$W = hc/\\lambda_0 = 3.315 \\times 10^{-19}\\,J$ and $E = hc/\\lambda = 3.978 \\times 10^{-19}\\,J$. So $K_{max} = 6.63 \\times 10^{-20}\\,J$."
+        },
+        {
+          "q": "Why can the **wave theory** of light not explain the threshold frequency in the photoelectric effect?",
+          "choices": [
+            "Wave theory predicts that brighter light of any frequency should supply enough energy, but experiments show that no electrons are emitted below $f_0$",
+            "Wave theory predicts that light has no energy at all",
+            "Wave theory cannot describe diffraction",
+            "Wave theory says that electrons are waves"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "For a wave, energy depends on intensity, so very bright light of any frequency should eventually eject electrons. Experiments show a sharp threshold frequency instead, which is explained by photons."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Quantum",
+          "back": "A discrete packet of energy."
+        },
+        {
+          "front": "Planck's relation",
+          "back": "E = hf, where h = 6.63 × 10⁻³⁴ J s."
+        },
+        {
+          "front": "Photon",
+          "back": "A quantum of light energy; E = hf = hc/λ."
+        },
+        {
+          "front": "Black body",
+          "back": "An idealised object that absorbs all radiation and emits a continuous spectrum depending only on its temperature."
+        },
+        {
+          "front": "Continuous spectrum",
+          "back": "All wavelengths are present with no gaps; produced by hot, dense objects such as the Sun."
+        },
+        {
+          "front": "Line spectrum",
+          "back": "Bright lines at specific wavelengths; produced by excited atoms with discrete energy levels."
+        },
+        {
+          "front": "Energy level transition",
+          "back": "A photon is emitted or absorbed with energy equal to the difference between two energy levels: hf = E₂ − E₁."
+        },
+        {
+          "front": "Wave-particle duality",
+          "back": "Light and matter can behave as both waves and particles."
+        },
+        {
+          "front": "de Broglie wavelength",
+          "back": "λ = h/p = h/(mv)."
+        },
+        {
+          "front": "Photoelectric effect",
+          "back": "Emission of electrons from a metal surface when light above the threshold frequency shines on it."
+        },
+        {
+          "front": "Threshold frequency",
+          "back": "The minimum frequency of light that can cause photoelectric emission from a metal."
+        },
+        {
+          "front": "Work function",
+          "back": "The minimum energy needed to remove an electron from a metal surface: W = hf₀."
+        },
+        {
+          "front": "Einstein's photoelectric equation",
+          "back": "hf = W + ½mv²ₘₐₓ."
+        },
+        {
+          "front": "Stopping potential",
+          "back": "The negative voltage that just stops the fastest photoelectrons: eVₐ = ½mv²ₘₐₓ."
+        },
+        {
+          "front": "Kₘₐₓ against f graph",
+          "back": "Straight line with gradient h, intercept f₀ on the frequency axis and −W on the Kₘₐₓ axis."
         }
       ]
     }

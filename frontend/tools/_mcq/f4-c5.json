@@ -1,0 +1,332 @@
+[
+  {
+    "q": "What is a **chemical bond**?",
+    "choices": [
+      "A bond formed when atoms transfer or share valence electrons to achieve a stable duplet or octet",
+      "A bond formed when the nuclei of two atoms fuse together",
+      "A bond formed when two atoms exchange neutrons",
+      "A bond that can only exist between metal atoms"
+    ],
+    "answer": 0,
+    "a": "A chemical bond is formed when atoms transfer or share valence electrons in order to achieve a stable duplet or octet arrangement."
+  },
+  {
+    "q": "Why do **noble gases not form compounds**?",
+    "choices": [
+      "Their atoms are too large to bond",
+      "They already have a stable duplet or octet electron arrangement",
+      "They have no valence electrons",
+      "They have more protons than neutrons"
+    ],
+    "answer": 1,
+    "a": "Noble gases already have a stable duplet or octet, so they have no tendency to donate, accept or share electrons."
+  },
+  {
+    "q": "Which electrons are involved in **chemical bonding**?",
+    "choices": [
+      "All the electrons in the atom",
+      "Only the electrons in the innermost shell",
+      "Only the valence electrons",
+      "Only the neutrons in the nucleus"
+    ],
+    "answer": 2,
+    "a": "Only the valence electrons — those in the outermost occupied shell — take part in bonding."
+  },
+  {
+    "q": "How is an **ionic bond** formed?",
+    "choices": [
+      "By sharing electrons between two non-metal atoms",
+      "By transfer of electrons from a metal atom to a non-metal atom, forming ions that attract electrostatically",
+      "By transfer of neutrons from one atom to another",
+      "By the delocalised electrons in a metal lattice"
+    ],
+    "answer": 1,
+    "a": "An ionic bond forms when a metal atom transfers electrons to a non-metal atom. The oppositely charged ions formed are held together by strong electrostatic forces."
+  },
+  {
+    "q": "Which half-equation shows the formation of the **sodium ion**?",
+    "choices": [
+      "Na → Na⁺ + e⁻",
+      "Na + e⁻ → Na⁻",
+      "Na → Na²⁺ + 2e⁻",
+      "Na⁺ + e⁻ → Na"
+    ],
+    "answer": 0,
+    "a": "Na → Na⁺ + e⁻: sodium loses one valence electron to achieve the stable arrangement of neon."
+  },
+  {
+    "q": "Which half-equation shows the formation of the **fluoride ion**?",
+    "choices": [
+      "F → F⁺ + e⁻",
+      "F + e⁻ → F⁻",
+      "F → F⁻ + e⁻",
+      "F + 2e⁻ → F²⁻"
+    ],
+    "answer": 1,
+    "a": "F + e⁻ → F⁻: fluorine gains one electron to complete its octet."
+  },
+  {
+    "q": "Why does a sodium atom **donate one electron** rather than accept seven?",
+    "choices": [
+      "Because donating one electron is easier than accepting seven",
+      "Because sodium has no space in its outermost shell",
+      "Because sodium has a stable octet already",
+      "Because sodium is a non-metal"
+    ],
+    "answer": 0,
+    "a": "Sodium has one valence electron. Losing it is far easier than gaining seven, and gives the stable arrangement of neon."
+  },
+  {
+    "q": "What are the ions formed by **aluminium and fluorine**, and the formula of the compound?",
+    "choices": [
+      "Al⁺ and F⁻; AlF",
+      "Al³⁺ and F⁻; AlF₃",
+      "Al²⁺ and F²⁻; AlF",
+      "Al³⁺ and F²⁻; Al₂F₃"
+    ],
+    "answer": 1,
+    "a": "Aluminium forms Al³⁺ and fluorine forms F⁻. Three F⁻ ions balance one Al³⁺, giving AlF₃."
+  },
+  {
+    "q": "How is a **covalent bond** formed?",
+    "choices": [
+      "By the transfer of electrons from a metal to a non-metal",
+      "By the sharing of electrons between non-metal atoms",
+      "By the attraction between delocalised electrons and metal ions",
+      "By the attraction between a hydrogen atom and a lone pair on N, O or F"
+    ],
+    "answer": 1,
+    "a": "A covalent bond forms when two non-metal atoms share a pair of electrons, so that both achieve a stable duplet or octet."
+  },
+  {
+    "q": "Which list correctly matches the **three types of covalent bond** with an example of each?",
+    "choices": [
+      "Single (Cl₂), double (O₂), triple (N₂)",
+      "Single (N₂), double (Cl₂), triple (O₂)",
+      "Single (O₂), double (N₂), triple (Cl₂)",
+      "Single (NaCl), double (MgO), triple (AlCl₃)"
+    ],
+    "answer": 0,
+    "a": "Cl₂ has a single bond, O₂ a double bond and N₂ a triple bond. NaCl, MgO and AlCl₃ are ionic compounds."
+  },
+  {
+    "q": "What does a **Lewis structure** show?",
+    "choices": [
+      "Every electron in the atom",
+      "Only the valence electrons, with a line representing a shared pair",
+      "The arrangement of protons and neutrons in the nucleus",
+      "The three-dimensional shape of the molecule only"
+    ],
+    "answer": 1,
+    "a": "A Lewis structure shows only the valence electrons; a dot represents one electron and a line represents a shared pair."
+  },
+  {
+    "q": "Which statement gives one **similarity and one difference** between ionic and covalent bonds?",
+    "choices": [
+      "Both involve valence electrons; ionic bonds involve transfer, covalent bonds involve sharing",
+      "Both involve transfer of electrons; ionic bonds form between non-metals, covalent bonds between metals",
+      "Both are weaker than Van der Waals forces; ionic bonds involve sharing, covalent bonds involve transfer",
+      "Both involve only inner-shell electrons; ionic bonds are formed by non-metals only"
+    ],
+    "answer": 0,
+    "a": "Both types of bond involve valence electrons. In an ionic bond the electrons are transferred; in a covalent bond they are shared."
+  },
+  {
+    "q": "Define a **hydrogen bond**.",
+    "choices": [
+      "A covalent bond between two hydrogen atoms",
+      "The attraction between a hydrogen atom bonded to N, O or F and an N, O or F atom of another molecule",
+      "The bond holding the hydrogen atoms within a water molecule",
+      "A bond formed by the transfer of a hydrogen ion to an anion"
+    ],
+    "answer": 1,
+    "a": "A hydrogen bond is the strong attraction between a hydrogen atom that is covalently bonded to a highly electronegative N, O or F atom and a lone pair on an N, O or F atom of a neighbouring molecule."
+  },
+  {
+    "q": "Why does **ethanol** have a high boiling point?",
+    "choices": [
+      "It is a giant covalent structure",
+      "Hydrogen bonds and Van der Waals forces between its molecules need a lot of heat to overcome",
+      "It forms ionic bonds between its molecules",
+      "Its molecules are held by metallic bonds"
+    ],
+    "answer": 1,
+    "a": "Ethanol molecules are held together by hydrogen bonds as well as Van der Waals forces, so much heat energy is needed to separate them."
+  },
+  {
+    "q": "Why is **ethanol soluble in water**?",
+    "choices": [
+      "It is an ionic compound",
+      "It forms hydrogen bonds with water molecules",
+      "It reacts chemically with water to form an acid",
+      "It is less dense than water"
+    ],
+    "answer": 1,
+    "a": "The –OH group of ethanol forms hydrogen bonds with water molecules, so ethanol dissolves freely in water."
+  },
+  {
+    "q": "Why does **wet hair stick together**?",
+    "choices": [
+      "Water molecules form hydrogen bonds with the protein molecules and with one another, holding the hairs together",
+      "The hair becomes ionic when it is wet",
+      "Water forms covalent bonds with the hair proteins",
+      "The hair fibres melt slightly in water"
+    ],
+    "answer": 0,
+    "a": "Protein molecules in hair form hydrogen bonds with water, and the water molecules also hydrogen-bond to each other, so the hairs cling together."
+  },
+  {
+    "q": "Why can **hydrogen chloride not form hydrogen bonds**?",
+    "choices": [
+      "Its molecules are too small",
+      "Chlorine is not N, O or F — it is too large and not electronegative enough",
+      "It contains no hydrogen atom",
+      "It is an ionic compound"
+    ],
+    "answer": 1,
+    "a": "Hydrogen bonds form only with N, O or F. Chlorine is too large and not electronegative enough, so HCl forms only Van der Waals forces between molecules."
+  },
+  {
+    "q": "Define a **dative bond**.",
+    "choices": [
+      "A bond in which both shared electrons come from one atom only",
+      "A bond formed by the transfer of electrons from a metal to a non-metal",
+      "A bond between two ions of opposite charge",
+      "A bond between a hydrogen atom and a lone pair on another molecule"
+    ],
+    "answer": 0,
+    "a": "In a dative (coordinate) bond the shared pair of electrons is supplied by only one of the two atoms."
+  },
+  {
+    "q": "How is the **ammonium ion, NH₄⁺**, formed?",
+    "choices": [
+      "Ammonia accepts a proton; the lone pair on nitrogen is shared with H⁺ through a dative bond",
+      "Ammonia donates a proton to a water molecule",
+      "Nitrogen transfers an electron to hydrogen, forming an ionic bond",
+      "Two ammonia molecules share a hydrogen atom"
+    ],
+    "answer": 0,
+    "a": "The lone pair on the nitrogen atom of NH₃ is shared with an H⁺ ion (which has no electrons), forming a dative bond and giving NH₄⁺."
+  },
+  {
+    "q": "Can boron in **BF₃** form a dative bond with NH₃? Why?",
+    "choices": [
+      "No, because boron already has a complete octet",
+      "Yes, because boron has only 6 valence electrons and can accept nitrogen's lone pair to complete its octet",
+      "No, because boron is a metal and cannot bond covalently",
+      "Yes, because boron has a lone pair to donate"
+    ],
+    "answer": 1,
+    "a": "Boron in BF₃ has only six valence electrons, so it is electron-deficient. It accepts the lone pair from nitrogen in NH₃ through a dative bond, forming H₃N→BF₃."
+  },
+  {
+    "q": "Define a **metallic bond**.",
+    "choices": [
+      "The electrostatic attraction between a sea of delocalised electrons and positively charged metal ions",
+      "The sharing of electron pairs between two metal atoms",
+      "The transfer of electrons from one metal atom to another",
+      "The attraction between a metal ion and a non-metal ion"
+    ],
+    "answer": 0,
+    "a": "A metallic bond is the electrostatic attraction between the delocalised electrons and the positively charged metal ions in the lattice."
+  },
+  {
+    "q": "Why do **metals conduct electricity**?",
+    "choices": [
+      "Their ions can move freely through the lattice",
+      "The delocalised electrons move freely and carry charge through the metal",
+      "They contain free protons that carry the current",
+      "Their covalent bonds break when a voltage is applied"
+    ],
+    "answer": 1,
+    "a": "The delocalised electrons are free to move throughout the metal, so they carry charge when a potential difference is applied."
+  },
+  {
+    "q": "Why can **solid ionic compounds not conduct electricity**?",
+    "choices": [
+      "They contain no charged particles at all",
+      "The ions are held firmly by strong electrostatic forces and cannot move freely",
+      "Their electrons are delocalised and cannot carry charge",
+      "They are covalent compounds in the solid state"
+    ],
+    "answer": 1,
+    "a": "In a solid ionic lattice the ions are locked in fixed positions by strong electrostatic forces, so there are no mobile charge carriers."
+  },
+  {
+    "q": "Why can **molten ionic compounds conduct electricity**?",
+    "choices": [
+      "The electrostatic forces are overcome, so the ions are free to move and carry charge",
+      "The compound decomposes into neutral atoms that carry charge",
+      "The electrons become delocalised like in a metal",
+      "Heating creates free protons in the melt"
+    ],
+    "answer": 0,
+    "a": "When the ionic compound melts, the strong electrostatic forces holding the ions in the lattice are overcome, so the ions can move and conduct electricity."
+  },
+  {
+    "q": "Why do **ionic compounds have high melting points**?",
+    "choices": [
+      "Their molecules are very large",
+      "A lot of heat is needed to overcome the strong electrostatic forces between the ions",
+      "They contain strong covalent bonds throughout the lattice",
+      "The ions are held by weak Van der Waals forces"
+    ],
+    "answer": 1,
+    "a": "Ionic compounds have giant ionic lattices held by strong electrostatic forces, so a large amount of heat energy is needed to melt them."
+  },
+  {
+    "q": "Why do **simple covalent compounds have low melting points**?",
+    "choices": [
+      "The weak Van der Waals forces between their molecules need little heat to overcome",
+      "Their covalent bonds are very weak",
+      "Their molecules are held together by metallic bonds",
+      "They contain free ions that break apart easily"
+    ],
+    "answer": 0,
+    "a": "Simple covalent compounds consist of small molecules held together by weak Van der Waals forces. Only these weak forces need to be overcome on melting, so little heat is required."
+  },
+  {
+    "q": "Why does **silicon dioxide, SiO₂**, have a very high melting point?",
+    "choices": [
+      "It is a simple molecule with strong Van der Waals forces",
+      "It is a giant covalent structure, so many strong covalent bonds must be broken",
+      "It is an ionic compound with a giant lattice",
+      "It contains hydrogen bonds between its molecules"
+    ],
+    "answer": 1,
+    "a": "SiO₂ is a giant covalent (macromolecular) structure in which every silicon atom is bonded to four oxygen atoms. Melting requires breaking many strong covalent bonds, so the melting point is very high."
+  },
+  {
+    "q": "Why do **ionic compounds dissolve in water**?",
+    "choices": [
+      "Water molecules are polar and attract the ions strongly enough to overcome the electrostatic forces of the lattice",
+      "Water reacts with the ions to form a covalent compound",
+      "Water is non-polar, so it pulls the ions apart",
+      "The ions are neutral and mix freely with water"
+    ],
+    "answer": 0,
+    "a": "Polar water molecules surround and attract the ions, and this attraction is strong enough to overcome the electrostatic forces holding the ionic lattice together."
+  },
+  {
+    "q": "Why are **covalent compounds insoluble in water but soluble in organic solvents**?",
+    "choices": [
+      "Their neutral molecules are not attracted by polar water molecules, but mix freely with non-polar organic solvents",
+      "They are ionic and dissolve only in non-polar solvents",
+      "They react with water to form insoluble salts",
+      "They are giant structures that water cannot break down"
+    ],
+    "answer": 0,
+    "a": "Simple covalent molecules are neutral and are not attracted strongly enough by polar water molecules, but they mix readily with non-polar organic solvents of similar intermolecular forces."
+  },
+  {
+    "q": "Which pair correctly matches **sodium bicarbonate and glycerol** with their uses?",
+    "choices": [
+      "Sodium bicarbonate in antacids; glycerol to moisturise the skin",
+      "Sodium bicarbonate to moisten the skin; glycerol in antacids",
+      "Sodium bicarbonate as a fuel; glycerol as a bleach",
+      "Sodium bicarbonate in fertiliser; glycerol in photography"
+    ],
+    "answer": 0,
+    "a": "Sodium bicarbonate, NaHCO₃, is used in antacids to neutralise excess stomach acid, while glycerol is used in cosmetics to moisturise the skin."
+  }
+]

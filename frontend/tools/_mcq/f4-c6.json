@@ -1,0 +1,464 @@
+[
+  {
+    "q": "Define an **acid** according to Arrhenius.",
+    "choices": [
+      "A substance that ionises in water to produce hydrogen ions, H⁺",
+      "A substance that ionises in water to produce hydroxide ions, OH⁻",
+      "A substance that accepts a proton from water",
+      "A substance that turns red litmus blue"
+    ],
+    "answer": 0,
+    "a": "An Arrhenius acid is a substance that ionises in water to produce hydrogen ions, H⁺."
+  },
+  {
+    "q": "Define an **alkali**.",
+    "choices": [
+      "Any substance that reacts with an acid",
+      "A base that is soluble in water and ionises to produce hydroxide ions, OH⁻",
+      "A substance that produces H⁺ ions in water",
+      "A salt formed from a strong acid and a strong base"
+    ],
+    "answer": 1,
+    "a": "An alkali is a base that dissolves in water and ionises to produce hydroxide ions, OH⁻."
+  },
+  {
+    "q": "What is the **basicity** of H₂SO₄ and CH₃COOH?",
+    "choices": [
+      "H₂SO₄ is monoprotic (1); CH₃COOH is diprotic (2)",
+      "H₂SO₄ is diprotic (2); CH₃COOH is monoprotic (1)",
+      "Both are diprotic (2)",
+      "Both are monoprotic (1)"
+    ],
+    "answer": 1,
+    "a": "H₂SO₄ can donate two protons, so it is diprotic; CH₃COOH can donate only one, so it is monoprotic."
+  },
+  {
+    "q": "Why does **dry oxalic acid** not turn blue litmus paper red?",
+    "choices": [
+      "Oxalic acid is a weak acid",
+      "There is no water, so no H⁺ ions are produced — only molecules are present",
+      "Oxalic acid is an alkali in the solid state",
+      "Litmus only changes colour in alkaline conditions"
+    ],
+    "answer": 1,
+    "a": "An acid needs water to ionise. Dry oxalic acid consists of molecules only, so no H⁺ ions are formed and the litmus does not change colour."
+  },
+  {
+    "q": "Why can **solid sodium hydroxide** not turn red litmus paper blue?",
+    "choices": [
+      "Sodium hydroxide is not a base",
+      "The OH⁻ ions are fixed in the lattice and cannot move without water",
+      "Solid sodium hydroxide has no OH⁻ ions at all",
+      "Red litmus only changes in acidic solutions"
+    ],
+    "answer": 1,
+    "a": "In the solid state the OH⁻ ions are held in the lattice and cannot move freely, so they cannot reach the litmus. Water is needed to free them."
+  },
+  {
+    "q": "What is the **pH** of 0.01 mol dm⁻³ HCl?",
+    "choices": [
+      "1",
+      "2",
+      "12",
+      "13"
+    ],
+    "answer": 1,
+    "a": "HCl is a strong monoprotic acid, so [H⁺] = 0.01 = 10⁻², giving pH = 2."
+  },
+  {
+    "q": "What is the **pH** of 0.01 mol dm⁻³ KOH?",
+    "choices": [
+      "2",
+      "7",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "a": "[OH⁻] = 10⁻², so pOH = 2 and pH = 14 − 2 = 12."
+  },
+  {
+    "q": "Why does ammonia solution have a **lower pH** than sodium hydroxide solution of the same concentration?",
+    "choices": [
+      "Ammonia is a weak alkali that ionises only partially, giving a lower [OH⁻]",
+      "Ammonia is a strong alkali but a weaker base",
+      "Ammonia solution contains no OH⁻ ions",
+      "Ammonia is an acid when dissolved in water"
+    ],
+    "answer": 0,
+    "a": "Ammonia is a weak alkali: it ionises only partially in water, so [OH⁻] is lower than in NaOH of the same concentration, giving a lower pH."
+  },
+  {
+    "q": "Which statement correctly distinguishes a **strong acid** from a **weak acid**?",
+    "choices": [
+      "A strong acid ionises completely (high [H⁺], low pH); a weak acid ionises partially (low [H⁺], higher pH)",
+      "A strong acid ionises partially; a weak acid ionises completely",
+      "A strong acid is concentrated; a weak acid is dilute",
+      "A strong acid has a higher pH than a weak acid of the same concentration"
+    ],
+    "answer": 0,
+    "a": "Strength refers to the extent of ionisation. A strong acid ionises completely, giving a high [H⁺] and low pH; a weak acid ionises only partially."
+  },
+  {
+    "q": "Which is the general equation for the reaction of an **acid with a metal carbonate**?",
+    "choices": [
+      "Acid + metal carbonate → salt + hydrogen",
+      "Acid + metal carbonate → salt + water + carbon dioxide",
+      "Acid + metal carbonate → salt + water only",
+      "Acid + metal carbonate → metal oxide + carbon dioxide"
+    ],
+    "answer": 1,
+    "a": "Acid + metal carbonate → salt + water + carbon dioxide."
+  },
+  {
+    "q": "What happens when an **alkali is added to an ammonium salt and heated**?",
+    "choices": [
+      "Hydrogen gas is released, which burns with a pop",
+      "Ammonia gas is released, which turns moist red litmus paper blue",
+      "A white precipitate of ammonium hydroxide forms and nothing else",
+      "The mixture turns strongly acidic"
+    ],
+    "answer": 1,
+    "a": "The alkali releases ammonia gas from the ammonium salt. Ammonia is alkaline, so it turns moist red litmus paper blue."
+  },
+  {
+    "q": "Convert 0.5 mol dm⁻³ HNO₃ to g dm⁻³. (H = 1, N = 14, O = 16)",
+    "choices": [
+      "15.8 g dm⁻³",
+      "31.5 g dm⁻³",
+      "63.0 g dm⁻³",
+      "126.0 g dm⁻³"
+    ],
+    "answer": 1,
+    "a": "Molar mass of HNO₃ = 1 + 14 + 48 = 63 g mol⁻¹, so 0.5 × 63 = 31.5 g dm⁻³."
+  },
+  {
+    "q": "18 g of NaOH is dissolved to make 750 cm³ of solution. What is its concentration? (M = 40)",
+    "choices": [
+      "0.45 mol dm⁻³",
+      "0.60 mol dm⁻³",
+      "1.20 mol dm⁻³",
+      "24 mol dm⁻³"
+    ],
+    "answer": 1,
+    "a": "n = 18 ÷ 40 = 0.45 mol in 0.75 dm³, so concentration = 0.45 ÷ 0.75 = 0.6 mol dm⁻³ (24 g dm⁻³)."
+  },
+  {
+    "q": "How is **500 cm³ of 0.1 mol dm⁻³ CuSO₄** prepared from 2.0 mol dm⁻³ stock solution?",
+    "choices": [
+      "Pipette 25 cm³ of stock into a 500 cm³ volumetric flask and add distilled water up to the mark",
+      "Pipette 50 cm³ of stock into a 500 cm³ volumetric flask and add distilled water up to the mark",
+      "Measure 500 cm³ of stock and dilute it with 25 cm³ of water",
+      "Dissolve 25 g of CuSO₄ directly in 500 cm³ of water"
+    ],
+    "answer": 0,
+    "a": "Moles needed = 0.1 × 0.5 = 0.05 mol. Volume of stock = 0.05 ÷ 2.0 = 0.025 dm³ = 25 cm³. Pipette 25 cm³ into a 500 cm³ volumetric flask and make up to the mark."
+  },
+  {
+    "q": "Why is **sodium hydroxide unsuitable** for preparing a standard solution?",
+    "choices": [
+      "It is not soluble enough in water",
+      "It is hygroscopic and absorbs CO₂ from the air, so its exact mass cannot be determined",
+      "It reacts with the volumetric flask",
+      "It has no fixed molar mass"
+    ],
+    "answer": 1,
+    "a": "NaOH absorbs water vapour and carbon dioxide from the air, so a weighed mass does not represent a known number of moles. A more stable primary standard is used instead."
+  },
+  {
+    "q": "Why must the **beaker and funnel be rinsed** into the volumetric flask when preparing a standard solution?",
+    "choices": [
+      "To transfer all the solute into the flask so that the concentration is accurate",
+      "To wash away impurities from the flask",
+      "To make the solution easier to see",
+      "To prevent the solute from dissolving too quickly"
+    ],
+    "answer": 0,
+    "a": "Rinsing carries any remaining solute into the flask. If it is left behind, the solution would be more dilute than intended."
+  },
+  {
+    "q": "Which is the **ionic equation for neutralisation**?",
+    "choices": [
+      "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+      "H₂O(l) → H⁺(aq) + OH⁻(aq)",
+      "H⁺(aq) + Cl⁻(aq) → HCl(aq)",
+      "Na⁺(aq) + OH⁻(aq) → NaOH(aq)"
+    ],
+    "answer": 0,
+    "a": "In neutralisation the hydrogen ions from the acid react with the hydroxide ions from the alkali to form water: H⁺(aq) + OH⁻(aq) → H₂O(l)."
+  },
+  {
+    "q": "25 cm³ of 0.2 mol dm⁻³ NaOH is neutralised by 0.1 mol dm⁻³ H₂SO₄. What volume of acid is needed?",
+    "choices": [
+      "12.5 cm³",
+      "25 cm³",
+      "50 cm³",
+      "100 cm³"
+    ],
+    "answer": 1,
+    "a": "n(NaOH) = 0.025 × 0.2 = 0.005 mol, so 0.005 mol of H⁺ is needed. H₂SO₄ gives 2 mol H⁺ per mole, so n(H₂SO₄) = 0.0025 mol and V = 0.0025 ÷ 0.1 = 0.025 dm³ = 25 cm³."
+  },
+  {
+    "q": "What is the **end point** of a titration using phenolphthalein when the acid is added to an alkali?",
+    "choices": [
+      "The pink colour just turns colourless",
+      "The colourless solution turns pink",
+      "The orange colour turns yellow",
+      "A white precipitate forms"
+    ],
+    "answer": 0,
+    "a": "Phenolphthalein is pink in alkali. At the end point the solution becomes just colourless as the alkali is completely neutralised."
+  },
+  {
+    "q": "State the colours of **methyl orange** in acid, neutral solution and alkali.",
+    "choices": [
+      "Red, orange, yellow",
+      "Yellow, orange, red",
+      "Colourless, orange, red",
+      "Pink, colourless, yellow"
+    ],
+    "answer": 0,
+    "a": "Methyl orange is red in acid, orange at neutral and yellow in alkali."
+  },
+  {
+    "q": "Define a **salt**.",
+    "choices": [
+      "An ionic compound formed when the H⁺ of an acid is replaced by a metal ion or NH₄⁺",
+      "A covalent compound formed from two non-metals",
+      "A substance formed when an acid dissolves in water",
+      "A base that does not dissolve in water"
+    ],
+    "answer": 0,
+    "a": "A salt is an ionic compound formed when the hydrogen ion of an acid is replaced by a metal ion or by an ammonium ion."
+  },
+  {
+    "q": "Which list gives **two physical properties of salt crystals**?",
+    "choices": [
+      "They have a specific geometrical shape, and flat surfaces with sharp vertices",
+      "They are always colourless and always soluble in water",
+      "They are soft and have no fixed melting point",
+      "They conduct electricity well in the solid state"
+    ],
+    "answer": 0,
+    "a": "Salt crystals have a definite geometrical shape with flat surfaces and sharp vertices, and fixed angles between the faces."
+  },
+  {
+    "q": "Which list gives the **insoluble sulphates and chlorides**?",
+    "choices": [
+      "Sulphates: Na₂SO₄, K₂SO₄, MgSO₄. Chlorides: NaCl, KCl, MgCl₂",
+      "Sulphates: PbSO₄, BaSO₄, CaSO₄. Chlorides: PbCl₂, AgCl, Hg₂Cl₂",
+      "Sulphates: PbSO₄, CuSO₄, FeSO₄. Chlorides: AgCl, CaCl₂, SnCl₂",
+      "Sulphates: BaSO₄ only. Chlorides: AgCl only"
+    ],
+    "answer": 1,
+    "a": "Only lead(II), barium and calcium sulphates are insoluble, and only lead(II), silver and mercury(I) chlorides are insoluble. Sodium, potassium and ammonium salts are all soluble."
+  },
+  {
+    "q": "How is **potassium chloride** prepared from potassium hydroxide and hydrochloric acid?",
+    "choices": [
+      "Titrate with an indicator, repeat the titration without indicator to find the exact volume, then evaporate to saturation, cool, filter, rinse and dry the crystals",
+      "Add excess HCl to KOH, then evaporate to dryness over a direct flame",
+      "Mix the two solutions, then filter off the precipitate that forms",
+      "Add excess KOH to HCl and evaporate the mixture"
+    ],
+    "answer": 0,
+    "a": "Both KOH and HCl are soluble and the salt is soluble, so titration finds the exact volumes needed. The solution is then evaporated to the point of saturation and cooled to crystallise, and the crystals are filtered, rinsed and dried."
+  },
+  {
+    "q": "Why is **excess copper(II) oxide** used when preparing copper(II) nitrate?",
+    "choices": [
+      "To ensure all the acid is used up, so the solution has no unreacted acid",
+      "To make the crystals darker",
+      "To increase the concentration of the salt",
+      "To cool the reaction mixture"
+    ],
+    "answer": 0,
+    "a": "Excess copper(II) oxide ensures the acid is completely used up. Any unreacted oxide is insoluble and is filtered off, so the solution contains only the salt."
+  },
+  {
+    "q": "Why is **copper** not suitable for preparing copper(II) sulphate by reacting with dilute sulphuric acid?",
+    "choices": [
+      "Copper is unreactive and does not react with dilute acids",
+      "Copper reacts too violently, causing a fire",
+      "Copper sulphate is insoluble in water",
+      "Copper dissolves in the acid but no hydrogen is released"
+    ],
+    "answer": 0,
+    "a": "Copper is less reactive than hydrogen, so it does not displace hydrogen from a dilute acid. Copper(II) sulphate is prepared from copper(II) oxide, carbonate or hydroxide instead."
+  },
+  {
+    "q": "How is **barium sulphate** prepared, and what is the ionic equation?",
+    "choices": [
+      "Mix BaCl₂ and Na₂SO₄ solutions, filter and rinse; Ba²⁺ + SO₄²⁻ → BaSO₄",
+      "Mix BaCl₂ and Na₂SO₄ solutions, filter and rinse; Ba + SO₄ → BaSO₄",
+      "Heat BaCO₃ with H₂SO₄; Ba²⁺ + O²⁻ → BaO",
+      "Mix barium metal with sodium sulphate; Ba + SO₄²⁻ → BaSO₄"
+    ],
+    "answer": 0,
+    "a": "BaSO₄ is insoluble, so two solutions containing its ions are mixed. The precipitate is filtered, rinsed and dried: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)."
+  },
+  {
+    "q": "In the **continuous variation method**, the test tube with the **greatest height of precipitate** shows that the reactants",
+    "choices": [
+      "have completely reacted in the exact mole ratio",
+      "were mixed in equal masses",
+      "have the highest total concentration",
+      "reacted only partially"
+    ],
+    "answer": 0,
+    "a": "The maximum height of precipitate occurs when the two ions have been mixed in exactly the reacting mole ratio, with neither in excess."
+  },
+  {
+    "q": "What is the **mole ratio of Pb²⁺ to I⁻** in lead(II) iodide?",
+    "choices": [
+      "1 : 1",
+      "1 : 2",
+      "2 : 1",
+      "1 : 4"
+    ],
+    "answer": 1,
+    "a": "PbI₂ contains one Pb²⁺ ion for every two I⁻ ions, so Pb²⁺ : I⁻ is 1 : 2."
+  },
+  {
+    "q": "How do you **test for oxygen gas**?",
+    "choices": [
+      "A glowing splinter placed in the gas relights",
+      "A lighted splinter gives a pop sound",
+      "The gas turns limewater milky",
+      "Moist blue litmus paper turns red"
+    ],
+    "answer": 0,
+    "a": "Oxygen supports combustion: a glowing splinter relights when placed in the gas."
+  },
+  {
+    "q": "How do you **test for hydrogen gas**?",
+    "choices": [
+      "A lighted splinter gives a pop sound",
+      "A glowing splinter relights",
+      "The gas turns limewater cloudy",
+      "The gas turns red litmus paper blue"
+    ],
+    "answer": 0,
+    "a": "Hydrogen burns with a 'pop' when a lighted splinter is brought near it."
+  },
+  {
+    "q": "Which carbonates are **not decomposed by heat**?",
+    "choices": [
+      "ZnCO₃ and CuCO₃",
+      "Na₂CO₃ and K₂CO₃",
+      "CaCO₃ and MgCO₃",
+      "PbCO₃ and FeCO₃"
+    ],
+    "answer": 1,
+    "a": "Sodium and potassium carbonates are stable to heat. Most other metal carbonates decompose into the metal oxide and carbon dioxide."
+  },
+  {
+    "q": "What is the **colour change of the residue** when ZnCO₃ is heated?",
+    "choices": [
+      "White when hot, yellow when cold",
+      "Yellow when hot, white when cold",
+      "Green when hot, black when cold",
+      "Black when hot, brown when cold"
+    ],
+    "answer": 1,
+    "a": "ZnCO₃ decomposes to zinc oxide, which is yellow when hot and white when cold."
+  },
+  {
+    "q": "A **brown gas that turns moist blue litmus red** indicates which anion?",
+    "choices": [
+      "Chloride, Cl⁻",
+      "Sulphate, SO₄²⁻",
+      "Carbonate, CO₃²⁻",
+      "Nitrate, NO₃⁻"
+    ],
+    "answer": 3,
+    "a": "Nitrate salts give off brown nitrogen dioxide gas when heated with dilute acid and iron(II) sulphate; the gas is acidic and turns moist blue litmus red."
+  },
+  {
+    "q": "Which procedure is the **test for the sulphate ion**?",
+    "choices": [
+      "Add excess dilute HCl, then barium chloride solution; a white precipitate of BaSO₄ forms",
+      "Add nitric acid, then silver nitrate solution; a white precipitate forms",
+      "Add sodium hydroxide and heat; a gas that turns litmus blue is produced",
+      "Add dilute HCl; effervescence of carbon dioxide occurs"
+    ],
+    "answer": 0,
+    "a": "Dilute HCl is added first to remove carbonate and sulphite ions, then BaCl₂ solution: a white precipitate of BaSO₄ confirms sulphate."
+  },
+  {
+    "q": "Why must **excess nitric acid** be added before silver nitrate in the test for chloride ions?",
+    "choices": [
+      "To remove carbonate ions, which would also give a white precipitate",
+      "To dissolve any silver chloride formed",
+      "To make the solution alkaline",
+      "To prevent the chloride from reacting"
+    ],
+    "answer": 0,
+    "a": "Carbonate ions also form a white precipitate with silver nitrate. Nitric acid removes them as carbon dioxide, so a white precipitate with AgNO₃ confirms chloride."
+  },
+  {
+    "q": "Which describes the **brown ring test** for nitrate?",
+    "choices": [
+      "Add dilute H₂SO₄ and iron(II) sulphate, then carefully pour concentrated H₂SO₄ down the side of the tube; a brown ring forms at the junction of the two layers",
+      "Add sodium hydroxide and heat; a brown gas is evolved",
+      "Add barium chloride; a brown precipitate forms",
+      "Add silver nitrate; a brown ring forms at the surface"
+    ],
+    "answer": 0,
+    "a": "In the brown ring test, dilute sulphuric acid and iron(II) sulphate are added, then concentrated sulphuric acid is poured carefully down the side of the tube. A brown ring of [Fe(H₂O)₅NO]²⁺ forms where the layers meet."
+  },
+  {
+    "q": "Which cation gives a **blue precipitate that dissolves in excess ammonia to form a dark blue solution**?",
+    "choices": [
+      "Fe²⁺",
+      "Cu²⁺",
+      "Al³⁺",
+      "Zn²⁺"
+    ],
+    "answer": 1,
+    "a": "Cu²⁺ gives a blue precipitate with sodium hydroxide, which dissolves in excess ammonia to give a deep blue solution."
+  },
+  {
+    "q": "Which cations give **white precipitates that dissolve in excess sodium hydroxide**?",
+    "choices": [
+      "Fe³⁺, Cu²⁺ and Ca²⁺",
+      "Zn²⁺, Al³⁺ and Pb²⁺",
+      "Na⁺, K⁺ and NH₄⁺",
+      "Ba²⁺, Mg²⁺ and Fe²⁺"
+    ],
+    "answer": 1,
+    "a": "Zn²⁺, Al³⁺ and Pb²⁺ form white precipitates with NaOH that redissolve in excess alkali because the hydroxides are amphoteric."
+  },
+  {
+    "q": "How do you **distinguish Al³⁺ from Pb²⁺**?",
+    "choices": [
+      "Add potassium iodide: Pb²⁺ gives a yellow precipitate, Al³⁺ gives none",
+      "Add sodium hydroxide: only Al³⁺ dissolves in excess",
+      "Add ammonia: only Pb²⁺ dissolves in excess",
+      "Add barium chloride: only Al³⁺ gives a white precipitate"
+    ],
+    "answer": 0,
+    "a": "Both ions give white precipitates with NaOH that dissolve in excess. Potassium iodide separates them: Pb²⁺ gives a yellow precipitate of PbI₂, while Al³⁺ gives no precipitate."
+  },
+  {
+    "q": "What is the **confirmatory test for Fe³⁺**?",
+    "choices": [
+      "Potassium thiocyanate gives a blood-red solution",
+      "Potassium iodide gives a yellow precipitate",
+      "Sodium hydroxide gives a white precipitate",
+      "Nessler reagent gives a brown precipitate"
+    ],
+    "answer": 0,
+    "a": "Fe³⁺ gives a blood-red colour with potassium thiocyanate, KSCN (or a dark blue precipitate with potassium hexacyanoferrate(II))."
+  },
+  {
+    "q": "What is the **confirmatory test for NH₄⁺**?",
+    "choices": [
+      "Nessler reagent gives a brown precipitate",
+      "Sodium hydroxide gives a white precipitate",
+      "Silver nitrate gives a white precipitate",
+      "Barium chloride gives a white precipitate"
+    ],
+    "answer": 0,
+    "a": "Nessler reagent gives a brown precipitate with ammonium ions. Heating with NaOH also releases ammonia gas, which turns moist red litmus blue."
+  }
+]

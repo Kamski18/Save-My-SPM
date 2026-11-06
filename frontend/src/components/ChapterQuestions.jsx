@@ -5,6 +5,7 @@ import { t } from '../lib/i18n'
 import Markdown from './Markdown'
 import QuizResults, { LETTERS, isMcqQuestion, explanationOf } from './QuizResults'
 import { shuffleQuestions } from '../lib/quiz-choices'
+import { shuffleWithSeed } from '../lib/shuffle'
 
 // Practises the questions of a chapter, one at a time.
 //
@@ -35,7 +36,7 @@ function optionClass(active, disabled = false) {
   return `${base} border-rule bg-surface-light text-graphite-soft hover:border-school/40 hover:bg-school-50 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/60 dark:hover:border-school-light/30 dark:hover:bg-school-light/10 dark:hover:text-school-light`
 }
 
-export default function ChapterQuestions({ questions = [] }) {
+export default function ChapterQuestions({ questions = [], shuffleOrder = false }) {
   const { lang } = useLanguage()
   const [difficulty, setDifficulty] = useState(null)
   const [index, setIndex] = useState(0)
@@ -43,6 +44,9 @@ export default function ChapterQuestions({ questions = [] }) {
   const [show, setShow] = useState(false)
   const [answers, setAnswers] = useState({})
   const [showResult, setShowResult] = useState(false)
+  // Random once per visit, so a shuffled set (Chemistry) changes order each
+  // time but stays fixed while the reader answers.
+  const [sessionSeed, setSessionSeed] = useState(() => Math.random().toString(36).slice(2))
 
   // Only offer the picker when at least one question is tagged.
   const available = DIFFICULTIES.filter((item) =>
@@ -50,17 +54,23 @@ export default function ChapterQuestions({ questions = [] }) {
   )
   const tagged = available.length > 0
   const active = tagged ? (available.includes(difficulty) ? difficulty : available[0]) : null
-  // Options are reordered per question (see lib/quiz-choices) so the correct
-  // letter is not always the same one. The set order stays stable, which keeps
-  // the `answers` indexes valid in the end-of-set review.
-  const list = useMemo(
-    () =>
-      shuffleQuestions(
-        tagged ? questions.filter((question) => question.difficulty === active) : questions,
-        `chapter-${active || 'all'}`,
-      ),
-    [questions, tagged, active],
-  )
+  // Options are reordered per question (see lib/quiz-choices). MCQ sets keep
+  // their authored question order unless the subject asks for a shuffled run
+  // (Chemistry). An open-ended set is always shuffled below. Either way the
+  // order stays fixed while answering, so the indexes in `answers` remain valid
+  // for the end-of-set review.
+  const list = useMemo(() => {
+    const set = tagged
+      ? questions.filter((question) => question.difficulty === active)
+      : questions
+    // Open-ended sets have no choices to shuffle, so question order is the only
+    // thing that can vary. Chemistry also asks for a fresh order on each run.
+    const ordered =
+      shuffleOrder || !set.some((question) => question.choices?.length)
+        ? shuffleWithSeed(set, sessionSeed)
+        : set
+    return shuffleQuestions(ordered, `chapter-${active || 'all'}`)
+  }, [questions, tagged, active, sessionSeed, shuffleOrder])
 
   // Restart the run whenever the question set or difficulty changes.
   useEffect(() => {
@@ -107,6 +117,8 @@ export default function ChapterQuestions({ questions = [] }) {
     setShow(false)
     setAnswers({})
     setShowResult(false)
+    // A retry is a new run: give a shuffled set a fresh random order.
+    setSessionSeed(Math.random().toString(36).slice(2))
   }
 
   return (

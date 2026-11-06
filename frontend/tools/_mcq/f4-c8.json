@@ -1,0 +1,288 @@
+[
+  {
+    "q": "Define an **alloy**.",
+    "choices": [
+      "A mixture of two or more elements in which the main element is a metal",
+      "A compound formed between a metal and a non-metal",
+      "A pure metal with a very regular arrangement of atoms",
+      "A mixture of two non-metals only"
+    ],
+    "answer": 0,
+    "a": "An alloy is a mixture of two or more elements in which the main element is a metal, e.g. bronze, brass, steel."
+  },
+  {
+    "q": "Why are **pure metals ductile and malleable**?",
+    "choices": [
+      "Their atoms are the same size and arranged in orderly layers that slide easily over one another",
+      "They contain foreign atoms that break the layers apart",
+      "Their atoms are held by strong covalent bonds",
+      "They have a low melting point"
+    ],
+    "answer": 0,
+    "a": "In a pure metal the atoms are all the same size and form neat layers. When a force is applied the layers slide over one another, so the metal can be bent or drawn out."
+  },
+  {
+    "q": "Why are **alloys harder than pure metals**?",
+    "choices": [
+      "Foreign atoms of a different size disrupt the orderly arrangement, so the layers cannot slide easily",
+      "Alloys contain more metal atoms per unit volume",
+      "Alloys contain strong covalent bonds between their atoms",
+      "Alloys are always cooled quickly during manufacture"
+    ],
+    "answer": 0,
+    "a": "The atoms of the added element have a different size, so they distort the layers. The layers can no longer slide over one another easily, making the alloy harder."
+  },
+  {
+    "q": "What is the **composition of bronze and brass**?",
+    "choices": [
+      "Bronze: 90% Cu + 10% Sn. Brass: 70% Cu + 30% Zn",
+      "Bronze: 70% Cu + 30% Zn. Brass: 90% Cu + 10% Sn",
+      "Bronze: 93% Al + 3% Cu. Brass: 95% Sn + 3.5% Sb",
+      "Bronze: 73% Fe + 18% Cr. Brass: 90% Cu + 10% Pb"
+    ],
+    "answer": 0,
+    "a": "Bronze is 90% copper with 10% tin; brass is 70% copper with 30% zinc."
+  },
+  {
+    "q": "What is the **composition of duralumin** and its main use?",
+    "choices": [
+      "93% Al, 3% Cu, 3% Mg, 1% Mn — the body of aeroplanes",
+      "95% Sn, 3.5% Sb, 1.5% Cu — ornaments and trophies",
+      "73% Fe, 18% Cr, 8% Ni, 1% C — cutlery and surgical instruments",
+      "90% Cu, 10% Sn — statues and medals"
+    ],
+    "answer": 0,
+    "a": "Duralumin is 93% aluminium, 3% copper, 3% magnesium and 1% manganese. It is light and strong, so it is used for aircraft bodies."
+  },
+  {
+    "q": "What is the **composition of stainless steel** and its main use?",
+    "choices": [
+      "73% Fe, 18% Cr, 8% Ni, 1% C — cutlery, sinks and surgical instruments",
+      "93% Al, 3% Cu, 3% Mg, 1% Mn — aeroplane bodies",
+      "90% Cu, 10% Sn — statues and bells",
+      "95% Sn, 3.5% Sb, 1.5% Cu — souvenirs"
+    ],
+    "answer": 0,
+    "a": "Stainless steel is 73% iron, 18% chromium, 8% nickel and 1% carbon. It resists rusting and is used for cutlery, sinks and surgical instruments."
+  },
+  {
+    "q": "What is the **composition of pewter** and its main use?",
+    "choices": [
+      "95% Sn, 3.5% Sb, 1.5% Cu — ornaments, souvenirs and trophies",
+      "70% Cu, 30% Zn — musical instruments",
+      "73% Fe, 18% Cr, 8% Ni — surgical instruments",
+      "93% Al, 3% Cu, 3% Mg — aircraft parts"
+    ],
+    "answer": 0,
+    "a": "Pewter is 95% tin, 3.5% antimony and 1.5% copper, and is used for ornaments, souvenirs and trophies."
+  },
+  {
+    "q": "In the hardness experiment, what does a **larger dent diameter** indicate?",
+    "choices": [
+      "A softer substance",
+      "A harder substance",
+      "A denser substance",
+      "A more brittle substance"
+    ],
+    "answer": 0,
+    "a": "The larger the dent made by the same load, the softer the material. The alloy usually shows a smaller dent than the pure metal."
+  },
+  {
+    "q": "Why is **copper added to 18 K gold**?",
+    "choices": [
+      "To make the gold harder and stronger",
+      "To make the gold more shiny",
+      "To lower the density of the gold",
+      "To increase the proportion of gold in the alloy"
+    ],
+    "answer": 0,
+    "a": "Pure gold is very soft. Copper is added to harden and strengthen it, which is why 18 K gold is more durable than 24 K gold."
+  },
+  {
+    "q": "How much **pure gold** is there in 24 g of 18 K gold?",
+    "choices": [
+      "12 g",
+      "18 g",
+      "20 g",
+      "24 g"
+    ],
+    "answer": 1,
+    "a": "18 K gold is 18/24 = 75% gold, so 24 g × 0.75 = 18 g of gold."
+  },
+  {
+    "q": "What is a **superconductor**?",
+    "choices": [
+      "A material with no electrical resistance at very low temperature, used in Maglev trains",
+      "A material that conducts electricity only when hot",
+      "A material with very high electrical resistance",
+      "A material that stores electrical charge like a capacitor"
+    ],
+    "answer": 0,
+    "a": "A superconductor has zero electrical resistance below a critical temperature. It is used in Maglev trains, MRI magnets and particle accelerators."
+  },
+  {
+    "q": "Which list gives the **basic properties of glass**?",
+    "choices": [
+      "Hard but brittle, chemically inert, transparent, waterproof and a heat and electrical insulator",
+      "Soft and malleable, reactive, opaque and a good conductor of heat",
+      "Hard and ductile, magnetic, coloured and a good conductor of electricity",
+      "Brittle, flammable, soluble in water and a semiconductor"
+    ],
+    "answer": 0,
+    "a": "Glass is hard but brittle, chemically inert, transparent, waterproof, and a poor conductor of both heat and electricity."
+  },
+  {
+    "q": "What is **fused silica glass** made from, and what is it used for?",
+    "choices": [
+      "Silica only — telescope lenses",
+      "Silica, sodium carbonate and calcium carbonate — window panes",
+      "Silica, boron oxide and lead oxide — prisms",
+      "Silica and lead oxide only — drinking glasses"
+    ],
+    "answer": 0,
+    "a": "Fused silica glass is made from silica alone. It withstands very high temperatures and is used for telescope lenses."
+  },
+  {
+    "q": "Why is **soda** added to soda-lime glass?",
+    "choices": [
+      "To lower the melting point of silica",
+      "To make the glass harder",
+      "To give the glass a blue colour",
+      "To make the glass heat resistant"
+    ],
+    "answer": 0,
+    "a": "Sodium carbonate (soda) lowers the melting point of silica, so the glass can be made at a lower temperature."
+  },
+  {
+    "q": "Why is **borosilicate glass** used for laboratory glassware?",
+    "choices": [
+      "It has a low expansion coefficient and high heat resistance, so it does not crack with a sudden temperature change",
+      "It is cheaper than soda-lime glass",
+      "It has a very high refractive index",
+      "It is softer and easier to shape"
+    ],
+    "answer": 0,
+    "a": "Borosilicate glass expands very little when heated, so it resists sudden temperature changes without cracking — ideal for laboratory glassware."
+  },
+  {
+    "q": "Why is **lead crystal glass** used for prisms?",
+    "choices": [
+      "It has a high refractive index, and it is denser and softer",
+      "It is heat resistant and does not expand",
+      "It is made from silica alone",
+      "It is opaque to visible light"
+    ],
+    "answer": 0,
+    "a": "Lead oxide raises the refractive index, so lead crystal glass bends light strongly and is used for prisms and lenses."
+  },
+  {
+    "q": "Define a **ceramic**.",
+    "choices": [
+      "A solid made of inorganic, non-metallic substances formed by heating at high temperature",
+      "A mixture of a metal and a non-metal that is malleable",
+      "A solid made of long-chain carbon compounds",
+      "A metal with a protective oxide layer"
+    ],
+    "answer": 0,
+    "a": "A ceramic is a solid made from inorganic, non-metallic substances that has been heated to a high temperature, e.g. clay fired into pottery."
+  },
+  {
+    "q": "Why are **ceramics brittle**?",
+    "choices": [
+      "Strong ionic and covalent bonds prevent the atoms from sliding, so a force breaks the bonds",
+      "Weak Van der Waals forces allow the layers to slide apart",
+      "They contain delocalised electrons that break easily",
+      "They are made of long-chain molecules"
+    ],
+    "answer": 0,
+    "a": "Ceramics have giant lattices with strong ionic and covalent bonds that stop the atoms from sliding. A strong force breaks the bonds instead of bending the material."
+  },
+  {
+    "q": "Which pair gives two uses of **traditional** and two uses of **advanced ceramics**?",
+    "choices": [
+      "Traditional: bricks and pottery. Advanced: cutting discs and brake discs",
+      "Traditional: cutting discs and brake discs. Advanced: bricks and pottery",
+      "Traditional: dental implants and knee bones. Advanced: flower pots and roof tiles",
+      "Traditional: superconductors and optical fibres. Advanced: pottery and glass"
+    ],
+    "answer": 0,
+    "a": "Traditional ceramics are used for bricks, pottery and tiles; advanced ceramics are used for cutting discs, brake discs, dental implants and engine parts."
+  },
+  {
+    "q": "Which ceramics are used in **dental implants and knee bone replacements**?",
+    "choices": [
+      "Zirconia and alumina",
+      "Silica and soda",
+      "Lead oxide and boron oxide",
+      "Tin and antimony"
+    ],
+    "answer": 0,
+    "a": "Zirconia and alumina are strong, hard and unreactive with body tissue, so they are used in dental implants and artificial knee joints."
+  },
+  {
+    "q": "What is a **composite material**?",
+    "choices": [
+      "A material made by combining a matrix substance with a strengthening substance, giving better properties than either component",
+      "A mixture of two metals melted together",
+      "A pure substance with a very regular crystal structure",
+      "A material made from a single element"
+    ],
+    "answer": 0,
+    "a": "A composite combines a matrix with a strengthening material so that the product has properties better than either component alone, e.g. reinforced concrete."
+  },
+  {
+    "q": "In **reinforced concrete**, which is the matrix and which is the strengthening substance?",
+    "choices": [
+      "Matrix: concrete; strengthening substance: steel bars or wire mesh",
+      "Matrix: steel bars; strengthening substance: concrete",
+      "Matrix: plastic; strengthening substance: glass fibre",
+      "Matrix: glass fibre; strengthening substance: plastic"
+    ],
+    "answer": 0,
+    "a": "Concrete is the matrix and steel bars or wire mesh provide the strengthening. Concrete resists compression, while steel resists tension."
+  },
+  {
+    "q": "In **fibre glass**, which is the matrix and which is the strengthening substance?",
+    "choices": [
+      "Matrix: plastic; strengthening substance: glass fibre",
+      "Matrix: glass fibre; strengthening substance: plastic",
+      "Matrix: concrete; strengthening substance: steel",
+      "Matrix: ceramic; strengthening substance: carbon"
+    ],
+    "answer": 0,
+    "a": "In fibre glass (GRP) the plastic is the matrix and the glass fibres strengthen it."
+  },
+  {
+    "q": "State the **three layers of an optical fibre**.",
+    "choices": [
+      "Core, cladding and protective jacket",
+      "Filament, reflector and bulb",
+      "Anode, cathode and electrolyte",
+      "Matrix, fibre and coating"
+    ],
+    "answer": 0,
+    "a": "An optical fibre consists of a glass core that carries the light, a cladding layer of lower refractive index that keeps the light inside by total internal reflection, and a protective jacket."
+  },
+  {
+    "q": "Why does **photochromic glass darken in sunlight**?",
+    "choices": [
+      "Silver chloride breaks down to silver atoms that block light, and copper(I) chloride catalyses the reverse reaction in dim light",
+      "The glass expands in the heat and becomes opaque",
+      "Water is absorbed into the glass and darkens it",
+      "The glass melts slightly at the surface in sunlight"
+    ],
+    "answer": 0,
+    "a": "In sunlight AgCl decomposes to silver atoms, which darken the glass and block light. In dim light CuCl catalyses the reverse reaction, so the glass becomes clear again."
+  },
+  {
+    "q": "What is **YBCO** used for?",
+    "choices": [
+      "Superconductor magnets in MRI/NMR machines and particle accelerators",
+      "The strengthening fibres in reinforced concrete",
+      "The cladding of optical fibres",
+      "The protective jacket of electrical cables"
+    ],
+    "answer": 0,
+    "a": "YBCO (yttrium barium copper oxide) is a high-temperature superconductor used to make powerful magnets for MRI/NMR machines and particle accelerators."
+  }
+]

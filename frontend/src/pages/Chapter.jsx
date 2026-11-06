@@ -19,6 +19,7 @@ import SectionLabel from '../components/ui/section-label'
 import StatChip from '../components/ui/stat-chip'
 import ContentLanguageBadge from '../components/ui/content-language-badge'
 import { printNotes } from '../lib/print'
+import useCalloutReveal from '../lib/useCalloutReveal'
 
 // Practice, flashcards and the Markdown renderer are only needed once the
 // Notes tab has content. Keeping them out of the initial Chapter chunk lets the
@@ -27,6 +28,7 @@ const TopicQuiz = lazy(() => import('../components/TopicQuiz'))
 const ChapterQuestions = lazy(() => import('../components/ChapterQuestions'))
 const Flashcard = lazy(() => import('../components/Flashcard'))
 const Markdown = lazy(() => import('../components/Markdown'))
+
 
 const preloadQuiz = () =>
   Promise.all([
@@ -41,11 +43,17 @@ const TABS = [
   { id: 'flash', label: 'Flashcards', icon: Layers },
 ]
 
+
+
 const COPY = {
   notes: 'Notes',
+  notesLanguage: 'Notes language',
+  notesLanguageEn: 'English notes',
+  notesLanguageBm: 'Bahasa Melayu notes',
   practice: 'Practice',
   practiceTitle: 'Test yourself.',
   practiceHelp: 'Pick an answer. The explanation appears after that.',
+  practiceHelpOpen: 'Reveal each answer when you are ready. The questions are shuffled every visit.',
   practiceCta: 'Practice questions',
   flash: 'Flashcards',
   flashTitle: 'Review the key terms and ideas.',
@@ -126,18 +134,28 @@ function TabLoading() {
   )
 }
 
-const TopicNotes = memo(function TopicNotes({ topic, copy, force, priority }) {
+const TopicNotes = memo(function TopicNotes({ topic, copy, force, priority, lang = 'en' }) {
   const ref = useRef(null)
+  // Animates the \info{} / \definition{} boxes inside this topic when they scroll
+  // into view. It watches for boxes that render late (lazy Markdown), so it needs
+  // no dependencies on the note text.
+  useCalloutReveal(ref)
   const [ready, setReady] = useState(Boolean(priority))
-  const [notes, setNotes] = useState(
-    typeof topic.notes === 'string' ? topic.notes : null,
-  )
+  const [notes, setNotes] = useState(null)
   const [notesError, setNotesError] = useState(false)
   const show = ready || force
-  // `topic.notes` is filled by the loader (or by PDF hydration), so reading it
-  // as a fallback avoids a second state update when the chapter is re-rendered
-  // with hydrated topics.
-  const source = notes ?? (typeof topic.notes === 'string' ? topic.notes : null)
+  // `topic.notes` (English) and `topic.notesBm` are filled by the loader (or by
+  // PDF hydration), so reading the active language's field as a fallback avoids
+  // a second state update when the chapter is re-rendered with hydrated topics.
+  const source =
+    notes ??
+    (lang === 'bm'
+      ? typeof topic.notesBm === 'string'
+        ? topic.notesBm
+        : null
+      : typeof topic.notes === 'string'
+        ? topic.notes
+        : null)
 
   // Parse a topic's Markdown only when it is about to enter the viewport. A
   // chapter with five long topics otherwise does all the parsing in one go and
@@ -173,10 +191,18 @@ const TopicNotes = memo(function TopicNotes({ topic, copy, force, priority }) {
     return () => observer.disconnect()
   }, [show])
 
+  // Switching language (or a hydrated chapter cloning its topics) must drop
+  // the held text, otherwise `notes ?? cached` would keep showing the previous
+  // language's body and the load effect below would never fire.
+  useEffect(() => {
+    setNotes(null)
+    setNotesError(false)
+  }, [topic, lang])
+
   useEffect(() => {
     if (!show || source !== null) return undefined
     let live = true
-    loadTopicNotes(topic)
+    loadTopicNotes(topic, lang)
       .then((text) => {
         // The body is below the fold. Rendering it as a transition lets React
         // keep header/tab interactions responsive while a long note (and its
@@ -189,7 +215,7 @@ const TopicNotes = memo(function TopicNotes({ topic, copy, force, priority }) {
     return () => {
       live = false
     }
-  }, [show, source, topic])
+  }, [show, source, topic, lang])
 
   return (
     <article
@@ -271,6 +297,10 @@ export default function Chapter() {
   const [mountedTabs, setMountedTabs] = useState({ notes: true })
   const [renderAll, setRenderAll] = useState(false)
   const [drawerOpen, setDrawerOpen] = useState(false)
+  // DLP subjects carry a Malay mirror of every note body. The switch is
+  // chapter-level, not a site-wide toggle: it only appears on chapters that
+  // actually have the parallel files.
+  const [noteLang, setNoteLang] = useState('en')
   // The topic the reader is currently looking at, so the Practice tab can open
   // on it. Kept in sync by the IntersectionObserver below.
   const [activeTopicId, setActiveTopicId] = useState(null)
@@ -393,7 +423,7 @@ export default function Chapter() {
     // Printing needs every topic body mounted, including ones below the fold
     // that lazy Markdown has not loaded yet. Hydrate through the same per-file
     // cache first so the DOM has real note bodies, then let React commit them.
-    await hydrateChapterNotes(chapter)
+    await hydrateChapterNotes(chapter, noteLang)
     setChapter((current) =>
       current
         ? { ...current, topics: current.topics.map((topic) => ({ ...topic })) }
@@ -470,6 +500,7 @@ export default function Chapter() {
 
   const view = chapter || catalogChapter
   const topics = chapter?.topics || []
+  const hasBmNotes = topics.some((topic) => Boolean(topic.notesFileBm))
   const topicCount = chapter?.topics?.length ?? view.topicCount ?? 0
   const questionCount =
     chapter?.questions?.length || catalogChapter.topicQuizCount || view.questionCount || 0
@@ -631,6 +662,37 @@ export default function Chapter() {
               )
             })}
           </div>
+
+          {hasBmNotes && (
+            <div
+              aria-label={copy.notesLanguage}
+              role="group"
+              className="ml-auto flex shrink-0 items-center gap-0.5 border border-rule p-0.5 dark:border-rule-dark print:hidden"
+            >
+              {[
+                { id: 'en', label: 'EN', title: copy.notesLanguageEn },
+                { id: 'bm', label: 'BM', title: copy.notesLanguageBm },
+              ].map((option) => {
+                const active = noteLang === option.id
+                return (
+                  <button
+                    key={option.id}
+                    type="button"
+                    aria-pressed={active}
+                    title={option.title}
+                    onClick={() => setNoteLang(option.id)}
+                    className={`tap-row h-7 px-2 text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors ${
+                      active
+                        ? 'bg-graphite text-paper dark:bg-paper dark:text-graphite'
+                        : 'text-graphite-soft hover:text-graphite dark:text-paper/55 dark:hover:text-paper'
+                    }`}
+                  >
+                    {option.label}
+                  </button>
+                )
+              })}
+            </div>
+          )}
         </div>
       </div>
 
@@ -712,6 +774,7 @@ export default function Chapter() {
                         key={`${chapter.slug}-${topic.id}`}
                         topic={topic}
                         copy={copy}
+                        lang={noteLang}
                         force={renderAll}
                         priority={
                           index === 0 ||
@@ -739,12 +802,19 @@ export default function Chapter() {
                         {copy.practiceTitle}
                       </h2>
                       <p className="mt-2 max-w-xl text-sm leading-7 text-graphite-soft dark:text-paper/55">
-                        {copy.practiceHelp}
+                        {chapter.questions?.some((question) => question.choices?.length)
+                          ? copy.practiceHelp
+                          : copy.practiceHelpOpen}
                       </p>
                     </div>
                     <Suspense fallback={<TabLoading />}>
                       {chapter.questions?.length ? (
-                        <ChapterQuestions questions={chapter.questions} />
+                        <ChapterQuestions
+                          questions={chapter.questions}
+                          shuffleOrder={
+                            subjectSlug === 'chemistry' || subjectSlug === 'chemistry-t4'
+                          }
+                        />
                       ) : (
                         <TopicQuiz topics={topics} activeTopicId={activeTopicId} />
                       )}

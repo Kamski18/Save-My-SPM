@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" role="img" aria-labelledby="hlTitle hlDesc">
+  <title id="hlTitle">Radioactive decay curve</title>
+  <desc id="hlDesc">The number of undecayed nuclei halves every half-life.</desc>
+  <rect x="1" y="1" width="518" height="338" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <line x1="70" y1="280" x2="470" y2="280" stroke="#334155" stroke-width="2"/>
+  <line x1="70" y1="280" x2="70" y2="40" stroke="#334155" stroke-width="2"/>
+  <path d="M70 40 C 110 40 126 132 165 160 C 206 190 218 213 260 220 C 310 228 322 246 355 250 C 400 254 418 264 450 266" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+  <line x1="70" y1="160" x2="165" y2="160" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="165" y1="160" x2="165" y2="280" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="70" y1="220" x2="260" y2="220" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="260" y1="220" x2="260" y2="280" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="70" y1="250" x2="355" y2="250" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <line x1="355" y1="250" x2="355" y2="280" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="58" y="45" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#0f172a" text-anchor="end">N₀</text>
+  <text x="58" y="165" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#0f172a" text-anchor="end">½N₀</text>
+  <text x="58" y="225" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#0f172a" text-anchor="end">¼N₀</text>
+  <text x="58" y="255" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" fill="#0f172a" text-anchor="end">⅛N₀</text>
+  <text x="165" y="300" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">T½</text>
+  <text x="260" y="300" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">2T½</text>
+  <text x="355" y="300" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">3T½</text>
+  <text x="470" y="300" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#475569" text-anchor="middle">time</text>
+  <text x="42" y="160" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#475569" text-anchor="middle" transform="rotate(-90 42 160)">number of nuclei</text>
+  <text x="320" y="34" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle">N = N₀ (½)ⁿ</text>
+</svg>

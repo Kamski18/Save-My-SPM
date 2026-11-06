@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-labelledby="trTitle trDesc">
+  <title id="trTitle">Step-up transformer</title>
+  <desc id="trDesc">An alternating current in the primary coil produces a changing magnetic field in the laminated iron core, which induces a voltage in the secondary coil.</desc>
+  <rect x="1" y="1" width="638" height="338" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+  <path d="M170 60 H470 V280 H170 Z M230 110 H410 V230 H230 Z" fill="#e2e8f0" fill-rule="evenodd" stroke="#64748b" stroke-width="3"/>
+  <g fill="none" stroke="#b45309" stroke-width="4">
+    <ellipse cx="200" cy="82" rx="13" ry="9"/>
+    <ellipse cx="200" cy="114" rx="13" ry="9"/>
+    <ellipse cx="200" cy="146" rx="13" ry="9"/>
+    <ellipse cx="200" cy="178" rx="13" ry="9"/>
+    <ellipse cx="200" cy="210" rx="13" ry="9"/>
+    <ellipse cx="200" cy="242" rx="13" ry="9"/>
+  </g>
+  <g fill="none" stroke="#0369a1" stroke-width="4">
+    <ellipse cx="440" cy="74" rx="13" ry="9"/>
+    <ellipse cx="440" cy="100" rx="13" ry="9"/>
+    <ellipse cx="440" cy="126" rx="13" ry="9"/>
+    <ellipse cx="440" cy="152" rx="13" ry="9"/>
+    <ellipse cx="440" cy="178" rx="13" ry="9"/>
+    <ellipse cx="440" cy="204" rx="13" ry="9"/>
+    <ellipse cx="440" cy="230" rx="13" ry="9"/>
+    <ellipse cx="440" cy="256" rx="13" ry="9"/>
+  </g>
+  <line x1="90" y1="130" x2="187" y2="82" stroke="#b45309" stroke-width="3"/>
+  <line x1="90" y1="190" x2="187" y2="242" stroke="#b45309" stroke-width="3"/>
+  <line x1="453" y1="74" x2="550" y2="110" stroke="#0369a1" stroke-width="3"/>
+  <line x1="453" y1="256" x2="550" y2="210" stroke="#0369a1" stroke-width="3"/>
+  <circle cx="70" cy="160" r="20" fill="none" stroke="#b45309" stroke-width="3"/>
+  <path d="M58 160 C 62 148 68 148 70 160 C 72 172 78 172 82 160" fill="none" stroke="#b45309" stroke-width="2.5"/>
+  <circle cx="570" cy="160" r="20" fill="none" stroke="#0369a1" stroke-width="3"/>
+  <line x1="556" y1="146" x2="584" y2="174" stroke="#0369a1" stroke-width="3"/>
+  <line x1="584" y1="146" x2="556" y2="174" stroke="#0369a1" stroke-width="3"/>
+  <text x="70" y="205" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">a.c. input</text>
+  <text x="570" y="205" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">output</text>
+  <text x="200" y="38" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#b45309" text-anchor="middle">primary, Nₚ</text>
+  <text x="440" y="38" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="600" fill="#0369a1" text-anchor="middle">secondary, Nₛ</text>
+  <text x="320" y="320" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600" fill="#0f172a" text-anchor="middle">Vₛ / Vₚ = Nₛ / Nₚ</text>
+  <text x="320" y="300" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" fill="#64748b" text-anchor="middle">laminated soft-iron core</text>
+</svg>

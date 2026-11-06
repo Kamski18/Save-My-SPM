@@ -31,76 +31,202 @@
       ],
       "questions": [
         {
-          "q": "What is chemistry?",
-          "a": "A field of science that studies the structures, properties, compositions and interactions between matters."
+          "q": "Which statement best defines **chemistry**?",
+          "choices": [
+            "The study of the structures, properties, compositions and interactions of matter",
+            "The study of only chemicals made in a laboratory",
+            "The study of living organisms and their life processes",
+            "The study of energy, forces and motion in physical systems"
+          ],
+          "answer": 0,
+          "a": "Chemistry is a field of science that studies the structures, properties, compositions and interactions between matter — including everyday substances such as salt and soap, not just laboratory chemicals."
         },
         {
-          "q": "From which language does the word 'chemistry' originate?",
-          "a": "Arabic - 'al-kimiya'."
+          "q": "From which language does the word *chemistry* originate?",
+          "choices": [
+            "Arabic — al-kimiya",
+            "Greek — atomos",
+            "Latin — elementum",
+            "Persian — kīmīā"
+          ],
+          "answer": 0,
+          "a": "The word chemistry comes from the Arabic word **al-kimiya**."
         },
         {
-          "q": "State five types of chemicals used in food.",
-          "a": "Preservative, colouring, flavouring, antioxidant and stabiliser."
+          "q": "Which set lists **five** types of chemicals used in food?",
+          "choices": [
+            "Preservatives, colourings, flavourings, antioxidants and stabilisers",
+            "Herbicides, pesticides, fungicides, fertilisers and hormones",
+            "Analgesics, antiseptics, antibiotics, vaccines and vitamins",
+            "Sodium, potassium, calcium, magnesium and iron"
+          ],
+          "answer": 0,
+          "a": "Chemicals added to food are preservatives, colourings, flavourings, antioxidants and stabilisers. Herbicides, pesticides, fungicides, fertilisers and hormones are agricultural chemicals."
         },
         {
-          "q": "Give three chemicals used in agriculture.",
-          "a": "Herbicide, pesticide, fungicide (also fertiliser and hormone)."
+          "q": "Which group gives **three chemicals used in agriculture**?",
+          "choices": [
+            "Herbicides, pesticides and fungicides",
+            "Preservatives, colourings and flavourings",
+            "Analgesics, antiseptics and antibiotics",
+            "Soap, detergent and bleach"
+          ],
+          "answer": 0,
+          "a": "Agriculture uses herbicides, pesticides, fungicides, fertilisers and growth hormones. Preservatives and colourings are food additives; analgesics and antiseptics are medicines."
         },
         {
-          "q": "What is nanochemistry?",
-          "a": "A field that studies the synthesis and properties of particles in nanoscale (as tiny as 10^-9 m)."
+          "q": "Which statement describes **nanochemistry**?",
+          "choices": [
+            "Synthesising and studying particles at the nanoscale, about 10^-9 m",
+            "Studying reactions that produce electricity in cells",
+            "Studying carbon compounds obtained from living things",
+            "Studying the composition of stars and planets"
+          ],
+          "answer": 0,
+          "a": "Nanochemistry focuses on synthesising particles at the nanoscale (about $10^{-9}$ m) and studying their properties and uniqueness. It combines nanotechnology, biotechnology, chemistry, biology, physics and mathematics."
         },
         {
-          "q": "Name two careers related to green technology.",
-          "a": "Green technology chemist and engineer."
+          "q": "Which pair of careers is most closely linked to **green technology**?",
+          "choices": [
+            "Green technology chemist and green technology engineer",
+            "Cosmetic chemist and forensic chemist",
+            "Food chemist and polymer chemist",
+            "Nuclear chemist and radiochemist"
+          ],
+          "answer": 0,
+          "a": "Green technology careers include the green technology chemist and the green technology engineer. Cosmetic and forensic careers belong to other fields of chemistry."
         },
         {
-          "q": "What is a scientific method?",
-          "a": "A systematic method used by scientists to solve problems related to science."
+          "q": "What is the **scientific method**?",
+          "choices": [
+            "A systematic way of solving science problems through observation, hypothesis, experiment, analysis and conclusion",
+            "A method of guessing answers without doing experiments",
+            "A fixed set of calculations used only in physics",
+            "A way of proving a hypothesis before testing it"
+          ],
+          "answer": 0,
+          "a": "The scientific method is a systematic way of solving science problems: making observations, forming a hypothesis, planning and carrying out an experiment, analysing the data and drawing a conclusion."
         },
         {
-          "q": "What is a hypothesis?",
-          "a": "A general statement about the relationship between a manipulated variable and a responding variable that can be tested."
+          "q": "What is a **hypothesis**?",
+          "choices": [
+            "A testable general statement linking the manipulated variable to the responding variable",
+            "A conclusion drawn after analysing experimental data",
+            "A quantity kept constant during an experiment",
+            "A prediction that cannot be tested by experiment"
+          ],
+          "answer": 0,
+          "a": "A hypothesis is a testable general statement linking the manipulated variable to the responding variable."
         },
         {
-          "q": "In Experiment 1.1, state the manipulated, responding and fixed variables.",
-          "a": "Manipulated: temperature of water. Responding: solubility of salt. Fixed: volume of water, mass of salt, time."
+          "q": "In an experiment on how temperature affects the solubility of salt in water, which is the **responding variable**?",
+          "choices": [
+            "The solubility of the salt",
+            "The temperature of the water",
+            "The volume of water",
+            "The mass of salt"
+          ],
+          "answer": 0,
+          "a": "The manipulated variable is the temperature of the water; the responding variable is the solubility of the salt. Volume of water, mass of salt and time are fixed variables."
         },
         {
-          "q": "What is the function of safety goggles?",
-          "a": "To prevent dust or splashes of chemicals from getting into the eyes."
+          "q": "What is the function of **safety goggles**?",
+          "choices": [
+            "To shield the eyes from dust and chemical splashes",
+            "To protect the hands from corrosive chemicals",
+            "To remove toxic vapours from the laboratory",
+            "To measure the temperature of a reaction"
+          ],
+          "answer": 0,
+          "a": "Safety goggles shield the eyes from dust and chemical splashes. Gloves protect the hands and a fume chamber removes toxic vapours."
         },
         {
-          "q": "What is a fume chamber used for?",
-          "a": "To carry out experiments that release toxic vapours, cause combustion or produce pungent smells."
+          "q": "What is a **fume chamber** used for?",
+          "choices": [
+            "For experiments that give off toxic vapours, may catch fire or produce strong smells",
+            "For storing food and drink samples",
+            "For heating substances at very high pressure",
+            "For measuring the volume of gases produced"
+          ],
+          "answer": 0,
+          "a": "A fume chamber is used for experiments that give off toxic vapours, may catch fire, or produce strong smells, so that the vapours are carried away safely."
         },
         {
-          "q": "Why are sodium and potassium stored in paraffin oil?",
-          "a": "To prevent them from reacting with moisture in the air."
+          "q": "Why are **sodium and potassium** stored in paraffin oil?",
+          "choices": [
+            "To keep moisture and air away because they react vigorously with water and oxygen",
+            "To make them easier to cut into small pieces",
+            "To prevent them from melting at room temperature",
+            "To increase their reactivity before use"
+          ],
+          "answer": 0,
+          "a": "Sodium and potassium react vigorously with water and oxygen, so they are kept under paraffin oil to keep moisture and air away."
         },
         {
-          "q": "Why are concentrated nitric acid and silver nitrate solution stored in dark bottles?",
-          "a": "They decompose easily in the presence of light."
+          "q": "Why are **concentrated nitric acid** and **silver nitrate solution** kept in dark bottles?",
+          "choices": [
+            "Both decompose readily when exposed to light",
+            "Both evaporate quickly in bright light",
+            "Both react with the glass bottle in light",
+            "Both become more concentrated in light"
+          ],
+          "answer": 0,
+          "a": "Both decompose readily when exposed to light, so dark bottles are used to protect them."
         },
         {
-          "q": "How should high-concentration hydrogen peroxide waste be disposed of?",
-          "a": "Dilute with water, add sodium sulphite for decomposition, then pour into the sink."
+          "q": "How should **high-concentration hydrogen peroxide waste** be disposed of?",
+          "choices": [
+            "Dilute it with water and add sodium sulphite to decompose it before pouring it into the sink",
+            "Pour it directly into the sink without treatment",
+            "Store it in a dark bottle indefinitely",
+            "Mix it with concentrated acid before disposal"
+          ],
+          "answer": 0,
+          "a": "The waste is diluted with water and sodium sulphite is added to decompose the hydrogen peroxide before it is poured into the sink."
         },
         {
-          "q": "Why can organic solvent wastes not be poured into the sink?",
-          "a": "They are toxic, carcinogenic, volatile and inflammable and would pollute the water source and environment."
+          "q": "Why must **organic solvent waste** not be poured into the sink?",
+          "choices": [
+            "Collect it in labelled waste containers because it is toxic, carcinogenic, volatile and inflammable",
+            "Pour it into the sink because it evaporates quickly",
+            "Dilute it with water and pour it away",
+            "Store it together with food waste"
+          ],
+          "answer": 0,
+          "a": "Organic solvents are toxic, carcinogenic, volatile and inflammable, so they must be collected in labelled waste containers — pouring them away pollutes water sources and the environment."
         },
         {
-          "q": "What should be sprinkled over a mercury spill?",
-          "a": "Sulphur powder."
+          "q": "What should be sprinkled over a **mercury spill**?",
+          "choices": [
+            "Sprinkle sulphur powder over it",
+            "Add water to dissolve it",
+            "Add sodium chloride to neutralise it",
+            "Cover it with paraffin oil"
+          ],
+          "answer": 0,
+          "a": "Sulphur powder is sprinkled on the spill to combine with the mercury, making it easier and safer to clean up."
         },
         {
-          "q": "Why should mercury not be touched?",
-          "a": "It can be absorbed into the body through the skin and its vapour is poisonous."
+          "q": "Why must **mercury** never be touched with bare hands?",
+          "choices": [
+            "It can be absorbed through the skin and its vapour is poisonous",
+            "It is strongly radioactive",
+            "It reacts violently with water",
+            "It catches fire when exposed to air"
+          ],
+          "answer": 0,
+          "a": "Mercury can be absorbed into the body through the skin and its vapour is poisonous, so it must never be handled directly."
         },
         {
-          "q": "What does CSDS stand for and what does it provide?",
-          "a": "Chemical Safety Data Sheet - information on poisoning, storage, handling and emergency management of chemicals."
+          "q": "What does **CSDS** stand for, and what does it provide?",
+          "choices": [
+            "Chemical Safety Data Sheet — information on poisoning, storage, handling and emergency management",
+            "Chemical Standard Data System — a list of chemical prices",
+            "Chemical Storage and Disposal Schedule — a laboratory timetable",
+            "Chemical Safety Detector Sheet — a record of toxicity measurements"
+          ],
+          "answer": 0,
+          "a": "CSDS is the Chemical Safety Data Sheet. It gives information on poisoning, storage, handling and emergency management for each chemical."
         }
       ],
       "flashcards": [
@@ -251,96 +377,257 @@
       ],
       "questions": [
         {
-          "q": "Define matter.",
-          "a": "Anything that has mass and occupies space."
+          "q": "Define **matter**.",
+          "choices": [
+            "Anything that has mass and occupies space",
+            "Anything that can be seen with the naked eye",
+            "Anything that has energy and can move",
+            "Anything made only of atoms of one element"
+          ],
+          "answer": 0,
+          "a": "Matter is anything that has mass and occupies space. It exists as solid, liquid, gas or plasma."
         },
         {
-          "q": "What is plasma?",
-          "a": "The fourth state of matter - an ionised gas; most stars exist as plasma."
+          "q": "What is **plasma**?",
+          "choices": [
+            "An ionised gas, the fourth state of matter",
+            "A gas cooled to absolute zero",
+            "A liquid crystal state of matter",
+            "A solid with freely moving ions"
+          ],
+          "answer": 0,
+          "a": "Plasma is the fourth state of matter: an ionised gas. Most stars, including the Sun, exist as plasma."
         },
         {
-          "q": "Name the process: solid to gas directly.",
-          "a": "Sublimation."
+          "q": "Name the process in which a **solid changes directly into a gas**.",
+          "choices": [
+            "Sublimation",
+            "Deposition",
+            "Condensation",
+            "Evaporation"
+          ],
+          "answer": 0,
+          "a": "Solid → gas directly is sublimation (e.g. iodine, naphthalene, dry ice)."
         },
         {
-          "q": "Name the process: gas to solid directly.",
-          "a": "Deposition."
+          "q": "Name the process in which a **gas changes directly into a solid**.",
+          "choices": [
+            "Deposition",
+            "Sublimation",
+            "Melting",
+            "Freezing"
+          ],
+          "answer": 0,
+          "a": "Gas → solid directly is deposition, the reverse of sublimation."
         },
         {
-          "q": "Define melting point.",
-          "a": "The constant temperature at which a substance changes from solid to liquid at a specific pressure."
+          "q": "Define **melting point**.",
+          "choices": [
+            "The constant temperature at which a solid changes into a liquid at a given pressure",
+            "The temperature at which a liquid changes into a gas",
+            "The temperature at which a gas changes directly into a solid",
+            "The highest temperature a solid reaches before it decomposes"
+          ],
+          "answer": 0,
+          "a": "The melting point is the constant temperature at which a solid changes into a liquid at a given pressure. For a pure substance the temperature stays constant while melting."
         },
         {
-          "q": "Why is the temperature constant during melting?",
-          "a": "Heat absorbed is used to overcome the attraction forces between particles, not to increase kinetic energy."
+          "q": "Why does the temperature stay **constant** while a solid melts?",
+          "choices": [
+            "Heat is used to overcome forces of attraction between particles, not to increase their kinetic energy",
+            "Heat is not supplied during melting",
+            "Particles lose kinetic energy as they melt",
+            "The thermometer cannot measure temperature during a change of state"
+          ],
+          "answer": 0,
+          "a": "During melting the heat supplied is used to overcome the forces of attraction between particles, not to increase their kinetic energy, so the temperature does not rise."
         },
         {
-          "q": "Why is the temperature constant during freezing?",
-          "a": "Heat lost to the surroundings is balanced by heat released as particles attract each other to form solid."
+          "q": "Why does the temperature stay **constant** while a liquid freezes?",
+          "choices": [
+            "Heat released as particles form the solid balances the heat lost to the surroundings",
+            "No heat is released when a liquid freezes",
+            "The particles stop moving completely",
+            "The temperature rises as the solid forms"
+          ],
+          "answer": 0,
+          "a": "As the particles come together to form the solid, heat is released. This released heat balances the heat lost to the surroundings, so the temperature stays constant."
         },
         {
-          "q": "Why is naphthalene heated using a water bath?",
-          "a": "For slow, uniform heating and to avoid direct heating of a flammable substance."
+          "q": "Why is **naphthalene** heated in a water bath rather than over a direct flame?",
+          "choices": [
+            "A water bath gives slow, even heating and avoids direct heating of flammable naphthalene",
+            "A water bath heats naphthalene faster than a flame",
+            "Naphthalene reacts with water to form a gas",
+            "A water bath prevents naphthalene from melting"
+          ],
+          "answer": 0,
+          "a": "A water bath gives slow, even heating and avoids direct heating of naphthalene, which is flammable."
         },
         {
-          "q": "Why is naphthalene stirred continuously during cooling?",
-          "a": "To ensure uniform cooling and prevent supercooling."
+          "q": "Why is naphthalene **stirred continuously** while it cools?",
+          "choices": [
+            "To give uniform cooling and prevent supercooling",
+            "To increase the freezing point",
+            "To make the naphthalene freeze faster than its melting point",
+            "To prevent naphthalene from solidifying"
+          ],
+          "answer": 0,
+          "a": "Stirring gives uniform cooling and prevents supercooling, where the liquid stays liquid below its freezing point."
         },
         {
-          "q": "State the relative charge and mass of an electron.",
-          "a": "-1 and 1/1840."
+          "q": "What are the relative **charge and mass** of an electron?",
+          "choices": [
+            "Charge -1 and relative mass 1/1840",
+            "Charge +1 and relative mass 1",
+            "Charge 0 and relative mass 1",
+            "Charge -1 and relative mass 1"
+          ],
+          "answer": 0,
+          "a": "An electron has a charge of $-1$ and a relative mass of $\\tfrac{1}{1840}$ compared with a proton."
         },
         {
-          "q": "Who discovered the neutron?",
-          "a": "James Chadwick."
+          "q": "Who discovered the **neutron**?",
+          "choices": [
+            "James Chadwick",
+            "J.J. Thomson",
+            "Ernest Rutherford",
+            "Niels Bohr"
+          ],
+          "answer": 0,
+          "a": "James Chadwick discovered the neutron. Thomson discovered the electron, Rutherford proposed the nuclear model and Bohr added electron shells."
         },
         {
-          "q": "Which scientist proposed electrons move in shells around the nucleus?",
-          "a": "Niels Bohr."
+          "q": "Which scientist proposed that **electrons move in shells** around the nucleus?",
+          "choices": [
+            "Niels Bohr",
+            "James Chadwick",
+            "J.J. Thomson",
+            "John Dalton"
+          ],
+          "answer": 0,
+          "a": "Niels Bohr proposed that electrons move in fixed shells (orbits) around the nucleus."
         },
         {
-          "q": "What did Rutherford's model add?",
-          "a": "A nucleus at the centre containing protons, with most of the mass in the nucleus."
+          "q": "What did **Rutherford's model** add to the atomic model?",
+          "choices": [
+            "A small, dense, positively charged nucleus at the centre, containing most of the atom's mass",
+            "Electrons embedded in a uniform positive sphere",
+            "Electrons in fixed shells around a nucleus",
+            "Atoms as indivisible solid spheres"
+          ],
+          "answer": 0,
+          "a": "Rutherford's model placed a small, dense, positively charged nucleus containing the protons at the centre of the atom, with most of the atom's mass in the nucleus."
         },
         {
-          "q": "Define nucleon number.",
-          "a": "Total number of protons and neutrons in the nucleus."
+          "q": "Define **nucleon number**.",
+          "choices": [
+            "The total number of protons and neutrons in the nucleus",
+            "The number of protons only",
+            "The number of electrons in the outermost shell",
+            "The total number of protons and electrons"
+          ],
+          "answer": 0,
+          "a": "Nucleon number (mass number, A) is the total number of protons and neutrons in the nucleus. Proton number (Z) counts only the protons."
         },
         {
-          "q": "An atom has 13 protons and 14 neutrons. State its proton and nucleon numbers.",
-          "a": "Proton number 13; nucleon number 27."
+          "q": "An atom has **13 protons** and **14 neutrons**. What are its proton number and nucleon number?",
+          "choices": [
+            "Proton number 13, nucleon number 27",
+            "Proton number 13, nucleon number 13",
+            "Proton number 14, nucleon number 27",
+            "Proton number 27, nucleon number 13"
+          ],
+          "answer": 0,
+          "a": "Proton number = number of protons = 13. Nucleon number = protons + neutrons = 13 + 14 = 27."
         },
         {
-          "q": "How many neutrons does a potassium atom (A=39, Z=19) have?",
-          "a": "20."
+          "q": "How many **neutrons** does a potassium atom with $A = 39$ and $Z = 19$ have?",
+          "choices": [
+            "20",
+            "19",
+            "39",
+            "58"
+          ],
+          "answer": 0,
+          "a": "Neutrons $= A - Z = 39 - 19 = 20$."
         },
         {
-          "q": "Write the electron arrangement of aluminium (Z=13).",
-          "a": "2.8.3 (3 valence electrons)."
+          "q": "What is the **electron arrangement** of aluminium ($Z = 13$)?",
+          "choices": [
+            "2.8.3",
+            "2.8.8",
+            "2.8.2",
+            "2.8.4"
+          ],
+          "answer": 0,
+          "a": "Aluminium has 13 electrons: 2 in the first shell, 8 in the second and 3 in the third, written 2.8.3. It has 3 valence electrons."
         },
         {
-          "q": "What are isotopes?",
-          "a": "Atoms of the same element with the same number of protons but different numbers of neutrons."
+          "q": "What are **isotopes**?",
+          "choices": [
+            "Atoms of the same element with the same proton number but different neutron numbers",
+            "Atoms of different elements with the same nucleon number",
+            "Atoms with the same number of neutrons but different proton numbers",
+            "Ions of the same element with different charges"
+          ],
+          "answer": 0,
+          "a": "Isotopes are atoms of the same element with the same proton number but different neutron numbers, so they have different nucleon numbers."
         },
         {
-          "q": "Calculate RAM of chlorine: 75% Cl-35 and 25% Cl-37.",
-          "a": "(75x35 + 25x37)/100 = 35.5."
+          "q": "Chlorine consists of **75% Cl-35** and **25% Cl-37**. What is its relative atomic mass?",
+          "choices": [
+            "35.5",
+            "35.0",
+            "36.0",
+            "37.0"
+          ],
+          "answer": 0,
+          "a": "$\\text{RAM} = \\dfrac{(75 \\times 35) + (25 \\times 37)}{100} = \\dfrac{2625 + 925}{100} = 35.5$"
         },
         {
-          "q": "Calculate RAM of magnesium: 79% Mg-24, 10% Mg-25, 11% Mg-26.",
-          "a": "24.32."
+          "q": "Magnesium is **79% Mg-24**, **10% Mg-25** and **11% Mg-26**. What is its relative atomic mass?",
+          "choices": [
+            "24.32",
+            "24.00",
+            "24.50",
+            "25.00"
+          ],
+          "answer": 0,
+          "a": "$\\text{RAM} = \\dfrac{(79 \\times 24) + (10 \\times 25) + (11 \\times 26)}{100} = \\dfrac{1896 + 250 + 286}{100} = 24.32$"
         },
         {
-          "q": "State two uses of cobalt-60.",
-          "a": "Radiotherapy to kill cancer cells and sterilising surgical tools."
+          "q": "Which pair gives two uses of **cobalt-60**?",
+          "choices": [
+            "Radiotherapy and sterilising surgical instruments",
+            "Radiocarbon dating and leak detection",
+            "Detecting underground pipe leaks and sterilising food",
+            "Smoke detectors and cancer treatment"
+          ],
+          "answer": 0,
+          "a": "Cobalt-60 is used in radiotherapy to destroy cancer cells and to sterilise surgical instruments."
         },
         {
-          "q": "Which isotope is used to estimate the age of fossils?",
-          "a": "Carbon-14."
+          "q": "Which isotope is used to **estimate the age of fossils**?",
+          "choices": [
+            "Carbon-14",
+            "Cobalt-60",
+            "Sodium-24",
+            "Uranium-235"
+          ],
+          "answer": 0,
+          "a": "Carbon-14 is used for radiocarbon dating of once-living material such as fossils and archaeological remains."
         },
         {
-          "q": "Which isotope detects leakage in underground pipes?",
-          "a": "Sodium-24."
+          "q": "Which isotope is used to **detect leaks in underground pipes**?",
+          "choices": [
+            "Sodium-24",
+            "Carbon-14",
+            "Cobalt-60",
+            "Iodine-131"
+          ],
+          "answer": 0,
+          "a": "Sodium-24 is a tracer used to detect leaks in underground pipes. Cobalt-60 is for radiotherapy and carbon-14 for dating."
         }
       ],
       "flashcards": [
@@ -540,123 +827,333 @@
       "questions": [
         {
           "q": "Define relative atomic mass based on the carbon-12 scale.",
-          "a": "The average mass of one atom of the element compared with 1/12 of the mass of one carbon-12 atom."
+          "a": "The average mass of one atom of the element compared with 1/12 of the mass of one carbon-12 atom.",
+          "choices": [
+            "The average mass of one atom of the element compared with 1/12 the mass of one carbon-12 atom",
+            "The mass of one mole of the element in grams",
+            "The mass of one atom of the element in kilograms",
+            "The number of atoms in one mole of the element"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is carbon-12 used as the standard?",
-          "a": "It is a solid at room temperature and easily handled, combines with many elements, and is the major isotope (99%)."
+          "a": "It is a solid at room temperature and easily handled, combines with many elements, and is the major isotope (99%).",
+          "choices": [
+            "It is a solid, easily handled, combines with many elements and is the major isotope (99%)",
+            "It is the lightest element in the Periodic Table",
+            "It is a gas at room temperature and easy to collect",
+            "It is radioactive and easy to detect"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate RMM of glucose C6H12O6 (H=1, C=12, O=16).",
-          "a": "180."
+          "a": "180.",
+          "choices": [
+            "180",
+            "160",
+            "342",
+            "90"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate RFM of Al2(SO4)3 (Al=27, S=32, O=16).",
-          "a": "342."
+          "a": "342.",
+          "choices": [
+            "342",
+            "150",
+            "315",
+            "294"
+          ],
+          "answer": 0
         },
         {
           "q": "State the Avogadro constant.",
-          "a": "6.02 x 10^23 mol^-1."
+          "a": "6.02 x 10^23 mol^-1.",
+          "choices": [
+            "6.02 × 10^23 mol^-1",
+            "6.02 × 10^22 mol^-1",
+            "3.01 × 10^23 mol^-1",
+            "1.00 × 10^23 mol^-1"
+          ],
+          "answer": 0
         },
         {
           "q": "How many atoms are in 0.2 mol of Mg?",
-          "a": "1.204 x 10^23 atoms."
+          "a": "1.204 x 10^23 atoms.",
+          "choices": [
+            "1.204 × 10^23 atoms",
+            "1.204 × 10^22 atoms",
+            "6.02 × 10^23 atoms",
+            "2.408 × 10^23 atoms"
+          ],
+          "answer": 0
         },
         {
           "q": "How many oxygen atoms are in 2 mol of O2?",
-          "a": "2.408 x 10^24 atoms."
+          "a": "2.408 x 10^24 atoms.",
+          "choices": [
+            "2.408 × 10^24 atoms",
+            "1.204 × 10^24 atoms",
+            "2.408 × 10^23 atoms",
+            "6.02 × 10^23 atoms"
+          ],
+          "answer": 0
         },
         {
           "q": "Define molar mass.",
-          "a": "The mass of one mole of substance (g mol^-1)."
+          "a": "The mass of one mole of substance (g mol^-1).",
+          "choices": [
+            "The mass of one mole of a substance in g mol^-1",
+            "The mass of one molecule of a substance in g",
+            "The volume of one mole of a gas in dm^3",
+            "The number of particles in one mole of a substance"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the mass of 1.5 mol of aluminium (Al=27)?",
-          "a": "40.5 g."
+          "a": "40.5 g.",
+          "choices": [
+            "40.5 g",
+            "27 g",
+            "13.5 g",
+            "54 g"
+          ],
+          "answer": 0
         },
         {
           "q": "How many moles are in 32 g of SO2?",
-          "a": "0.5 mol."
+          "a": "0.5 mol.",
+          "choices": [
+            "0.5 mol",
+            "1.0 mol",
+            "2.0 mol",
+            "0.25 mol"
+          ],
+          "answer": 0
         },
         {
           "q": "Define molar volume and give its values.",
-          "a": "Volume of 1 mol of gas: 22.4 dm3/mol at STP, 24 dm3/mol at room conditions."
+          "a": "Volume of 1 mol of gas: 22.4 dm3/mol at STP, 24 dm3/mol at room conditions.",
+          "choices": [
+            "22.4 dm^3/mol at STP and 24 dm^3/mol at room conditions",
+            "24 dm^3/mol at STP and 22.4 dm^3/mol at room conditions",
+            "22.4 dm^3/mol at both STP and room conditions",
+            "24 dm^3/mol at both STP and room conditions"
+          ],
+          "answer": 0
         },
         {
           "q": "Define STP and room conditions.",
-          "a": "STP: 0 C and 1 atm. Room conditions: 25 C and 1 atm."
+          "a": "STP: 0 C and 1 atm. Room conditions: 25 C and 1 atm.",
+          "choices": [
+            "STP: 0 °C and 1 atm; room conditions: 25 °C and 1 atm",
+            "STP: 25 °C and 1 atm; room conditions: 0 °C and 1 atm",
+            "STP: 0 °C and 2 atm; room conditions: 25 °C and 2 atm",
+            "STP: 100 °C and 1 atm; room conditions: 25 °C and 1 atm"
+          ],
+          "answer": 0
         },
         {
           "q": "Find the volume of 26.4 g CO2 at room conditions.",
-          "a": "14.4 dm3."
+          "a": "14.4 dm3.",
+          "choices": [
+            "14.4 dm^3",
+            "13.2 dm^3",
+            "22.4 dm^3",
+            "6.72 dm^3"
+          ],
+          "answer": 0
         },
         {
           "q": "How many molecules are in 672 cm3 of H2 at STP?",
-          "a": "1.806 x 10^22."
+          "a": "1.806 x 10^22.",
+          "choices": [
+            "1.806 × 10^22",
+            "1.806 × 10^23",
+            "6.02 × 10^22",
+            "3.01 × 10^22"
+          ],
+          "answer": 0
         },
         {
           "q": "Define empirical formula and molecular formula.",
-          "a": "Empirical: simplest ratio of atoms of each element. Molecular: actual number of atoms in a molecule."
+          "a": "Empirical: simplest ratio of atoms of each element. Molecular: actual number of atoms in a molecule.",
+          "choices": [
+            "Empirical formula = simplest ratio of atoms; molecular formula = actual number of atoms in a molecule",
+            "Empirical formula = actual number of atoms; molecular formula = simplest ratio of atoms",
+            "Empirical formula = mass ratio; molecular formula = mole ratio",
+            "Empirical formula and molecular formula always have the same formula"
+          ],
+          "answer": 0
         },
         {
           "q": "1.35 g Al combines with 1.2 g O. Find the empirical formula.",
-          "a": "Al2O3."
+          "a": "Al2O3.",
+          "choices": [
+            "Al2O3",
+            "AlO",
+            "Al2O",
+            "Al3O2"
+          ],
+          "answer": 0
         },
         {
           "q": "A compound has empirical formula CH2 and RMM 56. Find the molecular formula.",
-          "a": "C4H8."
+          "a": "C4H8.",
+          "choices": [
+            "C4H8",
+            "C2H4",
+            "C3H6",
+            "C5H10"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is Mg ribbon rubbed with sandpaper before heating?",
-          "a": "To remove the oxide layer on its surface."
+          "a": "To remove the oxide layer on its surface.",
+          "choices": [
+            "To remove the oxide layer on its surface",
+            "To make the ribbon smoother and shinier",
+            "To prevent the ribbon from burning",
+            "To increase the mass of the ribbon"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is hydrogen allowed to flow before heating CuO?",
-          "a": "To remove air and prevent an explosion."
+          "a": "To remove air and prevent an explosion.",
+          "choices": [
+            "To remove air and prevent an explosion",
+            "To cool the apparatus before heating",
+            "To provide hydrogen for the reaction",
+            "To prevent copper from melting"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is hydrogen flow continued until the tube cools?",
-          "a": "To prevent hot copper from being oxidised again by air."
+          "a": "To prevent hot copper from being oxidised again by air.",
+          "choices": [
+            "To prevent hot copper from being oxidised again by air",
+            "To cool the tube faster",
+            "To remove unreacted copper oxide",
+            "To prevent hydrogen from escaping"
+          ],
+          "answer": 0
         },
         {
           "q": "Why can the empirical formula of CuO not be found by heating copper in air?",
-          "a": "Copper is less reactive towards oxygen, so CuO is heated in hydrogen to remove oxygen."
+          "a": "Copper is less reactive towards oxygen, so CuO is heated in hydrogen to remove oxygen.",
+          "choices": [
+            "Copper is less reactive towards oxygen, so CuO is heated in hydrogen to remove oxygen",
+            "Copper reacts too violently with oxygen in air",
+            "Copper oxide decomposes completely on heating in air",
+            "Air contains too little oxygen to react with copper"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the formula of aluminium oxide using cross-change.",
-          "a": "Al2O3."
+          "a": "Al2O3.",
+          "choices": [
+            "Al2O3",
+            "AlO",
+            "Al3O2",
+            "Al2O"
+          ],
+          "answer": 0
         },
         {
           "q": "Name Fe2O3 and FeO.",
-          "a": "Iron(III) oxide and iron(II) oxide."
+          "a": "Iron(III) oxide and iron(II) oxide.",
+          "choices": [
+            "Iron(III) oxide and iron(II) oxide",
+            "Iron(II) oxide and iron(III) oxide",
+            "Iron oxide and iron peroxide",
+            "Iron(III) oxide and iron(III) oxide"
+          ],
+          "answer": 0
         },
         {
           "q": "Name N2O3.",
-          "a": "Dinitrogen trioxide."
+          "a": "Dinitrogen trioxide.",
+          "choices": [
+            "Dinitrogen trioxide",
+            "Nitrogen trioxide",
+            "Dinitrogen oxide",
+            "Nitrogen(III) oxide"
+          ],
+          "answer": 0
         },
         {
           "q": "Why must chemical equations be balanced?",
-          "a": "Law of conservation of mass: atoms of each element are equal on both sides."
+          "a": "Law of conservation of mass: atoms of each element are equal on both sides.",
+          "choices": [
+            "Law of conservation of mass",
+            "Law of definite proportions",
+            "Law of conservation of energy",
+            "Law of multiple proportions"
+          ],
+          "answer": 0
         },
         {
           "q": "Balance: Zn + AgNO3 -> Zn(NO3)2 + Ag.",
-          "a": "Zn + 2AgNO3 -> Zn(NO3)2 + 2Ag."
+          "a": "Zn + 2AgNO3 -> Zn(NO3)2 + 2Ag.",
+          "choices": [
+            "Zn + 2AgNO3 -> Zn(NO3)2 + 2Ag",
+            "Zn + AgNO3 -> Zn(NO3)2 + Ag",
+            "2Zn + AgNO3 -> Zn(NO3)2 + 2Ag",
+            "Zn + 2AgNO3 -> ZnNO3 + 2Ag"
+          ],
+          "answer": 0
         },
         {
           "q": "What does delta above an arrow mean?",
-          "a": "Heating is required."
+          "a": "Heating is required.",
+          "choices": [
+            "Heating is required",
+            "A catalyst is added",
+            "Light is required",
+            "Pressure is applied"
+          ],
+          "answer": 0
         },
         {
           "q": "What is stoichiometry?",
-          "a": "The quantitative study of the composition of substances in a chemical reaction."
+          "a": "The quantitative study of the composition of substances in a chemical reaction.",
+          "choices": [
+            "The quantitative study of the composition of substances in a chemical reaction",
+            "The study of the speed of chemical reactions",
+            "The study of energy changes during chemical reactions",
+            "The study of reversible reactions at equilibrium"
+          ],
+          "answer": 0
         },
         {
           "q": "What mass of Al2O3 forms from 5.4 g Al (4Al + 3O2 -> 2Al2O3)?",
-          "a": "10.2 g."
+          "a": "10.2 g.",
+          "choices": [
+            "10.2 g",
+            "5.4 g",
+            "20.4 g",
+            "15.3 g"
+          ],
+          "answer": 0
         },
         {
           "q": "What volume of O2 is needed to burn 4.8 g Mg completely at room conditions?",
-          "a": "2.4 dm3."
+          "a": "2.4 dm3.",
+          "choices": [
+            "2.4 dm^3",
+            "1.2 dm^3",
+            "4.8 dm^3",
+            "0.24 dm^3"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [
@@ -839,119 +1336,322 @@
       "questions": [
         {
           "q": "Who classified elements into gases, non-metals, metals and metal oxides?",
-          "a": "Antoine Lavoisier."
+          "a": "Antoine Lavoisier.",
+          "choices": [
+            "Antoine Lavoisier",
+            "Johann Dobereiner",
+            "John Newlands",
+            "Dmitri Mendeleev"
+          ],
+          "answer": 0
         },
         {
           "q": "What is a triad?",
-          "a": "A group of three elements with similar chemical properties (Dobereiner)."
+          "a": "A group of three elements with similar chemical properties (Dobereiner).",
+          "choices": [
+            "A group of three elements with similar chemical properties",
+            "A row of eight elements with repeating properties",
+            "A vertical column of elements with the same number of valence electrons",
+            "A pair of elements with the same nucleon number"
+          ],
+          "answer": 0
         },
         {
           "q": "State Newlands' Law of Octaves.",
-          "a": "When elements are arranged by increasing atomic mass, properties repeat at every eighth element."
+          "a": "When elements are arranged by increasing atomic mass, properties repeat at every eighth element.",
+          "choices": [
+            "Properties repeat at every eighth element when elements are arranged by increasing atomic mass",
+            "Properties repeat at every eighth element when elements are arranged by increasing proton number",
+            "Elements with similar properties always form groups of three",
+            "Elements should be arranged in alphabetical order"
+          ],
+          "answer": 0
         },
         {
           "q": "How did Mendeleev predict undiscovered elements?",
-          "a": "He left empty spaces and predicted properties from elements above and below."
+          "a": "He left empty spaces and predicted properties from elements above and below.",
+          "choices": [
+            "He left empty spaces and predicted properties from the elements above and below",
+            "He used X-rays to measure the atomic numbers of all elements",
+            "He arranged the elements alphabetically by their symbols",
+            "He measured the densities of every known element"
+          ],
+          "answer": 0
         },
         {
           "q": "On what basis did Moseley arrange the elements?",
-          "a": "Increasing proton number."
+          "a": "Increasing proton number.",
+          "choices": [
+            "Increasing proton number",
+            "Increasing atomic mass",
+            "Increasing density",
+            "Increasing reactivity"
+          ],
+          "answer": 0
         },
         {
           "q": "How many groups and periods are in the Periodic Table?",
-          "a": "18 groups and 7 periods."
+          "a": "18 groups and 7 periods.",
+          "choices": [
+            "18 groups and 7 periods",
+            "7 groups and 18 periods",
+            "8 groups and 7 periods",
+            "18 groups and 8 periods"
+          ],
+          "answer": 0
         },
         {
           "q": "How do you determine the group of an element with 3-8 valence electrons?",
-          "a": "Group = number of valence electrons + 10."
+          "a": "Group = number of valence electrons + 10.",
+          "choices": [
+            "Group = number of valence electrons + 10",
+            "Group = number of valence electrons + 8",
+            "Group = number of valence electrons + 2",
+            "Group = number of valence electrons"
+          ],
+          "answer": 0
         },
         {
           "q": "What determines the period of an element?",
-          "a": "The number of shells filled with electrons."
+          "a": "The number of shells filled with electrons.",
+          "choices": [
+            "The number of shells filled with electrons",
+            "The number of valence electrons",
+            "The number of protons in the nucleus",
+            "The number of neutrons in the nucleus"
+          ],
+          "answer": 0
         },
         {
           "q": "Why are noble gases inert?",
-          "a": "They have a stable duplet/octet electron arrangement, so they do not donate, accept or share electrons."
+          "a": "They have a stable duplet/octet electron arrangement, so they do not donate, accept or share electrons.",
+          "choices": [
+            "They have a stable duplet or octet electron arrangement",
+            "They have only one valence electron",
+            "They are all radioactive",
+            "They have no electrons"
+          ],
+          "answer": 0
         },
         {
           "q": "How does the boiling point change down Group 18 and why?",
-          "a": "It increases; larger atoms have stronger attraction forces needing more heat energy."
+          "a": "It increases; larger atoms have stronger attraction forces needing more heat energy.",
+          "choices": [
+            "It increases because larger atoms have stronger attraction forces",
+            "It decreases because the atoms become smaller",
+            "It increases because the atoms become lighter",
+            "It does not change because noble gases are inert"
+          ],
+          "answer": 0
         },
         {
           "q": "State a use of argon.",
-          "a": "Filling electric bulbs / inert atmosphere for welding."
+          "a": "Filling electric bulbs / inert atmosphere for welding.",
+          "choices": [
+            "Filling electric bulbs and providing an inert atmosphere for welding",
+            "Sterilising medical instruments",
+            "Making nitrogen fertilisers",
+            "Producing bright yellow street lights"
+          ],
+          "answer": 0
         },
         {
           "q": "State two physical properties of Group 1 metals.",
-          "a": "Soft, low density (float on water), low melting/boiling points, grey shiny surface."
+          "a": "Soft, low density (float on water), low melting/boiling points, grey shiny surface.",
+          "choices": [
+            "Soft, low density and low melting and boiling points",
+            "Hard, high density and high melting points",
+            "Brittle, poor conductors of electricity",
+            "Colourful gases at room temperature"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the equation for lithium with water.",
-          "a": "2Li + 2H2O -> 2LiOH + H2."
+          "a": "2Li + 2H2O -> 2LiOH + H2.",
+          "choices": [
+            "2Li + 2H2O -> 2LiOH + H2",
+            "Li + H2O -> LiOH + H2",
+            "2Li + H2O -> Li2O + H2",
+            "Li + 2H2O -> Li(OH)2 + H2"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the equation for sodium with chlorine.",
-          "a": "2Na + Cl2 -> 2NaCl."
+          "a": "2Na + Cl2 -> 2NaCl.",
+          "choices": [
+            "2Na + Cl2 -> 2NaCl",
+            "Na + Cl2 -> NaCl2",
+            "2Na + Cl2 -> 2NaCl2",
+            "Na + 2Cl2 -> NaCl"
+          ],
+          "answer": 0
         },
         {
           "q": "Explain why potassium is more reactive than lithium.",
-          "a": "K has more shells, bigger atom, valence electron further from nucleus, weaker attraction, so it donates the electron more easily."
+          "a": "K has more shells, bigger atom, valence electron further from nucleus, weaker attraction, so it donates the electron more easily.",
+          "choices": [
+            "Potassium has more shells, so its valence electron is further from the nucleus and held less strongly",
+            "Potassium has fewer shells, so its valence electron is closer to the nucleus",
+            "Potassium has more protons, so it attracts its valence electron more strongly",
+            "Potassium has a smaller atomic size than lithium"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do melting points decrease down Group 1?",
-          "a": "Atomic size increases, attraction between atoms weakens so less heat energy is needed."
+          "a": "Atomic size increases, attraction between atoms weakens so less heat energy is needed.",
+          "choices": [
+            "Atomic size increases and the attraction between atoms weakens",
+            "Atomic size decreases and the attraction between atoms strengthens",
+            "The density of the metals increases",
+            "The reactivity of the metals decreases"
+          ],
+          "answer": 0
         },
         {
           "q": "State the colours of chlorine, bromine and iodine.",
-          "a": "Greenish yellow gas, reddish brown liquid, purplish black solid."
+          "a": "Greenish yellow gas, reddish brown liquid, purplish black solid.",
+          "choices": [
+            "Chlorine: greenish yellow gas; bromine: reddish brown liquid; iodine: purplish black solid",
+            "Chlorine: colourless gas; bromine: colourless liquid; iodine: white solid",
+            "Chlorine: green gas; bromine: purple liquid; iodine: brown solid",
+            "Chlorine: yellow solid; bromine: brown gas; iodine: purple gas"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do boiling points increase down Group 17?",
-          "a": "Larger molecules have stronger intermolecular forces requiring more heat energy."
+          "a": "Larger molecules have stronger intermolecular forces requiring more heat energy.",
+          "choices": [
+            "Larger molecules have stronger intermolecular forces that need more heat to overcome",
+            "Smaller molecules have stronger intermolecular forces",
+            "The metallic bonds between the molecules become stronger",
+            "The ionic bonds between the molecules become stronger"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the equation for chlorine with water.",
-          "a": "Cl2 + H2O -> HCl + HOCl."
+          "a": "Cl2 + H2O -> HCl + HOCl.",
+          "choices": [
+            "Cl2 + H2O -> HCl + HOCl",
+            "Cl2 + H2O -> 2HCl + O2",
+            "Cl2 + 2H2O -> 2HCl + H2O2",
+            "Cl2 + H2O -> HClO2 + HCl"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does reactivity decrease down Group 17?",
-          "a": "The valence shell is further from the nucleus, weaker attraction, harder to receive an electron."
+          "a": "The valence shell is further from the nucleus, weaker attraction, harder to receive an electron.",
+          "choices": [
+            "The valence shell is further from the nucleus, so it is harder to receive an electron",
+            "The valence shell is closer to the nucleus, so it is easier to receive an electron",
+            "The atoms become smaller down the group",
+            "The number of valence electrons increases down the group"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is astatine not used in the school laboratory?",
-          "a": "It is rare and radioactive (unstable)."
+          "a": "It is rare and radioactive (unstable).",
+          "choices": [
+            "It is rare and radioactive",
+            "It is too reactive to handle",
+            "It is too expensive to buy",
+            "It is a gas at room temperature"
+          ],
+          "answer": 0
         },
         {
           "q": "State the trend in atomic size across Period 3 and explain.",
-          "a": "Decreases; proton number increases so nuclear attraction on electrons increases."
+          "a": "Decreases; proton number increases so nuclear attraction on electrons increases.",
+          "choices": [
+            "It decreases because the proton number increases and nuclear attraction on the electrons increases",
+            "It increases because the number of shells increases",
+            "It remains constant across the period",
+            "It increases because the number of electrons increases"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the amphoteric oxide in Period 3.",
-          "a": "Aluminium oxide, Al2O3."
+          "a": "Aluminium oxide, Al2O3.",
+          "choices": [
+            "Aluminium oxide, Al2O3",
+            "Sodium oxide, Na2O",
+            "Sulfur trioxide, SO3",
+            "Silicon dioxide, SiO2"
+          ],
+          "answer": 0
         },
         {
           "q": "How do oxide properties change across Period 3?",
-          "a": "Basic -> amphoteric -> acidic."
+          "a": "Basic -> amphoteric -> acidic.",
+          "choices": [
+            "Basic -> amphoteric -> acidic",
+            "Acidic -> amphoteric -> basic",
+            "Amphoteric -> basic -> acidic",
+            "Acidic -> basic -> amphoteric"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is silicon used in microchips?",
-          "a": "It is a semiconductor (metalloid) that conducts electricity better at high temperature and can be controlled."
+          "a": "It is a semiconductor (metalloid) that conducts electricity better at high temperature and can be controlled.",
+          "choices": [
+            "It is a semiconductor whose conductivity can be controlled",
+            "It is a very good conductor of electricity",
+            "It is a perfect electrical insulator",
+            "It is radioactive and emits electrons"
+          ],
+          "answer": 0
         },
         {
           "q": "State four special characteristics of transition elements.",
-          "a": "Catalysts; coloured ions/compounds; more than one oxidation number; form complex ions."
+          "a": "Catalysts; coloured ions/compounds; more than one oxidation number; form complex ions.",
+          "choices": [
+            "They act as catalysts, form coloured compounds, show more than one oxidation number and form complex ions",
+            "They have only one oxidation number and form colourless compounds",
+            "They are soft, low-density metals with low melting points",
+            "They form only simple ionic compounds and never act as catalysts"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the catalyst in the Haber process.",
-          "a": "Iron."
+          "a": "Iron.",
+          "choices": [
+            "Iron",
+            "Vanadium(V) oxide",
+            "Platinum",
+            "Nickel"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the catalyst in the Contact process.",
-          "a": "Vanadium(V) oxide."
+          "a": "Vanadium(V) oxide.",
+          "choices": [
+            "Vanadium(V) oxide",
+            "Iron",
+            "Platinum",
+            "Nickel"
+          ],
+          "answer": 0
         },
         {
           "q": "Give the colour of Fe2+ and Fe3+.",
-          "a": "Green and brown."
+          "a": "Green and brown.",
+          "choices": [
+            "Fe2+ is green and Fe3+ is brown",
+            "Fe2+ is blue and Fe3+ is green",
+            "Fe2+ is yellow and Fe3+ is colourless",
+            "Fe2+ is purple and Fe3+ is orange"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [
@@ -1198,123 +1898,333 @@
       "questions": [
         {
           "q": "What is a chemical bond?",
-          "a": "A bond formed when atoms transfer or share valence electrons to achieve a stable duplet/octet."
+          "a": "A bond formed when atoms transfer or share valence electrons to achieve a stable duplet/octet.",
+          "choices": [
+            "A bond formed when atoms transfer or share valence electrons to achieve a stable duplet or octet",
+            "A force that holds protons and neutrons together in the nucleus",
+            "The attraction between two positively charged nuclei",
+            "A bond formed when an atom gains or loses protons"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do noble gases not form compounds?",
-          "a": "They already have a stable duplet/octet electron arrangement."
+          "a": "They already have a stable duplet/octet electron arrangement.",
+          "choices": [
+            "They already have a stable duplet or octet electron arrangement",
+            "They have no valence electrons",
+            "They are too heavy to form bonds",
+            "They have unstable nuclei"
+          ],
+          "answer": 0
         },
         {
           "q": "Which electrons are involved in chemical bonds?",
-          "a": "Valence electrons only."
+          "a": "Valence electrons only.",
+          "choices": [
+            "Valence electrons only",
+            "All the electrons in the atom",
+            "Protons in the nucleus",
+            "Neutrons in the nucleus"
+          ],
+          "answer": 0
         },
         {
           "q": "How is an ionic bond formed?",
-          "a": "By transfer of electrons from a metal atom to a non-metal atom, forming ions that attract by electrostatic force."
+          "a": "By transfer of electrons from a metal atom to a non-metal atom, forming ions that attract by electrostatic force.",
+          "choices": [
+            "By transfer of electrons from a metal atom to a non-metal atom, forming ions attracted by electrostatic force",
+            "By sharing electrons between two non-metal atoms",
+            "By attraction between metal ions and delocalised electrons",
+            "By sharing electrons between two metal atoms"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the half-equation for formation of Na+.",
-          "a": "Na -> Na+ + e-."
+          "a": "Na -> Na+ + e-.",
+          "choices": [
+            "Na -> Na+ + e-",
+            "Na+ + e- -> Na",
+            "Na -> Na- + e-",
+            "Na + e- -> Na+"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the half-equation for formation of F-.",
-          "a": "F + e- -> F-."
+          "a": "F + e- -> F-.",
+          "choices": [
+            "F + e- -> F-",
+            "F- -> F + e-",
+            "F -> F+ + e-",
+            "F + 2e- -> F2-"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does Na donate 1 electron rather than accept 7?",
-          "a": "Donating one electron is easier than accepting seven."
+          "a": "Donating one electron is easier than accepting seven.",
+          "choices": [
+            "Donating one electron is easier than accepting seven",
+            "Accepting seven electrons is easier than donating one",
+            "Sodium already has seven valence electrons",
+            "Sodium already has a complete octet"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the ions formed by aluminium and fluorine and the formula of the compound.",
-          "a": "Al3+ and F-; AlF3."
+          "a": "Al3+ and F-; AlF3.",
+          "choices": [
+            "Al3+ and F-, giving AlF3",
+            "Al+ and F-, giving AlF",
+            "Al3+ and F3-, giving AlF3",
+            "Al2+ and F-, giving AlF2"
+          ],
+          "answer": 0
         },
         {
           "q": "How is a covalent bond formed?",
-          "a": "By sharing of electrons between non-metal atoms."
+          "a": "By sharing of electrons between non-metal atoms.",
+          "choices": [
+            "By sharing electrons between non-metal atoms",
+            "By transferring electrons from a metal to a non-metal",
+            "By attraction between positive and negative ions",
+            "By attraction between metal ions and delocalised electrons"
+          ],
+          "answer": 0
         },
         {
           "q": "State the three types of covalent bond with an example each.",
-          "a": "Single (Cl2), double (O2), triple (N2)."
+          "a": "Single (Cl2), double (O2), triple (N2).",
+          "choices": [
+            "Single bond in Cl2, double bond in O2 and triple bond in N2",
+            "Single bond in O2, double bond in N2 and triple bond in Cl2",
+            "Single bond in N2, double bond in Cl2 and triple bond in O2",
+            "Single bond in H2, double bond in O2 and triple bond in F2"
+          ],
+          "answer": 0
         },
         {
           "q": "What does a Lewis structure show?",
-          "a": "Only the valence electrons; a line represents a shared pair."
+          "a": "Only the valence electrons; a line represents a shared pair.",
+          "choices": [
+            "Only the valence electrons, with a line representing a shared pair",
+            "All the electrons, including those in the inner shells",
+            "The protons and neutrons in the nucleus",
+            "Only the ionic charges of the atoms"
+          ],
+          "answer": 0
         },
         {
           "q": "State one similarity and one difference between ionic and covalent bonds.",
-          "a": "Both involve valence electrons; ionic = transfer, covalent = sharing."
+          "a": "Both involve valence electrons; ionic = transfer, covalent = sharing.",
+          "choices": [
+            "Both involve valence electrons; ionic bonds involve transfer while covalent bonds involve sharing",
+            "Both involve valence electrons; ionic bonds involve sharing while covalent bonds involve transfer",
+            "Both involve the transfer of protons between atoms",
+            "Ionic bonds share electrons while covalent bonds transfer electrons"
+          ],
+          "answer": 0
         },
         {
           "q": "Define hydrogen bond.",
-          "a": "Attraction force between H bonded to N, O or F and an N, O or F atom of another molecule."
+          "a": "Attraction force between H bonded to N, O or F and an N, O or F atom of another molecule.",
+          "choices": [
+            "The attraction between H bonded to N, O or F and an N, O or F atom in another molecule",
+            "A covalent bond between H and O within the same molecule",
+            "A bond between two hydrogen atoms",
+            "The electrostatic attraction between two ions"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does ethanol have a high boiling point?",
-          "a": "Hydrogen bonds plus Van der Waals forces between molecules need much heat to overcome."
+          "a": "Hydrogen bonds plus Van der Waals forces between molecules need much heat to overcome.",
+          "choices": [
+            "Hydrogen bonds and van der Waals forces between molecules need much heat to overcome",
+            "Strong covalent bonds between ethanol molecules must be broken",
+            "Ionic bonds between ethanol molecules must be broken",
+            "Metallic bonds between ethanol molecules must be broken"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is ethanol soluble in water?",
-          "a": "It forms hydrogen bonds with water molecules."
+          "a": "It forms hydrogen bonds with water molecules.",
+          "choices": [
+            "It forms hydrogen bonds with water molecules",
+            "It reacts chemically with water to form a new compound",
+            "It is non-polar and mixes with water without attraction",
+            "It forms ionic bonds with water molecules"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does wet hair stick together?",
-          "a": "Protein molecules form hydrogen bonds with water, which also bonds other protein molecules."
+          "a": "Protein molecules form hydrogen bonds with water, which also bonds other protein molecules.",
+          "choices": [
+            "Protein molecules form hydrogen bonds with water and with other protein molecules",
+            "Wet hair becomes magnetic and attracts other hairs",
+            "Only weak van der Waals forces act between the hairs",
+            "Covalent bonds form between the hairs when they are wet"
+          ],
+          "answer": 0
         },
         {
           "q": "Why can HCl not form hydrogen bonds?",
-          "a": "Cl is not N, O or F (not sufficiently electronegative small atom)."
+          "a": "Cl is not N, O or F (not sufficiently electronegative small atom).",
+          "choices": [
+            "Chlorine is not N, O or F, so it is not small and electronegative enough",
+            "HCl is a non-polar molecule",
+            "HCl contains no hydrogen atom",
+            "HCl is an ionic compound"
+          ],
+          "answer": 0
         },
         {
           "q": "Define dative bond.",
-          "a": "A covalent bond where the shared pair of electrons comes from one atom only."
+          "a": "A covalent bond where the shared pair of electrons comes from one atom only.",
+          "choices": [
+            "A covalent bond in which the shared pair of electrons comes from one atom only",
+            "A covalent bond in which each atom contributes one electron",
+            "A bond formed by the transfer of electrons between ions",
+            "The attraction between metal ions and delocalised electrons"
+          ],
+          "answer": 0
         },
         {
           "q": "Explain the formation of NH4+.",
-          "a": "Lone pair on N in NH3 is shared with H+ (no electrons) through a dative bond."
+          "a": "Lone pair on N in NH3 is shared with H+ (no electrons) through a dative bond.",
+          "choices": [
+            "The lone pair on nitrogen in NH3 is shared with H+ to form a dative bond",
+            "Nitrogen donates a proton to H+",
+            "NH3 accepts an electron from H+",
+            "H+ donates a lone pair to NH3"
+          ],
+          "answer": 0
         },
         {
           "q": "Can boron in BF3 form a dative bond with NH3? Why?",
-          "a": "Yes; B has only 6 valence electrons so it accepts N's lone pair to complete octet."
+          "a": "Yes; B has only 6 valence electrons so it accepts N's lone pair to complete octet.",
+          "choices": [
+            "Yes, because boron has only six valence electrons and accepts nitrogen's lone pair",
+            "No, because boron already has a complete octet",
+            "No, because NH3 is a non-polar molecule",
+            "Yes, because nitrogen accepts a lone pair from boron"
+          ],
+          "answer": 0
         },
         {
           "q": "Define metallic bond.",
-          "a": "Electrostatic attraction between the sea of delocalised electrons and positively charged metal ions."
+          "a": "Electrostatic attraction between the sea of delocalised electrons and positively charged metal ions.",
+          "choices": [
+            "The electrostatic attraction between delocalised electrons and positively charged metal ions",
+            "The sharing of electrons between two metal atoms",
+            "The transfer of electrons from one metal atom to another",
+            "The attraction between molecules in a metal"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do metals conduct electricity?",
-          "a": "Delocalised electrons move freely and carry charge from the negative to the positive terminal."
+          "a": "Delocalised electrons move freely and carry charge from the negative to the positive terminal.",
+          "choices": [
+            "Delocalised electrons move freely and carry charge",
+            "Positive ions move freely through the metal",
+            "Protons move freely through the metal",
+            "Whole molecules move freely through the metal"
+          ],
+          "answer": 0
         },
         {
           "q": "Why can't solid ionic compounds conduct electricity?",
-          "a": "Ions are held by strong electrostatic forces and cannot move freely."
+          "a": "Ions are held by strong electrostatic forces and cannot move freely.",
+          "choices": [
+            "Ions are held by strong electrostatic forces in the lattice and cannot move freely",
+            "There are no charged particles at all",
+            "The ions are neutral and cannot carry charge",
+            "The lattice is held together by covalent bonds"
+          ],
+          "answer": 0
         },
         {
           "q": "Why can molten ionic compounds conduct electricity?",
-          "a": "Electrostatic forces are overcome so ions move freely."
+          "a": "Electrostatic forces are overcome so ions move freely.",
+          "choices": [
+            "The electrostatic forces are overcome, so the ions move freely",
+            "The electrons become delocalised and move freely",
+            "The molecules move freely through the liquid",
+            "Protons move freely through the liquid"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do ionic compounds have high melting points?",
-          "a": "Much heat is required to overcome strong electrostatic forces between ions."
+          "a": "Much heat is required to overcome strong electrostatic forces between ions.",
+          "choices": [
+            "Much heat is needed to overcome the strong electrostatic forces between ions",
+            "Only weak van der Waals forces between molecules must be overcome",
+            "Strong covalent bonds within each molecule must be broken",
+            "Metallic bonds between the ions must be broken"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do simple covalent compounds have low melting points?",
-          "a": "Weak Van der Waals forces between molecules need little heat to overcome."
+          "a": "Weak Van der Waals forces between molecules need little heat to overcome.",
+          "choices": [
+            "Weak van der Waals forces between molecules need little heat to overcome",
+            "Strong covalent bonds within each molecule are easily broken",
+            "Strong ionic bonds between molecules are easily broken",
+            "Metallic bonds between molecules are easily broken"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does SiO2 have a high melting point?",
-          "a": "It is a giant molecule; many strong covalent bonds must be broken."
+          "a": "It is a giant molecule; many strong covalent bonds must be broken.",
+          "choices": [
+            "It is a giant molecule, so many strong covalent bonds must be broken",
+            "It is a simple molecule with weak forces between molecules",
+            "It is an ionic lattice held by weak electrostatic forces",
+            "It is held together by metallic bonds"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do ionic compounds dissolve in water?",
-          "a": "Polar water molecules attract the ions and overcome the electrostatic forces/lattice."
+          "a": "Polar water molecules attract the ions and overcome the electrostatic forces/lattice.",
+          "choices": [
+            "Polar water molecules attract the ions and overcome the electrostatic forces of the lattice",
+            "Water reacts chemically with the ions to dissolve them",
+            "The ions are non-polar and mix freely with water",
+            "Water forms covalent bonds with the ions"
+          ],
+          "answer": 0
         },
         {
           "q": "Why are covalent compounds insoluble in water but soluble in organic solvents?",
-          "a": "Their neutral molecules are not attracted by polar water but dissolve in organic solvents."
+          "a": "Their neutral molecules are not attracted by polar water but dissolve in organic solvents.",
+          "choices": [
+            "Their neutral molecules are not attracted by polar water but dissolve in organic solvents",
+            "They are ionic compounds that dissolve only in water",
+            "They react with water to form soluble ions",
+            "They are polar molecules that attract water strongly"
+          ],
+          "answer": 0
         },
         {
           "q": "Give a use of sodium bicarbonate and of glycerol.",
-          "a": "NaHCO3 in antacids; glycerol to moisturise skin."
+          "a": "NaHCO3 in antacids; glycerol to moisturise skin.",
+          "choices": [
+            "Sodium bicarbonate is used in antacids; glycerol is used to moisturise skin",
+            "Sodium bicarbonate is used as a fuel; glycerol is used as an antiseptic",
+            "Sodium bicarbonate is used as a fertiliser; glycerol is used as a solvent",
+            "Sodium bicarbonate is used as a bleach; glycerol is used as a detergent"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [
@@ -1509,171 +2419,465 @@
       "questions": [
         {
           "q": "Define an acid (Arrhenius).",
-          "a": "A substance that ionises in water to produce hydrogen ions, H+."
+          "a": "A substance that ionises in water to produce hydrogen ions, H+.",
+          "choices": [
+            "A substance that ionises in water to produce hydrogen ions, H+",
+            "A substance that accepts hydrogen ions, H+",
+            "A substance that produces hydroxide ions, OH-, in water",
+            "A substance that donates a lone pair of electrons"
+          ],
+          "answer": 0
         },
         {
           "q": "Define an alkali.",
-          "a": "A base soluble in water that ionises to produce hydroxide ions, OH-."
+          "a": "A base soluble in water that ionises to produce hydroxide ions, OH-.",
+          "choices": [
+            "A base that is soluble in water and ionises to produce hydroxide ions, OH-",
+            "A base that is insoluble in water",
+            "An acid that produces hydrogen ions, H+",
+            "A salt that neutralises an acid"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the basicity of H2SO4 and CH3COOH?",
-          "a": "H2SO4 is diprotic (2); CH3COOH is monoprotic (1)."
+          "a": "H2SO4 is diprotic (2); CH3COOH is monoprotic (1).",
+          "choices": [
+            "H2SO4 is diprotic (2); CH3COOH is monoprotic (1)",
+            "H2SO4 is monoprotic (1); CH3COOH is diprotic (2)",
+            "Both H2SO4 and CH3COOH are diprotic",
+            "Both H2SO4 and CH3COOH are monoprotic"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does dry oxalic acid not turn blue litmus red?",
-          "a": "No water so no H+ ions; only molecules are present."
+          "a": "No water so no H+ ions; only molecules are present.",
+          "choices": [
+            "There is no water, so no hydrogen ions, H+, are produced",
+            "Oxalic acid is a weak base",
+            "Litmus is destroyed by oxalic acid",
+            "Oxalic acid is insoluble in water"
+          ],
+          "answer": 0
         },
         {
           "q": "Why can solid NaOH not turn red litmus blue?",
-          "a": "OH- ions are fixed in the lattice and cannot move freely without water."
+          "a": "OH- ions are fixed in the lattice and cannot move freely without water.",
+          "choices": [
+            "The hydroxide ions are fixed in the lattice and cannot move freely",
+            "Solid sodium hydroxide is acidic",
+            "Solid sodium hydroxide contains no hydroxide ions",
+            "Litmus cannot change colour in contact with any solid"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate the pH of 0.01 mol dm-3 HCl.",
-          "a": "pH = 2."
+          "a": "pH = 2.",
+          "choices": [
+            "2",
+            "1",
+            "12",
+            "0.01"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate the pH of 0.01 mol dm-3 KOH.",
-          "a": "pOH = 2, pH = 12."
+          "a": "pOH = 2, pH = 12.",
+          "choices": [
+            "12",
+            "2",
+            "14",
+            "7"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does ammonia have a lower pH than NaOH of the same concentration?",
-          "a": "It is a weak alkali that ionises partially, giving a lower [OH-]."
+          "a": "It is a weak alkali that ionises partially, giving a lower [OH-].",
+          "choices": [
+            "Ammonia is a weak alkali that ionises partially, giving a lower concentration of OH-",
+            "Ammonia is a strong alkali that ionises completely",
+            "Ammonia gives a higher concentration of OH- than NaOH",
+            "Ammonia is an acid, so it cannot produce OH-"
+          ],
+          "answer": 0
         },
         {
           "q": "Differentiate strong and weak acid.",
-          "a": "Strong acid ionises completely (high [H+], low pH); weak acid ionises partially (low [H+], higher pH)."
+          "a": "Strong acid ionises completely (high [H+], low pH); weak acid ionises partially (low [H+], higher pH).",
+          "choices": [
+            "A strong acid ionises completely, while a weak acid ionises partially",
+            "A strong acid ionises partially, while a weak acid ionises completely",
+            "A strong acid always has a lower concentration of H+",
+            "A weak acid always has a lower pH than a strong acid"
+          ],
+          "answer": 0
         },
         {
           "q": "State the general equation of acid + metal carbonate.",
-          "a": "Acid + metal carbonate -> salt + water + carbon dioxide."
+          "a": "Acid + metal carbonate -> salt + water + carbon dioxide.",
+          "choices": [
+            "Acid + metal carbonate -> salt + water + carbon dioxide",
+            "Acid + metal carbonate -> salt + hydrogen",
+            "Acid + metal carbonate -> salt + water",
+            "Acid + metal carbonate -> salt + carbon monoxide"
+          ],
+          "answer": 0
         },
         {
           "q": "What happens when alkali is added to an ammonium salt and heated?",
-          "a": "Ammonia gas is released, which turns moist red litmus blue."
+          "a": "Ammonia gas is released, which turns moist red litmus blue.",
+          "choices": [
+            "Ammonia gas is released, which turns moist red litmus blue",
+            "Chlorine gas is released, which bleaches litmus",
+            "Carbon dioxide is released, which turns limewater milky",
+            "No reaction occurs"
+          ],
+          "answer": 0
         },
         {
           "q": "Convert 0.5 mol dm-3 HNO3 to g dm-3.",
-          "a": "31.5 g dm-3."
+          "a": "31.5 g dm-3.",
+          "choices": [
+            "31.5 g dm^-3",
+            "63.0 g dm^-3",
+            "15.75 g dm^-3",
+            "0.5 g dm^-3"
+          ],
+          "answer": 0
         },
         {
           "q": "18 g NaOH is dissolved to make 750 cm3 of solution. Find its molarity (M = 40).",
-          "a": "24 g dm-3 = 0.6 mol dm-3."
+          "a": "24 g dm-3 = 0.6 mol dm-3.",
+          "choices": [
+            "0.6 mol dm^-3",
+            "0.3 mol dm^-3",
+            "0.9 mol dm^-3",
+            "1.2 mol dm^-3"
+          ],
+          "answer": 0
         },
         {
           "q": "How do you prepare 500 cm3 of 0.1 mol dm-3 CuSO4 from 2.0 mol dm-3 stock?",
-          "a": "Pipette 25 cm3 stock into a 500 cm3 volumetric flask and add distilled water to the mark."
+          "a": "Pipette 25 cm3 stock into a 500 cm3 volumetric flask and add distilled water to the mark.",
+          "choices": [
+            "Pipette 25 cm^3 of the stock into a 500 cm^3 volumetric flask and add distilled water to the mark",
+            "Pipette 50 cm^3 of the stock into a 500 cm^3 volumetric flask and add distilled water to the mark",
+            "Pipette 100 cm^3 of the stock into a 500 cm^3 volumetric flask and add distilled water to the mark",
+            "Pipette 250 cm^3 of the stock into a 500 cm^3 volumetric flask and add distilled water to the mark"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is NaOH unsuitable for preparing a standard solution?",
-          "a": "It is hygroscopic and absorbs CO2, so its exact mass cannot be determined."
+          "a": "It is hygroscopic and absorbs CO2, so its exact mass cannot be determined.",
+          "choices": [
+            "It is hygroscopic and absorbs carbon dioxide, so its exact mass cannot be determined",
+            "It is too expensive to use in schools",
+            "It reacts with water to form a gas",
+            "It is insoluble in water"
+          ],
+          "answer": 0
         },
         {
           "q": "Why must the beaker and funnel be rinsed when preparing a standard solution?",
-          "a": "To transfer all solute into the flask so the concentration is accurate."
+          "a": "To transfer all solute into the flask so the concentration is accurate.",
+          "choices": [
+            "To transfer all the solute into the flask so the concentration is accurate",
+            "To remove impurities from the solute",
+            "To increase the final volume of the solution",
+            "To prevent the volumetric flask from cracking"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the ionic equation for neutralisation.",
-          "a": "H+(aq) + OH-(aq) -> H2O(l)."
+          "a": "H+(aq) + OH-(aq) -> H2O(l).",
+          "choices": [
+            "H+(aq) + OH-(aq) -> H2O(l)",
+            "Na+(aq) + Cl-(aq) -> NaCl(s)",
+            "H+(aq) + Cl-(aq) -> HCl(aq)",
+            "Na+(aq) + OH-(aq) -> NaOH(aq)"
+          ],
+          "answer": 0
         },
         {
           "q": "25 cm3 of 0.2 M NaOH is neutralised by 0.1 M H2SO4. Find the volume of acid.",
-          "a": "25 cm3."
+          "a": "25 cm3.",
+          "choices": [
+            "25 cm^3",
+            "50 cm^3",
+            "12.5 cm^3",
+            "100 cm^3"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the end point of a titration with phenolphthalein in alkali?",
-          "a": "The pink colour just turns colourless."
+          "a": "The pink colour just turns colourless.",
+          "choices": [
+            "The pink colour just turns colourless",
+            "The colourless solution turns pink",
+            "The yellow solution turns orange",
+            "The blue solution turns red"
+          ],
+          "answer": 0
         },
         {
           "q": "State the colours of methyl orange in acid, neutral and alkali.",
-          "a": "Red, orange, yellow."
+          "a": "Red, orange, yellow.",
+          "choices": [
+            "Red in acid, orange in neutral and yellow in alkali",
+            "Yellow in acid, orange in neutral and red in alkali",
+            "Colourless in acid, pink in neutral and yellow in alkali",
+            "Red in acid, yellow in neutral and blue in alkali"
+          ],
+          "answer": 0
         },
         {
           "q": "Define salt.",
-          "a": "An ionic compound formed when the H+ of an acid is replaced by a metal ion or NH4+."
+          "a": "An ionic compound formed when the H+ of an acid is replaced by a metal ion or NH4+.",
+          "choices": [
+            "An ionic compound formed when the H+ of an acid is replaced by a metal ion or NH4+",
+            "A covalent compound formed from two non-metal atoms",
+            "An acid that has been neutralised by water",
+            "A substance that produces H+ ions in water"
+          ],
+          "answer": 0
         },
         {
           "q": "State two physical properties of salt crystals.",
-          "a": "Specific geometrical shape; flat surfaces and sharp vertices; fixed angles between faces."
+          "a": "Specific geometrical shape; flat surfaces and sharp vertices; fixed angles between faces.",
+          "choices": [
+            "They have a specific geometrical shape with flat surfaces, sharp vertices and fixed angles between faces",
+            "They are amorphous and have no fixed shape",
+            "They are soft and can be moulded by hand",
+            "They conduct electricity in the solid state"
+          ],
+          "answer": 0
         },
         {
           "q": "List the insoluble sulphates and chlorides.",
-          "a": "Sulphates: PbSO4, BaSO4, CaSO4. Chlorides: PbCl2, AgCl, Hg2Cl2."
+          "a": "Sulphates: PbSO4, BaSO4, CaSO4. Chlorides: PbCl2, AgCl, Hg2Cl2.",
+          "choices": [
+            "Sulphates: PbSO4, BaSO4 and CaSO4; chlorides: PbCl2, AgCl and Hg2Cl2",
+            "Sulphates: Na2SO4, K2SO4 and MgSO4; chlorides: NaCl, KCl and MgCl2",
+            "Sulphates: PbSO4, Na2SO4 and K2SO4; chlorides: AgCl, NaCl and KCl",
+            "Sulphates: CaSO4, MgSO4 and CuSO4; chlorides: PbCl2, ZnCl2 and FeCl2"
+          ],
+          "answer": 0
         },
         {
           "q": "How is potassium chloride prepared?",
-          "a": "Titrate KOH with HCl using indicator, repeat without indicator, evaporate to saturation, cool, filter, rinse and dry."
+          "a": "Titrate KOH with HCl using indicator, repeat without indicator, evaporate to saturation, cool, filter, rinse and dry.",
+          "choices": [
+            "Titrate KOH with HCl using an indicator, repeat without indicator, evaporate to saturation, cool, filter, rinse and dry",
+            "Mix KOH and HCl, then evaporate the mixture to dryness directly",
+            "Add excess KOH to HCl and filter off the unreacted alkali",
+            "Heat solid KCl until it melts and then cool it"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is excess CuO used when making Cu(NO3)2?",
-          "a": "To ensure all the acid is used up."
+          "a": "To ensure all the acid is used up.",
+          "choices": [
+            "To ensure that all the acid is used up",
+            "To make the final solution alkaline",
+            "To increase the amount of copper produced",
+            "To prevent copper nitrate from decomposing"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is copper not suitable for preparing CuSO4 with dilute acid?",
-          "a": "Copper is unreactive and does not react with dilute acids."
+          "a": "Copper is unreactive and does not react with dilute acids.",
+          "choices": [
+            "Copper is unreactive and does not react with dilute acids",
+            "Copper reacts too violently with dilute acids",
+            "Copper is more reactive than hydrogen",
+            "Copper forms an insoluble sulphate that coats the metal"
+          ],
+          "answer": 0
         },
         {
           "q": "How is BaSO4 prepared and what is its ionic equation?",
-          "a": "Mix BaCl2 and Na2SO4 solutions, filter and rinse; Ba2+ + SO4 2- -> BaSO4."
+          "a": "Mix BaCl2 and Na2SO4 solutions, filter and rinse; Ba2+ + SO4 2- -> BaSO4.",
+          "choices": [
+            "Mix BaCl2 and Na2SO4 solutions, filter and rinse; Ba2+ + SO4^2- -> BaSO4",
+            "Mix BaCl2 and NaCl solutions, filter and rinse; Ba2+ + Cl- -> BaCl2",
+            "Mix Ba(NO3)2 and Na2SO4 solutions, then evaporate to dryness; Ba2+ + SO4^2- -> BaSO4",
+            "Heat BaSO4 powder until it dissolves, then cool it"
+          ],
+          "answer": 0
         },
         {
           "q": "In the continuous variation method, what does the first test tube with maximum height show?",
-          "a": "The reactants have completely reacted in the exact mole ratio."
+          "a": "The reactants have completely reacted in the exact mole ratio.",
+          "choices": [
+            "The reactants have completely reacted in the exact mole ratio",
+            "The precipitate is most soluble at that point",
+            "The acid is in excess in that test tube",
+            "The reaction has not yet started"
+          ],
+          "answer": 0
         },
         {
           "q": "State the mole ratio of Pb2+ to I- in PbI2.",
-          "a": "1 : 2."
+          "a": "1 : 2.",
+          "choices": [
+            "1 : 2",
+            "2 : 1",
+            "1 : 1",
+            "1 : 3"
+          ],
+          "answer": 0
         },
         {
           "q": "How do you test for oxygen?",
-          "a": "A glowing splinter relights."
+          "a": "A glowing splinter relights.",
+          "choices": [
+            "A glowing splinter relights",
+            "A lighted splinter gives a pop sound",
+            "Limewater turns milky",
+            "Moist red litmus turns blue"
+          ],
+          "answer": 0
         },
         {
           "q": "How do you test for hydrogen?",
-          "a": "A lighted splinter gives a pop sound."
+          "a": "A lighted splinter gives a pop sound.",
+          "choices": [
+            "A lighted splinter gives a pop sound",
+            "A glowing splinter relights",
+            "Limewater turns milky",
+            "A white precipitate forms"
+          ],
+          "answer": 0
         },
         {
           "q": "Which carbonates are not decomposed by heat?",
-          "a": "Na2CO3 and K2CO3."
+          "a": "Na2CO3 and K2CO3.",
+          "choices": [
+            "Sodium carbonate and potassium carbonate",
+            "Calcium carbonate and zinc carbonate",
+            "Lead(II) carbonate and copper(II) carbonate",
+            "Magnesium carbonate and iron(II) carbonate"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the colour change of residue when ZnCO3 is heated?",
-          "a": "Yellow when hot, white when cold (ZnO)."
+          "a": "Yellow when hot, white when cold (ZnO).",
+          "choices": [
+            "Yellow when hot and white when cold",
+            "White when hot and yellow when cold",
+            "Green when hot and black when cold",
+            "Brown when hot and blue when cold"
+          ],
+          "answer": 0
         },
         {
           "q": "Brown gas turning moist blue litmus red indicates which anion?",
-          "a": "Nitrate (NO2 gas)."
+          "a": "Nitrate (NO2 gas).",
+          "choices": [
+            "Nitrate ion, NO3-",
+            "Sulphate ion, SO4^2-",
+            "Chloride ion, Cl-",
+            "Carbonate ion, CO3^2-"
+          ],
+          "answer": 0
         },
         {
           "q": "Describe the test for sulphate ion.",
-          "a": "Add excess dilute HCl then BaCl2; white precipitate of BaSO4 forms."
+          "a": "Add excess dilute HCl then BaCl2; white precipitate of BaSO4 forms.",
+          "choices": [
+            "Add excess dilute HCl, then BaCl2; a white precipitate of BaSO4 forms",
+            "Add AgNO3; a white precipitate of AgCl forms",
+            "Add limewater; the limewater turns milky",
+            "Add NaOH; a blue precipitate forms"
+          ],
+          "answer": 0
         },
         {
           "q": "Why must excess nitric acid be added before AgNO3 in the chloride test?",
-          "a": "To remove carbonate ions that would also give a white precipitate."
+          "a": "To remove carbonate ions that would also give a white precipitate.",
+          "choices": [
+            "To remove carbonate ions, which would also give a white precipitate",
+            "To dissolve any silver chloride that forms",
+            "To make the solution alkaline before adding AgNO3",
+            "To oxidise chloride ions to chlorine gas"
+          ],
+          "answer": 0
         },
         {
           "q": "Describe the brown ring test.",
-          "a": "Add dilute H2SO4 and FeSO4, then slowly pour conc. H2SO4 down the tube; a brown ring forms at the junction."
+          "a": "Add dilute H2SO4 and FeSO4, then slowly pour conc. H2SO4 down the tube; a brown ring forms at the junction.",
+          "choices": [
+            "Add dilute H2SO4 and FeSO4, then slowly pour concentrated H2SO4 down the tube; a brown ring forms at the junction",
+            "Add dilute HCl and BaCl2; a white precipitate forms",
+            "Add NaOH and heat; a gas turns red litmus blue",
+            "Add AgNO3; a yellow precipitate forms"
+          ],
+          "answer": 0
         },
         {
           "q": "Which cation gives a blue precipitate that dissolves in excess ammonia to form a dark blue solution?",
-          "a": "Cu2+."
+          "a": "Cu2+.",
+          "choices": [
+            "Cu2+",
+            "Fe3+",
+            "Zn2+",
+            "Al3+"
+          ],
+          "answer": 0
         },
         {
           "q": "Which cations give white precipitates soluble in excess NaOH?",
-          "a": "Zn2+, Al3+, Pb2+."
+          "a": "Zn2+, Al3+, Pb2+.",
+          "choices": [
+            "Zn2+, Al3+ and Pb2+",
+            "Cu2+, Fe2+ and Fe3+",
+            "Ca2+, Ba2+ and Mg2+",
+            "Na+, K+ and NH4+"
+          ],
+          "answer": 0
         },
         {
           "q": "How do you distinguish Al3+ from Pb2+?",
-          "a": "Add KI: Pb2+ gives a yellow precipitate; Al3+ gives none."
+          "a": "Add KI: Pb2+ gives a yellow precipitate; Al3+ gives none.",
+          "choices": [
+            "Add KI: Pb2+ gives a yellow precipitate, while Al3+ gives none",
+            "Add NaOH: both ions dissolve completely in excess alkali",
+            "Add Na2SO4: Al3+ gives a white precipitate, while Pb2+ gives none",
+            "Add NH3: both ions give a dark blue solution"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the confirmatory test for Fe3+?",
-          "a": "KSCN gives a blood-red solution (or K4Fe(CN)6 gives a dark blue precipitate)."
+          "a": "KSCN gives a blood-red solution (or K4Fe(CN)6 gives a dark blue precipitate).",
+          "choices": [
+            "KSCN gives a blood-red solution",
+            "Nessler reagent gives a brown precipitate",
+            "Limewater turns milky",
+            "AgNO3 gives a white precipitate"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the confirmatory test for NH4+?",
-          "a": "Nessler reagent gives a brown precipitate."
+          "a": "Nessler reagent gives a brown precipitate.",
+          "choices": [
+            "Nessler reagent gives a brown precipitate",
+            "KSCN gives a blood-red solution",
+            "BaCl2 gives a white precipitate",
+            "KI gives a yellow precipitate"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [
@@ -1965,103 +3169,278 @@
       "questions": [
         {
           "q": "Define rate of reaction.",
-          "a": "The change in quantity of reactant or product per unit time."
+          "a": "The change in quantity of reactant or product per unit time.",
+          "choices": [
+            "The change in quantity of reactant or product per unit time",
+            "The total amount of product formed at the end of the reaction",
+            "The time taken for the reaction to finish",
+            "The temperature change during the reaction"
+          ],
+          "answer": 0
         },
         {
           "q": "State three common units of rate of reaction.",
-          "a": "g s-1, cm3 s-1, mol dm-3 s-1 (or per minute)."
+          "a": "g s-1, cm3 s-1, mol dm-3 s-1 (or per minute).",
+          "choices": [
+            "g s^-1, cm^3 s^-1 and mol dm^-3 s^-1",
+            "g, cm^3 and mol",
+            "s, min and hour",
+            "J, kJ and cal"
+          ],
+          "answer": 0
         },
         {
           "q": "Give two fast and two slow reactions.",
-          "a": "Fast: combustion, precipitation. Slow: rusting, decay."
+          "a": "Fast: combustion, precipitation. Slow: rusting, decay.",
+          "choices": [
+            "Fast: combustion and precipitation; slow: rusting and decay",
+            "Fast: rusting and decay; slow: combustion and precipitation",
+            "Fast: combustion and rusting; slow: precipitation and decay",
+            "Fast: decay and precipitation; slow: combustion and rusting"
+          ],
+          "answer": 0
         },
         {
           "q": "How do you measure rate for a reaction producing gas?",
-          "a": "Collect the gas and measure its volume with time, or measure mass loss on a balance."
+          "a": "Collect the gas and measure its volume with time, or measure mass loss on a balance.",
+          "choices": [
+            "Collect the gas and measure its volume with time, or measure the mass loss on a balance",
+            "Measure only the colour change of the mixture",
+            "Measure the pH of the mixture at the end",
+            "Measure only the temperature of the gas produced"
+          ],
+          "answer": 0
         },
         {
           "q": "Define average rate and instantaneous rate.",
-          "a": "Average: mean rate over a time interval. Instantaneous: rate at a specific time, found from the tangent gradient."
+          "a": "Average: mean rate over a time interval. Instantaneous: rate at a specific time, found from the tangent gradient.",
+          "choices": [
+            "Average rate is the mean rate over a time interval; instantaneous rate is the rate at a specific time, found from the tangent gradient",
+            "Average rate is the rate at a specific time; instantaneous rate is the mean rate over an interval",
+            "Average rate is measured only at the start; instantaneous rate is measured only at the end",
+            "Average rate and instantaneous rate are always equal"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate the overall average rate if 70 cm3 of gas is collected in 7 minutes.",
-          "a": "10 cm3 min-1."
+          "a": "10 cm3 min-1.",
+          "choices": [
+            "10 cm^3 min^-1",
+            "7 cm^3 min^-1",
+            "70 cm^3 min^-1",
+            "0.1 cm^3 min^-1"
+          ],
+          "answer": 0
         },
         {
           "q": "How do you determine the rate at 2 minutes from a graph?",
-          "a": "Draw a tangent at 2 min and calculate its gradient (change in volume/change in time)."
+          "a": "Draw a tangent at 2 min and calculate its gradient (change in volume/change in time).",
+          "choices": [
+            "Draw a tangent to the curve at 2 minutes and calculate its gradient",
+            "Read the volume at 2 minutes directly from the graph",
+            "Divide the final volume by the total time",
+            "Measure the rate only at the start of the reaction"
+          ],
+          "answer": 0
         },
         {
           "q": "How does decreasing the size of marble chips affect the rate and why?",
-          "a": "It increases the rate because total surface area increases, giving more effective collisions."
+          "a": "It increases the rate because total surface area increases, giving more effective collisions.",
+          "choices": [
+            "The rate increases because the total surface area increases, giving more effective collisions",
+            "The rate decreases because the chips become smaller",
+            "The rate does not change because the mass of marble is the same",
+            "The rate increases because the temperature of the acid rises"
+          ],
+          "answer": 0
         },
         {
           "q": "State the manipulated, responding and fixed variables for the Na2S2O3 concentration experiment.",
-          "a": "Manipulated: concentration of Na2S2O3; responding: time for X to disappear; fixed: temperature, total volume, volume and concentration of H2SO4."
+          "a": "Manipulated: concentration of Na2S2O3; responding: time for X to disappear; fixed: temperature, total volume, volume and concentration of H2SO4.",
+          "choices": [
+            "Manipulated: concentration of Na2S2O3; responding: time for X to disappear; fixed: temperature, total volume and the volume and concentration of H2SO4",
+            "Manipulated: time for X to disappear; responding: concentration of Na2S2O3; fixed: temperature and total volume",
+            "Manipulated: temperature; responding: concentration of Na2S2O3; fixed: time and volume of H2SO4",
+            "Manipulated: volume of H2SO4; responding: temperature; fixed: concentration of Na2S2O3"
+          ],
+          "answer": 0
         },
         {
           "q": "What causes the solution to turn cloudy in Na2S2O3 + acid?",
-          "a": "Formation of sulphur precipitate."
+          "a": "Formation of sulphur precipitate.",
+          "choices": [
+            "The formation of a sulphur precipitate",
+            "The formation of sodium sulphate crystals",
+            "The release of hydrogen gas",
+            "The formation of iodine"
+          ],
+          "answer": 0
         },
         {
           "q": "How is rate related to time?",
-          "a": "Rate = 1/time (inversely proportional)."
+          "a": "Rate = 1/time (inversely proportional).",
+          "choices": [
+            "Rate = 1/time",
+            "Rate = time",
+            "Rate = time^2",
+            "Rate = 1/time^2"
+          ],
+          "answer": 0
         },
         {
           "q": "How does temperature affect rate according to collision theory?",
-          "a": "Higher temperature raises kinetic energy so more particles reach the activation energy; effective collisions increase."
+          "a": "Higher temperature raises kinetic energy so more particles reach the activation energy; effective collisions increase.",
+          "choices": [
+            "Higher temperature raises kinetic energy, so more particles reach the activation energy and effective collisions increase",
+            "Higher temperature makes the particles larger",
+            "Higher temperature lowers the activation energy to zero",
+            "Higher temperature increases the concentration of the reactants"
+          ],
+          "answer": 0
         },
         {
           "q": "Define catalyst.",
-          "a": "A substance that changes the rate of reaction without being chemically changed at the end."
+          "a": "A substance that changes the rate of reaction without being chemically changed at the end.",
+          "choices": [
+            "A substance that changes the rate of reaction without being chemically changed at the end",
+            "A substance that is used up during the reaction",
+            "A substance that increases the activation energy",
+            "A substance that changes the amount of product formed"
+          ],
+          "answer": 0
         },
         {
           "q": "How does a catalyst work?",
-          "a": "Provides an alternative pathway with lower activation energy."
+          "a": "Provides an alternative pathway with lower activation energy.",
+          "choices": [
+            "It provides an alternative pathway with a lower activation energy",
+            "It increases the activation energy of the reaction",
+            "It provides extra reactant particles",
+            "It changes the equilibrium position of the reaction"
+          ],
+          "answer": 0
         },
         {
           "q": "Does a catalyst change the amount of product?",
-          "a": "No."
+          "a": "No.",
+          "choices": [
+            "No",
+            "Yes, it doubles the amount of product",
+            "Yes, it halves the amount of product",
+            "It depends on the type of catalyst used"
+          ],
+          "answer": 0
         },
         {
           "q": "How can you show MnO2 is a catalyst for H2O2?",
-          "a": "Glowing splinter relights faster with MnO2; its mass is unchanged after the reaction."
+          "a": "Glowing splinter relights faster with MnO2; its mass is unchanged after the reaction.",
+          "choices": [
+            "A glowing splinter relights faster with MnO2, and the mass of MnO2 is unchanged afterwards",
+            "The mass of MnO2 decreases after the reaction",
+            "A different gas is produced when MnO2 is added",
+            "MnO2 dissolves completely in the hydrogen peroxide"
+          ],
+          "answer": 0
         },
         {
           "q": "How does pressure affect the rate of reactions involving gases?",
-          "a": "Higher pressure increases concentration of gas, so more effective collisions and higher rate."
+          "a": "Higher pressure increases concentration of gas, so more effective collisions and higher rate.",
+          "choices": [
+            "Higher pressure increases the concentration of the gas, so more effective collisions occur and the rate increases",
+            "Higher pressure lowers the concentration of the gas",
+            "Higher pressure increases the activation energy",
+            "Pressure has no effect on reactions involving gases"
+          ],
+          "answer": 0
         },
         {
           "q": "Why should antacid tablets be chewed?",
-          "a": "Smaller pieces have larger surface area and react faster with stomach acid."
+          "a": "Smaller pieces have larger surface area and react faster with stomach acid.",
+          "choices": [
+            "Smaller pieces have a larger surface area and react faster with stomach acid",
+            "Smaller pieces have a smaller surface area and react more slowly",
+            "Chewing changes the chemical formula of the antacid",
+            "Chewing prevents the antacid from reacting"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does food stay fresh longer in a refrigerator?",
-          "a": "Low temperature slows the rate of decay/bacterial growth."
+          "a": "Low temperature slows the rate of decay/bacterial growth.",
+          "choices": [
+            "Low temperature slows the rate of decay and bacterial growth",
+            "Low temperature kills all bacteria immediately",
+            "Low temperature increases the activation energy of decay",
+            "Low temperature removes oxygen from the food"
+          ],
+          "answer": 0
         },
         {
           "q": "What does a catalytic converter use?",
-          "a": "Platinum catalyst to convert CO, NOx and hydrocarbons to CO2, N2 and H2O."
+          "a": "Platinum catalyst to convert CO, NOx and hydrocarbons to CO2, N2 and H2O.",
+          "choices": [
+            "A platinum catalyst converts CO, NOx and hydrocarbons into CO2, N2 and H2O",
+            "An iron catalyst converts CO into carbon and oxygen",
+            "A vanadium catalyst converts SO2 into SO3",
+            "A nickel catalyst converts hydrogen into water"
+          ],
+          "answer": 0
         },
         {
           "q": "State the two principles of collision theory.",
-          "a": "Particles must collide; rate depends on the frequency of effective collisions."
+          "a": "Particles must collide; rate depends on the frequency of effective collisions.",
+          "choices": [
+            "Particles must collide, and the rate depends on the frequency of effective collisions",
+            "Particles must be stationary, and the rate depends on their size",
+            "All collisions between particles are effective",
+            "The rate depends only on the temperature of the reaction"
+          ],
+          "answer": 0
         },
         {
           "q": "What is an effective collision?",
-          "a": "A collision with energy at least the activation energy and the correct orientation."
+          "a": "A collision with energy at least the activation energy and the correct orientation.",
+          "choices": [
+            "A collision with energy at least the activation energy and the correct orientation",
+            "Any collision between two reactant particles",
+            "A collision with energy below the activation energy",
+            "A collision between two product particles"
+          ],
+          "answer": 0
         },
         {
           "q": "Define activation energy.",
-          "a": "The minimum energy that reactant particles must have for a reaction to occur."
+          "a": "The minimum energy that reactant particles must have for a reaction to occur.",
+          "choices": [
+            "The minimum energy that reactant particles must have for a reaction to occur",
+            "The maximum energy released by a reaction",
+            "The energy absorbed by the products",
+            "The total energy of all the particles in a reaction"
+          ],
+          "answer": 0
         },
         {
           "q": "How are exothermic and endothermic reactions shown on energy profile diagrams?",
-          "a": "Exothermic: products lower than reactants (negative delta H); endothermic: products higher (positive delta H)."
+          "a": "Exothermic: products lower than reactants (negative delta H); endothermic: products higher (positive delta H).",
+          "choices": [
+            "Exothermic: products are lower than reactants with negative ΔH; endothermic: products are higher with positive ΔH",
+            "Exothermic: products are higher than reactants with positive ΔH; endothermic: products are lower with negative ΔH",
+            "Both exothermic and endothermic reactions have products at the same energy level as reactants",
+            "Exothermic reactions have no activation energy; endothermic reactions have no ΔH"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do different final volumes not result from a higher temperature?",
-          "a": "The quantity of reactants is unchanged so the same amount of product forms; only the rate changes."
+          "a": "The quantity of reactants is unchanged so the same amount of product forms; only the rate changes.",
+          "choices": [
+            "The quantity of reactants is unchanged, so the same amount of product forms; only the rate changes",
+            "More product forms because the particles collide more often",
+            "Less product forms because the reactants evaporate",
+            "The final volume depends only on the temperature"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [
@@ -2197,107 +3576,289 @@
       "questions": [
         {
           "q": "Define alloy.",
-          "a": "A mixture of two or more elements where the main element is a metal."
+          "a": "A mixture of two or more elements where the main element is a metal.",
+          "choices": [
+            "A mixture of two or more elements in which the main element is a metal",
+            "A pure metal containing only one type of atom",
+            "A compound formed between a metal and a non-metal",
+            "A mixture of two or more non-metals"
+          ],
+          "answer": 0
         },
         {
           "q": "Why are pure metals ductile and malleable?",
-          "a": "Atoms are the same size in orderly layers that slide easily over one another when force is applied."
+          "a": "Atoms are the same size in orderly layers that slide easily over one another when force is applied.",
+          "choices": [
+            "The atoms are the same size and lie in orderly layers that slide easily over one another",
+            "The atoms are different sizes and cannot slide over one another",
+            "The atoms are held by strong ionic bonds",
+            "The atoms are arranged randomly with no layers"
+          ],
+          "answer": 0
         },
         {
           "q": "Why are alloys harder than pure metals?",
-          "a": "Foreign atoms of different size disrupt the orderly arrangement so layers cannot slide easily."
+          "a": "Foreign atoms of different size disrupt the orderly arrangement so layers cannot slide easily.",
+          "choices": [
+            "Foreign atoms of different sizes disrupt the orderly arrangement, so the layers cannot slide easily",
+            "The atoms in an alloy are all the same size",
+            "Alloys have stronger metallic bonds but the same arrangement as pure metals",
+            "Alloys are held together by ionic bonds"
+          ],
+          "answer": 0
         },
         {
           "q": "State the composition of bronze and brass.",
-          "a": "Bronze: 90% Cu + 10% Sn. Brass: 70% Cu + 30% Zn."
+          "a": "Bronze: 90% Cu + 10% Sn. Brass: 70% Cu + 30% Zn.",
+          "choices": [
+            "Bronze: 90% copper and 10% tin; brass: 70% copper and 30% zinc",
+            "Bronze: 70% copper and 30% zinc; brass: 90% copper and 10% tin",
+            "Bronze: 90% copper and 10% zinc; brass: 70% copper and 30% tin",
+            "Bronze: 50% copper and 50% tin; brass: 50% copper and 50% zinc"
+          ],
+          "answer": 0
         },
         {
           "q": "State the composition and use of duralumin.",
-          "a": "93% Al, 3% Cu, 3% Mg, 1% Mn; body of aeroplanes."
+          "a": "93% Al, 3% Cu, 3% Mg, 1% Mn; body of aeroplanes.",
+          "choices": [
+            "93% aluminium, 3% copper, 3% magnesium and 1% manganese; used for the body of aeroplanes",
+            "95% tin, 3.5% antimony and 1.5% copper; used for ornaments and trophies",
+            "73% iron, 18% chromium, 8% nickel and 1% carbon; used for cutlery and surgical instruments",
+            "90% copper and 10% tin; used for statues and medals"
+          ],
+          "answer": 0
         },
         {
           "q": "State the composition and use of stainless steel.",
-          "a": "73% Fe, 18% Cr, 8% Ni, 1% C; cutlery, sinks, surgical instruments."
+          "a": "73% Fe, 18% Cr, 8% Ni, 1% C; cutlery, sinks, surgical instruments.",
+          "choices": [
+            "73% iron, 18% chromium, 8% nickel and 1% carbon; used for cutlery, sinks and surgical instruments",
+            "93% aluminium, 3% copper, 3% magnesium and 1% manganese; used for aeroplane bodies",
+            "95% tin, 3.5% antimony and 1.5% copper; used for ornaments and trophies",
+            "90% copper and 10% tin; used for statues and medals"
+          ],
+          "answer": 0
         },
         {
           "q": "State the composition and use of pewter.",
-          "a": "95% Sn, 3.5% Sb, 1.5% Cu; ornaments, souvenirs, trophies."
+          "a": "95% Sn, 3.5% Sb, 1.5% Cu; ornaments, souvenirs, trophies.",
+          "choices": [
+            "95% tin, 3.5% antimony and 1.5% copper; used for ornaments, souvenirs and trophies",
+            "73% iron, 18% chromium, 8% nickel and 1% carbon; used for cutlery",
+            "93% aluminium, 3% copper, 3% magnesium and 1% manganese; used for aeroplanes",
+            "90% copper and 10% tin; used for statues and medals"
+          ],
+          "answer": 0
         },
         {
           "q": "What does a larger dent diameter indicate in the hardness experiment?",
-          "a": "A softer substance."
+          "a": "A softer substance.",
+          "choices": [
+            "A larger dent diameter indicates a softer substance",
+            "A larger dent diameter indicates a harder substance",
+            "A larger dent diameter indicates a denser substance",
+            "A larger dent diameter indicates a more brittle substance"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is copper added to 18 K gold?",
-          "a": "To make gold harder and stronger."
+          "a": "To make gold harder and stronger.",
+          "choices": [
+            "To make the gold harder and stronger",
+            "To change the colour of the gold only",
+            "To lower the melting point of the gold",
+            "To increase the percentage of gold in the alloy"
+          ],
+          "answer": 0
         },
         {
           "q": "How much gold is in 24 g of 18 K gold?",
-          "a": "18 g (75%)."
+          "a": "18 g (75%).",
+          "choices": [
+            "18 g",
+            "24 g",
+            "12 g",
+            "9 g"
+          ],
+          "answer": 0
         },
         {
           "q": "What is a superconductor?",
-          "a": "A material with no electrical resistance at very low temperature; used in Maglev trains."
+          "a": "A material with no electrical resistance at very low temperature; used in Maglev trains.",
+          "choices": [
+            "A material with no electrical resistance at very low temperature, used in Maglev trains",
+            "A material with high electrical resistance at high temperature",
+            "An electrical insulator used in cooking utensils",
+            "A semiconductor used only in computer chips"
+          ],
+          "answer": 0
         },
         {
           "q": "State the basic properties of glass.",
-          "a": "Hard but brittle, chemically inert, transparent, waterproof, heat and electrical insulator."
+          "a": "Hard but brittle, chemically inert, transparent, waterproof, heat and electrical insulator.",
+          "choices": [
+            "Hard but brittle, chemically inert, transparent, waterproof and a poor conductor of heat and electricity",
+            "Soft and malleable, chemically reactive and a good conductor of electricity",
+            "Elastic, opaque and a good conductor of heat",
+            "Magnetic, ductile and soluble in water"
+          ],
+          "answer": 0
         },
         {
           "q": "What is fused silica glass made from and used for?",
-          "a": "Silica only; telescope lenses."
+          "a": "Silica only; telescope lenses.",
+          "choices": [
+            "It is made from silica only and is used for telescope lenses",
+            "It is made from silica, sodium carbonate and calcium carbonate and is used for window glass",
+            "It is made from silica and boron oxide and is used for laboratory glassware",
+            "It is made from silica and lead oxide and is used for prisms"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is soda added to soda-lime glass?",
-          "a": "To lower the melting point of silica."
+          "a": "To lower the melting point of silica.",
+          "choices": [
+            "To lower the melting point of silica",
+            "To increase the hardness of the glass",
+            "To add colour to the glass",
+            "To prevent the glass from cracking when heated"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is borosilicate glass used for laboratory glassware?",
-          "a": "Low expansion coefficient and heat resistance; does not crack with sudden temperature change."
+          "a": "Low expansion coefficient and heat resistance; does not crack with sudden temperature change.",
+          "choices": [
+            "It has a low expansion coefficient and resists heat, so it does not crack with sudden temperature changes",
+            "It has a high refractive index and is used for prisms",
+            "It is very dense and soft",
+            "It is an electrical conductor"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is lead crystal glass used for prisms?",
-          "a": "It has a high refractive index; it is also denser and softer."
+          "a": "It has a high refractive index; it is also denser and softer.",
+          "choices": [
+            "It has a high refractive index",
+            "It has a low refractive index",
+            "It has very high heat resistance",
+            "It is magnetic"
+          ],
+          "answer": 0
         },
         {
           "q": "Define ceramic.",
-          "a": "A solid made of inorganic, non-metallic substances formed by heating at high temperature."
+          "a": "A solid made of inorganic, non-metallic substances formed by heating at high temperature.",
+          "choices": [
+            "A solid made of inorganic, non-metallic substances formed by heating at high temperature",
+            "A mixture of two or more metals",
+            "An organic polymer made from petroleum",
+            "A composite of metal and plastic"
+          ],
+          "answer": 0
         },
         {
           "q": "Why are ceramics brittle?",
-          "a": "Strong ionic/covalent bonds prevent atoms sliding; force breaks the bonds."
+          "a": "Strong ionic/covalent bonds prevent atoms sliding; force breaks the bonds.",
+          "choices": [
+            "Strong ionic and covalent bonds prevent the atoms from sliding, so the material breaks when force is applied",
+            "Weak van der Waals forces allow the layers to slide easily",
+            "Metallic bonds allow the atoms to move freely",
+            "The material is amorphous and has no bonds"
+          ],
+          "answer": 0
         },
         {
           "q": "Give two uses each of traditional and advanced ceramics.",
-          "a": "Traditional: bricks, pottery. Advanced: cutting discs, brake discs."
+          "a": "Traditional: bricks, pottery. Advanced: cutting discs, brake discs.",
+          "choices": [
+            "Traditional: bricks and pottery; advanced: cutting discs and brake discs",
+            "Traditional: cutting discs and brake discs; advanced: bricks and pottery",
+            "Traditional: dental implants and knee bones; advanced: bricks and pottery",
+            "Traditional: optical fibres; advanced: window glass"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the ceramics used in dental implants and knee bone.",
-          "a": "Zirconia and alumina."
+          "a": "Zirconia and alumina.",
+          "choices": [
+            "Zirconia and alumina",
+            "Silica and soda",
+            "Graphite and diamond",
+            "Silicon and germanium"
+          ],
+          "answer": 0
         },
         {
           "q": "What is a composite material?",
-          "a": "A material from combining a matrix substance and a strengthening substance, with better properties than its components."
+          "a": "A material from combining a matrix substance and a strengthening substance, with better properties than its components.",
+          "choices": [
+            "A material made by combining a matrix substance with a strengthening substance, giving better properties than either component",
+            "A pure element with a single crystal structure",
+            "An alloy of two metals only",
+            "A ceramic made by heating clay"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the matrix and strengthening substance in reinforced concrete.",
-          "a": "Matrix: concrete; strengthening: steel bars/wire mesh."
+          "a": "Matrix: concrete; strengthening: steel bars/wire mesh.",
+          "choices": [
+            "Matrix: concrete; strengthening substance: steel bars or wire mesh",
+            "Matrix: steel bars; strengthening substance: concrete",
+            "Matrix: plastic; strengthening substance: glass fibre",
+            "Matrix: glass fibre; strengthening substance: plastic"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the matrix and strengthening substance in fibre glass.",
-          "a": "Matrix: plastic; strengthening: glass fibre."
+          "a": "Matrix: plastic; strengthening: glass fibre.",
+          "choices": [
+            "Matrix: plastic; strengthening substance: glass fibre",
+            "Matrix: concrete; strengthening substance: steel bars",
+            "Matrix: glass fibre; strengthening substance: plastic",
+            "Matrix: steel; strengthening substance: concrete"
+          ],
+          "answer": 0
         },
         {
           "q": "State the three layers of an optical fibre.",
-          "a": "Core, cladding and protective jacket."
+          "a": "Core, cladding and protective jacket.",
+          "choices": [
+            "Core, cladding and protective jacket",
+            "Core, coating and metal shield",
+            "Cladding, core and rubber layer",
+            "Core, reflector and insulator"
+          ],
+          "answer": 0
         },
         {
           "q": "Explain why photochromic glass darkens in sunlight.",
-          "a": "AgCl forms silver atoms which block light; CuCl catalyses the reverse in dim light."
+          "a": "AgCl forms silver atoms which block light; CuCl catalyses the reverse in dim light.",
+          "choices": [
+            "Silver chloride forms silver atoms that block light, while copper chloride catalyses the reverse reaction in dim light",
+            "The glass melts and becomes opaque in sunlight",
+            "Copper atoms evaporate from the glass in sunlight",
+            "The protective jacket reflects all the light"
+          ],
+          "answer": 0
         },
         {
           "q": "What is YBCO used for?",
-          "a": "Superconductor magnets in MRI/NMR machines and particle accelerators."
+          "a": "Superconductor magnets in MRI/NMR machines and particle accelerators.",
+          "choices": [
+            "Superconductor magnets in MRI and NMR machines and in particle accelerators",
+            "A catalyst in the Haber process",
+            "An abrasive in cutting discs",
+            "A strengthening fibre in composite materials"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [

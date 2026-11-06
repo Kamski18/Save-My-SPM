@@ -1,0 +1,321 @@
+[
+  {
+    "q": "Who classified elements into **gases, non-metals, metals and metal oxides**?",
+    "choices": [
+      "Antoine Lavoisier",
+      "Johann Dobereiner",
+      "John Newlands",
+      "Dmitri Mendeleev"
+    ],
+    "answer": 0,
+    "a": "Antoine Lavoisier made the earliest classification, grouping elements as gases, non-metals, metals and metal oxides."
+  },
+  {
+    "q": "What is a **triad**?",
+    "choices": [
+      "Three periods joined into one row of the table",
+      "A group of three elements with similar chemical properties (proposed by Dobereiner)",
+      "An element with three valence electrons",
+      "Three isotopes of the same element"
+    ],
+    "answer": 1,
+    "a": "Dobereiner noticed that some elements could be grouped in threes with similar chemical properties; these groups were called triads."
+  },
+  {
+    "q": "State **Newlands' Law of Octaves**.",
+    "choices": [
+      "The properties of elements repeat every eight elements when arranged by increasing atomic mass",
+      "The properties of elements repeat every eight elements when arranged by increasing proton number",
+      "Elements with eight valence electrons are always the most reactive",
+      "Every eighth element is a noble gas"
+    ],
+    "answer": 0,
+    "a": "Newlands found that when elements are arranged in order of increasing atomic mass, the properties of the eighth element are similar to those of the first — a law he called the Law of Octaves."
+  },
+  {
+    "q": "How did **Mendeleev** predict the properties of elements that had not yet been discovered?",
+    "choices": [
+      "By assuming every missing element would be a metal",
+      "By leaving empty spaces in his table and predicting their properties from the elements above and below",
+      "By arranging the elements alphabetically",
+      "By using the number of neutrons in the nucleus"
+    ],
+    "answer": 1,
+    "a": "Mendeleev left empty spaces for undiscovered elements and predicted their properties from the elements above and below them in his table."
+  },
+  {
+    "q": "On what basis did **Moseley** arrange the elements?",
+    "choices": [
+      "Increasing atomic mass",
+      "Increasing proton number",
+      "Increasing density",
+      "Alphabetical order of their symbols"
+    ],
+    "answer": 1,
+    "a": "Moseley arranged the elements in increasing order of proton number, which became the modern basis of the Periodic Table."
+  },
+  {
+    "q": "How many **groups and periods** does the Periodic Table have?",
+    "choices": [
+      "18 groups and 7 periods",
+      "7 groups and 18 periods",
+      "8 groups and 7 periods",
+      "18 groups and 8 periods"
+    ],
+    "answer": 0,
+    "a": "The modern Periodic Table has 18 vertical groups and 7 horizontal periods."
+  },
+  {
+    "q": "How is the **group** of an element with **3 to 8 valence electrons** found?",
+    "choices": [
+      "Group = number of valence electrons",
+      "Group = number of valence electrons + 10",
+      "Group = number of shells",
+      "Group = nucleon number − valence electrons"
+    ],
+    "answer": 1,
+    "a": "For elements with 3 to 8 valence electrons, group = number of valence electrons + 10, so 3 valence electrons is group 13 and 8 valence electrons is group 18."
+  },
+  {
+    "q": "What determines the **period** of an element?",
+    "choices": [
+      "The number of valence electrons",
+      "The number of electron shells filled with electrons",
+      "The number of neutrons in the nucleus",
+      "The number of protons plus neutrons"
+    ],
+    "answer": 1,
+    "a": "The period is the number of shells occupied by electrons; sodium (2.8.1) is in Period 3."
+  },
+  {
+    "q": "Why are the **noble gases** inert?",
+    "choices": [
+      "They have a stable duplet or octet electron arrangement, so they do not donate, accept or share electrons",
+      "They have only one valence electron, which is held very strongly",
+      "They are too heavy to react",
+      "They are always monatomic gases at room temperature"
+    ],
+    "answer": 0,
+    "a": "Helium has a stable duplet and the other noble gases a stable octet, so they neither donate, accept nor share electrons — they are chemically inert."
+  },
+  {
+    "q": "How does the **boiling point** change down Group 18, and why?",
+    "choices": [
+      "It decreases because the atoms become lighter",
+      "It increases because larger atoms have stronger attraction forces that need more heat energy to overcome",
+      "It stays the same because noble gases never form bonds",
+      "It increases because the atoms form stronger covalent bonds"
+    ],
+    "answer": 1,
+    "a": "Going down the group the atoms become larger and the forces of attraction between them become stronger, so more heat energy is needed to boil them."
+  },
+  {
+    "q": "Which is a use of **argon**?",
+    "choices": [
+      "Filling electric bulbs and providing an inert atmosphere for welding",
+      "Sterilising surgical instruments",
+      "Treating water in swimming pools",
+      "Making fertiliser"
+    ],
+    "answer": 0,
+    "a": "Argon is inert, so it is used to fill electric bulbs and to provide an unreactive atmosphere for welding."
+  },
+  {
+    "q": "Which list gives two **physical properties of Group 1 metals**?",
+    "choices": [
+      "Hard and high density",
+      "Soft and low density (they float on water)",
+      "Brittle and good insulators of heat",
+      "Coloured and magnetic"
+    ],
+    "answer": 1,
+    "a": "Group 1 metals are soft with low density, so they float on water. They also have low melting and boiling points and a shiny grey surface when freshly cut."
+  },
+  {
+    "q": "Which equation shows **lithium reacting with water**?",
+    "choices": [
+      "Li + H₂O → LiOH + H₂",
+      "2Li + 2H₂O → 2LiOH + H₂",
+      "2Li + H₂O → Li₂O + H₂",
+      "Li + 2H₂O → Li(OH)₂ + H₂"
+    ],
+    "answer": 1,
+    "a": "2Li + 2H₂O → 2LiOH + H₂ — an alkali metal reacts with water to give the hydroxide and hydrogen gas."
+  },
+  {
+    "q": "Which equation shows **sodium reacting with chlorine**?",
+    "choices": [
+      "Na + Cl₂ → NaCl₂",
+      "2Na + Cl₂ → 2NaCl",
+      "Na + Cl → NaCl",
+      "2Na + 2Cl₂ → 2NaCl"
+    ],
+    "answer": 1,
+    "a": "2Na + Cl₂ → 2NaCl. The equation must be balanced: two sodium atoms react with one chlorine molecule."
+  },
+  {
+    "q": "Why is **potassium more reactive than lithium**?",
+    "choices": [
+      "Potassium has more shells, so its valence electron is further from the nucleus and held more weakly, making it easier to donate",
+      "Potassium has fewer protons, so it holds its electron more weakly",
+      "Potassium has a smaller atomic size, so its electron is easier to lose",
+      "Potassium has a stable octet, so it reacts more readily"
+    ],
+    "answer": 0,
+    "a": "A potassium atom has more shells than a lithium atom, so its single valence electron is further from the nucleus and less strongly attracted. It is donated more easily, making potassium more reactive."
+  },
+  {
+    "q": "Why do the **melting points decrease** down Group 1?",
+    "choices": [
+      "The atoms become larger, so the attraction between atoms weakens and less heat energy is needed",
+      "The atoms become smaller, so they pack less closely",
+      "The number of valence electrons increases down the group",
+      "The metals become more covalent down the group"
+    ],
+    "answer": 0,
+    "a": "Down the group the atomic size increases and the metallic attraction between atoms becomes weaker, so less heat energy is needed to melt the metal."
+  },
+  {
+    "q": "State the colours of **chlorine, bromine and iodine** at room conditions.",
+    "choices": [
+      "Colourless gas, colourless liquid, white solid",
+      "Greenish yellow gas, reddish brown liquid, purplish black solid",
+      "Pale yellow gas, colourless liquid, grey solid",
+      "Green gas, brown gas, black gas"
+    ],
+    "answer": 1,
+    "a": "Chlorine is a greenish yellow gas, bromine a reddish brown liquid and iodine a purplish black solid at room conditions."
+  },
+  {
+    "q": "Why do the **boiling points increase** down Group 17?",
+    "choices": [
+      "Larger molecules have stronger intermolecular forces, so more heat energy is needed",
+      "The molecules become more polar down the group",
+      "The number of covalent bonds per molecule increases",
+      "The atoms become smaller and pack more tightly"
+    ],
+    "answer": 0,
+    "a": "The molecules get larger down the group, so the intermolecular forces between them become stronger and more heat is needed to separate them."
+  },
+  {
+    "q": "Which equation shows **chlorine reacting with water**?",
+    "choices": [
+      "Cl₂ + H₂O → 2HCl",
+      "Cl₂ + H₂O → HCl + HOCl",
+      "Cl₂ + 2H₂O → 2HCl + O₂",
+      "2Cl₂ + H₂O → HCl + HClO₄"
+    ],
+    "answer": 1,
+    "a": "Cl₂ + H₂O → HCl + HOCl: chlorine dissolves in water to give hydrochloric acid and hypochlorous acid (the bleaching agent)."
+  },
+  {
+    "q": "Why does **reactivity decrease** down Group 17?",
+    "choices": [
+      "The valence shell is further from the nucleus, so the attraction is weaker and it is harder to receive an electron",
+      "The number of valence electrons increases down the group",
+      "The atoms become smaller down the group",
+      "The elements become more metallic down the group and lose electrons instead"
+    ],
+    "answer": 0,
+    "a": "Halogens react by gaining one electron. Going down the group the valence shell is further from the nucleus, the attraction for an incoming electron is weaker and reactivity decreases."
+  },
+  {
+    "q": "Why is **astatine not used** in the school laboratory?",
+    "choices": [
+      "It is a gas that escapes from containers",
+      "It is rare and radioactive (unstable)",
+      "It reacts explosively with glass",
+      "It is too unreactive to show any result"
+    ],
+    "answer": 1,
+    "a": "Astatine is a rare, radioactive and unstable element, so it is not used in school laboratories."
+  },
+  {
+    "q": "What is the trend in **atomic size across Period 3**, and why?",
+    "choices": [
+      "It increases, because more shells are added",
+      "It decreases, because the proton number increases so the nucleus attracts the electrons more strongly",
+      "It stays constant, because the number of shells stays the same",
+      "It increases then decreases, because the elements change from metals to non-metals"
+    ],
+    "answer": 1,
+    "a": "Across a period the number of shells stays the same while the proton number increases, so the nucleus pulls the electrons in more strongly and the atomic size decreases."
+  },
+  {
+    "q": "Which oxide in Period 3 is **amphoteric**?",
+    "choices": [
+      "Sodium oxide, Na₂O",
+      "Magnesium oxide, MgO",
+      "Aluminium oxide, Al₂O₃",
+      "Sulphur dioxide, SO₂"
+    ],
+    "answer": 2,
+    "a": "Aluminium oxide, Al₂O₃, is amphoteric — it reacts with both acids and alkalis."
+  },
+  {
+    "q": "How do the properties of the oxides change **across Period 3**?",
+    "choices": [
+      "Acidic → amphoteric → basic",
+      "Basic → amphoteric → acidic",
+      "Basic → acidic → neutral",
+      "They are all acidic"
+    ],
+    "answer": 1,
+    "a": "The oxides change from basic (Na₂O, MgO) through amphoteric (Al₂O₃) to acidic (SiO₂, P₄O₁₀, SO₂) across Period 3."
+  },
+  {
+    "q": "Why is **silicon** used in microchips?",
+    "choices": [
+      "It is a semiconductor (metalloid) that conducts electricity better at higher temperature, and the conduction can be controlled",
+      "It is a very good conductor of electricity like copper",
+      "It is a good insulator at all temperatures",
+      "It is radioactive and can store charge"
+    ],
+    "answer": 0,
+    "a": "Silicon is a metalloid and a semiconductor: its conductivity increases with temperature and can be controlled, which makes it suitable for microchips."
+  },
+  {
+    "q": "Which list gives **four special characteristics of transition elements**?",
+    "choices": [
+      "Act as catalysts; form coloured ions and compounds; have more than one oxidation number; form complex ions",
+      "Are all soft and float on water; form only one oxidation number; are colourless; are non-metals",
+      "Have a stable octet; are gases; do not form compounds; are radioactive",
+      "Are all amphoteric; form only ionic bonds; have low melting points; are poor conductors"
+    ],
+    "answer": 0,
+    "a": "Transition elements act as catalysts, form coloured ions and compounds, show more than one oxidation number and form complex ions."
+  },
+  {
+    "q": "Which catalyst is used in the **Haber process**?",
+    "choices": [
+      "Vanadium(V) oxide",
+      "Iron",
+      "Platinum",
+      "Nickel"
+    ],
+    "answer": 1,
+    "a": "The Haber process (making ammonia from nitrogen and hydrogen) uses iron as the catalyst."
+  },
+  {
+    "q": "Which catalyst is used in the **Contact process**?",
+    "choices": [
+      "Iron",
+      "Vanadium(V) oxide",
+      "Copper",
+      "Manganese(IV) oxide"
+    ],
+    "answer": 1,
+    "a": "The Contact process (making sulphuric acid) uses vanadium(V) oxide, V₂O₅, as the catalyst."
+  },
+  {
+    "q": "What are the colours of the **Fe²⁺ and Fe³⁺** ions in solution?",
+    "choices": [
+      "Green and brown",
+      "Blue and green",
+      "Colourless and yellow",
+      "Purple and orange"
+    ],
+    "answer": 0,
+    "a": "Fe²⁺ ions are green and Fe³⁺ ions are brown in aqueous solution."
+  }
+]

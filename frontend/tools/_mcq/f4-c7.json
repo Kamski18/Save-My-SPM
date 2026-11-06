@@ -1,0 +1,277 @@
+[
+  {
+    "q": "Define **rate of reaction**.",
+    "choices": [
+      "The change in the quantity of reactant or product per unit time",
+      "The total amount of product formed when the reaction is complete",
+      "The time taken for all the reactants to be used up",
+      "The energy released per mole of reactant"
+    ],
+    "answer": 0,
+    "a": "Rate of reaction is the change in quantity of reactant or product per unit time."
+  },
+  {
+    "q": "Which list gives **three common units of rate of reaction**?",
+    "choices": [
+      "g s⁻¹, cm³ s⁻¹, mol dm⁻³ s⁻¹",
+      "g mol⁻¹, cm³ mol⁻¹, mol dm⁻³",
+      "s g⁻¹, dm³ cm⁻³, mol s",
+      "°C s⁻¹, atm s⁻¹, kJ mol⁻¹"
+    ],
+    "answer": 0,
+    "a": "Rate can be expressed as the change in mass (g s⁻¹), in volume of gas (cm³ s⁻¹) or in concentration (mol dm⁻³ s⁻¹) per unit time; per minute is also common."
+  },
+  {
+    "q": "Which pair gives one **fast** and one **slow** reaction?",
+    "choices": [
+      "Fast: rusting; slow: combustion",
+      "Fast: combustion; slow: rusting",
+      "Fast: decay of leaves; slow: precipitation",
+      "Fast: digestion of food; slow: burning of magnesium"
+    ],
+    "answer": 1,
+    "a": "Combustion and precipitation happen very quickly; rusting and the decay of organic matter take a long time."
+  },
+  {
+    "q": "How can the rate of a reaction that **produces a gas** be measured?",
+    "choices": [
+      "Collect the gas and record its volume at fixed time intervals, or record the loss in mass on a balance",
+      "Measure the change in the colour of the solution only",
+      "Measure the temperature of the mixture only",
+      "Weigh the solid reactants before and after the reaction"
+    ],
+    "answer": 0,
+    "a": "The volume of gas collected at fixed intervals, or the loss in mass of the reaction flask on a balance, can both be plotted against time to find the rate."
+  },
+  {
+    "q": "Which statement correctly describes **average rate** and **instantaneous rate**?",
+    "choices": [
+      "Average rate is the rate at one instant; instantaneous rate is the mean over a time interval",
+      "Average rate is the mean rate over a time interval; instantaneous rate is the rate at a specific time, found from the gradient of a tangent",
+      "Both are found from the gradient of the whole graph",
+      "Both are constant throughout a reaction"
+    ],
+    "answer": 1,
+    "a": "Average rate is the mean over an interval (total change ÷ total time). Instantaneous rate is the rate at one particular time, found by drawing a tangent and finding its gradient."
+  },
+  {
+    "q": "70 cm³ of gas is collected in 7 minutes. What is the **overall average rate**?",
+    "choices": [
+      "7 cm³ min⁻¹",
+      "10 cm³ min⁻¹",
+      "70 cm³ min⁻¹",
+      "0.1 cm³ min⁻¹"
+    ],
+    "answer": 1,
+    "a": "Average rate = 70 ÷ 7 = 10 cm³ min⁻¹."
+  },
+  {
+    "q": "How is the **rate at 2 minutes** found from a graph of volume against time?",
+    "choices": [
+      "Read the volume at 2 minutes and divide by 2",
+      "Draw a tangent to the curve at 2 minutes and calculate its gradient",
+      "Divide the total volume by the total time",
+      "Join the first and last points and find the gradient"
+    ],
+    "answer": 1,
+    "a": "The instantaneous rate at 2 minutes is the gradient of the tangent drawn to the curve at that time."
+  },
+  {
+    "q": "How does **decreasing the size of marble chips** affect the rate, and why?",
+    "choices": [
+      "It increases the rate because the total surface area exposed to the acid increases, giving more effective collisions",
+      "It decreases the rate because the chips dissolve more slowly",
+      "It has no effect because the mass of marble is unchanged",
+      "It increases the rate because the acid becomes more concentrated"
+    ],
+    "answer": 0,
+    "a": "Smaller chips have a larger total surface area, so more acid particles can collide with the marble every second, and the rate increases."
+  },
+  {
+    "q": "In the experiment on the effect of **sodium thiosulphate concentration** on rate, which is the responding variable?",
+    "choices": [
+      "The concentration of sodium thiosulphate",
+      "The time taken for the cross to disappear from view",
+      "The temperature of the mixture",
+      "The volume of sulphuric acid used"
+    ],
+    "answer": 1,
+    "a": "The manipulated variable is the concentration of Na₂S₂O₃. The responding variable is the time taken for the cross to disappear; temperature, total volume and the volume and concentration of H₂SO₄ are fixed."
+  },
+  {
+    "q": "What causes the solution to turn **cloudy** when sodium thiosulphate reacts with acid?",
+    "choices": [
+      "The formation of a sulphur precipitate",
+      "The formation of sulphur dioxide gas",
+      "The evaporation of water",
+      "The formation of sodium sulphate crystals"
+    ],
+    "answer": 0,
+    "a": "Sulphur is formed as a pale yellow precipitate, which clouds the solution until the cross underneath is no longer visible."
+  },
+  {
+    "q": "How is the **rate related to the time** taken for the cross to disappear?",
+    "choices": [
+      "Rate is directly proportional to the time",
+      "Rate = 1 ÷ time, so rate is inversely proportional to the time",
+      "Rate = time ÷ volume of acid",
+      "Rate is independent of the time taken"
+    ],
+    "answer": 1,
+    "a": "The faster the reaction, the shorter the time, so rate = 1 ÷ time."
+  },
+  {
+    "q": "How does **temperature** affect the rate, according to collision theory?",
+    "choices": [
+      "Higher temperature raises the kinetic energy of the particles, so more of them have at least the activation energy and effective collisions increase",
+      "Higher temperature lowers the activation energy of the reaction",
+      "Higher temperature increases the mass of the reactants",
+      "Higher temperature makes the particles larger so they collide more often"
+    ],
+    "answer": 0,
+    "a": "At a higher temperature the particles move faster, so more particles have energy equal to or greater than the activation energy and the frequency of effective collisions increases."
+  },
+  {
+    "q": "Define a **catalyst**.",
+    "choices": [
+      "A substance that changes the rate of a reaction but is not chemically changed at the end of it",
+      "A substance that is used up completely during the reaction",
+      "A substance that increases the amount of product formed",
+      "A substance that always slows a reaction down"
+    ],
+    "answer": 0,
+    "a": "A catalyst changes the rate of a reaction (usually speeding it up) without being chemically changed at the end."
+  },
+  {
+    "q": "How does a **catalyst** speed up a reaction?",
+    "choices": [
+      "It provides an alternative pathway with a lower activation energy",
+      "It increases the temperature of the reaction mixture",
+      "It increases the concentration of the reactants",
+      "It gives extra energy to the reactant particles"
+    ],
+    "answer": 0,
+    "a": "A catalyst provides an alternative reaction pathway with a lower activation energy, so more particles have enough energy to react."
+  },
+  {
+    "q": "Does a catalyst change the **amount of product** formed?",
+    "choices": [
+      "Yes, it always increases the amount of product",
+      "No, it only changes the rate; the amount of product stays the same",
+      "Yes, it decreases the amount of product",
+      "Only if it is a transition metal"
+    ],
+    "answer": 1,
+    "a": "A catalyst changes only the rate. The same quantity of reactants gives the same quantity of products, just sooner."
+  },
+  {
+    "q": "Which observation shows that **MnO₂ is a catalyst** for the decomposition of hydrogen peroxide?",
+    "choices": [
+      "A glowing splinter relights faster with MnO₂, and the mass of MnO₂ is unchanged after the reaction",
+      "The MnO₂ dissolves completely in the hydrogen peroxide",
+      "More oxygen is produced with MnO₂ than without it",
+      "The hydrogen peroxide turns blue when MnO₂ is added"
+    ],
+    "answer": 0,
+    "a": "With MnO₂, oxygen is released much faster (a glowing splinter relights sooner) and the MnO₂ can be recovered with the same mass, which shows it is a catalyst."
+  },
+  {
+    "q": "How does **pressure** affect the rate of a reaction involving gases?",
+    "choices": [
+      "Higher pressure increases the concentration of the gas, so more effective collisions occur and the rate increases",
+      "Higher pressure lowers the activation energy",
+      "Higher pressure lowers the collision rate because the particles are squeezed together",
+      "Pressure has no effect on the rate of a gas reaction"
+    ],
+    "answer": 0,
+    "a": "At higher pressure the gas particles are packed closer together, so their concentration and the frequency of collisions increase, raising the rate."
+  },
+  {
+    "q": "Why should **antacid tablets be chewed** before swallowing?",
+    "choices": [
+      "Smaller pieces have a larger surface area and react faster with the stomach acid, giving quicker relief",
+      "Chewing increases the mass of the tablet",
+      "Chewing increases the concentration of the acid",
+      "Chewing lowers the activation energy of the reaction"
+    ],
+    "answer": 0,
+    "a": "Breaking the tablet into smaller pieces increases the total surface area, so it neutralises the stomach acid faster."
+  },
+  {
+    "q": "Why does **food stay fresh longer in a refrigerator**?",
+    "choices": [
+      "The low temperature slows the rate of the decay reaction and bacterial growth",
+      "The low temperature removes the bacteria completely",
+      "The low temperature increases the activation energy",
+      "The low temperature changes the products of decay"
+    ],
+    "answer": 0,
+    "a": "At a low temperature the particles have less kinetic energy, so fewer effective collisions occur and the decay reaction is much slower."
+  },
+  {
+    "q": "What does a **catalytic converter** in a car exhaust contain and do?",
+    "choices": [
+      "A platinum catalyst that converts CO, nitrogen oxides and hydrocarbons into CO₂, N₂ and H₂O",
+      "Iron filings that absorb carbon monoxide",
+      "Vanadium(V) oxide that turns CO into carbon",
+      "A filter that traps the toxic gases without reacting"
+    ],
+    "answer": 0,
+    "a": "A catalytic converter uses a platinum catalyst to convert carbon monoxide, nitrogen oxides and unburnt hydrocarbons into carbon dioxide, nitrogen and water."
+  },
+  {
+    "q": "State the two principles of **collision theory**.",
+    "choices": [
+      "Particles must collide, and the rate depends on the frequency of effective collisions",
+      "Particles must be heated, and the rate depends on the pressure",
+      "Particles must dissolve, and the rate depends on the volume",
+      "Particles must change charge, and the rate depends on the mass"
+    ],
+    "answer": 0,
+    "a": "For a reaction to occur the particles must collide, and the rate of reaction depends on the frequency of effective collisions."
+  },
+  {
+    "q": "What is an **effective collision**?",
+    "choices": [
+      "A collision in which the particles have energy at least equal to the activation energy and the correct orientation",
+      "Any collision between two particles",
+      "A collision between a catalyst and a product",
+      "A collision that happens at a high pressure"
+    ],
+    "answer": 0,
+    "a": "An effective collision needs both sufficient energy (at least the activation energy) and the correct orientation of the colliding particles."
+  },
+  {
+    "q": "Define **activation energy**.",
+    "choices": [
+      "The minimum energy that reactant particles must have for a reaction to occur",
+      "The total energy released when a reaction occurs",
+      "The energy needed to melt the reactants",
+      "The energy stored in the bonds of the products"
+    ],
+    "answer": 0,
+    "a": "Activation energy is the minimum energy that colliding reactant particles must possess in order for a reaction to take place."
+  },
+  {
+    "q": "How are **exothermic and endothermic** reactions shown on an energy profile diagram?",
+    "choices": [
+      "Exothermic: products are lower than the reactants (ΔH negative); endothermic: products are higher than the reactants (ΔH positive)",
+      "Exothermic: products are higher than the reactants (ΔH positive); endothermic: products are lower (ΔH negative)",
+      "Both have products at the same energy level as the reactants",
+      "Exothermic reactions have no activation energy"
+    ],
+    "answer": 0,
+    "a": "In an exothermic reaction heat is released, so the products have less energy than the reactants and ΔH is negative. In an endothermic reaction the products have more energy and ΔH is positive."
+  },
+  {
+    "q": "Why does carrying out the same gas-producing reaction at a **higher temperature** not give a different final volume of gas?",
+    "choices": [
+      "The quantity of reactants is unchanged, so the same amount of product forms; only the rate changes",
+      "The higher temperature destroys some of the product",
+      "The gas escapes faster at a higher temperature",
+      "The activation energy increases and the reaction stops early"
+    ],
+    "answer": 0,
+    "a": "Temperature changes the rate but not the amount of reactants. The same quantity of reactants gives the same quantity of product, so the final volume is unchanged."
+  }
+]

@@ -1,0 +1,255 @@
+[
+  {
+    "q": "Define **matter**.",
+    "choices": [
+      "Anything that has mass and occupies space",
+      "Anything that can be seen with the naked eye",
+      "Any substance that can be weighed on a balance",
+      "Any substance that exists as a solid, liquid or gas at room temperature"
+    ],
+    "answer": 0,
+    "a": "Matter is anything that has mass and occupies space. It exists as solid, liquid, gas or plasma."
+  },
+  {
+    "q": "What is **plasma**?",
+    "choices": [
+      "A gas that has been cooled to a very low temperature",
+      "The fourth state of matter — an ionised gas, the state in which most stars exist",
+      "A mixture of a liquid and a gas",
+      "A solid in which the particles are arranged in a regular lattice"
+    ],
+    "answer": 1,
+    "a": "Plasma is the fourth state of matter: an ionised gas. Most stars, including the Sun, exist as plasma."
+  },
+  {
+    "q": "Name the process in which a **solid changes directly into a gas**.",
+    "choices": [
+      "Condensation",
+      "Deposition",
+      "Sublimation",
+      "Evaporation"
+    ],
+    "answer": 2,
+    "a": "Solid → gas directly is sublimation (e.g. iodine, naphthalene, dry ice)."
+  },
+  {
+    "q": "Name the process in which a **gas changes directly into a solid**.",
+    "choices": [
+      "Deposition",
+      "Sublimation",
+      "Freezing",
+      "Condensation"
+    ],
+    "answer": 0,
+    "a": "Gas → solid directly is deposition, the reverse of sublimation."
+  },
+  {
+    "q": "Define **melting point**.",
+    "choices": [
+      "The temperature at which a liquid starts to boil",
+      "The constant temperature at which a substance changes from solid to liquid at a specific pressure",
+      "The highest temperature a solid can reach before it decomposes",
+      "The temperature at which the vapour pressure of a solid equals the atmospheric pressure"
+    ],
+    "answer": 1,
+    "a": "The melting point is the constant temperature at which a solid changes into a liquid at a given pressure. For a pure substance the temperature stays constant while melting."
+  },
+  {
+    "q": "Why does the temperature stay **constant** while a solid melts?",
+    "choices": [
+      "The heat absorbed is used to overcome the attractive forces between particles instead of raising the kinetic energy",
+      "No heat is absorbed by the solid during melting",
+      "The particles stop vibrating completely during melting",
+      "Heat is lost to the surroundings as fast as it is supplied"
+    ],
+    "answer": 0,
+    "a": "During melting the heat supplied is used to overcome the forces of attraction between particles, not to increase their kinetic energy, so the temperature does not rise."
+  },
+  {
+    "q": "Why does the temperature stay **constant** while a liquid freezes?",
+    "choices": [
+      "The liquid stops losing heat to the surroundings",
+      "Heat lost to the surroundings is balanced by the heat released as particles attract each other to form the solid",
+      "The particles absorb energy from the container walls",
+      "Freezing always happens at 0 °C, so the thermometer cannot change"
+    ],
+    "answer": 1,
+    "a": "As the particles come together to form the solid, heat is released. This released heat balances the heat lost to the surroundings, so the temperature stays constant."
+  },
+  {
+    "q": "Why is **naphthalene** heated in a water bath rather than over a direct flame?",
+    "choices": [
+      "So that it dissolves in the water first",
+      "For slow, uniform heating and to avoid heating a flammable substance directly",
+      "Because naphthalene melts only in the presence of water vapour",
+      "To keep its melting point lower than its true value"
+    ],
+    "answer": 1,
+    "a": "A water bath gives slow, even heating and avoids direct heating of naphthalene, which is flammable."
+  },
+  {
+    "q": "Why is naphthalene **stirred continuously** while it cools?",
+    "choices": [
+      "To raise its freezing point",
+      "To ensure uniform cooling and prevent supercooling",
+      "To stop it from subliming",
+      "To mix in the air bubbles so it freezes faster"
+    ],
+    "answer": 1,
+    "a": "Stirring gives uniform cooling and prevents supercooling, where the liquid stays liquid below its freezing point."
+  },
+  {
+    "q": "What are the relative **charge and mass** of an electron?",
+    "choices": [
+      "Charge $-1$, relative mass $\\tfrac{1}{1840}$",
+      "Charge $-1$, relative mass $1$",
+      "Charge $+1$, relative mass $1$",
+      "Charge $0$, relative mass $\\tfrac{1}{1840}$"
+    ],
+    "answer": 0,
+    "a": "An electron has a charge of $-1$ and a relative mass of $\\tfrac{1}{1840}$ compared with a proton."
+  },
+  {
+    "q": "Who discovered the **neutron**?",
+    "choices": [
+      "J.J. Thomson",
+      "Ernest Rutherford",
+      "James Chadwick",
+      "Niels Bohr"
+    ],
+    "answer": 2,
+    "a": "James Chadwick discovered the neutron. Thomson discovered the electron, Rutherford proposed the nuclear model and Bohr added electron shells."
+  },
+  {
+    "q": "Which scientist proposed that **electrons move in shells** around the nucleus?",
+    "choices": [
+      "John Dalton",
+      "Niels Bohr",
+      "James Chadwick",
+      "Erwin Schrödinger"
+    ],
+    "answer": 1,
+    "a": "Niels Bohr proposed that electrons move in fixed shells (orbits) around the nucleus."
+  },
+  {
+    "q": "What did **Rutherford's model** add to the atomic model?",
+    "choices": [
+      "A nucleus at the centre containing protons, carrying most of the mass of the atom",
+      "Electrons embedded in a positive sphere like plums in a pudding",
+      "Electrons occupying fixed energy shells",
+      "Atoms that are indivisible solid spheres"
+    ],
+    "answer": 0,
+    "a": "Rutherford's model placed a small, dense, positively charged nucleus containing the protons at the centre of the atom, with most of the atom's mass in the nucleus."
+  },
+  {
+    "q": "Define **nucleon number**.",
+    "choices": [
+      "The number of protons in the nucleus",
+      "The total number of protons and neutrons in the nucleus",
+      "The number of electrons in the outermost shell",
+      "The total number of electrons in the atom"
+    ],
+    "answer": 1,
+    "a": "Nucleon number (mass number, A) is the total number of protons and neutrons in the nucleus. Proton number (Z) counts only the protons."
+  },
+  {
+    "q": "An atom has **13 protons** and **14 neutrons**. What are its proton number and nucleon number?",
+    "choices": [
+      "Proton number 13, nucleon number 27",
+      "Proton number 14, nucleon number 27",
+      "Proton number 13, nucleon number 14",
+      "Proton number 27, nucleon number 13"
+    ],
+    "answer": 0,
+    "a": "Proton number = number of protons = 13. Nucleon number = protons + neutrons = 13 + 14 = 27."
+  },
+  {
+    "q": "How many **neutrons** does a potassium atom with $A = 39$ and $Z = 19$ have?",
+    "choices": [
+      "19",
+      "20",
+      "39",
+      "58"
+    ],
+    "answer": 1,
+    "a": "Neutrons $= A - Z = 39 - 19 = 20$."
+  },
+  {
+    "q": "What is the **electron arrangement** of aluminium ($Z = 13$)?",
+    "choices": [
+      "2.8.3",
+      "2.8.8",
+      "2.9.2",
+      "8.5"
+    ],
+    "answer": 0,
+    "a": "Aluminium has 13 electrons: 2 in the first shell, 8 in the second and 3 in the third, written 2.8.3. It has 3 valence electrons."
+  },
+  {
+    "q": "What are **isotopes**?",
+    "choices": [
+      "Atoms of different elements that have the same nucleon number",
+      "Atoms of the same element with the same number of protons but different numbers of neutrons",
+      "Atoms of the same element with different numbers of protons",
+      "Atoms that have lost or gained electrons"
+    ],
+    "answer": 1,
+    "a": "Isotopes are atoms of the same element with the same proton number but different neutron numbers, so they have different nucleon numbers."
+  },
+  {
+    "q": "Chlorine consists of **75% Cl-35** and **25% Cl-37**. What is its relative atomic mass?",
+    "choices": [
+      "35.0",
+      "35.5",
+      "36.0",
+      "36.5"
+    ],
+    "answer": 1,
+    "a": "$\\text{RAM} = \\dfrac{(75 \\times 35) + (25 \\times 37)}{100} = \\dfrac{2625 + 925}{100} = 35.5$"
+  },
+  {
+    "q": "Magnesium is **79% Mg-24**, **10% Mg-25** and **11% Mg-26**. What is its relative atomic mass?",
+    "choices": [
+      "24.00",
+      "24.32",
+      "25.00",
+      "25.11"
+    ],
+    "answer": 1,
+    "a": "$\\text{RAM} = \\dfrac{(79 \\times 24) + (10 \\times 25) + (11 \\times 26)}{100} = \\dfrac{1896 + 250 + 286}{100} = 24.32$"
+  },
+  {
+    "q": "Which pair gives two uses of **cobalt-60**?",
+    "choices": [
+      "Radiotherapy to kill cancer cells and sterilising surgical tools",
+      "Estimating the age of fossils and detecting pipe leaks",
+      "Making luminous watch dials and smoke detectors",
+      "Preserving food and tracing fertiliser uptake in plants"
+    ],
+    "answer": 0,
+    "a": "Cobalt-60 is used in radiotherapy to destroy cancer cells and to sterilise surgical instruments."
+  },
+  {
+    "q": "Which isotope is used to **estimate the age of fossils**?",
+    "choices": [
+      "Cobalt-60",
+      "Carbon-14",
+      "Sodium-24",
+      "Uranium-235"
+    ],
+    "answer": 1,
+    "a": "Carbon-14 is used for radiocarbon dating of once-living material such as fossils and archaeological remains."
+  },
+  {
+    "q": "Which isotope is used to **detect leaks in underground pipes**?",
+    "choices": [
+      "Carbon-14",
+      "Sodium-24",
+      "Cobalt-60",
+      "Iodine-131"
+    ],
+    "answer": 1,
+    "a": "Sodium-24 is a tracer used to detect leaks in underground pipes. Cobalt-60 is for radiotherapy and carbon-14 for dating."
+  }
+]

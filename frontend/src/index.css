@@ -1664,3 +1664,35 @@ html.has-custom-cursor [contenteditable="true"] {
   html.has-custom-cursor,
   html.has-custom-cursor * { cursor: auto !important; }
 }
+/* ---------- Callout reveal (drawn border + text rise) ---------- */
+/* The class is only present while the animation runs; GSAP removes it afterwards.
+   Everything is !important because your callout rules (.prose-spm .md-info { background: … })
+   use the `background` shorthand, which would otherwise reset these gradient lines. */
+.reveal-box {
+  background-origin: border-box !important;
+  background-repeat: no-repeat !important;
+  background-image:
+    linear-gradient(var(--cT), var(--cT)),
+    linear-gradient(var(--cR), var(--cR)),
+    linear-gradient(var(--cB), var(--cB)),
+    linear-gradient(var(--cL), var(--cL)) !important;
+  background-position: left top, right top, right bottom, left bottom !important;
+  background-size:
+    calc(var(--pT) * 100%) var(--wT),
+    var(--wR) calc(var(--pR) * 100%),
+    calc(var(--pB) * 100%) var(--wB),
+    var(--wL) calc(var(--pL) * 100%) !important;
+  border-color: transparent !important; /* the real border is replaced by the drawn one */
+  will-change: transform;
+}
+
+/* Safety net for printing */
+@media print {
+  .reveal-box,
+  .reveal-box * {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    filter: none !important;
+  }
+}

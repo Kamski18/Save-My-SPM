@@ -47,183 +47,498 @@
       "questions": [
         {
           "q": "Define redox reaction.",
-          "a": "A reaction in which oxidation and reduction occur simultaneously."
+          "a": "A reaction in which oxidation and reduction occur simultaneously.",
+          "choices": [
+            "A reaction in which oxidation and reduction occur simultaneously",
+            "A reaction in which only oxidation occurs",
+            "A reaction in which only reduction occurs",
+            "A reaction in which electrons are neither lost nor gained"
+          ],
+          "answer": 0
         },
         {
           "q": "State four definitions of oxidation.",
-          "a": "Gain of oxygen, loss of hydrogen, loss of electrons, increase in oxidation number."
+          "a": "Gain of oxygen, loss of hydrogen, loss of electrons, increase in oxidation number.",
+          "choices": [
+            "Gain of oxygen, loss of hydrogen, loss of electrons and increase in oxidation number",
+            "Gain of hydrogen, gain of electrons and decrease in oxidation number",
+            "Loss of oxygen, gain of hydrogen and gain of electrons",
+            "Gain of oxygen, gain of electrons and decrease in oxidation number"
+          ],
+          "answer": 0
         },
         {
           "q": "Identify the oxidising and reducing agents in 2Mg + CO2 -> 2MgO + C.",
-          "a": "Oxidising agent: CO2; reducing agent: Mg."
+          "a": "Oxidising agent: CO2; reducing agent: Mg.",
+          "choices": [
+            "Oxidising agent: CO2; reducing agent: Mg",
+            "Oxidising agent: Mg; reducing agent: CO2",
+            "Oxidising agent: MgO; reducing agent: C",
+            "Oxidising agent: C; reducing agent: MgO"
+          ],
+          "answer": 0
         },
         {
           "q": "What is an oxidising agent?",
-          "a": "A substance that oxidises others and is itself reduced (accepts electrons)."
+          "a": "A substance that oxidises others and is itself reduced (accepts electrons).",
+          "choices": [
+            "A substance that oxidises others and is itself reduced by accepting electrons",
+            "A substance that oxidises others and is itself oxidised",
+            "A substance that reduces others and is itself reduced",
+            "A substance that neither gains nor loses electrons"
+          ],
+          "answer": 0
         },
         {
           "q": "Determine the oxidation number of S in SO3, Mn in MnO4-, Cr in Cr2O7 2-.",
-          "a": "+6, +7, +6."
+          "a": "+6, +7, +6.",
+          "choices": [
+            "+6, +7 and +6",
+            "+4, +7 and +6",
+            "+6, +5 and +6",
+            "+6, +7 and +3"
+          ],
+          "answer": 0
         },
         {
           "q": "State the oxidation number of O in H2O2 and H in NaH.",
-          "a": "-1 and -1."
+          "a": "-1 and -1.",
+          "choices": [
+            "-1 and -1",
+            "-2 and +1",
+            "-1 and +1",
+            "-2 and -1"
+          ],
+          "answer": 0
         },
         {
           "q": "Name Fe2O3, Cu2O and K2Cr2O7 using IUPAC.",
-          "a": "Iron(III) oxide, copper(I) oxide, potassium dichromate(VI)."
+          "a": "Iron(III) oxide, copper(I) oxide, potassium dichromate(VI).",
+          "choices": [
+            "Iron(III) oxide, copper(I) oxide and potassium dichromate(VI)",
+            "Iron(II) oxide, copper(II) oxide and potassium dichromate(VI)",
+            "Iron(III) oxide, copper(II) oxide and potassium dichromate(VI)",
+            "Iron(II) oxide, copper(I) oxide and potassium permanganate(VII)"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the half equations for acidified KMnO4 and KI reacting.",
-          "a": "MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O; 2I- -> I2 + 2e-."
+          "a": "MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O; 2I- -> I2 + 2e-.",
+          "choices": [
+            "MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O and 2I- -> I2 + 2e-",
+            "MnO4- + 4H+ + 3e- -> MnO2 + 2H2O and 2I- -> I2 + 2e-",
+            "MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O and I2 + 2e- -> 2I-",
+            "MnO4- + 8H+ -> Mn2+ + 4H2O + 5e- and 2I- -> I2 + 2e-"
+          ],
+          "answer": 0
         },
         {
           "q": "What colour changes occur in KMnO4 and KI in the U-tube experiment?",
-          "a": "KMnO4 purple to colourless; KI colourless to brown."
+          "a": "KMnO4 purple to colourless; KI colourless to brown.",
+          "choices": [
+            "KMnO4 changes from purple to colourless; KI changes from colourless to brown",
+            "KMnO4 changes from colourless to purple; KI changes from brown to colourless",
+            "KMnO4 changes from purple to brown; KI changes from colourless to purple",
+            "Both solutions remain colourless throughout"
+          ],
+          "answer": 0
         },
         {
           "q": "How is Fe2+ converted to Fe3+ and confirmed?",
-          "a": "Add bromine water; add NaOH to get a brown precipitate."
+          "a": "Add bromine water; add NaOH to get a brown precipitate.",
+          "choices": [
+            "Add bromine water to oxidise Fe2+ to Fe3+, then add NaOH to form a brown precipitate",
+            "Add zinc powder to reduce Fe2+ to Fe3+, then add NaOH to form a green precipitate",
+            "Add NaOH directly to form a blue precipitate",
+            "Add KSCN directly to form a blood-red solution"
+          ],
+          "answer": 0
         },
         {
           "q": "How is Fe3+ converted to Fe2+?",
-          "a": "Add zinc powder; NaOH gives a green precipitate."
+          "a": "Add zinc powder; NaOH gives a green precipitate.",
+          "choices": [
+            "Add zinc powder, which reduces Fe3+ to Fe2+; NaOH then gives a green precipitate",
+            "Add bromine water, which oxidises Fe3+ to Fe2+; NaOH then gives a brown precipitate",
+            "Add NaOH directly to form a blue precipitate",
+            "Add KSCN directly to form a blood-red solution"
+          ],
+          "answer": 0
         },
         {
           "q": "What happens when zinc is placed in copper(II) nitrate?",
-          "a": "Blue colour fades, brown copper deposited, zinc becomes thinner: Zn + Cu2+ -> Zn2+ + Cu."
+          "a": "Blue colour fades, brown copper deposited, zinc becomes thinner: Zn + Cu2+ -> Zn2+ + Cu.",
+          "choices": [
+            "The blue colour fades, brown copper is deposited and the zinc becomes thinner: Zn + Cu2+ -> Zn2+ + Cu",
+            "The blue colour deepens and copper dissolves: Cu + Zn2+ -> Cu2+ + Zn",
+            "A gas is released and no solid is deposited",
+            "The zinc becomes coated with a white precipitate of Zn(OH)2"
+          ],
+          "answer": 0
         },
         {
           "q": "What is observed when chlorine water is added to KBr?",
-          "a": "Solution turns brown (Br2 formed); Cl2 is reduced."
+          "a": "Solution turns brown (Br2 formed); Cl2 is reduced.",
+          "choices": [
+            "The solution turns brown because Br2 is formed and Cl2 is reduced",
+            "The solution turns colourless because Br2 is oxidised",
+            "The solution turns purple because iodine is formed",
+            "No reaction occurs because chlorine is less reactive than bromine"
+          ],
+          "answer": 0
         },
         {
           "q": "What colour is iodine in 1,1,1-trichloroethane?",
-          "a": "Purple."
+          "a": "Purple.",
+          "choices": [
+            "Purple",
+            "Brown",
+            "Colourless",
+            "Green"
+          ],
+          "answer": 0
         },
         {
           "q": "Define electrode potential.",
-          "a": "Potential difference when an equilibrium is established between metal M and its aqueous Mn+ ions in a half-cell."
+          "a": "Potential difference when an equilibrium is established between metal M and its aqueous Mn+ ions in a half-cell.",
+          "choices": [
+            "The potential difference when an equilibrium is established between a metal M and its aqueous Mn+ ions in a half-cell",
+            "The current produced when a metal is placed in water",
+            "The energy needed to melt a metal electrode",
+            "The voltage of a complete cell measured at any temperature"
+          ],
+          "answer": 0
         },
         {
           "q": "State the standard conditions for E0.",
-          "a": "1.0 mol/dm3 ions, 1 atm gas pressure, 25 C (298 K), Pt inert electrode where needed."
+          "a": "1.0 mol/dm3 ions, 1 atm gas pressure, 25 C (298 K), Pt inert electrode where needed.",
+          "choices": [
+            "1.0 mol dm^-3 ions, 1 atm gas pressure, 25 °C (298 K) and a platinum electrode where needed",
+            "0.1 mol dm^-3 ions, 1 atm gas pressure and 0 °C",
+            "1.0 mol dm^-3 ions, 2 atm gas pressure and 100 °C",
+            "Any concentration, any pressure and any temperature"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the value of E0 for the standard hydrogen electrode?",
-          "a": "0.00 V."
+          "a": "0.00 V.",
+          "choices": [
+            "0.00 V",
+            "+1.00 V",
+            "-0.76 V",
+            "+0.34 V"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is the Pt electrode coated with PtO2/platinum black in the SHE?",
-          "a": "To increase the surface area to adsorb hydrogen gas."
+          "a": "To increase the surface area to adsorb hydrogen gas.",
+          "choices": [
+            "To increase the surface area so that hydrogen gas is adsorbed",
+            "To prevent hydrogen gas from escaping",
+            "To increase the voltage of the electrode",
+            "To make the electrode dissolve in the acid"
+          ],
+          "answer": 0
         },
         {
           "q": "Which has a stronger reducing agent: Mg (-2.38 V) or Cu (+0.34 V)?",
-          "a": "Magnesium."
+          "a": "Magnesium.",
+          "choices": [
+            "Magnesium",
+            "Copper",
+            "Both are equally strong reducing agents",
+            "Neither can act as a reducing agent"
+          ],
+          "answer": 0
         },
         {
           "q": "Does Cu displace Ag from AgNO3? Why?",
-          "a": "Yes, Cu is a stronger reducing agent (more negative E0) than Ag."
+          "a": "Yes, Cu is a stronger reducing agent (more negative E0) than Ag.",
+          "choices": [
+            "Yes, because copper is a stronger reducing agent than silver",
+            "No, because copper is less reactive than silver",
+            "Yes, because silver is a stronger reducing agent than copper",
+            "No, because both metals have the same electrode potential"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate E0cell for Zn/Cu Daniell cell.",
-          "a": "+0.34 - (-0.76) = +1.10 V."
+          "a": "+0.34 - (-0.76) = +1.10 V.",
+          "choices": [
+            "+1.10 V",
+            "+0.42 V",
+            "-1.10 V",
+            "+0.76 V"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the cell notation of the Daniell cell.",
-          "a": "Zn(s) | Zn2+(aq) || Cu2+(aq) | Cu(s)."
+          "a": "Zn(s) | Zn2+(aq) || Cu2+(aq) | Cu(s).",
+          "choices": [
+            "Zn(s) | Zn2+(aq) || Cu2+(aq) | Cu(s)",
+            "Cu(s) | Cu2+(aq) || Zn2+(aq) | Zn(s)",
+            "Zn2+(aq) | Zn(s) || Cu(s) | Cu2+(aq)",
+            "Zn(s) | Cu(s) || Zn2+(aq) | Cu2+(aq)"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the function of a salt bridge?",
-          "a": "Allows movement of ions to complete the circuit and keeps solutions neutral."
+          "a": "Allows movement of ions to complete the circuit and keeps solutions neutral.",
+          "choices": [
+            "It allows ions to move and completes the circuit while keeping the solutions neutral",
+            "It allows electrons to flow between the two solutions",
+            "It prevents any ions from moving between the half-cells",
+            "It supplies energy to the cell"
+          ],
+          "answer": 0
         },
         {
           "q": "Define electrolyte.",
-          "a": "A substance that conducts electricity in molten or aqueous state and undergoes chemical change."
+          "a": "A substance that conducts electricity in molten or aqueous state and undergoes chemical change.",
+          "choices": [
+            "A substance that conducts electricity in the molten or aqueous state and undergoes chemical change",
+            "A substance that conducts electricity in the solid state only",
+            "A substance that insulates electricity in all states",
+            "A metal wire that carries electrons"
+          ],
+          "answer": 0
         },
         {
           "q": "Why can solid ionic compounds not conduct?",
-          "a": "Ions are fixed in the lattice and cannot move freely."
+          "a": "Ions are fixed in the lattice and cannot move freely.",
+          "choices": [
+            "The ions are fixed in the lattice and cannot move freely",
+            "There are no charged particles in the solid",
+            "The solid is an insulator because it contains no ions",
+            "The ions are neutral and cannot carry charge"
+          ],
+          "answer": 0
         },
         {
           "q": "State products of electrolysis of molten PbBr2.",
-          "a": "Anode: bromine gas; cathode: lead metal."
+          "a": "Anode: bromine gas; cathode: lead metal.",
+          "choices": [
+            "Anode: bromine gas; cathode: lead metal",
+            "Anode: lead metal; cathode: bromine gas",
+            "Anode: oxygen gas; cathode: hydrogen gas",
+            "Anode: lead metal; cathode: oxygen gas"
+          ],
+          "answer": 0
         },
         {
           "q": "List factors affecting the discharge of ions in aqueous electrolysis.",
-          "a": "E0 value, concentration of ions (halide), type of electrode."
+          "a": "E0 value, concentration of ions (halide), type of electrode.",
+          "choices": [
+            "The E0 value, the concentration of the ions and the type of electrode",
+            "Only the colour of the electrolyte",
+            "Only the size of the container",
+            "Only the temperature of the room"
+          ],
+          "answer": 0
         },
         {
           "q": "What is produced at the anode when 1.0 mol/dm3 and 0.0001 mol/dm3 HCl are electrolysed?",
-          "a": "Chlorine (1.0 M); oxygen (0.0001 M)."
+          "a": "Chlorine (1.0 M); oxygen (0.0001 M).",
+          "choices": [
+            "Chlorine at 1.0 mol/dm3; oxygen at 0.0001 mol/dm3",
+            "Oxygen at 1.0 mol/dm3; chlorine at 0.0001 mol/dm3",
+            "Hydrogen at both concentrations",
+            "Chlorine at both concentrations"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does the blue colour not change when copper electrodes are used in CuSO4?",
-          "a": "Rate of copper ionising at the anode equals rate of Cu2+ discharged at the cathode."
+          "a": "Rate of copper ionising at the anode equals rate of Cu2+ discharged at the cathode.",
+          "choices": [
+            "The rate at which copper ionises at the anode equals the rate at which Cu2+ is discharged at the cathode",
+            "Copper ions are not discharged at the cathode",
+            "The anode dissolves completely before any deposition occurs",
+            "Copper electrodes do not conduct electricity"
+          ],
+          "answer": 0
         },
         {
           "q": "State three differences between voltaic and electrolytic cells.",
-          "a": "Chemical to electrical vs electrical to chemical; different metals vs same/inert; anode negative vs anode positive."
+          "a": "Chemical to electrical vs electrical to chemical; different metals vs same/inert; anode negative vs anode positive.",
+          "choices": [
+            "Voltaic: chemical to electrical, different metals, anode is negative; electrolytic: electrical to chemical, same or inert electrodes, anode is positive",
+            "Voltaic: electrical to chemical, anode is positive; electrolytic: chemical to electrical, anode is negative",
+            "Both cells convert electrical energy to chemical energy and have a positive anode",
+            "Both cells use the same electrodes and have a negative anode"
+          ],
+          "answer": 0
         },
         {
           "q": "Describe electroplating an iron ring with copper.",
-          "a": "Iron ring is cathode, copper is anode, CuSO4 is electrolyte; Cu2+ deposited on the ring."
+          "a": "Iron ring is cathode, copper is anode, CuSO4 is electrolyte; Cu2+ deposited on the ring.",
+          "choices": [
+            "The iron ring is the cathode, copper is the anode and CuSO4 is the electrolyte; Cu2+ is deposited on the ring",
+            "The iron ring is the anode, copper is the cathode and CuSO4 is the electrolyte; copper dissolves from the ring",
+            "Both electrodes are copper and the electrolyte is distilled water",
+            "The iron ring is the cathode and the electrolyte is molten copper"
+          ],
+          "answer": 0
         },
         {
           "q": "How is copper purified by electrolysis?",
-          "a": "Impure copper anode, pure copper cathode, copper salt electrolyte; anode dissolves and pure copper deposits."
+          "a": "Impure copper anode, pure copper cathode, copper salt electrolyte; anode dissolves and pure copper deposits.",
+          "choices": [
+            "Impure copper is the anode, pure copper is the cathode and a copper salt solution is the electrolyte",
+            "Pure copper is the anode, impure copper is the cathode and a copper salt solution is the electrolyte",
+            "Both electrodes are impure copper and the electrolyte is water",
+            "Impure copper is the cathode and the electrolyte is molten copper"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is cryolite added in aluminium extraction?",
-          "a": "To lower the melting point of aluminium oxide."
+          "a": "To lower the melting point of aluminium oxide.",
+          "choices": [
+            "To lower the melting point of aluminium oxide",
+            "To increase the melting point of aluminium oxide",
+            "To supply carbon for the anode",
+            "To prevent aluminium from forming at the cathode"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is carbon dioxide produced in aluminium extraction?",
-          "a": "Oxygen reacts with the carbon anode."
+          "a": "Oxygen reacts with the carbon anode.",
+          "choices": [
+            "Oxygen produced at the anode reacts with the carbon anode",
+            "Carbon dioxide is added to the electrolyte",
+            "The cathode reacts with carbon dioxide from the air",
+            "Aluminium oxide decomposes into carbon dioxide and aluminium"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the half equations at the anode and cathode in aluminium extraction.",
-          "a": "Anode: 2O2- -> O2 + 4e-; cathode: Al3+ + 3e- -> Al."
+          "a": "Anode: 2O2- -> O2 + 4e-; cathode: Al3+ + 3e- -> Al.",
+          "choices": [
+            "Anode: 2O2- -> O2 + 4e-; cathode: Al3+ + 3e- -> Al",
+            "Anode: Al3+ + 3e- -> Al; cathode: 2O2- -> O2 + 4e-",
+            "Anode: 2O2- + 4e- -> O2; cathode: Al3+ -> Al + 3e-",
+            "Anode: Al -> Al3+ + 3e-; cathode: O2 + 4e- -> 2O2-"
+          ],
+          "answer": 0
         },
         {
           "q": "State the three zone reactions in the blast furnace.",
-          "a": "C + O2 -> CO2; C + CO2 -> 2CO; Fe2O3 + 3CO -> 2Fe + 3CO2."
+          "a": "C + O2 -> CO2; C + CO2 -> 2CO; Fe2O3 + 3CO -> 2Fe + 3CO2.",
+          "choices": [
+            "C + O2 -> CO2; C + CO2 -> 2CO; Fe2O3 + 3CO -> 2Fe + 3CO2",
+            "C + O2 -> CO; C + CO2 -> CO; Fe2O3 + CO -> Fe + CO2",
+            "C + O2 -> CO2; Fe2O3 + C -> Fe + CO2; CO2 + C -> CO",
+            "Fe2O3 + 3C -> 2Fe + 3CO; C + O2 -> CO2; CO + O2 -> CO2"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the function of limestone in the blast furnace?",
-          "a": "Decomposes to CaO that reacts with SiO2 to form slag, removing impurities."
+          "a": "Decomposes to CaO that reacts with SiO2 to form slag, removing impurities.",
+          "choices": [
+            "It decomposes to calcium oxide, which reacts with silicon dioxide to form slag and remove impurities",
+            "It reacts with iron oxide to produce iron metal",
+            "It provides carbon dioxide for the combustion of coke",
+            "It lowers the melting point of iron"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the thermite reaction.",
-          "a": "Fe2O3 + 2Al -> Al2O3 + 2Fe."
+          "a": "Fe2O3 + 2Al -> Al2O3 + 2Fe.",
+          "choices": [
+            "Fe2O3 + 2Al -> Al2O3 + 2Fe",
+            "Fe2O3 + 3Al -> Al2O3 + 3Fe",
+            "2Fe2O3 + 2Al -> 2Al2O3 + 2Fe",
+            "Fe2O3 + Al -> Al2O3 + Fe"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is Al not extracted by carbon reduction?",
-          "a": "Al is more reactive than carbon."
+          "a": "Al is more reactive than carbon.",
+          "choices": [
+            "Aluminium is more reactive than carbon",
+            "Aluminium is less reactive than carbon",
+            "Aluminium reacts with carbon to form aluminium carbide",
+            "Aluminium cannot be reduced because it is a non-metal"
+          ],
+          "answer": 0
         },
         {
           "q": "Describe the rusting mechanism.",
-          "a": "Anode Fe -> Fe2+ + 2e-; cathode O2 + 2H2O + 4e- -> 4OH-; Fe(OH)2 oxidised to Fe2O3.xH2O."
+          "a": "Anode Fe -> Fe2+ + 2e-; cathode O2 + 2H2O + 4e- -> 4OH-; Fe(OH)2 oxidised to Fe2O3.xH2O.",
+          "choices": [
+            "Anode: Fe -> Fe2+ + 2e-; cathode: O2 + 2H2O + 4e- -> 4OH-; Fe(OH)2 is oxidised to Fe2O3.xH2O",
+            "Anode: O2 + 2H2O + 4e- -> 4OH-; cathode: Fe -> Fe2+ + 2e-; Fe(OH)2 is reduced to Fe",
+            "Anode: Fe2+ + 2e- -> Fe; cathode: 4OH- -> O2 + 2H2O + 4e-; Fe(OH)2 is dehydrated",
+            "Anode: Fe -> Fe3+ + 3e-; cathode: 2H+ + 2e- -> H2; Fe(OH)3 is formed directly"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does rust cause continuous rusting?",
-          "a": "Rust is brittle and permeable so water and oxygen penetrate to the iron below."
+          "a": "Rust is brittle and permeable so water and oxygen penetrate to the iron below.",
+          "choices": [
+            "Rust is brittle and permeable, so water and oxygen can penetrate to the iron below",
+            "Rust is soft and seals the iron from air completely",
+            "Rust reacts with iron to form a protective layer",
+            "Rust is an insulator that prevents further corrosion"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the effect of magnesium and tin on rusting of iron?",
-          "a": "Magnesium slows rusting (more electropositive); tin speeds it up (less electropositive)."
+          "a": "Magnesium slows rusting (more electropositive); tin speeds it up (less electropositive).",
+          "choices": [
+            "Magnesium slows rusting because it is more electropositive than iron; tin speeds it up because it is less electropositive",
+            "Magnesium speeds rusting because it is less electropositive; tin slows it down because it is more electropositive",
+            "Both magnesium and tin slow rusting equally",
+            "Both magnesium and tin speed up rusting equally"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the function of K3Fe(CN)6 and phenolphthalein in the rusting experiment?",
-          "a": "K3Fe(CN)6 gives blue with Fe2+; phenolphthalein turns pink with OH-."
+          "a": "K3Fe(CN)6 gives blue with Fe2+; phenolphthalein turns pink with OH-.",
+          "choices": [
+            "K3Fe(CN)6 gives a blue colour with Fe2+; phenolphthalein turns pink with OH-",
+            "K3Fe(CN)6 gives a pink colour with OH-; phenolphthalein turns blue with Fe2+",
+            "K3Fe(CN)6 gives a brown precipitate with Fe3+; phenolphthalein turns colourless in acid",
+            "Both reagents test for oxygen gas"
+          ],
+          "answer": 0
         },
         {
           "q": "Why are dented tin cans avoided?",
-          "a": "Exposed iron rusts faster because tin is less electropositive than iron."
+          "a": "Exposed iron rusts faster because tin is less electropositive than iron.",
+          "choices": [
+            "The exposed iron rusts faster because tin is less electropositive than iron",
+            "The exposed iron rusts slower because tin is more electropositive than iron",
+            "The dent prevents any reaction with air and water",
+            "The tin coating becomes more protective after denting"
+          ],
+          "answer": 0
         },
         {
           "q": "What is sacrificial protection?",
-          "a": "Attaching a more electropositive metal (Mg/Zn) to iron so the metal corrodes instead."
+          "a": "Attaching a more electropositive metal (Mg/Zn) to iron so the metal corrodes instead.",
+          "choices": [
+            "Attaching a more electropositive metal such as magnesium or zinc to iron so that the attached metal corrodes instead",
+            "Coating iron with a less electropositive metal such as tin",
+            "Heating iron to a high temperature to make it unreactive",
+            "Connecting iron to a carbon electrode"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [
@@ -431,175 +746,476 @@
       "questions": [
         {
           "q": "Define organic compounds.",
-          "a": "Compounds from living things containing carbon bonded covalently with other elements such as H, N, S and P."
+          "a": "Compounds from living things containing carbon bonded covalently with other elements such as H, N, S and P.",
+          "choices": [
+            "Compounds from living things that contain carbon covalently bonded with elements such as H, N, S and P",
+            "Compounds that contain only carbon and hydrogen",
+            "Compounds that contain carbon and are held together by ionic bonds",
+            "Compounds obtained only from minerals and rocks"
+          ],
+          "answer": 0
         },
         {
           "q": "Name three inorganic carbon compounds.",
-          "a": "Carbon dioxide (oxides of carbon), carbonates, cyanides."
+          "a": "Carbon dioxide (oxides of carbon), carbonates, cyanides.",
+          "choices": [
+            "Carbon dioxide, carbonates and cyanides",
+            "Methane, ethene and ethanol",
+            "Glucose, starch and protein",
+            "Petroleum, diesel and petrol"
+          ],
+          "answer": 0
         },
         {
           "q": "Define hydrocarbon and saturated hydrocarbon.",
-          "a": "Hydrocarbon: contains only C and H. Saturated: only single bonds between carbon atoms."
+          "a": "Hydrocarbon: contains only C and H. Saturated: only single bonds between carbon atoms.",
+          "choices": [
+            "A hydrocarbon contains only carbon and hydrogen; a saturated hydrocarbon has only single bonds between carbon atoms",
+            "A hydrocarbon contains carbon, hydrogen and oxygen; a saturated hydrocarbon has C=C double bonds",
+            "A hydrocarbon contains only carbon; a saturated hydrocarbon has no hydrogen",
+            "A hydrocarbon is an inorganic compound; a saturated hydrocarbon contains only single bonds"
+          ],
+          "answer": 0
         },
         {
           "q": "How is petroleum separated?",
-          "a": "By fractional distillation according to boiling points."
+          "a": "By fractional distillation according to boiling points.",
+          "choices": [
+            "By fractional distillation according to boiling points",
+            "By filtration according to particle size",
+            "By crystallisation according to solubility",
+            "By electrolysis according to reactivity"
+          ],
+          "answer": 0
         },
         {
           "q": "What is cracking and why is it important?",
-          "a": "Breaking long-chain hydrocarbons into smaller ones using catalyst, heat and pressure; meets demand for petrol and gives alkenes for petrochemicals."
+          "a": "Breaking long-chain hydrocarbons into smaller ones using catalyst, heat and pressure; meets demand for petrol and gives alkenes for petrochemicals.",
+          "choices": [
+            "Breaking long-chain hydrocarbons into smaller ones using a catalyst, heat and pressure; it meets the demand for petrol and produces alkenes for petrochemicals",
+            "Joining small hydrocarbons into long chains using a catalyst and heat",
+            "Separating hydrocarbons according to their boiling points",
+            "Burning long-chain hydrocarbons completely in oxygen"
+          ],
+          "answer": 0
         },
         {
           "q": "What catalysts are used in cracking?",
-          "a": "Aluminium oxide and silicon(IV) oxide (or porcelain chips)."
+          "a": "Aluminium oxide and silicon(IV) oxide (or porcelain chips).",
+          "choices": [
+            "Aluminium oxide and silicon(IV) oxide, or porcelain chips",
+            "Iron and vanadium(V) oxide",
+            "Nickel and platinum",
+            "Sodium chloride and calcium carbonate"
+          ],
+          "answer": 0
         },
         {
           "q": "Why are porcelain chips added in fractional distillation?",
-          "a": "To ensure smooth boiling."
+          "a": "To ensure smooth boiling.",
+          "choices": [
+            "To ensure smooth boiling",
+            "To speed up the distillation reaction",
+            "To absorb coloured impurities",
+            "To change the boiling points of the fractions"
+          ],
+          "answer": 0
         },
         {
           "q": "How does boiling point change down the fractionating tower?",
-          "a": "Increases with larger molecules; fractions become darker, more viscous and less flammable."
+          "a": "Increases with larger molecules; fractions become darker, more viscous and less flammable.",
+          "choices": [
+            "Boiling point increases with larger molecules; the fractions become darker, more viscous and less flammable",
+            "Boiling point decreases with larger molecules; the fractions become lighter and more flammable",
+            "Boiling point remains the same; only the colour changes",
+            "Boiling point increases, but the fractions become colourless and more flammable"
+          ],
+          "answer": 0
         },
         {
           "q": "State five characteristics of a homologous series.",
-          "a": "Same general formula, same functional group, same chemical properties, differ by CH2, gradual physical property change."
+          "a": "Same general formula, same functional group, same chemical properties, differ by CH2, gradual physical property change.",
+          "choices": [
+            "Same general formula, same functional group, same chemical properties, successive members differ by CH2 and physical properties change gradually",
+            "Different general formulae, different functional groups and completely different chemical properties",
+            "Same molecular mass, same boiling point and identical physical properties",
+            "Same number of carbon atoms, same number of hydrogen atoms and identical structures"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the general formulae of alkane, alkene, alkyne, alcohol, carboxylic acid.",
-          "a": "CnH2n+2; CnH2n; CnH2n-2; CnH2n+1OH; CnH2n+1COOH."
+          "a": "CnH2n+2; CnH2n; CnH2n-2; CnH2n+1OH; CnH2n+1COOH.",
+          "choices": [
+            "Alkane: CnH2n+2; alkene: CnH2n; alkyne: CnH2n-2; alcohol: CnH2n+1OH; carboxylic acid: CnH2n+1COOH",
+            "Alkane: CnH2n; alkene: CnH2n+2; alkyne: CnH2n-2; alcohol: CnH2n+1OH; carboxylic acid: CnH2n+1COOH",
+            "Alkane: CnH2n+2; alkene: CnH2n-2; alkyne: CnH2n; alcohol: CnH2n+1COOH; carboxylic acid: CnH2n+1OH",
+            "Alkane: CnH2n+2; alkene: CnH2n; alkyne: CnH2n-2; alcohol: CnH2n-1OH; carboxylic acid: CnH2n-1COOH"
+          ],
+          "answer": 0
         },
         {
           "q": "Name C5H12, C4H8, C3H7OH, CH3COOH.",
-          "a": "Pentane, butene, propanol, ethanoic acid."
+          "a": "Pentane, butene, propanol, ethanoic acid.",
+          "choices": [
+            "Pentane, butene, propanol and ethanoic acid",
+            "Propane, butane, ethanol and methanoic acid",
+            "Pentene, butane, propanal and ethanal",
+            "Pentane, butyne, propanone and ethyl methanoate"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does n start at 0 for carboxylic acids?",
-          "a": "The carboxyl group already contains one carbon; HCOOH is the first member."
+          "a": "The carboxyl group already contains one carbon; HCOOH is the first member.",
+          "choices": [
+            "The carboxyl group already contains one carbon atom, so HCOOH is the first member",
+            "The carboxyl group contains no carbon atom, so n must start at 0",
+            "Carboxylic acids have no general formula",
+            "The first member of the series is CH3COOH"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does boiling point increase down a homologous series?",
-          "a": "Larger molecules have stronger van der Waals forces needing more heat energy."
+          "a": "Larger molecules have stronger van der Waals forces needing more heat energy.",
+          "choices": [
+            "Larger molecules have stronger van der Waals forces that need more heat to overcome",
+            "Smaller molecules have stronger van der Waals forces",
+            "The covalent bonds within the molecules become stronger",
+            "The molecules become ionic and form a lattice"
+          ],
+          "answer": 0
         },
         {
           "q": "State physical properties of alkanes.",
-          "a": "Insoluble in water, soluble in organic solvents, no electrical conductivity, low m.p./b.p., less dense than water."
+          "a": "Insoluble in water, soluble in organic solvents, no electrical conductivity, low m.p./b.p., less dense than water.",
+          "choices": [
+            "Insoluble in water, soluble in organic solvents, do not conduct electricity, have low melting and boiling points and are less dense than water",
+            "Soluble in water, insoluble in organic solvents, conduct electricity and have high melting points",
+            "Soluble in water, conduct electricity and are denser than water",
+            "Insoluble in both water and organic solvents and have high melting points"
+          ],
+          "answer": 0
         },
         {
           "q": "Why are alkanes unreactive?",
-          "a": "Strong C-C and C-H single bonds need much energy to break."
+          "a": "Strong C-C and C-H single bonds need much energy to break.",
+          "choices": [
+            "Strong C-C and C-H single bonds need much energy to break",
+            "The bonds are weak and break easily at room temperature",
+            "Alkanes contain ionic bonds that are very strong",
+            "Alkanes contain metallic bonds that are very strong"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the equation for complete combustion of propane.",
-          "a": "C3H8 + 5O2 -> 3CO2 + 4H2O."
+          "a": "C3H8 + 5O2 -> 3CO2 + 4H2O.",
+          "choices": [
+            "C3H8 + 5O2 -> 3CO2 + 4H2O",
+            "C3H8 + 4O2 -> 3CO2 + 4H2O",
+            "C3H8 + 3O2 -> 3CO2 + 4H2O",
+            "C3H8 + 5O2 -> 3CO + 4H2O"
+          ],
+          "answer": 0
         },
         {
           "q": "What is produced in incomplete combustion of alkane?",
-          "a": "Soot (carbon), carbon monoxide and water."
+          "a": "Soot (carbon), carbon monoxide and water.",
+          "choices": [
+            "Soot (carbon), carbon monoxide and water",
+            "Carbon dioxide and water only",
+            "Carbon monoxide and hydrogen only",
+            "Carbon and oxygen only"
+          ],
+          "answer": 0
         },
         {
           "q": "What conditions are needed for the substitution reaction of methane with chlorine?",
-          "a": "Sunlight or UV light."
+          "a": "Sunlight or UV light.",
+          "choices": [
+            "Sunlight or ultraviolet light",
+            "Heat, high pressure and a nickel catalyst",
+            "A concentrated acid catalyst at 300 °C",
+            "Darkness and low temperature"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the products formed when methane reacts with chlorine in stages.",
-          "a": "Chloromethane, dichloromethane, trichloromethane, tetrachloromethane (with HCl each time)."
+          "a": "Chloromethane, dichloromethane, trichloromethane, tetrachloromethane (with HCl each time).",
+          "choices": [
+            "Chloromethane, dichloromethane, trichloromethane and tetrachloromethane, with HCl formed each time",
+            "Only chloromethane and hydrogen gas",
+            "Only tetrachloromethane and water",
+            "Ethene and hydrogen chloride only"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do alkenes burn with a sootier flame than alkanes?",
-          "a": "They have a higher percentage of carbon by mass per molecule."
+          "a": "They have a higher percentage of carbon by mass per molecule.",
+          "choices": [
+            "They have a higher percentage of carbon by mass per molecule",
+            "They have a lower percentage of carbon by mass per molecule",
+            "They contain more hydrogen than alkanes",
+            "They contain oxygen, which burns with a sooty flame"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate %C in propane and propene.",
-          "a": "81.82% and 85.71%."
+          "a": "81.82% and 85.71%.",
+          "choices": [
+            "81.82% and 85.71%",
+            "85.71% and 81.82%",
+            "75.00% and 80.00%",
+            "81.82% and 81.82%"
+          ],
+          "answer": 0
         },
         {
           "q": "State the conditions for hydrogenation of ethene.",
-          "a": "Nickel (or platinum) catalyst at 180 C."
+          "a": "Nickel (or platinum) catalyst at 180 C.",
+          "choices": [
+            "Nickel or platinum catalyst at 180 °C",
+            "Steam and H3PO4 catalyst at 300 °C and 60 atm",
+            "Sunlight at room temperature",
+            "Concentrated sulfuric acid at 100 °C"
+          ],
+          "answer": 0
         },
         {
           "q": "What is observed when ethene is bubbled through bromine water?",
-          "a": "Brown colour decolourised; 1,2-dibromoethane forms."
+          "a": "Brown colour decolourised; 1,2-dibromoethane forms.",
+          "choices": [
+            "The brown colour is decolourised and 1,2-dibromoethane forms",
+            "The brown colour deepens and no reaction occurs",
+            "The solution turns purple and ethane forms",
+            "The solution turns green and carbon dioxide is released"
+          ],
+          "answer": 0
         },
         {
           "q": "State the conditions for hydration of ethene.",
-          "a": "Steam, H3PO4 catalyst, 300 C, 60 atm."
+          "a": "Steam, H3PO4 catalyst, 300 C, 60 atm.",
+          "choices": [
+            "Steam, H3PO4 catalyst, 300 °C and 60 atm",
+            "Nickel catalyst at 180 °C",
+            "Sunlight and chlorine gas",
+            "Acidified KMnO4 at room temperature"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the product of ethene with acidified KMnO4?",
-          "a": "Ethane-1,2-diol; purple colour decolourised."
+          "a": "Ethane-1,2-diol; purple colour decolourised.",
+          "choices": [
+            "Ethane-1,2-diol, and the purple colour is decolourised",
+            "Ethanol, and the purple colour deepens",
+            "Ethanoic acid, and the solution turns green",
+            "Carbon dioxide, and the solution turns colourless"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the equation for polymerisation of ethene and give conditions.",
-          "a": "n C2H4 -> (-C2H4-)n at 200 C and 1200 atm."
+          "a": "n C2H4 -> (-C2H4-)n at 200 C and 1200 atm.",
+          "choices": [
+            "n C2H4 -> (-C2H4-)n at 200 °C and 1200 atm",
+            "n C2H4 -> (-C2H4-)n at 25 °C and 1 atm",
+            "C2H4 + H2O -> C2H5OH at 300 °C and 60 atm",
+            "C2H4 + Br2 -> C2H4Br2 at room temperature"
+          ],
+          "answer": 0
         },
         {
           "q": "How do you distinguish hexane and hexene?",
-          "a": "Add bromine water or acidified KMnO4; hexene decolourises them, hexane does not."
+          "a": "Add bromine water or acidified KMnO4; hexene decolourises them, hexane does not.",
+          "choices": [
+            "Add bromine water or acidified KMnO4; hexene decolourises them while hexane does not",
+            "Add water; hexene dissolves while hexane does not",
+            "Add sodium chloride; hexene gives a white precipitate",
+            "Burn both; hexane burns with a sooty flame while hexene burns with a clean flame"
+          ],
+          "answer": 0
         },
         {
           "q": "Give the equation for fermentation of glucose.",
-          "a": "C6H12O6 -> 2C2H5OH + 2CO2 (zymase)."
+          "a": "C6H12O6 -> 2C2H5OH + 2CO2 (zymase).",
+          "choices": [
+            "C6H12O6 -> 2C2H5OH + 2CO2 in the presence of zymase",
+            "C6H12O6 -> 6CO2 + 6H2O in the presence of zymase",
+            "C6H12O6 + 6O2 -> 6CO2 + 6H2O",
+            "C2H5OH -> C2H4 + H2O in the presence of zymase"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is the distillate collected at 78 C?",
-          "a": "78 C is the boiling point of ethanol."
+          "a": "78 C is the boiling point of ethanol.",
+          "choices": [
+            "78 °C is the boiling point of ethanol",
+            "78 °C is the boiling point of water",
+            "78 °C is the boiling point of glucose",
+            "78 °C is the boiling point of carbon dioxide"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the colour change when ethanol is oxidised by acidified K2Cr2O7?",
-          "a": "Orange to green."
+          "a": "Orange to green.",
+          "choices": [
+            "Orange to green",
+            "Green to orange",
+            "Purple to colourless",
+            "Colourless to brown"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the equation for dehydration of ethanol.",
-          "a": "C2H5OH -> C2H4 + H2O (porcelain chips)."
+          "a": "C2H5OH -> C2H4 + H2O (porcelain chips).",
+          "choices": [
+            "C2H5OH -> C2H4 + H2O with porcelain chips",
+            "C2H5OH -> C2H6 + H2O with porcelain chips",
+            "C2H5OH + O2 -> CH3COOH + H2O",
+            "C2H5OH -> C2H4 + H2 with porcelain chips"
+          ],
+          "answer": 0
         },
         {
           "q": "Why can methanol not be dehydrated?",
-          "a": "It has only one carbon atom so no adjacent carbon to remove H from."
+          "a": "It has only one carbon atom so no adjacent carbon to remove H from.",
+          "choices": [
+            "It has only one carbon atom, so there is no adjacent carbon from which to remove hydrogen",
+            "It has too many carbon atoms to dehydrate",
+            "It contains no hydroxyl group",
+            "It is already an alkene"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the purpose of reflux?",
-          "a": "To condense vapours back so the alcohol reacts completely with the oxidising agent."
+          "a": "To condense vapours back so the alcohol reacts completely with the oxidising agent.",
+          "choices": [
+            "To condense vapours back so the alcohol reacts completely with the oxidising agent",
+            "To cool the reaction mixture and stop the reaction",
+            "To remove water produced during the reaction",
+            "To prevent the alcohol from evaporating into the air"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the equations of ethanoic acid with Mg, Na2CO3 and CuO.",
-          "a": "2CH3COOH + Mg -> (CH3COO)2Mg + H2; 2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2; 2CH3COOH + CuO -> (CH3COO)2Cu + H2O."
+          "a": "2CH3COOH + Mg -> (CH3COO)2Mg + H2; 2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2; 2CH3COOH + CuO -> (CH3COO)2Cu + H2O.",
+          "choices": [
+            "2CH3COOH + Mg -> (CH3COO)2Mg + H2; 2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2; 2CH3COOH + CuO -> (CH3COO)2Cu + H2O",
+            "CH3COOH + Mg -> CH3COOMg + H2; CH3COOH + Na2CO3 -> CH3COONa + H2O + CO2; CH3COOH + CuO -> CH3COOCu + H2O",
+            "2CH3COOH + Mg -> (CH3COO)2Mg + H2O; 2CH3COOH + Na2CO3 -> 2CH3COONa + CO2; 2CH3COOH + CuO -> (CH3COO)2Cu + H2",
+            "CH3COOH + Mg -> (CH3COO)2Mg + H2; CH3COOH + Na2CO3 -> CH3COONa + H2O + CO2; CH3COOH + CuO -> CH3COOCu + H2O"
+          ],
+          "answer": 0
         },
         {
           "q": "What is esterification? Give an example.",
-          "a": "Carboxylic acid + alcohol -> ester + water with conc. H2SO4; CH3COOH + C2H5OH -> CH3COOC2H5 + H2O."
+          "a": "Carboxylic acid + alcohol -> ester + water with conc. H2SO4; CH3COOH + C2H5OH -> CH3COOC2H5 + H2O.",
+          "choices": [
+            "Carboxylic acid + alcohol -> ester + water with concentrated H2SO4; CH3COOH + C2H5OH -> CH3COOC2H5 + H2O",
+            "Carboxylic acid + alcohol -> ester + hydrogen with concentrated H2SO4; CH3COOH + C2H5OH -> CH3COOC2H5 + H2",
+            "Carboxylic acid + alcohol -> salt + water with dilute HCl; CH3COOH + C2H5OH -> CH3COONa + H2O",
+            "Carboxylic acid + alcohol -> alkene + water with concentrated H2SO4; CH3COOH + C2H5OH -> C2H4 + H2O"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the ester from methanol and propanoic acid.",
-          "a": "Methyl propanoate."
+          "a": "Methyl propanoate.",
+          "choices": [
+            "Methyl propanoate",
+            "Ethyl propanoate",
+            "Methyl ethanoate",
+            "Propyl methanoate"
+          ],
+          "answer": 0
         },
         {
           "q": "State physical properties of esters.",
-          "a": "Sweet fruity smell, insoluble in water, less dense, volatile colourless liquids."
+          "a": "Sweet fruity smell, insoluble in water, less dense, volatile colourless liquids.",
+          "choices": [
+            "Sweet fruity smell, insoluble in water, less dense than water and volatile colourless liquids",
+            "Sour smell, soluble in water, denser than water and non-volatile solids",
+            "Odourless, soluble in water and good conductors of electricity",
+            "Coloured, ionic and with high boiling points"
+          ],
+          "answer": 0
         },
         {
           "q": "Define isomers.",
-          "a": "Compounds with the same molecular formula but different structural formulae."
+          "a": "Compounds with the same molecular formula but different structural formulae.",
+          "choices": [
+            "Compounds with the same molecular formula but different structural formulae",
+            "Compounds with different molecular formulae but the same structural formula",
+            "Compounds with the same molecular mass and identical structures",
+            "Compounds that differ only in the number of neutrons"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the isomers of butane and butene.",
-          "a": "Butane and 2-methylpropane; but-1-ene, but-2-ene and 2-methylpropene."
+          "a": "Butane and 2-methylpropane; but-1-ene, but-2-ene and 2-methylpropene.",
+          "choices": [
+            "Butane and 2-methylpropane; but-1-ene, but-2-ene and 2-methylpropene",
+            "Butane and butene; propene and but-1-ene",
+            "Propane and butane; ethene and propene",
+            "Butane and 2-methylbutane; but-1-ene and but-3-ene"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do isomers have different physical properties?",
-          "a": "Different structures (branching) give different intermolecular forces; more branches lower m.p./b.p."
+          "a": "Different structures (branching) give different intermolecular forces; more branches lower m.p./b.p.",
+          "choices": [
+            "Different structures and branching give different intermolecular forces; more branches lower the melting and boiling points",
+            "All isomers have identical intermolecular forces and identical physical properties",
+            "More branches always increase the melting and boiling points",
+            "Isomers differ only in their chemical formulae, not their structures"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the structure CH3-CH(CH3)-CH3.",
-          "a": "2-methylpropane."
+          "a": "2-methylpropane.",
+          "choices": [
+            "2-methylpropane",
+            "Butane",
+            "2-methylbutane",
+            "Propane"
+          ],
+          "answer": 0
         },
         {
           "q": "State two uses each of ethanol and ethanoic acid.",
-          "a": "Ethanol: fuel, solvent, antiseptic. Ethanoic acid: food preservative (vinegar), raw material for plastics/paints."
+          "a": "Ethanol: fuel, solvent, antiseptic. Ethanoic acid: food preservative (vinegar), raw material for plastics/paints.",
+          "choices": [
+            "Ethanol: fuel, solvent and antiseptic; ethanoic acid: food preservative and raw material for plastics and paints",
+            "Ethanol: food preservative and fertiliser; ethanoic acid: fuel and antiseptic",
+            "Ethanol: plastic and paint production; ethanoic acid: fuel and solvent",
+            "Ethanol: bleaching agent; ethanoic acid: antiseptic"
+          ],
+          "answer": 0
         },
         {
           "q": "State harmful effects of alcohol misuse.",
-          "a": "Addiction, impaired cognition and reflexes, birth defects, liver cirrhosis, heart failure, cancer."
+          "a": "Addiction, impaired cognition and reflexes, birth defects, liver cirrhosis, heart failure, cancer.",
+          "choices": [
+            "Addiction, impaired cognition and reflexes, birth defects, liver cirrhosis, heart failure and cancer",
+            "Improved reflexes, stronger immunity and better memory",
+            "Only temporary bad breath and no long-term effects",
+            "Increased muscle growth and improved liver function"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [
@@ -786,143 +1402,388 @@
       "questions": [
         {
           "q": "Differentiate exothermic and endothermic reactions.",
-          "a": "Exothermic releases heat (temperature rises, ΔH negative); endothermic absorbs heat (temperature drops, ΔH positive)."
+          "a": "Exothermic releases heat (temperature rises, ΔH negative); endothermic absorbs heat (temperature drops, ΔH positive).",
+          "choices": [
+            "Exothermic releases heat and has negative ΔH; endothermic absorbs heat and has positive ΔH",
+            "Exothermic absorbs heat and has positive ΔH; endothermic releases heat and has negative ΔH",
+            "Both release heat and have negative ΔH",
+            "Both absorb heat and have positive ΔH"
+          ],
+          "answer": 0
         },
         {
           "q": "Give three examples each of exothermic and endothermic reactions.",
-          "a": "Exo: respiration, neutralisation, combustion; Endo: photosynthesis, decomposition of carbonates, dissolving ammonium salts."
+          "a": "Exo: respiration, neutralisation, combustion; Endo: photosynthesis, decomposition of carbonates, dissolving ammonium salts.",
+          "choices": [
+            "Exothermic: respiration, neutralisation and combustion; endothermic: photosynthesis, decomposition of carbonates and dissolving ammonium salts",
+            "Exothermic: photosynthesis, decomposition of carbonates and dissolving ammonium salts; endothermic: respiration, neutralisation and combustion",
+            "Exothermic: photosynthesis, respiration and combustion; endothermic: neutralisation and dissolving ammonium salts",
+            "Exothermic: dissolving ammonium salts and photosynthesis; endothermic: combustion and neutralisation"
+          ],
+          "answer": 0
         },
         {
           "q": "Which substances release heat when dissolved in water in Activity 3A?",
-          "a": "NaOH and anhydrous CaCl2 (exothermic); NH4NO3 and Na2S2O3 absorb heat."
+          "a": "NaOH and anhydrous CaCl2 (exothermic); NH4NO3 and Na2S2O3 absorb heat.",
+          "choices": [
+            "NaOH and anhydrous CaCl2 release heat; NH4NO3 and Na2S2O3 absorb heat",
+            "NH4NO3 and Na2S2O3 release heat; NaOH and anhydrous CaCl2 absorb heat",
+            "All four substances release heat",
+            "All four substances absorb heat"
+          ],
+          "answer": 0
         },
         {
           "q": "Define heat of reaction.",
-          "a": "The heat change when one mole of reactant reacts or one mole of product is formed."
+          "a": "The heat change when one mole of reactant reacts or one mole of product is formed.",
+          "choices": [
+            "The heat change when one mole of reactant reacts or one mole of product is formed",
+            "The total heat contained in all the reactants",
+            "The heat needed to melt one mole of a substance",
+            "The heat released when one gram of fuel is burnt"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the sign of ΔH for exothermic and endothermic reactions?",
-          "a": "Negative for exothermic; positive for endothermic."
+          "a": "Negative for exothermic; positive for endothermic.",
+          "choices": [
+            "Negative for exothermic and positive for endothermic",
+            "Positive for exothermic and negative for endothermic",
+            "Negative for both exothermic and endothermic",
+            "Positive for both exothermic and endothermic"
+          ],
+          "answer": 0
         },
         {
           "q": "Describe the energy level diagram for an exothermic reaction.",
-          "a": "Products at a lower energy level than reactants with a downward arrow labelled ΔH negative."
+          "a": "Products at a lower energy level than reactants with a downward arrow labelled ΔH negative.",
+          "choices": [
+            "Products are at a lower energy level than reactants, with a downward arrow labelled ΔH negative",
+            "Products are at a higher energy level than reactants, with an upward arrow labelled ΔH positive",
+            "Products and reactants are at the same energy level",
+            "There is no activation energy and no ΔH shown"
+          ],
+          "answer": 0
         },
         {
           "q": "Explain exothermic reaction in terms of bond energy.",
-          "a": "Heat released during bond formation in products is greater than heat absorbed to break bonds in reactants."
+          "a": "Heat released during bond formation in products is greater than heat absorbed to break bonds in reactants.",
+          "choices": [
+            "Heat released during bond formation in the products is greater than the heat absorbed to break bonds in the reactants",
+            "Heat absorbed to break bonds is greater than the heat released when new bonds form",
+            "No bonds are broken or formed during the reaction",
+            "The reaction absorbs heat from the surroundings"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate ΔH for H2 + Cl2 -> 2HCl given H-H 436, Cl-Cl 243, H-Cl 432.",
-          "a": "-185 kJ/mol."
+          "a": "-185 kJ/mol.",
+          "choices": [
+            "-185 kJ/mol",
+            "+185 kJ/mol",
+            "-679 kJ/mol",
+            "-864 kJ/mol"
+          ],
+          "answer": 0
         },
         {
           "q": "State the formula for heat change in solutions.",
-          "a": "Q = mcθ."
+          "a": "Q = mcθ.",
+          "choices": [
+            "Q = mcθ",
+            "Q = mc/θ",
+            "Q = mθ/c",
+            "Q = mcθ^2"
+          ],
+          "answer": 0
         },
         {
           "q": "State the assumptions in calculating heat of reaction.",
-          "a": "Solution density 1 g/cm3, c = 4.2 J/g/°C, no heat loss to surroundings, no heat absorbed by apparatus."
+          "a": "Solution density 1 g/cm3, c = 4.2 J/g/°C, no heat loss to surroundings, no heat absorbed by apparatus.",
+          "choices": [
+            "Solution density is 1 g/cm3, c = 4.2 J/g/°C, no heat is lost to the surroundings and no heat is absorbed by the apparatus",
+            "Solution density is 1 kg/cm3 and c = 4.2 J/g/°C, with all heat lost to the surroundings",
+            "The apparatus absorbs all the heat produced",
+            "The solution boils during the reaction and its mass changes"
+          ],
+          "answer": 0
         },
         {
           "q": "Define heat of precipitation.",
-          "a": "Heat change when 1 mole of precipitate is formed from its ions in aqueous solution."
+          "a": "Heat change when 1 mole of precipitate is formed from its ions in aqueous solution.",
+          "choices": [
+            "The heat change when one mole of precipitate is formed from its ions in aqueous solution",
+            "The heat change when one mole of a substance is burnt in oxygen",
+            "The heat change when one mole of water is formed from an acid and an alkali",
+            "The heat change when one mole of metal is displaced from its salt"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate ΔH when 100 cm3 1.0 M Pb(NO3)2 + 100 cm3 1.0 M Na2SO4 rises 3.0 °C.",
-          "a": "-25.2 kJ/mol."
+          "a": "-25.2 kJ/mol.",
+          "choices": [
+            "-25.2 kJ/mol",
+            "+25.2 kJ/mol",
+            "-2.52 kJ/mol",
+            "-50.4 kJ/mol"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is the experimental heat of precipitation of AgCl lower than -65.5?",
-          "a": "Heat is lost to the surroundings and absorbed by apparatus."
+          "a": "Heat is lost to the surroundings and absorbed by apparatus.",
+          "choices": [
+            "Heat is lost to the surroundings and absorbed by the apparatus",
+            "The reaction is endothermic",
+            "The precipitate dissolves in the solution",
+            "The concentration of the reactants is too high"
+          ],
+          "answer": 0
         },
         {
           "q": "Define heat of displacement.",
-          "a": "Heat change when 1 mole of metal is displaced from its salt solution by a more electropositive metal."
+          "a": "Heat change when 1 mole of metal is displaced from its salt solution by a more electropositive metal.",
+          "choices": [
+            "The heat change when one mole of metal is displaced from its salt solution by a more electropositive metal",
+            "The heat change when one mole of precipitate is formed",
+            "The heat change when one mole of water is formed",
+            "The heat change when one mole of fuel is burnt"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is metal used in excess in heat of displacement experiments?",
-          "a": "To ensure all the metal ions are displaced."
+          "a": "To ensure all the metal ions are displaced.",
+          "choices": [
+            "To ensure that all the metal ions are displaced",
+            "To make the reaction endothermic",
+            "To prevent the metal from reacting",
+            "To increase the concentration of the metal ions"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is the heat of displacement of Cu by Mg higher than by Zn?",
-          "a": "Mg is more electropositive than Zn."
+          "a": "Mg is more electropositive than Zn.",
+          "choices": [
+            "Magnesium is more electropositive than zinc",
+            "Zinc is more electropositive than magnesium",
+            "Magnesium has a smaller atomic size than zinc",
+            "Zinc reacts with water but magnesium does not"
+          ],
+          "answer": 0
         },
         {
           "q": "Will replacing CuSO4 with Cu(NO3)2 change the heat of displacement?",
-          "a": "No; the ionic equation Cu2+ is the same."
+          "a": "No; the ionic equation Cu2+ is the same.",
+          "choices": [
+            "No, because the ionic equation involves the same Cu2+ ions",
+            "Yes, because nitrate ions react with copper",
+            "Yes, because copper nitrate is insoluble",
+            "No, because copper nitrate contains no Cu2+ ions"
+          ],
+          "answer": 0
         },
         {
           "q": "Define heat of neutralisation.",
-          "a": "Heat change when one mole of water is formed from the reaction of an acid and an alkali."
+          "a": "Heat change when one mole of water is formed from the reaction of an acid and an alkali.",
+          "choices": [
+            "The heat change when one mole of water is formed from the reaction of an acid and an alkali",
+            "The heat change when one mole of acid is completely neutralised",
+            "The heat change when one mole of salt is formed",
+            "The heat change when one mole of hydrogen ions is produced"
+          ],
+          "answer": 0
         },
         {
           "q": "State heat of neutralisation for strong/strong, weak/strong, strong/weak, weak/weak.",
-          "a": "-57, -55, -52, -50 kJ/mol."
+          "a": "-57, -55, -52, -50 kJ/mol.",
+          "choices": [
+            "-57, -55, -52 and -50 kJ/mol",
+            "-50, -52, -55 and -57 kJ/mol",
+            "-57, -57, -57 and -57 kJ/mol",
+            "-114, -55, -52 and -50 kJ/mol"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is heat of neutralisation lower with weak acids?",
-          "a": "Some heat released is used to ionise the weak acid completely."
+          "a": "Some heat released is used to ionise the weak acid completely.",
+          "choices": [
+            "Some of the heat released is used to ionise the weak acid completely",
+            "Weak acids release more heat when they ionise",
+            "Weak acids do not react with alkalis",
+            "Weak acids produce more water than strong acids"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is the heat of neutralisation of H2SO4 and NaOH -57 and not -114?",
-          "a": "Defined per mole of water; 2 mol water forms (-114 kJ) but per mole = -57."
+          "a": "Defined per mole of water; 2 mol water forms (-114 kJ) but per mole = -57.",
+          "choices": [
+            "It is defined per mole of water; two moles of water form, giving -114 kJ, so per mole it is -57 kJ",
+            "The reaction only forms one mole of water",
+            "Sulfuric acid is a weak acid",
+            "Sodium hydroxide is a weak alkali"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate ΔH: 60 cm3 2.0 M NaOH + 60 cm3 2.0 M CH3COOH, 28.0 to 40.5 °C.",
-          "a": "-52.5 kJ/mol."
+          "a": "-52.5 kJ/mol.",
+          "choices": [
+            "-52.5 kJ/mol",
+            "+52.5 kJ/mol",
+            "-105 kJ/mol",
+            "-26.25 kJ/mol"
+          ],
+          "answer": 0
         },
         {
           "q": "Define heat of combustion.",
-          "a": "Heat released when 1 mole of a substance is completely burnt in excess oxygen."
+          "a": "Heat released when 1 mole of a substance is completely burnt in excess oxygen.",
+          "choices": [
+            "The heat released when one mole of a substance is completely burnt in excess oxygen",
+            "The heat absorbed when one mole of a substance is completely burnt",
+            "The heat released when one gram of a substance is burnt",
+            "The heat needed to melt one mole of a substance"
+          ],
+          "answer": 0
         },
         {
           "q": "How does heat of combustion of alcohols vary with carbon number?",
-          "a": "Increases; each CH2 adds nearly the same amount."
+          "a": "Increases; each CH2 adds nearly the same amount.",
+          "choices": [
+            "It increases because each CH2 group adds almost the same amount of heat",
+            "It decreases because the alcohols become less reactive",
+            "It remains constant because all alcohols have the same functional group",
+            "It increases only because the alcohols become more volatile"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is a copper can used?",
-          "a": "Copper is a good conductor of heat."
+          "a": "Copper is a good conductor of heat.",
+          "choices": [
+            "Copper is a good conductor of heat",
+            "Copper is a good insulator of heat",
+            "Copper has a very high melting point",
+            "Copper reacts with the alcohol"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the black substance under the copper can?",
-          "a": "Soot (carbon) from incomplete combustion."
+          "a": "Soot (carbon) from incomplete combustion.",
+          "choices": [
+            "Soot (carbon) from incomplete combustion",
+            "Copper(II) oxide from the can",
+            "Carbon dioxide from complete combustion",
+            "Water vapour from the alcohol"
+          ],
+          "answer": 0
         },
         {
           "q": "State precautions in the alcohol combustion experiment.",
-          "a": "Use a wind shield, flame touches the can, stir water, weigh lamp immediately, cover lamp."
+          "a": "Use a wind shield, flame touches the can, stir water, weigh lamp immediately, cover lamp.",
+          "choices": [
+            "Use a wind shield, let the flame touch the can, stir the water, weigh the lamp immediately and cover the lamp",
+            "Use no wind shield, let the flame touch the can and stir the water only at the end",
+            "Weigh the lamp only before the experiment and leave it uncovered",
+            "Heat the alcohol directly without a can and without stirring"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate the mass of ethanol to raise 200 cm3 water by 50 °C (ΔH = -1376, M = 46).",
-          "a": "1.38 g."
+          "a": "Q = 200 × 4.2 × 50 = 42 000 J = 42 kJ. n = 42 / 1376 = 0.0305 mol. Mass = 0.0305 × 46 = 1.40 g.",
+          "choices": [
+            "1.40 g",
+            "1.38 g",
+            "2.80 g",
+            "0.70 g"
+          ],
+          "answer": 0
         },
         {
           "q": "Define fuel value.",
-          "a": "Heat released when 1 g of fuel is completely burnt in excess oxygen (kJ/g)."
+          "a": "Heat released when 1 g of fuel is completely burnt in excess oxygen (kJ/g).",
+          "choices": [
+            "The heat released when one gram of fuel is completely burnt in excess oxygen",
+            "The heat released when one mole of fuel is completely burnt",
+            "The mass of one mole of fuel",
+            "The volume of oxygen needed to burn one gram of fuel"
+          ],
+          "answer": 0
         },
         {
           "q": "Calculate fuel value of octane (ΔH = -5500, M = 114).",
-          "a": "48.2 kJ/g."
+          "a": "48.2 kJ/g.",
+          "choices": [
+            "48.2 kJ/g",
+            "55.0 kJ/g",
+            "24.1 kJ/g",
+            "114 kJ/g"
+          ],
+          "answer": 0
         },
         {
           "q": "State factors in choosing a fuel.",
-          "a": "Fuel value, cost, availability/source, effects on environment."
+          "a": "Fuel value, cost, availability/source, effects on environment.",
+          "choices": [
+            "Fuel value, cost, availability and effects on the environment",
+            "Colour, smell, density and boiling point only",
+            "Only the price of the fuel",
+            "Only the physical state of the fuel"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is hydrogen an attractive fuel?",
-          "a": "Highest fuel value and produces only water; but expensive and hard to store."
+          "a": "Highest fuel value and produces only water; but expensive and hard to store.",
+          "choices": [
+            "It has the highest fuel value and produces only water, but it is expensive and difficult to store",
+            "It has the lowest fuel value but is very cheap and easy to store",
+            "It produces carbon dioxide and soot as its only products",
+            "It is a solid fuel that is easy to transport"
+          ],
+          "answer": 0
         },
         {
           "q": "Give two applications of exothermic reactions.",
-          "a": "Hot Can, thermite welding of rails, hot packs."
+          "a": "Hot Can, thermite welding of rails, hot packs.",
+          "choices": [
+            "Hot Can, thermite welding of rails and hot packs",
+            "Cold packs, self-cooling cans and sorbet",
+            "Photosynthesis and the decomposition of carbonates",
+            "Dissolving ammonium salts and melting ice"
+          ],
+          "answer": 0
         },
         {
           "q": "Give two applications of endothermic reactions.",
-          "a": "Cold packs, self-cooling cans, sorbet, gel pads."
+          "a": "Cold packs, self-cooling cans, sorbet, gel pads.",
+          "choices": [
+            "Cold packs, self-cooling cans, sorbet and gel pads",
+            "Hot Can, thermite welding and hot packs",
+            "Combustion and neutralisation",
+            "Respiration and the burning of fuels"
+          ],
+          "answer": 0
         },
         {
           "q": "Why can sodium not be used in hot packs?",
-          "a": "It reacts violently with water producing flammable hydrogen."
+          "a": "It reacts violently with water producing flammable hydrogen.",
+          "choices": [
+            "It reacts violently with water and produces flammable hydrogen",
+            "It is too expensive to use in hot packs",
+            "It does not react with water at all",
+            "It produces oxygen gas when it reacts with water"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [
@@ -1073,119 +1934,322 @@
       "questions": [
         {
           "q": "Define polymer and monomer.",
-          "a": "Polymer: long-chain molecule from many repeating units; monomer: the basic unit."
+          "a": "Polymer: long-chain molecule from many repeating units; monomer: the basic unit.",
+          "choices": [
+            "A polymer is a long-chain molecule made from many repeating units; a monomer is the basic unit that repeats",
+            "A polymer is a small molecule; a monomer is a long-chain molecule",
+            "A polymer is a metal alloy; a monomer is a non-metal",
+            "A polymer and a monomer are always the same molecule"
+          ],
+          "answer": 0
         },
         {
           "q": "Give examples of natural and synthetic polymers with their monomers.",
-          "a": "Starch (glucose), protein (amino acids), natural rubber (isoprene); polyethene (ethene), PVC (vinyl chloride)."
+          "a": "Starch (glucose), protein (amino acids), natural rubber (isoprene); polyethene (ethene), PVC (vinyl chloride).",
+          "choices": [
+            "Starch from glucose, protein from amino acids and natural rubber from isoprene; polyethene from ethene and PVC from vinyl chloride",
+            "Starch from amino acids, protein from glucose and natural rubber from ethene; polyethene from isoprene",
+            "Starch from ethene, protein from vinyl chloride and natural rubber from glucose; PVC from isoprene",
+            "All natural polymers come from ethene and all synthetic polymers come from glucose"
+          ],
+          "answer": 0
         },
         {
           "q": "What is a thermoplastic? Give examples.",
-          "a": "A polymer that melts when heated and can be remoulded and recycled; polyethene, PVC, nylon."
+          "a": "A polymer that melts when heated and can be remoulded and recycled; polyethene, PVC, nylon.",
+          "choices": [
+            "A polymer that melts when heated and can be remoulded and recycled, such as polyethene, PVC and nylon",
+            "A polymer that cannot be remoulded after heating and burns instead, such as melamine and Bakelite",
+            "A polymer that can be stretched and returns to its original shape, such as SBR",
+            "A polymer that is made only from natural rubber"
+          ],
+          "answer": 0
         },
         {
           "q": "What is a thermoset? Give examples.",
-          "a": "A polymer that cannot be remoulded after heating and disintegrates/burns; melamine, Bakelite."
+          "a": "A polymer that cannot be remoulded after heating and disintegrates/burns; melamine, Bakelite.",
+          "choices": [
+            "A polymer that cannot be remoulded after heating and disintegrates or burns, such as melamine and Bakelite",
+            "A polymer that melts when heated and can be recycled, such as polyethene and PVC",
+            "A polymer that can be stretched and returns to its shape, such as polyurethane",
+            "A polymer made from glucose and amino acids"
+          ],
+          "answer": 0
         },
         {
           "q": "What is an elastomer?",
-          "a": "A polymer that can be stretched and returns to its original shape; polyurethane, SBR."
+          "a": "A polymer that can be stretched and returns to its original shape; polyurethane, SBR.",
+          "choices": [
+            "A polymer that can be stretched and returns to its original shape, such as polyurethane and SBR",
+            "A polymer that cannot be remoulded after heating, such as Bakelite",
+            "A polymer that melts and can be recycled, such as polyethene",
+            "A natural polymer made from glucose"
+          ],
+          "answer": 0
         },
         {
           "q": "What type of monomer undergoes addition polymerisation?",
-          "a": "A monomer with a C=C double bond."
+          "a": "A monomer with a C=C double bond.",
+          "choices": [
+            "A monomer with a C=C double bond",
+            "A monomer with two different functional groups",
+            "A monomer with only single bonds",
+            "A monomer that is an ionic compound"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the equation for the polymerisation of ethene.",
-          "a": "n CH2=CH2 -> (-CH2-CH2-)n."
+          "a": "n CH2=CH2 -> (-CH2-CH2-)n.",
+          "choices": [
+            "n CH2=CH2 -> (-CH2-CH2-)n",
+            "n CH2=CH2 -> (-CH=CH-)n + n H2",
+            "n CH2=CH2 -> (-CH2-CH2-)n + n H2O",
+            "CH2=CH2 + H2O -> CH3CH2OH"
+          ],
+          "answer": 0
         },
         {
           "q": "How does condensation polymerisation differ from addition polymerisation?",
-          "a": "Needs at least two monomers with two functional groups and releases a small molecule such as water or HCl."
+          "a": "Needs at least two monomers with two functional groups and releases a small molecule such as water or HCl.",
+          "choices": [
+            "Condensation polymerisation needs at least two monomers with two functional groups and releases a small molecule such as water or HCl",
+            "Condensation polymerisation uses one monomer with a C=C double bond and releases no small molecule",
+            "Addition polymerisation needs two monomers and releases water",
+            "Both types of polymerisation use exactly the same monomers and conditions"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the monomers of terylene and nylon.",
-          "a": "Terylene: 1,2-ethanediol and terephthalic acid; nylon: 1,6-hexanediamine and decanedioyl dichloride."
+          "a": "Terylene: 1,2-ethanediol and terephthalic acid; nylon: 1,6-hexanediamine and decanedioyl dichloride.",
+          "choices": [
+            "Terylene: 1,2-ethanediol and terephthalic acid; nylon: 1,6-hexanediamine and decanedioyl dichloride",
+            "Terylene: 1,6-hexanediamine and decanedioyl dichloride; nylon: 1,2-ethanediol and terephthalic acid",
+            "Terylene: ethene and propene; nylon: glucose and amino acids",
+            "Terylene: vinyl chloride and styrene; nylon: isoprene and ethene"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is the nylon experiment done in a fume chamber and with gloves?",
-          "a": "The chemicals are harmful/toxic and volatile."
+          "a": "The chemicals are harmful/toxic and volatile.",
+          "choices": [
+            "The chemicals are harmful or toxic and volatile",
+            "The chemicals are harmless but have a strong colour",
+            "The experiment produces too much heat",
+            "The experiment requires direct sunlight"
+          ],
+          "answer": 0
         },
         {
           "q": "State characteristics of synthetic polymers.",
-          "a": "Lightweight, strong, hard, inert, heat insulator and resistant to high heat."
+          "a": "Lightweight, strong, hard, inert, heat insulator and resistant to high heat.",
+          "choices": [
+            "Lightweight, strong, hard, inert, a heat insulator and resistant to high heat",
+            "Heavy, soft, reactive and a good conductor of heat",
+            "Soluble in water, biodegradable and chemically reactive",
+            "Brittle, magnetic and electrically conductive"
+          ],
+          "answer": 0
         },
         {
           "q": "How can plastic pollution be reduced?",
-          "a": "Recycling, reuse, degradable additives (biodegradable/photodegradable), using paper or woven bags."
+          "a": "Recycling, reuse, degradable additives (biodegradable/photodegradable), using paper or woven bags.",
+          "choices": [
+            "Recycling, reusing, using degradable additives and using paper or woven bags",
+            "Burning all plastic waste in the open air",
+            "Dumping plastic waste into rivers and seas",
+            "Producing more single-use plastic bags"
+          ],
+          "answer": 0
         },
         {
           "q": "What is the monomer of natural rubber?",
-          "a": "Isoprene (2-methylbut-1,3-diene)."
+          "a": "Isoprene (2-methylbut-1,3-diene).",
+          "choices": [
+            "Isoprene, or 2-methylbut-1,3-diene",
+            "Ethene",
+            "Vinyl chloride",
+            "Styrene"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do rubber particles in latex not coagulate?",
-          "a": "Their negatively charged protein membranes repel each other."
+          "a": "Their negatively charged protein membranes repel each other.",
+          "choices": [
+            "Their negatively charged protein membranes repel one another",
+            "Their positively charged membranes attract one another",
+            "The rubber particles are too heavy to move",
+            "The latex contains no polymer particles"
+          ],
+          "answer": 0
         },
         {
           "q": "How does acid coagulate latex?",
-          "a": "H+ neutralises the negative charge on the protein membrane, particles collide, membrane breaks and polymers combine."
+          "a": "H+ neutralises the negative charge on the protein membrane, particles collide, membrane breaks and polymers combine.",
+          "choices": [
+            "H+ neutralises the negative charge on the protein membrane, so the particles collide, the membrane breaks and the polymers combine",
+            "H+ adds a negative charge to the membrane and prevents collision",
+            "H+ oxidises the rubber polymer into smaller molecules",
+            "H+ evaporates the water in the latex"
+          ],
+          "answer": 0
         },
         {
           "q": "How does ammonia prevent coagulation?",
-          "a": "OH- neutralises the acid from bacteria so the membrane stays negatively charged."
+          "a": "OH- neutralises the acid from bacteria so the membrane stays negatively charged.",
+          "choices": [
+            "OH- neutralises the acid produced by bacteria so the membrane stays negatively charged",
+            "OH- adds a positive charge to the membrane and causes coagulation",
+            "OH- oxidises the rubber particles",
+            "OH- removes the protein membrane completely"
+          ],
+          "answer": 0
         },
         {
           "q": "What happens in beaker C (control) in the coagulation experiment?",
-          "a": "Latex coagulates slowly over time due to bacteria producing lactic acid."
+          "a": "Latex coagulates slowly over time due to bacteria producing lactic acid.",
+          "choices": [
+            "The latex coagulates slowly over time because bacteria produce lactic acid",
+            "The latex coagulates immediately because of the added acid",
+            "The latex never coagulates because no acid is present",
+            "The latex dissolves completely in the water"
+          ],
+          "answer": 0
         },
         {
           "q": "Why are weak acids used to coagulate latex?",
-          "a": "Strong acids are corrosive and damage the rubber; weak acids give controlled coagulation."
+          "a": "Strong acids are corrosive and damage the rubber; weak acids give controlled coagulation.",
+          "choices": [
+            "Strong acids are corrosive and damage the rubber, while weak acids give controlled coagulation",
+            "Strong acids give controlled coagulation, while weak acids damage the rubber",
+            "Weak acids are corrosive and strong acids are safe",
+            "The strength of the acid has no effect on coagulation"
+          ],
+          "answer": 0
         },
         {
           "q": "What is vulcanisation?",
-          "a": "Producing more elastic, better quality rubber by forming sulphur cross-links between polymer chains."
+          "a": "Producing more elastic, better quality rubber by forming sulphur cross-links between polymer chains.",
+          "choices": [
+            "Producing more elastic, better quality rubber by forming sulphur cross-links between polymer chains",
+            "Dissolving rubber in sulphuric acid",
+            "Heating rubber until it melts and then cooling it",
+            "Mixing rubber with water to make it softer"
+          ],
+          "answer": 0
         },
         {
           "q": "Who discovered vulcanisation and when?",
-          "a": "Charles Goodyear in 1844."
+          "a": "Charles Goodyear in 1844.",
+          "choices": [
+            "Charles Goodyear in 1844",
+            "Andre Geim in 2004",
+            "Konstantin Novoselov in 2004",
+            "Charles Goodyear in 1944"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is vulcanised rubber more elastic?",
-          "a": "Sulphur cross-links prevent chains sliding so rubber returns to its shape."
+          "a": "Sulphur cross-links prevent chains sliding so rubber returns to its shape.",
+          "choices": [
+            "Sulphur cross-links prevent the polymer chains from sliding, so the rubber returns to its shape",
+            "Sulphur makes the polymer chains slide more easily",
+            "Sulphur removes the double bonds from the rubber",
+            "Sulphur dissolves the rubber particles"
+          ],
+          "answer": 0
         },
         {
           "q": "State differences between vulcanised and unvulcanised rubber.",
-          "a": "Vulcanised: more elastic, harder, stronger, more heat and oxidation resistant."
+          "a": "Vulcanised: more elastic, harder, stronger, more heat and oxidation resistant.",
+          "choices": [
+            "Vulcanised rubber is more elastic, harder, stronger and more resistant to heat and oxidation",
+            "Vulcanised rubber is softer, weaker and less elastic",
+            "Vulcanised rubber decomposes faster than unvulcanised rubber",
+            "Vulcanised and unvulcanised rubber have identical properties"
+          ],
+          "answer": 0
         },
         {
           "q": "Name three alternative vulcanisation methods.",
-          "a": "Peroxide, metal oxide, irradiation."
+          "a": "Peroxide, metal oxide, irradiation.",
+          "choices": [
+            "Peroxide, metal oxide and irradiation",
+            "Sodium chloride, calcium carbonate and water",
+            "Oxygen, nitrogen and carbon dioxide",
+            "Sulphuric acid, nitric acid and hydrochloric acid"
+          ],
+          "answer": 0
         },
         {
           "q": "Which strip snaps first when the weight increases: vulcanised or unvulcanised?",
-          "a": "Unvulcanised."
+          "a": "Unvulcanised.",
+          "choices": [
+            "Unvulcanised rubber",
+            "Vulcanised rubber",
+            "Both strips snap at the same time",
+            "Neither strip snaps because rubber cannot break"
+          ],
+          "answer": 0
         },
         {
           "q": "What is synthetic rubber?",
-          "a": "A synthetic polymer that is elastic (elastomer), mostly from petroleum by-products."
+          "a": "A synthetic polymer that is elastic (elastomer), mostly from petroleum by-products.",
+          "choices": [
+            "A synthetic polymer that is elastic (an elastomer), mostly made from petroleum by-products",
+            "A natural polymer obtained from latex",
+            "A metal alloy used to make tyres",
+            "A ceramic material used in engine parts"
+          ],
+          "answer": 0
         },
         {
           "q": "Name two uses of SBR and neoprene.",
-          "a": "SBR: tyres, shoe soles; neoprene: conveyor belts, petrol hoses."
+          "a": "SBR: tyres, shoe soles; neoprene: conveyor belts, petrol hoses.",
+          "choices": [
+            "SBR: tyres and shoe soles; neoprene: conveyor belts and petrol hoses",
+            "SBR: conveyor belts and petrol hoses; neoprene: tyres and shoe soles",
+            "SBR: food packaging and bottles; neoprene: window frames",
+            "SBR: surgical instruments; neoprene: cooking utensils"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is synthetic rubber widely used?",
-          "a": "Mass production independent of weather/disease, and heat, chemical and oxidation resistance."
+          "a": "Mass production independent of weather/disease, and heat, chemical and oxidation resistance.",
+          "choices": [
+            "It can be mass-produced independently of weather and disease and is resistant to heat, chemicals and oxidation",
+            "It is more expensive and less durable than natural rubber",
+            "It can only be produced during the rainy season",
+            "It decomposes faster than natural rubber"
+          ],
+          "answer": 0
         },
         {
           "q": "Compare the environmental impact of natural and synthetic rubber.",
-          "a": "Natural rubber decomposes fast; synthetic rubber takes very long to decompose."
+          "a": "Natural rubber decomposes fast; synthetic rubber takes very long to decompose.",
+          "choices": [
+            "Natural rubber decomposes quickly, while synthetic rubber takes a very long time to decompose",
+            "Natural rubber takes a very long time to decompose, while synthetic rubber decomposes quickly",
+            "Both natural and synthetic rubber decompose at the same rate",
+            "Neither natural nor synthetic rubber can be decomposed"
+          ],
+          "answer": 0
         },
         {
           "q": "How can discarded tyres be managed?",
-          "a": "Recycle or reuse them, e.g. as fuel for electricity generation."
+          "a": "Recycle or reuse them, e.g. as fuel for electricity generation.",
+          "choices": [
+            "Recycle or reuse them, for example as fuel for electricity generation",
+            "Dump them in rivers and seas",
+            "Burn them in the open air without treatment",
+            "Bury them in agricultural soil"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [
@@ -1355,171 +2419,465 @@
       "questions": [
         {
           "q": "What are oils and fats?",
-          "a": "Esters formed from the reaction of fatty acids and glycerol."
+          "a": "Esters formed from the reaction of fatty acids and glycerol.",
+          "choices": [
+            "Esters formed from the reaction of fatty acids and glycerol",
+            "Carboxylic acids formed from glycerol and water",
+            "Alcohols formed from fatty acids and hydrogen",
+            "Proteins formed from amino acids and glycerol"
+          ],
+          "answer": 0
         },
         {
           "q": "How many fatty acid molecules react with one glycerol?",
-          "a": "Three, forming one triglyceride and 3 water molecules."
+          "a": "Three, forming one triglyceride and 3 water molecules.",
+          "choices": [
+            "Three fatty acid molecules react with one glycerol to form one triglyceride and three water molecules",
+            "One fatty acid molecule reacts with three glycerol molecules to form one triglyceride and three water molecules",
+            "Three fatty acid molecules react with three glycerol molecules to form one triglyceride",
+            "One fatty acid molecule reacts with one glycerol to form one triglyceride and one water molecule"
+          ],
+          "answer": 0
         },
         {
           "q": "State differences between oils and fats.",
-          "a": "Oils: plants, liquid, low m.p., unsaturated; fats: animals, solid, high m.p., saturated."
+          "a": "Oils: plants, liquid, low m.p., unsaturated; fats: animals, solid, high m.p., saturated.",
+          "choices": [
+            "Oils come from plants, are liquid with low melting points and are unsaturated; fats come from animals, are solid with high melting points and are saturated",
+            "Oils come from animals and are solid; fats come from plants and are liquid",
+            "Oils are saturated and solid; fats are unsaturated and liquid",
+            "Oils and fats have identical melting points and sources"
+          ],
+          "answer": 0
         },
         {
           "q": "Why do unsaturated fats have low melting points?",
-          "a": "C=C double bonds prevent close packing; they exist as liquids."
+          "a": "C=C double bonds prevent close packing; they exist as liquids.",
+          "choices": [
+            "C=C double bonds prevent close packing, so they exist as liquids",
+            "C=C double bonds allow tight packing, so they are solids",
+            "They contain no fatty acids",
+            "They contain more glycerol than saturated fats"
+          ],
+          "answer": 0
         },
         {
           "q": "How are unsaturated fats converted into saturated fats?",
-          "a": "Hydrogenation: H2 with Ni catalyst in hot oil."
+          "a": "Hydrogenation: H2 with Ni catalyst in hot oil.",
+          "choices": [
+            "Hydrogenation with H2 and a nickel catalyst in hot oil",
+            "Hydrolysis with water and an acid catalyst",
+            "Oxidation with acidified KMnO4",
+            "Saponification with concentrated alkali"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is margarine solid although made from oil?",
-          "a": "Hydrogenation increases molecular mass and melting point."
+          "a": "Hydrogenation increases molecular mass and melting point.",
+          "choices": [
+            "Hydrogenation increases the molecular mass and melting point",
+            "Hydrogenation decreases the molecular mass and melting point",
+            "Hydrogenation converts the oil into glycerol",
+            "Hydrogenation removes all the carbon atoms"
+          ],
+          "answer": 0
         },
         {
           "q": "Which fat easily becomes rancid and why?",
-          "a": "Unsaturated fats, because C=C bonds are easily oxidised."
+          "a": "Unsaturated fats, because C=C bonds are easily oxidised.",
+          "choices": [
+            "Unsaturated fats, because their C=C bonds are easily oxidised",
+            "Saturated fats, because they have no C=C bonds",
+            "All fats become rancid at exactly the same rate",
+            "Fats become rancid only when frozen"
+          ],
+          "answer": 0
         },
         {
           "q": "State the uses of oils and fats.",
-          "a": "Biofuel, nutrition (energy, vitamins), soap and personal care, animal feeds."
+          "a": "Biofuel, nutrition (energy, vitamins), soap and personal care, animal feeds.",
+          "choices": [
+            "Biofuel, nutrition, soap and personal care products, and animal feeds",
+            "Only as laboratory solvents",
+            "Only as explosives",
+            "Only as electrical conductors"
+          ],
+          "answer": 0
         },
         {
           "q": "Define soap.",
-          "a": "Sodium or potassium salt of a fatty acid, RCOO-Na+ or RCOO-K+."
+          "a": "Sodium or potassium salt of a fatty acid, RCOO-Na+ or RCOO-K+.",
+          "choices": [
+            "A sodium or potassium salt of a fatty acid, RCOO-Na+ or RCOO-K+",
+            "A sodium salt of a sulphonic acid",
+            "An ester of glycerol and a fatty acid",
+            "A strong mineral acid"
+          ],
+          "answer": 0
         },
         {
           "q": "Define detergent.",
-          "a": "A non-soap cleaning agent: sodium salt of a sulphonic acid."
+          "a": "A non-soap cleaning agent: sodium salt of a sulphonic acid.",
+          "choices": [
+            "A non-soap cleaning agent, such as the sodium salt of a sulphonic acid",
+            "A sodium or potassium salt of a fatty acid",
+            "An ester formed from glycerol and fatty acids",
+            "A natural protein found in soap"
+          ],
+          "answer": 0
         },
         {
           "q": "What is saponification?",
-          "a": "Alkaline hydrolysis of oils or fats to produce soap and glycerol."
+          "a": "Alkaline hydrolysis of oils or fats to produce soap and glycerol.",
+          "choices": [
+            "The alkaline hydrolysis of oils or fats to produce soap and glycerol",
+            "The oxidation of oils or fats to produce soap and water",
+            "The hydrogenation of oils to produce margarine",
+            "The distillation of petroleum to produce detergents"
+          ],
+          "answer": 0
         },
         {
           "q": "Write the general equation for saponification.",
-          "a": "Oil/fat + concentrated alkali -> soap + glycerol."
+          "a": "Oil/fat + concentrated alkali -> soap + glycerol.",
+          "choices": [
+            "Oil or fat + concentrated alkali -> soap + glycerol",
+            "Oil or fat + water -> soap + glycerol",
+            "Oil or fat + hydrogen -> soap + water",
+            "Oil or fat + acid -> soap + glycerol"
+          ],
+          "answer": 0
         },
         {
           "q": "Which alkali is used for potassium palmitate soap?",
-          "a": "Potassium hydroxide, KOH."
+          "a": "Potassium hydroxide, KOH.",
+          "choices": [
+            "Potassium hydroxide, KOH",
+            "Sodium hydroxide, NaOH",
+            "Calcium hydroxide, Ca(OH)2",
+            "Ammonia solution, NH3"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the two stages of detergent preparation.",
-          "a": "Sulphonation (or sulphation) and neutralisation."
+          "a": "Sulphonation (or sulphation) and neutralisation.",
+          "choices": [
+            "Sulphonation or sulphation, followed by neutralisation",
+            "Saponification, followed by hydrogenation",
+            "Fermentation, followed by distillation",
+            "Oxidation, followed by reduction"
+          ],
+          "answer": 0
         },
         {
           "q": "Describe the hydrophilic and hydrophobic parts of soap anion.",
-          "a": "Hydrophilic carboxylate head dissolves in water; hydrophobic hydrocarbon tail dissolves in grease."
+          "a": "Hydrophilic carboxylate head dissolves in water; hydrophobic hydrocarbon tail dissolves in grease.",
+          "choices": [
+            "The carboxylate head is hydrophilic and dissolves in water; the hydrocarbon tail is hydrophobic and dissolves in grease",
+            "The carboxylate head is hydrophobic and dissolves in grease; the hydrocarbon tail is hydrophilic and dissolves in water",
+            "Both the head and the tail are hydrophobic",
+            "Both the head and the tail are hydrophilic"
+          ],
+          "answer": 0
         },
         {
           "q": "Explain the cleansing action of soap.",
-          "a": "Reduces surface tension; tails dissolve in grease, heads in water; agitation breaks grease into droplets that repel each other and form an emulsion removed by rinsing."
+          "a": "Reduces surface tension; tails dissolve in grease, heads in water; agitation breaks grease into droplets that repel each other and form an emulsion removed by rinsing.",
+          "choices": [
+            "It reduces surface tension, the tails dissolve in grease and the heads in water; agitation breaks the grease into droplets that repel each other and form an emulsion removed by rinsing",
+            "It increases surface tension and traps the grease permanently on the cloth",
+            "It reacts chemically with the grease to form a solid soap",
+            "It dissolves the cloth fibres along with the grease"
+          ],
+          "answer": 0
         },
         {
           "q": "Why does soap form scum in hard water?",
-          "a": "Soap anions react with Ca2+ and Mg2+ to form insoluble calcium/magnesium stearate."
+          "a": "Soap anions react with Ca2+ and Mg2+ to form insoluble calcium/magnesium stearate.",
+          "choices": [
+            "Soap anions react with Ca2+ and Mg2+ to form insoluble calcium and magnesium stearate",
+            "Soap reacts with water to form insoluble hydrogen gas",
+            "Soap anions react with chloride ions to form a precipitate",
+            "Soap decomposes in hard water to form glycerol"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is detergent effective in hard water?",
-          "a": "Detergent anions form soluble salts with Ca2+ and Mg2+."
+          "a": "Detergent anions form soluble salts with Ca2+ and Mg2+.",
+          "choices": [
+            "Detergent anions form soluble salts with Ca2+ and Mg2+, so no scum forms",
+            "Detergent anions form insoluble salts with Ca2+ and Mg2+",
+            "Detergents react with hard water to form soap",
+            "Detergents cannot dissolve in water at all"
+          ],
+          "answer": 0
         },
         {
           "q": "Why is soap ineffective in acidic water?",
-          "a": "It forms insoluble organic (fatty) acid."
+          "a": "It forms insoluble organic (fatty) acid.",
+          "choices": [
+            "It forms an insoluble organic fatty acid",
+            "It forms a soluble calcium salt",
+            "It reacts with the acid to form more soap",
+            "It becomes a strong alkali"
+          ],
+          "answer": 0
         },
         {
           "q": "State the functions of enzymes and optical whitener in detergent.",
-          "a": "Enzymes remove protein stains; optical whiteners make clothes whiter and brighter."
+          "a": "Enzymes remove protein stains; optical whiteners make clothes whiter and brighter.",
+          "choices": [
+            "Enzymes remove protein stains; optical whiteners make clothes whiter and brighter",
+            "Enzymes remove grease; optical whiteners remove protein stains",
+            "Enzymes make clothes whiter; optical whiteners remove stains",
+            "Both enzymes and optical whiteners are used only to add fragrance"
+          ],
+          "answer": 0
         },
         {
           "q": "What are food additives?",
-          "a": "Natural or synthetic ingredients added to food to prevent damage or improve appearance, taste or texture."
+          "a": "Natural or synthetic ingredients added to food to prevent damage or improve appearance, taste or texture.",
+          "choices": [
+            "Natural or synthetic ingredients added to food to prevent damage or improve its appearance, taste or texture",
+            "Chemicals added to food only to increase its mass",
+            "Natural ingredients that are always harmful",
+            "Substances used only to preserve food colour"
+          ],
+          "answer": 0
         },
         {
           "q": "List the seven types of food additives.",
-          "a": "Preservatives, antioxidants, flavourings, stabilisers, emulsifiers, thickeners, dyes."
+          "a": "Preservatives, antioxidants, flavourings, stabilisers, emulsifiers, thickeners, dyes.",
+          "choices": [
+            "Preservatives, antioxidants, flavourings, stabilisers, emulsifiers, thickeners and dyes",
+            "Preservatives, antioxidants, flavourings, vitamins, minerals and proteins",
+            "Preservatives, colourings, pesticides, herbicides and fungicides",
+            "Analgesics, antibiotics, antiseptics, vaccines and vitamins"
+          ],
+          "answer": 0
         },
         {
           "q": "Give examples of preservatives and antioxidants.",
-          "a": "Preservatives: sodium benzoate, sodium nitrite, salt; antioxidants: ascorbic acid, tocopherol."
+          "a": "Preservatives: sodium benzoate, sodium nitrite, salt; antioxidants: ascorbic acid, tocopherol.",
+          "choices": [
+            "Preservatives: sodium benzoate, sodium nitrite and salt; antioxidants: ascorbic acid and tocopherol",
+            "Preservatives: ascorbic acid and tocopherol; antioxidants: sodium benzoate and sodium nitrite",
+            "Preservatives: mercury and hydroquinone; antioxidants: sodium chloride and sugar",
+            "Preservatives: antibiotics and vaccines; antioxidants: aspirin and paracetamol"
+          ],
+          "answer": 0
         },
         {
           "q": "State harmful effects of excess food additives.",
-          "a": "Allergies, asthma, hyperactivity, nerve disorders and cancer."
+          "a": "Allergies, asthma, hyperactivity, nerve disorders and cancer.",
+          "choices": [
+            "Allergies, asthma, hyperactivity, nerve disorders and cancer",
+            "Improved immunity and stronger bones",
+            "Faster growth and better eyesight",
+            "No harmful effects at any amount"
+          ],
+          "answer": 0
         },
         {
           "q": "Name examples of traditional medicines and their uses.",
-          "a": "Ginger (colds), aloe vera (burns), ginseng (immunity), tamarind (cough)."
+          "a": "Ginger (colds), aloe vera (burns), ginseng (immunity), tamarind (cough).",
+          "choices": [
+            "Ginger for colds, aloe vera for burns, ginseng for immunity and tamarind for coughs",
+            "Ginger for burns, aloe vera for colds, ginseng for coughs and tamarind for immunity",
+            "Ginger for cancer, aloe vera for diabetes, ginseng for fractures and tamarind for asthma",
+            "All traditional medicines are used only for skin care"
+          ],
+          "answer": 0
         },
         {
           "q": "State five types of modern medicines.",
-          "a": "Analgesics, antimicrobials, psychotic drugs, anti-allergies, corticosteroids."
+          "a": "Analgesics, antimicrobials, psychotic drugs, anti-allergies, corticosteroids.",
+          "choices": [
+            "Analgesics, antimicrobials, psychotic drugs, anti-allergies and corticosteroids",
+            "Preservatives, antioxidants, flavourings, stabilisers and dyes",
+            "Herbicides, pesticides, fungicides, fertilisers and hormones",
+            "Soaps, detergents, bleaches, dyes and fragrances"
+          ],
+          "answer": 0
         },
         {
           "q": "Why must antibiotics be fully consumed?",
-          "a": "To kill all bacteria; otherwise they become resistant and the disease recurs."
+          "a": "To kill all bacteria; otherwise they become resistant and the disease recurs.",
+          "choices": [
+            "To kill all the bacteria; otherwise they become resistant and the disease may recur",
+            "To make the medicine taste better",
+            "To increase the strength of the medicine",
+            "To prevent the medicine from being absorbed"
+          ],
+          "answer": 0
         },
         {
           "q": "State the side effects of aspirin and paracetamol overdose.",
-          "a": "Aspirin: stomach ulcer; paracetamol overdose: liver damage."
+          "a": "Aspirin: stomach ulcer; paracetamol overdose: liver damage.",
+          "choices": [
+            "Aspirin can cause stomach ulcers; a paracetamol overdose can cause liver damage",
+            "Aspirin causes liver damage; a paracetamol overdose causes stomach ulcers",
+            "Both aspirin and paracetamol are completely free of side effects",
+            "Aspirin causes blindness; paracetamol causes deafness"
+          ],
+          "answer": 0
         },
         {
           "q": "What is a cosmetic?",
-          "a": "A product used externally to cleanse, protect or enhance appearance."
+          "a": "A product used externally to cleanse, protect or enhance appearance.",
+          "choices": [
+            "A product used externally to cleanse, protect or enhance appearance",
+            "A medicine taken internally to treat disease",
+            "A food additive used to preserve food",
+            "A fertiliser used to improve crop growth"
+          ],
+          "answer": 0
         },
         {
           "q": "Name the three types of cosmetics.",
-          "a": "Makeup cosmetics, treatment cosmetics, fragrances."
+          "a": "Makeup cosmetics, treatment cosmetics, fragrances.",
+          "choices": [
+            "Makeup cosmetics, treatment cosmetics and fragrances",
+            "Preservatives, antioxidants and flavourings",
+            "Analgesics, antibiotics and antiseptics",
+            "Soaps, detergents and bleaches"
+          ],
+          "answer": 0
         },
         {
           "q": "Name harmful chemicals illegally added to cosmetics.",
-          "a": "Mercury, hydroquinone, betamethasone valerate, tretinoin."
+          "a": "Mercury, hydroquinone, betamethasone valerate, tretinoin.",
+          "choices": [
+            "Mercury, hydroquinone, betamethasone valerate and tretinoin",
+            "Sodium chloride, calcium carbonate and magnesium sulphate",
+            "Ascorbic acid, tocopherol and citric acid",
+            "Glycerol, ethanol and water"
+          ],
+          "answer": 0
         },
         {
           "q": "Define nanoscience and nanotechnology.",
-          "a": "Nanoscience studies substances at 1-100 nm; nanotechnology develops materials/devices using nanoparticle properties."
+          "a": "Nanoscience studies substances at 1-100 nm; nanotechnology develops materials/devices using nanoparticle properties.",
+          "choices": [
+            "Nanoscience studies substances at 1-100 nm; nanotechnology develops materials and devices using nanoparticle properties",
+            "Nanoscience studies substances larger than 1 mm; nanotechnology develops only medical drugs",
+            "Nanoscience studies only metals; nanotechnology develops only computer software",
+            "Nanoscience and nanotechnology both study only living cells"
+          ],
+          "answer": 0
         },
         {
           "q": "Give four applications of nanotechnology.",
-          "a": "Smaller semiconductors, longer-lasting batteries, water/fire-resistant fabrics, targeted drug delivery, antimicrobial packaging."
+          "a": "Smaller semiconductors, longer-lasting batteries, water/fire-resistant fabrics, targeted drug delivery, antimicrobial packaging.",
+          "choices": [
+            "Smaller semiconductors, longer-lasting batteries, water- and fire-resistant fabrics, targeted drug delivery and antimicrobial packaging",
+            "Larger semiconductors, shorter-lasting batteries and thicker fabrics",
+            "Only food preservation and crop fertilisation",
+            "Only the production of soap and detergent"
+          ],
+          "answer": 0
         },
         {
           "q": "What is graphene?",
-          "a": "A single-layer carbon allotrope with covalently bonded atoms in a hexagonal sheet."
+          "a": "A single-layer carbon allotrope with covalently bonded atoms in a hexagonal sheet.",
+          "choices": [
+            "A single-layer carbon allotrope with covalently bonded atoms arranged in a hexagonal sheet",
+            "A three-dimensional diamond crystal",
+            "A compound of carbon and iron",
+            "A long-chain polymer made from ethene"
+          ],
+          "answer": 0
         },
         {
           "q": "State properties of graphene.",
-          "a": "Strong, hard, transparent, impermeable, elastic, good conductor of heat and electricity."
+          "a": "Strong, hard, transparent, impermeable, elastic, good conductor of heat and electricity.",
+          "choices": [
+            "Strong, hard, transparent, impermeable, elastic and a good conductor of heat and electricity",
+            "Weak, soft, opaque, permeable and an electrical insulator",
+            "Brittle, magnetic and soluble in water",
+            "Radioactive and chemically unstable"
+          ],
+          "answer": 0
         },
         {
           "q": "Who isolated graphene and when?",
-          "a": "Andre Geim and Konstantin Novoselov in 2004."
+          "a": "Andre Geim and Konstantin Novoselov in 2004.",
+          "choices": [
+            "Andre Geim and Konstantin Novoselov in 2004",
+            "Charles Goodyear in 1844",
+            "Dmitri Mendeleev in 1869",
+            "Antoine Lavoisier in 1789"
+          ],
+          "answer": 0
         },
         {
           "q": "State uses of graphene.",
-          "a": "Electronics, sensors, composites, biomedical, membranes for filtration, batteries/supercapacitors."
+          "a": "Electronics, sensors, composites, biomedical, membranes for filtration, batteries/supercapacitors.",
+          "choices": [
+            "Electronics, sensors, composites, biomedical devices, filtration membranes and batteries or supercapacitors",
+            "Only food packaging and cooking utensils",
+            "Only jewellery and coins",
+            "Only fertilisers and pesticides"
+          ],
+          "answer": 0
         },
         {
           "q": "Define green technology.",
-          "a": "Technology developed to minimise the negative effects of harmful human activities."
+          "a": "Technology developed to minimise the negative effects of harmful human activities.",
+          "choices": [
+            "Technology developed to minimise the negative effects of harmful human activities",
+            "Technology that increases the use of fossil fuels",
+            "Technology used only to manufacture green-coloured products",
+            "Technology that replaces all human labour with machines"
+          ],
+          "answer": 0
         },
         {
           "q": "What is leachate and why is it treated?",
-          "a": "Contaminated liquid from water leaching through solid waste; it pollutes water and soil."
+          "a": "Contaminated liquid from water leaching through solid waste; it pollutes water and soil.",
+          "choices": [
+            "A contaminated liquid formed when water leaches through solid waste; it pollutes water sources and soil",
+            "A harmless liquid produced by boiling waste",
+            "A gas released from decomposing waste",
+            "A solid residue left after recycling"
+          ],
+          "answer": 0
         },
         {
           "q": "Describe electrocoagulation.",
-          "a": "Electrolysis of wastewater using carbon or copper electrodes; pollutants form flocs removed as sludge."
+          "a": "Electrolysis of wastewater using carbon or copper electrodes; pollutants form flocs removed as sludge.",
+          "choices": [
+            "Electrolysis of wastewater using carbon or copper electrodes, in which pollutants form flocs that are removed as sludge",
+            "Boiling wastewater until all the pollutants evaporate",
+            "Filtering wastewater through a bed of soil only",
+            "Adding soap to wastewater to dissolve the pollutants"
+          ],
+          "answer": 0
         },
         {
           "q": "How can sludge benefit mankind?",
-          "a": "It can be used as fertiliser in agriculture."
+          "a": "It can be used as fertiliser in agriculture.",
+          "choices": [
+            "It can be used as fertiliser in agriculture",
+            "It can be used as drinking water",
+            "It can be used as a fuel without treatment",
+            "It can be released directly into rivers"
+          ],
+          "answer": 0
         },
         {
           "q": "State the importance of green technology.",
-          "a": "Cleaner energy, mitigating global warming, innovation, effective waste management, better living standards."
+          "a": "Cleaner energy, mitigating global warming, innovation, effective waste management, better living standards.",
+          "choices": [
+            "Cleaner energy, mitigating global warming, encouraging innovation, effective waste management and better living standards",
+            "Increasing fossil fuel use and waste production",
+            "Replacing all renewable energy with coal",
+            "Reducing the need for waste treatment"
+          ],
+          "answer": 0
         }
       ],
       "flashcards": [

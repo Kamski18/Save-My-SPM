@@ -1,0 +1,200 @@
+[
+  {
+    "q": "Which statement best defines **chemistry**?",
+    "choices": [
+      "The study of living things and the processes that keep them alive",
+      "A field of science that studies the structures, properties, compositions and interactions between matter",
+      "The study of energy changes in moving objects",
+      "The study of substances that can only be made in a laboratory"
+    ],
+    "answer": 1,
+    "a": "Chemistry is a field of science that studies the structures, properties, compositions and interactions between matter — including everyday substances such as salt and soap, not just laboratory chemicals."
+  },
+  {
+    "q": "From which language does the word *chemistry* originate?",
+    "choices": [
+      "Latin",
+      "Greek",
+      "Arabic",
+      "Sanskrit"
+    ],
+    "answer": 2,
+    "a": "The word chemistry comes from the Arabic word **al-kimiya**."
+  },
+  {
+    "q": "Which set lists **five** types of chemicals used in food?",
+    "choices": [
+      "Preservative, colouring, flavouring, antioxidant and stabiliser",
+      "Herbicide, pesticide, fungicide, fertiliser and hormone",
+      "Preservative, catalyst, refrigerant, lubricant and stabiliser",
+      "Colouring, bleaching agent, antibiotic, emulsifier and anticatalyst"
+    ],
+    "answer": 0,
+    "a": "Chemicals added to food are preservatives, colourings, flavourings, antioxidants and stabilisers. Herbicides, pesticides, fungicides, fertilisers and hormones are agricultural chemicals."
+  },
+  {
+    "q": "Which group gives **three chemicals used in agriculture**?",
+    "choices": [
+      "Preservative, colouring and flavouring",
+      "Herbicide, pesticide and fungicide",
+      "Antioxidant, stabiliser and emulsifier",
+      "Analgesic, antiseptic and antacid"
+    ],
+    "answer": 1,
+    "a": "Agriculture uses herbicides, pesticides, fungicides, fertilisers and growth hormones. Preservatives and colourings are food additives; analgesics and antiseptics are medicines."
+  },
+  {
+    "q": "Which statement describes **nanochemistry**?",
+    "choices": [
+      "The study of the synthesis and properties of particles in the nanoscale, as tiny as $10^{-9}$ m",
+      "The study of reactions that release large amounts of heat",
+      "The study of the chemical reactions inside living cells only",
+      "The study of very large molecules such as plastics and proteins"
+    ],
+    "answer": 0,
+    "a": "Nanochemistry focuses on synthesising particles at the nanoscale (about $10^{-9}$ m) and studying their properties and uniqueness. It combines nanotechnology, biotechnology, chemistry, biology, physics and mathematics."
+  },
+  {
+    "q": "Which pair of careers is most closely linked to **green technology**?",
+    "choices": [
+      "Cosmetic chemist and cosmetic consultant",
+      "Green technology chemist and engineer",
+      "Forensic chemist and pathologist",
+      "Food technologist and nutritionist"
+    ],
+    "answer": 1,
+    "a": "Green technology careers include the green technology chemist and the green technology engineer. Cosmetic and forensic careers belong to other fields of chemistry."
+  },
+  {
+    "q": "What is the **scientific method**?",
+    "choices": [
+      "A systematic method used by scientists to solve problems related to science",
+      "A list of safety rules to be followed in the laboratory",
+      "A way of memorising chemical equations quickly",
+      "A method of storing chemicals according to their hazard classes"
+    ],
+    "answer": 0,
+    "a": "The scientific method is a systematic way of solving science problems: making observations, forming a hypothesis, planning and carrying out an experiment, analysing the data and drawing a conclusion."
+  },
+  {
+    "q": "What is a **hypothesis**?",
+    "choices": [
+      "The final conclusion obtained after an experiment is completed",
+      "A general statement about the relationship between the manipulated variable and the responding variable that can be tested",
+      "The set of variables kept constant throughout an experiment",
+      "A summary of all the observations recorded in the laboratory report"
+    ],
+    "answer": 1,
+    "a": "A hypothesis is a testable general statement linking the manipulated variable to the responding variable."
+  },
+  {
+    "q": "In an experiment on how temperature affects the solubility of salt in water, which is the **responding variable**?",
+    "choices": [
+      "The temperature of the water",
+      "The solubility of the salt",
+      "The volume of water used",
+      "The time taken to stir"
+    ],
+    "answer": 1,
+    "a": "The manipulated variable is the temperature of the water; the responding variable is the solubility of the salt. Volume of water, mass of salt and time are fixed variables."
+  },
+  {
+    "q": "What is the function of **safety goggles**?",
+    "choices": [
+      "To prevent dust or chemical splashes from entering the eyes",
+      "To protect the hands from corrosive chemicals",
+      "To filter toxic vapours produced during a reaction",
+      "To measure small volumes of liquid accurately"
+    ],
+    "answer": 0,
+    "a": "Safety goggles shield the eyes from dust and chemical splashes. Gloves protect the hands and a fume chamber removes toxic vapours."
+  },
+  {
+    "q": "What is a **fume chamber** used for?",
+    "choices": [
+      "To keep chemicals at a constant low temperature",
+      "To carry out experiments that release toxic vapours, cause combustion or produce pungent smells",
+      "To store flammable solvents away from sunlight",
+      "To dry wet apparatus after washing"
+    ],
+    "answer": 1,
+    "a": "A fume chamber is used for experiments that give off toxic vapours, may catch fire, or produce strong smells, so that the vapours are carried away safely."
+  },
+  {
+    "q": "Why are **sodium and potassium** stored in paraffin oil?",
+    "choices": [
+      "To prevent them from reacting with moisture in the air",
+      "To stop them from melting at room temperature",
+      "To make them easier to cut into small pieces",
+      "To increase their reactivity before use"
+    ],
+    "answer": 0,
+    "a": "Sodium and potassium react vigorously with water and oxygen, so they are kept under paraffin oil to keep moisture and air away."
+  },
+  {
+    "q": "Why are **concentrated nitric acid** and **silver nitrate solution** kept in dark bottles?",
+    "choices": [
+      "They evaporate quickly when exposed to light",
+      "They decompose easily in the presence of light",
+      "They change colour when kept in clear glass",
+      "They react with glass and etch the bottle"
+    ],
+    "answer": 1,
+    "a": "Both decompose readily when exposed to light, so dark bottles are used to protect them."
+  },
+  {
+    "q": "How should **high-concentration hydrogen peroxide waste** be disposed of?",
+    "choices": [
+      "Pour it straight into the sink and flush with water",
+      "Dilute it with water, add sodium sulphite to decompose it, then pour it into the sink",
+      "Seal it in a container and place it in a normal waste bin",
+      "Boil it until dry, then wash the residue away"
+    ],
+    "answer": 1,
+    "a": "The waste is diluted with water and sodium sulphite is added to decompose the hydrogen peroxide before it is poured into the sink."
+  },
+  {
+    "q": "Why must **organic solvent waste** not be poured into the sink?",
+    "choices": [
+      "It is toxic, carcinogenic, volatile and inflammable, and would pollute water sources and the environment",
+      "It solidifies and blocks the drain",
+      "It reacts with water to release oxygen gas",
+      "It stains the sink permanently"
+    ],
+    "answer": 0,
+    "a": "Organic solvents are toxic, carcinogenic, volatile and inflammable, so they must be collected in labelled waste containers — pouring them away pollutes water sources and the environment."
+  },
+  {
+    "q": "What should be sprinkled over a **mercury spill**?",
+    "choices": [
+      "Sodium chloride",
+      "Sulphur powder",
+      "Calcium carbonate",
+      "Activated charcoal"
+    ],
+    "answer": 1,
+    "a": "Sulphur powder is sprinkled on the spill to combine with the mercury, making it easier and safer to clean up."
+  },
+  {
+    "q": "Why must **mercury** never be touched with bare hands?",
+    "choices": [
+      "It burns the skin on contact and leaves permanent scars",
+      "It is absorbed through the skin and its vapour is poisonous",
+      "It dissolves the natural oils of the skin",
+      "It reacts with sweat to form an acid"
+    ],
+    "answer": 1,
+    "a": "Mercury can be absorbed into the body through the skin and its vapour is poisonous, so it must never be handled directly."
+  },
+  {
+    "q": "What does **CSDS** stand for, and what does it provide?",
+    "choices": [
+      "Chemical Safety Data Sheet — information on poisoning, storage, handling and emergency management of chemicals",
+      "Chemical Standard Dilution Sheet — instructions for preparing standard solutions",
+      "Chemistry Student Data Sheet — a record of every student's practical marks",
+      "Chemical Storage Disposal Sheet — the schedule for collecting laboratory waste"
+    ],
+    "answer": 0,
+    "a": "CSDS is the Chemical Safety Data Sheet. It gives information on poisoning, storage, handling and emergency management for each chemical."
+  }
+]
