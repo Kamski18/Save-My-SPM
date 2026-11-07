@@ -160,7 +160,7 @@ export default function Navbar() {
                 preloadSearch()
               }}
               placeholder={t('en', 'searchPlaceholder')}
-              className="h-9 w-full border border-rule bg-surface-light pl-9 pr-3 text-[13px] text-graphite outline-none transition-colors placeholder:text-graphite-muted/75 hover:border-graphite-muted/50 focus:border-school focus:ring-1 focus:ring-school/20 dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:hover:border-paper/25 dark:focus:border-school-light dark:focus:ring-school-light/20"
+              className="h-9 w-full border border-rule bg-surface-light pl-9 pr-3 text-[13px] text-graphite outline-none focus-visible:outline-none transition-colors placeholder:text-graphite-muted/75 hover:border-graphite-muted/50 focus:border-school focus:ring-1 focus:ring-school/20 dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:hover:border-paper/25 dark:focus:border-school-light dark:focus:ring-school-light/20"
             />
           </div>
           {open && q && (
@@ -237,7 +237,7 @@ export default function Navbar() {
                 onChange={(e) => setQ(e.target.value)}
                 onFocus={preloadSearch}
                 placeholder={t('en', 'searchPlaceholder')}
-                className="h-11 w-full border border-rule bg-surface-light pl-9 pr-4 text-sm text-graphite outline-none placeholder:text-graphite-muted/75 focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:focus:border-school-light"
+                className="h-11 w-full border border-rule bg-surface-light pl-9 pr-4 text-sm text-graphite outline-none focus-visible:outline-none placeholder:text-graphite-muted/75 focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:focus:border-school-light"
               />
             </div>
 

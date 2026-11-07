@@ -311,7 +311,7 @@ function PreviewFlashcard({
     >
       <div className={`flip-card-inner ${minHeight}`}>
         <div
-          className={`flip-face flex flex-col justify-between border border-rule bg-paper-warm ${padding} text-graphite transition-colors hover:border-school/40 dark:border-rule-dark dark:bg-white/[0.04] dark:text-paper`}
+          className={`flip-face flex flex-col justify-between border border-rule bg-paper ${padding} text-graphite transition-colors hover:border-school/40 dark:border-rule-dark dark:bg-white/[0.04] dark:text-paper`}
         >
           <div className="flex items-center justify-between gap-3">
             <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
@@ -332,24 +332,26 @@ function PreviewFlashcard({
           </div>
         </div>
 
+        {/* Back face: same beige surface as the front, so the flip keeps the
+            light-mode paper tone instead of switching to a second colour. */}
         <div
-          className={`flip-face flip-back flex flex-col justify-between border border-navy-line bg-navy ${padding} text-paper`}
+          className={`flip-face flip-back flex flex-col justify-between border border-rule bg-paper ${padding} text-graphite transition-colors hover:border-school/40 dark:border-rule-dark dark:bg-white/[0.04] dark:text-paper`}
         >
           <div className="flex items-center justify-between gap-3">
-            <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-white/50">
+            <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
               {label}
             </span>
-            <span className="grid h-7 w-7 place-items-center border border-white/15 bg-white/[0.06] text-white/65">
+            <span className="grid h-7 w-7 place-items-center border border-rule text-graphite-muted dark:border-rule-dark dark:text-paper/45">
               <RotateCw className={`${iconClass}`} aria-hidden="true" />
             </span>
           </div>
           <div>
-            <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-school-light">
+            <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-school dark:text-school-light">
               {COPY.preview.answer}
             </div>
             <p className={`mt-2 font-serif leading-snug ${titleClass}`}>{previewFlashcard.back}</p>
           </div>
-          <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-white/45">
+          <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
             {flipLabel}
           </div>
         </div>

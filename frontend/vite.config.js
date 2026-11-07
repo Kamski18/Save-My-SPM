@@ -7,6 +7,9 @@ import { unified } from 'unified'
 import remarkParse from 'remark-parse'
 import remarkMath from 'remark-math'
 import katex from 'katex'
+// Chemistry notes use mhchem's \ce{} for formulas and equations. The extension
+// registers new KaTeX macros, so it must be imported before any render.
+import 'katex/dist/contrib/mhchem.mjs'
 import { SUBJECT_FILES } from './src/content/files.js'
 import { SUBJECTS, formLabel } from './src/content/subjects.js'
 import { normalizeMarkdown } from './src/lib/markdown-processing.js'
@@ -171,6 +174,11 @@ function renderNoteSource(source) {
       // leaks out as text and the cell empties. Collapse it; whitespace inside
       // an attribute value is harmless.
       .replace(/\s*\n\s*/g, ' ')
+      // The rendered KaTeX HTML is inline HTML in the Markdown source, so the
+      // Markdown parser still treats underscores in its MathML annotation as
+      // emphasis (KClO_{4} became KClO + a stray {4}). Encode them; the entity
+      // decodes back to "_" inside the annotation when the HTML is parsed.
+      .replace(/_/g, '&#95;')
     let start = node.position.start.offset
     const end = node.position.end.offset
     let replacement = html
