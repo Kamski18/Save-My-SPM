@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 262" fill="none"><defs>
+<marker id="m-m" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="7.8" refY="3.9" orient="auto-start-reverse"><path d="M0.8,0 L8.2,3.9 L0.8,7.8 L3.4,3.9 Z" fill="#c026d3"/></marker>
+<marker id="m-g" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="7.8" refY="3.9" orient="auto-start-reverse"><path d="M0.8,0 L8.2,3.9 L0.8,7.8 L3.4,3.9 Z" fill="#334155"/></marker>
+<marker id="m-f" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="7.8" refY="3.9" orient="auto-start-reverse"><path d="M0.8,0 L8.2,3.9 L0.8,7.8 L3.4,3.9 Z" fill="#94a3b8"/></marker>
+<marker id="m-c" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="6.8" refY="3.5" orient="auto-start-reverse"><path d="M0.7,0 L7.2,3.5 L0.7,7 L2.9,3.5 Z" fill="#0891b2"/></marker>
+<linearGradient id="g-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfbfbf"/><stop offset="1" stop-color="#e5e5e5"/></linearGradient>
+</defs>
+<rect x="1.5" y="1.5" width="437" height="259" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+
+<rect x="56" y="52" width="328" height="136" rx="18" fill="#f8fbff" stroke="#334155" stroke-width="1"/>
+<path d="M 118,80 L 100,96 L 118,112 L 100,128 L 118,144 L 100,156" fill="none" stroke="#dc2626" stroke-width="2" stroke-linejoin="round"/>
+<rect x="300" y="80" width="8" height="96" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<path d="M 100,156 L 100,214 L 192,214" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><line x1="214" y1="206" x2="214" y2="222" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/><line x1="198" y1="201" x2="198" y2="227" stroke="#334155" stroke-width="1.1" stroke-linecap="round"/>
+<path d="M 220,214 L 308,214 L 308,128 L 304,128" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M84.97 115.5C84.97 115.14 84.63 115.14 84.38 115.14L73.6 115.14C73.35 115.14 73 115.14 73 115.5C73 115.86 73.35 115.86 73.62 115.86L84.36 115.86C84.63 115.86 84.97 115.86 84.97 115.5" fill="#0f172a"/><path d="M284.97 115.5C284.97 115.14 284.63 115.14 284.38 115.14L279.36 115.14L279.36 110.1C279.36 109.85 279.36 109.51 279 109.51C278.64 109.51 278.64 109.85 278.64 110.1L278.64 115.14L273.6 115.14C273.35 115.14 273 115.14 273 115.5C273 115.86 273.35 115.86 273.6 115.86L278.64 115.86L278.64 120.9C278.64 121.15 278.64 121.49 279 121.49C279.36 121.49 279.36 121.15 279.36 120.9L279.36 115.86L284.38 115.86C284.63 115.86 284.97 115.86 284.97 115.5" fill="#0f172a"/>
+<circle cx="146" cy="104" r="3" fill="#ffffff" stroke="#c026d3" stroke-width="0.9"/><circle cx="176" cy="132" r="3" fill="#ffffff" stroke="#c026d3" stroke-width="0.9"/><circle cx="206" cy="96" r="3" fill="#ffffff" stroke="#c026d3" stroke-width="0.9"/>
+<circle cx="232" cy="154" r="3" fill="#ffffff" stroke="#c026d3" stroke-width="0.9"/><circle cx="260" cy="116" r="3" fill="#ffffff" stroke="#c026d3" stroke-width="0.9"/>
+<line x1="156" y1="108" x2="182" y2="120" stroke="#c026d3" stroke-width="1" marker-end="url(#m-m)"/><line x1="186" y1="136" x2="210" y2="126" stroke="#c026d3" stroke-width="1" marker-end="url(#m-m)"/><line x1="216" y1="102" x2="244" y2="110" stroke="#c026d3" stroke-width="1" marker-end="url(#m-m)"/>
+<path d="M221.02 64.44C221.02 64.36 220.9 64.2 220.78 64.2C220.72 64.2 220.71 64.22 220.59 64.36C219.47 65.78 218.14 65.83 217.88 65.83C216.91 65.83 216.75 64.77 216.75 64.19C216.75 63.62 216.9 62.94 217 62.53L217.59 62.53C218.03 62.53 219.04 62.49 219.76 62.2C220.94 61.73 220.94 60.75 220.94 60.65C220.94 59.95 220.39 59.37 219.43 59.37C217.85 59.37 215.71 60.88 215.71 63.54C215.71 64.89 216.43 66.17 217.85 66.17C219.78 66.17 221.02 64.67 221.02 64.44M220.38 60.62C220.38 62.2 217.9 62.2 217.41 62.2L217.09 62.2C217.74 59.74 219.28 59.7 219.43 59.7C220.03 59.7 220.38 60.11 220.38 60.62" fill="#0f172a"/><path d="M225.65 57.25C225.65 57.03 225.44 57.03 225.29 57.03L218.7 57.03C218.55 57.03 218.34 57.03 218.34 57.25C218.34 57.47 218.55 57.47 218.71 57.47L225.28 57.47C225.44 57.47 225.65 57.47 225.65 57.25" fill="#0f172a"/>
+
+</svg>

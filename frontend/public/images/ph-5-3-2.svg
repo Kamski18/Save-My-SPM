@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" fill="none"><defs>
+<marker id="m-m" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="7.8" refY="3.9" orient="auto-start-reverse"><path d="M0.8,0 L8.2,3.9 L0.8,7.8 L3.4,3.9 Z" fill="#c026d3"/></marker>
+<marker id="m-g" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="7.8" refY="3.9" orient="auto-start-reverse"><path d="M0.8,0 L8.2,3.9 L0.8,7.8 L3.4,3.9 Z" fill="#334155"/></marker>
+<marker id="m-f" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="8" refX="7.8" refY="3.9" orient="auto-start-reverse"><path d="M0.8,0 L8.2,3.9 L0.8,7.8 L3.4,3.9 Z" fill="#94a3b8"/></marker>
+<marker id="m-c" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="7" refX="6.8" refY="3.5" orient="auto-start-reverse"><path d="M0.7,0 L7.2,3.5 L0.7,7 L2.9,3.5 Z" fill="#0891b2"/></marker>
+<linearGradient id="g-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfbfbf"/><stop offset="1" stop-color="#e5e5e5"/></linearGradient>
+</defs>
+<rect x="1.5" y="1.5" width="457" height="297" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+
+<line x1="70" y1="44" x2="420" y2="44" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M38.68 36.75C38.68 36.49 38.43 36.49 38.25 36.49L34.62 36.49L34.62 32.85C34.62 32.67 34.62 32.42 34.36 32.42C34.1 32.42 34.1 32.67 34.1 32.85L34.1 36.49L30.46 36.49C30.28 36.49 30.04 36.49 30.04 36.75C30.04 37.01 30.28 37.01 30.46 37.01L34.1 37.01L34.1 40.65C34.1 40.83 34.1 41.08 34.36 41.08C34.62 41.08 34.62 40.83 34.62 40.65L34.62 37.01L38.25 37.01C38.43 37.01 38.68 37.01 38.68 36.75M45.36 37.35C45.36 35.7 44.2 34.45 42.76 34.45C41.88 34.45 41.4 35.11 41.14 35.74L41.14 35.42C41.14 32.13 42.75 31.67 43.41 31.67C43.72 31.67 44.27 31.74 44.56 32.19C44.36 32.19 43.84 32.19 43.84 32.77C43.84 33.17 44.15 33.37 44.44 33.37C44.65 33.37 45.04 33.25 45.04 32.75C45.04 31.97 44.47 31.34 43.39 31.34C41.72 31.34 39.97 33.02 39.97 35.89C39.97 39.36 41.48 40.29 42.68 40.29C44.13 40.29 45.36 39.06 45.36 37.35M44.19 37.34C44.19 37.96 44.19 38.61 43.97 39.08C43.58 39.86 42.98 39.92 42.68 39.92C41.87 39.92 41.48 39.14 41.4 38.95C41.16 38.34 41.16 37.3 41.16 37.06C41.16 36.05 41.58 34.75 42.75 34.75C42.96 34.75 43.55 34.75 43.96 35.55C44.19 36.03 44.19 36.7 44.19 37.34M59.74 31.52L59.74 31.12C59.34 31.15 58.82 31.16 58.48 31.16L57 31.12L57 31.52C57.67 31.54 57.95 31.88 57.95 32.17C57.95 32.28 57.91 32.36 57.88 32.43L55.5 38.7L53.02 32.13C52.94 31.95 52.94 31.9 52.94 31.9C52.94 31.52 53.68 31.52 54.01 31.52L54.01 31.12C53.54 31.16 52.64 31.16 52.15 31.16L50.5 31.12L50.5 31.52C51.34 31.52 51.59 31.52 51.77 32.02L54.79 40C54.88 40.25 54.94 40.29 55.11 40.29C55.33 40.29 55.36 40.22 55.42 40.04L58.32 32.39C58.51 31.91 58.86 31.54 59.74 31.52" fill="#0f172a"/>
+<rect x="112" y="56" width="36" height="54" fill="#fef9c3" stroke="#334155" stroke-width="1.1" rx="3"/>
+<line x1="96" y1="62" x2="110" y2="74" stroke="#c026d3" stroke-width="0.9" marker-end="url(#m-m)"/><line x1="96" y1="100" x2="110" y2="88" stroke="#c026d3" stroke-width="0.9" marker-end="url(#m-m)"/>
+<path d="M 130,44 L 130,56" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M 130,110 L 130,150" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="112" y="150" width="36" height="54" fill="#ffffff" stroke="#334155" stroke-width="1.1" rx="3"/>
+<path d="M 130,204 L 130,236" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="112" y1="236" x2="148" y2="236" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/><line x1="118" y1="242" x2="142" y2="242" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/><line x1="124" y1="248" x2="136" y2="248" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<path d="M 130,132 L 250,132" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="250" y1="104" x2="250" y2="162" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<path d="M 250,116 L 318,74 L 318,44" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="318" cy="74" r="11" fill="#ffffff" stroke="#334155" stroke-width="1.1"/><line x1="310.3" y1="66.3" x2="325.7" y2="81.7" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/><line x1="325.7" y1="66.3" x2="310.3" y2="81.7" stroke="#334155" stroke-width="0.9" stroke-linecap="round"/>
+<path d="M 250,150 L 318,214 L 318,236" fill="none" stroke="#334155" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="300" y1="236" x2="336" y2="236" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/><line x1="306" y1="242" x2="330" y2="242" stroke="#334155" stroke-width="1.2" stroke-linecap="round"/><line x1="312" y1="248" x2="324" y2="248" stroke="#334155" stroke-width="1" stroke-linecap="round"/>
+<circle cx="130" cy="132" r="2.4" fill="#0f172a"/>
+
+
+
+
+
+</svg>
