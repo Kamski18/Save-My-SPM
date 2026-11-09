@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useGSAP } from '@gsap/react'
 import {
@@ -209,9 +209,21 @@ const COPY = {
 
 function HeroSearch() {
   const navigate = useNavigate()
+  const formRef = useRef(null)
   const [query, setQuery] = useState('')
   const [searchOpen, setSearchOpen] = useState(false)
   const { results, searching } = useContentSearch(query, 6)
+
+  // The panel covers the hero buttons below it, so a click anywhere else has to
+  // put it away again.
+  useEffect(() => {
+    if (!searchOpen) return undefined
+    const onPointerDown = (event) => {
+      if (!formRef.current?.contains(event.target)) setSearchOpen(false)
+    }
+    document.addEventListener('pointerdown', onPointerDown)
+    return () => document.removeEventListener('pointerdown', onPointerDown)
+  }, [searchOpen])
 
   const submit = (event) => {
     event.preventDefault()
@@ -223,8 +235,8 @@ function HeroSearch() {
   }
 
   return (
-    <form onSubmit={submit} className="relative mt-7 max-w-2xl">
-      <div className="flex h-12 items-center border border-rule bg-surface-light pl-4 pr-1.5 transition-colors focus-within:border-school dark:border-rule-dark dark:bg-surface-dark dark:focus-within:border-school-light">
+    <form ref={formRef} onSubmit={submit} className="relative mt-7 max-w-2xl">
+      <div className="flex h-12 items-center border border-rule bg-surface-light pl-4 pr-1.5 transition-colors focus-within:border-school focus-within:outline focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-school dark:border-rule-dark dark:bg-surface-dark dark:focus-within:border-school-light dark:focus-within:outline-school-light">
         <Search className="h-4 w-4 shrink-0 text-graphite-muted dark:text-paper/40" aria-hidden="true" />
         <input
           data-testid="landing-hero-search"
@@ -239,7 +251,7 @@ function HeroSearch() {
           }}
           placeholder={COPY.hero.searchPlaceholder}
           aria-label={COPY.hero.searchPlaceholder}
-          className="h-full min-w-0 flex-1 bg-transparent px-3 text-sm text-graphite outline-none placeholder:text-graphite-muted/75 dark:text-paper dark:placeholder:text-paper/40"
+          className="h-full min-w-0 flex-1 bg-transparent px-3 text-sm text-graphite outline-none placeholder:text-graphite-muted/75 focus-visible:!outline-none dark:text-paper dark:placeholder:text-paper/40"
         />
         <button
           type="submit"
@@ -250,8 +262,10 @@ function HeroSearch() {
         </button>
       </div>
 
+      {/* Three rows plus the panel padding: the hero has no room for more, and a
+          height that stops on a row boundary never cuts a result in half. */}
       {searchOpen && query.trim() && (
-        <div className="panel-in absolute left-0 right-0 top-full z-20 mt-2 overflow-hidden border border-rule bg-surface-light p-1 text-graphite shadow-menu dark:border-rule-dark dark:bg-surface-dark dark:text-paper">
+        <div className="panel-in absolute left-0 right-0 top-full z-20 mt-2 max-h-[182px] overflow-y-auto border border-rule bg-surface-light p-1 text-graphite shadow-menu dark:border-rule-dark dark:bg-surface-dark dark:text-paper">
           {searching ? (
             <div className="px-3 py-4 text-sm text-graphite-muted dark:text-paper/50">
               Searching…
@@ -558,7 +572,9 @@ function Hero() {
               {COPY.hero.lead}
             </p>
 
-            <div data-hero-fade>
+            {/* Positioned so the results panel escapes the stacking contexts
+                created by the GSAP fades on the later hero rows. */}
+            <div data-hero-fade className="relative z-30">
               <HeroSearch />
             </div>
 
