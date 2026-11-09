@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 import {
-  getTrialTopicGroups,
+  getCombinedTopicGroups,
   topicQuestionCount,
 } from '../../content/trials/topics'
 
@@ -9,12 +9,12 @@ function questionLabel(count) {
   return `${count} ${count === 1 ? 'question' : 'questions'}`
 }
 
-function TopicRow({ trial, topic }) {
+function TopicRow({ topic }) {
   const count = topicQuestionCount(topic)
 
   return (
     <Link
-      to={`/trials/${trial.id}/topical/${topic.id}`}
+      to={`/trials/topical/${topic.id}`}
       data-testid={`topical-topic-${topic.id}`}
       className="tap-row group flex items-start gap-3 border-b border-rule/80 py-4 transition-colors hover:bg-surface-light/70 dark:border-rule-dark/80 dark:hover:bg-white/[0.025]"
     >
@@ -50,11 +50,11 @@ function TopicRow({ trial, topic }) {
   )
 }
 
-// The topic list shared by the trial index and the trial overview. Rows are
-// grouped by form so a student can scan the syllabus in the same order as the
-// notes, while the paper counts show what the trial actually covers.
-export default function TopicalIndex({ trial, className = '' }) {
-  const groups = getTrialTopicGroups(trial.id)
+// The combined topic list for every trial. Rows are grouped by form so a
+// student can scan the syllabus in the same order as the notes, while the paper
+// counts show what every trial covers together.
+export default function TopicalIndex({ className = '' }) {
+  const groups = getCombinedTopicGroups()
   if (!groups.length) return null
 
   return (
@@ -64,16 +64,14 @@ export default function TopicalIndex({ trial, className = '' }) {
           (sum, topic) => sum + topicQuestionCount(topic),
           0,
         )
+        const id = `topical-${group.form.replace(/\s+/g, '-').toLowerCase()}`
 
         return (
-          <section
-            key={group.form}
-            aria-labelledby={`topical-${trial.id}-${group.form.replace(/\s+/g, '-').toLowerCase()}`}
-          >
+          <section key={group.form} aria-labelledby={id}>
             <div className="flex flex-wrap items-end justify-between gap-2 border-b border-graphite/15 pb-2 dark:border-paper/15">
               <div className="flex items-baseline gap-2.5">
                 <h3
-                  id={`topical-${trial.id}-${group.form.replace(/\s+/g, '-').toLowerCase()}`}
+                  id={id}
                   className="font-serif text-lg leading-none tracking-[-0.02em] text-graphite dark:text-paper"
                 >
                   {group.form}
@@ -89,7 +87,7 @@ export default function TopicalIndex({ trial, className = '' }) {
 
             <div className="grid sm:grid-cols-2 sm:gap-x-10">
               {group.topics.map((topic) => (
-                <TopicRow key={topic.id} trial={trial} topic={topic} />
+                <TopicRow key={topic.id} topic={topic} />
               ))}
             </div>
           </section>

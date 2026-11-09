@@ -1,0 +1,1737 @@
+# Graph Report - Save-My-SPM  (2026-11-09)
+
+## Corpus Check
+- 422 files · ~511,936 words
+- Verdict: corpus is large enough that graph structure adds value.
+- Unclassified: 10 file(s) not represented in the graph (top: .otf 4, (none) 3, .woff2 2)
+
+## Summary
+- 3315 nodes · 3742 edges · 396 communities (321 shown, 75 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 18 edges (avg confidence: 0.87)
+- Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `886acffe`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
+
+## Community Hubs (Navigation)
+- gen-physics-svgs.mjs
+- MarkdownRenderer.jsx
+- Landing.jsx
+- 📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5
+- SectionLabel
+- ClozePaper
+- react
+- topics.js
+- Form 4 Additional Mathematics: Simplified Guide with Examples
+- Matematik Tambahan Tingkatan 4: Panduan Mudah Berserta Contoh
+- Save My SPM
+- optimize-images.py
+- App.jsx
+- Home.jsx
+- package.json
+- dependencies
+- 2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md
+- 2.3-sifat-kimia-dan-salin-tukar.md
+- 3.3-perang-dunia-kedua.md
+- vite.config.js
+- Bab 1: Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah
+- Chapter 1: Quadratic Functions and Equations in One Variable
+- topical-study.jsx
+- Chapter.jsx
+- Redox Reaction
+- Tindak Balas Redoks
+- Aspek Sosial
+- 3.2-latar-belakang-perang-dunia.md
+- mhchem-notes.mjs
+- 7.2-photoelectric-effect.md
+- 7.2-kesan-fotoelektrik.md
+- 9.1-usaha-rundingan-kemerdekaan.md
+- content.js
+- Vulcanisation of Rubber
+- f4-bab-2-1.md
+- 2.1 Keseimbangan Pasaran
+- Isu Global Kontemporari yang Dihadapi oleh Malaysia
+- Bab 2: Asas Nombor
+- Bab 3: Matematik Pengguna: Insurans
+- Bab 4: Matematik Pengguna: Percukaian
+- 6.1 Nilai Sinus, Kosinus dan Tangen bagi Sudut $\theta$, $0^\circ < \theta < 360^\circ$
+- Chapter 2: Number Bases
+- Chapter 3: Consumer Mathematics: Insurance
+- Chapter 4: Consumer Mathematics: Taxation
+- 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$
+- useCalloutReveal.js
+- 1.4-electrolytic-cell.md
+- Molecular Formula, Structural Formula and Nomenclature
+- 4.1-polymer.md
+- 1.4-sel-elektrolitik.md
+- Formula Molekul, Formula Struktur dan Penamaan
+- f4-bab-3-3.md
+- 3.3 Penggunaan Pendapatan Individu
+- 4.2-electromagnetic-induction.md
+- 5.2-semiconductor-diode.md
+- physics/5.3-transistor.md
+- 6.1-radioactive-decay.md
+- 7.3-einsteins-photoelectric-theory.md
+- 4.2-aruhan-elektromagnet.md
+- 5.2-diod-semikonduktor.md
+- bm/5.3-transistor.md
+- 6.1-pereputan-radioaktif.md
+- 7.3-teori-fotoelektrik-einstein.md
+- 3.1 Pernyataan
+- 2.2 Operasi Asas Matriks
+- Bab 5: Kekongruenan, Pembesaran dan Gabungan Transformasi
+- 3.1 Statements
+- Chapter 5: Congruency, Enlargement and Combined Transformations
+- 2.1-types-of-carbon-compounds.md
+- 2.1-jenis-sebatian-karbon.md
+- 1.3-usage-management-and-handling-of-apparatus-and-materials.md
+- 3.4-electrical-energy-and-power.md
+- physics/4.3-transformer.md
+- 7.1-quantum-theory-of-light.md
+- 3.4-tenaga-elektrik-dan-kuasa.md
+- bm/4.3-transformer.md
+- 7.1-teori-kuantum-cahaya.md
+- Bidang Kuasa Yang di-Pertuan Agong
+- 1.3-keunggulan-sistem-pentadbiran-dan-undang-undang.md
+- Bab 4: Operasi Set
+- Bab 8: Sukatan Serakan Data Tak Terkumpul
+- Bab 7: Sukatan Serakan Data Terkumpul
+- Chapter 4: Operations on Sets
+- Chapter 8: Measures of Dispersion for Ungrouped Data
+- Chapter 7: Measures of Dispersion for Grouped Data
+- 3.3-chemical-formula.md
+- 7.1-determining-rate-of-reaction.md
+- 4.2 Produktiviti dan Eksternaliti
+- 1.4-elasticity.md
+- 2.3-gas-pressure.md
+- 3.2-resistance.md
+- 4.1-force-on-current-carrying-conductor.md
+- 1.4-keanjalan.md
+- 2.3-tekanan-gas.md
+- 3.2-rintangan.md
+- 4.1-daya-pada-konduktor-zum.md
+- Bentuk Kerjasama antara Kerajaan Persekutuan dan Kerajaan Negeri
+- Apakah yang Akan Terjadi Sekiranya Keharmonian Kaum Negara Kita Tidak Terpelihara
+- 2.4-isomers-and-naming-based-on-iupac-nomenclature.md
+- 5.2-cleaning-agents.md
+- 4.4-elements-in-group-1.md
+- 6.11-qualitative-analysis.md
+- 6.1-the-role-of-water-in-showing-acidic-and-alkaline-properties.md
+- Methods of Preparing Salts (Figure 6.38)
+- f5-bab-1-3.md
+- 1.3 Alat Dasar Ekonomi
+- 3.2 Pendapatan Individu
+- 2.5-archimedes-principle.md
+- 3.1-current-and-potential-difference.md
+- 3.3-electromotive-force-and-internal-resistance.md
+- 5.1-electron.md
+- 6.2-nuclear-energy.md
+- 2.5-prinsip-archimedes.md
+- 3.1-arus-dan-beza-keupayaan.md
+- 3.3-daya-gerak-elektrik-dan-rintangan-dalam.md
+- 5.1-elektron.md
+- 6.2-tenaga-nuklear.md
+- Ciri Tradisional
+- 3.4-amalan-demokrasi-dan-pengasingan-kuasa.md
+- Bab 5: Rangkaian dalam Teori Graf
+- Bab 6: Ketaksamaan Linear dalam Dua Pemboleh Ubah
+- Bab 7: Graf Gerakan
+- matematik-tingkatan-5.md
+- Chapter 5: Network in Graph Theory
+- Chapter 6: Linear Inequalities in Two Variables
+- Chapter 7: Graphs of Motion
+- 1.6-rusting.md
+- 5.6-application-of-green-technology-in-industrial-waste-management.md
+- 1.6-pengaratan.md
+- 2.1-basic-concepts-of-matter.md
+- 7.2-factors-affecting-rate-of-reactions.md
+- 8.1-alloy-and-its-importance.md
+- f4-bab-1-1.md
+- f4-bab-2-2.md
+- f4-bab-4-1.md
+- 1.1 Konsep Kekurangan, Pilihan dan Kos Lepas
+- 2.2 Keanjalan Harga
+- 4.1 Konsep Pengeluaran, Kos dan Hasil
+- 10.1-financial-planning-and-management.md
+- 1.3-forces-in-equilibrium.md
+- 2.1-pressure-in-liquids.md
+- 2.2-atmospheric-pressure.md
+- 1.3-daya-dalam-keseimbangan.md
+- 2.1-tekanan-dalam-cecair.md
+- 2.2-tekanan-atmosfera.md
+- Peranan Malaysia dalam Hubungan Ekonomi Antarabangsa
+- 4.2-kuasa-kerajaan-persekutuan-dan-kerajaan-negeri.md
+- 5.1-latar-belakang-penubuhan-persekutuan-tanah-melayu-1948.md
+- 9.2-peranan-suruhanjaya-perlembagaan-persekutuan-tanah-melayu.md
+- Bab 9: Kebarangkalian Peristiwa Bergabung
+- Bab 1: Ubahan
+- Chapter 9: Probability of Combined Events
+- mathematics-form-5.md
+- Chapter 1: Variation
+- 3.1-heat-change-in-reactions.md
+- 3.2-heat-of-reaction.md
+- 4.3-synthetic-rubber.md
+- 5.1-oils-and-fats.md
+- Medicines
+- 1.1-development-in-chemistry-field-and-its-importance-in-daily-life.md
+- 2.3-atomic-structure.md
+- 3.2-mole-concept.md
+- 4.5-elements-in-group-17.md
+- 5.2-ionic-bond.md
+- 5.7-properties-of-ionic-compounds-and-covalent-compounds.md
+- f5-bab-1-2.md
+- f5-bab-2-2.md
+- 1.1 Peranan Kerajaan dalam Ekonomi
+- 1.2 Penunjuk Ekonomi
+- 2.2 Perdagangan Antarabangsa
+- 2.4-pascals-principle.md
+- 2.6-bernoullis-principle.md
+- 2.4-prinsip-pascal.md
+- 2.6-prinsip-bernoulli.md
+- 9.2-asas-penggubalan-dasar-luar.md
+- Ciri-ciri Negara Bangsa Kerajaan Alam Melayu
+- 2.4-perkembangan-nasionalisme-di-asia-tenggara.md
+- Faktor Kemunculan dan Perkembangan Nasionalisme di Negara Kita pada Abad ke-20
+- 2.7-perkembangan-nasionalisme.md
+- Kesan Kegiatan Anti-Jepun terhadap Nasionalisme dalam Kalangan Masyarakat di Negara Kita
+- 7.5-penubuhan-parti-politik.md
+- 9.3-langkah-penggubalan-perlembagaan-persekutuan-tanah-melayu-yang-merdeka.md
+- 10.1 Perancangan dan Pengurusan Kewangan
+- 10.1 Financial Planning and Management
+- Chapter 8: Mathematical Modeling
+- scripts
+- 1.2-standard-electrode-potential.md
+- 1.3-voltaic-cell.md
+- 1.5-extraction-of-metal-from-its-ore.md
+- 3.3-application-of-exothermic-and-endothermic-reactions-in-daily-life.md
+- 1.2-keupayaan-elektrod-piawai.md
+- 1.3-sel-voltan.md
+- 1.5-pengekstrakan-logam-dari-bijih.md
+- 3.4-chemical-equation.md
+- 4.6-elements-in-period-3.md
+- 7.3-application-of-factors-that-affect-the-rate-of-reaction-in-daily-life.md
+- 7.4-collision-theory.md
+- 8.4-composite-materials-and-its-importance.md
+- 4.3-other-taxes.md
+- 1.1-konsep-kedaulatan.md
+- 6.3-menangani-ancaman-komunis.md
+- Usaha Memperkasa Perpaduan dan Integrasi Nasional
+- 1.2-ciri-ciri-negara-bangsa-kesultanan-melayu-melaka.md
+- Kebangkitan Gerakan Penentangan terhadap Pendudukan Jepun di Tanah Melayu, Sarawak dan Sabah
+- 7.3-sistem-ahli.md
+- Inti Pati Perjanjian Persekutuan Tanah Melayu 1957
+- vercel.json
+- 2.2 Basic Operations on Matrices
+- 5.3-food-additives.md
+- 5.5-application-of-nanotechnology-in-industry.md
+- 1.2-scientific-investigation-in-chemistry.md
+- 2.4-isotopes-and-its-uses.md
+- 3.1-relative-atomic-mass-and-relative-molecular-mass.md
+- 4.1-the-development-of-the-periodic-table-of-elements.md
+- 4.3-elements-in-group-18.md
+- 4.7-transition-elements.md
+- 5.4-hydrogen-bond.md
+- Dative (Coordinate) Bond
+- 5.6-metallic-bond.md
+- 6.2-ph-value.md
+- 6.7-neutralisation.md
+- 8.3-composition-of-ceramics-and-its-uses.md
+- f4-bab-4-2.md
+- f5-bab-2-3.md
+- f5-bab-2-4.md
+- 1.2 Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi
+- 2.3 Imbangan Pembayaran
+- 2.4 Kadar Pertukaran Asing
+- 2.2-basic-operations-on-matrices.md
+- 3.3-deductible-and-co-insurance.md
+- 6.1-trigonometric-ratios-in-four-quadrants.md
+- 6.2-graphs-of-sine-cosine-and-tangent-functions.md
+- 7.2-measures-of-dispersion.md
+- 1.5-solving-quadratic-equations.md
+- 3.1-statements.md
+- 4.3-combined-operations-on-sets.md
+- 10.5-wawasan-malaysia-menuju-masa-hadapan.md
+- 1.2-ciri-ciri-negara-yang-berdaulat.md
+- Pindaan Perlembagaan 1963
+- 4.4-faktor-yang-mengukuhkan-sistem-persekutuan.md
+- 5.4-langkah-pembentukan-malaysia.md
+- Faktor Pemisahan Singapura
+- 7.5-sukan-sebagai-alat-perpaduan.md
+- 7.6-rukun-negara-sebagai-tonggak-kesejahteraan-negara.md
+- 8.2-pelaksanaan-dasar-ekonomi-baru-deb.md
+- 8.4-pelaksanaan-dasar-pembangunan-nasional-dpn.md
+- Peranan Malaysia dalam ASEAN
+- Peranan Malaysia dalam OIC
+- 2.2-perkembangan-idea-nasionalisme-di-barat.md
+- 5.4-kesan-penubuhan-persekutuan-tanah-melayu-1948.md
+- printNotes
+- matematik-tingkatan-4.md
+- mathematics-form-4.md
+- 2.2-the-development-of-the-atomic-model.md
+- 5.1-basics-of-compound-formation.md
+- 5.3-covalent-bond.md
+- 6.4-chemical-properties-of-acids-and-alkalis.md
+- 6.6-standard-solution.md
+- 6.8-salts-crystals-and-their-uses-in-daily-life.md
+- 8.2-composition-of-glass-and-its-uses.md
+- f4-bab-1-2.md
+- f4-bab-3-2.md
+- f5-bab-1-1.md
+- f5-bab-2-1.md
+- 2.1 Globalisasi
+- 1.2-quadratic-functions.md
+- 3.2-arguments.md
+- 7.2-speed-time-graphs.md
+- 8.2-measures-of-dispersion.md
+- 1.2-resolution-of-force.md
+- 1.2-penguraian-daya.md
+- Bukti Komitmen Malaysia dalam Usaha Mengekalkan Kelestarian Global
+- 1.3-kepentingan-mewujudkan-negara-berdaulat.md
+- 2.1-latar-belakang-sejarah-perlembagaan-persekutuan.md
+- 2.2-sejarah-penggubalan-perlembagaan-persekutuan.md
+- 3.1-latar-belakang-pemerintahan-beraja-dan-demokrasi-berparlimen.md
+- 3.2-sejarah-dan-kedudukan-institusi-majlis-raja-raja.md
+- 5.2-perkembangan-idea-dan-usaha-pembentukan-malaysia.md
+- Peranan Malaysia dalam NAM
+- 1.4-golongan-pemerintah-dan-rakyat.md
+- 2.3-perkembangan-nasionalisme-di-asia.md
+- Mengapakah Masyarakat Tempatan Menentang Jepun
+- 5.3-ciri-ciri-persekutuan-tanah-melayu-1948.md
+- 6.1-kemasukan-pengaruh-komunis-di-negara-kita.md
+- Idea Negara Merdeka yang Dibawa oleh Ibrahim Haji Yaakob, Dr. Burhanuddin al-Helmi dan Dato' Onn Jaafar
+- 7.2-jawatankuasa-hubungan-antara-kaum.md
+- 4.2-the-arrangement-in-the-periodic-table-of-elements.md
+- 6.10-effect-of-heat-on-salts.md
+- 6.3-strength-of-acids-and-alkalis.md
+- 6.5-concentration-of-aqueous-solution.md
+- f4-bab-3-1.md
+- 1.3-combined-variation.md
+- 4.2-income-tax.md
+- 7.1-dispersion.md
+- 2.2-converting-between-bases.md
+- 6.1-linear-inequalities-in-two-variables.md
+- 6.2-systems-of-linear-inequalities-in-two-variables.md
+- 1.1-resultant-force.md
+- 1.1-daya-paduan.md
+- Save My SPM — notes vault
+- 2.5-kepentingan-perlembagaan-kepada-negara.md
+- 2.6-mengapakah-perlembagaan-perlu-dipinda.md
+- 3.5-keunikan-amalan-demokrasi-berparlimen-di-negara-kita.md
+- 5.3-reaksi-tempatan-dan-negara-jiran-terhadap-pembentukan-malaysia.md
+- 5.5-perjanjian-julai-1963-dan-peristiwa-pengisytiharan-malaysia.md
+- 5.6-konfrontasi-dan-usaha-menangani.md
+- 6.1-cabaran-dalaman-malaysia.md
+- 6.4-isu-pembangunan-dan-ekonomi.md
+- 6.5-tragedi-hubungan-antara-kaum.md
+- 7.2-dasar-pendidikan-kebangsaan.md
+- 8.1-pembentukan-dasar-ekonomi-baru-deb.md
+- 9.5-cabaran-mengukuhkan-dasar-luar.md
+- Persediaan Menyambut Pemasyhuran Kemerdekaan Negara
+- 10.4-kesan-kemerdekaan-terhadap-negara-kita.md
+- 4.1-british-military-administration.md
+- 4.2-gagasan-malayan-union.md
+- 5.2-faktor-penubuhan-persekutuan-tanah-melayu-1948.md
+- 8.2-proses-pilihan-raya-umum-pertama.md
+- 8.3-penubuhan-majlis-perundangan-persekutuan.md
+- 8.4-peranan-kabinet-pertama-persekutuan-tanah-melayu.md
+- 9.8-menjunjung-keluhuran-perlembagaan.md
+- 1.1-functions-and-composite-functions.md
+- 1.2-quadratic-equations-and-roots.md
+- 1.3-finding-vertex-and-maximum-minimum-points.md
+- 2.1-simultaneous-linear-and-non-linear-equations.md
+- 2.2-laws-of-logarithms.md
+- 3.1-division-of-a-line-segment.md
+- 4.1-differentiation-finding-gradients.md
+- 4.2-integration-finding-area-under-curve.md
+- 1.1-fungsi-dan-fungsi-gubahan.md
+- 1.2-persamaan-kuadratik-dan-punca.md
+- 1.3-mencari-puncak-dan-titik-maksimum-minimum.md
+- 2.1-persamaan-serentak-linear-dan-tak-linear.md
+- 2.2-hukum-logaritma.md
+- 3.1-pembahagian-garis-lurus.md
+- 4.1-pembezaan-mencari-kecerunan.md
+- 4.2-pengamiran-luas-di-bawah-lengkung.md
+- 2.3-solving-simultaneous-linear-equations-using-matrices.md
+- 3.1-risk-and-insurance-coverage.md
+- 3.2-calculating-premiums.md
+- 5.1-congruency.md
+- 5.3-combined-transformations.md
+- 5.4-tessellation.md
+- 8.4-writing-a-modeling-report.md
+- 1.3-sketching-the-graph-of-a-quadratic-function.md
+- 2.3-operations-on-numbers-in-base-n.md
+- 2.4-problem-solving.md
+- 4.1-intersection-of-sets.md
+- 5.2-types-of-graphs.md
+- 5.3-subgraphs-and-trees.md
+- 7.1-distance-time-graphs.md
+- 8.3-effects-of-changing-the-data.md
+- 9.4-applications.md
+- 10.3-pelibatan-rakyat-dalam-isu-kemanusiaan-dan-keamanan.md
+- 4.1-latar-belakang-sistem-persekutuan-di-negara-kita.md
+- 5.1-konsep-gagasan-malaysia.md
+- Pengertian Kemerdekaan
+- 10.3-detik-pemasyhuran-kemerdekaan-negara.md
+- 2.8-kesan-perkembangan-nasionalisme.md
+- 4.5-reaksi-penduduk-tempatan-terhadap-penyerahan-sarawak.md
+- 4.7-reaksi-penduduk-tempatan-terhadap-penyerahan-sabah.md
+- 8.1-perkembangan-pilihan-raya-di-persekutuan-tanah-melayu.md
+- frontend/README.md
+- 1.1-direct-variation.md
+- 2.1-matrices.md
+- 5.2-enlargement.md
+- 1.4-quadratic-equations.md
+- 2.1-what-is-a-number-base.md
+- 5.1-graphs-and-networks.md
+- 8.1-dispersion.md
+- 9.2-dependent-and-independent-events.md
+- 7.3-bahasa-melayu-sebagai-bahasa-ilmu-dan-bahasa-perpaduan.md
+- 7.4-dasar-kebudayaan-kebangsaan.md
+- 8.3-pembentukan-dasar-pembangunan-nasional-dpn.md
+- 10.5-prinsip-kedaulatan-persekutuan-tanah-melayu.md
+- 2.1-maksud-nasionalisme.md
+- 2.5-kesedaran-nasionalisme-di-negara-kita.md
+- 4.4-penyerahan-sarawak-kepada-kerajaan-british.md
+- 4.6-penyerahan-sabah-kepada-kerajaan-british.md
+- 6.2-ancaman-komunis-di-negara-kita.md
+- 6.3-usaha-menangani-ancaman-komunis.md
+- 6.4-kesan-zaman-darurat-terhadap-negara-kita.md
+- 9.5-menghormati-keputusan-pemimpin-negara.md
+- 9.6-permuafakatan-untuk-kestabilan-negara.md
+- 9.7-sikap-keterbukaan-untuk-kemajuan-negara.md
+
+## God Nodes (most connected - your core abstractions)
+1. `SectionLabel()` - 38 edges
+2. `react` - 30 edges
+3. `lucide-react` - 29 edges
+4. `t()` - 25 edges
+5. `react-router-dom` - 24 edges
+6. `ClozePaper()` - 22 edges
+7. `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` - 20 edges
+8. `App()` - 18 edges
+9. `McqPaper()` - 17 edges
+10. `TopicalStudy()` - 17 edges
+
+## Surprising Connections (you probably didn't know these)
+- `Markdown the site supports` --references--> `MarkdownRenderer()`  [INFERRED]
+  README.md → frontend/src/components/MarkdownRenderer.jsx
+- `Charts` --references--> `place()`  [INFERRED]
+  README.md → frontend/src/components/trials/cloze-part.jsx
+- `Markdown authoring conventions (critical)` --references--> `normalizeMarkdown()`  [INFERRED]
+  CODEBASE-NOTES.md → frontend/src/lib/markdown-processing.js
+- `Image pipeline (the part that matters for diagram redrawing)` --references--> `preprocessImageSizes()`  [INFERRED]
+  CODEBASE-NOTES.md → frontend/src/lib/markdown-processing.js
+- `BookmarkButton()` --calls--> `t()`  [EXTRACTED]
+  frontend/src/components/BookmarkButton.jsx → frontend/src/lib/i18n.js
+
+## Import Cycles
+- None detected.
+
+## Communities (396 total, 75 thin omitted)
+
+### Community 0 - "gen-physics-svgs.mjs"
+Cohesion: 0.06
+Nodes (45): dir, here, sets, targets, A(), asMath(), biasLoop(), block() (+37 more)
+
+### Community 1 - "MarkdownRenderer.jsx"
+Cohesion: 0.06
+Nodes (41): Codebase Study Notes — Save-My-SPM, Content wiring pattern, Current work state (as of 2026-11-05), Design language (for consistency), Diagram references inside physics notes (26 unique files), Directory map (what matters), Gotchas learned the hard way, Image pipeline (the part that matters for diagram redrawing) (+33 more)
+
+### Community 2 - "Landing.jsx"
+Cohesion: 0.08
+Nodes (37): BookmarkButton(), ChapterCard(), CountUp(), easeOut(), prefersReduced(), formLabel(), preloadChapter(), makeId() (+29 more)
+
+### Community 3 - "📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5"
+Cohesion: 0.04
+Nodes (46): 1.1 Konsep Kekurangan, Pilihan dan Kos Lepas, 1.1 Peranan Kerajaan dalam Ekonomi, 1.2 Faktor Pengeluaran, 1.2 Penunjuk Ekonomi, 1.3 Alat Dasar Ekonomi, 1.3 Keluk Kemungkinan Pengeluaran (KKP), 1.4 Jenis Barang, 1.5 Masalah Asas Ekonomi (+38 more)
+
+### Community 4 - "SectionLabel"
+Cohesion: 0.16
+Nodes (28): FinishDialog(), Seal(), TrialCover(), TrialSummary(), verdict(), ContentLanguageBadge(), SectionLabel(), getTrial() (+20 more)
+
+### Community 5 - "ClozePaper"
+Cohesion: 0.12
+Nodes (30): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+22 more)
+
+### Community 6 - "react"
+Cohesion: 0.15
+Nodes (20): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), explanationOf(), isMcqQuestion(), LETTERS, QuizResults() (+12 more)
+
+### Community 7 - "topics.js"
+Cohesion: 0.12
+Nodes (18): questionLabel(), TopicalIndex(), TopicRow(), BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopic(), getCombinedTopicGroups(), getCombinedTopics() (+10 more)
+
+### Community 8 - "Form 4 Additional Mathematics: Simplified Guide with Examples"
+Cohesion: 0.07
+Nodes (29): 1.1 Functions & Composite Functions, 1.2 Quadratic Equations & Roots, 1.3 Finding Vertex & Maximum/Minimum Points, 2.1 Simultaneous Linear & Non-Linear Equations, 2.2 Laws of Logarithms, 3.1 Division of a Line Segment ($m:n$), 4.1 Differentiation (Finding Gradients), 4.2 Integration (Finding Area Under Curve) (+21 more)
+
+### Community 9 - "Matematik Tambahan Tingkatan 4: Panduan Mudah Berserta Contoh"
+Cohesion: 0.07
+Nodes (29): 1.1 Fungsi & Fungsi Gubahan, 1.2 Persamaan Kuadratik & Punca-Punca, 1.3 Titik Maksimum / Minimum & Penyempurnaan Kuasa Dua, 2.1 Persamaan Serentak (Linear & Tak Linear), 2.2 Hukum Logaritma, 3.1 Pembahagian Tembereng Garis ($m:n$), 4.1 Pembezaan (Mencari Kecerunan Tangen), 4.2 Pengamiran (Luas di Bawah Lengkung) (+21 more)
+
+### Community 10 - "Save My SPM"
+Cohesion: 0.07
+Nodes (27): Adding a subject, Adding a trial, At a glance, Build and deploy, Callout blocks, Charts, Checking content, Checklist for a new topic (+19 more)
+
+### Community 11 - "optimize-images.py"
+Cohesion: 0.13
+Nodes (10): actual_image_names(), collect_references(), convert_png(), main(), source_files(), svg_size(), main(), norm() (+2 more)
+
+### Community 12 - "App.jsx"
+Cohesion: 0.14
+Nodes (21): App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED, RouteLoading() (+13 more)
+
+### Community 13 - "Home.jsx"
+Cohesion: 0.16
+Nodes (16): FormTabs(), ICONS, SubjectCard(), Reveal(), clamp(), falloff(), SHAPES, SpotlightCard() (+8 more)
+
+### Community 14 - "package.json"
+Cohesion: 0.13
+Nodes (21): devDependencies, autoprefixer@^10.4.20, opentype.js@^2.0.0, postcss@^8.5.0, remark-parse@^11.0.0, tailwindcss@^3.4.17, unified@^11.0.5, vite@^5.4.11 (+13 more)
+
+### Community 15 - "dependencies"
+Cohesion: 0.11
+Nodes (19): dependencies, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-dom@^18.3.1, react-markdown@^10.1.0 (+11 more)
+
+### Community 16 - "2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md"
+Cohesion: 0.11
+Nodes (18): Chemical Properties of Alcohols (same –OH): Combustion, Oxidation, Dehydration, Chemical Properties of Alkanes, Chemical Properties of Alkenes, Chemical Properties of Carboxylic Acids, Comparison alkanes vs alkenes, Esters, Experiment 2A — Comparing hexane and hexene, I. Combustion (+10 more)
+
+### Community 17 - "2.3-sifat-kimia-dan-salin-tukar.md"
+Cohesion: 0.11
+Nodes (18): Aktiviti Makmal 2B — Penapaian, Aktiviti Makmal 2C, Eksperimen 2A — Membandingkan heksana dan heksena, Ester, I. Pembakaran, I. Pembakaran, II. Penggantian, II. Tindak balas penambahan (+10 more)
+
+### Community 18 - "3.3-perang-dunia-kedua.md"
+Cohesion: 0.11
+Nodes (18): Berakhir Perang Dunia Kedua di Eropah, Berusaha Menyelesaikan Pertikaian melalui Rundingan, Faktor Perang Dunia Kedua di Eropah, Iktibar daripada Peperangan dalam Mengekalkan Keamanan Dunia, Kegagalan Liga Bangsa-Bangsa, Kemunculan Ideologi Baharu, Ketidakpuasan Hati terhadap Perjanjian Versailles, Mengapakah Perang Mengancam Kesejahteraan Hidup Warga Dunia (+10 more)
+
+### Community 19 - "vite.config.js"
+Cohesion: 0.12
+Nodes (11): buildCatalog(), buildSearchIndex(), collectMathNodes(), contentDir, __dirname, globalKatexFontsPath, katexFontsPath, noteParser (+3 more)
+
+### Community 20 - "Bab 1: Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah"
+Cohesion: 0.11
+Nodes (18): 1.1 Ungkapan Kuadratik, 1.2 Fungsi Kuadratik, 1.3 Melakar Graf Fungsi Kuadratik, 1.4 Persamaan Kuadratik, 1.5 Menyelesaikan Persamaan Kuadratik, Bab 1: Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah, Bentuk graf dan nilai $a$, Contoh 1: Melakar $f(x) = x^2 - 4x + 3$ (+10 more)
+
+### Community 21 - "Chapter 1: Quadratic Functions and Equations in One Variable"
+Cohesion: 0.11
+Nodes (18): 1.1 Quadratic Expressions, 1.2 Quadratic Functions, 1.3 Sketching the Graph of a Quadratic Function, 1.4 Quadratic Equations, 1.5 Solving Quadratic Equations, Axis of symmetry and vertex, Chapter 1: Quadratic Functions and Equations in One Variable, Effect of $b$ and $c$ (+10 more)
+
+### Community 22 - "topical-study.jsx"
+Cohesion: 0.15
+Nodes (9): ClozeCard(), LETTERS, McqCard(), NUDGE, pickMessage(), PRAISE, questionLabel(), questionMax() (+1 more)
+
+### Community 23 - "Chapter.jsx"
+Cohesion: 0.21
+Nodes (16): DownloadPdfMenu(), hydrateChapterNotes(), loadChapter(), Chapter(), handleDownloadPdf(), ChapterLoading(), ChapterQuestions, COPY (+8 more)
+
+### Community 24 - "Redox Reaction"
+Cohesion: 0.12
+Nodes (15): Bulletin: Fireworks, Displacement of halogens (Laboratory Activity 1D), Displacement of metals (Laboratory Activity 1C), Electron transfer, Four definitions, Hydrogen gain/loss, IUPAC naming using oxidation number, Laboratory Activity 1A — Transfer of electrons at a distance (+7 more)
+
+### Community 25 - "Tindak Balas Redoks"
+Cohesion: 0.12
+Nodes (15): Aktiviti Makmal 1A — Pemindahan elektron melalui jarak jauh, Aktiviti Makmal 1B — Penukaran $\ce{Fe^{2+} <-> Fe^{3+}}$, Buletin: Bunga api, Empat takrifan, Menerima/hilang hidrogen, Menerima/hilang oksigen, Menulis persamaan tindak balas separuh, Nombor pengoksidaan (keadaan pengoksidaan) (+7 more)
+
+### Community 26 - "Aspek Sosial"
+Cohesion: 0.12
+Nodes (15): Aspek Ekonomi, Aspek Sosial, Kawasan Perindustrian Baharu, Kemunculan Golongan Pertengahan, Kenderaan Buatan Malaysia, Kepentingan Pelibatan Rakyat dalam Pembangunan Negara, Masyarakat Perdagangan dan Perindustrian Bumiputera, Merapatkan Jurang Pendapatan Desa dengan Bandar (+7 more)
+
+### Community 27 - "3.2-latar-belakang-perang-dunia.md"
+Cohesion: 0.12
+Nodes (15): Bagaimanakah Berlakunya Perang Dunia Pertama di Eropah, Faktor Perang Dunia Pertama, Kemunculan Negara Baharu, Keruntuhan Pemerintahan Beraja, Kesan Perang Dunia Pertama kepada Eropah, Kesan Perang Dunia Pertama terhadap Tanah Melayu, Ketegangan Hubungan Politik, Krisis Rantau Balkan (+7 more)
+
+### Community 28 - "mhchem-notes.mjs"
+Cohesion: 0.17
+Nodes (13): arrowBody(), convertLine(), convertPiece(), EL_RE, ELEMENTS, files, isArrow(), parseToken() (+5 more)
+
+### Community 29 - "7.2-photoelectric-effect.md"
+Cohesion: 0.13
+Nodes (14): 1. Threshold frequency, 2. Maximum kinetic energy depends on frequency, 3. Number of photoelectrons depends on intensity, 4. Emission is instantaneous, Four Characteristics of the Photoelectric Effect, Graph of current against voltage, Graph of maximum kinetic energy against frequency, Graphs of the Photoelectric Effect (+6 more)
+
+### Community 30 - "7.2-kesan-fotoelektrik.md"
+Cohesion: 0.13
+Nodes (14): 1. Frekuensi ambang, 2. Tenaga kinetik maksimum bergantung pada frekuensi, 3. Bilangan fotoelektron bergantung pada intensiti, 4. Pembebasan adalah segera, Contoh Berinput: Tenaga Foton dan Fungsi Kerja, Empat Ciri Kesan Fotoelektrik, Fungsi Kerja dan Frekuensi Ambang, Graf arus melawan voltan (+6 more)
+
+### Community 31 - "9.1-usaha-rundingan-kemerdekaan.md"
+Cohesion: 0.13
+Nodes (14): Kepentingan Perisytiharan Tarikh Kemerdekaan, Keunikan Rundingan Kemerdekaan Negara Kita, Mengapakah Tunku Abdul Rahman Merancang Perjalanan dengan Kapal Laut, Peranan Pendidikan dalam Menghargai Sejarah Kemerdekaan, Perjalanan Rombongan Rundingan Kemerdekaan ke London, Perkara yang Dirundingkan dan Disepakati di London, Perkara yang Dirundingkan dan Disepakati oleh Perwakilan Tanah Melayu, Perkara yang Dirundingkan dan Disepakati oleh Pihak British (+6 more)
+
+### Community 32 - "content.js"
+Cohesion: 0.20
+Nodes (12): SUBJECT_FILES, chapterCache, loadNoteFile(), loadSubjectData(), loadTopicNotes(), NOTE_FILES, noteCache, noteLoader() (+4 more)
+
+### Community 33 - "Vulcanisation of Rubber"
+Cohesion: 0.14
+Nodes (13): Alternative vulcanisation (sulphur-free), Characteristics of natural rubber, Coagulation of Latex, Differences: vulcanised vs unvulcanised rubber, Experiment 4A — Coagulation of latex, Experiment 4B — Elasticity, Laboratory Activity 4B — Producing a product from latex, Laboratory Activity 4C — Vulcanisation (+5 more)
+
+### Community 34 - "f4-bab-2-1.md"
+Cohesion: 0.14
+Nodes (13): 2.1.10 Keseimbangan Pasaran, 2.1.11 Perubahan Keseimbangan Pasaran, 2.1.12 Kawalan Harga oleh Kerajaan, 2.1.13 Kesan Cukai dan Subsidi, 2.1.1 Hukum Permintaan, 2.1.2 Keluk Permintaan Individu dan Pasaran, 2.1.3 Penentu Permintaan, 2.1.4 Perubahan Kuantiti Diminta (+5 more)
+
+### Community 35 - "2.1 Keseimbangan Pasaran"
+Cohesion: 0.14
+Nodes (14): 2.1.10 Keseimbangan Pasaran, 2.1.11 Perubahan Keseimbangan Pasaran, 2.1.12 Kawalan Harga oleh Kerajaan, 2.1.13 Kesan Cukai dan Subsidi, 2.1.1 Hukum Permintaan, 2.1.2 Keluk Permintaan Individu dan Pasaran, 2.1.3 Penentu Permintaan, 2.1.4 Perubahan Kuantiti Diminta (+6 more)
+
+### Community 36 - "Isu Global Kontemporari yang Dihadapi oleh Malaysia"
+Cohesion: 0.14
+Nodes (13): Isu Global Kontemporari yang Dihadapi oleh Malaysia, Kempen Antiminyak Sawit, Kempen Antiminyak Sawit, Kesan Sekiranya Kita Gagal Menangani Wabak Penyakit Berjangkit, Pemerdagangan Orang, Pemerdagangan Orang, Penyakit Berjangkit, Penyakit Berjangkit (+5 more)
+
+### Community 37 - "Bab 2: Asas Nombor"
+Cohesion: 0.15
+Nodes (13): 2.1 Apakah Asas Nombor?, 2.2 Menukar Asas Nombor, 2.3 Operasi ke atas Nombor dalam Asas $n$, 2.4 Penyelesaian Masalah, Bab 2: Asas Nombor, Daripada asas 10 kepada asas $n$ (pembahagian berulang), Daripada asas $n$ kepada asas 10 (kembangkan), Daripada satu asas kepada asas lain (bukan asas 10) (+5 more)
+
+### Community 38 - "Bab 3: Matematik Pengguna: Insurans"
+Cohesion: 0.15
+Nodes (13): 3.1 Risiko dan Perlindungan Insurans, 3.2 Mengira Premium, 3.3 Deduktibel dan Ko-insurans, Bab 3: Matematik Pengguna: Insurans, Deduktibel, Insurans hayat dan insurans am, Ko-insurans dalam insurans harta, Ko-insurans dalam insurans kesihatan (+5 more)
+
+### Community 39 - "Bab 4: Matematik Pengguna: Percukaian"
+Cohesion: 0.15
+Nodes (13): 4.1 Percukaian, 4.2 Cukai Pendapatan, 4.3 Cukai Lain, Bab 4: Matematik Pengguna: Percukaian, Cukai jalan, Cukai jualan dan cukai perkhidmatan, Cukai pintu, Cukai tanah (+5 more)
+
+### Community 40 - "6.1 Nilai Sinus, Kosinus dan Tangen bagi Sudut $\theta$, $0^\circ < \theta < 360^\circ$"
+Cohesion: 0.15
+Nodes (13): 6.1 Nilai Sinus, Kosinus dan Tangen bagi Sudut $\theta$, $0^\circ < \theta < 360^\circ$, 6.2 Graf Fungsi Sinus, Kosinus dan Tangen, Bab 6: Nisbah dan Graf Fungsi Trigonometri, Bulatan unit, Ciri-ciri, Mencari sudut daripada nisbah, Menyelesaikan persamaan menggunakan graf, Rumusan (+5 more)
+
+### Community 41 - "Chapter 2: Number Bases"
+Cohesion: 0.15
+Nodes (13): 2.1 What Is a Number Base?, 2.2 Converting Between Bases, 2.3 Operations on Numbers in Base $n$, 2.4 Problem Solving, Addition, Chapter 2: Number Bases, From base 10 to base $n$ (repeated division), From base $n$ to base 10 (expand) (+5 more)
+
+### Community 42 - "Chapter 3: Consumer Mathematics: Insurance"
+Cohesion: 0.15
+Nodes (13): 3.1 Risk and Insurance Coverage, 3.2 Calculating Premiums, 3.3 Deductible and Co-insurance, Chapter 3: Consumer Mathematics: Insurance, Co-insurance in health insurance, Co-insurance in property insurance, Deductible, Life insurance and general insurance (+5 more)
+
+### Community 43 - "Chapter 4: Consumer Mathematics: Taxation"
+Cohesion: 0.15
+Nodes (13): 4.1 Taxation, 4.2 Income Tax, 4.3 Other Taxes, Chapter 4: Consumer Mathematics: Taxation, Property assessment tax, Quit rent, Road tax, Sales tax and service tax (+5 more)
+
+### Community 44 - "6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$"
+Cohesion: 0.15
+Nodes (13): 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$, 6.2 Graphs of Sine, Cosine and Tangent Functions, Chapter 6: Ratios and Graphs of Trigonometric Functions, Features, Finding angles from a ratio, Key points ($0^\circ \le \theta \le 360^\circ$), Reference angle $\alpha$, Self-Check 6 (+5 more)
+
+### Community 45 - "useCalloutReveal.js"
+Cohesion: 0.21
+Nodes (10): gsap@^3.15.0, CALLOUT_SELECTOR, cleanBox(), fmt(), outermost(), parseColor(), SIDES, useCalloutReveal() (+2 more)
+
+### Community 46 - "1.4-electrolytic-cell.md"
+Cohesion: 0.15
+Nodes (12): Electrolysis, Electrolysis of Aqueous Solutions, Electrolysis of Molten Lead(II) Bromide, $\ce{PbBr_{2}}$ (Laboratory Activity 1E), Electrolytes and Non-Electrolytes, Electroplating, Experiment 1B — Concentration and selective discharge (HCl), Experiment 1C — Type of electrode $\ce{(CuSO_{4})}$, Laboratory Activity 1F — $\ce{CuSO_{4}}$ and $\ce{H_{2}SO_{4}}$ with carbon electrodes (+4 more)
+
+### Community 47 - "Molecular Formula, Structural Formula and Nomenclature"
+Cohesion: 0.15
+Nodes (12): Alcohol, Alcohols and carboxylic acids, Alkane, Alkanes, alkenes, alkynes, Alkene, Alkyne, Carboxylic acid, Homologous Series (+4 more)
+
+### Community 48 - "4.1-polymer.md"
+Cohesion: 0.15
+Nodes (12): 1. Addition polymerisation, 2. Condensation polymerisation, Bulletin, Laboratory Activity 4A — Synthesis of nylon, Learning Standards (4.1), Polymerisation Reaction (two types), Polymers and the Environment, Source of polymer (+4 more)
+
+### Community 49 - "1.4-sel-elektrolitik.md"
+Cohesion: 0.15
+Nodes (12): Aktiviti Makmal 1F — $\ce{CuSO_{4}}$ dan $\ce{H_{2}SO_{4}}$ dengan elektrod karbon, Eksperimen 1B — Kepekatan dan penyahcasan selektif (HCl), Eksperimen 1C — Jenis elektrod $\ce{(CuSO_{4})}$, Elektrolisis, Elektrolisis Larutan Akueus, Elektrolisis Leburan Plumbum(II) Bromida, $\ce{PbBr_{2}}$ (Aktiviti Makmal 1E), Elektrolit dan Bukan Elektrolit, Penulenian Logam (+4 more)
+
+### Community 50 - "Formula Molekul, Formula Struktur dan Penamaan"
+Cohesion: 0.15
+Nodes (12): Alkana, Alkana, alkena, alkina, Alkena, Alkina, Alkohol, Alkohol dan asid karboksilik, Asid karboksilik, Formula Molekul, Formula Struktur dan Penamaan (+4 more)
+
+### Community 51 - "f4-bab-3-3.md"
+Cohesion: 0.15
+Nodes (12): 3.3.10 Strategi Simpanan, 3.3.11 Konsep Risiko dan Pulangan Pelaburan, 3.3.12 Perbandingan Jenis Pelaburan, 3.3.1 Konsep Pendapatan Boleh Guna, 3.3.2 Potongan Wajib, 3.3.3 Keperluan dan Kehendak, 3.3.4 Penggunaan Pendapatan Individu, 3.3.5 Faktor yang Mempengaruhi Corak Perbelanjaan (+4 more)
+
+### Community 52 - "3.3 Penggunaan Pendapatan Individu"
+Cohesion: 0.15
+Nodes (13): 3.3.10 Strategi Simpanan, 3.3.11 Konsep Risiko dan Pulangan Pelaburan, 3.3.12 Perbandingan Jenis Pelaburan, 3.3.1 Konsep Pendapatan Boleh Guna, 3.3.2 Potongan Wajib, 3.3.3 Keperluan dan Kehendak, 3.3.4 Penggunaan Pendapatan Individu, 3.3.5 Faktor yang Mempengaruhi Corak Perbelanjaan (+5 more)
+
+### Community 53 - "4.2-electromagnetic-induction.md"
+Cohesion: 0.15
+Nodes (12): Applications of Electromagnetic Induction, Eddy Currents, Electromagnetic Induction, Faraday's Law, Fleming's Right-hand Rule, Lenz's Law, Summary, The A.C. Generator (+4 more)
+
+### Community 54 - "5.2-semiconductor-diode.md"
+Cohesion: 0.15
+Nodes (12): Applications of Diodes, Forward Bias, Full-wave Rectification, Half-wave Rectification, How the capacitor works, Rectification, Reverse Bias, Semiconductors (+4 more)
+
+### Community 55 - "physics/5.3-transistor.md"
+Cohesion: 0.15
+Nodes (12): Current Amplification, Heat-controlled switch, Light-controlled switch, Summary, The Potential Divider, The Transistor as an Amplifier, The Transistor as an Automatic Switch, The Transistor Circuit (+4 more)
+
+### Community 56 - "6.1-radioactive-decay.md"
+Cohesion: 0.15
+Nodes (12): Alpha Decay, Beta Decay, Gamma Decay, Half-life, Radioactive Decay, Summary, The Nucleus, Types of Radioactive Radiation (+4 more)
+
+### Community 57 - "7.3-einsteins-photoelectric-theory.md"
+Cohesion: 0.15
+Nodes (12): Applications of the Photoelectric Effect, Einstein's Photoelectric Theory, Explaining the Four Characteristics, Graphs for the Photoelectric Effect, $K_{max}$ against $f$, Summary, The Stopping Potential, $V_a$ against $\dfrac{1}{\lambda}$ (+4 more)
+
+### Community 58 - "4.2-aruhan-elektromagnet.md"
+Cohesion: 0.15
+Nodes (12): Aplikasi Aruhan Elektromagnet, Aruhan Elektromagnet, Arus Edy (Eddy Currents), Cara Mengaruhkan D.g.e., Contoh Berinput: D.g.e. Teraruh, Contoh Berinput: Wayar Lurus, Hukum Faraday, Hukum Lenz (+4 more)
+
+### Community 59 - "5.2-diod-semikonduktor.md"
+Cohesion: 0.15
+Nodes (12): Aplikasi Diod, Cara kondensator berfungsi, Contoh Berinput: Mengenal Pasti Prasat, Melicinkan dengan Kondensator, Penuyearan, Penyearahan Gelombang Penuh, Penyearahan Setengah Gelombang, Prasat Maju (Forward Bias) (+4 more)
+
+### Community 60 - "bm/5.3-transistor.md"
+Cohesion: 0.15
+Nodes (12): Apakah itu Transistor?, Contoh Berinput: Mencari Arus Pengutip, Contoh Berinput: Pembahagi Keupayaan, Contoh Berinput: Penggandaan Arus, Litar Transistor, Pembahagi Keupayaan, Penggandaan (Pengamplasan) Arus, Rumusan (+4 more)
+
+### Community 61 - "6.1-pereputan-radioaktif.md"
+Cohesion: 0.15
+Nodes (12): Contoh Berinput: Keeserakan Selepas Beberapa Separuh Hayat, Contoh Berinput: Melengkapkan Persamaan Pereputan, Contoh Berinput: Mencari Separuh Hayat, Jenis-jenis Sinaran Radioaktif, Kegunaan Bahan Radioaktif, Nukleus, Pereputan Alfa, Pereputan Beta (+4 more)
+
+### Community 62 - "7.3-teori-fotoelektrik-einstein.md"
+Cohesion: 0.15
+Nodes (12): Aplikasi Kesan Fotoelektrik, Contoh Berinput: Mencari Pemalar Planck, Contoh Berinput: Panjang Gelombang Ambang Natrium, Contoh Berinput: Sesium, Fungsi Kerja dan Frekuensi Ambang, Graf Kesan Fotoelektrik, $K_{maks}$ melawan $f$, Keupayaan Perhentian (+4 more)
+
+### Community 63 - "3.1 Pernyataan"
+Cohesion: 0.17
+Nodes (12): 3.1 Pernyataan, 3.2 Hujah, Akas, songsangan dan kontrapositif, Bab 3: Penaakulan Logik, Hujah deduktif (umum → khusus), Hujah induktif (khusus → umum), Implikasi, Penafian (+4 more)
+
+### Community 64 - "2.2 Operasi Asas Matriks"
+Cohesion: 0.17
+Nodes (12): 2.1 Matriks, 2.2 Operasi Asas Matriks, 2.3 Menyelesaikan Persamaan Linear Serentak Menggunakan Matriks, Bab 2: Matriks, Matriks identiti, Matriks songsang bagi matriks $2 \times 2$, Matriks yang sama, Penambahan dan penolakan (+4 more)
+
+### Community 65 - "Bab 5: Kekongruenan, Pembesaran dan Gabungan Transformasi"
+Cohesion: 0.17
+Nodes (12): 5.1 Kekongruenan, 5.2 Pembesaran, 5.3 Gabungan Transformasi, 5.4 Teselasi, Bab 5: Kekongruenan, Pembesaran dan Gabungan Transformasi, Isometri dan keserupaan bagi gabungan transformasi, Keserupaan, Pembesaran pada satah Cartes (+4 more)
+
+### Community 66 - "3.1 Statements"
+Cohesion: 0.17
+Nodes (12): 3.1 Statements, 3.2 Arguments, Chapter 3: Logical Reasoning, Compound statements: "and" and "or", Converse, inverse and contrapositive, Deductive arguments (general → specific), Implications, Inductive arguments (specific → general) (+4 more)
+
+### Community 67 - "Chapter 5: Congruency, Enlargement and Combined Transformations"
+Cohesion: 0.17
+Nodes (12): 5.1 Congruency, 5.2 Enlargement, 5.3 Combined Transformations, 5.4 Tessellation, Chapter 5: Congruency, Enlargement and Combined Transformations, Common rules (origin as centre), Conditions for congruent triangles, Enlargement on a coordinate plane (+4 more)
+
+### Community 68 - "2.1-types-of-carbon-compounds.md"
+Cohesion: 0.17
+Nodes (11): Activity 2A answers, Alternative Sources of Hydrocarbons, Bulletin: Tuak, Carbon Compounds, Cracking, Fractional Distillation, Hydrocarbon and Non-hydrocarbon, Laboratory Activity 2A — Fractional distillation of petroleum (+3 more)
+
+### Community 69 - "2.1-jenis-sebatian-karbon.md"
+Cohesion: 0.17
+Nodes (11): Aktiviti Makmal 2A — Penyulingan berperingkat petroleum, Buletin: Tuak, Hidrokarbon dan Bukan Hidrokarbon, Jawapan Aktiviti 2A, Penyulingan Berperingkat, Perekahan, Piawai Pembelajaran (2.1), Sebatian Karbon (+3 more)
+
+### Community 70 - "1.3-usage-management-and-handling-of-apparatus-and-materials.md"
+Cohesion: 0.17
+Nodes (11): Disposal of Chemicals, Emergency Management Procedure in the Laboratory, Laboratory Safety — Overview, Learning Standards (1.3), Mercury Spill, Methods of Managing and Handling Apparatus and Chemicals (Activity 1.5 — 4 stations), Personal Protective Equipment (PPE), Safety Equipment in the Laboratory (+3 more)
+
+### Community 71 - "3.4-electrical-energy-and-power.md"
+Cohesion: 0.17
+Nodes (11): Efficiency of an Appliance, Electrical Energy, Electrical Power, Energy-Saving Measures, Summary, The Kilowatt-hour (kWh), Worked Example: Cost and Efficiency, Worked Example: Cost of Electricity (+3 more)
+
+### Community 72 - "physics/4.3-transformer.md"
+Cohesion: 0.17
+Nodes (11): Efficiency of a Transformer, Energy Losses in a Transformer, Step-up and Step-down Transformers, Summary, The Ideal Transformer, Transmission of Electricity, What is a Transformer?, Why use high voltage? (+3 more)
+
+### Community 73 - "7.1-quantum-theory-of-light.md"
+Cohesion: 0.17
+Nodes (11): Black-body Radiation, Continuous and Line Spectra, Electron Diffraction, Photons, Planck's Quantum Theory, Summary, The Failure of Classical Theory, Wave-Particle Duality (+3 more)
+
+### Community 74 - "3.4-tenaga-elektrik-dan-kuasa.md"
+Cohesion: 0.17
+Nodes (11): Contoh Berinput: Kos dan Kecekapan, Contoh Berinput: Kos Elektrik, Contoh Berinput: Menggunakan $P = I^2 R$, Contoh Berinput: Menggunakan $P = V^2/R$, Contoh Berinput: Tenaga dan Kuasa, Kecekapan Peralatan, Kilowatt-jam (kWh), Kuasa Elektrik (+3 more)
+
+### Community 75 - "bm/4.3-transformer.md"
+Cohesion: 0.17
+Nodes (11): Apakah itu Transformer?, Contoh Berinput: Kecekapan, Contoh Berinput: Kehilangan Kuasa dalam Kabel, Contoh Berinput: Transformer Naik Langkah, Kecekapan Transformer, Kehilangan Tenaga dalam Transformer, Mengapa gunakan voltan tinggi?, Pemindahan Elektrik (+3 more)
+
+### Community 76 - "7.1-teori-kuantum-cahaya.md"
+Cohesion: 0.17
+Nodes (11): Belum Elektron, Contoh Berinput: Bilangan Foton Setiap Saat, Contoh Berinput: Panjang Gelombang de Broglie, Contoh Berinput: Tenaga Foton, Dualiti Gelombang-Zarah, Foton, Kegagalan Teori Klasik, Rumusan (+3 more)
+
+### Community 77 - "Bidang Kuasa Yang di-Pertuan Agong"
+Cohesion: 0.17
+Nodes (11): Agama, Hak dan Keistimewaan, Bidang Kuasa Yang di-Pertuan Agong, Cara Pemilihan Yang di-Pertuan Agong, Kuasa Eksekutif, Kuasa Kehakiman, Kuasa Pengampunan, Kuasa Perundangan, Langkah Menzahirkan Taat Setia kepada Yang di-Pertuan Agong (+3 more)
+
+### Community 78 - "1.3-keunggulan-sistem-pentadbiran-dan-undang-undang.md"
+Cohesion: 0.17
+Nodes (11): Ekonomi, Hukum Kanun Melaka, Jenayah, Kekeluargaan, Kesan Pentadbiran Sistem Pembesar Empat Lipatan, Langkah Membendung Perbuatan Jenayah, Pentadbiran Peringkat Jajahan, Pentadbiran Peringkat Pusat (+3 more)
+
+### Community 79 - "Bab 4: Operasi Set"
+Cohesion: 0.18
+Nodes (11): 4.1 Persilangan Set, 4.2 Kesatuan Set, 4.3 Gabungan Operasi Set, Bab 4: Operasi Set, Imbasan Pantas Tatatanda Set, Pelengkap bagi kesatuan atau persilangan, Penyelesaian masalah dengan gambar rajah Venn, Rumusan (+3 more)
+
+### Community 80 - "Bab 8: Sukatan Serakan Data Tak Terkumpul"
+Cohesion: 0.18
+Nodes (11): 8.1 Serakan, 8.2 Sukatan Serakan, 8.3 Kesan Perubahan Data, Bab 8: Sukatan Serakan Data Tak Terkumpul, Cara mempersembahkan data, Julat, Kuartil dan julat antara kuartil (JAK), Membandingkan dua set data (+3 more)
+
+### Community 81 - "Bab 7: Sukatan Serakan Data Terkumpul"
+Cohesion: 0.18
+Nodes (11): 7.1 Serakan, 7.2 Sukatan Serakan, Bab 7: Sukatan Serakan Data Terkumpul, Contoh berpenyelesaian, Histogram dan poligon kekerapan, Istilah jadual kekerapan terkumpul, Kekerapan longgokan dan ogif, Kesan perubahan saiz kelas (+3 more)
+
+### Community 82 - "Chapter 4: Operations on Sets"
+Cohesion: 0.18
+Nodes (11): 4.1 Intersection of Sets, 4.2 Union of Sets, 4.3 Combined Operations on Sets, Chapter 4: Operations on Sets, Complement of a union or intersection, Problem solving with Venn diagrams, Quick Recap of Set Notation, Self-Check 4 (+3 more)
+
+### Community 83 - "Chapter 8: Measures of Dispersion for Ungrouped Data"
+Cohesion: 0.18
+Nodes (11): 8.1 Dispersion, 8.2 Measures of Dispersion, 8.3 Effects of Changing the Data, Chapter 8: Measures of Dispersion for Ungrouped Data, Comparing two sets of data, Quartiles and interquartile range (IQR), Range, Self-Check 8 (+3 more)
+
+### Community 84 - "Chapter 7: Measures of Dispersion for Grouped Data"
+Cohesion: 0.18
+Nodes (11): 7.1 Dispersion, 7.2 Measures of Dispersion, Chapter 7: Measures of Dispersion for Grouped Data, Comparing two sets of data, Cumulative frequency and ogive, Effects of changing class size, Grouped frequency table terms, Histogram and frequency polygon (+3 more)
+
+### Community 85 - "3.3-chemical-formula.md"
+Cohesion: 0.18
+Nodes (10): Activity 3.12 — Empirical formula of magnesium oxide (reactive metal), Activity 3.13 — Empirical formula of copper(II) oxide (less reactive metal), Chemical Formula, Chemical Formulae of Ionic Compounds, Determination of a Molecular Formula, Empirical Formula and Molecular Formula, Experiments to Determine Empirical Formula, Learning Standards (3.3) (+2 more)
+
+### Community 86 - "7.1-determining-rate-of-reaction.md"
+Cohesion: 0.18
+Nodes (10): Activity 7.1 summary, Average Rate of Reaction, Bulletin, Classification, Instantaneous Rate of Reaction, Learning Standards (7.1), Observable and Measurable Changes, Rate of Reaction (+2 more)
+
+### Community 87 - "4.2 Produktiviti dan Eksternaliti"
+Cohesion: 0.18
+Nodes (10): 4.2.1 Konsep Produktiviti, 4.2.2 Faktor yang Mempengaruhi Produktiviti, 4.2.3 Eksternaliti, 4.2.4 Kos Sosial dan Faedah Sosial, 4.2.5 Langkah Mengatasi Eksternaliti Negatif, 4.2 Produktiviti dan Eksternaliti, Nota Ekonomi KSSM — Tingkatan 4 & 5, Pasaran (+2 more)
+
+### Community 88 - "1.4-elasticity.md"
+Cohesion: 0.18
+Nodes (10): Analysing the Graph of Force Against Extension, Comparing Two Springs, Elastic Potential Energy, Factors Affecting the Spring Constant, Force and Extension of a Spring, Hooke's Law, Springs in Series and in Parallel, Summary (+2 more)
+
+### Community 89 - "2.3-gas-pressure.md"
+Cohesion: 0.18
+Nodes (10): Applications of Gas Pressure, Summary, The Manometer, Using a Mercury Manometer, Water Manometer vs Mercury Manometer, What is Gas Pressure?, When gas pressure is greater than atmospheric pressure, When gas pressure is less than atmospheric pressure (+2 more)
+
+### Community 90 - "3.2-resistance.md"
+Cohesion: 0.18
+Nodes (10): Applications of Resistance, Factors Affecting Resistance, Resistivity of Common Materials, Resistors in Parallel, Resistors in Series, Summary, What is Resistance?, Worked Example: Mixed Circuit (+2 more)
+
+### Community 91 - "4.1-force-on-current-carrying-conductor.md"
+Cohesion: 0.18
+Nodes (10): Applications, Fleming's Left-hand Rule, Force on a Current-carrying Conductor, Magnetic Field Lines, Magnitude of the Force, Summary, The Electric Motor, Types of Motor (+2 more)
+
+### Community 92 - "1.4-keanjalan.md"
+Cohesion: 0.18
+Nodes (10): Apakah Keanjalan?, Contoh Beradaptasi: Spring secara Sesiri dan Selari, Daya dan Pemanjangan Spring, Faktor-faktor yang Mempengaruhi Pemalar Spring, Hukum Hooke, Membandingkan Dua Spring, Menganalisis Graf Daya melawan Pemanjangan, Rumusan (+2 more)
+
+### Community 93 - "2.3-tekanan-gas.md"
+Cohesion: 0.18
+Nodes (10): Apabila tekanan gas lebih besar daripada tekanan atmosfera, Apabila tekanan gas lebih kecil daripada tekanan atmosfera, Apakah itu Tekanan Gas?, Aplikasi Tekanan Gas, Contoh Berinput: Tekanan Gas Kurang daripada Tekanan Atmosfera, Contoh Berinput: Tekanan Gas Melebihi Tekanan Atmosfera, Manometer, Manometer Air vs Manometer Merkuri (+2 more)
+
+### Community 94 - "3.2-rintangan.md"
+Cohesion: 0.18
+Nodes (10): Apakah itu Rintangan?, Aplikasi Rintangan, Contoh Berinput: Bersiri dan Selari, Contoh Berinput: Litar Bercampur, Contoh Berinput: Rintangan Seutas Dawai, Faktor yang Mempengaruhi Rintangan, Perintang Bersiri, Perintang Selari (+2 more)
+
+### Community 95 - "4.1-daya-pada-konduktor-zum.md"
+Cohesion: 0.18
+Nodes (10): Aplikasi, Contoh Berinput: Daya pada Seutas Wayar, Contoh Berinput: Gelung Motor, Daya pada Konduktor Pembawa Arus, Garis Medan Magnet, Hukum Tangan Kiri Fleming, Jenis-jenis Motor, Magnitud Daya (+2 more)
+
+### Community 96 - "Bentuk Kerjasama antara Kerajaan Persekutuan dan Kerajaan Negeri"
+Cohesion: 0.18
+Nodes (10): Bentuk Kerjasama antara Kerajaan Persekutuan dan Kerajaan Negeri, Kerjasama Menjamin Keselamatan dan Kedaulatan Negara, Kerjasama Pembangunan Sosioekonomi, Kerjasama Pemuliharaan Khazanah Negara, Kerjasama Penyediaan Perumahan Rakyat, Kerjasama Perumahan Selepas Merdeka, Mengapakah Negeri di Pantai Barat Tidak Terlibat dalam Pembangunan Koridor Wilayah, Pembangunan Koridor Wilayah (+2 more)
+
+### Community 97 - "Apakah yang Akan Terjadi Sekiranya Keharmonian Kaum Negara Kita Tidak Terpelihara"
+Cohesion: 0.18
+Nodes (10): Apakah yang Akan Terjadi Sekiranya Keharmonian Kaum Negara Kita Tidak Terpelihara, Bagaimanakah Pemimpin Melayu Melindungi Orang Tempatan daripada Tindakan Bintang Tiga, Gerakan Fi-Sabilillah, Hak Asasi Rakyat Tidak Terjaga, Kekejaman Bintang Tiga, Mengancam Keselamatan Politik Negara, Menjalankan Undang-undang Sendiri, Menjejaskan Keamanan Negara (+2 more)
+
+### Community 98 - "2.4-isomers-and-naming-based-on-iupac-nomenclature.md"
+Cohesion: 0.20
+Nodes (9): Concept Summary, Isomers of alcohols, IUPAC Naming of Isomers, Learning Standards (2.4), Steps, Steps in drawing isomers, Structural Isomerism, Test Yourself 2.4 (answers) (+1 more)
+
+### Community 99 - "5.2-cleaning-agents.md"
+Cohesion: 0.20
+Nodes (9): Additives in Detergent (Table 5.5), Cleansing Action of Soap and Detergent, Comparison of Effectiveness, Detergent, Experiment 5A (hard water), Learning Standards (5.2), Preparation of Detergent, Preparation of Soap — Saponification (+1 more)
+
+### Community 100 - "4.4-elements-in-group-1.md"
+Cohesion: 0.20
+Nodes (9): Chemical Properties, Experiment 4.1 — Chemical properties of Group 1 (Li, Na, K), Group 1 — Alkali Metals, Learning Standards (4.4), Other Group 1 Elements (Rb, Cs, Fr), Physical Properties Down Group 1, Reactions, Test Yourself 4.4 (+1 more)
+
+### Community 101 - "6.11-qualitative-analysis.md"
+Cohesion: 0.20
+Nodes (9): Anion Tests (Figure 6.52, Experiment 6.9, Table 6.16) — $\ce{CO_{3}^{2-}}$, $\ce{Cl^{-}}$, $\ce{SO_{4}^{2-}}$, $\ce{NO_{3}^{-}}$, Cation Tests (Experiment 6.10): $\ce{NaOH(aq)}$ and $\ce{NH_{3}(aq)}$, Concept Summary, Confirmatory Tests (Experiment 6.11), Effect of heat (Table 6.13/6.14), Learning Standards (6.11), Physical properties, Steps in Qualitative Analysis of a Salt (Figure 6.48 / 6.61) (+1 more)
+
+### Community 102 - "6.1-the-role-of-water-in-showing-acidic-and-alkaline-properties.md"
+Cohesion: 0.20
+Nodes (9): Acids, Bases and Alkalis, Basicity of acids, Bulletin: Limestone caves, Experiment 6.1 — water and acidic properties, Experiment 6.2 — water and alkaline properties ($\ce{NaOH}$ pellet), Experiments on the role of water, Learning Standards (6.1) (+1 more)
+
+### Community 103 - "Methods of Preparing Salts (Figure 6.38)"
+Cohesion: 0.20
+Nodes (9): Insoluble salts — Double Decomposition (Activity 6.24, $\ce{BaSO_{4}}$), Ionic Equation by the Continuous Variation Method (Experiment 6.6), Learning Standards (6.9), Methods of Preparing Salts (Figure 6.38), Purification by Recrystallisation (Activity 6.23), Solubility of Salts in Water (Experiment 6.5), Soluble Na, K, $\ce{NH_{4}}$ salts — Activity 6.19 $\ce{(KCl)}$, Soluble salts of other metals (+1 more)
+
+### Community 104 - "f5-bab-1-3.md"
+Cohesion: 0.20
+Nodes (9): 1.3.1 Dasar Fiskal, 1.3.2 Hasil Kerajaan, 1.3.3 Kesan Cukai Progresif, Regresif dan Berkadar Malar, 1.3.4 Perbelanjaan Kerajaan, 1.3.5 Belanjawan Negara, 1.3.6 Dasar Kewangan, 1.3.7 Alat Dasar Kewangan, 1.3.8 Kesan Kadar Faedah sebagai Alat Dasar Kewangan (+1 more)
+
+### Community 105 - "1.3 Alat Dasar Ekonomi"
+Cohesion: 0.20
+Nodes (10): 1.3.1 Dasar Fiskal, 1.3.2 Hasil Kerajaan, 1.3.3 Kesan Cukai Progresif, Regresif dan Berkadar Malar, 1.3.4 Perbelanjaan Kerajaan, 1.3.5 Belanjawan Negara, 1.3.6 Dasar Kewangan, 1.3.7 Alat Dasar Kewangan, 1.3.8 Kesan Kadar Faedah sebagai Alat Dasar Kewangan (+2 more)
+
+### Community 106 - "3.2 Pendapatan Individu"
+Cohesion: 0.20
+Nodes (10): 3.1.1 Fungsi Wang, 3.1.2 Fungsi Bank Pusat, 3.1.3 Fungsi Bank Perdagangan, 3.1 Wang dan Bank, 3.2.1 Jenis Pekerjaan Mengikut Sektor, 3.2.2 Kepentingan Setiap Sektor, 3.2.3 Faktor Pemilihan Pekerjaan, 3.2.4 Jenis Pendapatan Individu (+2 more)
+
+### Community 107 - "2.5-archimedes-principle.md"
+Cohesion: 0.20
+Nodes (9): Apparent Weight, Applications of Archimedes' Principle, Archimedes' Principle, Floating Objects, Summary, Three Conditions for Floating or Sinking, Why Does a Liquid Push Upward?, Worked Example: Buoyant Force on a Submerged Block (+1 more)
+
+### Community 108 - "3.1-current-and-potential-difference.md"
+Cohesion: 0.20
+Nodes (9): Electric Current, Electric Field, Ohmic and Non-Ohmic Conductors, Potential Difference, Summary, Worked Example: Current and Charge, Worked Example: Electric Field Between Plates, Worked Example: Energy Transferred (+1 more)
+
+### Community 109 - "3.3-electromotive-force-and-internal-resistance.md"
+Cohesion: 0.20
+Nodes (9): Cells in Series and Parallel, Electromotive Force (e.m.f.), Graph of Terminal Voltage Against Current, Internal Resistance, Summary, The Complete Circuit, Why Does a Car Battery Have Low Internal Resistance?, Worked Example: Finding $r$ from a Graph (+1 more)
+
+### Community 110 - "5.1-electron.md"
+Cohesion: 0.20
+Nodes (9): Accelerating Electrons, Cathode Rays, Properties of cathode rays, Summary, The Deflection Tube, The Maltese Cross Tube, Thermionic Emission, Uses of Cathode Rays (+1 more)
+
+### Community 111 - "6.2-nuclear-energy.md"
+Cohesion: 0.20
+Nodes (9): Advantages and Disadvantages of Nuclear Energy, Nuclear Energy, Nuclear Fission, Nuclear Fusion, Summary, The Nuclear Reactor, Useful Units, Worked Example: Energy from a Decay (+1 more)
+
+### Community 112 - "2.5-prinsip-archimedes.md"
+Cohesion: 0.20
+Nodes (9): Aplikasi Prinsip Archimedes, Berat Ketara, Contoh Berinput: Ais yang Terapung, Contoh Berinput: Daya Apungan pada Bongkah yang Tenggelam, Mengapa Cecair Menolak ke Atas?, Objek yang Terapung, Prinsip Archimedes, Rumusan (+1 more)
+
+### Community 113 - "3.1-arus-dan-beza-keupayaan.md"
+Cohesion: 0.20
+Nodes (9): Arus Elektrik, Beza Keupayaan, Contoh Berinput: Arus dan Cas, Contoh Berinput: Lampu Filamen, Contoh Berinput: Medan Elektrik Antara Plin, Contoh Berinput: Tenaga yang Dipindahkan, Konduktor Ohm dan Bukan Ohm, Medan Elektrik (+1 more)
+
+### Community 114 - "3.3-daya-gerak-elektrik-dan-rintangan-dalam.md"
+Cohesion: 0.20
+Nodes (9): Contoh Berinput: Mencari $r$ daripada Graf, Contoh Berinput: Voltan Terminal, Daya Gerak Elektrik (d.g.e.), Graf Voltan Terminal Melawan Arus, Litar Lengkap, Mengapa Bateri Kereta Mempunyai Rintangan Dalam yang Rendah?, Rintangan Dalam, Rumusan (+1 more)
+
+### Community 115 - "5.1-elektron.md"
+Cohesion: 0.20
+Nodes (9): Ciri-ciri sinar katod, Contoh Berinput: Elektron dalam Tiub Sinar Katod, Kegunaan Sinar Katod, Memacu Elektron, Pelepasan Termionik, Rumusan, Sinar Katod, Tiub Pengalihan (+1 more)
+
+### Community 116 - "6.2-tenaga-nuklear.md"
+Cohesion: 0.20
+Nodes (9): Contoh Berinput: Cacan Jisim dalam Lakuran, Contoh Berinput: Tenaga daripada Pereputan, Kelebihan dan Kelemahan Tenaga Nuklear, Lakuran Nuklear, Pembelahan Nuklear, Reaktor Nuklear, Rumusan, Tenaga Nuklear (+1 more)
+
+### Community 117 - "Ciri Tradisional"
+Cohesion: 0.20
+Nodes (9): 1. Kerajaan Persekutuan, 1. Kesultanan atau Pemerintahan Beraja, 2. Agama Islam, 2. Sistem Demokrasi Berparlimen, 3. Bahasa Melayu, 3. Kewarganegaraan, 4. Kedudukan Orang Melayu dan Bumiputera, Ciri Moden (+1 more)
+
+### Community 118 - "3.4-amalan-demokrasi-dan-pengasingan-kuasa.md"
+Cohesion: 0.20
+Nodes (9): Apakah Parlimen, Bagaimanakah Rakyat Menghormati Badan Perundangan, Fungsi Badan Eksekutif, Fungsi Badan Kehakiman, Fungsi Badan Perundangan, Kebebasan Asasi Berdasarkan Perlembagaan Persekutuan, Kebebasan Asasi Tidak Bersifat Mutlak, Mengapakah Rakyat Perlu Melaksanakan Tanggungjawab sebagai Pengundi (+1 more)
+
+### Community 119 - "Bab 5: Rangkaian dalam Teori Graf"
+Cohesion: 0.22
+Nodes (9): 5.1 Graf dan Rangkaian, 5.2 Jenis Graf, 5.3 Subgraf dan Pokok, Bab 5: Rangkaian dalam Teori Graf, Darjah bucu, Graf berpemberat, Graf terarah: darjah masuk dan darjah keluar, Rumusan (+1 more)
+
+### Community 120 - "Bab 6: Ketaksamaan Linear dalam Dua Pemboleh Ubah"
+Cohesion: 0.22
+Nodes (9): 6.1 Ketaksamaan Linear dalam Dua Pemboleh Ubah, 6.2 Sistem Ketaksamaan Linear dalam Dua Pemboleh Ubah, Bab 6: Ketaksamaan Linear dalam Dua Pemboleh Ubah, Masalah kehidupan sebenar, Melukis garis sempadan, Menentukan sebelah yang perlu dilorek, Menulis ketaksamaan daripada graf, Rumusan (+1 more)
+
+### Community 121 - "Bab 7: Graf Gerakan"
+Cohesion: 0.22
+Nodes (9): 7.1 Graf Jarak-Masa, 7.2 Graf Laju-Masa, Bab 7: Graf Gerakan, Contoh 1, Contoh 2, Contoh 3 (mencari laju yang tidak diketahui), Membaca graf, Rumusan (+1 more)
+
+### Community 122 - "matematik-tingkatan-5.md"
+Cohesion: 0.22
+Nodes (8): 8.1 Apakah Pemodelan Matematik?, 8.2 Enam Langkah Proses Pemodelan, 8.3 Contoh Berpenyelesaian: Memilih Perkhidmatan Tumpangan yang Lebih Murah, 8.4 Menulis Laporan Pemodelan, Bab 8: Pemodelan Matematik, Matematik Tingkatan 5 (KSSM) — Buku Nota, Rumusan, Semak Kendiri 8
+
+### Community 123 - "Chapter 5: Network in Graph Theory"
+Cohesion: 0.22
+Nodes (9): 5.1 Graphs and Networks, 5.2 Types of Graphs, 5.3 Subgraphs and Trees, Chapter 5: Network in Graph Theory, Degree of a vertex, Directed graphs: in-degree and out-degree, Self-Check 5, Weighted graphs (+1 more)
+
+### Community 124 - "Chapter 6: Linear Inequalities in Two Variables"
+Cohesion: 0.22
+Nodes (9): 6.1 Linear Inequalities in Two Variables, 6.2 Systems of Linear Inequalities in Two Variables, Chapter 6: Linear Inequalities in Two Variables, Deciding which side to shade, Drawing the boundary line, Real-life problems, Self-Check 6, Wrapping Up (+1 more)
+
+### Community 125 - "Chapter 7: Graphs of Motion"
+Cohesion: 0.22
+Nodes (9): 7.1 Distance-Time Graphs, 7.2 Speed-Time Graphs, Chapter 7: Graphs of Motion, Example 1, Example 2, Example 3 (finding an unknown speed), Reading the graph, Self-Check 7 (+1 more)
+
+### Community 126 - "1.6-rusting.md"
+Cohesion: 0.22
+Nodes (8): Activity 1M — rusting vs corrosion, Concept Summary, Laboratory Activity 1D — Corrosion of copper and iron, Laboratory Activity 1E — Effect of other metals on rusting, Learning Standards (1.6), Mechanism of Rusting (Figure 1.41), Rusting and Corrosion, Ways to Prevent Rusting
+
+### Community 127 - "5.6-application-of-green-technology-in-industrial-waste-management.md"
+Cohesion: 0.22
+Nodes (8): Concept Summary, Development of Green Technology, Green Technology in Waste and Wastewater Management, Importance of Green Technology, Learning Standards (5.6), Test Yourself 5.6 (answers), Waste management (Figure 5.25), Wastewater management
+
+### Community 128 - "1.6-pengaratan.md"
+Cohesion: 0.22
+Nodes (8): Aktiviti 1M — pengaratan vs kekakisan, Aktiviti Makmal 1D — Kekakisan kuprum dan ferum, Aktiviti Makmal 1E — Kesan logam lain terhadap pengaratan, Cara Menghalang Pengaratan, Mekanisme Pengaratan (Rajah 1.41), Pengaratan dan Kekakisan, Piawai Pembelajaran (1.6), Ringkasan Konsep
+
+### Community 129 - "2.1-basic-concepts-of-matter.md"
+Cohesion: 0.22
+Nodes (8): Activity 2.2 — Melting point and freezing point of naphthalene, $\ce{C_{10}H_{8}}$, Bulletin: PET-CT, Changes in the State of Matter, Classification of Matter, Learning Standards (2.1), Meaning of Matter, Melting Point and Freezing Point, Test Yourself 2.1 (textbook)
+
+### Community 130 - "7.2-factors-affecting-rate-of-reactions.md"
+Cohesion: 0.22
+Nodes (8): 1. Size of Reactants (Experiment 7.1), 2. Concentration (Experiment 7.2), 3. Temperature (Experiment 7.3), 4. Presence of a Catalyst (Experiment 7.4), 5. Pressure (gases), Graph Interpretation Examples, Learning Standards (7.2), Test Yourself 7.2
+
+### Community 131 - "8.1-alloy-and-its-importance.md"
+Cohesion: 0.22
+Nodes (8): Alloy, Bulletin, Composition, Properties and Uses (Table 8.3), Experiment 8.1 — Alloy vs pure metal, Learning Standards (8.1), Superconductors, Test Yourself 8.1, Why alloys are harder/stronger than pure metals
+
+### Community 132 - "f4-bab-1-1.md"
+Cohesion: 0.22
+Nodes (8): 1.1.1 Takrif Ilmu Ekonomi, 1.1.2 Konsep Kekurangan dan Pilihan, 1.1.3 Faktor Pengeluaran, 1.1.4 Takrif Kos Lepas, 1.1.5 Analisis Situasi Kos Lepas, 1.1.6 Implikasi Pilihan yang Dibuat, 1.1.7 Keluk Kemungkinan Pengeluaran (KKP), Jenis Barang
+
+### Community 133 - "f4-bab-2-2.md"
+Cohesion: 0.22
+Nodes (8): 2.2.1 Keanjalan Harga Permintaan, 2.2.2 Pengiraan Keanjalan Harga Permintaan, 2.2.3 Jenis Keanjalan Harga Permintaan, 2.2.4 Penentu Keanjalan Harga Permintaan, 2.2.5 Hubungan Keanjalan dengan Jumlah Hasil, 2.2.6 Keanjalan Harga Penawaran, 2.2.7 Penentu Keanjalan Harga Penawaran, 2.2.8 Kepentingan Keanjalan Harga
+
+### Community 134 - "f4-bab-4-1.md"
+Cohesion: 0.22
+Nodes (8): 4.1.1 Pengeluaran, 4.1.2 Fungsi Pengeluaran Jangka Pendek, 4.1.3 Kos Pengeluaran, 4.1.4 Pengiraan Kos Pengeluaran, 4.1.5 Hubungan Kos Purata dengan Kos Marginal, 4.1.6 Konsep Hasil dan Untung, 4.1.7 Pengiraan Hasil dan Untung, 4.1.8 Hukum Pulangan Berkurangan
+
+### Community 135 - "1.1 Konsep Kekurangan, Pilihan dan Kos Lepas"
+Cohesion: 0.22
+Nodes (9): 1.1.1 Takrif Ilmu Ekonomi, 1.1.2 Konsep Kekurangan dan Pilihan, 1.1.3 Faktor Pengeluaran, 1.1.4 Takrif Kos Lepas, 1.1.5 Analisis Situasi Kos Lepas, 1.1.6 Implikasi Pilihan yang Dibuat, 1.1.7 Keluk Kemungkinan Pengeluaran (KKP), 1.1 Konsep Kekurangan, Pilihan dan Kos Lepas (+1 more)
+
+### Community 136 - "2.2 Keanjalan Harga"
+Cohesion: 0.22
+Nodes (9): 2.2.1 Keanjalan Harga Permintaan, 2.2.2 Pengiraan Keanjalan Harga Permintaan, 2.2.3 Jenis Keanjalan Harga Permintaan, 2.2.4 Penentu Keanjalan Harga Permintaan, 2.2.5 Hubungan Keanjalan dengan Jumlah Hasil, 2.2.6 Keanjalan Harga Penawaran, 2.2.7 Penentu Keanjalan Harga Penawaran, 2.2.8 Kepentingan Keanjalan Harga (+1 more)
+
+### Community 137 - "4.1 Konsep Pengeluaran, Kos dan Hasil"
+Cohesion: 0.22
+Nodes (9): 4.1.1 Pengeluaran, 4.1.2 Fungsi Pengeluaran Jangka Pendek, 4.1.3 Kos Pengeluaran, 4.1.4 Pengiraan Kos Pengeluaran, 4.1.5 Hubungan Kos Purata dengan Kos Marginal, 4.1.6 Konsep Hasil dan Untung, 4.1.7 Pengiraan Hasil dan Untung, 4.1.8 Hukum Pulangan Berkurangan (+1 more)
+
+### Community 138 - "10.1-financial-planning-and-management.md"
+Cohesion: 0.22
+Nodes (8): Self-Check 10, Step 1: Setting goals, Step 2: Evaluating financial status, Step 3: Creating a financial plan, Step 4: Carrying out the plan, Step 5: Reviewing and revising, The five steps of the financial management process, Wrapping Up
+
+### Community 139 - "1.3-forces-in-equilibrium.md"
+Cohesion: 0.22
+Nodes (8): Method 1: Solving by Resolution of Forces, Method 2: Solving by a Scaled Drawing of the Triangle of Forces, Summary, Three Forces in Equilibrium — The Triangle of Forces, Two Forces in Equilibrium, What Does It Mean to Be "In Equilibrium"?, Worked Example: A Box on an Inclined Plane, Worked Example: A Poster Hung by a String
+
+### Community 140 - "2.1-pressure-in-liquids.md"
+Cohesion: 0.22
+Nodes (8): Applications of Liquid Pressure, Deriving Liquid Pressure, Factors Affecting Liquid Pressure, Pressure Revisited, Same Level, Same Pressure, Summary, Worked Example: Comparing Two Liquids, Worked Example: Pressure at a Depth
+
+### Community 141 - "2.2-atmospheric-pressure.md"
+Cohesion: 0.22
+Nodes (8): Atmospheric Pressure and Altitude, Atmospheric Pressure and Depth, Summary, The Mercury Barometer, Types of Barometer, What is Atmospheric Pressure?, Worked Example: Using a Mercury Barometer, Worked Example: Water Instead of Mercury
+
+### Community 142 - "1.3-daya-dalam-keseimbangan.md"
+Cohesion: 0.22
+Nodes (8): Apakah Maksud "Dalam Keseimbangan"?, Contoh Beradaptasi: Bongkah pada Satah Condong, Contoh Beradaptasi: Poster yang Digantung dengan Tali, Dua Daya dalam Keseimbangan, Kaedah 1: Penyelesaian melalui Penguraian Daya, Kaedah 2: Penyelesaian melalui Lakaran Berskala Segitiga Daya, Rumusan, Tiga Daya dalam Keseimbangan — Segitiga Daya
+
+### Community 143 - "2.1-tekanan-dalam-cecair.md"
+Cohesion: 0.22
+Nodes (8): Aplikasi Tekanan Air, Contoh Berinput: Membandingkan Dua Cecair, Contoh Berinput: Tekanan pada Kedalaman, Faktor yang Mempengaruhi Tekanan Air, Paras Sama, Tekanan Sama, Penerbitan Rumus Tekanan Air, Rumusan, Ulang Kaji Tekanan
+
+### Community 144 - "2.2-tekanan-atmosfera.md"
+Cohesion: 0.22
+Nodes (8): Apakah itu Tekanan Atmosfera?, Barometer Merkuri, Contoh Berinput: Air Menggantikan Merkuri, Contoh Berinput: Menggunakan Barometer Merkuri, Jenis-jenis Barometer, Rumusan, Tekanan Atmosfera dan Altitud, Tekanan Atmosfera dan Kedalaman
+
+### Community 145 - "Peranan Malaysia dalam Hubungan Ekonomi Antarabangsa"
+Cohesion: 0.22
+Nodes (8): Bukti Kejayaan Malaysia Membangunkan Ekonomi Islam, Ciri-Ciri Pemimpin bagi Memajukan Ekonomi Malaysia di Peringkat Antarabangsa, Dominasi Ekonomi Negara Maju, Kerjasama Pembangunan Ekonomi Segi Tiga, Meluaskan Pasaran Ekonomi, Menangani Kemelesetan Ekonomi, Mengantarabangsakan Sistem Kewangan Islam, Peranan Malaysia dalam Hubungan Ekonomi Antarabangsa
+
+### Community 146 - "4.2-kuasa-kerajaan-persekutuan-dan-kerajaan-negeri.md"
+Cohesion: 0.22
+Nodes (8): Bidang Kuasa Kerajaan Negeri, Bidang Kuasa Kerajaan Persekutuan, Ciri-Ciri Pentadbiran Kerajaan Tempatan, Fungsi Kerajaan Tempatan, Kepentingan Pembahagian Kuasa dalam Sistem Persekutuan, Senarai Bersama Kerajaan Persekutuan dan Kerajaan Negeri, Sumbangan Kerajaan Tempatan terhadap Penduduk Setempat, Tiga Peringkat Pentadbiran Kerajaan Malaysia
+
+### Community 147 - "5.1-latar-belakang-penubuhan-persekutuan-tanah-melayu-1948.md"
+Cohesion: 0.22
+Nodes (8): Cadangan Jawatankuasa Kerja, Latar belakang penubuhan Jawatankuasa Kerja 1946, Matlamat perjuangan golongan nasionalis Melayu radikal, Perkara yang dicadangkan oleh PUTERA-AMCJA dalam Perlembagaan Rakyat, Sebab British menolak Perlembagaan Rakyat, Sebab gabungan PUTERA-AMCJA menolak penubuhan Jawatankuasa Kerja, Sumbangan golongan Melayu radikal dalam sejarah perjuangan kemerdekaan negara kita, Tindakan nasionalis Melayu radikal dan golongan bukan Melayu apabila British menolak Perlembagaan Rakyat
+
+### Community 148 - "9.2-peranan-suruhanjaya-perlembagaan-persekutuan-tanah-melayu.md"
+Cohesion: 0.22
+Nodes (8): Ahli Suruhanjaya Perlembagaan Persekutuan Tanah Melayu, Apakah Suruhanjaya Persekutuan Tanah Melayu (PTM) 1957, Gerak Kerja Suruhanjaya Perlembagaan Persekutuan Tanah Melayu, Suruhanjaya Reid Tidak Wajar Dianggotai Rakyat PTM, Suruhanjaya Reid Wajar Dianggotai Rakyat PTM, Terma Rujukan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu, Tugas dan Peranan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu, Wajarkah Suruhanjaya Reid Dianggotai oleh Rakyat Persekutuan Tanah Melayu
+
+### Community 149 - "Bab 9: Kebarangkalian Peristiwa Bergabung"
+Cohesion: 0.25
+Nodes (8): 9.1 Peristiwa Bergabung, 9.2 Peristiwa Bersandar dan Peristiwa Tak Bersandar, 9.3 Peristiwa Saling Eksklusif dan Peristiwa Tidak Saling Eksklusif, 9.4 Aplikasi Kebarangkalian Peristiwa Bergabung, Bab 9: Kebarangkalian Peristiwa Bergabung, Peristiwa bersandar (tanpa pengembalian), Rumusan, Semak Kendiri 9
+
+### Community 150 - "Bab 1: Ubahan"
+Cohesion: 0.25
+Nodes (8): 1.1 Ubahan Langsung, 1.2 Ubahan Songsang, 1.3 Ubahan Bergabung, Bab 1: Ubahan, Langkah penyelesaian, Rumusan, Semak Kendiri 1, Ujian jadual ringkas
+
+### Community 151 - "Chapter 9: Probability of Combined Events"
+Cohesion: 0.25
+Nodes (8): 9.1 Combined Events, 9.2 Dependent and Independent Events, 9.3 Mutually Exclusive and Non-Mutually Exclusive Events, 9.4 Applications, Chapter 9: Probability of Combined Events, Dependent events (without replacement), Self-Check 9, Wrapping Up
+
+### Community 152 - "mathematics-form-5.md"
+Cohesion: 0.25
+Nodes (7): 2.1 Matrices, 2.3 Solving Simultaneous Linear Equations Using Matrices, Chapter 2: Matrices, Equal matrices, Mathematics Form 5 (KSSM) — Notebook, Self-Check 2, Wrapping Up
+
+### Community 153 - "Chapter 1: Variation"
+Cohesion: 0.25
+Nodes (8): 1.1 Direct Variation, 1.2 Inverse Variation, 1.3 Combined Variation, Chapter 1: Variation, Quick table test, Self-Check 1, Steps to solve, Wrapping Up
+
+### Community 154 - "3.1-heat-change-in-reactions.md"
+Cohesion: 0.25
+Nodes (7): Bulletin: Hot Can, Energy Change During Bond Breaking and Bond Formation, Energy Level Diagram, Exothermic and Endothermic Reactions, Laboratory Activity 3A — Dissolving substances in water (20 cm³ distilled water in a polystyrene cup), Learning Standards (3.1), Test Yourself 3.1 (answers)
+
+### Community 155 - "3.2-heat-of-reaction.md"
+Cohesion: 0.25
+Nodes (7): Heat of Combustion, Heat of Displacement, Heat of Neutralisation, Heat of Precipitation, Learning Standards (3.2), Test Yourself 3.2 (answers), Types and General Method
+
+### Community 156 - "4.3-synthetic-rubber.md"
+Cohesion: 0.25
+Nodes (7): Characteristics of synthetic rubber, Concept Summary, Learning Standards (4.3), Natural vs Synthetic Rubber, Synthetic Rubber, Test Yourself 4.3, Use of Rubber and the Environment
+
+### Community 157 - "5.1-oils-and-fats.md"
+Cohesion: 0.25
+Nodes (7): Bulletin, Conversion of Unsaturated Fats to Saturated Fats — Hydrogenation, Learning Standards (5.1), Saturated and Unsaturated Fats, Test Yourself 5.1 (answers), The Difference Between Oils and Fats, Uses of Oils and Fats
+
+### Community 158 - "Medicines"
+Cohesion: 0.25
+Nodes (7): Cosmetics, Effectiveness and abuse, Learning Standards (5.4), Medicines, Modern medicines, Test Yourself 5.4 (answers), Traditional medicines
+
+### Community 159 - "1.1-development-in-chemistry-field-and-its-importance-in-daily-life.md"
+Cohesion: 0.25
+Nodes (7): Careers Related to Chemistry, Chemicals in Daily Life, Development of Chemistry and Contributions of Chemical Technology, Learning Standards (1.1), Meaning of Chemistry, Nanochemistry (Bulletin), Test Yourself 1.1 (from textbook)
+
+### Community 160 - "2.3-atomic-structure.md"
+Cohesion: 0.25
+Nodes (7): Atomic Structure and Electron Arrangement, Formation of Ions, Learning Standards (2.3), Proton Number and Nucleon Number, Standard Representation of an Atom, Test Yourself 2.3 (textbook skills), Worked examples
+
+### Community 161 - "3.2-mole-concept.md"
+Cohesion: 0.25
+Nodes (7): Learning Standards (3.2), Mole Relationship Chart (the "mole triangle/diagram"), Number of Moles and Mass — Molar Mass, Number of Moles and Number of Particles, Number of Moles and Volume of Gases — Molar Volume, The Mole, Worked examples
+
+### Community 162 - "4.5-elements-in-group-17.md"
+Cohesion: 0.25
+Nodes (7): Chemical Properties, Group 17 — Halogens, Learning Standards (4.5), Other Group 17 Elements, Physical Properties Down Group 17, Reactivity Decreases Down Group 17, Test Yourself 4.5
+
+### Community 163 - "5.2-ionic-bond.md"
+Cohesion: 0.25
+Nodes (7): Fluoride ion, $\ce{F^{-}}$, Formation of Ionic Bond — Sodium Fluoride, $\ce{NaF}$, Formation of Ions, Ionic Bond, Learning Standards (5.2), Sodium ion, $\ce{Na^{+}}$, Test Yourself 5.2
+
+### Community 164 - "5.7-properties-of-ionic-compounds-and-covalent-compounds.md"
+Cohesion: 0.25
+Nodes (7): Comparison of Properties, Experiment 5.1 — Properties of ionic vs covalent compounds, Learning Standards (5.7), Reasons, Simple Molecular vs Giant Molecular Structure (covalent compounds), Test Yourself 5.7, Uses of Ionic and Covalent Compounds in Daily Life
+
+### Community 165 - "f5-bab-1-2.md"
+Cohesion: 0.25
+Nodes (7): 1.2.1 Indeks Harga Pengguna (IHP), 1.2.2 Inflasi, 1.2.3 Kesan Inflasi, 1.2.4 Pengangguran, 1.2.5 Jenis Pengangguran, 1.2.6 Keluaran Dalam Negara Kasar (KDNK), 1.2.7 Pertumbuhan Ekonomi
+
+### Community 166 - "f5-bab-2-2.md"
+Cohesion: 0.25
+Nodes (7): 2.2.1 Konsep Perdagangan Antarabangsa, 2.2.2 Kepentingan Perdagangan Antarabangsa, 2.2.3 Sekatan Perdagangan Antarabangsa, 2.2.4 Kesan Tarif, Subsidi dan Kuota, 2.2.5 Kebaikan dan Keburukan Sekatan, 2.2.6 Blok Ekonomi dan Perjanjian Perdagangan, 2.2.7 Kesan Blok Ekonomi dan Perjanjian Perdagangan
+
+### Community 167 - "1.1 Peranan Kerajaan dalam Ekonomi"
+Cohesion: 0.25
+Nodes (8): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif Makroekonomi, 1.1.3 Peranan Kerajaan dalam Mengawal Selia Pengeluar, 1.1.4 Matlamat Menjaga Kestabilan Ekonomi, 1.1 Peranan Kerajaan dalam Ekonomi, Ekonomi dan Kerajaan, Malaysia dan Ekonomi Global, Tingkatan 5
+
+### Community 168 - "1.2 Penunjuk Ekonomi"
+Cohesion: 0.25
+Nodes (8): 1.2.1 Indeks Harga Pengguna (IHP), 1.2.2 Inflasi, 1.2.3 Kesan Inflasi, 1.2.4 Pengangguran, 1.2.5 Jenis Pengangguran, 1.2.6 Keluaran Dalam Negara Kasar (KDNK), 1.2.7 Pertumbuhan Ekonomi, 1.2 Penunjuk Ekonomi
+
+### Community 169 - "2.2 Perdagangan Antarabangsa"
+Cohesion: 0.25
+Nodes (8): 2.2.1 Konsep Perdagangan Antarabangsa, 2.2.2 Kepentingan Perdagangan Antarabangsa, 2.2.3 Sekatan Perdagangan Antarabangsa, 2.2.4 Kesan Tarif, Subsidi dan Kuota, 2.2.5 Kebaikan dan Keburukan Sekatan, 2.2.6 Blok Ekonomi dan Perjanjian Perdagangan, 2.2.7 Kesan Blok Ekonomi dan Perjanjian Perdagangan, 2.2 Perdagangan Antarabangsa
+
+### Community 170 - "2.4-pascals-principle.md"
+Cohesion: 0.25
+Nodes (7): Applications of Pascal's Principle, Pascal's Principle, Summary, The Hydraulic Press, What About the Distance Moved?, Worked Example: Hydraulic Brake, Worked Example: Hydraulic Jack
+
+### Community 171 - "2.6-bernoullis-principle.md"
+Cohesion: 0.25
+Nodes (7): Applications of Bernoulli's Principle, Bernoulli's Principle, Summary, The Aerofoil and Lift, Why Does the Curtain Move Inward?, Worked Example: Airplane Wing, Worked Example: Lift Force
+
+### Community 172 - "2.4-prinsip-pascal.md"
+Cohesion: 0.25
+Nodes (7): Akuan Hidraulik, Aplikasi Prinsip Pascal, Bagaimana dengan Jarak yang Dilalui?, Contoh Berinput: Brek Hidraulik, Contoh Berinput: Jek Hidraulik, Prinsip Pascal, Rumusan
+
+### Community 173 - "2.6-prinsip-bernoulli.md"
+Cohesion: 0.25
+Nodes (7): Aerofoil dan Daya Angkat, Aplikasi Prinsip Bernoulli, Contoh Berinput: Daya Angkat, Contoh Berinput: Sayap Kapal Terbang, Mengapa Langsir Bergerak ke Dalam?, Prinsip Bernoulli, Rumusan
+
+### Community 174 - "9.2-asas-penggubalan-dasar-luar.md"
+Cohesion: 0.25
+Nodes (7): Kelebihan Dasar Berbaik-baik Malaysia dengan Semua Negara, Manfaat Pelibatan Malaysia dalam Pertubuhan Serantau, Matlamat Penggubalan Dasar Luar, Mencapai Matlamat Negara Maju, Meningkatkan Ekonomi Negara, Menjamin Kedaulatan Negara, Peranan Malaysia yang Lebih Aktif dalam Pertubuhan Antarabangsa
+
+### Community 175 - "Ciri-ciri Negara Bangsa Kerajaan Alam Melayu"
+Cohesion: 0.25
+Nodes (7): Ciri-ciri Negara Bangsa Kerajaan Alam Melayu, Empayar Srivijaya, Kemunculan Kerajaan Alam Melayu, Raja, Rakyat, Undang-undang, Wilayah Pengaruh
+
+### Community 176 - "2.4-perkembangan-nasionalisme-di-asia-tenggara.md"
+Cohesion: 0.25
+Nodes (7): Cara Thailand Mengekalkan Kemerdekaannya, Iktibar daripada Perjuangan Nasionalisme di Asia Tenggara, Perkembangan Nasionalisme di Burma, Perkembangan Nasionalisme di Filipina, Perkembangan Nasionalisme di Indonesia, Perkembangan Nasionalisme di Thailand, Perkembangan Nasionalisme di Vietnam
+
+### Community 177 - "Faktor Kemunculan dan Perkembangan Nasionalisme di Negara Kita pada Abad ke-20"
+Cohesion: 0.25
+Nodes (7): Faktor Agama, Faktor Kemunculan dan Perkembangan Nasionalisme di Negara Kita pada Abad ke-20, Faktor Kemunculan Golongan Intelektual, Faktor Media Cetak, Faktor Pengaruh Luar serta Serantau, Faktor Penulisan Kreatif, Faktor Sistem Pendidikan
+
+### Community 178 - "2.7-perkembangan-nasionalisme.md"
+Cohesion: 0.25
+Nodes (7): Isu yang Dikemukakan dalam Akhbar Cina dan India sebelum Merdeka, Isu yang Dimuatkan dalam Akhbar Tempatan sebelum Merdeka, Kebaikan Pelajar Menyertai Kegiatan Persatuan pada Peringkat Sekolah, Peranan Institusi Maktab Perguruan Sultan Idris (SITC) dan Maktab Melayu Kuala Kangsar (MCKK), Perjuangan Nasionalisme melalui Persatuan sebelum Perang Dunia Kedua, Perkembangan Kegiatan Persatuan Masyarakat Cina dan India di Tanah Melayu, Suara Wartawan kepada Generasi Hari Ini
+
+### Community 179 - "Kesan Kegiatan Anti-Jepun terhadap Nasionalisme dalam Kalangan Masyarakat di Negara Kita"
+Cohesion: 0.25
+Nodes (7): Impak Positif Pendudukan Jepun di Negara Kita, Kesan Kegiatan Anti-Jepun terhadap Nasionalisme dalam Kalangan Masyarakat di Negara Kita, Kesedaran Politik di Sarawak dan Sabah, Melahirkan Sifat Berdikari dalam Kalangan Rakyat, Pemimpin Tempatan Diberikan Peluang dalam Pentadbiran, Perjuangan Menuntut Kemerdekaan dalam Kalangan Orang Melayu, Perkembangan Semangat Antipenjajah
+
+### Community 180 - "7.5-penubuhan-parti-politik.md"
+Cohesion: 0.25
+Nodes (7): Kemunculan Parti Politik Selepas Perang Dunia Kedua, Kepentingan Usaha-usaha Mempertahankan Kedaulatan Negara, Mengapakah Perjuangan Parti Bercorak Kebangsaan Lebih Berkesan Berbanding Perjuangan Secara Individu, Perjuangan Angkatan Pemuda Insaf (API), Perjuangan Parti Kebangsaan Melayu Malaya (PKMM) Selepas Perang Dunia Kedua, Perjuangan Secara Berorganisasi Penting dalam Usaha Mencapai Kemerdekaan, Permuafakatan Menjadi Satu Aspek Penting dalam Menjamin Keharmonian Masyarakat
+
+### Community 181 - "9.3-langkah-penggubalan-perlembagaan-persekutuan-tanah-melayu-yang-merdeka.md"
+Cohesion: 0.25
+Nodes (7): Draf Perlembagaan yang Dikeluarkan oleh Suruhanjaya, Langkah Seterusnya sehingga Perlembagaan Diluluskan, Memorandum daripada Parti Politik dan Pihak Awam: Bahasa dan Pendidikan, Memorandum daripada Parti Politik dan Pihak Awam: Soal Kewarganegaraan, Memorandum daripada Pelbagai Pihak kepada Suruhanjaya, Memorandum daripada Pihak Raja-Raja Melayu, Reaksi terhadap Draf Perlembagaan Persekutuan Tanah Melayu
+
+### Community 182 - "10.1 Perancangan dan Pengurusan Kewangan"
+Cohesion: 0.29
+Nodes (7): 10.1 Perancangan dan Pengurusan Kewangan, Langkah 1: Menetapkan matlamat, Langkah 2: Menilai status kewangan, Langkah 3: Mewujudkan pelan kewangan, Langkah 4: Melaksanakan pelan, Langkah 5: Menyemak dan menyemak semula, Lima langkah proses pengurusan kewangan
+
+### Community 183 - "10.1 Financial Planning and Management"
+Cohesion: 0.29
+Nodes (7): 10.1 Financial Planning and Management, Step 1: Setting goals, Step 2: Evaluating financial status, Step 3: Creating a financial plan, Step 4: Carrying out the plan, Step 5: Reviewing and revising, The five steps of the financial management process
+
+### Community 184 - "Chapter 8: Mathematical Modeling"
+Cohesion: 0.29
+Nodes (7): 8.1 What Is Mathematical Modeling?, 8.2 The Six Steps of the Modeling Process, 8.3 Worked Example: Choosing the Cheaper Ride, 8.4 Writing a Modeling Report, Chapter 8: Mathematical Modeling, Self-Check 8, Wrapping Up
+
+### Community 185 - "scripts"
+Cohesion: 0.29
+Nodes (7): scripts, build, dev, lint, preview, start, test
+
+### Community 186 - "1.2-standard-electrode-potential.md"
+Cohesion: 0.29
+Nodes (6): Determining E° of Zinc, Electrode Potential, Learning Standards (1.2), Standard Electrode Potential Series (Table 1.6), Standard Hydrogen Electrode (SHE), Using E° values
+
+### Community 187 - "1.3-voltaic-cell.md"
+Cohesion: 0.29
+Nodes (6): Cell Notation, Daniell Cell, Laboratory Activity 1A (Experiment) — Voltage of voltaic cells, Learning Standards (1.3), Simple Chemical (Voltaic / Galvanic) Cell, Test Yourself 1.3
+
+### Community 188 - "1.5-extraction-of-metal-from-its-ore.md"
+Cohesion: 0.29
+Nodes (6): Extraction of Aluminium by Electrolysis, Extraction of Iron by Carbon Reduction (Blast Furnace), Extraction of Metals, Extraction Using a More Reactive Metal, Learning Standards (1.5), Test Yourself 1.5
+
+### Community 189 - "3.3-application-of-exothermic-and-endothermic-reactions-in-daily-life.md"
+Cohesion: 0.29
+Nodes (6): Applications, Choice of fuel (Table 3.5/3.15) — factors, Concept Summary, Fuel Value, Learning Standards (3.3), Test Yourself 3.3
+
+### Community 190 - "1.2-keupayaan-elektrod-piawai.md"
+Cohesion: 0.29
+Nodes (6): Elektrod Hidrogen Piawai (SHE), Keupayaan Elektrod, Menentukan E° bagi Zink, Menggunakan nilai E°, Piawai Pembelajaran (1.2), Siri Keupayaan Elektrod Piawai (Jadual 1.6)
+
+### Community 191 - "1.3-sel-voltan.md"
+Cohesion: 0.29
+Nodes (6): Aktiviti Makmal 1A (Eksperimen) — Voltan sel voltan, Notasi Sel, Piawai Pembelajaran (1.3), Sel Daniell, Sel Kimia Mudah (Sel Voltan / Sel Galvani), Uji Diri 1.3
+
+### Community 192 - "1.5-pengekstrakan-logam-dari-bijih.md"
+Cohesion: 0.29
+Nodes (6): Pengekstrakan Aluminium Melalui Elektrolisis, Pengekstrakan Ferum Melalui Penurunan Karbon (Relau Lepuh), Pengekstrakan Logam, Pengekstrakan Menggunakan Logam Lebih Reaktif, Piawai Pembelajaran (1.5), Uji Diri 1.5
+
+### Community 193 - "3.4-chemical-equation.md"
+Cohesion: 0.29
+Nodes (6): Activity 3.18 — writing balanced equations (observations), Concept Summary, Interpreting Chemical Equations, Learning Standards (3.4), Solving Stoichiometry Problems, Writing Chemical Equations
+
+### Community 194 - "4.6-elements-in-period-3.md"
+Cohesion: 0.29
+Nodes (6): Experiment 4.2 — Chemical properties of oxides across Period 3, Learning Standards (4.6), Period 3 Elements, Physical Properties Across Period 3, Test Yourself 4.6, Uses of Semi-Metals (Metalloids)
+
+### Community 195 - "7.3-application-of-factors-that-affect-the-rate-of-reaction-in-daily-life.md"
+Cohesion: 0.29
+Nodes (6): Catalyst Factor, Concentration Factor, Haber Process Data (Test Yourself 7.3), Learning Standards (7.3), Size Factor, Temperature Factor
+
+### Community 196 - "7.4-collision-theory.md"
+Cohesion: 0.29
+Nodes (6): Achievement Test highlights, Activation Energy, Eₐ, Explaining the Factors Using Collision Theory, Kinetic Theory and Collision Theory, Learning Standards (7.4), Test Yourself 7.4
+
+### Community 197 - "8.4-composite-materials-and-its-importance.md"
+Cohesion: 0.29
+Nodes (6): Comparison with Original Components, Composite Material, Concept Summary, Examples and Uses, Learning Standards (8.4), Test Yourself 8.4
+
+### Community 198 - "4.3-other-taxes.md"
+Cohesion: 0.29
+Nodes (6): Property assessment tax, Quit rent, Road tax, Sales tax and service tax, Self-Check 4, Wrapping Up
+
+### Community 199 - "1.1-konsep-kedaulatan.md"
+Cohesion: 0.29
+Nodes (6): Jenis Kedaulatan, Kedaulatan, Kedaulatan Antarabangsa, Kedaulatan Moden, Kedaulatan Tradisional, Kedaulatan Undang-undang
+
+### Community 200 - "6.3-menangani-ancaman-komunis.md"
+Cohesion: 0.29
+Nodes (6): Bentuk Ancaman Komunis di Sarawak, Kegiatan Parti Komunis Malaya di Semenanjung Malaysia, Langkah Melindungi Rakyat daripada Ancaman Komunis di Semenanjung, Operasi Ketenteraan Mengatasi Ancaman Komunis di Sarawak, Tindakan Memastikan Keamanan Negara Terjamin, Usaha Kerajaan Menangani Ancaman Komunis di Sarawak
+
+### Community 201 - "Usaha Memperkasa Perpaduan dan Integrasi Nasional"
+Cohesion: 0.29
+Nodes (6): Ekonomi, Maksud Perpaduan dan Integrasi Nasional, Politik, Punca Masalah Perpaduan Kaum Semasa Pentadbiran British, Sosial, Usaha Memperkasa Perpaduan dan Integrasi Nasional
+
+### Community 202 - "1.2-ciri-ciri-negara-bangsa-kesultanan-melayu-melaka.md"
+Cohesion: 0.29
+Nodes (6): Kedaulatan, Kerajaan, Lambang Kebesaran, Rakyat, Undang-undang, Wilayah Pengaruh
+
+### Community 203 - "Kebangkitan Gerakan Penentangan terhadap Pendudukan Jepun di Tanah Melayu, Sarawak dan Sabah"
+Cohesion: 0.29
+Nodes (6): Kebangkitan Gerakan Penentangan terhadap Pendudukan Jepun di Tanah Melayu, Sarawak dan Sabah, Malayan People's Anti-Japanese Army (MPAJA), Pemberontakan Jesselton di Sabah, Penentangan di Sarawak melalui Operasi Semut, Penentangan Individu, Rejimen Askar Melayu
+
+### Community 204 - "7.3-sistem-ahli.md"
+Cohesion: 0.29
+Nodes (6): Ciri-ciri Sistem Ahli, Kepentingan Sistem Ahli kepada Pentadbiran Tanah Melayu, Mengapakah Sistem Ahli Diperkenalkan di Tanah Melayu, Pembentukan Sistem Ahli, Prinsip Kerjasama Kaum Dapat Diteruskan untuk Kemajuan Negara, Tokoh yang Terlibat dalam Sistem Ahli
+
+### Community 205 - "Inti Pati Perjanjian Persekutuan Tanah Melayu 1957"
+Cohesion: 0.29
+Nodes (6): Inti Pati Perjanjian Persekutuan Tanah Melayu 1957, Kedudukan Agama Islam, Kedudukan Bahasa Melayu, Kedudukan Istimewa Orang Melayu dan Kepentingan Sah Kaum Lain, Kepentingan Perlembagaan kepada Sesebuah Negara, Kewarganegaraan
+
+### Community 206 - "vercel.json"
+Cohesion: 0.29
+Nodes (6): buildCommand, framework, headers, installCommand, outputDirectory, rewrites
+
+### Community 207 - "2.2 Basic Operations on Matrices"
+Cohesion: 0.33
+Nodes (6): 2.2 Basic Operations on Matrices, Addition and subtraction, Identity matrix, Inverse of a $2 \times 2$ matrix, Multiplication by a number (scalar), Multiplication of two matrices
+
+### Community 208 - "5.3-food-additives.md"
+Cohesion: 0.33
+Nodes (5): Food Additives, Justification of Using Food Additives, Learning Standards (5.3), Test Yourself 5.3 (answers), Types (seven)
+
+### Community 209 - "5.5-application-of-nanotechnology-in-industry.md"
+Cohesion: 0.33
+Nodes (5): Applications of Nanotechnology in Daily Life, Development in Nanotechnology — Graphene, Learning Standards (5.5), Nanoscience and Nanotechnology, Test Yourself 5.5 (answers)
+
+### Community 210 - "1.2-scientific-investigation-in-chemistry.md"
+Cohesion: 0.33
+Nodes (5): Experiment 1.1 — Effect of Temperature on the Solubility of Salt in Water, Learning Standards (1.2), Scientific Investigation, Steps in a Scientific Method (Figure 1.6), Test Yourself 1.2 (from textbook)
+
+### Community 211 - "2.4-isotopes-and-its-uses.md"
+Cohesion: 0.33
+Nodes (5): Concept Summary, Learning Standards (2.4), Meaning of Isotopes, Relative Atomic Mass of Isotopes, Uses of Isotopes
+
+### Community 212 - "3.1-relative-atomic-mass-and-relative-molecular-mass.md"
+Cohesion: 0.33
+Nodes (5): Learning Standards (3.1), Relative Atomic Mass, RAM, Relative Formula Mass, RFM, Relative Molecular Mass, RMM, Why relative mass?
+
+### Community 213 - "4.1-the-development-of-the-periodic-table-of-elements.md"
+Cohesion: 0.33
+Nodes (5): Basic Principle of the Arrangement (Modern Periodic Table), Bulletin: Chlorine in swimming pools, Historical Development, Learning Standards (4.1), Test Yourself 4.1 (textbook answers)
+
+### Community 214 - "4.3-elements-in-group-18.md"
+Cohesion: 0.33
+Nodes (5): Changes in Physical Properties Down Group 18, Group 18 — Noble Gases (Inert Gases / Gas Nadir / Gas Adi / Gas Lengai), Learning Standards (4.3), Test Yourself 4.3, Uses of Group 18 Elements
+
+### Community 215 - "4.7-transition-elements.md"
+Cohesion: 0.33
+Nodes (5): Learning Standards (4.7), Position and General Properties, Special Characteristics, Test Yourself 4.7, Uses of Transition Elements in Industry
+
+### Community 216 - "5.4-hydrogen-bond.md"
+Cohesion: 0.33
+Nodes (5): Effect on Physical Properties, Hydrogen Bond, Learning Standards (5.4), Role of Hydrogen Bonds in Daily Life, Test Yourself 5.4
+
+### Community 217 - "Dative (Coordinate) Bond"
+Cohesion: 0.33
+Nodes (5): Ammonium ion, $\ce{NH_{4}^{+}}$, Dative (Coordinate) Bond, Hydroxonium ion, $\ce{H_{3}O^{+}}$, Learning Standards (5.5), Test Yourself 5.5
+
+### Community 218 - "5.6-metallic-bond.md"
+Cohesion: 0.33
+Nodes (5): Activity 5.7 — comparing bonds, Electrical Conductivity of Metals, Learning Standards (5.6), Metallic Bond, Test Yourself 5.6
+
+### Community 219 - "6.2-ph-value.md"
+Cohesion: 0.33
+Nodes (5): Experiment 6.3 & 6.4 — concentration of $\ce{H^{+}}$/$\ce{OH^{-}}$ and pH, Learning Standards (6.2), pH in Daily Life, pH Scale, Worked examples
+
+### Community 220 - "6.7-neutralisation.md"
+Cohesion: 0.33
+Nodes (5): Applications of Neutralisation, Calculations, Learning Standards (6.7), Neutralisation, Titration
+
+### Community 221 - "8.3-composition-of-ceramics-and-its-uses.md"
+Cohesion: 0.33
+Nodes (5): Ceramics, Learning Standards (8.3), Test Yourself 8.3, Types, Uses of Ceramics (Table 8.5)
+
+### Community 222 - "f4-bab-4-2.md"
+Cohesion: 0.33
+Nodes (5): 4.2.1 Konsep Produktiviti, 4.2.2 Faktor yang Mempengaruhi Produktiviti, 4.2.3 Eksternaliti, 4.2.4 Kos Sosial dan Faedah Sosial, 4.2.5 Langkah Mengatasi Eksternaliti Negatif
+
+### Community 223 - "f5-bab-2-3.md"
+Cohesion: 0.33
+Nodes (5): 2.3.1 Komposisi Dagangan Malaysia, 2.3.2 Maksud Imbangan Pembayaran, 2.3.3 Akaun Semasa, 2.3.4 Defisit dan Lebihan Akaun Semasa, 2.3.5 Sebab dan Implikasi Defisit dan Lebihan
+
+### Community 224 - "f5-bab-2-4.md"
+Cohesion: 0.33
+Nodes (5): 2.4.1 Maksud Kadar Pertukaran Asing, 2.4.2 Pengiraan Kadar Pertukaran Asing, 2.4.3 Faktor Permintaan dan Penawaran Mata Wang Asing, 2.4.4 Penentuan Kadar Pertukaran Asing, 2.4.5 Kesan Perubahan Kadar Pertukaran Asing
+
+### Community 225 - "1.2 Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi"
+Cohesion: 0.33
+Nodes (6): 1.2.1 Masalah Asas Ekonomi, 1.2.2 Sistem Ekonomi, 1.2.3 Penyelesaian Masalah Asas Mengikut Sistem, 1.2.4 Ekonomi Islam, 1.2 Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi, Pengenalan kepada Ekonomi
+
+### Community 226 - "2.3 Imbangan Pembayaran"
+Cohesion: 0.33
+Nodes (6): 2.3.1 Komposisi Dagangan Malaysia, 2.3.2 Maksud Imbangan Pembayaran, 2.3.3 Akaun Semasa, 2.3.4 Defisit dan Lebihan Akaun Semasa, 2.3.5 Sebab dan Implikasi Defisit dan Lebihan, 2.3 Imbangan Pembayaran
+
+### Community 227 - "2.4 Kadar Pertukaran Asing"
+Cohesion: 0.33
+Nodes (6): 2.4.1 Maksud Kadar Pertukaran Asing, 2.4.2 Pengiraan Kadar Pertukaran Asing, 2.4.3 Faktor Permintaan dan Penawaran Mata Wang Asing, 2.4.4 Penentuan Kadar Pertukaran Asing, 2.4.5 Kesan Perubahan Kadar Pertukaran Asing, 2.4 Kadar Pertukaran Asing
+
+### Community 228 - "2.2-basic-operations-on-matrices.md"
+Cohesion: 0.33
+Nodes (5): Addition and subtraction, Identity matrix, Inverse of a $2 \times 2$ matrix, Multiplication by a number (scalar), Multiplication of two matrices
+
+### Community 229 - "3.3-deductible-and-co-insurance.md"
+Cohesion: 0.33
+Nodes (5): Co-insurance in health insurance, Co-insurance in property insurance, Deductible, Self-Check 3, Wrapping Up
+
+### Community 230 - "6.1-trigonometric-ratios-in-four-quadrants.md"
+Cohesion: 0.33
+Nodes (5): Finding angles from a ratio, Reference angle $\alpha$, Signs in the four quadrants, Special angles, The unit circle
+
+### Community 231 - "6.2-graphs-of-sine-cosine-and-tangent-functions.md"
+Cohesion: 0.33
+Nodes (5): Features, Key points ($0^\circ \le \theta \le 360^\circ$), Self-Check 6, Solving equations using graphs, Wrapping Up
+
+### Community 232 - "7.2-measures-of-dispersion.md"
+Cohesion: 0.33
+Nodes (5): Comparing two sets of data, Effects of changing class size, Self-Check 7, Worked example, Wrapping Up
+
+### Community 233 - "1.5-solving-quadratic-equations.md"
+Cohesion: 0.33
+Nodes (5): Method 1: Factorisation, Method 2: Graphical method, Self-Check 1, Solving problems involving quadratic equations, Wrapping Up
+
+### Community 234 - "3.1-statements.md"
+Cohesion: 0.33
+Nodes (5): Compound statements: "and" and "or", Converse, inverse and contrapositive, Implications, Negation, Quantifiers
+
+### Community 235 - "4.3-combined-operations-on-sets.md"
+Cohesion: 0.33
+Nodes (5): Complement of a union or intersection, Problem solving with Venn diagrams, Self-Check 4, Working with three sets, Wrapping Up
+
+### Community 236 - "10.5-wawasan-malaysia-menuju-masa-hadapan.md"
+Cohesion: 0.33
+Nodes (5): Isu Keselamatan Makanan dan Usaha Negara Anggota ASEAN, Isu Keselamatan Makanan yang Dihadapi, Perjanjian Zon Bebas Senjata Nuklear Asia Tenggara (SEANWFZ), Usaha Komuniti ASEAN Menangani Isu Jerebu, Usaha yang Diambil oleh Negara Anggota ASEAN
+
+### Community 237 - "1.2-ciri-ciri-negara-yang-berdaulat.md"
+Cohesion: 0.33
+Nodes (5): Mempunyai Pemerintahan, Mempunyai Perundangan, Mempunyai Rakyat, Mempunyai Sempadan, Wilayah Persekutuan
+
+### Community 238 - "Pindaan Perlembagaan 1963"
+Cohesion: 0.33
+Nodes (5): 1. Struktur Mahkamah Atasan, 2. Pembentukan Mahkamah Tinggi Borneo, 3. Jawatan Yang di-Pertua Negeri, Pindaan Perlembagaan 1963, Pindaan Perlembagaan 1965
+
+### Community 239 - "4.4-faktor-yang-mengukuhkan-sistem-persekutuan.md"
+Cohesion: 0.33
+Nodes (5): Faktor-Faktor yang Memperkukuh Sistem Persekutuan, Hubungan Baik Kerajaan Negeri dengan Kerajaan Persekutuan, Kebaikan Penubuhan Sebuah Negara Persekutuan, Kepentingan Memperkukuh Sistem Persekutuan, Kepentingan Penyelarasan Pentadbiran antara Kerajaan Persekutuan dan Kerajaan Negeri
+
+### Community 240 - "5.4-langkah-pembentukan-malaysia.md"
+Cohesion: 0.33
+Nodes (5): Apakah Tujuan Penubuhan Jawatankuasa Setia Kawan Malaysia (JSKM), Langkah-Langkah Pembentukan Malaysia, Latar Belakang dan Laporan Suruhanjaya Cobbold, Pembentukan Malaysia Berasaskan Rundingan dan Keputusan Bersama Penduduk, Perkara yang Diusulkan oleh Jawatankuasa Antara Kerajaan (JAK)
+
+### Community 241 - "Faktor Pemisahan Singapura"
+Cohesion: 0.33
+Nodes (5): Ekonomi, Faktor Pemisahan Singapura, Kronologi Pemisahan Singapura daripada Malaysia, Masalah Perkauman, Politik
+
+### Community 242 - "7.5-sukan-sebagai-alat-perpaduan.md"
+Cohesion: 0.33
+Nodes (5): Kejayaan Malaysia Kebanggaan Bersama, Kepemimpinan Berwibawa, Laungan "Malaysia Boleh" dan Peranan Organisasi, Penganjuran Sukan dan Perpaduan, Sukan sebagai Alat Perpaduan
+
+### Community 243 - "7.6-rukun-negara-sebagai-tonggak-kesejahteraan-negara.md"
+Cohesion: 0.33
+Nodes (5): Kepentingan Menghayati Rukun Negara, Kepentingan Menjaga Perpaduan dan Keharmonian, Lima Prinsip Rukun Negara, Peranan Pemimpin dan Rakyat dalam Memastikan Kemakmuran Negara, Rukun Negara sebagai Tonggak Kesejahteraan Negara
+
+### Community 244 - "8.2-pelaksanaan-dasar-ekonomi-baru-deb.md"
+Cohesion: 0.33
+Nodes (5): FELDA dan Pembangunan Tanah, Kepentingan Kemajuan Pendidikan, Meningkatkan Taraf Hidup Rakyat, Peranan Agensi Kerajaan, Rancangan Buku Hijau
+
+### Community 245 - "8.4-pelaksanaan-dasar-pembangunan-nasional-dpn.md"
+Cohesion: 0.33
+Nodes (5): Pembangunan Wilayah, Pembasmian Kemiskinan, Penyusunan Semula Masyarakat, Penyusunan Semula Modal Saham, Strategi Dasar Pembangunan Nasional (DPN)
+
+### Community 246 - "Peranan Malaysia dalam ASEAN"
+Cohesion: 0.33
+Nodes (5): Kerjasama Ekonomi, Kerjasama Sosial, Latar Belakang Penubuhan ASEAN, Penyelesaian Konflik Serantau, Peranan Malaysia dalam ASEAN
+
+### Community 247 - "Peranan Malaysia dalam OIC"
+Cohesion: 0.33
+Nodes (5): Latar Belakang Penubuhan OIC, Menangani Isu Politik Negara Islam, Pembangunan Ekonomi, Pembangunan Pendidikan, Peranan Malaysia dalam OIC
+
+### Community 248 - "2.2-perkembangan-idea-nasionalisme-di-barat.md"
+Cohesion: 0.33
+Nodes (5): Iktibar daripada Revolusi Amerika dan Revolusi Perancis, Latar Belakang Perkembangan Nasionalisme di Barat, Perkembangan Revolusi Perancis 1789, Sebab Berlakunya Revolusi Keagungan di England, Sebab Orang Amerika Menentang Penjajahan British
+
+### Community 249 - "5.4-kesan-penubuhan-persekutuan-tanah-melayu-1948.md"
+Cohesion: 0.33
+Nodes (5): Bagaimanakah penubuhan PTM 1948 berjaya mengembalikan kuasa Raja-raja Melayu?, Kebaikan sistem pemerintahan bercorak persekutuan yang diamalkan di negara kita, Kepentingan Persekutuan Tanah Melayu 1948 dalam pembinaan negara dan bangsa Malaysia, Mengapakah orang Melayu menerima Perjanjian PTM 1948?, Peranan institusi beraja atau Raja Berperlembagaan dalam mengekalkan kedaulatan negara
+
+### Community 250 - "printNotes"
+Cohesion: 0.60
+Nodes (5): applyMode(), forceEager(), printNotes(), restoreThemeIfNeeded(), settle()
+
+### Community 251 - "matematik-tingkatan-4.md"
+Cohesion: 0.40
+Nodes (4): Bab 10: Matematik Pengguna: Pengurusan Kewangan, Matematik Tingkatan 4 (KSSM) — Buku Nota, Rumusan, Semak Kendiri 10
+
+### Community 252 - "mathematics-form-4.md"
+Cohesion: 0.40
+Nodes (4): Chapter 10: Consumer Mathematics: Financial Management, Mathematics Form 4 (KSSM) — Notebook, Self-Check 10, Wrapping Up
+
+### Community 253 - "2.2-the-development-of-the-atomic-model.md"
+Cohesion: 0.40
+Nodes (4): Development of the Atomic Structure Model, Learning Standards (2.2), Subatomic Particles, Test Yourself 2.2 (textbook)
+
+### Community 254 - "5.1-basics-of-compound-formation.md"
+Cohesion: 0.40
+Nodes (4): Basics of Compound Formation, Bulletin, Learning Standards (5.1), Test Yourself 5.1
+
+### Community 255 - "5.3-covalent-bond.md"
+Cohesion: 0.40
+Nodes (4): Comparison — Ionic Bond vs Covalent Bond, Covalent Bond, Learning Standards (5.3), Test Yourself 5.3
+
+### Community 256 - "6.4-chemical-properties-of-acids-and-alkalis.md"
+Cohesion: 0.40
+Nodes (4): Chemical Properties of Acids (Activity 6.4), Chemical Properties of Alkalis (Activity 6.5), Learning Standards (6.4), Test Yourself 6.4
+
+### Community 257 - "6.6-standard-solution.md"
+Cohesion: 0.40
+Nodes (4): Learning Standards (6.6), Preparation by Dilution, Preparation from a Solid (Activity 6.7: 250 cm³ of 1.0 mol dm⁻³ $\ce{Na_{2}CO_{3}}$), Standard Solution
+
+### Community 258 - "6.8-salts-crystals-and-their-uses-in-daily-life.md"
+Cohesion: 0.40
+Nodes (4): Definition of Salt, Learning Standards (6.8), Physical Properties of Salt Crystals, Uses of Salts
+
+### Community 259 - "8.2-composition-of-glass-and-its-uses.md"
+Cohesion: 0.40
+Nodes (4): Four Types of Glass, Glass, Learning Standards (8.2), Test Yourself 8.2
+
+### Community 260 - "f4-bab-1-2.md"
+Cohesion: 0.40
+Nodes (4): 1.2.1 Masalah Asas Ekonomi, 1.2.2 Sistem Ekonomi, 1.2.3 Penyelesaian Masalah Asas Mengikut Sistem, 1.2.4 Ekonomi Islam
+
+### Community 261 - "f4-bab-3-2.md"
+Cohesion: 0.40
+Nodes (4): 3.2.1 Jenis Pekerjaan Mengikut Sektor, 3.2.2 Kepentingan Setiap Sektor, 3.2.3 Faktor Pemilihan Pekerjaan, 3.2.4 Jenis Pendapatan Individu
+
+### Community 262 - "f5-bab-1-1.md"
+Cohesion: 0.40
+Nodes (4): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif Makroekonomi, 1.1.3 Peranan Kerajaan dalam Mengawal Selia Pengeluar, 1.1.4 Matlamat Menjaga Kestabilan Ekonomi
+
+### Community 263 - "f5-bab-2-1.md"
+Cohesion: 0.40
+Nodes (4): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI)
+
+### Community 264 - "2.1 Globalisasi"
+Cohesion: 0.40
+Nodes (5): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI), 2.1 Globalisasi
+
+### Community 265 - "1.2-quadratic-functions.md"
+Cohesion: 0.40
+Nodes (4): Axis of symmetry and vertex, Effect of $b$ and $c$, Plotting the graph of a quadratic function, Shape and the value of $a$
+
+### Community 266 - "3.2-arguments.md"
+Cohesion: 0.40
+Nodes (4): Deductive arguments (general → specific), Inductive arguments (specific → general), Self-Check 3, Wrapping Up
+
+### Community 267 - "7.2-speed-time-graphs.md"
+Cohesion: 0.40
+Nodes (4): Example 2, Example 3 (finding an unknown speed), Self-Check 7, Wrapping Up
+
+### Community 268 - "8.2-measures-of-dispersion.md"
+Cohesion: 0.40
+Nodes (4): Comparing two sets of data, Quartiles and interquartile range (IQR), Range, Variance and standard deviation
+
+### Community 269 - "1.2-resolution-of-force.md"
+Cohesion: 0.40
+Nodes (4): Example 1: Resolving a Pulling Force, Example 2: Resolving the Weight of a Block on an Inclined Plane, Finding the Magnitude of the Components, Wrapping Up
+
+### Community 270 - "1.2-penguraian-daya.md"
+Cohesion: 0.40
+Nodes (4): Contoh 1: Menguraikan Daya Tarikan, Contoh 2: Menguraikan Berat Bongkah pada Satah Condong, Kesimpulan, Mencari Magnitud Komponen
+
+### Community 271 - "Bukti Komitmen Malaysia dalam Usaha Mengekalkan Kelestarian Global"
+Cohesion: 0.40
+Nodes (4): Antartika sebagai Warisan Sejagat, Bukti Komitmen Malaysia dalam Usaha Mengekalkan Kelestarian Global, Mengisytiharkan Deklarasi Langkawi, Menyertai Sidang Kemuncak Bumi
+
+### Community 272 - "1.3-kepentingan-mewujudkan-negara-berdaulat.md"
+Cohesion: 0.40
+Nodes (4): Kesejahteraan Sosial, Memastikan Keberkesanan Pentadbiran, Mewujudkan Kecemerlangan Hubungan Luar Negara, Mewujudkan Kemakmuran Ekonomi
+
+### Community 273 - "2.1-latar-belakang-sejarah-perlembagaan-persekutuan.md"
+Cohesion: 0.40
+Nodes (4): Asas Pembentukan Perlembagaan, Perlembagaan Sarawak dan Sabah, Undang-undang Inggeris, Undang-undang Negeri Melayu
+
+### Community 274 - "2.2-sejarah-penggubalan-perlembagaan-persekutuan.md"
+Cohesion: 0.40
+Nodes (4): 1877 — Majlis Negeri Perak, 1946 — Undang-undang Mengikut Negeri, 1948 — Perjanjian Persekutuan Tanah Melayu, 1957 — Suruhanjaya Reid
+
+### Community 275 - "3.1-latar-belakang-pemerintahan-beraja-dan-demokrasi-berparlimen.md"
+Cohesion: 0.40
+Nodes (4): Ciri Pemerintahan Beraja Kesultanan Melayu Melaka, Kedudukan Raja-Raja Melayu dalam Malayan Union 1946 dan Persekutuan Tanah Melayu 1948, Mengapakah Sistem Raja Berperlembagaan dan Demokrasi Berparlimen Perlu Dipertahankan, Peranan Raja-Raja Melayu di NNMB dan NNMTB
+
+### Community 276 - "3.2-sejarah-dan-kedudukan-institusi-majlis-raja-raja.md"
+Cohesion: 0.40
+Nodes (4): Bidang Kuasa Majlis Raja-Raja, Kebijaksanaan Raja-raja Melayu Mengekalkan Institusi Beraja, Maksud dan Keahlian Durbar, Mohor Besar Raja-Raja
+
+### Community 277 - "5.2-perkembangan-idea-dan-usaha-pembentukan-malaysia.md"
+Cohesion: 0.40
+Nodes (4): Faktor-Faktor Pembentukan Malaysia, Idea Pegawai British, Idea Penduduk Tempatan, Mengapakah Golongan Pedagang dan Pengusaha Industri di Singapura Menyokong Pembentukan Malaysia
+
+### Community 278 - "Peranan Malaysia dalam NAM"
+Cohesion: 0.40
+Nodes (4): Dasar Keamanan dan Berkecuali, Isu Hak Asasi Manusia, Mengapakah Malaysia Menyertai NAM, Peranan Malaysia dalam NAM
+
+### Community 279 - "1.4-golongan-pemerintah-dan-rakyat.md"
+Cohesion: 0.40
+Nodes (4): Hubungan Baik antara Raja dengan Rakyat, Peranan Pembesar, Peranan Rakyat, Peranan Sultan
+
+### Community 280 - "2.3-perkembangan-nasionalisme-di-asia.md"
+Cohesion: 0.40
+Nodes (4): Cara Empayar Uthmaniyah dan Mesir Mempertahankan Sistem Pemerintahan Islam, Cara Perjuangan Mahatma Gandhi, Perkembangan Nasionalisme di China, Ulasan tentang Perjuangan Mahatma Gandhi
+
+### Community 281 - "Mengapakah Masyarakat Tempatan Menentang Jepun"
+Cohesion: 0.40
+Nodes (4): Kebuluran atau Kekurangan Makanan, Layanan Berbeza-beza Mengikut Kaum, Mengapakah Masyarakat Tempatan Menentang Jepun, Pelaksanaan Pemerintahan Bercorak Ketenteraan
+
+### Community 282 - "5.3-ciri-ciri-persekutuan-tanah-melayu-1948.md"
+Cohesion: 0.40
+Nodes (4): Ciri-ciri kewarganegaraan Persekutuan Tanah Melayu 1948, Ciri-ciri sistem pentadbiran Persekutuan Tanah Melayu 1948, Maksud Rakyat Raja dan Rakyat British, Mengapakah syarat kewarganegaraan perlu diperketatkan dalam undang-undang negara?
+
+### Community 283 - "6.1-kemasukan-pengaruh-komunis-di-negara-kita.md"
+Cohesion: 0.40
+Nodes (4): Apakah Komunisme?, Cara Penyebaran Ideologi Komunis di Negara Kita, Mengapakah Usaha Komunis Tidak Mendapat Sambutan daripada Orang Melayu?, Zaman Pendudukan Jepun Memberi Peluang kepada Parti Komunis Malaya Mengukuhkan Kedudukannya
+
+### Community 284 - "Idea Negara Merdeka yang Dibawa oleh Ibrahim Haji Yaakob, Dr. Burhanuddin al-Helmi dan Dato' Onn Jaafar"
+Cohesion: 0.40
+Nodes (4): Dato' Onn Jaafar, Dr. Burhanuddin al-Helmi, Ibrahim Haji Yaakob, Idea Negara Merdeka yang Dibawa oleh Ibrahim Haji Yaakob, Dr. Burhanuddin al-Helmi dan Dato' Onn Jaafar
+
+### Community 285 - "7.2-jawatankuasa-hubungan-antara-kaum.md"
+Cohesion: 0.40
+Nodes (4): Isu yang Perlu Diselesaikan oleh CLC, Penubuhan Jawatankuasa Hubungan Antara Kaum Penting dalam Usaha Mencapai Perpaduan Antara Kaum, Peranan Jawatankuasa Hubungan Antara Kaum (JHAK) dalam Menyelesaikan Isu Pertikaian Antara Kaum, Tujuan Penubuhan Jawatankuasa Hubungan Antara Kaum
+
+### Community 286 - "4.2-the-arrangement-in-the-periodic-table-of-elements.md"
+Cohesion: 0.50
+Nodes (3): Learning Standards (4.2), Modern Periodic Table, Module summary of trends
+
+### Community 287 - "6.10-effect-of-heat-on-salts.md"
+Cohesion: 0.50
+Nodes (3): Effect of Heat on Salts, Gas Tests (Activity 6.26, Tables 6.8–6.9), Learning Standards (6.10)
+
+### Community 288 - "6.3-strength-of-acids-and-alkalis.md"
+Cohesion: 0.50
+Nodes (3): Learning Standards (6.3), Strength depends on degree of dissociation (ionisation), Test Yourself 6.3
+
+### Community 289 - "6.5-concentration-of-aqueous-solution.md"
+Cohesion: 0.50
+Nodes (3): Concentration, Learning Standards (6.5), Worked examples
+
+### Community 290 - "f4-bab-3-1.md"
+Cohesion: 0.50
+Nodes (3): 3.1.1 Fungsi Wang, 3.1.2 Fungsi Bank Pusat, 3.1.3 Fungsi Bank Perdagangan
+
+### Community 291 - "1.3-combined-variation.md"
+Cohesion: 0.50
+Nodes (3): Quick table test, Self-Check 1, Wrapping Up
+
+### Community 292 - "4.2-income-tax.md"
+Cohesion: 0.50
+Nodes (3): Step 1: Chargeable income, Step 2: Tax from the rate table, Step 3: Tax rebate
+
+### Community 293 - "7.1-dispersion.md"
+Cohesion: 0.50
+Nodes (3): Cumulative frequency and ogive, Grouped frequency table terms, Histogram and frequency polygon
+
+### Community 294 - "2.2-converting-between-bases.md"
+Cohesion: 0.50
+Nodes (3): From base 10 to base $n$ (repeated division), From base $n$ to base 10 (expand), From one base to another (not base 10)
+
+### Community 295 - "6.1-linear-inequalities-in-two-variables.md"
+Cohesion: 0.50
+Nodes (3): Deciding which side to shade, Drawing the boundary line, Writing an inequality from a graph
+
+### Community 296 - "6.2-systems-of-linear-inequalities-in-two-variables.md"
+Cohesion: 0.50
+Nodes (3): Real-life problems, Self-Check 6, Wrapping Up
+
+### Community 297 - "1.1-resultant-force.md"
+Cohesion: 0.50
+Nodes (3): Determining a Resultant Force, Resultant Force on an object in Various States of Motion, What is Resultant Force?
+
+### Community 298 - "1.1-daya-paduan.md"
+Cohesion: 0.50
+Nodes (3): Apakah Daya Paduan?, Daya Paduan pada Objek dalam Pelbagai Keadaan Gerakan, Menentukan Daya Paduan
+
+### Community 299 - "Save My SPM — notes vault"
+Cohesion: 0.50
+Nodes (3): House rules, Save My SPM — notes vault, Site-only syntax you'll see
+
+### Community 300 - "2.5-kepentingan-perlembagaan-kepada-negara.md"
+Cohesion: 0.50
+Nodes (3): Menjamin Kebebasan dan Hak Asasi Rakyat, Menjamin Keluhuran Perlembagaan, Menjamin Kestabilan Politik
+
+### Community 301 - "2.6-mengapakah-perlembagaan-perlu-dipinda.md"
+Cohesion: 0.50
+Nodes (3): Contoh Pindaan yang Pernah Dilakukan, Memperkukuh Keselamatan Negara, Supaya Sesuai dengan Keadaan Semasa Negara
+
+### Community 302 - "3.5-keunikan-amalan-demokrasi-berparlimen-di-negara-kita.md"
+Cohesion: 0.50
+Nodes (3): Keunikan Gabungan Unsur Tradisional dan Moden, Mekanisme Semak dan Imbang dalam Pentadbiran, Ulasan tentang Kombinasi Raja Berperlembagaan dan Demokrasi Berparlimen
+
+### Community 303 - "5.3-reaksi-tempatan-dan-negara-jiran-terhadap-pembentukan-malaysia.md"
+Cohesion: 0.50
+Nodes (3): Mengapakah Kita Perlu Menjaga Hubungan Baik dengan Negara Jiran, Reaksi Masyarakat terhadap Pembentukan Malaysia, Reaksi Parti Politik di Sarawak dan Sabah
+
+### Community 304 - "5.5-perjanjian-julai-1963-dan-peristiwa-pengisytiharan-malaysia.md"
+Cohesion: 0.50
+Nodes (3): Bagaimanakah Pembentukan Malaysia Menjamin Keharmonian Pelbagai Kaum, Inti Pati Perjanjian Malaysia, Kepentingan Perjanjian Malaysia 1963
+
+### Community 305 - "5.6-konfrontasi-dan-usaha-menangani.md"
+Cohesion: 0.50
+Nodes (3): Mengapakah Indonesia Menentang Pembentukan Malaysia, Mengapakah Kita Perlu Berwaspada terhadap Anasir Luar, Usaha-Usaha Menangani Konfrontasi Indonesia
+
+### Community 306 - "6.1-cabaran-dalaman-malaysia.md"
+Cohesion: 0.50
+Nodes (3): Cabaran Perpaduan Kaum dan Integrasi Nasional, Cabaran Politik di Sarawak Selepas Pembentukan Malaysia, Mengapakah Konflik Perlu Diselesaikan Secara Perundingan
+
+### Community 307 - "6.4-isu-pembangunan-dan-ekonomi.md"
+Cohesion: 0.50
+Nodes (3): Bagaimanakah Golongan Muda Dapat Membantu Memajukan Ekonomi Negara, Bagaimanakah Kerajaan Menangani Isu Pembangunan dan Ekonomi, Isu Pembangunan dan Ekonomi Selepas Pembentukan Malaysia
+
+### Community 308 - "6.5-tragedi-hubungan-antara-kaum.md"
+Cohesion: 0.50
+Nodes (3): Faktor Berlakunya Peristiwa 13 Mei 1969, Mengapakah Persefahaman antara Kaum Menjadi Unsur Penting, Usaha Kerajaan Mengatasi Rusuhan Kaum 13 Mei 1969
+
+### Community 309 - "7.2-dasar-pendidikan-kebangsaan.md"
+Cohesion: 0.50
+Nodes (3): Laporan Jawatankuasa Kabinet, Laporan Rahman Talib, Pembentukan Dasar Pendidikan Kebangsaan
+
+### Community 310 - "8.1-pembentukan-dasar-ekonomi-baru-deb.md"
+Cohesion: 0.50
+Nodes (3): Isu Sosioekonomi, Latar Belakang Pembentukan DEB, Matlamat Dasar Ekonomi Baru (DEB)
+
+### Community 311 - "9.5-cabaran-mengukuhkan-dasar-luar.md"
+Cohesion: 0.50
+Nodes (3): Cabaran Keselamatan dan Pertahanan, Cabaran Politik Antarabangsa, Cabaran Politik Serantau
+
+### Community 312 - "Persediaan Menyambut Pemasyhuran Kemerdekaan Negara"
+Cohesion: 0.50
+Nodes (3): Peranan Jawatankuasa Persediaan Fizikal, Peranan Jawatankuasa Sambutan, Persediaan Menyambut Pemasyhuran Kemerdekaan Negara
+
+### Community 313 - "10.4-kesan-kemerdekaan-terhadap-negara-kita.md"
+Cohesion: 0.50
+Nodes (3): Kesan Ekonomi, Kesan Politik, Kesan Sosial
+
+### Community 314 - "4.1-british-military-administration.md"
+Cohesion: 0.50
+Nodes (3): Halangan British dalam Melaksanakan BMA di Tanah Melayu, Pengajaran daripada Pentadbiran BMA di Tanah Melayu, Sebab British Melaksanakan Pentadbiran BMA
+
+### Community 315 - "4.2-gagasan-malayan-union.md"
+Cohesion: 0.50
+Nodes (3): Cara Generasi Muda Mempertahankan Maruah Bangsa dan Negara, Ciri-Ciri Malayan Union, Latar Belakang Pembentukan Malayan Union
+
+### Community 316 - "5.2-faktor-penubuhan-persekutuan-tanah-melayu-1948.md"
+Cohesion: 0.50
+Nodes (3): Faktor penubuhan Persekutuan Tanah Melayu 1948, Tuntutan Raja-raja Melayu dalam Persekutuan Tanah Melayu 1948, Usaha ke arah pembentukan Persekutuan Tanah Melayu 1948
+
+### Community 317 - "8.2-proses-pilihan-raya-umum-pertama.md"
+Cohesion: 0.50
+Nodes (3): Proses Pilihan Raya Majlis Perundangan Persekutuan 1955, Proses Rundingan Sebelum Pilihan Raya Umum Pertama, Syarat Menjadi Pengundi dan Calon dalam Pilihan Raya MPP 1955
+
+### Community 318 - "8.3-penubuhan-majlis-perundangan-persekutuan.md"
+Cohesion: 0.50
+Nodes (3): Kepentingan Pilihan Raya sebagai Lambang Demokrasi, Kesan Pelaksanaan Pilihan Raya Majlis Perundangan Persekutuan 1955, Kesan Penubuhan Majlis Perundangan Persekutuan
+
+### Community 319 - "8.4-peranan-kabinet-pertama-persekutuan-tanah-melayu.md"
+Cohesion: 0.50
+Nodes (3): Kepentingan Kepemimpinan yang Berwibawa, Kepentingan Perkongsian Kuasa dalam Kalangan Masyarakat Berbilang Kaum, Peranan Kabinet Pertama Persekutuan Tanah Melayu
+
+### Community 320 - "9.8-menjunjung-keluhuran-perlembagaan.md"
+Cohesion: 0.50
+Nodes (3): Bagaimanakah Warga Malaysia Menjunjung Keluhuran Perlembagaan Negara, Kepentingan Menjunjung Keluhuran Perlembagaan, Mengapakah Generasi Muda Perlu Menghormati Perlembagaan Negara
+
+## Knowledge Gaps
+- **75 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+
+## Suggested Questions
+_Questions this graph is uniquely positioned to answer:_
+
+- **Why does `react` connect `react` to `MarkdownRenderer.jsx`, `Landing.jsx`, `SectionLabel`, `ClozePaper`, `App.jsx`, `Home.jsx`, `package.json`, `dependencies`, `useCalloutReveal.js`, `topical-study.jsx`, `Chapter.jsx`?**
+  _High betweenness centrality (0.009) - this node is a cross-community bridge._
+- **Should `gen-physics-svgs.mjs` be split into smaller, more focused modules?**
+  _Cohesion score 0.056261343012704176 - nodes in this community are weakly interconnected._
+- **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+- **Should `MarkdownRenderer.jsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.0596078431372549 - nodes in this community are weakly interconnected._
+- **Why does `lucide-react` connect `SectionLabel` to `Landing.jsx`, `ClozePaper`, `react`, `topics.js`, `Home.jsx`, `package.json`, `dependencies`, `topical-study.jsx`, `Chapter.jsx`?**
+  _High betweenness centrality (0.004) - this node is a cross-community bridge._
+- **Should `Landing.jsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
+- **Should `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` be split into smaller, more focused modules?**
+  _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._

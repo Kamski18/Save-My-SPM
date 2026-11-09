@@ -4,9 +4,13 @@ import SectionLabel from '../components/ui/section-label'
 import ContentLanguageBadge from '../components/ui/content-language-badge'
 import TrialCover from '../components/trials/trial-cover'
 import TopicalIndex from '../components/trials/topical-index'
-import { TRIALS } from '../content/trials'
-import { trialTopicTotals } from '../content/trials/topics'
+import { TRIALS, groupTrials } from '../content/trials'
+import { combinedTopicTotals } from '../content/trials/topics'
 import { useTrialRecords } from '../lib/trials'
+
+function countLabel(count, noun) {
+  return `${count} ${noun}${count === 1 ? '' : 's'}`
+}
 
 function bestOf(records, trial) {
   const papers = records?.[trial.id] || {}
@@ -14,6 +18,47 @@ function bestOf(records, trial) {
     .map((paper) => paper?.best)
     .filter((value) => typeof value === 'number')
   return scores.length ? Math.max(...scores) : null
+}
+
+function TrialRow({ trial, best }) {
+  return (
+    <Link
+      to={`/trials/${trial.id}`}
+      data-testid={`trial-card-${trial.id}`}
+      className="group grid transition-colors hover:bg-surface-light dark:hover:bg-white/[0.02] md:grid-cols-[minmax(0,1fr)_11rem]"
+    >
+      <div className="min-w-0 px-1 py-5 md:px-5">
+        <div className="flex flex-wrap items-center gap-2.5">
+          <span className="inline-flex h-5 items-center border border-rule bg-paper-warm px-1.5 text-[9px] font-bold tracking-[0.1em] text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/60">
+            {trial.code}
+          </span>
+          {trial.language === 'bm' && <ContentLanguageBadge showLabel={false} />}
+          {trial.papers.map((paper) => (
+            <span
+              key={paper.id}
+              className="text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/45"
+            >
+              {paper.name} · {paper.marks} marks
+            </span>
+          ))}
+        </div>
+
+        <p className="mt-2 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
+          {trial.blurb}
+        </p>
+      </div>
+
+      <div className="flex items-center justify-between gap-3 border-rule px-1 pb-5 dark:border-rule-dark md:flex-col md:items-end md:justify-center md:gap-2.5 md:border-l md:px-5 md:py-5">
+        <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+          {best == null ? 'Not started' : `Best ${best}%`}
+        </span>
+        <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-graphite transition-colors group-hover:text-school dark:text-paper/75 dark:group-hover:text-school-light">
+          Open trial
+          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+        </span>
+      </div>
+    </Link>
+  )
 }
 
 const HOW = [
@@ -39,33 +84,38 @@ const HOW = [
 
 export default function Trials() {
   const records = useTrialRecords()
+  const groups = groupTrials()
   const paperCount = TRIALS.reduce((total, trial) => total + trial.papers.length, 0)
-  const topicalTotals = TRIALS.reduce(
-    (total, trial) => {
-      const set = trialTopicTotals(trial.id)
-      return {
-        topics: total.topics + set.topics,
-        questions: total.questions + set.questions,
-      }
-    },
-    { topics: 0, questions: 0 },
+  const marksCount = TRIALS.reduce(
+    (total, trial) =>
+      total + trial.papers.reduce((sum, paper) => sum + paper.marks, 0),
+    0,
   )
-  const firstTrial = TRIALS[0]
+  const topicalTotals = combinedTopicTotals()
+  const years = [...new Set(TRIALS.map((trial) => trial.year))].sort((a, b) => a - b)
+  const coverYears =
+    years.length === 1 ? String(years[0]) : `${years[0]}–${years[years.length - 1]}`
+  const coverTrial = {
+    year: coverYears,
+    code: `${TRIALS.length} ${TRIALS.length === 1 ? 'SET' : 'SETS'}`,
+    district: 'ALL SOURCES',
+    language: null,
+  }
 
   return (
     <div className="page-in bg-paper dark:bg-paper-dark">
       <TrialCover
-        trial={firstTrial}
+        trial={coverTrial}
         backTo="/home"
         backLabel="All subjects"
-        eyebrow="Trial papers · 2026"
+        eyebrow={`Trial papers · ${coverYears}`}
         title="Trial papers."
         lead="School trial papers, rebuilt as practice. Sit Paper 1 under exam conditions, or reconstruct Paper 2 from the official marking scheme, one point at a time."
         meta={[
           { label: 'Paper sets', value: String(TRIALS.length).padStart(2, '0') },
           { label: 'Papers', value: String(paperCount).padStart(2, '0') },
-          { label: 'Marks', value: '140' },
-          { label: 'Source', value: 'School trial' },
+          { label: 'Marks', value: String(marksCount) },
+          { label: 'Source', value: TRIALS.length === 1 ? 'School trial' : 'School trials' },
         ]}
       />
 
@@ -74,81 +124,84 @@ export default function Trials() {
           <div>
             <SectionLabel>Archive</SectionLabel>
             <h2 className="mt-2 font-serif text-2xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
-              One paper set.
+              Browse by subject, year and source.
             </h2>
           </div>
           <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
-            {TRIALS.length} set · {paperCount} papers
+            {countLabel(groups.length, 'subject')} · {countLabel(TRIALS.length, 'set')} ·{' '}
+            {countLabel(paperCount, 'paper')}
           </span>
         </div>
 
         <div className="mt-5 border-t border-rule dark:border-rule-dark">
-          {TRIALS.map((trial, index) => {
-            const best = bestOf(records, trial)
+          {groups.map(({ subject, years: subjectYears }) => {
+            const subjectCount = subjectYears.reduce(
+              (total, year) =>
+                total + year.places.reduce((sum, place) => sum + place.trials.length, 0),
+              0,
+            )
+
             return (
-              <Link
-                key={trial.id}
-                to={`/trials/${trial.id}`}
-                data-testid={`trial-card-${trial.id}`}
-                className="group grid border-b border-rule transition-colors hover:bg-surface-light dark:border-rule-dark dark:hover:bg-white/[0.02] md:grid-cols-[10rem_minmax(0,1fr)_11rem]"
+              <section
+                key={subject}
+                className="border-b border-rule py-7 last:border-b-0 dark:border-rule-dark"
               >
-                <div className="flex items-baseline justify-between gap-3 border-rule px-1 py-5 dark:border-rule-dark md:block md:border-r md:px-5 md:py-6">
-                  <div>
-                    <div className="font-serif text-4xl leading-none tracking-[-0.04em] text-graphite dark:text-paper">
-                      {trial.year}
-                    </div>
-                    <div className="mt-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
-                      {trial.state}
-                    </div>
-                    <div className="mt-0.5 text-[13px] font-semibold text-graphite-soft dark:text-paper/65">
-                      {trial.district}
-                    </div>
-                  </div>
-                  <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35 md:mt-5 md:block">
-                    {String(index + 1).padStart(2, '0')} / {String(TRIALS.length).padStart(2, '0')}
-                  </span>
-                </div>
-
-                <div className="min-w-0 px-1 py-5 md:px-5 md:py-6">
-                  <div className="flex flex-wrap items-center gap-2.5">
-                    <span className="inline-flex h-5 items-center border border-rule bg-paper-warm px-1.5 text-[9px] font-bold tracking-[0.1em] text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/60">
-                      {trial.code}
-                    </span>
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
-                      {trial.subject}
-                    </span>
-                    {trial.language === 'bm' && <ContentLanguageBadge showLabel={false} />}
-                  </div>
-
-                  <h3 className="mt-2 font-serif text-[1.75rem] leading-tight tracking-[-0.025em] text-graphite dark:text-paper">
-                    {trial.district} trial
+                <div className="flex flex-wrap items-end justify-between gap-2">
+                  <h3 className="font-serif text-3xl leading-none tracking-[-0.03em] text-graphite dark:text-paper">
+                    {subject}
                   </h3>
-                  <p className="mt-1.5 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
-                    {trial.blurb}
-                  </p>
-
-                  <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1.5 border-t border-rule pt-3 dark:border-rule-dark">
-                    {trial.papers.map((paper) => (
-                      <span
-                        key={paper.id}
-                        className="text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/45"
-                      >
-                        {paper.name} · {paper.marks} marks
-                      </span>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="flex items-center justify-between gap-3 border-rule px-1 pb-5 dark:border-rule-dark md:flex-col md:items-end md:justify-center md:gap-2.5 md:border-l md:px-5 md:py-6">
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
-                    {best == null ? 'Not started' : `Best ${best}%`}
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-graphite transition-colors group-hover:text-school dark:text-paper/75 dark:group-hover:text-school-light">
-                    Open trial
-                    <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+                    {countLabel(subjectCount, 'set')} · {countLabel(subjectYears.length, 'year')}
                   </span>
                 </div>
-              </Link>
+
+                <div className="mt-5 space-y-6">
+                  {subjectYears.map(({ year, places }) => {
+                    const yearCount = places.reduce(
+                      (total, place) => total + place.trials.length,
+                      0,
+                    )
+
+                    return (
+                      <div key={year}>
+                        <div className="flex flex-wrap items-baseline justify-between gap-2">
+                          <h4 className="font-serif text-2xl leading-none tracking-[-0.03em] text-graphite dark:text-paper">
+                            {year}
+                          </h4>
+                          <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+                            {countLabel(yearCount, 'set')} · {countLabel(places.length, 'source')}
+                          </span>
+                        </div>
+
+                        <div className="mt-3 space-y-4">
+                          {places.map(({ place, trials }) => (
+                            <div key={place}>
+                              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-graphite/15 pb-1.5 dark:border-paper/15">
+                                <span className="font-serif text-lg leading-none tracking-[-0.015em] text-graphite dark:text-paper/85">
+                                  {place}
+                                </span>
+                                <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+                                  {countLabel(trials.length, 'set')}
+                                </span>
+                              </div>
+
+                              <div className="divide-y divide-rule/80 dark:divide-rule-dark/80">
+                                {trials.map((trial) => (
+                                  <TrialRow
+                                    key={trial.id}
+                                    trial={trial}
+                                    best={bestOf(records, trial)}
+                                  />
+                                ))}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )
+                  })}
+                </div>
+              </section>
             )
           })}
         </div>
@@ -173,41 +226,12 @@ export default function Trials() {
             </div>
 
             <p className="mt-3 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
-              Pull every trial question on one chapter into a single set. Answer each question
-              first; the explanation or marking scheme follows. Marks stay in the session and
-              never touch a saved paper attempt.
+              Pull every question on one chapter into a single set, across every trial. Answer
+              each question first; the explanation or marking scheme follows. Marks stay in the
+              session and never touch a saved paper attempt.
             </p>
 
-            <div className="mt-8 space-y-10">
-              {TRIALS.map((trial) => {
-                const totals = trialTopicTotals(trial.id)
-                if (!totals.topics) return null
-
-                return (
-                  <div key={trial.id}>
-                    <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-graphite/20 pb-2 dark:border-paper/15">
-                      <div className="flex flex-wrap items-baseline gap-2.5">
-                        <span className="font-serif text-lg leading-none tracking-[-0.02em] text-graphite dark:text-paper">
-                          {trial.district} {trial.year}
-                        </span>
-                        <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
-                          {trial.subject} · {totals.topics} topics · {totals.questions} questions
-                        </span>
-                      </div>
-                      <Link
-                        to={`/trials/${trial.id}`}
-                        className="inline-flex items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-school dark:text-paper/40 dark:hover:text-school-light"
-                      >
-                        Trial overview
-                        <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
-                      </Link>
-                    </div>
-
-                    <TopicalIndex trial={trial} className="mt-5" />
-                  </div>
-                )
-              })}
-            </div>
+            <TopicalIndex className="mt-8" />
           </div>
         </section>
       )}
@@ -233,7 +257,7 @@ export default function Trials() {
           </div>
 
           <p className="mt-8 border-t border-rule pt-4 text-[10px] uppercase tracking-[0.12em] text-graphite-muted dark:border-rule-dark dark:text-paper/35">
-            Source · {firstTrial.source}
+            Source · School trial papers, rebuilt from their official marking schemes.
           </p>
         </div>
       </section>

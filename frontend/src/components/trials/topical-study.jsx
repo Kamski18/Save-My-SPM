@@ -3,6 +3,7 @@ import { Check, PartyPopper, RotateCcw, Sparkles, X } from 'lucide-react'
 import SectionLabel from '../ui/section-label'
 import Markdown from '../Markdown'
 import ClozePart from './cloze-part'
+import { getTrial } from '../../content/trials'
 import { partScore } from '../../lib/trials'
 
 const LETTERS = ['A', 'B', 'C', 'D']
@@ -57,8 +58,8 @@ function McqCard({
   const gotIt = checked && picked === correct
   const message = checked
     ? gotIt
-      ? pickMessage(PRAISE, `p1-${question.n}`)
-      : pickMessage(NUDGE, `p1-${question.n}`)
+      ? pickMessage(PRAISE, `p1-${question.key}`)
+      : pickMessage(NUDGE, `p1-${question.key}`)
     : null
 
   function choose(index) {
@@ -68,12 +69,12 @@ function McqCard({
 
   return (
     <article
-      data-testid={`topical-p1-${question.n}`}
+      data-testid={`topical-p1-${question.key}`}
       className="border border-rule bg-surface-light shadow-soft dark:border-rule-dark dark:bg-surface-dark"
     >
       <header className="flex flex-wrap items-center justify-between gap-2 border-b border-rule card-region py-4 dark:border-rule-dark">
         <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35">
-          Paper 1 · Question {String(question.n).padStart(2, '0')}
+          {question.trialLabel} · Paper 1 · Question {String(question.n).padStart(2, '0')}
         </span>
         <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
           1 mark
@@ -228,13 +229,14 @@ function ClozeCard({
 }) {
   return (
     <article
-      data-testid={`topical-p2-${question.n}`}
+      data-testid={`topical-p2-${question.key}`}
       className="border border-rule bg-surface-light shadow-soft dark:border-rule-dark dark:bg-surface-dark"
     >
       <header className="flex flex-wrap items-start justify-between gap-3 border-b border-rule card-region py-4 dark:border-rule-dark">
         <div className="min-w-0">
           <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35">
-            Paper 2 · Bahagian {section} · Question {String(question.n).padStart(2, '0')}
+            {question.trialLabel} · Paper 2 · Bahagian {section} · Question{' '}
+            {String(question.n).padStart(2, '0')}
           </div>
           {question.stimulus && (
             <p className="mt-1 max-w-2xl text-[12.5px] leading-6 text-graphite-soft dark:text-paper/60">
@@ -248,17 +250,20 @@ function ClozeCard({
       </header>
 
       <div className="card-region divide-y divide-rule/70 dark:divide-rule-dark/70">
-        {question.parts.map((part) => (
-          <ClozePart
-            key={part.id}
-            part={part}
-            values={values[part.id] || []}
-            checked={Boolean(checked[part.id])}
-            onChange={(next) => onChange(part.id, next)}
-            onCheck={() => onCheck(part.id)}
-            onReset={() => onReset(part.id)}
-          />
-        ))}
+        {question.parts.map((part) => {
+          const partKey = `${question.key}-${part.id}`
+          return (
+            <ClozePart
+              key={partKey}
+              part={part}
+              values={values[partKey] || []}
+              checked={Boolean(checked[partKey])}
+              onChange={(next) => onChange(partKey, next)}
+              onCheck={() => onCheck(partKey)}
+              onReset={() => onReset(partKey)}
+            />
+          )
+        })}
       </div>
     </article>
   )
@@ -267,7 +272,7 @@ function ClozeCard({
 // Answer-first practice: the student picks MCQ letters and completes cloze
 // blanks before the explanation or marking scheme becomes available. Marks are
 // session-only and never touch a saved paper attempt.
-export default function TopicalStudy({ trial, topic, paper1, paper2 }) {
+export default function TopicalStudy({ topic, sources }) {
   const [explanations, setExplanations] = useState(() => new Set())
   const [p1Picks, setP1Picks] = useState(() => ({}))
   const [p2Values, setP2Values] = useState(() => ({}))
@@ -278,49 +283,74 @@ export default function TopicalStudy({ trial, topic, paper1, paper2 }) {
     setP1Picks({})
     setP2Values({})
     setP2Checked({})
-  }, [trial.id, topic.id])
+  }, [topic.id])
 
+  // Question numbers repeat across trials, so every question and part key is
+  // namespaced by trial before it reaches state or a test id.
   const p1 = useMemo(
     () =>
-      paper1.questions
-        .filter((question) => topic.paper1.includes(question.n))
-        .sort((a, b) => a.n - b.n),
-    [paper1, topic],
+      sources.flatMap((source) => {
+        const trial = getTrial(source.trialId)
+        const trialLabel = trial ? `${trial.district} ${trial.year}` : source.trialId
+
+        return source.paper1.questions
+          .filter((question) => source.paper1Numbers.includes(question.n))
+          .sort((a, b) => a.n - b.n)
+          .map((question) => ({
+            ...question,
+            key: `${source.trialId}-${question.n}`,
+            trialLabel,
+          }))
+      }),
+    [sources],
   )
 
   const p2 = useMemo(
     () =>
-      paper2.sections
-        .flatMap((section) =>
-          section.questions.map((question) => ({ ...question, section: section.id })),
-        )
-        .filter((question) => topic.paper2.includes(question.n))
-        .sort((a, b) => a.n - b.n),
-    [paper2, topic],
+      sources.flatMap((source) => {
+        const trial = getTrial(source.trialId)
+        const trialLabel = trial ? `${trial.district} ${trial.year}` : source.trialId
+
+        return source.paper2.sections
+          .flatMap((section) =>
+            section.questions.map((question) => ({ ...question, section: section.id })),
+          )
+          .filter((question) => source.paper2Numbers.includes(question.n))
+          .sort((a, b) => a.n - b.n)
+          .map((question) => ({
+            ...question,
+            key: `${source.trialId}-${question.n}`,
+            trialLabel,
+          }))
+      }),
+    [sources],
   )
 
-  const p1Keys = useMemo(() => p1.map((question) => question.n), [p1])
+  const p1Keys = useMemo(() => p1.map((question) => question.key), [p1])
   const p2PartIds = useMemo(
-    () => p2.flatMap((question) => question.parts.map((part) => part.id)),
+    () => p2.flatMap((question) => question.parts.map((part) => `${question.key}-${part.id}`)),
     [p2],
   )
 
-  const p1Answered = p1Keys.filter((n) => p1Picks[n] != null).length
-  const p2CheckedCount = p2PartIds.filter((id) => p2Checked[id]).length
+  const p1Answered = p1Keys.filter((key) => p1Picks[key] != null).length
+  const p2CheckedCount = p2PartIds.filter((key) => p2Checked[key]).length
   const totalItems = p1Keys.length + p2PartIds.length
   const doneItems = p1Answered + p2CheckedCount
   const allDone = totalItems > 0 && doneItems === totalItems
+  const allExplanationsOpen = p1.length > 0 && explanations.size === p1.length
 
   const p1Correct = p1.reduce(
-    (total, question) => total + (p1Picks[question.n] === question.answer ? 1 : 0),
+    (total, question) => total + (p1Picks[question.key] === question.answer ? 1 : 0),
     0,
   )
   const p2Marks = p2.reduce(
     (total, question) =>
       total +
       question.parts.reduce(
-        (sum, part) =>
-          sum + (p2Checked[part.id] ? partScore(part, p2Values[part.id]) : 0),
+        (sum, part) => {
+          const partKey = `${question.key}-${part.id}`
+          return sum + (p2Checked[partKey] ? partScore(part, p2Values[partKey]) : 0)
+        },
         0,
       ),
     0,
@@ -341,7 +371,7 @@ export default function TopicalStudy({ trial, topic, paper1, paper2 }) {
       setExplanations(new Set())
       return
     }
-    setExplanations(new Set(p1.map((question) => `p1-${question.n}`)))
+    setExplanations(new Set(p1.map((question) => `p1-${question.key}`)))
   }
 
   function resetSet() {
@@ -351,15 +381,15 @@ export default function TopicalStudy({ trial, topic, paper1, paper2 }) {
     setExplanations(new Set())
   }
 
-  function retryQuestion(n) {
+  function retryQuestion(key) {
     setP1Picks((previous) => {
       const next = { ...previous }
-      delete next[n]
+      delete next[key]
       return next
     })
     setExplanations((previous) => {
       const next = new Set(previous)
-      next.delete(`p1-${n}`)
+      next.delete(`p1-${key}`)
       return next
     })
   }
@@ -489,15 +519,15 @@ export default function TopicalStudy({ trial, topic, paper1, paper2 }) {
           <div className="mt-5 space-y-5">
             {p1.map((question) => (
               <McqCard
-                key={`${topic.id}-${question.n}`}
+                key={question.key}
                 question={question}
-                picked={p1Picks[question.n]}
-                explanation={explanations.has(`p1-${question.n}`)}
+                picked={p1Picks[question.key]}
+                explanation={explanations.has(`p1-${question.key}`)}
                 onPick={(index) =>
-                  setP1Picks((previous) => ({ ...previous, [question.n]: index }))
+                  setP1Picks((previous) => ({ ...previous, [question.key]: index }))
                 }
-                onToggleExplanation={() => toggleExplanation(`p1-${question.n}`)}
-                onTryAgain={() => retryQuestion(question.n)}
+                onToggleExplanation={() => toggleExplanation(`p1-${question.key}`)}
+                onTryAgain={() => retryQuestion(question.key)}
               />
             ))}
           </div>
@@ -520,7 +550,7 @@ export default function TopicalStudy({ trial, topic, paper1, paper2 }) {
           <div className="mt-5 space-y-5">
             {p2.map((question) => (
               <ClozeCard
-                key={`${topic.id}-${question.n}`}
+                key={question.key}
                 question={question}
                 section={question.section}
                 values={p2Values}

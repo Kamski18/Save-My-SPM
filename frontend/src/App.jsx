@@ -131,8 +131,8 @@ export default function App() {
               <Route path="/bookmarks" element={<Bookmarks />} />
               <Route path="/trials" element={<Trials />} />
               <Route path="/trials/:trialId" element={<Trial />} />
+              <Route path="/trials/topical/:topicId" element={<TopicalTopic />} />
               <Route path="/trials/:trialId/paper/:paperId" element={<TrialPaper />} />
-              <Route path="/trials/:trialId/topical/:topicId" element={<TopicalTopic />} />
               {Object.entries(RENAMED).map(([from, to]) => (
                 <Route
                   key={from}

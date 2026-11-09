@@ -2,9 +2,7 @@ import { Link, useParams } from 'react-router-dom'
 import { ArrowRight, ClipboardCheck, Clock3, Layers } from 'lucide-react'
 import SectionLabel from '../components/ui/section-label'
 import TrialCover from '../components/trials/trial-cover'
-import TopicalIndex from '../components/trials/topical-index'
 import { getTrial } from '../content/trials'
-import { trialTopicTotals } from '../content/trials/topics'
 import { useTrialRecords } from '../lib/trials'
 
 function PaperCard({ trial, paper, best }) {
@@ -109,7 +107,6 @@ export default function Trial() {
   }
 
   const totalMarks = trial.papers.reduce((total, paper) => total + paper.marks, 0)
-  const topicalTotals = trialTopicTotals(trial.id)
 
   return (
     <div className="page-in bg-paper dark:bg-paper-dark">
@@ -183,37 +180,6 @@ export default function Trial() {
             </div>
           </div>
         </div>
-
-        {topicalTotals.topics > 0 && (
-          <section
-            id="topical"
-            aria-labelledby="topical-title"
-            className="mt-10 border-t border-rule pt-6 dark:border-rule-dark"
-          >
-            <div className="flex flex-wrap items-end justify-between gap-3">
-              <div>
-                <SectionLabel>Topical</SectionLabel>
-                <h2
-                  id="topical-title"
-                  className="mt-2 font-serif text-2xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper"
-                >
-                  Study by syllabus topic.
-                </h2>
-              </div>
-              <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
-                {topicalTotals.topics} topics · {topicalTotals.questions} questions
-              </span>
-            </div>
-
-            <p className="mt-3 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
-              Pull every question on one chapter into a single set. Answer each question first;
-              the explanation or marking scheme follows. Marks stay in the session, so studying
-              here never changes a saved paper attempt.
-            </p>
-
-            <TopicalIndex trial={trial} className="mt-5" />
-          </section>
-        )}
 
         <p className="mt-8 border-t border-rule pt-4 text-[10px] uppercase tracking-[0.12em] text-graphite-muted dark:border-rule-dark dark:text-paper/35">
           Source · {trial.source}. Paper 2 is a study reconstruction of the official marking scheme.

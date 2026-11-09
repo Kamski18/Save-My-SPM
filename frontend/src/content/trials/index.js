@@ -41,6 +41,36 @@ export const TRIALS = [
   },
 ]
 
+// Archive order: subject, then newest year, then source place. `place` can name
+// a group like MRSM or SBP; otherwise the district, then the state, is used.
+export function groupTrials(trials = TRIALS) {
+  const subjects = new Map()
+
+  for (const trial of trials) {
+    const place = trial.place || trial.district || trial.state || 'Other'
+    if (!subjects.has(trial.subject)) subjects.set(trial.subject, new Map())
+    const years = subjects.get(trial.subject)
+    if (!years.has(trial.year)) years.set(trial.year, new Map())
+    const places = years.get(trial.year)
+    if (!places.has(place)) places.set(place, [])
+    places.get(place).push(trial)
+  }
+
+  return [...subjects]
+    .sort(([a], [b]) => String(a).localeCompare(String(b)))
+    .map(([subject, years]) => ({
+      subject,
+      years: [...years]
+        .sort(([a], [b]) => Number(b) - Number(a))
+        .map(([year, places]) => ({
+          year,
+          places: [...places]
+            .sort(([a], [b]) => String(a).localeCompare(String(b)))
+            .map(([place, trials]) => ({ place, trials })),
+        })),
+    }))
+}
+
 export function getTrial(id) {
   return TRIALS.find((trial) => trial.id === id) || null
 }

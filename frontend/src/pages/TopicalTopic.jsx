@@ -6,7 +6,7 @@ import TrialCover from '../components/trials/trial-cover'
 import TopicalStudy from '../components/trials/topical-study'
 import { getTrial, loadTrialPaper } from '../content/trials'
 import {
-  getTrialTopic,
+  getCombinedTopic,
   topicQuestionCount,
 } from '../content/trials/topics'
 
@@ -28,27 +28,36 @@ function Message({ eyebrow, title, body, children }) {
 }
 
 export default function TopicalTopic() {
-  const { trialId, topicId } = useParams()
-  const trial = getTrial(trialId)
-  const topic = getTrialTopic(trialId, topicId)
-  const trialKey = trial?.id
+  const { topicId } = useParams()
+  const topic = getCombinedTopic(topicId)
+  const topicKey = topic?.id
 
   const [data, setData] = useState(null)
   const [error, setError] = useState(false)
   const [reloadKey, setReloadKey] = useState(0)
 
   useEffect(() => {
-    if (!trialKey) return undefined
+    if (!topic) return undefined
     let alive = true
     setData(null)
     setError(false)
 
-    Promise.all([
-      loadTrialPaper(trialKey, 'paper-1'),
-      loadTrialPaper(trialKey, 'paper-2'),
-    ])
-      .then(([paper1, paper2]) => {
-        if (alive) setData({ paper1, paper2 })
+    Promise.all(
+      topic.sources.map((source) =>
+        Promise.all([
+          loadTrialPaper(source.trialId, 'paper-1'),
+          loadTrialPaper(source.trialId, 'paper-2'),
+        ]).then(([paper1, paper2]) => ({
+          trialId: source.trialId,
+          paper1Numbers: source.paper1,
+          paper2Numbers: source.paper2,
+          paper1,
+          paper2,
+        })),
+      ),
+    )
+      .then((sources) => {
+        if (alive) setData(sources)
       })
       .catch(() => {
         if (alive) setError(true)
@@ -57,26 +66,38 @@ export default function TopicalTopic() {
     return () => {
       alive = false
     }
-  }, [trialKey, reloadKey])
+  }, [topicKey, reloadKey])
 
-  if (!trial || !topic) {
+  if (!topic) {
     return (
       <Message
         eyebrow="404"
         title="Topic not found."
-        body="This study set may have moved, or the topic is not part of this trial."
+        body="This study set may have moved, or the topic is not part of any trial yet."
       >
         <Link
-          to={trial ? `/trials/${trial.id}` : '/trials'}
+          to="/trials#topical"
           className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-          {trial ? 'Trial overview' : 'All trial papers'}
+          All topics
         </Link>
       </Message>
     )
   }
 
+  const trials = topic.sources
+    .map((source) => getTrial(source.trialId))
+    .filter(Boolean)
+  const coverTrial = {
+    year: [...new Set(trials.map((trial) => trial.year))].join(' · '),
+    code: 'Topical',
+    district: trials.length === 1 ? trials[0].district : `${trials.length} trials`,
+    language:
+      trials.length > 0 && trials.every((trial) => trial.language === 'bm')
+        ? 'bm'
+        : null,
+  }
   const chapterLabel = String(topic.chapter).padStart(2, '0')
   const p1Count = topic.paper1.length
   const p2Count = topic.paper2.length
@@ -85,12 +106,12 @@ export default function TopicalTopic() {
   return (
     <div className="page-in bg-paper dark:bg-paper-dark">
       <TrialCover
-        trial={trial}
-        backTo={`/trials/${trial.id}#topical`}
-        backLabel="Trial overview"
+        trial={coverTrial}
+        backTo="/trials#topical"
+        backLabel="All topics"
         eyebrow={`Topical · ${topic.form} · Chapter ${chapterLabel}`}
         title={topic.title}
-        lead="Answer every question tagged to this chapter, from both papers. Each answer is marked instantly, then you can check the explanation or marking scheme."
+        lead="Answer every question tagged to this chapter across every trial, from both papers. Each answer is marked instantly, then you can check the explanation or marking scheme."
         meta={[
           { label: 'Form', value: topic.form },
           { label: 'Chapter', value: chapterLabel },
@@ -107,7 +128,8 @@ export default function TopicalTopic() {
             Read the chapter
           </Link>
           <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-white/30">
-            {total} {total === 1 ? 'question' : 'questions'} in this set
+            {total} {total === 1 ? 'question' : 'questions'} from{' '}
+            {trials.length} {trials.length === 1 ? 'trial' : 'trials'}
           </span>
         </div>
       </TrialCover>
@@ -169,38 +191,25 @@ export default function TopicalTopic() {
             </div>
 
             <div data-testid="topical-study">
-              <TopicalStudy
-                trial={trial}
-                topic={topic}
-                paper1={data.paper1}
-                paper2={data.paper2}
-              />
+              <TopicalStudy topic={topic} sources={data} />
             </div>
           </>
         )}
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
           <Link
-            to={`/trials/${trial.id}#topical`}
+            to="/trials#topical"
             className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
           >
             <ArrowLeft className="h-3 w-3" aria-hidden="true" />
-            Trial overview
+            All topics
           </Link>
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <Link
-              to={`/trials/${trial.id}/paper/paper-1`}
-              className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-school dark:text-paper/40 dark:hover:text-school-light"
-            >
-              Sit Paper 1
-            </Link>
-            <Link
-              to={`/trials/${trial.id}/paper/paper-2`}
-              className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-school dark:text-paper/40 dark:hover:text-school-light"
-            >
-              Sit Paper 2
-            </Link>
-          </div>
+          <Link
+            to="/trials"
+            className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-school dark:text-paper/40 dark:hover:text-school-light"
+          >
+            All trial papers
+          </Link>
         </div>
       </main>
     </div>

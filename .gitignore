@@ -2,6 +2,7 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+/.obsidian/
 *.swp
 *.swo
 .idea/
@@ -33,7 +34,7 @@ opencode.jsonc
 .mcp.json
 .freebuff/
 .venv/
-frontend/skills-lock.json
+skills-lock.json
 
 # --- Scratch space and generated artifacts ----------------------------------
 temp/

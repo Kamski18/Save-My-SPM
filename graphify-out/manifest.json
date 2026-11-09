@@ -1,0 +1,4358 @@
+{
+  "frontend/package.json": {
+    "mtime": 1793922869.5817838,
+    "seen": 1794187157.190438,
+    "ast_hash": "f8ee5ed3148fe9c7d61305da303bc06f",
+    "semantic_hash": ""
+  },
+  "frontend/postcss.config.js": {
+    "mtime": 1790508796.529052,
+    "seen": 1794187157.1904447,
+    "ast_hash": "5b84f4567208c7c747079c0477373231",
+    "semantic_hash": ""
+  },
+  "frontend/scripts/optimize-images.py": {
+    "mtime": 1792567132.7529051,
+    "seen": 1794187157.1904476,
+    "ast_hash": "fcd2eebdcc221ea4d7ea0215179a9ff9",
+    "semantic_hash": ""
+  },
+  "frontend/scripts/responsive-images.py": {
+    "mtime": 1792569096.387451,
+    "seen": 1794187157.1904492,
+    "ast_hash": "aafe58c150f8014dac9860fb1a6c6bee",
+    "semantic_hash": ""
+  },
+  "frontend/src/App.jsx": {
+    "mtime": 1794185816.1878667,
+    "seen": 1794187157.1904504,
+    "ast_hash": "e489f5e3c04dd0f25760ddc6cbef6e87",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/AdaptiveCursor.jsx": {
+    "mtime": 1793675619.8021097,
+    "seen": 1794187157.1904519,
+    "ast_hash": "43133e1df05463a0b4fd02ef64705b7f",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/BookmarkButton.jsx": {
+    "mtime": 1793672307.2333448,
+    "seen": 1794187157.1904535,
+    "ast_hash": "c1cd8fa2128559fb2506e79a8c6f0e1c",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ChapterCard.jsx": {
+    "mtime": 1793095625.8815937,
+    "seen": 1794187157.1904542,
+    "ast_hash": "97931f293e4aa84895cf61464618a4c8",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ChapterQuestions.jsx": {
+    "mtime": 1793927351.4827824,
+    "seen": 1794187157.1904554,
+    "ast_hash": "79070b2293d3c27f4a14957f68529105",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/DownloadPdfMenu.jsx": {
+    "mtime": 1793677743.4429288,
+    "seen": 1794187157.1904566,
+    "ast_hash": "776dfcb3d89ee3df310fc24966fcdef5",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/EconChart.jsx": {
+    "mtime": 1793591600.7592037,
+    "seen": 1794187157.1904573,
+    "ast_hash": "0173b1d2b4024780aac309df905a495f",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/Flashcard.jsx": {
+    "mtime": 1793934513.250466,
+    "seen": 1794187157.1904588,
+    "ast_hash": "327196cdd28cf76a8697f5c1eb509123",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/Footer.jsx": {
+    "mtime": 1793494013.6513457,
+    "seen": 1794187157.19046,
+    "ast_hash": "5687c2ac39ccbd346d922e7909d6726a",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/FormTabs.jsx": {
+    "mtime": 1793672307.234307,
+    "seen": 1794187157.190461,
+    "ast_hash": "569c24d67ea0f25778b237153f140ad9",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/Markdown.jsx": {
+    "mtime": 1792569537.407883,
+    "seen": 1794187157.1904616,
+    "ast_hash": "bef4b942a190910a9ef8422f47d79c80",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/MarkdownBasic.jsx": {
+    "mtime": 1792569537.407883,
+    "seen": 1794187157.1904628,
+    "ast_hash": "bff3299cec410204d4e36583e7ea6dcd",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/MarkdownRenderer.jsx": {
+    "mtime": 1793591380.9931526,
+    "seen": 1794187157.1904638,
+    "ast_hash": "4051cda60b448b50b6a4615805b33461",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/Navbar.jsx": {
+    "mtime": 1793934985.0091953,
+    "seen": 1794187157.190465,
+    "ast_hash": "51e52d0f8a710cba7887dc75d565fa27",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/QuizResults.jsx": {
+    "mtime": 1793842141.4876232,
+    "seen": 1794187157.1904657,
+    "ast_hash": "f46338b48ebaa083b3f1a864a02274d9",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/SubjectCard.jsx": {
+    "mtime": 1793588516.964384,
+    "seen": 1794187157.190467,
+    "ast_hash": "9d223a4f8d097140cd7a0b02c6cf5666",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/TopicQuiz.jsx": {
+    "mtime": 1793589097.1321938,
+    "seen": 1794187157.1904678,
+    "ast_hash": "296ac37032965eef94c9e50eb59d1e00",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/TreeDiagram.jsx": {
+    "mtime": 1793587387.8526843,
+    "seen": 1794187157.1904685,
+    "ast_hash": "02e8e733faeeee51ae63668504bdf7f8",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/trials/cloze-paper.jsx": {
+    "mtime": 1793672307.234636,
+    "seen": 1794187157.1904705,
+    "ast_hash": "b5712821407fbf81957f2804cea09c66",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/trials/cloze-part.jsx": {
+    "mtime": 1793494126.8279464,
+    "seen": 1794187157.1904714,
+    "ast_hash": "8dd132bc092e4c5275278f02cc73b44a",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/trials/finish-dialog.jsx": {
+    "mtime": 1793494161.6042385,
+    "seen": 1794187157.1904724,
+    "ast_hash": "ee8e9b63d4541fe33ec955b61fba1cb0",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/trials/mcq-paper.jsx": {
+    "mtime": 1793672307.2350266,
+    "seen": 1794187157.1904736,
+    "ast_hash": "eeff2f13a766d23a8c94b9f9bdcc72b2",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/trials/topical-index.jsx": {
+    "mtime": 1794185800.624827,
+    "seen": 1794187157.1904745,
+    "ast_hash": "1dbecdf83a5a7e9531dead06d1590822",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/trials/topical-study.jsx": {
+    "mtime": 1794185866.5015092,
+    "seen": 1794187157.1904752,
+    "ast_hash": "c15ba3893f5649b553f6f8835fe32743",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/trials/trial-cover.jsx": {
+    "mtime": 1793672307.2352483,
+    "seen": 1794187157.1904762,
+    "ast_hash": "56617a2268d7f762308828fd17c5415f",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/trials/trial-summary.jsx": {
+    "mtime": 1793494142.2935996,
+    "seen": 1794187157.1904774,
+    "ast_hash": "d67ab579469e48cfa2c21f463ca24cee",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui/content-language-badge.jsx": {
+    "mtime": 1793672307.235474,
+    "seen": 1794187157.190478,
+    "ast_hash": "eb5373d7634dbe593db4a2807cfbc1d7",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui/count-up.jsx": {
+    "mtime": 1793095574.959499,
+    "seen": 1794187157.190479,
+    "ast_hash": "efad22fbd90181a5e14abe276c0be7fb",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui/reveal.jsx": {
+    "mtime": 1792563393.1272166,
+    "seen": 1794187157.1904802,
+    "ast_hash": "c379537d561d5552995475cd1b71c2bc",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui/section-label.jsx": {
+    "mtime": 1793672307.2356775,
+    "seen": 1794187157.1904814,
+    "ast_hash": "fda41356624aebcb1f748d8d6e48c530",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui/spotlight-card.jsx": {
+    "mtime": 1793494075.4024436,
+    "seen": 1794187157.1904821,
+    "ast_hash": "514fe552affd14ceb5e21fa68c0aadac",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui/stat-chip.jsx": {
+    "mtime": 1793672307.2358658,
+    "seen": 1794187157.1904829,
+    "ast_hash": "3bcf0d163c1d316e74ec9e3bb4705d73",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/addmath_form4.json": {
+    "mtime": 1793798248.9626572,
+    "seen": 1794187157.190484,
+    "ast_hash": "cd7bdbdb0ffd18f4ae9e72efe19af892",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/chemistry-form-4.json": {
+    "mtime": 1793926980.9858804,
+    "seen": 1794187157.190485,
+    "ast_hash": "d4481bd5ed6abf66b83b77260be80634",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/chemistry-form-5.json": {
+    "mtime": 1793927114.1725128,
+    "seen": 1794187157.1904857,
+    "ast_hash": "e4a0906ace120ee3109aa1f28df19baf",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/ekonomi-t4.json": {
+    "mtime": 1793668837.1134005,
+    "seen": 1794187157.1904864,
+    "ast_hash": "cc5de5297288a95e254e9f52fba23f84",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/ekonomi.json": {
+    "mtime": 1793668837.1925564,
+    "seen": 1794187157.1904879,
+    "ast_hash": "5df4497b5d444ee3370bf9d8efa37438",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/files.js": {
+    "mtime": 1793449018.598086,
+    "seen": 1794187157.1904886,
+    "ast_hash": "d1f07494665661db52ed205f26f943e4",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/math_form4.json": {
+    "mtime": 1793452060.1550825,
+    "seen": 1794187157.1904895,
+    "ast_hash": "cf3fa10593d0a74e3dfa7a3e9e42e42d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/math_form5.json": {
+    "mtime": 1793451518.1767788,
+    "seen": 1794187157.190491,
+    "ast_hash": "4c6ca26671bcc8ac37c8c8f16ab87cd8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/physics.json": {
+    "mtime": 1793800123.9763288,
+    "seen": 1794187157.190492,
+    "ast_hash": "7f25d5c94f4b06ce0f9bd31ec7bb35e2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/sejarah-t4.json": {
+    "mtime": 1792552991.8755167,
+    "seen": 1794187157.1904929,
+    "ast_hash": "377ce7902c15490153129b0830e08569",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/sejarah.json": {
+    "mtime": 1792552991.8683603,
+    "seen": 1794187157.1904936,
+    "ast_hash": "3a5b021356684e6ecd2d7963414743b2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/subjects.js": {
+    "mtime": 1793449502.407643,
+    "seen": 1794187157.1904948,
+    "ast_hash": "60b447e374ee4997b0115d9855f545fe",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/trials/index.js": {
+    "mtime": 1794186260.0518868,
+    "seen": 1794187157.1904955,
+    "ast_hash": "dc4ccb9bf0276595f76874f1c4a488ee",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/trials/index.test.js": {
+    "mtime": 1794186260.0843391,
+    "seen": 1794187157.1904964,
+    "ast_hash": "9c4caa401f56f2c567028766b27130ad",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/trials/sejarah-batu-pahat-2026.paper1.json": {
+    "mtime": 1793102552.72311,
+    "seen": 1794187157.1904976,
+    "ast_hash": "1efd915ccf1b5efa856b60fbb01c8fba",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/trials/sejarah-batu-pahat-2026.paper2.json": {
+    "mtime": 1793102678.2782125,
+    "seen": 1794187157.1904984,
+    "ast_hash": "0d8ffefbc85aeefc6b579d68007cb346",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/trials/topics.js": {
+    "mtime": 1794185794.5296202,
+    "seen": 1794187157.1904993,
+    "ast_hash": "0272d4737967081b4b2485ceb3ecb120",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/trials/topics.test.js": {
+    "mtime": 1794185881.512194,
+    "seen": 1794187157.1905,
+    "ast_hash": "1d1e7cdc88decd558af9b40e836e2ead",
+    "semantic_hash": ""
+  },
+  "frontend/src/image-dimensions.json": {
+    "mtime": 1793922793.1703901,
+    "seen": 1794187157.1905012,
+    "ast_hash": "c4cf4fa51fd924c31c4d90b0354a67b4",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/content.js": {
+    "mtime": 1793798248.9622712,
+    "seen": 1794187157.190502,
+    "ast_hash": "a14ede9705782cdddd8226a79ef3b7b5",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/econ-charts.js": {
+    "mtime": 1793667315.9546533,
+    "seen": 1794187157.190503,
+    "ast_hash": "6dd8433b34dd68a8ca4a3863ee682607",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/gsap.js": {
+    "mtime": 1793098324.3472548,
+    "seen": 1794187157.1905038,
+    "ast_hash": "4306f5fdc5ebb49557a3bbc96f2d9afd",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/hooks.js": {
+    "mtime": 1793095538.3139007,
+    "seen": 1794187157.1905048,
+    "ast_hash": "de58b1e473ff4d400ee9dc4c1be4cddb",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/i18n.js": {
+    "mtime": 1793100744.5417354,
+    "seen": 1794187157.1905055,
+    "ast_hash": "c08e9d3d5ffe01b78d3c7160e94fe22c",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/markdown-processing.js": {
+    "mtime": 1792569930.04224,
+    "seen": 1794187157.1905065,
+    "ast_hash": "4d3e11a81757f59bc981c888aeca9866",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/print.js": {
+    "mtime": 1790508797.3821628,
+    "seen": 1794187157.1905074,
+    "ast_hash": "ad9615956bf45670d402644ff0f9d6b4",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/quiz-choices.js": {
+    "mtime": 1793590025.0423934,
+    "seen": 1794187157.1905084,
+    "ast_hash": "ce5ef937b8aaebbc7ef007fc2b0afc77",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/quiz-choices.test.js": {
+    "mtime": 1793589975.2348964,
+    "seen": 1794187157.190509,
+    "ast_hash": "4fa57cebc58f4700a4b28671b471f851",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/route-preload.js": {
+    "mtime": 1792550760.334119,
+    "seen": 1794187157.1905098,
+    "ast_hash": "cc8516993abeb52f610177eedc6e55f0",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/search.js": {
+    "mtime": 1792536955.9604816,
+    "seen": 1794187157.1905107,
+    "ast_hash": "185c29c10975d31120f18ac79c9fd200",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/shuffle.js": {
+    "mtime": 1793589147.1840305,
+    "seen": 1794187157.1905117,
+    "ast_hash": "cfbeb733a0594f6cf3d6d17785df6a1e",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/tree-diagram.js": {
+    "mtime": 1793587177.9552374,
+    "seen": 1794187157.1905127,
+    "ast_hash": "b94835bb3d552f9d1c620ad80ba188ac",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/tree-diagram.test.js": {
+    "mtime": 1793587261.6236126,
+    "seen": 1794187157.1905134,
+    "ast_hash": "23bea787c1a8b1b5dad877b9c8209e2e",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/trials.js": {
+    "mtime": 1793589123.324248,
+    "seen": 1794187157.190514,
+    "ast_hash": "6982e107c334b0ec45dd66b4efd81720",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/useCalloutReveal.js": {
+    "mtime": 1793841190.1857257,
+    "seen": 1794187157.1905153,
+    "ast_hash": "3e21c4a4ae7c3fa91891997894a24b7a",
+    "semantic_hash": ""
+  },
+  "frontend/src/main.jsx": {
+    "mtime": 1791699744.5141146,
+    "seen": 1794187157.190516,
+    "ast_hash": "e0bd338198a83c67372475dddeb2b107",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Bookmarks.jsx": {
+    "mtime": 1793493081.351235,
+    "seen": 1794187157.190517,
+    "ast_hash": "fef0dec42037e1346e4c15b8fd66d3ac",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Chapter.jsx": {
+    "mtime": 1793927146.8784382,
+    "seen": 1794187157.1905177,
+    "ast_hash": "122385e948bf3fb5a1c6dc50db181691",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Home.jsx": {
+    "mtime": 1793494013.0542789,
+    "seen": 1794187157.1905189,
+    "ast_hash": "23af77d4f1cca26beb6127e25834df43",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Landing.jsx": {
+    "mtime": 1794185355.1404655,
+    "seen": 1794187157.1905196,
+    "ast_hash": "c3086eae7213e9243bbeb9ec21667bb2",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/NotFound.jsx": {
+    "mtime": 1793494044.5101316,
+    "seen": 1794187157.1905203,
+    "ast_hash": "fc37e318621ab37770d72f7a80e55ace",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Subject.jsx": {
+    "mtime": 1793672307.236335,
+    "seen": 1794187157.190521,
+    "ast_hash": "d06513a09fc482c4d58875194d577056",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/TopicalTopic.jsx": {
+    "mtime": 1794185870.0474174,
+    "seen": 1794187157.1905222,
+    "ast_hash": "6946034d05006369d8d59b846a25f411",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Trial.jsx": {
+    "mtime": 1794185806.010206,
+    "seen": 1794187157.190523,
+    "ast_hash": "8cd3f525027153c73b80a55d75d9a9ce",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/TrialPaper.jsx": {
+    "mtime": 1793672307.2367373,
+    "seen": 1794187157.1905239,
+    "ast_hash": "1acd81ca59fb6802c2aa92bdd61978c3",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Trials.jsx": {
+    "mtime": 1794186361.899062,
+    "seen": 1794187157.1905246,
+    "ast_hash": "89a2711382cfff7db7079b4aa9b728df",
+    "semantic_hash": ""
+  },
+  "frontend/tailwind.config.js": {
+    "mtime": 1793095528.7735958,
+    "seen": 1794187157.1905255,
+    "ast_hash": "5bbf9925c5de45e54b635b69afffbde5",
+    "semantic_hash": ""
+  },
+  "frontend/tools/_mcq/f4-c1.json": {
+    "mtime": 1793925977.7732015,
+    "seen": 1794187157.1905262,
+    "ast_hash": "eb7fed4e00180e0ea04135a52e3a3e8b",
+    "semantic_hash": ""
+  },
+  "frontend/tools/_mcq/f4-c2.json": {
+    "mtime": 1793926019.1915042,
+    "seen": 1794187157.190527,
+    "ast_hash": "b57bcbf2d9f91e5a36420f27d1633e09",
+    "semantic_hash": ""
+  },
+  "frontend/tools/_mcq/f4-c3.json": {
+    "mtime": 1793926114.7900581,
+    "seen": 1794187157.1905277,
+    "ast_hash": "6743e27026e148c3f4a2f22a802cb8de",
+    "semantic_hash": ""
+  },
+  "frontend/tools/_mcq/f4-c4.json": {
+    "mtime": 1793926163.2205987,
+    "seen": 1794187157.1905296,
+    "ast_hash": "dff6f8e3c1f4a7bc5661b11471e16766",
+    "semantic_hash": ""
+  },
+  "frontend/tools/_mcq/f4-c5.json": {
+    "mtime": 1793926197.5174918,
+    "seen": 1794187157.1905305,
+    "ast_hash": "64048ffd7a18950d93008c5ccd05b8ed",
+    "semantic_hash": ""
+  },
+  "frontend/tools/_mcq/f4-c6.json": {
+    "mtime": 1793926246.4432938,
+    "seen": 1794187157.1905313,
+    "ast_hash": "56a65e2e2b9cd4149e8af182f59c5e46",
+    "semantic_hash": ""
+  },
+  "frontend/tools/_mcq/f4-c7.json": {
+    "mtime": 1793926327.2425263,
+    "seen": 1794187157.1905322,
+    "ast_hash": "81848db171a26672d01aee5cdded849d",
+    "semantic_hash": ""
+  },
+  "frontend/tools/_mcq/f4-c8.json": {
+    "mtime": 1793926582.1902597,
+    "seen": 1794187157.1905332,
+    "ast_hash": "d4d76d73c2fb7d6218ae904dca467bd0",
+    "semantic_hash": ""
+  },
+  "frontend/tools/apply-mcq.mjs": {
+    "mtime": 1793925991.5845883,
+    "seen": 1794187157.1905339,
+    "ast_hash": "bcc0e67044815ea1b517aa0327e6638b",
+    "semantic_hash": ""
+  },
+  "frontend/tools/gen-physics-svgs.mjs": {
+    "mtime": 1794117531.4479454,
+    "seen": 1794187157.1905346,
+    "ast_hash": "88f644824df646709934e40b47bb612c",
+    "semantic_hash": ""
+  },
+  "frontend/tools/mhchem-notes.mjs": {
+    "mtime": 1794070094.0243223,
+    "seen": 1794187157.1905353,
+    "ast_hash": "013c34eec349af035f9d176707337382",
+    "semantic_hash": ""
+  },
+  "frontend/vercel.json": {
+    "mtime": 1792567232.655734,
+    "seen": 1794187157.1905363,
+    "ast_hash": "b9e7f0834558bd64532773555a2598a8",
+    "semantic_hash": ""
+  },
+  "frontend/vite.config.js": {
+    "mtime": 1794187031.4374802,
+    "seen": 1794187157.1905372,
+    "ast_hash": "90eaa9fc94d5cd70e59faa4b61c40201",
+    "semantic_hash": ""
+  },
+  "verify_chapter.py": {
+    "mtime": 1792323849.5150533,
+    "seen": 1794187157.190538,
+    "ast_hash": "d153d5b0aa8ad3122f1033b304aad63c",
+    "semantic_hash": ""
+  },
+  "CODEBASE-NOTES.md": {
+    "mtime": 1793839368.9580362,
+    "seen": 1794187157.1905391,
+    "ast_hash": "b5d6b4c9d5760bac4c5c4fbf2baf3f84",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1793669914.993135,
+    "seen": 1794187157.1905398,
+    "ast_hash": "4f0a552709738c5ce433e64a05bf48b0",
+    "semantic_hash": ""
+  },
+  "claude_notes/form_4_additional_mathematics_english (1).md": {
+    "mtime": 1793444688.4522085,
+    "seen": 1794187157.1905406,
+    "ast_hash": "9e4abc2d1b9c549011e87c44ca61d6ef",
+    "semantic_hash": ""
+  },
+  "claude_notes/form_4_matematik_tambahan_bahasa_melayu (1).md": {
+    "mtime": 1793444688.4365997,
+    "seen": 1794187157.1905413,
+    "ast_hash": "dd1c971fdb4f8756017a47857baa01a4",
+    "semantic_hash": ""
+  },
+  "claude_notes/matematik-tingkatan-4.md": {
+    "mtime": 1793369755.307407,
+    "seen": 1794187157.1905422,
+    "ast_hash": "aaec04f079c9e28081d1c512f7528060",
+    "semantic_hash": ""
+  },
+  "claude_notes/matematik-tingkatan-5.md": {
+    "mtime": 1793369755.2815156,
+    "seen": 1794187157.1905432,
+    "ast_hash": "12837d0c16d9664cc2282374d93388a9",
+    "semantic_hash": ""
+  },
+  "claude_notes/mathematics-form-4.md": {
+    "mtime": 1793369755.282526,
+    "seen": 1794187157.1905441,
+    "ast_hash": "23a3916916ced03ad64b0e906296d161",
+    "semantic_hash": ""
+  },
+  "claude_notes/mathematics-form-5.md": {
+    "mtime": 1793369755.3381314,
+    "seen": 1794187157.1905448,
+    "ast_hash": "a2da4dcc97fa79898df5f9e9e7c771ad",
+    "semantic_hash": ""
+  },
+  "claude_notes/nota_ekonomi_kssm (1).md": {
+    "mtime": 1793444704.657475,
+    "seen": 1794187157.1905456,
+    "ast_hash": "754edf7859a5a1b1e266a24baa3dbbe5",
+    "semantic_hash": ""
+  },
+  "frontend/README.md": {
+    "mtime": 1793669914.9943469,
+    "seen": 1794187157.1905465,
+    "ast_hash": "64aafd7eeecaed9e390e706bfc1c5da1",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1793096607.0146253,
+    "seen": 1794187157.1905472,
+    "ast_hash": "b29ad2032cdb618f6a70f3f352da12c3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/README.md": {
+    "mtime": 1794186174.6124024,
+    "seen": 1794187157.1905482,
+    "ast_hash": "acee6409b81bfbecf344f67da4c10796",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/1.1-functions-and-composite-functions.md": {
+    "mtime": 1793448086.8184679,
+    "seen": 1794187157.190549,
+    "ast_hash": "3da99476d50622080c51bdf629967437",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/1.2-quadratic-equations-and-roots.md": {
+    "mtime": 1793448086.819519,
+    "seen": 1794187157.19055,
+    "ast_hash": "bd4fe1290a2c2b95d320311432f61d3a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/1.3-finding-vertex-and-maximum-minimum-points.md": {
+    "mtime": 1793448086.819519,
+    "seen": 1794187157.1905508,
+    "ast_hash": "501148be1043855c5a2862b80bee5ea6",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/2.1-simultaneous-linear-and-non-linear-equations.md": {
+    "mtime": 1793448086.820882,
+    "seen": 1794187157.1905518,
+    "ast_hash": "f1884f30a30ffaa09461e4db2a850987",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/2.2-laws-of-logarithms.md": {
+    "mtime": 1793448086.820882,
+    "seen": 1794187157.1905525,
+    "ast_hash": "b5459b5ce47bebc759fa5873f7328f30",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/3.1-division-of-a-line-segment.md": {
+    "mtime": 1793448086.820882,
+    "seen": 1794187157.1905537,
+    "ast_hash": "0f4776f89acc4f3c7a2025e3153e84e8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/4.1-differentiation-finding-gradients.md": {
+    "mtime": 1793448086.820882,
+    "seen": 1794187157.1905544,
+    "ast_hash": "ec58c58ac642e9cfcb90e8bb37cd81fb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/4.2-integration-finding-area-under-curve.md": {
+    "mtime": 1793448086.820882,
+    "seen": 1794187157.190555,
+    "ast_hash": "3c88dfb108d416305e7619324cd578cc",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/bm/1.1-fungsi-dan-fungsi-gubahan.md": {
+    "mtime": 1793798213.3546684,
+    "seen": 1794187157.190556,
+    "ast_hash": "dcd15360add93c0f5f243bb23565e2d6",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/bm/1.2-persamaan-kuadratik-dan-punca.md": {
+    "mtime": 1793798136.897401,
+    "seen": 1794187157.190557,
+    "ast_hash": "c5e0d21f2c3ab23a5d9f86d051ef374c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/bm/1.3-mencari-puncak-dan-titik-maksimum-minimum.md": {
+    "mtime": 1793798147.6514404,
+    "seen": 1794187157.190558,
+    "ast_hash": "59774ed2ac77e0b4e0cc78479673a817",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/bm/2.1-persamaan-serentak-linear-dan-tak-linear.md": {
+    "mtime": 1793798213.376226,
+    "seen": 1794187157.1905587,
+    "ast_hash": "1306fa41aa44063940ba5de8e41308a1",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/bm/2.2-hukum-logaritma.md": {
+    "mtime": 1793798168.2379472,
+    "seen": 1794187157.1905594,
+    "ast_hash": "1dd913e58b5330645c4e946ea1691a7f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/bm/3.1-pembahagian-garis-lurus.md": {
+    "mtime": 1793798176.0428362,
+    "seen": 1794187157.1905606,
+    "ast_hash": "03b5666b74923538448b90d8580ac338",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/bm/4.1-pembezaan-mencari-kecerunan.md": {
+    "mtime": 1793798213.4263961,
+    "seen": 1794187157.1905613,
+    "ast_hash": "3ebd179d5c468b3a70b181656338ae31",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/addmath-f4/bm/4.2-pengamiran-luas-di-bawah-lengkung.md": {
+    "mtime": 1793798213.451156,
+    "seen": 1794187157.190562,
+    "ast_hash": "1d4c73db23cd006f4baffa60e1ab424f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/1.1-development-in-chemistry-field-and-its-importance-in-daily-life.md": {
+    "mtime": 1792304129.2430608,
+    "seen": 1794187157.1905627,
+    "ast_hash": "d086c2c79f170fb552ec024e8878f66b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/1.2-scientific-investigation-in-chemistry.md": {
+    "mtime": 1792304129.2430608,
+    "seen": 1794187157.1905637,
+    "ast_hash": "4723e6c546083be8759c9aafbd88d753",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/1.3-usage-management-and-handling-of-apparatus-and-materials.md": {
+    "mtime": 1794070021.3934546,
+    "seen": 1794187157.1905644,
+    "ast_hash": "c9e7554d41f20288d8e5cbfa8575ee86",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/2.1-basic-concepts-of-matter.md": {
+    "mtime": 1794070104.611104,
+    "seen": 1794187157.1905653,
+    "ast_hash": "f7fb90174c3bc8c3c0c0540a96930010",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/2.2-the-development-of-the-atomic-model.md": {
+    "mtime": 1794108275.6118722,
+    "seen": 1794187157.190566,
+    "ast_hash": "05a38dbe8b5cf2ea5f6fac4ba56e8965",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/2.3-atomic-structure.md": {
+    "mtime": 1794108700.0099595,
+    "seen": 1794187157.190567,
+    "ast_hash": "ddb69c3a72c90e1fc333caacb2f88652",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/2.4-isotopes-and-its-uses.md": {
+    "mtime": 1794108700.010963,
+    "seen": 1794187157.1905677,
+    "ast_hash": "3c8d1018a96da5dab77354c9d4fea0db",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/3.1-relative-atomic-mass-and-relative-molecular-mass.md": {
+    "mtime": 1794108275.6153903,
+    "seen": 1794187157.1905687,
+    "ast_hash": "3f5e300842b3610a24bd0ffd1f5500a3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/3.2-mole-concept.md": {
+    "mtime": 1794070104.6254978,
+    "seen": 1794187157.1905694,
+    "ast_hash": "9d8b9ded8da89b2202a2001d48a31429",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/3.3-chemical-formula.md": {
+    "mtime": 1794070104.6323352,
+    "seen": 1794187157.1905704,
+    "ast_hash": "238b22bd4dd02726920024beff7f47a4",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/3.4-chemical-equation.md": {
+    "mtime": 1794108275.6164057,
+    "seen": 1794187157.190571,
+    "ast_hash": "4750f094b8007d3a6a979ff9851911da",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/4.1-the-development-of-the-periodic-table-of-elements.md": {
+    "mtime": 1794070021.4074304,
+    "seen": 1794187157.190572,
+    "ast_hash": "ceb5ea1a6099ce2c3b3878e2acfd4723",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/4.2-the-arrangement-in-the-periodic-table-of-elements.md": {
+    "mtime": 1794070104.6409233,
+    "seen": 1794187157.1905727,
+    "ast_hash": "e0a459307170e59dd1046463786b9efe",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/4.3-elements-in-group-18.md": {
+    "mtime": 1794070021.40894,
+    "seen": 1794187157.1905735,
+    "ast_hash": "f290b86cde580156095d9a0c63876e07",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/4.4-elements-in-group-1.md": {
+    "mtime": 1794108275.6183999,
+    "seen": 1794187157.1905744,
+    "ast_hash": "8c683936f011b92adbea328946bbecfe",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/4.5-elements-in-group-17.md": {
+    "mtime": 1794108275.6193998,
+    "seen": 1794187157.1905751,
+    "ast_hash": "c31cc4be8ca5e4fdf6efb0f1e0d12512",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/4.6-elements-in-period-3.md": {
+    "mtime": 1794070104.650519,
+    "seen": 1794187157.190576,
+    "ast_hash": "deb51c4cfd45a4f1f93cf92dc0cebc71",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/4.7-transition-elements.md": {
+    "mtime": 1794108275.6193998,
+    "seen": 1794187157.1905768,
+    "ast_hash": "0fdcbc1be7a66c8f54ce8ed9d7989070",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/5.1-basics-of-compound-formation.md": {
+    "mtime": 1794070104.6556094,
+    "seen": 1794187157.1905777,
+    "ast_hash": "b5adf8602166de3301f4d894002f72a9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/5.2-ionic-bond.md": {
+    "mtime": 1794108275.6203992,
+    "seen": 1794187157.1905787,
+    "ast_hash": "de1667dae1cd742cb46f26f332f0833f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/5.3-covalent-bond.md": {
+    "mtime": 1794070104.6597848,
+    "seen": 1794187157.1905794,
+    "ast_hash": "060ddc14caf436dee8096848cbc9fa35",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/5.4-hydrogen-bond.md": {
+    "mtime": 1794070104.6622307,
+    "seen": 1794187157.1905801,
+    "ast_hash": "8b0eb556f195a4c52e4562f52aa0cc5a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/5.5-dative-bond.md": {
+    "mtime": 1794108275.621953,
+    "seen": 1794187157.1905813,
+    "ast_hash": "46b76e16236ee1816885839a19cde52b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/5.6-metallic-bond.md": {
+    "mtime": 1794070104.6666727,
+    "seen": 1794187157.190582,
+    "ast_hash": "9f5756de61c6a5d7461028a62f8b8908",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/5.7-properties-of-ionic-compounds-and-covalent-compounds.md": {
+    "mtime": 1794070104.669701,
+    "seen": 1794187157.190583,
+    "ast_hash": "dc7ab1c58c6a66c384194d733be3e483",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.1-the-role-of-water-in-showing-acidic-and-alkaline-properties.md": {
+    "mtime": 1794108275.6230054,
+    "seen": 1794187157.1905837,
+    "ast_hash": "e45147d8ae8b57d3b45d71f38e34d9dd",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.10-effect-of-heat-on-salts.md": {
+    "mtime": 1794070104.6747088,
+    "seen": 1794187157.1905847,
+    "ast_hash": "16453a56bc6a8695f4d2b816948c3c27",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.11-qualitative-analysis.md": {
+    "mtime": 1794108700.0249815,
+    "seen": 1794187157.1905854,
+    "ast_hash": "2d09fceaf8e093c65da6ff115d4690ee",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.2-ph-value.md": {
+    "mtime": 1794108275.6245263,
+    "seen": 1794187157.190586,
+    "ast_hash": "1fd06827a61f367aea7545c3c042c494",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.3-strength-of-acids-and-alkalis.md": {
+    "mtime": 1794108275.625531,
+    "seen": 1794187157.190587,
+    "ast_hash": "14b4ad7b5f58951b66e97213801f7994",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.4-chemical-properties-of-acids-and-alkalis.md": {
+    "mtime": 1794070104.684744,
+    "seen": 1794187157.190588,
+    "ast_hash": "bb63294c5303770d85a0cee15c646582",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.5-concentration-of-aqueous-solution.md": {
+    "mtime": 1794108275.626578,
+    "seen": 1794187157.1905887,
+    "ast_hash": "7ce0c265440c7d100e32bf27be1b6636",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.6-standard-solution.md": {
+    "mtime": 1794070104.6893084,
+    "seen": 1794187157.1905894,
+    "ast_hash": "5a9802b19b5a74dae10e830692c0ce0b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.7-neutralisation.md": {
+    "mtime": 1794108700.0309546,
+    "seen": 1794187157.1905901,
+    "ast_hash": "74651f69b388039fa66a176417dadb12",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.8-salts-crystals-and-their-uses-in-daily-life.md": {
+    "mtime": 1794070104.6942816,
+    "seen": 1794187157.1905909,
+    "ast_hash": "e1b8f4668e5ae545a0f17550cc4379b9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/6.9-preparation-of-salts.md": {
+    "mtime": 1794108275.6285868,
+    "seen": 1794187157.190592,
+    "ast_hash": "007439ef761e5f3abe035d623670adc7",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/7.1-determining-rate-of-reaction.md": {
+    "mtime": 1794108275.629097,
+    "seen": 1794187157.190593,
+    "ast_hash": "fa91defc2710d367064b8d83579648dc",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/7.2-factors-affecting-rate-of-reactions.md": {
+    "mtime": 1794070104.7061,
+    "seen": 1794187157.1905937,
+    "ast_hash": "bedca66a2713253ee23f44ee060d0657",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/7.3-application-of-factors-that-affect-the-rate-of-reaction-in-daily-life.md": {
+    "mtime": 1794108275.6301026,
+    "seen": 1794187157.190595,
+    "ast_hash": "e3b29f4b5d33fb746360ffcba93931dc",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/7.4-collision-theory.md": {
+    "mtime": 1794070104.7091546,
+    "seen": 1794187157.1905956,
+    "ast_hash": "3b6ddc0256c36a12e0fce58a2f21cd77",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/8.1-alloy-and-its-importance.md": {
+    "mtime": 1794070104.7111664,
+    "seen": 1794187157.1905963,
+    "ast_hash": "f166f4a264e1d0a46bdb9757ac48b377",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/8.2-composition-of-glass-and-its-uses.md": {
+    "mtime": 1794070104.7131662,
+    "seen": 1794187157.190597,
+    "ast_hash": "61a657d772d90a3a0f58d66bcda7621d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/8.3-composition-of-ceramics-and-its-uses.md": {
+    "mtime": 1794070104.7154355,
+    "seen": 1794187157.1905978,
+    "ast_hash": "cee3d426e7193339a8257922715d99ba",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/8.4-composite-materials-and-its-importance.md": {
+    "mtime": 1794070104.7164428,
+    "seen": 1794187157.190599,
+    "ast_hash": "ed58eb2001c8d5ebee42ecf630f564bb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/1.1-oxidation-and-reduction.md": {
+    "mtime": 1794066853.3963256,
+    "seen": 1794187157.1905997,
+    "ast_hash": "b2b139e218b9fb68f0bd2f5d10498726",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/1.2-standard-electrode-potential.md": {
+    "mtime": 1794066853.3991103,
+    "seen": 1794187157.1906004,
+    "ast_hash": "872a2c133c274998a8f037766927478d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/1.3-voltaic-cell.md": {
+    "mtime": 1794066853.4039903,
+    "seen": 1794187157.1906025,
+    "ast_hash": "f8b545570e0bacaca329844015fc9dc1",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/1.4-electrolytic-cell.md": {
+    "mtime": 1794066853.4090579,
+    "seen": 1794187157.1906033,
+    "ast_hash": "542b695cbab69fdd21a1741f2f1a4f42",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/1.5-extraction-of-metal-from-its-ore.md": {
+    "mtime": 1794066853.412066,
+    "seen": 1794187157.1906042,
+    "ast_hash": "d90276f13bd7f02310b4e9f80b1f03fa",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/1.6-rusting.md": {
+    "mtime": 1794066853.4145641,
+    "seen": 1794187157.1906052,
+    "ast_hash": "4157ff549796240f00ce99a373096c2e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/2.1-types-of-carbon-compounds.md": {
+    "mtime": 1794066853.4167318,
+    "seen": 1794187157.1906059,
+    "ast_hash": "fa3624be0de4103c5303b0f202084148",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/2.2-homologous-series.md": {
+    "mtime": 1794066853.4206913,
+    "seen": 1794187157.1906066,
+    "ast_hash": "4481dfa9ff6569dfd9adf6e6a2ee1f74",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md": {
+    "mtime": 1794066853.4261794,
+    "seen": 1794187157.1906075,
+    "ast_hash": "8481c970f06097950871717ef428a42c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/2.4-isomers-and-naming-based-on-iupac-nomenclature.md": {
+    "mtime": 1794066853.430246,
+    "seen": 1794187157.1906085,
+    "ast_hash": "b846ec9467304669f3308e4c0c069ab2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/3.1-heat-change-in-reactions.md": {
+    "mtime": 1794066853.4328318,
+    "seen": 1794187157.1906092,
+    "ast_hash": "09de0ed1731e1b7071f761a4e973717d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/3.2-heat-of-reaction.md": {
+    "mtime": 1794066853.439136,
+    "seen": 1794187157.19061,
+    "ast_hash": "f2565c35ceae5b1195aab45f695bf53f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/3.3-application-of-exothermic-and-endothermic-reactions-in-daily-life.md": {
+    "mtime": 1794066853.4427485,
+    "seen": 1794187157.1906106,
+    "ast_hash": "bb5fc9d78dc03658ab97a34f74ac3c8c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/4.1-polymer.md": {
+    "mtime": 1794066853.4447494,
+    "seen": 1794187157.1906116,
+    "ast_hash": "bd120987e2f673c3fc0f403666657b70",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/4.2-natural-rubber.md": {
+    "mtime": 1794066853.4467542,
+    "seen": 1794187157.1906126,
+    "ast_hash": "7bf7834fa947586d95e73042d6839096",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/4.3-synthetic-rubber.md": {
+    "mtime": 1792304129.2327883,
+    "seen": 1794187157.1906133,
+    "ast_hash": "05f0b803ca816b00dd856e8a978e6bd5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/5.1-oils-and-fats.md": {
+    "mtime": 1794066853.4501522,
+    "seen": 1794187157.1906142,
+    "ast_hash": "78f0d5a21d1e3062b8724a92c4647df6",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/5.2-cleaning-agents.md": {
+    "mtime": 1794066853.4527915,
+    "seen": 1794187157.190615,
+    "ast_hash": "4bcd6587d28cfe88a7642e52de5902c0",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/5.3-food-additives.md": {
+    "mtime": 1794066853.45479,
+    "seen": 1794187157.190616,
+    "ast_hash": "9ff6a6dbfe6a4319008c1e6ae2040ef4",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/5.4-medicines-and-cosmetics.md": {
+    "mtime": 1792304129.2360764,
+    "seen": 1794187157.1906166,
+    "ast_hash": "816f757b757aefe5e9d1c090b26bbe22",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/5.5-application-of-nanotechnology-in-industry.md": {
+    "mtime": 1792304129.2360764,
+    "seen": 1794187157.1906176,
+    "ast_hash": "34ebcc39184a7c53d7eda929811a6785",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/5.6-application-of-green-technology-in-industrial-waste-management.md": {
+    "mtime": 1794066853.461872,
+    "seen": 1794187157.1906183,
+    "ast_hash": "c797e9bfdb230f659b6e5abbe2721a53",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/1.1-pengoksidaan-dan-penurunan.md": {
+    "mtime": 1794066853.4690506,
+    "seen": 1794187157.1906192,
+    "ast_hash": "67f8c95e05666754e7dda55743c2d7a9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/1.2-keupayaan-elektrod-piawai.md": {
+    "mtime": 1794066853.4731042,
+    "seen": 1794187157.1906202,
+    "ast_hash": "72acdcff2e3b9fbea24de15182efacec",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/1.3-sel-voltan.md": {
+    "mtime": 1794066853.475284,
+    "seen": 1794187157.190621,
+    "ast_hash": "935b1859239e4253201d972e3d4887d5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/1.4-sel-elektrolitik.md": {
+    "mtime": 1794066853.4805257,
+    "seen": 1794187157.1906219,
+    "ast_hash": "9b7f8c02273bcbc03f4f73593514f24b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/1.5-pengekstrakan-logam-dari-bijih.md": {
+    "mtime": 1794066853.483534,
+    "seen": 1794187157.1906228,
+    "ast_hash": "5b6838eabf53f426436e8c796a2544aa",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/1.6-pengaratan.md": {
+    "mtime": 1794066853.4865327,
+    "seen": 1794187157.1906235,
+    "ast_hash": "6336a77f0fc76156a4d8284d1737bcfb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/2.1-jenis-sebatian-karbon.md": {
+    "mtime": 1794066853.4890423,
+    "seen": 1794187157.1906242,
+    "ast_hash": "ebd22f56bba33d7aebf4879fbe1ecdaa",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/2.2-siri-homolog.md": {
+    "mtime": 1794066853.4912689,
+    "seen": 1794187157.190625,
+    "ast_hash": "320fe5bfef20892d00bb7207d3440d1c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/2.3-sifat-kimia-dan-salin-tukar.md": {
+    "mtime": 1794066853.4952815,
+    "seen": 1794187157.1906261,
+    "ast_hash": "1de18a5fa3d5b102ced659662b0872d3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f4-bab-1-1.md": {
+    "mtime": 1793669038.0694184,
+    "seen": 1794187157.1906269,
+    "ast_hash": "798b5e7f25f9a66881a003e83b279026",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f4-bab-1-2.md": {
+    "mtime": 1793669038.0694184,
+    "seen": 1794187157.1906278,
+    "ast_hash": "7bcf8288c9d489f84415175e289cea29",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f4-bab-2-1.md": {
+    "mtime": 1793669038.0730052,
+    "seen": 1794187157.1906285,
+    "ast_hash": "ef18b771b55ffd3acb72258e5b34d72b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f4-bab-2-2.md": {
+    "mtime": 1793669038.0730052,
+    "seen": 1794187157.1906295,
+    "ast_hash": "0c0629e62b01249ace3709adf4d18e73",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f4-bab-3-1.md": {
+    "mtime": 1793669038.0746243,
+    "seen": 1794187157.1906302,
+    "ast_hash": "9dd288d8ccbb2292f4a85cd344903fb8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f4-bab-3-2.md": {
+    "mtime": 1793669038.0746243,
+    "seen": 1794187157.190631,
+    "ast_hash": "856b66df19f0d7062039100ec11f876f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f4-bab-3-3.md": {
+    "mtime": 1793669038.0746243,
+    "seen": 1794187157.1906316,
+    "ast_hash": "29c22c76226953a19a23c525db723686",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f4-bab-4-1.md": {
+    "mtime": 1793669038.0774193,
+    "seen": 1794187157.190633,
+    "ast_hash": "e57898d1ed28cc63de7e604c29a6e841",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f4-bab-4-2.md": {
+    "mtime": 1793669038.0774193,
+    "seen": 1794187157.190634,
+    "ast_hash": "44a001b44a50c2dc2bb48e8aa6381132",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f5-bab-1-1.md": {
+    "mtime": 1793669038.0794294,
+    "seen": 1794187157.1906347,
+    "ast_hash": "7441f776f0af7d3de667486c13c152c3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f5-bab-1-2.md": {
+    "mtime": 1793669038.0794294,
+    "seen": 1794187157.1906354,
+    "ast_hash": "af68fcbd2f06522866cd639363417fd1",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f5-bab-1-3.md": {
+    "mtime": 1793669038.0794294,
+    "seen": 1794187157.1906364,
+    "ast_hash": "84e9fa23c7d9f4324be6e7d006da2237",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f5-bab-2-1.md": {
+    "mtime": 1793669038.0794294,
+    "seen": 1794187157.1906374,
+    "ast_hash": "688fe4d1f31867dabdb1311ce616f195",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f5-bab-2-2.md": {
+    "mtime": 1793669038.083154,
+    "seen": 1794187157.190638,
+    "ast_hash": "fa73e396626c10be19c6499ae6d8766c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f5-bab-2-3.md": {
+    "mtime": 1793669038.083154,
+    "seen": 1794187157.1906388,
+    "ast_hash": "5c9a5b0bcee16fafa6e4f128029f8ffe",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/f5-bab-2-4.md": {
+    "mtime": 1793669038.083154,
+    "seen": 1794187157.1906397,
+    "ast_hash": "de758dbfa09394518f200ae6327712f4",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/ekonomi/nota_ekonomi_kssm.md": {
+    "mtime": 1793669038.2493486,
+    "seen": 1794187157.1906404,
+    "ast_hash": "b02accf1ae244b4a1f6f2fd1eef6fbd5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/1.1-quadratic-expressions.md": {
+    "mtime": 1793448086.785403,
+    "seen": 1794187157.1906414,
+    "ast_hash": "1cf3a126c84b7969e9092db66c4f6732",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/1.2-quadratic-functions.md": {
+    "mtime": 1793448086.785403,
+    "seen": 1794187157.190642,
+    "ast_hash": "23a3c5bea381d6d2ad7acb89f4243195",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/1.3-sketching-the-graph-of-a-quadratic-function.md": {
+    "mtime": 1793448086.785403,
+    "seen": 1794187157.1906428,
+    "ast_hash": "0ed76bb7486ed2e3c5ab22cc0685eccb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/1.4-quadratic-equations.md": {
+    "mtime": 1793448086.785403,
+    "seen": 1794187157.1906438,
+    "ast_hash": "d568f86c4bd14641f3c74f2215f8b565",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/1.5-solving-quadratic-equations.md": {
+    "mtime": 1793448086.7898777,
+    "seen": 1794187157.1906445,
+    "ast_hash": "4f8aeb828d3054e765d16881508d565c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/10.1-financial-planning-and-management.md": {
+    "mtime": 1793448086.798488,
+    "seen": 1794187157.1906455,
+    "ast_hash": "81b48d0cbe7a91d27d23010a3fc03e5a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/2.1-what-is-a-number-base.md": {
+    "mtime": 1793448086.7898777,
+    "seen": 1794187157.1906462,
+    "ast_hash": "7552de03670e87eb8f2d3d8f8232baff",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/2.2-converting-between-bases.md": {
+    "mtime": 1793448086.7898777,
+    "seen": 1794187157.1906471,
+    "ast_hash": "9e236a40f2f157bdc18baa0efe28bf5f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/2.3-operations-on-numbers-in-base-n.md": {
+    "mtime": 1793448086.7898777,
+    "seen": 1794187157.1906478,
+    "ast_hash": "c90bc8f158e0e2263a7bdc9c3a40f211",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/2.4-problem-solving.md": {
+    "mtime": 1793448086.7916746,
+    "seen": 1794187157.1906486,
+    "ast_hash": "3636f79ee42eb3e97a6f397183af53d9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/3.1-statements.md": {
+    "mtime": 1793448086.7916746,
+    "seen": 1794187157.1906495,
+    "ast_hash": "2b068372f2afd1b1d13567b1b55ebd3c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/3.2-arguments.md": {
+    "mtime": 1793448086.7916746,
+    "seen": 1794187157.1906507,
+    "ast_hash": "0c24ead239f7d043cb52620e568effd2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/4.1-intersection-of-sets.md": {
+    "mtime": 1793448086.7916746,
+    "seen": 1794187157.1906514,
+    "ast_hash": "ea47bc8bb6a9bba6a07072a8c6d3fcc8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/4.2-union-of-sets.md": {
+    "mtime": 1793448086.7934055,
+    "seen": 1794187157.1906521,
+    "ast_hash": "2edae6e854c258b871a1a6ff1d61384b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/4.3-combined-operations-on-sets.md": {
+    "mtime": 1793448086.794203,
+    "seen": 1794187157.1906528,
+    "ast_hash": "e5bd01c2e4617d0f88fe54bf729859a1",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/5.1-graphs-and-networks.md": {
+    "mtime": 1793448086.794203,
+    "seen": 1794187157.1906538,
+    "ast_hash": "5508cde99f44e33cf0cea2977c5bdac0",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/5.2-types-of-graphs.md": {
+    "mtime": 1793448086.794203,
+    "seen": 1794187157.1906548,
+    "ast_hash": "b4dea5bfe4adfceae86f408537ad4e9e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/5.3-subgraphs-and-trees.md": {
+    "mtime": 1793448086.794203,
+    "seen": 1794187157.1906555,
+    "ast_hash": "d0a15ee0b4c03abdd4d9c5c0f5a1e003",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/6.1-linear-inequalities-in-two-variables.md": {
+    "mtime": 1793448086.794203,
+    "seen": 1794187157.1906564,
+    "ast_hash": "dba6fb8129e384665a83d396bf9d540d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/6.2-systems-of-linear-inequalities-in-two-variables.md": {
+    "mtime": 1793448086.794203,
+    "seen": 1794187157.1906574,
+    "ast_hash": "c65052dfb6aaa8100c6a0249d240877a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/7.1-distance-time-graphs.md": {
+    "mtime": 1793448086.794203,
+    "seen": 1794187157.190658,
+    "ast_hash": "0e11e1aa5412ab13d31e4ae6669f5fdf",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/7.2-speed-time-graphs.md": {
+    "mtime": 1793448086.794203,
+    "seen": 1794187157.1906588,
+    "ast_hash": "768788c2474c929b8a6f5128afcec028",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/8.1-dispersion.md": {
+    "mtime": 1793448086.7970595,
+    "seen": 1794187157.1906595,
+    "ast_hash": "18f8a8c9593fd2417e7f9ec5ffd378aa",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/8.2-measures-of-dispersion.md": {
+    "mtime": 1793448086.7970595,
+    "seen": 1794187157.1906602,
+    "ast_hash": "5a9f496b03ebec173a02b7b6705bd897",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/8.3-effects-of-changing-the-data.md": {
+    "mtime": 1793448086.7970595,
+    "seen": 1794187157.1906612,
+    "ast_hash": "cfb2ff3b5c807cc472614dcc8bf64bdf",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/9.1-combined-events.md": {
+    "mtime": 1793448086.798488,
+    "seen": 1794187157.190662,
+    "ast_hash": "15b9399116d100c6733849641faa436d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/9.2-dependent-and-independent-events.md": {
+    "mtime": 1793448086.798488,
+    "seen": 1794187157.1906626,
+    "ast_hash": "742bd5b8626f8dcaef19d4a307888b31",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/9.3-mutually-exclusive-and-non-mutually-exclusive-events.md": {
+    "mtime": 1793448086.798488,
+    "seen": 1794187157.1906633,
+    "ast_hash": "8540032349811c0bd5e66a9576213eb2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math-f4/9.4-applications.md": {
+    "mtime": 1793448086.798488,
+    "seen": 1794187157.1906645,
+    "ast_hash": "6b271d50fc7a04cdc2b3b8489739ff67",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/1.1-direct-variation.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906652,
+    "ast_hash": "daa99e4e5b21ec84b3e2ae571f2eaebb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/1.2-inverse-variation.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.190666,
+    "ast_hash": "d5d5889e9f80536cbd2df37fb7e51e85",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/1.3-combined-variation.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906667,
+    "ast_hash": "02f56543e18fd37fdd1c53d790713c24",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/2.1-matrices.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906679,
+    "ast_hash": "c9cc227a0193f4c558c78656a54d92f0",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/2.2-basic-operations-on-matrices.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906686,
+    "ast_hash": "c459011e1c3b2e930676212526149544",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/2.3-solving-simultaneous-linear-equations-using-matrices.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906693,
+    "ast_hash": "9824451606190401d537b0a10a0f5ec0",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/3.1-risk-and-insurance-coverage.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.19067,
+    "ast_hash": "2aa920e968d3da5b697985076274db87",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/3.2-calculating-premiums.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906712,
+    "ast_hash": "89450d43c1dc0028150786024ef739d5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/3.3-deductible-and-co-insurance.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.190672,
+    "ast_hash": "d2efdacdc51040414064161bfcc6e6ca",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/4.1-taxation.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906729,
+    "ast_hash": "18306af450f4a46a665cf80406b756b7",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/4.2-income-tax.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906736,
+    "ast_hash": "e8f5e62bcd158d74fc7cc3e2cc78aed5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/4.3-other-taxes.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906745,
+    "ast_hash": "df883efc298844e5493c26288e664402",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/5.1-congruency.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906753,
+    "ast_hash": "089836853e5306212d23788a33ec953c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/5.2-enlargement.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906762,
+    "ast_hash": "8ca9e577ac589c3e809e59782f7b92ee",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/5.3-combined-transformations.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.190677,
+    "ast_hash": "11ade1c5aa4cd2eecc51bbeb2689c2e0",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/5.4-tessellation.md": {
+    "mtime": 1793448086.8027174,
+    "seen": 1794187157.1906776,
+    "ast_hash": "f0e6c55c5027b6c83c4acff6ea20f03e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/6.1-trigonometric-ratios-in-four-quadrants.md": {
+    "mtime": 1793448086.8129518,
+    "seen": 1794187157.1906786,
+    "ast_hash": "c1785f4cd406c94fe8cfbf51ccd95de6",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/6.2-graphs-of-sine-cosine-and-tangent-functions.md": {
+    "mtime": 1793448086.813734,
+    "seen": 1794187157.1906793,
+    "ast_hash": "b83c6d82156d0512c007e68b4b675388",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/7.1-dispersion.md": {
+    "mtime": 1793448086.813734,
+    "seen": 1794187157.1906805,
+    "ast_hash": "70aae3f8d0fd644ce3523008462aa0fa",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/7.2-measures-of-dispersion.md": {
+    "mtime": 1793448086.813734,
+    "seen": 1794187157.1906815,
+    "ast_hash": "926e389f61f3e7c033547ea1f80a4860",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/8.1-what-is-mathematical-modeling.md": {
+    "mtime": 1793448086.8155563,
+    "seen": 1794187157.1906822,
+    "ast_hash": "92a950d737db5312b4ac890fcd63fa50",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/8.2-the-six-steps-of-the-modeling-process.md": {
+    "mtime": 1793448086.8155563,
+    "seen": 1794187157.190683,
+    "ast_hash": "fbb2d186c333dc9afc952ba443d5b9cf",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/8.3-worked-example-choosing-the-cheaper-ride.md": {
+    "mtime": 1793448086.8155563,
+    "seen": 1794187157.1906836,
+    "ast_hash": "8915a49deca558681a388b3813e8912b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/math/8.4-writing-a-modeling-report.md": {
+    "mtime": 1793448086.8155563,
+    "seen": 1794187157.1906846,
+    "ast_hash": "12d06a3c6440f2c87ce0dd25cdd4ea62",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/1.1-resultant-force.md": {
+    "mtime": 1793840921.858333,
+    "seen": 1794187157.1906857,
+    "ast_hash": "a210a8d1c48a4b084e9b0bbcb30f3841",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/1.2-resolution-of-force.md": {
+    "mtime": 1793840921.886414,
+    "seen": 1794187157.1906865,
+    "ast_hash": "438ae1bdd3ac97434f277051657aefc9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/1.3-forces-in-equilibrium.md": {
+    "mtime": 1793840921.8995361,
+    "seen": 1794187157.1906872,
+    "ast_hash": "30ab08af36cb6f77cef2f4154988f8f8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/1.4-elasticity.md": {
+    "mtime": 1794112575.0218441,
+    "seen": 1794187157.190688,
+    "ast_hash": "4a9d6f4b0945643b8af1b0774e1f5bf8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/2.1-pressure-in-liquids.md": {
+    "mtime": 1793761266.871696,
+    "seen": 1794187157.190689,
+    "ast_hash": "afc95ff5b4454fe4fc268814a1cdf3c3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/2.2-atmospheric-pressure.md": {
+    "mtime": 1794112575.0228453,
+    "seen": 1794187157.1906898,
+    "ast_hash": "78b9a79e0f7b489e9b427afde1f81eeb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/2.3-gas-pressure.md": {
+    "mtime": 1794112575.0228453,
+    "seen": 1794187157.1906905,
+    "ast_hash": "3095771e06bb5b7ad00dc3af8826c563",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/2.4-pascals-principle.md": {
+    "mtime": 1793761305.531279,
+    "seen": 1794187157.1906912,
+    "ast_hash": "f018d4ad3f425b2b51383854b11905b3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/2.5-archimedes-principle.md": {
+    "mtime": 1794112575.0228453,
+    "seen": 1794187157.1906922,
+    "ast_hash": "c8e54dc8d4b848820cb1afaf247758e7",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/2.6-bernoullis-principle.md": {
+    "mtime": 1794112575.023845,
+    "seen": 1794187157.1906931,
+    "ast_hash": "d21a72454b5c46d1b4a7fda1c23e32b3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/3.1-current-and-potential-difference.md": {
+    "mtime": 1794112575.023845,
+    "seen": 1794187157.1906939,
+    "ast_hash": "04548a881784b4dd0f3478256d421c5c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/3.2-resistance.md": {
+    "mtime": 1794112575.0248442,
+    "seen": 1794187157.1906946,
+    "ast_hash": "6067f9d03292071d9ea231f1d50207e2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/3.3-electromotive-force-and-internal-resistance.md": {
+    "mtime": 1794112575.0248442,
+    "seen": 1794187157.1906955,
+    "ast_hash": "4f02e4a0e4a670226308199f81f17458",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/3.4-electrical-energy-and-power.md": {
+    "mtime": 1794112575.0248442,
+    "seen": 1794187157.1906962,
+    "ast_hash": "92426b4edeec18deb6fa49f0e5317dbf",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/4.1-force-on-current-carrying-conductor.md": {
+    "mtime": 1794112575.0248442,
+    "seen": 1794187157.1906972,
+    "ast_hash": "6bf7e5b912b39b7d586cee8ced32a2b6",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/4.2-electromagnetic-induction.md": {
+    "mtime": 1794112575.0258453,
+    "seen": 1794187157.190698,
+    "ast_hash": "b6012d7a6f1cfb9edd822137a5ee92cf",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/4.3-transformer.md": {
+    "mtime": 1793761418.6260924,
+    "seen": 1794187157.190699,
+    "ast_hash": "f41bbe0cb2d0e981188f6f9c23e8618a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/5.1-electron.md": {
+    "mtime": 1794112575.0258453,
+    "seen": 1794187157.1907,
+    "ast_hash": "c439539dae520fc86997c271925cb7b8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/5.2-semiconductor-diode.md": {
+    "mtime": 1794113631.996952,
+    "seen": 1794187157.1907008,
+    "ast_hash": "0d8cc5e1985494ca29ab54df26da4f51",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/5.3-transistor.md": {
+    "mtime": 1794112575.0268462,
+    "seen": 1794187157.1907017,
+    "ast_hash": "1816d4949070515b8d9c9d406d5745ba",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/6.1-radioactive-decay.md": {
+    "mtime": 1793761487.3624012,
+    "seen": 1794187157.1907027,
+    "ast_hash": "f1ec256700f5156719d6dda28fb2d0a6",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/6.2-nuclear-energy.md": {
+    "mtime": 1794112575.0268462,
+    "seen": 1794187157.1907034,
+    "ast_hash": "3e7c9efbfb7bfade9335be07ac309bf5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/7.1-quantum-theory-of-light.md": {
+    "mtime": 1794113640.4671545,
+    "seen": 1794187157.190704,
+    "ast_hash": "8a5797c5c4ad778c50aafc021802210f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/7.2-photoelectric-effect.md": {
+    "mtime": 1794112575.0268462,
+    "seen": 1794187157.1907048,
+    "ast_hash": "da1cf660789c52fa9a111e388a56632e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/7.3-einsteins-photoelectric-theory.md": {
+    "mtime": 1794112575.028449,
+    "seen": 1794187157.190706,
+    "ast_hash": "932544c1f86ed9d374e4541ffc8ba9c9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/1.1-daya-paduan.md": {
+    "mtime": 1793840921.914016,
+    "seen": 1794187157.1907067,
+    "ast_hash": "5829b11d8c4a43cc77479b4e19af9c46",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/1.2-penguraian-daya.md": {
+    "mtime": 1793840921.9341488,
+    "seen": 1794187157.1907077,
+    "ast_hash": "6e03730755d0005eaca575aa33f839f1",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/1.3-daya-dalam-keseimbangan.md": {
+    "mtime": 1793840921.947507,
+    "seen": 1794187157.1907084,
+    "ast_hash": "4fd82a52ab40a40e198222a47f72c11a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/1.4-keanjalan.md": {
+    "mtime": 1794112575.02902,
+    "seen": 1794187157.1907094,
+    "ast_hash": "23df0aa36cab2d85157d69286423bf85",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/2.1-tekanan-dalam-cecair.md": {
+    "mtime": 1793798810.0868468,
+    "seen": 1794187157.19071,
+    "ast_hash": "6db76efb6462d61cbc9d8d1a180ea31b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/2.2-tekanan-atmosfera.md": {
+    "mtime": 1794112575.02902,
+    "seen": 1794187157.1907108,
+    "ast_hash": "6ecff176674ae4a4771aff4caaaa0028",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/2.3-tekanan-gas.md": {
+    "mtime": 1794112575.02902,
+    "seen": 1794187157.1907117,
+    "ast_hash": "9ea1675676ddc82509557a265b560112",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/2.4-prinsip-pascal.md": {
+    "mtime": 1793799019.1822479,
+    "seen": 1794187157.1907127,
+    "ast_hash": "e511d1d85984ebe1e7375e8c6f854c26",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/2.5-prinsip-archimedes.md": {
+    "mtime": 1794112575.0300443,
+    "seen": 1794187157.1907136,
+    "ast_hash": "156f192733c0afd955e988bdd4ddd5f6",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/2.6-prinsip-bernoulli.md": {
+    "mtime": 1794112575.0300443,
+    "seen": 1794187157.1907144,
+    "ast_hash": "946a4d9177f4248530090a917733b4ed",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/3.1-arus-dan-beza-keupayaan.md": {
+    "mtime": 1794112575.0311947,
+    "seen": 1794187157.190715,
+    "ast_hash": "eb2dad020e1bdbdfbb9e8a73b3cf2527",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/3.2-rintangan.md": {
+    "mtime": 1794112575.0311947,
+    "seen": 1794187157.1907158,
+    "ast_hash": "5bc5ca4c7cd0918970e6d77e1fef0422",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/3.3-daya-gerak-elektrik-dan-rintangan-dalam.md": {
+    "mtime": 1794112575.0311947,
+    "seen": 1794187157.190717,
+    "ast_hash": "50817b6dcf6312f091256e8480d54cc3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/3.4-tenaga-elektrik-dan-kuasa.md": {
+    "mtime": 1794112575.0321958,
+    "seen": 1794187157.1907177,
+    "ast_hash": "dcee9901e1ca6ad02a4330b26eff2687",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/4.1-daya-pada-konduktor-zum.md": {
+    "mtime": 1794112575.0321958,
+    "seen": 1794187157.1907187,
+    "ast_hash": "649709e9fca9f400bfda717f9b1f3014",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/4.2-aruhan-elektromagnet.md": {
+    "mtime": 1794112575.0321958,
+    "seen": 1794187157.1907196,
+    "ast_hash": "57d1621ddfd248af9389913040d393ec",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/4.3-transformer.md": {
+    "mtime": 1793799524.1231785,
+    "seen": 1794187157.1907203,
+    "ast_hash": "9d0032e6daf84128dc0ae9c0aecbb957",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/5.1-elektron.md": {
+    "mtime": 1794112575.0321958,
+    "seen": 1794187157.1907213,
+    "ast_hash": "c583cefc1543a4571327cca5d21f496d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/5.2-diod-semikonduktor.md": {
+    "mtime": 1794113635.7274525,
+    "seen": 1794187157.1907222,
+    "ast_hash": "44f5073dd8fd644c2389805ed71cace5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/5.3-transistor.md": {
+    "mtime": 1794112575.03327,
+    "seen": 1794187157.1907232,
+    "ast_hash": "be4984db97d1d8fe845f38766cce56bc",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/6.1-pereputan-radioaktif.md": {
+    "mtime": 1793799810.9512877,
+    "seen": 1794187157.1907241,
+    "ast_hash": "93745214da98dcf73d1c671b99f5926a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/6.2-tenaga-nuklear.md": {
+    "mtime": 1794112575.03327,
+    "seen": 1794187157.1907248,
+    "ast_hash": "67fb5d561e82a2ad80b3bd376ae0a4c2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/7.1-teori-kuantum-cahaya.md": {
+    "mtime": 1794113655.5212355,
+    "seen": 1794187157.1907256,
+    "ast_hash": "798ca13af06ea3a87b06a358bba05cff",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/7.2-kesan-fotoelektrik.md": {
+    "mtime": 1794112575.0342765,
+    "seen": 1794187157.1907268,
+    "ast_hash": "4a0d91c15c19a702348a431d0122366f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/physics/bm/7.3-teori-fotoelektrik-einstein.md": {
+    "mtime": 1794112575.0342765,
+    "seen": 1794187157.1907275,
+    "ast_hash": "b64273dd450c4027869295bcf76d8744",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/1.1-latar-belakang-negara-bangsa-sebelum-kedatangan-barat.md": {
+    "mtime": 1792567179.7975278,
+    "seen": 1794187157.1907282,
+    "ast_hash": "f7462f9199bf09703dc33b5a80b6bd06",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/1.2-ciri-ciri-negara-bangsa-kesultanan-melayu-melaka.md": {
+    "mtime": 1792567179.7975278,
+    "seen": 1794187157.190729,
+    "ast_hash": "4610d2e244ba440961832a36b5b21cf7",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/1.3-keunggulan-sistem-pentadbiran-dan-undang-undang.md": {
+    "mtime": 1792567179.799553,
+    "seen": 1794187157.19073,
+    "ast_hash": "c8d88592f59c2b886d1dc9497d1835db",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/1.4-golongan-pemerintah-dan-rakyat.md": {
+    "mtime": 1792567179.799553,
+    "seen": 1794187157.1907308,
+    "ast_hash": "f055ded731530c4dcb757c380da20d67",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/10.1-pengertian-kemerdekaan.md": {
+    "mtime": 1792567179.800572,
+    "seen": 1794187157.1907315,
+    "ast_hash": "f95f6425eb70271a84aba5c41ebc0637",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/10.2-persediaan-menyambut-pemasyhuran-kemerdekaan-negara.md": {
+    "mtime": 1792567179.8015976,
+    "seen": 1794187157.1907322,
+    "ast_hash": "1f1cb5586375d07b6901710f3d5b1c69",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/10.3-detik-pemasyhuran-kemerdekaan-negara.md": {
+    "mtime": 1792567179.8015976,
+    "seen": 1794187157.1907332,
+    "ast_hash": "aab589e7cdcf4faab384efedcb0a3a6f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/10.4-kesan-kemerdekaan-terhadap-negara-kita.md": {
+    "mtime": 1792567179.8026161,
+    "seen": 1794187157.1907341,
+    "ast_hash": "df3eb542502c043b672a12bb98df2c77",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/10.5-prinsip-kedaulatan-persekutuan-tanah-melayu.md": {
+    "mtime": 1792567179.8036273,
+    "seen": 1794187157.1907349,
+    "ast_hash": "98146fc354baeccb1a454dc2b8f28876",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/2.1-maksud-nasionalisme.md": {
+    "mtime": 1792567179.8036273,
+    "seen": 1794187157.1907356,
+    "ast_hash": "f1a2952561126e73e623a8e8d20e56e2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/2.2-perkembangan-idea-nasionalisme-di-barat.md": {
+    "mtime": 1792567179.8046417,
+    "seen": 1794187157.1907363,
+    "ast_hash": "841844ab4580c1d67546288be69e232a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/2.3-perkembangan-nasionalisme-di-asia.md": {
+    "mtime": 1792567179.80495,
+    "seen": 1794187157.1907375,
+    "ast_hash": "810cf6ee8ad863dcc2c6fb7410085880",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/2.4-perkembangan-nasionalisme-di-asia-tenggara.md": {
+    "mtime": 1792567179.8060462,
+    "seen": 1794187157.1907382,
+    "ast_hash": "6e77c52ba8f5751a04448ed2bb3504ef",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/2.5-kesedaran-nasionalisme-di-negara-kita.md": {
+    "mtime": 1792567179.807478,
+    "seen": 1794187157.190739,
+    "ast_hash": "89f886f6a06bd67c35abc0298dafcb93",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/2.6-faktor-kemunculan-gerakan-nasionalisme.md": {
+    "mtime": 1792567179.807478,
+    "seen": 1794187157.1907399,
+    "ast_hash": "d8f3a3f5a6868f4bd7b4248a987c2a8d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/2.7-perkembangan-nasionalisme.md": {
+    "mtime": 1792567179.80849,
+    "seen": 1794187157.1907408,
+    "ast_hash": "d8899c6688df6c884b87ba534091e3b3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/2.8-kesan-perkembangan-nasionalisme.md": {
+    "mtime": 1792567179.8097126,
+    "seen": 1794187157.1907415,
+    "ast_hash": "248f3afe35b929dfdd238e69108f5f13",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/3.2-latar-belakang-perang-dunia.md": {
+    "mtime": 1792567179.8097126,
+    "seen": 1794187157.1907425,
+    "ast_hash": "2d84fa4b0684b296b59982ee813c97cc",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/3.3-perang-dunia-kedua.md": {
+    "mtime": 1792567179.811226,
+    "seen": 1794187157.1907432,
+    "ast_hash": "93bc6caf68386ffc64d0fb0e285db8e7",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/3.6-dasar-pendudukan-jepun-di-negara-kita.md": {
+    "mtime": 1792567179.8118567,
+    "seen": 1794187157.1907442,
+    "ast_hash": "c8b31ef61e009ee4ae144c83381b804d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/3.7-perjuangan-rakyat-menentang-pendudukan-jepun.md": {
+    "mtime": 1792567179.8118567,
+    "seen": 1794187157.190745,
+    "ast_hash": "8cfa171bccc4ae2ffa8f7129309da68e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/3.8-perkembangan-gerakan-nasionalisme-tempatan-dan-pendudukan-jepun.md": {
+    "mtime": 1792567179.8128624,
+    "seen": 1794187157.1907458,
+    "ast_hash": "21e3eab3978f292ecfca0e66143c3ed2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/3.9-keadaan-negara-kita-selepas-kekalahan-jepun.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907496,
+    "ast_hash": "a0f3897870fa70539dc329bc44086cb5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/4.1-british-military-administration.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907504,
+    "ast_hash": "34b3f81177777a89aa1b265be8be4aee",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/4.2-gagasan-malayan-union.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907518,
+    "ast_hash": "503b3848ba5c03637ac06111fe50bef5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/4.4-penyerahan-sarawak-kepada-kerajaan-british.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907532,
+    "ast_hash": "ae85f90f72441e0d1beea36f29a4402e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/4.5-reaksi-penduduk-tempatan-terhadap-penyerahan-sarawak.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907547,
+    "ast_hash": "8fdd0333969c773479e2025283f81ee7",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/4.6-penyerahan-sabah-kepada-kerajaan-british.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907558,
+    "ast_hash": "a698e3e757dca316593637dcfcae8b6e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/4.7-reaksi-penduduk-tempatan-terhadap-penyerahan-sabah.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.190757,
+    "ast_hash": "cfb999e1277f19e2b324a9936cd7b259",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/5.1-latar-belakang-penubuhan-persekutuan-tanah-melayu-1948.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907587,
+    "ast_hash": "d901a0cdbe899a95d730b30907e90573",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/5.2-faktor-penubuhan-persekutuan-tanah-melayu-1948.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.19076,
+    "ast_hash": "2b6cb375ffacfa32e4d8c37ef92aea7d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/5.3-ciri-ciri-persekutuan-tanah-melayu-1948.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907613,
+    "ast_hash": "45b57ae75cc1e107973276dc9b0dc445",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/5.4-kesan-penubuhan-persekutuan-tanah-melayu-1948.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907625,
+    "ast_hash": "153bb27f8dd86dcf0e401e5dbf9325b9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/6.1-kemasukan-pengaruh-komunis-di-negara-kita.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907637,
+    "ast_hash": "113494d7dd74081e52c98329a8ee61a0",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/6.2-ancaman-komunis-di-negara-kita.md": {
+    "mtime": 1792567179.8139288,
+    "seen": 1794187157.1907654,
+    "ast_hash": "d81f9a436707f0df23358552f6e6cb27",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/6.3-usaha-menangani-ancaman-komunis.md": {
+    "mtime": 1792567179.82332,
+    "seen": 1794187157.1907666,
+    "ast_hash": "ed9584d0b95712a58ff884ce55625be4",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/6.4-kesan-zaman-darurat-terhadap-negara-kita.md": {
+    "mtime": 1792567179.82332,
+    "seen": 1794187157.1907682,
+    "ast_hash": "f8d7f7b1f7a9a2db41d0c8063aa4f038",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/7.1-latar-belakang-idea-negara-merdeka.md": {
+    "mtime": 1792567179.8246589,
+    "seen": 1794187157.1907694,
+    "ast_hash": "9bdbcbd42ec3bdf303ad68337c250ac8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/7.2-jawatankuasa-hubungan-antara-kaum.md": {
+    "mtime": 1792567179.8255837,
+    "seen": 1794187157.1907706,
+    "ast_hash": "bbc6dbcaf12e9eac2c4294ed97c0e735",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/7.3-sistem-ahli.md": {
+    "mtime": 1792567179.826588,
+    "seen": 1794187157.1907723,
+    "ast_hash": "dfb6b17bcc144f574f8560e430bdaaa2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/7.5-penubuhan-parti-politik.md": {
+    "mtime": 1792567179.8281226,
+    "seen": 1794187157.190774,
+    "ast_hash": "58487ffd04796b75cbd094955cd36b32",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/8.1-perkembangan-pilihan-raya-di-persekutuan-tanah-melayu.md": {
+    "mtime": 1792567179.8286633,
+    "seen": 1794187157.1907754,
+    "ast_hash": "c0d31081c35833c9b4f14bc7e4d1cf95",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/8.2-proses-pilihan-raya-umum-pertama.md": {
+    "mtime": 1792567179.8286633,
+    "seen": 1794187157.1907766,
+    "ast_hash": "b8a09e70a8f32f14e53aef9811af8ffa",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/8.3-penubuhan-majlis-perundangan-persekutuan.md": {
+    "mtime": 1792567179.8302133,
+    "seen": 1794187157.190778,
+    "ast_hash": "79bf43d2a3363c5165587cefedf5a74a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/8.4-peranan-kabinet-pertama-persekutuan-tanah-melayu.md": {
+    "mtime": 1792567179.8302133,
+    "seen": 1794187157.19078,
+    "ast_hash": "6874cef514a0b6d330c50c6d93d88d68",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/9.1-usaha-rundingan-kemerdekaan.md": {
+    "mtime": 1792567179.831159,
+    "seen": 1794187157.1907806,
+    "ast_hash": "66e18a12731ea76239c12166c4515c07",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/9.2-peranan-suruhanjaya-perlembagaan-persekutuan-tanah-melayu.md": {
+    "mtime": 1792567179.831159,
+    "seen": 1794187157.1907814,
+    "ast_hash": "9c32fb219694dd70d467ba50ed6892f4",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/9.3-langkah-penggubalan-perlembagaan-persekutuan-tanah-melayu-yang-merdeka.md": {
+    "mtime": 1792567179.831159,
+    "seen": 1794187157.1907823,
+    "ast_hash": "ae6084abc99382a4ed2ebd6e123b585d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/9.4-perjanjian-persekutuan-tanah-melayu.md": {
+    "mtime": 1792567179.831159,
+    "seen": 1794187157.190783,
+    "ast_hash": "bb8bf63e46c754e5fa8c2cc095260cb4",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/9.5-menghormati-keputusan-pemimpin-negara.md": {
+    "mtime": 1792567179.8351896,
+    "seen": 1794187157.190784,
+    "ast_hash": "5b1f72761f28a70ac532622c3e974a8a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/9.6-permuafakatan-untuk-kestabilan-negara.md": {
+    "mtime": 1792567179.8351896,
+    "seen": 1794187157.190785,
+    "ast_hash": "3d28fb95cde93bbb8a4a2e180578ec9e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/9.7-sikap-keterbukaan-untuk-kemajuan-negara.md": {
+    "mtime": 1792304129.1981432,
+    "seen": 1794187157.190786,
+    "ast_hash": "bf5fcbbbd87e1b702eb6ebb8a39ef2c5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah-t4/9.8-menjunjung-keluhuran-perlembagaan.md": {
+    "mtime": 1792567179.8370206,
+    "seen": 1794187157.1907866,
+    "ast_hash": "e3728891b621847b4233f81f28b24d5b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/1.1-konsep-kedaulatan.md": {
+    "mtime": 1792567179.7576888,
+    "seen": 1794187157.1907873,
+    "ast_hash": "82c7523f2d7f0756de1fc21d35d386c5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/1.2-ciri-ciri-negara-yang-berdaulat.md": {
+    "mtime": 1792567179.758802,
+    "seen": 1794187157.190788,
+    "ast_hash": "0be2af14332f55f3911d8247762c8246",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/1.3-kepentingan-mewujudkan-negara-berdaulat.md": {
+    "mtime": 1792567179.758802,
+    "seen": 1794187157.1907892,
+    "ast_hash": "28d8d86b1c5494c7e8ee7e7cab43567c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/10.1-malaysia-dalam-isu-global-kontemporari.md": {
+    "mtime": 1792567179.7600687,
+    "seen": 1794187157.19079,
+    "ast_hash": "13a67c77760c537d56f3ddaec34cf9c8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/10.2-peranan-malaysia-dalam-hubungan-ekonomi-antarabangsa.md": {
+    "mtime": 1792567179.7600687,
+    "seen": 1794187157.190791,
+    "ast_hash": "daa9054ff9243b6e1220fddfc611fb72",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/10.3-pelibatan-rakyat-dalam-isu-kemanusiaan-dan-keamanan.md": {
+    "mtime": 1792567179.7616386,
+    "seen": 1794187157.1907916,
+    "ast_hash": "16d0b6b3c2842379214b459c660f7aa9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/10.4-usaha-mengekalkan-kelestarian-global.md": {
+    "mtime": 1792567179.7616386,
+    "seen": 1794187157.1907926,
+    "ast_hash": "0e066fe1eabe06f7bf46f111e438380a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/10.5-wawasan-malaysia-menuju-masa-hadapan.md": {
+    "mtime": 1792567179.7616386,
+    "seen": 1794187157.1907933,
+    "ast_hash": "87253d52097561d93348638b103fa8f5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/2.1-latar-belakang-sejarah-perlembagaan-persekutuan.md": {
+    "mtime": 1792567179.7616386,
+    "seen": 1794187157.1907942,
+    "ast_hash": "8861f5bf4719464a03dd3317f91df041",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/2.2-sejarah-penggubalan-perlembagaan-persekutuan.md": {
+    "mtime": 1792304129.1317246,
+    "seen": 1794187157.190795,
+    "ast_hash": "d0529fd6b5ed62dedff9e13d0b23045b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/2.3-ciri-utama-perlembagaan-persekutuan.md": {
+    "mtime": 1792567179.7616386,
+    "seen": 1794187157.1907957,
+    "ast_hash": "662beeb7dc72d8016988b633f2973ad7",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/2.4-pindaan-perlembagaan-persekutuan-1963-dan-1965.md": {
+    "mtime": 1792304129.1317246,
+    "seen": 1794187157.1907969,
+    "ast_hash": "4fd1916b957aab0e2c031d95f6b2b027",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/2.5-kepentingan-perlembagaan-kepada-negara.md": {
+    "mtime": 1792304129.1317246,
+    "seen": 1794187157.1907976,
+    "ast_hash": "0d9ed2e441ca323bbf8c70b28d55311a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/2.6-mengapakah-perlembagaan-perlu-dipinda.md": {
+    "mtime": 1792304129.1317246,
+    "seen": 1794187157.1907983,
+    "ast_hash": "50cbb5f25875f0af0382c4762083b671",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/3.1-latar-belakang-pemerintahan-beraja-dan-demokrasi-berparlimen.md": {
+    "mtime": 1792567179.7616386,
+    "seen": 1794187157.190799,
+    "ast_hash": "ad477d17063bae273c5afd81a473c827",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/3.2-sejarah-dan-kedudukan-institusi-majlis-raja-raja.md": {
+    "mtime": 1792304129.1317246,
+    "seen": 1794187157.1908,
+    "ast_hash": "9026f5fb1b7348c267ae74ea5332cd67",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/3.3-yang-di-pertuan-agong-dan-raja-dalam-perlembagaan-persekutuan.md": {
+    "mtime": 1792567179.7616386,
+    "seen": 1794187157.1908007,
+    "ast_hash": "3cda8fc315000fddfa55e149c3567a41",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/3.4-amalan-demokrasi-dan-pengasingan-kuasa.md": {
+    "mtime": 1792567179.7683606,
+    "seen": 1794187157.1908014,
+    "ast_hash": "50f810b4308d6c5e6f21466279b81105",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/3.5-keunikan-amalan-demokrasi-berparlimen-di-negara-kita.md": {
+    "mtime": 1792567179.7683606,
+    "seen": 1794187157.190802,
+    "ast_hash": "f951441640de240f8ed975758fce0e4a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/4.1-latar-belakang-sistem-persekutuan-di-negara-kita.md": {
+    "mtime": 1792567179.7696528,
+    "seen": 1794187157.1908033,
+    "ast_hash": "d4c12e6bed655642baa18606df5c0a02",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/4.2-kuasa-kerajaan-persekutuan-dan-kerajaan-negeri.md": {
+    "mtime": 1792567179.7696528,
+    "seen": 1794187157.190804,
+    "ast_hash": "081440305b5dc944b6d103a9a9968f9b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/4.3-kerjasama-kerajaan-persekutuan-dan-kerajaan-negeri.md": {
+    "mtime": 1792567179.771664,
+    "seen": 1794187157.1908047,
+    "ast_hash": "f555cc4b82814b45cb347105baf9a7e4",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/4.4-faktor-yang-mengukuhkan-sistem-persekutuan.md": {
+    "mtime": 1792567179.771664,
+    "seen": 1794187157.1908054,
+    "ast_hash": "0e53a5cd54c7f81f6d18429f0c20acf9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/5.1-konsep-gagasan-malaysia.md": {
+    "mtime": 1792567179.77387,
+    "seen": 1794187157.1908066,
+    "ast_hash": "61d73cbbc03b801511e06fff2ac2a2ec",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/5.2-perkembangan-idea-dan-usaha-pembentukan-malaysia.md": {
+    "mtime": 1792567179.77387,
+    "seen": 1794187157.1908073,
+    "ast_hash": "757bd6e168763953dfa897ad6e76881f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/5.3-reaksi-tempatan-dan-negara-jiran-terhadap-pembentukan-malaysia.md": {
+    "mtime": 1792567179.7755487,
+    "seen": 1794187157.1908083,
+    "ast_hash": "fa3f72ca0531608e0dc411fafe2c62fb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/5.4-langkah-pembentukan-malaysia.md": {
+    "mtime": 1792567179.7755487,
+    "seen": 1794187157.190809,
+    "ast_hash": "8d1b26c374f56fe5c9b67ab3725da4c0",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/5.5-perjanjian-julai-1963-dan-peristiwa-pengisytiharan-malaysia.md": {
+    "mtime": 1792567179.7781773,
+    "seen": 1794187157.19081,
+    "ast_hash": "4aa7b29108a756494cf1112b833e17f3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/5.6-konfrontasi-dan-usaha-menangani.md": {
+    "mtime": 1792567179.7786827,
+    "seen": 1794187157.1908107,
+    "ast_hash": "c7a3952a3ce7eb0f4e199753733cf717",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/6.1-cabaran-dalaman-malaysia.md": {
+    "mtime": 1792567179.7786827,
+    "seen": 1794187157.1908116,
+    "ast_hash": "01f9a702ecee0cd061a5a1dd03a0d903",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/6.2-pemisahan-singapura.md": {
+    "mtime": 1792567179.7786827,
+    "seen": 1794187157.1908123,
+    "ast_hash": "25b97321eaf6666c3946192ce97170b9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/6.3-menangani-ancaman-komunis.md": {
+    "mtime": 1792567179.7786827,
+    "seen": 1794187157.1908133,
+    "ast_hash": "5399341fcd60fa300b82d8f3a17cc099",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/6.4-isu-pembangunan-dan-ekonomi.md": {
+    "mtime": 1792567179.7786827,
+    "seen": 1794187157.1908143,
+    "ast_hash": "1d98a37f1d4bf2aef76e96a17bf2afdf",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/6.5-tragedi-hubungan-antara-kaum.md": {
+    "mtime": 1792567179.7786827,
+    "seen": 1794187157.190815,
+    "ast_hash": "2c68014f094fb7827e8ee743f9ac8647",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/7.1-perpaduan-dan-integrasi-nasional.md": {
+    "mtime": 1792567179.7786827,
+    "seen": 1794187157.1908157,
+    "ast_hash": "8f054ea01b278158d0eff2e65ee651df",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/7.2-dasar-pendidikan-kebangsaan.md": {
+    "mtime": 1792567179.7852108,
+    "seen": 1794187157.1908169,
+    "ast_hash": "5d8c8aec6cc1d5065ea7d14f9f8bf40b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/7.3-bahasa-melayu-sebagai-bahasa-ilmu-dan-bahasa-perpaduan.md": {
+    "mtime": 1792567179.7852108,
+    "seen": 1794187157.1908176,
+    "ast_hash": "19d1e0b94a8c87932b87205aca712656",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/7.4-dasar-kebudayaan-kebangsaan.md": {
+    "mtime": 1792567179.7872694,
+    "seen": 1794187157.1908183,
+    "ast_hash": "d4ac3b34640fb4a0800aa0b7be35a573",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/7.5-sukan-sebagai-alat-perpaduan.md": {
+    "mtime": 1792567179.7872694,
+    "seen": 1794187157.190819,
+    "ast_hash": "0a2abfbaa408de20a1c328329d997c10",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/7.6-rukun-negara-sebagai-tonggak-kesejahteraan-negara.md": {
+    "mtime": 1792567179.7882798,
+    "seen": 1794187157.1908197,
+    "ast_hash": "277952a17093e2e0c3e2f92b18d1d759",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/8.1-pembentukan-dasar-ekonomi-baru-deb.md": {
+    "mtime": 1792567179.7882798,
+    "seen": 1794187157.190821,
+    "ast_hash": "bfed4b36a8258ee9205db63f885cf871",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/8.2-pelaksanaan-dasar-ekonomi-baru-deb.md": {
+    "mtime": 1792567179.7892902,
+    "seen": 1794187157.1908216,
+    "ast_hash": "b044db306e7ac329f14bbc9c812f3ed5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/8.3-pembentukan-dasar-pembangunan-nasional-dpn.md": {
+    "mtime": 1792567179.7892902,
+    "seen": 1794187157.1908224,
+    "ast_hash": "00152e3002a1e2c433d8b522621ccd01",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/8.4-pelaksanaan-dasar-pembangunan-nasional-dpn.md": {
+    "mtime": 1792567179.7903552,
+    "seen": 1794187157.190823,
+    "ast_hash": "9994f81c380a77d77a759edf517bf940",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/8.5-pencapaian-dasar-ekonomi-baru-deb-dan-dasar-pembangunan-nasional-dpn.md": {
+    "mtime": 1792567179.791386,
+    "seen": 1794187157.190824,
+    "ast_hash": "b9f8b6a6508d136b9ede907155e6151c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/9.2-asas-penggubalan-dasar-luar.md": {
+    "mtime": 1792567179.791386,
+    "seen": 1794187157.190825,
+    "ast_hash": "ee6ffdc9ce7fc44e1a1e99bf63101d66",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/9.5-cabaran-mengukuhkan-dasar-luar.md": {
+    "mtime": 1792567179.7924013,
+    "seen": 1794187157.1908257,
+    "ast_hash": "693e9289a0e0368e27a81618be9504a4",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/9.6-malaysia-dalam-persatuan-negara-negara-asia-tenggara-asean.md": {
+    "mtime": 1792567179.7934182,
+    "seen": 1794187157.1908264,
+    "ast_hash": "2e8fba201219a62b67a25f0f81871810",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/9.7-malaysia-dalam-pergerakan-negara-negara-tanpa-pihak-nam.md": {
+    "mtime": 1792567179.7944398,
+    "seen": 1794187157.1908276,
+    "ast_hash": "d7381286fc86b7ced8e9f1452e07adae",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/sejarah/9.8-malaysia-dalam-pertubuhan-kerjasama-islam-oic.md": {
+    "mtime": 1792567179.7965102,
+    "seen": 1794187157.1908283,
+    "ast_hash": "3ede26167716febe13f8fb5588141f3e",
+    "semantic_hash": ""
+  },
+  "frontend/public/favicon.svg": {
+    "mtime": 1790508796.529052,
+    "seen": 1794187157.190829,
+    "ast_hash": "45f9c110dc211a7ec22fbb6e4eb114d3",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/1-2-1-cropped.svg": {
+    "mtime": 1794117581.4479048,
+    "seen": 1794187157.1908298,
+    "ast_hash": "42bd854be90d2c287a4ede24a9c8e30d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/1-2-2-cropped.svg": {
+    "mtime": 1794117581.4499114,
+    "seen": 1794187157.190831,
+    "ast_hash": "af57b8a45bbbaf33cdf31be6b9133068",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/1-2-3-cropped.svg": {
+    "mtime": 1794117581.451071,
+    "seen": 1794187157.1908317,
+    "ast_hash": "316040f058d5e2b127353328ee7111c7",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/1-2-4-cropped.svg": {
+    "mtime": 1794117581.452077,
+    "seen": 1794187157.1908324,
+    "ast_hash": "c8bdc4ac9139ceb9a82cd7d35a510647",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/1-2-5-cropped.svg": {
+    "mtime": 1794117581.4533699,
+    "seen": 1794187157.1908333,
+    "ast_hash": "1bc4ef77af3ff0b68843c1fe4dfeb2ed",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/1-2-6-cropped.svg": {
+    "mtime": 1794117581.454867,
+    "seen": 1794187157.1908343,
+    "ast_hash": "0a832c4c0b8129d407ceff2f1feb8b4d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/1-2-7-cropped.svg": {
+    "mtime": 1794117581.4560382,
+    "seen": 1794187157.1908352,
+    "ast_hash": "bd7fa8c9b98eb600f441067774fc12ce",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/1-2-8-cropped.svg": {
+    "mtime": 1794117581.4570477,
+    "seen": 1794187157.190836,
+    "ast_hash": "a99d54253209ef23d78b106c38f19e5d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/3-step1-cropped.svg": {
+    "mtime": 1794117581.4580462,
+    "seen": 1794187157.1908367,
+    "ast_hash": "a473562636336e1f8f611bfab3a29eb3",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/3-step2-cropped.svg": {
+    "mtime": 1794117581.459049,
+    "seen": 1794187157.1908379,
+    "ast_hash": "9d9edf7db062cef7cb9a3494ceec3092",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/3-step3-cropped.svg": {
+    "mtime": 1794117581.460047,
+    "seen": 1794187157.1908386,
+    "ast_hash": "2f064d6deca6825fcc985388bc3ec2b4",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/3-step31-cropped.svg": {
+    "mtime": 1794117581.461043,
+    "seen": 1794187157.1908393,
+    "ast_hash": "61555455354c08941fc33ff01380dab1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/akhbar-semangat-asia.webp": {
+    "mtime": 1792567140.029874,
+    "seen": 1794187157.1908402,
+    "ast_hash": "eb0455d6477523ea8ea842d57421996f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/akta-pendidikan-1996-1000.webp": {
+    "mtime": 1792569097.1945646,
+    "seen": 1794187157.1908412,
+    "ast_hash": "5241064ddbe80239fc4bc387ee58ca45",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/akta-pendidikan-1996.webp": {
+    "mtime": 1792567140.541886,
+    "seen": 1794187157.190842,
+    "ast_hash": "d85c1c77e2e55029087bfb00a78c7d64",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ancaman-komunis-sarawak-1000.webp": {
+    "mtime": 1792569097.4833145,
+    "seen": 1794187157.1908429,
+    "ast_hash": "830adc0ad06746686485caff93c344c1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ancaman-komunis-sarawak.webp": {
+    "mtime": 1792567140.9615543,
+    "seen": 1794187157.1908436,
+    "ast_hash": "768f77081d270c2c5e0c9b78f9bf3fe6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ancaman-semenanjung-1000.webp": {
+    "mtime": 1792569097.8272946,
+    "seen": 1794187157.1908443,
+    "ast_hash": "036ea5bc4091d3ebb8a8d59f964b70c1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ancaman-semenanjung.webp": {
+    "mtime": 1792567141.4511707,
+    "seen": 1794187157.1908453,
+    "ast_hash": "e198a8162f6bfd117e62d41ed650ed1a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bahasa-melayu-bahasa-ilmu-1000.webp": {
+    "mtime": 1792569098.1978111,
+    "seen": 1794187157.1908462,
+    "ast_hash": "8c56b541a40c7d8769efdb42b7f2b2ef",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bahasa-melayu-bahasa-ilmu.webp": {
+    "mtime": 1792567141.9713466,
+    "seen": 1794187157.1908467,
+    "ast_hash": "abea66d0d8be9ca7a11e66fc311155a3",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/birokrasi-barat-raja-mongkut.webp": {
+    "mtime": 1792567142.015009,
+    "seen": 1794187157.1908474,
+    "ast_hash": "27174413a6ddd2aecfef5bdf0939d16c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/box-cropped.svg": {
+    "mtime": 1794117581.461043,
+    "seen": 1794187157.1908486,
+    "ast_hash": "0fa068c66554dc43c697c0127eec51e9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/cabaran-dalaman-1000.webp": {
+    "mtime": 1792569098.5235536,
+    "seen": 1794187157.1908493,
+    "ast_hash": "2789b3f007a4eb1c78e327739783547b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/cabaran-dalaman.webp": {
+    "mtime": 1792567142.4908564,
+    "seen": 1794187157.1908503,
+    "ast_hash": "d0dc91271c8d7eff2331f16ec5a8e3a9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/cabaran-politik-antarabangsa-malaysia-china.webp": {
+    "mtime": 1792567142.6040692,
+    "seen": 1794187157.190851,
+    "ast_hash": "dfcd16b117d41d7a60bc06fea445952d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/carta-perlembagaan-persekutuan-tanah-melayu-1957-1000.webp": {
+    "mtime": 1792569098.7191486,
+    "seen": 1794187157.1908522,
+    "ast_hash": "eb9260f7a6aa3dc7a51c04e8a36c1352",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/carta-perlembagaan-persekutuan-tanah-melayu-1957.webp": {
+    "mtime": 1792567142.9721413,
+    "seen": 1794187157.1908529,
+    "ast_hash": "544077b465656c5a3e0f9751cd324f3e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ciri-ciri-negara-berdaulat-1000.webp": {
+    "mtime": 1792569099.0589228,
+    "seen": 1794187157.1908536,
+    "ast_hash": "7d028e25115b3167d1b9bc35524eefed",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ciri-ciri-negara-berdaulat.webp": {
+    "mtime": 1792567143.4639306,
+    "seen": 1794187157.1908543,
+    "ast_hash": "6ca3ff5ae99347cb971425cdf883b161",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ciri-negara-bangsa-alam-melayu-1000.webp": {
+    "mtime": 1792569099.3922698,
+    "seen": 1794187157.1908555,
+    "ast_hash": "f55d874792d52171593b2e48da8cf303",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ciri-negara-bangsa-alam-melayu.webp": {
+    "mtime": 1792567143.9246216,
+    "seen": 1794187157.1908562,
+    "ast_hash": "5562ee1e6e0bd41b93a516ac5ebf32c2",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/dasar-kebudayaan-kebangsaan-1000.webp": {
+    "mtime": 1792569099.724019,
+    "seen": 1794187157.1908572,
+    "ast_hash": "36dff29d8009443efe49fa3a99d9aeee",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/dasar-kebudayaan-kebangsaan.webp": {
+    "mtime": 1792567144.3990674,
+    "seen": 1794187157.190858,
+    "ast_hash": "21f212a1cc25bf8a4937f927491dd215",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/definisi-kedaulatan-1000.webp": {
+    "mtime": 1792569099.9082878,
+    "seen": 1794187157.1908588,
+    "ast_hash": "df2ff9ed151ca83a3d333a1cbd2279d5",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/definisi-kedaulatan.webp": {
+    "mtime": 1792567144.682345,
+    "seen": 1794187157.1908596,
+    "ast_hash": "b6b7f31b21b4fd2f14842de19cc50139",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/deklarasi-asean-1967-bangkok.webp": {
+    "mtime": 1792567144.7781813,
+    "seen": 1794187157.1908605,
+    "ast_hash": "8e9afc659d5e74edd07bb2ef8e2759a9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ekspedisi-antartika-ypasm.webp": {
+    "mtime": 1792567144.8295858,
+    "seen": 1794187157.1908612,
+    "ast_hash": "b48a4cfb9ce18a0d66f2c18d8ae49ba8",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/empayar-srivijaya-melaka-1000.webp": {
+    "mtime": 1792569100.2446964,
+    "seen": 1794187157.1908622,
+    "ast_hash": "fb57693a41b0639f67380db8e6704e37",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/empayar-srivijaya-melaka.webp": {
+    "mtime": 1792567145.289094,
+    "seen": 1794187157.190863,
+    "ast_hash": "e2f72523a2d4db0ddea800e2933fe933",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/esscom-keselamatan-sabah-1000.webp": {
+    "mtime": 1792569100.426771,
+    "seen": 1794187157.1908638,
+    "ast_hash": "6df8908df1f80769eb936a6a08b1e84d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/esscom-keselamatan-sabah.webp": {
+    "mtime": 1792567145.6561275,
+    "seen": 1794187157.1908646,
+    "ast_hash": "482552f6cf475b34e266e64617ab89de",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-detik-pemasyhuran-timeline-1000.webp": {
+    "mtime": 1792569100.7252283,
+    "seen": 1794187157.1908655,
+    "ast_hash": "ee9551e077bce3aa955745945bf55174",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-detik-pemasyhuran-timeline.webp": {
+    "mtime": 1792567146.3026175,
+    "seen": 1794187157.1908662,
+    "ast_hash": "022b7c7c800185aa9b5ca1d7d884e3e8",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-jawatankuasa-sambutan-kemerdekaan-1000.webp": {
+    "mtime": 1792569100.926947,
+    "seen": 1794187157.1908672,
+    "ast_hash": "083434c7946ff12b225f35c933823228",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-jawatankuasa-sambutan-kemerdekaan.webp": {
+    "mtime": 1792567146.7030046,
+    "seen": 1794187157.190868,
+    "ast_hash": "d59e54858d39f6e70095cc75b17c2c8a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-kesan-kemerdekaan-politik-1000.webp": {
+    "mtime": 1792569101.142437,
+    "seen": 1794187157.1908689,
+    "ast_hash": "ebe7aca241feaa24d728e968b092aabe",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-kesan-kemerdekaan-politik.webp": {
+    "mtime": 1792567147.1000998,
+    "seen": 1794187157.1908696,
+    "ast_hash": "cdcfb0f78f17798be6a9505b42c78f08",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-lambang-negara-persediaan-fizikal-1000.webp": {
+    "mtime": 1792569101.4091785,
+    "seen": 1794187157.1908703,
+    "ast_hash": "6dd6dda6e9e7f7491da02b9bb5662581",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-lambang-negara-persediaan-fizikal.webp": {
+    "mtime": 1792567147.6543832,
+    "seen": 1794187157.190871,
+    "ast_hash": "051ed6e0d5a1d73fd1f7bc5e99de10b6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-negeri-persekutuan-tanah-melayu-1957-1000.webp": {
+    "mtime": 1792569101.5196533,
+    "seen": 1794187157.190872,
+    "ast_hash": "d2eb377ca8c608ce0072ff6cefa4b89b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-negeri-persekutuan-tanah-melayu-1957.webp": {
+    "mtime": 1792567147.8113167,
+    "seen": 1794187157.190873,
+    "ast_hash": "e377f7edfea0887fe573f32e0d5c6a3e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-peristiwa-stadium-merdeka-1000.webp": {
+    "mtime": 1792569101.6757457,
+    "seen": 1794187157.1908736,
+    "ast_hash": "6e9e1c72324eaf975590fdae1c4fbb92",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-peristiwa-stadium-merdeka.webp": {
+    "mtime": 1792567148.1284711,
+    "seen": 1794187157.1908746,
+    "ast_hash": "eccc947819d0bcd87597e6b76d2c2be1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-takrif-kemerdekaan-tokoh-dunia-1000.webp": {
+    "mtime": 1792569101.936951,
+    "seen": 1794187157.1908753,
+    "ast_hash": "38f43452ddab1862521452bf1f1d2ab9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b10-takrif-kemerdekaan-tokoh-dunia.webp": {
+    "mtime": 1792567148.667542,
+    "seen": 1794187157.1908762,
+    "ast_hash": "cda2c6021538244ad5182ecb5b7f6c46",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-demonstrasi-antipenyerahan-kuching.webp": {
+    "mtime": 1792567148.7553215,
+    "seen": 1794187157.1908772,
+    "ast_hash": "96cb16d902b4558a9a4bd55178fb2a27",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-jadual-inflasi-bma-1000.webp": {
+    "mtime": 1792569102.043736,
+    "seen": 1794187157.190878,
+    "ast_hash": "6c4554b06fca69f992f2f37d67511016",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-jadual-inflasi-bma.webp": {
+    "mtime": 1792567148.9078417,
+    "seen": 1794187157.1908786,
+    "ast_hash": "a04e1ccad8cd838bd536ca14dfa8dc62",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-kemusnahan-sabah-sbub-1000.webp": {
+    "mtime": 1792569102.238981,
+    "seen": 1794187157.1908796,
+    "ast_hash": "10d79625e62e1c6468f18f2cd6da28dc",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-kemusnahan-sabah-sbub.webp": {
+    "mtime": 1792567149.234342,
+    "seen": 1794187157.1908805,
+    "ast_hash": "21ffd94546b3af65653a0b3377a1204b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-kronologi-gagasan-malayan-union-1000.webp": {
+    "mtime": 1792569102.44005,
+    "seen": 1794187157.1908813,
+    "ast_hash": "3af8183fb3a48935e51000632a707824",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-kronologi-gagasan-malayan-union.webp": {
+    "mtime": 1792567149.6281497,
+    "seen": 1794187157.1908822,
+    "ast_hash": "115f1ef026610e4eb83003d0f43791df",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-proses-penyerahan-sarawak-1000.webp": {
+    "mtime": 1792569102.73121,
+    "seen": 1794187157.1908832,
+    "ast_hash": "55742b81ff310284b34a9c0e71c19714",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-proses-penyerahan-sarawak.webp": {
+    "mtime": 1792567150.1141026,
+    "seen": 1794187157.1908839,
+    "ast_hash": "a0b6e1b9f933e5fcec1700e82738f742",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-tindakan-british-persatuan-sabah-1000.webp": {
+    "mtime": 1792569102.8577006,
+    "seen": 1794187157.1908846,
+    "ast_hash": "982883ecf57d04c94daa904143bb06b9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b4-tindakan-british-persatuan-sabah.webp": {
+    "mtime": 1792567150.2975454,
+    "seen": 1794187157.1908853,
+    "ast_hash": "1cdaefe783dd56cd7029febe1cbfb1dd",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-cadangan-putera-amcja-1000.webp": {
+    "mtime": 1792569102.991549,
+    "seen": 1794187157.1908865,
+    "ast_hash": "03a97fc3c4b1e035231d31a36f28b2c0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-cadangan-putera-amcja.webp": {
+    "mtime": 1792567150.4970548,
+    "seen": 1794187157.1908875,
+    "ast_hash": "eef27a0ea39a1252fc471ede47a7d56d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-ciri-kewarganegaraan-ptm-1948-1000.webp": {
+    "mtime": 1792569103.1582408,
+    "seen": 1794187157.1908882,
+    "ast_hash": "4f46203a627ba67b9182c5c38d9e3717",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-ciri-kewarganegaraan-ptm-1948.webp": {
+    "mtime": 1792567150.801984,
+    "seen": 1794187157.1908891,
+    "ast_hash": "9411f88eefc058a6e71df6ef5c4fd53f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-ciri-pentadbiran-ptm-1948-1000.webp": {
+    "mtime": 1792569103.4546835,
+    "seen": 1794187157.19089,
+    "ast_hash": "db1cff3320f80578aa8e21be737abdd6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-ciri-pentadbiran-ptm-1948.webp": {
+    "mtime": 1792567151.3592584,
+    "seen": 1794187157.1908908,
+    "ast_hash": "60183c2c5babd91cf9ba10b5bbfcbf83",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-imbas-kembali-ptm-1948-1000.webp": {
+    "mtime": 1792569103.7046268,
+    "seen": 1794187157.1908915,
+    "ast_hash": "34b6f97c97ed8d1909561806132b294c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-imbas-kembali-ptm-1948.webp": {
+    "mtime": 1792567151.779211,
+    "seen": 1794187157.1908922,
+    "ast_hash": "4b92901e102e657a30a7b32a1bb6f94c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-kesan-ptm-1948-1000.webp": {
+    "mtime": 1792569103.856125,
+    "seen": 1794187157.1908934,
+    "ast_hash": "63ceeea63d9c7553d630a22c19b77f4b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-kesan-ptm-1948.webp": {
+    "mtime": 1792567152.0149736,
+    "seen": 1794187157.1908941,
+    "ast_hash": "c0c1a2c0fa805370a90c9fac77fca01a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-tuntutan-raja-raja-melayu-umno-1000.webp": {
+    "mtime": 1792569104.0221255,
+    "seen": 1794187157.1908948,
+    "ast_hash": "9a601e284bfdca69faacf69e8f19b6b2",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b5-tuntutan-raja-raja-melayu-umno.webp": {
+    "mtime": 1792567152.252774,
+    "seen": 1794187157.1908956,
+    "ast_hash": "68f0b2e0b2437d41ec6c6b773b9cd2cd",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b6-ilustrasi-alimin-tan-malaka.webp": {
+    "mtime": 1792567152.3184247,
+    "seen": 1794187157.1908963,
+    "ast_hash": "2b6c8e80419ceee55ebad673a29044a4",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b6-jadual-korban-orang-awam.webp": {
+    "mtime": 1792567152.3658147,
+    "seen": 1794187157.1908975,
+    "ast_hash": "2e95cb7fecb698d82cec7d1d0df36886",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b6-kronologi-serangan-komunis.webp": {
+    "mtime": 1792567152.5843956,
+    "seen": 1794187157.1908982,
+    "ast_hash": "6ccc40a74817b42b46fa5923b4d8984e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b6-pasukan-keselamatan-1000.webp": {
+    "mtime": 1792569104.0946689,
+    "seen": 1794187157.190899,
+    "ast_hash": "a04e4b9f23111ddc96a1a77ed4ba511c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b6-pasukan-keselamatan.webp": {
+    "mtime": 1792567152.6858807,
+    "seen": 1794187157.1908998,
+    "ast_hash": "a127ee3710741a583f1d7fa5ccb772d9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-ciri-ciri-sistem-ahli-1000.webp": {
+    "mtime": 1792569104.2762837,
+    "seen": 1794187157.1909008,
+    "ast_hash": "a9ad0113dffd8ce5786749d4f905121e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-ciri-ciri-sistem-ahli.webp": {
+    "mtime": 1792567152.88017,
+    "seen": 1794187157.1909015,
+    "ast_hash": "40fb4a80a7f96a1eeb6734281d31938f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-kemunculan-parti-politik-1940-an-1000.webp": {
+    "mtime": 1792569104.4369175,
+    "seen": 1794187157.1909022,
+    "ast_hash": "3a6e8ebf6d39a76df25d7663e6087430",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-kemunculan-parti-politik-1940-an.webp": {
+    "mtime": 1792567153.1378915,
+    "seen": 1794187157.1909032,
+    "ast_hash": "c262aa7746507d9bb075cf5c0174ab1b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-kronologi-usaha-kemerdekaan-1945-1951-1000.webp": {
+    "mtime": 1792569104.522863,
+    "seen": 1794187157.1909041,
+    "ast_hash": "5434226ed57eccd71fe9f1fc32d38efe",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-kronologi-usaha-kemerdekaan-1945-1951.webp": {
+    "mtime": 1792567153.2658596,
+    "seen": 1794187157.190905,
+    "ast_hash": "5280a49017a4cada6d0984cf6787c30f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-objektif-penubuhan-clc-1000.webp": {
+    "mtime": 1792569104.610961,
+    "seen": 1794187157.1909058,
+    "ast_hash": "4ae04a02724c20933778b0024821b74a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-objektif-penubuhan-clc.webp": {
+    "mtime": 1792567153.3769772,
+    "seen": 1794187157.1909065,
+    "ast_hash": "d7daa1dc6e74f40d4f06bde1ec9ce688",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-pembentukan-sistem-ahli-1000.webp": {
+    "mtime": 1792569104.7317047,
+    "seen": 1794187157.1909075,
+    "ast_hash": "6402050141f84d2ea76d8777cef5fdf8",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-pembentukan-sistem-ahli.webp": {
+    "mtime": 1792567153.5660796,
+    "seen": 1794187157.1909084,
+    "ast_hash": "92e6f2ff0f5864e72ba56f067c306ba7",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-peranan-clc-kesan-perpaduan-kaum-1000.webp": {
+    "mtime": 1792569104.9787269,
+    "seen": 1794187157.1909091,
+    "ast_hash": "cb410ba231ecd6d616d8be9f607c1d43",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f4b7-peranan-clc-kesan-perpaduan-kaum.webp": {
+    "mtime": 1792567153.976185,
+    "seen": 1794187157.1909099,
+    "ast_hash": "51505667d93b0b43b9e8e904bec68df0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f5b8-agensi-kerajaan-deb-1000.webp": {
+    "mtime": 1792569105.1044512,
+    "seen": 1794187157.1909108,
+    "ast_hash": "39d502ee169038349f117cae1f5a1929",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f5b8-agensi-kerajaan-deb.webp": {
+    "mtime": 1792567154.1603034,
+    "seen": 1794187157.1909115,
+    "ast_hash": "6773f3aa8a7c00cc7e2b237049b3ffee",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f5b8-ilustrasi-pembangunan-dpn-1000.webp": {
+    "mtime": 1792569105.2312307,
+    "seen": 1794187157.1909125,
+    "ast_hash": "73df3e34994bf0a8cb0d4ebafa6c4dc6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f5b8-ilustrasi-pembangunan-dpn.webp": {
+    "mtime": 1792567154.3406343,
+    "seen": 1794187157.1909132,
+    "ast_hash": "4d68acfd4ce78b8922273ceca1da5007",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f5b8-kawasan-perindustrian-baharu-1000.webp": {
+    "mtime": 1792569105.3873715,
+    "seen": 1794187157.1909144,
+    "ast_hash": "72ad36d2f59230e84e6547910c34077a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f5b8-kawasan-perindustrian-baharu.webp": {
+    "mtime": 1792567154.571381,
+    "seen": 1794187157.190915,
+    "ast_hash": "7b41e1e42407fff3b21a44e6712e8b1d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f5b8-strategi-deb-serampang-dua-mata-1000.webp": {
+    "mtime": 1792569105.4620552,
+    "seen": 1794187157.1909158,
+    "ast_hash": "fe02b083641b57a6cc3aa9fb0d088b0c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f5b8-strategi-deb-serampang-dua-mata.webp": {
+    "mtime": 1792567154.6845977,
+    "seen": 1794187157.1909165,
+    "ast_hash": "0b6b27a5b816924b66fdeff40dbc5370",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/f5b8-strategi-dpn-ekonomi-sosial-fizikal.webp": {
+    "mtime": 1792567154.8225288,
+    "seen": 1794187157.1909177,
+    "ast_hash": "8fd0a08e073d79bbfc1c41e20f45b3fa",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/faktor-pemisahan-1000.webp": {
+    "mtime": 1792569105.7734833,
+    "seen": 1794187157.1909184,
+    "ast_hash": "819ffaca04ed44421f829b3d9871234f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/faktor-pemisahan.webp": {
+    "mtime": 1792567155.304949,
+    "seen": 1794187157.1909192,
+    "ast_hash": "9c77369f85a42e396cf2d15514e3888e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/gagasan-malaysia-peta-1000.webp": {
+    "mtime": 1792569105.882556,
+    "seen": 1794187157.1909199,
+    "ast_hash": "9a59d25604732278da83b5871b423256",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/gagasan-malaysia-peta.webp": {
+    "mtime": 1792567155.468388,
+    "seen": 1794187157.1909206,
+    "ast_hash": "e7b5c1e25207d8e450a5016b712aecc8",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/gerak-kerja-dan-anggota-suruhanjaya-perlembagaan-ptm-1000.webp": {
+    "mtime": 1792569106.1432748,
+    "seen": 1794187157.1909218,
+    "ast_hash": "34ea6b5487c7cb89baddd8f16a9279e3",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/gerak-kerja-dan-anggota-suruhanjaya-perlembagaan-ptm.webp": {
+    "mtime": 1792567155.9515004,
+    "seen": 1794187157.1909225,
+    "ast_hash": "407da02335882a4d4f123355a4286fee",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/gerakan-islah-dan-pan-islamisme-1000.webp": {
+    "mtime": 1792569106.368157,
+    "seen": 1794187157.1909232,
+    "ast_hash": "c0a6e6b78f2eb28c51d7a2234a724cd5",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/gerakan-islah-dan-pan-islamisme.webp": {
+    "mtime": 1792567156.2948284,
+    "seen": 1794187157.190924,
+    "ast_hash": "1f26c8af23cc3c8f1c90a3d0fdcf559d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/golongan-pemerintah-rakyat-1000.webp": {
+    "mtime": 1792569106.665011,
+    "seen": 1794187157.1909251,
+    "ast_hash": "6b181a932d79b5be1b5deb265cc89be4",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/golongan-pemerintah-rakyat.webp": {
+    "mtime": 1792567156.736553,
+    "seen": 1794187157.1909258,
+    "ast_hash": "2f73dfe5b29296a31a917bb63eb2455c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/hierarki-badan-kehakiman-1000.webp": {
+    "mtime": 1792569106.8506389,
+    "seen": 1794187157.1909266,
+    "ast_hash": "da72180da88ef0b3ca786dd11d9cb9b2",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/hierarki-badan-kehakiman.webp": {
+    "mtime": 1792567156.924749,
+    "seen": 1794187157.1909275,
+    "ast_hash": "e753f2fc80f552446b4acaff657fc8d3",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/hierarki-sosial-melaka-1000.webp": {
+    "mtime": 1792569107.2090003,
+    "seen": 1794187157.1909285,
+    "ast_hash": "7377b1997b2d8dfc1aaf1a916c93b19a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/hierarki-sosial-melaka.webp": {
+    "mtime": 1792567157.4758508,
+    "seen": 1794187157.1909292,
+    "ast_hash": "d0502d3456a3509e05c0b26550099e5a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/hukum-kanun-melaka-1000.webp": {
+    "mtime": 1792569107.5489585,
+    "seen": 1794187157.19093,
+    "ast_hash": "dee8a91d5721c55ed6626a2e72dfa2c5",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/hukum-kanun-melaka.webp": {
+    "mtime": 1792567157.9554453,
+    "seen": 1794187157.1909306,
+    "ast_hash": "3d2e9e324cec32b9dec368ee6e983408",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ibu-zain-tabung-derma-pelajaran-tinggi.webp": {
+    "mtime": 1792567158.0044172,
+    "seen": 1794187157.1909318,
+    "ast_hash": "5cfba088d5e266f711c1a8623f02bae9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/idea-pegawai-british.webp": {
+    "mtime": 1792567158.2078614,
+    "seen": 1794187157.1909325,
+    "ast_hash": "5ba093e54c19ae75189d907a3f1a88c0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/idea-penduduk-tempatan.webp": {
+    "mtime": 1792567158.4074965,
+    "seen": 1794187157.1909332,
+    "ast_hash": "0e200d43a3e08f467ba60084be3f290b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/inti-pati-perjanjian-malaysia-1000.webp": {
+    "mtime": 1792569107.6721082,
+    "seen": 1794187157.190934,
+    "ast_hash": "4c328e3cfce42f5ea34d1b486a41af63",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/inti-pati-perjanjian-malaysia.webp": {
+    "mtime": 1792567158.5886457,
+    "seen": 1794187157.1909351,
+    "ast_hash": "b22ca6e338031479492c67eb2f9a9386",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/inti-pati-perjanjian-persekutuan-tanah-melayu-1957-1000.webp": {
+    "mtime": 1792569107.9715345,
+    "seen": 1794187157.1909359,
+    "ast_hash": "a51ab766f2a9446e1883f4ef4b6834f5",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/inti-pati-perjanjian-persekutuan-tanah-melayu-1957.webp": {
+    "mtime": 1792567159.187299,
+    "seen": 1794187157.1909366,
+    "ast_hash": "2fc44e0182c0757c2970e336c082298d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/jenis-kedaulatan-1000.webp": {
+    "mtime": 1792569108.295045,
+    "seen": 1794187157.1909375,
+    "ast_hash": "9577073ef6bad5ec4e40eb48b3f6a32f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/jenis-kedaulatan.webp": {
+    "mtime": 1792567159.6590936,
+    "seen": 1794187157.1909385,
+    "ast_hash": "d8199a715b0ab6186b479199fe4b6372",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kad-catuan-makanan-jepun.webp": {
+    "mtime": 1792567159.7849116,
+    "seen": 1794187157.1909392,
+    "ast_hash": "b97d8b11b08b1d3d6c011e564a90180e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kebebasan-asasi-1000.webp": {
+    "mtime": 1792569108.447356,
+    "seen": 1794187157.19094,
+    "ast_hash": "84d4bbb980b1fcbe9000a37e3c0566d2",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kebebasan-asasi.webp": {
+    "mtime": 1792567160.089456,
+    "seen": 1794187157.1909406,
+    "ast_hash": "f69e4cd75c303e0b30156d56580bc7f2",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kedudukan-istimewa-orang-melayu-agama-islam-dan-bahasa-melayu-1000.webp": {
+    "mtime": 1792569108.7962708,
+    "seen": 1794187157.1909418,
+    "ast_hash": "ffebc71793d8023d9defaf5fc2d4de98",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kedudukan-istimewa-orang-melayu-agama-islam-dan-bahasa-melayu.webp": {
+    "mtime": 1792567160.6468458,
+    "seen": 1794187157.1909425,
+    "ast_hash": "05fd3611a24587697a0c6ec88eea1708",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kedudukan-yang-di-pertuan-agong.webp": {
+    "mtime": 1792567160.9888346,
+    "seen": 1794187157.1909432,
+    "ast_hash": "a2aab7d9051e0be9c1f37b38b05861d2",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kepentingan-kedaulatan-negara-1000.webp": {
+    "mtime": 1792569109.1295567,
+    "seen": 1794187157.1909442,
+    "ast_hash": "f2a514db6df067730d27cfdb1829ba4e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kepentingan-kedaulatan-negara.webp": {
+    "mtime": 1792567161.4537992,
+    "seen": 1794187157.190945,
+    "ast_hash": "956fd9e7002f88997b227956fb7c5f39",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/keputusan-pilihan-raya-majlis-perbandaran-1951-1952.webp": {
+    "mtime": 1792567161.5575697,
+    "seen": 1794187157.1909459,
+    "ast_hash": "454ba60ae9db0f2ac0338c6cb5e0f193",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kerjasama-kabinet-persekutuan-tanah-melayu-1957-1000.webp": {
+    "mtime": 1792569109.3110287,
+    "seen": 1794187157.1909468,
+    "ast_hash": "899e18056899f2611409c3683c1dd83b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kerjasama-kabinet-persekutuan-tanah-melayu-1957.webp": {
+    "mtime": 1792567161.8248026,
+    "seen": 1794187157.1909475,
+    "ast_hash": "925963980a6ea3edc49dd297f4ac1f57",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kerjasama-politik-malaysia-1000.webp": {
+    "mtime": 1792569109.5013683,
+    "seen": 1794187157.1909482,
+    "ast_hash": "12e78d57a74c4c8bd9750923bafcda75",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kerjasama-politik-malaysia.webp": {
+    "mtime": 1792567162.0235405,
+    "seen": 1794187157.1909492,
+    "ast_hash": "4be3067a94f7a0935b719be6a858ea26",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/komposisi-ahli-mpp-1948-dan-1955-1000.webp": {
+    "mtime": 1792569109.662063,
+    "seen": 1794187157.1909502,
+    "ast_hash": "1142914b8ba6cc8eb25a7354289d6d90",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/komposisi-ahli-mpp-1948-dan-1955.webp": {
+    "mtime": 1792567162.2449427,
+    "seen": 1794187157.1909509,
+    "ast_hash": "bc07044974bf280a63677572fdb9041e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/komuniti-asean.webp": {
+    "mtime": 1792567162.3319993,
+    "seen": 1794187157.1909516,
+    "ast_hash": "a7d49c4b52e293dcd261af73117e939c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kronologi-jepun-menyerah-kalah-1000.webp": {
+    "mtime": 1792569109.8296027,
+    "seen": 1794187157.1909528,
+    "ast_hash": "653e4214ffcd504f32fac4ad33300828",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/kronologi-jepun-menyerah-kalah.webp": {
+    "mtime": 1792567162.627134,
+    "seen": 1794187157.1909535,
+    "ast_hash": "d7df7be7b460248b06537110669814d1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/langkah-menamatkan-konfrontasi.webp": {
+    "mtime": 1792567162.8590224,
+    "seen": 1794187157.1909542,
+    "ast_hash": "6c5109f8d684f38c3f6b74c91cac01a1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/langkah-penggubalan-perlembagaan-persekutuan-tanah-melayu-1000.webp": {
+    "mtime": 1792569110.165737,
+    "seen": 1794187157.1909552,
+    "ast_hash": "6ac7ff82a3c6f33a58cc7811835d0ca2",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/langkah-penggubalan-perlembagaan-persekutuan-tanah-melayu.webp": {
+    "mtime": 1792567163.3308158,
+    "seen": 1794187157.190956,
+    "ast_hash": "e05a60cff13a842b4af0c2fa60fcdf65",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/laporan-rahman-talib-1000.webp": {
+    "mtime": 1792569110.494543,
+    "seen": 1794187157.1909568,
+    "ast_hash": "81c4f5e3777a334eac6506bf06620875",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/laporan-rahman-talib.webp": {
+    "mtime": 1792567163.8046496,
+    "seen": 1794187157.1909578,
+    "ast_hash": "b3c85a4caa0be9ad1ddc986b9b256b81",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/latar-hubungan-kaum-1000.webp": {
+    "mtime": 1792569110.822591,
+    "seen": 1794187157.1909585,
+    "ast_hash": "deae7ef37ea8f27586b46b161c11ce88",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/latar-hubungan-kaum.webp": {
+    "mtime": 1792567164.266133,
+    "seen": 1794187157.1909595,
+    "ast_hash": "2309b230d0f2dd39909eae6256897ff5",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/lingkungan-sijori-gt-1000.webp": {
+    "mtime": 1792569110.9561665,
+    "seen": 1794187157.1909602,
+    "ast_hash": "f4ba51856b4889ea5127373e276f463c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/lingkungan-sijori-gt.webp": {
+    "mtime": 1792567164.42737,
+    "seen": 1794187157.190961,
+    "ast_hash": "8c0e128f787a83b4b5ff873f5abd8a14",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/majlis-penyelarasan-persekutuan-1000.webp": {
+    "mtime": 1792569111.1254773,
+    "seen": 1794187157.1909618,
+    "ast_hash": "8fb08f68e8353cce5eee649d968a0a62",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/majlis-penyelarasan-persekutuan.webp": {
+    "mtime": 1792567164.7755816,
+    "seen": 1794187157.1909628,
+    "ast_hash": "9b2757c1029072dc58833172332358d7",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/majlis-raja-raja-ptm-1948-1000.webp": {
+    "mtime": 1792569111.2368886,
+    "seen": 1794187157.1909635,
+    "ast_hash": "73a41b72b822dcc77ee4fae399c393ec",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/majlis-raja-raja-ptm-1948.webp": {
+    "mtime": 1792567164.984774,
+    "seen": 1794187157.1909642,
+    "ast_hash": "305d5705d37562e060333b26395ac2a6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/majlis-sultan-sultan-malayan-union-1000.webp": {
+    "mtime": 1792569111.4121764,
+    "seen": 1794187157.1909652,
+    "ast_hash": "ceb3393bcd7d8cdd22dcea9fcdf27b16",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/majlis-sultan-sultan-malayan-union.webp": {
+    "mtime": 1792567165.159323,
+    "seen": 1794187157.1909661,
+    "ast_hash": "95a19005179a8c6b2e2e1118a1f4b972",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/maktab-perguruan-sultan-idris-sitc-1000.webp": {
+    "mtime": 1792569111.4986901,
+    "seen": 1794187157.1909668,
+    "ast_hash": "64a054957d0127295b251a6d6ec564e6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/maktab-perguruan-sultan-idris-sitc.webp": {
+    "mtime": 1792567165.2533538,
+    "seen": 1794187157.1909678,
+    "ast_hash": "97288a797409891db2daac690875e44a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/matlamat-penggubalan-dasar-luar-malaysia-1000.webp": {
+    "mtime": 1792569111.648345,
+    "seen": 1794187157.1909685,
+    "ast_hash": "9533f49e8273a11a72903eca1b0c6985",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/matlamat-penggubalan-dasar-luar-malaysia.webp": {
+    "mtime": 1792567165.406327,
+    "seen": 1794187157.1909697,
+    "ast_hash": "17a2d3de85ab5429b760981eecef70eb",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/memperkasa-perpaduan-1000.webp": {
+    "mtime": 1792569111.951696,
+    "seen": 1794187157.1909704,
+    "ast_hash": "6807e8a531516a376fd769e8f504f83e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/memperkasa-perpaduan.webp": {
+    "mtime": 1792567165.8394718,
+    "seen": 1794187157.1909711,
+    "ast_hash": "624824451762b73117b509d5ec22f5cd",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/mesyuarat-menteri-nam-palestin-2004.webp": {
+    "mtime": 1792567165.9635315,
+    "seen": 1794187157.1909719,
+    "ast_hash": "098937ed295f3042b69886d41251e458",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/nasionalisme-pendapat-tokoh-sejarawan-1000.webp": {
+    "mtime": 1792569112.1877322,
+    "seen": 1794187157.190973,
+    "ast_hash": "0d86655837e051c994bff2d29ad12239",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/nasionalisme-pendapat-tokoh-sejarawan.webp": {
+    "mtime": 1792567166.3087735,
+    "seen": 1794187157.1909738,
+    "ast_hash": "ecba6e967b4459945f262a29f10de781",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ngo-bantuan-palestin-1000.webp": {
+    "mtime": 1792569112.3500953,
+    "seen": 1794187157.1909745,
+    "ast_hash": "ebfcc1e4a8b1c8dcbc48d1a9d15b11b5",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ngo-bantuan-palestin.webp": {
+    "mtime": 1792567166.5377586,
+    "seen": 1794187157.1909752,
+    "ast_hash": "88a56b6786f3d39ef0a2309b7c3bb34e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/operasi-ketenteraan-1000.webp": {
+    "mtime": 1792569112.6922376,
+    "seen": 1794187157.190976,
+    "ast_hash": "69b70fecee9230fad7e19b64bd417a05",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/operasi-ketenteraan.webp": {
+    "mtime": 1792567167.0144024,
+    "seen": 1794187157.190977,
+    "ast_hash": "95334a941623af13a6ed26c055793ebc",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/pandangan-tokoh-1000.webp": {
+    "mtime": 1792569113.0232422,
+    "seen": 1794187157.1909778,
+    "ast_hash": "658c4bf96fbf271dbd074c3753d3d168",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/pandangan-tokoh.webp": {
+    "mtime": 1792567167.4800742,
+    "seen": 1794187157.1909785,
+    "ast_hash": "f51a1cab3710bd6d84183601c15ae316",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/pemisahan-timeline-1000.webp": {
+    "mtime": 1792569113.3178797,
+    "seen": 1794187157.1909792,
+    "ast_hash": "ce83113fcac068bbc546b07b4d48af47",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/pemisahan-timeline.webp": {
+    "mtime": 1792567167.8688574,
+    "seen": 1794187157.1909804,
+    "ast_hash": "602b4d9c0ae58519fd5d57b837bf8092",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/pengasingan-kuasa-1000.webp": {
+    "mtime": 1792569113.523781,
+    "seen": 1794187157.1909811,
+    "ast_hash": "277335163604ed211179266e03e020f4",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/pengasingan-kuasa.webp": {
+    "mtime": 1792567168.3010278,
+    "seen": 1794187157.1909819,
+    "ast_hash": "c9d49d92777e4f16da57930a9e9c34f1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peranan-golongan-intelektual-1000.webp": {
+    "mtime": 1792569113.8554933,
+    "seen": 1794187157.1909826,
+    "ast_hash": "cbbcc0588e89507644b239a96c2680d1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peranan-golongan-intelektual.webp": {
+    "mtime": 1792567168.7711883,
+    "seen": 1794187157.1909835,
+    "ast_hash": "7caf2c6bed952bbc9891d80b83abb4fc",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peranan-kabinet-pertama-persekutuan-tanah-melayu-1000.webp": {
+    "mtime": 1792569113.98911,
+    "seen": 1794187157.1909845,
+    "ast_hash": "f2e670ae20d37294d727846f52faf2b9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peranan-kabinet-pertama-persekutuan-tanah-melayu.webp": {
+    "mtime": 1792567168.9578042,
+    "seen": 1794187157.1909852,
+    "ast_hash": "3f1d59f019c4db78118dcf6c8f79edcd",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peranan-kerajaan-tempatan-1000.webp": {
+    "mtime": 1792569114.2916243,
+    "seen": 1794187157.190986,
+    "ast_hash": "88915a1a0df9cb933d85b64d9a1d2407",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peranan-kerajaan-tempatan.webp": {
+    "mtime": 1792567169.5472014,
+    "seen": 1794187157.190987,
+    "ast_hash": "a11f7469a78b3c86ca2783e6776a6075",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perjalanan-rombongan-kemerdekaan-ke-london-1000.webp": {
+    "mtime": 1792569114.4752345,
+    "seen": 1794187157.1909878,
+    "ast_hash": "5c7e6a9f212a26e016232eb9b2957532",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perjalanan-rombongan-kemerdekaan-ke-london.webp": {
+    "mtime": 1792567169.9011095,
+    "seen": 1794187157.1909885,
+    "ast_hash": "79b8ccc211167c716e56a9c7223c818c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perjuangan-melalui-persatuan-kesatuan-melayu-singapura-1000.webp": {
+    "mtime": 1792569114.6072173,
+    "seen": 1794187157.1909895,
+    "ast_hash": "69bdd1e4d93f41a33d0862db2538ea8d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perjuangan-melalui-persatuan-kesatuan-melayu-singapura.webp": {
+    "mtime": 1792567170.126883,
+    "seen": 1794187157.1909904,
+    "ast_hash": "fabd2984f80628a1b9bbe9f40c902a7e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perkara-dirundingkan-dan-disepakati-di-london-1000.webp": {
+    "mtime": 1792569114.7496061,
+    "seen": 1794187157.1909912,
+    "ast_hash": "3fcfcbaa97e7de751a3fa5ab5f97657f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perkara-dirundingkan-dan-disepakati-di-london.webp": {
+    "mtime": 1792567170.3428981,
+    "seen": 1794187157.1909919,
+    "ast_hash": "84d580bfe13e44e5ab34be7d09a68da0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perlembagaan-charter-of-justice-1000.webp": {
+    "mtime": 1792569114.8529234,
+    "seen": 1794187157.1909928,
+    "ast_hash": "7281e6c0faae59a5ed6f4800d22dd702",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perlembagaan-charter-of-justice.webp": {
+    "mtime": 1792567170.4908166,
+    "seen": 1794187157.1909935,
+    "ast_hash": "808a01ccce3ade26217d505afa938955",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perlembagaan-ciri-moden-1000.webp": {
+    "mtime": 1792569114.948852,
+    "seen": 1794187157.1909945,
+    "ast_hash": "134656115958f46eac674a8928ba21d7",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perlembagaan-ciri-moden.webp": {
+    "mtime": 1792567170.6757133,
+    "seen": 1794187157.1909955,
+    "ast_hash": "1d2f5d647a23e7c8499cbe7fe11f5917",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perlembagaan-ciri-tradisional-1000.webp": {
+    "mtime": 1792569115.1346264,
+    "seen": 1794187157.1909962,
+    "ast_hash": "ca8f77942f1f572808e9928d69223f38",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perlembagaan-ciri-tradisional.webp": {
+    "mtime": 1792567171.0589736,
+    "seen": 1794187157.190997,
+    "ast_hash": "23958d006c4669ab1bbd358592d48571",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perlembagaan-undang-undang-melayu-1000.webp": {
+    "mtime": 1792569115.2415211,
+    "seen": 1794187157.190998,
+    "ast_hash": "413ebfc1148d79a0f0f3f8da5e0a3e9c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/perlembagaan-undang-undang-melayu.webp": {
+    "mtime": 1792567171.2265036,
+    "seen": 1794187157.1909988,
+    "ast_hash": "89599acea7c1f42f1f5d598bf1c17263",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peta-kepulauan-spratly.webp": {
+    "mtime": 1792567171.348541,
+    "seen": 1794187157.1909995,
+    "ast_hash": "ce67bf18f1a1af6ebc317748c4d5502f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peta-lapan-rejimen-mpaja.webp": {
+    "mtime": 1792567171.4877043,
+    "seen": 1794187157.1910002,
+    "ast_hash": "e5422680d0abb782e0b1b4a70fb3d3f1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peta-perang-dunia-kedua-eropah-1000.webp": {
+    "mtime": 1792569115.5277557,
+    "seen": 1794187157.1910012,
+    "ast_hash": "85a886daa84a4fb143a169861abac440",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peta-perang-dunia-kedua-eropah.webp": {
+    "mtime": 1792567171.9675515,
+    "seen": 1794187157.1910021,
+    "ast_hash": "3f2aaa7effa23d9bda293f576804696f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peta-perang-dunia-pertama-eropah-1000.webp": {
+    "mtime": 1792569115.7532432,
+    "seen": 1794187157.1910028,
+    "ast_hash": "e8dffba9df050b912dee5bf546acb090",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peta-perang-dunia-pertama-eropah.webp": {
+    "mtime": 1792567172.347678,
+    "seen": 1794187157.1910036,
+    "ast_hash": "83b405c65a24b0b534ab3e35a69eaf89",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peta-revolusi-keagungan-amerika-perancis-1000.webp": {
+    "mtime": 1792569115.8873446,
+    "seen": 1794187157.1910048,
+    "ast_hash": "7a988b86579a0e400a21fabd246a4ea0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/peta-revolusi-keagungan-amerika-perancis.webp": {
+    "mtime": 1792567172.515869,
+    "seen": 1794187157.1910052,
+    "ast_hash": "ddd96a680405f9947d907cbb1717dd47",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-1-4-1.svg": {
+    "mtime": 1794117536.0477276,
+    "seen": 1794187157.1910062,
+    "ast_hash": "26dd73edcd92a48c55a14c9ede169ff6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-1-4-2.svg": {
+    "mtime": 1794117536.0487401,
+    "seen": 1794187157.191007,
+    "ast_hash": "16aa6dc14fb5a4f7dff3e34770196774",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-2-2-1.svg": {
+    "mtime": 1794117536.0517457,
+    "seen": 1794187157.191008,
+    "ast_hash": "16186f148c32e30d362f1a79dcbbd939",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-2-2-2.svg": {
+    "mtime": 1794117536.0537355,
+    "seen": 1794187157.191009,
+    "ast_hash": "9d2e12bdc2b17fca955829d238529057",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-2-3-1.svg": {
+    "mtime": 1794117536.0578957,
+    "seen": 1794187157.1910098,
+    "ast_hash": "5e9c37536aba64564371c10bb521ea38",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-2-3-2.svg": {
+    "mtime": 1794117536.0599096,
+    "seen": 1794187157.1910105,
+    "ast_hash": "70df44066413572159613281620cac09",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-2-5-1.svg": {
+    "mtime": 1794117536.061051,
+    "seen": 1794187157.1910114,
+    "ast_hash": "2c4479b7f8a9d520598ad5483e77e1dd",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-2-5-2.svg": {
+    "mtime": 1794117536.0630608,
+    "seen": 1794187157.1910121,
+    "ast_hash": "4ed53f2ef235a26470118b678b096383",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-2-6-1.svg": {
+    "mtime": 1794117536.0652175,
+    "seen": 1794187157.191013,
+    "ast_hash": "1130c59680500e509ee7cead49aefb22",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-2-6-2.svg": {
+    "mtime": 1794117536.066219,
+    "seen": 1794187157.1910138,
+    "ast_hash": "7d160bddafd5835661efe4a9c19756da",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-3-1-1.svg": {
+    "mtime": 1794117536.067221,
+    "seen": 1794187157.1910148,
+    "ast_hash": "ae692c8af01f7e2711e02d5b4853c82d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-3-1-2.svg": {
+    "mtime": 1794117536.067221,
+    "seen": 1794187157.1910157,
+    "ast_hash": "9eb425e9af70a616ff3fb0f4830e3216",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-3-2-1.svg": {
+    "mtime": 1794117536.0682163,
+    "seen": 1794187157.1910167,
+    "ast_hash": "283f89c3b112006ee5817af0bfd69d71",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-3-2-2.svg": {
+    "mtime": 1794117536.0682163,
+    "seen": 1794187157.1910174,
+    "ast_hash": "b0d26212e65a5bd0a051eb827019045a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-3-3-1.svg": {
+    "mtime": 1794117536.069708,
+    "seen": 1794187157.1910186,
+    "ast_hash": "6adece4e3194ed34243718db76ba3826",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-3-3-2.svg": {
+    "mtime": 1794117536.0707164,
+    "seen": 1794187157.191019,
+    "ast_hash": "76f487f9f68112b79b23c597bcc6f30d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-3-4-1.svg": {
+    "mtime": 1794117536.0717208,
+    "seen": 1794187157.1910198,
+    "ast_hash": "a70c68903c72ec7d6891f8a66b9842cc",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-4-1-1.svg": {
+    "mtime": 1794117536.072716,
+    "seen": 1794187157.1910207,
+    "ast_hash": "033367f6538a00332c8d5e5fb4f3f92c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-4-1-2.svg": {
+    "mtime": 1794117536.072716,
+    "seen": 1794187157.1910217,
+    "ast_hash": "b29d8f584635a616901af9c93b756520",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-4-2-1.svg": {
+    "mtime": 1794117536.0737169,
+    "seen": 1794187157.1910224,
+    "ast_hash": "cdada490493b811be4321c27b6793099",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-4-2-2.svg": {
+    "mtime": 1794117536.0737169,
+    "seen": 1794187157.191023,
+    "ast_hash": "d1ea5a7b2f2d5ecd6dd145d1fb537f4f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-5-1-1.svg": {
+    "mtime": 1794117536.0747147,
+    "seen": 1794187157.191024,
+    "ast_hash": "b3395f84a5e4efe398c211c1446f4945",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-5-1-2.svg": {
+    "mtime": 1794117536.0747147,
+    "seen": 1794187157.1910248,
+    "ast_hash": "58cc85a48ba125d5c601fdc6e87e13fc",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-5-2-1.svg": {
+    "mtime": 1794117536.0757172,
+    "seen": 1794187157.191026,
+    "ast_hash": "4bd04d64d282008d148fdec70f2a3ee0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-5-2-2.svg": {
+    "mtime": 1794117536.0767162,
+    "seen": 1794187157.1910267,
+    "ast_hash": "feba199e494fef0fdde91b988dc3c0f8",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-5-3-1.svg": {
+    "mtime": 1794117536.0777178,
+    "seen": 1794187157.1910276,
+    "ast_hash": "375e22175ee6f46b3314010122b08548",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-5-3-2.svg": {
+    "mtime": 1794117536.0791817,
+    "seen": 1794187157.1910286,
+    "ast_hash": "87a4cf03e5bb405d7bc6592056371a0a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-6-2-1.svg": {
+    "mtime": 1794117536.08152,
+    "seen": 1794187157.1910293,
+    "ast_hash": "0a81816c0a7591583e27d7f583ec05e3",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-6-2-2.svg": {
+    "mtime": 1794117536.0825279,
+    "seen": 1794187157.19103,
+    "ast_hash": "2b4368ff62df9355ab20c6fdc86415be",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-7-1-1.svg": {
+    "mtime": 1794117536.086247,
+    "seen": 1794187157.1910307,
+    "ast_hash": "ce3f13378b83fe95f0890cdd701d2940",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-7-1-2.svg": {
+    "mtime": 1794117536.087249,
+    "seen": 1794187157.1910317,
+    "ast_hash": "e478a8dd818bfd6059b6e01fe529ae5b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-7-2-1.svg": {
+    "mtime": 1794117536.0882502,
+    "seen": 1794187157.1910326,
+    "ast_hash": "c54e424e74aa396c080944873bdc2bec",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-7-2-2.svg": {
+    "mtime": 1794117536.0892425,
+    "seen": 1794187157.1910336,
+    "ast_hash": "275529de73d3c2241e9fc75c0f27c347",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-7-3-1.svg": {
+    "mtime": 1794117536.0912473,
+    "seen": 1794187157.1910343,
+    "ast_hash": "ad84c0753846e40dd4126675af6f58a2",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ph-7-3-2.svg": {
+    "mtime": 1794117536.0922444,
+    "seen": 1794187157.191035,
+    "ast_hash": "cfdf2d9ca6917a92ca1daa3123327546",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/physics/decay-penetration.svg": {
+    "mtime": 1793761218.3237312,
+    "seen": 1794187157.1910362,
+    "ast_hash": "5bade15030bef3ee1bcd238425c2819f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/physics/half-life.svg": {
+    "mtime": 1793761218.3309867,
+    "seen": 1794187157.191037,
+    "ast_hash": "c7cc23481de9915bcbd75a1446f3e2ef",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/physics/hydraulic-press.svg": {
+    "mtime": 1794117536.0599096,
+    "seen": 1794187157.1910377,
+    "ast_hash": "d920499f4db47e23925fa0661f988817",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/physics/liquid-pressure.svg": {
+    "mtime": 1794117536.0497346,
+    "seen": 1794187157.1910386,
+    "ast_hash": "683be8cf8569cd81db593f3d8a23b2ad",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/physics/transformer.svg": {
+    "mtime": 1793761201.3800771,
+    "seen": 1794187157.1910396,
+    "ast_hash": "9c88fcceca073fa997c69228e6b74d16",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/prinsip-rukun-negara-1000.webp": {
+    "mtime": 1792569116.2565203,
+    "seen": 1794187157.1910405,
+    "ast_hash": "1e235ec669946caa2c5c7e25f322c3f0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/prinsip-rukun-negara.webp": {
+    "mtime": 1792567173.0046446,
+    "seen": 1794187157.1910412,
+    "ast_hash": "6a12461c2781ef388cc986634818d3ac",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/raja-berperlembagaan-pemerintahan-melaka-1000.webp": {
+    "mtime": 1792569116.5425553,
+    "seen": 1794187157.191042,
+    "ast_hash": "2175b2d0ea743116cab89c94c82deec3",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/raja-berperlembagaan-pemerintahan-melaka.webp": {
+    "mtime": 1792567173.5873075,
+    "seen": 1794187157.191043,
+    "ast_hash": "ce720720806dea1f8b737a0776fdbb44",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/rancangan-malaysia-pertama-1000.webp": {
+    "mtime": 1792569116.8637776,
+    "seen": 1794187157.1910436,
+    "ast_hash": "9df3aeb24dfbcbbb8604537e62f4e646",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/rancangan-malaysia-pertama.webp": {
+    "mtime": 1792567174.0434334,
+    "seen": 1794187157.1910446,
+    "ast_hash": "3c091d0724be26d2354a5df0e81d2c32",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/rasional-pembentukan-malaysia.webp": {
+    "mtime": 1792567174.2308586,
+    "seen": 1794187157.1910453,
+    "ast_hash": "18ecf4e32cdb8dbeae280b5078eedc41",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/reaksi-gagasan-malaysia-1000.webp": {
+    "mtime": 1792569116.9637592,
+    "seen": 1794187157.1910465,
+    "ast_hash": "fed6149558d9b296fe042bb387a4a5e6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/reaksi-gagasan-malaysia.webp": {
+    "mtime": 1792567174.3499644,
+    "seen": 1794187157.1910472,
+    "ast_hash": "27ca5880c365c9c784cd0c53b44a2523",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/reaksi-terhadap-draf-perlembagaan-persekutuan-tanah-melayu-1000.webp": {
+    "mtime": 1792569117.2557933,
+    "seen": 1794187157.1910605,
+    "ast_hash": "b5561433df28d1d777e2ebe1c40f767c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/reaksi-terhadap-draf-perlembagaan-persekutuan-tanah-melayu.webp": {
+    "mtime": 1792567174.8119252,
+    "seen": 1794187157.1910615,
+    "ast_hash": "abd87303614848c45e99a11e22605aa9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/rocket-cropped.svg": {
+    "mtime": 1794117581.4620442,
+    "seen": 1794187157.1910625,
+    "ast_hash": "f2cc1d207fd7fb1707d5e779f7f451c0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/rusuhan-kaum.webp": {
+    "mtime": 1792567174.9494624,
+    "seen": 1794187157.1910634,
+    "ast_hash": "b9582d51c7a6601398ef80428702f379",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/s41-cropped.svg": {
+    "mtime": 1794117581.4630458,
+    "seen": 1794187157.1910641,
+    "ast_hash": "953e09b784647bc2945a552e3fc6d109",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/s42-cropped.svg": {
+    "mtime": 1794117581.464053,
+    "seen": 1794187157.191065,
+    "ast_hash": "162a596895f302fab7a35d044ab8c539",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/s43-cropped.svg": {
+    "mtime": 1794117581.4650514,
+    "seen": 1794187157.1910658,
+    "ast_hash": "7bd26cfbc8b8ffebca8208250cfc2da1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/s44-cropped.svg": {
+    "mtime": 1794117581.4660509,
+    "seen": 1794187157.1910667,
+    "ast_hash": "5abd5611f6bb30679e05e39bae53c855",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/s45-cropped.svg": {
+    "mtime": 1794117581.467052,
+    "seen": 1794187157.1910677,
+    "ast_hash": "ee129b075ffa2f82d1bffcffcdfda9fa",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sambutan-bersejarah-padang-banda-hilir-melaka-1000.webp": {
+    "mtime": 1792569117.4916725,
+    "seen": 1794187157.1910686,
+    "ast_hash": "c7de0f8b549760817b71e0059705ac80",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sambutan-bersejarah-padang-banda-hilir-melaka.webp": {
+    "mtime": 1792567175.3714478,
+    "seen": 1794187157.1910694,
+    "ast_hash": "43d0d8cb20693ac16e50bc44e1ad5d0f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/same-direction-cropped.svg": {
+    "mtime": 1794117581.468055,
+    "seen": 1794187157.1910703,
+    "ast_hash": "1511de62afc37833d5f60fde721fd645",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/senarai-negeri-senarai-bersama-1000.webp": {
+    "mtime": 1792569117.7713976,
+    "seen": 1794187157.191071,
+    "ast_hash": "8957c180368fe6c0358f98535e27a73b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/senarai-negeri-senarai-bersama.webp": {
+    "mtime": 1792567175.8712406,
+    "seen": 1794187157.191072,
+    "ast_hash": "420d75a60a57d46546846603eb316e40",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/senarai-persekutuan-1000.webp": {
+    "mtime": 1792569118.0078473,
+    "seen": 1794187157.1910727,
+    "ast_hash": "11d91749fb8bbc30f7cd104f2e1457ec",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/senarai-persekutuan.webp": {
+    "mtime": 1792567176.3890219,
+    "seen": 1794187157.1910734,
+    "ast_hash": "2e154b2c279efeeec710dc13f1e4f33b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/serangan-portugis-terhadap-melaka-1000.webp": {
+    "mtime": 1792569118.2363133,
+    "seen": 1794187157.1910744,
+    "ast_hash": "95c3a7dee69ec136a09304ca629a4815",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/serangan-portugis-terhadap-melaka.webp": {
+    "mtime": 1792567176.5800304,
+    "seen": 1794187157.191075,
+    "ast_hash": "181224aec22a43dde5612161e50297e7",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sidang-kemuncak-bumi-rio.webp": {
+    "mtime": 1792567176.7574618,
+    "seen": 1794187157.191076,
+    "ast_hash": "a513d41e4c4236dc214a4390268678e6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sistem-pembesar-empat-lipatan-1000.webp": {
+    "mtime": 1792569118.516343,
+    "seen": 1794187157.1910768,
+    "ast_hash": "07c9bc439c1e4baf0e54ed244657f985",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sistem-pembesar-empat-lipatan.webp": {
+    "mtime": 1792567177.1601276,
+    "seen": 1794187157.1910777,
+    "ast_hash": "aab21f8997da7978ad03b28e62e4ad2c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sistem-persekutuan-pembentukan-1000.webp": {
+    "mtime": 1792569118.8454359,
+    "seen": 1794187157.1910787,
+    "ast_hash": "b42d745681ce6fb2afe25a6342b4fb85",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sistem-persekutuan-pembentukan.webp": {
+    "mtime": 1792567177.7255607,
+    "seen": 1794187157.1910794,
+    "ast_hash": "aced66653215b3f31064dbfa495fd1a0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/situation-2-cropped.svg": {
+    "mtime": 1794117581.4690526,
+    "seen": 1794187157.19108,
+    "ast_hash": "21aaac0696e92aa983b0ccd1525de699",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/situation-3-cropped.svg": {
+    "mtime": 1794117581.4700606,
+    "seen": 1794187157.191081,
+    "ast_hash": "8a9ecfd76fec705bf9cbef7a5da6a490",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/step4-cropped.svg": {
+    "mtime": 1794117581.4710543,
+    "seen": 1794187157.191082,
+    "ast_hash": "f1757be386312cab9e5059fe16d6ca50",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sukan-alat-perpaduan-1000.webp": {
+    "mtime": 1792569119.2036147,
+    "seen": 1794187157.1910827,
+    "ast_hash": "37137e0653e3342dd0fe2d7f45e0932c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sukan-alat-perpaduan.webp": {
+    "mtime": 1792567178.2425015,
+    "seen": 1794187157.1910834,
+    "ast_hash": "a45eafcd4ab3b62a48ef884553e6d07e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sumpah-pemuda-indonesia-1000.webp": {
+    "mtime": 1792569119.4055629,
+    "seen": 1794187157.1910844,
+    "ast_hash": "7ce04b3a4de30046a42b5ee50ccae3db",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/sumpah-pemuda-indonesia.webp": {
+    "mtime": 1792567178.4318638,
+    "seen": 1794187157.1910853,
+    "ast_hash": "f0ec8292dddca041d4adf27e7ba3cf1c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/syarat-pengundi-dan-calon-pilihan-raya-mpp-1955-1000.webp": {
+    "mtime": 1792569119.5155642,
+    "seen": 1794187157.191086,
+    "ast_hash": "9a83bf42df6e5abb0643bf4534ee18b3",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/syarat-pengundi-dan-calon-pilihan-raya-mpp-1955.webp": {
+    "mtime": 1792567178.5663435,
+    "seen": 1794187157.1910868,
+    "ast_hash": "74c12a0d215137c661016edf1180f84f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/teras-perlembagaan-jak.webp": {
+    "mtime": 1792567178.6960392,
+    "seen": 1794187157.1910877,
+    "ast_hash": "1ef9e9935afd508cf7ec7e82184c74f2",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/terma-rujukan-suruhanjaya-perlembagaan-ptm-1000.webp": {
+    "mtime": 1792569119.752261,
+    "seen": 1794187157.1910884,
+    "ast_hash": "dffec18f848ce7a5d1f2de82ac5b1ba6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/terma-rujukan-suruhanjaya-perlembagaan-ptm.webp": {
+    "mtime": 1792567179.1140342,
+    "seen": 1794187157.1910894,
+    "ast_hash": "bf5e8f9ffef85f44dfce8739b1d47ee0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/to-left-cropped.svg": {
+    "mtime": 1794117581.4723797,
+    "seen": 1794187157.19109,
+    "ast_hash": "f6da60f96715ada2b2bc033b6c1fd470",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/to-right-cropped.svg": {
+    "mtime": 1794117581.4733877,
+    "seen": 1794187157.191091,
+    "ast_hash": "983f3581a2c368acd63c5f5e6311d5a3",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/tujuan-jskm-1000.webp": {
+    "mtime": 1792569119.9339607,
+    "seen": 1794187157.1910918,
+    "ast_hash": "2444d3cd8730b5f1c95a1477fcbf8236",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/tujuan-jskm.webp": {
+    "mtime": 1792567179.3869574,
+    "seen": 1794187157.1910925,
+    "ast_hash": "c2d0ce41baf927c1e9777d0fc7fb5824",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/universiti-islam-antarabangsa-malaysia-uiam-1000.webp": {
+    "mtime": 1792569120.1146977,
+    "seen": 1794187157.1910934,
+    "ast_hash": "31ea17b34f96dc105f503ab1e3f74950",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/universiti-islam-antarabangsa-malaysia-uiam.webp": {
+    "mtime": 1792567179.7250261,
+    "seen": 1794187157.1910942,
+    "ast_hash": "890fa2157fa8a901329f3ccd28c25c09",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/zero-resultant.svg": {
+    "mtime": 1794117581.4733877,
+    "seen": 1794187157.1910954,
+    "ast_hash": "3dfb262fca4db622c47d48f6446b3cbb",
+    "semantic_hash": ""
+  },
+  "frontend/package-lock.json": {
+    "mtime": 1793922869.6274085,
+    "seen": 1794187157.191096,
+    "ast_hash": "e02b1342cad33f4cb919748ec602d9df",
+    "semantic_hash": ""
+  }
+}

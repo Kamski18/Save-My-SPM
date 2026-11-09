@@ -3,7 +3,8 @@
 // Each topic points at one syllabus chapter and lists the question numbers in
 // Paper 1 and Paper 2 that test it. Keep the question numbers in paper order.
 // The exam paper itself stays untouched; this file is the study layer that lets
-// a student pull every question on a chapter into one set.
+// a student pull every question on a chapter into one set. The same topic id
+// across trials is merged, so the set spans every trial.
 
 const BATU_PAHAT_2026 = [
   {
@@ -212,20 +213,43 @@ export const TRIAL_TOPICS = {
   'sejarah-batu-pahat-2026': BATU_PAHAT_2026,
 }
 
-export function getTrialTopics(trialId) {
-  return TRIAL_TOPICS[trialId] || []
-}
-
-export function getTrialTopic(trialId, topicId) {
-  return getTrialTopics(trialId).find((topic) => topic.id === topicId) || null
-}
-
 export function topicQuestionCount(topic) {
   return topic.paper1.length + topic.paper2.length
 }
 
-export function getTrialTopicGroups(trialId) {
-  const topics = getTrialTopics(trialId).filter((topic) => topicQuestionCount(topic) > 0)
+// Fold the same topic from every trial into one study set. Question numbers are
+// trial-local, so each trial keeps its own list in `sources`.
+export function mergeTopics(trialTopics) {
+  const byId = new Map()
+
+  for (const [trialId, topics] of Object.entries(trialTopics)) {
+    for (const topic of topics) {
+      const merged = byId.get(topic.id) || {
+        ...topic,
+        paper1: [],
+        paper2: [],
+        sources: [],
+      }
+      merged.paper1.push(...topic.paper1)
+      merged.paper2.push(...topic.paper2)
+      merged.sources.push({ trialId, paper1: topic.paper1, paper2: topic.paper2 })
+      byId.set(topic.id, merged)
+    }
+  }
+
+  return [...byId.values()]
+}
+
+export function getCombinedTopics() {
+  return mergeTopics(TRIAL_TOPICS)
+}
+
+export function getCombinedTopic(topicId) {
+  return getCombinedTopics().find((topic) => topic.id === topicId) || null
+}
+
+export function getCombinedTopicGroups() {
+  const topics = getCombinedTopics().filter((topic) => topicQuestionCount(topic) > 0)
   return ['Form 4', 'Form 5']
     .map((form) => ({
       form,
@@ -234,8 +258,8 @@ export function getTrialTopicGroups(trialId) {
     .filter((group) => group.topics.length > 0)
 }
 
-export function trialTopicTotals(trialId) {
-  const topics = getTrialTopics(trialId)
+export function combinedTopicTotals() {
+  const topics = getCombinedTopics()
   return {
     topics: topics.length,
     questions: topics.reduce((total, topic) => total + topicQuestionCount(topic), 0),

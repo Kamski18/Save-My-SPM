@@ -335,15 +335,12 @@ function routePreload() {
           ]
         : []
 
-      const routeData = { '/': landingHrefs }
-      for (const [slug, file] of Object.entries(SUBJECT_FILES)) {
-        const data = readContent(file)
-        for (const item of data.chapters || []) {
-          routeData[`/subject/${slug}/${item.slug}`] = chapterHrefs
-        }
-      }
+      // Every chapter route preloads the same Chapter chunk, so store the
+      // hrefs once and identify the route shape at runtime instead of
+      // repeating the list for each chapter.
+      const routeData = { landing: landingHrefs, chapter: chapterHrefs }
 
-      const script = `<script>(function(){try{var p=location.pathname.replace(/\\/+$/,"")||"/";var f=${JSON.stringify(routeData)}[p];if(!f)return;for(var i=0;i<f.length;i++){var l=document.createElement("link");l.rel="modulepreload";l.crossOrigin="anonymous";l.href=f[i];document.head.appendChild(l)}}catch(e){}})();</script>`
+      const script = `<script>(function(){try{var p=location.pathname.replace(/\\/+$/,"");var s=p.split("/");var k=s[1]==="subject"&&s.length===4?"chapter":s.length===1?"landing":"";var f=${JSON.stringify(routeData)}[k];if(!f)return;for(var i=0;i<f.length;i++){var l=document.createElement("link");l.rel="modulepreload";l.crossOrigin="anonymous";l.href=f[i];document.head.appendChild(l)}}catch(e){}})();</script>`
 
       writeFileSync(htmlPath, html.replace('<!--route-chunk-preload-->', script))
     },
