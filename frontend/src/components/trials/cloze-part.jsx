@@ -3,15 +3,17 @@ import { Check, RotateCcw, X } from 'lucide-react'
 import {
   blankValues,
   isPartFilled,
+  normalizeAnswer,
   partScore,
   shuffleWithSeed,
 } from '../../lib/trials'
 
 const PLACEHOLDER = /(\{\{\d+\}\})/g
 
-function Blank({ index, value, answer, checked, active, disabled, onTap }) {
-  const correct = checked && value === answer
-  const wrong = checked && value && value !== answer
+function Blank({ index, value, answer, checked, active, disabled, typed, onTap, onType }) {
+  // Same comparison the score uses, so a typed "Sel Puteh" counts for "sel puteh".
+  const correct = checked && normalizeAnswer(value) === normalizeAnswer(answer)
+  const wrong = checked && value && !correct
 
   let tone =
     'border-graphite/30 bg-transparent text-graphite dark:border-paper/25 dark:text-paper'
@@ -32,25 +34,40 @@ function Blank({ index, value, answer, checked, active, disabled, onTap }) {
 
   return (
     <span className="inline-flex max-w-full items-baseline">
-      <button
-        type="button"
-        onClick={onTap}
-        disabled={disabled}
-        data-blank={index}
-        data-active={active || undefined}
-        aria-label={`Blank ${index + 1}${value ? `: ${value}` : ''}`}
-        className={`mx-0.5 inline-flex min-h-[1.9rem] min-w-[6rem] max-w-full translate-y-[2px] items-center justify-center border-b-2 px-2 text-[13px] font-semibold leading-tight transition-colors ${tone} ${
-          disabled ? 'cursor-default' : 'cursor-pointer'
-        }`}
-      >
-        <span className="truncate">{value || '\u00a0'}</span>
-        {active && !value && !checked && (
-          <span
-            aria-hidden="true"
-            className="blank-caret ml-0.5 h-4 w-[2px] shrink-0 bg-school dark:bg-school-light"
-          />
-        )}
-      </button>
+      {typed ? (
+        <input
+          type="text"
+          value={value || ''}
+          onChange={(event) => onType(event.target.value)}
+          disabled={disabled}
+          data-blank={index}
+          aria-label={`Blank ${index + 1}`}
+          autoComplete="off"
+          autoCapitalize="off"
+          spellCheck={false}
+          className={`mx-0.5 min-h-[1.9rem] w-[8rem] max-w-full translate-y-[2px] border-b-2 bg-transparent px-2 text-[13px] font-semibold leading-tight outline-none transition-colors placeholder:font-normal placeholder:text-graphite-muted/60 focus:ring-2 focus:ring-school/20 dark:placeholder:text-paper/30 dark:focus:ring-school-light/20 ${tone}`}
+        />
+      ) : (
+        <button
+          type="button"
+          onClick={onTap}
+          disabled={disabled}
+          data-blank={index}
+          data-active={active || undefined}
+          aria-label={`Blank ${index + 1}${value ? `: ${value}` : ''}`}
+          className={`mx-0.5 inline-flex min-h-[1.9rem] min-w-[6rem] max-w-full translate-y-[2px] items-center justify-center border-b-2 px-2 text-[13px] font-semibold leading-tight transition-colors ${tone} ${
+            disabled ? 'cursor-default' : 'cursor-pointer'
+          }`}
+        >
+          <span className="truncate">{value || '\u00a0'}</span>
+          {active && !value && !checked && (
+            <span
+              aria-hidden="true"
+              className="blank-caret ml-0.5 h-4 w-[2px] shrink-0 bg-school dark:bg-school-light"
+            />
+          )}
+        </button>
+      )}
       {checked && !correct && (
         <span className="ml-1 inline-flex items-center gap-1 align-baseline text-[10px] font-semibold text-emerald-700 dark:text-emerald-300">
           <Check className="h-3 w-3" aria-hidden="true" />
@@ -67,6 +84,7 @@ export default function ClozePart({
   checked,
   locked = false,
   hideRetry = false,
+  typed = false,
   onChange,
   onCheck,
   onReset,
@@ -108,6 +126,15 @@ export default function ClozePart({
 
     const after = next.findIndex((value, index) => index > target && !value)
     setActive(after === -1 ? null : after)
+  }
+
+  // Hard mode: the answer is typed instead of picked from the word bank. It is
+  // compared with normalizeAnswer, so case and spacing do not matter.
+  function typeIn(index, text) {
+    if (disabled) return
+    const next = blankValues(part, values)
+    next[index] = text
+    onChange(next)
   }
 
   function tapBlank(index) {
@@ -171,14 +198,17 @@ export default function ClozePart({
               checked={checked}
               active={active === position}
               disabled={disabled}
+              typed={typed}
               onTap={() => tapBlank(position)}
+              onType={(text) => typeIn(position, text)}
             />
           )
         })}
       </div>
 
-      <div className="mt-4 border-t border-dashed border-rule pt-3 dark:border-rule-dark">
-        <div className="flex items-center justify-between gap-3">
+      {!typed && (
+        <div className="mt-4 border-t border-dashed border-rule pt-3 dark:border-rule-dark">
+          <div className="flex items-center justify-between gap-3">
           <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
             Word bank
           </span>
@@ -206,8 +236,9 @@ export default function ClozePart({
               </button>
             )
           })}
+          </div>
         </div>
-      </div>
+      )}
 
       <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
         <div aria-live="polite" className="min-h-[1.25rem]">
@@ -232,7 +263,7 @@ export default function ClozePart({
             </span>
           ) : (
             <span className="text-[10px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
-              Tap a blank, then a word
+              {typed ? 'Type each missing word' : 'Tap a blank, then a word'}
             </span>
           )}
         </div>

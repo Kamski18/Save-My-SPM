@@ -476,6 +476,9 @@ Built at build time, shipped as its own lazy chunk:
 - **Paper 2** (cloze): sections → questions → parts `{ id, label, prompt, marks, text,
   answers[], bank[], scheme[], schemeNote }` where `text` contains `{{1}}`, `{{2}}` …
   Each marker is one blank and one mark; `bank` is the word bank shown to the student.
+  **Hard mode** (toggle above Section A, saved in the draft) hides the bank and turns
+  every blank into a text input; typing is marked against `answers` through
+  `normalizeAnswer`, so case and extra spacing are ignored.
 - **Components** (`components/trials/`): `mcq-paper`, `cloze-paper`, `cloze-part`
   (keeps the active blank in view when a tap advances), `finish-dialog` (only appears
   when something is unanswered), `trial-cover` (typographic exam plate, theme-aware),

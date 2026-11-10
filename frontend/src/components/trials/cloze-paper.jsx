@@ -40,14 +40,16 @@ export default function ClozePaper({ trial, paper, data }) {
     if (Array.isArray(saved) && saved.length === choose) return saved
     return []
   })
+  // Hard mode: type the answers instead of picking them from the word bank.
+  const [typed, setTyped] = useState(() => Boolean(draft?.typed))
   const [finished, setFinished] = useState(() => Boolean(draft?.finished))
   const [best, setBest] = useState(() => initial?.best ?? null)
   const [confirmOpen, setConfirmOpen] = useState(false)
 
   useEffect(() => {
     if (finished) return
-    saveDraft(trial.id, paper.id, { values, checked, selected, finished: false })
-  }, [values, checked, selected, finished, trial.id, paper.id])
+    saveDraft(trial.id, paper.id, { values, checked, selected, typed, finished: false })
+  }, [values, checked, selected, typed, finished, trial.id, paper.id])
 
   const selectedSet = useMemo(() => new Set(selected), [selected])
 
@@ -132,6 +134,7 @@ export default function ClozePaper({ trial, paper, data }) {
       values,
       checked,
       selected,
+      typed,
       finished: true,
     })
     setBest(nextBest)
@@ -275,6 +278,30 @@ export default function ClozePaper({ trial, paper, data }) {
             <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
               Drafts and best scores are saved on this device.
             </p>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={typed}
+              onClick={() => setTyped((value) => !value)}
+              disabled={finished}
+              className={`tap mt-3 inline-flex h-8 items-center gap-2 border px-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] transition-colors disabled:cursor-default disabled:opacity-40 ${
+                typed
+                  ? 'border-school bg-school text-white dark:border-school-light dark:bg-school-light dark:text-graphite'
+                  : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
+              }`}
+            >
+              <span
+                aria-hidden="true"
+                className={`grid h-3.5 w-3.5 place-items-center border ${
+                  typed
+                    ? 'border-white/70 dark:border-graphite/60'
+                    : 'border-graphite/30 dark:border-paper/25'
+                }`}
+              >
+                {typed && <Check className="h-2.5 w-2.5" />}
+              </span>
+              Hard mode: type the answers
+            </button>
           </div>
         </div>
 
@@ -330,6 +357,7 @@ export default function ClozePaper({ trial, paper, data }) {
                       values={values[part.id]}
                       checked={Boolean(checked[part.id])}
                       locked={finished}
+                      typed={typed}
                       onChange={(next) => changePart(part.id, next)}
                       onCheck={() => checkPart(part.id)}
                       onReset={() => resetPart(part.id)}
@@ -441,6 +469,7 @@ export default function ClozePaper({ trial, paper, data }) {
                           values={values[part.id]}
                           checked={Boolean(checked[part.id])}
                           locked={finished}
+                          typed={typed}
                           onChange={(next) => changePart(part.id, next)}
                           onCheck={() => checkPart(part.id)}
                           onReset={() => resetPart(part.id)}
