@@ -86,6 +86,52 @@ function spansFor(nodes, start, end) {
   return spans
 }
 
+const luminance = (hex) => {
+  const c = [1, 3, 5]
+    .map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+    .map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+  return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+}
+
+const hslHex = (h, s, l) => {
+  const k = (n) => (n + h / 30) % 12
+  const a = s * Math.min(l, 1 - l)
+  const f = (n) => l - a * Math.max(-1, Math.min(k(n) - 3, Math.min(9 - k(n), 1)))
+  return `#${[0, 8, 4].map((n) => Math.round(f(n) * 255).toString(16).padStart(2, '0')).join('')}`
+}
+
+// Dark mode paints a highlight as a block of colour under light text, so the
+// picked pastel (or a near-black) has to become a mid-tone of the same hue:
+// keep the hue, lift the saturation into a muted band (never more than 0.42,
+// which reads as a paper tint rather than a neon block), then walk the
+// lightness until the block is bright enough to see on navy but dark enough
+// for 4.5:1 body text.
+export function darkTint(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+  const max = Math.max(r, g, b)
+  const min = Math.min(r, g, b)
+  const span = max - min
+  let h = 0
+  if (span) h = max === r ? ((g - b) / span) % 6 : max === g ? (b - r) / span + 2 : (r - g) / span + 4
+  const hue = (h * 60 + 360) % 360
+  // A grey pick stays grey; it has no hue to keep.
+  const sat = span === 0 ? 0 : Math.min(Math.max(span / (1 - Math.abs(2 * ((max + min) / 2) - 1)), 0.3), 0.42)
+  let best = hslHex(hue, sat, 0.26)
+  let lo = 0.1
+  let hi = 0.8
+  for (let i = 0; i < 12; i += 1) {
+    const mid = (lo + hi) / 2
+    const candidate = hslHex(hue, sat, mid)
+    if (luminance(candidate) < 0.105) {
+      lo = mid
+      best = candidate
+    } else {
+      hi = mid
+    }
+  }
+  return best
+}
+
 function markSpans(spans, id, color) {
   // Right to left: wrapping splits a text node, which would move the offsets of
   // every span after it. Wrapping per text node also keeps the page's inline
@@ -102,7 +148,10 @@ function markSpans(spans, id, color) {
     // the stylesheet still decides how strong the tint is in dark mode.
     const custom = color?.startsWith('#')
     mark.className = custom ? 'hl hl-custom' : `hl hl-${color}`
-    if (custom) mark.style.setProperty('--hl', color)
+    if (custom) {
+      mark.style.setProperty('--hl', color)
+      mark.style.setProperty('--hl-dark', darkTint(color))
+    }
     range.surroundContents(mark)
   }
 }

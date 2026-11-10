@@ -627,9 +627,12 @@ Physics through the shared `name.bm` (`Fizik`).
   numbers/units only and correctly have none. Notes only — the SVG generator was not
   touched.
 - Reader annotations: hold-to-highlight with three tints plus a fourth swatch that
-  opens the system colour picker (any colour, stored as #rrggbb and tinted at 26%
-  in dark mode), sentence bookmark, Continue reading in the chapter header and on
-  Saved-chapter cards, blue resume flash (§7.8).
+  opens the system colour picker (any colour, stored as #rrggbb). In dark mode a
+  highlight is a mid-tone block of the same hue under the light text — the three
+  presets have hand-picked dark values, a picked colour is converted by
+  `darkTint()` to the same brightness, so every colour stays distinct and above
+  4.5:1 for the text. Sentence bookmark, Continue reading in the
+  chapter header and on Saved-chapter cards, blue resume flash (§7.8).
 
 **Uncommitted work in the tree (as of 2026-11-09)**
 

@@ -1516,20 +1516,25 @@ html.has-custom-cursor [contenteditable="true"] {
   background: var(--hl, #f6e3b4);
 }
 
+/* Dark mode paints a mid-tone block of the same hue under the light body text.
+   A translucent tint over navy washed every colour into one grey, and a solid
+   pastel block read as a white patch, so each tint gets a darker sibling that
+   sits at the same brightness and keeps 4.5:1 for the text on top.
+   Picked colours are converted in src/lib/annotations.js (darkTint). */
 html.dark .prose-spm mark.hl-butter {
-  background: rgba(246, 227, 180, 0.26);
+  background: #6b592c;
 }
 
 html.dark .prose-spm mark.hl-sage {
-  background: rgba(210, 230, 214, 0.24);
+  background: #376540;
 }
 
 html.dark .prose-spm mark.hl-rose {
-  background: rgba(244, 214, 208, 0.24);
+  background: #8d473a;
 }
 
 html.dark .prose-spm mark.hl-custom {
-  background: color-mix(in srgb, var(--hl, #f6e3b4) 26%, transparent);
+  background: var(--hl-dark, #6b592c);
 }
 
 /* The same tints as swatches in the action toolbar. */
