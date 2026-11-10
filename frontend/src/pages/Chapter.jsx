@@ -4,6 +4,7 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Bookmark,
   Clock3,
   HelpCircle,
   Layers,
@@ -15,9 +16,11 @@ import { CATALOG } from 'virtual:content-catalog'
 import { SUBJECTS } from '../content/subjects'
 import BookmarkButton from '../components/BookmarkButton'
 import DownloadPdfMenu from '../components/DownloadPdfMenu'
+import NoteActions from '../components/NoteActions'
 import SectionLabel from '../components/ui/section-label'
 import StatChip from '../components/ui/stat-chip'
 import ContentLanguageBadge from '../components/ui/content-language-badge'
+import { positionIn, scrollToPosition, useAnnotations } from '../lib/annotations'
 import { printNotes } from '../lib/print'
 import useCalloutReveal from '../lib/useCalloutReveal'
 
@@ -77,6 +80,7 @@ const COPY = {
   studyTools: 'Study tools',
   inThisChapter: 'In this chapter',
   chapterSummary: 'Chapter summary',
+  continue: 'Continue reading',
 }
 
 function ChapterLoading({ error, onRetry }) {
@@ -134,8 +138,17 @@ function TabLoading() {
   )
 }
 
-const TopicNotes = memo(function TopicNotes({ topic, copy, force, priority, lang = 'en' }) {
+const TopicNotes = memo(function TopicNotes({
+  topic,
+  copy,
+  force,
+  priority,
+  lang = 'en',
+  subjectSlug,
+  chapterSlug,
+}) {
   const ref = useRef(null)
+  const bodyRef = useRef(null)
   // Animates the \info{} / \definition{} boxes inside this topic when they scroll
   // into view. It watches for boxes that render late (lazy Markdown), so it needs
   // no dependencies on the note text.
@@ -238,12 +251,24 @@ const TopicNotes = memo(function TopicNotes({ topic, copy, force, priority, lang
       </div>
       {show ? (
         source !== null ? (
-          <div className="note-body-in mt-5">
+          <div className="note-body-in mt-5" ref={bodyRef}>
             <Suspense fallback={<NoteBodyLoading />}>
-              <Markdown className="prose-spm max-w-none text-[15px] leading-7 text-graphite-soft dark:text-paper/70">
+              {/* Keyed by language so a switch remounts the body instead of
+                  diffing a tree that has reader <mark>s inside it. */}
+              <Markdown
+                key={lang}
+                className="prose-spm max-w-none text-[15px] leading-7 text-graphite-soft dark:text-paper/70"
+              >
                 {source}
               </Markdown>
             </Suspense>
+            <NoteActions
+              rootRef={bodyRef}
+              subjectSlug={subjectSlug}
+              chapterSlug={chapterSlug}
+              topic={topic}
+              source={source}
+            />
           </div>
         ) : notesError ? (
           <p className="mt-6 text-sm text-graphite-soft dark:text-paper/60">
@@ -304,6 +329,10 @@ export default function Chapter() {
   // The topic the reader is currently looking at, so the Practice tab can open
   // on it. Kept in sync by the IntersectionObserver below.
   const [activeTopicId, setActiveTopicId] = useState(null)
+  // Reading positions saved from the hold menu, and the highlights saved on
+  // this chapter's notes. Both live in localStorage (see lib/annotations).
+  const { positions } = useAnnotations()
+  const position = positionIn(positions, subjectSlug, chapterSlug)
 
   const selectTab = useCallback((nextTab, { scroll = true } = {}) => {
     setTab(nextTab)
@@ -593,6 +622,22 @@ export default function Chapter() {
             </div>
 
             <div className="flex shrink-0 flex-wrap items-center gap-2 print:hidden">
+              {position && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    selectTab('notes', { scroll: false })
+                    scrollToPosition(position)
+                  }}
+                  data-testid="continue-reading"
+                  className="tap inline-flex h-10 items-center gap-2 border border-school/40 bg-school-50 px-3 text-[11px] font-semibold text-school transition-colors hover:border-school hover:bg-school hover:text-white dark:border-school-light/45 dark:bg-school-light/10 dark:text-school-light dark:hover:bg-school-light dark:hover:text-graphite"
+                >
+                  <Bookmark className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span className="max-w-[10rem] truncate">
+                    {copy.continue} · {position.title}
+                  </span>
+                </button>
+              )}
               <DownloadPdfMenu tone="dark" onSelect={handleDownloadPdf} />
               <BookmarkButton tone="dark" subjectSlug={subjectSlug} chapterSlug={catalogChapter.slug} />
             </div>
@@ -774,6 +819,8 @@ export default function Chapter() {
                         key={`${chapter.slug}-${topic.id}`}
                         topic={topic}
                         copy={copy}
+                        subjectSlug={subjectSlug}
+                        chapterSlug={chapterSlug}
                         lang={noteLang}
                         force={renderAll}
                         priority={

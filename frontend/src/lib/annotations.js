@@ -1,0 +1,250 @@
+import { useEffect, useState } from 'react'
+
+const HL_KEY = 'sms-highlights'
+const POS_KEY = 'sms-reading-position'
+const EVENT = 'sms-annotations-changed'
+
+// Every id here needs a matching `.hl-<id>` rule in index.css.
+export const HIGHLIGHT_COLORS = ['butter', 'sage', 'rose']
+
+function read(key, fallback) {
+  try {
+    return JSON.parse(localStorage.getItem(key)) ?? fallback
+  } catch {
+    return fallback
+  }
+}
+
+function write(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value))
+  } catch {
+    // Private mode or a full quota: the change lasts for this view only.
+  }
+  window.dispatchEvent(new Event(EVENT))
+}
+
+// Text is the anchor rather than a DOM node: note bodies are static Markdown,
+// so the Nth occurrence of the selected string survives a reload.
+export function occurrenceOf(haystack, needle, offset) {
+  if (!needle) return 0
+  let count = 0
+  let from = 0
+  while (from <= offset) {
+    const at = haystack.indexOf(needle, from)
+    if (at < 0 || at >= offset) break
+    count += 1
+    from = at + needle.length
+  }
+  return count
+}
+
+export function findOccurrence(haystack, needle, occurrence = 0) {
+  if (!needle) return -1
+  let at = -1
+  let from = 0
+  for (let i = 0; i <= occurrence; i += 1) {
+    at = haystack.indexOf(needle, from)
+    if (at < 0) return -1
+    from = at + needle.length
+  }
+  return at
+}
+
+// Walk the rendered note as one flat string, so a selection and a stored
+// highlight can both be described as {offset, length}. Text inside
+// `data-no-anchor` (the action toolbar) is not part of the note.
+function textNodes(root) {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode: (node) =>
+      node.parentElement?.closest('[data-no-anchor]')
+        ? NodeFilter.FILTER_REJECT
+        : NodeFilter.FILTER_ACCEPT,
+  })
+  const nodes = []
+  let text = ''
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    nodes.push({ node, start: text.length })
+    text += node.nodeValue
+  }
+  return { nodes, text }
+}
+
+function spansFor(nodes, start, end) {
+  const spans = []
+  for (const item of nodes) {
+    const nodeEnd = item.start + item.node.nodeValue.length
+    if (nodeEnd <= start) continue
+    if (item.start >= end) break
+    spans.push({
+      node: item.node,
+      from: Math.max(0, start - item.start),
+      to: Math.min(item.node.nodeValue.length, end - item.start),
+    })
+  }
+  return spans
+}
+
+function markSpans(spans, id, color) {
+  // Right to left: wrapping splits a text node, which would move the offsets of
+  // every span after it. Wrapping per text node also keeps the page's inline
+  // markup (links, formulas) intact.
+  for (let i = spans.length - 1; i >= 0; i -= 1) {
+    const { node, from, to } = spans[i]
+    if (to <= from) continue
+    const range = document.createRange()
+    range.setStart(node, from)
+    range.setEnd(node, to)
+    const mark = document.createElement('mark')
+    mark.dataset.hl = id
+    mark.className = `hl hl-${color}`
+    range.surroundContents(mark)
+  }
+}
+
+function unwrapHighlights(root) {
+  root.querySelectorAll('mark[data-hl]').forEach((mark) => {
+    const parent = mark.parentNode
+    if (!parent) return
+    while (mark.firstChild) parent.insertBefore(mark.firstChild, mark)
+    parent.removeChild(mark)
+    parent.normalize()
+  })
+}
+
+// Idempotent: unwraps whatever is there and re-applies the stored list, so it
+// is safe to call after every render of the note body.
+export function applyHighlights(root, items) {
+  if (!root) return
+  unwrapHighlights(root)
+  for (const item of items || []) {
+    const { nodes, text } = textNodes(root)
+    const at = findOccurrence(text, item.text, item.occurrence)
+    if (at < 0) continue
+    markSpans(spansFor(nodes, at, at + item.text.length), item.id, item.color)
+  }
+}
+
+function offsetAt(nodes, container, offset, edge) {
+  if (container.nodeType === Node.TEXT_NODE) {
+    const hit = nodes.find((item) => item.node === container)
+    return hit ? hit.start + Math.min(offset, container.nodeValue.length) : -1
+  }
+  // A selection edge can sit on an element (triple click, some long presses).
+  const child = edge === 'start' ? container.childNodes[offset] : container.childNodes[offset - 1]
+  const inside = child ? nodes.find((item) => child.contains(item.node)) : null
+  if (!inside) return -1
+  return edge === 'start' ? inside.start : inside.start + inside.node.nodeValue.length
+}
+
+// The current selection as {text, occurrence}, or null when it is empty or
+// outside this note. `occurrence` is what makes the anchor re-findable later.
+export function selectionAnchor(root) {
+  const selection = window.getSelection()
+  if (!root || !selection || selection.isCollapsed || !selection.rangeCount) return null
+  const range = selection.getRangeAt(0)
+  if (!root.contains(range.commonAncestorContainer)) return null
+  const { nodes, text } = textNodes(root)
+  const start = offsetAt(nodes, range.startContainer, range.startOffset, 'start')
+  const end = offsetAt(nodes, range.endContainer, range.endOffset, 'end')
+  if (start < 0 || end <= start) return null
+  const selected = text.slice(start, end)
+  const clean = selected.trim()
+  if (!clean) return null
+  const lead = selected.length - selected.trimStart().length
+  return { text: clean, occurrence: occurrenceOf(text, clean, start + lead) }
+}
+
+export function highlightId(entry) {
+  return `${entry.topic}:${entry.occurrence}:${entry.text.slice(0, 32)}`
+}
+
+export function addHighlight(entry) {
+  const id = highlightId(entry)
+  const list = read(HL_KEY, []).filter((item) => item.id !== id)
+  write(HL_KEY, [...list, { ...entry, id }])
+  return id
+}
+
+export function removeHighlight(id) {
+  write(
+    HL_KEY,
+    read(HL_KEY, []).filter((item) => item.id !== id),
+  )
+}
+
+export function savePosition(position) {
+  write(POS_KEY, {
+    ...read(POS_KEY, {}),
+    [`${position.subject}/${position.chapter}`]: { ...position, at: Date.now() },
+  })
+}
+
+export function useAnnotations() {
+  const [data, setData] = useState(() => ({
+    highlights: read(HL_KEY, []),
+    positions: read(POS_KEY, {}),
+  }))
+
+  useEffect(() => {
+    const sync = () =>
+      setData({ highlights: read(HL_KEY, []), positions: read(POS_KEY, {}) })
+    window.addEventListener(EVENT, sync)
+    window.addEventListener('storage', sync)
+    return () => {
+      window.removeEventListener(EVENT, sync)
+      window.removeEventListener('storage', sync)
+    }
+  }, [])
+
+  return data
+}
+
+export function highlightsIn(highlights, subject, chapter, topic) {
+  return (highlights || []).filter(
+    (item) =>
+      item.subject === subject &&
+      item.chapter === chapter &&
+      String(item.topic) === String(topic),
+  )
+}
+
+export function positionIn(positions, subject, chapter) {
+  return positions?.[`${subject}/${chapter}`] || null
+}
+
+function anchorTop(root, text, occurrence = 0) {
+  if (!root || !text) return null
+  const { nodes, text: all } = textNodes(root)
+  const at = findOccurrence(all, text, occurrence)
+  if (at < 0) return null
+  const spans = spansFor(nodes, at, at + text.length)
+  if (!spans.length) return null
+  const range = document.createRange()
+  range.setStart(spans[0].node, spans[0].from)
+  const last = spans[spans.length - 1]
+  range.setEnd(last.node, last.to)
+  return range.getBoundingClientRect().top
+}
+
+// Jump back to a saved reading position. The target topic's body is parsed only
+// once it nears the viewport, so the exact sentence is looked for a moment
+// after the jump; the topic heading is a fine fallback.
+export function scrollToPosition(position) {
+  if (!position) return
+  const article = document.getElementById(`topic-${position.topic}`)
+  if (!article) return
+  article.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  let tries = 0
+  const timer = setInterval(() => {
+    tries += 1
+    const node = document.getElementById(`topic-${position.topic}`)
+    const top = node ? anchorTop(node, position.text, position.occurrence) : null
+    if (top != null) {
+      clearInterval(timer)
+      window.scrollTo({ top: window.scrollY + top - 140, behavior: 'smooth' })
+    } else if (tries > 12) {
+      clearInterval(timer)
+    }
+  }, 200)
+}

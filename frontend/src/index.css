@@ -1485,3 +1485,62 @@ html.has-custom-cursor [contenteditable="true"] {
     filter: none !important;
   }
 }
+/* ------------------------------------------------------------------
+   Reader annotations — hold a line to highlight it or bookmark the spot
+   ------------------------------------------------------------------ */
+
+/* Three muted paper tints, dark enough to notice, light enough to keep the
+   graphite body text readable. Keep in sync with HIGHLIGHT_COLORS in
+   src/lib/annotations.js. */
+.prose-spm mark[data-hl] {
+  color: inherit;
+  padding: 0.05em 0;
+  border-radius: 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.prose-spm mark.hl-butter {
+  background: #f6e3b4;
+}
+
+.prose-spm mark.hl-sage {
+  background: #d2e6d6;
+}
+
+.prose-spm mark.hl-rose {
+  background: #f4d6d0;
+}
+
+html.dark .prose-spm mark.hl-butter {
+  background: rgba(246, 227, 180, 0.26);
+}
+
+html.dark .prose-spm mark.hl-sage {
+  background: rgba(210, 230, 214, 0.24);
+}
+
+html.dark .prose-spm mark.hl-rose {
+  background: rgba(244, 214, 208, 0.24);
+}
+
+/* The same tints as swatches in the action toolbar. */
+.hl-dot {
+  display: block;
+  height: 1rem;
+  width: 1rem;
+  border-radius: 9999px;
+  box-shadow: inset 0 0 0 1px rgba(20, 32, 43, 0.16);
+}
+
+.hl-dot-butter {
+  background: #f6e3b4;
+}
+
+.hl-dot-sage {
+  background: #d2e6d6;
+}
+
+.hl-dot-rose {
+  background: #f4d6d0;
+}
