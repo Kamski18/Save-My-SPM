@@ -271,7 +271,12 @@ export default function ClozePaper({ trial, paper, data }) {
         <div className="flex items-start gap-3 border border-rule bg-paper-warm/55 px-4 py-3 dark:border-rule-dark dark:bg-white/[0.025]">
           <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
           <div className="min-w-0">
-            <p className="text-[12.5px] leading-6 text-graphite-soft dark:text-paper/60">
+            <p className="border-l-2 border-amber-500 pl-2.5 text-[12.5px] leading-6 text-graphite dark:text-paper/75">
+              <strong className="font-semibold">Answer from the sentence, not the word bank.</strong>{' '}
+              Each blank is marked on the exact word the sentence needs, so a word that looks
+              plausible but does not fit the sentence is wrong.
+            </p>
+            <p className="mt-2 text-[12.5px] leading-6 text-graphite-soft dark:text-paper/60">
               {data.intro} Bahagian A is compulsory; in Bahagian B, choose any three questions. Only
               the three you include are scored.
             </p>
