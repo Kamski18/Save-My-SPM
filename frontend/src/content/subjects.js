@@ -124,6 +124,19 @@ export const SUBJECTS = [
     },
   },
   {
+    slug: 'physics-t4',
+    name: { bm: 'Fizik', en: 'Physics' },
+    code: 'PHY',
+    icon: 'Atom',
+    form: 'form-4',
+    dlp: true,
+    active: true,
+    blurb: {
+      bm: 'Nota Fizik Tingkatan 4 ikut KSSM, dari pengukuran hingga cahaya dan optik. Ada soalan latihan dan flashcard.',
+      en: 'Form 4 Physics notes for KSSM, from measurement to light and optics. Includes practice questions and flashcards.',
+    },
+  },
+  {
     slug: 'chemistry',
     name: { bm: 'Kimia', en: 'Chemistry' },
     code: 'CHEM',

@@ -1,0 +1,1916 @@
+{
+  "subject": "physics-t4",
+  "form": "form-4",
+  "language": "eng",
+  "dlp": true,
+  "title": "Physics Form 4 (KSSM)",
+  "description": "Form 4 Physics notes for KSSM, covering measurement, force and motion, gravitation, heat, waves, and light and optics. Each chapter includes notes, practice questions and flashcards.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "chapter-1-measurement",
+      "title": "Measurement",
+      "blurb": "Base and derived quantities, S.I. units, scalars and vectors, reading graphs and writing a complete scientific report.",
+      "topics": [
+        {
+          "id": 1.1,
+          "title": "Physical Quantities",
+          "notesFileBm": "physics-t4/bm/1.1-kuantiti-fizik.md",
+          "notesFile": "physics-t4/1.1-physical-quantities.md"
+        },
+        {
+          "id": 1.2,
+          "title": "Scientific Investigation",
+          "notesFileBm": "physics-t4/bm/1.2-penyiasatan-ilmiah.md",
+          "notesFile": "physics-t4/1.2-scientific-investigation.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which of these is a **base quantity**?",
+          "choices": ["Force", "Density", "Electric current", "Pressure"],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Electric current is one of the seven base quantities, measured in amperes. Force, density and pressure are derived quantities."
+        },
+        {
+          "q": "What is the S.I. unit of **weight**?",
+          "choices": ["kilogram (kg)", "newton (N)", "metre per second squared", "joule (J)"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Weight is a force, so it is measured in newtons. The kilogram measures mass, not weight."
+        },
+        {
+          "q": "Which of these is a **vector** quantity?",
+          "choices": ["Distance", "Speed", "Mass", "Displacement"],
+          "answer": 3,
+          "difficulty": "easy",
+          "a": "Displacement has both magnitude and direction. Distance, speed and mass have magnitude only."
+        },
+        {
+          "q": "Which of these is a **derived quantity**?",
+          "choices": ["Time", "Temperature", "Density", "Electric current"],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Density is built from two base quantities: $\\rho = \\dfrac{m}{V}$, in $\\text{kg m}^{-3}$. The other three are base quantities."
+        },
+        {
+          "q": "Which pair contains **only scalar** quantities?",
+          "choices": ["Displacement and velocity", "Speed and mass", "Force and acceleration", "Weight and momentum"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Speed and mass have magnitude only. Every other pair contains at least one vector."
+        },
+        {
+          "q": "The **candela** (cd) is the S.I. unit of...",
+          "choices": ["amount of substance", "thermodynamic temperature", "luminous intensity", "electric current"],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Luminous intensity is measured in candela. Amount of substance is the mole, temperature the kelvin, current the ampere."
+        },
+        {
+          "q": "Which base quantity is measured in **kelvin**?",
+          "choices": ["Time", "Mass", "Thermodynamic temperature", "Electric current"],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Kelvin (K) is the S.I. unit of thermodynamic temperature. Time is in seconds and mass in kilograms."
+        },
+        {
+          "q": "The S.I. base unit of **length** is the...",
+          "choices": ["centimetre", "metre", "kilometre", "millimetre"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Every S.I. calculation uses the metre. Centimetres, millimetres and kilometres must be converted first."
+        },
+        {
+          "q": "Using $F = ma$, the unit of force in **base units** is...",
+          "choices": ["$\\text{kg m s}^{-1}$", "$\\text{kg m s}^{-2}$", "$\\text{kg m}^{2}\\text{s}^{-2}$", "$\\text{kg m}^{-1}\\text{s}^{-2}$"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "$\\text{kg} \\times \\text{m s}^{-2} = \\text{kg m s}^{-2}$, which is given the special name newton (N)."
+        },
+        {
+          "q": "Which quantity is measured in $\\text{m s}^{-2}$?",
+          "choices": ["Velocity", "Acceleration", "Force", "Momentum"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Acceleration is the change in velocity per second, so its unit is $\\text{m s}^{-1} \\div \\text{s} = \\text{m s}^{-2}$."
+        },
+        {
+          "q": "Which unit is equivalent to the **pascal**?",
+          "choices": ["$\\text{kg m s}^{-2}$", "$\\text{kg m}^{-1}\\text{s}^{-2}$", "$\\text{kg m}^{2}\\text{s}^{-3}$", "$\\text{kg m}^{-3}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$P = \\dfrac{F}{A} = \\dfrac{\\text{kg m s}^{-2}}{\\text{m}^{2}} = \\text{kg m}^{-1}\\text{s}^{-2}$."
+        },
+        {
+          "q": "A metal block of mass $540\\ \\text{g}$ has a volume of $200\\ \\text{cm}^{3}$. What is its density in $\\text{kg m}^{-3}$?",
+          "choices": ["$2.7 \\times 10^{1}$", "$2.7 \\times 10^{2}$", "$2.7 \\times 10^{3}$", "$2.7 \\times 10^{4}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Convert first: $0.540\\ \\text{kg}$ and $200 \\times 10^{-6} = 2.0 \\times 10^{-4}\\ \\text{m}^{3}$. Then $\\rho = \\dfrac{0.540}{2.0 \\times 10^{-4}} = 2.7 \\times 10^{3}$."
+        },
+        {
+          "q": "A cyclist rides $400\\ \\text{m}$ east, then $300\\ \\text{m}$ west. The trip takes $100\\ \\text{s}$. What is the average **velocity**?",
+          "choices": ["$7.0\\ \\text{m s}^{-1}$ east", "$1.0\\ \\text{m s}^{-1}$ east", "$7.0\\ \\text{m s}^{-1}$ west", "$1.0\\ \\text{m s}^{-1}$ west"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Velocity uses displacement: $400 - 300 = 100\\ \\text{m}$ east, so $v = \\dfrac{100}{100} = 1.0\\ \\text{m s}^{-1}$ east. $7.0\\ \\text{m s}^{-1}$ is the average speed."
+        },
+        {
+          "q": "A car travels $150\\ \\text{m}$ in $10\\ \\text{s}$. Its average speed is...",
+          "choices": ["$1.5\\ \\text{m s}^{-1}$", "$15\\ \\text{m s}^{-1}$", "$150\\ \\text{m s}^{-1}$", "$1500\\ \\text{m s}^{-1}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Average speed $= \\dfrac{\\text{distance}}{\\text{time}} = \\dfrac{150}{10} = 15\\ \\text{m s}^{-1}$."
+        },
+        {
+          "q": "A wire is $2.5 \\times 10^{-5}\\ \\text{m}$ thick. Which length is the same?",
+          "choices": ["$25\\ \\mu\\text{m}$", "$2.5\\ \\mu\\text{m}$", "$0.25\\ \\text{mm}$", "$250\\ \\text{nm}$"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$1\\ \\mu\\text{m} = 10^{-6}\\ \\text{m}$, so $2.5 \\times 10^{-5}\\ \\text{m} = 25 \\times 10^{-6}\\ \\text{m} = 25\\ \\mu\\text{m}$."
+        },
+        {
+          "q": "The gradient of a **distance–time** graph has the unit...",
+          "choices": ["m", "m s$^{-1}$", "m s$^{-2}$", "s"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Gradient $= \\dfrac{\\text{distance}}{\\text{time}}$, so the unit is $\\text{m s}^{-1}$ — it is a speed or velocity."
+        },
+        {
+          "q": "The area under an **acceleration–time** graph gives...",
+          "choices": ["displacement", "change in velocity", "average speed", "force"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Area $=$ acceleration $\\times$ time $= at$, which is a change in velocity. Area under a velocity–time graph gives displacement instead."
+        },
+        {
+          "q": "An object of mass $2.0\\ \\text{kg}$ has a volume of $800\\ \\text{cm}^{3}$. Its density is...",
+          "choices": ["$2.5 \\times 10^{2}\\ \\text{kg m}^{-3}$", "$2.5 \\times 10^{3}\\ \\text{kg m}^{-3}$", "$2.5 \\times 10^{4}\\ \\text{kg m}^{-3}$", "$4.0 \\times 10^{3}\\ \\text{kg m}^{-3}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$800\\ \\text{cm}^{3} = 8.0 \\times 10^{-4}\\ \\text{m}^{3}$, so $\\rho = \\dfrac{2.0}{8.0 \\times 10^{-4}} = 2.5 \\times 10^{3}\\ \\text{kg m}^{-3}$."
+        },
+        {
+          "q": "Which pair of quantities has the **same unit**?",
+          "choices": ["Work and power", "Momentum and impulse", "Force and energy", "Pressure and force"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Momentum is $\\text{kg m s}^{-1}$ and impulse is $\\text{N s} = \\text{kg m s}^{-1}$. They are different quantities with the same unit."
+        },
+        {
+          "q": "**Interpolating** a graph means...",
+          "choices": [
+            "reading a value between the plotted points",
+            "predicting a value beyond the plotted data",
+            "joining the dots with straight lines",
+            "finding the gradient of the curve"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Interpolation reads inside the measured range. Predicting beyond the last point is extrapolation, which is less reliable."
+        },
+        {
+          "q": "The density of aluminium is $2.7\\ \\text{g cm}^{-3}$. What is this in $\\text{kg m}^{-3}$?",
+          "choices": ["$2.7$", "$27$", "$270$", "$2700$"],
+          "answer": 3,
+          "difficulty": "hard",
+          "a": "$1\\ \\text{g cm}^{-3} = 1000\\ \\text{kg m}^{-3}$ because $1\\ \\text{g} = 10^{-3}\\ \\text{kg}$ while $1\\ \\text{cm}^{3} = 10^{-6}\\ \\text{m}^{3}$. So $2.7 \\times 1000 = 2700$."
+        },
+        {
+          "q": "A block of mass $270\\ \\text{g}$ measures $3.0\\ \\text{cm} \\times 5.0\\ \\text{cm} \\times 4.0\\ \\text{cm}$. Its density is...",
+          "choices": ["$4.5 \\times 10^{2}\\ \\text{kg m}^{-3}$", "$4.5 \\times 10^{3}\\ \\text{kg m}^{-3}$", "$4.5 \\times 10^{4}\\ \\text{kg m}^{-3}$", "$1.8 \\times 10^{3}\\ \\text{kg m}^{-3}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$V = 60\\ \\text{cm}^{3} = 6.0 \\times 10^{-5}\\ \\text{m}^{3}$ and $m = 0.270\\ \\text{kg}$, so $\\rho = \\dfrac{0.270}{6.0 \\times 10^{-5}} = 4.5 \\times 10^{3}\\ \\text{kg m}^{-3}$."
+        },
+        {
+          "q": "Which unit is equivalent to the **joule**?",
+          "choices": ["$\\text{N m}^{-1}$", "$\\text{N m}$", "$\\text{N m s}^{-1}$", "$\\text{N m}^{-2}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$W = Fs$, so $1\\ \\text{J} = 1\\ \\text{N m}$. $\\text{N m s}^{-1}$ is the watt and $\\text{N m}^{-2}$ is the pascal."
+        },
+        {
+          "q": "A quantity has the unit $\\text{kg m}^{2}\\text{s}^{-3}$. Which quantity is it?",
+          "choices": ["Force", "Pressure", "Power", "Momentum"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$P = \\dfrac{W}{t} = \\dfrac{\\text{kg m}^{2}\\text{s}^{-2}}{\\text{s}} = \\text{kg m}^{2}\\text{s}^{-3}$, which is the watt."
+        },
+        {
+          "q": "On a graph of $V$ (vertical) against $I$ (horizontal), the gradient represents...",
+          "choices": ["resistance, in ohms", "current, in amperes", "power, in watts", "charge, in coulombs"],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Gradient $= \\dfrac{V}{I}$, which is resistance. Read every gradient as (vertical quantity) ÷ (horizontal quantity) and give its unit."
+        },
+        {
+          "q": "A speedometer shows $30\\ \\text{km h}^{-1}$. What is this in $\\text{m s}^{-1}$?",
+          "choices": ["$3.0$", "$8.3$", "$30$", "$108$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$30\\ \\text{km h}^{-1} = \\dfrac{30\\,000\\ \\text{m}}{3600\\ \\text{s}} = 8.3\\ \\text{m s}^{-1}$. Divide by $3.6$ to change km h$^{-1}$ to m s$^{-1}$."
+        },
+        {
+          "q": "Which length is the **longest**?",
+          "choices": ["$12.0\\ \\text{cm}$", "$300\\ \\text{mm}$", "$0.25\\ \\text{m}$", "All three are equal"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Convert them all to the same unit: $120\\ \\text{mm}$, $300\\ \\text{mm}$ and $250\\ \\text{mm}$. So $300\\ \\text{mm}$ is the longest."
+        },
+        {
+          "q": "One litre of a liquid has a mass of $800\\ \\text{g}$. Its density is...",
+          "choices": ["$80\\ \\text{kg m}^{-3}$", "$800\\ \\text{kg m}^{-3}$", "$8000\\ \\text{kg m}^{-3}$", "$0.8\\ \\text{kg m}^{-3}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$1\\ \\text{litre} = 1.0 \\times 10^{-3}\\ \\text{m}^{3}$ and $800\\ \\text{g} = 0.80\\ \\text{kg}$, so $\\rho = \\dfrac{0.80}{1.0 \\times 10^{-3}} = 800\\ \\text{kg m}^{-3}$."
+        },
+        {
+          "q": "A reading is recorded as $2.50\\ \\text{cm}$. The smallest division of the instrument used is most likely...",
+          "choices": ["$1\\ \\text{cm}$", "$1\\ \\text{mm}$", "$0.1\\ \\text{mm}$", "$0.01\\ \\text{mm}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A ruler is read to the nearest $0.1\\ \\text{cm}$, and the next digit is estimated, giving two decimal places in cm — that is $1\\ \\text{mm}$."
+        },
+        {
+          "q": "Which mass is the **largest**?",
+          "choices": ["$3.0 \\times 10^{3}\\ \\text{g}$", "$2.5\\ \\text{kg}$", "$2.0 \\times 10^{6}\\ \\text{mg}$", "$0.004\\ \\text{tonne}$"],
+          "answer": 3,
+          "difficulty": "hard",
+          "a": "In kilograms: $3.0\\ \\text{kg}$, $2.5\\ \\text{kg}$, $2.0\\ \\text{kg}$ and $4.0\\ \\text{kg}$ (1 tonne $= 1000\\ \\text{kg}$). The tonne value is the largest."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Physical quantity",
+          "back": "A quantity that can be measured and written as a numerical value together with a unit."
+        },
+        {
+          "front": "Seven S.I. base quantities",
+          "back": "Length (m), mass (kg), time (s), thermodynamic temperature (K), electric current (A), luminous intensity (cd), amount of substance (mol)."
+        },
+        {
+          "front": "Base quantity",
+          "back": "A quantity that cannot be derived from any other quantity. Its unit is an S.I. base unit."
+        },
+        {
+          "front": "Derived quantity",
+          "back": "A quantity obtained by combining base quantities with a formula, e.g. density $\\rho = m/V$ in $\\text{kg m}^{-3}$."
+        },
+        {
+          "front": "Scalar vs vector",
+          "back": "Scalar: magnitude only (distance, speed, mass, energy). Vector: magnitude and direction (displacement, velocity, acceleration, force, weight)."
+        },
+        {
+          "front": "How to derive a unit",
+          "back": "Write the formula, then replace every quantity with its S.I. base unit. Example: $F = ma$ gives $\\text{kg} \\times \\text{m s}^{-2} = \\text{kg m s}^{-2} = \\text{N}$."
+        },
+        {
+          "front": "Gradient of a graph",
+          "back": "How fast the vertical quantity changes per unit of the horizontal quantity. It has a unit, e.g. $\\text{m s}^{-1}$ for a distance–time graph."
+        },
+        {
+          "front": "Best-fit line",
+          "back": "A single straight line or smooth curve drawn as close as possible to all the plotted points. Never join the dots."
+        },
+        {
+          "front": "Interpolation vs extrapolation",
+          "back": "Interpolation reads a value inside the plotted range. Extrapolation predicts a value beyond the plotted data by extending the line."
+        },
+        {
+          "front": "Area under a graph",
+          "back": "It usually means the product of the two axes, e.g. area under a velocity–time graph is displacement."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "chapter-2-force-and-motion-i",
+      "title": "Force and Motion I",
+      "blurb": "Distance and displacement, speed and velocity, acceleration, motion graphs, free fall, inertia, momentum, force, impulse and weight.",
+      "topics": [
+        {
+          "id": 2.1,
+          "title": "Linear Motion",
+          "notesFileBm": "physics-t4/bm/2.1-gerakan-linear.md",
+          "notesFile": "physics-t4/2.1-linear-motion.md"
+        },
+        {
+          "id": 2.2,
+          "title": "Linear Motion Graphs",
+          "notesFileBm": "physics-t4/bm/2.2-graf-gerakan-linear.md",
+          "notesFile": "physics-t4/2.2-linear-motion-graphs.md"
+        },
+        {
+          "id": 2.3,
+          "title": "Free Fall Motion",
+          "notesFileBm": "physics-t4/bm/2.3-gerakan-jatuh-bebas.md",
+          "notesFile": "physics-t4/2.3-free-fall-motion.md"
+        },
+        {
+          "id": 2.4,
+          "title": "Inertia",
+          "notesFileBm": "physics-t4/bm/2.4-inersia.md",
+          "notesFile": "physics-t4/2.4-inertia.md"
+        },
+        {
+          "id": 2.5,
+          "title": "Momentum",
+          "notesFileBm": "physics-t4/bm/2.5-momentum.md",
+          "notesFile": "physics-t4/2.5-momentum.md"
+        },
+        {
+          "id": 2.6,
+          "title": "Force",
+          "notesFileBm": "physics-t4/bm/2.6-daya.md",
+          "notesFile": "physics-t4/2.6-force.md"
+        },
+        {
+          "id": 2.7,
+          "title": "Impulse and Impulsive Force",
+          "notesFileBm": "physics-t4/bm/2.7-impuls-dan-daya-impuls.md",
+          "notesFile": "physics-t4/2.7-impulse-and-impulsive-force.md"
+        },
+        {
+          "id": 2.8,
+          "title": "Weight",
+          "notesFileBm": "physics-t4/bm/2.8-berat.md",
+          "notesFile": "physics-t4/2.8-weight.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A car speeds up from $10\\ \\text{m s}^{-1}$ to $30\\ \\text{m s}^{-1}$ in $5\\ \\text{s}$. What is its acceleration?",
+          "choices": ["$2\\ \\text{m s}^{-2}$", "$4\\ \\text{m s}^{-2}$", "$6\\ \\text{m s}^{-2}$", "$8\\ \\text{m s}^{-2}$"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "$a = \\dfrac{v - u}{t} = \\dfrac{30 - 10}{5} = 4\\ \\text{m s}^{-2}$."
+        },
+        {
+          "q": "What is the S.I. unit of **momentum**?",
+          "choices": ["$\\text{kg m s}^{-2}$", "$\\text{kg m s}^{-1}$", "$\\text{N s}^{-1}$", "$\\text{kg m}^{2}\\text{s}^{-1}$"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "$p = mv$, so the unit is $\\text{kg m s}^{-1}$. It can also be written as $\\text{N s}$, the unit of impulse."
+        },
+        {
+          "q": "Which statement defines **inertia**?",
+          "choices": [
+            "The tendency of an object to resist any change in its state of motion",
+            "The force that pulls an object towards the Earth",
+            "The total momentum of a moving object",
+            "The rate of change of velocity"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Inertia depends only on mass: a heavier object is harder to start moving or to stop."
+        },
+        {
+          "q": "The rate of change of velocity is called...",
+          "choices": ["speed", "acceleration", "momentum", "force"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Acceleration $= \\dfrac{v - u}{t}$. A negative value means the object is slowing down."
+        },
+        {
+          "q": "Which of these is a **scalar**?",
+          "choices": ["Velocity", "Displacement", "Mass", "Acceleration"],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Mass has magnitude only. Velocity, displacement and acceleration are all vectors."
+        },
+        {
+          "q": "On a velocity–time graph, the **area under the graph** gives...",
+          "choices": ["acceleration", "displacement", "momentum", "force"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Area $=$ velocity $\\times$ time $=$ displacement. The gradient of the same graph gives acceleration."
+        },
+        {
+          "q": "The gradient of a **displacement–time** graph gives...",
+          "choices": ["acceleration", "velocity", "distance", "force"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Displacement divided by time is velocity. A steeper line means a faster object."
+        },
+        {
+          "q": "Near the Earth's surface, a free-falling object has an acceleration of about...",
+          "choices": ["$9.81\\ \\text{m s}^{-2}$", "$3.0 \\times 10^{8}\\ \\text{m s}^{-2}$", "$0\\ \\text{m s}^{-2}$", "$1.0\\ \\text{m s}^{-2}$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Free fall means gravity is the only force, so $a = g = 9.81\\ \\text{m s}^{-2}$ downwards for every object."
+        },
+        {
+          "q": "Momentum is calculated with...",
+          "choices": ["$p = mv$", "$p = ma$", "$p = mgh$", "$p = \\dfrac{1}{2}mv^{2}$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Momentum $=$ mass $\\times$ velocity, in $\\text{kg m s}^{-1}$. $\\dfrac{1}{2}mv^{2}$ is kinetic energy."
+        },
+        {
+          "q": "Which quantity is measured in **newtons**?",
+          "choices": ["Mass", "Weight", "Momentum", "Acceleration"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Weight is a force, so it is in newtons. Mass is in kilograms and momentum in $\\text{kg m s}^{-1}$."
+        },
+        {
+          "q": "A ball is thrown vertically upwards. At the **highest point** of its flight...",
+          "choices": [
+            "both velocity and acceleration are zero",
+            "velocity is zero and acceleration is $9.81\\ \\text{m s}^{-2}$ downwards",
+            "velocity is $9.81\\ \\text{m s}^{-1}$ and acceleration is zero",
+            "velocity and acceleration are both $9.81\\ \\text{m s}^{-2}$ downwards"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The ball stops for an instant, so $v = 0$, but gravity still acts, so $a = 9.81\\ \\text{m s}^{-2}$ downwards."
+        },
+        {
+          "q": "A $0.5\\ \\text{kg}$ ball hits a wall at $10\\ \\text{m s}^{-1}$ and bounces straight back at $8\\ \\text{m s}^{-1}$. What is the magnitude of the impulse?",
+          "choices": ["$1\\ \\text{N s}$", "$5\\ \\text{N s}$", "$9\\ \\text{N s}$", "$18\\ \\text{N s}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Take the original direction as positive: $p_1 = 0.5(10) = 5$ and $p_2 = 0.5(-8) = -4$. The change is $-9\\ \\text{N s}$, so the magnitude is $9\\ \\text{N s}$."
+        },
+        {
+          "q": "A car accelerates from rest at $2.0\\ \\text{m s}^{-2}$ for $6.0\\ \\text{s}$. How far does it travel?",
+          "choices": ["$6\\ \\text{m}$", "$12\\ \\text{m}$", "$36\\ \\text{m}$", "$72\\ \\text{m}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$s = ut + \\dfrac{1}{2}at^{2} = 0 + \\dfrac{1}{2}(2.0)(6.0)^{2} = 36\\ \\text{m}$."
+        },
+        {
+          "q": "A student of mass $60\\ \\text{kg}$ stands on the Earth's surface. Her weight is about...",
+          "choices": ["$60\\ \\text{N}$", "$98\\ \\text{N}$", "$589\\ \\text{N}$", "$6000\\ \\text{N}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$W = mg = (60)(9.81) = 589\\ \\text{N}$. Her mass is still $60\\ \\text{kg}$."
+        },
+        {
+          "q": "A velocity–time graph is a straight line sloping up from the origin. The motion is...",
+          "choices": ["constant velocity", "constant acceleration", "increasing acceleration", "the object is at rest"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A straight velocity–time line has a constant gradient, so the acceleration is constant and the velocity rises evenly."
+        },
+        {
+          "q": "The S.I. unit of **impulse** is...",
+          "choices": ["$\\text{N}$", "$\\text{N s}$", "$\\text{J}$", "$\\text{W}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Impulse $= Ft$, so the unit is $\\text{N s}$, which is also $\\text{kg m s}^{-1}$ — the unit of momentum."
+        },
+        {
+          "q": "A trolley of mass $1.5\\ \\text{kg}$ moves at $4.0\\ \\text{m s}^{-1}$. Its momentum is...",
+          "choices": ["$0.375\\ \\text{kg m s}^{-1}$", "$1.5\\ \\text{kg m s}^{-1}$", "$6.0\\ \\text{kg m s}^{-1}$", "$24\\ \\text{kg m s}^{-1}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$p = mv = (1.5)(4.0) = 6.0\\ \\text{kg m s}^{-1}$."
+        },
+        {
+          "q": "A stone is dropped from rest and takes $2.0\\ \\text{s}$ to reach the ground. How far does it fall? Take $g = 9.81\\ \\text{m s}^{-2}$.",
+          "choices": ["$9.8\\ \\text{m}$", "$19.6\\ \\text{m}$", "$39.2\\ \\text{m}$", "$4.9\\ \\text{m}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$s = ut + \\dfrac{1}{2}gt^{2} = 0 + \\dfrac{1}{2}(9.81)(2.0)^{2} = 19.6\\ \\text{m}$."
+        },
+        {
+          "q": "A $2000\\ \\text{kg}$ lorry moving at $5.0\\ \\text{m s}^{-1}$ stops in $10\\ \\text{s}$. The resultant force on it is...",
+          "choices": ["$100\\ \\text{N}$", "$1000\\ \\text{N}$", "$2000\\ \\text{N}$", "$10\\,000\\ \\text{N}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$a = \\dfrac{0 - 5.0}{10} = -0.50\\ \\text{m s}^{-2}$, so $F = ma = (2000)(0.50) = 1000\\ \\text{N}$ opposing the motion."
+        },
+        {
+          "q": "A car travels $100\\ \\text{m}$ in the first $5\\ \\text{s}$ and $200\\ \\text{m}$ in the next $5\\ \\text{s}$. Its average speed is...",
+          "choices": ["$15\\ \\text{m s}^{-1}$", "$25\\ \\text{m s}^{-1}$", "$30\\ \\text{m s}^{-1}$", "$60\\ \\text{m s}^{-1}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Total distance $= 300\\ \\text{m}$ over $10\\ \\text{s}$, so the average speed is $\\dfrac{300}{10} = 30\\ \\text{m s}^{-1}$. Do not average the two speeds."
+        },
+        {
+          "q": "A $2.0\\ \\text{kg}$ trolley moving at $3.0\\ \\text{m s}^{-1}$ collides with a stationary $1.0\\ \\text{kg}$ trolley. They stick together. What is their common velocity?",
+          "choices": ["$1.0\\ \\text{m s}^{-1}$", "$1.5\\ \\text{m s}^{-1}$", "$2.0\\ \\text{m s}^{-1}$", "$3.0\\ \\text{m s}^{-1}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$(2.0)(3.0) + (1.0)(0) = (2.0 + 1.0)v$, so $6.0 = 3.0v$ and $v = 2.0\\ \\text{m s}^{-1}$."
+        },
+        {
+          "q": "A $1200\\ \\text{kg}$ car slows from $20\\ \\text{m s}^{-1}$ to rest in $4.0\\ \\text{s}$. What is the magnitude of the average resultant force?",
+          "choices": ["$300\\ \\text{N}$", "$4800\\ \\text{N}$", "$6000\\ \\text{N}$", "$24\\,000\\ \\text{N}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$a = \\dfrac{0 - 20}{4.0} = -5.0\\ \\text{m s}^{-2}$, so $F = ma = (1200)(5.0) = 6000\\ \\text{N}$ acting against the motion."
+        },
+        {
+          "q": "A stone is dropped from rest and falls $45\\ \\text{m}$. Take $g = 9.81\\ \\text{m s}^{-2}$. Its speed just before landing is about...",
+          "choices": ["$21\\ \\text{m s}^{-1}$", "$26\\ \\text{m s}^{-1}$", "$30\\ \\text{m s}^{-1}$", "$44\\ \\text{m s}^{-1}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$v^{2} = u^{2} + 2gs = 0 + 2(9.81)(45) = 883$, so $v = 29.7 \\approx 30\\ \\text{m s}^{-1}$."
+        },
+        {
+          "q": "A $0.10\\ \\text{kg}$ ball hits a wall at $20\\ \\text{m s}^{-1}$ and rebounds at $15\\ \\text{m s}^{-1}$. The contact lasts $0.050\\ \\text{s}$. The impulsive force is...",
+          "choices": ["$7\\ \\text{N}$", "$35\\ \\text{N}$", "$70\\ \\text{N}$", "$350\\ \\text{N}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Change of momentum $= (0.10)(20 + 15) = 3.5\\ \\text{N s}$. Then $F = \\dfrac{3.5}{0.050} = 70\\ \\text{N}$."
+        },
+        {
+          "q": "A $1500\\ \\text{kg}$ car accelerates from rest to $20\\ \\text{m s}^{-1}$ in $8.0\\ \\text{s}$ while friction is $500\\ \\text{N}$. The driving force of the engine is...",
+          "choices": ["$750\\ \\text{N}$", "$3750\\ \\text{N}$", "$4250\\ \\text{N}$", "$5000\\ \\text{N}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$a = 2.5\\ \\text{m s}^{-2}$, so the net force is $3750\\ \\text{N}$. The engine must also overcome friction: $3750 + 500 = 4250\\ \\text{N}$."
+        },
+        {
+          "q": "A $3.0\\ \\text{kg}$ trolley moves east at $4.0\\ \\text{m s}^{-1}$ and a $2.0\\ \\text{kg}$ trolley moves west at $6.0\\ \\text{m s}^{-1}$. What is the total momentum (east positive)?",
+          "choices": ["$0\\ \\text{kg m s}^{-1}$", "$12\\ \\text{kg m s}^{-1}$", "$24\\ \\text{kg m s}^{-1}$", "$6\\ \\text{kg m s}^{-1}$"],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$(3.0)(4.0) + (2.0)(-6.0) = 12 - 12 = 0$. The momenta cancel, so the total momentum is zero."
+        },
+        {
+          "q": "A $3.0\\ \\text{kg}$ trolley at $2.0\\ \\text{m s}^{-1}$ hits a stationary $1.0\\ \\text{kg}$ trolley and they stick together. Their common velocity is...",
+          "choices": ["$0.5\\ \\text{m s}^{-1}$", "$1.0\\ \\text{m s}^{-1}$", "$1.5\\ \\text{m s}^{-1}$", "$2.0\\ \\text{m s}^{-1}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$6.0 = (3.0 + 1.0)v$, so $v = 1.5\\ \\text{m s}^{-1}$."
+        },
+        {
+          "q": "A stone is thrown upwards at $15\\ \\text{m s}^{-1}$. Take $g = 9.81\\ \\text{m s}^{-2}$. The maximum height reached is about...",
+          "choices": ["$7.5\\ \\text{m}$", "$11.5\\ \\text{m}$", "$15\\ \\text{m}$", "$22.9\\ \\text{m}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "At the top $v = 0$, so $0 = 15^{2} + 2(-9.81)s$ and $s = \\dfrac{225}{19.62} = 11.5\\ \\text{m}$."
+        },
+        {
+          "q": "An object weighs $160\\ \\text{N}$ on the Moon, where $g = 1.6\\ \\text{N kg}^{-1}$. Its mass is...",
+          "choices": ["$16\\ \\text{kg}$", "$100\\ \\text{kg}$", "$160\\ \\text{kg}$", "$256\\ \\text{kg}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$m = \\dfrac{W}{g} = \\dfrac{160}{1.6} = 100\\ \\text{kg}$. Mass does not change on the Moon, but its weight there would be only $160\\ \\text{N}$."
+        },
+        {
+          "q": "A car's velocity rises from $0$ to $20\\ \\text{m s}^{-1}$ in $5\\ \\text{s}$, stays at $20\\ \\text{m s}^{-1}$ for $10\\ \\text{s}$, then stops in $5\\ \\text{s}$. The total displacement is...",
+          "choices": ["$200\\ \\text{m}$", "$250\\ \\text{m}$", "$300\\ \\text{m}$", "$400\\ \\text{m}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Add the three areas: $\\dfrac{1}{2}(5)(20) + (10)(20) + \\dfrac{1}{2}(5)(20) = 50 + 200 + 50 = 300\\ \\text{m}$."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Acceleration",
+          "back": "Rate of change of velocity: $a = \\dfrac{v - u}{t}$, in $\\text{m s}^{-2}$."
+        },
+        {
+          "front": "Four equations of linear motion",
+          "back": "$v = u + at$; $s = \\dfrac{1}{2}(u + v)t$; $s = ut + \\dfrac{1}{2}at^{2}$; $v^{2} = u^{2} + 2as$. They only work for constant acceleration."
+        },
+        {
+          "front": "Gradient of a velocity–time graph",
+          "back": "Acceleration. A negative gradient means deceleration."
+        },
+        {
+          "front": "Area under a velocity–time graph",
+          "back": "Displacement. Area below the time axis counts as negative displacement."
+        },
+        {
+          "front": "Free fall",
+          "back": "Motion under gravity alone. $a = g = 9.81\\ \\text{m s}^{-2}$ downwards for every object, whatever its mass."
+        },
+        {
+          "front": "Inertia",
+          "back": "The tendency of an object to resist any change in its state of motion. It depends only on mass."
+        },
+        {
+          "front": "Momentum",
+          "back": "$p = mv$, in $\\text{kg m s}^{-1}$. It is a vector, so direction matters."
+        },
+        {
+          "front": "Principle of conservation of momentum",
+          "back": "For a closed system, total momentum before a collision $=$ total momentum after it."
+        },
+        {
+          "front": "Impulse",
+          "back": "Impulse $= Ft = mv - mu$, in $\\text{N s}$. The same change of momentum spread over a longer time means a smaller force."
+        },
+        {
+          "front": "Weight",
+          "back": "The gravitational force on an object: $W = mg$, in newtons. It changes with $g$, unlike mass."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "chapter-3-gravitation",
+      "title": "Gravitation",
+      "blurb": "Newton's universal law of gravitation, gravitational field strength, Kepler's three laws, satellites and escape velocity.",
+      "topics": [
+        {
+          "id": 3.1,
+          "title": "Newton's Universal Law of Gravitation",
+          "notesFileBm": "physics-t4/bm/3.1-hukum-gravitasi-semesta-newton.md",
+          "notesFile": "physics-t4/3.1-newtons-universal-law-of-gravitation.md"
+        },
+        {
+          "id": 3.2,
+          "title": "Kepler's Laws",
+          "notesFileBm": "physics-t4/bm/3.2-hukum-kepler.md",
+          "notesFile": "physics-t4/3.2-keplers-laws.md"
+        },
+        {
+          "id": 3.3,
+          "title": "Man-made Satellites",
+          "notesFileBm": "physics-t4/bm/3.3-satelit-buatan.md",
+          "notesFile": "physics-t4/3.3-man-made-satellites.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Newton's universal law of gravitation states that the force between two bodies is...",
+          "choices": [
+            "directly proportional to the distance between them",
+            "inversely proportional to the square of the distance between them",
+            "independent of their masses",
+            "proportional to the square of the distance between them"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "$F = \\dfrac{GMm}{r^{2}}$: proportional to both masses and to $\\dfrac{1}{r^{2}}$."
+        },
+        {
+          "q": "The gravitational field strength at the Earth's surface is about $9.81\\ \\text{N kg}^{-1}$. This means...",
+          "choices": [
+            "a $1\\ \\text{kg}$ mass has a weight of $9.81\\ \\text{N}$",
+            "a $9.81\\ \\text{kg}$ mass has a weight of $1\\ \\text{N}$",
+            "every object falls $9.81\\ \\text{m}$ in the first second",
+            "gravity on the Earth is $9.81$ times stronger than on the Moon"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "$g = \\dfrac{W}{m}$, so each kilogram is pulled with $9.81\\ \\text{N}$ of force. That is why $W = mg$ works."
+        },
+        {
+          "q": "Kepler's second law says that the line joining a planet to the Sun sweeps out...",
+          "choices": [
+            "equal areas in equal times",
+            "equal angles in equal times",
+            "decreasing areas as the planet moves faster",
+            "areas proportional to the planet's mass"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Equal areas in equal times means the planet moves faster when it is nearer the Sun."
+        },
+        {
+          "q": "The gravitational constant $G$ has the value...",
+          "choices": ["$6.67 \\times 10^{-11}\\ \\text{N m}^{2}\\text{kg}^{-2}$", "$9.81\\ \\text{m s}^{-2}$", "$3.0 \\times 10^{8}\\ \\text{m s}^{-1}$", "$6.02 \\times 10^{23}\\ \\text{mol}^{-1}$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "$G = 6.67 \\times 10^{-11}\\ \\text{N m}^{2}\\text{kg}^{-2}$ is a universal constant, the same everywhere."
+        },
+        {
+          "q": "Kepler's first law states that every planet moves in...",
+          "choices": ["a circle", "an ellipse", "a parabola", "a straight line"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The orbit is an ellipse with the Sun at one focus, not at the centre."
+        },
+        {
+          "q": "Gravitational field strength can also be written as...",
+          "choices": ["$g = \\dfrac{W}{m}$", "$g = \\dfrac{m}{W}$", "$g = Wm$", "$g = Fm$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Field strength is force per unit mass, so $g = \\dfrac{W}{m}$ in $\\text{N kg}^{-1}$."
+        },
+        {
+          "q": "The escape velocity of the Earth is about...",
+          "choices": ["$11.2\\ \\text{km s}^{-1}$", "$1.12\\ \\text{km s}^{-1}$", "$3.0 \\times 10^{8}\\ \\text{m s}^{-1}$", "$7.9\\ \\text{m s}^{-1}$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A rocket needs about $11.2\\ \\text{km s}^{-1}$ to leave the Earth's gravitational field completely."
+        },
+        {
+          "q": "A satellite in a **geostationary** orbit has a period of...",
+          "choices": ["$12\\ \\text{h}$", "$24\\ \\text{h}$", "$365\\ \\text{days}$", "$1\\ \\text{h}$"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "It must match the Earth's rotation, so its period is 24 hours and it stays above the same point."
+        },
+        {
+          "q": "The gravitational force between two masses is always...",
+          "choices": ["repulsive", "attractive", "zero", "perpendicular to the line joining them"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Gravity only attracts. There is no such thing as negative gravitational mass."
+        },
+        {
+          "q": "The **orbital radius** of a satellite is measured from...",
+          "choices": ["the planet's surface", "the planet's centre", "the satellite's surface", "the Sun"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "$r = R + h$, measured from the centre of the planet. Using only the height gives a wrong $g$."
+        },
+        {
+          "q": "For a satellite in a circular orbit, which relation is correct?",
+          "choices": ["$T^{2} \\propto r$", "$T^{2} \\propto r^{3}$", "$T \\propto r^{3}$", "$T^{3} \\propto r^{2}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Kepler's third law: $T^{2} \\propto r^{3}$ for every satellite orbiting the same central body."
+        },
+        {
+          "q": "A satellite orbits at a radius four times that of a satellite close to the Earth's surface. Its period is...",
+          "choices": ["2 times as long", "4 times as long", "8 times as long", "16 times as long"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$T \\propto r^{3/2}$, so $T$ becomes $4^{3/2} = 8$ times as long."
+        },
+        {
+          "q": "A **geostationary** satellite must orbit...",
+          "choices": [
+            "above the equator, in the same direction as the Earth's rotation, with a 24 h period",
+            "over the poles with a 12 h period",
+            "at any height as long as its period is 24 h",
+            "faster than the Earth rotates so it moves across the sky"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "All three conditions are needed. They fix its height at about $36\\,000\\ \\text{km}$ above the equator."
+        },
+        {
+          "q": "A planet has twice the Earth's mass and twice its radius. The gravitational field strength on its surface is...",
+          "choices": ["$2.5\\ \\text{N kg}^{-1}$", "$4.9\\ \\text{N kg}^{-1}$", "$9.81\\ \\text{N kg}^{-1}$", "$19.6\\ \\text{N kg}^{-1}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$g = \\dfrac{GM}{R^{2}}$, so doubling $M$ and doubling $R$ gives $\\dfrac{2}{2^{2}} = \\dfrac{1}{2}$ of $9.81 = 4.9\\ \\text{N kg}^{-1}$."
+        },
+        {
+          "q": "Two satellites orbit the Earth, one at radius $r$ and one at radius $4r$. The nearer satellite moves...",
+          "choices": ["twice as fast", "half as fast", "at the same speed", "four times as fast"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Orbital speed $v \\propto \\dfrac{1}{\\sqrt{r}}$, so $\\sqrt{4} = 2$: the nearer satellite is twice as fast."
+        },
+        {
+          "q": "On a planet where $g = 3.7\\ \\text{N kg}^{-1}$, a $50\\ \\text{kg}$ astronaut weighs...",
+          "choices": ["$50\\ \\text{N}$", "$135\\ \\text{N}$", "$185\\ \\text{N}$", "$491\\ \\text{N}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$W = mg = (50)(3.7) = 185\\ \\text{N}$."
+        },
+        {
+          "q": "Two $10\\ \\text{kg}$ masses are $1.0\\ \\text{m}$ apart. The gravitational force between them is about...",
+          "choices": ["$6.67 \\times 10^{-9}\\ \\text{N}$", "$6.67 \\times 10^{-11}\\ \\text{N}$", "$6.67 \\times 10^{-7}\\ \\text{N}$", "$6.67 \\times 10^{9}\\ \\text{N}$"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$F = \\dfrac{GMm}{r^{2}} = \\dfrac{(6.67 \\times 10^{-11})(10)(10)}{1^{2}} = 6.67 \\times 10^{-9}\\ \\text{N}$ — far too small to notice."
+        },
+        {
+          "q": "A satellite orbits at a height $h$ above the Earth's surface. Its orbital radius is...",
+          "choices": ["$h$", "$R + h$", "$R - h$", "$R$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Radius is measured from the Earth's centre, so $r = R + h$ with $R = 6.37 \\times 10^{6}\\ \\text{m}$."
+        },
+        {
+          "q": "On the Moon, $g \\approx 1.6\\ \\text{N kg}^{-1}$. A $6.0\\ \\text{kg}$ object weighs about...",
+          "choices": ["$6.0\\ \\text{N}$", "$9.6\\ \\text{N}$", "$58.9\\ \\text{N}$", "$60\\ \\text{N}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$W = mg = (6.0)(1.6) = 9.6\\ \\text{N}$, much less than its $58.9\\ \\text{N}$ on Earth."
+        },
+        {
+          "q": "The escape velocity of a planet depends on...",
+          "choices": ["the mass and radius of the planet", "the mass of the rocket", "the angle of launch", "the amount of fuel carried"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$v = \\sqrt{\\dfrac{2GM}{R}}$: only the planet's mass and radius matter, not the object being launched."
+        },
+        {
+          "q": "At a height of about $400\\ \\text{km}$, $g$ is still about $8.7\\ \\text{m s}^{-2}$. Why do astronauts in the International Space Station float?",
+          "choices": [
+            "There is no gravity at that height",
+            "The astronauts and the station are falling freely together",
+            "The station's engines cancel gravity",
+            "Air pressure outside balances gravity"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Everything in the station falls around the Earth at the same rate, so nothing pushes on the floor. This is free fall, not zero gravity."
+        },
+        {
+          "q": "If the Earth's mass were doubled but its radius stayed the same, the weight of an object on the surface would...",
+          "choices": ["stay the same", "double", "halve", "become four times larger"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$W = \\dfrac{GMm}{R^{2}}$ is directly proportional to $M$, so doubling $M$ doubles $g$ and the weight."
+        },
+        {
+          "q": "The gravitational force between two masses is $F$. If the distance between them is halved, the force becomes...",
+          "choices": ["$\\dfrac{F}{2}$", "$2F$", "$4F$", "$\\dfrac{F}{4}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$F \\propto \\dfrac{1}{r^{2}}$, so halving $r$ multiplies the force by $\\dfrac{1}{(1/2)^{2}} = 4$."
+        },
+        {
+          "q": "At a height equal to the Earth's radius above the surface, the gravitational field strength is...",
+          "choices": ["$\\dfrac{g}{2}$", "$\\dfrac{g}{4}$", "$2g$", "$4g$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The distance from the centre becomes $2R$, and $g \\propto \\dfrac{1}{r^{2}}$, so $g$ falls to $\\dfrac{1}{4}$ of its surface value."
+        },
+        {
+          "q": "A satellite orbits at three times the Earth's radius (measured from the centre), while another skims the surface at $R$. The period of the higher satellite is about...",
+          "choices": ["$1.7$ times", "$3.0$ times", "$5.2$ times", "$9.0$ times"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$T \\propto r^{3/2}$, so the period ratio is $3^{3/2} = 5.2$."
+        },
+        {
+          "q": "A planet has four times the Earth's mass and twice its radius. Its escape velocity compared with the Earth's is...",
+          "choices": ["the same", "$1.41$ times larger", "$2.0$ times larger", "$0.71$ times smaller"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$v = \\sqrt{\\dfrac{2GM}{R}}$, so the ratio is $\\sqrt{\\dfrac{4}{2}} = \\sqrt{2} = 1.41$."
+        },
+        {
+          "q": "If the distance between two bodies is tripled, the gravitational force becomes...",
+          "choices": ["$\\dfrac{F}{3}$", "$\\dfrac{F}{9}$", "$3F$", "$9F$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$F \\propto \\dfrac{1}{r^{2}}$, so tripling $r$ divides the force by $9$."
+        },
+        {
+          "q": "A satellite's period is 8 times that of a satellite orbiting near the surface. Its orbital radius is...",
+          "choices": ["$2$ times as large", "$4$ times as large", "$8$ times as large", "$16$ times as large"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$r \\propto T^{2/3}$, so $8^{2/3} = 4$. The radius must be four times as large."
+        },
+        {
+          "q": "An $80\\ \\text{kg}$ astronaut is at the height of the ISS, where $g = 8.7\\ \\text{m s}^{-2}$. Her weight there is about...",
+          "choices": ["$80\\ \\text{N}$", "$696\\ \\text{N}$", "$785\\ \\text{N}$", "$0\\ \\text{N}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$W = mg = (80)(8.7) = 696\\ \\text{N}$. Gravity is weaker but definitely not zero."
+        },
+        {
+          "q": "The Moon orbits at radius $r$ with a period of $27.3$ days. A satellite orbits at $\\dfrac{r}{9}$. Its period is about...",
+          "choices": ["$1$ day", "$3$ days", "$9$ days", "$0.3$ day"],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$T \\propto r^{3/2}$, so the period is $\\left(\\dfrac{1}{9}\\right)^{3/2} = \\dfrac{1}{27}$ of 27.3 days, which is about $1$ day."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Newton's universal law of gravitation",
+          "back": "$F = \\dfrac{GMm}{r^{2}}$, an attractive force along the line joining the centres. $G = 6.67 \\times 10^{-11}\\ \\text{N m}^{2}\\text{kg}^{-2}$."
+        },
+        {
+          "front": "Gravitational field strength",
+          "back": "$g = \\dfrac{GM}{r^{2}} = \\dfrac{W}{m}$, about $9.81\\ \\text{N kg}^{-1}$ at the Earth's surface."
+        },
+        {
+          "front": "Why $g$ decreases with height",
+          "back": "$r$ is measured from the Earth's centre and $g \\propto \\dfrac{1}{r^{2}}$. At $400\\ \\text{km}$ up, $g$ is still about $8.7\\ \\text{m s}^{-2}$."
+        },
+        {
+          "front": "Kepler's first law",
+          "back": "Every planet moves in an ellipse with the Sun at one focus."
+        },
+        {
+          "front": "Kepler's second law",
+          "back": "The line from a planet to the Sun sweeps equal areas in equal times, so a planet moves fastest when it is nearest the Sun."
+        },
+        {
+          "front": "Kepler's third law",
+          "back": "$T^{2} \\propto r^{3}$. The ratio $\\dfrac{T^{2}}{r^{3}}$ is the same for all bodies orbiting the same central mass."
+        },
+        {
+          "front": "Geostationary satellite",
+          "back": "Orbits above the equator, period 24 h, same direction as the Earth's rotation, so it stays above one point on the surface."
+        },
+        {
+          "front": "Why astronauts float in orbit",
+          "back": "They and the station are in free fall together. Gravity still acts — it is not zero."
+        },
+        {
+          "front": "Escape velocity",
+          "back": "The minimum speed needed to leave a planet's gravitational field for good. For the Earth it is about $11.2\\ \\text{km s}^{-1}$."
+        },
+        {
+          "front": "Orbital radius vs height",
+          "back": "$r = R + h$, measured from the centre of the planet, not from its surface."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "chapter-4-heat",
+      "title": "Heat",
+      "blurb": "Thermal equilibrium, specific heat capacity, specific latent heat and the three gas laws.",
+      "topics": [
+        {
+          "id": 4.1,
+          "title": "Thermal Equilibrium",
+          "notesFileBm": "physics-t4/bm/4.1-keseimbangan-termal.md",
+          "notesFile": "physics-t4/4.1-thermal-equilibrium.md"
+        },
+        {
+          "id": 4.2,
+          "title": "Specific Heat Capacity",
+          "notesFileBm": "physics-t4/bm/4.2-muatan-haba-tentu.md",
+          "notesFile": "physics-t4/4.2-specific-heat-capacity.md"
+        },
+        {
+          "id": 4.3,
+          "title": "Specific Latent Heat",
+          "notesFileBm": "physics-t4/bm/4.3-haba-pendam-tentu.md",
+          "notesFile": "physics-t4/4.3-specific-latent-heat.md"
+        },
+        {
+          "id": 4.4,
+          "title": "Gas Laws",
+          "notesFileBm": "physics-t4/bm/4.4-hukum-gas.md",
+          "notesFile": "physics-t4/4.4-gas-laws.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Two objects in contact have reached **thermal equilibrium** when...",
+          "choices": [
+            "they are at the same temperature and no net heat flows between them",
+            "they have the same specific heat capacity",
+            "they have the same mass",
+            "their particles have stopped moving"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "At thermal equilibrium the heat flow in both directions is equal, so the net flow is zero and both objects show the same temperature."
+        },
+        {
+          "q": "The S.I. unit of **specific heat capacity** is...",
+          "choices": ["$\\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$", "$\\text{J kg}^{-1}$", "$\\text{J}\\ ^{\\circ}\\text{C}^{-1}$", "$\\text{W kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "From $Q = mc\\theta$, $c = \\dfrac{Q}{m\\theta}$, so the unit is joule per kilogram per degree Celsius."
+        },
+        {
+          "q": "The **specific latent heat of fusion** is the heat needed to...",
+          "choices": [
+            "change $1\\ \\text{kg}$ of a solid into liquid at its melting point, without changing temperature",
+            "raise the temperature of $1\\ \\text{kg}$ of liquid by $1\\ ^{\\circ}\\text{C}$",
+            "change $1\\ \\text{kg}$ of liquid into gas at any temperature",
+            "melt any mass of ice completely"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Latent heat is the energy used to break the bonds between particles during a change of phase, so the temperature stays constant."
+        },
+        {
+          "q": "The formula $Q = mc\\theta$ is used when...",
+          "choices": [
+            "the temperature of a substance changes",
+            "a substance melts or boils",
+            "a gas is compressed at constant temperature",
+            "two objects reach thermal equilibrium"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "$mc\\theta$ covers a temperature change. Melting and boiling use $Q = ml$ because their temperature does not change."
+        },
+        {
+          "q": "The S.I. unit of **heat** is the...",
+          "choices": ["joule (J)", "watt (W)", "degree Celsius", "kelvin (K)"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Heat is energy in transit, so it is measured in joules. The watt is a rate of energy transfer."
+        },
+        {
+          "q": "The specific latent heat of vaporisation of water is...",
+          "choices": ["$3.34 \\times 10^{5}\\ \\text{J kg}^{-1}$", "$2.26 \\times 10^{6}\\ \\text{J kg}^{-1}$", "$4200\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$", "$2100\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Boiling water takes $2.26 \\times 10^{6}\\ \\text{J}$ per kilogram. $3.34 \\times 10^{5}$ is the latent heat of fusion of ice."
+        },
+        {
+          "q": "Absolute zero on the Celsius scale is...",
+          "choices": ["$0\\ ^{\\circ}\\text{C}$", "$-273\\ ^{\\circ}\\text{C}$", "$273\\ ^{\\circ}\\text{C}$", "$100\\ ^{\\circ}\\text{C}$"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Absolute zero is $0\\ \\text{K} = -273\\ ^{\\circ}\\text{C}$, the lowest possible temperature. Zero degrees Celsius is the freezing point of water."
+        },
+        {
+          "q": "Boyle's law applies when the **temperature** of a fixed mass of gas is...",
+          "choices": ["constant", "increasing", "decreasing", "equal to $0\\ \\text{K}$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Boyle's law compares pressure and volume while the temperature is held constant: $P_1V_1 = P_2V_2$."
+        },
+        {
+          "q": "At constant pressure, the volume of a fixed mass of gas is directly proportional to...",
+          "choices": ["its absolute temperature in kelvin", "its Celsius temperature", "$\\dfrac{1}{\\text{temperature}}$", "its pressure"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Charles' law: $V \\propto T$ only when $T$ is in kelvin. Using Celsius gives the wrong answer."
+        },
+        {
+          "q": "The specific heat capacity of water is...",
+          "choices": ["$4200\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$", "$2100\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$", "$390\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$", "$900\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Water needs $4200\\ \\text{J}$ to raise $1\\ \\text{kg}$ by $1\\ ^{\\circ}\\text{C}$, which is why it heats and cools slowly."
+        },
+        {
+          "q": "How much heat is needed to raise the temperature of $0.50\\ \\text{kg}$ of water from $20\\ ^{\\circ}\\text{C}$ to $70\\ ^{\\circ}\\text{C}$? Take $c = 4200\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$.",
+          "choices": ["$2.1 \\times 10^{4}\\ \\text{J}$", "$1.05 \\times 10^{5}\\ \\text{J}$", "$1.47 \\times 10^{5}\\ \\text{J}$", "$2.1 \\times 10^{5}\\ \\text{J}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$Q = mc\\theta = (0.50)(4200)(70 - 20) = 1.05 \\times 10^{5}\\ \\text{J}$."
+        },
+        {
+          "q": "How much heat is needed to melt $0.20\\ \\text{kg}$ of ice at $0\\ ^{\\circ}\\text{C}$? Take $l_f = 3.34 \\times 10^{5}\\ \\text{J kg}^{-1}$.",
+          "choices": ["$6.68 \\times 10^{4}\\ \\text{J}$", "$1.67 \\times 10^{5}\\ \\text{J}$", "$6.68 \\times 10^{5}\\ \\text{J}$", "$1.67 \\times 10^{4}\\ \\text{J}$"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$Q = ml = (0.20)(3.34 \\times 10^{5}) = 6.68 \\times 10^{4}\\ \\text{J}$. There is no $c\\theta$ term because the temperature does not change."
+        },
+        {
+          "q": "A fixed mass of gas at constant temperature is compressed to half its volume. Its pressure...",
+          "choices": ["halves", "stays the same", "doubles", "becomes four times larger"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Boyle's law: $P_1V_1 = P_2V_2$. Halving $V$ doubles $P$."
+        },
+        {
+          "q": "A $0.25\\ \\text{kg}$ metal block of specific heat capacity $900\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$ is heated from $20\\ ^{\\circ}\\text{C}$ to $60\\ ^{\\circ}\\text{C}$. The heat supplied is...",
+          "choices": ["$2250\\ \\text{J}$", "$9000\\ \\text{J}$", "$36\\,000\\ \\text{J}$", "$900\\ \\text{J}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$Q = mc\\theta = (0.25)(900)(40) = 9000\\ \\text{J}$."
+        },
+        {
+          "q": "How much heat is needed to boil $0.50\\ \\text{kg}$ of water that is already at $100\\ ^{\\circ}\\text{C}$? Take $l_v = 2.26 \\times 10^{6}\\ \\text{J kg}^{-1}$.",
+          "choices": ["$1.13 \\times 10^{5}\\ \\text{J}$", "$4.52 \\times 10^{5}\\ \\text{J}$", "$1.13 \\times 10^{6}\\ \\text{J}$", "$2.26 \\times 10^{6}\\ \\text{J}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$Q = ml_v = (0.50)(2.26 \\times 10^{6}) = 1.13 \\times 10^{6}\\ \\text{J}$."
+        },
+        {
+          "q": "A gas is at $27\\ ^{\\circ}\\text{C}$. Its absolute temperature is...",
+          "choices": ["$27\\ \\text{K}$", "$246\\ \\text{K}$", "$300\\ \\text{K}$", "$327\\ \\text{K}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$T = \\theta + 273 = 27 + 273 = 300\\ \\text{K}$. Every gas law needs kelvin."
+        },
+        {
+          "q": "A fixed mass of gas at constant volume is heated from $300\\ \\text{K}$ to $600\\ \\text{K}$. Its pressure...",
+          "choices": ["halves", "stays the same", "doubles", "becomes four times larger"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Gay-Lussac's law: $P \\propto T$ at constant volume. Doubling the temperature doubles the pressure."
+        },
+        {
+          "q": "How much heat is needed to raise $2.0\\ \\text{kg}$ of water by $5\\ ^{\\circ}\\text{C}$? Take $c = 4200\\ \\text{J kg}^{-1}\\ ^{\\circ}\\text{C}^{-1}$.",
+          "choices": ["$8400\\ \\text{J}$", "$21\\,000\\ \\text{J}$", "$42\\,000\\ \\text{J}$", "$420\\,000\\ \\text{J}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$Q = mc\\theta = (2.0)(4200)(5) = 42\\,000\\ \\text{J}$."
+        },
+        {
+          "q": "A $100\\ \\text{W}$ heater is used to raise the temperature of $1.0\\ \\text{kg}$ of water by $20\\ ^{\\circ}\\text{C}$. How long does it take?",
+          "choices": ["$84\\ \\text{s}$", "$420\\ \\text{s}$", "$840\\ \\text{s}$", "$8400\\ \\text{s}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$Q = (1.0)(4200)(20) = 84\\,000\\ \\text{J}$, and $t = \\dfrac{Q}{P} = \\dfrac{84\\,000}{100} = 840\\ \\text{s}$."
+        },
+        {
+          "q": "Why does ice at $0\\ ^{\\circ}\\text{C}$ feel colder than water at $0\\ ^{\\circ}\\text{C}$?",
+          "choices": [
+            "The ice absorbs latent heat from your skin as it melts",
+            "The ice is at a lower temperature",
+            "Water has a lower specific heat capacity",
+            "Ice conducts heat more slowly, so it stays on the skin longer"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Both are at $0\\ ^{\\circ}\\text{C}$, but melting ice takes extra energy (the latent heat of fusion) from your skin, so more heat leaves your hand."
+        },
+        {
+          "q": "A gas occupies $300\\ \\text{cm}^{3}$ at $27\\ ^{\\circ}\\text{C}$. At constant pressure, its volume at $87\\ ^{\\circ}\\text{C}$ is...",
+          "choices": ["$360\\ \\text{cm}^{3}$", "$967\\ \\text{cm}^{3}$", "$330\\ \\text{cm}^{3}$", "$93\\ \\text{cm}^{3}$"],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$T_1 = 300\\ \\text{K}$ and $T_2 = 360\\ \\text{K}$, so $\\dfrac{300}{300} = \\dfrac{V_2}{360}$ gives $V_2 = 360\\ \\text{cm}^{3}$."
+        },
+        {
+          "q": "Why does a steam scald hurt more than a scald from boiling water at the same temperature?",
+          "choices": [
+            "Steam is at a higher temperature than boiling water",
+            "Steam releases its large latent heat of vaporisation as it condenses on the skin",
+            "Steam has a higher specific heat capacity than water",
+            "Steam transfers heat more slowly, so it stays on the skin longer"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Condensing steam gives up about $2.26 \\times 10^{6}\\ \\text{J}$ for every kilogram, on top of the heat from the cooling water."
+        },
+        {
+          "q": "Equal masses of water at $80\\ ^{\\circ}\\text{C}$ and at $20\\ ^{\\circ}\\text{C}$ are mixed in an insulated container. The final temperature is...",
+          "choices": ["$40\\ ^{\\circ}\\text{C}$", "$50\\ ^{\\circ}\\text{C}$", "$60\\ ^{\\circ}\\text{C}$", "$100\\ ^{\\circ}\\text{C}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Heat lost equals heat gained, and $m$ and $c$ cancel, so the final temperature is the average: $\\dfrac{80 + 20}{2} = 50\\ ^{\\circ}\\text{C}$."
+        },
+        {
+          "q": "$0.20\\ \\text{kg}$ of ice at $0\\ ^{\\circ}\\text{C}$ is added to $1.0\\ \\text{kg}$ of water at $40\\ ^{\\circ}\\text{C}$ in an insulated container. The final temperature is about...",
+          "choices": ["$10\\ ^{\\circ}\\text{C}$", "$20\\ ^{\\circ}\\text{C}$", "$30\\ ^{\\circ}\\text{C}$", "$40\\ ^{\\circ}\\text{C}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Melting the ice takes $(0.20)(3.34 \\times 10^{5}) = 66\\,800\\ \\text{J}$. The water could give $(1.0)(4200)(40) = 168\\,000\\ \\text{J}$, so about $101\\,200\\ \\text{J}$ is left to warm $1.2\\ \\text{kg}$ of water: $\\theta = \\dfrac{101\\,200}{(1.2)(4200)} \\approx 20\\ ^{\\circ}\\text{C}$."
+        },
+        {
+          "q": "A gas has a pressure of $200\\ \\text{kPa}$, a volume of $2.0\\ \\text{L}$ and a temperature of $300\\ \\text{K}$. It is compressed to $400\\ \\text{kPa}$ at $400\\ \\text{K}$. The new volume is about...",
+          "choices": ["$1.0\\ \\text{L}$", "$1.3\\ \\text{L}$", "$2.0\\ \\text{L}$", "$3.0\\ \\text{L}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$\\dfrac{P_1V_1}{T_1} = \\dfrac{P_2V_2}{T_2}$, so $V_2 = \\dfrac{(200)(2.0)(400)}{(300)(400)} = 1.33\\ \\text{L}$."
+        },
+        {
+          "q": "The same amount of heat is added to $1\\ \\text{kg}$ of water and $1\\ \\text{kg}$ of copper. Which one shows the larger temperature rise?",
+          "choices": ["Water", "Copper", "Both are the same", "Neither changes temperature"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$\\theta = \\dfrac{Q}{mc}$. Copper has the smaller $c$ ($390$ against $4200$), so the same heat raises its temperature about 11 times more."
+        },
+        {
+          "q": "A $2.0\\ \\text{kW}$ kettle heats $1.5\\ \\text{kg}$ of water from $20\\ ^{\\circ}\\text{C}$ to $100\\ ^{\\circ}\\text{C}$. How long does it take?",
+          "choices": ["$126\\ \\text{s}$", "$252\\ \\text{s}$", "$504\\ \\text{s}$", "$1000\\ \\text{s}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$Q = (1.5)(4200)(80) = 504\\,000\\ \\text{J}$, so $t = \\dfrac{504\\,000}{2000} = 252\\ \\text{s}$."
+        },
+        {
+          "q": "$0.80\\ \\text{kg}$ of ice at $0\\ ^{\\circ}\\text{C}$ is melted and the water is then heated to $20\\ ^{\\circ}\\text{C}$. The total heat needed is about...",
+          "choices": ["$2.67 \\times 10^{5}\\ \\text{J}$", "$3.34 \\times 10^{5}\\ \\text{J}$", "$4.01 \\times 10^{5}\\ \\text{J}$", "$6.68 \\times 10^{5}\\ \\text{J}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Melting: $(0.80)(3.34 \\times 10^{5}) = 2.67 \\times 10^{5}\\ \\text{J}$. Heating: $(0.80)(4200)(20) = 6.7 \\times 10^{4}\\ \\text{J}$. Total $\\approx 3.34 \\times 10^{5}\\ \\text{J}$."
+        },
+        {
+          "q": "A fixed mass of gas at constant volume has a pressure of $100\\ \\text{kPa}$ at $27\\ ^{\\circ}\\text{C}$. At what temperature does its pressure double?",
+          "choices": ["$54\\ ^{\\circ}\\text{C}$", "$300\\ ^{\\circ}\\text{C}$", "$327\\ ^{\\circ}\\text{C}$", "$600\\ ^{\\circ}\\text{C}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$T_1 = 300\\ \\text{K}$ and $P$ doubles, so $T_2 = 600\\ \\text{K}$. In Celsius that is $600 - 273 = 327\\ ^{\\circ}\\text{C}$."
+        },
+        {
+          "q": "Why does the temperature stay constant while ice melts, even though heat is supplied?",
+          "choices": [
+            "The heat is used to break the bonds between the particles",
+            "The heat escapes to the surroundings",
+            "The specific heat capacity becomes zero",
+            "The particles stop moving"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "During a change of phase the energy goes into separating the particles, not into increasing their kinetic energy, so the temperature does not rise."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Thermal equilibrium",
+          "back": "Two objects in contact have the same temperature and no net heat flows between them."
+        },
+        {
+          "front": "Specific heat capacity",
+          "back": "The heat needed to raise the temperature of $1\\ \\text{kg}$ of a substance by $1\\ ^{\\circ}\\text{C}$: $Q = mc\\theta$."
+        },
+        {
+          "front": "Specific latent heat",
+          "back": "The heat needed to change the phase of $1\\ \\text{kg}$ of a substance at constant temperature: $Q = ml$."
+        },
+        {
+          "front": "Latent heat of fusion",
+          "back": "Energy to melt or freeze. For ice it is $3.34 \\times 10^{5}\\ \\text{J kg}^{-1}$."
+        },
+        {
+          "front": "Latent heat of vaporisation",
+          "back": "Energy to boil or condense. For water it is $2.26 \\times 10^{6}\\ \\text{J kg}^{-1}$."
+        },
+        {
+          "front": "Boyle's law",
+          "back": "$P_1V_1 = P_2V_2$ at constant temperature: $P \\propto \\dfrac{1}{V}$."
+        },
+        {
+          "front": "Charles' law",
+          "back": "$\\dfrac{V_1}{T_1} = \\dfrac{V_2}{T_2}$ at constant pressure: $V \\propto T$."
+        },
+        {
+          "front": "Gay-Lussac's law",
+          "back": "$\\dfrac{P_1}{T_1} = \\dfrac{P_2}{T_2}$ at constant volume: $P \\propto T$."
+        },
+        {
+          "front": "Absolute temperature",
+          "back": "$T = \\theta + 273$, in kelvin. Always convert to kelvin before using any gas law."
+        },
+        {
+          "front": "Why water boils at $100\\ ^{\\circ}\\text{C}$ and stays there",
+          "back": "The extra heat (latent heat) is used to separate the particles, not to raise the temperature."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "chapter-5-waves",
+      "title": "Waves",
+      "blurb": "Wave properties, damping and resonance, reflection, refraction, diffraction, interference and the electromagnetic spectrum.",
+      "topics": [
+        {
+          "id": 5.1,
+          "title": "Fundamentals of Waves",
+          "notesFileBm": "physics-t4/bm/5.1-asas-gelombang.md",
+          "notesFile": "physics-t4/5.1-fundamentals-of-waves.md"
+        },
+        {
+          "id": 5.2,
+          "title": "Damping and Resonance",
+          "notesFileBm": "physics-t4/bm/5.2-pelembapan-dan-resonans.md",
+          "notesFile": "physics-t4/5.2-damping-and-resonance.md"
+        },
+        {
+          "id": 5.3,
+          "title": "Reflection of Waves",
+          "notesFileBm": "physics-t4/bm/5.3-pantulan-gelombang.md",
+          "notesFile": "physics-t4/5.3-reflection-of-waves.md"
+        },
+        {
+          "id": 5.4,
+          "title": "Refraction of Waves",
+          "notesFileBm": "physics-t4/bm/5.4-pembiasan-gelombang.md",
+          "notesFile": "physics-t4/5.4-refraction-of-waves.md"
+        },
+        {
+          "id": 5.5,
+          "title": "Diffraction of Waves",
+          "notesFileBm": "physics-t4/bm/5.5-pembelauan-gelombang.md",
+          "notesFile": "physics-t4/5.5-diffraction-of-waves.md"
+        },
+        {
+          "id": 5.6,
+          "title": "Interference of Waves",
+          "notesFileBm": "physics-t4/bm/5.6-interferens-gelombang.md",
+          "notesFile": "physics-t4/5.6-interference-of-waves.md"
+        },
+        {
+          "id": 5.7,
+          "title": "Electromagnetic Waves",
+          "notesFileBm": "physics-t4/bm/5.7-gelombang-elektromagnet.md",
+          "notesFile": "physics-t4/5.7-electromagnetic-waves.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which of these is a **longitudinal** wave?",
+          "choices": ["Light wave", "Water ripple", "Sound wave", "Radio wave"],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "In a sound wave the particles vibrate along the direction of travel, forming compressions and rarefactions. The other three are transverse."
+        },
+        {
+          "q": "The **amplitude** of a wave is...",
+          "choices": [
+            "the distance between two consecutive crests",
+            "the maximum displacement from the rest position",
+            "the number of waves passing a point each second",
+            "the time taken for one complete wave"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Amplitude measures how far a particle moves from its rest position. A larger amplitude means more energy."
+        },
+        {
+          "q": "Which equation relates wave speed, frequency and wavelength?",
+          "choices": ["$v = f\\lambda$", "$v = \\dfrac{f}{\\lambda}$", "$v = \\dfrac{\\lambda}{f}$", "$v = f + \\lambda$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "$v = f\\lambda$: one whole wavelength passes a point in one period, so speed $=$ wavelength $\\times$ frequency."
+        },
+        {
+          "q": "The S.I. unit of **frequency** is the...",
+          "choices": ["hertz (Hz)", "metre (m)", "second (s)", "metre per second"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "One hertz is one complete oscillation per second, so $1\\ \\text{Hz} = 1\\ \\text{s}^{-1}$."
+        },
+        {
+          "q": "Which of these is a **transverse** wave?",
+          "choices": ["Sound in air", "Light", "Compression in a spring", "Ultrasound in water"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Light is transverse: its electric and magnetic fields vibrate at right angles to the direction of travel."
+        },
+        {
+          "q": "A wave has a period of $0.20\\ \\text{s}$. Its frequency is...",
+          "choices": ["$0.2\\ \\text{Hz}$", "$2\\ \\text{Hz}$", "$5\\ \\text{Hz}$", "$20\\ \\text{Hz}$"],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "$f = \\dfrac{1}{T} = \\dfrac{1}{0.20} = 5\\ \\text{Hz}$."
+        },
+        {
+          "q": "**Diffraction** is the...",
+          "choices": [
+            "spreading of waves after passing a gap or an edge",
+            "bouncing of waves off a surface",
+            "change of wave speed in a new medium",
+            "adding together of two waves"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Diffraction spreads the wave into the region behind an obstacle. It is clearest when the gap is about the size of the wavelength."
+        },
+        {
+          "q": "Which statement is true for the **reflection** of a wave?",
+          "choices": [
+            "The angle of incidence equals the angle of reflection",
+            "The angle of incidence is always greater than the angle of reflection",
+            "The frequency changes after reflection",
+            "The wavelength is halved after reflection"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Both angles are measured from the normal and they are equal. Speed, wavelength and frequency do not change on reflection."
+        },
+        {
+          "q": "**Resonance** happens when the driving frequency is equal to the...",
+          "choices": ["natural frequency of the system", "speed of the wave", "wavelength of the wave", "amplitude of the wave"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "At the natural frequency the system absorbs energy most efficiently, so its amplitude is largest."
+        },
+        {
+          "q": "All electromagnetic waves travel through a vacuum at...",
+          "choices": ["$3.0 \\times 10^{8}\\ \\text{m s}^{-1}$", "$343\\ \\text{m s}^{-1}$", "$3.0 \\times 10^{6}\\ \\text{m s}^{-1}$", "$1.5 \\times 10^{8}\\ \\text{m s}^{-1}$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "They all travel at the speed of light, $3.0 \\times 10^{8}\\ \\text{m s}^{-1}$. $343\\ \\text{m s}^{-1}$ is the speed of sound in air."
+        },
+        {
+          "q": "A wave has a frequency of $50\\ \\text{Hz}$ and a wavelength of $0.20\\ \\text{m}$. Its speed is...",
+          "choices": ["$0.004\\ \\text{m s}^{-1}$", "$2.5\\ \\text{m s}^{-1}$", "$10\\ \\text{m s}^{-1}$", "$250\\ \\text{m s}^{-1}$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$v = f\\lambda = (50)(0.20) = 10\\ \\text{m s}^{-1}$."
+        },
+        {
+          "q": "Water waves travel from deep water into shallow water. Which quantity stays the same?",
+          "choices": ["Speed", "Wavelength", "Frequency", "Direction of travel"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "The frequency is fixed by the source. The speed drops in shallow water, so the wavelength also drops ($v = f\\lambda$)."
+        },
+        {
+          "q": "Why can you hear a person talking even when they are around a corner?",
+          "choices": ["Reflection", "Diffraction", "Resonance", "Interference"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Sound spreads out after passing an edge. The effect is strong because a sound wavelength is about the size of everyday obstacles."
+        },
+        {
+          "q": "A wave has a period of $0.02\\ \\text{s}$ and travels at $340\\ \\text{m s}^{-1}$. Its wavelength is...",
+          "choices": ["$0.68\\ \\text{m}$", "$6.8\\ \\text{m}$", "$17\\ \\text{m}$", "$6800\\ \\text{m}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$f = \\dfrac{1}{0.02} = 50\\ \\text{Hz}$, so $\\lambda = \\dfrac{v}{f} = \\dfrac{340}{50} = 6.8\\ \\text{m}$."
+        },
+        {
+          "q": "**Damping** of an oscillation means...",
+          "choices": [
+            "the amplitude decreases because energy is lost to the surroundings",
+            "the frequency increases steadily",
+            "the wavelength increases",
+            "the system stops vibrating at once"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Friction and air resistance remove energy, so the amplitude shrinks over time until the motion stops."
+        },
+        {
+          "q": "A water wave moves from deep into shallow water. What happens to its speed and wavelength?",
+          "choices": ["Both decrease", "Both increase", "Speed decreases, wavelength increases", "Speed increases, wavelength decreases"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "In shallow water the wave travels more slowly. Since the frequency cannot change, $\\lambda = \\dfrac{v}{f}$ also decreases."
+        },
+        {
+          "q": "A crest of one wave meets the trough of an identical wave. The resultant displacement is...",
+          "choices": ["zero", "double the amplitude", "half the amplitude", "the same as one wave"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The displacements add: $+A + (-A) = 0$. This is destructive interference."
+        },
+        {
+          "q": "Which electromagnetic wave has the **longest** wavelength?",
+          "choices": ["Gamma ray", "X-ray", "Radio wave", "Ultraviolet"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "The order from longest to shortest is radio, microwave, infrared, visible, ultraviolet, X-ray, gamma."
+        },
+        {
+          "q": "A louder sound has a greater...",
+          "choices": ["amplitude", "frequency", "wavelength", "speed"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Loudness depends on amplitude. Pitch depends on frequency, and speed depends on the medium."
+        },
+        {
+          "q": "In $x = \\dfrac{\\lambda D}{a}$, the symbol $x$ stands for the...",
+          "choices": ["distance between adjacent fringes", "separation of the slits", "distance from the slits to the screen", "wavelength of the light"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$x$ is the fringe separation, $a$ the slit separation and $D$ the distance to the screen."
+        },
+        {
+          "q": "In a double-slit experiment, $a = 0.50\\ \\text{mm}$, $x = 2.0\\ \\text{mm}$ and $D = 2.0\\ \\text{m}$. The wavelength of the light is...",
+          "choices": ["$5.0 \\times 10^{-7}\\ \\text{m}$", "$2.0 \\times 10^{-7}\\ \\text{m}$", "$5.0 \\times 10^{-4}\\ \\text{m}$", "$2.0 \\times 10^{-4}\\ \\text{m}$"],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$\\lambda = \\dfrac{ax}{D} = \\dfrac{(0.50 \\times 10^{-3})(2.0 \\times 10^{-3})}{2.0} = 5.0 \\times 10^{-7}\\ \\text{m}$, which is $500\\ \\text{nm}$."
+        },
+        {
+          "q": "A glass window shatters when a singer hits a note at exactly the window's natural frequency. This is...",
+          "choices": ["damping", "resonance", "diffraction", "refraction"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Energy transfer is maximum at the natural frequency, so the amplitude grows until the glass breaks."
+        },
+        {
+          "q": "Two coherent sources make an interference pattern on a screen. If the distance $D$ to the screen is doubled, the fringe separation $x$...",
+          "choices": ["halves", "stays the same", "doubles", "becomes four times larger"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$x = \\dfrac{\\lambda D}{a}$, so $x$ is directly proportional to $D$."
+        },
+        {
+          "q": "If the slit separation $a$ is halved, the fringe separation $x$...",
+          "choices": ["halves", "stays the same", "doubles", "becomes four times larger"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$x \\propto \\dfrac{1}{a}$, so halving $a$ doubles the spacing between the fringes."
+        },
+        {
+          "q": "A sound wave of frequency $680\\ \\text{Hz}$ travels at $340\\ \\text{m s}^{-1}$. Its wavelength is...",
+          "choices": ["$0.2\\ \\text{m}$", "$0.5\\ \\text{m}$", "$2.0\\ \\text{m}$", "$231\\,200\\ \\text{m}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$\\lambda = \\dfrac{v}{f} = \\dfrac{340}{680} = 0.50\\ \\text{m}$."
+        },
+        {
+          "q": "A water wave travels at $0.30\\ \\text{m s}^{-1}$ in shallow water where its wavelength is $0.10\\ \\text{m}$. In deep water its wavelength is $0.15\\ \\text{m}$. Its speed in deep water is...",
+          "choices": ["$0.20\\ \\text{m s}^{-1}$", "$0.30\\ \\text{m s}^{-1}$", "$0.45\\ \\text{m s}^{-1}$", "$0.90\\ \\text{m s}^{-1}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The frequency is unchanged: $f = \\dfrac{0.30}{0.10} = 3.0\\ \\text{Hz}$. Then $v = f\\lambda = (3.0)(0.15) = 0.45\\ \\text{m s}^{-1}$."
+        },
+        {
+          "q": "Two sources $2.0\\ \\text{cm}$ apart produce fringes $0.60\\ \\text{cm}$ apart on a screen $1.5\\ \\text{m}$ away. The wavelength is...",
+          "choices": ["$8.0 \\times 10^{-5}\\ \\text{m}$", "$8.0 \\times 10^{-3}\\ \\text{m}$", "$2.4 \\times 10^{-2}\\ \\text{m}$", "$4.5 \\times 10^{-3}\\ \\text{m}$"],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$\\lambda = \\dfrac{ax}{D} = \\dfrac{(0.020)(0.0060)}{1.5} = 8.0 \\times 10^{-5}\\ \\text{m}$, which is $80\\ \\mu\\text{m}$ — microwaves."
+        },
+        {
+          "q": "A resonance tube resonates when the air column is $0.20\\ \\text{m}$ long, which is one quarter of a wavelength. If sound travels at $340\\ \\text{m s}^{-1}$, the frequency is...",
+          "choices": ["$85\\ \\text{Hz}$", "$170\\ \\text{Hz}$", "$425\\ \\text{Hz}$", "$1700\\ \\text{Hz}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$\\lambda = 4 \\times 0.20 = 0.80\\ \\text{m}$, so $f = \\dfrac{340}{0.80} = 425\\ \\text{Hz}$."
+        },
+        {
+          "q": "Which observation can only be explained if light behaves as a wave?",
+          "choices": ["Interference fringes", "Reflection from a mirror", "Refraction in water", "A shadow behind an object"],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Interference needs two sets of waves to superpose. Reflection, refraction and shadows are also explained by rays."
+        },
+        {
+          "q": "A water wave has a speed of $0.40\\ \\text{m s}^{-1}$ and a wavelength of $0.20\\ \\text{m}$ in shallow water. In deeper water it moves at $0.60\\ \\text{m s}^{-1}$. Its new wavelength is...",
+          "choices": ["$0.10\\ \\text{m}$", "$0.20\\ \\text{m}$", "$0.30\\ \\text{m}$", "$0.40\\ \\text{m}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$f = \\dfrac{0.40}{0.20} = 2.0\\ \\text{Hz}$ stays the same, so $\\lambda = \\dfrac{0.60}{2.0} = 0.30\\ \\text{m}$."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Transverse vs longitudinal wave",
+          "back": "Transverse: particles vibrate perpendicular to the direction of travel (light, water ripples). Longitudinal: parallel to it (sound)."
+        },
+        {
+          "front": "Amplitude",
+          "back": "The maximum displacement of a particle from its rest position. Bigger amplitude means more energy — a louder sound or a brighter light."
+        },
+        {
+          "front": "Wavelength and period",
+          "back": "Wavelength $\\lambda$: distance between two consecutive crests. Period $T$: time for one complete wave, with $f = \\dfrac{1}{T}$."
+        },
+        {
+          "front": "Wave equation",
+          "back": "$v = f\\lambda$, with $v$ in $\\text{m s}^{-1}$, $f$ in Hz and $\\lambda$ in metres."
+        },
+        {
+          "front": "Damping",
+          "back": "The amplitude of an oscillation decreases because energy is lost to the surroundings, for example through friction or air resistance."
+        },
+        {
+          "front": "Resonance",
+          "back": "A system driven at its natural frequency oscillates with maximum amplitude, because energy is transferred to it most efficiently."
+        },
+        {
+          "front": "Refraction of waves",
+          "back": "The wave changes speed at a boundary between two media, so its wavelength changes. The frequency stays the same."
+        },
+        {
+          "front": "Diffraction",
+          "back": "Waves spread out after passing through a gap or around an obstacle. The effect is clearest when the gap is about the size of the wavelength."
+        },
+        {
+          "front": "Principle of superposition",
+          "back": "Where two waves meet, the resultant displacement is the sum of their individual displacements."
+        },
+        {
+          "front": "Double-slit interference",
+          "back": "$\\lambda = \\dfrac{ax}{D}$, where $a$ is the slit separation, $x$ the fringe separation and $D$ the distance to the screen."
+        },
+        {
+          "front": "Electromagnetic spectrum order",
+          "back": "Radio → microwave → infrared → visible → ultraviolet → X-ray → gamma. All travel at $3.0 \\times 10^{8}\\ \\text{m s}^{-1}$ in a vacuum."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "chapter-6-light-and-optics",
+      "title": "Light and Optics",
+      "blurb": "Refraction and refractive index, total internal reflection, lenses, the thin lens formula, optical instruments and spherical mirrors.",
+      "topics": [
+        {
+          "id": 6.1,
+          "title": "Refraction of Light",
+          "notesFileBm": "physics-t4/bm/6.1-pembiasan-cahaya.md",
+          "notesFile": "physics-t4/6.1-refraction-of-light.md"
+        },
+        {
+          "id": 6.2,
+          "title": "Total Internal Reflection",
+          "notesFileBm": "physics-t4/bm/6.2-pantulan-dalam-total.md",
+          "notesFile": "physics-t4/6.2-total-internal-reflection.md"
+        },
+        {
+          "id": 6.3,
+          "title": "Image Formation by Lenses",
+          "notesFileBm": "physics-t4/bm/6.3-pembentukan-imej-oleh-kanta.md",
+          "notesFile": "physics-t4/6.3-image-formation-by-lenses.md"
+        },
+        {
+          "id": 6.4,
+          "title": "Thin Lens Formula",
+          "notesFileBm": "physics-t4/bm/6.4-rumus-kanta-nipis.md",
+          "notesFile": "physics-t4/6.4-thin-lens-formula.md"
+        },
+        {
+          "id": 6.5,
+          "title": "Optical Instruments",
+          "notesFileBm": "physics-t4/bm/6.5-instrumen-optik.md",
+          "notesFile": "physics-t4/6.5-optical-instruments.md"
+        },
+        {
+          "id": 6.6,
+          "title": "Image Formation by Spherical Mirrors",
+          "notesFileBm": "physics-t4/bm/6.6-pembentukan-imej-oleh-cermin-sfera.md",
+          "notesFile": "physics-t4/6.6-image-formation-by-spherical-mirrors.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "The **refractive index** of a medium is defined as...",
+          "choices": [
+            "$n = \\dfrac{c}{v}$, where $c$ is the speed of light in a vacuum",
+            "$n = \\dfrac{v}{c}$, where $c$ is the speed of light in a vacuum",
+            "$n = c \\times v$",
+            "$n = \\dfrac{1}{v}$"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "It compares the speed of light in a vacuum with its speed in the medium. A larger $n$ means the light travels more slowly."
+        },
+        {
+          "q": "Total internal reflection can happen only when light travels...",
+          "choices": [
+            "from a less dense medium into a denser medium",
+            "from a denser medium into a less dense medium, at more than the critical angle",
+            "through a vacuum",
+            "along the normal"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The light must be in the denser medium and the angle of incidence must exceed the critical angle."
+        },
+        {
+          "q": "A convex lens is also called a...",
+          "choices": ["diverging lens", "converging lens", "plane lens", "concave lens"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A convex lens is thicker in the middle and brings parallel rays to a focus, so it is a converging lens."
+        },
+        {
+          "q": "The speed of light in a vacuum is...",
+          "choices": ["$3.0 \\times 10^{8}\\ \\text{m s}^{-1}$", "$3.0 \\times 10^{6}\\ \\text{m s}^{-1}$", "$340\\ \\text{m s}^{-1}$", "$1.5 \\times 10^{8}\\ \\text{m s}^{-1}$"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "$c = 3.0 \\times 10^{8}\\ \\text{m s}^{-1}$. Light slows down in every other medium, which is what refraction is about."
+        },
+        {
+          "q": "The ratio $\\dfrac{\\sin i}{\\sin r}$ for light entering a medium is called the...",
+          "choices": ["refractive index", "critical angle", "magnification", "focal length"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Snell's law gives $n = \\dfrac{\\sin i}{\\sin r}$, which is the same as $\\dfrac{c}{v}$."
+        },
+        {
+          "q": "A concave lens is also called a...",
+          "choices": ["converging lens", "diverging lens", "magnifying lens", "focal lens"],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "It is thinner in the middle, so parallel rays spread out after passing through it."
+        },
+        {
+          "q": "The **focal point** of a converging lens is the point where...",
+          "choices": [
+            "parallel rays meet after passing through the lens",
+            "the object is always placed",
+            "the image forms for a virtual object",
+            "the lens is thickest"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Rays parallel to the principal axis converge at the focal point, which is a distance $f$ from the lens."
+        },
+        {
+          "q": "The **critical angle** is the angle of incidence that gives an angle of refraction of...",
+          "choices": ["$0^{\\circ}$", "$45^{\\circ}$", "$90^{\\circ}$", "$180^{\\circ}$"],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "At the critical angle the refracted ray runs along the boundary, so $r = 90^{\\circ}$. Beyond it, total internal reflection occurs."
+        },
+        {
+          "q": "A **real image** is one that...",
+          "choices": ["can be caught on a screen", "is always upright", "is always magnified", "forms behind a plane mirror"],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Real rays actually meet to form a real image, so it can be projected on a screen. It is also inverted."
+        },
+        {
+          "q": "The image formed by a **plane mirror** is...",
+          "choices": [
+            "virtual, the same size as the object, but laterally inverted",
+            "real and inverted",
+            "virtual and magnified",
+            "real and diminished"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "It is the same size and the same distance behind the mirror as the object is in front, but left and right are swapped."
+        },
+        {
+          "q": "The critical angle of a medium with $n = 1.50$ is about...",
+          "choices": ["$30.0^{\\circ}$", "$41.8^{\\circ}$", "$48.6^{\\circ}$", "$90.0^{\\circ}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$\\sin c = \\dfrac{1}{n} = \\dfrac{1}{1.50} = 0.667$, so $c = 41.8^{\\circ}$."
+        },
+        {
+          "q": "An object is placed $30\\ \\text{cm}$ from a convex lens of focal length $10\\ \\text{cm}$. The image distance is...",
+          "choices": ["$7.5\\ \\text{cm}$", "$15\\ \\text{cm}$", "$20\\ \\text{cm}$", "$40\\ \\text{cm}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$\\dfrac{1}{10} = \\dfrac{1}{30} + \\dfrac{1}{v}$, so $\\dfrac{1}{v} = \\dfrac{1}{15}$ and $v = 15\\ \\text{cm}$. The image is real."
+        },
+        {
+          "q": "A magnifying glass gives an upright, magnified image because the object is placed...",
+          "choices": ["beyond $2F$", "exactly at $F$", "between $F$ and the lens", "at $2F$"],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Inside the focal point the rays leave the lens diverging, so the virtual image is upright and magnified."
+        },
+        {
+          "q": "The refractive index of water is $1.33$. The speed of light in water is about...",
+          "choices": ["$1.33 \\times 10^{8}\\ \\text{m s}^{-1}$", "$2.26 \\times 10^{8}\\ \\text{m s}^{-1}$", "$3.0 \\times 10^{8}\\ \\text{m s}^{-1}$", "$4.0 \\times 10^{8}\\ \\text{m s}^{-1}$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$v = \\dfrac{c}{n} = \\dfrac{3.0 \\times 10^{8}}{1.33} = 2.26 \\times 10^{8}\\ \\text{m s}^{-1}$."
+        },
+        {
+          "q": "An object is $20\\ \\text{cm}$ from a lens and its real image is $60\\ \\text{cm}$ away. The magnification is...",
+          "choices": ["$0.33$", "$3.0$", "$40$", "$80$"],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$m = \\dfrac{v}{u} = \\dfrac{60}{20} = 3.0$, so the image is three times the height of the object."
+        },
+        {
+          "q": "A concave lens always forms an image that is...",
+          "choices": ["virtual, upright and diminished", "real, inverted and diminished", "real, upright and magnified", "virtual, inverted and magnified"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "It diverges every ray, so the image is always virtual, upright and smaller than the object."
+        },
+        {
+          "q": "Light passes from air into glass ($n = 1.50$) at an angle of incidence of $30^{\\circ}$. The angle of refraction is about...",
+          "choices": ["$19.5^{\\circ}$", "$30^{\\circ}$", "$48.6^{\\circ}$", "$90^{\\circ}$"],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "$\\sin r = \\dfrac{\\sin 30^{\\circ}}{1.50} = 0.333$, so $r = 19.5^{\\circ}$. The ray bends towards the normal."
+        },
+        {
+          "q": "A glass prism ($n = 1.50$) reflects light completely at its $45^{\\circ}$ faces because...",
+          "choices": [
+            "$45^{\\circ}$ is greater than the critical angle of $41.8^{\\circ}$",
+            "$45^{\\circ}$ is less than the critical angle",
+            "glass does not refract light",
+            "the light hits the surface along the normal"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Inside the glass the angle of incidence ($45^{\\circ}$) exceeds the critical angle, so total internal reflection occurs with no light lost."
+        },
+        {
+          "q": "An object is placed exactly at $2F$ of a convex lens. The image is...",
+          "choices": [
+            "real, inverted and the same size, at $2F$ on the other side",
+            "real, inverted and magnified, beyond $2F$",
+            "virtual and upright, on the same side",
+            "at infinity"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "At $u = 2f$ the image is also at $v = 2f$, real, inverted and the same size ($m = 1$)."
+        },
+        {
+          "q": "An object is placed beyond $2F$ of a convex lens. Its image is...",
+          "choices": [
+            "real, inverted and diminished, between $F$ and $2F$",
+            "real, inverted and magnified, beyond $2F$",
+            "virtual and upright, beyond $F$",
+            "at infinity"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "This is the camera arrangement: the image is smaller than the object and lies between $F$ and $2F$ on the other side."
+        },
+        {
+          "q": "A concave mirror has a radius of curvature of $20\\ \\text{cm}$. Its focal length is...",
+          "choices": ["$5\\ \\text{cm}$", "$10\\ \\text{cm}$", "$20\\ \\text{cm}$", "$40\\ \\text{cm}$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$r = 2f$, so $f = \\dfrac{20}{2} = 10\\ \\text{cm}$. The focal point is halfway between the pole and the centre of curvature."
+        },
+        {
+          "q": "A dentist uses a small concave mirror to see an upright, magnified image of a tooth. The tooth must be...",
+          "choices": ["beyond $C$", "at $C$", "between $F$ and the mirror", "at infinity"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Inside the focal point a concave mirror gives a virtual, upright, magnified image. This is also how a shaving mirror works."
+        },
+        {
+          "q": "Light passes from air into water ($n = 1.33$) at an angle of incidence of $40^{\\circ}$. Which statement is true?",
+          "choices": [
+            "The ray bends away from the normal and speeds up",
+            "The ray bends towards the normal and slows down",
+            "The ray continues in a straight line",
+            "Total internal reflection occurs"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Water is optically denser, so light slows down and bends towards the normal. Total internal reflection cannot happen in this direction."
+        },
+        {
+          "q": "A $5.0\\ \\text{cm}$ tall object is $15\\ \\text{cm}$ from a convex lens of focal length $10\\ \\text{cm}$. The image height is...",
+          "choices": ["$2.0\\ \\text{cm}$", "$5.0\\ \\text{cm}$", "$10\\ \\text{cm}$", "$15\\ \\text{cm}$"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$\\dfrac{1}{v} = \\dfrac{1}{10} - \\dfrac{1}{15} = \\dfrac{1}{30}$, so $v = 30\\ \\text{cm}$ and $m = \\dfrac{30}{15} = 2$. The image is $10\\ \\text{cm}$ tall."
+        },
+        {
+          "q": "Light inside water ($n = 1.33$) hits the water–air boundary at $50^{\\circ}$. What happens?",
+          "choices": [
+            "It refracts into the air at about $50^{\\circ}$",
+            "It is totally internally reflected back into the water",
+            "It travels along the boundary",
+            "It is absorbed completely"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The critical angle of water is $\\sin^{-1}\\left(\\dfrac{1}{1.33}\\right) = 48.6^{\\circ}$. Since $50^{\\circ} > 48.6^{\\circ}$, total internal reflection occurs."
+        },
+        {
+          "q": "An object is $8\\ \\text{cm}$ from a convex lens of focal length $10\\ \\text{cm}$. The image is...",
+          "choices": [
+            "real, inverted and magnified",
+            "virtual, upright and magnified",
+            "virtual, upright and diminished",
+            "real, inverted and diminished"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The object is inside the focal point, so the image is virtual, upright and magnified — the magnifying-glass case."
+        },
+        {
+          "q": "An object is placed $20\\ \\text{cm}$ from a convex lens of focal length $20\\ \\text{cm}$. The image forms...",
+          "choices": ["$20\\ \\text{cm}$ away", "$40\\ \\text{cm}$ away", "at infinity", "$10\\ \\text{cm}$ away"],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$\\dfrac{1}{v} = \\dfrac{1}{20} - \\dfrac{1}{20} = 0$, so $v$ is infinite: the emerging rays are parallel and never meet."
+        },
+        {
+          "q": "In a compound **microscope**, the lenses are arranged so that...",
+          "choices": [
+            "the objective has a short focal length, the eyepiece a longer one, and they are further apart than $f_o + f_e$",
+            "the objective has a long focal length and the eyepiece a short one",
+            "both lenses have the same focal length",
+            "the lenses are closer together than $f_o + f_e$"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A microscope uses a short-focus objective near the specimen and a longer-focus eyepiece, spaced so the objective's real image falls inside the eyepiece's focal point. A telescope is the opposite."
+        },
+        {
+          "q": "A telescope has an objective of focal length $100\\ \\text{cm}$ and an eyepiece of focal length $5.0\\ \\text{cm}$. Its magnification is...",
+          "choices": ["$5$", "$20$", "$95$", "$105$"],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$M = \\dfrac{f_o}{f_e} = \\dfrac{100}{5.0} = 20$."
+        },
+        {
+          "q": "Which instrument works by **total internal reflection**?",
+          "choices": ["An optical fibre", "A magnifying glass", "A telescope", "A camera lens"],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Light inside the fibre strikes the wall at more than the critical angle, so it reflects along the fibre with almost no loss."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Refractive index",
+          "back": "$n = \\dfrac{c}{v} = \\dfrac{\\sin i}{\\sin r}$, where $c = 3.0 \\times 10^{8}\\ \\text{m s}^{-1}$. It has no unit."
+        },
+        {
+          "front": "Bending towards or away from the normal",
+          "back": "Entering a denser medium: the ray slows down and bends towards the normal. Entering a less dense medium: it speeds up and bends away."
+        },
+        {
+          "front": "Critical angle",
+          "back": "$\\sin c = \\dfrac{1}{n}$. It is the angle of incidence that gives an angle of refraction of $90^{\\circ}$."
+        },
+        {
+          "front": "Conditions for total internal reflection",
+          "back": "Light travels from a denser to a less dense medium, and the angle of incidence is greater than the critical angle."
+        },
+        {
+          "front": "Convex vs concave lens",
+          "back": "Convex: thicker in the middle, converges parallel rays. Concave: thinner in the middle, diverges them."
+        },
+        {
+          "front": "Thin lens formula",
+          "back": "$\\dfrac{1}{f} = \\dfrac{1}{u} + \\dfrac{1}{v}$, with $f$, $u$ and $v$ in the same unit."
+        },
+        {
+          "front": "Magnification",
+          "back": "$m = \\dfrac{v}{u} = \\dfrac{\\text{image height}}{\\text{object height}}$. $m > 1$ means magnified, $m < 1$ means diminished."
+        },
+        {
+          "front": "Real vs virtual image",
+          "back": "A real image can be caught on a screen and is inverted. A virtual image cannot be caught on a screen and is upright."
+        },
+        {
+          "front": "Telescope magnification",
+          "back": "$M = \\dfrac{f_o}{f_e}$: a long focal length objective with a short focal length eyepiece."
+        },
+        {
+          "front": "Spherical mirror relation",
+          "back": "$r = 2f$. A concave mirror has a real focal point in front; a convex mirror has a virtual one behind."
+        },
+        {
+          "front": "Image in a convex mirror",
+          "back": "Always virtual, upright and diminished, and always behind the mirror. Its wide field of vision is why it is used for blind-spot and security mirrors."
+        }
+      ]
+    }
+  ]
+}

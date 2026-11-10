@@ -13,6 +13,12 @@ site, no export step.
 - Pasting a picture: Settings → Files and links → set **Attachment folder
   path** to `images`, so the file lands in `public/images` where the site can
   serve it.
+- **Rewording a sentence can drop a reader's highlight.** Highlights are anchored
+  to the exact words and their Nth occurrence in the topic, so fix formatting
+  without rewriting the sentence if you can.
+- Every diagram that draws letter symbols gets a `\center{**Symbols:** $I$ = current; …}`
+  line directly under it (`**Simbol:**` in the BM mirror), so a symbol is explained
+  before the text uses it.
 
 ## Site-only syntax you'll see
 

@@ -1,6 +1,6 @@
 ---
 tags: [project, save-my-spm, architecture]
-updated: 2026-11-09
+updated: 2026-11-10
 ---
 
 # Save My SPM — the whole project, explained
@@ -53,14 +53,14 @@ The interface is **English-only**. Content language is a property of each *subje
 
 | Metric                             | Value                                                 |
 | ---------------------------------- | ----------------------------------------------------- |
-| Subjects                           | 10 (Forms 4 and 5)                                    |
-| Chapters                           | 68                                                    |
-| Topics                             | 271                                                   |
-| Chapter question bank              | 1,702                                                 |
+| Subjects                           | 11 (Forms 4 and 5)                                    |
+| Chapters                           | 74                                                    |
+| Topics                             | 301                                                   |
+| Chapter question bank              | 1,882                                                 |
 | Topic-quiz questions               | 194                                                   |
-| Flashcards                         | 1,354                                                 |
-| Note files                         | 314 Markdown (+ this repo's vault `README.md`)        |
-| Malay mirror notes (`bm/` folders) | 42 files                                              |
+| Flashcards                         | 1,416                                                 |
+| Note files                         | 374 Markdown (+ this repo's vault `README.md`)        |
+| Malay mirror notes (`bm/` folders) | 72 files                                              |
 | Files in `public/images`           | 302 (297 at the root, 5 legacy figures in `physics/`) |
 | `dist/` after a build              | ≈ 56 MB (images dominate)                             |
 
@@ -72,6 +72,7 @@ The interface is **English-only**. Content language is a property of each *subje
 | `sejarah` | `sejarah.json` | 5 | bm | 10 | 50 | 122 | 0 | 306 | – |
 | `sejarah-t4` | `sejarah-t4.json` | 4 | bm | 10 | 53 | 102 | 0 | 284 | – |
 | `physics` | `physics.json` | 5 | en | 7 | 25 | 210 | 33 | 110 | **all 25** |
+| `physics-t4` | `physics-t4.json` | 4 | en | 6 | 30 | 180 | 0 | 62 | **all 30** |
 | `chemistry` | `chemistry-form-5.json` | 5 | en | 5 | 22 | 194 | 0 | 181 | **none wired** (9 files exist) |
 | `chemistry-t4` | `chemistry-form-4.json` | 4 | en | 8 | 44 | 223 | 0 | 297 | – |
 | `mathematics` | `math_form5.json` | 5 | en | 8 | 24 | 240 | 72 | 54 | – |
@@ -347,6 +348,30 @@ The most intricate file in the app. Its shape:
    Light is the default one-click action; dark is opt-in from the caret.
 7. **Scroll behaviour** — switching tabs scrolls relative to the content shell, not the
    sticky bar (a stuck bar reports viewport coordinates).
+8. **Reader annotations** (`components/NoteActions.jsx` + `lib/annotations.js`). One
+   instance sits inside each topic body. Selecting text — long-press on a phone, drag on
+   desktop — opens a toolbar with three highlighter tints, Bookmark and Remove.
+   - Highlights live in `localStorage sms-highlights` as
+     `{subject, chapter, topic, text, occurrence, color, id}`. The anchor is the **text
+     plus its Nth occurrence**, not a DOM range, so it re-anchors after a reload; the id
+     is derived from the same fields, so re-highlighting a range recolours it.
+     `applyHighlights()` unwraps and re-wraps `mark[data-hl]` whenever the body's text
+     changes (a `MutationObserver` on `textContent.length` catches the lazy Markdown
+     arriving; wrapping never changes the text, so it cannot loop).
+   - Bookmark writes `sms-reading-position` (one entry per `subject/chapter`) and also
+     adds the chapter to Saved chapters, so the spot is findable from `/bookmarks`.
+     Saved-chapter cards show `Continue reading · <topic>` via `ChapterCard`'s `resume`
+     prop.
+   - The chapter header then shows **Continue reading**; `scrollToPosition()` scrolls to
+     the topic, polls ~200 ms for the saved sentence (the body only parses near the
+     viewport), then drops a blue `.resume-flash` box on it. The box is positioned in
+     **document** coordinates so it rides along with the smooth scroll, and removes
+     itself after 2.6 s.
+   - On `(pointer: coarse)` the toolbar is a bar pinned to the bottom of the screen.
+     Chrome Android's Copy / Select all popup is native UI that always paints on top, so
+     the space above the selection is unusable; the bottom bar also ignores scroll.
+   - The note body is keyed by language, so an EN/BM switch remounts it instead of React
+     diffing a tree that contains reader `<mark>`s.
 
 ---
 
@@ -573,13 +598,33 @@ npm test         # node --test (src/lib/*.test.js)
 
 ---
 
-## 16. Current state (2026-11-09)
+## 16. Current state (2026-11-10)
 
 **HEAD:** `886acff fix: search bug` (the landing-search layering/focus fix).
 Recent history: physics diagrams, mhchem on Form 5 notes, flashcard colour fixes,
 callout animations, PDF-menu overlap, custom cursor.
 
-**Uncommitted work in the tree**
+**Shipped 2026-11-10 (in the tree, uncommitted)**
+
+- Form 4 Physics is now a subject on the site: `physics-t4.json` (6 chapters, 30
+topics, 180 practice questions, 62 flashcards) wires the 30 English notes and their
+30 Malay mirrors already drafted in `notes/physics-t4/`. Registered in
+`content/files.js` and `content/subjects.js`; the form tab pairs it with Form 5
+Physics through the shared `name.bm` (`Fizik`).
+- Practice-tier rule for every subject's question bank: **easy** = recall or one
+  substitution straight from the notes, **medium** = one unit conversion or two
+  steps, **hard** = several steps, a comparison, or a trap (Celsius vs kelvin,
+  distance vs displacement, mass vs weight). Physics Form 4 has ten of each per
+  chapter.
+
+- Physics notes: every diagram that draws letter symbols now carries a
+  `\center{**Symbols:** …}` key under it (60 EN + 60 BM). Six drawings per language are
+  numbers/units only and correctly have none. Notes only — the SVG generator was not
+  touched.
+- Reader annotations: hold-to-highlight with three tints, sentence bookmark, Continue
+  reading in the chapter header and on Saved-chapter cards, blue resume flash (§7.8).
+
+**Uncommitted work in the tree (as of 2026-11-09)**
 
 - Modified (10): `frontend/src/App.jsx`, `pages/Trials.jsx`, `pages/Trial.jsx`,
   `pages/TopicalTopic.jsx`, `components/trials/topical-index.jsx`,
