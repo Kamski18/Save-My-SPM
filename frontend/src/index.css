@@ -1544,3 +1544,46 @@ html.dark .prose-spm mark.hl-rose {
 .hl-dot-rose {
   background: #f4d6d0;
 }
+
+/* Temporary tint over the saved line when "Continue reading" is pressed. It is
+   positioned in document coordinates, so it rides along with the smooth
+   scroll, then fades away on its own. */
+.resume-flash {
+  position: absolute;
+  z-index: 15;
+  border-radius: 3px;
+  pointer-events: none;
+  background: rgba(146, 174, 255, 0.4);
+  box-shadow: 0 0 0 2px rgba(29, 78, 216, 0.3);
+  animation: resume-flash 2.6s ease-out forwards;
+}
+
+html.dark .resume-flash {
+  background: rgba(146, 174, 255, 0.22);
+  box-shadow: 0 0 0 2px rgba(146, 174, 255, 0.25);
+}
+
+@keyframes resume-flash {
+  0% {
+    opacity: 0;
+  }
+
+  12% {
+    opacity: 1;
+  }
+
+  65% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resume-flash {
+    animation: none;
+    opacity: 0.85;
+  }
+}

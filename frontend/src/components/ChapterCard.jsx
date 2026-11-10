@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Bookmark } from 'lucide-react'
 import BookmarkButton from './BookmarkButton'
 import { preloadChapter } from '../lib/content'
 import { preloadChapterPage } from '../lib/route-preload'
 import { t } from '../lib/i18n'
 
-export default function ChapterCard({ subjectSlug, chapter, eyebrow = '' }) {
+export default function ChapterCard({ subjectSlug, chapter, eyebrow = '', resume = '' }) {
   const topicCount = chapter.topicCount ?? chapter.topics?.length ?? 0
   const questionCount =
     chapter.questionCount || chapter.topicQuizCount || chapter.questions?.length || 0
@@ -39,6 +39,13 @@ export default function ChapterCard({ subjectSlug, chapter, eyebrow = '' }) {
         <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-6 text-graphite-soft dark:text-paper/55">
           {chapter.blurb}
         </p>
+
+        {resume && (
+          <div className="mt-2 inline-flex max-w-full items-center gap-1.5 text-[11px] font-semibold text-school dark:text-school-light">
+            <Bookmark className="h-3 w-3 shrink-0" aria-hidden="true" />
+            <span className="truncate">{resume}</span>
+          </div>
+        )}
 
         <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-rule pt-2.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:border-rule-dark dark:text-paper/40">
           <span>

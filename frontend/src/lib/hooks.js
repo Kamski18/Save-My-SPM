@@ -44,7 +44,13 @@ export function useBookmarks() {
     write(next)
   }, [])
 
-  return { list, isBookmarked, toggle }
+  const add = useCallback((subjectSlug, chapterSlug) => {
+    const id = makeId(subjectSlug, chapterSlug)
+    const cur = read()
+    if (!cur.includes(id)) write([...cur, id])
+  }, [])
+
+  return { list, isBookmarked, toggle, add }
 }
 
 export function useTheme() {

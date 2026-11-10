@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { BookMarked, Bookmark } from 'lucide-react'
 import { useBookmarks } from '../lib/hooks'
+import { positionIn, useAnnotations } from '../lib/annotations'
 import { CATALOG } from 'virtual:content-catalog'
 import { SUBJECTS, formLabel } from '../content/subjects'
 import ChapterCard from '../components/ChapterCard'
@@ -14,12 +15,14 @@ const COPY = {
   countOne: 'saved chapter',
   emptyTitle: 'No saved chapters yet.',
   emptyLead:
-    'Open any chapter and tap the heart to keep it here. The list stays in this browser.',
+    'Open any chapter and tap the heart to keep it here. Holding a line of notes and choosing Bookmark keeps the chapter here too, with the spot you stopped at.',
   browse: 'Browse subjects',
+  resume: 'Continue reading',
 }
 
 export default function Bookmarks() {
   const { list } = useBookmarks()
+  const { positions } = useAnnotations()
 
   const items = list
     .map((id) => {
@@ -27,7 +30,9 @@ export default function Bookmarks() {
       const data = CATALOG[subjectSlug]
       const chapter = data?.chapters.find((item) => item.slug === chapterSlug)
       const meta = SUBJECTS.find((subject) => subject.slug === subjectSlug)
-      return chapter ? { subjectSlug, chapter, meta } : null
+      return chapter
+        ? { subjectSlug, chapter, meta, position: positionIn(positions, subjectSlug, chapterSlug) }
+        : null
     })
     .filter(Boolean)
 
@@ -76,6 +81,7 @@ export default function Bookmarks() {
                 subjectSlug={item.subjectSlug}
                 chapter={item.chapter}
                 eyebrow={`${item.meta?.code || ''} · ${formLabel(item.meta?.form, 'en')}`}
+                resume={item.position ? `${COPY.resume} \u00b7 ${item.position.title}` : ''}
               />
             ))}
           </div>

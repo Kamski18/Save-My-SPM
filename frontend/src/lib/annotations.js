@@ -213,7 +213,7 @@ export function positionIn(positions, subject, chapter) {
   return positions?.[`${subject}/${chapter}`] || null
 }
 
-function anchorTop(root, text, occurrence = 0) {
+function anchorRange(root, text, occurrence = 0) {
   if (!root || !text) return null
   const { nodes, text: all } = textNodes(root)
   const at = findOccurrence(all, text, occurrence)
@@ -224,7 +224,25 @@ function anchorTop(root, text, occurrence = 0) {
   range.setStart(spans[0].node, spans[0].from)
   const last = spans[spans.length - 1]
   range.setEnd(last.node, last.to)
-  return range.getBoundingClientRect().top
+  return range
+}
+
+// Draws a tinted box over the saved line, in document coordinates so it stays
+// on the line while the page scrolls, then fades itself out.
+function flashRange(range) {
+  const boxes = []
+  for (const rect of range.getClientRects()) {
+    if (rect.width < 2 || rect.height < 2) continue
+    const box = document.createElement('div')
+    box.className = 'resume-flash'
+    box.style.top = `${rect.top + window.scrollY}px`
+    box.style.left = `${rect.left + window.scrollX}px`
+    box.style.width = `${rect.width}px`
+    box.style.height = `${rect.height}px`
+    document.body.appendChild(box)
+    boxes.push(box)
+  }
+  setTimeout(() => boxes.forEach((box) => box.remove()), 2600)
 }
 
 // Jump back to a saved reading position. The target topic's body is parsed only
@@ -239,10 +257,11 @@ export function scrollToPosition(position) {
   const timer = setInterval(() => {
     tries += 1
     const node = document.getElementById(`topic-${position.topic}`)
-    const top = node ? anchorTop(node, position.text, position.occurrence) : null
-    if (top != null) {
+    const range = node ? anchorRange(node, position.text, position.occurrence) : null
+    if (range) {
       clearInterval(timer)
-      window.scrollTo({ top: window.scrollY + top - 140, behavior: 'smooth' })
+      flashRange(range)
+      window.scrollTo({ top: window.scrollY + range.getBoundingClientRect().top - 140, behavior: 'smooth' })
     } else if (tries > 12) {
       clearInterval(timer)
     }

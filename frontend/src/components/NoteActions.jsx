@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Bookmark, Eraser } from 'lucide-react'
+import { useBookmarks } from '../lib/hooks'
 import {
   HIGHLIGHT_COLORS,
   addHighlight,
@@ -17,14 +18,26 @@ const SIZE = 34
 // highlight tints, plus a bookmark that remembers the line to return to.
 export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, source }) {
   const { highlights } = useAnnotations()
+  const { add: addSavedChapter } = useBookmarks()
   const [menu, setMenu] = useState(null)
   // The note body can land after the first paint (lazy Markdown, Suspense), so
   // the stored highlights are re-applied whenever the body's text changes.
   // Wrapping text in <mark> does not change the text, so this cannot loop.
   const [bodyChars, setBodyChars] = useState(0)
+  // Phones draw their own Copy / Select all menu right above the selection, so
+  // the actions move to a bar at the bottom of the screen instead.
+  const [coarse, setCoarse] = useState(false)
   const signature = highlightsIn(highlights, subjectSlug, chapterSlug, topic.id)
     .map((item) => `${item.id}:${item.color}`)
     .join('|')
+
+  useEffect(() => {
+    const query = window.matchMedia('(pointer: coarse)')
+    const sync = () => setCoarse(query.matches)
+    sync()
+    query.addEventListener('change', sync)
+    return () => query.removeEventListener('change', sync)
+  }, [])
 
   useEffect(() => {
     const root = rootRef.current
@@ -66,12 +79,18 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
     }
     const hide = () => setMenu(null)
     document.addEventListener('selectionchange', update)
-    window.addEventListener('scroll', hide, { passive: true })
+    // Android can settle the selection after the long press ends; re-read it
+    // once the finger is up so the bar does not miss the final range.
+    document.addEventListener('pointerup', update)
+    // The bottom bar follows the viewport, so only the floating one has to
+    // close when the page moves under it.
+    if (!coarse) window.addEventListener('scroll', hide, { passive: true })
     return () => {
       document.removeEventListener('selectionchange', update)
+      document.removeEventListener('pointerup', update)
       window.removeEventListener('scroll', hide)
     }
-  }, [rootRef])
+  }, [rootRef, coarse])
 
   if (!menu) return null
 
@@ -93,6 +112,9 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
   }
 
   const bookmark = () => {
+    // Also keep the chapter in Saved chapters, so the position can be found
+    // again without remembering which chapter it was.
+    addSavedChapter(subjectSlug, chapterSlug)
     savePosition({
       subject: subjectSlug,
       chapter: chapterSlug,
@@ -111,8 +133,12 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
       aria-label="Note actions"
       // Keeps the browser from collapsing the selection before the click lands.
       onPointerDown={(event) => event.preventDefault()}
-      style={{ top: menu.top, left: menu.left }}
-      className="fixed z-40 flex -translate-x-1/2 -translate-y-[calc(100%+10px)] items-center gap-0.5 border border-rule bg-surface-light p-1 shadow-card dark:border-white/15 dark:bg-navy print:hidden"
+      style={coarse ? undefined : { top: menu.top, left: menu.left }}
+      className={`fixed z-40 flex items-center border border-rule bg-surface-light shadow-card dark:border-white/15 dark:bg-navy print:hidden ${
+        coarse
+          ? 'inset-x-2 bottom-[calc(0.5rem+env(safe-area-inset-bottom,0px))] justify-around gap-1 px-1 py-1.5'
+          : '-translate-x-1/2 -translate-y-[calc(100%+10px)] gap-0.5 p-1'
+      }`}
     >
       {HIGHLIGHT_COLORS.map((color) => (
         <button
@@ -121,7 +147,9 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
           onClick={() => highlight(color)}
           aria-label={`Highlight in ${color}`}
           title={`Highlight in ${color}`}
-          className="tap grid h-8 w-8 place-items-center transition-transform hover:scale-105"
+          className={`tap grid place-items-center transition-transform hover:scale-105 ${
+            coarse ? 'h-10 w-10' : 'h-8 w-8'
+          }`}
         >
           <span className={`hl-dot hl-dot-${color}`} aria-hidden="true" />
         </button>
@@ -130,7 +158,9 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
       <button
         type="button"
         onClick={bookmark}
-        className="tap inline-flex h-8 items-center gap-1.5 px-2 text-[11px] font-semibold text-graphite-soft transition-colors hover:text-school dark:text-paper/70 dark:hover:text-school-light"
+        className={`tap inline-flex items-center gap-1.5 px-2 text-[11px] font-semibold text-graphite-soft transition-colors hover:text-school dark:text-paper/70 dark:hover:text-school-light ${
+          coarse ? 'h-10' : 'h-8'
+        }`}
       >
         <Bookmark className="h-3.5 w-3.5" aria-hidden="true" />
         Bookmark
@@ -142,7 +172,9 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
             removeHighlight(menu.id)
             close()
           }}
-          className="tap inline-flex h-8 items-center gap-1.5 px-2 text-[11px] font-semibold text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/50 dark:hover:text-red-400"
+          className={`tap inline-flex items-center gap-1.5 px-2 text-[11px] font-semibold text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/50 dark:hover:text-red-400 ${
+            coarse ? 'h-10' : 'h-8'
+          }`}
         >
           <Eraser className="h-3.5 w-3.5" aria-hidden="true" />
           Remove
