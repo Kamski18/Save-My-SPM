@@ -109,6 +109,7 @@ function buildSearchIndex() {
       ? `${meta.name.en || meta.name.bm} · ${formLabel(meta.form, 'en')}`
       : data.title
     for (const chapter of data.chapters || []) {
+      const topicTitles = (chapter.topics || []).map((topic) => topic.title).join(' ')
       const topicText = (chapter.topics || [])
         .map((topic) => {
           let note = topic.notes || ''
@@ -132,7 +133,11 @@ function buildSearchIndex() {
         id: chapter.id,
         t: chapter.title,
         sl: chapter.slug,
-        h: plain(`${chapter.title} ${chapter.blurb || ''} ${topicText}`),
+        // k = the words a student would actually type (subject, chapter and
+        // topic titles). h adds the note text so ranking can prefer a title
+        // match over a chapter that only mentions the word in passing.
+        k: plain(`${subjectTitle} ${chapter.title} ${topicTitles}`),
+        h: plain(`${subjectTitle} ${chapter.title} ${chapter.blurb || ''} ${topicText}`),
       })
     }
   }

@@ -4,7 +4,8 @@ const HL_KEY = 'sms-highlights'
 const POS_KEY = 'sms-reading-position'
 const EVENT = 'sms-annotations-changed'
 
-// Every id here needs a matching `.hl-<id>` rule in index.css.
+// Every id here needs a matching `.hl-<id>` rule in index.css. A highlight
+// colour may also be a #rrggbb the reader picked, which uses `.hl-custom`.
 export const HIGHLIGHT_COLORS = ['butter', 'sage', 'rose']
 
 function read(key, fallback) {
@@ -97,7 +98,11 @@ function markSpans(spans, id, color) {
     range.setEnd(node, to)
     const mark = document.createElement('mark')
     mark.dataset.hl = id
-    mark.className = `hl hl-${color}`
+    // A picked colour is stored as #rrggbb and carried in a custom property, so
+    // the stylesheet still decides how strong the tint is in dark mode.
+    const custom = color?.startsWith('#')
+    mark.className = custom ? 'hl hl-custom' : `hl hl-${color}`
+    if (custom) mark.style.setProperty('--hl', color)
     range.surroundContents(mark)
   }
 }

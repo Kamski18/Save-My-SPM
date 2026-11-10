@@ -611,6 +611,11 @@ topics, 180 practice questions, 62 flashcards) wires the 30 English notes and th
 30 Malay mirrors already drafted in `notes/physics-t4/`. Registered in
 `content/files.js` and `content/subjects.js`; the form tab pairs it with Form 5
 Physics through the shared `name.bm` (`Fizik`).
+- Search: results are ranked, so a chapter whose title (or a topic title) contains
+  the query comes before a chapter that only mentions the word in its notes.
+  Multi-word queries match when every word appears ("composite functions",
+  "add math functions"), and the subject name is in the index. Fixes "functions"
+  burying Additional Mathematics chapter 1 below incidental Chemistry matches.
 - Practice-tier rule for every subject's question bank: **easy** = recall or one
   substitution straight from the notes, **medium** = one unit conversion or two
   steps, **hard** = several steps, a comparison, or a trap (Celsius vs kelvin,
@@ -621,8 +626,10 @@ Physics through the shared `name.bm` (`Fizik`).
   `\center{**Symbols:** …}` key under it (60 EN + 60 BM). Six drawings per language are
   numbers/units only and correctly have none. Notes only — the SVG generator was not
   touched.
-- Reader annotations: hold-to-highlight with three tints, sentence bookmark, Continue
-  reading in the chapter header and on Saved-chapter cards, blue resume flash (§7.8).
+- Reader annotations: hold-to-highlight with three tints plus a fourth swatch that
+  opens the system colour picker (any colour, stored as #rrggbb and tinted at 26%
+  in dark mode), sentence bookmark, Continue reading in the chapter header and on
+  Saved-chapter cards, blue resume flash (§7.8).
 
 **Uncommitted work in the tree (as of 2026-11-09)**
 

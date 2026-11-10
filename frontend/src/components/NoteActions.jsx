@@ -15,7 +15,8 @@ import {
 const SIZE = 34
 
 // Hold (or drag-select) text inside a note and this appears above it: three
-// highlight tints, plus a bookmark that remembers the line to return to.
+// highlight tints and a colour wheel, plus a bookmark that remembers the line
+// to return to.
 export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, source }) {
   const { highlights } = useAnnotations()
   const { add: addSavedChapter } = useBookmarks()
@@ -154,6 +155,28 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
           <span className={`hl-dot hl-dot-${color}`} aria-hidden="true" />
         </button>
       ))}
+      {/* Fourth swatch: the reader's own colour. The native picker is invisible
+          on top of the wheel so the toolbar keeps its size on a phone. */}
+      <label
+        className={`tap relative grid cursor-pointer place-items-center ${
+          coarse ? 'h-10 w-10' : 'h-8 w-8'
+        }`}
+        title="Pick a colour"
+      >
+        <span className="hl-dot hl-dot-wheel" aria-hidden="true" />
+        {/* Native `change` only fires when the picker is confirmed. React's
+            onChange listens to `input`, which would highlight on the first
+            pixel of the drag and close the picker under the reader's finger. */}
+        <input
+          type="color"
+          aria-label="Pick a highlight colour"
+          defaultValue="#f6e3b4"
+          ref={(node) => {
+            if (node) node.onchange = (event) => highlight(event.target.value)
+          }}
+          className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
+        />
+      </label>
       <span className="mx-0.5 h-5 w-px bg-rule dark:bg-white/15" aria-hidden="true" />
       <button
         type="button"

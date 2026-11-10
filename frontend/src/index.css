@@ -1490,8 +1490,8 @@ html.has-custom-cursor [contenteditable="true"] {
    ------------------------------------------------------------------ */
 
 /* Three muted paper tints, dark enough to notice, light enough to keep the
-   graphite body text readable. Keep in sync with HIGHLIGHT_COLORS in
-   src/lib/annotations.js. */
+   graphite body text readable, plus whatever colour the reader picks in the
+   fourth swatch. Keep in sync with HIGHLIGHT_COLORS in src/lib/annotations.js. */
 .prose-spm mark[data-hl] {
   color: inherit;
   padding: 0.05em 0;
@@ -1512,6 +1512,10 @@ html.has-custom-cursor [contenteditable="true"] {
   background: #f4d6d0;
 }
 
+.prose-spm mark.hl-custom {
+  background: var(--hl, #f6e3b4);
+}
+
 html.dark .prose-spm mark.hl-butter {
   background: rgba(246, 227, 180, 0.26);
 }
@@ -1522,6 +1526,10 @@ html.dark .prose-spm mark.hl-sage {
 
 html.dark .prose-spm mark.hl-rose {
   background: rgba(244, 214, 208, 0.24);
+}
+
+html.dark .prose-spm mark.hl-custom {
+  background: color-mix(in srgb, var(--hl, #f6e3b4) 26%, transparent);
 }
 
 /* The same tints as swatches in the action toolbar. */
@@ -1543,6 +1551,11 @@ html.dark .prose-spm mark.hl-rose {
 
 .hl-dot-rose {
   background: #f4d6d0;
+}
+
+/* The fourth swatch: a small wheel, because it opens the system colour picker. */
+.hl-dot-wheel {
+  background: conic-gradient(#f4d6d0, #f6e3b4, #d2e6d6, #cfe0ee, #e6d8f2, #f4d6d0);
 }
 
 /* Temporary tint over the saved line when "Continue reading" is pressed. It is
