@@ -1,17 +1,17 @@
-# Graph Report - Save-My-SPM  (2026-11-09)
+# Graph Report - Save-My-SPM  (2026-11-11)
 
 ## Corpus Check
-- 422 files · ~511,936 words
+- 490 files · ~612,746 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: .otf 4, (none) 3, .woff2 2)
 
 ## Summary
-- 3315 nodes · 3742 edges · 396 communities (321 shown, 75 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 18 edges (avg confidence: 0.87)
+- 4093 nodes · 4588 edges · 459 communities (384 shown, 75 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 71 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `886acffe`
+- Built from commit: `f653d8d6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -29,9 +29,9 @@
 - Save My SPM
 - optimize-images.py
 - App.jsx
-- Home.jsx
+- spotlight-card.jsx
 - package.json
-- dependencies
+- annotations.js
 - 2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md
 - 2.3-sifat-kimia-dan-salin-tukar.md
 - 3.3-perang-dunia-kedua.md
@@ -103,7 +103,7 @@
 - Chapter 7: Measures of Dispersion for Grouped Data
 - 3.3-chemical-formula.md
 - 7.1-determining-rate-of-reaction.md
-- 4.2 Produktiviti dan Eksternaliti
+- hooks.js
 - 1.4-elasticity.md
 - 2.3-gas-pressure.md
 - 3.2-resistance.md
@@ -183,7 +183,7 @@
 - 5.7-properties-of-ionic-compounds-and-covalent-compounds.md
 - f5-bab-1-2.md
 - f5-bab-2-2.md
-- 1.1 Peranan Kerajaan dalam Ekonomi
+- 4.4-gas-laws.md
 - 1.2 Penunjuk Ekonomi
 - 2.2 Perdagangan Antarabangsa
 - 2.4-pascals-principle.md
@@ -266,7 +266,7 @@
 - Peranan Malaysia dalam OIC
 - 2.2-perkembangan-idea-nasionalisme-di-barat.md
 - 5.4-kesan-penubuhan-persekutuan-tanah-melayu-1948.md
-- printNotes
+- 4.4-hukum-gas.md
 - matematik-tingkatan-4.md
 - mathematics-form-4.md
 - 2.2-the-development-of-the-atomic-model.md
@@ -280,7 +280,7 @@
 - f4-bab-3-2.md
 - f5-bab-1-1.md
 - f5-bab-2-1.md
-- 2.1 Globalisasi
+- Save My SPM — the whole project, explained
 - 1.2-quadratic-functions.md
 - 3.2-arguments.md
 - 7.2-speed-time-graphs.md
@@ -401,67 +401,130 @@
 - 9.5-menghormati-keputusan-pemimpin-negara.md
 - 9.6-permuafakatan-untuk-kestabilan-negara.md
 - 9.7-sikap-keterbukaan-untuk-kemajuan-negara.md
+- 4.2-specific-heat-capacity.md
+- 6.5-optical-instruments.md
+- 4.2-muatan-haba-tentu.md
+- 6.5-instrumen-optik.md
+- Codebase Study Notes — Save-My-SPM
+- 5.1-fundamentals-of-waves.md
+- 5.4-refraction-of-waves.md
+- 5.6-interference-of-waves.md
+- 6.1-refraction-of-light.md
+- 6.2-total-internal-reflection.md
+- 6.3-image-formation-by-lenses.md
+- 6.6-image-formation-by-spherical-mirrors.md
+- 5.1-asas-gelombang.md
+- 5.4-pembiasan-gelombang.md
+- 5.6-interferens-gelombang.md
+- 6.1-pembiasan-cahaya.md
+- 6.2-pantulan-dalam-total.md
+- 6.3-pembentukan-imej-oleh-kanta.md
+- 6.6-pembentukan-imej-oleh-cermin-sfera.md
+- quiz-choices.js
+- physics-t4/2.5-momentum.md
+- 3.2-keplers-laws.md
+- 4.1-thermal-equilibrium.md
+- 4.3-specific-latent-heat.md
+- 5.2-damping-and-resonance.md
+- 5.5-diffraction-of-waves.md
+- bm/2.5-momentum.md
+- 3.2-hukum-kepler.md
+- 4.1-keseimbangan-termal.md
+- 4.3-haba-pendam-tentu.md
+- 5.2-pelembapan-dan-resonans.md
+- 5.5-pembelauan-gelombang.md
+- 2.1-linear-motion.md
+- 3.1-newtons-universal-law-of-gravitation.md
+- 3.3-man-made-satellites.md
+- 5.7-electromagnetic-waves.md
+- 2.1-gerakan-linear.md
+- 3.1-hukum-gravitasi-semesta-newton.md
+- 3.3-satelit-buatan.md
+- 5.7-gelombang-elektromagnet.md
+- EconChart.jsx
+- 1.1-physical-quantities.md
+- 2.2-linear-motion-graphs.md
+- 2.6-force.md
+- 2.7-impulse-and-impulsive-force.md
+- 5.3-reflection-of-waves.md
+- 6.4-thin-lens-formula.md
+- 1.1-kuantiti-fizik.md
+- 2.2-graf-gerakan-linear.md
+- 2.6-daya.md
+- 2.7-impuls-dan-daya-impuls.md
+- 5.3-pantulan-gelombang.md
+- 6.4-rumus-kanta-nipis.md
+- 1.2-scientific-investigation.md
+- 2.3-free-fall-motion.md
+- 2.4-inertia.md
+- 2.8-weight.md
+- 1.2-penyiasatan-ilmiah.md
+- 2.3-gerakan-jatuh-bebas.md
+- 2.4-inersia.md
+- 2.8-berat.md
+- ChapterCard.jsx
+- TreeDiagram.jsx
 
 ## God Nodes (most connected - your core abstractions)
 1. `SectionLabel()` - 38 edges
-2. `react` - 30 edges
-3. `lucide-react` - 29 edges
+2. `react` - 32 edges
+3. `lucide-react` - 30 edges
 4. `t()` - 25 edges
 5. `react-router-dom` - 24 edges
 6. `ClozePaper()` - 22 edges
-7. `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` - 20 edges
-8. `App()` - 18 edges
-9. `McqPaper()` - 17 edges
-10. `TopicalStudy()` - 17 edges
+7. `Chapter()` - 21 edges
+8. `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` - 20 edges
+9. `App()` - 19 edges
+10. `Save My SPM — the whole project, explained` - 19 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Markdown the site supports` --references--> `MarkdownRenderer()`  [INFERRED]
-  README.md → frontend/src/components/MarkdownRenderer.jsx
-- `Charts` --references--> `place()`  [INFERRED]
-  README.md → frontend/src/components/trials/cloze-part.jsx
+- `10. Search` --references--> `preloadSearch()`  [INFERRED]
+  PROJECT.md → frontend/src/lib/hooks.js
 - `Markdown authoring conventions (critical)` --references--> `normalizeMarkdown()`  [INFERRED]
   CODEBASE-NOTES.md → frontend/src/lib/markdown-processing.js
-- `Image pipeline (the part that matters for diagram redrawing)` --references--> `preprocessImageSizes()`  [INFERRED]
-  CODEBASE-NOTES.md → frontend/src/lib/markdown-processing.js
-- `BookmarkButton()` --calls--> `t()`  [EXTRACTED]
-  frontend/src/components/BookmarkButton.jsx → frontend/src/lib/i18n.js
+- `5.3 Routes (all `lazy()`)` --references--> `RouteLoading()`  [INFERRED]
+  PROJECT.md → frontend/src/App.jsx
+- `5.1 Boot` --references--> `App()`  [INFERRED]
+  PROJECT.md → frontend/src/App.jsx
+- `7. The chapter page (`pages/Chapter.jsx`, ~1000 lines)` --references--> `ChapterCard()`  [INFERRED]
+  PROJECT.md → frontend/src/components/ChapterCard.jsx
 
 ## Import Cycles
 - None detected.
 
-## Communities (396 total, 75 thin omitted)
+## Communities (459 total, 75 thin omitted)
 
 ### Community 0 - "gen-physics-svgs.mjs"
 Cohesion: 0.06
 Nodes (45): dir, here, sets, targets, A(), asMath(), biasLoop(), block() (+37 more)
 
 ### Community 1 - "MarkdownRenderer.jsx"
-Cohesion: 0.06
-Nodes (41): Codebase Study Notes — Save-My-SPM, Content wiring pattern, Current work state (as of 2026-11-05), Design language (for consistency), Diagram references inside physics notes (26 unique files), Directory map (what matters), Gotchas learned the hard way, Image pipeline (the part that matters for diagram redrawing) (+33 more)
+Cohesion: 0.17
+Nodes (19): Markdown(), MarkdownBasic(), CodeBlock(), MarkdownRenderer(), NoteImage(), REHYPE_PLUGINS, REMARK_PLUGINS, ScrollTable() (+11 more)
 
 ### Community 2 - "Landing.jsx"
-Cohesion: 0.08
-Nodes (37): BookmarkButton(), ChapterCard(), CountUp(), easeOut(), prefersReduced(), formLabel(), preloadChapter(), makeId() (+29 more)
+Cohesion: 0.09
+Nodes (38): FormTabs(), ICONS, SubjectCard(), ContentLanguageBadge(), CountUp(), easeOut(), prefersReduced(), Reveal() (+30 more)
 
 ### Community 3 - "📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5"
 Cohesion: 0.04
 Nodes (46): 1.1 Konsep Kekurangan, Pilihan dan Kos Lepas, 1.1 Peranan Kerajaan dalam Ekonomi, 1.2 Faktor Pengeluaran, 1.2 Penunjuk Ekonomi, 1.3 Alat Dasar Ekonomi, 1.3 Keluk Kemungkinan Pengeluaran (KKP), 1.4 Jenis Barang, 1.5 Masalah Asas Ekonomi (+38 more)
 
 ### Community 4 - "SectionLabel"
-Cohesion: 0.16
-Nodes (28): FinishDialog(), Seal(), TrialCover(), TrialSummary(), verdict(), ContentLanguageBadge(), SectionLabel(), getTrial() (+20 more)
+Cohesion: 0.22
+Nodes (19): Seal(), TrialCover(), TrialSummary(), verdict(), SectionLabel(), getTrial(), getTrialPaper(), LOADERS (+11 more)
 
 ### Community 5 - "ClozePaper"
-Cohesion: 0.12
-Nodes (30): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+22 more)
+Cohesion: 0.16
+Nodes (23): ClozePaper(), finishNow(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax(), FinishDialog() (+15 more)
 
 ### Community 6 - "react"
-Cohesion: 0.15
-Nodes (20): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), explanationOf(), isMcqQuestion(), LETTERS, QuizResults() (+12 more)
+Cohesion: 0.14
+Nodes (21): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), explanationOf(), isMcqQuestion(), LETTERS, QuizResults() (+13 more)
 
 ### Community 7 - "topics.js"
-Cohesion: 0.12
-Nodes (18): questionLabel(), TopicalIndex(), TopicRow(), BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopic(), getCombinedTopicGroups(), getCombinedTopics() (+10 more)
+Cohesion: 0.15
+Nodes (19): questionLabel(), TopicalIndex(), TopicRow(), groupTrials(), TRIALS, BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopic() (+11 more)
 
 ### Community 8 - "Form 4 Additional Mathematics: Simplified Guide with Examples"
 Cohesion: 0.07
@@ -480,20 +543,20 @@ Cohesion: 0.13
 Nodes (10): actual_image_names(), collect_references(), convert_png(), main(), source_files(), svg_size(), main(), norm() (+2 more)
 
 ### Community 12 - "App.jsx"
-Cohesion: 0.14
-Nodes (21): App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED, RouteLoading() (+13 more)
+Cohesion: 0.13
+Nodes (24): react-dom@^18.3.1, App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED (+16 more)
 
-### Community 13 - "Home.jsx"
-Cohesion: 0.16
-Nodes (16): FormTabs(), ICONS, SubjectCard(), Reveal(), clamp(), falloff(), SHAPES, SpotlightCard() (+8 more)
+### Community 13 - "spotlight-card.jsx"
+Cohesion: 0.53
+Nodes (5): clamp(), falloff(), SHAPES, SpotlightCard(), THEMES
 
 ### Community 14 - "package.json"
-Cohesion: 0.13
-Nodes (21): devDependencies, autoprefixer@^10.4.20, opentype.js@^2.0.0, postcss@^8.5.0, remark-parse@^11.0.0, tailwindcss@^3.4.17, unified@^11.0.5, vite@^5.4.11 (+13 more)
+Cohesion: 0.06
+Nodes (41): dependencies, gsap@^3.15.0, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-markdown@^10.1.0 (+33 more)
 
-### Community 15 - "dependencies"
-Cohesion: 0.11
-Nodes (19): dependencies, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-dom@^18.3.1, react-markdown@^10.1.0 (+11 more)
+### Community 15 - "annotations.js"
+Cohesion: 0.16
+Nodes (27): NoteActions(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence(), flashRange(), HIGHLIGHT_COLORS (+19 more)
 
 ### Community 16 - "2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md"
 Cohesion: 0.11
@@ -508,8 +571,8 @@ Cohesion: 0.11
 Nodes (18): Berakhir Perang Dunia Kedua di Eropah, Berusaha Menyelesaikan Pertikaian melalui Rundingan, Faktor Perang Dunia Kedua di Eropah, Iktibar daripada Peperangan dalam Mengekalkan Keamanan Dunia, Kegagalan Liga Bangsa-Bangsa, Kemunculan Ideologi Baharu, Ketidakpuasan Hati terhadap Perjanjian Versailles, Mengapakah Perang Mengancam Kesejahteraan Hidup Warga Dunia (+10 more)
 
 ### Community 19 - "vite.config.js"
-Cohesion: 0.12
-Nodes (11): buildCatalog(), buildSearchIndex(), collectMathNodes(), contentDir, __dirname, globalKatexFontsPath, katexFontsPath, noteParser (+3 more)
+Cohesion: 0.11
+Nodes (24): SUBJECT_FILES, buildCatalog(), buildSearchIndex(), collectMathNodes(), contentDir, contentModules(), __dirname, globalKatexFontsPath (+16 more)
 
 ### Community 20 - "Bab 1: Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah"
 Cohesion: 0.11
@@ -520,12 +583,12 @@ Cohesion: 0.11
 Nodes (18): 1.1 Quadratic Expressions, 1.2 Quadratic Functions, 1.3 Sketching the Graph of a Quadratic Function, 1.4 Quadratic Equations, 1.5 Solving Quadratic Equations, Axis of symmetry and vertex, Chapter 1: Quadratic Functions and Equations in One Variable, Effect of $b$ and $c$ (+10 more)
 
 ### Community 22 - "topical-study.jsx"
-Cohesion: 0.15
-Nodes (9): ClozeCard(), LETTERS, McqCard(), NUDGE, pickMessage(), PRAISE, questionLabel(), questionMax() (+1 more)
+Cohesion: 0.11
+Nodes (19): marksFor(), Blank(), ClozePart(), place(), tapBlank(), typeIn(), ClozeCard(), LETTERS (+11 more)
 
 ### Community 23 - "Chapter.jsx"
-Cohesion: 0.21
-Nodes (16): DownloadPdfMenu(), hydrateChapterNotes(), loadChapter(), Chapter(), handleDownloadPdf(), ChapterLoading(), ChapterQuestions, COPY (+8 more)
+Cohesion: 0.15
+Nodes (22): DownloadPdfMenu(), StatChip(), positionIn(), hydrateChapterNotes(), loadChapter(), applyMode(), forceEager(), printNotes() (+14 more)
 
 ### Community 24 - "Redox Reaction"
 Cohesion: 0.12
@@ -544,7 +607,7 @@ Cohesion: 0.12
 Nodes (15): Bagaimanakah Berlakunya Perang Dunia Pertama di Eropah, Faktor Perang Dunia Pertama, Kemunculan Negara Baharu, Keruntuhan Pemerintahan Beraja, Kesan Perang Dunia Pertama kepada Eropah, Kesan Perang Dunia Pertama terhadap Tanah Melayu, Ketegangan Hubungan Politik, Krisis Rantau Balkan (+7 more)
 
 ### Community 28 - "mhchem-notes.mjs"
-Cohesion: 0.17
+Cohesion: 0.15
 Nodes (13): arrowBody(), convertLine(), convertPiece(), EL_RE, ELEMENTS, files, isArrow(), parseToken() (+5 more)
 
 ### Community 29 - "7.2-photoelectric-effect.md"
@@ -560,8 +623,8 @@ Cohesion: 0.13
 Nodes (14): Kepentingan Perisytiharan Tarikh Kemerdekaan, Keunikan Rundingan Kemerdekaan Negara Kita, Mengapakah Tunku Abdul Rahman Merancang Perjalanan dengan Kapal Laut, Peranan Pendidikan dalam Menghargai Sejarah Kemerdekaan, Perjalanan Rombongan Rundingan Kemerdekaan ke London, Perkara yang Dirundingkan dan Disepakati di London, Perkara yang Dirundingkan dan Disepakati oleh Perwakilan Tanah Melayu, Perkara yang Dirundingkan dan Disepakati oleh Pihak British (+6 more)
 
 ### Community 32 - "content.js"
-Cohesion: 0.20
-Nodes (12): SUBJECT_FILES, chapterCache, loadNoteFile(), loadSubjectData(), loadTopicNotes(), NOTE_FILES, noteCache, noteLoader() (+4 more)
+Cohesion: 0.23
+Nodes (11): chapterCache, loadNoteFile(), loadSubjectData(), loadTopicNotes(), NOTE_FILES, noteCache, noteLoader(), preloadTopicNotes() (+3 more)
 
 ### Community 33 - "Vulcanisation of Rubber"
 Cohesion: 0.14
@@ -612,8 +675,8 @@ Cohesion: 0.15
 Nodes (13): 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$, 6.2 Graphs of Sine, Cosine and Tangent Functions, Chapter 6: Ratios and Graphs of Trigonometric Functions, Features, Finding angles from a ratio, Key points ($0^\circ \le \theta \le 360^\circ$), Reference angle $\alpha$, Self-Check 6 (+5 more)
 
 ### Community 45 - "useCalloutReveal.js"
-Cohesion: 0.21
-Nodes (10): gsap@^3.15.0, CALLOUT_SELECTOR, cleanBox(), fmt(), outermost(), parseColor(), SIDES, useCalloutReveal() (+2 more)
+Cohesion: 0.29
+Nodes (8): CALLOUT_SELECTOR, cleanBox(), fmt(), outermost(), parseColor(), SIDES, useCalloutReveal(), VARS
 
 ### Community 46 - "1.4-electrolytic-cell.md"
 Cohesion: 0.15
@@ -779,9 +842,9 @@ Nodes (10): Activity 3.12 — Empirical formula of magnesium oxide (reactive met
 Cohesion: 0.18
 Nodes (10): Activity 7.1 summary, Average Rate of Reaction, Bulletin, Classification, Instantaneous Rate of Reaction, Learning Standards (7.1), Observable and Measurable Changes, Rate of Reaction (+2 more)
 
-### Community 87 - "4.2 Produktiviti dan Eksternaliti"
+### Community 87 - "hooks.js"
 Cohesion: 0.18
-Nodes (10): 4.2.1 Konsep Produktiviti, 4.2.2 Faktor yang Mempengaruhi Produktiviti, 4.2.3 Eksternaliti, 4.2.4 Kos Sosial dan Faedah Sosial, 4.2.5 Langkah Mengatasi Eksternaliti Negatif, 4.2 Produktiviti dan Eksternaliti, Nota Ekonomi KSSM — Tingkatan 4 & 5, Pasaran (+2 more)
+Nodes (13): Navbar(), makeId(), preloadSearch(), read(), useBookmarks(), useContentSearch(), useTheme(), write() (+5 more)
 
 ### Community 88 - "1.4-elasticity.md"
 Cohesion: 0.18
@@ -980,8 +1043,8 @@ Cohesion: 0.22
 Nodes (9): 2.2.1 Keanjalan Harga Permintaan, 2.2.2 Pengiraan Keanjalan Harga Permintaan, 2.2.3 Jenis Keanjalan Harga Permintaan, 2.2.4 Penentu Keanjalan Harga Permintaan, 2.2.5 Hubungan Keanjalan dengan Jumlah Hasil, 2.2.6 Keanjalan Harga Penawaran, 2.2.7 Penentu Keanjalan Harga Penawaran, 2.2.8 Kepentingan Keanjalan Harga (+1 more)
 
 ### Community 137 - "4.1 Konsep Pengeluaran, Kos dan Hasil"
-Cohesion: 0.22
-Nodes (9): 4.1.1 Pengeluaran, 4.1.2 Fungsi Pengeluaran Jangka Pendek, 4.1.3 Kos Pengeluaran, 4.1.4 Pengiraan Kos Pengeluaran, 4.1.5 Hubungan Kos Purata dengan Kos Marginal, 4.1.6 Konsep Hasil dan Untung, 4.1.7 Pengiraan Hasil dan Untung, 4.1.8 Hukum Pulangan Berkurangan (+1 more)
+Cohesion: 0.12
+Nodes (16): 4.1.1 Pengeluaran, 4.1.2 Fungsi Pengeluaran Jangka Pendek, 4.1.3 Kos Pengeluaran, 4.1.4 Pengiraan Kos Pengeluaran, 4.1.5 Hubungan Kos Purata dengan Kos Marginal, 4.1.6 Konsep Hasil dan Untung, 4.1.7 Pengiraan Hasil dan Untung, 4.1.8 Hukum Pulangan Berkurangan (+8 more)
 
 ### Community 138 - "10.1-financial-planning-and-management.md"
 Cohesion: 0.22
@@ -1099,13 +1162,13 @@ Nodes (7): 1.2.1 Indeks Harga Pengguna (IHP), 1.2.2 Inflasi, 1.2.3 Kesan Inflasi
 Cohesion: 0.25
 Nodes (7): 2.2.1 Konsep Perdagangan Antarabangsa, 2.2.2 Kepentingan Perdagangan Antarabangsa, 2.2.3 Sekatan Perdagangan Antarabangsa, 2.2.4 Kesan Tarif, Subsidi dan Kuota, 2.2.5 Kebaikan dan Keburukan Sekatan, 2.2.6 Blok Ekonomi dan Perjanjian Perdagangan, 2.2.7 Kesan Blok Ekonomi dan Perjanjian Perdagangan
 
-### Community 167 - "1.1 Peranan Kerajaan dalam Ekonomi"
-Cohesion: 0.25
-Nodes (8): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif Makroekonomi, 1.1.3 Peranan Kerajaan dalam Mengawal Selia Pengeluar, 1.1.4 Matlamat Menjaga Kestabilan Ekonomi, 1.1 Peranan Kerajaan dalam Ekonomi, Ekonomi dan Kerajaan, Malaysia dan Ekonomi Global, Tingkatan 5
+### Community 167 - "4.4-gas-laws.md"
+Cohesion: 0.11
+Nodes (17): Absolute Temperature, Boyle's Law, Charles' Law, Choosing the Right Law, Comparing the Three Gas Laws, Gay-Lussac's Law, Kinetic Explanation, Kinetic Explanation (+9 more)
 
 ### Community 168 - "1.2 Penunjuk Ekonomi"
-Cohesion: 0.25
-Nodes (8): 1.2.1 Indeks Harga Pengguna (IHP), 1.2.2 Inflasi, 1.2.3 Kesan Inflasi, 1.2.4 Pengangguran, 1.2.5 Jenis Pengangguran, 1.2.6 Keluaran Dalam Negara Kasar (KDNK), 1.2.7 Pertumbuhan Ekonomi, 1.2 Penunjuk Ekonomi
+Cohesion: 0.14
+Nodes (14): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif Makroekonomi, 1.1.3 Peranan Kerajaan dalam Mengawal Selia Pengeluar, 1.1.4 Matlamat Menjaga Kestabilan Ekonomi, 1.1 Peranan Kerajaan dalam Ekonomi, 1.2.1 Indeks Harga Pengguna (IHP), 1.2.2 Inflasi, 1.2.3 Kesan Inflasi (+6 more)
 
 ### Community 169 - "2.2 Perdagangan Antarabangsa"
 Cohesion: 0.25
@@ -1332,12 +1395,12 @@ Cohesion: 0.33
 Nodes (5): 2.4.1 Maksud Kadar Pertukaran Asing, 2.4.2 Pengiraan Kadar Pertukaran Asing, 2.4.3 Faktor Permintaan dan Penawaran Mata Wang Asing, 2.4.4 Penentuan Kadar Pertukaran Asing, 2.4.5 Kesan Perubahan Kadar Pertukaran Asing
 
 ### Community 225 - "1.2 Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi"
-Cohesion: 0.33
-Nodes (6): 1.2.1 Masalah Asas Ekonomi, 1.2.2 Sistem Ekonomi, 1.2.3 Penyelesaian Masalah Asas Mengikut Sistem, 1.2.4 Ekonomi Islam, 1.2 Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi, Pengenalan kepada Ekonomi
+Cohesion: 0.25
+Nodes (8): 1.2.1 Masalah Asas Ekonomi, 1.2.2 Sistem Ekonomi, 1.2.3 Penyelesaian Masalah Asas Mengikut Sistem, 1.2.4 Ekonomi Islam, 1.2 Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi, Pasaran, Pengenalan kepada Ekonomi, Tingkatan 4
 
 ### Community 226 - "2.3 Imbangan Pembayaran"
-Cohesion: 0.33
-Nodes (6): 2.3.1 Komposisi Dagangan Malaysia, 2.3.2 Maksud Imbangan Pembayaran, 2.3.3 Akaun Semasa, 2.3.4 Defisit dan Lebihan Akaun Semasa, 2.3.5 Sebab dan Implikasi Defisit dan Lebihan, 2.3 Imbangan Pembayaran
+Cohesion: 0.13
+Nodes (14): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI), 2.1 Globalisasi, 2.3.1 Komposisi Dagangan Malaysia, 2.3.2 Maksud Imbangan Pembayaran, 2.3.3 Akaun Semasa (+6 more)
 
 ### Community 227 - "2.4 Kadar Pertukaran Asing"
 Cohesion: 0.33
@@ -1431,9 +1494,9 @@ Nodes (5): Iktibar daripada Revolusi Amerika dan Revolusi Perancis, Latar Belaka
 Cohesion: 0.33
 Nodes (5): Bagaimanakah penubuhan PTM 1948 berjaya mengembalikan kuasa Raja-raja Melayu?, Kebaikan sistem pemerintahan bercorak persekutuan yang diamalkan di negara kita, Kepentingan Persekutuan Tanah Melayu 1948 dalam pembinaan negara dan bangsa Malaysia, Mengapakah orang Melayu menerima Perjanjian PTM 1948?, Peranan institusi beraja atau Raja Berperlembagaan dalam mengekalkan kedaulatan negara
 
-### Community 250 - "printNotes"
-Cohesion: 0.60
-Nodes (5): applyMode(), forceEager(), printNotes(), restoreThemeIfNeeded(), settle()
+### Community 250 - "4.4-hukum-gas.md"
+Cohesion: 0.11
+Nodes (17): Contoh Berpandu: Gelembung Udara, Contoh Berpandu: Memampatkan Udara, Contoh Berpandu: Silinder Gas, Contoh Berpandu: Tayar Kereta, Hukum Boyle, Hukum Charles, Hukum Gay-Lussac, Membandingkan Tiga Hukum Gas (+9 more)
 
 ### Community 251 - "matematik-tingkatan-4.md"
 Cohesion: 0.40
@@ -1487,9 +1550,9 @@ Nodes (4): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif 
 Cohesion: 0.40
 Nodes (4): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI)
 
-### Community 264 - "2.1 Globalisasi"
-Cohesion: 0.40
-Nodes (5): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI), 2.1 Globalisasi
+### Community 264 - "Save My SPM — the whole project, explained"
+Cohesion: 0.12
+Nodes (16): 10. Search, 12. Design system & CSS, 13. Content tooling, 14. Tests, build, deploy, 17. Recipes (the short versions), 18. If you are an agent picking this up cold, 1. What the thing is, 2. The numbers that are true today (+8 more)
 
 ### Community 265 - "1.2-quadratic-functions.md"
 Cohesion: 0.40
@@ -1715,23 +1778,275 @@ Nodes (3): Kepentingan Kepemimpinan yang Berwibawa, Kepentingan Perkongsian Kuas
 Cohesion: 0.50
 Nodes (3): Bagaimanakah Warga Malaysia Menjunjung Keluhuran Perlembagaan Negara, Kepentingan Menjunjung Keluhuran Perlembagaan, Mengapakah Generasi Muda Perlu Menghormati Perlembagaan Negara
 
+### Community 396 - "4.2-specific-heat-capacity.md"
+Cohesion: 0.13
+Nodes (14): Applications of Specific Heat Capacity, Determining $c$ Experimentally, Example: Comparing Heat Capacity, Heating with an Electric Heater, Learning Standards (4.2), Mixing Two Substances, Sand and Sea Water, Sea Breeze and Land Breeze (+6 more)
+
+### Community 397 - "6.5-optical-instruments.md"
+Cohesion: 0.13
+Nodes (14): Adjusting the Eyepiece, How It Works, How It Works, Learning Standards (6.5), Lens Arrangement, Lens Arrangement, Lenses at Work, Magnification of a Telescope (+6 more)
+
+### Community 398 - "4.2-muatan-haba-tentu.md"
+Cohesion: 0.13
+Nodes (14): Aplikasi Muatan Haba Tentu, Bayu Laut dan Bayu Darat, Contoh Berpandu: Bongkah Logam, Contoh Berpandu: Memanaskan Air, Contoh Berpandu: Mencampurkan Air Panas dan Sejuk, Contoh: Membandingkan Muatan Haba, Mencampurkan Dua Bahan, Menentukan $c$ Secara Eksperimen (+6 more)
+
+### Community 399 - "6.5-instrumen-optik.md"
+Cohesion: 0.13
+Nodes (14): Cara Ia Berfungsi, Cara Ia Berfungsi, Contoh Berpandu: Pembesaran Teleskop, Kanta Kecil dalam Telefon Pintar dan CCTV, Kanta yang Bekerja, Menala Kanta Mata, Mikroskop Majmuk, Mikroskop vs Teleskop (+6 more)
+
+### Community 400 - "Codebase Study Notes — Save-My-SPM"
+Cohesion: 0.14
+Nodes (14): Codebase Study Notes — Save-My-SPM, Content wiring pattern, Current work state (as of 2026-11-05), Design language (for consistency), Diagram references inside physics notes (26 unique files), Directory map (what matters), Gotchas learned the hard way, Image pipeline (the part that matters for diagram redrawing) (+6 more)
+
+### Community 401 - "5.1-fundamentals-of-waves.md"
+Cohesion: 0.15
+Nodes (12): Key Wave Terms, Learning Standards (5.1), Mechanical and Electromagnetic Waves, Progressive and Stationary Waves, Reading Wave Graphs, Summary, The Ripple Tank, Transverse and Longitudinal Waves (+4 more)
+
+### Community 402 - "5.4-refraction-of-waves.md"
+Cohesion: 0.15
+Nodes (12): Comparing the Two Situations, Deep Water to Shallow Water, Drawing Refracted Waves, Learning Standards (5.4), Refraction in Daily Life, Shallow Water to Deep Water, Summary, Waves That Bend (+4 more)
+
+### Community 403 - "5.6-interference-of-waves.md"
+Cohesion: 0.15
+Nodes (12): Applications of Interference, Constructive and Destructive Interference, Learning Standards (5.6), Light Waves, Sound Waves, Summary, The Interference Formula, The Interference Pattern (+4 more)
+
+### Community 404 - "6.1-refraction-of-light.md"
+Cohesion: 0.15
+Nodes (12): A Pencil That Looks Bent, Bending at a Boundary, Learning Standards (6.1), Optical Density, Real Depth and Apparent Depth, Refractive Index, Refractive Indices of Some Media, Snell's Law (+4 more)
+
+### Community 405 - "6.2-total-internal-reflection.md"
+Cohesion: 0.15
+Nodes (12): Applications of Total Internal Reflection, Critical Angle and Refractive Index, Learning Standards (6.2), Light Trapped Inside Water, Mirage, Natural Phenomena, Rainbow, Summary (+4 more)
+
+### Community 406 - "6.3-image-formation-by-lenses.md"
+Cohesion: 0.15
+Nodes (12): Concave Lens, Convex Lens, Images Formed by a Concave Lens, Images Formed by a Convex Lens, Learning Standards (6.3), Lenses Around Us, Linear Magnification, Optical Terms (+4 more)
+
+### Community 407 - "6.6-image-formation-by-spherical-mirrors.md"
+Cohesion: 0.15
+Nodes (12): Applications of Concave Mirrors, Applications of Convex Mirrors, Concave Mirror, Concave vs Convex Mirror, Convex Mirror, Images Formed by a Concave Mirror, Images Formed by a Convex Mirror, Learning Standards (6.6) (+4 more)
+
+### Community 408 - "5.1-asas-gelombang.md"
+Cohesion: 0.15
+Nodes (12): Contoh Berpandu: Membaca Kedua-dua Graf, Contoh Berpandu: Menggunakan Persamaan Gelombang, Gelombang di Sekeliling Kita, Gelombang Mekanik dan Gelombang Elektromagnet, Gelombang Melintang dan Gelombang Membujur, Gelombang Memindahkan Tenaga, Bukan Jirim, Gelombang Progresif dan Gelombang Pegun, Istilah Penting Gelombang (+4 more)
+
+### Community 409 - "5.4-pembiasan-gelombang.md"
+Cohesion: 0.15
+Nodes (12): Air Cetek ke Air Dalam, Air Dalam ke Air Cetek, Contoh Berpandu: Cetek ke Dalam, Contoh Berpandu: Dalam ke Cetek, Gelombang yang Membengkok, Melukis Gelombang Bias, Mengapa Bunyi Lebih Jelas pada Waktu Malam, Mengapa Gelombang Laut Membengkok ke Arah Pantai (+4 more)
+
+### Community 410 - "5.6-interferens-gelombang.md"
+Cohesion: 0.15
+Nodes (12): Aplikasi Interferens, Contoh Berpandu: Dwicelah Young, Contoh Berpandu: Mengubah Jarak Celah, Corak Interferens, Dua Gelombang di Tempat yang Sama, Gelombang Air, Gelombang Bunyi, Gelombang Cahaya (+4 more)
+
+### Community 411 - "6.1-pembiasan-cahaya.md"
+Cohesion: 0.15
+Nodes (12): Contoh Berpandu: Kedalaman Ketara, Contoh Berpandu: Sudut Biasan dan Laju, Contoh Berpandu: Tangki Minyak, Hukum Snell, Indeks Biasan, Indeks Biasan Beberapa Medium, Kedalaman Nyata dan Kedalaman Ketara, Ketumpatan Optik (+4 more)
+
+### Community 412 - "6.2-pantulan-dalam-total.md"
+Cohesion: 0.15
+Nodes (12): Aplikasi Pantulan dalam Total, Cahaya Terperangkap di Dalam Air, Contoh Berpandu: Gentian Optik, Contoh Berpandu: Sudut Genting Prisma, Fatamorgana, Fenomena Semula Jadi, Pelangi, Ringkasan (+4 more)
+
+### Community 413 - "6.3-pembentukan-imej-oleh-kanta.md"
+Cohesion: 0.15
+Nodes (12): Contoh Berpandu: Kanta Pembesar, Contoh Berpandu: Pembesaran, Imej yang Dibentuk oleh Kanta Cekung, Imej yang Dibentuk oleh Kanta Cembung, Istilah Optik, Kanta Cekung, Kanta Cembung, Kanta di Sekeliling Kita (+4 more)
+
+### Community 414 - "6.6-pembentukan-imej-oleh-cermin-sfera.md"
+Cohesion: 0.15
+Nodes (12): Aplikasi Cermin Cekung, Aplikasi Cermin Cembung, Cermin Cekung, Cermin Cekung vs Cembung, Cermin Cembung, Cermin yang Melengkung, Imej yang Dibentuk oleh Cermin Cekung, Imej yang Dibentuk oleh Cermin Cembung (+4 more)
+
+### Community 415 - "quiz-choices.js"
+Cohesion: 0.31
+Nodes (7): correctIndex(), placeCorrect(), shuffleQuestion(), shuffleQuestions(), targetLetters(), mulberry32(), shuffleWithSeed()
+
+### Community 416 - "physics-t4/2.5-momentum.md"
+Cohesion: 0.17
+Nodes (11): Applications of Momentum, Collisions, Explosions, Learning Standards (2.5), Principle of Conservation of Momentum, Summary, What Is Momentum?, Worked Example: Bullet and Gun (+3 more)
+
+### Community 417 - "3.2-keplers-laws.md"
+Cohesion: 0.17
+Nodes (11): Deriving Kepler's Third Law, Kepler's First Law: Law of Orbits, Kepler's Laws, Kepler's Second Law: Law of Areas, Kepler's Third Law: Law of Periods, Learning Standards (3.2), Solar System Data, Summary (+3 more)
+
+### Community 418 - "4.1-thermal-equilibrium.md"
+Cohesion: 0.17
+Nodes (11): Calibrating a Liquid-in-Glass Thermometer, Heat and Temperature Are Not the Same, Hot Coffee and a Cold Spoon, Learning Standards (4.1), Precautions During Calibration, Procedure, Reaching Thermal Equilibrium, Summary (+3 more)
+
+### Community 419 - "4.3-specific-latent-heat.md"
+Cohesion: 0.17
+Nodes (11): Applications of Specific Latent Heat, Evaporation Causes Cooling, Heating and Cooling Curves, Ice in a Drink, Learning Standards (4.3), Specific Latent Heat, Summary, Two Types of Specific Latent Heat (+3 more)
+
+### Community 420 - "5.2-damping-and-resonance.md"
+Cohesion: 0.17
+Nodes (11): A Pendulum That Slowly Stops, Demonstrating Resonance, Effects of Resonance in Daily Life, Example: Reading a Damping Graph, Forced Oscillation, Learning Standards (5.2), Reducing Unwanted Resonance, Resonance (+3 more)
+
+### Community 421 - "5.5-diffraction-of-waves.md"
+Cohesion: 0.17
+Nodes (11): Diffraction of Light Waves, Diffraction of Sound Waves, Diffraction of Water Waves, Effect of Diffraction on Wave Characteristics, Factors That Influence Diffraction, Learning Standards (5.5), Size of the Slit, Summary (+3 more)
+
+### Community 422 - "bm/2.5-momentum.md"
+Cohesion: 0.17
+Nodes (11): Apakah Momentum?, Aplikasi Momentum, Contoh Berpandu: Dua Kenderaan Berlanggar, Contoh Berpandu: Lori dan Kereta, Contoh Berpandu: Objek Melekat Bersama, Contoh Berpandu: Peluru dan Pistol, Letupan, Perlanggaran (+3 more)
+
+### Community 423 - "3.2-hukum-kepler.md"
+Cohesion: 0.17
+Nodes (11): Contoh Berpandu: Jejari Orbit Marikh, Contoh Berpandu: Orbit Neptun, Contoh Berpandu: Tempoh Orbit Satelit, Data Sistem Suria, Hukum Kedua Kepler: Hukum Luas, Hukum Kepler, Hukum Ketiga Kepler: Hukum Tempoh, Hukum Pertama Kepler: Hukum Orbit (+3 more)
+
+### Community 424 - "4.1-keseimbangan-termal.md"
+Cohesion: 0.17
+Nodes (11): Contoh Berpandu: Penentukuran, Dua Takat Tetap, Haba dan Suhu Tidak Sama, Keseimbangan Termal dalam Kehidupan Harian, Kopi Panas dan Sudu Sejuk, Langkah Berjaga-jaga Semasa Penentukuran, Mencapai Keseimbangan Termal, Menentukur Termometer Cecair dalam Kaca (+3 more)
+
+### Community 425 - "4.3-haba-pendam-tentu.md"
+Cohesion: 0.17
+Nodes (11): Ais dalam Minuman, Aplikasi Haba Pendam Tentu, Contoh Berpandu: Air Menjadi Stim, Contoh Berpandu: Meleburkan Ais, Contoh Berpandu: Menyejukkan Air Menjadi Ais, Dua Jenis Haba Pendam Tentu, Haba Pendam Tentu, Lengkung Pemanasan dan Penyejukan (+3 more)
+
+### Community 426 - "5.2-pelembapan-dan-resonans.md"
+Cohesion: 0.17
+Nodes (11): Ayunan Paksa, Bandul yang Berhenti Perlahan-lahan, Contoh: Membaca Graf Pelembapan, Demonstrasi Resonans, Graf Pelembapan, Kesan Resonans dalam Kehidupan Harian, Mengapa Pelembapan Berlaku, Mengurangkan Resonans yang Tidak Diingini (+3 more)
+
+### Community 427 - "5.5-pembelauan-gelombang.md"
+Cohesion: 0.17
+Nodes (11): Faktor yang Mempengaruhi Pembelauan, Gelombang yang Menyebar, Kesan Pembelauan terhadap Ciri Gelombang, Mengapa Pembelauan Menjadikan Pelabuhan Tenang, Panjang Gelombang, Pembelauan Gelombang Air, Pembelauan Gelombang Bunyi, Pembelauan Gelombang Cahaya (+3 more)
+
+### Community 428 - "2.1-linear-motion.md"
+Cohesion: 0.18
+Nodes (10): Acceleration, Describing Linear Motion, Learning Standards (2.1), Summary, The Equations of Linear Motion, Ticker Timer and Ticker Tape, Worked Example: Braking Car, Worked Example: Car from Rest (+2 more)
+
+### Community 429 - "3.1-newtons-universal-law-of-gravitation.md"
+Cohesion: 0.18
+Nodes (10): Centripetal Force in Orbit, Gravitational Acceleration, Learning Standards (3.1), Mass of the Earth and the Sun, Newton's Universal Law of Gravitation, Summary, Worked Example: $g$ at a Satellite, Worked Example: Hammer Throw (+2 more)
+
+### Community 430 - "3.3-man-made-satellites.md"
+Cohesion: 0.18
+Nodes (10): Benefits and Implications of Escape Velocity, Escape Velocity, Geostationary and Non-Geostationary Satellites, How a Satellite Stays in Orbit, Learning Standards (3.3), Orbital Period, Summary, Worked Example: GPS Satellite (+2 more)
+
+### Community 431 - "5.7-electromagnetic-waves.md"
+Cohesion: 0.18
+Nodes (10): Applications of Electromagnetic Waves, Characteristics of Electromagnetic Waves, Energy and Frequency, Hazards and Safety, Learning Standards (5.7), Sources of Electromagnetic Waves, Summary, The Electromagnetic Spectrum (+2 more)
+
+### Community 432 - "2.1-gerakan-linear.md"
+Cohesion: 0.18
+Nodes (10): Contoh Berpandu: Jarak dan Sesaran, Contoh Berpandu: Kereta dari Keadaan Pegun, Contoh Berpandu: Kereta yang Membrek, Contoh Berpandu: Pita Detik, Menghuraikan Gerakan Linear, Pecutan, Pemasa Detik dan Pita Detik, Persamaan Gerakan Linear (+2 more)
+
+### Community 433 - "3.1-hukum-gravitasi-semesta-newton.md"
+Cohesion: 0.18
+Nodes (10): Contoh Berpandu: $g$ pada Satelit, Contoh Berpandu: Jisim Bumi, Contoh Berpandu: Lontar Tukul Besi, Contoh Berpandu: Sampah Angkasa, Daya Memusat dalam Orbit, Hukum Graviti Semesta Newton, Jisim Bumi dan Matahari, Pecutan Graviti (+2 more)
+
+### Community 434 - "3.3-satelit-buatan.md"
+Cohesion: 0.18
+Nodes (10): Bagaimana Satelit Kekal dalam Orbit, Contoh Berpandu: Bulan dan Matahari, Contoh Berpandu: Proba-1, Contoh Berpandu: Satelit GPS, Faedah dan Implikasi Halaju Lepas, Halaju Lepas, Ringkasan, Satelit Geopegun dan Bukan Geopegun (+2 more)
+
+### Community 435 - "5.7-gelombang-elektromagnet.md"
+Cohesion: 0.18
+Nodes (10): Aplikasi Gelombang Elektromagnet, Bahaya dan Langkah Keselamatan, Ciri-ciri Gelombang Elektromagnet, Contoh Berpandu: Panjang Gelombang dalam Cecair, Gelombang yang Tidak Perlukan Medium, Ringkasan, Spektrum Elektromagnet, Standard Pembelajaran (5.7) (+2 more)
+
+### Community 436 - "EconChart.jsx"
+Cohesion: 0.27
+Nodes (8): EconChart(), linear(), PAD, path(), PLACEMENT, TONES, CHART_SPECS, chartNames
+
+### Community 437 - "1.1-physical-quantities.md"
+Cohesion: 0.20
+Nodes (9): Base Quantities, Derived Quantities, How to Derive a Unit, Learning Standards (1.1), Scalar and Vector Quantities, Summary, What Is a Physical Quantity?, Worked Example: Density (+1 more)
+
+### Community 438 - "2.2-linear-motion-graphs.md"
+Cohesion: 0.20
+Nodes (9): Converting Between Graphs, Displacement-Time Graphs, Learning Standards (2.2), Summary, Three Graphs, Three Stories, Velocity-Time Graphs, Worked Example: A Car Journey, Worked Example: Reading a Velocity-Time Graph (+1 more)
+
+### Community 439 - "2.6-force.md"
+Cohesion: 0.20
+Nodes (9): Force and Momentum, Learning Standards (2.6), Newton's Second Law of Motion, Summary, The Relationship Between $F$, $m$ and $a$, What Force Does, Worked Example: Braking Force, Worked Example: Car from Rest (+1 more)
+
+### Community 440 - "2.7-impulse-and-impulsive-force.md"
+Cohesion: 0.20
+Nodes (9): Changing the Impact Time, Impulse, Impulsive Force, Learning Standards (2.7), Safety Features in Vehicles, Summary, Worked Example: Car Collision Test, Worked Example: Golf Ball (+1 more)
+
+### Community 441 - "5.3-reflection-of-waves.md"
+Cohesion: 0.20
+Nodes (9): Angle of Incidence and Angle of Reflection, Applications of Reflection of Waves, Drawing a Reflected Wave, Effect of Reflection on Wave Characteristics, Learning Standards (5.3), Summary, Waves Bouncing Back, Worked Example: A Second Echo (+1 more)
+
+### Community 442 - "6.4-thin-lens-formula.md"
+Cohesion: 0.20
+Nodes (9): Beyond Ray Diagrams, Determining Focal Length Experimentally, Learning Standards (6.4), Sign Convention, Summary, Worked Example: A Moving Image, Worked Example: Concave Lens, Worked Example: Convex Lens, Object Beyond 2F (+1 more)
+
+### Community 443 - "1.1-kuantiti-fizik.md"
+Cohesion: 0.20
+Nodes (9): Apakah Kuantiti Fizik?, Cara Menerbitkan Unit, Contoh Berpandu: Ketumpatan, Contoh Berpandu: Skalar atau Vektor?, Kuantiti Asas, Kuantiti Skalar dan Vektor, Kuantiti Terbitan, Ringkasan (+1 more)
+
+### Community 444 - "2.2-graf-gerakan-linear.md"
+Cohesion: 0.20
+Nodes (9): Contoh Berpandu: Carta Pita Detik, Contoh Berpandu: Membaca Graf Halaju-Masa, Contoh Berpandu: Perjalanan Sebuah Kereta, Graf Halaju-Masa, Graf Sesaran-Masa, Menukar Antara Graf, Ringkasan, Standard Pembelajaran (2.2) (+1 more)
+
+### Community 445 - "2.6-daya.md"
+Cohesion: 0.20
+Nodes (9): Apa yang Daya Lakukan, Contoh Berpandu: Daya Membrek, Contoh Berpandu: Kereta dari Keadaan Pegun, Contoh Berpandu: Menarik Beban, Daya dan Momentum, Hubungan Antara $F$, $m$ dan $a$, Hukum Gerakan Newton Kedua, Ringkasan (+1 more)
+
+### Community 446 - "2.7-impuls-dan-daya-impuls.md"
+Cohesion: 0.20
+Nodes (9): Ciri Keselamatan dalam Kenderaan, Contoh Berpandu: Bola Golf, Contoh Berpandu: Plastisin Menghentam Dinding, Contoh Berpandu: Ujian Perlanggaran Kereta, Daya Impuls, Impuls, Mengubah Masa Hentaman, Ringkasan (+1 more)
+
+### Community 447 - "5.3-pantulan-gelombang.md"
+Cohesion: 0.20
+Nodes (9): Aplikasi Pantulan Gelombang, Contoh Berpandu: Gema Kedua, Contoh Berpandu: Kedalaman Laut, Gelombang Melantun Balik, Kesan Pantulan terhadap Ciri Gelombang, Melukis Gelombang Pantulan, Ringkasan, Standard Pembelajaran (5.3) (+1 more)
+
+### Community 448 - "6.4-rumus-kanta-nipis.md"
+Cohesion: 0.20
+Nodes (9): Contoh Berpandu: Imej yang Bergerak, Contoh Berpandu: Kanta Cekung, Contoh Berpandu: Kanta Cembung, Objek Dalam F, Contoh Berpandu: Kanta Cembung, Objek Melebihi 2F, Konvensyen Tanda, Lebih Daripada Rajah Sinar, Menentukan Panjang Fokus Secara Eksperimen, Ringkasan (+1 more)
+
+### Community 449 - "1.2-scientific-investigation.md"
+Cohesion: 0.22
+Nodes (8): Example: Simple Pendulum, Graph Shapes and Their Meaning, Learning Standards (1.2), Summary, The Five Things to Read From a Graph, Why Graphs Matter, Worked Example: Spring Investigation, Writing a Complete Experimental Report
+
+### Community 450 - "2.3-free-fall-motion.md"
+Cohesion: 0.22
+Nodes (8): Equations for Free Fall, Free Fall in Air vs in a Vacuum, Learning Standards (2.3), Summary, What Is Free Fall?, Worked Example: Ball Dropped from a Building, Worked Example: Object Thrown Upwards, Worked Example: Stone from a Cliff
+
+### Community 451 - "2.4-inertia.md"
+Cohesion: 0.22
+Nodes (8): Good and Bad Effects, Inertia in Daily Life, Learning Standards (2.4), Mass and Inertia, Summary, The Inertial Balance, What Is Inertia?, Worked Example: Mass and Acceleration
+
+### Community 452 - "2.8-weight.md"
+Cohesion: 0.22
+Nodes (8): Learning Standards (2.8), Mass vs Weight, Summary, Weight and Gravity, Why $g$ Varies, Worked Example: Astronaut on the Moon, Worked Example: Astronaut's Suit, Worked Example: Unknown Planet
+
+### Community 453 - "1.2-penyiasatan-ilmiah.md"
+Cohesion: 0.22
+Nodes (8): Bentuk Graf dan Maksudnya, Contoh: Bandul Ringkas, Contoh Berpandu: Penyiasatan Spring, Lima Perkara yang Dibaca daripada Graf, Mengapa Graf Penting, Menulis Laporan Eksperimen Lengkap, Ringkasan, Standard Pembelajaran (1.2)
+
+### Community 454 - "2.3-gerakan-jatuh-bebas.md"
+Cohesion: 0.22
+Nodes (8): Apakah Jatuh Bebas?, Contoh Berpandu: Batu dari Tebing, Contoh Berpandu: Bola Dijatuhkan dari Bangunan, Contoh Berpandu: Objek Dilontar ke Atas, Jatuh Bebas di Udara dan dalam Vakum, Persamaan untuk Jatuh Bebas, Ringkasan, Standard Pembelajaran (2.3)
+
+### Community 455 - "2.4-inersia.md"
+Cohesion: 0.22
+Nodes (8): Apakah Inersia?, Contoh Berpandu: Jisim dan Pecutan, Inersia dalam Kehidupan Harian, Jisim dan Inersia, Kesan Baik dan Buruk, Neraca Inersia, Ringkasan, Standard Pembelajaran (2.4)
+
+### Community 456 - "2.8-berat.md"
+Cohesion: 0.22
+Nodes (8): Berat dan Graviti, Contoh Berpandu: Angkasawan di Bulan, Contoh Berpandu: Planet Tidak Dikenali, Contoh Berpandu: Sut Angkasawan, Jisim vs Berat, Mengapa $g$ Berbeza, Ringkasan, Standard Pembelajaran (2.8)
+
+### Community 457 - "ChapterCard.jsx"
+Cohesion: 0.52
+Nodes (4): BookmarkButton(), ChapterCard(), preloadChapter(), preloadChapterPage()
+
+### Community 458 - "TreeDiagram.jsx"
+Cohesion: 0.52
+Nodes (4): TreeDiagram(), TreeNodes(), parseTree(), 8.3 Note diagrams
+
 ## Knowledge Gaps
 - **75 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `react` to `MarkdownRenderer.jsx`, `Landing.jsx`, `SectionLabel`, `ClozePaper`, `App.jsx`, `Home.jsx`, `package.json`, `dependencies`, `useCalloutReveal.js`, `topical-study.jsx`, `Chapter.jsx`?**
-  _High betweenness centrality (0.009) - this node is a cross-community bridge._
+- **Why does `react` connect `ClozePaper` to `MarkdownRenderer.jsx`, `Landing.jsx`, `SectionLabel`, `react`, `TreeDiagram.jsx`, `App.jsx`, `spotlight-card.jsx`, `package.json`, `annotations.js`, `useCalloutReveal.js`, `EconChart.jsx`, `Chapter.jsx`, `topical-study.jsx`, `hooks.js`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `gen-physics-svgs.mjs` be split into smaller, more focused modules?**
-  _Cohesion score 0.056261343012704176 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.055523085914669784 - nodes in this community are weakly interconnected._
 - **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
-- **Should `MarkdownRenderer.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.0596078431372549 - nodes in this community are weakly interconnected._
-- **Why does `lucide-react` connect `SectionLabel` to `Landing.jsx`, `ClozePaper`, `react`, `topics.js`, `Home.jsx`, `package.json`, `dependencies`, `topical-study.jsx`, `Chapter.jsx`?**
   _High betweenness centrality (0.004) - this node is a cross-community bridge._
 - **Should `Landing.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0946938775510204 - nodes in this community are weakly interconnected._
+- **Why does `SectionLabel()` connect `SectionLabel` to `Landing.jsx`, `ClozePaper`, `react`, `topics.js`, `topical-study.jsx`, `Chapter.jsx`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` be split into smaller, more focused modules?**
   _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._
+- **Should `react` be split into smaller, more focused modules?**
+  _Cohesion score 0.14260249554367202 - nodes in this community are weakly interconnected._

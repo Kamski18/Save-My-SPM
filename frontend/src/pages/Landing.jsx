@@ -1066,21 +1066,21 @@ function InsideChapter() {
 
 function ClosingCTA() {
   return (
-    <section className="bg-navy text-paper">
+    <section className="bg-paper-warm/55 text-graphite dark:bg-navy dark:text-paper">
       <div className="page-container page-pad">
-        <div className="border-y border-white/10 py-8">
-          <div className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-school-light">
-            <span className="h-px w-8 bg-school-light" aria-hidden="true" />
+        <div className="border-y border-rule py-8 dark:border-white/10">
+          <div className="flex items-center gap-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-school dark:text-school-light">
+            <span className="h-px w-8 bg-school dark:bg-school-light" aria-hidden="true" />
             {COPY.closing.eyebrow}
           </div>
-          <h2 className="mt-3 font-serif text-4xl leading-[0.96] tracking-[-0.035em] text-white sm:text-5xl">
+          <h2 className="mt-3 font-serif text-4xl leading-[0.96] tracking-[-0.035em] text-graphite dark:text-white sm:text-5xl">
             {COPY.closing.title}
           </h2>
-          <p className="mt-3 max-w-xl text-sm leading-7 text-white/55">{COPY.closing.lead}</p>
+          <p className="mt-3 max-w-xl text-sm leading-7 text-graphite-soft dark:text-white/55">{COPY.closing.lead}</p>
           <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3">
             <Link
               to="/home"
-              className="tap inline-flex h-10 items-center gap-2 border border-paper bg-paper px-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-graphite transition-colors hover:border-school-light hover:bg-school-light"
+              className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
             >
               {COPY.closing.primary}
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

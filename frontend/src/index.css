@@ -655,6 +655,28 @@ html.dark .prose-spm strong {
   padding-bottom: 0.2em; /* Add a little padding for descenders */
 }
 
+/* Long formulas wrap mid-expression on a phone, and the stacked rows of a
+   matrix or fraction then sit on top of each other. Keep a formula on one
+   line and let its container scroll sideways instead. */
+.prose-spm .katex-display {
+  margin: 1.5rem 0;
+  padding: 0.25rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.prose-spm .md-center-text,
+.prose-spm .md-center-box {
+  overflow-x: auto;
+}
+
+/* \center and \definition hold display equations in practice, so their math
+   must not wrap either. */
+.prose-spm .md-center-text .katex,
+.prose-spm .md-center-box .katex {
+  white-space: nowrap;
+}
+
 /* Make superscripts and subscripts smaller so they don't collide
    with the sqrt overbar or other tall glyphs. */
 .prose-spm .katex .msupsub,
@@ -787,6 +809,17 @@ html.dark .prose-spm .md-tree-node .md-tree-node .md-tree-node > .md-tree-label 
 }
 
 @media (max-width: 640px) {
+  /* Tall inline math (fractions, matrices) crowds the next line on a phone. */
+  .prose-spm p,
+  .prose-spm li,
+  .prose-spm .md-center-text,
+  .prose-spm .md-center-box,
+  .prose-spm .md-note,
+  .prose-spm .md-important,
+  .prose-spm .md-warning {
+    line-height: 1.85;
+  }
+
   .prose-spm .md-tree {
     padding: 0.9rem;
   }
