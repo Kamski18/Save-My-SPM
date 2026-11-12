@@ -46,9 +46,18 @@ export default function Navbar() {
 
     let frame = 0
 
+    // Reading documentElement.scrollHeight forces the browser to lay the page
+    // out again. Doing that on every scroll frame is what made the long
+    // chapters stutter — a chemistry chapter with hundreds of KaTeX formulas
+    // (~38k nodes) paid for a full document layout per frame. Measure it only
+    // when the page can have changed size instead.
+    let max = 0
+    const measure = () => {
+      max = document.documentElement.scrollHeight - window.innerHeight
+    }
+
     const update = () => {
       frame = 0
-      const max = document.documentElement.scrollHeight - window.innerHeight
       const value = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0
       bar.style.transform = `scaleX(${value})`
     }
@@ -57,13 +66,24 @@ export default function Navbar() {
       if (!frame) frame = requestAnimationFrame(update)
     }
 
+    const onResize = () => {
+      measure()
+      onScroll()
+    }
+
+    measure()
     update()
     window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll)
+    window.addEventListener('resize', onResize)
+    // Note bodies hydrate lazily, so the page keeps growing after mount.
+    const observer =
+      typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(onResize)
+    if (observer) observer.observe(document.body)
     return () => {
       cancelAnimationFrame(frame)
       window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
+      window.removeEventListener('resize', onResize)
+      if (observer) observer.disconnect()
     }
   }, [loc.pathname])
 

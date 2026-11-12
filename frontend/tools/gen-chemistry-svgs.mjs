@@ -979,4 +979,409 @@ ${lbl('composite = matrix + strengthening', 410, 262, { s: 13 })}
 ${lbl('steel bars in concrete, glass fibres in plastic, cellulose in lignin', 410, 286, { s: 11, c: MUTED })}
 `)
 
+/* ============================ 5.1.2 standard hydrogen electrode ============================ */
+const eqGlyph = (x, y, s = 13, c = INK) => glyphPath('\u21cc', x, y, s, fMath, c)
+const SERIES = [
+  ['Li^+ + e^-', '\u21cc', 'Li', '-3.04'],
+  ['Mg^2+ + 2e^-', '\u21cc', 'Mg', '-2.38'],
+  ['Zn^2+ + 2e^-', '\u21cc', 'Zn', '-0.76'],
+  ['2H^+ + 2e^-', '\u21cc', 'H_2', '0.00'],
+  ['Cu^2+ + 2e^-', '\u21cc', 'Cu', '+0.34'],
+  ['Ag^+ + e^-', '\u21cc', 'Ag', '+0.80'],
+]
+svg('chem-f5-1-2.svg', 820, 360, `
+${lbl('standard hydrogen electrode', 210, 40, { s: 15 })}
+<rect x="60" y="196" width="300" height="114" fill="#dbeafe"/>
+${L(60, 150, 60, 310, '#94a3b8', 1.2)}${L(360, 150, 360, 310, '#94a3b8', 1.2)}${L(60, 310, 360, 310, '#94a3b8', 1.2)}
+${chem('1.0 mol dm^-3 H^+', 210, 300, { s: 12, c: MUTED })}
+<rect x="195" y="172" width="30" height="96" rx="3" fill="#cbd5e1" stroke="#64748b"/>
+${lbl('platinum', 243, 200, { s: 11.5, anchor: 'start' })}${lbl('electrode', 243, 216, { s: 11.5, anchor: 'start' })}
+${L(210, 70, 210, 170, '#94a3b8', 3)}
+${chem('H_2(g) at 1 atm', 210, 60, { s: 12, c: MUTED })}
+${[[186, 190], [234, 206], [180, 224], [240, 244], [188, 258]].map(([x, y]) => dot(x, y, 3.6, '#94a3b8')).join('')}
+${chem('2H^+ + 2e^- \u21cc H_2', 210, 336, { s: 13 })}
+${lbl('E\u00b0 = 0.00 V by definition', 210, 352, { s: 11.5, c: MUTED })}
+${lbl('standard electrode potential series', 640, 40, { s: 15 })}
+${L(500, 66, 500, 300, '#cbd5e1', 2)}
+${A(482, 290, 482, 80, '#64748b', 1.2, 'm-g')}${lbl('reducing', 470, 150, { s: 11, c: MUTED, anchor: 'end' })}${lbl('power', 470, 166, { s: 11, c: MUTED, anchor: 'end' })}
+${A(740, 80, 740, 290, '#64748b', 1.2, 'm-g')}${lbl('oxidising', 752, 150, { s: 11, c: MUTED, anchor: 'start' })}${lbl('power', 752, 166, { s: 11, c: MUTED, anchor: 'start' })}
+${SERIES.map(([half, , right, e], i) => {
+  const y = 82 + i * 40
+  const hw = chemWidth(half, 12.5)
+  return dot(500, y, 4, HILITE) + chem(half, 516, y + 5, { s: 12.5, anchor: 'start' }) +
+    eqGlyph(516 + hw + 10, y + 5, 13) +
+    chem(right, 516 + hw + 34, y + 5, { s: 12.5, anchor: 'start' }) +
+    lbl(e, 700, y + 5, { s: 12.5, c: MUTED, anchor: 'end' })
+}).join('')}
+`)
+
+/* ============================ 5.1.3 daniell cell ============================ */
+svg('chem-f5-1-3.svg', 820, 400, `
+${lbl('voltaic cell: chemical energy to electrical energy', 410, 34, { s: 14, c: MUTED })}
+${L(150, 118, 150, 74, LINE, 1.4)}${L(150, 74, 362, 74, LINE, 1.4)}${L(452, 74, 646, 74, LINE, 1.4)}${L(646, 74, 646, 118, LINE, 1.4)}
+${panel(362, 48, 90, 52)}${lbl('1.10 V', 407, 80, { s: 13 })}
+${A(210, 74, 290, 74, HILITE, 1.3)}${lbl('e-', 250, 66, { s: 11, c: HILITE })}
+${A(560, 74, 480, 74, HILITE, 1.3)}
+<rect x="48" y="190" width="230" height="110" fill="#f1f5f9"/>
+${L(48, 150, 48, 300, '#94a3b8', 1.2)}${L(278, 150, 278, 300, '#94a3b8', 1.2)}${L(48, 300, 278, 300, '#94a3b8', 1.2)}
+${`<rect x="132" y="118" width="24" height="150" rx="3" fill="#cbd5e1" stroke="#475569"/>`}
+${chem('ZnSO_4(aq)', 168, 264, { s: 12, c: MUTED, anchor: 'start' })}
+<rect x="542" y="190" width="230" height="110" fill="#bfdbfe"/>
+${L(542, 150, 542, 300, '#94a3b8', 1.2)}${L(772, 150, 772, 300, '#94a3b8', 1.2)}${L(542, 300, 772, 300, '#94a3b8', 1.2)}
+${`<rect x="634" y="118" width="24" height="150" rx="3" fill="#d97706" stroke="#92400e"/>`}
+${chem('CuSO_4(aq)', 622, 264, { s: 12, c: MUTED, anchor: 'end' })}
+${`<path d="M200 215 C330 62 484 62 614 215" stroke="#e2e8f0" stroke-width="18" fill="none" stroke-linecap="round"/>`}
+${`<path d="M200 215 C330 62 484 62 614 215" stroke="#94a3b8" stroke-width="1.6" fill="none"/>`}
+${lbl('salt bridge', 407, 116, { s: 11.5, c: MUTED })}${chem('saturated KNO_3', 407, 132, { s: 10.5, c: MUTED })}
+${lbl('anode, negative', 163, 322, { s: 12.5 })}${lbl('oxidation', 163, 340, { s: 11, c: MUTED })}
+${chem('Zn \u2192 Zn^2+ + 2e^-', 163, 362, { s: 12.5 })}
+${lbl('cathode, positive', 657, 322, { s: 12.5 })}${lbl('reduction', 657, 340, { s: 11, c: MUTED })}
+${chem('Cu^2+ + 2e^- \u2192 Cu', 657, 362, { s: 12.5 })}
+${lbl('zinc plate gets thinner, copper plate gets thicker, blue colour fades', 410, 390, { s: 11.5, c: MUTED })}
+`)
+
+/* ============================ 5.1.4 electrolysis of CuSO4 ============================ */
+svg('chem-f5-1-4.svg', 820, 380, `
+${lbl('electrolysis: electrical energy to chemical energy', 410, 34, { s: 14, c: MUTED })}
+${panel(360, 46, 100, 40)}${lbl('battery', 410, 72, { s: 12 })}
+${L(280, 120, 280, 66, LINE, 1.4)}${L(280, 66, 360, 66, LINE, 1.4)}${L(460, 66, 540, 66, LINE, 1.4)}${L(540, 120, 540, 66, LINE, 1.4)}
+${lbl('+', 520, 60, { s: 14, c: HILITE })}${lbl('\u2212', 300, 60, { s: 14, c: ELECTRON })}
+<rect x="172" y="188" width="476" height="140" fill="#bfdbfe"/>
+${L(170, 150, 170, 330, '#94a3b8', 1.2)}${L(650, 150, 650, 330, '#94a3b8', 1.2)}${L(170, 330, 650, 330, '#94a3b8', 1.2)}
+${`<rect x="268" y="120" width="24" height="180" rx="3" fill="#d97706" stroke="#92400e"/>`}
+${`<rect x="528" y="120" width="24" height="180" rx="3" fill="#d97706" stroke="#92400e"/>`}
+${chem('CuSO_4(aq)', 410, 300, { s: 12.5, c: MUTED })}
+${A(340, 250, 300, 250, CATION, 1.2, 'm-g')}${chem('Cu^2+', 350, 240, { s: 11.5, c: CATION, anchor: 'start' })}
+${A(480, 268, 520, 268, ANION, 1.2, 'm-g')}${chem('SO_4^2-', 470, 258, { s: 11.5, c: ANION, anchor: 'end' })}
+${lbl('cathode, negative', 280, 350, { s: 12.5 })}${chem('Cu^2+ + 2e^- \u2192 Cu', 280, 370, { s: 12.5 })}
+${lbl('anode, positive', 540, 350, { s: 12.5 })}${chem('Cu \u2192 Cu^2+ + 2e^-', 540, 370, { s: 12.5 })}
+${lbl('plate gains mass', 160, 214, { s: 11.5, anchor: 'end' })}${lbl('plate loses mass', 660, 214, { s: 11.5, anchor: 'start' })}
+`)
+
+/* ============================ 5.3.1 energy level diagrams ============================ */
+const profile = (ox, title, up, dH, react, prod) => {
+  const rY = up ? 200 : 110
+  const pY = up ? 110 : 200
+  return panel(ox, 56, 340, 220) + lbl(title, ox + 170, 82, { s: 14 }) +
+    A(ox + 40, 250, ox + 40, 100, MUTED, 1.2, 'm-g') + lbl('energy', ox + 40, 92, { s: 11, c: MUTED }) +
+    L(ox + 60, rY, ox + 250, rY, LINE, 2) + chem(react, ox + 155, rY - 12, { s: 12.5 }) +
+    L(ox + 60, pY, ox + 250, pY, LINE, 2) + chem(prod, ox + 155, pY + 22, { s: 12.5 }) +
+    A(ox + 262, rY, ox + 262, pY, up ? ANION : CATION, 1.4, 'm-g') +
+    chem(dH, ox + 250, (rY + pY) / 2 + 4, { s: 12, c: up ? ANION : CATION, anchor: 'end' })
+}
+svg('chem-f5-3-1.svg', 820, 320, `
+${profile(30, 'exothermic', false, '\u0394H = \u2212467 kJ mol^-1', 'Mg + H_2SO_4', 'MgSO_4 + H_2')}
+${profile(450, 'endothermic', true, '\u0394H = +180 kJ mol^-1', 'N_2 + O_2', '2NO')}
+${lbl('heat released, products lower in energy', 200, 298, { s: 11.5, c: MUTED })}
+${lbl('heat absorbed, products higher in energy', 620, 298, { s: 11.5, c: MUTED })}
+`)
+
+/* ======================= Form 5 helpers ======================= */
+// A formula with one part in a second colour, so a functional group stands out
+// from the carbon chain it hangs on.
+const chemHi = (str, hl, x, y, { s = 15, c = INK, hc = HILITE, anchor = 'middle' } = {}) => {
+  const i = str.indexOf(hl)
+  const pre = str.slice(0, i)
+  const post = str.slice(i + hl.length)
+  const total = chemWidth(str, s)
+  const x0 = anchor === 'middle' ? x - total / 2 : anchor === 'end' ? x - total : x
+  const wPre = chemWidth(pre, s)
+  return chem(pre, x0, y, { s, c, anchor: 'start' }) +
+    chem(hl, x0 + wPre, y, { s, c: hc, anchor: 'start' }) +
+    chem(post, x0 + wPre + chemWidth(hl, s), y, { s, c, anchor: 'start' })
+}
+const chemHiX = (str, hl, s, x, anchor = 'middle') => {
+  const total = chemWidth(str, s)
+  const x0 = anchor === 'middle' ? x - total / 2 : anchor === 'end' ? x - total : x
+  return x0 + chemWidth(str.slice(0, str.indexOf(hl)), s)
+}
+
+// A structure drawn as text groups joined by drawn bonds: ['CH_3', 1, 'CH_2'].
+const BOND = 20
+const bondStroke = (x, y, order = 1, c = INK) => {
+  const ys = order === 1 ? [y] : order === 2 ? [y - 3.5, y + 3.5] : [y - 6.5, y, y + 6.5]
+  return ys.map((yy) => L(x, yy, x + BOND, yy, c, order === 1 ? 1.6 : 1.4)).join('')
+}
+const chainLine = (segs, x, y, { s = 15, c = INK, anchor = 'middle', hc = INK } = {}) => {
+  const widths = segs.map((t) => (typeof t === 'number' ? BOND : chemWidth(t, s)))
+  const total = widths.reduce((a, b) => a + b, 0)
+  let x0 = anchor === 'middle' ? x - total / 2 : anchor === 'end' ? x - total : x
+  let out = ''
+  segs.forEach((t, i) => {
+    if (typeof t === 'number') out += bondStroke(x0, y - 4.5, t, t > 1 ? hc : c)
+    else out += chem(t, x0, y, { s, c, anchor: 'start' })
+    x0 += widths[i]
+  })
+  return out
+}
+// Amber badge that names a functional group.
+const badge = (x, y, text, { s = 12, c = HILITE, math = false } = {}) => {
+  const w = (math ? textWidth(asMath(text), s, fMath) : textWidth(text, s, fReg)) + 26
+  return `<rect x="${x - w / 2}" y="${y - 13}" width="${w}" height="26" rx="7" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.2"/>` +
+    (math ? eqm(text, x, y + 5, s, c) : lbl(text, x, y + 5, { s, c }))
+}
+const zigzag = (x0, y0, n, step, amp, c = LINE, sw = 2.2) => {
+  let d = `M${x0} ${y0}`
+  for (let i = 1; i < n; i++) d += ` L${x0 + i * step} ${y0 + (i % 2 ? amp : 0)}`
+  return `<path d="${d}" fill="none" stroke="${c}" stroke-width="${sw}" stroke-linecap="round"/>`
+}
+
+/* ============================ 5.2.1 fractional distillation ============================ */
+const FRACTIONS = [
+  ['gas C_1-C_4', '< 40', 'cooking gas (LPG)'],
+  ['petrol C_5-C_9', '40-75', 'fuel for cars'],
+  ['naphtha C_5-C_10', '75-150', 'raw material for petrochemicals'],
+  ['kerosene C_10-C_16', '160-250', 'fuel for aircraft'],
+  ['diesel C_14-C_20', '125-300', 'fuel for lorries and buses'],
+  ['lubricating oil C_20-C_50', '300-350', 'lubricants and candles'],
+  ['fuel oil C_20-C_70', '350-500', 'fuel for ships and power stations'],
+  ['bitumen above C_70', '> 500', 'roads'],
+]
+const BAND = ['#f8fafc', '#edf1f6', '#e2e8f0', '#d4dce6', '#c3cedb', '#aebccc', '#93a5b9', '#6b7f96']
+svg('chem-f5-2-1.svg', 800, 480, `
+${FRACTIONS.map(([name, range, use], i) => {
+  const by = 62 + i * 46
+  return `<rect x="302" y="${by}" width="148" height="46.4" fill="${BAND[i]}"/>` +
+    lbl(range, 292, by + 29, { s: 11, c: MUTED, anchor: 'end' }) +
+    chem(name, 468, by + 21, { s: 12, anchor: 'start' }) +
+    lbl(use, 468, by + 37, { s: 10.5, c: MUTED, anchor: 'start' })
+}).join('')}
+<rect x="300" y="56" width="152" height="378" rx="6" fill="none" stroke="${LINE}" stroke-width="1.8"/>
+${A(240, 424, 240, 66, MUTED, 1.2, 'm-g')}
+${lbl('cooler', 240, 50, { s: 11.5, c: MUTED })}${lbl('hotter', 240, 448, { s: 11.5, c: MUTED })}
+${A(150, 428, 296, 428, MUTED, 1.3, 'm-g')}${lbl('crude oil, heated', 146, 418, { s: 11.5, c: MUTED, anchor: 'end' })}
+${A(376, 54, 376, 28, MUTED, 1.2, 'm-g')}${lbl('gas', 388, 32, { s: 11.5, c: MUTED, anchor: 'start' })}
+${lbl('going down: bigger molecules, higher boiling point, darker and more viscous', 400, 470, { s: 11.5, c: MUTED })}
+`)
+
+/* ============================ 5.2.2 functional groups ============================ */
+const GROUPS = [
+  ['alkane', 'C\u2013C', 'CH_3', 1, 'CH_2', 1, 'CH_3', 'single bonds only', 'C_nH_2n+2', false],
+  ['alkene', 'C=C', 'CH_2', 2, 'CH', 1, 'CH_3', 'one double bond', 'C_nH_2n', false],
+  ['alkyne', 'C\u2261C', 'CH', 3, 'C', 1, 'CH_3', 'one triple bond', 'C_nH_2n-2', true],
+  ['alcohol', '\u2013OH', 'CH_3', 1, 'CH_2', 1, 'CH_2', 'the hydroxyl group', 'C_nH_2n+1OH', false],
+  ['carboxylic acid', '\u2013COOH', 'CH_3', 1, 'CH_2', 1, 'COOH', 'the carboxyl group', 'C_nH_2n+1COOH', false],
+  ['ester', '\u2013COO\u2013', 'CH_3', 1, 'COO', 1, 'C_2H_5', 'the ester link', 'C_nH_2n+1COOC_mH_2m+1', false],
+]
+svg('chem-f5-2-2.svg', 840, 440, `
+${lbl('one functional group decides the chemistry of a whole series', 420, 36, { s: 13, c: MUTED })}
+${GROUPS.map((g, i) => {
+  const ox = 30 + (i % 3) * 266
+  const oy = 62 + Math.floor(i / 3) * 190
+  const segs = i === 3 ? [g[2], g[3], g[4], g[5], g[6], 1, 'OH'] : [g[2], g[3], g[4], g[5], g[6]]
+  return panel(ox, oy, 246, 170) +
+    lbl(g[0], ox + 123, oy + 26, { s: 14 }) +
+    badge(ox + 123, oy + 52, g[1], { math: g[9] }) +
+    chainLine(segs, ox + 123, oy + 100, { s: 14.5 }) +
+    lbl(g[7], ox + 123, oy + 128, { s: 10.5, c: MUTED }) +
+    chem(g[8], ox + 123, oy + 150, { s: 10.5, c: MUTED })
+}).join('')}
+`)
+
+/* ============================ 5.2.3 esterification ============================ */
+const EST_S = 21
+const acidX = 150
+const alcX = 300
+const estX = 540
+svg('chem-f5-2-3.svg', 800, 300, `
+${lbl('a carboxylic acid and an alcohol, warmed with concentrated sulphuric acid', 400, 54, { s: 12, c: MUTED })}
+${chemHi('CH_3COOH', 'OH', acidX, 132, { s: EST_S })}
+${lbl('+', 228, 132, { s: 18, c: MUTED })}
+${chem('C_2H_5O', alcX, 132, { s: EST_S, anchor: 'start' })}
+${chem('H', alcX + chemWidth('C_2H_5O', EST_S), 132, { s: EST_S, c: ANION, anchor: 'start' })}
+${A(384, 132, 440, 132, LINE, 1.4, 'm-g')}${chem('conc. H_2SO_4', 412, 108, { s: 10.5, c: MUTED })}
+${chem('CH_3', estX, 132, { s: EST_S, anchor: 'start' })}
+${chem('COO', estX + chemWidth('CH_3', EST_S), 132, { s: EST_S, c: HILITE, anchor: 'start' })}
+${chem('C_2H_5', estX + chemWidth('CH_3', EST_S) + chemWidth('COO', EST_S), 132, { s: EST_S, anchor: 'start' })}
+${lbl('+', 692, 132, { s: 18, c: MUTED })}
+${chem('H_2O', 726, 132, { s: EST_S, c: HILITE })}
+${L(chemHiX('CH_3COOH', 'OH', EST_S, acidX), 146, chemHiX('CH_3COOH', 'OH', EST_S, acidX), 168, HILITE, 1, '3 3')}
+${lbl('this -OH leaves', chemHiX('CH_3COOH', 'OH', EST_S, acidX) + 6, 184, { s: 10.5, c: HILITE, anchor: 'start' })}
+${L(alcX + chemWidth('C_2H_5O', EST_S) + 5, 146, alcX + chemWidth('C_2H_5O', EST_S) + 5, 168, ANION, 1, '3 3')}
+${lbl('this -H leaves', alcX + chemWidth('C_2H_5O', EST_S) + 12, 184, { s: 10.5, c: ANION, anchor: 'start' })}
+${lbl('ester', estX + 26, 164, { s: 10.5, c: MUTED })}
+${lbl('water', 730, 164, { s: 10.5, c: MUTED })}
+${lbl('the two pieces leave together as one water molecule', 400, 226, { s: 12 })}
+${`<rect x="286" y="250" width="10" height="10" rx="2" fill="${HILITE}"/>`}${lbl('came from the acid', 302, 259, { s: 10.5, anchor: 'start' })}
+${`<rect x="446" y="250" width="10" height="10" rx="2" fill="${ANION}"/>`}${lbl('came from the alcohol', 462, 259, { s: 10.5, anchor: 'start' })}
+`)
+
+/* ============================ 5.2.4 isomers ============================ */
+svg('chem-f5-2-4.svg', 840, 420, `
+${lbl('same molecular formula, different structural formula', 420, 34, { s: 13, c: MUTED })}
+${panel(30, 56, 370, 300)}${panel(440, 56, 370, 300)}
+${chem('chain isomers of C_4H_10', 215, 86, { s: 12.5, c: MUTED })}
+${chainLine(['CH_3', 1, 'CH_2', 1, 'CH_2', 1, 'CH_3'], 215, 150, { s: 15 })}
+${lbl('butane', 215, 184, { s: 12.5 })}${lbl('straight chain', 215, 202, { s: 10.5, c: MUTED })}
+${L(156, 265.5, 205, 265.5, INK, 1.6)}${chem('CH', 215, 270, { s: 15 })}
+${L(226, 265.5, 275, 265.5, INK, 1.6)}
+${chem('CH_3', 150, 274, { s: 15, anchor: 'end' })}${chem('CH_3', 281, 274, { s: 15, anchor: 'start' })}
+${L(215, 256, 215, 236, INK, 1.6)}${chem('CH_3', 215, 230, { s: 15 })}
+${lbl('2-methylpropane', 215, 316, { s: 12.5 })}${lbl('branched chain', 215, 334, { s: 10.5, c: MUTED })}
+${chem('position isomers of C_4H_8', 625, 86, { s: 12.5, c: MUTED })}
+${chainLine(['CH_2', 2, 'CH', 1, 'CH_2', 1, 'CH_3'], 625, 150, { s: 15, hc: HILITE })}
+${lbl('but-1-ene', 625, 184, { s: 12.5 })}${lbl('the double bond starts at carbon 1', 625, 202, { s: 10.5, c: MUTED })}
+${chainLine(['CH_3', 1, 'CH', 2, 'CH', 1, 'CH_3'], 625, 270, { s: 15, hc: HILITE })}
+${lbl('but-2-ene', 625, 304, { s: 12.5 })}${lbl('the double bond is between carbons 2 and 3', 625, 322, { s: 10.5, c: MUTED })}
+${lbl('the atoms are the same; only the order they are joined in changes', 420, 398, { s: 11.5, c: MUTED })}
+`)
+
+/* ============================ 5.3.2 activation energy profile ============================ */
+svg('chem-f5-3-2.svg', 820, 420, `
+${lbl('breaking bonds costs energy, forming bonds releases it', 420, 36, { s: 13, c: MUTED })}
+${A(90, 340, 90, 66, LINE, 1.2, 'm-g')}${A(90, 340, 760, 340, LINE, 1.2, 'm-g')}
+${lbl('energy', 98, 62, { s: 12, c: MUTED, anchor: 'start' })}
+${lbl('progress of reaction', 742, 358, { s: 12, c: MUTED, anchor: 'end' })}
+${L(96, 268, 744, 268, BORDER, 1, '5 6')}${L(96, 316, 744, 316, BORDER, 1, '5 6')}
+${L(300, 96, 198, 96, BORDER, 1, '5 6')}
+${`<path d="M120 268 L225 268 C285 268 320 96 390 96 C455 96 500 316 570 316 L744 316" fill="none" stroke="${LINE}" stroke-width="2.4"/>`}
+${AA(205, 268, 205, 96)}${mathSub('E', 'a', 215, 172, { s: 15, anchor: 'start' })}${lbl('activation', 215, 192, { s: 10.5, c: MUTED, anchor: 'start' })}${lbl('energy', 215, 206, { s: 10.5, c: MUTED, anchor: 'start' })}
+${lbl('reactants', 100, 252, { s: 11.5, c: MUTED, anchor: 'start' })}${chem('H_2 + Cl_2', 100, 234, { s: 12, anchor: 'start' })}
+${lbl('products: 2HCl', 400, 334, { s: 11.5, c: MUTED, anchor: 'start' })}
+${lbl('bonds are breaking here', 390, 80, { s: 11, c: MUTED })}
+${AA(762, 268, 762, 316)}${chem('\u0394H = -185 kJ mol^-1', 754, 300, { s: 12, c: CATION, anchor: 'end' })}
+${lbl('the 185 kJ gap is released as heat, so \u0394H is negative', 420, 400, { s: 11.5, c: MUTED })}
+`)
+
+/* ============================ 5.3.3 heat of combustion apparatus ============================ */
+svg('chem-f5-3-3.svg', 800, 430, `
+${lbl('measuring the heat of combustion of an alcohol', 400, 32, { s: 13, c: MUTED })}
+<rect x="656" y="40" width="12" height="330" fill="#cbd5e1"/>${`<rect x="612" y="370" width="100" height="14" rx="3" fill="#cbd5e1"/>`}
+${`<rect x="440" y="142" width="220" height="8" fill="#94a3b8"/>`}${lbl('clamp', 560, 134, { s: 10.5, c: MUTED })}
+${`<rect x="296" y="104" width="136" height="132" rx="6" fill="#e8a06a" stroke="#b45309" stroke-width="1.6"/>`}
+${`<rect x="301" y="140" width="126" height="92" fill="#bfdbfe"/>`}
+${lbl('copper can (a good heat conductor)', 290, 90, { s: 11, c: MUTED, anchor: 'end' })}
+${chem('200 cm^3', 330, 172, { s: 11.5, c: MUTED })}${lbl('of water', 330, 188, { s: 11.5, c: MUTED })}
+${`<rect x="392" y="52" width="12" height="150" rx="4" fill="#ffffff" stroke="${LINE}" stroke-width="1.2"/>`}
+${circle(398, 208, 8, '#dc2626', '#b91c1c', 1)}${lbl('thermometer', 412, 66, { s: 11.5, anchor: 'start' })}
+${`<rect x="266" y="232" width="7" height="140" fill="#cbd5e1"/>`}${`<rect x="470" y="232" width="7" height="140" fill="#cbd5e1"/>`}
+${lbl('wind shield', 260, 302, { s: 11, c: MUTED, anchor: 'end' })}
+${`<rect x="330" y="288" width="82" height="52" rx="4" fill="#e2e8f0" stroke="${LINE}" stroke-width="1.4"/>`}
+${`<rect x="364" y="278" width="14" height="12" fill="#64748b"/>`}
+${`<path d="M371 244 C382 256 381 272 371 278 C361 272 360 256 371 244 Z" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>`}
+${lbl('heat', 390, 268, { s: 10.5, c: HILITE, anchor: 'start' })}
+${lbl('spirit lamp, weighed before and after', 371, 404, { s: 11, c: MUTED })}
+${lbl('stop when the water has risen 30 \u00b0C, then weigh the lamp again', 400, 428, { s: 11, c: MUTED })}
+`)
+
+/* ============================ 5.4.2 vulcanisation ============================ */
+const bridge = (x, yTop, yBot) => {
+  const m = (yTop + yBot) / 2
+  return L(x, yTop + 2, x, m - 14, HILITE, 2) + L(x, m + 12, x, yBot - 2, HILITE, 2) +
+    `<rect x="${x - 8}" y="${m - 23}" width="16" height="16" rx="3" fill="${CARD}"/>` +
+    `<rect x="${x - 8}" y="${m - 2}" width="16" height="16" rx="3" fill="${CARD}"/>` +
+    lbl('S', x, m - 11, { s: 12, c: HILITE }) + lbl('S', x, m + 13, { s: 12, c: HILITE })
+}
+svg('chem-f5-4-2.svg', 820, 380, `
+${panel(30, 56, 360, 244)}${panel(430, 56, 360, 244)}
+${lbl('unvulcanised rubber', 210, 84, { s: 13 })}${lbl('vulcanised rubber', 610, 84, { s: 13 })}
+${zigzag(60, 130, 10, 32, 22)}${zigzag(60, 225, 10, 32, 22)}
+${A(255, 186, 215, 186)}${A(285, 186, 325, 186)}${lbl('chains slide past each other', 270, 172, { s: 10.5, c: MUTED })}
+${zigzag(460, 130, 10, 32, 22)}${zigzag(460, 225, 10, 32, 22)}
+${bridge(524, 130, 225)}${bridge(620, 152, 247)}${bridge(716, 130, 225)}
+${lbl('sulphur bridges', 610, 292, { s: 11, c: HILITE })}
+${lbl('soft, and it stays stretched', 210, 322, { s: 11.5, c: MUTED })}
+${lbl('holds its shape, springs back', 610, 322, { s: 11.5, c: MUTED })}
+${lbl('sulphur joins the chains where the C=C bonds were, so vulcanised rubber also resists oxidation', 410, 352, { s: 11.5, c: MUTED })}
+`)
+
+/* ============================ 5.5.1 triglyceride ============================ */
+const glyRow = (y, text, x = 62) => chainLine([text, 1, 'OH'], x, y, { s: 14, anchor: 'start' })
+const arm = (y) =>
+  chem('COO', 514, y, { s: 14, c: HILITE, anchor: 'start' }) +
+  L(492, y - 4.5, 512, y - 4.5, INK, 1.6) + L(550, y - 4.5, 570, y - 4.5, INK, 1.6) +
+  zigzag(572, y - 9, 6, 22, 14) + lbl('R', 712, y, { s: 14 })
+svg('chem-f5-5-1.svg', 820, 340, `
+${lbl('one glycerol plus three fatty acids makes one fat or oil molecule', 410, 34, { s: 13, c: MUTED })}
+${glyRow(96, 'CH_2')}${glyRow(136, 'CH')}${glyRow(176, 'CH_2')}
+${L(68, 104, 68, 124, INK, 1.6)}${L(68, 144, 68, 164, INK, 1.6)}
+${lbl('glycerol', 95, 216, { s: 12 })}${lbl('three -OH groups', 95, 234, { s: 10, c: MUTED })}
+${lbl('+', 176, 140, { s: 18, c: MUTED })}
+${lbl('3 fatty acids', 250, 112, { s: 13 })}${chem('R-COOH', 250, 140, { s: 15 })}
+${lbl('long hydrocarbon + COOH', 250, 162, { s: 10, c: MUTED })}
+${A(330, 140, 392, 140, LINE, 1.6, 'm-g')}
+${lbl('esterification', 361, 116, { s: 10.5, c: MUTED })}${chem('3 H_2O out', 361, 168, { s: 10.5, c: MUTED })}
+${arm(96)}${arm(136)}${arm(176)}
+${chem('CH_2', 470, 96, { s: 14 })}${chem('CH', 470, 136, { s: 14 })}${chem('CH_2', 470, 176, { s: 14 })}
+${L(470, 104, 470, 124, INK, 1.6)}${L(470, 144, 470, 164, INK, 1.6)}
+${lbl('triglyceride', 600, 216, { s: 12 })}${lbl('a fat or oil molecule', 600, 234, { s: 10, c: MUTED })}
+${lbl('each arm is an ester link: the acid loses its -OH and the glycerol loses an -H, and water comes off', 410, 300, { s: 11.5, c: MUTED })}
+`)
+
+/* ============================ 5.5.2 soap micelle ============================ */
+const soapIon = (cx, cy, r, a, tail = 62, head = 9) => {
+  const rad = (a * Math.PI) / 180
+  const c = Math.cos(rad)
+  const s2 = Math.sin(rad)
+  const hx = cx + (r + tail) * c
+  const hy = cy + (r + tail) * s2
+  return L(cx + (r + tail - head) * c, cy + (r + tail - head) * s2, cx + r * c * 0.94, cy + r * s2 * 0.94, LINE, 3) +
+    circle(hx, hy, head, '#2563eb', '#1d4ed8', 1.2) +
+    L(hx - 3.2, hy, hx + 3.2, hy, '#ffffff', 1.5)
+}
+const micelle = (cx, cy, r, angles, tail = 62, head = 9) =>
+  angles.map((a) => soapIon(cx, cy, r, a, tail, head)).join('') + circle(cx, cy, r, '#fde68a', '#f59e0b', 1.6)
+svg('chem-f5-5-2.svg', 820, 430, `
+${lbl('soap anions surround the grease so water can carry it away', 410, 32, { s: 13, c: MUTED })}
+<rect x="60" y="336" width="700" height="52" rx="4" fill="#e2e8f0" stroke="#cbd5e1"/>
+${Array.from({ length: 15 }, (_, i) => L(80 + i * 46, 336, 68 + i * 46, 388, '#cbd5e1', 1)).join('')}
+${lbl('cloth', 84, 370, { s: 12 })}
+${micelle(410, 252, 84, [180, 202, 224, 246, 270, 294, 316, 338, 360])}
+${lbl('grease', 410, 258, { s: 13 })}
+${A(586, 192, 648, 170)}${micelle(700, 150, 24, [200, 250, 290, 340], 30, 7)}
+${lbl('lifted off the cloth and carried away', 700, 224, { s: 10.5, c: MUTED })}
+${circle(72, 52, 9, '#2563eb', '#1d4ed8', 1.2)}${L(68.5, 52, 75.5, 52, '#ffffff', 1.6)}
+${lbl('head: dissolves in water', 90, 57, { s: 11.5, anchor: 'start' })}
+${L(62, 78, 82, 78, LINE, 3)}${lbl('tail: dissolves in grease', 90, 83, { s: 11.5, anchor: 'start' })}
+${lbl('water', 120, 300, { s: 12.5, c: MUTED })}
+${lbl('heads out, tails in: the droplet floats free and the like charges keep it off the cloth', 410, 412, { s: 11.5, c: MUTED })}
+`)
+
+/* ============================ 5.1.5 blast furnace ============================ */
+svg('chem-f5-1-5.svg', 880, 480, `
+${lbl('iron is extracted by reducing iron ore with carbon', 440, 34, { s: 13.5, c: MUTED })}
+${`<path d="M150 96 L306 96 L306 120 L360 196 L360 346 L306 438 L150 438 L96 346 L96 196 L150 120 Z" fill="#ffffff" stroke="${LINE}" stroke-width="2"/>`}
+${L(98, 200, 358, 200, BORDER, 1, '4 6')}${L(98, 280, 358, 280, BORDER, 1, '4 6')}
+${A(228, 56, 228, 92, MUTED, 1.3, 'm-g')}${lbl('iron ore + coke + limestone', 228, 46, { s: 12 })}
+${A(332, 154, 392, 116, MUTED, 1.2, 'm-g')}${lbl('waste gases', 400, 112, { s: 11.5, c: MUTED, anchor: 'start' })}
+${`<rect x="112" y="368" width="232" height="22" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>`}${lbl('slag', 228, 384, { s: 11 })}
+${`<rect x="130" y="402" width="196" height="28" rx="5" fill="#fde68a" stroke="#f59e0b"/>`}${lbl('molten iron', 228, 421, { s: 11.5 })}
+${A(228, 478, 228, 442, MUTED, 1.3, 'm-g')}${lbl('hot air', 216, 470, { s: 11.5, c: MUTED, anchor: 'end' })}
+${circle(404, 169, 10, '#eff6ff', '#bfdbfe', 1.2)}${lbl('3', 404, 174, { s: 11, c: CATION })}
+${L(346, 169, 392, 169, BORDER, 1, '3 5')}
+${lbl('upper: the ore is reduced', 424, 156, { s: 11.5, c: MUTED, anchor: 'start' })}
+${chem('Fe_2O_3 + 3CO \u2192 2Fe + 3CO_2', 424, 182, { s: 14, anchor: 'start' })}
+${circle(404, 249, 10, '#eff6ff', '#bfdbfe', 1.2)}${lbl('2', 404, 254, { s: 11, c: CATION })}
+${L(364, 249, 392, 249, BORDER, 1, '3 5')}
+${lbl('middle: carbon monoxide is made', 424, 236, { s: 11.5, c: MUTED, anchor: 'start' })}
+${chem('C + CO_2 \u2192 2CO', 424, 262, { s: 14, anchor: 'start' })}
+${circle(404, 329, 10, '#eff6ff', '#bfdbfe', 1.2)}${lbl('1', 404, 334, { s: 11, c: CATION })}
+${L(364, 329, 392, 329, BORDER, 1, '3 5')}
+${lbl('bottom: hot air, about 1600 \u00b0C', 424, 316, { s: 11.5, c: MUTED, anchor: 'start' })}
+${chem('C + O_2 \u2192 CO_2', 424, 342, { s: 14, anchor: 'start' })}
+${L(318, 409, 392, 409, BORDER, 1, '3 5')}
+${lbl('limestone removes the sandy impurity', 424, 396, { s: 11.5, c: MUTED, anchor: 'start' })}
+${chem('CaCO_3 \u2192 CaO + CO_2', 424, 422, { s: 13.5, anchor: 'start' })}
+${chem('CaO + SiO_2 \u2192 CaSiO_3 (slag)', 424, 446, { s: 13.5, anchor: 'start' })}
+`)
+
+/* ============================ 5.1.6 rusting droplet ============================ */
+svg('chem-f5-1-6.svg', 840, 480, `
+${lbl('rusting is a small chemical cell inside a drop of water', 420, 32, { s: 13.5, c: MUTED })}
+${`<path d="M240 340 Q 420 90 600 340 Z" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>`}
+${`<rect x="60" y="340" width="720" height="52" fill="#e2e8f0" stroke="${LINE}" stroke-width="1.6"/>`}
+${chem('O_2 from the air', 420, 62, { s: 12, c: HILITE })}
+${A(386, 74, 300, 262)}${A(454, 74, 540, 262)}
+${lbl('water', 420, 258, { s: 12, c: MUTED })}
+${lbl('iron', 92, 374, { s: 12, c: MUTED, anchor: 'start' })}
+${A(420, 366, 250, 366, ELECTRON, 1.3, 'm-e')}${A(420, 366, 590, 366, ELECTRON, 1.3, 'm-e')}
+${lbl('electrons', 420, 352, { s: 10.5, c: ELECTRON })}
+${L(170, 394, 170, 404, BORDER, 1, '3 4')}${L(420, 394, 420, 404, BORDER, 1, '3 4')}${L(670, 394, 670, 404, BORDER, 1, '3 4')}
+${lbl('edge: more oxygen', 170, 416, { s: 11, c: MUTED })}${chem('O_2 + 2H_2O + 4e^- \u2192 4OH^-', 170, 438, { s: 12 })}
+${lbl('centre: less oxygen', 420, 416, { s: 11, c: MUTED })}${chem('Fe \u2192 Fe^2+ + 2e^-', 420, 438, { s: 12 })}
+${lbl('edge: more oxygen', 670, 416, { s: 11, c: MUTED })}${chem('O_2 + 2H_2O + 4e^- \u2192 4OH^-', 670, 438, { s: 12 })}
+${chem('Fe^2+ + 2OH^- \u2192 Fe(OH)_2', 280, 468, { s: 12.5 })}
+${lbl('which oxygen then turns into rust', 380, 468, { s: 11.5, c: MUTED, anchor: 'start' })}
+`)
+
 console.log('chemistry diagrams written')
