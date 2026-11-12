@@ -589,10 +589,31 @@ html.dark .prose-spm a {
   table-layout: auto;
 }
 
-/* Long code lines scroll rather than stretching the page. */
+/* Long code lines scroll rather than stretching the page. The block itself is
+   the surface: the inline `code` style would paint a separate pill on every
+   line, which shreds the ASCII diagrams the chemistry notes draw in fences. */
 .prose-spm pre {
   max-width: 100%;
   overflow-x: auto;
+  background: #efe5d3;
+  padding: 0.75rem 1rem;
+  border-radius: 2px;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+.prose-spm pre code {
+  background: transparent;
+  padding: 0;
+  font-size: inherit;
+}
+
+html.dark .prose-spm pre {
+  background: #151b1f;
+}
+
+html.dark .prose-spm pre code {
+  background: transparent;
 }
 
 .prose-spm th,
@@ -643,8 +664,12 @@ html.dark .prose-spm code {
   color: #14202b;
 }
 
+/* Body copy is already near-white in dark mode, so bold can no longer rely on
+   the old grey-vs-white contrast: push the variable font to its 800 maximum
+   and pure white so emphasis still reads at a glance. */
 html.dark .prose-spm strong {
-  color: #f3ebdd;
+  color: #ffffff;
+  font-weight: 800;
 }
 
 /* KaTeX Math Rendering */
@@ -1045,6 +1070,10 @@ html.dark .prose-spm .md-center-text {
 
   html.dark:not(.print-dark) .prose-spm code {
     background: #F1F5F9 !important;
+  }
+
+  html.dark:not(.print-dark) .prose-spm pre code {
+    background: transparent !important;
   }
 
   html.dark:not(.print-dark) .prose-spm img {

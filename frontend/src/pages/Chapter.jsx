@@ -257,7 +257,7 @@ const TopicNotes = memo(function TopicNotes({
                   diffing a tree that has reader <mark>s inside it. */}
               <Markdown
                 key={lang}
-                className="prose-spm max-w-none text-[15px] leading-7 text-graphite-soft dark:text-paper/70"
+                className="prose-spm max-w-none text-[15px] leading-7 text-graphite-soft dark:text-paper"
               >
                 {source}
               </Markdown>

@@ -1,17 +1,17 @@
-# Graph Report - Save-My-SPM  (2026-11-11)
+# Graph Report - Save-My-SPM  (2026-11-12)
 
 ## Corpus Check
-- 490 files · ~612,746 words
+- 490 files · ~616,626 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: .otf 4, (none) 3, .woff2 2)
 
 ## Summary
-- 4093 nodes · 4588 edges · 459 communities (384 shown, 75 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 71 edges (avg confidence: 0.93)
+- 4112 nodes · 4623 edges · 457 communities (382 shown, 75 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 72 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f653d8d6`
+- Built from commit: `5edea64d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -29,7 +29,7 @@
 - Save My SPM
 - optimize-images.py
 - App.jsx
-- spotlight-card.jsx
+- 4.2 Produktiviti dan Eksternaliti
 - package.json
 - annotations.js
 - 2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md
@@ -44,11 +44,11 @@
 - Tindak Balas Redoks
 - Aspek Sosial
 - 3.2-latar-belakang-perang-dunia.md
-- mhchem-notes.mjs
+- mhchem-explanations.mjs
 - 7.2-photoelectric-effect.md
 - 7.2-kesan-fotoelektrik.md
 - 9.1-usaha-rundingan-kemerdekaan.md
-- content.js
+- 1.1 Peranan Kerajaan dalam Ekonomi
 - Vulcanisation of Rubber
 - f4-bab-2-1.md
 - 2.1 Keseimbangan Pasaran
@@ -103,7 +103,7 @@
 - Chapter 7: Measures of Dispersion for Grouped Data
 - 3.3-chemical-formula.md
 - 7.1-determining-rate-of-reaction.md
-- hooks.js
+- 2.1 Globalisasi
 - 1.4-elasticity.md
 - 2.3-gas-pressure.md
 - 3.2-resistance.md
@@ -420,7 +420,6 @@
 - 6.2-pantulan-dalam-total.md
 - 6.3-pembentukan-imej-oleh-kanta.md
 - 6.6-pembentukan-imej-oleh-cermin-sfera.md
-- quiz-choices.js
 - physics-t4/2.5-momentum.md
 - 3.2-keplers-laws.md
 - 4.1-thermal-equilibrium.md
@@ -462,7 +461,6 @@
 - 2.3-gerakan-jatuh-bebas.md
 - 2.4-inersia.md
 - 2.8-berat.md
-- ChapterCard.jsx
 - TreeDiagram.jsx
 
 ## God Nodes (most connected - your core abstractions)
@@ -478,21 +476,21 @@
 10. `Save My SPM — the whole project, explained` - 19 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `10. Search` --references--> `preloadSearch()`  [INFERRED]
-  PROJECT.md → frontend/src/lib/hooks.js
 - `Markdown authoring conventions (critical)` --references--> `normalizeMarkdown()`  [INFERRED]
   CODEBASE-NOTES.md → frontend/src/lib/markdown-processing.js
 - `5.3 Routes (all `lazy()`)` --references--> `RouteLoading()`  [INFERRED]
   PROJECT.md → frontend/src/App.jsx
 - `5.1 Boot` --references--> `App()`  [INFERRED]
   PROJECT.md → frontend/src/App.jsx
-- `7. The chapter page (`pages/Chapter.jsx`, ~1000 lines)` --references--> `ChapterCard()`  [INFERRED]
-  PROJECT.md → frontend/src/components/ChapterCard.jsx
+- `8.3 Note diagrams` --references--> `EconChart()`  [INFERRED]
+  PROJECT.md → frontend/src/components/EconChart.jsx
+- `Markdown the site supports` --references--> `MarkdownRenderer()`  [INFERRED]
+  README.md → frontend/src/components/MarkdownRenderer.jsx
 
 ## Import Cycles
 - None detected.
 
-## Communities (459 total, 75 thin omitted)
+## Communities (457 total, 75 thin omitted)
 
 ### Community 0 - "gen-physics-svgs.mjs"
 Cohesion: 0.06
@@ -503,28 +501,28 @@ Cohesion: 0.17
 Nodes (19): Markdown(), MarkdownBasic(), CodeBlock(), MarkdownRenderer(), NoteImage(), REHYPE_PLUGINS, REMARK_PLUGINS, ScrollTable() (+11 more)
 
 ### Community 2 - "Landing.jsx"
-Cohesion: 0.09
-Nodes (38): FormTabs(), ICONS, SubjectCard(), ContentLanguageBadge(), CountUp(), easeOut(), prefersReduced(), Reveal() (+30 more)
+Cohesion: 0.08
+Nodes (42): FormTabs(), ICONS, SubjectCard(), ContentLanguageBadge(), CountUp(), easeOut(), prefersReduced(), Reveal() (+34 more)
 
 ### Community 3 - "📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5"
 Cohesion: 0.04
 Nodes (46): 1.1 Konsep Kekurangan, Pilihan dan Kos Lepas, 1.1 Peranan Kerajaan dalam Ekonomi, 1.2 Faktor Pengeluaran, 1.2 Penunjuk Ekonomi, 1.3 Alat Dasar Ekonomi, 1.3 Keluk Kemungkinan Pengeluaran (KKP), 1.4 Jenis Barang, 1.5 Masalah Asas Ekonomi (+38 more)
 
 ### Community 4 - "SectionLabel"
-Cohesion: 0.22
-Nodes (19): Seal(), TrialCover(), TrialSummary(), verdict(), SectionLabel(), getTrial(), getTrialPaper(), LOADERS (+11 more)
+Cohesion: 0.16
+Nodes (26): Seal(), TrialCover(), SectionLabel(), getTrial(), getTrialPaper(), groupTrials(), LOADERS, loadTrialPaper() (+18 more)
 
 ### Community 5 - "ClozePaper"
-Cohesion: 0.16
-Nodes (23): ClozePaper(), finishNow(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax(), FinishDialog() (+15 more)
+Cohesion: 0.11
+Nodes (35): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+27 more)
 
 ### Community 6 - "react"
-Cohesion: 0.14
-Nodes (21): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), explanationOf(), isMcqQuestion(), LETTERS, QuizResults() (+13 more)
+Cohesion: 0.11
+Nodes (31): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), Navbar(), explanationOf(), isMcqQuestion(), LETTERS (+23 more)
 
 ### Community 7 - "topics.js"
-Cohesion: 0.15
-Nodes (19): questionLabel(), TopicalIndex(), TopicRow(), groupTrials(), TRIALS, BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopic() (+11 more)
+Cohesion: 0.10
+Nodes (21): questionLabel(), TopicalIndex(), TopicRow(), BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopicGroups(), getCombinedTopics(), mergeTopics() (+13 more)
 
 ### Community 8 - "Form 4 Additional Mathematics: Simplified Guide with Examples"
 Cohesion: 0.07
@@ -543,20 +541,20 @@ Cohesion: 0.13
 Nodes (10): actual_image_names(), collect_references(), convert_png(), main(), source_files(), svg_size(), main(), norm() (+2 more)
 
 ### Community 12 - "App.jsx"
-Cohesion: 0.13
-Nodes (24): react-dom@^18.3.1, App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED (+16 more)
+Cohesion: 0.12
+Nodes (25): react-dom@^18.3.1, App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED (+17 more)
 
-### Community 13 - "spotlight-card.jsx"
-Cohesion: 0.53
-Nodes (5): clamp(), falloff(), SHAPES, SpotlightCard(), THEMES
+### Community 13 - "4.2 Produktiviti dan Eksternaliti"
+Cohesion: 0.18
+Nodes (10): 4.2.1 Konsep Produktiviti, 4.2.2 Faktor yang Mempengaruhi Produktiviti, 4.2.3 Eksternaliti, 4.2.4 Kos Sosial dan Faedah Sosial, 4.2.5 Langkah Mengatasi Eksternaliti Negatif, 4.2 Produktiviti dan Eksternaliti, Nota Ekonomi KSSM — Tingkatan 4 & 5, Pasaran (+2 more)
 
 ### Community 14 - "package.json"
-Cohesion: 0.06
-Nodes (41): dependencies, gsap@^3.15.0, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-markdown@^10.1.0 (+33 more)
+Cohesion: 0.07
+Nodes (39): dependencies, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-markdown@^10.1.0, react-router-dom@^7.18.4 (+31 more)
 
 ### Community 15 - "annotations.js"
-Cohesion: 0.16
-Nodes (27): NoteActions(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence(), flashRange(), HIGHLIGHT_COLORS (+19 more)
+Cohesion: 0.17
+Nodes (25): NoteActions(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence(), flashRange(), HIGHLIGHT_COLORS (+17 more)
 
 ### Community 16 - "2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md"
 Cohesion: 0.11
@@ -572,7 +570,7 @@ Nodes (18): Berakhir Perang Dunia Kedua di Eropah, Berusaha Menyelesaikan Pertik
 
 ### Community 19 - "vite.config.js"
 Cohesion: 0.11
-Nodes (24): SUBJECT_FILES, buildCatalog(), buildSearchIndex(), collectMathNodes(), contentDir, contentModules(), __dirname, globalKatexFontsPath (+16 more)
+Nodes (23): buildCatalog(), buildSearchIndex(), collectMathNodes(), contentDir, contentModules(), __dirname, globalKatexFontsPath, katexFontsPath (+15 more)
 
 ### Community 20 - "Bab 1: Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah"
 Cohesion: 0.11
@@ -583,12 +581,12 @@ Cohesion: 0.11
 Nodes (18): 1.1 Quadratic Expressions, 1.2 Quadratic Functions, 1.3 Sketching the Graph of a Quadratic Function, 1.4 Quadratic Equations, 1.5 Solving Quadratic Equations, Axis of symmetry and vertex, Chapter 1: Quadratic Functions and Equations in One Variable, Effect of $b$ and $c$ (+10 more)
 
 ### Community 22 - "topical-study.jsx"
-Cohesion: 0.11
-Nodes (19): marksFor(), Blank(), ClozePart(), place(), tapBlank(), typeIn(), ClozeCard(), LETTERS (+11 more)
+Cohesion: 0.15
+Nodes (9): ClozeCard(), LETTERS, McqCard(), NUDGE, pickMessage(), PRAISE, questionLabel(), questionMax() (+1 more)
 
 ### Community 23 - "Chapter.jsx"
-Cohesion: 0.15
-Nodes (22): DownloadPdfMenu(), StatChip(), positionIn(), hydrateChapterNotes(), loadChapter(), applyMode(), forceEager(), printNotes() (+14 more)
+Cohesion: 0.09
+Nodes (40): BookmarkButton(), ChapterCard(), DownloadPdfMenu(), SUBJECT_FILES, positionIn(), scrollToPosition(), chapterCache, hydrateChapterNotes() (+32 more)
 
 ### Community 24 - "Redox Reaction"
 Cohesion: 0.12
@@ -606,9 +604,9 @@ Nodes (15): Aspek Ekonomi, Aspek Sosial, Kawasan Perindustrian Baharu, Kemuncula
 Cohesion: 0.12
 Nodes (15): Bagaimanakah Berlakunya Perang Dunia Pertama di Eropah, Faktor Perang Dunia Pertama, Kemunculan Negara Baharu, Keruntuhan Pemerintahan Beraja, Kesan Perang Dunia Pertama kepada Eropah, Kesan Perang Dunia Pertama terhadap Tanah Melayu, Ketegangan Hubungan Politik, Krisis Rantau Balkan (+7 more)
 
-### Community 28 - "mhchem-notes.mjs"
-Cohesion: 0.15
-Nodes (13): arrowBody(), convertLine(), convertPiece(), EL_RE, ELEMENTS, files, isArrow(), parseToken() (+5 more)
+### Community 28 - "mhchem-explanations.mjs"
+Cohesion: 0.09
+Nodes (32): convert(), convertPiece(), DRY, ELEMENTS, FILES, formulaOf(), isArrow(), isCharge() (+24 more)
 
 ### Community 29 - "7.2-photoelectric-effect.md"
 Cohesion: 0.13
@@ -622,9 +620,9 @@ Nodes (14): 1. Frekuensi ambang, 2. Tenaga kinetik maksimum bergantung pada frek
 Cohesion: 0.13
 Nodes (14): Kepentingan Perisytiharan Tarikh Kemerdekaan, Keunikan Rundingan Kemerdekaan Negara Kita, Mengapakah Tunku Abdul Rahman Merancang Perjalanan dengan Kapal Laut, Peranan Pendidikan dalam Menghargai Sejarah Kemerdekaan, Perjalanan Rombongan Rundingan Kemerdekaan ke London, Perkara yang Dirundingkan dan Disepakati di London, Perkara yang Dirundingkan dan Disepakati oleh Perwakilan Tanah Melayu, Perkara yang Dirundingkan dan Disepakati oleh Pihak British (+6 more)
 
-### Community 32 - "content.js"
-Cohesion: 0.23
-Nodes (11): chapterCache, loadNoteFile(), loadSubjectData(), loadTopicNotes(), NOTE_FILES, noteCache, noteLoader(), preloadTopicNotes() (+3 more)
+### Community 32 - "1.1 Peranan Kerajaan dalam Ekonomi"
+Cohesion: 0.25
+Nodes (8): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif Makroekonomi, 1.1.3 Peranan Kerajaan dalam Mengawal Selia Pengeluar, 1.1.4 Matlamat Menjaga Kestabilan Ekonomi, 1.1 Peranan Kerajaan dalam Ekonomi, Ekonomi dan Kerajaan, Malaysia dan Ekonomi Global, Tingkatan 5
 
 ### Community 33 - "Vulcanisation of Rubber"
 Cohesion: 0.14
@@ -675,8 +673,8 @@ Cohesion: 0.15
 Nodes (13): 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$, 6.2 Graphs of Sine, Cosine and Tangent Functions, Chapter 6: Ratios and Graphs of Trigonometric Functions, Features, Finding angles from a ratio, Key points ($0^\circ \le \theta \le 360^\circ$), Reference angle $\alpha$, Self-Check 6 (+5 more)
 
 ### Community 45 - "useCalloutReveal.js"
-Cohesion: 0.29
-Nodes (8): CALLOUT_SELECTOR, cleanBox(), fmt(), outermost(), parseColor(), SIDES, useCalloutReveal(), VARS
+Cohesion: 0.21
+Nodes (10): gsap@^3.15.0, CALLOUT_SELECTOR, cleanBox(), fmt(), outermost(), parseColor(), SIDES, useCalloutReveal() (+2 more)
 
 ### Community 46 - "1.4-electrolytic-cell.md"
 Cohesion: 0.15
@@ -842,9 +840,9 @@ Nodes (10): Activity 3.12 — Empirical formula of magnesium oxide (reactive met
 Cohesion: 0.18
 Nodes (10): Activity 7.1 summary, Average Rate of Reaction, Bulletin, Classification, Instantaneous Rate of Reaction, Learning Standards (7.1), Observable and Measurable Changes, Rate of Reaction (+2 more)
 
-### Community 87 - "hooks.js"
-Cohesion: 0.18
-Nodes (13): Navbar(), makeId(), preloadSearch(), read(), useBookmarks(), useContentSearch(), useTheme(), write() (+5 more)
+### Community 87 - "2.1 Globalisasi"
+Cohesion: 0.40
+Nodes (5): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI), 2.1 Globalisasi
 
 ### Community 88 - "1.4-elasticity.md"
 Cohesion: 0.18
@@ -1043,8 +1041,8 @@ Cohesion: 0.22
 Nodes (9): 2.2.1 Keanjalan Harga Permintaan, 2.2.2 Pengiraan Keanjalan Harga Permintaan, 2.2.3 Jenis Keanjalan Harga Permintaan, 2.2.4 Penentu Keanjalan Harga Permintaan, 2.2.5 Hubungan Keanjalan dengan Jumlah Hasil, 2.2.6 Keanjalan Harga Penawaran, 2.2.7 Penentu Keanjalan Harga Penawaran, 2.2.8 Kepentingan Keanjalan Harga (+1 more)
 
 ### Community 137 - "4.1 Konsep Pengeluaran, Kos dan Hasil"
-Cohesion: 0.12
-Nodes (16): 4.1.1 Pengeluaran, 4.1.2 Fungsi Pengeluaran Jangka Pendek, 4.1.3 Kos Pengeluaran, 4.1.4 Pengiraan Kos Pengeluaran, 4.1.5 Hubungan Kos Purata dengan Kos Marginal, 4.1.6 Konsep Hasil dan Untung, 4.1.7 Pengiraan Hasil dan Untung, 4.1.8 Hukum Pulangan Berkurangan (+8 more)
+Cohesion: 0.22
+Nodes (9): 4.1.1 Pengeluaran, 4.1.2 Fungsi Pengeluaran Jangka Pendek, 4.1.3 Kos Pengeluaran, 4.1.4 Pengiraan Kos Pengeluaran, 4.1.5 Hubungan Kos Purata dengan Kos Marginal, 4.1.6 Konsep Hasil dan Untung, 4.1.7 Pengiraan Hasil dan Untung, 4.1.8 Hukum Pulangan Berkurangan (+1 more)
 
 ### Community 138 - "10.1-financial-planning-and-management.md"
 Cohesion: 0.22
@@ -1167,8 +1165,8 @@ Cohesion: 0.11
 Nodes (17): Absolute Temperature, Boyle's Law, Charles' Law, Choosing the Right Law, Comparing the Three Gas Laws, Gay-Lussac's Law, Kinetic Explanation, Kinetic Explanation (+9 more)
 
 ### Community 168 - "1.2 Penunjuk Ekonomi"
-Cohesion: 0.14
-Nodes (14): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif Makroekonomi, 1.1.3 Peranan Kerajaan dalam Mengawal Selia Pengeluar, 1.1.4 Matlamat Menjaga Kestabilan Ekonomi, 1.1 Peranan Kerajaan dalam Ekonomi, 1.2.1 Indeks Harga Pengguna (IHP), 1.2.2 Inflasi, 1.2.3 Kesan Inflasi (+6 more)
+Cohesion: 0.25
+Nodes (8): 1.2.1 Indeks Harga Pengguna (IHP), 1.2.2 Inflasi, 1.2.3 Kesan Inflasi, 1.2.4 Pengangguran, 1.2.5 Jenis Pengangguran, 1.2.6 Keluaran Dalam Negara Kasar (KDNK), 1.2.7 Pertumbuhan Ekonomi, 1.2 Penunjuk Ekonomi
 
 ### Community 169 - "2.2 Perdagangan Antarabangsa"
 Cohesion: 0.25
@@ -1395,12 +1393,12 @@ Cohesion: 0.33
 Nodes (5): 2.4.1 Maksud Kadar Pertukaran Asing, 2.4.2 Pengiraan Kadar Pertukaran Asing, 2.4.3 Faktor Permintaan dan Penawaran Mata Wang Asing, 2.4.4 Penentuan Kadar Pertukaran Asing, 2.4.5 Kesan Perubahan Kadar Pertukaran Asing
 
 ### Community 225 - "1.2 Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi"
-Cohesion: 0.25
-Nodes (8): 1.2.1 Masalah Asas Ekonomi, 1.2.2 Sistem Ekonomi, 1.2.3 Penyelesaian Masalah Asas Mengikut Sistem, 1.2.4 Ekonomi Islam, 1.2 Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi, Pasaran, Pengenalan kepada Ekonomi, Tingkatan 4
+Cohesion: 0.33
+Nodes (6): 1.2.1 Masalah Asas Ekonomi, 1.2.2 Sistem Ekonomi, 1.2.3 Penyelesaian Masalah Asas Mengikut Sistem, 1.2.4 Ekonomi Islam, 1.2 Sistem Ekonomi dan Penyelesaian Masalah Asas Ekonomi, Pengenalan kepada Ekonomi
 
 ### Community 226 - "2.3 Imbangan Pembayaran"
-Cohesion: 0.13
-Nodes (14): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI), 2.1 Globalisasi, 2.3.1 Komposisi Dagangan Malaysia, 2.3.2 Maksud Imbangan Pembayaran, 2.3.3 Akaun Semasa (+6 more)
+Cohesion: 0.33
+Nodes (6): 2.3.1 Komposisi Dagangan Malaysia, 2.3.2 Maksud Imbangan Pembayaran, 2.3.3 Akaun Semasa, 2.3.4 Defisit dan Lebihan Akaun Semasa, 2.3.5 Sebab dan Implikasi Defisit dan Lebihan, 2.3 Imbangan Pembayaran
 
 ### Community 227 - "2.4 Kadar Pertukaran Asing"
 Cohesion: 0.33
@@ -1551,8 +1549,8 @@ Cohesion: 0.40
 Nodes (4): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI)
 
 ### Community 264 - "Save My SPM — the whole project, explained"
-Cohesion: 0.12
-Nodes (16): 10. Search, 12. Design system & CSS, 13. Content tooling, 14. Tests, build, deploy, 17. Recipes (the short versions), 18. If you are an agent picking this up cold, 1. What the thing is, 2. The numbers that are true today (+8 more)
+Cohesion: 0.13
+Nodes (15): 12. Design system & CSS, 13. Content tooling, 14. Tests, build, deploy, 17. Recipes (the short versions), 18. If you are an agent picking this up cold, 1. What the thing is, 2. The numbers that are true today, 3. Repo map (+7 more)
 
 ### Community 265 - "1.2-quadratic-functions.md"
 Cohesion: 0.40
@@ -1854,10 +1852,6 @@ Nodes (12): Contoh Berpandu: Kanta Pembesar, Contoh Berpandu: Pembesaran, Imej y
 Cohesion: 0.15
 Nodes (12): Aplikasi Cermin Cekung, Aplikasi Cermin Cembung, Cermin Cekung, Cermin Cekung vs Cembung, Cermin Cembung, Cermin yang Melengkung, Imej yang Dibentuk oleh Cermin Cekung, Imej yang Dibentuk oleh Cermin Cembung (+4 more)
 
-### Community 415 - "quiz-choices.js"
-Cohesion: 0.31
-Nodes (7): correctIndex(), placeCorrect(), shuffleQuestion(), shuffleQuestions(), targetLetters(), mulberry32(), shuffleWithSeed()
-
 ### Community 416 - "physics-t4/2.5-momentum.md"
 Cohesion: 0.17
 Nodes (11): Applications of Momentum, Collisions, Explosions, Learning Standards (2.5), Principle of Conservation of Momentum, Summary, What Is Momentum?, Worked Example: Bullet and Gun (+3 more)
@@ -1964,7 +1958,7 @@ Nodes (9): Angle of Incidence and Angle of Reflection, Applications of Reflectio
 
 ### Community 442 - "6.4-thin-lens-formula.md"
 Cohesion: 0.20
-Nodes (9): Beyond Ray Diagrams, Determining Focal Length Experimentally, Learning Standards (6.4), Sign Convention, Summary, Worked Example: A Moving Image, Worked Example: Concave Lens, Worked Example: Convex Lens, Object Beyond 2F (+1 more)
+Nodes (9): Beyond Ray Diagrams, Determining Focal Length Experimentally, Learning Standards (6.4), Sign Convention, Summary, Worked Example: A Moving Image, Worked Example: Concave Lens, Worked Example: Convex Lens, Object Between F and 2F (+1 more)
 
 ### Community 443 - "1.1-kuantiti-fizik.md"
 Cohesion: 0.20
@@ -1988,7 +1982,7 @@ Nodes (9): Aplikasi Pantulan Gelombang, Contoh Berpandu: Gema Kedua, Contoh Berp
 
 ### Community 448 - "6.4-rumus-kanta-nipis.md"
 Cohesion: 0.20
-Nodes (9): Contoh Berpandu: Imej yang Bergerak, Contoh Berpandu: Kanta Cekung, Contoh Berpandu: Kanta Cembung, Objek Dalam F, Contoh Berpandu: Kanta Cembung, Objek Melebihi 2F, Konvensyen Tanda, Lebih Daripada Rajah Sinar, Menentukan Panjang Fokus Secara Eksperimen, Ringkasan (+1 more)
+Nodes (9): Contoh Berpandu: Imej yang Bergerak, Contoh Berpandu: Kanta Cekung, Contoh Berpandu: Kanta Cembung, Objek Antara F dan 2F, Contoh Berpandu: Kanta Cembung, Objek Dalam F, Konvensyen Tanda, Lebih Daripada Rajah Sinar, Menentukan Panjang Fokus Secara Eksperimen, Ringkasan (+1 more)
 
 ### Community 449 - "1.2-scientific-investigation.md"
 Cohesion: 0.22
@@ -2022,10 +2016,6 @@ Nodes (8): Apakah Inersia?, Contoh Berpandu: Jisim dan Pecutan, Inersia dalam Ke
 Cohesion: 0.22
 Nodes (8): Berat dan Graviti, Contoh Berpandu: Angkasawan di Bulan, Contoh Berpandu: Planet Tidak Dikenali, Contoh Berpandu: Sut Angkasawan, Jisim vs Berat, Mengapa $g$ Berbeza, Ringkasan, Standard Pembelajaran (2.8)
 
-### Community 457 - "ChapterCard.jsx"
-Cohesion: 0.52
-Nodes (4): BookmarkButton(), ChapterCard(), preloadChapter(), preloadChapterPage()
-
 ### Community 458 - "TreeDiagram.jsx"
 Cohesion: 0.52
 Nodes (4): TreeDiagram(), TreeNodes(), parseTree(), 8.3 Note diagrams
@@ -2036,17 +2026,17 @@ Nodes (4): TreeDiagram(), TreeNodes(), parseTree(), 8.3 Note diagrams
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `ClozePaper` to `MarkdownRenderer.jsx`, `Landing.jsx`, `SectionLabel`, `react`, `TreeDiagram.jsx`, `App.jsx`, `spotlight-card.jsx`, `package.json`, `annotations.js`, `useCalloutReveal.js`, `EconChart.jsx`, `Chapter.jsx`, `topical-study.jsx`, `hooks.js`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
-- **Should `gen-physics-svgs.mjs` be split into smaller, more focused modules?**
-  _Cohesion score 0.055523085914669784 - nodes in this community are weakly interconnected._
-- **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`?**
+- **Why does `react` connect `ClozePaper` to `MarkdownRenderer.jsx`, `Landing.jsx`, `SectionLabel`, `react`, `TreeDiagram.jsx`, `App.jsx`, `useCalloutReveal.js`, `package.json`, `annotations.js`, `EconChart.jsx`, `topical-study.jsx`, `Chapter.jsx`?**
   _High betweenness centrality (0.004) - this node is a cross-community bridge._
+- **Should `gen-physics-svgs.mjs` be split into smaller, more focused modules?**
+  _Cohesion score 0.056261343012704176 - nodes in this community are weakly interconnected._
+- **Why does `Save My SPM — the whole project, explained` connect `Save My SPM — the whole project, explained` to `MarkdownRenderer.jsx`, `SectionLabel`, `react`, `Save My SPM`, `App.jsx`, `annotations.js`, `vite.config.js`, `Chapter.jsx`?**
+  _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `Landing.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.0946938775510204 - nodes in this community are weakly interconnected._
-- **Why does `SectionLabel()` connect `SectionLabel` to `Landing.jsx`, `ClozePaper`, `react`, `topics.js`, `topical-study.jsx`, `Chapter.jsx`?**
+  _Cohesion score 0.08116883116883117 - nodes in this community are weakly interconnected._
+- **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`?**
   _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` be split into smaller, more focused modules?**
   _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._
-- **Should `react` be split into smaller, more focused modules?**
-  _Cohesion score 0.14260249554367202 - nodes in this community are weakly interconnected._
+- **Should `ClozePaper` be split into smaller, more focused modules?**
+  _Cohesion score 0.11207729468599034 - nodes in this community are weakly interconnected._

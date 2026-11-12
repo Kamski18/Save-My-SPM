@@ -15,8 +15,8 @@ Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm Bk Cf E
 Rf Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og`.split(/\s+/),
 )
 
-// Abbreviations that decompose into element symbols but are not formulas.
-const NOT_FORMULAS = new Set(['SI', 'BP', 'UV', 'IV', 'PT', 'SPM', 'CSDS', 'DNA', 'RNA', 'NMR', 'MRI'])
+// Words that decompose into element symbols but are not formulas.
+const NOT_FORMULAS = new Set(['SI', 'BP', 'UV', 'IV', 'PT', 'SPM', 'CSDS', 'DNA', 'RNA', 'NMR', 'MRI', 'PVC', 'Can'])
 
 const isDigit = (c) => c !== undefined && c >= '0' && c <= '9'
 
@@ -41,7 +41,11 @@ function parseFormula(token) {
   }
 
   function unit(coeff) {
-    if (coeff) while (isDigit(token[i])) i++
+    if (coeff) {
+      while (isDigit(token[i])) i++
+      // Variable hydrate: Fe2O3.xH2O
+      if ((token[i] === 'x' || token[i] === 'n') && /[A-Z]/.test(token[i + 1])) i++
+    }
     if (token[i] === '(' || token[i] === '[') {
       // A physical state belongs to the formula, not to a group.
       const state = /^\((s|l|g|aq)\)/.exec(token.slice(i))
@@ -80,6 +84,8 @@ function parseFormula(token) {
     if (token[i] === '+' || token[i] === '-') {
       st.charge = true
       i++
+      // General formulas write the last part as `+2` / `-2`, e.g. CnH2n+2.
+      while (isDigit(token[i])) i++
     }
     return true
   }
@@ -95,9 +101,13 @@ function parseFormula(token) {
       } else if (/[A-Z]/.test(c) || c === '(' || c === '[') {
         if (!unit(false)) return false
       } else if (c === 'x' || c === 'n') {
-        // Unknown subscript in a general formula, e.g. NOx.
+        // Unknown subscript in a general formula, e.g. NOx, CnH2n+2.
         i++
         st.digits++
+        if (token[i] === '+' || token[i] === '-') {
+          i++
+          while (isDigit(token[i])) i++
+        }
       } else return false
     }
   }
@@ -119,18 +129,23 @@ const isFormula = (token) => {
 }
 
 // Punctuation belongs to the sentence, not the formula.
-const TAIL = '.,;:!?)]}' + '*_"'
-const LEAD = '([{' + '*_"'
+const TAIL = '.,;:!?*_"'
+const LEAD = '*_"'
 
 function peel(raw) {
   let lead = ''
   let tail = ''
   let tok = raw
+  const count = (s, re) => (s.match(re) || []).length
   for (;;) {
     const last = tok[tok.length - 1]
     if (tok && TAIL.includes(last)) {
-      // Keep a bracket that closes a group the token opened, e.g. Zn(NO3)2.
-      if (/[)\]]/.test(last) && (tok.match(/\(/g) || []).length >= (tok.match(/\)/g) || []).length) break
+      tail = last + tail
+      tok = tok.slice(0, -1)
+      continue
+    }
+    // A bracket that closes a group the token opened belongs to it, e.g. Fe(OH)2.
+    if (tok && /[)\]]/.test(last) && count(tok, /[)\]]/g) > count(tok, /[(\[]/g)) {
       tail = last + tail
       tok = tok.slice(0, -1)
       continue
@@ -145,23 +160,54 @@ function peel(raw) {
   return { lead, tok, tail }
 }
 
+// `(ZnO)` — a bracket pair wrapping the whole token is prose punctuation.
+function unwrap(token) {
+  if (!/[([{]/.test(token[0])) return null
+  const close = { '(': ')', '[': ']', '{': '}' }[token[0]]
+  let depth = 0
+  for (let i = 0; i < token.length; i++) {
+    if (token[i] === token[0]) depth++
+    else if (token[i] === close && --depth === 0) return i === token.length - 1 ? token.slice(1, -1) : null
+  }
+  return null
+}
+
+// Resolve a piece to the formula inside it, keeping its punctuation aside.
+function formulaOf(raw) {
+  const { lead, tok, tail } = peel(raw)
+  if (parses(tok)) return { lead, body: tok, tail }
+  const inner = tok && unwrap(tok)
+  if (inner && parses(inner)) return { lead: lead + tok[0], body: inner, tail: tok[tok.length - 1] + tail }
+  return null
+}
+
 // Convert one piece of prose (no code spans, links or table pipes).
 function convertPiece(text) {
   const pieces = text.split(/(\s+)/).filter((piece) => piece !== '')
   const out = []
   let i = 0
 
-  const spaceOrPlus = (piece) => /^\s+$/.test(piece) || piece === '+'
+  const isSpace = (piece) => /^\s+$/.test(piece)
+  const neighbour = (k, step) => {
+    let j = k + step
+    while (j >= 0 && j < pieces.length && isSpace(pieces[j])) j += step
+    return j
+  }
+  const arrowAt = (k) => {
+    if (k < 0 || k >= pieces.length || isSpace(pieces[k])) return false
+    const t = peel(pieces[k])
+    return isArrow(t.tok) && !t.lead && !t.tail
+  }
 
   while (i < pieces.length) {
-    if (spaceOrPlus(pieces[i])) {
+    if (isSpace(pieces[i]) || pieces[i] === '+') {
       out.push(pieces[i])
       i++
       continue
     }
 
-    const first = peel(pieces[i])
-    if (first.tok && !first.tail && (parses(first.tok) || isArrow(first.tok))) {
+    const first = formulaOf(pieces[i])
+    if (first && !first.lead && !first.tail) {
       // Equation: formulas joined by `+` around at least one arrow.
       const body = []
       let lastArrow = -1
@@ -171,7 +217,7 @@ function convertPiece(text) {
       let j = i
       while (j < pieces.length) {
         const piece = pieces[j]
-        if (/^\s+$/.test(piece)) {
+        if (isSpace(piece)) {
           j++
           continue
         }
@@ -181,23 +227,23 @@ function convertPiece(text) {
           j++
           continue
         }
-        const t = peel(piece)
-        if (isArrow(t.tok) && !t.lead && !t.tail) {
-          body.push(t.tok)
+        if (arrowAt(j)) {
+          body.push(peel(piece).tok)
           lastArrow = body.length - 1
           end = j
           j++
           continue
         }
         // A charge written apart from its ion: `SO4 2-`.
-        if (isCharge(t.tok) && lastFormula === body.length - 1) {
-          body[lastFormula] += '^' + t.tok
+        if (isCharge(peel(piece).tok) && lastFormula === body.length - 1) {
+          body[lastFormula] += '^' + peel(piece).tok
           end = j
           j++
           continue
         }
-        if (!parses(t.tok)) break
-        body.push(t.tok)
+        const t = formulaOf(piece)
+        if (!t || t.lead) break
+        body.push(t.body)
         lastFormula = body.length - 1
         end = j
         j++
@@ -207,15 +253,18 @@ function convertPiece(text) {
         }
       }
       if (lastArrow >= 0 && lastFormula > lastArrow && !/^(?:\+|->)$/.test(body[0])) {
-        out.push(first.lead + '$\\ce{' + body.join(' ') + '}$' + tail)
+        out.push('$\\ce{' + body.join(' ') + '}$' + tail)
         i = end + 1
         continue
       }
     }
 
-    const t = peel(pieces[i])
-    if (isFormula(t.tok)) {
-      out.push(t.lead + '$\\ce{' + t.tok + '}$' + t.tail)
+    // Stay out of half-written equations: `n C2H4 -> (-C2H4-)n` reads worse
+    // with only part of it converted.
+    const stuckToArrow = arrowAt(neighbour(i, -1)) || arrowAt(neighbour(i, 1))
+    const f = formulaOf(pieces[i])
+    if (f && isFormula(f.body) && !stuckToArrow) {
+      out.push(f.lead + '$\\ce{' + f.body + '}$' + f.tail)
     } else {
       out.push(pieces[i])
     }
@@ -245,6 +294,12 @@ if (process.argv.includes('--test')) {
     ['KSCN gives a blood-red solution (or K4Fe(CN)6 gives a dark blue precipitate).', '$\\ce{KSCN}$ gives a blood-red solution (or $\\ce{K4Fe(CN)6}$ gives a dark blue precipitate).',],
     ['CSDS is the Chemical Safety Data Sheet.', 'CSDS is the Chemical Safety Data Sheet.',],
     ['STP: 0 C and 1 atm.', 'STP: 0 C and 1 atm.',],
+    ['Hot Can, thermite welding of rails, hot packs.', 'Hot Can, thermite welding of rails, hot packs.',],
+    ['Polyethene, PVC, nylon.', 'Polyethene, PVC, nylon.',],
+    ['Anode Fe -> Fe2+ + 2e-; Fe(OH)2 oxidised to Fe2O3.xH2O.', 'Anode $\\ce{Fe -> Fe2+ + 2e-}$; $\\ce{Fe(OH)2}$ oxidised to $\\ce{Fe2O3.xH2O}$.',],
+    ['2CH3COOH + Mg -> (CH3COO)2Mg + H2.', '$\\ce{2CH3COOH + Mg -> (CH3COO)2Mg + H2}$.',],
+    ['n C2H4 -> (-C2H4-)n at 200 C.', 'n C2H4 -> (-C2H4-)n at 200 C.',],
+    ['CnH2n+2; CnH2n-2; NOx.', '$\\ce{CnH2n+2}$; $\\ce{CnH2n-2}$; $\\ce{NOx}$.',],
   ]
   let failed = 0
   for (const [input, expected] of cases) {

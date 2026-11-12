@@ -605,7 +605,7 @@
           ],
           "answer": 0,
           "difficulty": "easy",
-          "a": "log_b A = c means b^c = A."
+          "a": "$\\log_b A = c$ means $b^c = A$."
         },
         {
           "q": "Find log₃ 81.",
@@ -665,7 +665,7 @@
           ],
           "answer": 0,
           "difficulty": "easy",
-          "a": "logₐ (m^k) = k logₐ m."
+          "a": "$\\log_a (m^k) = k\\log_a m$."
         },
         {
           "q": "Solve log₅ x = 2.",
@@ -908,7 +908,7 @@
           "a": "45 = 9 × 5 = 3² × 5, so logₐ 45 = 2m + n."
         },
         {
-          "q": "Solve 3^(x+1) = 5^(x-1) for x.",
+          "q": "Solve $3^{x+1} = 5^{x-1}$ for $x$.",
           "choices": [
             "x = (log 5 + log 3)/(log 3 - log 5)",
             "x = (log 5 - log 3)/(log 3 + log 5)",

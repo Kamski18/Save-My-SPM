@@ -158,8 +158,16 @@ export function normalizeMarkdown(children) {
     })
 }
 
+// A lone `180.` is an ordered-list marker, so a one-number answer rendered as
+// an empty numbered list (`<ol start="180"><li></li></ol>`). Escape the dot;
+// a list item with no text after the marker has nothing to lose.
+function escapeLoneNumbers(text) {
+  if (typeof text !== 'string') return text
+  return text.replace(/^\s*(\d+)\.\s*$/gm, '$1\\.')
+}
+
 export function preprocessMarkdown(children) {
   return preprocessRomanLists(
-    preprocessCustomCommands(preprocessImageSizes(normalizeMarkdown(children))),
+    escapeLoneNumbers(preprocessCustomCommands(preprocessImageSizes(normalizeMarkdown(children)))),
   )
 }

@@ -69,7 +69,7 @@
         },
         {
           "q": "Identify the oxidising and reducing agents in 2Mg + CO2 -> 2MgO + C.",
-          "a": "Oxidising agent: CO2; reducing agent: Mg.",
+          "a": "Oxidising agent: $\\ce{CO2}$; reducing agent: Mg.",
           "choices": [
             "Oxidising agent: CO2; reducing agent: Mg",
             "Oxidising agent: Mg; reducing agent: CO2",
@@ -124,7 +124,7 @@
         },
         {
           "q": "Write the half equations for acidified KMnO4 and KI reacting.",
-          "a": "MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O; 2I- -> I2 + 2e-.",
+          "a": "$\\ce{MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O}$; $\\ce{2I- -> I2 + 2e-}$.",
           "choices": [
             "MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O and 2I- -> I2 + 2e-",
             "MnO4- + 4H+ + 3e- -> MnO2 + 2H2O and 2I- -> I2 + 2e-",
@@ -135,7 +135,7 @@
         },
         {
           "q": "What colour changes occur in KMnO4 and KI in the U-tube experiment?",
-          "a": "KMnO4 purple to colourless; KI colourless to brown.",
+          "a": "$\\ce{KMnO4}$ purple to colourless; $\\ce{KI}$ colourless to brown.",
           "choices": [
             "KMnO4 changes from purple to colourless; KI changes from colourless to brown",
             "KMnO4 changes from colourless to purple; KI changes from brown to colourless",
@@ -146,7 +146,7 @@
         },
         {
           "q": "How is Fe2+ converted to Fe3+ and confirmed?",
-          "a": "Add bromine water; add NaOH to get a brown precipitate.",
+          "a": "Add bromine water; add $\\ce{NaOH}$ to get a brown precipitate.",
           "choices": [
             "Add bromine water to oxidise Fe2+ to Fe3+, then add NaOH to form a brown precipitate",
             "Add zinc powder to reduce Fe2+ to Fe3+, then add NaOH to form a green precipitate",
@@ -157,7 +157,7 @@
         },
         {
           "q": "How is Fe3+ converted to Fe2+?",
-          "a": "Add zinc powder; NaOH gives a green precipitate.",
+          "a": "Add zinc powder; $\\ce{NaOH}$ gives a green precipitate.",
           "choices": [
             "Add zinc powder, which reduces Fe3+ to Fe2+; NaOH then gives a green precipitate",
             "Add bromine water, which oxidises Fe3+ to Fe2+; NaOH then gives a brown precipitate",
@@ -168,7 +168,7 @@
         },
         {
           "q": "What happens when zinc is placed in copper(II) nitrate?",
-          "a": "Blue colour fades, brown copper deposited, zinc becomes thinner: Zn + Cu2+ -> Zn2+ + Cu.",
+          "a": "Blue colour fades, brown copper deposited, zinc becomes thinner: $\\ce{Zn + Cu2+ -> Zn2+ + Cu}$.",
           "choices": [
             "The blue colour fades, brown copper is deposited and the zinc becomes thinner: Zn + Cu2+ -> Zn2+ + Cu",
             "The blue colour deepens and copper dissolves: Cu + Zn2+ -> Cu2+ + Zn",
@@ -179,7 +179,7 @@
         },
         {
           "q": "What is observed when chlorine water is added to KBr?",
-          "a": "Solution turns brown (Br2 formed); Cl2 is reduced.",
+          "a": "Solution turns brown (Br2 formed); $\\ce{Cl2}$ is reduced.",
           "choices": [
             "The solution turns brown because Br2 is formed and Cl2 is reduced",
             "The solution turns colourless because Br2 is oxidised",
@@ -201,7 +201,7 @@
         },
         {
           "q": "Define electrode potential.",
-          "a": "Potential difference when an equilibrium is established between metal M and its aqueous Mn+ ions in a half-cell.",
+          "a": "Potential difference when an equilibrium is established between metal M and its aqueous $\\ce{Mn+}$ ions in a half-cell.",
           "choices": [
             "The potential difference when an equilibrium is established between a metal M and its aqueous Mn+ ions in a half-cell",
             "The current produced when a metal is placed in water",
@@ -278,7 +278,7 @@
         },
         {
           "q": "Write the cell notation of the Daniell cell.",
-          "a": "Zn(s) | Zn2+(aq) || Cu2+(aq) | Cu(s).",
+          "a": "Zn(s) | $\\ce{Zn2+(aq)}$ || $\\ce{Cu2+(aq)}$ | Cu(s).",
           "choices": [
             "Zn(s) | Zn2+(aq) || Cu2+(aq) | Cu(s)",
             "Cu(s) | Cu2+(aq) || Zn2+(aq) | Zn(s)",
@@ -355,7 +355,7 @@
         },
         {
           "q": "Why does the blue colour not change when copper electrodes are used in CuSO4?",
-          "a": "Rate of copper ionising at the anode equals rate of Cu2+ discharged at the cathode.",
+          "a": "Rate of copper ionising at the anode equals rate of $\\ce{Cu2+}$ discharged at the cathode.",
           "choices": [
             "The rate at which copper ionises at the anode equals the rate at which Cu2+ is discharged at the cathode",
             "Copper ions are not discharged at the cathode",
@@ -377,7 +377,7 @@
         },
         {
           "q": "Describe electroplating an iron ring with copper.",
-          "a": "Iron ring is cathode, copper is anode, CuSO4 is electrolyte; Cu2+ deposited on the ring.",
+          "a": "Iron ring is cathode, copper is anode, $\\ce{CuSO4}$ is electrolyte; $\\ce{Cu2+}$ deposited on the ring.",
           "choices": [
             "The iron ring is the cathode, copper is the anode and CuSO4 is the electrolyte; Cu2+ is deposited on the ring",
             "The iron ring is the anode, copper is the cathode and CuSO4 is the electrolyte; copper dissolves from the ring",
@@ -421,7 +421,7 @@
         },
         {
           "q": "Write the half equations at the anode and cathode in aluminium extraction.",
-          "a": "Anode: 2O2- -> O2 + 4e-; cathode: Al3+ + 3e- -> Al.",
+          "a": "Anode: $\\ce{2O2- -> O2 + 4e-}$; cathode: $\\ce{Al3+ + 3e- -> Al}$.",
           "choices": [
             "Anode: 2O2- -> O2 + 4e-; cathode: Al3+ + 3e- -> Al",
             "Anode: Al3+ + 3e- -> Al; cathode: 2O2- -> O2 + 4e-",
@@ -432,7 +432,7 @@
         },
         {
           "q": "State the three zone reactions in the blast furnace.",
-          "a": "C + O2 -> CO2; C + CO2 -> 2CO; Fe2O3 + 3CO -> 2Fe + 3CO2.",
+          "a": "$\\ce{C + O2 -> CO2}$; $\\ce{C + CO2 -> 2CO}$; $\\ce{Fe2O3 + 3CO -> 2Fe + 3CO2}$.",
           "choices": [
             "C + O2 -> CO2; C + CO2 -> 2CO; Fe2O3 + 3CO -> 2Fe + 3CO2",
             "C + O2 -> CO; C + CO2 -> CO; Fe2O3 + CO -> Fe + CO2",
@@ -443,7 +443,7 @@
         },
         {
           "q": "What is the function of limestone in the blast furnace?",
-          "a": "Decomposes to CaO that reacts with SiO2 to form slag, removing impurities.",
+          "a": "Decomposes to $\\ce{CaO}$ that reacts with $\\ce{SiO2}$ to form slag, removing impurities.",
           "choices": [
             "It decomposes to calcium oxide, which reacts with silicon dioxide to form slag and remove impurities",
             "It reacts with iron oxide to produce iron metal",
@@ -454,7 +454,7 @@
         },
         {
           "q": "Write the thermite reaction.",
-          "a": "Fe2O3 + 2Al -> Al2O3 + 2Fe.",
+          "a": "$\\ce{Fe2O3 + 2Al -> Al2O3 + 2Fe}$.",
           "choices": [
             "Fe2O3 + 2Al -> Al2O3 + 2Fe",
             "Fe2O3 + 3Al -> Al2O3 + 3Fe",
@@ -476,7 +476,7 @@
         },
         {
           "q": "Describe the rusting mechanism.",
-          "a": "Anode Fe -> Fe2+ + 2e-; cathode O2 + 2H2O + 4e- -> 4OH-; Fe(OH)2 oxidised to Fe2O3.xH2O.",
+          "a": "Anode $\\ce{Fe -> Fe2+ + 2e-}$; cathode $\\ce{O2 + 2H2O + 4e- -> 4OH-}$; $\\ce{Fe(OH)2}$ oxidised to $\\ce{Fe2O3.xH2O}$.",
           "choices": [
             "Anode: Fe -> Fe2+ + 2e-; cathode: O2 + 2H2O + 4e- -> 4OH-; Fe(OH)2 is oxidised to Fe2O3.xH2O",
             "Anode: O2 + 2H2O + 4e- -> 4OH-; cathode: Fe -> Fe2+ + 2e-; Fe(OH)2 is reduced to Fe",
@@ -509,7 +509,7 @@
         },
         {
           "q": "What is the function of K3Fe(CN)6 and phenolphthalein in the rusting experiment?",
-          "a": "K3Fe(CN)6 gives blue with Fe2+; phenolphthalein turns pink with OH-.",
+          "a": "$\\ce{K3Fe(CN)6}$ gives blue with $\\ce{Fe2+}$; phenolphthalein turns pink with $\\ce{OH-}$.",
           "choices": [
             "K3Fe(CN)6 gives a blue colour with Fe2+; phenolphthalein turns pink with OH-",
             "K3Fe(CN)6 gives a pink colour with OH-; phenolphthalein turns blue with Fe2+",
@@ -834,7 +834,7 @@
         },
         {
           "q": "State five characteristics of a homologous series.",
-          "a": "Same general formula, same functional group, same chemical properties, differ by CH2, gradual physical property change.",
+          "a": "Same general formula, same functional group, same chemical properties, differ by $\\ce{CH2}$, gradual physical property change.",
           "choices": [
             "Same general formula, same functional group, same chemical properties, successive members differ by CH2 and physical properties change gradually",
             "Different general formulae, different functional groups and completely different chemical properties",
@@ -845,7 +845,7 @@
         },
         {
           "q": "Write the general formulae of alkane, alkene, alkyne, alcohol, carboxylic acid.",
-          "a": "CnH2n+2; CnH2n; CnH2n-2; CnH2n+1OH; CnH2n+1COOH.",
+          "a": "$\\ce{CnH2n+2}$; $\\ce{CnH2n}$; $\\ce{CnH2n-2}$; $\\ce{CnH2n+1OH}$; $\\ce{CnH2n+1COOH}$.",
           "choices": [
             "Alkane: CnH2n+2; alkene: CnH2n; alkyne: CnH2n-2; alcohol: CnH2n+1OH; carboxylic acid: CnH2n+1COOH",
             "Alkane: CnH2n; alkene: CnH2n+2; alkyne: CnH2n-2; alcohol: CnH2n+1OH; carboxylic acid: CnH2n+1COOH",
@@ -867,7 +867,7 @@
         },
         {
           "q": "Why does n start at 0 for carboxylic acids?",
-          "a": "The carboxyl group already contains one carbon; HCOOH is the first member.",
+          "a": "The carboxyl group already contains one carbon; $\\ce{HCOOH}$ is the first member.",
           "choices": [
             "The carboxyl group already contains one carbon atom, so HCOOH is the first member",
             "The carboxyl group contains no carbon atom, so n must start at 0",
@@ -900,7 +900,7 @@
         },
         {
           "q": "Why are alkanes unreactive?",
-          "a": "Strong C-C and C-H single bonds need much energy to break.",
+          "a": "Strong $\\ce{C-C}$ and $\\ce{C-H}$ single bonds need much energy to break.",
           "choices": [
             "Strong C-C and C-H single bonds need much energy to break",
             "The bonds are weak and break easily at room temperature",
@@ -911,7 +911,7 @@
         },
         {
           "q": "Write the equation for complete combustion of propane.",
-          "a": "C3H8 + 5O2 -> 3CO2 + 4H2O.",
+          "a": "$\\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}$.",
           "choices": [
             "C3H8 + 5O2 -> 3CO2 + 4H2O",
             "C3H8 + 4O2 -> 3CO2 + 4H2O",
@@ -944,7 +944,7 @@
         },
         {
           "q": "Name the products formed when methane reacts with chlorine in stages.",
-          "a": "Chloromethane, dichloromethane, trichloromethane, tetrachloromethane (with HCl each time).",
+          "a": "Chloromethane, dichloromethane, trichloromethane, tetrachloromethane (with $\\ce{HCl}$ each time).",
           "choices": [
             "Chloromethane, dichloromethane, trichloromethane and tetrachloromethane, with HCl formed each time",
             "Only chloromethane and hydrogen gas",
@@ -999,7 +999,7 @@
         },
         {
           "q": "State the conditions for hydration of ethene.",
-          "a": "Steam, H3PO4 catalyst, 300 C, 60 atm.",
+          "a": "Steam, $\\ce{H3PO4}$ catalyst, 300 C, 60 atm.",
           "choices": [
             "Steam, H3PO4 catalyst, 300 °C and 60 atm",
             "Nickel catalyst at 180 °C",
@@ -1021,7 +1021,7 @@
         },
         {
           "q": "Write the equation for polymerisation of ethene and give conditions.",
-          "a": "n C2H4 -> (-C2H4-)n at 200 C and 1200 atm.",
+          "a": "$\\ce{n C2H4 -> (-C2H4-)n}$ at 200 C and 1200 atm.",
           "choices": [
             "n C2H4 -> (-C2H4-)n at 200 °C and 1200 atm",
             "n C2H4 -> (-C2H4-)n at 25 °C and 1 atm",
@@ -1032,7 +1032,7 @@
         },
         {
           "q": "How do you distinguish hexane and hexene?",
-          "a": "Add bromine water or acidified KMnO4; hexene decolourises them, hexane does not.",
+          "a": "Add bromine water or acidified $\\ce{KMnO4}$; hexene decolourises them, hexane does not.",
           "choices": [
             "Add bromine water or acidified KMnO4; hexene decolourises them while hexane does not",
             "Add water; hexene dissolves while hexane does not",
@@ -1043,7 +1043,7 @@
         },
         {
           "q": "Give the equation for fermentation of glucose.",
-          "a": "C6H12O6 -> 2C2H5OH + 2CO2 (zymase).",
+          "a": "$\\ce{C6H12O6 -> 2C2H5OH + 2CO2}$ (zymase).",
           "choices": [
             "C6H12O6 -> 2C2H5OH + 2CO2 in the presence of zymase",
             "C6H12O6 -> 6CO2 + 6H2O in the presence of zymase",
@@ -1076,7 +1076,7 @@
         },
         {
           "q": "Write the equation for dehydration of ethanol.",
-          "a": "C2H5OH -> C2H4 + H2O (porcelain chips).",
+          "a": "$\\ce{C2H5OH -> C2H4 + H2O}$ (porcelain chips).",
           "choices": [
             "C2H5OH -> C2H4 + H2O with porcelain chips",
             "C2H5OH -> C2H6 + H2O with porcelain chips",
@@ -1109,7 +1109,7 @@
         },
         {
           "q": "Write the equations of ethanoic acid with Mg, Na2CO3 and CuO.",
-          "a": "2CH3COOH + Mg -> (CH3COO)2Mg + H2; 2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2; 2CH3COOH + CuO -> (CH3COO)2Cu + H2O.",
+          "a": "$\\ce{2CH3COOH + Mg -> (CH3COO)2Mg + H2}$; $\\ce{2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2}$; $\\ce{2CH3COOH + CuO -> (CH3COO)2Cu + H2O}$.",
           "choices": [
             "2CH3COOH + Mg -> (CH3COO)2Mg + H2; 2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2; 2CH3COOH + CuO -> (CH3COO)2Cu + H2O",
             "CH3COOH + Mg -> CH3COOMg + H2; CH3COOH + Na2CO3 -> CH3COONa + H2O + CO2; CH3COOH + CuO -> CH3COOCu + H2O",
@@ -1120,7 +1120,7 @@
         },
         {
           "q": "What is esterification? Give an example.",
-          "a": "Carboxylic acid + alcohol -> ester + water with conc. H2SO4; CH3COOH + C2H5OH -> CH3COOC2H5 + H2O.",
+          "a": "Carboxylic acid + alcohol → ester + water with conc. $\\ce{H2SO4}$; $\\ce{CH3COOH + C2H5OH -> CH3COOC2H5 + H2O}$.",
           "choices": [
             "Carboxylic acid + alcohol -> ester + water with concentrated H2SO4; CH3COOH + C2H5OH -> CH3COOC2H5 + H2O",
             "Carboxylic acid + alcohol -> ester + hydrogen with concentrated H2SO4; CH3COOH + C2H5OH -> CH3COOC2H5 + H2",
@@ -1424,7 +1424,7 @@
         },
         {
           "q": "Which substances release heat when dissolved in water in Activity 3A?",
-          "a": "NaOH and anhydrous CaCl2 (exothermic); NH4NO3 and Na2S2O3 absorb heat.",
+          "a": "$\\ce{NaOH}$ and anhydrous $\\ce{CaCl2}$ (exothermic); $\\ce{NH4NO3}$ and $\\ce{Na2S2O3}$ absorb heat.",
           "choices": [
             "NaOH and anhydrous CaCl2 release heat; NH4NO3 and Na2S2O3 absorb heat",
             "NH4NO3 and Na2S2O3 release heat; NaOH and anhydrous CaCl2 absorb heat",
@@ -1578,7 +1578,7 @@
         },
         {
           "q": "Will replacing CuSO4 with Cu(NO3)2 change the heat of displacement?",
-          "a": "No; the ionic equation Cu2+ is the same.",
+          "a": "No; the ionic equation $\\ce{Cu2+}$ is the same.",
           "choices": [
             "No, because the ionic equation involves the same Cu2+ ions",
             "Yes, because nitrate ions react with copper",
@@ -1655,7 +1655,7 @@
         },
         {
           "q": "How does heat of combustion of alcohols vary with carbon number?",
-          "a": "Increases; each CH2 adds nearly the same amount.",
+          "a": "Increases; each $\\ce{CH2}$ adds nearly the same amount.",
           "choices": [
             "It increases because each CH2 group adds almost the same amount of heat",
             "It decreases because the alcohols become less reactive",
@@ -2000,7 +2000,7 @@
         },
         {
           "q": "Write the equation for the polymerisation of ethene.",
-          "a": "n CH2=CH2 -> (-CH2-CH2-)n.",
+          "a": "$\\ce{n CH2=CH2 -> (-CH2-CH2-)n}$.",
           "choices": [
             "n CH2=CH2 -> (-CH2-CH2-)n",
             "n CH2=CH2 -> (-CH=CH-)n + n H2",
@@ -2011,7 +2011,7 @@
         },
         {
           "q": "How does condensation polymerisation differ from addition polymerisation?",
-          "a": "Needs at least two monomers with two functional groups and releases a small molecule such as water or HCl.",
+          "a": "Needs at least two monomers with two functional groups and releases a small molecule such as water or $\\ce{HCl}$.",
           "choices": [
             "Condensation polymerisation needs at least two monomers with two functional groups and releases a small molecule such as water or HCl",
             "Condensation polymerisation uses one monomer with a C=C double bond and releases no small molecule",
@@ -2088,7 +2088,7 @@
         },
         {
           "q": "How does acid coagulate latex?",
-          "a": "H+ neutralises the negative charge on the protein membrane, particles collide, membrane breaks and polymers combine.",
+          "a": "$\\ce{H+}$ neutralises the negative charge on the protein membrane, particles collide, membrane breaks and polymers combine.",
           "choices": [
             "H+ neutralises the negative charge on the protein membrane, so the particles collide, the membrane breaks and the polymers combine",
             "H+ adds a negative charge to the membrane and prevents collision",
@@ -2099,7 +2099,7 @@
         },
         {
           "q": "How does ammonia prevent coagulation?",
-          "a": "OH- neutralises the acid from bacteria so the membrane stays negatively charged.",
+          "a": "$\\ce{OH-}$ neutralises the acid from bacteria so the membrane stays negatively charged.",
           "choices": [
             "OH- neutralises the acid produced by bacteria so the membrane stays negatively charged",
             "OH- adds a positive charge to the membrane and causes coagulation",
@@ -2463,7 +2463,7 @@
         },
         {
           "q": "How are unsaturated fats converted into saturated fats?",
-          "a": "Hydrogenation: H2 with Ni catalyst in hot oil.",
+          "a": "Hydrogenation: $\\ce{H2}$ with Ni catalyst in hot oil.",
           "choices": [
             "Hydrogenation with H2 and a nickel catalyst in hot oil",
             "Hydrolysis with water and an acid catalyst",
@@ -2540,7 +2540,7 @@
         },
         {
           "q": "Write the general equation for saponification.",
-          "a": "Oil/fat + concentrated alkali -> soap + glycerol.",
+          "a": "Oil/fat + concentrated alkali → soap + glycerol.",
           "choices": [
             "Oil or fat + concentrated alkali -> soap + glycerol",
             "Oil or fat + water -> soap + glycerol",
@@ -2551,7 +2551,7 @@
         },
         {
           "q": "Which alkali is used for potassium palmitate soap?",
-          "a": "Potassium hydroxide, KOH.",
+          "a": "Potassium hydroxide, $\\ce{KOH}$.",
           "choices": [
             "Potassium hydroxide, KOH",
             "Sodium hydroxide, NaOH",
@@ -2595,7 +2595,7 @@
         },
         {
           "q": "Why does soap form scum in hard water?",
-          "a": "Soap anions react with Ca2+ and Mg2+ to form insoluble calcium/magnesium stearate.",
+          "a": "Soap anions react with $\\ce{Ca2+}$ and $\\ce{Mg2+}$ to form insoluble calcium/magnesium stearate.",
           "choices": [
             "Soap anions react with Ca2+ and Mg2+ to form insoluble calcium and magnesium stearate",
             "Soap reacts with water to form insoluble hydrogen gas",
@@ -2606,7 +2606,7 @@
         },
         {
           "q": "Why is detergent effective in hard water?",
-          "a": "Detergent anions form soluble salts with Ca2+ and Mg2+.",
+          "a": "Detergent anions form soluble salts with $\\ce{Ca2+}$ and $\\ce{Mg2+}$.",
           "choices": [
             "Detergent anions form soluble salts with Ca2+ and Mg2+, so no scum forms",
             "Detergent anions form insoluble salts with Ca2+ and Mg2+",

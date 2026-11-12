@@ -871,7 +871,7 @@
         },
         {
           "q": "State the Avogadro constant.",
-          "a": "6.02 x 10^23 mol^-1.",
+          "a": "$6.02 \\times 10^{23}$ mol$^{-1}$.",
           "choices": [
             "6.02 × 10^23 mol^-1",
             "6.02 × 10^22 mol^-1",
@@ -882,7 +882,7 @@
         },
         {
           "q": "How many atoms are in 0.2 mol of Mg?",
-          "a": "1.204 x 10^23 atoms.",
+          "a": "$1.204 \\times 10^{23}$ atoms.",
           "choices": [
             "1.204 × 10^23 atoms",
             "1.204 × 10^22 atoms",
@@ -893,7 +893,7 @@
         },
         {
           "q": "How many oxygen atoms are in 2 mol of O2?",
-          "a": "2.408 x 10^24 atoms.",
+          "a": "$2.408 \\times 10^{24}$ atoms.",
           "choices": [
             "2.408 × 10^24 atoms",
             "1.204 × 10^24 atoms",
@@ -904,7 +904,7 @@
         },
         {
           "q": "Define molar mass.",
-          "a": "The mass of one mole of substance (g mol^-1).",
+          "a": "The mass of one mole of substance (g mol$^{-1}$).",
           "choices": [
             "The mass of one mole of a substance in g mol^-1",
             "The mass of one molecule of a substance in g",
@@ -970,7 +970,7 @@
         },
         {
           "q": "How many molecules are in 672 cm3 of H2 at STP?",
-          "a": "1.806 x 10^22.",
+          "a": "$1.806 \\times 10^{22}$.",
           "choices": [
             "1.806 × 10^22",
             "1.806 × 10^23",
@@ -992,7 +992,7 @@
         },
         {
           "q": "1.35 g Al combines with 1.2 g O. Find the empirical formula.",
-          "a": "Al2O3.",
+          "a": "$\\ce{Al2O3}$.",
           "choices": [
             "Al2O3",
             "AlO",
@@ -1003,7 +1003,7 @@
         },
         {
           "q": "A compound has empirical formula CH2 and RMM 56. Find the molecular formula.",
-          "a": "C4H8.",
+          "a": "$\\ce{C4H8}$.",
           "choices": [
             "C4H8",
             "C2H4",
@@ -1047,7 +1047,7 @@
         },
         {
           "q": "Why can the empirical formula of CuO not be found by heating copper in air?",
-          "a": "Copper is less reactive towards oxygen, so CuO is heated in hydrogen to remove oxygen.",
+          "a": "Copper is less reactive towards oxygen, so $\\ce{CuO}$ is heated in hydrogen to remove oxygen.",
           "choices": [
             "Copper is less reactive towards oxygen, so CuO is heated in hydrogen to remove oxygen",
             "Copper reacts too violently with oxygen in air",
@@ -1058,7 +1058,7 @@
         },
         {
           "q": "Write the formula of aluminium oxide using cross-change.",
-          "a": "Al2O3.",
+          "a": "$\\ce{Al2O3}$.",
           "choices": [
             "Al2O3",
             "AlO",
@@ -1102,7 +1102,7 @@
         },
         {
           "q": "Balance: Zn + AgNO3 -> Zn(NO3)2 + Ag.",
-          "a": "Zn + 2AgNO3 -> Zn(NO3)2 + 2Ag.",
+          "a": "$\\ce{Zn + 2AgNO3 -> Zn(NO3)2 + 2Ag}$.",
           "choices": [
             "Zn + 2AgNO3 -> Zn(NO3)2 + 2Ag",
             "Zn + AgNO3 -> Zn(NO3)2 + Ag",
@@ -1468,7 +1468,7 @@
         },
         {
           "q": "Write the equation for lithium with water.",
-          "a": "2Li + 2H2O -> 2LiOH + H2.",
+          "a": "$\\ce{2Li + 2H2O -> 2LiOH + H2}$.",
           "choices": [
             "2Li + 2H2O -> 2LiOH + H2",
             "Li + H2O -> LiOH + H2",
@@ -1479,7 +1479,7 @@
         },
         {
           "q": "Write the equation for sodium with chlorine.",
-          "a": "2Na + Cl2 -> 2NaCl.",
+          "a": "$\\ce{2Na + Cl2 -> 2NaCl}$.",
           "choices": [
             "2Na + Cl2 -> 2NaCl",
             "Na + Cl2 -> NaCl2",
@@ -1534,7 +1534,7 @@
         },
         {
           "q": "Write the equation for chlorine with water.",
-          "a": "Cl2 + H2O -> HCl + HOCl.",
+          "a": "$\\ce{Cl2 + H2O -> HCl + HOCl}$.",
           "choices": [
             "Cl2 + H2O -> HCl + HOCl",
             "Cl2 + H2O -> 2HCl + O2",
@@ -1578,7 +1578,7 @@
         },
         {
           "q": "Name the amphoteric oxide in Period 3.",
-          "a": "Aluminium oxide, Al2O3.",
+          "a": "Aluminium oxide, $\\ce{Al2O3}$.",
           "choices": [
             "Aluminium oxide, Al2O3",
             "Sodium oxide, Na2O",
@@ -1589,7 +1589,7 @@
         },
         {
           "q": "How do oxide properties change across Period 3?",
-          "a": "Basic -> amphoteric -> acidic.",
+          "a": "Basic → amphoteric → acidic.",
           "choices": [
             "Basic -> amphoteric -> acidic",
             "Acidic -> amphoteric -> basic",
@@ -1942,7 +1942,7 @@
         },
         {
           "q": "Write the half-equation for formation of Na+.",
-          "a": "Na -> Na+ + e-.",
+          "a": "$\\ce{Na -> Na+ + e-}$.",
           "choices": [
             "Na -> Na+ + e-",
             "Na+ + e- -> Na",
@@ -1953,7 +1953,7 @@
         },
         {
           "q": "Write the half-equation for formation of F-.",
-          "a": "F + e- -> F-.",
+          "a": "$\\ce{F + e- -> F-}$.",
           "choices": [
             "F + e- -> F-",
             "F- -> F + e-",
@@ -1975,7 +1975,7 @@
         },
         {
           "q": "Name the ions formed by aluminium and fluorine and the formula of the compound.",
-          "a": "Al3+ and F-; AlF3.",
+          "a": "$\\ce{Al3+}$ and $\\ce{F-}$; $\\ce{AlF3}$.",
           "choices": [
             "Al3+ and F-, giving AlF3",
             "Al+ and F-, giving AlF",
@@ -1997,7 +1997,7 @@
         },
         {
           "q": "State the three types of covalent bond with an example each.",
-          "a": "Single (Cl2), double (O2), triple (N2).",
+          "a": "Single $\\ce{(Cl2)}$, double $\\ce{(O2)}$, triple $\\ce{(N2)}$.",
           "choices": [
             "Single bond in Cl2, double bond in O2 and triple bond in N2",
             "Single bond in O2, double bond in N2 and triple bond in Cl2",
@@ -2096,7 +2096,7 @@
         },
         {
           "q": "Explain the formation of NH4+.",
-          "a": "Lone pair on N in NH3 is shared with H+ (no electrons) through a dative bond.",
+          "a": "Lone pair on N in $\\ce{NH3}$ is shared with $\\ce{H+}$ (no electrons) through a dative bond.",
           "choices": [
             "The lone pair on nitrogen in NH3 is shared with H+ to form a dative bond",
             "Nitrogen donates a proton to H+",
@@ -2217,7 +2217,7 @@
         },
         {
           "q": "Give a use of sodium bicarbonate and of glycerol.",
-          "a": "NaHCO3 in antacids; glycerol to moisturise skin.",
+          "a": "$\\ce{NaHCO3}$ in antacids; glycerol to moisturise skin.",
           "choices": [
             "Sodium bicarbonate is used in antacids; glycerol is used to moisturise skin",
             "Sodium bicarbonate is used as a fuel; glycerol is used as an antiseptic",
@@ -2419,7 +2419,7 @@
       "questions": [
         {
           "q": "Define an acid (Arrhenius).",
-          "a": "A substance that ionises in water to produce hydrogen ions, H+.",
+          "a": "A substance that ionises in water to produce hydrogen ions, $\\ce{H+}$.",
           "choices": [
             "A substance that ionises in water to produce hydrogen ions, H+",
             "A substance that accepts hydrogen ions, H+",
@@ -2430,7 +2430,7 @@
         },
         {
           "q": "Define an alkali.",
-          "a": "A base soluble in water that ionises to produce hydroxide ions, OH-.",
+          "a": "A base soluble in water that ionises to produce hydroxide ions, $\\ce{OH-}$.",
           "choices": [
             "A base that is soluble in water and ionises to produce hydroxide ions, OH-",
             "A base that is insoluble in water",
@@ -2441,7 +2441,7 @@
         },
         {
           "q": "What is the basicity of H2SO4 and CH3COOH?",
-          "a": "H2SO4 is diprotic (2); CH3COOH is monoprotic (1).",
+          "a": "$\\ce{H2SO4}$ is diprotic (2); $\\ce{CH3COOH}$ is monoprotic (1).",
           "choices": [
             "H2SO4 is diprotic (2); CH3COOH is monoprotic (1)",
             "H2SO4 is monoprotic (1); CH3COOH is diprotic (2)",
@@ -2452,7 +2452,7 @@
         },
         {
           "q": "Why does dry oxalic acid not turn blue litmus red?",
-          "a": "No water so no H+ ions; only molecules are present.",
+          "a": "No water so no $\\ce{H+}$ ions; only molecules are present.",
           "choices": [
             "There is no water, so no hydrogen ions, H+, are produced",
             "Oxalic acid is a weak base",
@@ -2463,7 +2463,7 @@
         },
         {
           "q": "Why can solid NaOH not turn red litmus blue?",
-          "a": "OH- ions are fixed in the lattice and cannot move freely without water.",
+          "a": "$\\ce{OH-}$ ions are fixed in the lattice and cannot move freely without water.",
           "choices": [
             "The hydroxide ions are fixed in the lattice and cannot move freely",
             "Solid sodium hydroxide is acidic",
@@ -2496,7 +2496,7 @@
         },
         {
           "q": "Why does ammonia have a lower pH than NaOH of the same concentration?",
-          "a": "It is a weak alkali that ionises partially, giving a lower [OH-].",
+          "a": "It is a weak alkali that ionises partially, giving a lower $\\ce{[OH-]}$.",
           "choices": [
             "Ammonia is a weak alkali that ionises partially, giving a lower concentration of OH-",
             "Ammonia is a strong alkali that ionises completely",
@@ -2507,7 +2507,7 @@
         },
         {
           "q": "Differentiate strong and weak acid.",
-          "a": "Strong acid ionises completely (high [H+], low pH); weak acid ionises partially (low [H+], higher pH).",
+          "a": "Strong acid ionises completely (high $\\ce{[H+]}$, low pH); weak acid ionises partially (low $\\ce{[H+]}$, higher pH).",
           "choices": [
             "A strong acid ionises completely, while a weak acid ionises partially",
             "A strong acid ionises partially, while a weak acid ionises completely",
@@ -2518,7 +2518,7 @@
         },
         {
           "q": "State the general equation of acid + metal carbonate.",
-          "a": "Acid + metal carbonate -> salt + water + carbon dioxide.",
+          "a": "Acid + metal carbonate → salt + water + carbon dioxide.",
           "choices": [
             "Acid + metal carbonate -> salt + water + carbon dioxide",
             "Acid + metal carbonate -> salt + hydrogen",
@@ -2573,7 +2573,7 @@
         },
         {
           "q": "Why is NaOH unsuitable for preparing a standard solution?",
-          "a": "It is hygroscopic and absorbs CO2, so its exact mass cannot be determined.",
+          "a": "It is hygroscopic and absorbs $\\ce{CO2}$, so its exact mass cannot be determined.",
           "choices": [
             "It is hygroscopic and absorbs carbon dioxide, so its exact mass cannot be determined",
             "It is too expensive to use in schools",
@@ -2595,7 +2595,7 @@
         },
         {
           "q": "Write the ionic equation for neutralisation.",
-          "a": "H+(aq) + OH-(aq) -> H2O(l).",
+          "a": "$\\ce{H+(aq) + OH-(aq) -> H2O(l)}$.",
           "choices": [
             "H+(aq) + OH-(aq) -> H2O(l)",
             "Na+(aq) + Cl-(aq) -> NaCl(s)",
@@ -2639,7 +2639,7 @@
         },
         {
           "q": "Define salt.",
-          "a": "An ionic compound formed when the H+ of an acid is replaced by a metal ion or NH4+.",
+          "a": "An ionic compound formed when the $\\ce{H+}$ of an acid is replaced by a metal ion or $\\ce{NH4+}$.",
           "choices": [
             "An ionic compound formed when the H+ of an acid is replaced by a metal ion or NH4+",
             "A covalent compound formed from two non-metal atoms",
@@ -2661,7 +2661,7 @@
         },
         {
           "q": "List the insoluble sulphates and chlorides.",
-          "a": "Sulphates: PbSO4, BaSO4, CaSO4. Chlorides: PbCl2, AgCl, Hg2Cl2.",
+          "a": "Sulphates: $\\ce{PbSO4}$, $\\ce{BaSO4}$, $\\ce{CaSO4}$. Chlorides: $\\ce{PbCl2}$, $\\ce{AgCl}$, $\\ce{Hg2Cl2}$.",
           "choices": [
             "Sulphates: PbSO4, BaSO4 and CaSO4; chlorides: PbCl2, AgCl and Hg2Cl2",
             "Sulphates: Na2SO4, K2SO4 and MgSO4; chlorides: NaCl, KCl and MgCl2",
@@ -2672,7 +2672,7 @@
         },
         {
           "q": "How is potassium chloride prepared?",
-          "a": "Titrate KOH with HCl using indicator, repeat without indicator, evaporate to saturation, cool, filter, rinse and dry.",
+          "a": "Titrate $\\ce{KOH}$ with $\\ce{HCl}$ using indicator, repeat without indicator, evaporate to saturation, cool, filter, rinse and dry.",
           "choices": [
             "Titrate KOH with HCl using an indicator, repeat without indicator, evaporate to saturation, cool, filter, rinse and dry",
             "Mix KOH and HCl, then evaporate the mixture to dryness directly",
@@ -2705,7 +2705,7 @@
         },
         {
           "q": "How is BaSO4 prepared and what is its ionic equation?",
-          "a": "Mix BaCl2 and Na2SO4 solutions, filter and rinse; Ba2+ + SO4 2- -> BaSO4.",
+          "a": "Mix $\\ce{BaCl2}$ and $\\ce{Na2SO4}$ solutions, filter and rinse; $\\ce{Ba2+ + SO4^2- -> BaSO4}$.",
           "choices": [
             "Mix BaCl2 and Na2SO4 solutions, filter and rinse; Ba2+ + SO4^2- -> BaSO4",
             "Mix BaCl2 and NaCl solutions, filter and rinse; Ba2+ + Cl- -> BaCl2",
@@ -2760,7 +2760,7 @@
         },
         {
           "q": "Which carbonates are not decomposed by heat?",
-          "a": "Na2CO3 and K2CO3.",
+          "a": "$\\ce{Na2CO3}$ and $\\ce{K2CO3}$.",
           "choices": [
             "Sodium carbonate and potassium carbonate",
             "Calcium carbonate and zinc carbonate",
@@ -2771,7 +2771,7 @@
         },
         {
           "q": "What is the colour change of residue when ZnCO3 is heated?",
-          "a": "Yellow when hot, white when cold (ZnO).",
+          "a": "Yellow when hot, white when cold $\\ce{(ZnO)}$.",
           "choices": [
             "Yellow when hot and white when cold",
             "White when hot and yellow when cold",
@@ -2793,7 +2793,7 @@
         },
         {
           "q": "Describe the test for sulphate ion.",
-          "a": "Add excess dilute HCl then BaCl2; white precipitate of BaSO4 forms.",
+          "a": "Add excess dilute $\\ce{HCl}$ then $\\ce{BaCl2}$; white precipitate of $\\ce{BaSO4}$ forms.",
           "choices": [
             "Add excess dilute HCl, then BaCl2; a white precipitate of BaSO4 forms",
             "Add AgNO3; a white precipitate of AgCl forms",
@@ -2815,7 +2815,7 @@
         },
         {
           "q": "Describe the brown ring test.",
-          "a": "Add dilute H2SO4 and FeSO4, then slowly pour conc. H2SO4 down the tube; a brown ring forms at the junction.",
+          "a": "Add dilute $\\ce{H2SO4}$ and $\\ce{FeSO4}$, then slowly pour conc. $\\ce{H2SO4}$ down the tube; a brown ring forms at the junction.",
           "choices": [
             "Add dilute H2SO4 and FeSO4, then slowly pour concentrated H2SO4 down the tube; a brown ring forms at the junction",
             "Add dilute HCl and BaCl2; a white precipitate forms",
@@ -2826,7 +2826,7 @@
         },
         {
           "q": "Which cation gives a blue precipitate that dissolves in excess ammonia to form a dark blue solution?",
-          "a": "Cu2+.",
+          "a": "$\\ce{Cu2+}$.",
           "choices": [
             "Cu2+",
             "Fe3+",
@@ -2837,7 +2837,7 @@
         },
         {
           "q": "Which cations give white precipitates soluble in excess NaOH?",
-          "a": "Zn2+, Al3+, Pb2+.",
+          "a": "$\\ce{Zn2+}$, $\\ce{Al3+}$, $\\ce{Pb2+}$.",
           "choices": [
             "Zn2+, Al3+ and Pb2+",
             "Cu2+, Fe2+ and Fe3+",
@@ -2848,7 +2848,7 @@
         },
         {
           "q": "How do you distinguish Al3+ from Pb2+?",
-          "a": "Add KI: Pb2+ gives a yellow precipitate; Al3+ gives none.",
+          "a": "Add $\\ce{KI}$: $\\ce{Pb2+}$ gives a yellow precipitate; $\\ce{Al3+}$ gives none.",
           "choices": [
             "Add KI: Pb2+ gives a yellow precipitate, while Al3+ gives none",
             "Add NaOH: both ions dissolve completely in excess alkali",
@@ -2859,7 +2859,7 @@
         },
         {
           "q": "What is the confirmatory test for Fe3+?",
-          "a": "KSCN gives a blood-red solution (or K4Fe(CN)6 gives a dark blue precipitate).",
+          "a": "$\\ce{KSCN}$ gives a blood-red solution (or $\\ce{K4Fe(CN)6}$ gives a dark blue precipitate).",
           "choices": [
             "KSCN gives a blood-red solution",
             "Nessler reagent gives a brown precipitate",
@@ -3257,7 +3257,7 @@
         },
         {
           "q": "State the manipulated, responding and fixed variables for the Na2S2O3 concentration experiment.",
-          "a": "Manipulated: concentration of Na2S2O3; responding: time for X to disappear; fixed: temperature, total volume, volume and concentration of H2SO4.",
+          "a": "Manipulated: concentration of $\\ce{Na2S2O3}$; responding: time for X to disappear; fixed: temperature, total volume, volume and concentration of $\\ce{H2SO4}$.",
           "choices": [
             "Manipulated: concentration of Na2S2O3; responding: time for X to disappear; fixed: temperature, total volume and the volume and concentration of H2SO4",
             "Manipulated: time for X to disappear; responding: concentration of Na2S2O3; fixed: temperature and total volume",
@@ -3334,7 +3334,7 @@
         },
         {
           "q": "How can you show MnO2 is a catalyst for H2O2?",
-          "a": "Glowing splinter relights faster with MnO2; its mass is unchanged after the reaction.",
+          "a": "Glowing splinter relights faster with $\\ce{MnO2}$; its mass is unchanged after the reaction.",
           "choices": [
             "A glowing splinter relights faster with MnO2, and the mass of MnO2 is unchanged afterwards",
             "The mass of MnO2 decreases after the reaction",
@@ -3378,7 +3378,7 @@
         },
         {
           "q": "What does a catalytic converter use?",
-          "a": "Platinum catalyst to convert CO, NOx and hydrocarbons to CO2, N2 and H2O.",
+          "a": "Platinum catalyst to convert $\\ce{CO}$, $\\ce{NOx}$ and hydrocarbons to $\\ce{CO2}$, $\\ce{N2}$ and $\\ce{H2O}$.",
           "choices": [
             "A platinum catalyst converts CO, NOx and hydrocarbons into CO2, N2 and H2O",
             "An iron catalyst converts CO into carbon and oxygen",
@@ -3840,7 +3840,7 @@
         },
         {
           "q": "Explain why photochromic glass darkens in sunlight.",
-          "a": "AgCl forms silver atoms which block light; CuCl catalyses the reverse in dim light.",
+          "a": "$\\ce{AgCl}$ forms silver atoms which block light; $\\ce{CuCl}$ catalyses the reverse in dim light.",
           "choices": [
             "Silver chloride forms silver atoms that block light, while copper chloride catalyses the reverse reaction in dim light",
             "The glass melts and becomes opaque in sunlight",
