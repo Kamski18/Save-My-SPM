@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { Bookmark, Eraser } from 'lucide-react'
 import { useBookmarks } from '../lib/hooks'
 import {
@@ -127,7 +128,11 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
     close()
   }
 
-  return (
+  // Portalled to <body>: `.topic-card` uses `content-visibility: auto`, which
+  // makes every topic a containing block for its fixed descendants. Left inside
+  // the note, "fixed" meant fixed to the topic — the toolbar then sat thousands
+  // of pixels below the viewport on a phone instead of above the selection.
+  return createPortal(
     <div
       data-no-anchor
       role="toolbar"
@@ -203,6 +208,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
           Remove
         </button>
       ) : null}
-    </div>
+    </div>,
+    document.body,
   )
 }
