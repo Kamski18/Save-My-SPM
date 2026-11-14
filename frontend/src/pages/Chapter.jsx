@@ -46,6 +46,11 @@ const TABS = [
   { id: 'flash', label: 'Flashcards', icon: Layers },
 ]
 
+// The note language picks the heading language too, so a BM body never sits
+// under an English title. Chapters without a BM title stay English.
+const titleIn = (item, lang) =>
+  lang === 'bm' && item?.titleBm ? item.titleBm : item?.title
+
 
 
 const COPY = {
@@ -246,7 +251,7 @@ const TopicNotes = memo(function TopicNotes({
           {copy.topic} {String(topic.id).padStart(2, '0')}
         </SectionLabel>
         <h2 className="mt-2 max-w-3xl text-balance font-serif text-[1.65rem] leading-[1.15] tracking-[-0.025em] text-graphite dark:text-paper md:text-[1.9rem]">
-          {topic.title}
+          {titleIn(topic, lang)}
         </h2>
       </div>
       {show ? (
@@ -535,6 +540,11 @@ export default function Chapter() {
     chapter?.questions?.length || catalogChapter.topicQuizCount || view.questionCount || 0
   const flashcardCount = chapter?.flashcards?.length ?? view.flashcardCount ?? 0
   const subjectName = meta.name.en || meta.name.bm
+  const positionTitle =
+    titleIn(
+      topics.find((topic) => String(topic.id) === String(position?.topic)),
+      noteLang,
+    ) || position?.title
 
   const toc = (
     <ul className="space-y-0">
@@ -555,7 +565,7 @@ export default function Chapter() {
               <span className="pt-0.5 text-[10px] font-semibold tabular-nums opacity-60">
                 {String(topic.id).padStart(2, '0')}
               </span>
-              <span>{topic.title}</span>
+              <span>{titleIn(topic, noteLang)}</span>
             </a>
           </li>
         )
@@ -602,7 +612,7 @@ export default function Chapter() {
               </div>
 
               <h1 className="mt-3 text-balance font-serif text-[2.4rem] leading-[1.02] tracking-[-0.035em] text-graphite dark:text-white sm:text-4xl lg:text-5xl">
-                {view.title}
+                {titleIn(view, noteLang)}
               </h1>
               <p className="mt-3 max-w-2xl text-[15px] leading-7 text-graphite-soft dark:text-white/60">
                 {view.blurb}
@@ -634,7 +644,7 @@ export default function Chapter() {
                 >
                   <Bookmark className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span className="max-w-[10rem] truncate">
-                    {copy.continue} · {position.title}
+                    {copy.continue} · {positionTitle}
                   </span>
                 </button>
               )}
@@ -794,7 +804,7 @@ export default function Chapter() {
                         {String(view.id).padStart(2, '0')}
                       </div>
                       <h1 className="print-title mt-2 font-serif text-3xl font-semibold text-graphite">
-                        {view.title}
+                        {titleIn(view, noteLang)}
                       </h1>
                       {view.blurb && (
                         <p className="print-blurb mt-2 text-sm text-graphite-soft">{view.blurb}</p>
@@ -921,7 +931,7 @@ export default function Chapter() {
                       {copy.prev}
                     </span>
                     <span className="mt-0.5 block truncate text-[13px] font-semibold text-graphite dark:text-paper">
-                      {prev.title}
+                      {titleIn(prev, noteLang)}
                     </span>
                   </span>
                 </Link>
@@ -940,7 +950,7 @@ export default function Chapter() {
                       {copy.next}
                     </span>
                     <span className="mt-0.5 block truncate text-[13px] font-semibold text-graphite dark:text-paper">
-                      {next.title}
+                      {titleIn(next, noteLang)}
                     </span>
                   </span>
                   <ArrowRight

@@ -11,17 +11,20 @@
       "id": 1,
       "slug": "chapter-1-measurement",
       "title": "Measurement",
+      "titleBm": "Pengukuran",
       "blurb": "Base and derived quantities, S.I. units, scalars and vectors, reading graphs and writing a complete scientific report.",
       "topics": [
         {
           "id": 1.1,
           "title": "Physical Quantities",
+          "titleBm": "Kuantiti Fizik",
           "notesFileBm": "physics-t4/bm/1.1-kuantiti-fizik.md",
           "notesFile": "physics-t4/1.1-physical-quantities.md"
         },
         {
           "id": 1.2,
           "title": "Scientific Investigation",
+          "titleBm": "Penyiasatan Ilmiah",
           "notesFileBm": "physics-t4/bm/1.2-penyiasatan-ilmiah.md",
           "notesFile": "physics-t4/1.2-scientific-investigation.md"
         }
@@ -290,53 +293,62 @@
       "id": 2,
       "slug": "chapter-2-force-and-motion-i",
       "title": "Force and Motion I",
+      "titleBm": "Daya dan Gerakan I",
       "blurb": "Distance and displacement, speed and velocity, acceleration, motion graphs, free fall, inertia, momentum, force, impulse and weight.",
       "topics": [
         {
           "id": 2.1,
           "title": "Linear Motion",
+          "titleBm": "Gerakan Linear",
           "notesFileBm": "physics-t4/bm/2.1-gerakan-linear.md",
           "notesFile": "physics-t4/2.1-linear-motion.md"
         },
         {
           "id": 2.2,
           "title": "Linear Motion Graphs",
+          "titleBm": "Graf Gerakan Linear",
           "notesFileBm": "physics-t4/bm/2.2-graf-gerakan-linear.md",
           "notesFile": "physics-t4/2.2-linear-motion-graphs.md"
         },
         {
           "id": 2.3,
           "title": "Free Fall Motion",
+          "titleBm": "Gerakan Jatuh Bebas",
           "notesFileBm": "physics-t4/bm/2.3-gerakan-jatuh-bebas.md",
           "notesFile": "physics-t4/2.3-free-fall-motion.md"
         },
         {
           "id": 2.4,
           "title": "Inertia",
+          "titleBm": "Inersia",
           "notesFileBm": "physics-t4/bm/2.4-inersia.md",
           "notesFile": "physics-t4/2.4-inertia.md"
         },
         {
           "id": 2.5,
           "title": "Momentum",
+          "titleBm": "Momentum",
           "notesFileBm": "physics-t4/bm/2.5-momentum.md",
           "notesFile": "physics-t4/2.5-momentum.md"
         },
         {
           "id": 2.6,
           "title": "Force",
+          "titleBm": "Daya",
           "notesFileBm": "physics-t4/bm/2.6-daya.md",
           "notesFile": "physics-t4/2.6-force.md"
         },
         {
           "id": 2.7,
           "title": "Impulse and Impulsive Force",
+          "titleBm": "Impuls dan Daya Impuls",
           "notesFileBm": "physics-t4/bm/2.7-impuls-dan-daya-impuls.md",
           "notesFile": "physics-t4/2.7-impulse-and-impulsive-force.md"
         },
         {
           "id": 2.8,
           "title": "Weight",
+          "titleBm": "Berat",
           "notesFileBm": "physics-t4/bm/2.8-berat.md",
           "notesFile": "physics-t4/2.8-weight.md"
         }
@@ -610,23 +622,27 @@
       "id": 3,
       "slug": "chapter-3-gravitation",
       "title": "Gravitation",
+      "titleBm": "Kegravitian",
       "blurb": "Newton's universal law of gravitation, gravitational field strength, Kepler's three laws, satellites and escape velocity.",
       "topics": [
         {
           "id": 3.1,
           "title": "Newton's Universal Law of Gravitation",
+          "titleBm": "Hukum Kegravitian Semesta Newton",
           "notesFileBm": "physics-t4/bm/3.1-hukum-gravitasi-semesta-newton.md",
           "notesFile": "physics-t4/3.1-newtons-universal-law-of-gravitation.md"
         },
         {
           "id": 3.2,
           "title": "Kepler's Laws",
+          "titleBm": "Hukum Kepler",
           "notesFileBm": "physics-t4/bm/3.2-hukum-kepler.md",
           "notesFile": "physics-t4/3.2-keplers-laws.md"
         },
         {
           "id": 3.3,
           "title": "Man-made Satellites",
+          "titleBm": "Satelit Buatan",
           "notesFileBm": "physics-t4/bm/3.3-satelit-buatan.md",
           "notesFile": "physics-t4/3.3-man-made-satellites.md"
         }
@@ -915,29 +931,34 @@
       "id": 4,
       "slug": "chapter-4-heat",
       "title": "Heat",
+      "titleBm": "Haba",
       "blurb": "Thermal equilibrium, specific heat capacity, specific latent heat and the three gas laws.",
       "topics": [
         {
           "id": 4.1,
           "title": "Thermal Equilibrium",
+          "titleBm": "Keseimbangan Termal",
           "notesFileBm": "physics-t4/bm/4.1-keseimbangan-termal.md",
           "notesFile": "physics-t4/4.1-thermal-equilibrium.md"
         },
         {
           "id": 4.2,
           "title": "Specific Heat Capacity",
+          "titleBm": "Muatan Haba Tentu",
           "notesFileBm": "physics-t4/bm/4.2-muatan-haba-tentu.md",
           "notesFile": "physics-t4/4.2-specific-heat-capacity.md"
         },
         {
           "id": 4.3,
           "title": "Specific Latent Heat",
+          "titleBm": "Haba Pendam Tentu",
           "notesFileBm": "physics-t4/bm/4.3-haba-pendam-tentu.md",
           "notesFile": "physics-t4/4.3-specific-latent-heat.md"
         },
         {
           "id": 4.4,
           "title": "Gas Laws",
+          "titleBm": "Hukum Gas",
           "notesFileBm": "physics-t4/bm/4.4-hukum-gas.md",
           "notesFile": "physics-t4/4.4-gas-laws.md"
         }
@@ -1231,47 +1252,55 @@
       "id": 5,
       "slug": "chapter-5-waves",
       "title": "Waves",
+      "titleBm": "Gelombang",
       "blurb": "Wave properties, damping and resonance, reflection, refraction, diffraction, interference and the electromagnetic spectrum.",
       "topics": [
         {
           "id": 5.1,
           "title": "Fundamentals of Waves",
+          "titleBm": "Asas Gelombang",
           "notesFileBm": "physics-t4/bm/5.1-asas-gelombang.md",
           "notesFile": "physics-t4/5.1-fundamentals-of-waves.md"
         },
         {
           "id": 5.2,
           "title": "Damping and Resonance",
+          "titleBm": "Pelembapan dan Resonans",
           "notesFileBm": "physics-t4/bm/5.2-pelembapan-dan-resonans.md",
           "notesFile": "physics-t4/5.2-damping-and-resonance.md"
         },
         {
           "id": 5.3,
           "title": "Reflection of Waves",
+          "titleBm": "Pantulan Gelombang",
           "notesFileBm": "physics-t4/bm/5.3-pantulan-gelombang.md",
           "notesFile": "physics-t4/5.3-reflection-of-waves.md"
         },
         {
           "id": 5.4,
           "title": "Refraction of Waves",
+          "titleBm": "Pembiasan Gelombang",
           "notesFileBm": "physics-t4/bm/5.4-pembiasan-gelombang.md",
           "notesFile": "physics-t4/5.4-refraction-of-waves.md"
         },
         {
           "id": 5.5,
           "title": "Diffraction of Waves",
+          "titleBm": "Pembelauan Gelombang",
           "notesFileBm": "physics-t4/bm/5.5-pembelauan-gelombang.md",
           "notesFile": "physics-t4/5.5-diffraction-of-waves.md"
         },
         {
           "id": 5.6,
           "title": "Interference of Waves",
+          "titleBm": "Interferens Gelombang",
           "notesFileBm": "physics-t4/bm/5.6-interferens-gelombang.md",
           "notesFile": "physics-t4/5.6-interference-of-waves.md"
         },
         {
           "id": 5.7,
           "title": "Electromagnetic Waves",
+          "titleBm": "Gelombang Elektromagnet",
           "notesFileBm": "physics-t4/bm/5.7-gelombang-elektromagnet.md",
           "notesFile": "physics-t4/5.7-electromagnetic-waves.md"
         }
@@ -1559,41 +1588,48 @@
       "id": 6,
       "slug": "chapter-6-light-and-optics",
       "title": "Light and Optics",
+      "titleBm": "Cahaya dan Optik",
       "blurb": "Refraction and refractive index, total internal reflection, lenses, the thin lens formula, optical instruments and spherical mirrors.",
       "topics": [
         {
           "id": 6.1,
           "title": "Refraction of Light",
+          "titleBm": "Pembiasan Cahaya",
           "notesFileBm": "physics-t4/bm/6.1-pembiasan-cahaya.md",
           "notesFile": "physics-t4/6.1-refraction-of-light.md"
         },
         {
           "id": 6.2,
           "title": "Total Internal Reflection",
+          "titleBm": "Pantulan Dalam Total",
           "notesFileBm": "physics-t4/bm/6.2-pantulan-dalam-total.md",
           "notesFile": "physics-t4/6.2-total-internal-reflection.md"
         },
         {
           "id": 6.3,
           "title": "Image Formation by Lenses",
+          "titleBm": "Pembentukan Imej oleh Kanta",
           "notesFileBm": "physics-t4/bm/6.3-pembentukan-imej-oleh-kanta.md",
           "notesFile": "physics-t4/6.3-image-formation-by-lenses.md"
         },
         {
           "id": 6.4,
           "title": "Thin Lens Formula",
+          "titleBm": "Rumus Kanta Nipis",
           "notesFileBm": "physics-t4/bm/6.4-rumus-kanta-nipis.md",
           "notesFile": "physics-t4/6.4-thin-lens-formula.md"
         },
         {
           "id": 6.5,
           "title": "Optical Instruments",
+          "titleBm": "Instrumen Optik",
           "notesFileBm": "physics-t4/bm/6.5-instrumen-optik.md",
           "notesFile": "physics-t4/6.5-optical-instruments.md"
         },
         {
           "id": 6.6,
           "title": "Image Formation by Spherical Mirrors",
+          "titleBm": "Pembentukan Imej oleh Cermin Sfera",
           "notesFileBm": "physics-t4/bm/6.6-pembentukan-imej-oleh-cermin-sfera.md",
           "notesFile": "physics-t4/6.6-image-formation-by-spherical-mirrors.md"
         }

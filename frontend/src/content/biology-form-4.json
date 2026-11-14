@@ -1,0 +1,602 @@
+{
+  "subject": "biology",
+  "form": "form-4",
+  "language": "en",
+  "dlp": true,
+  "title": "Biology Form 4 (KSSM)",
+  "description": "Form 4 Biology notes for KSSM (DLP), following the Ministry of Education textbook chapter by chapter. Each chapter has notes, practice questions and flashcards.",
+  "format": "markdown",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "bab-1-introduction-to-biology-and-laboratory-rules",
+      "title": "Introduction to Biology and Laboratory Rules",
+      "titleBm": "Pengenalan kepada Biologi dan Peraturan Makmal",
+      "blurb": "What biology is, the fields and careers it opens, laboratory safety and waste management, how biologists communicate data, and how a scientific investigation is carried out.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Fields and Careers in Biology",
+          "titleBm": "Bidang dan Kerjaya dalam Biologi",
+          "notesFile": "biology-t4/1.1-fields-and-careers-in-biology.md"
+        },
+        {
+          "id": "1.2",
+          "title": "Safety and Rules in Biology Laboratory",
+          "titleBm": "Keselamatan dan Peraturan dalam Makmal Biologi",
+          "notesFile": "biology-t4/1.2-safety-and-rules-in-biology-laboratory.md"
+        },
+        {
+          "id": "1.3",
+          "title": "Communicating in Biology",
+          "titleBm": "Berkomunikasi dalam Biologi",
+          "notesFile": "biology-t4/1.3-communicating-in-biology.md"
+        },
+        {
+          "id": "1.4",
+          "title": "Scientific Investigation in Biology",
+          "titleBm": "Penyiasatan Ilmiah dalam Biologi",
+          "notesFile": "biology-t4/1.4-scientific-investigation-in-biology.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 2,
+      "slug": "bab-2-cell-biology-and-organisation",
+      "title": "Cell Biology and Organisation",
+      "titleBm": "Biologi Sel dan Organisasi",
+      "blurb": "Cell structure and organelles, how unicellular and multicellular organisms carry out living processes, and how cells are organised into tissues, organs and systems.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Cell Structure and Function",
+          "titleBm": "Struktur dan Fungsi Sel",
+          "notesFile": "biology-t4/2.1-cell-structure-and-function.md"
+        },
+        {
+          "id": "2.2",
+          "title": "Living Processes in Unicellular Organisms",
+          "titleBm": "Proses Hidup dalam Organisma Unisel",
+          "notesFile": "biology-t4/2.2-living-processes-in-unicellular-organisms.md"
+        },
+        {
+          "id": "2.3",
+          "title": "Living Processes in Multicellular Organisms",
+          "titleBm": "Proses Hidup dalam Organisma Multisel",
+          "notesFile": "biology-t4/2.3-living-processes-in-multicellular-organisms.md"
+        },
+        {
+          "id": "2.4",
+          "title": "Levels of Organisation in Multicellular Organisms",
+          "titleBm": "Aras Organisasi dalam Organisma Multisel",
+          "notesFile": "biology-t4/2.4-levels-of-organisation-in-multicellular-organisms.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 3,
+      "slug": "bab-3-movement-of-substances-across-a-plasma-membrane",
+      "title": "Movement of Substances across a Plasma Membrane",
+      "titleBm": "Pergerakan Bahan Merentasi Membran Plasma",
+      "blurb": "The fluid mosaic model, passive and active transport, osmosis in plant and animal cells, and how the same principles are used in food preservation and kidney dialysis.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Structure of Plasma Membrane",
+          "titleBm": "Struktur Membran Plasma",
+          "notesFile": "biology-t4/3.1-structure-of-plasma-membrane.md"
+        },
+        {
+          "id": "3.2",
+          "title": "Concept of Movement of Substances across a Plasma Membrane",
+          "titleBm": "Konsep Pergerakan Bahan Merentasi Membran Plasma",
+          "notesFile": "biology-t4/3.2-concept-of-movement-of-substances-across-a-plasma-membrane.md"
+        },
+        {
+          "id": "3.3",
+          "title": "Movement of Substances across a Plasma Membrane in Living Organisms",
+          "titleBm": "Pergerakan Bahan Merentasi Membran Plasma dalam Organisma Hidup",
+          "notesFile": "biology-t4/3.3-movement-of-substances-across-a-plasma-membrane-in-living-organisms.md"
+        },
+        {
+          "id": "3.4",
+          "title": "Movement of Substances across a Plasma Membrane and its Application in Daily Life",
+          "titleBm": "Pergerakan Bahan Merentasi Membran Plasma dan Aplikasinya dalam Kehidupan Harian",
+          "notesFile": "biology-t4/3.4-movement-of-substances-across-a-plasma-membrane-and-its-application-in-daily-life.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 4,
+      "slug": "bab-4-chemical-composition-in-a-cell",
+      "title": "Chemical Composition in a Cell",
+      "titleBm": "Komposisi Kimia dalam Sel",
+      "blurb": "Water, carbohydrates, proteins, lipids and nucleic acids: their building blocks, structures, properties and roles inside the cell.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Water",
+          "titleBm": "Air",
+          "notesFile": "biology-t4/4.1-water.md"
+        },
+        {
+          "id": "4.2",
+          "title": "Carbohydrates",
+          "titleBm": "Karbohidrat",
+          "notesFile": "biology-t4/4.2-carbohydrates.md"
+        },
+        {
+          "id": "4.3",
+          "title": "Proteins",
+          "titleBm": "Protein",
+          "notesFile": "biology-t4/4.3-proteins.md"
+        },
+        {
+          "id": "4.4",
+          "title": "Lipids",
+          "titleBm": "Lipid",
+          "notesFile": "biology-t4/4.4-lipids.md"
+        },
+        {
+          "id": "4.5",
+          "title": "Nucleic Acids",
+          "titleBm": "Asid Nukleik",
+          "notesFile": "biology-t4/4.5-nucleic-acids.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 5,
+      "slug": "bab-5-metabolism-and-enzymes",
+      "title": "Metabolism and Enzymes",
+      "titleBm": "Metabolisme dan Enzim",
+      "blurb": "Anabolism and catabolism, the properties of enzymes, the lock-and-key and induced-fit ideas, and the factors that change enzyme activity.",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Metabolism",
+          "titleBm": "Metabolisme",
+          "notesFile": "biology-t4/5.1-metabolism.md"
+        },
+        {
+          "id": "5.2",
+          "title": "Enzymes",
+          "titleBm": "Enzim",
+          "notesFile": "biology-t4/5.2-enzymes.md"
+        },
+        {
+          "id": "5.3",
+          "title": "Application of Enzymes in Daily Life",
+          "titleBm": "Aplikasi Enzim dalam Kehidupan Harian",
+          "notesFile": "biology-t4/5.3-application-of-enzymes-in-daily-life.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 6,
+      "slug": "bab-6-cell-division",
+      "title": "Cell Division",
+      "titleBm": "Pembahagian Sel",
+      "blurb": "Why cells divide, the cell cycle, mitosis and meiosis compared stage by stage, and what happens when cell division goes wrong.",
+      "topics": [
+        {
+          "id": "6.1",
+          "title": "Cell Division",
+          "titleBm": "Pembahagian Sel",
+          "notesFile": "biology-t4/6.1-cell-division.md"
+        },
+        {
+          "id": "6.2",
+          "title": "Cell Cycle and Mitosis",
+          "titleBm": "Kitaran Sel dan Mitosis",
+          "notesFile": "biology-t4/6.2-cell-cycle-and-mitosis.md"
+        },
+        {
+          "id": "6.3",
+          "title": "Meiosis",
+          "titleBm": "Meiosis",
+          "notesFile": "biology-t4/6.3-meiosis.md"
+        },
+        {
+          "id": "6.4",
+          "title": "Issues of Cell Division on Human Health",
+          "titleBm": "Isu Pembahagian Sel terhadap Kesihatan Manusia",
+          "notesFile": "biology-t4/6.4-issues-of-cell-division-on-human-health.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 7,
+      "slug": "bab-7-cellular-respiration",
+      "title": "Cellular Respiration",
+      "titleBm": "Respirasi Sel",
+      "blurb": "How cells release energy from glucose: the overall equation, aerobic respiration with and without oxygen, and fermentation in yeast and muscle.",
+      "topics": [
+        {
+          "id": "7.1",
+          "title": "Energy Production through Cellular Respiration",
+          "titleBm": "Penghasilan Tenaga melalui Respirasi Sel",
+          "notesFile": "biology-t4/7.1-energy-production-through-cellular-respiration.md"
+        },
+        {
+          "id": "7.2",
+          "title": "Aerobic Respiration",
+          "titleBm": "Respirasi Aerob",
+          "notesFile": "biology-t4/7.2-aerobic-respiration.md"
+        },
+        {
+          "id": "7.3",
+          "title": "Fermentation",
+          "titleBm": "Penapaian",
+          "notesFile": "biology-t4/7.3-fermentation.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 8,
+      "slug": "bab-8-respiratory-systems-in-humans-and-animals",
+      "title": "Respiratory Systems in Humans and Animals",
+      "titleBm": "Sistem Respirasi dalam Manusia dan Haiwan",
+      "blurb": "Respiratory surfaces and organs across the animal kingdom, the mechanism of breathing in humans, gaseous exchange in the alveolus, and respiratory health issues.",
+      "topics": [
+        {
+          "id": "8.1",
+          "title": "Types of Respiratory System",
+          "titleBm": "Jenis Sistem Respirasi",
+          "notesFile": "biology-t4/8.1-types-of-respiratory-system.md"
+        },
+        {
+          "id": "8.2",
+          "title": "Mechanisms of Breathing",
+          "titleBm": "Mekanisme Pernafasan",
+          "notesFile": "biology-t4/8.2-mechanisms-of-breathing.md"
+        },
+        {
+          "id": "8.3",
+          "title": "Gaseous Exchange in Humans",
+          "titleBm": "Pertukaran Gas dalam Manusia",
+          "notesFile": "biology-t4/8.3-gaseous-exchange-in-humans.md"
+        },
+        {
+          "id": "8.4",
+          "title": "Health Issues Related to the Human Respiratory System",
+          "titleBm": "Isu Kesihatan Berkaitan Sistem Respirasi Manusia",
+          "notesFile": "biology-t4/8.4-health-issues-related-to-the-human-respiratory-system.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 9,
+      "slug": "bab-9-nutrition-and-the-human-digestive-system",
+      "title": "Nutrition and the Human Digestive System",
+      "titleBm": "Pemakanan dan Sistem Pencernaan Manusia",
+      "blurb": "The human digestive system, physical and chemical digestion, absorption and assimilation, defaecation, balanced diets and diet-related health problems.",
+      "topics": [
+        {
+          "id": "9.1",
+          "title": "Digestive System",
+          "titleBm": "Sistem Pencernaan",
+          "notesFile": "biology-t4/9.1-digestive-system.md"
+        },
+        {
+          "id": "9.2",
+          "title": "Digestion",
+          "titleBm": "Pencernaan",
+          "notesFile": "biology-t4/9.2-digestion.md"
+        },
+        {
+          "id": "9.3",
+          "title": "Absorption",
+          "titleBm": "Penyerapan",
+          "notesFile": "biology-t4/9.3-absorption.md"
+        },
+        {
+          "id": "9.4",
+          "title": "Assimilation",
+          "titleBm": "Asimilasi",
+          "notesFile": "biology-t4/9.4-assimilation.md"
+        },
+        {
+          "id": "9.5",
+          "title": "Defaecation",
+          "titleBm": "Penyahtinjaan",
+          "notesFile": "biology-t4/9.5-defaecation.md"
+        },
+        {
+          "id": "9.6",
+          "title": "Balanced Diet",
+          "titleBm": "Diet Seimbang",
+          "notesFile": "biology-t4/9.6-balanced-diet.md"
+        },
+        {
+          "id": "9.7",
+          "title": "Health Issues Related to the Digestive System and Eating Habits",
+          "titleBm": "Isu Kesihatan Berkaitan Sistem Pencernaan dan Tabiat Pemakanan",
+          "notesFile": "biology-t4/9.7-health-issues-related-to-the-digestive-system-and-eating-habits.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 10,
+      "slug": "bab-10-transport-in-humans-and-animals",
+      "title": "Transport in Humans and Animals",
+      "titleBm": "Pengangkutan dalam Manusia dan Haiwan",
+      "blurb": "Open and closed circulatory systems, the human heart and blood vessels, cardiac cycle, blood clotting, blood groups, the lymphatic system and related health issues.",
+      "topics": [
+        {
+          "id": "10.1",
+          "title": "Types of Circulatory System",
+          "titleBm": "Jenis Sistem Peredaran",
+          "notesFile": "biology-t4/10.1-types-of-circulatory-system.md"
+        },
+        {
+          "id": "10.2",
+          "title": "Circulatory System of Humans",
+          "titleBm": "Sistem Peredaran Manusia",
+          "notesFile": "biology-t4/10.2-circulatory-system-of-humans.md"
+        },
+        {
+          "id": "10.3",
+          "title": "Mechanism of Heartbeat",
+          "titleBm": "Mekanisme Denyutan Jantung",
+          "notesFile": "biology-t4/10.3-mechanism-of-heartbeat.md"
+        },
+        {
+          "id": "10.4",
+          "title": "Mechanism of Blood Clotting",
+          "titleBm": "Mekanisme Pembekuan Darah",
+          "notesFile": "biology-t4/10.4-mechanism-of-blood-clotting.md"
+        },
+        {
+          "id": "10.5",
+          "title": "Blood Groups of Humans",
+          "titleBm": "Kumpulan Darah Manusia",
+          "notesFile": "biology-t4/10.5-blood-groups-of-humans.md"
+        },
+        {
+          "id": "10.6",
+          "title": "Health Issues Related to the Human Circulatory System",
+          "titleBm": "Isu Kesihatan Berkaitan Sistem Peredaran Manusia",
+          "notesFile": "biology-t4/10.6-health-issues-related-to-the-human-circulatory-system.md"
+        },
+        {
+          "id": "10.7",
+          "title": "Lymphatic System of Humans",
+          "titleBm": "Sistem Limfa Manusia",
+          "notesFile": "biology-t4/10.7-lymphatic-system-of-humans.md"
+        },
+        {
+          "id": "10.8",
+          "title": "Health Issues Related to the Human Lymphatic System",
+          "titleBm": "Isu Kesihatan Berkaitan Sistem Limfa Manusia",
+          "notesFile": "biology-t4/10.8-health-issues-related-to-the-human-lymphatic-system.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 11,
+      "slug": "bab-11-immunity-in-humans",
+      "title": "Immunity in Humans",
+      "titleBm": "Keimunan dalam Manusia",
+      "blurb": "The three lines of body defence, how antibodies act, active and passive immunity, and health issues such as AIDS and autoimmune disease.",
+      "topics": [
+        {
+          "id": "11.1",
+          "title": "Body Defence",
+          "titleBm": "Pertahanan Badan",
+          "notesFile": "biology-t4/11.1-body-defence.md"
+        },
+        {
+          "id": "11.2",
+          "title": "Actions of Antibodies",
+          "titleBm": "Tindakan Antibodi",
+          "notesFile": "biology-t4/11.2-actions-of-antibodies.md"
+        },
+        {
+          "id": "11.3",
+          "title": "Types of Immunity",
+          "titleBm": "Jenis Keimunan",
+          "notesFile": "biology-t4/11.3-types-of-immunity.md"
+        },
+        {
+          "id": "11.4",
+          "title": "Health Issues Related to Immunity",
+          "titleBm": "Isu Kesihatan Berkaitan Keimunan",
+          "notesFile": "biology-t4/11.4-health-issues-related-to-immunity.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 12,
+      "slug": "bab-12-coordination-and-response-in-humans",
+      "title": "Coordination and Response in Humans",
+      "titleBm": "Koordinasi dan Gerak Balas dalam Manusia",
+      "blurb": "Nervous and endocrine coordination, the human nervous system, neurones and synapses, voluntary and involuntary actions, and endocrine health issues.",
+      "topics": [
+        {
+          "id": "12.1",
+          "title": "Coordination and Response",
+          "titleBm": "Koordinasi dan Gerak Balas",
+          "notesFile": "biology-t4/12.1-coordination-and-response.md"
+        },
+        {
+          "id": "12.2",
+          "title": "Nervous System",
+          "titleBm": "Sistem Saraf",
+          "notesFile": "biology-t4/12.2-nervous-system.md"
+        },
+        {
+          "id": "12.3",
+          "title": "Neurones and Synapse",
+          "titleBm": "Neuron dan Sinaps",
+          "notesFile": "biology-t4/12.3-neurones-and-synapse.md"
+        },
+        {
+          "id": "12.4",
+          "title": "Voluntary and Involuntary Actions",
+          "titleBm": "Tindakan Sukarela dan Tidak Sukarela",
+          "notesFile": "biology-t4/12.4-voluntary-and-involuntary-actions.md"
+        },
+        {
+          "id": "12.5",
+          "title": "Health Issues Related to the Nervous System",
+          "titleBm": "Isu Kesihatan Berkaitan Sistem Saraf",
+          "notesFile": "biology-t4/12.5-health-issues-related-to-the-nervous-system.md"
+        },
+        {
+          "id": "12.6",
+          "title": "The Endocrine System",
+          "titleBm": "Sistem Endokrin",
+          "notesFile": "biology-t4/12.6-the-endocrine-system.md"
+        },
+        {
+          "id": "12.7",
+          "title": "Health Issues Related to the Endocrine System",
+          "titleBm": "Isu Kesihatan Berkaitan Sistem Endokrin",
+          "notesFile": "biology-t4/12.7-health-issues-related-to-the-endocrine-system.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 13,
+      "slug": "bab-13-homeostasis-and-the-human-urinary-system",
+      "title": "Homeostasis and the Human Urinary System",
+      "titleBm": "Homeostasis dan Sistem Urinari Manusia",
+      "blurb": "The need for a constant internal environment, negative feedback, osmoregulation and the kidney, and urinary system health issues.",
+      "topics": [
+        {
+          "id": "13.1",
+          "title": "Homeostasis",
+          "titleBm": "Homeostasis",
+          "notesFile": "biology-t4/13.1-homeostasis.md"
+        },
+        {
+          "id": "13.2",
+          "title": "The Urinary System",
+          "titleBm": "Sistem Urinari",
+          "notesFile": "biology-t4/13.2-the-urinary-system.md"
+        },
+        {
+          "id": "13.3",
+          "title": "Health Issues Related to the Urinary System",
+          "titleBm": "Isu Kesihatan Berkaitan Sistem Urinari",
+          "notesFile": "biology-t4/13.3-health-issues-related-to-the-urinary-system.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 14,
+      "slug": "bab-14-support-and-movement-in-humans-and-animals",
+      "title": "Support and Movement in Humans and Animals",
+      "titleBm": "Sokongan dan Pergerakan dalam Manusia dan Haiwan",
+      "blurb": "Hydrostatic skeletons, exoskeletons and endoskeletons, the human musculoskeletal system, joints, movement and locomotion.",
+      "topics": [
+        {
+          "id": "14.1",
+          "title": "Types of Skeleton",
+          "titleBm": "Jenis Rangka",
+          "notesFile": "biology-t4/14.1-types-of-skeleton.md"
+        },
+        {
+          "id": "14.2",
+          "title": "Musculoskeletal System of Humans",
+          "titleBm": "Sistem Muskuloskeletal Manusia",
+          "notesFile": "biology-t4/14.2-musculoskeletal-system-of-humans.md"
+        },
+        {
+          "id": "14.3",
+          "title": "Movement and Locomotion",
+          "titleBm": "Pergerakan dan Lokomosi",
+          "notesFile": "biology-t4/14.3-movement-and-locomotion.md"
+        },
+        {
+          "id": "14.4",
+          "title": "Health Issues Related to the Human Musculoskeletal System",
+          "titleBm": "Isu Kesihatan Berkaitan Sistem Muskuloskeletal Manusia",
+          "notesFile": "biology-t4/14.4-health-issues-related-to-the-human-musculoskeletal-system.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    },
+    {
+      "id": 15,
+      "slug": "bab-15-sexual-reproduction-development-and-growth-in-humans-and-animals",
+      "title": "Sexual Reproduction, Development and Growth in Humans and Animals",
+      "titleBm": "Pembiakan Seksual, Perkembangan dan Pertumbuhan dalam Manusia dan Haiwan",
+      "blurb": "The human reproductive systems, gametogenesis, the menstrual cycle, foetal development, twins, and growth in humans and animals.",
+      "topics": [
+        {
+          "id": "15.1",
+          "title": "Reproductive System of Humans",
+          "titleBm": "Sistem Pembiakan Manusia",
+          "notesFile": "biology-t4/15.1-reproductive-system-of-humans.md"
+        },
+        {
+          "id": "15.2",
+          "title": "Gametogenesis in Humans",
+          "titleBm": "Gametogenesis dalam Manusia",
+          "notesFile": "biology-t4/15.2-gametogenesis-in-humans.md"
+        },
+        {
+          "id": "15.3",
+          "title": "Menstrual Cycle",
+          "titleBm": "Kitaran Haid",
+          "notesFile": "biology-t4/15.3-menstrual-cycle.md"
+        },
+        {
+          "id": "15.4",
+          "title": "Development of Human Foetus",
+          "titleBm": "Perkembangan Foetus Manusia",
+          "notesFile": "biology-t4/15.4-development-of-human-foetus.md"
+        },
+        {
+          "id": "15.5",
+          "title": "Formation of Twins",
+          "titleBm": "Pembentukan Kembar",
+          "notesFile": "biology-t4/15.5-formation-of-twins.md"
+        },
+        {
+          "id": "15.6",
+          "title": "Health Issues Related to the Human Reproductive System",
+          "titleBm": "Isu Kesihatan Berkaitan Sistem Pembiakan Manusia",
+          "notesFile": "biology-t4/15.6-health-issues-related-to-the-human-reproductive-system.md"
+        },
+        {
+          "id": "15.7",
+          "title": "Growth in Humans and Animals",
+          "titleBm": "Pertumbuhan dalam Manusia dan Haiwan",
+          "notesFile": "biology-t4/15.7-growth-in-humans-and-animals.md"
+        }
+      ],
+      "questions": [],
+      "flashcards": []
+    }
+  ]
+}

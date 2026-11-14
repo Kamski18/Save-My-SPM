@@ -11,11 +11,13 @@
       "id": 1,
       "slug": "chapter-1-force-and-motion-II",
       "title": "Force and Motion II",
+      "titleBm": "Daya dan Gerakan II",
       "blurb": "Elasticity, Hooke's Law, spring constants, resultant forces, Newton's Second Law and equilibrium.",
       "topics": [
         {
           "id": 1.1,
           "title": "Resultant Force",
+          "titleBm": "Daya Paduan",
           "notesFileBm": "physics/bm/1.1-daya-paduan.md",
           "notesFile": "physics/1.1-resultant-force.md",
           "quiz": {
@@ -120,6 +122,7 @@
         {
           "id": 1.2,
           "title": "Resolution of Force",
+          "titleBm": "Penguraian Daya",
           "notesFileBm": "physics/bm/1.2-penguraian-daya.md",
           "notesFile": "physics/1.2-resolution-of-force.md",
           "quiz": {
@@ -194,6 +197,7 @@
         {
           "id": 1.3,
           "title": "Forces in Equilibrium",
+          "titleBm": "Daya dalam Keseimbangan",
           "notesFileBm": "physics/bm/1.3-daya-dalam-keseimbangan.md",
           "notesFile": "physics/1.3-forces-in-equilibrium.md",
           "quiz": {
@@ -298,6 +302,7 @@
         {
           "id": 1.4,
           "title": "Elasticity",
+          "titleBm": "Keanjalan",
           "notesFileBm": "physics/bm/1.4-keanjalan.md",
           "notesFile": "physics/1.4-elasticity.md",
           "quiz": {
@@ -841,41 +846,48 @@
       "id": 2,
       "slug": "chapter-2-pressure",
       "title": "Pressure",
+      "titleBm": "Tekanan",
       "blurb": "Liquid pressure, atmospheric pressure, gas pressure, Pascal's principle, Archimedes' principle and Bernoulli's principle.",
       "topics": [
         {
           "id": 2.1,
           "title": "Pressure in Liquids",
+          "titleBm": "Tekanan dalam Cecair",
           "notesFileBm": "physics/bm/2.1-tekanan-dalam-cecair.md",
           "notesFile": "physics/2.1-pressure-in-liquids.md"
         },
         {
           "id": 2.2,
           "title": "Atmospheric Pressure",
+          "titleBm": "Tekanan Atmosfera",
           "notesFileBm": "physics/bm/2.2-tekanan-atmosfera.md",
           "notesFile": "physics/2.2-atmospheric-pressure.md"
         },
         {
           "id": 2.3,
           "title": "Gas Pressure",
+          "titleBm": "Tekanan Gas",
           "notesFileBm": "physics/bm/2.3-tekanan-gas.md",
           "notesFile": "physics/2.3-gas-pressure.md"
         },
         {
           "id": 2.4,
           "title": "Pascal's Principle",
+          "titleBm": "Prinsip Pascal",
           "notesFileBm": "physics/bm/2.4-prinsip-pascal.md",
           "notesFile": "physics/2.4-pascals-principle.md"
         },
         {
           "id": 2.5,
           "title": "Archimedes' Principle",
+          "titleBm": "Prinsip Archimedes",
           "notesFileBm": "physics/bm/2.5-prinsip-archimedes.md",
           "notesFile": "physics/2.5-archimedes-principle.md"
         },
         {
           "id": 2.6,
           "title": "Bernoulli's Principle",
+          "titleBm": "Prinsip Bernoulli",
           "notesFileBm": "physics/bm/2.6-prinsip-bernoulli.md",
           "notesFile": "physics/2.6-bernoullis-principle.md"
         }
@@ -1309,29 +1321,34 @@
       "id": 3,
       "slug": "chapter-3-electricity",
       "title": "Electricity",
+      "titleBm": "Elektrik",
       "blurb": "Electric fields, current, potential difference, resistance, e.m.f., internal resistance, electrical energy and power.",
       "topics": [
         {
           "id": 3.1,
           "title": "Current and Potential Difference",
+          "titleBm": "Arus dan Beza Keupayaan",
           "notesFileBm": "physics/bm/3.1-arus-dan-beza-keupayaan.md",
           "notesFile": "physics/3.1-current-and-potential-difference.md"
         },
         {
           "id": 3.2,
           "title": "Resistance",
+          "titleBm": "Rintangan",
           "notesFileBm": "physics/bm/3.2-rintangan.md",
           "notesFile": "physics/3.2-resistance.md"
         },
         {
           "id": 3.3,
           "title": "Electromotive Force and Internal Resistance",
+          "titleBm": "Daya Gerak Elektrik dan Rintangan Dalam",
           "notesFileBm": "physics/bm/3.3-daya-gerak-elektrik-dan-rintangan-dalam.md",
           "notesFile": "physics/3.3-electromotive-force-and-internal-resistance.md"
         },
         {
           "id": 3.4,
           "title": "Electrical Energy and Power",
+          "titleBm": "Tenaga Elektrik dan Kuasa",
           "notesFileBm": "physics/bm/3.4-tenaga-elektrik-dan-kuasa.md",
           "notesFile": "physics/3.4-electrical-energy-and-power.md"
         }
@@ -1765,23 +1782,27 @@
       "id": 4,
       "slug": "chapter-4-electromagnetism",
       "title": "Electromagnetism",
+      "titleBm": "Elektromagnet",
       "blurb": "Force on a current-carrying conductor, electromagnetic induction, generators and transformers.",
       "topics": [
         {
           "id": 4.1,
           "title": "Force on a Current-carrying Conductor",
+          "titleBm": "Daya pada Konduktor Membawa Arus",
           "notesFileBm": "physics/bm/4.1-daya-pada-konduktor-zum.md",
           "notesFile": "physics/4.1-force-on-current-carrying-conductor.md"
         },
         {
           "id": 4.2,
           "title": "Electromagnetic Induction",
+          "titleBm": "Aruhan Elektromagnet",
           "notesFileBm": "physics/bm/4.2-aruhan-elektromagnet.md",
           "notesFile": "physics/4.2-electromagnetic-induction.md"
         },
         {
           "id": 4.3,
           "title": "Transformer",
+          "titleBm": "Transformer",
           "notesFileBm": "physics/bm/4.3-transformer.md",
           "notesFile": "physics/4.3-transformer.md"
         }
@@ -2215,23 +2236,27 @@
       "id": 5,
       "slug": "chapter-5-electronics",
       "title": "Electronics",
+      "titleBm": "Elektronik",
       "blurb": "Thermionic emission, cathode rays, semiconductor diodes, rectification and transistors.",
       "topics": [
         {
           "id": 5.1,
           "title": "Electron",
+          "titleBm": "Elektron",
           "notesFileBm": "physics/bm/5.1-elektron.md",
           "notesFile": "physics/5.1-electron.md"
         },
         {
           "id": 5.2,
           "title": "Semiconductor Diode",
+          "titleBm": "Diod Semikonduktor",
           "notesFileBm": "physics/bm/5.2-diod-semikonduktor.md",
           "notesFile": "physics/5.2-semiconductor-diode.md"
         },
         {
           "id": 5.3,
           "title": "Transistor",
+          "titleBm": "Transistor",
           "notesFileBm": "physics/bm/5.3-transistor.md",
           "notesFile": "physics/5.3-transistor.md"
         }
@@ -2669,17 +2694,20 @@
       "id": 6,
       "slug": "chapter-6-nuclear-physics",
       "title": "Nuclear Physics",
+      "titleBm": "Fizik Nuklear",
       "blurb": "Radioactive decay, alpha beta and gamma radiation, half-life, nuclear fission, fusion and nuclear energy.",
       "topics": [
         {
           "id": 6.1,
           "title": "Radioactive Decay",
+          "titleBm": "Pereputan Radioaktif",
           "notesFileBm": "physics/bm/6.1-pereputan-radioaktif.md",
           "notesFile": "physics/6.1-radioactive-decay.md"
         },
         {
           "id": 6.2,
           "title": "Nuclear Energy",
+          "titleBm": "Tenaga Nuklear",
           "notesFileBm": "physics/bm/6.2-tenaga-nuklear.md",
           "notesFile": "physics/6.2-nuclear-energy.md"
         }
@@ -3117,23 +3145,27 @@
       "id": 7,
       "slug": "chapter-7-quantum-physics",
       "title": "Quantum Physics",
+      "titleBm": "Fizik Kuantum",
       "blurb": "Quantum theory of light, photons, wave-particle duality, the photoelectric effect and Einstein's photoelectric equation.",
       "topics": [
         {
           "id": 7.1,
           "title": "The Quantum Theory of Light",
+          "titleBm": "Teori Kuantum Cahaya",
           "notesFileBm": "physics/bm/7.1-teori-kuantum-cahaya.md",
           "notesFile": "physics/7.1-quantum-theory-of-light.md"
         },
         {
           "id": 7.2,
           "title": "The Photoelectric Effect",
+          "titleBm": "Kesan Fotoelektrik",
           "notesFileBm": "physics/bm/7.2-kesan-fotoelektrik.md",
           "notesFile": "physics/7.2-photoelectric-effect.md"
         },
         {
           "id": 7.3,
           "title": "Einstein's Photoelectric Theory",
+          "titleBm": "Teori Fotoelektrik Einstein",
           "notesFileBm": "physics/bm/7.3-teori-fotoelektrik-einstein.md",
           "notesFile": "physics/7.3-einsteins-photoelectric-theory.md"
         }

@@ -3,16 +3,9 @@ import react from '@vitejs/plugin-react'
 import { readFileSync, writeFileSync } from 'fs'
 import { fileURLToPath } from 'url'
 import { dirname, join } from 'path'
-import { unified } from 'unified'
-import remarkParse from 'remark-parse'
-import remarkMath from 'remark-math'
-import katex from 'katex'
-// Chemistry notes use mhchem's \ce{} for formulas and equations. The extension
-// registers new KaTeX macros, so it must be imported before any render.
-import 'katex/dist/contrib/mhchem.mjs'
+import { renderNoteHtml, renderNoteMath } from './build/note-html.js'
 import { SUBJECT_FILES } from './src/content/files.js'
 import { SUBJECTS, formLabel } from './src/content/subjects.js'
-import { normalizeMarkdown } from './src/lib/markdown-processing.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const contentDir = join(__dirname, 'src', 'content')
@@ -56,6 +49,7 @@ function buildCatalog() {
       return {
         id: chapter.id,
         title: chapter.title,
+        titleBm: chapter.titleBm || '',
         slug: chapter.slug,
         blurb: chapter.blurb || '',
         topicCount: chapter.topics?.length || 0,
@@ -144,64 +138,9 @@ function buildSearchIndex() {
   return `export const SEARCH_INDEX = ${JSON.stringify(entries)}`
 }
 
-// LaTeX is rendered at build time. KaTeX is a large runtime dependency, and
-// without this every Physics/Chemistry note would have to parse + render the
-// formulas on the main thread after the page had already painted. The output
-// is plain HTML that rehype-raw can hydrate alongside the rest of the note.
-const noteParser = unified().use(remarkParse).use(remarkMath)
-
-function collectMathNodes(node, math) {
-  if (node.type === 'inlineMath' || node.type === 'math') {
-    math.push(node)
-    return
-  }
-  for (const child of node.children || []) collectMathNodes(child, math)
-}
-
-function renderNoteSource(source) {
-  const normalized = normalizeMarkdown(source)
-  const tree = noteParser.parse(normalized)
-  const math = []
-  collectMathNodes(tree, math)
-  if (!math.length) return source
-
-  let output = normalized
-  for (const node of math.sort((a, b) => b.position.start.offset - a.position.start.offset)) {
-    const html = katex
-      .renderToString(node.value, {
-        displayMode: node.type === 'math',
-        throwOnError: false,
-        strict: false,
-        macros: { '\\frac': '\\dfrac' },
-      })
-      // KaTeX wraps long SVG path data (√, overline, arrows) onto several
-      // lines. A newline inside a GFM table row ends the table, so the path
-      // leaks out as text and the cell empties. Collapse it; whitespace inside
-      // an attribute value is harmless.
-      .replace(/\s*\n\s*/g, ' ')
-      // The rendered KaTeX HTML is inline HTML in the Markdown source, so the
-      // Markdown parser still treats underscores in its MathML annotation as
-      // emphasis (KClO_{4} became KClO + a stray {4}). Encode them; the entity
-      // decodes back to "_" inside the annotation when the HTML is parsed.
-      .replace(/_/g, '&#95;')
-    let start = node.position.start.offset
-    const end = node.position.end.offset
-    let replacement = html
-    if (node.type === 'math') {
-      // Re-add the leading blank line, but never consume the whitespace that
-      // follows: consuming it pulls the next block (heading, table or fence)
-      // onto the KaTeX line, and rehype-raw then swallows that block as part of
-      // the HTML node.
-      while (start > 0 && /\s/.test(output[start - 1])) start--
-      replacement = `
-
-${html}`
-    }
-    output = output.slice(0, start) + replacement + output.slice(end)
-  }
-  return output
-}
-
+// Chapter notes leave this plugin as pre-rendered HTML (see build/note-html.js).
+// The few notes with a ```chart fence stay Markdown: EconChart is a React
+// component that reads the fence, so MarkdownRenderer still handles them.
 function noteSource() {
   return {
     name: 'note-source',
@@ -210,7 +149,7 @@ function noteSource() {
       const [file, query] = id.split('?')
       if (query !== 'note') return null
       const source = readFileSync(file, 'utf8').replace(/^\uFEFF/, '')
-      return `export default ${JSON.stringify(renderNoteSource(source))}`
+      return `export default ${JSON.stringify(renderNoteHtml(source) ?? renderNoteMath(source))}`
     },
   }
 }
@@ -242,7 +181,7 @@ function quizMath() {
       let changed = false
       const render = (value) => {
         if (typeof value !== 'string' || !value.includes('$')) return value
-        const output = renderNoteSource(value)
+        const output = renderNoteMath(value)
         if (output !== value) changed = true
         return output
       }

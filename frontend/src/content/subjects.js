@@ -163,6 +163,19 @@ export const SUBJECTS = [
   },
   },
   {
+    slug: 'biology-t4',
+    name: { bm: 'Biologi', en: 'Biology' },
+    code: 'BIO',
+    icon: 'Dna',
+    form: 'form-4',
+    dlp: true,
+    active: true,
+    blurb: {
+      bm: 'Nota Biologi Tingkatan 4 ikut KSSM (DLP): bidang biologi, sel dan organisasi, membran plasma, komposisi kimia sel, metabolisme dan enzim, pembahagian sel, respirasi sel, serta sistem tubuh manusia dan haiwan. Ada soalan latihan dan flashcard.',
+      en: 'Form 4 Biology notes for KSSM (DLP): biology as a field, cells and organisation, the plasma membrane, chemical composition of the cell, metabolism and enzymes, cell division, cellular respiration, and the body systems of humans and animals. Includes practice questions and flashcards.',
+    },
+  },
+  {
     slug: 'biology',
     name: { bm: 'Biologi', en: 'Biology' },
     code: 'BIO',

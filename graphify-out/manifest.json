@@ -102,9 +102,9 @@
     "semantic_hash": ""
   },
   "frontend/src/components/Navbar.jsx": {
-    "mtime": 1793934985.0091953,
-    "seen": 1794187157.190465,
-    "ast_hash": "51e52d0f8a710cba7887dc75d565fa27",
+    "mtime": 1794460598.2094595,
+    "seen": 1794637974.4362528,
+    "ast_hash": "8126cf1e488acd4d7ec0f4424499fb05",
     "semantic_hash": ""
   },
   "frontend/src/components/QuizResults.jsx": {
@@ -216,21 +216,21 @@
     "semantic_hash": ""
   },
   "frontend/src/content/addmath_form4.json": {
-    "mtime": 1794446315.0259545,
-    "seen": 1794446702.3895671,
-    "ast_hash": "f2dc8d562aced37e917c6234c7c3e1be",
+    "mtime": 1794638374.770275,
+    "seen": 1794638739.7521625,
+    "ast_hash": "d171fefcaeaee926120ad709ef210529",
     "semantic_hash": ""
   },
   "frontend/src/content/chemistry-form-4.json": {
-    "mtime": 1794446663.2726903,
-    "seen": 1794446702.3895714,
-    "ast_hash": "e17d8fc360e0929556061042f9753b28",
+    "mtime": 1794638664.8244443,
+    "seen": 1794638739.7521656,
+    "ast_hash": "8b1870046131f5a9cffeacc831b3df85",
     "semantic_hash": ""
   },
   "frontend/src/content/chemistry-form-5.json": {
-    "mtime": 1794446666.328523,
-    "seen": 1794446702.3895748,
-    "ast_hash": "2c09c97a75f76e94fad27ab7ea546dc1",
+    "mtime": 1794638519.1947188,
+    "seen": 1794638739.7521677,
+    "ast_hash": "94be49618b341c10aae35e889f8b80ba",
     "semantic_hash": ""
   },
   "frontend/src/content/ekonomi-t4.json": {
@@ -264,9 +264,9 @@
     "semantic_hash": ""
   },
   "frontend/src/content/physics.json": {
-    "mtime": 1793800123.9763288,
-    "seen": 1794187157.190492,
-    "ast_hash": "7f25d5c94f4b06ce0f9bd31ec7bb35e2",
+    "mtime": 1794638374.7672713,
+    "seen": 1794638739.7521844,
+    "ast_hash": "55604ff02b12b46dbf6d902bd3a9a9c9",
     "semantic_hash": ""
   },
   "frontend/src/content/sejarah-t4.json": {
@@ -360,9 +360,9 @@
     "semantic_hash": ""
   },
   "frontend/src/lib/markdown-processing.js": {
-    "mtime": 1792569930.04224,
-    "seen": 1794187157.1905065,
-    "ast_hash": "4d3e11a81757f59bc981c888aeca9866",
+    "mtime": 1794447096.3737118,
+    "seen": 1794637974.4363859,
+    "ast_hash": "6d9202b5182baddfef9fc0d7c5efb6eb",
     "semantic_hash": ""
   },
   "frontend/src/lib/print.js": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "frontend/src/pages/Chapter.jsx": {
-    "mtime": 1794274727.1272473,
-    "seen": 1794369502.0149565,
-    "ast_hash": "22dea78be41b5513b3e756d65316ef04",
+    "mtime": 1794638452.412935,
+    "seen": 1794638739.752262,
+    "ast_hash": "2903bbe03dee5cb897e6c696e95d3143",
     "semantic_hash": ""
   },
   "frontend/src/pages/Home.jsx": {
@@ -570,9 +570,9 @@
     "semantic_hash": ""
   },
   "frontend/vite.config.js": {
-    "mtime": 1794280047.2688155,
-    "seen": 1794369502.0150368,
-    "ast_hash": "bdc6f5088a8abf6886c6001aca6e36ec",
+    "mtime": 1794638439.9408102,
+    "seen": 1794638739.7523148,
+    "ast_hash": "a2cde63ff6e04b6c7a63778b4b228bfa",
     "semantic_hash": ""
   },
   "verify_chapter.py": {
@@ -750,453 +750,453 @@
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/1.1-development-in-chemistry-field-and-its-importance-in-daily-life.md": {
-    "mtime": 1794283395.1207063,
-    "seen": 1794369502.0151808,
-    "ast_hash": "dcd26caf81c6d22fa815734558a29720",
+    "mtime": 1794534952.5962446,
+    "seen": 1794637974.4365718,
+    "ast_hash": "ec851e7d20c4cb7d92cf03cf84855d9a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/1.2-scientific-investigation-in-chemistry.md": {
-    "mtime": 1794283418.8179946,
-    "seen": 1794369502.0151842,
-    "ast_hash": "545dd7e6946c437f7c640e2ca8d6999c",
+    "mtime": 1794534952.5962446,
+    "seen": 1794637974.4365747,
+    "ast_hash": "75b1c57be4c3bf4fe015ab3cad3f883c",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/1.3-usage-management-and-handling-of-apparatus-and-materials.md": {
-    "mtime": 1794283425.8021636,
-    "seen": 1794369502.0151877,
-    "ast_hash": "9abf66a13b654f11cb58aa0e7316f55b",
+    "mtime": 1794534952.5972414,
+    "seen": 1794637974.4365773,
+    "ast_hash": "aab842927cd1d6907cfd0d2cb187dde6",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/2.1-basic-concepts-of-matter.md": {
-    "mtime": 1794283464.3308759,
-    "seen": 1794369502.0151913,
-    "ast_hash": "33ef72c59fbd4c2f2d331120d7ece17e",
+    "mtime": 1794534952.5972414,
+    "seen": 1794637974.4365804,
+    "ast_hash": "e1a1d7827d74ddbc665350745b44f849",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/2.2-the-development-of-the-atomic-model.md": {
-    "mtime": 1794283471.5343077,
-    "seen": 1794369502.0151947,
-    "ast_hash": "f356c7662bc40d2a80486bcb792e7590",
+    "mtime": 1794534952.598292,
+    "seen": 1794637974.4365828,
+    "ast_hash": "3a3e875539179f0428b11c4190e8a1e0",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/2.3-atomic-structure.md": {
-    "mtime": 1794283482.7913806,
-    "seen": 1794369502.0151985,
-    "ast_hash": "1764891379c7033b6a065708cf81b59c",
+    "mtime": 1794534952.599359,
+    "seen": 1794637974.4365854,
+    "ast_hash": "c991b2cb5c04036c76062b5e27ea26b4",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/2.4-isotopes-and-its-uses.md": {
-    "mtime": 1794283490.0011127,
-    "seen": 1794369502.015202,
-    "ast_hash": "c456e3051f7719fad7d990fcf9f27d55",
+    "mtime": 1794535056.6229548,
+    "seen": 1794637974.4365876,
+    "ast_hash": "02cd0ce0ba138f6440301bfc4b07aa9e",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/3.1-relative-atomic-mass-and-relative-molecular-mass.md": {
-    "mtime": 1794283636.5733867,
-    "seen": 1794369502.0152054,
-    "ast_hash": "39da62c86e40616217924d981a33fffc",
+    "mtime": 1794534952.6003659,
+    "seen": 1794637974.4365897,
+    "ast_hash": "0765bd6a3ef594011c5334daafd58692",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/3.2-mole-concept.md": {
-    "mtime": 1794283513.5294716,
-    "seen": 1794369502.0152087,
-    "ast_hash": "22d8e6a1afbac89ab7660b7154c05006",
+    "mtime": 1794534952.6003659,
+    "seen": 1794637974.4365923,
+    "ast_hash": "8ab6bdcb4ef34924fcbb4184661c3576",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/3.3-chemical-formula.md": {
-    "mtime": 1794283543.3994038,
-    "seen": 1794369502.015212,
-    "ast_hash": "be06f6cdcc23cb8d18dfae8b1379b9f3",
+    "mtime": 1794534952.6013656,
+    "seen": 1794637974.4365947,
+    "ast_hash": "75b2f80060540106429757f96a481c3b",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/3.4-chemical-equation.md": {
-    "mtime": 1794283531.336753,
-    "seen": 1794369502.0152156,
-    "ast_hash": "c7c43d3819fe72bb2f1cf37cd20e8292",
+    "mtime": 1794534952.6013656,
+    "seen": 1794637974.436597,
+    "ast_hash": "a5d5e3bff02ebe7ac6970cf9852de72f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/4.1-the-development-of-the-periodic-table-of-elements.md": {
-    "mtime": 1794283558.839791,
-    "seen": 1794369502.015219,
-    "ast_hash": "107055f5a50d1ad1fd623e26e3a1a3bd",
+    "mtime": 1794534952.602417,
+    "seen": 1794637974.436599,
+    "ast_hash": "0ead11d26e0f6d8e8f8b4fe6d6a8cd40",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/4.2-the-arrangement-in-the-periodic-table-of-elements.md": {
-    "mtime": 1794283608.1410246,
-    "seen": 1794369502.0152223,
-    "ast_hash": "a3aaebf8d3908f145bc305045a03f01f",
+    "mtime": 1794534952.602417,
+    "seen": 1794637974.4366014,
+    "ast_hash": "02912d2db556e04c9780e537a1c032bd",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/4.3-elements-in-group-18.md": {
-    "mtime": 1794283703.349252,
-    "seen": 1794369502.015226,
-    "ast_hash": "828109bb741b7a3a34e322944c4e182e",
+    "mtime": 1794534952.602417,
+    "seen": 1794637974.436604,
+    "ast_hash": "601c183cbdeef125dfb639a7ba276697",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/4.4-elements-in-group-1.md": {
-    "mtime": 1794283706.5315535,
-    "seen": 1794369502.015229,
-    "ast_hash": "f6f32277a30fa722b976aaec701447db",
+    "mtime": 1794534952.6036458,
+    "seen": 1794637974.4366057,
+    "ast_hash": "8b61cf951269568d71d90c7d29a98c7e",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/4.5-elements-in-group-17.md": {
-    "mtime": 1794283722.2345586,
-    "seen": 1794369502.015232,
-    "ast_hash": "7396b07099720d61b00d35998ef47ee4",
+    "mtime": 1794534952.6036458,
+    "seen": 1794637974.4366078,
+    "ast_hash": "e5319cf0c8e1a6bd497240513dd20862",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/4.6-elements-in-period-3.md": {
-    "mtime": 1794283710.207127,
-    "seen": 1794369502.0152352,
-    "ast_hash": "5bd96030da4919b76978a7bcfd57512c",
+    "mtime": 1794534952.6036458,
+    "seen": 1794637974.4366102,
+    "ast_hash": "14d84584e668034c4e6a81c4a4aaaf88",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/4.7-transition-elements.md": {
-    "mtime": 1794283718.5697153,
-    "seen": 1794369502.0152376,
-    "ast_hash": "964abe7aed9769a348129858473d5d31",
+    "mtime": 1794534952.6048322,
+    "seen": 1794637974.4366126,
+    "ast_hash": "2a0e1ad24c4943c194954be7d6d1c360",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/5.1-basics-of-compound-formation.md": {
-    "mtime": 1794283803.7654228,
-    "seen": 1794369502.0152407,
-    "ast_hash": "c444b45d8523d3f8ebd0d0501d977ab5",
+    "mtime": 1794534952.6048322,
+    "seen": 1794637974.436615,
+    "ast_hash": "a78de4d27faac29d35b84994dc622a3f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/5.2-ionic-bond.md": {
-    "mtime": 1794283831.959529,
-    "seen": 1794369502.0152435,
-    "ast_hash": "69bdd17d0bcf739304a7f1f07cb48b87",
+    "mtime": 1794534952.6048322,
+    "seen": 1794637974.4366171,
+    "ast_hash": "0f7cd0ad4c01166628f3a2af84dda9c7",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/5.3-covalent-bond.md": {
-    "mtime": 1794283807.5488954,
-    "seen": 1794369502.0152466,
-    "ast_hash": "49af6630147efa05acb12593718b14c6",
+    "mtime": 1794534952.605887,
+    "seen": 1794637974.4366195,
+    "ast_hash": "29736201ea1cedfae6e80bcffa012261",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/5.4-hydrogen-bond.md": {
-    "mtime": 1794283836.4109378,
-    "seen": 1794369502.0152495,
-    "ast_hash": "dece4787a6f508e6e4da687b59febf5b",
+    "mtime": 1794534952.605887,
+    "seen": 1794637974.436622,
+    "ast_hash": "715eeba64c2fb1ab908ae2c2cecf994a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/5.5-dative-bond.md": {
-    "mtime": 1794283840.0990496,
-    "seen": 1794369502.0152526,
-    "ast_hash": "978ab83f6bacf4098f57f56f5b79fc39",
+    "mtime": 1794534952.606887,
+    "seen": 1794637974.436624,
+    "ast_hash": "78be4034ac8cb82b179e25a863d111e3",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/5.6-metallic-bond.md": {
-    "mtime": 1794283845.9886148,
-    "seen": 1794369502.015255,
-    "ast_hash": "f32c9dc10a573d8e2e92a43afd591389",
+    "mtime": 1794534952.606887,
+    "seen": 1794637974.4366267,
+    "ast_hash": "bcad6bb32ffe57283692816eea42f115",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/5.7-properties-of-ionic-compounds-and-covalent-compounds.md": {
-    "mtime": 1794369181.1071682,
-    "seen": 1794369502.0152583,
-    "ast_hash": "af45926fb5739381904a5cf9766f03b5",
+    "mtime": 1794535056.6239562,
+    "seen": 1794637974.4366288,
+    "ast_hash": "b8bddbb751b1f10b50cac26855cfcb73",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.1-the-role-of-water-in-showing-acidic-and-alkaline-properties.md": {
-    "mtime": 1794369258.6558523,
-    "seen": 1794369502.0152614,
-    "ast_hash": "253890e3eb78474e6db7adad5e31c564",
+    "mtime": 1794534952.607888,
+    "seen": 1794637974.4366312,
+    "ast_hash": "428d045228fcdad51a11429c6d42386a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.10-effect-of-heat-on-salts.md": {
-    "mtime": 1794369508.1458697,
-    "seen": 1794446702.390035,
-    "ast_hash": "d831a2fa582dc88267da74c571a8deef",
+    "mtime": 1794534952.6088867,
+    "seen": 1794637974.4366336,
+    "ast_hash": "271c7d647ae069fcd7fa4008b327d8cd",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.11-qualitative-analysis.md": {
-    "mtime": 1794369581.1339016,
-    "seen": 1794446702.390039,
-    "ast_hash": "b29f00bfaa9efeab245fd70bab8ba04f",
+    "mtime": 1794534952.6088867,
+    "seen": 1794637974.436636,
+    "ast_hash": "c16aa8af648c888397a71ae84cc2779e",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.2-ph-value.md": {
-    "mtime": 1794369544.1666615,
-    "seen": 1794446702.3900425,
-    "ast_hash": "53e425ce0c7aae6c3a199c323a5cbaea",
+    "mtime": 1794534952.6098866,
+    "seen": 1794637974.436638,
+    "ast_hash": "513f032493e7db36e7d244f980cfb8e6",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.3-strength-of-acids-and-alkalis.md": {
-    "mtime": 1794369516.852326,
-    "seen": 1794446702.3900456,
-    "ast_hash": "1c2c06bfcdd7a5f03e3045585fc54ff0",
+    "mtime": 1794534952.6098866,
+    "seen": 1794637974.4366405,
+    "ast_hash": "930c82cb9162ca44b361a9a0daf811ae",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.4-chemical-properties-of-acids-and-alkalis.md": {
-    "mtime": 1794369273.3785288,
-    "seen": 1794369502.0152779,
-    "ast_hash": "dac65218be4bd166f62bbc6c15a89eb0",
+    "mtime": 1794534952.6108875,
+    "seen": 1794637974.4366431,
+    "ast_hash": "7e998d3f888a93f7709ca8a10ecffcda",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.5-concentration-of-aqueous-solution.md": {
-    "mtime": 1794369370.5868392,
-    "seen": 1794369502.0152812,
-    "ast_hash": "0094b20c1ebe2bb64484810d4dc23add",
+    "mtime": 1794534952.6108875,
+    "seen": 1794637974.4366453,
+    "ast_hash": "3b668ee9142e95a6fa6c72715acb0cbe",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.6-standard-solution.md": {
-    "mtime": 1794369485.8425908,
-    "seen": 1794369502.0152848,
-    "ast_hash": "69c2300ae4242089d0e59ce737fcfcb0",
+    "mtime": 1794534952.6118898,
+    "seen": 1794637974.4366481,
+    "ast_hash": "8dc762ced675478d6cd6d2f54a728574",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.7-neutralisation.md": {
-    "mtime": 1794369520.7976696,
-    "seen": 1794446702.3900604,
-    "ast_hash": "486744f43f214515d4a5ac44c4453229",
+    "mtime": 1794534952.6118898,
+    "seen": 1794637974.436651,
+    "ast_hash": "4bc87c13d04f3c3871830a15f379ba65",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.8-salts-crystals-and-their-uses-in-daily-life.md": {
-    "mtime": 1794369548.3232522,
-    "seen": 1794446702.3900635,
-    "ast_hash": "046164eed18b1494fb16d0be3d0738db",
+    "mtime": 1794534952.6128883,
+    "seen": 1794637974.4366539,
+    "ast_hash": "d13a19f79d72e29816c26ea1bcce2a37",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/6.9-preparation-of-salts.md": {
-    "mtime": 1794369570.7000957,
-    "seen": 1794446702.3900666,
-    "ast_hash": "6e0805683b0831187a02e833b589ac2f",
+    "mtime": 1794534952.6128883,
+    "seen": 1794637974.4366565,
+    "ast_hash": "7e6f26f3eabb121b80e1885ce032ddae",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/7.1-determining-rate-of-reaction.md": {
-    "mtime": 1794369893.1479511,
-    "seen": 1794446702.39007,
-    "ast_hash": "9e5d0ae9dc22a0e386b8a2d9b89543ea",
+    "mtime": 1794534952.613887,
+    "seen": 1794637974.4366586,
+    "ast_hash": "2c1f2465e3f8cc6cd84d019108fc2c0a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/7.2-factors-affecting-rate-of-reactions.md": {
-    "mtime": 1794369952.854524,
-    "seen": 1794446702.390073,
-    "ast_hash": "a553bab3a2d2b36bf0902787d41a6c1d",
+    "mtime": 1794534952.613887,
+    "seen": 1794637974.436661,
+    "ast_hash": "98c97f227b14f38ac721be83f152555e",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/7.3-application-of-factors-that-affect-the-rate-of-reaction-in-daily-life.md": {
-    "mtime": 1794369998.2246604,
-    "seen": 1794446702.390076,
-    "ast_hash": "fcfd463abe93750f9e7419fd55e2fd3c",
+    "mtime": 1794535056.6239562,
+    "seen": 1794637974.4366634,
+    "ast_hash": "93bc7a1117be355fb4eec60fa6c3d5c4",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/7.4-collision-theory.md": {
-    "mtime": 1794369980.2750204,
-    "seen": 1794446702.390079,
-    "ast_hash": "e9732c154f4dc643dcf8780afe695bcc",
+    "mtime": 1794534952.6150005,
+    "seen": 1794637974.4366655,
+    "ast_hash": "ac4366d104d64367ce555855c286a325",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/8.1-alloy-and-its-importance.md": {
-    "mtime": 1794369960.3568196,
-    "seen": 1794446702.3900828,
-    "ast_hash": "1e95e5fc269439bd1e9a28ad0f5baf76",
+    "mtime": 1794534952.6150005,
+    "seen": 1794637974.4366682,
+    "ast_hash": "b92b60b81745b98bcc3228a4577539de",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/8.2-composition-of-glass-and-its-uses.md": {
-    "mtime": 1794369984.136467,
-    "seen": 1794446702.390086,
-    "ast_hash": "9f440a0bdfbd2b4225d5cdaa93222572",
+    "mtime": 1794534952.6150005,
+    "seen": 1794637974.4366703,
+    "ast_hash": "55d566eb006b423019fe79f6ae179423",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/8.3-composition-of-ceramics-and-its-uses.md": {
-    "mtime": 1794369964.844851,
-    "seen": 1794446702.390089,
-    "ast_hash": "a1ea0ffb6bdb0e0cfdf7646352584a25",
+    "mtime": 1794534952.6162145,
+    "seen": 1794637974.4366724,
+    "ast_hash": "3a9ffa2f858ceeb82bc4b78f11ffd03c",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry-t4/8.4-composite-materials-and-its-importance.md": {
-    "mtime": 1794369987.7764843,
-    "seen": 1794446702.3900928,
-    "ast_hash": "0711e4ece8d68cead9f80988129a9511",
+    "mtime": 1794534952.6162145,
+    "seen": 1794637974.436675,
+    "ast_hash": "3746a120b3fb92572aa1a4c155a48c88",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/1.1-oxidation-and-reduction.md": {
-    "mtime": 1794066853.3963256,
-    "seen": 1794187157.1905997,
-    "ast_hash": "b2b139e218b9fb68f0bd2f5d10498726",
+    "mtime": 1794534952.5784736,
+    "seen": 1794637974.4367216,
+    "ast_hash": "079ef62619342a10ac191019314c7578",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/1.2-standard-electrode-potential.md": {
-    "mtime": 1794066853.3991103,
-    "seen": 1794187157.1906004,
-    "ast_hash": "872a2c133c274998a8f037766927478d",
+    "mtime": 1794534952.579469,
+    "seen": 1794637974.436724,
+    "ast_hash": "bdc8d64e21e4d6b5117c94ef07f7ab17",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/1.3-voltaic-cell.md": {
-    "mtime": 1794066853.4039903,
-    "seen": 1794187157.1906025,
-    "ast_hash": "f8b545570e0bacaca329844015fc9dc1",
+    "mtime": 1794534952.579469,
+    "seen": 1794637974.436726,
+    "ast_hash": "29a15d5fc5c8ecf77354e2203a66c981",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/1.4-electrolytic-cell.md": {
-    "mtime": 1794066853.4090579,
-    "seen": 1794187157.1906033,
-    "ast_hash": "542b695cbab69fdd21a1741f2f1a4f42",
+    "mtime": 1794534952.580472,
+    "seen": 1794637974.436728,
+    "ast_hash": "73a23ea2748d9dc192b89a452f75d47d",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/1.5-extraction-of-metal-from-its-ore.md": {
-    "mtime": 1794066853.412066,
-    "seen": 1794187157.1906042,
-    "ast_hash": "d90276f13bd7f02310b4e9f80b1f03fa",
+    "mtime": 1794534952.580472,
+    "seen": 1794637974.4367306,
+    "ast_hash": "858ef5c3f251472c36c515ae57bb7b19",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/1.6-rusting.md": {
-    "mtime": 1794066853.4145641,
-    "seen": 1794187157.1906052,
-    "ast_hash": "4157ff549796240f00ce99a373096c2e",
+    "mtime": 1794534952.5814726,
+    "seen": 1794637974.4367332,
+    "ast_hash": "203ce9e1362e02656fa07d78ed82849e",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/2.1-types-of-carbon-compounds.md": {
-    "mtime": 1794066853.4167318,
-    "seen": 1794187157.1906059,
-    "ast_hash": "fa3624be0de4103c5303b0f202084148",
+    "mtime": 1794535056.6229548,
+    "seen": 1794637974.4367352,
+    "ast_hash": "4afaf511529c3fc991098831e9b8195f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/2.2-homologous-series.md": {
-    "mtime": 1794066853.4206913,
-    "seen": 1794187157.1906066,
-    "ast_hash": "4481dfa9ff6569dfd9adf6e6a2ee1f74",
+    "mtime": 1794534952.5824728,
+    "seen": 1794637974.4367378,
+    "ast_hash": "6581eaf400609c2eafd43be027b6a71b",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md": {
-    "mtime": 1794066853.4261794,
-    "seen": 1794187157.1906075,
-    "ast_hash": "8481c970f06097950871717ef428a42c",
+    "mtime": 1794534952.5824728,
+    "seen": 1794637974.4367404,
+    "ast_hash": "611e170ac1fafd250b28489652960aab",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/2.4-isomers-and-naming-based-on-iupac-nomenclature.md": {
-    "mtime": 1794066853.430246,
-    "seen": 1794187157.1906085,
-    "ast_hash": "b846ec9467304669f3308e4c0c069ab2",
+    "mtime": 1794534952.5839174,
+    "seen": 1794637974.4367425,
+    "ast_hash": "4b7b39b4a524dfc88d7eaa336c8ac97d",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/3.1-heat-change-in-reactions.md": {
-    "mtime": 1794066853.4328318,
-    "seen": 1794187157.1906092,
-    "ast_hash": "09de0ed1731e1b7071f761a4e973717d",
+    "mtime": 1794534952.5849247,
+    "seen": 1794637974.436745,
+    "ast_hash": "61f0391076d26669de0f00e11d4ea20c",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/3.2-heat-of-reaction.md": {
-    "mtime": 1794066853.439136,
-    "seen": 1794187157.19061,
-    "ast_hash": "f2565c35ceae5b1195aab45f695bf53f",
+    "mtime": 1794534952.5849247,
+    "seen": 1794637974.4367473,
+    "ast_hash": "c6183f9a7523da7a6e5203329e5fe5c3",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/3.3-application-of-exothermic-and-endothermic-reactions-in-daily-life.md": {
-    "mtime": 1794066853.4427485,
-    "seen": 1794187157.1906106,
-    "ast_hash": "bb5fc9d78dc03658ab97a34f74ac3c8c",
+    "mtime": 1794534952.585929,
+    "seen": 1794637974.43675,
+    "ast_hash": "16d2a8ec4c4cc802638df3ff64ea2239",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/4.1-polymer.md": {
-    "mtime": 1794066853.4447494,
-    "seen": 1794187157.1906116,
-    "ast_hash": "bd120987e2f673c3fc0f403666657b70",
+    "mtime": 1794534952.585929,
+    "seen": 1794637974.436752,
+    "ast_hash": "ed3b66f2c894f13b77a6ee78e7d6b137",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/4.2-natural-rubber.md": {
-    "mtime": 1794066853.4467542,
-    "seen": 1794187157.1906126,
-    "ast_hash": "7bf7834fa947586d95e73042d6839096",
+    "mtime": 1794534952.5869281,
+    "seen": 1794637974.4367542,
+    "ast_hash": "dea58e037871c6b802ac36344e5e6d7d",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/4.3-synthetic-rubber.md": {
-    "mtime": 1792304129.2327883,
-    "seen": 1794187157.1906133,
-    "ast_hash": "05f0b803ca816b00dd856e8a978e6bd5",
+    "mtime": 1794534952.5869281,
+    "seen": 1794637974.4367568,
+    "ast_hash": "22c78a06d823ea719d75f313b3a6106b",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/5.1-oils-and-fats.md": {
-    "mtime": 1794066853.4501522,
-    "seen": 1794187157.1906142,
-    "ast_hash": "78f0d5a21d1e3062b8724a92c4647df6",
+    "mtime": 1794534952.587924,
+    "seen": 1794637974.436759,
+    "ast_hash": "4560bf6e766b532d74b0e4fac0558afb",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/5.2-cleaning-agents.md": {
-    "mtime": 1794066853.4527915,
-    "seen": 1794187157.190615,
-    "ast_hash": "4bcd6587d28cfe88a7642e52de5902c0",
+    "mtime": 1794535056.6229548,
+    "seen": 1794637974.4367614,
+    "ast_hash": "306eb1672e0e1c4e6d33e8ed8bf43795",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/5.3-food-additives.md": {
-    "mtime": 1794066853.45479,
-    "seen": 1794187157.190616,
-    "ast_hash": "9ff6a6dbfe6a4319008c1e6ae2040ef4",
+    "mtime": 1794534952.587924,
+    "seen": 1794637974.4367638,
+    "ast_hash": "7235ae507c85807f42a3adef396e3aa6",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/5.4-medicines-and-cosmetics.md": {
-    "mtime": 1792304129.2360764,
-    "seen": 1794187157.1906166,
-    "ast_hash": "816f757b757aefe5e9d1c090b26bbe22",
+    "mtime": 1794534952.5891995,
+    "seen": 1794637974.436768,
+    "ast_hash": "fc7edcc4b196c42379a77aef3a625dc0",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/5.5-application-of-nanotechnology-in-industry.md": {
-    "mtime": 1792304129.2360764,
-    "seen": 1794187157.1906176,
-    "ast_hash": "34ebcc39184a7c53d7eda929811a6785",
+    "mtime": 1794534952.5891995,
+    "seen": 1794637974.436771,
+    "ast_hash": "9880774b5d5d0237812f11c0c3d47b29",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/5.6-application-of-green-technology-in-industrial-waste-management.md": {
-    "mtime": 1794066853.461872,
-    "seen": 1794187157.1906183,
-    "ast_hash": "c797e9bfdb230f659b6e5abbe2721a53",
+    "mtime": 1794534952.590207,
+    "seen": 1794637974.4367728,
+    "ast_hash": "ca0deffc5aea6ee1eac8b99772fb0f33",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/bm/1.1-pengoksidaan-dan-penurunan.md": {
-    "mtime": 1794066853.4690506,
-    "seen": 1794187157.1906192,
-    "ast_hash": "67f8c95e05666754e7dda55743c2d7a9",
+    "mtime": 1794534952.590207,
+    "seen": 1794637974.4367747,
+    "ast_hash": "05c44aaddeef90a07e460309811d0beb",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/bm/1.2-keupayaan-elektrod-piawai.md": {
-    "mtime": 1794066853.4731042,
-    "seen": 1794187157.1906202,
-    "ast_hash": "72acdcff2e3b9fbea24de15182efacec",
+    "mtime": 1794637476.7092762,
+    "seen": 1794637974.4367764,
+    "ast_hash": "d25489adbc407450763a1c9d936b8b20",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/bm/1.3-sel-voltan.md": {
-    "mtime": 1794066853.475284,
-    "seen": 1794187157.190621,
-    "ast_hash": "935b1859239e4253201d972e3d4887d5",
+    "mtime": 1794637476.8055356,
+    "seen": 1794637974.4367783,
+    "ast_hash": "9461f314905bb879e7ac7a5a65b75652",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/bm/1.4-sel-elektrolitik.md": {
-    "mtime": 1794066853.4805257,
-    "seen": 1794187157.1906219,
-    "ast_hash": "9b7f8c02273bcbc03f4f73593514f24b",
+    "mtime": 1794637501.197967,
+    "seen": 1794637974.4367802,
+    "ast_hash": "495a40dfc5bd746b2b05f2eccc45a247",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/bm/1.5-pengekstrakan-logam-dari-bijih.md": {
-    "mtime": 1794066853.483534,
-    "seen": 1794187157.1906228,
-    "ast_hash": "5b6838eabf53f426436e8c796a2544aa",
+    "mtime": 1794637501.2204235,
+    "seen": 1794637974.4367821,
+    "ast_hash": "1a4b91ce15c1f3c267351b5641baa7f6",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/bm/1.6-pengaratan.md": {
-    "mtime": 1794066853.4865327,
-    "seen": 1794187157.1906235,
-    "ast_hash": "6336a77f0fc76156a4d8284d1737bcfb",
+    "mtime": 1794637501.2292092,
+    "seen": 1794637974.4367836,
+    "ast_hash": "bd1781b07bd7e775017f6b62b575842f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/bm/2.1-jenis-sebatian-karbon.md": {
-    "mtime": 1794066853.4890423,
-    "seen": 1794187157.1906242,
-    "ast_hash": "ebd22f56bba33d7aebf4879fbe1ecdaa",
+    "mtime": 1794637501.236207,
+    "seen": 1794637974.436786,
+    "ast_hash": "14f566127f4f292c07c023765d791fe6",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/bm/2.2-siri-homolog.md": {
-    "mtime": 1794066853.4912689,
-    "seen": 1794187157.190625,
-    "ast_hash": "320fe5bfef20892d00bb7207d3440d1c",
+    "mtime": 1794637501.236207,
+    "seen": 1794637974.4367876,
+    "ast_hash": "fa09ce4d84b11cfd117b921fe28fc8b6",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/chemistry/bm/2.3-sifat-kimia-dan-salin-tukar.md": {
-    "mtime": 1794066853.4952815,
-    "seen": 1794187157.1906261,
-    "ast_hash": "1de18a5fa3d5b102ced659662b0872d3",
+    "mtime": 1794637501.2453742,
+    "seen": 1794637974.4367895,
+    "ast_hash": "c208842f078da416e98d447efa2affc1",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/ekonomi/f4-bab-1-1.md": {
@@ -4350,15 +4350,15 @@
     "semantic_hash": ""
   },
   "frontend/src/components/NoteActions.jsx": {
-    "mtime": 1794280719.9728374,
-    "seen": 1794369502.014723,
-    "ast_hash": "731170efb778c7677b484a43e2d3ace2",
+    "mtime": 1794534645.6028576,
+    "seen": 1794637974.4362576,
+    "ast_hash": "0e21561305a7d79ccf56e23bb846b9af",
     "semantic_hash": ""
   },
   "frontend/src/content/physics-t4.json": {
-    "mtime": 1794279511.2576365,
-    "seen": 1794369502.0148315,
-    "ast_hash": "6a408f05049f855e629df11850b9f9bd",
+    "mtime": 1794638432.065937,
+    "seen": 1794638739.752182,
+    "ast_hash": "f6e6b50103c30faeddbda5ba70fa0a98",
     "semantic_hash": ""
   },
   "frontend/src/lib/annotations.js": {
@@ -4392,369 +4392,1035 @@
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/1.1-physical-quantities.md": {
-    "mtime": 1794276558.849198,
-    "seen": 1794369502.015679,
-    "ast_hash": "4d69bd93eb82f5b10451b0d68a2d9f1e",
+    "mtime": 1794534952.6342402,
+    "seen": 1794637974.4370255,
+    "ast_hash": "da81b750f414e4ab8c68d003b37ea7ee",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/1.2-scientific-investigation.md": {
-    "mtime": 1794282758.0169337,
-    "seen": 1794369502.0156822,
-    "ast_hash": "53d5cb0327d359eec7b555f93af6aa08",
+    "mtime": 1794534952.6342402,
+    "seen": 1794637974.4370286,
+    "ast_hash": "5667af92d1d607761257a63000d9bf08",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/2.1-linear-motion.md": {
-    "mtime": 1794277081.256792,
-    "seen": 1794369502.015685,
-    "ast_hash": "821ced33a2660379c08a83e941f373b7",
+    "mtime": 1794534952.635242,
+    "seen": 1794637974.4370315,
+    "ast_hash": "6a1f9d3b0d3c199f6f3b2796dbf63ea8",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/2.2-linear-motion-graphs.md": {
-    "mtime": 1794277114.2438636,
-    "seen": 1794369502.015688,
-    "ast_hash": "00fced5097e7e0697714898f9aad937e",
+    "mtime": 1794534952.635242,
+    "seen": 1794637974.4370337,
+    "ast_hash": "d04c342f5401807b25dccc65f959865f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/2.3-free-fall-motion.md": {
-    "mtime": 1794282878.6387196,
-    "seen": 1794369502.015691,
-    "ast_hash": "5a7915931309f0ef5fd4946b2464cd07",
+    "mtime": 1794534952.63624,
+    "seen": 1794637974.4370363,
+    "ast_hash": "81a2df2e629b3a6ebca02e8efa421bc0",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/2.4-inertia.md": {
-    "mtime": 1794369562.6930022,
-    "seen": 1794446702.3905385,
-    "ast_hash": "50e0c115c22fa2da51e92a714d85b1ee",
+    "mtime": 1794534952.63624,
+    "seen": 1794637974.4370396,
+    "ast_hash": "209042b5a0fd09ec7ff83920aeb8d70e",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/2.5-momentum.md": {
-    "mtime": 1794277209.7859452,
-    "seen": 1794369502.015698,
-    "ast_hash": "0db24788e99104a4ace808ada782d8e5",
+    "mtime": 1794534952.63624,
+    "seen": 1794637974.4370432,
+    "ast_hash": "fbbfc2b56a2a93195704a9d02b843706",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/2.6-force.md": {
-    "mtime": 1794277248.910513,
-    "seen": 1794369502.015701,
-    "ast_hash": "d4d947026482374d2d0867c77f4d1c59",
+    "mtime": 1794534952.6372406,
+    "seen": 1794637974.4370465,
+    "ast_hash": "6f2e7f8723755f70660eed6f730374e3",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/2.7-impulse-and-impulsive-force.md": {
-    "mtime": 1794277273.3250408,
-    "seen": 1794369502.0157042,
-    "ast_hash": "63a5390d2225640aada071813ebb5b77",
+    "mtime": 1794534952.6372406,
+    "seen": 1794637974.4370506,
+    "ast_hash": "06afa21d03169d6633d29c795a1376f7",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/2.8-weight.md": {
-    "mtime": 1794277293.1552117,
-    "seen": 1794369502.0157068,
-    "ast_hash": "c8f9b12b31bc5c1e89f497a390efb9d1",
+    "mtime": 1794534952.6382394,
+    "seen": 1794637974.437053,
+    "ast_hash": "27b51f665268996aa49d3fbaedce1d8b",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/3.1-newtons-universal-law-of-gravitation.md": {
-    "mtime": 1794277345.3307278,
-    "seen": 1794369502.0157099,
-    "ast_hash": "3f8242c7a4d36b76da5e2c7f2deaa61c",
+    "mtime": 1794534952.6382394,
+    "seen": 1794637974.4370565,
+    "ast_hash": "4f0962318510be06e2d29e452b8f2364",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/3.2-keplers-laws.md": {
-    "mtime": 1794277374.5926425,
-    "seen": 1794369502.0157125,
-    "ast_hash": "3e900132bed05d2a0aaf813821b0c426",
+    "mtime": 1794534952.6392376,
+    "seen": 1794637974.4370596,
+    "ast_hash": "100517f3d395cce2e642553e8c3cce2a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/3.3-man-made-satellites.md": {
-    "mtime": 1794277409.3431056,
-    "seen": 1794369502.0157154,
-    "ast_hash": "1f53600d5e7c78e01afa2f587d105e5d",
+    "mtime": 1794534952.6392376,
+    "seen": 1794637974.4370642,
+    "ast_hash": "1335b240227ee69083906cb1418ae8a4",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/4.1-thermal-equilibrium.md": {
-    "mtime": 1794282940.671511,
-    "seen": 1794369502.0157185,
-    "ast_hash": "a6f6e123ff90613e846f11b6c14a58a4",
+    "mtime": 1794534952.6392376,
+    "seen": 1794637974.4370682,
+    "ast_hash": "ecb640c6e813792bcd3f4229ef998dd2",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/4.2-specific-heat-capacity.md": {
-    "mtime": 1794277579.2914417,
-    "seen": 1794369502.0157213,
-    "ast_hash": "c5e5f9a94815f025bc0a2f9d56c16c2a",
+    "mtime": 1794534952.640236,
+    "seen": 1794637974.437073,
+    "ast_hash": "19a6b051858e4c59d779a3137d7d7244",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/4.3-specific-latent-heat.md": {
-    "mtime": 1794277631.3723357,
-    "seen": 1794369502.0157237,
-    "ast_hash": "ca81df0001b8d8a952343ac3c14a8431",
+    "mtime": 1794534952.640236,
+    "seen": 1794637974.4370785,
+    "ast_hash": "bdc9899a42dc8b514016e5926d7a6e7f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/4.4-gas-laws.md": {
-    "mtime": 1794277667.6942003,
-    "seen": 1794369502.0157266,
-    "ast_hash": "f459e38022b272dc582403fbfe96f403",
+    "mtime": 1794534952.640236,
+    "seen": 1794637974.437082,
+    "ast_hash": "6368500a52557979a08ceac87354ed00",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/5.1-fundamentals-of-waves.md": {
-    "mtime": 1794277836.0327227,
-    "seen": 1794369502.0157294,
-    "ast_hash": "8d2cea65252fa73aa6cc73aaf341feed",
+    "mtime": 1794534952.641629,
+    "seen": 1794637974.437087,
+    "ast_hash": "31aff4b23e3490e89d13a9f1a88b76fd",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/5.2-damping-and-resonance.md": {
-    "mtime": 1794282998.079452,
-    "seen": 1794369502.015732,
-    "ast_hash": "3f1e1445b145b12ecfaeeed169a4b849",
+    "mtime": 1794534952.641629,
+    "seen": 1794637974.4370894,
+    "ast_hash": "8824c753eb6148359e083dde36fe88ed",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/5.3-reflection-of-waves.md": {
-    "mtime": 1794277908.883329,
-    "seen": 1794369502.0157344,
-    "ast_hash": "60ca22874a9764709323afcba4ce4f61",
+    "mtime": 1794534952.641629,
+    "seen": 1794637974.4370923,
+    "ast_hash": "6eb0e422c52310e7a28109951e1344d8",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/5.4-refraction-of-waves.md": {
-    "mtime": 1794277946.8057919,
-    "seen": 1794369502.0157375,
-    "ast_hash": "14a5a1e69e66e4745732d03d4c85f4ae",
+    "mtime": 1794534952.6430502,
+    "seen": 1794637974.4370966,
+    "ast_hash": "babea004b408d3711e9ee65ac5cd5f24",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/5.5-diffraction-of-waves.md": {
-    "mtime": 1794277978.5594053,
-    "seen": 1794369502.01574,
-    "ast_hash": "0cad78495366a52ef6f17cebfb736587",
+    "mtime": 1794534952.6440763,
+    "seen": 1794637974.4371011,
+    "ast_hash": "a873a37396f10ff73b235e373c334a8f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/5.6-interference-of-waves.md": {
-    "mtime": 1794278016.1236682,
-    "seen": 1794369502.0157425,
-    "ast_hash": "37d203b7640128a8411aae59b39d4a5e",
+    "mtime": 1794534952.6440763,
+    "seen": 1794637974.4371042,
+    "ast_hash": "d67d26580fd750f22d7399a315a9c210",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/5.7-electromagnetic-waves.md": {
-    "mtime": 1794278054.1244242,
-    "seen": 1794369502.0157452,
-    "ast_hash": "9e6423b50ff49e03f33021fc1080e4d9",
+    "mtime": 1794534952.645086,
+    "seen": 1794637974.4371083,
+    "ast_hash": "2e9da571a26d19ab67fcb06d2a849d56",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/6.1-refraction-of-light.md": {
-    "mtime": 1794278120.6156647,
-    "seen": 1794369502.0157485,
-    "ast_hash": "f397bb6ad25758b9cb95fe253e83cb0f",
+    "mtime": 1794534952.645086,
+    "seen": 1794637974.437111,
+    "ast_hash": "1f2a3db3edf735967fb47a3630964dd0",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/6.2-total-internal-reflection.md": {
-    "mtime": 1794278160.597428,
-    "seen": 1794369502.0157514,
-    "ast_hash": "57b06b84acbd1524d3baa65440beecdd",
+    "mtime": 1794534952.6464593,
+    "seen": 1794637974.4371135,
+    "ast_hash": "525397b5ac210a14804bdbbe193bfa00",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/6.3-image-formation-by-lenses.md": {
-    "mtime": 1794369336.6158352,
-    "seen": 1794369502.015754,
-    "ast_hash": "335abdb1f33e769ca96862da67d3991b",
+    "mtime": 1794534952.6464593,
+    "seen": 1794637974.437116,
+    "ast_hash": "31fd6e68762ef8f3e1b50a2808bdf97d",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/6.4-thin-lens-formula.md": {
-    "mtime": 1794369584.8085485,
-    "seen": 1794446702.3906255,
-    "ast_hash": "1c2538c815ab5cfa2c91ae6beaf1e1f1",
+    "mtime": 1794534952.6474712,
+    "seen": 1794637974.4371178,
+    "ast_hash": "8c5eac0e73b50fecc61832c8fb552b37",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/6.5-optical-instruments.md": {
-    "mtime": 1794283047.8483539,
-    "seen": 1794369502.0157597,
-    "ast_hash": "b2ddb762930869b7a28a66249595dc28",
+    "mtime": 1794534952.6474712,
+    "seen": 1794637974.4371207,
+    "ast_hash": "fc1f0aa7097e64b3e5dddfc1414be8c4",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/6.6-image-formation-by-spherical-mirrors.md": {
-    "mtime": 1794283056.0081568,
-    "seen": 1794369502.0157628,
-    "ast_hash": "734dfe7d022e71a0d134a9de6b6e7588",
+    "mtime": 1794534952.6484702,
+    "seen": 1794637974.4371245,
+    "ast_hash": "a7041b0b090c85b247026bc0f880ec06",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/1.1-kuantiti-fizik.md": {
-    "mtime": 1794276574.3176925,
-    "seen": 1794369502.015766,
-    "ast_hash": "cfae7dd3aa6554bfe43efa1e1f949e98",
+    "mtime": 1794638532.5356548,
+    "seen": 1794638739.7529135,
+    "ast_hash": "be660d0d5ac82294b5c9291d369ea456",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/1.2-penyiasatan-ilmiah.md": {
-    "mtime": 1794282764.0418074,
-    "seen": 1794369502.0157692,
-    "ast_hash": "f01c9cb0ebe47546b50235fb36666726",
+    "mtime": 1794638532.536203,
+    "seen": 1794638739.7529163,
+    "ast_hash": "6b52cf12d4443586145c2e8c8131299b",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/2.1-gerakan-linear.md": {
-    "mtime": 1794277081.256792,
-    "seen": 1794369502.0157723,
-    "ast_hash": "2e69ebbf672ce1795c04e83aef1fd6b3",
+    "mtime": 1794638532.5372124,
+    "seen": 1794638739.7529182,
+    "ast_hash": "3fc9739620b2640dd12b13640bb7d931",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/2.2-graf-gerakan-linear.md": {
-    "mtime": 1794277114.2438636,
-    "seen": 1794369502.0157754,
-    "ast_hash": "30050d156f8e3ea5940d54514bcffca5",
+    "mtime": 1794638532.5382113,
+    "seen": 1794638739.7529206,
+    "ast_hash": "fdbc3bf4fab17fd197bd4a4e00df4504",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/2.3-gerakan-jatuh-bebas.md": {
-    "mtime": 1794282885.3001654,
-    "seen": 1794369502.0157788,
-    "ast_hash": "40d52bf434149e471279ab4b9c860ec1",
+    "mtime": 1794638532.5382113,
+    "seen": 1794638739.7529228,
+    "ast_hash": "f36b192f0c818424a43f2ca5f9071ad0",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/2.4-inersia.md": {
-    "mtime": 1794369562.7055676,
-    "seen": 1794446702.3906565,
-    "ast_hash": "5a7e4d05a132509e6624178259e7ded0",
+    "mtime": 1794638532.5393124,
+    "seen": 1794638739.7529252,
+    "ast_hash": "679196816a5b085bb6401e23b5ce6d1a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/2.5-momentum.md": {
-    "mtime": 1794277209.7859452,
-    "seen": 1794369502.015785,
-    "ast_hash": "aec2b9ef0a4bbcbd5c82ed48096204e6",
+    "mtime": 1794638532.540129,
+    "seen": 1794638739.752927,
+    "ast_hash": "b771bc8cc88f1e09bde9577638ce2787",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/2.6-daya.md": {
-    "mtime": 1794277252.79571,
-    "seen": 1794369502.0157886,
-    "ast_hash": "4b3c638b4a1b2e7a72118b7c81281924",
+    "mtime": 1794638532.5411546,
+    "seen": 1794638739.752929,
+    "ast_hash": "e7a3e148709ffa37063fefbf229f9766",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/2.7-impuls-dan-daya-impuls.md": {
-    "mtime": 1794277273.3250408,
-    "seen": 1794369502.0157914,
-    "ast_hash": "ad651702fe698d493a6e0e130aa5b3fd",
+    "mtime": 1794638532.5411546,
+    "seen": 1794638739.752931,
+    "ast_hash": "2c1ea52bd54aacbb7e929ed1f7d92020",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/2.8-berat.md": {
-    "mtime": 1794277293.1528797,
-    "seen": 1794369502.0157943,
-    "ast_hash": "ee207eb741c4567e48311a95f89769d9",
+    "mtime": 1794638532.5411546,
+    "seen": 1794638739.752933,
+    "ast_hash": "31441b3135d5485d6be376aa2c671212",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/3.1-hukum-gravitasi-semesta-newton.md": {
-    "mtime": 1794277345.3307278,
-    "seen": 1794369502.0157976,
-    "ast_hash": "69b2f7935a42c247ef686bbfa709daf0",
+    "mtime": 1794638532.542661,
+    "seen": 1794638739.7529356,
+    "ast_hash": "0409add7a9bbde187bc20e77eab8fd74",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/3.2-hukum-kepler.md": {
-    "mtime": 1794277374.5926425,
-    "seen": 1794369502.0158017,
-    "ast_hash": "d0d927b905b5800c28415f3b6c679a91",
+    "mtime": 1794638532.5436673,
+    "seen": 1794638739.7529378,
+    "ast_hash": "cc966a04ee15e0059922af3b3583f8d6",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/3.3-satelit-buatan.md": {
-    "mtime": 1794277409.3431056,
-    "seen": 1794369502.0158052,
-    "ast_hash": "1afc144992bd3eed20721d24b26bc5b9",
+    "mtime": 1794638532.5436673,
+    "seen": 1794638739.7529397,
+    "ast_hash": "693f0c0d84e8c30cbf5309e6165838c2",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/4.1-keseimbangan-termal.md": {
-    "mtime": 1794282943.7567103,
-    "seen": 1794369502.0158086,
-    "ast_hash": "b649ff547518d9622df0206a799dad2d",
+    "mtime": 1794638532.5449307,
+    "seen": 1794638739.7529418,
+    "ast_hash": "12892da31941ac6aef4c16fc55bbdf8e",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/4.2-muatan-haba-tentu.md": {
-    "mtime": 1794277579.2914417,
-    "seen": 1794369502.015812,
-    "ast_hash": "2bfe41baad58cdae3ecc98c5f7ada15a",
+    "mtime": 1794638532.5459423,
+    "seen": 1794638739.7529442,
+    "ast_hash": "b1f51c114cefd13f68c940b7bf683034",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/4.3-haba-pendam-tentu.md": {
-    "mtime": 1794277631.3723357,
-    "seen": 1794369502.015815,
-    "ast_hash": "a1c981debce07df9ba47b8a53dd2c153",
+    "mtime": 1794638532.5469463,
+    "seen": 1794638739.752946,
+    "ast_hash": "4c6803129c101ffade9c57d3921d7d99",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/4.4-hukum-gas.md": {
-    "mtime": 1794277667.6906884,
-    "seen": 1794369502.0158179,
-    "ast_hash": "f4fe0ff738de41100155cec59fd20695",
+    "mtime": 1794638532.5469463,
+    "seen": 1794638739.7529483,
+    "ast_hash": "c34f860d4bee7ed1adeba24e523a3f1d",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/5.1-asas-gelombang.md": {
-    "mtime": 1794277854.992908,
-    "seen": 1794369502.0158207,
-    "ast_hash": "1cfd6709fb8ca5ee64b49ab3a6b0f04b",
+    "mtime": 1794638532.547943,
+    "seen": 1794638739.75295,
+    "ast_hash": "dfff23880e2df71d46abab3dda56a24f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/5.2-pelembapan-dan-resonans.md": {
-    "mtime": 1794283001.580818,
-    "seen": 1794369502.0158238,
-    "ast_hash": "add90b12a70c079d7dde4af3c678f3d6",
+    "mtime": 1794638532.547943,
+    "seen": 1794638739.7529523,
+    "ast_hash": "f6457d6fb8e94a2a10082eb93dd31390",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/5.3-pantulan-gelombang.md": {
-    "mtime": 1794277923.9327142,
-    "seen": 1794369502.015827,
-    "ast_hash": "c6310c440e99e1f24e86189b4786f69a",
+    "mtime": 1794638532.5489454,
+    "seen": 1794638739.752954,
+    "ast_hash": "33b0ad83cccdae411db9245ad24246d2",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/5.4-pembiasan-gelombang.md": {
-    "mtime": 1794277962.3683982,
-    "seen": 1794369502.0158298,
-    "ast_hash": "088cc8e89714cc2c4198fa413913367f",
+    "mtime": 1794638532.55016,
+    "seen": 1794638739.752956,
+    "ast_hash": "99dc1fee213e2e121ee99d2758c339ef",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/5.5-pembelauan-gelombang.md": {
-    "mtime": 1794277993.5182784,
-    "seen": 1794369502.0158324,
-    "ast_hash": "eb13c302199fa7f04f30ccb87990852c",
+    "mtime": 1794638532.55016,
+    "seen": 1794638739.7529576,
+    "ast_hash": "da9af3df05ff6bc7bc16d34f473d2efe",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/5.6-interferens-gelombang.md": {
-    "mtime": 1794278033.3868442,
-    "seen": 1794369502.015835,
-    "ast_hash": "283aea0cc29837c7017edf00eb4b9cde",
+    "mtime": 1794638532.5516336,
+    "seen": 1794638739.7529595,
+    "ast_hash": "188afed58428f5984e8b9ff9eb7a6d1a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/5.7-gelombang-elektromagnet.md": {
-    "mtime": 1794278073.4663393,
-    "seen": 1794369502.0158377,
-    "ast_hash": "8409ecb30885ba8a393b8d7184f21997",
+    "mtime": 1794638532.5521429,
+    "seen": 1794638739.7529614,
+    "ast_hash": "fbb2762040ed8c002611ce5aa9b9b32e",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/6.1-pembiasan-cahaya.md": {
-    "mtime": 1794278144.9268217,
-    "seen": 1794369502.015841,
-    "ast_hash": "ae0e94764affb7a853276c49d4a6779e",
+    "mtime": 1794638532.5541563,
+    "seen": 1794638739.7529635,
+    "ast_hash": "1a4ae8e8051d4f10623ca4a51428e7f6",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/6.2-pantulan-dalam-total.md": {
-    "mtime": 1794278174.6366613,
-    "seen": 1794369502.0158439,
-    "ast_hash": "8e04442a810d8cac4bd00c56a3a9e213",
+    "mtime": 1794638532.555151,
+    "seen": 1794638739.7529657,
+    "ast_hash": "0b98c8f5d62c07bb6c60a28b1162af73",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/6.3-pembentukan-imej-oleh-kanta.md": {
-    "mtime": 1794369342.082176,
-    "seen": 1794369502.0158474,
-    "ast_hash": "bf2a53e8397f6c74ad7f15e3a24d2e0a",
+    "mtime": 1794638532.555151,
+    "seen": 1794638739.7529676,
+    "ast_hash": "66ae0f5bd73a72e1a143c6d4cdc1060f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/6.4-rumus-kanta-nipis.md": {
-    "mtime": 1794369584.8281634,
-    "seen": 1794446702.3907118,
-    "ast_hash": "b156379b0cd59ab399b953164450da8b",
+    "mtime": 1794638532.556155,
+    "seen": 1794638739.7529695,
+    "ast_hash": "9fdb3d0704c8e8ff457b642c04936113",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/6.5-instrumen-optik.md": {
-    "mtime": 1794283051.9995282,
-    "seen": 1794369502.015854,
-    "ast_hash": "8b5bf4399877310d79effcc8a1d717a0",
+    "mtime": 1794638532.5570598,
+    "seen": 1794638739.7529714,
+    "ast_hash": "d379ca12ce2e9234231479c6dd7d5938",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/bm/6.6-pembentukan-imej-oleh-cermin-sfera.md": {
-    "mtime": 1794283059.7263029,
-    "seen": 1794369502.015857,
-    "ast_hash": "11ad069631691d45acc2d430e8c3380c",
+    "mtime": 1794638532.5579033,
+    "seen": 1794638739.7529736,
+    "ast_hash": "e51eea0b2a127540c32486d0c2ebfd45",
     "semantic_hash": ""
   },
   "frontend/tools/mhchem-explanations.mjs": {
     "mtime": 1794446257.7534902,
     "seen": 1794446702.3897927,
     "ast_hash": "e1bf88eff7f6ae83985e9235ab9204f7",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/markdown-processing.test.js": {
+    "mtime": 1794447114.3582702,
+    "seen": 1794637974.4363892,
+    "ast_hash": "76247e81031cd17d40987f30a7b032f3",
+    "semantic_hash": ""
+  },
+  "frontend/tools/gen-chemistry-svgs.mjs": {
+    "mtime": 1794462572.2980995,
+    "seen": 1794637974.436481,
+    "ast_hash": "9f5d13449f2769703d639fd8be9be834",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/1.1-perkembangan-bidang-kimia-dan-kepentingannya-dalam-kehidupan-harian.md": {
+    "mtime": 1794637565.7742412,
+    "seen": 1794637974.4366772,
+    "ast_hash": "9a75a528fcbe2cb5044e1cf35323bae7",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/1.2-penyiasatan-ilmiah-dalam-kimia.md": {
+    "mtime": 1794637565.7879782,
+    "seen": 1794637974.4366806,
+    "ast_hash": "14d0e3e764d53ba47c40a38476970852",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/1.3-pengurusan-penggunaan-dan-pengendalian-radas-dan-bahan.md": {
+    "mtime": 1794637602.8381817,
+    "seen": 1794637974.436683,
+    "ast_hash": "e13b7bc6823f0845a8a8b9d79a347132",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/2.1-konsep-asas-jirim.md": {
+    "mtime": 1794637638.7567275,
+    "seen": 1794637974.4366853,
+    "ast_hash": "767b5ffa22ad9ffa958335a3b73a2093",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/2.2-perkembangan-model-atom.md": {
+    "mtime": 1794637670.1054637,
+    "seen": 1794637974.4366875,
+    "ast_hash": "7c352c42d45195c23bc6b9594fe20dbd",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/2.3-struktur-atom.md": {
+    "mtime": 1794637670.1106248,
+    "seen": 1794637974.436693,
+    "ast_hash": "56c5dc26de1e7d94d841869968596e30",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/2.4-isotop-dan-kegunaannya.md": {
+    "mtime": 1794637711.1141393,
+    "seen": 1794637974.4366953,
+    "ast_hash": "5bcaf8606e1569f87c6972514fe0caf2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/3.1-jisim-atom-relatif-dan-jisim-molekul-relatif.md": {
+    "mtime": 1794637711.1359203,
+    "seen": 1794637974.4366982,
+    "ast_hash": "481012a0156785f99e4ad3be7a7a985b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/3.2-konsep-mol.md": {
+    "mtime": 1794637743.3242698,
+    "seen": 1794637974.4367006,
+    "ast_hash": "99935700742f1730d8cd0516989151ce",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/3.3-formula-kimia.md": {
+    "mtime": 1794638133.858733,
+    "seen": 1794638739.75251,
+    "ast_hash": "3dd7b2239eb706a007c0234677162ece",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/3.4-persamaan-kimia.md": {
+    "mtime": 1794637821.0398042,
+    "seen": 1794637974.436705,
+    "ast_hash": "d8ca36a445341d888a5a56d46d1c26c1",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/4.1-perkembangan-jadual-berkala-unsur.md": {
+    "mtime": 1794637821.0472863,
+    "seen": 1794637974.4367068,
+    "ast_hash": "b9e4a8e4808b8021d494e76019a38c04",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/4.2-susunan-dalam-jadual-berkala-unsur.md": {
+    "mtime": 1794637850.92975,
+    "seen": 1794637974.4367092,
+    "ast_hash": "68aefd532fbdb94a9ab432f83de7f87b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/4.3-unsur-dalam-kumpulan-18.md": {
+    "mtime": 1794637850.9402654,
+    "seen": 1794637974.4367108,
+    "ast_hash": "e604ff961fb6a9c8c20c7d7c9658c038",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/4.4-unsur-dalam-kumpulan-1.md": {
+    "mtime": 1794638133.8597293,
+    "seen": 1794638739.7525215,
+    "ast_hash": "0281ceecded9ae8c6a551d462799c769",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/4.5-unsur-dalam-kumpulan-17.md": {
+    "mtime": 1794637893.746974,
+    "seen": 1794637974.4367154,
+    "ast_hash": "17bae150d0ebb45b79c592694cded328",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/4.6-unsur-dalam-kala-3.md": {
+    "mtime": 1794638133.860876,
+    "seen": 1794638739.7525258,
+    "ast_hash": "01f9268ca571025242925d3c837c245a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/4.7-unsur-peralihan.md": {
+    "mtime": 1794637931.41667,
+    "seen": 1794637974.4367194,
+    "ast_hash": "9987bc9dae4d6112697334745f61c175",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/2.4-isomer-dan-penamaan-mengikut-tatanama-iupac.md": {
+    "mtime": 1794637170.107278,
+    "seen": 1794637974.436791,
+    "ast_hash": "eaa558f8e222b00c43077f20392945cc",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/3.1-perubahan-haba-dalam-tindak-balas.md": {
+    "mtime": 1794637170.1352718,
+    "seen": 1794637974.4367936,
+    "ast_hash": "c428cca71da154827b2063fc53397aa6",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/3.2-haba-tindak-balas.md": {
+    "mtime": 1794637228.7123888,
+    "seen": 1794637974.4367962,
+    "ast_hash": "83c044270a96fe702c9fdf49d1408a6a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/3.3-aplikasi-tindak-balas-eksotermik-dan-endotermik-dalam-kehidupan-harian.md": {
+    "mtime": 1794637228.7463882,
+    "seen": 1794637974.4367986,
+    "ast_hash": "e8f6e6de415dd09910fdf892c8340971",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/4.1-polimer.md": {
+    "mtime": 1794637254.7866518,
+    "seen": 1794637974.436801,
+    "ast_hash": "b23012804e7e1bce3396fc92ce64fc3e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/4.2-getah-asli.md": {
+    "mtime": 1794637290.8131258,
+    "seen": 1794637974.436803,
+    "ast_hash": "fcfca6e67a27897c476667f5ebe33940",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/4.3-getah-sintetik.md": {
+    "mtime": 1794637290.826516,
+    "seen": 1794637974.436805,
+    "ast_hash": "f6169660dcddf87e3ea6b69fd0b05eea",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/5.1-minyak-dan-lemak.md": {
+    "mtime": 1794637343.1440525,
+    "seen": 1794637974.4368074,
+    "ast_hash": "eea8d1bc7e7d94d2a02627cca8cf16bb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/5.2-agen-pencuci.md": {
+    "mtime": 1794637343.1664581,
+    "seen": 1794637974.4368103,
+    "ast_hash": "30d0f076166fc5412597c0ad59f39b29",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/5.3-bahan-tambah-makanan.md": {
+    "mtime": 1794637343.1821008,
+    "seen": 1794637974.4368126,
+    "ast_hash": "bbd4d2596006d63ca8bccd0f9218b9f3",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/5.4-ubat-ubatan-dan-kosmetik.md": {
+    "mtime": 1794637398.6179206,
+    "seen": 1794637974.4368145,
+    "ast_hash": "c6c574bfbfdafa1f187b80a958a50613",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/5.5-aplikasi-nanoteknologi-dalam-industri.md": {
+    "mtime": 1794637398.649218,
+    "seen": 1794637974.4368167,
+    "ast_hash": "2751a76ac483ada117c8be990e29b743",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry/bm/5.6-aplikasi-teknologi-hijau-dalam-pengurusan-sisa-industri.md": {
+    "mtime": 1794637398.6958468,
+    "seen": 1794637974.4368188,
+    "ast_hash": "7e6b0b9c2a7a06703834da6f8ecbbfe1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-1-2-1.svg": {
+    "mtime": 1794462577.7368388,
+    "seen": 1794637974.4378788,
+    "ast_hash": "9902d9fc7cd6fe42488be585bed1793f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-2-1-1.svg": {
+    "mtime": 1794462577.6650114,
+    "seen": 1794637974.4378893,
+    "ast_hash": "c3d34b0bbed651befe25d09fd17c378d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-2-1-2.svg": {
+    "mtime": 1794462577.7484627,
+    "seen": 1794637974.4378917,
+    "ast_hash": "dd15528ac5855ce6d95c60ecc0e2cf18",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-2-2-1.svg": {
+    "mtime": 1794462577.678234,
+    "seen": 1794637974.4378955,
+    "ast_hash": "b0871d818f46532af43f36c69816f88d",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-2-3-1.svg": {
+    "mtime": 1794462577.5109134,
+    "seen": 1794637974.4378982,
+    "ast_hash": "9abad24aefec29bbe2e7ec2b0e0c2ee4",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-2-4-1.svg": {
+    "mtime": 1794462577.523356,
+    "seen": 1794637974.4379008,
+    "ast_hash": "5d101d1c4aea2375f01539b357edad9f",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-3-2-1.svg": {
+    "mtime": 1794462577.7565203,
+    "seen": 1794637974.4379032,
+    "ast_hash": "1adcfa4b4abcef5aeca9b0d7dcab183c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-3-3-1.svg": {
+    "mtime": 1794462577.7659938,
+    "seen": 1794637974.437905,
+    "ast_hash": "0d189f59100d5ced39e14f35d4a6f8d7",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-3-4-1.svg": {
+    "mtime": 1794462577.8313632,
+    "seen": 1794637974.4379072,
+    "ast_hash": "736dd713313f4a65fb758c6531e3a759",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-4-1-1.svg": {
+    "mtime": 1794462577.8422563,
+    "seen": 1794637974.43791,
+    "ast_hash": "9c1af99fceeffbeee0a4e2fc7fd7dcd9",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-4-2-1.svg": {
+    "mtime": 1794462577.591258,
+    "seen": 1794637974.4379132,
+    "ast_hash": "c5b86c1def4a223f674db27c0c052e11",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-4-3-1.svg": {
+    "mtime": 1794462577.8479729,
+    "seen": 1794637974.4379153,
+    "ast_hash": "8d892474b90f568e856017eb605052e8",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-4-4-1.svg": {
+    "mtime": 1794462577.6889722,
+    "seen": 1794637974.4379175,
+    "ast_hash": "cd15f4a5dd89b498fb732285c97f4b32",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-4-5-1.svg": {
+    "mtime": 1794462577.8549829,
+    "seen": 1794637974.43792,
+    "ast_hash": "ef8dc561a2ca0faea827c3030dc66119",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-4-6-1.svg": {
+    "mtime": 1794462577.773784,
+    "seen": 1794637974.437922,
+    "ast_hash": "6059420b42aa076a5eeb721b8bb690b7",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-5-1-1.svg": {
+    "mtime": 1794462577.868235,
+    "seen": 1794637974.4379249,
+    "ast_hash": "af8241b3e5e07a0e1ea50f0929eb04cd",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-5-2-1.svg": {
+    "mtime": 1794462577.5334418,
+    "seen": 1794637974.437927,
+    "ast_hash": "dfe86029328c024a2c5c7b16489e852e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-5-3-1.svg": {
+    "mtime": 1794462577.5994885,
+    "seen": 1794637974.4379294,
+    "ast_hash": "d6c117bbda15c25162e20cc47e584ef0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-5-4-1.svg": {
+    "mtime": 1794462577.606953,
+    "seen": 1794637974.4379323,
+    "ast_hash": "07dc3ecb0f72b47951ce8ed547694c77",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-5-5-1.svg": {
+    "mtime": 1794462577.6159897,
+    "seen": 1794637974.4379354,
+    "ast_hash": "7e11b67f7a74ce06c632f603ae073828",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-5-6-1.svg": {
+    "mtime": 1794462577.620885,
+    "seen": 1794637974.437938,
+    "ast_hash": "424676d7161dcb4c150b9e8fa8bf0732",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-6-1-1.svg": {
+    "mtime": 1794462577.8742447,
+    "seen": 1794637974.4379406,
+    "ast_hash": "fc6b26f5fb0fa4d41bf35a9a0a89b295",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-6-11-1.svg": {
+    "mtime": 1794462577.8007991,
+    "seen": 1794637974.4379435,
+    "ast_hash": "83de52ffadabd52ab57a644d3a62d6b0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-6-2-1.svg": {
+    "mtime": 1794462577.6280105,
+    "seen": 1794637974.4379463,
+    "ast_hash": "8a0d89d7e2f50634e6c48175baa75639",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-6-3-1.svg": {
+    "mtime": 1794462577.7022812,
+    "seen": 1794637974.4379487,
+    "ast_hash": "87f822e3e01621a1886248ced535c5a4",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-6-5-1.svg": {
+    "mtime": 1794462577.7788808,
+    "seen": 1794637974.4379516,
+    "ast_hash": "db58bb35c9bb50f0f4f73a4315b5bc44",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-6-6-1.svg": {
+    "mtime": 1794462577.7912748,
+    "seen": 1794637974.4379547,
+    "ast_hash": "555108374b6ecfe8d73b1e8a198b5a48",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-6-7-1.svg": {
+    "mtime": 1794462577.6360831,
+    "seen": 1794637974.4379575,
+    "ast_hash": "0a7268e9d75dcea3d99ad3d42881d570",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-6-8-1.svg": {
+    "mtime": 1794462577.882753,
+    "seen": 1794637974.4379601,
+    "ast_hash": "d1bb12e2d5f09749656688c0faee46e0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-6-9-1.svg": {
+    "mtime": 1794462577.7192554,
+    "seen": 1794637974.437963,
+    "ast_hash": "9df354f094cbec030016c7fd3269c47e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-7-1-1.svg": {
+    "mtime": 1794462577.7242508,
+    "seen": 1794637974.4379659,
+    "ast_hash": "c36942b58166bcfae0d05c43da19a3a6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-7-2-1.svg": {
+    "mtime": 1794462577.891812,
+    "seen": 1794637974.4379673,
+    "ast_hash": "57f2e2eb21a3fe738d1953dc52a0e8a1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-7-4-1.svg": {
+    "mtime": 1794462577.6492164,
+    "seen": 1794637974.437969,
+    "ast_hash": "001eb7ceb16c295e66b56dbf3af218e0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-8-1-1.svg": {
+    "mtime": 1794462577.6579509,
+    "seen": 1794637974.4379702,
+    "ast_hash": "5e3380d3d762f980b71ab48246143ab1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-8-2-1.svg": {
+    "mtime": 1794462577.8105557,
+    "seen": 1794637974.4379723,
+    "ast_hash": "3bcaced7b9bbee7df812b92088567884",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-8-3-1.svg": {
+    "mtime": 1794462577.8204222,
+    "seen": 1794637974.437974,
+    "ast_hash": "23de3c4047c62a52f61728b062cee46b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/ch-8-4-1.svg": {
+    "mtime": 1794462577.8985543,
+    "seen": 1794637974.437976,
+    "ast_hash": "667b7b982bf68ea1a97bce6129ca0f85",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-1-2.svg": {
+    "mtime": 1794462577.914315,
+    "seen": 1794637974.4379776,
+    "ast_hash": "cd87823f575256770a9b1d05f591658a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-1-3.svg": {
+    "mtime": 1794462577.92386,
+    "seen": 1794637974.4379797,
+    "ast_hash": "794df4d9a68ca2cac5bfefced51f690e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-1-4.svg": {
+    "mtime": 1794462577.9313893,
+    "seen": 1794637974.4379816,
+    "ast_hash": "89f68a6651617e39d23df16738721de6",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-1-5.svg": {
+    "mtime": 1794462578.0732865,
+    "seen": 1794637974.4379845,
+    "ast_hash": "58a9cd49b89e775e6525957407260f54",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-1-6.svg": {
+    "mtime": 1794462578.0832043,
+    "seen": 1794637974.4379883,
+    "ast_hash": "c45ec5c34ae71d7bb7005283179a6797",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-2-1.svg": {
+    "mtime": 1794462577.958967,
+    "seen": 1794637974.4379911,
+    "ast_hash": "f06e2d4414711dd98ba72e1354a1efd4",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-2-2.svg": {
+    "mtime": 1794462577.9821215,
+    "seen": 1794637974.4379942,
+    "ast_hash": "ec710444603c2b4d9e0424bbc54a9ade",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-2-3.svg": {
+    "mtime": 1794462577.992661,
+    "seen": 1794637974.4379976,
+    "ast_hash": "5e234a6c878c3ad08fd469fa29cb5548",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-2-4.svg": {
+    "mtime": 1794462578.0066688,
+    "seen": 1794637974.4380004,
+    "ast_hash": "faeeab4024edfe03023c63fdc414fcfa",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-3-1.svg": {
+    "mtime": 1794462577.9399228,
+    "seen": 1794637974.438003,
+    "ast_hash": "faf662674b0ce7a35b2926db776469c7",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-3-2.svg": {
+    "mtime": 1794462578.016644,
+    "seen": 1794637974.4380054,
+    "ast_hash": "ce18905e64ba8afec9ecce4e1e702708",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-3-3.svg": {
+    "mtime": 1794462578.025212,
+    "seen": 1794637974.4380078,
+    "ast_hash": "25e59fa3fd85f63fc2fbfc3c66576423",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-4-2.svg": {
+    "mtime": 1794462578.035953,
+    "seen": 1794637974.4380097,
+    "ast_hash": "a3606534617278afbe0f3a1ae5163020",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-5-1.svg": {
+    "mtime": 1794462578.0529416,
+    "seen": 1794637974.438012,
+    "ast_hash": "fa3aa79512bf62c32f1f872f5a4b84f5",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/chem-f5-5-2.svg": {
+    "mtime": 1794462578.0617085,
+    "seen": 1794637974.4380138,
+    "ast_hash": "0f545c036b79bcad43fe9c2a5e0a6f21",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/5.1-asas-pembentukan-sebatian.md": {
+    "mtime": 1794637975.7799256,
+    "seen": 1794638739.752531,
+    "ast_hash": "666efb6171a44d3f0a71041680713959",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/5.2-ikatan-ion.md": {
+    "mtime": 1794637975.806306,
+    "seen": 1794638739.752534,
+    "ast_hash": "d721e56b5b2345d03d84c9d7afb62885",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/5.3-ikatan-kovalen.md": {
+    "mtime": 1794637975.820026,
+    "seen": 1794638739.7525358,
+    "ast_hash": "85eeb953b178b61845642dac94427775",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/5.4-ikatan-hidrogen.md": {
+    "mtime": 1794638009.5704956,
+    "seen": 1794638739.7525375,
+    "ast_hash": "e6be404b92d88bbc0cc9e5443a981a5a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/5.5-ikatan-datif.md": {
+    "mtime": 1794638009.5897143,
+    "seen": 1794638739.7525394,
+    "ast_hash": "a7f4225ac2de7a2426f4864990d8f1fe",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/5.6-ikatan-logam.md": {
+    "mtime": 1794638009.6117728,
+    "seen": 1794638739.7525408,
+    "ast_hash": "ab01b086079b3201297a5f261bde53af",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/5.7-sifat-sebatian-ion-dan-sebatian-kovalen.md": {
+    "mtime": 1794638055.2097776,
+    "seen": 1794638739.7525427,
+    "ast_hash": "e19ea0928a36f0dc7be4da277d91324d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.1-peranan-air-dalam-menunjukkan-sifat-asid-dan-alkali.md": {
+    "mtime": 1794638055.253276,
+    "seen": 1794638739.7525444,
+    "ast_hash": "0e76e85b91b4339100b48f6d39001160",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.10-kesan-haba-terhadap-garam.md": {
+    "mtime": 1794638312.3118377,
+    "seen": 1794638739.7525463,
+    "ast_hash": "e9224cdccd4ca123d603adacb0ad73df",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.11-analisis-kualitatif.md": {
+    "mtime": 1794638312.3744895,
+    "seen": 1794638739.7525477,
+    "ast_hash": "a4355cded39f3e89e939e3b66bef4096",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.2-nilai-ph.md": {
+    "mtime": 1794638139.150446,
+    "seen": 1794638739.7525496,
+    "ast_hash": "470631adf50fc866bfad71190cbec135",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.3-kekuatan-asid-dan-alkali.md": {
+    "mtime": 1794638104.007125,
+    "seen": 1794638739.7525513,
+    "ast_hash": "51abcc372918dfb1062ebb345abfeb03",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.4-sifat-kimia-asid-dan-alkali.md": {
+    "mtime": 1794638133.8620505,
+    "seen": 1794638739.7525535,
+    "ast_hash": "668c481c9a3f8f7390ddf728b1f7a7a5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.5-kepekatan-larutan-akueus.md": {
+    "mtime": 1794638173.29266,
+    "seen": 1794638739.7525556,
+    "ast_hash": "54bdbf84d0fcf3176f0c4f7d4a699baf",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.6-larutan-piawai.md": {
+    "mtime": 1794638173.302557,
+    "seen": 1794638739.7525575,
+    "ast_hash": "18f8c43823c734ac27187068da9c5959",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.7-peneutralan.md": {
+    "mtime": 1794638199.585221,
+    "seen": 1794638739.7525594,
+    "ast_hash": "79940893a119d8e87e5ce67c3046cfa8",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.8-garam-hablur-dan-kegunaannya-dalam-kehidupan-harian.md": {
+    "mtime": 1794638245.933461,
+    "seen": 1794638739.7525618,
+    "ast_hash": "151a568e992f7baae9a7e2f6a7e3df5c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/6.9-penyediaan-garam.md": {
+    "mtime": 1794638246.0046597,
+    "seen": 1794638739.7525642,
+    "ast_hash": "1218837bf045ffc64cb280abc0049cae",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/7.1-menentukan-kadar-tindak-balas.md": {
+    "mtime": 1794638375.9466527,
+    "seen": 1794638739.7525663,
+    "ast_hash": "a2427003d98bfc47c9cc3d5d38c56a3a",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/7.2-faktor-yang-mempengaruhi-kadar-tindak-balas.md": {
+    "mtime": 1794638375.9742813,
+    "seen": 1794638739.752568,
+    "ast_hash": "07e2159f7c60427093245cd3c4d3d5d1",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/7.3-aplikasi-faktor-yang-mempengaruhi-kadar-tindak-balas-dalam-kehidupan-harian.md": {
+    "mtime": 1794638417.524722,
+    "seen": 1794638739.75257,
+    "ast_hash": "8d582fc006131f7d3531696d5959bfcb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/7.4-teori-pelanggaran.md": {
+    "mtime": 1794638417.5413635,
+    "seen": 1794638739.7525716,
+    "ast_hash": "6124e355e2f81d0989a07dc6c5dae489",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/8.1-aloi-dan-kepentingannya.md": {
+    "mtime": 1794638455.4957747,
+    "seen": 1794638739.752574,
+    "ast_hash": "d4763a4b89e3bec23a93ad79d441a5db",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/8.2-komposisi-kaca-dan-kegunaannya.md": {
+    "mtime": 1794638455.5515265,
+    "seen": 1794638739.7525766,
+    "ast_hash": "05c7113e47d6b1af54254e4e3457ca70",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/8.3-komposisi-seramik-dan-kegunaannya.md": {
+    "mtime": 1794638506.4467213,
+    "seen": 1794638739.7525787,
+    "ast_hash": "2ab56edc335efb2bcd16e002354e4e47",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/chemistry-t4/bm/8.4-bahan-komposit-dan-kepentingannya.md": {
+    "mtime": 1794638506.4786546,
+    "seen": 1794638739.7525811,
+    "ast_hash": "14abfec025da62b59ed10c4ab4136463",
     "semantic_hash": ""
   },
   "frontend/package-lock.json": {

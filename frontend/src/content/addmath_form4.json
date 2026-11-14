@@ -11,11 +11,13 @@
       "id": 1,
       "slug": "chapter-1-functions-and-quadratic-functions",
       "title": "Functions and Quadratic Functions",
+      "titleBm": "Fungsi dan Fungsi Kuadratik",
       "blurb": "Function notation, composite and inverse functions, the sum and product of roots, and finding the vertex by completing the square.",
       "topics": [
         {
           "id": "1.1",
           "title": "Functions and Composite Functions",
+          "titleBm": "Fungsi dan Fungsi Gubahan",
           "notesFileBm": "addmath-f4/bm/1.1-fungsi-dan-fungsi-gubahan.md",
           "notesFile": "addmath-f4/1.1-functions-and-composite-functions.md",
           "quiz": {
@@ -48,6 +50,7 @@
         {
           "id": "1.2",
           "title": "Quadratic Equations and Roots",
+          "titleBm": "Persamaan Kuadratik dan Punca",
           "notesFileBm": "addmath-f4/bm/1.2-persamaan-kuadratik-dan-punca.md",
           "notesFile": "addmath-f4/1.2-quadratic-equations-and-roots.md",
           "quiz": {
@@ -80,6 +83,7 @@
         {
           "id": "1.3",
           "title": "Finding the Vertex and Maximum or Minimum Points",
+          "titleBm": "Mencari Puncak dan Titik Maksimum atau Minimum",
           "notesFileBm": "addmath-f4/bm/1.3-mencari-puncak-dan-titik-maksimum-minimum.md",
           "notesFile": "addmath-f4/1.3-finding-vertex-and-maximum-minimum-points.md",
           "quiz": {
@@ -515,11 +519,13 @@
       "id": 2,
       "slug": "chapter-2-systems-of-equations-and-logarithms",
       "title": "Systems of Equations and Logarithms",
+      "titleBm": "Sistem Persamaan dan Logaritma",
       "blurb": "Solving simultaneous linear and non-linear equations by substitution, and the laws of logarithms with their applications.",
       "topics": [
         {
           "id": "2.1",
           "title": "Simultaneous Linear and Non-Linear Equations",
+          "titleBm": "Persamaan Serentak Linear dan Tak Linear",
           "notesFileBm": "addmath-f4/bm/2.1-persamaan-serentak-linear-dan-tak-linear.md",
           "notesFile": "addmath-f4/2.1-simultaneous-linear-and-non-linear-equations.md",
           "quiz": {
@@ -552,6 +558,7 @@
         {
           "id": "2.2",
           "title": "Laws of Logarithms",
+          "titleBm": "Hukum Logaritma",
           "notesFileBm": "addmath-f4/bm/2.2-hukum-logaritma.md",
           "notesFile": "addmath-f4/2.2-laws-of-logarithms.md",
           "quiz": {
@@ -987,11 +994,13 @@
       "id": 3,
       "slug": "chapter-3-coordinate-geometry",
       "title": "Coordinate Geometry",
+      "titleBm": "Geometri Koordinat",
       "blurb": "Dividing a line segment in a given ratio and using the section formula to find the coordinates of an internal division point.",
       "topics": [
         {
           "id": "3.1",
           "title": "Division of a Line Segment",
+          "titleBm": "Pembahagian Tembereng Garis",
           "notesFileBm": "addmath-f4/bm/3.1-pembahagian-garis-lurus.md",
           "notesFile": "addmath-f4/3.1-division-of-a-line-segment.md",
           "quiz": {
@@ -1411,11 +1420,13 @@
       "id": 4,
       "slug": "chapter-4-calculus-differentiation-and-integration",
       "title": "Calculus: Differentiation and Integration",
+      "titleBm": "Kalkulus: Pembezaan dan Pengamiran",
       "blurb": "Gradients by differentiation and the area under a curve by integration. This chapter previews Form 5 calculus to bridge into the next year.",
       "topics": [
         {
           "id": "4.1",
           "title": "Differentiation: Finding Gradients",
+          "titleBm": "Pembezaan: Mencari Kecerunan",
           "notesFileBm": "addmath-f4/bm/4.1-pembezaan-mencari-kecerunan.md",
           "notesFile": "addmath-f4/4.1-differentiation-finding-gradients.md",
           "quiz": {
@@ -1448,6 +1459,7 @@
         {
           "id": "4.2",
           "title": "Integration: Finding Area Under a Curve",
+          "titleBm": "Pengamiran: Mencari Luas di bawah Lengkung",
           "notesFileBm": "addmath-f4/bm/4.2-pengamiran-luas-di-bawah-lengkung.md",
           "notesFile": "addmath-f4/4.2-integration-finding-area-under-curve.md",
           "quiz": {

@@ -11,21 +11,28 @@
       "id": 1,
       "slug": "bab-1-introduction-to-chemistry",
       "title": "Introduction to Chemistry",
+      "titleBm": "Pengenalan kepada Kimia",
       "blurb": "Chemistry in daily life, scientific investigation, laboratory safety and the handling of chemicals and apparatus.",
       "topics": [
         {
           "id": "1.1",
           "title": "Development in Chemistry Field and Its Importance in Daily Life",
+          "titleBm": "Perkembangan Bidang Kimia dan Kepentingannya dalam Kehidupan Harian",
+          "notesFileBm": "chemistry-t4/bm/1.1-perkembangan-bidang-kimia-dan-kepentingannya-dalam-kehidupan-harian.md",
           "notesFile": "chemistry-t4/1.1-development-in-chemistry-field-and-its-importance-in-daily-life.md"
         },
         {
           "id": "1.2",
           "title": "Scientific Investigation in Chemistry",
+          "titleBm": "Penyiasatan Ilmiah dalam Kimia",
+          "notesFileBm": "chemistry-t4/bm/1.2-penyiasatan-ilmiah-dalam-kimia.md",
           "notesFile": "chemistry-t4/1.2-scientific-investigation-in-chemistry.md"
         },
         {
           "id": "1.3",
           "title": "Usage, Management and Handling of Apparatus and Materials",
+          "titleBm": "Pengurusan, Penggunaan dan Pengendalian Radas dan Bahan",
+          "notesFileBm": "chemistry-t4/bm/1.3-pengurusan-penggunaan-dan-pengendalian-radas-dan-bahan.md",
           "notesFile": "chemistry-t4/1.3-usage-management-and-handling-of-apparatus-and-materials.md"
         }
       ],
@@ -352,26 +359,35 @@
       "id": 2,
       "slug": "bab-2-matter-and-the-atomic-structure",
       "title": "Matter and the Atomic Structure",
+      "titleBm": "Jirim dan Struktur Atom",
       "blurb": "Matter, kinetic theory, atomic models, subatomic particles, electron arrangement and isotopes.",
       "topics": [
         {
           "id": "2.1",
           "title": "Basic Concepts of Matter",
+          "titleBm": "Konsep Asas Jirim",
+          "notesFileBm": "chemistry-t4/bm/2.1-konsep-asas-jirim.md",
           "notesFile": "chemistry-t4/2.1-basic-concepts-of-matter.md"
         },
         {
           "id": "2.2",
           "title": "The Development of the Atomic Model",
+          "titleBm": "Perkembangan Model Atom",
+          "notesFileBm": "chemistry-t4/bm/2.2-perkembangan-model-atom.md",
           "notesFile": "chemistry-t4/2.2-the-development-of-the-atomic-model.md"
         },
         {
           "id": "2.3",
           "title": "Atomic Structure",
+          "titleBm": "Struktur Atom",
+          "notesFileBm": "chemistry-t4/bm/2.3-struktur-atom.md",
           "notesFile": "chemistry-t4/2.3-atomic-structure.md"
         },
         {
           "id": "2.4",
           "title": "Isotopes and Its Uses",
+          "titleBm": "Isotop dan Kegunaannya",
+          "notesFileBm": "chemistry-t4/bm/2.4-isotop-dan-kegunaannya.md",
           "notesFile": "chemistry-t4/2.4-isotopes-and-its-uses.md"
         }
       ],
@@ -801,26 +817,35 @@
       "id": 3,
       "slug": "bab-3-mole-concept-chemical-formula-and-equation",
       "title": "The Mole Concept, Chemical Formula and Equation",
+      "titleBm": "Konsep Mol, Formula dan Persamaan Kimia",
       "blurb": "Relative mass, the mole, Avogadro's constant, chemical formulae and stoichiometry.",
       "topics": [
         {
           "id": "3.1",
           "title": "Relative Atomic Mass and Relative Molecular Mass",
+          "titleBm": "Jisim Atom Relatif dan Jisim Molekul Relatif",
+          "notesFileBm": "chemistry-t4/bm/3.1-jisim-atom-relatif-dan-jisim-molekul-relatif.md",
           "notesFile": "chemistry-t4/3.1-relative-atomic-mass-and-relative-molecular-mass.md"
         },
         {
           "id": "3.2",
           "title": "Mole Concept",
+          "titleBm": "Konsep Mol",
+          "notesFileBm": "chemistry-t4/bm/3.2-konsep-mol.md",
           "notesFile": "chemistry-t4/3.2-mole-concept.md"
         },
         {
           "id": "3.3",
           "title": "Chemical Formula",
+          "titleBm": "Formula Kimia",
+          "notesFileBm": "chemistry-t4/bm/3.3-formula-kimia.md",
           "notesFile": "chemistry-t4/3.3-chemical-formula.md"
         },
         {
           "id": "3.4",
           "title": "Chemical Equation",
+          "titleBm": "Persamaan Kimia",
+          "notesFileBm": "chemistry-t4/bm/3.4-persamaan-kimia.md",
           "notesFile": "chemistry-t4/3.4-chemical-equation.md"
         }
       ],
@@ -1295,41 +1320,56 @@
       "id": 4,
       "slug": "bab-4-the-periodic-table-of-elements",
       "title": "The Periodic Table of Elements",
+      "titleBm": "Jadual Berkala Unsur",
       "blurb": "The periodic table, noble gases, alkali metals, halogens, Period 3 trends and transition elements.",
       "topics": [
         {
           "id": "4.1",
           "title": "The Development of the Periodic Table of Elements",
+          "titleBm": "Perkembangan Jadual Berkala Unsur",
+          "notesFileBm": "chemistry-t4/bm/4.1-perkembangan-jadual-berkala-unsur.md",
           "notesFile": "chemistry-t4/4.1-the-development-of-the-periodic-table-of-elements.md"
         },
         {
           "id": "4.2",
           "title": "The Arrangement in the Periodic Table of Elements",
+          "titleBm": "Susunan dalam Jadual Berkala Unsur",
+          "notesFileBm": "chemistry-t4/bm/4.2-susunan-dalam-jadual-berkala-unsur.md",
           "notesFile": "chemistry-t4/4.2-the-arrangement-in-the-periodic-table-of-elements.md"
         },
         {
           "id": "4.3",
           "title": "Elements in Group 18",
+          "titleBm": "Unsur dalam Kumpulan 18",
+          "notesFileBm": "chemistry-t4/bm/4.3-unsur-dalam-kumpulan-18.md",
           "notesFile": "chemistry-t4/4.3-elements-in-group-18.md"
         },
         {
           "id": "4.4",
           "title": "Elements in Group 1",
+          "titleBm": "Unsur dalam Kumpulan 1",
+          "notesFileBm": "chemistry-t4/bm/4.4-unsur-dalam-kumpulan-1.md",
           "notesFile": "chemistry-t4/4.4-elements-in-group-1.md"
         },
         {
           "id": "4.5",
           "title": "Elements in Group 17",
+          "titleBm": "Unsur dalam Kumpulan 17",
+          "notesFileBm": "chemistry-t4/bm/4.5-unsur-dalam-kumpulan-17.md",
           "notesFile": "chemistry-t4/4.5-elements-in-group-17.md"
         },
         {
           "id": "4.6",
           "title": "Elements in Period 3",
+          "titleBm": "Unsur dalam Kala 3",
+          "notesFileBm": "chemistry-t4/bm/4.6-unsur-dalam-kala-3.md",
           "notesFile": "chemistry-t4/4.6-elements-in-period-3.md"
         },
         {
           "id": "4.7",
           "title": "Transition Elements",
+          "titleBm": "Unsur Peralihan",
+          "notesFileBm": "chemistry-t4/bm/4.7-unsur-peralihan.md",
           "notesFile": "chemistry-t4/4.7-transition-elements.md"
         }
       ],
@@ -1857,41 +1897,56 @@
       "id": 5,
       "slug": "bab-5-chemical-bond",
       "title": "Chemical Bond",
+      "titleBm": "Ikatan Kimia",
       "blurb": "Ionic, covalent, hydrogen, dative and metallic bonds, plus the properties of ionic and covalent compounds.",
       "topics": [
         {
           "id": "5.1",
           "title": "Basics of Compound Formation",
+          "titleBm": "Asas Pembentukan Sebatian",
+          "notesFileBm": "chemistry-t4/bm/5.1-asas-pembentukan-sebatian.md",
           "notesFile": "chemistry-t4/5.1-basics-of-compound-formation.md"
         },
         {
           "id": "5.2",
           "title": "Ionic Bond",
+          "titleBm": "Ikatan Ion",
+          "notesFileBm": "chemistry-t4/bm/5.2-ikatan-ion.md",
           "notesFile": "chemistry-t4/5.2-ionic-bond.md"
         },
         {
           "id": "5.3",
           "title": "Covalent Bond",
+          "titleBm": "Ikatan Kovalen",
+          "notesFileBm": "chemistry-t4/bm/5.3-ikatan-kovalen.md",
           "notesFile": "chemistry-t4/5.3-covalent-bond.md"
         },
         {
           "id": "5.4",
           "title": "Hydrogen Bond",
+          "titleBm": "Ikatan Hidrogen",
+          "notesFileBm": "chemistry-t4/bm/5.4-ikatan-hidrogen.md",
           "notesFile": "chemistry-t4/5.4-hydrogen-bond.md"
         },
         {
           "id": "5.5",
           "title": "Dative Bond",
+          "titleBm": "Ikatan Datif",
+          "notesFileBm": "chemistry-t4/bm/5.5-ikatan-datif.md",
           "notesFile": "chemistry-t4/5.5-dative-bond.md"
         },
         {
           "id": "5.6",
           "title": "Metallic Bond",
+          "titleBm": "Ikatan Logam",
+          "notesFileBm": "chemistry-t4/bm/5.6-ikatan-logam.md",
           "notesFile": "chemistry-t4/5.6-metallic-bond.md"
         },
         {
           "id": "5.7",
           "title": "Properties of Ionic Compounds and Covalent Compounds",
+          "titleBm": "Sifat Sebatian Ion dan Sebatian Kovalen",
+          "notesFileBm": "chemistry-t4/bm/5.7-sifat-sebatian-ion-dan-sebatian-kovalen.md",
           "notesFile": "chemistry-t4/5.7-properties-of-ionic-compounds-and-covalent-compounds.md"
         }
       ],
@@ -2358,61 +2413,84 @@
       "id": 6,
       "slug": "bab-6-acid-base-and-salt",
       "title": "Acid, Base and Salt",
+      "titleBm": "Asid, Bes dan Garam",
       "blurb": "Acids, bases, pH, titration, salts, qualitative analysis and gas tests.",
       "topics": [
         {
           "id": "6.1",
           "title": "The Role of Water in Showing Acidic and Alkaline Properties",
+          "titleBm": "Peranan Air dalam Menunjukkan Sifat Asid dan Alkali",
+          "notesFileBm": "chemistry-t4/bm/6.1-peranan-air-dalam-menunjukkan-sifat-asid-dan-alkali.md",
           "notesFile": "chemistry-t4/6.1-the-role-of-water-in-showing-acidic-and-alkaline-properties.md"
         },
         {
           "id": "6.2",
           "title": "pH Value",
+          "titleBm": "Nilai pH",
+          "notesFileBm": "chemistry-t4/bm/6.2-nilai-ph.md",
           "notesFile": "chemistry-t4/6.2-ph-value.md"
         },
         {
           "id": "6.3",
           "title": "Strength of Acids and Alkalis",
+          "titleBm": "Kekuatan Asid dan Alkali",
+          "notesFileBm": "chemistry-t4/bm/6.3-kekuatan-asid-dan-alkali.md",
           "notesFile": "chemistry-t4/6.3-strength-of-acids-and-alkalis.md"
         },
         {
           "id": "6.4",
           "title": "Chemical Properties of Acids and Alkalis",
+          "titleBm": "Sifat Kimia Asid dan Alkali",
+          "notesFileBm": "chemistry-t4/bm/6.4-sifat-kimia-asid-dan-alkali.md",
           "notesFile": "chemistry-t4/6.4-chemical-properties-of-acids-and-alkalis.md"
         },
         {
           "id": "6.5",
           "title": "Concentration of Aqueous Solution",
+          "titleBm": "Kepekatan Larutan Akueus",
+          "notesFileBm": "chemistry-t4/bm/6.5-kepekatan-larutan-akueus.md",
           "notesFile": "chemistry-t4/6.5-concentration-of-aqueous-solution.md"
         },
         {
           "id": "6.6",
           "title": "Standard Solution",
+          "titleBm": "Larutan Piawai",
+          "notesFileBm": "chemistry-t4/bm/6.6-larutan-piawai.md",
           "notesFile": "chemistry-t4/6.6-standard-solution.md"
         },
         {
           "id": "6.7",
           "title": "Neutralisation",
+          "titleBm": "Peneutralan",
+          "notesFileBm": "chemistry-t4/bm/6.7-peneutralan.md",
           "notesFile": "chemistry-t4/6.7-neutralisation.md"
         },
         {
           "id": "6.8",
           "title": "Salts, Crystals and Their Uses in Daily Life",
+          "titleBm": "Garam, Hablur dan Kegunaannya dalam Kehidupan Harian",
+          "notesFileBm": "chemistry-t4/bm/6.8-garam-hablur-dan-kegunaannya-dalam-kehidupan-harian.md",
           "notesFile": "chemistry-t4/6.8-salts-crystals-and-their-uses-in-daily-life.md"
         },
         {
           "id": "6.9",
           "title": "Preparation of Salts",
+          "titleBm": "Penyediaan Garam",
+          "notesFileBm": "chemistry-t4/bm/6.9-penyediaan-garam.md",
           "notesFile": "chemistry-t4/6.9-preparation-of-salts.md"
         },
         {
           "id": "6.10",
           "title": "Effect of Heat on Salts",
+          "titleBm": "Kesan Haba terhadap Garam",
+          "notesFileBm": "chemistry-t4/bm/6.10-kesan-haba-terhadap-garam.md",
           "notesFile": "chemistry-t4/6.10-effect-of-heat-on-salts.md"
         },
         {
           "id": "6.11",
           "title": "Qualitative Analysis",
+          "titleBm": "Analisis Kualitatif",
+          "notesFileBm": "chemistry-t4/bm/6.11-analisis-kualitatif.md",
           "notesFile": "chemistry-t4/6.11-qualitative-analysis.md"
         }
       ],
@@ -3143,26 +3221,35 @@
       "id": 7,
       "slug": "bab-7-rate-of-reaction",
       "title": "Rate of Reaction",
+      "titleBm": "Kadar Tindak Balas",
       "blurb": "Reaction rates, collision theory, activation energy and the factors that affect rate.",
       "topics": [
         {
           "id": "7.1",
           "title": "Determining Rate of Reaction",
+          "titleBm": "Menentukan Kadar Tindak Balas",
+          "notesFileBm": "chemistry-t4/bm/7.1-menentukan-kadar-tindak-balas.md",
           "notesFile": "chemistry-t4/7.1-determining-rate-of-reaction.md"
         },
         {
           "id": "7.2",
           "title": "Factors Affecting Rate of Reactions",
+          "titleBm": "Faktor yang Mempengaruhi Kadar Tindak Balas",
+          "notesFileBm": "chemistry-t4/bm/7.2-faktor-yang-mempengaruhi-kadar-tindak-balas.md",
           "notesFile": "chemistry-t4/7.2-factors-affecting-rate-of-reactions.md"
         },
         {
           "id": "7.3",
           "title": "Application of Factors that Affect the Rate of Reaction in Daily Life",
+          "titleBm": "Aplikasi Faktor yang Mempengaruhi Kadar Tindak Balas dalam Kehidupan Harian",
+          "notesFileBm": "chemistry-t4/bm/7.3-aplikasi-faktor-yang-mempengaruhi-kadar-tindak-balas-dalam-kehidupan-harian.md",
           "notesFile": "chemistry-t4/7.3-application-of-factors-that-affect-the-rate-of-reaction-in-daily-life.md"
         },
         {
           "id": "7.4",
           "title": "Collision Theory",
+          "titleBm": "Teori Pelanggaran",
+          "notesFileBm": "chemistry-t4/bm/7.4-teori-pelanggaran.md",
           "notesFile": "chemistry-t4/7.4-collision-theory.md"
         }
       ],
@@ -3550,26 +3637,35 @@
       "id": 8,
       "slug": "bab-8-manufactured-substances-in-industry",
       "title": "Manufactured Substances in Industry",
+      "titleBm": "Bahan Buatan dalam Industri",
       "blurb": "Alloys, glass, ceramics and composite materials.",
       "topics": [
         {
           "id": "8.1",
           "title": "Alloy and Its Importance",
+          "titleBm": "Aloi dan Kepentingannya",
+          "notesFileBm": "chemistry-t4/bm/8.1-aloi-dan-kepentingannya.md",
           "notesFile": "chemistry-t4/8.1-alloy-and-its-importance.md"
         },
         {
           "id": "8.2",
           "title": "Composition of Glass and Its Uses",
+          "titleBm": "Komposisi Kaca dan Kegunaannya",
+          "notesFileBm": "chemistry-t4/bm/8.2-komposisi-kaca-dan-kegunaannya.md",
           "notesFile": "chemistry-t4/8.2-composition-of-glass-and-its-uses.md"
         },
         {
           "id": "8.3",
           "title": "Composition of Ceramics and Its Uses",
+          "titleBm": "Komposisi Seramik dan Kegunaannya",
+          "notesFileBm": "chemistry-t4/bm/8.3-komposisi-seramik-dan-kegunaannya.md",
           "notesFile": "chemistry-t4/8.3-composition-of-ceramics-and-its-uses.md"
         },
         {
           "id": "8.4",
           "title": "Composite Materials and Its Importance",
+          "titleBm": "Bahan Komposit dan Kepentingannya",
+          "notesFileBm": "chemistry-t4/bm/8.4-bahan-komposit-dan-kepentingannya.md",
           "notesFile": "chemistry-t4/8.4-composite-materials-and-its-importance.md"
         }
       ],

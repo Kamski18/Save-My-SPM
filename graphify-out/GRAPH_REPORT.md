@@ -1,17 +1,17 @@
-# Graph Report - Save-My-SPM  (2026-11-12)
+# Graph Report - Save-My-SPM  (2026-11-14)
 
 ## Corpus Check
-- 490 files · ~616,626 words
+- 549 files · ~1,369,724 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: .otf 4, (none) 3, .woff2 2)
 
 ## Summary
-- 4112 nodes · 4623 edges · 457 communities (382 shown, 75 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 72 edges (avg confidence: 0.93)
+- 4336 nodes · 4888 edges · 521 communities (428 shown, 93 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 73 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `5edea64d`
+- Built from commit: `8e809a83`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -23,7 +23,7 @@
 - SectionLabel
 - ClozePaper
 - react
-- topics.js
+- Trials.jsx
 - Form 4 Additional Mathematics: Simplified Guide with Examples
 - Matematik Tambahan Tingkatan 4: Panduan Mudah Berserta Contoh
 - Save My SPM
@@ -61,7 +61,7 @@
 - Chapter 3: Consumer Mathematics: Insurance
 - Chapter 4: Consumer Mathematics: Taxation
 - 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$
-- useCalloutReveal.js
+- MarkdownRenderer.jsx
 - 1.4-electrolytic-cell.md
 - Molecular Formula, Structural Formula and Nomenclature
 - 4.1-polymer.md
@@ -201,7 +201,7 @@
 - 10.1 Perancangan dan Pengurusan Kewangan
 - 10.1 Financial Planning and Management
 - Chapter 8: Mathematical Modeling
-- scripts
+- gen-chemistry-svgs.mjs
 - 1.2-standard-electrode-potential.md
 - 1.3-voltaic-cell.md
 - 1.5-extraction-of-metal-from-its-ore.md
@@ -405,7 +405,7 @@
 - 6.5-optical-instruments.md
 - 4.2-muatan-haba-tentu.md
 - 6.5-instrumen-optik.md
-- Codebase Study Notes — Save-My-SPM
+- 6. The build pipeline (`vite.config.js`)
 - 5.1-fundamentals-of-waves.md
 - 5.4-refraction-of-waves.md
 - 5.6-interference-of-waves.md
@@ -420,6 +420,7 @@
 - 6.2-pantulan-dalam-total.md
 - 6.3-pembentukan-imej-oleh-kanta.md
 - 6.6-pembentukan-imej-oleh-cermin-sfera.md
+- Bookmarks.jsx
 - physics-t4/2.5-momentum.md
 - 3.2-keplers-laws.md
 - 4.1-thermal-equilibrium.md
@@ -461,16 +462,79 @@
 - 2.3-gerakan-jatuh-bebas.md
 - 2.4-inersia.md
 - 2.8-berat.md
-- TreeDiagram.jsx
+- 7.1-menentukan-kadar-tindak-balas.md
+- circle
+- search-rank.test.js
+- 6.11-analisis-kualitatif.md
+- glyphPath
+- Pemvulkanan Getah
+- lbl
+- 4.1-polimer.md
+- 1.3-pengurusan-penggunaan-dan-pengendalian-radas-dan-bahan.md
+- 3.3-formula-kimia.md
+- 5.2-agen-pencuci.md
+- 2.4-isomer-dan-penamaan-mengikut-tatanama-iupac.md
+- 4.4-unsur-dalam-kumpulan-1.md
+- chemWidth
+- 5.6-aplikasi-teknologi-hijau-dalam-pengurusan-sisa-industri.md
+- 2.1-konsep-asas-jirim.md
+- 3.2-konsep-mol.md
+- 6.1-peranan-air-dalam-menunjukkan-sifat-asid-dan-alkali.md
+- 3.1-perubahan-haba-dalam-tindak-balas.md
+- 3.2-haba-tindak-balas.md
+- 4.3-getah-sintetik.md
+- 5.1-minyak-dan-lemak.md
+- Ubat-ubatan
+- 1.1-perkembangan-bidang-kimia-dan-kepentingannya-dalam-kehidupan-harian.md
+- 2.3-struktur-atom.md
+- 3.4-persamaan-kimia.md
+- 4.5-unsur-dalam-kumpulan-17.md
+- 3.3-aplikasi-tindak-balas-eksotermik-dan-endotermik-dalam-kehidupan-harian.md
+- 2.4-isotop-dan-kegunaannya.md
+- 3.1-jisim-atom-relatif-dan-jisim-molekul-relatif.md
+- 4.6-unsur-dalam-kala-3.md
+- num
+- 5.3-bahan-tambah-makanan.md
+- 5.5-aplikasi-nanoteknologi-dalam-industri.md
+- 1.2-penyiasatan-ilmiah-dalam-kimia.md
+- 4.1-perkembangan-jadual-berkala-unsur.md
+- 4.3-unsur-dalam-kumpulan-18.md
+- 4.7-unsur-peralihan.md
+- 2.2-perkembangan-model-atom.md
+- 4.2-susunan-dalam-jadual-berkala-unsur.md
+- Kaedah Penyediaan Garam (Rajah 6.38)
+- scripts
+- 7.2-faktor-yang-mempengaruhi-kadar-tindak-balas.md
+- 8.1-aloi-dan-kepentingannya.md
+- 5.2-ikatan-ion.md
+- 5.7-sifat-sebatian-ion-dan-sebatian-kovalen.md
+- 7.3-aplikasi-faktor-yang-mempengaruhi-kadar-tindak-balas-dalam-kehidupan-harian.md
+- 6.2-nilai-ph.md
+- 6.7-peneutralan.md
+- 7.4-teori-pelanggaran.md
+- 8.4-bahan-komposit-dan-kepentingannya.md
+- 5.4-ikatan-hidrogen.md
+- Ikatan Datif (Koordinat)
+- 5.6-ikatan-logam.md
+- 6.6-larutan-piawai.md
+- 6.8-garam-hablur-dan-kegunaannya-dalam-kehidupan-harian.md
+- 8.3-komposisi-seramik-dan-kegunaannya.md
+- 5.1-asas-pembentukan-sebatian.md
+- 5.3-ikatan-kovalen.md
+- 6.10-kesan-haba-terhadap-garam.md
+- 6.4-sifat-kimia-asid-dan-alkali.md
+- Kepekatan
+- 8.2-komposisi-kaca-dan-kegunaannya.md
+- 6.3-kekuatan-asid-dan-alkali.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `SectionLabel()` - 38 edges
 2. `react` - 32 edges
 3. `lucide-react` - 30 edges
-4. `t()` - 25 edges
+4. `t()` - 26 edges
 5. `react-router-dom` - 24 edges
 6. `ClozePaper()` - 22 edges
-7. `Chapter()` - 21 edges
+7. `Chapter()` - 22 edges
 8. `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` - 20 edges
 9. `App()` - 19 edges
 10. `Save My SPM — the whole project, explained` - 19 edges
@@ -482,47 +546,47 @@
   PROJECT.md → frontend/src/App.jsx
 - `5.1 Boot` --references--> `App()`  [INFERRED]
   PROJECT.md → frontend/src/App.jsx
-- `8.3 Note diagrams` --references--> `EconChart()`  [INFERRED]
-  PROJECT.md → frontend/src/components/EconChart.jsx
-- `Markdown the site supports` --references--> `MarkdownRenderer()`  [INFERRED]
-  README.md → frontend/src/components/MarkdownRenderer.jsx
+- `7. The chapter page (`pages/Chapter.jsx`, ~1000 lines)` --references--> `ChapterCard()`  [INFERRED]
+  PROJECT.md → frontend/src/components/ChapterCard.jsx
+- `7. The chapter page (`pages/Chapter.jsx`, ~1000 lines)` --references--> `DownloadPdfMenu()`  [INFERRED]
+  PROJECT.md → frontend/src/components/DownloadPdfMenu.jsx
 
 ## Import Cycles
 - None detected.
 
-## Communities (457 total, 75 thin omitted)
+## Communities (521 total, 93 thin omitted)
 
 ### Community 0 - "gen-physics-svgs.mjs"
 Cohesion: 0.06
 Nodes (45): dir, here, sets, targets, A(), asMath(), biasLoop(), block() (+37 more)
 
 ### Community 1 - "MarkdownRenderer.jsx"
-Cohesion: 0.17
-Nodes (19): Markdown(), MarkdownBasic(), CodeBlock(), MarkdownRenderer(), NoteImage(), REHYPE_PLUGINS, REMARK_PLUGINS, ScrollTable() (+11 more)
+Cohesion: 0.29
+Nodes (12): Markdown(), MarkdownBasic(), escapeHtml(), escapeLoneNumbers(), normalizeMarkdown(), preprocessCustomCommands(), preprocessImageSizes(), preprocessMarkdown() (+4 more)
 
 ### Community 2 - "Landing.jsx"
 Cohesion: 0.08
-Nodes (42): FormTabs(), ICONS, SubjectCard(), ContentLanguageBadge(), CountUp(), easeOut(), prefersReduced(), Reveal() (+34 more)
+Nodes (40): FormTabs(), ICONS, SubjectCard(), CountUp(), easeOut(), prefersReduced(), Reveal(), clamp() (+32 more)
 
 ### Community 3 - "📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5"
 Cohesion: 0.04
 Nodes (46): 1.1 Konsep Kekurangan, Pilihan dan Kos Lepas, 1.1 Peranan Kerajaan dalam Ekonomi, 1.2 Faktor Pengeluaran, 1.2 Penunjuk Ekonomi, 1.3 Alat Dasar Ekonomi, 1.3 Keluk Kemungkinan Pengeluaran (KKP), 1.4 Jenis Barang, 1.5 Masalah Asas Ekonomi (+38 more)
 
 ### Community 4 - "SectionLabel"
-Cohesion: 0.16
-Nodes (26): Seal(), TrialCover(), SectionLabel(), getTrial(), getTrialPaper(), groupTrials(), LOADERS, loadTrialPaper() (+18 more)
+Cohesion: 0.15
+Nodes (31): FinishDialog(), Seal(), TrialCover(), TrialSummary(), verdict(), ContentLanguageBadge(), SectionLabel(), getTrial() (+23 more)
 
 ### Community 5 - "ClozePaper"
-Cohesion: 0.11
-Nodes (35): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+27 more)
+Cohesion: 0.16
+Nodes (22): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+14 more)
 
 ### Community 6 - "react"
 Cohesion: 0.11
-Nodes (31): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), Navbar(), explanationOf(), isMcqQuestion(), LETTERS (+23 more)
+Nodes (28): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), explanationOf(), isMcqQuestion(), LETTERS, QuizResults() (+20 more)
 
-### Community 7 - "topics.js"
-Cohesion: 0.10
-Nodes (21): questionLabel(), TopicalIndex(), TopicRow(), BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopicGroups(), getCombinedTopics(), mergeTopics() (+13 more)
+### Community 7 - "Trials.jsx"
+Cohesion: 0.31
+Nodes (10): questionLabel(), TopicalIndex(), TopicRow(), BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopicGroups(), getCombinedTopics(), mergeTopics() (+2 more)
 
 ### Community 8 - "Form 4 Additional Mathematics: Simplified Guide with Examples"
 Cohesion: 0.07
@@ -533,44 +597,44 @@ Cohesion: 0.07
 Nodes (29): 1.1 Fungsi & Fungsi Gubahan, 1.2 Persamaan Kuadratik & Punca-Punca, 1.3 Titik Maksimum / Minimum & Penyempurnaan Kuasa Dua, 2.1 Persamaan Serentak (Linear & Tak Linear), 2.2 Hukum Logaritma, 3.1 Pembahagian Tembereng Garis ($m:n$), 4.1 Pembezaan (Mencari Kecerunan Tangen), 4.2 Pengamiran (Luas di Bawah Lengkung) (+21 more)
 
 ### Community 10 - "Save My SPM"
-Cohesion: 0.07
-Nodes (27): Adding a subject, Adding a trial, At a glance, Build and deploy, Callout blocks, Charts, Checking content, Checklist for a new topic (+19 more)
+Cohesion: 0.05
+Nodes (41): Codebase Study Notes — Save-My-SPM, Content wiring pattern, Current work state (as of 2026-11-05), Design language (for consistency), Diagram references inside physics notes (26 unique files), Directory map (what matters), Gotchas learned the hard way, Image pipeline (the part that matters for diagram redrawing) (+33 more)
 
 ### Community 11 - "optimize-images.py"
 Cohesion: 0.13
 Nodes (10): actual_image_names(), collect_references(), convert_png(), main(), source_files(), svg_size(), main(), norm() (+2 more)
 
 ### Community 12 - "App.jsx"
-Cohesion: 0.12
-Nodes (25): react-dom@^18.3.1, App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED (+17 more)
+Cohesion: 0.14
+Nodes (22): App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED, RouteLoading() (+14 more)
 
 ### Community 13 - "4.2 Produktiviti dan Eksternaliti"
 Cohesion: 0.18
 Nodes (10): 4.2.1 Konsep Produktiviti, 4.2.2 Faktor yang Mempengaruhi Produktiviti, 4.2.3 Eksternaliti, 4.2.4 Kos Sosial dan Faedah Sosial, 4.2.5 Langkah Mengatasi Eksternaliti Negatif, 4.2 Produktiviti dan Eksternaliti, Nota Ekonomi KSSM — Tingkatan 4 & 5, Pasaran (+2 more)
 
 ### Community 14 - "package.json"
-Cohesion: 0.07
-Nodes (39): dependencies, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-markdown@^10.1.0, react-router-dom@^7.18.4 (+31 more)
+Cohesion: 0.06
+Nodes (43): dependencies, gsap@^3.15.0, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-dom@^18.3.1 (+35 more)
 
 ### Community 15 - "annotations.js"
-Cohesion: 0.17
-Nodes (25): NoteActions(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence(), flashRange(), HIGHLIGHT_COLORS (+17 more)
+Cohesion: 0.16
+Nodes (27): NoteActions(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence(), flashRange(), HIGHLIGHT_COLORS (+19 more)
 
 ### Community 16 - "2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md"
-Cohesion: 0.11
-Nodes (18): Chemical Properties of Alcohols (same –OH): Combustion, Oxidation, Dehydration, Chemical Properties of Alkanes, Chemical Properties of Alkenes, Chemical Properties of Carboxylic Acids, Comparison alkanes vs alkenes, Esters, Experiment 2A — Comparing hexane and hexene, I. Combustion (+10 more)
+Cohesion: 0.12
+Nodes (16): Chemical Properties of Alcohols (same –OH): Combustion, Oxidation, Dehydration, Chemical Properties of Alkanes, Chemical Properties of Alkenes, Chemical Properties of Carboxylic Acids, Comparison alkanes vs alkenes, Esters, Experiment 2A — Comparing hexane and hexene, I. Combustion (+8 more)
 
 ### Community 17 - "2.3-sifat-kimia-dan-salin-tukar.md"
-Cohesion: 0.11
-Nodes (18): Aktiviti Makmal 2B — Penapaian, Aktiviti Makmal 2C, Eksperimen 2A — Membandingkan heksana dan heksena, Ester, I. Pembakaran, I. Pembakaran, II. Penggantian, II. Tindak balas penambahan (+10 more)
+Cohesion: 0.12
+Nodes (16): Aktiviti Makmal 2B — Penapaian, Aktiviti Makmal 2C, Eksperimen 2A — Membandingkan heksana dan heksena, Ester, I. Pembakaran, I. Pembakaran, II. Penggantian, II. Tindak balas penambahan (+8 more)
 
 ### Community 18 - "3.3-perang-dunia-kedua.md"
 Cohesion: 0.11
 Nodes (18): Berakhir Perang Dunia Kedua di Eropah, Berusaha Menyelesaikan Pertikaian melalui Rundingan, Faktor Perang Dunia Kedua di Eropah, Iktibar daripada Peperangan dalam Mengekalkan Keamanan Dunia, Kegagalan Liga Bangsa-Bangsa, Kemunculan Ideologi Baharu, Ketidakpuasan Hati terhadap Perjanjian Versailles, Mengapakah Perang Mengancam Kesejahteraan Hidup Warga Dunia (+10 more)
 
 ### Community 19 - "vite.config.js"
-Cohesion: 0.11
-Nodes (23): buildCatalog(), buildSearchIndex(), collectMathNodes(), contentDir, contentModules(), __dirname, globalKatexFontsPath, katexFontsPath (+15 more)
+Cohesion: 0.17
+Nodes (12): SUBJECT_FILES, buildCatalog(), buildSearchIndex(), collectMathNodes(), contentDir, __dirname, globalKatexFontsPath, katexFontsPath (+4 more)
 
 ### Community 20 - "Bab 1: Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah"
 Cohesion: 0.11
@@ -581,20 +645,20 @@ Cohesion: 0.11
 Nodes (18): 1.1 Quadratic Expressions, 1.2 Quadratic Functions, 1.3 Sketching the Graph of a Quadratic Function, 1.4 Quadratic Equations, 1.5 Solving Quadratic Equations, Axis of symmetry and vertex, Chapter 1: Quadratic Functions and Equations in One Variable, Effect of $b$ and $c$ (+10 more)
 
 ### Community 22 - "topical-study.jsx"
-Cohesion: 0.15
-Nodes (9): ClozeCard(), LETTERS, McqCard(), NUDGE, pickMessage(), PRAISE, questionLabel(), questionMax() (+1 more)
+Cohesion: 0.12
+Nodes (18): Blank(), ClozePart(), place(), tapBlank(), typeIn(), ClozeCard(), LETTERS, McqCard() (+10 more)
 
 ### Community 23 - "Chapter.jsx"
-Cohesion: 0.09
-Nodes (40): BookmarkButton(), ChapterCard(), DownloadPdfMenu(), SUBJECT_FILES, positionIn(), scrollToPosition(), chapterCache, hydrateChapterNotes() (+32 more)
+Cohesion: 0.08
+Nodes (41): DownloadPdfMenu(), chapterCache, hydrateChapterNotes(), loadChapter(), loadNoteFile(), loadSubjectData(), loadTopicNotes(), NOTE_FILES (+33 more)
 
 ### Community 24 - "Redox Reaction"
-Cohesion: 0.12
-Nodes (15): Bulletin: Fireworks, Displacement of halogens (Laboratory Activity 1D), Displacement of metals (Laboratory Activity 1C), Electron transfer, Four definitions, Hydrogen gain/loss, IUPAC naming using oxidation number, Laboratory Activity 1A — Transfer of electrons at a distance (+7 more)
+Cohesion: 0.14
+Nodes (13): Bulletin: Fireworks, Displacement of halogens (Laboratory Activity 1D), Displacement of metals (Laboratory Activity 1C), Electron transfer, Four definitions, Hydrogen gain/loss, IUPAC naming using oxidation number, Laboratory Activity 1A — Transfer of electrons at a distance (+5 more)
 
 ### Community 25 - "Tindak Balas Redoks"
-Cohesion: 0.12
-Nodes (15): Aktiviti Makmal 1A — Pemindahan elektron melalui jarak jauh, Aktiviti Makmal 1B — Penukaran $\ce{Fe^{2+} <-> Fe^{3+}}$, Buletin: Bunga api, Empat takrifan, Menerima/hilang hidrogen, Menerima/hilang oksigen, Menulis persamaan tindak balas separuh, Nombor pengoksidaan (keadaan pengoksidaan) (+7 more)
+Cohesion: 0.14
+Nodes (13): Aktiviti Makmal 1A — Pemindahan elektron melalui jarak jauh, Aktiviti Makmal 1B — Penukaran $\ce{Fe^{2+} <-> Fe^{3+}}$, Buletin: Bunga api, Empat takrifan, Menerima/hilang hidrogen, Menerima/hilang oksigen, Menulis persamaan tindak balas separuh, Nombor pengoksidaan (keadaan pengoksidaan) (+5 more)
 
 ### Community 26 - "Aspek Sosial"
 Cohesion: 0.12
@@ -625,8 +689,8 @@ Cohesion: 0.25
 Nodes (8): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif Makroekonomi, 1.1.3 Peranan Kerajaan dalam Mengawal Selia Pengeluar, 1.1.4 Matlamat Menjaga Kestabilan Ekonomi, 1.1 Peranan Kerajaan dalam Ekonomi, Ekonomi dan Kerajaan, Malaysia dan Ekonomi Global, Tingkatan 5
 
 ### Community 33 - "Vulcanisation of Rubber"
-Cohesion: 0.14
-Nodes (13): Alternative vulcanisation (sulphur-free), Characteristics of natural rubber, Coagulation of Latex, Differences: vulcanised vs unvulcanised rubber, Experiment 4A — Coagulation of latex, Experiment 4B — Elasticity, Laboratory Activity 4B — Producing a product from latex, Laboratory Activity 4C — Vulcanisation (+5 more)
+Cohesion: 0.17
+Nodes (11): Alternative vulcanisation (sulphur-free), Characteristics of natural rubber, Coagulation of Latex, Differences: vulcanised vs unvulcanised rubber, Experiment 4A — Coagulation of latex, Experiment 4B — Elasticity, Laboratory Activity 4B — Producing a product from latex, Laboratory Activity 4C — Vulcanisation (+3 more)
 
 ### Community 34 - "f4-bab-2-1.md"
 Cohesion: 0.14
@@ -672,29 +736,29 @@ Nodes (13): 4.1 Taxation, 4.2 Income Tax, 4.3 Other Taxes, Chapter 4: Consumer M
 Cohesion: 0.15
 Nodes (13): 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$, 6.2 Graphs of Sine, Cosine and Tangent Functions, Chapter 6: Ratios and Graphs of Trigonometric Functions, Features, Finding angles from a ratio, Key points ($0^\circ \le \theta \le 360^\circ$), Reference angle $\alpha$, Self-Check 6 (+5 more)
 
-### Community 45 - "useCalloutReveal.js"
-Cohesion: 0.21
-Nodes (10): gsap@^3.15.0, CALLOUT_SELECTOR, cleanBox(), fmt(), outermost(), parseColor(), SIDES, useCalloutReveal() (+2 more)
+### Community 45 - "MarkdownRenderer.jsx"
+Cohesion: 0.19
+Nodes (12): CodeBlock(), MarkdownRenderer(), NoteImage(), REHYPE_PLUGINS, REMARK_PLUGINS, ScrollTable(), TreeDiagram(), TreeNodes() (+4 more)
 
 ### Community 46 - "1.4-electrolytic-cell.md"
-Cohesion: 0.15
-Nodes (12): Electrolysis, Electrolysis of Aqueous Solutions, Electrolysis of Molten Lead(II) Bromide, $\ce{PbBr_{2}}$ (Laboratory Activity 1E), Electrolytes and Non-Electrolytes, Electroplating, Experiment 1B — Concentration and selective discharge (HCl), Experiment 1C — Type of electrode $\ce{(CuSO_{4})}$, Laboratory Activity 1F — $\ce{CuSO_{4}}$ and $\ce{H_{2}SO_{4}}$ with carbon electrodes (+4 more)
+Cohesion: 0.18
+Nodes (10): Electrolysis, Electrolysis of Aqueous Solutions, Electrolysis of Molten Lead(II) Bromide, $\ce{PbBr_{2}}$ (Laboratory Activity 1E), Electrolytes and Non-Electrolytes, Electroplating, Experiment 1B — Concentration and selective discharge (HCl), Experiment 1C — Type of electrode $\ce{(CuSO_{4})}$, Laboratory Activity 1F — $\ce{CuSO_{4}}$ and $\ce{H_{2}SO_{4}}$ with carbon electrodes (+2 more)
 
 ### Community 47 - "Molecular Formula, Structural Formula and Nomenclature"
-Cohesion: 0.15
-Nodes (12): Alcohol, Alcohols and carboxylic acids, Alkane, Alkanes, alkenes, alkynes, Alkene, Alkyne, Carboxylic acid, Homologous Series (+4 more)
+Cohesion: 0.18
+Nodes (10): Alcohol, Alcohols and carboxylic acids, Alkane, Alkanes, alkenes, alkynes, Alkene, Alkyne, Carboxylic acid, Homologous Series (+2 more)
 
 ### Community 48 - "4.1-polymer.md"
-Cohesion: 0.15
-Nodes (12): 1. Addition polymerisation, 2. Condensation polymerisation, Bulletin, Laboratory Activity 4A — Synthesis of nylon, Learning Standards (4.1), Polymerisation Reaction (two types), Polymers and the Environment, Source of polymer (+4 more)
+Cohesion: 0.18
+Nodes (10): 1. Addition polymerisation, 2. Condensation polymerisation, Bulletin, Laboratory Activity 4A — Synthesis of nylon, Polymerisation Reaction (two types), Polymers and the Environment, Source of polymer, Types of polymers (by heating behaviour) (+2 more)
 
 ### Community 49 - "1.4-sel-elektrolitik.md"
-Cohesion: 0.15
-Nodes (12): Aktiviti Makmal 1F — $\ce{CuSO_{4}}$ dan $\ce{H_{2}SO_{4}}$ dengan elektrod karbon, Eksperimen 1B — Kepekatan dan penyahcasan selektif (HCl), Eksperimen 1C — Jenis elektrod $\ce{(CuSO_{4})}$, Elektrolisis, Elektrolisis Larutan Akueus, Elektrolisis Leburan Plumbum(II) Bromida, $\ce{PbBr_{2}}$ (Aktiviti Makmal 1E), Elektrolit dan Bukan Elektrolit, Penulenian Logam (+4 more)
+Cohesion: 0.18
+Nodes (10): Aktiviti Makmal 1F — $\ce{CuSO_{4}}$ dan $\ce{H_{2}SO_{4}}$ dengan elektrod karbon, Eksperimen 1B — Kepekatan dan penyahcasan selektif (HCl), Eksperimen 1C — Jenis elektrod $\ce{(CuSO_{4})}$, Elektrolisis, Elektrolisis Larutan Akueus, Elektrolisis Leburan Plumbum(II) Bromida, $\ce{PbBr_{2}}$ (Aktiviti Makmal 1E), Elektrolit dan Bukan Elektrolit, Penulenian Logam (+2 more)
 
 ### Community 50 - "Formula Molekul, Formula Struktur dan Penamaan"
-Cohesion: 0.15
-Nodes (12): Alkana, Alkana, alkena, alkina, Alkena, Alkina, Alkohol, Alkohol dan asid karboksilik, Asid karboksilik, Formula Molekul, Formula Struktur dan Penamaan (+4 more)
+Cohesion: 0.18
+Nodes (10): Alkana, Alkana, alkena, alkina, Alkena, Alkina, Alkohol, Alkohol dan asid karboksilik, Asid karboksilik, Formula Molekul, Formula Struktur dan Penamaan (+2 more)
 
 ### Community 51 - "f4-bab-3-3.md"
 Cohesion: 0.15
@@ -765,16 +829,16 @@ Cohesion: 0.17
 Nodes (12): 5.1 Congruency, 5.2 Enlargement, 5.3 Combined Transformations, 5.4 Tessellation, Chapter 5: Congruency, Enlargement and Combined Transformations, Common rules (origin as centre), Conditions for congruent triangles, Enlargement on a coordinate plane (+4 more)
 
 ### Community 68 - "2.1-types-of-carbon-compounds.md"
-Cohesion: 0.17
-Nodes (11): Activity 2A answers, Alternative Sources of Hydrocarbons, Bulletin: Tuak, Carbon Compounds, Cracking, Fractional Distillation, Hydrocarbon and Non-hydrocarbon, Laboratory Activity 2A — Fractional distillation of petroleum (+3 more)
+Cohesion: 0.20
+Nodes (9): Activity 2A answers, Alternative Sources of Hydrocarbons, Bulletin: Tuak, Carbon Compounds, Cracking, Fractional Distillation, Hydrocarbon and Non-hydrocarbon, Laboratory Activity 2A — Fractional distillation of petroleum (+1 more)
 
 ### Community 69 - "2.1-jenis-sebatian-karbon.md"
-Cohesion: 0.17
-Nodes (11): Aktiviti Makmal 2A — Penyulingan berperingkat petroleum, Buletin: Tuak, Hidrokarbon dan Bukan Hidrokarbon, Jawapan Aktiviti 2A, Penyulingan Berperingkat, Perekahan, Piawai Pembelajaran (2.1), Sebatian Karbon (+3 more)
+Cohesion: 0.20
+Nodes (9): Aktiviti Makmal 2A — Penyulingan berperingkat petroleum, Buletin: Tuak, Hidrokarbon dan Bukan Hidrokarbon, Jawapan Aktiviti 2A, Penyulingan Berperingkat, Perekahan, Sebatian Karbon, Sumber Alternatif Hidrokarbon (+1 more)
 
 ### Community 70 - "1.3-usage-management-and-handling-of-apparatus-and-materials.md"
-Cohesion: 0.17
-Nodes (11): Disposal of Chemicals, Emergency Management Procedure in the Laboratory, Laboratory Safety — Overview, Learning Standards (1.3), Mercury Spill, Methods of Managing and Handling Apparatus and Chemicals (Activity 1.5 — 4 stations), Personal Protective Equipment (PPE), Safety Equipment in the Laboratory (+3 more)
+Cohesion: 0.20
+Nodes (9): Disposal of Chemicals, Emergency Management Procedure in the Laboratory, Laboratory Safety — Overview, Mercury Spill, Methods of Managing and Handling Apparatus and Chemicals (Activity 1.5 — 4 stations), Personal Protective Equipment (PPE), Safety Equipment in the Laboratory, Storage and Disposal of Chemicals (+1 more)
 
 ### Community 71 - "3.4-electrical-energy-and-power.md"
 Cohesion: 0.17
@@ -833,12 +897,12 @@ Cohesion: 0.18
 Nodes (11): 7.1 Dispersion, 7.2 Measures of Dispersion, Chapter 7: Measures of Dispersion for Grouped Data, Comparing two sets of data, Cumulative frequency and ogive, Effects of changing class size, Grouped frequency table terms, Histogram and frequency polygon (+3 more)
 
 ### Community 85 - "3.3-chemical-formula.md"
-Cohesion: 0.18
-Nodes (10): Activity 3.12 — Empirical formula of magnesium oxide (reactive metal), Activity 3.13 — Empirical formula of copper(II) oxide (less reactive metal), Chemical Formula, Chemical Formulae of Ionic Compounds, Determination of a Molecular Formula, Empirical Formula and Molecular Formula, Experiments to Determine Empirical Formula, Learning Standards (3.3) (+2 more)
+Cohesion: 0.20
+Nodes (9): Activity 3.12 — Empirical formula of magnesium oxide (reactive metal), Activity 3.13 — Empirical formula of copper(II) oxide (less reactive metal), Chemical Formula, Chemical Formulae of Ionic Compounds, Determination of a Molecular Formula, Empirical Formula and Molecular Formula, Experiments to Determine Empirical Formula, Naming Chemical Compounds (+1 more)
 
 ### Community 86 - "7.1-determining-rate-of-reaction.md"
-Cohesion: 0.18
-Nodes (10): Activity 7.1 summary, Average Rate of Reaction, Bulletin, Classification, Instantaneous Rate of Reaction, Learning Standards (7.1), Observable and Measurable Changes, Rate of Reaction (+2 more)
+Cohesion: 0.22
+Nodes (8): Activity 7.1 summary, Average Rate of Reaction, Bulletin, Classification, Instantaneous Rate of Reaction, Observable and Measurable Changes, Rate of Reaction, Worked examples
 
 ### Community 87 - "2.1 Globalisasi"
 Cohesion: 0.40
@@ -885,28 +949,28 @@ Cohesion: 0.18
 Nodes (10): Apakah yang Akan Terjadi Sekiranya Keharmonian Kaum Negara Kita Tidak Terpelihara, Bagaimanakah Pemimpin Melayu Melindungi Orang Tempatan daripada Tindakan Bintang Tiga, Gerakan Fi-Sabilillah, Hak Asasi Rakyat Tidak Terjaga, Kekejaman Bintang Tiga, Mengancam Keselamatan Politik Negara, Menjalankan Undang-undang Sendiri, Menjejaskan Keamanan Negara (+2 more)
 
 ### Community 98 - "2.4-isomers-and-naming-based-on-iupac-nomenclature.md"
-Cohesion: 0.20
-Nodes (9): Concept Summary, Isomers of alcohols, IUPAC Naming of Isomers, Learning Standards (2.4), Steps, Steps in drawing isomers, Structural Isomerism, Test Yourself 2.4 (answers) (+1 more)
+Cohesion: 0.25
+Nodes (7): Concept Summary, Isomers of alcohols, IUPAC Naming of Isomers, Steps, Steps in drawing isomers, Structural Isomerism, Uses of Homologous Series in Daily Life
 
 ### Community 99 - "5.2-cleaning-agents.md"
-Cohesion: 0.20
-Nodes (9): Additives in Detergent (Table 5.5), Cleansing Action of Soap and Detergent, Comparison of Effectiveness, Detergent, Experiment 5A (hard water), Learning Standards (5.2), Preparation of Detergent, Preparation of Soap — Saponification (+1 more)
+Cohesion: 0.22
+Nodes (8): Additives in Detergent (Table 5.5), Cleansing Action of Soap and Detergent, Comparison of Effectiveness, Detergent, Experiment 5A (hard water), Preparation of Detergent, Preparation of Soap — Saponification, Soap
 
 ### Community 100 - "4.4-elements-in-group-1.md"
-Cohesion: 0.20
-Nodes (9): Chemical Properties, Experiment 4.1 — Chemical properties of Group 1 (Li, Na, K), Group 1 — Alkali Metals, Learning Standards (4.4), Other Group 1 Elements (Rb, Cs, Fr), Physical Properties Down Group 1, Reactions, Test Yourself 4.4 (+1 more)
+Cohesion: 0.25
+Nodes (7): Chemical Properties, Experiment 4.1 — Chemical properties of Group 1 (Li, Na, K), Group 1 — Alkali Metals, Other Group 1 Elements (Rb, Cs, Fr), Physical Properties Down Group 1, Reactions, Why Reactivity Increases Down Group 1
 
 ### Community 101 - "6.11-qualitative-analysis.md"
-Cohesion: 0.20
-Nodes (9): Anion Tests (Figure 6.52, Experiment 6.9, Table 6.16) — $\ce{CO_{3}^{2-}}$, $\ce{Cl^{-}}$, $\ce{SO_{4}^{2-}}$, $\ce{NO_{3}^{-}}$, Cation Tests (Experiment 6.10): $\ce{NaOH(aq)}$ and $\ce{NH_{3}(aq)}$, Concept Summary, Confirmatory Tests (Experiment 6.11), Effect of heat (Table 6.13/6.14), Learning Standards (6.11), Physical properties, Steps in Qualitative Analysis of a Salt (Figure 6.48 / 6.61) (+1 more)
+Cohesion: 0.25
+Nodes (7): Anion Tests (Figure 6.52, Experiment 6.9, Table 6.16) — $\ce{CO_{3}^{2-}}$, $\ce{Cl^{-}}$, $\ce{SO_{4}^{2-}}$, $\ce{NO_{3}^{-}}$, Cation Tests (Experiment 6.10): $\ce{NaOH(aq)}$ and $\ce{NH_{3}(aq)}$, Concept Summary, Confirmatory Tests (Experiment 6.11), Effect of heat (Table 6.13/6.14), Physical properties, Steps in Qualitative Analysis of a Salt (Figure 6.48 / 6.61)
 
 ### Community 102 - "6.1-the-role-of-water-in-showing-acidic-and-alkaline-properties.md"
-Cohesion: 0.20
-Nodes (9): Acids, Bases and Alkalis, Basicity of acids, Bulletin: Limestone caves, Experiment 6.1 — water and acidic properties, Experiment 6.2 — water and alkaline properties ($\ce{NaOH}$ pellet), Experiments on the role of water, Learning Standards (6.1) (+1 more)
+Cohesion: 0.25
+Nodes (7): Acids, Bases and Alkalis, Basicity of acids, Bulletin: Limestone caves, Experiment 6.1 — water and acidic properties, Experiment 6.2 — water and alkaline properties ($\ce{NaOH}$ pellet), Experiments on the role of water
 
 ### Community 103 - "Methods of Preparing Salts (Figure 6.38)"
-Cohesion: 0.20
-Nodes (9): Insoluble salts — Double Decomposition (Activity 6.24, $\ce{BaSO_{4}}$), Ionic Equation by the Continuous Variation Method (Experiment 6.6), Learning Standards (6.9), Methods of Preparing Salts (Figure 6.38), Purification by Recrystallisation (Activity 6.23), Solubility of Salts in Water (Experiment 6.5), Soluble Na, K, $\ce{NH_{4}}$ salts — Activity 6.19 $\ce{(KCl)}$, Soluble salts of other metals (+1 more)
+Cohesion: 0.25
+Nodes (7): Insoluble salts — Double Decomposition (Activity 6.24, $\ce{BaSO_{4}}$), Ionic Equation by the Continuous Variation Method (Experiment 6.6), Methods of Preparing Salts (Figure 6.38), Purification by Recrystallisation (Activity 6.23), Solubility of Salts in Water (Experiment 6.5), Soluble Na, K, $\ce{NH_{4}}$ salts — Activity 6.19 $\ce{(KCl)}$, Soluble salts of other metals
 
 ### Community 104 - "f5-bab-1-3.md"
 Cohesion: 0.20
@@ -997,28 +1061,28 @@ Cohesion: 0.22
 Nodes (9): 7.1 Distance-Time Graphs, 7.2 Speed-Time Graphs, Chapter 7: Graphs of Motion, Example 1, Example 2, Example 3 (finding an unknown speed), Reading the graph, Self-Check 7 (+1 more)
 
 ### Community 126 - "1.6-rusting.md"
-Cohesion: 0.22
-Nodes (8): Activity 1M — rusting vs corrosion, Concept Summary, Laboratory Activity 1D — Corrosion of copper and iron, Laboratory Activity 1E — Effect of other metals on rusting, Learning Standards (1.6), Mechanism of Rusting (Figure 1.41), Rusting and Corrosion, Ways to Prevent Rusting
+Cohesion: 0.25
+Nodes (7): Activity 1M — rusting vs corrosion, Concept Summary, Laboratory Activity 1D — Corrosion of copper and iron, Laboratory Activity 1E — Effect of other metals on rusting, Mechanism of Rusting (Figure 1.41), Rusting and Corrosion, Ways to Prevent Rusting
 
 ### Community 127 - "5.6-application-of-green-technology-in-industrial-waste-management.md"
-Cohesion: 0.22
-Nodes (8): Concept Summary, Development of Green Technology, Green Technology in Waste and Wastewater Management, Importance of Green Technology, Learning Standards (5.6), Test Yourself 5.6 (answers), Waste management (Figure 5.25), Wastewater management
+Cohesion: 0.29
+Nodes (6): Concept Summary, Development of Green Technology, Green Technology in Waste and Wastewater Management, Importance of Green Technology, Waste management (Figure 5.25), Wastewater management
 
 ### Community 128 - "1.6-pengaratan.md"
-Cohesion: 0.22
-Nodes (8): Aktiviti 1M — pengaratan vs kekakisan, Aktiviti Makmal 1D — Kekakisan kuprum dan ferum, Aktiviti Makmal 1E — Kesan logam lain terhadap pengaratan, Cara Menghalang Pengaratan, Mekanisme Pengaratan (Rajah 1.41), Pengaratan dan Kekakisan, Piawai Pembelajaran (1.6), Ringkasan Konsep
+Cohesion: 0.25
+Nodes (7): Aktiviti 1M — pengaratan vs kekakisan, Aktiviti Makmal 1D — Kekakisan kuprum dan ferum, Aktiviti Makmal 1E — Kesan logam lain terhadap pengaratan, Cara Menghalang Pengaratan, Mekanisme Pengaratan (Rajah 1.41), Pengaratan dan Kekakisan, Ringkasan Konsep
 
 ### Community 129 - "2.1-basic-concepts-of-matter.md"
-Cohesion: 0.22
-Nodes (8): Activity 2.2 — Melting point and freezing point of naphthalene, $\ce{C_{10}H_{8}}$, Bulletin: PET-CT, Changes in the State of Matter, Classification of Matter, Learning Standards (2.1), Meaning of Matter, Melting Point and Freezing Point, Test Yourself 2.1 (textbook)
+Cohesion: 0.29
+Nodes (6): Activity 2.2 — Melting point and freezing point of naphthalene, $\ce{C_{10}H_{8}}$, Bulletin: PET-CT, Changes in the State of Matter, Classification of Matter, Meaning of Matter, Melting Point and Freezing Point
 
 ### Community 130 - "7.2-factors-affecting-rate-of-reactions.md"
-Cohesion: 0.22
-Nodes (8): 1. Size of Reactants (Experiment 7.1), 2. Concentration (Experiment 7.2), 3. Temperature (Experiment 7.3), 4. Presence of a Catalyst (Experiment 7.4), 5. Pressure (gases), Graph Interpretation Examples, Learning Standards (7.2), Test Yourself 7.2
+Cohesion: 0.29
+Nodes (6): 1. Size of Reactants (Experiment 7.1), 2. Concentration (Experiment 7.2), 3. Temperature (Experiment 7.3), 4. Presence of a Catalyst (Experiment 7.4), 5. Pressure (gases), Graph Interpretation Examples
 
 ### Community 131 - "8.1-alloy-and-its-importance.md"
-Cohesion: 0.22
-Nodes (8): Alloy, Bulletin, Composition, Properties and Uses (Table 8.3), Experiment 8.1 — Alloy vs pure metal, Learning Standards (8.1), Superconductors, Test Yourself 8.1, Why alloys are harder/stronger than pure metals
+Cohesion: 0.29
+Nodes (6): Alloy, Bulletin, Composition, Properties and Uses (Table 8.3), Experiment 8.1 — Alloy vs pure metal, Superconductors, Why alloys are harder/stronger than pure metals
 
 ### Community 132 - "f4-bab-1-1.md"
 Cohesion: 0.22
@@ -1109,48 +1173,48 @@ Cohesion: 0.25
 Nodes (8): 1.1 Direct Variation, 1.2 Inverse Variation, 1.3 Combined Variation, Chapter 1: Variation, Quick table test, Self-Check 1, Steps to solve, Wrapping Up
 
 ### Community 154 - "3.1-heat-change-in-reactions.md"
-Cohesion: 0.25
-Nodes (7): Bulletin: Hot Can, Energy Change During Bond Breaking and Bond Formation, Energy Level Diagram, Exothermic and Endothermic Reactions, Laboratory Activity 3A — Dissolving substances in water (20 cm³ distilled water in a polystyrene cup), Learning Standards (3.1), Test Yourself 3.1 (answers)
+Cohesion: 0.33
+Nodes (5): Bulletin: Hot Can, Energy Change During Bond Breaking and Bond Formation, Energy Level Diagram, Exothermic and Endothermic Reactions, Laboratory Activity 3A — Dissolving substances in water (20 cm³ distilled water in a polystyrene cup)
 
 ### Community 155 - "3.2-heat-of-reaction.md"
-Cohesion: 0.25
-Nodes (7): Heat of Combustion, Heat of Displacement, Heat of Neutralisation, Heat of Precipitation, Learning Standards (3.2), Test Yourself 3.2 (answers), Types and General Method
+Cohesion: 0.33
+Nodes (5): Heat of Combustion, Heat of Displacement, Heat of Neutralisation, Heat of Precipitation, Types and General Method
 
 ### Community 156 - "4.3-synthetic-rubber.md"
-Cohesion: 0.25
-Nodes (7): Characteristics of synthetic rubber, Concept Summary, Learning Standards (4.3), Natural vs Synthetic Rubber, Synthetic Rubber, Test Yourself 4.3, Use of Rubber and the Environment
+Cohesion: 0.33
+Nodes (5): Characteristics of synthetic rubber, Concept Summary, Natural vs Synthetic Rubber, Synthetic Rubber, Use of Rubber and the Environment
 
 ### Community 157 - "5.1-oils-and-fats.md"
-Cohesion: 0.25
-Nodes (7): Bulletin, Conversion of Unsaturated Fats to Saturated Fats — Hydrogenation, Learning Standards (5.1), Saturated and Unsaturated Fats, Test Yourself 5.1 (answers), The Difference Between Oils and Fats, Uses of Oils and Fats
+Cohesion: 0.33
+Nodes (5): Bulletin, Conversion of Unsaturated Fats to Saturated Fats — Hydrogenation, Saturated and Unsaturated Fats, The Difference Between Oils and Fats, Uses of Oils and Fats
 
 ### Community 158 - "Medicines"
-Cohesion: 0.25
-Nodes (7): Cosmetics, Effectiveness and abuse, Learning Standards (5.4), Medicines, Modern medicines, Test Yourself 5.4 (answers), Traditional medicines
+Cohesion: 0.33
+Nodes (5): Cosmetics, Effectiveness and abuse, Medicines, Modern medicines, Traditional medicines
 
 ### Community 159 - "1.1-development-in-chemistry-field-and-its-importance-in-daily-life.md"
-Cohesion: 0.25
-Nodes (7): Careers Related to Chemistry, Chemicals in Daily Life, Development of Chemistry and Contributions of Chemical Technology, Learning Standards (1.1), Meaning of Chemistry, Nanochemistry (Bulletin), Test Yourself 1.1 (from textbook)
+Cohesion: 0.33
+Nodes (5): Careers Related to Chemistry, Chemicals in Daily Life, Development of Chemistry and Contributions of Chemical Technology, Meaning of Chemistry, Nanochemistry (Bulletin)
 
 ### Community 160 - "2.3-atomic-structure.md"
-Cohesion: 0.25
-Nodes (7): Atomic Structure and Electron Arrangement, Formation of Ions, Learning Standards (2.3), Proton Number and Nucleon Number, Standard Representation of an Atom, Test Yourself 2.3 (textbook skills), Worked examples
+Cohesion: 0.33
+Nodes (5): Atomic Structure and Electron Arrangement, Formation of Ions, Proton Number and Nucleon Number, Standard Representation of an Atom, Worked examples
 
 ### Community 161 - "3.2-mole-concept.md"
-Cohesion: 0.25
-Nodes (7): Learning Standards (3.2), Mole Relationship Chart (the "mole triangle/diagram"), Number of Moles and Mass — Molar Mass, Number of Moles and Number of Particles, Number of Moles and Volume of Gases — Molar Volume, The Mole, Worked examples
+Cohesion: 0.29
+Nodes (6): Mole Relationship Chart (the "mole triangle/diagram"), Number of Moles and Mass — Molar Mass, Number of Moles and Number of Particles, Number of Moles and Volume of Gases — Molar Volume, The Mole, Worked examples
 
 ### Community 162 - "4.5-elements-in-group-17.md"
-Cohesion: 0.25
-Nodes (7): Chemical Properties, Group 17 — Halogens, Learning Standards (4.5), Other Group 17 Elements, Physical Properties Down Group 17, Reactivity Decreases Down Group 17, Test Yourself 4.5
+Cohesion: 0.33
+Nodes (5): Chemical Properties, Group 17 — Halogens, Other Group 17 Elements, Physical Properties Down Group 17, Reactivity Decreases Down Group 17
 
 ### Community 163 - "5.2-ionic-bond.md"
-Cohesion: 0.25
-Nodes (7): Fluoride ion, $\ce{F^{-}}$, Formation of Ionic Bond — Sodium Fluoride, $\ce{NaF}$, Formation of Ions, Ionic Bond, Learning Standards (5.2), Sodium ion, $\ce{Na^{+}}$, Test Yourself 5.2
+Cohesion: 0.33
+Nodes (5): Fluoride ion, $\ce{F^{-}}$, Formation of Ionic Bond — Sodium Fluoride, $\ce{NaF}$, Formation of Ions, Ionic Bond, Sodium ion, $\ce{Na^{+}}$
 
 ### Community 164 - "5.7-properties-of-ionic-compounds-and-covalent-compounds.md"
-Cohesion: 0.25
-Nodes (7): Comparison of Properties, Experiment 5.1 — Properties of ionic vs covalent compounds, Learning Standards (5.7), Reasons, Simple Molecular vs Giant Molecular Structure (covalent compounds), Test Yourself 5.7, Uses of Ionic and Covalent Compounds in Daily Life
+Cohesion: 0.33
+Nodes (5): Comparison of Properties, Experiment 5.1 — Properties of ionic vs covalent compounds, Reasons, Simple Molecular vs Giant Molecular Structure (covalent compounds), Uses of Ionic and Covalent Compounds in Daily Life
 
 ### Community 165 - "f5-bab-1-2.md"
 Cohesion: 0.25
@@ -1161,8 +1225,8 @@ Cohesion: 0.25
 Nodes (7): 2.2.1 Konsep Perdagangan Antarabangsa, 2.2.2 Kepentingan Perdagangan Antarabangsa, 2.2.3 Sekatan Perdagangan Antarabangsa, 2.2.4 Kesan Tarif, Subsidi dan Kuota, 2.2.5 Kebaikan dan Keburukan Sekatan, 2.2.6 Blok Ekonomi dan Perjanjian Perdagangan, 2.2.7 Kesan Blok Ekonomi dan Perjanjian Perdagangan
 
 ### Community 167 - "4.4-gas-laws.md"
-Cohesion: 0.11
-Nodes (17): Absolute Temperature, Boyle's Law, Charles' Law, Choosing the Right Law, Comparing the Three Gas Laws, Gay-Lussac's Law, Kinetic Explanation, Kinetic Explanation (+9 more)
+Cohesion: 0.12
+Nodes (16): Absolute Temperature, Boyle's Law, Charles' Law, Choosing the Right Law, Comparing the Three Gas Laws, Gay-Lussac's Law, Kinetic Explanation, Kinetic Explanation (+8 more)
 
 ### Community 168 - "1.2 Penunjuk Ekonomi"
 Cohesion: 0.25
@@ -1232,57 +1296,57 @@ Nodes (7): 10.1 Financial Planning and Management, Step 1: Setting goals, Step 2
 Cohesion: 0.29
 Nodes (7): 8.1 What Is Mathematical Modeling?, 8.2 The Six Steps of the Modeling Process, 8.3 Worked Example: Choosing the Cheaper Ride, 8.4 Writing a Modeling Report, Chapter 8: Mathematical Modeling, Self-Check 8, Wrapping Up
 
-### Community 185 - "scripts"
-Cohesion: 0.29
-Nodes (7): scripts, build, dev, lint, preview, start, test
+### Community 185 - "gen-chemistry-svgs.mjs"
+Cohesion: 0.05
+Nodes (26): BAND, DRY_SPOTS, EL3, EQ_MARKS, EQ_TOKENS, fIt, fMath, FRACTIONS (+18 more)
 
 ### Community 186 - "1.2-standard-electrode-potential.md"
-Cohesion: 0.29
-Nodes (6): Determining E° of Zinc, Electrode Potential, Learning Standards (1.2), Standard Electrode Potential Series (Table 1.6), Standard Hydrogen Electrode (SHE), Using E° values
+Cohesion: 0.33
+Nodes (5): Determining E° of Zinc, Electrode Potential, Standard Electrode Potential Series (Table 1.6), Standard Hydrogen Electrode (SHE), Using E° values
 
 ### Community 187 - "1.3-voltaic-cell.md"
-Cohesion: 0.29
-Nodes (6): Cell Notation, Daniell Cell, Laboratory Activity 1A (Experiment) — Voltage of voltaic cells, Learning Standards (1.3), Simple Chemical (Voltaic / Galvanic) Cell, Test Yourself 1.3
+Cohesion: 0.40
+Nodes (4): Cell Notation, Daniell Cell, Laboratory Activity 1A (Experiment) — Voltage of voltaic cells, Simple Chemical (Voltaic / Galvanic) Cell
 
 ### Community 188 - "1.5-extraction-of-metal-from-its-ore.md"
-Cohesion: 0.29
-Nodes (6): Extraction of Aluminium by Electrolysis, Extraction of Iron by Carbon Reduction (Blast Furnace), Extraction of Metals, Extraction Using a More Reactive Metal, Learning Standards (1.5), Test Yourself 1.5
+Cohesion: 0.40
+Nodes (4): Extraction of Aluminium by Electrolysis, Extraction of Iron by Carbon Reduction (Blast Furnace), Extraction of Metals, Extraction Using a More Reactive Metal
 
 ### Community 189 - "3.3-application-of-exothermic-and-endothermic-reactions-in-daily-life.md"
-Cohesion: 0.29
-Nodes (6): Applications, Choice of fuel (Table 3.5/3.15) — factors, Concept Summary, Fuel Value, Learning Standards (3.3), Test Yourself 3.3
+Cohesion: 0.40
+Nodes (4): Applications, Choice of fuel (Table 3.5/3.15) — factors, Concept Summary, Fuel Value
 
 ### Community 190 - "1.2-keupayaan-elektrod-piawai.md"
-Cohesion: 0.29
-Nodes (6): Elektrod Hidrogen Piawai (SHE), Keupayaan Elektrod, Menentukan E° bagi Zink, Menggunakan nilai E°, Piawai Pembelajaran (1.2), Siri Keupayaan Elektrod Piawai (Jadual 1.6)
+Cohesion: 0.33
+Nodes (5): Elektrod Hidrogen Piawai (SHE), Keupayaan Elektrod, Menentukan E° bagi Zink, Menggunakan nilai E°, Siri Keupayaan Elektrod Piawai (Jadual 1.6)
 
 ### Community 191 - "1.3-sel-voltan.md"
-Cohesion: 0.29
-Nodes (6): Aktiviti Makmal 1A (Eksperimen) — Voltan sel voltan, Notasi Sel, Piawai Pembelajaran (1.3), Sel Daniell, Sel Kimia Mudah (Sel Voltan / Sel Galvani), Uji Diri 1.3
+Cohesion: 0.40
+Nodes (4): Aktiviti Makmal 1A (Eksperimen) — Voltan sel voltan, Notasi Sel, Sel Daniell, Sel Kimia Mudah (Sel Voltan / Sel Galvani)
 
 ### Community 192 - "1.5-pengekstrakan-logam-dari-bijih.md"
-Cohesion: 0.29
-Nodes (6): Pengekstrakan Aluminium Melalui Elektrolisis, Pengekstrakan Ferum Melalui Penurunan Karbon (Relau Lepuh), Pengekstrakan Logam, Pengekstrakan Menggunakan Logam Lebih Reaktif, Piawai Pembelajaran (1.5), Uji Diri 1.5
+Cohesion: 0.40
+Nodes (4): Pengekstrakan Aluminium Melalui Elektrolisis, Pengekstrakan Ferum Melalui Penurunan Karbon (Relau Lepuh), Pengekstrakan Logam, Pengekstrakan Menggunakan Logam Lebih Reaktif
 
 ### Community 193 - "3.4-chemical-equation.md"
-Cohesion: 0.29
-Nodes (6): Activity 3.18 — writing balanced equations (observations), Concept Summary, Interpreting Chemical Equations, Learning Standards (3.4), Solving Stoichiometry Problems, Writing Chemical Equations
+Cohesion: 0.33
+Nodes (5): Activity 3.18 — writing balanced equations (observations), Concept Summary, Interpreting Chemical Equations, Solving Stoichiometry Problems, Writing Chemical Equations
 
 ### Community 194 - "4.6-elements-in-period-3.md"
-Cohesion: 0.29
-Nodes (6): Experiment 4.2 — Chemical properties of oxides across Period 3, Learning Standards (4.6), Period 3 Elements, Physical Properties Across Period 3, Test Yourself 4.6, Uses of Semi-Metals (Metalloids)
+Cohesion: 0.40
+Nodes (4): Experiment 4.2 — Chemical properties of oxides across Period 3, Period 3 Elements, Physical Properties Across Period 3, Uses of Semi-Metals (Metalloids)
 
 ### Community 195 - "7.3-application-of-factors-that-affect-the-rate-of-reaction-in-daily-life.md"
-Cohesion: 0.29
-Nodes (6): Catalyst Factor, Concentration Factor, Haber Process Data (Test Yourself 7.3), Learning Standards (7.3), Size Factor, Temperature Factor
+Cohesion: 0.33
+Nodes (5): Catalyst Factor, Concentration Factor, Haber Process Data, Size Factor, Temperature Factor
 
 ### Community 196 - "7.4-collision-theory.md"
-Cohesion: 0.29
-Nodes (6): Achievement Test highlights, Activation Energy, Eₐ, Explaining the Factors Using Collision Theory, Kinetic Theory and Collision Theory, Learning Standards (7.4), Test Yourself 7.4
+Cohesion: 0.40
+Nodes (4): Achievement Test highlights, Activation Energy, Eₐ, Explaining the Factors Using Collision Theory, Kinetic Theory and Collision Theory
 
 ### Community 197 - "8.4-composite-materials-and-its-importance.md"
-Cohesion: 0.29
-Nodes (6): Comparison with Original Components, Composite Material, Concept Summary, Examples and Uses, Learning Standards (8.4), Test Yourself 8.4
+Cohesion: 0.40
+Nodes (4): Comparison with Original Components, Composite Material, Concept Summary, Examples and Uses
 
 ### Community 198 - "4.3-other-taxes.md"
 Cohesion: 0.29
@@ -1325,60 +1389,60 @@ Cohesion: 0.33
 Nodes (6): 2.2 Basic Operations on Matrices, Addition and subtraction, Identity matrix, Inverse of a $2 \times 2$ matrix, Multiplication by a number (scalar), Multiplication of two matrices
 
 ### Community 208 - "5.3-food-additives.md"
-Cohesion: 0.33
-Nodes (5): Food Additives, Justification of Using Food Additives, Learning Standards (5.3), Test Yourself 5.3 (answers), Types (seven)
+Cohesion: 0.50
+Nodes (3): Food Additives, Justification of Using Food Additives, Types (seven)
 
 ### Community 209 - "5.5-application-of-nanotechnology-in-industry.md"
-Cohesion: 0.33
-Nodes (5): Applications of Nanotechnology in Daily Life, Development in Nanotechnology — Graphene, Learning Standards (5.5), Nanoscience and Nanotechnology, Test Yourself 5.5 (answers)
+Cohesion: 0.50
+Nodes (3): Applications of Nanotechnology in Daily Life, Development in Nanotechnology — Graphene, Nanoscience and Nanotechnology
 
 ### Community 210 - "1.2-scientific-investigation-in-chemistry.md"
-Cohesion: 0.33
-Nodes (5): Experiment 1.1 — Effect of Temperature on the Solubility of Salt in Water, Learning Standards (1.2), Scientific Investigation, Steps in a Scientific Method (Figure 1.6), Test Yourself 1.2 (from textbook)
+Cohesion: 0.50
+Nodes (3): Experiment 1.1 — Effect of Temperature on the Solubility of Salt in Water, Scientific Investigation, Steps in a Scientific Method (Figure 1.6)
 
 ### Community 211 - "2.4-isotopes-and-its-uses.md"
-Cohesion: 0.33
-Nodes (5): Concept Summary, Learning Standards (2.4), Meaning of Isotopes, Relative Atomic Mass of Isotopes, Uses of Isotopes
+Cohesion: 0.40
+Nodes (4): Concept Summary, Meaning of Isotopes, Relative Atomic Mass of Isotopes, Uses of Isotopes
 
 ### Community 212 - "3.1-relative-atomic-mass-and-relative-molecular-mass.md"
-Cohesion: 0.33
-Nodes (5): Learning Standards (3.1), Relative Atomic Mass, RAM, Relative Formula Mass, RFM, Relative Molecular Mass, RMM, Why relative mass?
+Cohesion: 0.40
+Nodes (4): Relative Atomic Mass, RAM, Relative Formula Mass, RFM, Relative Molecular Mass, RMM, Why relative mass?
 
 ### Community 213 - "4.1-the-development-of-the-periodic-table-of-elements.md"
-Cohesion: 0.33
-Nodes (5): Basic Principle of the Arrangement (Modern Periodic Table), Bulletin: Chlorine in swimming pools, Historical Development, Learning Standards (4.1), Test Yourself 4.1 (textbook answers)
+Cohesion: 0.50
+Nodes (3): Basic Principle of the Arrangement (Modern Periodic Table), Bulletin: Chlorine in swimming pools, Historical Development
 
 ### Community 214 - "4.3-elements-in-group-18.md"
-Cohesion: 0.33
-Nodes (5): Changes in Physical Properties Down Group 18, Group 18 — Noble Gases (Inert Gases / Gas Nadir / Gas Adi / Gas Lengai), Learning Standards (4.3), Test Yourself 4.3, Uses of Group 18 Elements
+Cohesion: 0.50
+Nodes (3): Changes in Physical Properties Down Group 18, Group 18 — Noble Gases (Inert Gases / Gas Nadir / Gas Adi / Gas Lengai), Uses of Group 18 Elements
 
 ### Community 215 - "4.7-transition-elements.md"
-Cohesion: 0.33
-Nodes (5): Learning Standards (4.7), Position and General Properties, Special Characteristics, Test Yourself 4.7, Uses of Transition Elements in Industry
+Cohesion: 0.50
+Nodes (3): Position and General Properties, Special Characteristics, Uses of Transition Elements in Industry
 
 ### Community 216 - "5.4-hydrogen-bond.md"
-Cohesion: 0.33
-Nodes (5): Effect on Physical Properties, Hydrogen Bond, Learning Standards (5.4), Role of Hydrogen Bonds in Daily Life, Test Yourself 5.4
+Cohesion: 0.50
+Nodes (3): Effect on Physical Properties, Hydrogen Bond, Role of Hydrogen Bonds in Daily Life
 
 ### Community 217 - "Dative (Coordinate) Bond"
-Cohesion: 0.33
-Nodes (5): Ammonium ion, $\ce{NH_{4}^{+}}$, Dative (Coordinate) Bond, Hydroxonium ion, $\ce{H_{3}O^{+}}$, Learning Standards (5.5), Test Yourself 5.5
+Cohesion: 0.50
+Nodes (3): Ammonium ion, $\ce{NH_{4}^{+}}$, Dative (Coordinate) Bond, Hydroxonium ion, $\ce{H_{3}O^{+}}$
 
 ### Community 218 - "5.6-metallic-bond.md"
-Cohesion: 0.33
-Nodes (5): Activity 5.7 — comparing bonds, Electrical Conductivity of Metals, Learning Standards (5.6), Metallic Bond, Test Yourself 5.6
+Cohesion: 0.50
+Nodes (3): Activity 5.7 — comparing bonds, Electrical Conductivity of Metals, Metallic Bond
 
 ### Community 219 - "6.2-ph-value.md"
-Cohesion: 0.33
-Nodes (5): Experiment 6.3 & 6.4 — concentration of $\ce{H^{+}}$/$\ce{OH^{-}}$ and pH, Learning Standards (6.2), pH in Daily Life, pH Scale, Worked examples
+Cohesion: 0.40
+Nodes (4): Experiment 6.3 & 6.4 — concentration of $\ce{H^{+}}$/$\ce{OH^{-}}$ and pH, pH in Daily Life, pH Scale, Worked examples
 
 ### Community 220 - "6.7-neutralisation.md"
-Cohesion: 0.33
-Nodes (5): Applications of Neutralisation, Calculations, Learning Standards (6.7), Neutralisation, Titration
+Cohesion: 0.40
+Nodes (4): Applications of Neutralisation, Calculations, Neutralisation, Titration
 
 ### Community 221 - "8.3-composition-of-ceramics-and-its-uses.md"
-Cohesion: 0.33
-Nodes (5): Ceramics, Learning Standards (8.3), Test Yourself 8.3, Types, Uses of Ceramics (Table 8.5)
+Cohesion: 0.50
+Nodes (3): Ceramics, Types, Uses of Ceramics (Table 8.5)
 
 ### Community 222 - "f4-bab-4-2.md"
 Cohesion: 0.33
@@ -1493,8 +1557,8 @@ Cohesion: 0.33
 Nodes (5): Bagaimanakah penubuhan PTM 1948 berjaya mengembalikan kuasa Raja-raja Melayu?, Kebaikan sistem pemerintahan bercorak persekutuan yang diamalkan di negara kita, Kepentingan Persekutuan Tanah Melayu 1948 dalam pembinaan negara dan bangsa Malaysia, Mengapakah orang Melayu menerima Perjanjian PTM 1948?, Peranan institusi beraja atau Raja Berperlembagaan dalam mengekalkan kedaulatan negara
 
 ### Community 250 - "4.4-hukum-gas.md"
-Cohesion: 0.11
-Nodes (17): Contoh Berpandu: Gelembung Udara, Contoh Berpandu: Memampatkan Udara, Contoh Berpandu: Silinder Gas, Contoh Berpandu: Tayar Kereta, Hukum Boyle, Hukum Charles, Hukum Gay-Lussac, Membandingkan Tiga Hukum Gas (+9 more)
+Cohesion: 0.12
+Nodes (16): Contoh Berpandu: Gelembung Udara, Contoh Berpandu: Memampatkan Udara, Contoh Berpandu: Silinder Gas, Contoh Berpandu: Tayar Kereta, Hukum Boyle, Hukum Charles, Hukum Gay-Lussac, Membandingkan Tiga Hukum Gas (+8 more)
 
 ### Community 251 - "matematik-tingkatan-4.md"
 Cohesion: 0.40
@@ -1504,33 +1568,13 @@ Nodes (4): Bab 10: Matematik Pengguna: Pengurusan Kewangan, Matematik Tingkatan 
 Cohesion: 0.40
 Nodes (4): Chapter 10: Consumer Mathematics: Financial Management, Mathematics Form 4 (KSSM) — Notebook, Self-Check 10, Wrapping Up
 
-### Community 253 - "2.2-the-development-of-the-atomic-model.md"
-Cohesion: 0.40
-Nodes (4): Development of the Atomic Structure Model, Learning Standards (2.2), Subatomic Particles, Test Yourself 2.2 (textbook)
-
-### Community 254 - "5.1-basics-of-compound-formation.md"
-Cohesion: 0.40
-Nodes (4): Basics of Compound Formation, Bulletin, Learning Standards (5.1), Test Yourself 5.1
-
-### Community 255 - "5.3-covalent-bond.md"
-Cohesion: 0.40
-Nodes (4): Comparison — Ionic Bond vs Covalent Bond, Covalent Bond, Learning Standards (5.3), Test Yourself 5.3
-
-### Community 256 - "6.4-chemical-properties-of-acids-and-alkalis.md"
-Cohesion: 0.40
-Nodes (4): Chemical Properties of Acids (Activity 6.4), Chemical Properties of Alkalis (Activity 6.5), Learning Standards (6.4), Test Yourself 6.4
-
 ### Community 257 - "6.6-standard-solution.md"
-Cohesion: 0.40
-Nodes (4): Learning Standards (6.6), Preparation by Dilution, Preparation from a Solid (Activity 6.7: 250 cm³ of 1.0 mol dm⁻³ $\ce{Na_{2}CO_{3}}$), Standard Solution
+Cohesion: 0.50
+Nodes (3): Preparation by Dilution, Preparation from a Solid (Activity 6.7: 250 cm³ of 1.0 mol dm⁻³ $\ce{Na_{2}CO_{3}}$), Standard Solution
 
 ### Community 258 - "6.8-salts-crystals-and-their-uses-in-daily-life.md"
-Cohesion: 0.40
-Nodes (4): Definition of Salt, Learning Standards (6.8), Physical Properties of Salt Crystals, Uses of Salts
-
-### Community 259 - "8.2-composition-of-glass-and-its-uses.md"
-Cohesion: 0.40
-Nodes (4): Four Types of Glass, Glass, Learning Standards (8.2), Test Yourself 8.2
+Cohesion: 0.50
+Nodes (3): Definition of Salt, Physical Properties of Salt Crystals, Uses of Salts
 
 ### Community 260 - "f4-bab-1-2.md"
 Cohesion: 0.40
@@ -1635,22 +1679,6 @@ Nodes (4): Dato' Onn Jaafar, Dr. Burhanuddin al-Helmi, Ibrahim Haji Yaakob, Idea
 ### Community 285 - "7.2-jawatankuasa-hubungan-antara-kaum.md"
 Cohesion: 0.40
 Nodes (4): Isu yang Perlu Diselesaikan oleh CLC, Penubuhan Jawatankuasa Hubungan Antara Kaum Penting dalam Usaha Mencapai Perpaduan Antara Kaum, Peranan Jawatankuasa Hubungan Antara Kaum (JHAK) dalam Menyelesaikan Isu Pertikaian Antara Kaum, Tujuan Penubuhan Jawatankuasa Hubungan Antara Kaum
-
-### Community 286 - "4.2-the-arrangement-in-the-periodic-table-of-elements.md"
-Cohesion: 0.50
-Nodes (3): Learning Standards (4.2), Modern Periodic Table, Module summary of trends
-
-### Community 287 - "6.10-effect-of-heat-on-salts.md"
-Cohesion: 0.50
-Nodes (3): Effect of Heat on Salts, Gas Tests (Activity 6.26, Tables 6.8–6.9), Learning Standards (6.10)
-
-### Community 288 - "6.3-strength-of-acids-and-alkalis.md"
-Cohesion: 0.50
-Nodes (3): Learning Standards (6.3), Strength depends on degree of dissociation (ionisation), Test Yourself 6.3
-
-### Community 289 - "6.5-concentration-of-aqueous-solution.md"
-Cohesion: 0.50
-Nodes (3): Concentration, Learning Standards (6.5), Worked examples
 
 ### Community 290 - "f4-bab-3-1.md"
 Cohesion: 0.50
@@ -1777,266 +1805,486 @@ Cohesion: 0.50
 Nodes (3): Bagaimanakah Warga Malaysia Menjunjung Keluhuran Perlembagaan Negara, Kepentingan Menjunjung Keluhuran Perlembagaan, Mengapakah Generasi Muda Perlu Menghormati Perlembagaan Negara
 
 ### Community 396 - "4.2-specific-heat-capacity.md"
-Cohesion: 0.13
-Nodes (14): Applications of Specific Heat Capacity, Determining $c$ Experimentally, Example: Comparing Heat Capacity, Heating with an Electric Heater, Learning Standards (4.2), Mixing Two Substances, Sand and Sea Water, Sea Breeze and Land Breeze (+6 more)
+Cohesion: 0.14
+Nodes (13): Applications of Specific Heat Capacity, Determining $c$ Experimentally, Example: Comparing Heat Capacity, Heating with an Electric Heater, Mixing Two Substances, Sand and Sea Water, Sea Breeze and Land Breeze, Specific Heat Capacity (+5 more)
 
 ### Community 397 - "6.5-optical-instruments.md"
-Cohesion: 0.13
-Nodes (14): Adjusting the Eyepiece, How It Works, How It Works, Learning Standards (6.5), Lens Arrangement, Lens Arrangement, Lenses at Work, Magnification of a Telescope (+6 more)
+Cohesion: 0.14
+Nodes (13): Adjusting the Eyepiece, How It Works, How It Works, Lens Arrangement, Lens Arrangement, Lenses at Work, Magnification of a Telescope, Microscope vs Telescope (+5 more)
 
 ### Community 398 - "4.2-muatan-haba-tentu.md"
-Cohesion: 0.13
-Nodes (14): Aplikasi Muatan Haba Tentu, Bayu Laut dan Bayu Darat, Contoh Berpandu: Bongkah Logam, Contoh Berpandu: Memanaskan Air, Contoh Berpandu: Mencampurkan Air Panas dan Sejuk, Contoh: Membandingkan Muatan Haba, Mencampurkan Dua Bahan, Menentukan $c$ Secara Eksperimen (+6 more)
+Cohesion: 0.14
+Nodes (13): Aplikasi Muatan Haba Tentu, Bayu Laut dan Bayu Darat, Contoh Berpandu: Bongkah Logam, Contoh Berpandu: Memanaskan Air, Contoh Berpandu: Mencampurkan Air Panas dan Sejuk, Contoh: Membandingkan Muatan Haba, Mencampurkan Dua Bahan, Menentukan $c$ Secara Eksperimen (+5 more)
 
 ### Community 399 - "6.5-instrumen-optik.md"
-Cohesion: 0.13
-Nodes (14): Cara Ia Berfungsi, Cara Ia Berfungsi, Contoh Berpandu: Pembesaran Teleskop, Kanta Kecil dalam Telefon Pintar dan CCTV, Kanta yang Bekerja, Menala Kanta Mata, Mikroskop Majmuk, Mikroskop vs Teleskop (+6 more)
-
-### Community 400 - "Codebase Study Notes — Save-My-SPM"
 Cohesion: 0.14
-Nodes (14): Codebase Study Notes — Save-My-SPM, Content wiring pattern, Current work state (as of 2026-11-05), Design language (for consistency), Diagram references inside physics notes (26 unique files), Directory map (what matters), Gotchas learned the hard way, Image pipeline (the part that matters for diagram redrawing) (+6 more)
+Nodes (13): Cara Ia Berfungsi, Cara Ia Berfungsi, Contoh Berpandu: Pembesaran Teleskop, Kanta Kecil dalam Telefon Pintar dan CCTV, Kanta yang Bekerja, Menala Kanta Mata, Mikroskop Majmuk, Mikroskop vs Teleskop (+5 more)
+
+### Community 400 - "6. The build pipeline (`vite.config.js`)"
+Cohesion: 0.23
+Nodes (12): contentModules(), noteSource(), quizMath(), routePreload(), 15. Traps (all of these have hurt before), 6.1 `noteSource` — LaTeX → HTML for notes, 6.2 `contentModules` — the virtual modules, 6.3 `quizMath` — LaTeX inside JSON banks (+4 more)
 
 ### Community 401 - "5.1-fundamentals-of-waves.md"
-Cohesion: 0.15
-Nodes (12): Key Wave Terms, Learning Standards (5.1), Mechanical and Electromagnetic Waves, Progressive and Stationary Waves, Reading Wave Graphs, Summary, The Ripple Tank, Transverse and Longitudinal Waves (+4 more)
+Cohesion: 0.17
+Nodes (11): Key Wave Terms, Mechanical and Electromagnetic Waves, Progressive and Stationary Waves, Reading Wave Graphs, Summary, The Ripple Tank, Transverse and Longitudinal Waves, Waves Around Us (+3 more)
 
 ### Community 402 - "5.4-refraction-of-waves.md"
-Cohesion: 0.15
-Nodes (12): Comparing the Two Situations, Deep Water to Shallow Water, Drawing Refracted Waves, Learning Standards (5.4), Refraction in Daily Life, Shallow Water to Deep Water, Summary, Waves That Bend (+4 more)
+Cohesion: 0.17
+Nodes (11): Comparing the Two Situations, Deep Water to Shallow Water, Drawing Refracted Waves, Refraction in Daily Life, Shallow Water to Deep Water, Summary, Waves That Bend, Why Sea Waves Curve Towards the Shore (+3 more)
 
 ### Community 403 - "5.6-interference-of-waves.md"
-Cohesion: 0.15
-Nodes (12): Applications of Interference, Constructive and Destructive Interference, Learning Standards (5.6), Light Waves, Sound Waves, Summary, The Interference Formula, The Interference Pattern (+4 more)
+Cohesion: 0.17
+Nodes (11): Applications of Interference, Constructive and Destructive Interference, Light Waves, Sound Waves, Summary, The Interference Formula, The Interference Pattern, Two Waves in the Same Place (+3 more)
 
 ### Community 404 - "6.1-refraction-of-light.md"
-Cohesion: 0.15
-Nodes (12): A Pencil That Looks Bent, Bending at a Boundary, Learning Standards (6.1), Optical Density, Real Depth and Apparent Depth, Refractive Index, Refractive Indices of Some Media, Snell's Law (+4 more)
+Cohesion: 0.17
+Nodes (11): A Pencil That Looks Bent, Bending at a Boundary, Optical Density, Real Depth and Apparent Depth, Refractive Index, Refractive Indices of Some Media, Snell's Law, Summary (+3 more)
 
 ### Community 405 - "6.2-total-internal-reflection.md"
-Cohesion: 0.15
-Nodes (12): Applications of Total Internal Reflection, Critical Angle and Refractive Index, Learning Standards (6.2), Light Trapped Inside Water, Mirage, Natural Phenomena, Rainbow, Summary (+4 more)
+Cohesion: 0.17
+Nodes (11): Applications of Total Internal Reflection, Critical Angle and Refractive Index, Light Trapped Inside Water, Mirage, Natural Phenomena, Rainbow, Summary, The Critical Angle (+3 more)
 
 ### Community 406 - "6.3-image-formation-by-lenses.md"
-Cohesion: 0.15
-Nodes (12): Concave Lens, Convex Lens, Images Formed by a Concave Lens, Images Formed by a Convex Lens, Learning Standards (6.3), Lenses Around Us, Linear Magnification, Optical Terms (+4 more)
+Cohesion: 0.17
+Nodes (11): Concave Lens, Convex Lens, Images Formed by a Concave Lens, Images Formed by a Convex Lens, Lenses Around Us, Linear Magnification, Optical Terms, Ray Diagram Rules (+3 more)
 
 ### Community 407 - "6.6-image-formation-by-spherical-mirrors.md"
-Cohesion: 0.15
-Nodes (12): Applications of Concave Mirrors, Applications of Convex Mirrors, Concave Mirror, Concave vs Convex Mirror, Convex Mirror, Images Formed by a Concave Mirror, Images Formed by a Convex Mirror, Learning Standards (6.6) (+4 more)
+Cohesion: 0.17
+Nodes (11): Applications of Concave Mirrors, Applications of Convex Mirrors, Concave Mirror, Concave vs Convex Mirror, Convex Mirror, Images Formed by a Concave Mirror, Images Formed by a Convex Mirror, Mirrors That Curve (+3 more)
 
 ### Community 408 - "5.1-asas-gelombang.md"
-Cohesion: 0.15
-Nodes (12): Contoh Berpandu: Membaca Kedua-dua Graf, Contoh Berpandu: Menggunakan Persamaan Gelombang, Gelombang di Sekeliling Kita, Gelombang Mekanik dan Gelombang Elektromagnet, Gelombang Melintang dan Gelombang Membujur, Gelombang Memindahkan Tenaga, Bukan Jirim, Gelombang Progresif dan Gelombang Pegun, Istilah Penting Gelombang (+4 more)
+Cohesion: 0.17
+Nodes (11): Contoh Berpandu: Membaca Kedua-dua Graf, Contoh Berpandu: Menggunakan Persamaan Gelombang, Gelombang di Sekeliling Kita, Gelombang Mekanik dan Gelombang Elektromagnet, Gelombang Melintang dan Gelombang Membujur, Gelombang Memindahkan Tenaga, Bukan Jirim, Gelombang Progresif dan Gelombang Pegun, Istilah Penting Gelombang (+3 more)
 
 ### Community 409 - "5.4-pembiasan-gelombang.md"
-Cohesion: 0.15
-Nodes (12): Air Cetek ke Air Dalam, Air Dalam ke Air Cetek, Contoh Berpandu: Cetek ke Dalam, Contoh Berpandu: Dalam ke Cetek, Gelombang yang Membengkok, Melukis Gelombang Bias, Mengapa Bunyi Lebih Jelas pada Waktu Malam, Mengapa Gelombang Laut Membengkok ke Arah Pantai (+4 more)
+Cohesion: 0.17
+Nodes (11): Air Cetek ke Air Dalam, Air Dalam ke Air Cetek, Contoh Berpandu: Cetek ke Dalam, Contoh Berpandu: Dalam ke Cetek, Gelombang yang Membengkok, Melukis Gelombang Bias, Mengapa Bunyi Lebih Jelas pada Waktu Malam, Mengapa Gelombang Laut Membengkok ke Arah Pantai (+3 more)
 
 ### Community 410 - "5.6-interferens-gelombang.md"
-Cohesion: 0.15
-Nodes (12): Aplikasi Interferens, Contoh Berpandu: Dwicelah Young, Contoh Berpandu: Mengubah Jarak Celah, Corak Interferens, Dua Gelombang di Tempat yang Sama, Gelombang Air, Gelombang Bunyi, Gelombang Cahaya (+4 more)
+Cohesion: 0.17
+Nodes (11): Aplikasi Interferens, Contoh Berpandu: Dwicelah Young, Contoh Berpandu: Mengubah Jarak Celah, Corak Interferens, Dua Gelombang di Tempat yang Sama, Gelombang Air, Gelombang Bunyi, Gelombang Cahaya (+3 more)
 
 ### Community 411 - "6.1-pembiasan-cahaya.md"
-Cohesion: 0.15
-Nodes (12): Contoh Berpandu: Kedalaman Ketara, Contoh Berpandu: Sudut Biasan dan Laju, Contoh Berpandu: Tangki Minyak, Hukum Snell, Indeks Biasan, Indeks Biasan Beberapa Medium, Kedalaman Nyata dan Kedalaman Ketara, Ketumpatan Optik (+4 more)
+Cohesion: 0.17
+Nodes (11): Contoh Berpandu: Kedalaman Ketara, Contoh Berpandu: Sudut Biasan dan Laju, Contoh Berpandu: Tangki Minyak, Hukum Snell, Indeks Biasan, Indeks Biasan Beberapa Medium, Kedalaman Nyata dan Kedalaman Ketara, Ketumpatan Optik (+3 more)
 
 ### Community 412 - "6.2-pantulan-dalam-total.md"
-Cohesion: 0.15
-Nodes (12): Aplikasi Pantulan dalam Total, Cahaya Terperangkap di Dalam Air, Contoh Berpandu: Gentian Optik, Contoh Berpandu: Sudut Genting Prisma, Fatamorgana, Fenomena Semula Jadi, Pelangi, Ringkasan (+4 more)
+Cohesion: 0.17
+Nodes (11): Aplikasi Pantulan dalam Total, Cahaya Terperangkap di Dalam Air, Contoh Berpandu: Gentian Optik, Contoh Berpandu: Sudut Genting Prisma, Fatamorgana, Fenomena Semula Jadi, Pelangi, Ringkasan (+3 more)
 
 ### Community 413 - "6.3-pembentukan-imej-oleh-kanta.md"
-Cohesion: 0.15
-Nodes (12): Contoh Berpandu: Kanta Pembesar, Contoh Berpandu: Pembesaran, Imej yang Dibentuk oleh Kanta Cekung, Imej yang Dibentuk oleh Kanta Cembung, Istilah Optik, Kanta Cekung, Kanta Cembung, Kanta di Sekeliling Kita (+4 more)
+Cohesion: 0.17
+Nodes (11): Contoh Berpandu: Kanta Pembesar, Contoh Berpandu: Pembesaran, Imej yang Dibentuk oleh Kanta Cekung, Imej yang Dibentuk oleh Kanta Cembung, Istilah Optik, Kanta Cekung, Kanta Cembung, Kanta di Sekeliling Kita (+3 more)
 
 ### Community 414 - "6.6-pembentukan-imej-oleh-cermin-sfera.md"
-Cohesion: 0.15
-Nodes (12): Aplikasi Cermin Cekung, Aplikasi Cermin Cembung, Cermin Cekung, Cermin Cekung vs Cembung, Cermin Cembung, Cermin yang Melengkung, Imej yang Dibentuk oleh Cermin Cekung, Imej yang Dibentuk oleh Cermin Cembung (+4 more)
+Cohesion: 0.17
+Nodes (11): Aplikasi Cermin Cekung, Aplikasi Cermin Cembung, Cermin Cekung, Cermin Cekung vs Cembung, Cermin Cembung, Cermin yang Melengkung, Imej yang Dibentuk oleh Cermin Cekung, Imej yang Dibentuk oleh Cermin Cembung (+3 more)
+
+### Community 415 - "Bookmarks.jsx"
+Cohesion: 0.18
+Nodes (17): BookmarkButton(), ChapterCard(), Navbar(), positionIn(), preloadChapter(), makeId(), preloadSearch(), read() (+9 more)
 
 ### Community 416 - "physics-t4/2.5-momentum.md"
-Cohesion: 0.17
-Nodes (11): Applications of Momentum, Collisions, Explosions, Learning Standards (2.5), Principle of Conservation of Momentum, Summary, What Is Momentum?, Worked Example: Bullet and Gun (+3 more)
+Cohesion: 0.18
+Nodes (10): Applications of Momentum, Collisions, Explosions, Principle of Conservation of Momentum, Summary, What Is Momentum?, Worked Example: Bullet and Gun, Worked Example: Lorry and Car (+2 more)
 
 ### Community 417 - "3.2-keplers-laws.md"
-Cohesion: 0.17
-Nodes (11): Deriving Kepler's Third Law, Kepler's First Law: Law of Orbits, Kepler's Laws, Kepler's Second Law: Law of Areas, Kepler's Third Law: Law of Periods, Learning Standards (3.2), Solar System Data, Summary (+3 more)
+Cohesion: 0.18
+Nodes (10): Deriving Kepler's Third Law, Kepler's First Law: Law of Orbits, Kepler's Laws, Kepler's Second Law: Law of Areas, Kepler's Third Law: Law of Periods, Solar System Data, Summary, Worked Example: Neptune's Orbit (+2 more)
 
 ### Community 418 - "4.1-thermal-equilibrium.md"
-Cohesion: 0.17
-Nodes (11): Calibrating a Liquid-in-Glass Thermometer, Heat and Temperature Are Not the Same, Hot Coffee and a Cold Spoon, Learning Standards (4.1), Precautions During Calibration, Procedure, Reaching Thermal Equilibrium, Summary (+3 more)
+Cohesion: 0.18
+Nodes (10): Calibrating a Liquid-in-Glass Thermometer, Heat and Temperature Are Not the Same, Hot Coffee and a Cold Spoon, Precautions During Calibration, Procedure, Reaching Thermal Equilibrium, Summary, The Two Fixed Points (+2 more)
 
 ### Community 419 - "4.3-specific-latent-heat.md"
-Cohesion: 0.17
-Nodes (11): Applications of Specific Latent Heat, Evaporation Causes Cooling, Heating and Cooling Curves, Ice in a Drink, Learning Standards (4.3), Specific Latent Heat, Summary, Two Types of Specific Latent Heat (+3 more)
+Cohesion: 0.18
+Nodes (10): Applications of Specific Latent Heat, Evaporation Causes Cooling, Heating and Cooling Curves, Ice in a Drink, Specific Latent Heat, Summary, Two Types of Specific Latent Heat, Worked Example: Cooling Water to Ice (+2 more)
 
 ### Community 420 - "5.2-damping-and-resonance.md"
-Cohesion: 0.17
-Nodes (11): A Pendulum That Slowly Stops, Demonstrating Resonance, Effects of Resonance in Daily Life, Example: Reading a Damping Graph, Forced Oscillation, Learning Standards (5.2), Reducing Unwanted Resonance, Resonance (+3 more)
+Cohesion: 0.18
+Nodes (10): A Pendulum That Slowly Stops, Demonstrating Resonance, Effects of Resonance in Daily Life, Example: Reading a Damping Graph, Forced Oscillation, Reducing Unwanted Resonance, Resonance, Summary (+2 more)
 
 ### Community 421 - "5.5-diffraction-of-waves.md"
-Cohesion: 0.17
-Nodes (11): Diffraction of Light Waves, Diffraction of Sound Waves, Diffraction of Water Waves, Effect of Diffraction on Wave Characteristics, Factors That Influence Diffraction, Learning Standards (5.5), Size of the Slit, Summary (+3 more)
+Cohesion: 0.18
+Nodes (10): Diffraction of Light Waves, Diffraction of Sound Waves, Diffraction of Water Waves, Effect of Diffraction on Wave Characteristics, Factors That Influence Diffraction, Size of the Slit, Summary, Wavelength (+2 more)
 
 ### Community 422 - "bm/2.5-momentum.md"
-Cohesion: 0.17
-Nodes (11): Apakah Momentum?, Aplikasi Momentum, Contoh Berpandu: Dua Kenderaan Berlanggar, Contoh Berpandu: Lori dan Kereta, Contoh Berpandu: Objek Melekat Bersama, Contoh Berpandu: Peluru dan Pistol, Letupan, Perlanggaran (+3 more)
+Cohesion: 0.18
+Nodes (10): Apakah Momentum?, Aplikasi Momentum, Contoh Berpandu: Dua Kenderaan Berlanggar, Contoh Berpandu: Lori dan Kereta, Contoh Berpandu: Objek Melekat Bersama, Contoh Berpandu: Peluru dan Pistol, Letupan, Perlanggaran (+2 more)
 
 ### Community 423 - "3.2-hukum-kepler.md"
-Cohesion: 0.17
-Nodes (11): Contoh Berpandu: Jejari Orbit Marikh, Contoh Berpandu: Orbit Neptun, Contoh Berpandu: Tempoh Orbit Satelit, Data Sistem Suria, Hukum Kedua Kepler: Hukum Luas, Hukum Kepler, Hukum Ketiga Kepler: Hukum Tempoh, Hukum Pertama Kepler: Hukum Orbit (+3 more)
+Cohesion: 0.18
+Nodes (10): Contoh Berpandu: Jejari Orbit Marikh, Contoh Berpandu: Orbit Neptun, Contoh Berpandu: Tempoh Orbit Satelit, Data Sistem Suria, Hukum Kedua Kepler: Hukum Luas, Hukum Kepler, Hukum Ketiga Kepler: Hukum Tempoh, Hukum Pertama Kepler: Hukum Orbit (+2 more)
 
 ### Community 424 - "4.1-keseimbangan-termal.md"
-Cohesion: 0.17
-Nodes (11): Contoh Berpandu: Penentukuran, Dua Takat Tetap, Haba dan Suhu Tidak Sama, Keseimbangan Termal dalam Kehidupan Harian, Kopi Panas dan Sudu Sejuk, Langkah Berjaga-jaga Semasa Penentukuran, Mencapai Keseimbangan Termal, Menentukur Termometer Cecair dalam Kaca (+3 more)
+Cohesion: 0.18
+Nodes (10): Contoh Berpandu: Penentukuran, Dua Takat Tetap, Haba dan Suhu Tidak Sama, Keseimbangan Termal dalam Kehidupan Harian, Kopi Panas dan Sudu Sejuk, Langkah Berjaga-jaga Semasa Penentukuran, Mencapai Keseimbangan Termal, Menentukur Termometer Cecair dalam Kaca (+2 more)
 
 ### Community 425 - "4.3-haba-pendam-tentu.md"
-Cohesion: 0.17
-Nodes (11): Ais dalam Minuman, Aplikasi Haba Pendam Tentu, Contoh Berpandu: Air Menjadi Stim, Contoh Berpandu: Meleburkan Ais, Contoh Berpandu: Menyejukkan Air Menjadi Ais, Dua Jenis Haba Pendam Tentu, Haba Pendam Tentu, Lengkung Pemanasan dan Penyejukan (+3 more)
+Cohesion: 0.18
+Nodes (10): Ais dalam Minuman, Aplikasi Haba Pendam Tentu, Contoh Berpandu: Air Menjadi Stim, Contoh Berpandu: Meleburkan Ais, Contoh Berpandu: Menyejukkan Air Menjadi Ais, Dua Jenis Haba Pendam Tentu, Haba Pendam Tentu, Lengkung Pemanasan dan Penyejukan (+2 more)
 
 ### Community 426 - "5.2-pelembapan-dan-resonans.md"
-Cohesion: 0.17
-Nodes (11): Ayunan Paksa, Bandul yang Berhenti Perlahan-lahan, Contoh: Membaca Graf Pelembapan, Demonstrasi Resonans, Graf Pelembapan, Kesan Resonans dalam Kehidupan Harian, Mengapa Pelembapan Berlaku, Mengurangkan Resonans yang Tidak Diingini (+3 more)
+Cohesion: 0.18
+Nodes (10): Ayunan Paksa, Bandul yang Berhenti Perlahan-lahan, Contoh: Membaca Graf Pelembapan, Demonstrasi Resonans, Graf Pelembapan, Kesan Resonans dalam Kehidupan Harian, Mengapa Pelembapan Berlaku, Mengurangkan Resonans yang Tidak Diingini (+2 more)
 
 ### Community 427 - "5.5-pembelauan-gelombang.md"
-Cohesion: 0.17
-Nodes (11): Faktor yang Mempengaruhi Pembelauan, Gelombang yang Menyebar, Kesan Pembelauan terhadap Ciri Gelombang, Mengapa Pembelauan Menjadikan Pelabuhan Tenang, Panjang Gelombang, Pembelauan Gelombang Air, Pembelauan Gelombang Bunyi, Pembelauan Gelombang Cahaya (+3 more)
+Cohesion: 0.18
+Nodes (10): Faktor yang Mempengaruhi Pembelauan, Gelombang yang Menyebar, Kesan Pembelauan terhadap Ciri Gelombang, Mengapa Pembelauan Menjadikan Pelabuhan Tenang, Panjang Gelombang, Pembelauan Gelombang Air, Pembelauan Gelombang Bunyi, Pembelauan Gelombang Cahaya (+2 more)
 
 ### Community 428 - "2.1-linear-motion.md"
-Cohesion: 0.18
-Nodes (10): Acceleration, Describing Linear Motion, Learning Standards (2.1), Summary, The Equations of Linear Motion, Ticker Timer and Ticker Tape, Worked Example: Braking Car, Worked Example: Car from Rest (+2 more)
+Cohesion: 0.20
+Nodes (9): Acceleration, Describing Linear Motion, Summary, The Equations of Linear Motion, Ticker Timer and Ticker Tape, Worked Example: Braking Car, Worked Example: Car from Rest, Worked Example: Distance and Displacement (+1 more)
 
 ### Community 429 - "3.1-newtons-universal-law-of-gravitation.md"
-Cohesion: 0.18
-Nodes (10): Centripetal Force in Orbit, Gravitational Acceleration, Learning Standards (3.1), Mass of the Earth and the Sun, Newton's Universal Law of Gravitation, Summary, Worked Example: $g$ at a Satellite, Worked Example: Hammer Throw (+2 more)
+Cohesion: 0.20
+Nodes (9): Centripetal Force in Orbit, Gravitational Acceleration, Mass of the Earth and the Sun, Newton's Universal Law of Gravitation, Summary, Worked Example: $g$ at a Satellite, Worked Example: Hammer Throw, Worked Example: Mass of the Earth (+1 more)
 
 ### Community 430 - "3.3-man-made-satellites.md"
-Cohesion: 0.18
-Nodes (10): Benefits and Implications of Escape Velocity, Escape Velocity, Geostationary and Non-Geostationary Satellites, How a Satellite Stays in Orbit, Learning Standards (3.3), Orbital Period, Summary, Worked Example: GPS Satellite (+2 more)
+Cohesion: 0.20
+Nodes (9): Benefits and Implications of Escape Velocity, Escape Velocity, Geostationary and Non-Geostationary Satellites, How a Satellite Stays in Orbit, Orbital Period, Summary, Worked Example: GPS Satellite, Worked Example: Moon and Sun (+1 more)
 
 ### Community 431 - "5.7-electromagnetic-waves.md"
-Cohesion: 0.18
-Nodes (10): Applications of Electromagnetic Waves, Characteristics of Electromagnetic Waves, Energy and Frequency, Hazards and Safety, Learning Standards (5.7), Sources of Electromagnetic Waves, Summary, The Electromagnetic Spectrum (+2 more)
+Cohesion: 0.20
+Nodes (9): Applications of Electromagnetic Waves, Characteristics of Electromagnetic Waves, Energy and Frequency, Hazards and Safety, Sources of Electromagnetic Waves, Summary, The Electromagnetic Spectrum, Waves That Need No Medium (+1 more)
 
 ### Community 432 - "2.1-gerakan-linear.md"
-Cohesion: 0.18
-Nodes (10): Contoh Berpandu: Jarak dan Sesaran, Contoh Berpandu: Kereta dari Keadaan Pegun, Contoh Berpandu: Kereta yang Membrek, Contoh Berpandu: Pita Detik, Menghuraikan Gerakan Linear, Pecutan, Pemasa Detik dan Pita Detik, Persamaan Gerakan Linear (+2 more)
+Cohesion: 0.20
+Nodes (9): Contoh Berpandu: Jarak dan Sesaran, Contoh Berpandu: Kereta dari Keadaan Pegun, Contoh Berpandu: Kereta yang Membrek, Contoh Berpandu: Pita Detik, Menghuraikan Gerakan Linear, Pecutan, Pemasa Detik dan Pita Detik, Persamaan Gerakan Linear (+1 more)
 
 ### Community 433 - "3.1-hukum-gravitasi-semesta-newton.md"
-Cohesion: 0.18
-Nodes (10): Contoh Berpandu: $g$ pada Satelit, Contoh Berpandu: Jisim Bumi, Contoh Berpandu: Lontar Tukul Besi, Contoh Berpandu: Sampah Angkasa, Daya Memusat dalam Orbit, Hukum Graviti Semesta Newton, Jisim Bumi dan Matahari, Pecutan Graviti (+2 more)
+Cohesion: 0.20
+Nodes (9): Contoh Berpandu: $g$ pada Satelit, Contoh Berpandu: Jisim Bumi, Contoh Berpandu: Lontar Tukul Besi, Contoh Berpandu: Sampah Angkasa, Daya Memusat dalam Orbit, Hukum Graviti Semesta Newton, Jisim Bumi dan Matahari, Pecutan Graviti (+1 more)
 
 ### Community 434 - "3.3-satelit-buatan.md"
-Cohesion: 0.18
-Nodes (10): Bagaimana Satelit Kekal dalam Orbit, Contoh Berpandu: Bulan dan Matahari, Contoh Berpandu: Proba-1, Contoh Berpandu: Satelit GPS, Faedah dan Implikasi Halaju Lepas, Halaju Lepas, Ringkasan, Satelit Geopegun dan Bukan Geopegun (+2 more)
+Cohesion: 0.20
+Nodes (9): Bagaimana Satelit Kekal dalam Orbit, Contoh Berpandu: Bulan dan Matahari, Contoh Berpandu: Proba-1, Contoh Berpandu: Satelit GPS, Faedah dan Implikasi Halaju Lepas, Halaju Lepas, Ringkasan, Satelit Geopegun dan Bukan Geopegun (+1 more)
 
 ### Community 435 - "5.7-gelombang-elektromagnet.md"
-Cohesion: 0.18
-Nodes (10): Aplikasi Gelombang Elektromagnet, Bahaya dan Langkah Keselamatan, Ciri-ciri Gelombang Elektromagnet, Contoh Berpandu: Panjang Gelombang dalam Cecair, Gelombang yang Tidak Perlukan Medium, Ringkasan, Spektrum Elektromagnet, Standard Pembelajaran (5.7) (+2 more)
+Cohesion: 0.20
+Nodes (9): Aplikasi Gelombang Elektromagnet, Bahaya dan Langkah Keselamatan, Ciri-ciri Gelombang Elektromagnet, Contoh Berpandu: Panjang Gelombang dalam Cecair, Gelombang yang Tidak Perlukan Medium, Ringkasan, Spektrum Elektromagnet, Sumber Gelombang Elektromagnet (+1 more)
 
 ### Community 436 - "EconChart.jsx"
 Cohesion: 0.27
 Nodes (8): EconChart(), linear(), PAD, path(), PLACEMENT, TONES, CHART_SPECS, chartNames
 
 ### Community 437 - "1.1-physical-quantities.md"
-Cohesion: 0.20
-Nodes (9): Base Quantities, Derived Quantities, How to Derive a Unit, Learning Standards (1.1), Scalar and Vector Quantities, Summary, What Is a Physical Quantity?, Worked Example: Density (+1 more)
+Cohesion: 0.22
+Nodes (8): Base Quantities, Derived Quantities, How to Derive a Unit, Scalar and Vector Quantities, Summary, What Is a Physical Quantity?, Worked Example: Density, Worked Example: Scalar or Vector?
 
 ### Community 438 - "2.2-linear-motion-graphs.md"
-Cohesion: 0.20
-Nodes (9): Converting Between Graphs, Displacement-Time Graphs, Learning Standards (2.2), Summary, Three Graphs, Three Stories, Velocity-Time Graphs, Worked Example: A Car Journey, Worked Example: Reading a Velocity-Time Graph (+1 more)
+Cohesion: 0.22
+Nodes (8): Converting Between Graphs, Displacement-Time Graphs, Summary, Three Graphs, Three Stories, Velocity-Time Graphs, Worked Example: A Car Journey, Worked Example: Reading a Velocity-Time Graph, Worked Example: Ticker Tape Chart
 
 ### Community 439 - "2.6-force.md"
-Cohesion: 0.20
-Nodes (9): Force and Momentum, Learning Standards (2.6), Newton's Second Law of Motion, Summary, The Relationship Between $F$, $m$ and $a$, What Force Does, Worked Example: Braking Force, Worked Example: Car from Rest (+1 more)
+Cohesion: 0.22
+Nodes (8): Force and Momentum, Newton's Second Law of Motion, Summary, The Relationship Between $F$, $m$ and $a$, What Force Does, Worked Example: Braking Force, Worked Example: Car from Rest, Worked Example: Pulling a Load
 
 ### Community 440 - "2.7-impulse-and-impulsive-force.md"
-Cohesion: 0.20
-Nodes (9): Changing the Impact Time, Impulse, Impulsive Force, Learning Standards (2.7), Safety Features in Vehicles, Summary, Worked Example: Car Collision Test, Worked Example: Golf Ball (+1 more)
+Cohesion: 0.22
+Nodes (8): Changing the Impact Time, Impulse, Impulsive Force, Safety Features in Vehicles, Summary, Worked Example: Car Collision Test, Worked Example: Golf Ball, Worked Example: Plasticine Hitting a Wall
 
 ### Community 441 - "5.3-reflection-of-waves.md"
-Cohesion: 0.20
-Nodes (9): Angle of Incidence and Angle of Reflection, Applications of Reflection of Waves, Drawing a Reflected Wave, Effect of Reflection on Wave Characteristics, Learning Standards (5.3), Summary, Waves Bouncing Back, Worked Example: A Second Echo (+1 more)
+Cohesion: 0.22
+Nodes (8): Angle of Incidence and Angle of Reflection, Applications of Reflection of Waves, Drawing a Reflected Wave, Effect of Reflection on Wave Characteristics, Summary, Waves Bouncing Back, Worked Example: A Second Echo, Worked Example: Depth of the Sea
 
 ### Community 442 - "6.4-thin-lens-formula.md"
-Cohesion: 0.20
-Nodes (9): Beyond Ray Diagrams, Determining Focal Length Experimentally, Learning Standards (6.4), Sign Convention, Summary, Worked Example: A Moving Image, Worked Example: Concave Lens, Worked Example: Convex Lens, Object Between F and 2F (+1 more)
+Cohesion: 0.22
+Nodes (8): Beyond Ray Diagrams, Determining Focal Length Experimentally, Sign Convention, Summary, Worked Example: A Moving Image, Worked Example: Concave Lens, Worked Example: Convex Lens, Object Between F and 2F, Worked Example: Convex Lens, Object Within F
 
 ### Community 443 - "1.1-kuantiti-fizik.md"
-Cohesion: 0.20
-Nodes (9): Apakah Kuantiti Fizik?, Cara Menerbitkan Unit, Contoh Berpandu: Ketumpatan, Contoh Berpandu: Skalar atau Vektor?, Kuantiti Asas, Kuantiti Skalar dan Vektor, Kuantiti Terbitan, Ringkasan (+1 more)
+Cohesion: 0.22
+Nodes (8): Apakah Kuantiti Fizik?, Cara Menerbitkan Unit, Contoh Berpandu: Ketumpatan, Contoh Berpandu: Skalar atau Vektor?, Kuantiti Asas, Kuantiti Skalar dan Vektor, Kuantiti Terbitan, Ringkasan
 
 ### Community 444 - "2.2-graf-gerakan-linear.md"
-Cohesion: 0.20
-Nodes (9): Contoh Berpandu: Carta Pita Detik, Contoh Berpandu: Membaca Graf Halaju-Masa, Contoh Berpandu: Perjalanan Sebuah Kereta, Graf Halaju-Masa, Graf Sesaran-Masa, Menukar Antara Graf, Ringkasan, Standard Pembelajaran (2.2) (+1 more)
+Cohesion: 0.22
+Nodes (8): Contoh Berpandu: Carta Pita Detik, Contoh Berpandu: Membaca Graf Halaju-Masa, Contoh Berpandu: Perjalanan Sebuah Kereta, Graf Halaju-Masa, Graf Sesaran-Masa, Menukar Antara Graf, Ringkasan, Tiga Graf, Tiga Cerita
 
 ### Community 445 - "2.6-daya.md"
-Cohesion: 0.20
-Nodes (9): Apa yang Daya Lakukan, Contoh Berpandu: Daya Membrek, Contoh Berpandu: Kereta dari Keadaan Pegun, Contoh Berpandu: Menarik Beban, Daya dan Momentum, Hubungan Antara $F$, $m$ dan $a$, Hukum Gerakan Newton Kedua, Ringkasan (+1 more)
+Cohesion: 0.22
+Nodes (8): Apa yang Daya Lakukan, Contoh Berpandu: Daya Membrek, Contoh Berpandu: Kereta dari Keadaan Pegun, Contoh Berpandu: Menarik Beban, Daya dan Momentum, Hubungan Antara $F$, $m$ dan $a$, Hukum Gerakan Newton Kedua, Ringkasan
 
 ### Community 446 - "2.7-impuls-dan-daya-impuls.md"
-Cohesion: 0.20
-Nodes (9): Ciri Keselamatan dalam Kenderaan, Contoh Berpandu: Bola Golf, Contoh Berpandu: Plastisin Menghentam Dinding, Contoh Berpandu: Ujian Perlanggaran Kereta, Daya Impuls, Impuls, Mengubah Masa Hentaman, Ringkasan (+1 more)
+Cohesion: 0.22
+Nodes (8): Ciri Keselamatan dalam Kenderaan, Contoh Berpandu: Bola Golf, Contoh Berpandu: Plastisin Menghentam Dinding, Contoh Berpandu: Ujian Perlanggaran Kereta, Daya Impuls, Impuls, Mengubah Masa Hentaman, Ringkasan
 
 ### Community 447 - "5.3-pantulan-gelombang.md"
-Cohesion: 0.20
-Nodes (9): Aplikasi Pantulan Gelombang, Contoh Berpandu: Gema Kedua, Contoh Berpandu: Kedalaman Laut, Gelombang Melantun Balik, Kesan Pantulan terhadap Ciri Gelombang, Melukis Gelombang Pantulan, Ringkasan, Standard Pembelajaran (5.3) (+1 more)
+Cohesion: 0.22
+Nodes (8): Aplikasi Pantulan Gelombang, Contoh Berpandu: Gema Kedua, Contoh Berpandu: Kedalaman Laut, Gelombang Melantun Balik, Kesan Pantulan terhadap Ciri Gelombang, Melukis Gelombang Pantulan, Ringkasan, Sudut Tuju dan Sudut Pantulan
 
 ### Community 448 - "6.4-rumus-kanta-nipis.md"
-Cohesion: 0.20
-Nodes (9): Contoh Berpandu: Imej yang Bergerak, Contoh Berpandu: Kanta Cekung, Contoh Berpandu: Kanta Cembung, Objek Antara F dan 2F, Contoh Berpandu: Kanta Cembung, Objek Dalam F, Konvensyen Tanda, Lebih Daripada Rajah Sinar, Menentukan Panjang Fokus Secara Eksperimen, Ringkasan (+1 more)
+Cohesion: 0.22
+Nodes (8): Contoh Berpandu: Imej yang Bergerak, Contoh Berpandu: Kanta Cekung, Contoh Berpandu: Kanta Cembung, Objek Antara F dan 2F, Contoh Berpandu: Kanta Cembung, Objek Dalam F, Konvensyen Tanda, Lebih Daripada Rajah Sinar, Menentukan Panjang Fokus Secara Eksperimen, Ringkasan
 
 ### Community 449 - "1.2-scientific-investigation.md"
-Cohesion: 0.22
-Nodes (8): Example: Simple Pendulum, Graph Shapes and Their Meaning, Learning Standards (1.2), Summary, The Five Things to Read From a Graph, Why Graphs Matter, Worked Example: Spring Investigation, Writing a Complete Experimental Report
+Cohesion: 0.25
+Nodes (7): Example: Simple Pendulum, Graph Shapes and Their Meaning, Summary, The Five Things to Read From a Graph, Why Graphs Matter, Worked Example: Spring Investigation, Writing a Complete Experimental Report
 
 ### Community 450 - "2.3-free-fall-motion.md"
-Cohesion: 0.22
-Nodes (8): Equations for Free Fall, Free Fall in Air vs in a Vacuum, Learning Standards (2.3), Summary, What Is Free Fall?, Worked Example: Ball Dropped from a Building, Worked Example: Object Thrown Upwards, Worked Example: Stone from a Cliff
+Cohesion: 0.25
+Nodes (7): Equations for Free Fall, Free Fall in Air vs in a Vacuum, Summary, What Is Free Fall?, Worked Example: Ball Dropped from a Building, Worked Example: Object Thrown Upwards, Worked Example: Stone from a Cliff
 
 ### Community 451 - "2.4-inertia.md"
-Cohesion: 0.22
-Nodes (8): Good and Bad Effects, Inertia in Daily Life, Learning Standards (2.4), Mass and Inertia, Summary, The Inertial Balance, What Is Inertia?, Worked Example: Mass and Acceleration
+Cohesion: 0.25
+Nodes (7): Good and Bad Effects, Inertia in Daily Life, Mass and Inertia, Summary, The Inertial Balance, What Is Inertia?, Worked Example: Mass and Acceleration
 
 ### Community 452 - "2.8-weight.md"
-Cohesion: 0.22
-Nodes (8): Learning Standards (2.8), Mass vs Weight, Summary, Weight and Gravity, Why $g$ Varies, Worked Example: Astronaut on the Moon, Worked Example: Astronaut's Suit, Worked Example: Unknown Planet
+Cohesion: 0.25
+Nodes (7): Mass vs Weight, Summary, Weight and Gravity, Why $g$ Varies, Worked Example: Astronaut on the Moon, Worked Example: Astronaut's Suit, Worked Example: Unknown Planet
 
 ### Community 453 - "1.2-penyiasatan-ilmiah.md"
-Cohesion: 0.22
-Nodes (8): Bentuk Graf dan Maksudnya, Contoh: Bandul Ringkas, Contoh Berpandu: Penyiasatan Spring, Lima Perkara yang Dibaca daripada Graf, Mengapa Graf Penting, Menulis Laporan Eksperimen Lengkap, Ringkasan, Standard Pembelajaran (1.2)
+Cohesion: 0.25
+Nodes (7): Bentuk Graf dan Maksudnya, Contoh: Bandul Ringkas, Contoh Berpandu: Penyiasatan Spring, Lima Perkara yang Dibaca daripada Graf, Mengapa Graf Penting, Menulis Laporan Eksperimen Lengkap, Ringkasan
 
 ### Community 454 - "2.3-gerakan-jatuh-bebas.md"
-Cohesion: 0.22
-Nodes (8): Apakah Jatuh Bebas?, Contoh Berpandu: Batu dari Tebing, Contoh Berpandu: Bola Dijatuhkan dari Bangunan, Contoh Berpandu: Objek Dilontar ke Atas, Jatuh Bebas di Udara dan dalam Vakum, Persamaan untuk Jatuh Bebas, Ringkasan, Standard Pembelajaran (2.3)
+Cohesion: 0.25
+Nodes (7): Apakah Jatuh Bebas?, Contoh Berpandu: Batu dari Tebing, Contoh Berpandu: Bola Dijatuhkan dari Bangunan, Contoh Berpandu: Objek Dilontar ke Atas, Jatuh Bebas di Udara dan dalam Vakum, Persamaan untuk Jatuh Bebas, Ringkasan
 
 ### Community 455 - "2.4-inersia.md"
-Cohesion: 0.22
-Nodes (8): Apakah Inersia?, Contoh Berpandu: Jisim dan Pecutan, Inersia dalam Kehidupan Harian, Jisim dan Inersia, Kesan Baik dan Buruk, Neraca Inersia, Ringkasan, Standard Pembelajaran (2.4)
+Cohesion: 0.25
+Nodes (7): Apakah Inersia?, Contoh Berpandu: Jisim dan Pecutan, Inersia dalam Kehidupan Harian, Jisim dan Inersia, Kesan Baik dan Buruk, Neraca Inersia, Ringkasan
 
 ### Community 456 - "2.8-berat.md"
-Cohesion: 0.22
-Nodes (8): Berat dan Graviti, Contoh Berpandu: Angkasawan di Bulan, Contoh Berpandu: Planet Tidak Dikenali, Contoh Berpandu: Sut Angkasawan, Jisim vs Berat, Mengapa $g$ Berbeza, Ringkasan, Standard Pembelajaran (2.8)
+Cohesion: 0.25
+Nodes (7): Berat dan Graviti, Contoh Berpandu: Angkasawan di Bulan, Contoh Berpandu: Planet Tidak Dikenali, Contoh Berpandu: Sut Angkasawan, Jisim vs Berat, Mengapa $g$ Berbeza, Ringkasan
 
-### Community 458 - "TreeDiagram.jsx"
-Cohesion: 0.52
-Nodes (4): TreeDiagram(), TreeNodes(), parseTree(), 8.3 Note diagrams
+### Community 457 - "7.1-menentukan-kadar-tindak-balas.md"
+Cohesion: 0.22
+Nodes (8): Buletin, Contoh pengiraan, Kadar Tindak Balas, Kadar Tindak Balas Purata, Kadar Tindak Balas Serta-merta, Pengelasan, Perubahan Boleh Diperhati dan Boleh Diukur, Ringkasan Aktiviti 7.1
+
+### Community 458 - "circle"
+Cohesion: 0.16
+Nodes (15): bridge(), circle(), covBond(), cross(), dryMolecules, ionAt(), ionLattice(), L() (+7 more)
+
+### Community 459 - "search-rank.test.js"
+Cohesion: 0.19
+Nodes (4): rankEntries(), addMath, chemistry, searchAll()
+
+### Community 460 - "6.11-analisis-kualitatif.md"
+Cohesion: 0.25
+Nodes (7): Kesan haba (Jadual 6.13/6.14), Langkah dalam Analisis Kualitatif Garam (Rajah 6.48 / 6.61), Rumusan Konsep, Sifat fizik, Ujian Anion (Rajah 6.52, Eksperimen 6.9, Jadual 6.16) — $\ce{CO_{3}^{2-}}$, $\ce{Cl^{-}}$, $\ce{SO_{4}^{2-}}$, $\ce{NO_{3}^{-}}$, Ujian Kation (Eksperimen 6.10): $\ce{NaOH(ak)}$ dan $\ce{NH_{3}(ak)}$, Ujian Pengesahan (Eksperimen 6.11)
+
+### Community 461 - "glyphPath"
+Cohesion: 0.27
+Nodes (13): asMath(), badge(), eqGlyph(), eqm(), glyphPath(), hasGreek(), ion(), ionCap() (+5 more)
+
+### Community 462 - "Pemvulkanan Getah"
+Cohesion: 0.17
+Nodes (11): Aktiviti Makmal 4B — Menghasilkan produk daripada lateks, Aktiviti Makmal 4C — Pemvulkanan, Ciri getah asli, Eksperimen 4A — Penggumpalan lateks, Eksperimen 4B — Keanjalan, Getah Asli, Pemvulkanan alternatif (tanpa sulfur), Pemvulkanan Getah (+3 more)
+
+### Community 463 - "lbl"
+Cohesion: 0.27
+Nodes (12): A(), arm(), axes(), chem(), chip(), fbox(), labelBox(), lbl() (+4 more)
+
+### Community 464 - "4.1-polimer.md"
+Cohesion: 0.18
+Nodes (10): 1. Pempolimeran penambahan, 2. Pempolimeran kondensasi, Aktiviti Makmal 4A — Sintesis nilon, Apakah Polimer?, Buletin, Jenis polimer (mengikut sifat apabila dipanaskan), Kegunaan Polimer Sintetik dan Cirinya, Polimer dan Alam Sekitar (+2 more)
+
+### Community 465 - "1.3-pengurusan-penggunaan-dan-pengendalian-radas-dan-bahan.md"
+Cohesion: 0.20
+Nodes (9): Alat Pelindung Diri (APD), Kaedah Pengurusan dan Pengendalian Radas serta Bahan Kimia (Aktiviti 1.5 — 4 stesen), Keselamatan Makmal — Gambaran Keseluruhan, Pelupusan Bahan Kimia, Penyimpanan Bahan Kimia, Penyimpanan dan Pelupusan Bahan Kimia, Peralatan Keselamatan dalam Makmal, Prosedur Pengurusan Kecemasan dalam Makmal (+1 more)
+
+### Community 466 - "3.3-formula-kimia.md"
+Cohesion: 0.20
+Nodes (9): Aktiviti 3.12 — Formula empirik magnesium oksida (logam reaktif), Aktiviti 3.13 — Formula empirik kuprum(II) oksida (logam kurang reaktif), Eksperimen Menentukan Formula Empirik, Formula Empirik dan Formula Molekul, Formula Kimia, Formula Kimia Sebatian Ion, Langkah Menentukan Formula Empirik, Penamaan Sebatian Kimia (+1 more)
+
+### Community 467 - "5.2-agen-pencuci.md"
+Cohesion: 0.22
+Nodes (8): Bahan Tambah dalam Detergen (Jadual 5.5), Detergen, Eksperimen 5A (air liat), Penyediaan Detergen, Penyediaan Sabun — Penyabunan, Perbandingan Keberkesanan, Sabun, Tindakan Pencucian Sabun dan Detergen
+
+### Community 468 - "2.4-isomer-dan-penamaan-mengikut-tatanama-iupac.md"
+Cohesion: 0.25
+Nodes (7): Isomer alkohol, Isomerisme Struktur, Kegunaan Siri Homolog dalam Kehidupan Harian, Langkah, Langkah melukis isomer, Penamaan IUPAC bagi Isomer, Rumusan Konsep
+
+### Community 469 - "4.4-unsur-dalam-kumpulan-1.md"
+Cohesion: 0.25
+Nodes (7): Eksperimen 4.1 — Sifat kimia Kumpulan 1 (Li, Na, K), Kumpulan 1 — Logam Alkali, Mengapa Kereaktifan Meningkat Menuruni Kumpulan 1, Sifat Fizik Menuruni Kumpulan 1, Sifat Kimia, Tindak balas, Unsur Kumpulan 1 Lain (Rb, Cs, Fr)
+
+### Community 470 - "chemWidth"
+Cohesion: 0.25
+Nodes (8): bondStroke(), chainLine(), chemHi(), chemHiX(), chemWidth(), chRuns(), EQ_TOTAL, glyRow()
+
+### Community 471 - "5.6-aplikasi-teknologi-hijau-dalam-pengurusan-sisa-industri.md"
+Cohesion: 0.29
+Nodes (6): Kepentingan Teknologi Hijau, Pengurusan air sisa, Pengurusan sisa (Rajah 5.25), Perkembangan Teknologi Hijau, Rumusan Konsep, Teknologi Hijau dalam Pengurusan Sisa dan Air Sisa
+
+### Community 472 - "2.1-konsep-asas-jirim.md"
+Cohesion: 0.29
+Nodes (6): Aktiviti 2.2 — Takat lebur dan takat beku naftalena, $\ce{C_{10}H_{8}}$, Buletin: PET-CT, Maksud Jirim, Pengelasan Jirim, Perubahan Keadaan Jirim, Takat Lebur dan Takat Beku
+
+### Community 473 - "3.2-konsep-mol.md"
+Cohesion: 0.29
+Nodes (6): Bilangan Mol dan Bilangan Zarah, Bilangan Mol dan Isi Padu Gas — Isi Padu Molar, Bilangan Mol dan Jisim — Jisim Molar, Carta Hubungan Mol ("segitiga/rajah mol"), Contoh pengiraan, Mol
+
+### Community 474 - "6.1-peranan-air-dalam-menunjukkan-sifat-asid-dan-alkali.md"
+Cohesion: 0.25
+Nodes (7): Asid, Bes dan Alkali, Buletin: Gua batu kapur, Eksperimen 6.1 — air dan sifat berasid, Eksperimen 6.2 — air dan sifat beralkali (pelet $\ce{NaOH}$), Eksperimen tentang peranan air, Kebesan asid
+
+### Community 475 - "3.1-perubahan-haba-dalam-tindak-balas.md"
+Cohesion: 0.33
+Nodes (5): Aktiviti Makmal 3A — Melarutkan bahan dalam air (20 cm³ air suling dalam cawan polistirena), Buletin: Tin Panas, Gambar Rajah Aras Tenaga, Perubahan Tenaga Semasa Pemutusan dan Pembentukan Ikatan, Tindak Balas Eksotermik dan Endotermik
+
+### Community 476 - "3.2-haba-tindak-balas.md"
+Cohesion: 0.33
+Nodes (5): Haba Pembakaran, Haba Pemendakan, Haba Peneutralan, Haba Penyesaran, Jenis dan Kaedah Umum
+
+### Community 477 - "4.3-getah-sintetik.md"
+Cohesion: 0.33
+Nodes (5): Ciri getah sintetik, Getah Asli vs Getah Sintetik, Getah Sintetik, Penggunaan Getah dan Alam Sekitar, Rumusan Konsep
+
+### Community 478 - "5.1-minyak-dan-lemak.md"
+Cohesion: 0.33
+Nodes (5): Buletin, Kegunaan Minyak dan Lemak, Lemak Tepu dan Tak Tepu, Penukaran Lemak Tak Tepu kepada Lemak Tepu — Penghidrogenan, Perbezaan antara Minyak dan Lemak
+
+### Community 479 - "Ubat-ubatan"
+Cohesion: 0.33
+Nodes (5): Keberkesanan dan penyalahgunaan, Kosmetik, Ubat moden, Ubat tradisional, Ubat-ubatan
+
+### Community 480 - "1.1-perkembangan-bidang-kimia-dan-kepentingannya-dalam-kehidupan-harian.md"
+Cohesion: 0.33
+Nodes (5): Bahan Kimia dalam Kehidupan Harian, Kerjaya Berkaitan Kimia, Maksud Kimia, Nanokimia (Buletin), Perkembangan Kimia dan Sumbangan Teknologi Kimia
+
+### Community 481 - "2.3-struktur-atom.md"
+Cohesion: 0.33
+Nodes (5): Contoh pengiraan, Nombor Proton dan Nombor Nukleon, Pembentukan Ion, Perwakilan Piawai bagi Atom, Struktur Atom dan Susunan Elektron
+
+### Community 482 - "3.4-persamaan-kimia.md"
+Cohesion: 0.33
+Nodes (5): Aktiviti 3.18 — menulis persamaan seimbang (pemerhatian), Mentafsir Persamaan Kimia, Menulis Persamaan Kimia, Menyelesaikan Masalah Stoikiometri, Rumusan Konsep
+
+### Community 483 - "4.5-unsur-dalam-kumpulan-17.md"
+Cohesion: 0.33
+Nodes (5): Kereaktifan Menurun Menuruni Kumpulan 17, Kumpulan 17 — Halogen, Sifat Fizik Menuruni Kumpulan 17, Sifat Kimia, Unsur Kumpulan 17 Lain
+
+### Community 484 - "3.3-aplikasi-tindak-balas-eksotermik-dan-endotermik-dalam-kehidupan-harian.md"
+Cohesion: 0.40
+Nodes (4): Aplikasi, Nilai Bahan Api, Pemilihan bahan api (Jadual 3.5/3.15) — faktor, Rumusan Konsep
+
+### Community 485 - "2.4-isotop-dan-kegunaannya.md"
+Cohesion: 0.40
+Nodes (4): Jisim Atom Relatif bagi Isotop, Kegunaan Isotop, Maksud Isotop, Rumusan Konsep
+
+### Community 486 - "3.1-jisim-atom-relatif-dan-jisim-molekul-relatif.md"
+Cohesion: 0.40
+Nodes (4): Jisim Atom Relatif, JAR, Jisim Formula Relatif, JFR, Jisim Molekul Relatif, JMR, Mengapa jisim relatif?
+
+### Community 487 - "4.6-unsur-dalam-kala-3.md"
+Cohesion: 0.40
+Nodes (4): Eksperimen 4.2 — Sifat kimia oksida merentasi Kala 3, Kegunaan Separa Logam (Metaloid), Sifat Fizik Merentasi Kala 3, Unsur Kala 3
+
+### Community 488 - "num"
+Cohesion: 0.40
+Nodes (5): atom(), dot(), electronsOn(), nucleus(), num()
+
+### Community 489 - "5.3-bahan-tambah-makanan.md"
+Cohesion: 0.50
+Nodes (3): Bahan Tambah Makanan, Jenis (tujuh), Justifikasi Penggunaan Bahan Tambah Makanan
+
+### Community 490 - "5.5-aplikasi-nanoteknologi-dalam-industri.md"
+Cohesion: 0.50
+Nodes (3): Aplikasi Nanoteknologi dalam Kehidupan Harian, Nanosains dan Nanoteknologi, Perkembangan Nanoteknologi — Grafena
+
+### Community 491 - "1.2-penyiasatan-ilmiah-dalam-kimia.md"
+Cohesion: 0.50
+Nodes (3): Eksperimen 1.1 — Kesan Suhu terhadap Kelarutan Garam dalam Air, Langkah dalam Kaedah Saintifik (Rajah 1.6), Penyiasatan Ilmiah
+
+### Community 492 - "4.1-perkembangan-jadual-berkala-unsur.md"
+Cohesion: 0.50
+Nodes (3): Buletin: Klorin dalam kolam renang, Perkembangan Sejarah, Prinsip Asas Susunan (Jadual Berkala Moden)
+
+### Community 493 - "4.3-unsur-dalam-kumpulan-18.md"
+Cohesion: 0.50
+Nodes (3): Kegunaan Unsur Kumpulan 18, Kumpulan 18 — Gas Nadir (Gas Adi / Gas Lengai), Perubahan Sifat Fizik Menuruni Kumpulan 18
+
+### Community 494 - "4.7-unsur-peralihan.md"
+Cohesion: 0.50
+Nodes (3): Ciri Istimewa, Kedudukan dan Sifat Umum, Kegunaan Unsur Peralihan dalam Industri
+
+### Community 497 - "Kaedah Penyediaan Garam (Rajah 6.38)"
+Cohesion: 0.25
+Nodes (7): Garam larut logam lain, Garam larut Na, K, $\ce{NH_{4}}$ — Aktiviti 6.19 $\ce{(KCl)}$, Garam tidak larut — Penguraian Berganda (Aktiviti 6.24, $\ce{BaSO_{4}}$), Kaedah Penyediaan Garam (Rajah 6.38), Kelarutan Garam dalam Air (Eksperimen 6.5), Penulenan melalui Penghabluran Semula (Aktiviti 6.23), Persamaan Ion melalui Kaedah Perubahan Berterusan (Eksperimen 6.6)
+
+### Community 498 - "scripts"
+Cohesion: 0.29
+Nodes (7): scripts, build, dev, lint, preview, start, test
+
+### Community 499 - "7.2-faktor-yang-mempengaruhi-kadar-tindak-balas.md"
+Cohesion: 0.29
+Nodes (6): 1. Saiz Bahan Tindak Balas (Eksperimen 7.1), 2. Kepekatan (Eksperimen 7.2), 3. Suhu (Eksperimen 7.3), 4. Kehadiran Mangkin (Eksperimen 7.4), 5. Tekanan (gas), Contoh Tafsiran Graf
+
+### Community 500 - "8.1-aloi-dan-kepentingannya.md"
+Cohesion: 0.29
+Nodes (6): Aloi, Buletin, Eksperimen 8.1 — Aloi vs logam tulen, Komposisi, Sifat dan Kegunaan (Jadual 8.3), Mengapa aloi lebih keras/kuat daripada logam tulen, Superkonduktor
+
+### Community 501 - "5.2-ikatan-ion.md"
+Cohesion: 0.33
+Nodes (5): Ikatan Ion, Ion fluorida, $\ce{F^{-}}$, Ion natrium, $\ce{Na^{+}}$, Pembentukan Ikatan Ion — Natrium Fluorida, $\ce{NaF}$, Pembentukan Ion
+
+### Community 502 - "5.7-sifat-sebatian-ion-dan-sebatian-kovalen.md"
+Cohesion: 0.33
+Nodes (5): Eksperimen 5.1 — Sifat sebatian ion vs sebatian kovalen, Kegunaan Sebatian Ion dan Kovalen dalam Kehidupan Harian, Perbandingan Sifat, Sebab, Struktur Molekul Ringkas vs Molekul Gergasi (sebatian kovalen)
+
+### Community 503 - "7.3-aplikasi-faktor-yang-mempengaruhi-kadar-tindak-balas-dalam-kehidupan-harian.md"
+Cohesion: 0.33
+Nodes (5): Data Proses Haber, Faktor Kepekatan, Faktor Mangkin, Faktor Saiz, Faktor Suhu
+
+### Community 504 - "6.2-nilai-ph.md"
+Cohesion: 0.40
+Nodes (4): Contoh pengiraan, Eksperimen 6.3 & 6.4 — kepekatan $\ce{H^{+}}$/$\ce{OH^{-}}$ dan pH, pH dalam Kehidupan Harian, Skala pH
+
+### Community 505 - "6.7-peneutralan.md"
+Cohesion: 0.40
+Nodes (4): Aplikasi Peneutralan, Peneutralan, Pengiraan, Pentitratan
+
+### Community 506 - "7.4-teori-pelanggaran.md"
+Cohesion: 0.40
+Nodes (4): Menjelaskan Faktor Menggunakan Teori Pelanggaran, Sorotan Ujian Pencapaian, Tenaga Pengaktifan, Eₐ, Teori Kinetik dan Teori Pelanggaran
+
+### Community 507 - "8.4-bahan-komposit-dan-kepentingannya.md"
+Cohesion: 0.40
+Nodes (4): Bahan Komposit, Contoh dan Kegunaan, Perbandingan dengan Komponen Asal, Rumusan Konsep
+
+### Community 508 - "5.4-ikatan-hidrogen.md"
+Cohesion: 0.50
+Nodes (3): Ikatan Hidrogen, Kesan terhadap Sifat Fizik, Peranan Ikatan Hidrogen dalam Kehidupan Harian
+
+### Community 509 - "Ikatan Datif (Koordinat)"
+Cohesion: 0.50
+Nodes (3): Ikatan Datif (Koordinat), Ion ammonium, $\ce{NH_{4}^{+}}$, Ion hidroksonium, $\ce{H_{3}O^{+}}$
+
+### Community 510 - "5.6-ikatan-logam.md"
+Cohesion: 0.50
+Nodes (3): Aktiviti 5.7 — membandingkan ikatan, Ikatan Logam, Kekonduksian Elektrik Logam
+
+### Community 511 - "6.6-larutan-piawai.md"
+Cohesion: 0.50
+Nodes (3): Larutan Piawai, Penyediaan daripada Pepejal (Aktiviti 6.7: 250 cm³ $\ce{Na_{2}CO_{3}}$ 1.0 mol dm⁻³), Penyediaan melalui Pencairan
+
+### Community 512 - "6.8-garam-hablur-dan-kegunaannya-dalam-kehidupan-harian.md"
+Cohesion: 0.50
+Nodes (3): Kegunaan Garam, Sifat Fizik Hablur Garam, Takrif Garam
+
+### Community 513 - "8.3-komposisi-seramik-dan-kegunaannya.md"
+Cohesion: 0.50
+Nodes (3): Jenis, Kegunaan Seramik (Jadual 8.5), Seramik
 
 ## Knowledge Gaps
-- **75 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **93 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `ClozePaper` to `MarkdownRenderer.jsx`, `Landing.jsx`, `SectionLabel`, `react`, `TreeDiagram.jsx`, `App.jsx`, `useCalloutReveal.js`, `package.json`, `annotations.js`, `EconChart.jsx`, `topical-study.jsx`, `Chapter.jsx`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
+- **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`, `gen-chemistry-svgs.mjs`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `gen-physics-svgs.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.056261343012704176 - nodes in this community are weakly interconnected._
-- **Why does `Save My SPM — the whole project, explained` connect `Save My SPM — the whole project, explained` to `MarkdownRenderer.jsx`, `SectionLabel`, `react`, `Save My SPM`, `App.jsx`, `annotations.js`, `vite.config.js`, `Chapter.jsx`?**
-  _High betweenness centrality (0.003) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `MarkdownRenderer.jsx`, `Landing.jsx`, `SectionLabel`, `ClozePaper`, `App.jsx`, `MarkdownRenderer.jsx`, `package.json`, `annotations.js`, `EconChart.jsx`, `topical-study.jsx`, `Chapter.jsx`, `Bookmarks.jsx`?**
+  _High betweenness centrality (0.005) - this node is a cross-community bridge._
 - **Should `Landing.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.08116883116883117 - nodes in this community are weakly interconnected._
-- **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`?**
-  _High betweenness centrality (0.003) - this node is a cross-community bridge._
+  _Cohesion score 0.08295625942684766 - nodes in this community are weakly interconnected._
+- **Why does `t()` connect `react` to `Landing.jsx`, `App.jsx`, `Chapter.jsx`, `gen-chemistry-svgs.mjs`, `Bookmarks.jsx`?**
+  _High betweenness centrality (0.005) - this node is a cross-community bridge._
 - **Should `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` be split into smaller, more focused modules?**
   _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._
-- **Should `ClozePaper` be split into smaller, more focused modules?**
-  _Cohesion score 0.11207729468599034 - nodes in this community are weakly interconnected._
+- **Should `SectionLabel` be split into smaller, more focused modules?**
+  _Cohesion score 0.14839424141749724 - nodes in this community are weakly interconnected._
