@@ -3,19 +3,21 @@
 // full notes never sit in the landing bundle.
 import { SUBJECT_FILES } from '../content/files'
 
-const SUBJECT_JSON = import.meta.glob('../content/*.json', { import: 'default' })
+// One file per chapter, generated at build time by build/chapters.js. Loading a
+// chapter used to pull its whole subject (up to ~300 KB gzipped once the quiz
+// LaTeX is inlined), which is most of what a chapter route downloaded.
+const CHAPTER_JSON = import.meta.glob('../content/chapters/*/*.json', { import: 'default' })
 const NOTE_FILES = import.meta.glob('../content/notes/**/*.md', {
   query: '?note',
   import: 'default',
 })
 
-const subjectCache = new Map()
 const chapterCache = new Map()
 const noteCache = new Map()
 
-function subjectLoader(slug) {
-  const file = SUBJECT_FILES[slug]
-  return file ? SUBJECT_JSON[`../content/${file}`] : null
+function chapterLoader(subjectSlug, chapterSlug) {
+  if (!SUBJECT_FILES[subjectSlug]) return null
+  return CHAPTER_JSON[`../content/chapters/${subjectSlug}/${chapterSlug}.json`] || null
 }
 
 function noteLoader(notesFile) {
@@ -24,19 +26,6 @@ function noteLoader(notesFile) {
   return key ? NOTE_FILES[key] : null
 }
 
-async function loadSubjectData(slug) {
-  const loader = subjectLoader(slug)
-  if (!loader) return null
-  if (!subjectCache.has(slug)) {
-    const promise = loader()
-    subjectCache.set(slug, promise)
-    // Drop a rejected promise so a retry can actually retry.
-    promise.catch(() => {
-      if (subjectCache.get(slug) === promise) subjectCache.delete(slug)
-    })
-  }
-  return subjectCache.get(slug)
-}
 
 // Notes are loaded per topic, not as one chapter-wide Promise.all. Previously
 // opening a chapter waited for every Markdown file before the header and first
@@ -100,10 +89,10 @@ export async function hydrateChapterNotes(chapter, lang = 'en') {
 export function loadChapter(subjectSlug, chapterSlug) {
   const key = `${subjectSlug}/${chapterSlug}`
   if (!chapterCache.has(key)) {
-    const promise = (async () => {
-      const data = await loadSubjectData(subjectSlug)
-      return data?.chapters?.find((item) => item.slug === chapterSlug) || null
-    })()
+    const loader = chapterLoader(subjectSlug, chapterSlug)
+    const promise = loader
+      ? loader().then((chapter) => chapter || null)
+      : Promise.resolve(null)
     chapterCache.set(key, promise)
     promise.catch(() => {
       if (chapterCache.get(key) === promise) chapterCache.delete(key)

@@ -868,6 +868,7 @@ export default function Chapter() {
                       {chapter.questions?.length ? (
                         <ChapterQuestions
                           questions={chapter.questions}
+                          lang={noteLang}
                           shuffleOrder={
                             subjectSlug === 'chemistry' || subjectSlug === 'chemistry-t4'
                           }
@@ -902,10 +903,18 @@ export default function Chapter() {
                       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                         {(chapter.flashcards || []).map((flashcard, index) => (
                           <Flashcard
-                            key={`${chapter.slug}-fc-${index}`}
+                            key={`${chapter.slug}-${noteLang}-fc-${index}`}
                             index={index}
-                            front={flashcard.front}
-                            back={flashcard.back}
+                            front={
+                              noteLang === 'bm' && flashcard.frontBm
+                                ? flashcard.frontBm
+                                : flashcard.front
+                            }
+                            back={
+                              noteLang === 'bm' && flashcard.backBm
+                                ? flashcard.backBm
+                                : flashcard.back
+                            }
                           />
                         ))}
                       </div>

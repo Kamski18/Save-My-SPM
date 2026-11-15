@@ -108,6 +108,22 @@ html.dark {
   color-scheme: dark;
 }
 
+/* Theme switch: cross-fade the whole page rather than snapping the colours.
+   useTheme wraps the class flip in a view transition; the browser captures the
+   old and new page and fades between them on the compositor. Browsers without
+   view transitions ignore these rules and switch instantly. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 320ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+}
+
 html {
   /* Keep in-page anchors clear of the sticky navbar, including the notch. */
   scroll-padding-top: calc(5rem + env(safe-area-inset-top, 0px));

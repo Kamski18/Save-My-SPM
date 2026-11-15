@@ -24,6 +24,19 @@ import { shuffleWithSeed } from '../lib/shuffle'
 // shown so the reader can review their mistakes.
 const DIFFICULTIES = ['easy', 'medium', 'hard']
 
+// A question may carry a Malay mirror (`qBm`, `choicesBm`, `aBm`). The BM
+// choices are authored in the same order as the English ones, so `answer`
+// still points at the right option in either language.
+function inLang(question, lang) {
+  if (lang !== 'bm' || !question.qBm) return question
+  return {
+    ...question,
+    q: question.qBm,
+    choices: question.choicesBm || question.choices,
+    a: question.aBm || question.a,
+  }
+}
+
 function optionClass(active, disabled = false) {
   const base =
     'tap inline-flex h-8 items-center rounded-lg border px-2.5 text-[11px] font-semibold transition-colors'
@@ -36,7 +49,11 @@ function optionClass(active, disabled = false) {
   return `${base} border-rule bg-surface-light text-graphite-soft hover:border-school/40 hover:bg-school-50 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/60 dark:hover:border-school-light/30 dark:hover:bg-school-light/10 dark:hover:text-school-light`
 }
 
-export default function ChapterQuestions({ questions = [], shuffleOrder = false }) {
+export default function ChapterQuestions({ questions = [], shuffleOrder = false, lang: noteLang = 'en' }) {
+  const questionsInLang = useMemo(
+    () => questions.map((question) => inLang(question, noteLang)),
+    [questions, noteLang],
+  )
   const { lang } = useLanguage()
   const [difficulty, setDifficulty] = useState(null)
   const [index, setIndex] = useState(0)
@@ -50,7 +67,7 @@ export default function ChapterQuestions({ questions = [], shuffleOrder = false 
 
   // Only offer the picker when at least one question is tagged.
   const available = DIFFICULTIES.filter((item) =>
-    questions.some((question) => question.difficulty === item),
+    questionsInLang.some((question) => question.difficulty === item),
   )
   const tagged = available.length > 0
   const active = tagged ? (available.includes(difficulty) ? difficulty : available[0]) : null
@@ -61,8 +78,8 @@ export default function ChapterQuestions({ questions = [], shuffleOrder = false 
   // for the end-of-set review.
   const list = useMemo(() => {
     const set = tagged
-      ? questions.filter((question) => question.difficulty === active)
-      : questions
+      ? questionsInLang.filter((question) => question.difficulty === active)
+      : questionsInLang
     // Open-ended sets have no choices to shuffle, so question order is the only
     // thing that can vary. Chemistry also asks for a fresh order on each run.
     const ordered =
@@ -70,7 +87,7 @@ export default function ChapterQuestions({ questions = [], shuffleOrder = false 
         ? shuffleWithSeed(set, sessionSeed)
         : set
     return shuffleQuestions(ordered, `chapter-${active || 'all'}`)
-  }, [questions, tagged, active, sessionSeed, shuffleOrder])
+  }, [questionsInLang, tagged, active, sessionSeed, shuffleOrder])
 
   // Restart the run whenever the question set or difficulty changes.
   useEffect(() => {
@@ -79,9 +96,9 @@ export default function ChapterQuestions({ questions = [], shuffleOrder = false 
     setShow(false)
     setAnswers({})
     setShowResult(false)
-  }, [questions, active])
+  }, [questionsInLang, active])
 
-  if (!questions.length) {
+  if (!questionsInLang.length) {
     return (
       <div className="border border-rule bg-surface-light panel-inset text-sm text-graphite-muted dark:border-rule-dark dark:bg-surface-dark dark:text-paper/50">
         {t(lang, 'noQuiz')}
@@ -130,7 +147,7 @@ export default function ChapterQuestions({ questions = [], shuffleOrder = false 
             {t(lang, 'difficulty')}
           </span>
           {DIFFICULTIES.map((item) => {
-            const empty = !questions.some((question) => question.difficulty === item)
+            const empty = !questionsInLang.some((question) => question.difficulty === item)
             return (
               <button
                 key={item}

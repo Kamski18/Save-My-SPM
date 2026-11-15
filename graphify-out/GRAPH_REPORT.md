@@ -1,17 +1,17 @@
-# Graph Report - Save-My-SPM  (2026-11-14)
+# Graph Report - Save-My-SPM  (2026-11-15)
 
 ## Corpus Check
-- 549 files · ~1,369,724 words
+- 623 files · ~1,664,352 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 10 file(s) not represented in the graph (top: .otf 4, (none) 3, .woff2 2)
 
 ## Summary
-- 4336 nodes · 4888 edges · 521 communities (428 shown, 93 thin omitted)
+- 4743 nodes · 5263 edges · 599 communities (495 shown, 104 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 73 edges (avg confidence: 0.93)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `8e809a83`
+- Built from commit: `f1dbed59`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -31,7 +31,7 @@
 - App.jsx
 - 4.2 Produktiviti dan Eksternaliti
 - package.json
-- annotations.js
+- gen-biology-svgs.mjs
 - 2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md
 - 2.3-sifat-kimia-dan-salin-tukar.md
 - 3.3-perang-dunia-kedua.md
@@ -420,7 +420,7 @@
 - 6.2-pantulan-dalam-total.md
 - 6.3-pembentukan-imej-oleh-kanta.md
 - 6.6-pembentukan-imej-oleh-cermin-sfera.md
-- Bookmarks.jsx
+- mhchem-notes.mjs
 - physics-t4/2.5-momentum.md
 - 3.2-keplers-laws.md
 - 4.1-thermal-equilibrium.md
@@ -503,7 +503,7 @@
 - 2.2-perkembangan-model-atom.md
 - 4.2-susunan-dalam-jadual-berkala-unsur.md
 - Kaedah Penyediaan Garam (Rajah 6.38)
-- scripts
+- Codebase Study Notes — Save-My-SPM
 - 7.2-faktor-yang-mempengaruhi-kadar-tindak-balas.md
 - 8.1-aloi-dan-kepentingannya.md
 - 5.2-ikatan-ion.md
@@ -526,6 +526,84 @@
 - Kepekatan
 - 8.2-komposisi-kaca-dan-kegunaannya.md
 - 6.3-kekuatan-asid-dan-alkali.md
+- Writing notes
+- quiz-choices.js
+- MarkdownBasic.jsx
+- 13.1-homeostasis.md
+- 1.2-safety-and-rules-in-biology-laboratory.md
+- 2.2-living-processes-in-unicellular-organisms.md
+- 5.2-enzymes.md
+- 8.1-types-of-respiratory-system.md
+- 10.7-lymphatic-system-of-humans.md
+- 3.3-movement-of-substances-across-a-plasma-membrane-in-living-organisms.md
+- 8.2-mechanisms-of-breathing.md
+- TreeDiagram.jsx
+- spotlight-card.jsx
+- 10.6-health-issues-related-to-the-human-circulatory-system.md
+- 11.1-body-defence.md
+- 11.3-types-of-immunity.md
+- 12.1-coordination-and-response.md
+- 12.4-voluntary-and-involuntary-actions.md
+- 13.2-the-urinary-system.md
+- 15.3-menstrual-cycle.md
+- 15.4-development-of-human-foetus.md
+- 15.7-growth-in-humans-and-animals.md
+- 1.3-communicating-in-biology.md
+- 3.4-movement-of-substances-across-a-plasma-membrane-and-its-application-in-daily-life.md
+- 4.2-carbohydrates.md
+- 4.5-nucleic-acids.md
+- 6.3-meiosis.md
+- 8.3-gaseous-exchange-in-humans.md
+- 8.4-health-issues-related-to-the-human-respiratory-system.md
+- 9.2-digestion.md
+- 10.1-types-of-circulatory-system.md
+- 10.2-circulatory-system-of-humans.md
+- 10.5-blood-groups-of-humans.md
+- 11.4-health-issues-related-to-immunity.md
+- 12.6-the-endocrine-system.md
+- 14.2-musculoskeletal-system-of-humans.md
+- 15.2-gametogenesis-in-humans.md
+- 15.6-health-issues-related-to-the-human-reproductive-system.md
+- 1.1-fields-and-careers-in-biology.md
+- 1.4-scientific-investigation-in-biology.md
+- 2.4-levels-of-organisation-in-multicellular-organisms.md
+- 3.2-concept-of-movement-of-substances-across-a-plasma-membrane.md
+- 4.4-lipids.md
+- 6.2-cell-cycle-and-mitosis.md
+- 7.2-aerobic-respiration.md
+- 7.3-fermentation.md
+- 9.4-assimilation.md
+- 9.6-balanced-diet.md
+- 4. Content model
+- count-up.jsx
+- 10.3-mechanism-of-heartbeat.md
+- 10.4-mechanism-of-blood-clotting.md
+- 12.2-nervous-system.md
+- 12.3-neurones-and-synapse.md
+- 14.3-movement-and-locomotion.md
+- 15.1-reproductive-system-of-humans.md
+- 15.5-formation-of-twins.md
+- 2.1-cell-structure-and-function.md
+- 2.3-living-processes-in-multicellular-organisms.md
+- 3.1-structure-of-plasma-membrane.md
+- 4.3-proteins.md
+- 6.1-cell-division.md
+- 6.4-issues-of-cell-division-on-human-health.md
+- 7.1-energy-production-through-cellular-respiration.md
+- 9.3-absorption.md
+- 9.5-defaecation.md
+- 9.7-health-issues-related-to-the-digestive-system-and-eating-habits.md
+- 10.8-health-issues-related-to-the-human-lymphatic-system.md
+- 12.5-health-issues-related-to-the-nervous-system.md
+- 13.3-health-issues-related-to-the-urinary-system.md
+- 14.1-types-of-skeleton.md
+- 14.4-health-issues-related-to-the-human-musculoskeletal-system.md
+- 4.1-water.md
+- 5.1-metabolism.md
+- 5.3-application-of-enzymes-in-daily-life.md
+- 11.2-actions-of-antibodies.md
+- 12.7-health-issues-related-to-the-endocrine-system.md
+- 9.1-digestive-system.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `SectionLabel()` - 38 edges
@@ -540,53 +618,53 @@
 10. `Save My SPM — the whole project, explained` - 19 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `Markdown the site supports` --references--> `MarkdownRenderer()`  [INFERRED]
+  README.md → frontend/src/components/MarkdownRenderer.jsx
+- `10. Search` --references--> `preloadSearch()`  [INFERRED]
+  PROJECT.md → frontend/src/lib/hooks.js
 - `Markdown authoring conventions (critical)` --references--> `normalizeMarkdown()`  [INFERRED]
   CODEBASE-NOTES.md → frontend/src/lib/markdown-processing.js
 - `5.3 Routes (all `lazy()`)` --references--> `RouteLoading()`  [INFERRED]
   PROJECT.md → frontend/src/App.jsx
 - `5.1 Boot` --references--> `App()`  [INFERRED]
   PROJECT.md → frontend/src/App.jsx
-- `7. The chapter page (`pages/Chapter.jsx`, ~1000 lines)` --references--> `ChapterCard()`  [INFERRED]
-  PROJECT.md → frontend/src/components/ChapterCard.jsx
-- `7. The chapter page (`pages/Chapter.jsx`, ~1000 lines)` --references--> `DownloadPdfMenu()`  [INFERRED]
-  PROJECT.md → frontend/src/components/DownloadPdfMenu.jsx
 
 ## Import Cycles
 - None detected.
 
-## Communities (521 total, 93 thin omitted)
+## Communities (599 total, 104 thin omitted)
 
 ### Community 0 - "gen-physics-svgs.mjs"
-Cohesion: 0.06
-Nodes (45): dir, here, sets, targets, A(), asMath(), biasLoop(), block() (+37 more)
+Cohesion: 0.07
+Nodes (41): A(), asMath(), biasLoop(), block(), cellH(), dashed(), dim(), diode() (+33 more)
 
 ### Community 1 - "MarkdownRenderer.jsx"
-Cohesion: 0.29
-Nodes (12): Markdown(), MarkdownBasic(), escapeHtml(), escapeLoneNumbers(), normalizeMarkdown(), preprocessCustomCommands(), preprocessImageSizes(), preprocessMarkdown() (+4 more)
+Cohesion: 0.38
+Nodes (10): escapeHtml(), escapeLoneNumbers(), normalizeMarkdown(), preprocessCustomCommands(), preprocessImageSizes(), preprocessMarkdown(), preprocessRomanLists(), 8.1 `preprocessMarkdown()` — order matters (+2 more)
 
 ### Community 2 - "Landing.jsx"
-Cohesion: 0.08
-Nodes (40): FormTabs(), ICONS, SubjectCard(), CountUp(), easeOut(), prefersReduced(), Reveal(), clamp() (+32 more)
+Cohesion: 0.09
+Nodes (43): BookmarkButton(), ChapterCard(), FormTabs(), ICONS, SubjectCard(), ContentLanguageBadge(), Reveal(), formLabel() (+35 more)
 
 ### Community 3 - "📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5"
 Cohesion: 0.04
 Nodes (46): 1.1 Konsep Kekurangan, Pilihan dan Kos Lepas, 1.1 Peranan Kerajaan dalam Ekonomi, 1.2 Faktor Pengeluaran, 1.2 Penunjuk Ekonomi, 1.3 Alat Dasar Ekonomi, 1.3 Keluk Kemungkinan Pengeluaran (KKP), 1.4 Jenis Barang, 1.5 Masalah Asas Ekonomi (+38 more)
 
 ### Community 4 - "SectionLabel"
-Cohesion: 0.15
-Nodes (31): FinishDialog(), Seal(), TrialCover(), TrialSummary(), verdict(), ContentLanguageBadge(), SectionLabel(), getTrial() (+23 more)
+Cohesion: 0.20
+Nodes (21): FinishDialog(), LETTERS, Seal(), TrialCover(), TrialSummary(), verdict(), SectionLabel(), getTrial() (+13 more)
 
 ### Community 5 - "ClozePaper"
-Cohesion: 0.16
-Nodes (22): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+14 more)
+Cohesion: 0.13
+Nodes (30): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+22 more)
 
 ### Community 6 - "react"
-Cohesion: 0.11
-Nodes (28): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), explanationOf(), isMcqQuestion(), LETTERS, QuizResults() (+20 more)
+Cohesion: 0.14
+Nodes (22): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), explanationOf(), isMcqQuestion(), LETTERS, QuizResults() (+14 more)
 
 ### Community 7 - "Trials.jsx"
-Cohesion: 0.31
-Nodes (10): questionLabel(), TopicalIndex(), TopicRow(), BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopicGroups(), getCombinedTopics(), mergeTopics() (+2 more)
+Cohesion: 0.18
+Nodes (19): questionLabel(), TopicalIndex(), TopicRow(), groupTrials(), TRIALS, BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopic() (+11 more)
 
 ### Community 8 - "Form 4 Additional Mathematics: Simplified Guide with Examples"
 Cohesion: 0.07
@@ -597,28 +675,28 @@ Cohesion: 0.07
 Nodes (29): 1.1 Fungsi & Fungsi Gubahan, 1.2 Persamaan Kuadratik & Punca-Punca, 1.3 Titik Maksimum / Minimum & Penyempurnaan Kuasa Dua, 2.1 Persamaan Serentak (Linear & Tak Linear), 2.2 Hukum Logaritma, 3.1 Pembahagian Tembereng Garis ($m:n$), 4.1 Pembezaan (Mencari Kecerunan Tangen), 4.2 Pengamiran (Luas di Bawah Lengkung) (+21 more)
 
 ### Community 10 - "Save My SPM"
-Cohesion: 0.05
-Nodes (41): Codebase Study Notes — Save-My-SPM, Content wiring pattern, Current work state (as of 2026-11-05), Design language (for consistency), Diagram references inside physics notes (26 unique files), Directory map (what matters), Gotchas learned the hard way, Image pipeline (the part that matters for diagram redrawing) (+33 more)
+Cohesion: 0.12
+Nodes (14): Adding a trial, At a glance, Build and deploy, Local data, Paper 1, Paper 2, Project structure, Quick start (+6 more)
 
 ### Community 11 - "optimize-images.py"
 Cohesion: 0.13
 Nodes (10): actual_image_names(), collect_references(), convert_png(), main(), source_files(), svg_size(), main(), norm() (+2 more)
 
 ### Community 12 - "App.jsx"
-Cohesion: 0.14
-Nodes (22): App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED, RouteLoading() (+14 more)
+Cohesion: 0.11
+Nodes (29): react-dom@^18.3.1, App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED (+21 more)
 
 ### Community 13 - "4.2 Produktiviti dan Eksternaliti"
-Cohesion: 0.18
-Nodes (10): 4.2.1 Konsep Produktiviti, 4.2.2 Faktor yang Mempengaruhi Produktiviti, 4.2.3 Eksternaliti, 4.2.4 Kos Sosial dan Faedah Sosial, 4.2.5 Langkah Mengatasi Eksternaliti Negatif, 4.2 Produktiviti dan Eksternaliti, Nota Ekonomi KSSM — Tingkatan 4 & 5, Pasaran (+2 more)
+Cohesion: 0.22
+Nodes (9): 4.2.1 Konsep Produktiviti, 4.2.2 Faktor yang Mempengaruhi Produktiviti, 4.2.3 Eksternaliti, 4.2.4 Kos Sosial dan Faedah Sosial, 4.2.5 Langkah Mengatasi Eksternaliti Negatif, 4.2 Produktiviti dan Eksternaliti, Pasaran, Pengeluaran (+1 more)
 
 ### Community 14 - "package.json"
-Cohesion: 0.06
-Nodes (43): dependencies, gsap@^3.15.0, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-dom@^18.3.1 (+35 more)
+Cohesion: 0.05
+Nodes (48): dependencies, gsap@^3.15.0, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-markdown@^10.1.0 (+40 more)
 
-### Community 15 - "annotations.js"
-Cohesion: 0.16
-Nodes (27): NoteActions(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence(), flashRange(), HIGHLIGHT_COLORS (+19 more)
+### Community 15 - "gen-biology-svgs.mjs"
+Cohesion: 0.06
+Nodes (48): dir, here, sets, targets, A(), asMath(), bilayer(), box() (+40 more)
 
 ### Community 16 - "2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md"
 Cohesion: 0.12
@@ -633,8 +711,8 @@ Cohesion: 0.11
 Nodes (18): Berakhir Perang Dunia Kedua di Eropah, Berusaha Menyelesaikan Pertikaian melalui Rundingan, Faktor Perang Dunia Kedua di Eropah, Iktibar daripada Peperangan dalam Mengekalkan Keamanan Dunia, Kegagalan Liga Bangsa-Bangsa, Kemunculan Ideologi Baharu, Ketidakpuasan Hati terhadap Perjanjian Versailles, Mengapakah Perang Mengancam Kesejahteraan Hidup Warga Dunia (+10 more)
 
 ### Community 19 - "vite.config.js"
-Cohesion: 0.17
-Nodes (12): SUBJECT_FILES, buildCatalog(), buildSearchIndex(), collectMathNodes(), contentDir, __dirname, globalKatexFontsPath, katexFontsPath (+4 more)
+Cohesion: 0.16
+Nodes (9): SUBJECT_FILES, buildCatalog(), buildSearchIndex(), contentDir, __dirname, globalKatexFontsPath, katexFontsPath, notesDir (+1 more)
 
 ### Community 20 - "Bab 1: Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah"
 Cohesion: 0.11
@@ -645,12 +723,12 @@ Cohesion: 0.11
 Nodes (18): 1.1 Quadratic Expressions, 1.2 Quadratic Functions, 1.3 Sketching the Graph of a Quadratic Function, 1.4 Quadratic Equations, 1.5 Solving Quadratic Equations, Axis of symmetry and vertex, Chapter 1: Quadratic Functions and Equations in One Variable, Effect of $b$ and $c$ (+10 more)
 
 ### Community 22 - "topical-study.jsx"
-Cohesion: 0.12
-Nodes (18): Blank(), ClozePart(), place(), tapBlank(), typeIn(), ClozeCard(), LETTERS, McqCard() (+10 more)
+Cohesion: 0.15
+Nodes (9): ClozeCard(), LETTERS, McqCard(), NUDGE, pickMessage(), PRAISE, questionLabel(), questionMax() (+1 more)
 
 ### Community 23 - "Chapter.jsx"
-Cohesion: 0.08
-Nodes (41): DownloadPdfMenu(), chapterCache, hydrateChapterNotes(), loadChapter(), loadNoteFile(), loadSubjectData(), loadTopicNotes(), NOTE_FILES (+33 more)
+Cohesion: 0.06
+Nodes (69): DownloadPdfMenu(), NoteActions(), StatChip(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence() (+61 more)
 
 ### Community 24 - "Redox Reaction"
 Cohesion: 0.14
@@ -669,8 +747,8 @@ Cohesion: 0.12
 Nodes (15): Bagaimanakah Berlakunya Perang Dunia Pertama di Eropah, Faktor Perang Dunia Pertama, Kemunculan Negara Baharu, Keruntuhan Pemerintahan Beraja, Kesan Perang Dunia Pertama kepada Eropah, Kesan Perang Dunia Pertama terhadap Tanah Melayu, Ketegangan Hubungan Politik, Krisis Rantau Balkan (+7 more)
 
 ### Community 28 - "mhchem-explanations.mjs"
-Cohesion: 0.09
-Nodes (32): convert(), convertPiece(), DRY, ELEMENTS, FILES, formulaOf(), isArrow(), isCharge() (+24 more)
+Cohesion: 0.19
+Nodes (19): convert(), convertPiece(), DRY, ELEMENTS, FILES, formulaOf(), isArrow(), isCharge() (+11 more)
 
 ### Community 29 - "7.2-photoelectric-effect.md"
 Cohesion: 0.13
@@ -685,8 +763,8 @@ Cohesion: 0.13
 Nodes (14): Kepentingan Perisytiharan Tarikh Kemerdekaan, Keunikan Rundingan Kemerdekaan Negara Kita, Mengapakah Tunku Abdul Rahman Merancang Perjalanan dengan Kapal Laut, Peranan Pendidikan dalam Menghargai Sejarah Kemerdekaan, Perjalanan Rombongan Rundingan Kemerdekaan ke London, Perkara yang Dirundingkan dan Disepakati di London, Perkara yang Dirundingkan dan Disepakati oleh Perwakilan Tanah Melayu, Perkara yang Dirundingkan dan Disepakati oleh Pihak British (+6 more)
 
 ### Community 32 - "1.1 Peranan Kerajaan dalam Ekonomi"
-Cohesion: 0.25
-Nodes (8): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif Makroekonomi, 1.1.3 Peranan Kerajaan dalam Mengawal Selia Pengeluar, 1.1.4 Matlamat Menjaga Kestabilan Ekonomi, 1.1 Peranan Kerajaan dalam Ekonomi, Ekonomi dan Kerajaan, Malaysia dan Ekonomi Global, Tingkatan 5
+Cohesion: 0.33
+Nodes (6): 1.1.1 Peranan Kerajaan sebagai Pengeluar dan Majikan, 1.1.2 Objektif Makroekonomi, 1.1.3 Peranan Kerajaan dalam Mengawal Selia Pengeluar, 1.1.4 Matlamat Menjaga Kestabilan Ekonomi, 1.1 Peranan Kerajaan dalam Ekonomi, Ekonomi dan Kerajaan
 
 ### Community 33 - "Vulcanisation of Rubber"
 Cohesion: 0.17
@@ -737,8 +815,8 @@ Cohesion: 0.15
 Nodes (13): 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$, 6.2 Graphs of Sine, Cosine and Tangent Functions, Chapter 6: Ratios and Graphs of Trigonometric Functions, Features, Finding angles from a ratio, Key points ($0^\circ \le \theta \le 360^\circ$), Reference angle $\alpha$, Self-Check 6 (+5 more)
 
 ### Community 45 - "MarkdownRenderer.jsx"
-Cohesion: 0.19
-Nodes (12): CodeBlock(), MarkdownRenderer(), NoteImage(), REHYPE_PLUGINS, REMARK_PLUGINS, ScrollTable(), TreeDiagram(), TreeNodes() (+4 more)
+Cohesion: 0.31
+Nodes (7): CodeBlock(), MarkdownRenderer(), NoteImage(), REHYPE_PLUGINS, REMARK_PLUGINS, ScrollTable(), customBlockClasses
 
 ### Community 46 - "1.4-electrolytic-cell.md"
 Cohesion: 0.18
@@ -905,8 +983,8 @@ Cohesion: 0.22
 Nodes (8): Activity 7.1 summary, Average Rate of Reaction, Bulletin, Classification, Instantaneous Rate of Reaction, Observable and Measurable Changes, Rate of Reaction, Worked examples
 
 ### Community 87 - "2.1 Globalisasi"
-Cohesion: 0.40
-Nodes (5): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI), 2.1 Globalisasi
+Cohesion: 0.22
+Nodes (8): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI), 2.1 Globalisasi, Malaysia dan Ekonomi Global, Nota Ekonomi KSSM — Tingkatan 4 & 5, Tingkatan 5
 
 ### Community 88 - "1.4-elasticity.md"
 Cohesion: 0.18
@@ -1593,8 +1671,8 @@ Cohesion: 0.40
 Nodes (4): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI)
 
 ### Community 264 - "Save My SPM — the whole project, explained"
-Cohesion: 0.13
-Nodes (15): 12. Design system & CSS, 13. Content tooling, 14. Tests, build, deploy, 17. Recipes (the short versions), 18. If you are an agent picking this up cold, 1. What the thing is, 2. The numbers that are true today, 3. Repo map (+7 more)
+Cohesion: 0.18
+Nodes (11): 10. Search, 12. Design system & CSS, 13. Content tooling, 14. Tests, build, deploy, 17. Recipes (the short versions), 18. If you are an agent picking this up cold, 1. What the thing is, 2. The numbers that are true today (+3 more)
 
 ### Community 265 - "1.2-quadratic-functions.md"
 Cohesion: 0.40
@@ -1880,9 +1958,9 @@ Nodes (11): Contoh Berpandu: Kanta Pembesar, Contoh Berpandu: Pembesaran, Imej y
 Cohesion: 0.17
 Nodes (11): Aplikasi Cermin Cekung, Aplikasi Cermin Cembung, Cermin Cekung, Cermin Cekung vs Cembung, Cermin Cembung, Cermin yang Melengkung, Imej yang Dibentuk oleh Cermin Cekung, Imej yang Dibentuk oleh Cermin Cembung (+3 more)
 
-### Community 415 - "Bookmarks.jsx"
-Cohesion: 0.18
-Nodes (17): BookmarkButton(), ChapterCard(), Navbar(), positionIn(), preloadChapter(), makeId(), preloadSearch(), read() (+9 more)
+### Community 415 - "mhchem-notes.mjs"
+Cohesion: 0.15
+Nodes (13): arrowBody(), convertLine(), convertPiece(), EL_RE, ELEMENTS, files, isArrow(), parseToken() (+5 more)
 
 ### Community 416 - "physics-t4/2.5-momentum.md"
 Cohesion: 0.18
@@ -2204,9 +2282,9 @@ Nodes (3): Ciri Istimewa, Kedudukan dan Sifat Umum, Kegunaan Unsur Peralihan dal
 Cohesion: 0.25
 Nodes (7): Garam larut logam lain, Garam larut Na, K, $\ce{NH_{4}}$ — Aktiviti 6.19 $\ce{(KCl)}$, Garam tidak larut — Penguraian Berganda (Aktiviti 6.24, $\ce{BaSO_{4}}$), Kaedah Penyediaan Garam (Rajah 6.38), Kelarutan Garam dalam Air (Eksperimen 6.5), Penulenan melalui Penghabluran Semula (Aktiviti 6.23), Persamaan Ion melalui Kaedah Perubahan Berterusan (Eksperimen 6.6)
 
-### Community 498 - "scripts"
-Cohesion: 0.29
-Nodes (7): scripts, build, dev, lint, preview, start, test
+### Community 498 - "Codebase Study Notes — Save-My-SPM"
+Cohesion: 0.14
+Nodes (14): Codebase Study Notes — Save-My-SPM, Content wiring pattern, Current work state (as of 2026-11-05), Design language (for consistency), Diagram references inside physics notes (26 unique files), Directory map (what matters), Gotchas learned the hard way, Image pipeline (the part that matters for diagram redrawing) (+6 more)
 
 ### Community 499 - "7.2-faktor-yang-mempengaruhi-kadar-tindak-balas.md"
 Cohesion: 0.29
@@ -2268,23 +2346,291 @@ Nodes (3): Kegunaan Garam, Sifat Fizik Hablur Garam, Takrif Garam
 Cohesion: 0.50
 Nodes (3): Jenis, Kegunaan Seramik (Jadual 8.5), Seramik
 
+### Community 521 - "Writing notes"
+Cohesion: 0.14
+Nodes (14): Adding a subject, Callout blocks, Charts, Checking content, Checklist for a new topic, Common mistakes, Content workflow, Images (+6 more)
+
+### Community 522 - "quiz-choices.js"
+Cohesion: 0.31
+Nodes (7): correctIndex(), placeCorrect(), shuffleQuestion(), shuffleQuestions(), targetLetters(), mulberry32(), shuffleWithSeed()
+
+### Community 523 - "MarkdownBasic.jsx"
+Cohesion: 0.43
+Nodes (6): Markdown(), ChartNote(), MarkdownBasic(), MarkdownRenderer, isNoteHtml(), NOTE_HTML_PREFIX
+
+### Community 524 - "13.1-homeostasis.md"
+Cohesion: 0.25
+Nodes (7): Factors That Are Regulated, Organ Systems Involved, Regulation of Blood Glucose, Regulation of Blood Pressure, Regulation of Body Temperature, Regulation of Carbon Dioxide Partial Pressure, What Homeostasis Is
+
+### Community 525 - "1.2-safety-and-rules-in-biology-laboratory.md"
+Cohesion: 0.25
+Nodes (7): Accidents in the Laboratory, Managing Biological Waste (SOP), Personal Protective Equipment (PPE), Safety Practices, What May Go Down the Sink, What Must Never Go Down the Sink, Why Laboratory Safety Matters
+
+### Community 526 - "2.2-living-processes-in-unicellular-organisms.md"
+Cohesion: 0.25
+Nodes (7): Excretion and Osmoregulation, Movement, Nutrition, One Cell, Every Life Process, Reproduction, Respiration, Response to Stimuli
+
+### Community 527 - "5.2-enzymes.md"
+Cohesion: 0.25
+Nodes (7): Activation Energy, Factors That Affect Enzyme Activity, General Characteristics of Enzymes, Intracellular and Extracellular Enzymes, Naming Enzymes, The Lock-and-Key Hypothesis, What an Enzyme Is
+
+### Community 528 - "8.1-types-of-respiratory-system.md"
+Cohesion: 0.25
+Nodes (7): Adaptations for Efficient Gaseous Exchange, Comparing the Respiratory Structures, Fish: Gills, Frogs: Skin and Lungs, Humans: Alveoli, Insects: The Tracheal System, The Respiratory Surface
+
+### Community 529 - "10.7-lymphatic-system-of-humans.md"
+Cohesion: 0.29
+Nodes (6): Components of the Lymphatic System, Draining Back into the Blood, Formation of Tissue Fluid, How Lymph Moves, Lymph and Its Contents, Why the Lymphatic System Is Necessary
+
+### Community 530 - "3.3-movement-of-substances-across-a-plasma-membrane-in-living-organisms.md"
+Cohesion: 0.29
+Nodes (6): Absorption in the Root, Animal Cells (Red Blood Cells), Experiments to Know, Gaseous Exchange at the Alveolus, Plant Cells, Solutions Compared with the Cell
+
+### Community 531 - "8.2-mechanisms-of-breathing.md"
+Cohesion: 0.29
+Nodes (6): Breathing, Comparing the Mechanisms, Fish, Frogs, Humans, Insects
+
+### Community 532 - "TreeDiagram.jsx"
+Cohesion: 0.60
+Nodes (4): TreeDiagram(), TreeNodes(), parseTree(), 8.3 Note diagrams
+
+### Community 533 - "spotlight-card.jsx"
+Cohesion: 0.53
+Nodes (5): clamp(), falloff(), SHAPES, SpotlightCard(), THEMES
+
+### Community 534 - "10.6-health-issues-related-to-the-human-circulatory-system.md"
+Cohesion: 0.33
+Nodes (5): Angina and Heart Attack, Arteriosclerosis, Atherosclerosis, Risk Factors, The Need for a Healthy Circulatory System
+
+### Community 535 - "11.1-body-defence.md"
+Cohesion: 0.33
+Nodes (5): First Line of Defence, Immunity and Its Vocabulary, Second Line of Defence, The Three Lines of Defence, Third Line of Defence
+
+### Community 536 - "11.3-types-of-immunity.md"
+Cohesion: 0.33
+Nodes (5): Artificial Active Immunity (Immunisation), Artificial Passive Immunity (Antiserum), Natural Active Immunity, Natural Passive Immunity, Two Types of Immunity
+
+### Community 537 - "12.1-coordination-and-response.md"
+Cohesion: 0.33
+Nodes (5): Components and Pathway, Coordination and Response, External and Internal Stimuli, Types of Sensory Receptors, Why Responding Is Necessary
+
+### Community 538 - "12.4-voluntary-and-involuntary-actions.md"
+Cohesion: 0.33
+Nodes (5): Reflex Actions, The Pathway of a Voluntary Action, Three-neurone reflex arc (pricked finger), Two-neurone reflex arc (knee jerk), Voluntary and Involuntary Actions
+
+### Community 539 - "13.2-the-urinary-system.md"
+Cohesion: 0.33
+Nodes (5): Formation of Urine, Osmoregulation and Negative Feedback, The Kidney, The Nephron, The Urinary System
+
+### Community 540 - "15.3-menstrual-cycle.md"
+Cohesion: 0.33
+Nodes (5): Hormones of the Cycle, Pregnancy and Miscarriage, Premenstrual Syndrome and Menopause, The Cycle Day by Day, The Menstrual Cycle
+
+### Community 541 - "15.4-development-of-human-foetus.md"
+Cohesion: 0.33
+Nodes (5): Early Development to Implantation, Fertilisation, The Placenta and Umbilical Cord, The Role of HCG, Why the Two Blood Circulations Stay Separate
+
+### Community 542 - "15.7-growth-in-humans-and-animals.md"
+Cohesion: 0.33
+Nodes (5): Growth, Growth of Insects, Measuring Growth, The Intermittent Growth Curve, The Sigmoid Growth Curve
+
+### Community 543 - "1.3-communicating-in-biology.md"
+Cohesion: 0.33
+Nodes (5): Biological Drawings, Graphs, Planes, Sections and Directions, Tables, Why Biologists Communicate
+
+### Community 544 - "3.4-movement-of-substances-across-a-plasma-membrane-and-its-application-in-daily-life.md"
+Cohesion: 0.33
+Nodes (5): Drug Delivery, Food Preservation, Medicine and Health, Plants and Fertilisers, Water Purification
+
+### Community 545 - "4.2-carbohydrates.md"
+Cohesion: 0.33
+Nodes (5): Disaccharides, Importance in the Cell, Monosaccharides, Polysaccharides, What Carbohydrates Are
+
+### Community 546 - "4.5-nucleic-acids.md"
+Cohesion: 0.33
+Nodes (5): Chromosome Formation, DNA, Genetic Code and Protein Synthesis, RNA, What Nucleic Acids Are
+
+### Community 547 - "6.3-meiosis.md"
+Cohesion: 0.33
+Nodes (5): Meiosis, Meiosis Compared with Mitosis, Meiosis I, Meiosis II, Why Meiosis Is Needed
+
+### Community 548 - "8.3-gaseous-exchange-in-humans.md"
+Cohesion: 0.33
+Nodes (5): External Respiration: Lungs to Blood, Internal Respiration: Blood to Tissues, Partial Pressure and Diffusion, Transport of Carbon Dioxide, Transport of Oxygen
+
+### Community 549 - "8.4-health-issues-related-to-the-human-respiratory-system.md"
+Cohesion: 0.33
+Nodes (5): Asthma, Chronic Bronchitis, Chronic Obstructive Pulmonary Disease (COPD), Effects on the Respiratory System, Emphysema
+
+### Community 550 - "9.2-digestion.md"
+Cohesion: 0.33
+Nodes (5): Digestion, In the Mouth, In the Oesophagus, In the Small Intestine, In the Stomach
+
+### Community 551 - "10.1-types-of-circulatory-system.md"
+Cohesion: 0.40
+Nodes (4): Open and Closed Systems, Substances Transported, The Four Circulatory Systems, Why Multicellular Organisms Need a Transport System
+
+### Community 552 - "10.2-circulatory-system-of-humans.md"
+Cohesion: 0.40
+Nodes (4): Blood Vessels, Composition of Blood, Structure of the Heart, The Three Components
+
+### Community 553 - "10.5-blood-groups-of-humans.md"
+Cohesion: 0.40
+Nodes (4): Compatibility for Transfusion, The ABO Blood Groups, The Rhesus Factor, The Rhesus Factor in Pregnancy
+
+### Community 554 - "11.4-health-issues-related-to-immunity.md"
+Cohesion: 0.40
+Nodes (4): HIV and AIDS, How AIDS Develops, Prevention, Transmission of HIV
+
+### Community 555 - "12.6-the-endocrine-system.md"
+Cohesion: 0.40
+Nodes (4): "Fight or Flight", Nervous System Compared with Endocrine System, The Endocrine Glands, The Endocrine System
+
+### Community 556 - "14.2-musculoskeletal-system-of-humans.md"
+Cohesion: 0.40
+Nodes (4): Joints, Muscles, Tendons and Ligaments, The Human Skeleton, Types of Vertebrae
+
+### Community 557 - "15.2-gametogenesis-in-humans.md"
+Cohesion: 0.40
+Nodes (4): Gametogenesis, Oogenesis, Spermatogenesis, Spermatogenesis Compared with Oogenesis
+
+### Community 558 - "15.6-health-issues-related-to-the-human-reproductive-system.md"
+Cohesion: 0.40
+Nodes (4): Causes in Females, Causes in Males, Impotency, Treatment
+
+### Community 559 - "1.1-fields-and-careers-in-biology.md"
+Cohesion: 0.40
+Nodes (4): Careers in Biology, Contribution of Biology to Daily Life, Fields of Study in Biology, What Biology Is
+
+### Community 560 - "1.4-scientific-investigation-in-biology.md"
+Cohesion: 0.40
+Nodes (4): Presenting and Concluding, Steps in a Scientific Investigation, Variables, What a Scientific Investigation Does
+
+### Community 561 - "2.4-levels-of-organisation-in-multicellular-organisms.md"
+Cohesion: 0.40
+Nodes (4): From Cell to Organism, Organisation in Plants, The 11 Human Organ Systems, The Heart as an Example
+
+### Community 562 - "3.2-concept-of-movement-of-substances-across-a-plasma-membrane.md"
+Cohesion: 0.40
+Nodes (4): Active Transport, Passive Transport, Passive versus Active Transport, What Decides Whether a Substance Can Cross
+
+### Community 563 - "4.4-lipids.md"
+Cohesion: 0.40
+Nodes (4): Fats and Oils (Triglycerides), Importance of Lipids in the Cell, The Other Types of Lipids, What Lipids Are
+
+### Community 564 - "6.2-cell-cycle-and-mitosis.md"
+Cohesion: 0.40
+Nodes (4): Cytokinesis in Animal and Plant Cells, Mitosis, The Cell Cycle, Why Mitosis Is Necessary
+
+### Community 565 - "7.2-aerobic-respiration.md"
+Cohesion: 0.40
+Nodes (4): Aerobic Respiration, Energy Transfer Through ATP, Studying Aerobic Respiration (Respirometer), Word Equation
+
+### Community 566 - "7.3-fermentation.md"
+Cohesion: 0.40
+Nodes (4): Aerobic Respiration Compared with Fermentation, Alcohol Fermentation, Fermentation, Lactic Acid Fermentation
+
+### Community 567 - "9.4-assimilation.md"
+Cohesion: 0.40
+Nodes (4): Assimilation, Assimilation in Cells, Functions of the Liver, The Role of the Circulatory System
+
+### Community 568 - "9.6-balanced-diet.md"
+Cohesion: 0.40
+Nodes (4): Balanced Diet, Diet Modifications for Specific Individuals, Energy Value of Food, Vitamin C Content of Juices
+
+### Community 569 - "4. Content model"
+Cohesion: 0.40
+Nodes (5): 4.1 Registries, 4.2 Subject JSON shape, 4.3 Note files, 4.4 Bilingual mechanics, 4. Content model
+
+### Community 570 - "count-up.jsx"
+Cohesion: 0.83
+Nodes (3): CountUp(), easeOut(), prefersReduced()
+
+### Community 571 - "10.3-mechanism-of-heartbeat.md"
+Cohesion: 0.50
+Nodes (3): Cardiac Muscle and the Pacemaker, Forces That Keep Blood Circulating, Sequence of a Heartbeat
+
+### Community 572 - "10.4-mechanism-of-blood-clotting.md"
+Cohesion: 0.50
+Nodes (3): Health Issues Related to Clotting, The Clotting Mechanism, Why Blood Must Clot
+
+### Community 573 - "12.2-nervous-system.md"
+Cohesion: 0.50
+Nodes (3): Organisation of the Nervous System, The Brain, The Spinal Cord
+
+### Community 574 - "12.3-neurones-and-synapse.md"
+Cohesion: 0.50
+Nodes (3): Structure of a Neurone, The Synapse, Three Types of Neurone
+
+### Community 575 - "14.3-movement-and-locomotion.md"
+Cohesion: 0.50
+Nodes (3): Locomotion in Animals, Movement of the Human Forearm, Walking
+
+### Community 576 - "15.1-reproductive-system-of-humans.md"
+Cohesion: 0.50
+Nodes (3): Sexual Reproduction, The Female Reproductive System, The Male Reproductive System
+
+### Community 577 - "15.5-formation-of-twins.md"
+Cohesion: 0.50
+Nodes (3): Conjoined Twins, Fraternal Twins, Identical Twins
+
+### Community 578 - "2.1-cell-structure-and-function.md"
+Cohesion: 0.50
+Nodes (3): Cell Components and Their Functions, Plant Cell versus Animal Cell, The Cell as the Basic Unit
+
+### Community 579 - "2.3-living-processes-in-multicellular-organisms.md"
+Cohesion: 0.50
+Nodes (3): Density of Cell Components Matches the Job, Specialised Cells, Tissues
+
+### Community 580 - "3.1-structure-of-plasma-membrane.md"
+Cohesion: 0.50
+Nodes (3): Permeability, The Fluid Mosaic Model, Why Substances Must Cross the Membrane
+
+### Community 581 - "4.3-proteins.md"
+Cohesion: 0.50
+Nodes (3): Amino Acids and Peptide Bonds, Importance of Proteins in the Cell, What Proteins Are
+
+### Community 582 - "6.1-cell-division.md"
+Cohesion: 0.50
+Nodes (3): Cell Division, Key Terms, Somatic Cells and Gametes
+
+### Community 583 - "6.4-issues-of-cell-division-on-human-health.md"
+Cohesion: 0.50
+Nodes (3): Abnormal Meiosis: Down Syndrome, Abnormal Mitosis: Tumours and Cancer, The Control of Cell Division
+
+### Community 584 - "7.1-energy-production-through-cellular-respiration.md"
+Cohesion: 0.50
+Nodes (3): The Main Substrate, Types of Cellular Respiration, Why Cells Need Energy
+
+### Community 585 - "9.3-absorption.md"
+Cohesion: 0.50
+Nodes (3): Absorption in the Ileum, Adaptations of the Villus, Methods of Absorption
+
+### Community 586 - "9.5-defaecation.md"
+Cohesion: 0.50
+Nodes (3): Absorption of Water and Vitamins, Formation of Faeces, The Large Intestine
+
+### Community 587 - "9.7-health-issues-related-to-the-digestive-system-and-eating-habits.md"
+Cohesion: 0.50
+Nodes (3): Health Issues Related to Defaecation, Health Issues Related to Eating Habits, Modifying Digestive Organs: Gastric Bypass
+
 ## Knowledge Gaps
-- **93 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **104 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`, `gen-chemistry-svgs.mjs`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `Landing.jsx`, `SectionLabel`, `ClozePaper`, `MarkdownBasic.jsx`, `App.jsx`, `package.json`, `EconChart.jsx`, `TreeDiagram.jsx`, `topical-study.jsx`, `Chapter.jsx`, `spotlight-card.jsx`, `count-up.jsx`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **Should `gen-physics-svgs.mjs` be split into smaller, more focused modules?**
-  _Cohesion score 0.056261343012704176 - nodes in this community are weakly interconnected._
-- **Why does `react` connect `react` to `MarkdownRenderer.jsx`, `Landing.jsx`, `SectionLabel`, `ClozePaper`, `App.jsx`, `MarkdownRenderer.jsx`, `package.json`, `annotations.js`, `EconChart.jsx`, `topical-study.jsx`, `Chapter.jsx`, `Bookmarks.jsx`?**
-  _High betweenness centrality (0.005) - this node is a cross-community bridge._
+  _Cohesion score 0.06775510204081632 - nodes in this community are weakly interconnected._
+- **Why does `t()` connect `react` to `gen-chemistry-svgs.mjs`, `Landing.jsx`, `App.jsx`, `Chapter.jsx`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **Should `Landing.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.08295625942684766 - nodes in this community are weakly interconnected._
-- **Why does `t()` connect `react` to `Landing.jsx`, `App.jsx`, `Chapter.jsx`, `gen-chemistry-svgs.mjs`, `Bookmarks.jsx`?**
+  _Cohesion score 0.08711433756805807 - nodes in this community are weakly interconnected._
+- **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`, `gen-chemistry-svgs.mjs`, `gen-biology-svgs.mjs`?**
   _High betweenness centrality (0.005) - this node is a cross-community bridge._
 - **Should `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` be split into smaller, more focused modules?**
   _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._
-- **Should `SectionLabel` be split into smaller, more focused modules?**
-  _Cohesion score 0.14839424141749724 - nodes in this community are weakly interconnected._
+- **Should `ClozePaper` be split into smaller, more focused modules?**
+  _Cohesion score 0.12660028449502134 - nodes in this community are weakly interconnected._

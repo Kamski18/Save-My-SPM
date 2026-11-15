@@ -1,11 +1,9 @@
 import { lazy, Suspense, useEffect, useLayoutEffect } from 'react'
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import AdaptiveCursor from './components/AdaptiveCursor'
-import { ReactLenis, useLenis } from 'lenis/react'
 import 'lenis/dist/lenis.css'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
-import { gsap, ScrollTrigger } from './lib/gsap'
 
 // Each page is its own chunk. The landing route preloads its chunk in the
 // generated HTML, so it still starts immediately without inflating the bundle
@@ -80,75 +78,89 @@ function ScrollToTop() {
 // Lenis owns the scroll loop; GSAP's ticker advances it once per frame and
 // ScrollTrigger re-reads the position from the same loop. Keeping both on one
 // clock is what stops pinned/revealed content from lagging behind the page.
-function ScrollSync() {
-  const lenis = useLenis()
-
+//
+// Both libraries used to be imported at the top of this file, which put ~50 KB
+// of animation code ahead of every page's first paint. Nothing needs them until
+// the reader touches the page, so they load after mount instead; if that import
+// ever fails the site simply keeps native scrolling.
+function SmoothScroll() {
   useEffect(() => {
-    if (!lenis) return undefined
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
 
-    const update = (time) => lenis.raf(time * 1000)
-    const onScroll = () => ScrollTrigger.update()
+    let disposed = false
+    let stop = () => {}
 
-    lenis.on('scroll', onScroll)
-    gsap.ticker.add(update)
-    gsap.ticker.lagSmoothing(0)
+    Promise.all([import('lenis'), import('./lib/gsap')])
+      .then(([{ default: Lenis }, { gsap, ScrollTrigger }]) => {
+        if (disposed) return
+
+        const lenis = new Lenis({
+          autoRaf: false,
+          smoothWheel: true,
+          lerp: 0.095,
+          wheelMultiplier: 0.9,
+          respectReducedMotion: true,
+          stopInertiaOnNavigate: true,
+        })
+        const update = (time) => lenis.raf(time * 1000)
+        const onScroll = () => ScrollTrigger.update()
+
+        lenis.on('scroll', onScroll)
+        gsap.ticker.add(update)
+        gsap.ticker.lagSmoothing(0)
+
+        stop = () => {
+          lenis.off('scroll', onScroll)
+          gsap.ticker.remove(update)
+          gsap.ticker.lagSmoothing(500, 33)
+          lenis.destroy()
+        }
+      })
+      .catch(() => {})
 
     return () => {
-      lenis.off('scroll', onScroll)
-      gsap.ticker.remove(update)
-      gsap.ticker.lagSmoothing(500, 33)
+      disposed = true
+      stop()
     }
-  }, [lenis])
+  }, [])
 
   return null
 }
 
 export default function App() {
   return (
-    <ReactLenis
-      root
-      options={{
-        autoRaf: false,
-        smoothWheel: true,
-        lerp: 0.095,
-        wheelMultiplier: 0.9,
-        respectReducedMotion: true,
-        stopInertiaOnNavigate: true,
-      }}
-    >
-      <div className="min-h-full flex flex-col">
-        <AdaptiveCursor />
-        <ScrollSync />
-        <ScrollToTop />
-        <Navbar />
-        <main className="app-main flex-1">
-          <Suspense fallback={<RouteLoading />}>
-            <Routes>
-              <Route path="/" element={<Landing />} />
-              <Route path="/home" element={<Home />} />
-              <Route path="/subject/:subjectSlug" element={<Subject />} />
-              <Route path="/subject/:subjectSlug/:chapterSlug" element={<Chapter />} />
-              <Route path="/bookmarks" element={<Bookmarks />} />
-              <Route path="/trials" element={<Trials />} />
-              <Route path="/trials/:trialId" element={<Trial />} />
-              <Route path="/trials/topical/:topicId" element={<TopicalTopic />} />
-              <Route path="/trials/:trialId/paper/:paperId" element={<TrialPaper />} />
-              {Object.entries(RENAMED).map(([from, to]) => (
-                <Route
-                  key={from}
-                  // Keep the redirect case-sensitive so an old slug can never
-                  // match its own new, differently-cased slug and loop forever.
-                  caseSensitive
-                  path={`/subject/sejarah/${from}`}
-                  element={<Navigate to={`/subject/sejarah/${to}`} replace />}
-                />
-              ))}
-              <Route path="*" element={<NotFound />} />
-            </Routes>
-          </Suspense>
-        </main>
-        <Footer />
-      </div>
-    </ReactLenis>
+    <div className="min-h-full flex flex-col">
+      <AdaptiveCursor />
+      <SmoothScroll />
+      <ScrollToTop />
+      <Navbar />
+      <main className="app-main flex-1">
+        <Suspense fallback={<RouteLoading />}>
+          <Routes>
+            <Route path="/" element={<Landing />} />
+            <Route path="/home" element={<Home />} />
+            <Route path="/subject/:subjectSlug" element={<Subject />} />
+            <Route path="/subject/:subjectSlug/:chapterSlug" element={<Chapter />} />
+            <Route path="/bookmarks" element={<Bookmarks />} />
+            <Route path="/trials" element={<Trials />} />
+            <Route path="/trials/:trialId" element={<Trial />} />
+            <Route path="/trials/topical/:topicId" element={<TopicalTopic />} />
+            <Route path="/trials/:trialId/paper/:paperId" element={<TrialPaper />} />
+            {Object.entries(RENAMED).map(([from, to]) => (
+              <Route
+                key={from}
+                // Keep the redirect case-sensitive so an old slug can never
+                // match its own new, differently-cased slug and loop forever.
+                caseSensitive
+                path={`/subject/sejarah/${from}`}
+                element={<Navigate to={`/subject/sejarah/${to}`} replace />}
+              />
+            ))}
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </Suspense>
+      </main>
+      <Footer />
+    </div>
   )
 }

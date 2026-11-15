@@ -1,4 +1,5 @@
 import { useEffect, useState, useCallback } from 'react'
+import { flushSync } from 'react-dom'
 
 const KEY = 'sms-bookmarks'
 
@@ -60,10 +61,24 @@ export function useTheme() {
 
   const apply = useCallback((t) => {
     const root = document.documentElement
-    if (t === 'dark') root.classList.add('dark')
-    else root.classList.remove('dark')
-    localStorage.setItem('sms-theme', t)
-    setTheme(t)
+    const commit = () => {
+      if (t === 'dark') root.classList.add('dark')
+      else root.classList.remove('dark')
+      localStorage.setItem('sms-theme', t)
+      setTheme(t)
+    }
+
+    // Cross-fade the page instead of snapping every colour at once. The class
+    // flip (and the icon swap) has to land inside the update callback, so the
+    // new snapshot already shows the new theme; flushSync forces React to
+    // render before the browser captures it. Browsers without the API, and
+    // users who asked for less motion, just get the instant switch.
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (!document.startViewTransition || reduceMotion) {
+      commit()
+      return
+    }
+    document.startViewTransition(() => flushSync(commit))
   }, [])
 
   const toggle = useCallback(() => apply(theme === 'dark' ? 'light' : 'dark'), [theme, apply])

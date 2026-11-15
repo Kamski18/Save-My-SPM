@@ -4,6 +4,7 @@ import { readFileSync, writeFileSync } from 'fs'
 import { fileURLToPath } from 'url'
 import { dirname, join } from 'path'
 import { renderNoteHtml, renderNoteMath } from './build/note-html.js'
+import { writeChapterSlices } from './build/chapters.js'
 import { SUBJECT_FILES } from './src/content/files.js'
 import { SUBJECTS, formLabel } from './src/content/subjects.js'
 
@@ -154,6 +155,28 @@ function noteSource() {
   }
 }
 
+// Chapter pages read src/content/chapters/<subject>/<chapter>.json, one file
+// per chapter, so a route never downloads the rest of its subject. The files
+// are generated from the authored subject JSON below and are gitignored.
+function chapterSlices() {
+  const write = () => writeChapterSlices({ contentDir, subjects: SUBJECT_FILES })
+  return {
+    name: 'chapter-slices',
+    // Runs for `vite build` and when the dev server starts.
+    buildStart() {
+      write()
+    },
+    configureServer(server) {
+      // A content edit in dev must reach the slices before the page reloads.
+      server.watcher.on('change', (file) => {
+        if (file.endsWith('.json') && file.startsWith(contentDir) && !file.includes('chapters')) {
+          write()
+        }
+      })
+    },
+  }
+}
+
 // Quiz and flashcard text lives in the chapter JSON, not in note files, so it
 // never passes through noteSource. Render its LaTeX here too; otherwise the
 // practice cards show the raw $...$ source instead of the formula.
@@ -162,7 +185,9 @@ function quizMath() {
     name: 'quiz-math',
     enforce: 'pre',
     transform(code, id) {
-      if (!/[\\/]content[\\/][^\\/]+\.json$/.test(id) || !code.includes('$')) return null
+      // Matches both the authored subject files and the generated chapter slices
+      // under src/content/chapters/<subject>/, which are what pages import.
+      if (!/[\\/]content[\\/].*\.json$/.test(id) || !code.includes('$')) return null
       const data = JSON.parse(code)
       const questions = (data.chapters || []).flatMap((chapter) => chapter.questions || [])
       const cards = (data.chapters || []).flatMap((chapter) => chapter.flashcards || [])
@@ -296,7 +321,7 @@ const katexFontsPath = join(__dirname, 'node_modules', 'katex', 'dist', 'fonts')
 const globalKatexFontsPath = join('C:', 'Users', 'User', 'node_modules', 'katex', 'dist', 'fonts')
 
 export default defineConfig({
-  plugins: [noteSource(), contentModules(), quizMath(), react(), routePreload()],
+  plugins: [chapterSlices(), noteSource(), contentModules(), quizMath(), react(), routePreload()],
   server: {
     host: '0.0.0.0',
     port: 3000,
