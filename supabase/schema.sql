@@ -1,0 +1,356 @@
+-- Save My SPM — accounts, attempts, targets, challenges and community uploads.
+--
+-- How to use this file:
+--   1. Create a project at supabase.com (free tier is enough).
+--   2. Project → SQL Editor → paste this whole file → Run.
+--   3. Authentication → Providers → Email: turn OFF "Confirm email". Accounts are
+--      username + password and no mail is ever sent.
+--   4. Project Settings → API: copy the Project URL and the anon public key into
+--      frontend/.env (see frontend/.env.example).
+--   5. Community uploads arrive as status = 'pending'. Approve one by editing its
+--      row to 'approved' in the Table Editor; only approved ones are listed.
+--
+-- Every table is protected by row level security. The anon key in the browser can
+-- only read what these policies allow.
+
+create extension if not exists pgcrypto;
+
+-- ---------------------------------------------------------------- profiles ---
+-- The public display name. Accounts are created by the app, which writes the
+-- matching row right after sign-up.
+create table if not exists public.profiles (
+  id uuid primary key references auth.users (id) on delete cascade,
+  username text not null unique check (username ~ '^[a-z0-9_]{3,20}$'),
+  created_at timestamptz not null default now()
+);
+
+alter table public.profiles enable row level security;
+
+drop policy if exists "profiles are public" on public.profiles;
+create policy "profiles are public" on public.profiles for select using (true);
+
+drop policy if exists "insert own profile" on public.profiles;
+create policy "insert own profile" on public.profiles for insert with check (id = auth.uid());
+
+drop policy if exists "update own profile" on public.profiles;
+create policy "update own profile" on public.profiles for update using (id = auth.uid());
+
+-- The caller's username, so challenge policies can match by name.
+create or replace function public.my_username()
+returns text
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select username from public.profiles where id = auth.uid()
+$$;
+
+-- ---------------------------------------------------------------- attempts ---
+-- One row per graded question, written when a set is finished. The analysis page
+-- groups these by topic.
+create table if not exists public.attempts (
+  id bigint generated always as identity primary key,
+  user_id uuid not null references auth.users (id) on delete cascade,
+  set_key text not null,
+  set_label text,
+  subject text,
+  chapter text,
+  topic text,
+  question_key text not null,
+  correct boolean not null,
+  marks int not null default 1 check (marks > 0),
+  created_at timestamptz not null default now()
+);
+
+create index if not exists attempts_user_time_idx on public.attempts (user_id, created_at desc);
+
+alter table public.attempts enable row level security;
+
+drop policy if exists "read own attempts" on public.attempts;
+create policy "read own attempts" on public.attempts for select using (user_id = auth.uid());
+
+drop policy if exists "write own attempts" on public.attempts;
+create policy "write own attempts" on public.attempts for insert with check (user_id = auth.uid());
+
+drop policy if exists "delete own attempts" on public.attempts;
+create policy "delete own attempts" on public.attempts for delete using (user_id = auth.uid());
+
+-- ----------------------------------------------------------------- targets ---
+-- The mark a reader is aiming for on a question set, per set.
+create table if not exists public.targets (
+  user_id uuid not null references auth.users (id) on delete cascade,
+  set_key text not null,
+  set_label text,
+  target_marks int not null check (target_marks >= 0),
+  updated_at timestamptz not null default now(),
+  primary key (user_id, set_key)
+);
+
+alter table public.targets enable row level security;
+
+drop policy if exists "own targets" on public.targets;
+create policy "own targets" on public.targets for all
+  using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+-- ------------------------------------------------------------ study state ---
+-- One row per reader: the highlights, saved chapters and reading positions the
+-- note tools keep. Stored as jsonb because the app reads and writes the whole
+-- list at once; accounts, not the calendar, are what make it portable.
+create table if not exists public.study_state (
+  user_id uuid primary key references auth.users (id) on delete cascade,
+  bookmarks jsonb not null default '[]'::jsonb,
+  highlights jsonb not null default '[]'::jsonb,
+  positions jsonb not null default '{}'::jsonb,
+  updated_at timestamptz not null default now()
+);
+
+alter table public.study_state enable row level security;
+
+drop policy if exists "own study state" on public.study_state;
+create policy "own study state" on public.study_state for all
+  using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+-- -------------------------------------------------------------- challenges ---
+-- The question set is copied into the row, so both players answer exactly the
+-- same questions and later content edits cannot invalidate an open challenge.
+create table if not exists public.challenges (
+  id uuid primary key default gen_random_uuid(),
+  challenger uuid not null references auth.users (id) on delete cascade,
+  challenger_name text not null,
+  challenger_score int not null default 0,
+  challenger_total int not null default 0,
+  challenger_answers jsonb,
+  opponent_name text not null,
+  opponent uuid references auth.users (id) on delete set null,
+  opponent_score int,
+  opponent_total int,
+  set_key text not null,
+  set_label text not null,
+  questions jsonb not null,
+  created_at timestamptz not null default now()
+);
+
+create index if not exists challenges_name_idx on public.challenges (opponent_name, created_at desc);
+
+alter table public.challenges enable row level security;
+
+-- Visible to the two players. An opponent who has not opened it yet is matched
+-- by username, which is how a challenge reaches someone before they accept.
+drop policy if exists "read own challenges" on public.challenges;
+create policy "read own challenges" on public.challenges for select using (
+  challenger = auth.uid()
+  or opponent = auth.uid()
+  or opponent_name = public.my_username()
+);
+
+drop policy if exists "create own challenge" on public.challenges;
+create policy "create own challenge" on public.challenges for insert with check (
+  challenger = auth.uid() and challenger_name = public.my_username()
+);
+
+drop policy if exists "play or delete own challenge" on public.challenges;
+create policy "play or delete own challenge" on public.challenges for update using (
+  challenger = auth.uid()
+  or opponent = auth.uid()
+  or opponent_name = public.my_username()
+);
+
+drop policy if exists "delete own challenge" on public.challenges;
+create policy "delete own challenge" on public.challenges for delete using (challenger = auth.uid());
+
+-- Known limit, accepted for now: a row is one row, so the policy above lets
+-- either player write any column of their own challenge, including the other
+-- player's score after they submit. Nothing is exposed and nobody can touch a
+-- challenge that is not theirs, but a challenger determined to win could fake
+-- one result in a friendly scoreboard. Closing it properly means submitting
+-- through a security-definer function that writes only the caller's side
+-- (challenger_* or opponent_*) instead of a table update; worth doing if the
+-- challenges ever carry a prize.
+
+-- ------------------------------------------------------- community questions ---
+-- Uploaded by readers and shown only once approved, so the public list cannot be
+-- used to publish anything unreviewed.
+create table if not exists public.community_questions (
+  id uuid primary key default gen_random_uuid(),
+  author uuid not null references auth.users (id) on delete cascade,
+  author_name text not null,
+  subject text not null,
+  chapter text,
+  topic text,
+  prompt text not null check (char_length(prompt) between 10 and 2000),
+  choices jsonb not null check (jsonb_array_length(choices) between 2 and 6),
+  answer int not null check (answer >= 0),
+  explanation text,
+  marks int not null default 1 check (marks > 0),
+  status text not null default 'pending' check (status in ('pending', 'approved', 'rejected')),
+  created_at timestamptz not null default now()
+);
+
+create index if not exists community_status_idx on public.community_questions (status, created_at desc);
+
+alter table public.community_questions enable row level security;
+
+drop policy if exists "read approved or own uploads" on public.community_questions;
+create policy "read approved or own uploads" on public.community_questions for select using (
+  status = 'approved' or author = auth.uid()
+);
+
+drop policy if exists "upload own questions" on public.community_questions;
+create policy "upload own questions" on public.community_questions for insert with check (
+  author = auth.uid() and status = 'pending' and author_name = public.my_username()
+);
+
+drop policy if exists "delete own uploads" on public.community_questions;
+create policy "delete own uploads" on public.community_questions for delete using (author = auth.uid());
+
+-- ------------------------------------------------- challenge rules, 2026-11 ---
+-- A challenge is now decided on correct answers; when the challenger ticks
+-- "count time too", the faster player wins a tie on corrects. The limit, if
+-- any, caps the opponent's attempt. Columns are additive so older rows (no
+-- seconds, no correct counts) still read.
+alter table public.challenges
+  add column if not exists challenger_correct int,
+  add column if not exists opponent_correct int,
+  add column if not exists challenger_seconds int,
+  add column if not exists opponent_seconds int,
+  add column if not exists seconds_limit int,
+  add column if not exists by_time boolean not null default false;
+
+-- ----------------------------------------------------- community question sets ---
+-- One row per uploaded paper instead of one per question: a reader can send a
+-- whole set, mixing Paper 1 (choices, any number from 2 to 6, each its own
+-- text) and Paper 2 (no choices, a model answer worth marks). `questions` is
+-- [{ q, choices?, answer?, model?, marks }]. The old community_questions table
+-- is left in place so earlier single uploads are not lost; nothing reads it now.
+create table if not exists public.community_sets (
+  id uuid primary key default gen_random_uuid(),
+  author uuid not null references auth.users (id) on delete cascade,
+  author_name text not null,
+  subject text not null,
+  chapter text,
+  title text not null check (char_length(title) between 3 and 120),
+  paper text not null default 'mixed' check (paper in ('paper1', 'paper2', 'mixed')),
+  questions jsonb not null check (jsonb_array_length(questions) between 1 and 40),
+  status text not null default 'pending' check (status in ('pending', 'approved', 'rejected')),
+  created_at timestamptz not null default now()
+);
+
+create index if not exists community_sets_status_idx on public.community_sets (status, created_at desc);
+
+alter table public.community_sets enable row level security;
+
+drop policy if exists "read approved or own sets" on public.community_sets;
+create policy "read approved or own sets" on public.community_sets for select using (
+  status = 'approved' or author = auth.uid()
+);
+
+drop policy if exists "upload own sets" on public.community_sets;
+create policy "upload own sets" on public.community_sets for insert with check (
+  author = auth.uid() and status = 'pending' and author_name = public.my_username()
+);
+
+drop policy if exists "delete own sets" on public.community_sets;
+create policy "delete own sets" on public.community_sets for delete using (author = auth.uid());
+
+-- ----------------------------------------------------------------- admins ---
+-- Moderation is a database fact, never a front-end one. The table is created
+-- with row-level security on and *no* policies, so the API cannot read it at
+-- all; an admin is added from the SQL editor:
+--
+--   insert into public.admins (user_id)
+--   select id from public.profiles where username = 'your-username'
+--   on conflict do nothing;
+--
+-- is_admin() is the only way in, and every write it unlocks is checked again by
+-- the policies below.
+create table if not exists public.admins (
+  user_id uuid primary key references auth.users (id) on delete cascade,
+  created_at timestamptz not null default now()
+);
+
+alter table public.admins enable row level security;
+
+create or replace function public.is_admin()
+returns boolean
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select exists (select 1 from public.admins where user_id = auth.uid());
+$$;
+
+revoke all on function public.is_admin() from public;
+grant execute on function public.is_admin() to authenticated;
+
+-- A moderator sees every paper, whatever its status, and can approve, reject or
+-- remove any of them.
+drop policy if exists "admins read all sets" on public.community_sets;
+create policy "admins read all sets" on public.community_sets for select
+  using (public.is_admin());
+
+drop policy if exists "admins review sets" on public.community_sets;
+create policy "admins review sets" on public.community_sets for update
+  using (public.is_admin()) with check (public.is_admin());
+
+drop policy if exists "admins delete any set" on public.community_sets;
+create policy "admins delete any set" on public.community_sets for delete
+  using (public.is_admin());
+
+-- --------------------------------------- challenges you create up front, 2026-11 ---
+-- A challenge can now be created before the challenger plays, from the
+-- challenges page. Both correct counts are NULL until that player submits, which
+-- is also how the page knows whose turn it is. `target_marks` is the score the
+-- challenger set as the goal; it is shown on both screens and never decides the
+-- winner.
+alter table public.challenges add column if not exists target_marks int;
+
+-- ------------------------------------------------------- daily write limits ---
+-- Spam is refused by the database, not by the browser, so a scripted client
+-- cannot skip it. Counting inside the policy would read the table the policy
+-- guards, which Postgres refuses to plan ("infinite recursion detected in
+-- policy"), so the count goes through a security-definer function instead.
+--
+-- Auth endpoints have their own limits, set in Supabase → Authentication →
+-- Rate Limits (sign-ups, sign-ins, token refreshes). Nothing here duplicates
+-- them; these two cover writes to ordinary tables.
+create or replace function public.uploads_today()
+returns int
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select count(*)::int from public.community_sets
+  where author = auth.uid() and created_at > now() - interval '24 hours'
+$$;
+
+create or replace function public.challenges_today()
+returns int
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select count(*)::int from public.challenges
+  where challenger = auth.uid() and created_at > now() - interval '24 hours'
+$$;
+
+revoke all on function public.uploads_today() from public;
+revoke all on function public.challenges_today() from public;
+grant execute on function public.uploads_today() to authenticated;
+grant execute on function public.challenges_today() to authenticated;
+
+-- Five papers a day and twenty challenges a day, as separate *restrictive*
+-- policies: Postgres ands those with the permissive ones above, so the existing
+-- ownership checks stay exactly as written. Both numbers are far above what a
+-- reader doing the work needs and low enough that one account cannot flood the
+-- moderation queue or someone's challenge list.
+drop policy if exists "five uploads a day" on public.community_sets;
+create policy "five uploads a day" on public.community_sets as restrictive for insert
+  with check (public.uploads_today() < 5);
+
+drop policy if exists "twenty challenges a day" on public.challenges;
+create policy "twenty challenges a day" on public.challenges as restrictive for insert
+  with check (public.challenges_today() < 20);

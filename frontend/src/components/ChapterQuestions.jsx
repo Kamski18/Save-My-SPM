@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Check, X, Eye, EyeOff, ChevronRight } from 'lucide-react'
-import { useLanguage } from '../lib/hooks'
+import { useLanguage, useStopwatch } from '../lib/hooks'
 import { t } from '../lib/i18n'
 import Markdown from './Markdown'
 import QuizResults, { LETTERS, isMcqQuestion, explanationOf } from './QuizResults'
@@ -49,7 +49,12 @@ function optionClass(active, disabled = false) {
   return `${base} border-rule bg-surface-light text-graphite-soft hover:border-school/40 hover:bg-school-50 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/60 dark:hover:border-school-light/30 dark:hover:bg-school-light/10 dark:hover:text-school-light`
 }
 
-export default function ChapterQuestions({ questions = [], shuffleOrder = false, lang: noteLang = 'en' }) {
+export default function ChapterQuestions({
+  questions = [],
+  shuffleOrder = false,
+  lang: noteLang = 'en',
+  setMeta = null,
+}) {
   const questionsInLang = useMemo(
     () => questions.map((question) => inLang(question, noteLang)),
     [questions, noteLang],
@@ -61,6 +66,7 @@ export default function ChapterQuestions({ questions = [], shuffleOrder = false,
   const [show, setShow] = useState(false)
   const [answers, setAnswers] = useState({})
   const [showResult, setShowResult] = useState(false)
+  const seconds = useStopwatch(!showResult)
   // Random once per visit, so a shuffled set (Chemistry) changes order each
   // time but stays fixed while the reader answers.
   const [sessionSeed, setSessionSeed] = useState(() => Math.random().toString(36).slice(2))
@@ -170,6 +176,14 @@ export default function ChapterQuestions({ questions = [], shuffleOrder = false,
           answers={answers}
           onRestart={restart}
           testId="chapter-results"
+          // One set per difficulty, so targets and challenges follow the level
+          // the reader actually practised.
+          setKey={setMeta ? `chapter/${setMeta.subject}/${setMeta.chapter}/${active || 'all'}` : ''}
+          setLabel={setMeta ? `${setMeta.title || setMeta.chapter} · ${active || 'all'}` : ''}
+          subject={setMeta?.subject}
+          chapter={setMeta?.chapter}
+          topic={setMeta ? `${setMeta.title || setMeta.chapter} · ${active || 'all'}` : ''}
+          seconds={seconds}
         />
       ) : (
         <div className="border border-rule bg-surface-light card-inset-lg shadow-card dark:border-rule-dark dark:bg-surface-dark">

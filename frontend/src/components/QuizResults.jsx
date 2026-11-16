@@ -1,8 +1,14 @@
-import { Check, X, RotateCcw, ClipboardCheck } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { Check, X, RotateCcw, ClipboardCheck, Target } from 'lucide-react'
 import { useLanguage } from '../lib/hooks'
 import { t } from '../lib/i18n'
 import Markdown from './Markdown'
 import SectionLabel from './ui/section-label'
+import MarkDial from './ui/mark-dial'
+import ChallengeButton from './ChallengeButton'
+import { loadTarget, recordSet, saveTarget, useAccount } from '../lib/account'
+import { marksOf, scoreSet } from '../lib/scoring'
 
 // Shared end-of-quiz result screen, used by every subject's quiz tab so the
 // behaviour is identical everywhere: once the last question of the current set
@@ -37,6 +43,8 @@ export function ResultCard({ q, index, chosen, lang }) {
       <div className="flex items-center justify-between gap-3">
         <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
           {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')}
+          {' · '}
+          {marksOf(q)} {t(lang, marksOf(q) > 1 ? 'marksLabel' : 'markLabel')}
         </span>
         {mcq && (
           <span
@@ -132,22 +140,124 @@ function verdictFor(percentage, lang) {
   return { title: t(lang, 'resultNoneTitle'), body: t(lang, 'resultNoneBody') }
 }
 
+// The reader's mark target for one set. Absent until they set one, so the row
+// stays a plain input until they care about it.
+function TargetRow({ setKey, setLabel, score, lang }) {
+  const { user } = useAccount()
+  const [target, setTarget] = useState(null)
+  const [value, setValue] = useState('')
+
+  useEffect(() => {
+    if (!user || !setKey) return
+    let live = true
+    loadTarget(setKey).then((saved) => {
+      if (live && saved != null) {
+        setTarget(saved)
+        setValue(String(saved))
+      }
+    })
+    return () => {
+      live = false
+    }
+  }, [user, setKey])
+
+  if (!setKey || !score.total) return null
+
+  // The target is stored with the account, so an anonymous reader gets the
+  // sign-in hint instead of an input that would forget their number.
+  if (!user) {
+    return (
+      <p className="mt-4 border-t border-rule pt-3 text-[12px] text-graphite-muted dark:border-rule-dark dark:text-paper/45">
+        <Link to="/account" className="font-semibold text-school underline-offset-4 hover:underline dark:text-school-light">
+          Sign in
+        </Link>{' '}
+        {t(lang, 'targetSignIn')}
+      </p>
+    )
+  }
+
+  const parsed = Number(value)
+  const gap = target != null ? score.earned - target : 0
+
+  async function save(next) {
+    const marks = Number(next ?? value)
+    if (!Number.isFinite(marks) || marks < 0) return
+    await saveTarget(setKey, setLabel, Math.round(marks))
+    setTarget(Math.round(marks))
+  }
+
+  return (
+    <div className="mt-5 flex flex-col items-start gap-4 border-t border-rule pt-4 dark:border-rule-dark sm:flex-row sm:items-center sm:gap-6">
+      <MarkDial
+        value={parsed || 0}
+        max={score.total}
+        label={t(lang, 'targetMarks')}
+        onChange={(next) => setValue(String(next))}
+        onCommit={save}
+      />
+
+      <div className="min-w-0">
+        <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+          <Target className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
+          {t(lang, 'targetMarks')}
+        </span>
+        <p className="mt-1.5 font-serif text-[1.15rem] leading-snug tracking-[-0.01em] text-graphite dark:text-paper">
+          {target != null ? `${target} / ${score.total}` : 'No target yet'}
+        </p>
+        {target != null ? (
+          <p
+            className={`mt-1 text-[12px] font-semibold ${
+              gap >= 0 ? 'text-emerald-700 dark:text-emerald-300' : 'text-graphite-soft dark:text-paper/60'
+            }`}
+          >
+            {gap > 0
+              ? `${t(lang, 'targetMet')} +${gap}`
+              : gap === 0
+                ? t(lang, 'targetMet')
+                : `${Math.abs(gap)} ${t(lang, Math.abs(gap) === 1 ? 'targetShortOne' : 'targetShort')}`}
+          </p>
+        ) : (
+          <p className="mt-1 text-[12px] text-graphite-soft dark:text-paper/60">
+            Drag the ring — six o'clock is half the marks.
+          </p>
+        )}
+        <p className="mt-1 text-[11px] text-graphite-muted dark:text-paper/40">
+          Arrow keys nudge it; shift + arrow jumps five.
+        </p>
+      </div>
+    </div>
+  )
+}
+
 export default function QuizResults({
   questions = [],
   answers = {},
   onRestart,
   testId = 'quiz-results',
+  setKey = '',
+  setLabel = '',
+  subject = '',
+  chapter = '',
+  topic = '',
+  record = true,
+  allowChallenge = true,
+  seconds = null,
 }) {
   const { lang } = useLanguage()
+  const { user } = useAccount()
   const graded = questions.some(isMcqQuestion)
-  const correctCount = questions.reduce(
-    (total, question, index) =>
-      total + (isMcqQuestion(question) && answers[index] === question.answer ? 1 : 0),
-    0,
-  )
-  const percentage = questions.length
-    ? Math.round((correctCount / questions.length) * 100)
-    : 0
+  const score = scoreSet(questions, answers)
+  const correctCount = score.correct
+  const percentage = score.percentage
+  const marksDiffer = score.total !== score.count
+
+  // The set is recorded once, when this screen first appears: opening it again
+  // (a re-read of the review) must not resubmit the same answers.
+  useEffect(() => {
+    if (record && setKey) recordSet({ setKey, setLabel, subject, chapter, topic }, questions, answers)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
   const verdict = verdictFor(percentage, lang)
   const perfect = percentage === 100 && questions.length > 0
 
@@ -195,6 +305,11 @@ export default function QuizResults({
                   <p className="mt-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
                     {correctCount} / {questions.length} {t(lang, 'resultCorrect')}
                   </p>
+                  {marksDiffer && (
+                    <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+                      {score.earned} / {score.total} {t(lang, 'marksLabel')}
+                    </p>
+                  )}
                 </div>
 
                 <div className="border-l-2 border-school/25 pl-4 dark:border-school-light/25 sm:pl-5">
@@ -241,6 +356,19 @@ export default function QuizResults({
                   )
                 })}
               </div>
+
+              <TargetRow setKey={setKey} setLabel={setLabel} score={score} lang={lang} />
+
+              {allowChallenge && (
+                <ChallengeButton
+                  setKey={setKey}
+                  setLabel={setLabel}
+                  questions={questions}
+                  answers={answers}
+                  score={score}
+                  seconds={seconds}
+                />
+              )}
             </>
           ) : (
             <div>

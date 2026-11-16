@@ -189,8 +189,16 @@ function quizMath() {
       // under src/content/chapters/<subject>/, which are what pages import.
       if (!/[\\/]content[\\/].*\.json$/.test(id) || !code.includes('$')) return null
       const data = JSON.parse(code)
-      const questions = (data.chapters || []).flatMap((chapter) => chapter.questions || [])
-      const cards = (data.chapters || []).flatMap((chapter) => chapter.flashcards || [])
+      // The authored subject files wrap chapters in `chapters`; the generated
+      // per-chapter slices, which are what pages actually import, are one bare
+      // chapter object. And a chapter's practice questions sit in two places:
+      // the flat `questions` list and each topic's `quiz[easy|medium|hard]`.
+      const chapters = data.chapters || (data.topics || data.questions ? [data] : [])
+      const questions = chapters.flatMap((chapter) => [
+        ...(chapter.questions || []),
+        ...(chapter.topics || []).flatMap((topic) => Object.values(topic.quiz || {}).flat()),
+      ])
+      const cards = chapters.flatMap((chapter) => chapter.flashcards || [])
       const fields = []
       for (const question of questions) {
         fields.push(question.q, question.a)

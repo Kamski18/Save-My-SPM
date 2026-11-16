@@ -101,6 +101,14 @@ export function loadChapter(subjectSlug, chapterSlug) {
   return chapterCache.get(key)
 }
 
+// Whether this build actually contains a chapter slice. The catalog ships titles
+// from the authored files, while the slices are generated during the build; when
+// the two drift (an older deployment, a stale dev server) the picker should skip
+// the chapter instead of failing to load it.
+export function hasChapter(subjectSlug, chapterSlug) {
+  return Boolean(chapterLoader(subjectSlug, chapterSlug))
+}
+
 // Warm the chapter metadata on touch-down/hover. A failed prefetch is harmless:
 // the real navigation will try again and show its normal loading state.
 export function preloadChapter(subjectSlug, chapterSlug) {

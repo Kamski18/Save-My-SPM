@@ -4,6 +4,7 @@ import AdaptiveCursor from './components/AdaptiveCursor'
 import 'lenis/dist/lenis.css'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
+import { useIsAdmin } from './lib/admin'
 
 // Each page is its own chunk. The landing route preloads its chunk in the
 // generated HTML, so it still starts immediately without inflating the bundle
@@ -17,7 +18,13 @@ const Trials = lazy(() => import('./pages/Trials'))
 const Trial = lazy(() => import('./pages/Trial'))
 const TrialPaper = lazy(() => import('./pages/TrialPaper'))
 const TopicalTopic = lazy(() => import('./pages/TopicalTopic'))
+const Account = lazy(() => import('./pages/Account'))
+const Analysis = lazy(() => import('./pages/Analysis'))
+const Challenges = lazy(() => import('./pages/Challenges'))
+const Community = lazy(() => import('./pages/Community'))
 const NotFound = lazy(() => import('./pages/NotFound'))
+// Only fetched once the database says this session may moderate.
+const Admin = lazy(() => import('./pages/Admin'))
 
 // Four Form 5 chapters shipped with KBSM-era placeholder slugs that matched
 // nothing in the KSSM textbook. The titles and slugs are now correct, so the
@@ -27,6 +34,15 @@ const RENAMED = {
   'bab-7-sistem-pemerintahan-dan-pentadbiran-malaysia': 'bab-7-membina-kesejahteraan-negara',
   'bab-8-pembangunan-dan-perpaduan-untuk-kesejahteraan': 'bab-8-membina-kemakmuran-negara',
   'bab-9-malaysia-dalam-kerjasama-antarabangsa': 'bab-9-dasar-luar-malaysia',
+}
+
+// No link points at /admin and no page mentions it. An ordinary reader who types
+// the address gets the same 404 as any other unknown one, and the admin chunk is
+// never downloaded for them; the database policies are what actually protect it.
+function AdminRoute() {
+  const { ready, isAdmin } = useIsAdmin()
+  if (!ready) return null
+  return isAdmin ? <Admin /> : <NotFound />
 }
 
 function RouteLoading() {
@@ -146,6 +162,11 @@ export default function App() {
             <Route path="/trials/:trialId" element={<Trial />} />
             <Route path="/trials/topical/:topicId" element={<TopicalTopic />} />
             <Route path="/trials/:trialId/paper/:paperId" element={<TrialPaper />} />
+            <Route path="/account" element={<Account />} />
+            <Route path="/analysis" element={<Analysis />} />
+            <Route path="/challenges" element={<Challenges />} />
+            <Route path="/community" element={<Community />} />
+            <Route path="/admin" element={<AdminRoute />} />
             {Object.entries(RENAMED).map(([from, to]) => (
               <Route
                 key={from}

@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo } from 'react'
 import { Check, X, ChevronRight } from 'lucide-react'
-import { useLanguage } from '../lib/hooks'
+import { useLanguage, useStopwatch } from '../lib/hooks'
 import { t } from '../lib/i18n'
 import Markdown from './Markdown'
 import QuizResults from './QuizResults'
@@ -31,7 +31,7 @@ function optionClass(active, disabled = false) {
   return `${base} border-rule bg-surface-light text-graphite-soft hover:border-school/40 hover:bg-school-50 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/60 dark:hover:border-school-light/30 dark:hover:bg-school-light/10 dark:hover:text-school-light`
 }
 
-export default function TopicQuiz({ topics = [], activeTopicId = null }) {
+export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta = null }) {
   const { lang } = useLanguage()
 
   // Only topics that actually carry questions can be practised.
@@ -46,6 +46,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
   const [selected, setSelected] = useState(null)
   const [answers, setAnswers] = useState({})
   const [showResult, setShowResult] = useState(false)
+  const seconds = useStopwatch(!showResult)
 
   // Follow the topic the reader is looking at in the Notes tab. They can still
   // pick another topic manually; the observer re-syncs on the next scroll.
@@ -169,6 +170,14 @@ export default function TopicQuiz({ topics = [], activeTopicId = null }) {
           answers={answers}
           onRestart={reset}
           testId="topic-results"
+          setKey={
+            setMeta ? `topic/${setMeta.subject}/${setMeta.chapter}/${topic?.id}/${difficulty}` : ''
+          }
+          setLabel={setMeta ? `Topic ${topic?.id} · ${topic?.title} · ${difficulty}` : ''}
+          subject={setMeta?.subject}
+          chapter={setMeta?.chapter}
+          topic={setMeta ? `Topic ${topic?.id} · ${topic?.title}` : ''}
+          seconds={seconds}
         />
       ) : (
         <div className="border border-rule bg-surface-light card-inset-lg shadow-card dark:border-rule-dark dark:bg-surface-dark">

@@ -872,9 +872,14 @@ export default function Chapter() {
                           shuffleOrder={
                             subjectSlug === 'chemistry' || subjectSlug === 'chemistry-t4'
                           }
+                          setMeta={{ subject: subjectSlug, chapter: chapterSlug, title: chapter.title }}
                         />
                       ) : (
-                        <TopicQuiz topics={topics} activeTopicId={activeTopicId} />
+                        <TopicQuiz
+                          topics={topics}
+                          activeTopicId={activeTopicId}
+                          setMeta={{ subject: subjectSlug, chapter: chapterSlug, title: chapter.title }}
+                        />
                       )}
                     </Suspense>
                   </div>

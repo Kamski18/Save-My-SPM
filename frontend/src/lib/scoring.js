@@ -1,0 +1,102 @@
+// Scoring rules shared by the quiz result screens, the target-mark display and
+// the strength/weakness analysis. Pure functions only, so they are cheap to test.
+
+// A question carries an optional `marks` value in the content JSON; every
+// question without one is worth a single mark.
+export function marksOf(question) {
+  const marks = Number(question?.marks)
+  return Number.isFinite(marks) && marks > 0 ? marks : 1
+}
+
+// Only multiple-choice questions can be graded automatically. Open-ended ones
+// are read and self-checked, so they are shown but never scored.
+export function isGraded(question) {
+  return Array.isArray(question?.choices) && question.choices.length > 0 && question.answer != null
+}
+
+export function grade(question, chosen) {
+  const marks = marksOf(question)
+  const correct = isGraded(question) && chosen === question.answer
+  return { correct, marks, earned: correct ? marks : 0 }
+}
+
+// Total for a whole set. `earned` counts marks, `correct` counts questions.
+export function scoreSet(questions = [], answers = {}) {
+  let earned = 0
+  let total = 0
+  let correct = 0
+  let count = 0
+
+  questions.forEach((question, index) => {
+    if (!isGraded(question)) return
+    count += 1
+    const result = grade(question, answers[index])
+    earned += result.earned
+    total += result.marks
+    if (result.correct) correct += 1
+  })
+
+  return {
+    earned,
+    total,
+    correct,
+    count,
+    percentage: total ? Math.round((earned / total) * 100) : 0,
+  }
+}
+
+// Groups attempt rows (one per graded question) into per-topic accuracy for the
+// analysis page. A topic needs a few answers before it can be called a strength
+// or a weakness; a single lucky guess should not move the label.
+export const MIN_ATTEMPTS = 3
+export const STRONG_AT = 80
+export const WEAK_BELOW = 60
+
+export function summariseAttempts(rows = []) {
+  const groups = new Map()
+
+  for (const row of rows) {
+    const key = row.topic || row.set_label || row.set_key
+    if (!key) continue
+    const group = groups.get(key) || {
+      key,
+      // The topic is the finer name ("Topic 3 · Trigonometry"); the set label
+      // carries the difficulty and is only a fallback for older rows.
+      label: row.topic || row.set_label || key,
+      subject: row.subject || '',
+      attempts: 0,
+      earned: 0,
+      total: 0,
+    }
+    const marks = Number(row.marks) > 0 ? Number(row.marks) : 1
+    group.attempts += 1
+    group.total += marks
+    group.earned += row.correct ? marks : 0
+    groups.set(key, group)
+  }
+
+  const all = [...groups.values()].map((group) => ({
+    ...group,
+    percentage: group.total ? Math.round((group.earned / group.total) * 100) : 0,
+  }))
+
+  const ranked = all
+    .filter((group) => group.attempts >= MIN_ATTEMPTS)
+    .sort((a, b) => b.percentage - a.percentage)
+
+  return {
+    totalAnswered: rows.length,
+    tracked: all.length,
+    // Every practised topic, best first: the analysis page ranks them in one map.
+    topics: [...all].sort((a, b) => b.percentage - a.percentage),
+    strengths: ranked.filter((group) => group.percentage >= STRONG_AT),
+    weaknesses: ranked.filter((group) => group.percentage < WEAK_BELOW).reverse(),
+    average: all.length
+      ? Math.round(
+          all.reduce((sum, group) => sum + group.earned, 0) /
+            Math.max(1, all.reduce((sum, group) => sum + group.total, 0)) *
+            100,
+        )
+      : 0,
+  }
+}

@@ -9,10 +9,24 @@ import {
   House,
   ScrollText,
   ArrowUpRight,
+  UserRound,
+  ChartNoAxesColumn,
+  Swords,
+  Upload,
 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTheme, useContentSearch, preloadSearch } from '../lib/hooks'
 import { t } from '../lib/i18n'
+
+const navLinkClass = ({ isActive }) =>
+  `tap inline-flex h-9 items-center gap-1.5 border-b-2 px-2.5 text-[12px] font-semibold transition-colors ${
+    isActive
+      ? 'border-school text-graphite dark:border-school-light dark:text-paper'
+      : 'border-transparent text-graphite-muted hover:border-rule hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:text-paper'
+  }`
+
+const MOBILE_LINK_CLASS =
+  'tap inline-flex h-10 items-center justify-center border border-rule bg-surface-light text-[12px] font-semibold text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
 
 export default function Navbar() {
   const { theme, toggle } = useTheme()
@@ -120,49 +134,20 @@ export default function Navbar() {
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
-          <NavLink
-            to="/home"
-            data-testid="nav-home"
-            className={({ isActive }) =>
-              `tap inline-flex h-9 items-center gap-1.5 border-b-2 px-2.5 text-[12px] font-semibold transition-colors ${
-                isActive
-                  ? 'border-school text-graphite dark:border-school-light dark:text-paper'
-                  : 'border-transparent text-graphite-muted hover:border-rule hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:text-paper'
-              }`
-            }
-          >
-            <House className="h-3.5 w-3.5" aria-hidden="true" />
-            {t('en', 'home')}
-          </NavLink>
-          <NavLink
-            to="/trials"
-            data-testid="nav-trials"
-            className={({ isActive }) =>
-              `tap inline-flex h-9 items-center gap-1.5 border-b-2 px-2.5 text-[12px] font-semibold transition-colors ${
-                isActive
-                  ? 'border-school text-graphite dark:border-school-light dark:text-paper'
-                  : 'border-transparent text-graphite-muted hover:border-rule hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:text-paper'
-              }`
-            }
-          >
-            <ScrollText className="h-3.5 w-3.5" aria-hidden="true" />
-            Trials
-          </NavLink>
-          <NavLink
-            to="/bookmarks"
-            data-testid="nav-bookmarks"
-            className={({ isActive }) =>
-              `tap inline-flex h-9 items-center gap-1.5 border-b-2 px-2.5 text-[12px] font-semibold transition-colors ${
-                isActive
-                  ? 'border-school text-graphite dark:border-school-light dark:text-paper'
-                  : 'border-transparent text-graphite-muted hover:border-rule hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:text-paper'
-              }`
-            }
-          >
-            <BookMarked className="h-3.5 w-3.5" aria-hidden="true" />
-            {t('en', 'bookmarksTitle')}
-          </NavLink>
+        <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Primary">
+          {[
+            { to: '/home', label: t('en', 'home'), Icon: House, testId: 'nav-home' },
+            { to: '/trials', label: 'Trials', Icon: ScrollText, testId: 'nav-trials' },
+            { to: '/bookmarks', label: 'Saved', Icon: BookMarked, testId: 'nav-bookmarks' },
+            { to: '/analysis', label: 'Analysis', Icon: ChartNoAxesColumn, testId: 'nav-analysis' },
+            { to: '/challenges', label: 'Challenges', Icon: Swords, testId: 'nav-challenges' },
+            { to: '/community', label: 'Community', Icon: Upload, testId: 'nav-community' },
+          ].map(({ to, label, Icon, testId }) => (
+            <NavLink key={to} to={to} data-testid={testId} className={navLinkClass}>
+              <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+              {label}
+            </NavLink>
+          ))}
         </nav>
 
         <div ref={wrapRef} className="relative ml-auto hidden max-w-md flex-1 md:block lg:ml-4">
@@ -233,17 +218,33 @@ export default function Navbar() {
             {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
 
+          <Link
+            to="/account"
+            aria-label="Account"
+            className="tap grid h-9 w-9 place-items-center border border-transparent text-graphite-muted transition-colors hover:border-rule hover:bg-surface-light hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:bg-white/[0.04] dark:hover:text-paper"
+          >
+            <UserRound className="h-4 w-4" aria-hidden="true" />
+          </Link>
         </div>
 
-        <button
-          onClick={() => setMobileOpen((v) => !v)}
-          className="tap ml-auto grid h-9 w-9 place-items-center border border-rule bg-surface-light text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper md:hidden"
-          data-testid="mobile-menu-toggle"
-          aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
-          aria-expanded={mobileOpen}
-        >
-          {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
+        <div className="ml-auto flex items-center gap-1.5 md:hidden">
+          <Link
+            to="/account"
+            aria-label="Account"
+            className="tap grid h-9 w-9 place-items-center border border-rule bg-surface-light text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+          >
+            <UserRound className="h-4 w-4" aria-hidden="true" />
+          </Link>
+          <button
+            onClick={() => setMobileOpen((v) => !v)}
+            className="tap grid h-9 w-9 place-items-center border border-rule bg-surface-light text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+            data-testid="mobile-menu-toggle"
+            aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+            aria-expanded={mobileOpen}
+          >
+            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
       </div>
 
       {mobileOpen && (
@@ -286,27 +287,18 @@ export default function Navbar() {
               ))}
 
             <div className="grid grid-cols-3 gap-2 border-t border-rule pt-4 dark:border-rule-dark">
-              <Link
-                to="/home"
-                onClick={() => setMobileOpen(false)}
-                className="tap inline-flex h-10 items-center justify-center border border-rule bg-surface-light text-[12px] font-semibold text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
-              >
-                {t('en', 'home')}
-              </Link>
-              <Link
-                to="/trials"
-                onClick={() => setMobileOpen(false)}
-                className="tap inline-flex h-10 items-center justify-center border border-rule bg-surface-light text-[12px] font-semibold text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
-              >
-                Trials
-              </Link>
-              <Link
-                to="/bookmarks"
-                onClick={() => setMobileOpen(false)}
-                className="tap inline-flex h-10 items-center justify-center border border-rule bg-surface-light text-[12px] font-semibold text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
-              >
-                {t('en', 'bookmarksTitle')}
-              </Link>
+              {[
+                { to: '/home', label: t('en', 'home') },
+                { to: '/trials', label: 'Trials' },
+                { to: '/bookmarks', label: 'Saved' },
+                { to: '/analysis', label: 'Analysis' },
+                { to: '/challenges', label: 'Challenges' },
+                { to: '/community', label: 'Community' },
+              ].map(({ to, label }) => (
+                <Link key={to} to={to} onClick={() => setMobileOpen(false)} className={MOBILE_LINK_CLASS}>
+                  {label}
+                </Link>
+              ))}
             </div>
 
             <div className="flex items-center justify-between border-t border-rule pt-4 dark:border-rule-dark">

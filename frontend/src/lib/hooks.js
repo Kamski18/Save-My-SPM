@@ -1,7 +1,8 @@
 import { useEffect, useState, useCallback } from 'react'
 import { flushSync } from 'react-dom'
+import { KEYS, pushStudy } from './study'
 
-const KEY = 'sms-bookmarks'
+const KEY = KEYS.bookmarks
 
 function read() {
   try {
@@ -11,9 +12,28 @@ function read() {
   }
 }
 
+// Seconds since the quiz opened, frozen when `running` turns false. Challenges
+// compare times, so every runner measures the attempt the same way.
+// shortcut: a topic or difficulty switch mid-quiz keeps the clock running; that
+// is the time spent on the set, not per-question timing.
+export function useStopwatch(running = true) {
+  const [startedAt, setStartedAt] = useState(() => Date.now())
+  const [now, setNow] = useState(() => Date.now())
+  useEffect(() => {
+    if (!running) return undefined
+    setStartedAt(Date.now())
+    setNow(Date.now())
+    const id = setInterval(() => setNow(Date.now()), 500)
+    return () => clearInterval(id)
+  }, [running])
+  return Math.max(0, Math.round((now - startedAt) / 1000))
+}
+
 function write(list) {
   localStorage.setItem(KEY, JSON.stringify(list))
   window.dispatchEvent(new Event('sms-bookmarks-changed'))
+  // No-op while signed out; mirrors the list to the account once signed in.
+  pushStudy()
 }
 
 function makeId(subjectSlug, chapterSlug) {
@@ -73,8 +93,13 @@ export function useTheme() {
     // new snapshot already shows the new theme; flushSync forces React to
     // render before the browser captures it. Browsers without the API, and
     // users who asked for less motion, just get the instant switch.
+    //
+    // Phones snap too: the cross-fade blends the two snapshots to mid-grey, so
+    // the logo and wordmark wash out and read as blank for the length of the
+    // fade, and a full-page snapshot stutters on mobile GPUs.
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (!document.startViewTransition || reduceMotion) {
+    const smallScreen = window.matchMedia('(max-width: 767px), (pointer: coarse)').matches
+    if (!document.startViewTransition || reduceMotion || smallScreen) {
       commit()
       return
     }

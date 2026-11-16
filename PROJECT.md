@@ -24,10 +24,23 @@ Companion docs in this vault:
 ## 1. What the thing is
 
 A **static** React SPA of Malaysian SPM (KSSM Form 4/5) revision material: chapter notes,
-practice questions, flashcards, trial papers and topical trial study. No backend, no
-accounts, no database. All content — notes as Markdown, banks as JSON, diagrams as SVG —
-is versioned in the repo and baked in at build time. Anything "saved" (bookmarks, theme,
-trial drafts) lives in `localStorage`.
+practice questions, flashcards, trial papers and topical trial study. All content — notes as
+Markdown, banks as JSON, diagrams as SVG — is versioned in the repo and baked in at build
+time. Anything "saved" (bookmarks, highlights, theme, trial drafts) lives in
+`localStorage`, and is copied to the account when the reader is signed in.
+
+Optional accounts were added on 2026-11-16 and are **off unless configured**: username +
+password or Google sign-in via Supabase (a Google account gets a random `player…` handle it
+can rename on `/account`), giving mark targets per set (set on a clock-face dial), a gauge and a
+dot plot of every topic on `/analysis` (questions answered across, accuracy up, tap a dot for the
+marks behind it), challenges between two readers (started from a result screen or
+built on `/challenges` out of a practice chapter, a trial Paper 1 or a community paper; correct
+answers win, and the challenger can let the faster player take a tie) and community papers of any
+number of Paper 1 and Paper 2 questions. With no
+`VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` in `frontend/.env` the site builds and browses
+exactly as before and those four pages say they are not configured. Schema and one-off setup
+live in `supabase/schema.sql`; the client lives in `src/lib/account.js`, with scoring in
+`src/lib/scoring.js`.
 
 The interface is **English-only**. Content language is a property of each *subject*
 (`language: "bm"` shows a `BM` badge); it is not an interface switch.
@@ -44,8 +57,9 @@ The interface is **English-only**. Content language is a property of each *subje
 4. **Notes are not plain Markdown.** Seven `\command{…}` callout macros, image sizing
    suffixes (`=0.55x`), roman lists and `tree`/`chart` fences are all processed before
    the renderer sees them.
-5. **Nothing here has a server.** Every "feature" is either build-time generation or
-   `localStorage` + `window.print()`.
+5. **Nothing here has a server except the optional account layer.** Every feature is
+   build-time generation or `localStorage` + `window.print()`; accounts (see §1a) are the one
+   thing that talks to the network.
 
 ---
 
@@ -358,6 +372,10 @@ The most intricate file in the app. Its shape:
      `applyHighlights()` unwraps and re-wraps `mark[data-hl]` whenever the body's text
      changes (a `MutationObserver` on `textContent.length` catches the lazy Markdown
      arriving; wrapping never changes the text, so it cannot loop).
+   - Signed in, `lib/study.js` mirrors all three lists to one `study_state` row per
+     account: a write pushes the whole list, and a sign-in **merges** browser and server
+     (union by id; newest `at` wins for a reading position) before pushing, so nothing is
+     ever overwritten. Signed out it is a no-op and everything still works locally.
    - Bookmark writes `sms-reading-position` (one entry per `subject/chapter`) and also
      adds the chapter to Saved chapters, so the spot is findable from `/bookmarks`.
      Saved-chapter cards show `Continue reading · <topic>` via `ChapterCard`'s `resume`

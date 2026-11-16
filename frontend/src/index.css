@@ -1445,6 +1445,28 @@ html.dark .hero-grid {
   animation: drawer-in 260ms var(--ease-out) both;
 }
 
+/* Confirmation dialogs: the backdrop fades under the page while the panel
+   lifts the last few pixels, so the ask arrives instead of appearing. */
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.dialog-backdrop {
+  animation: overlay-in 160ms ease-out both;
+}
+
+.dialog-panel {
+  animation: dialog-in 220ms var(--ease-out) both;
+}
+
 /* The preview panel owns horizontal swipes; vertical scrolling still belongs
    to the browser. Text isn't selected while a finger is dragging. */
 .swipe-panel {
@@ -1473,7 +1495,9 @@ html.dark .hero-grid {
   .note-body-in,
   .mobile-menu-in,
   .drawer-backdrop,
-  .drawer-panel {
+  .drawer-panel,
+  .dialog-backdrop,
+  .dialog-panel {
     animation: none !important;
   }
 
@@ -1695,5 +1719,59 @@ html.dark .resume-flash {
   .resume-flash {
     animation: none;
     opacity: 0.85;
+  }
+}
+
+/* Study tools, 2026-11: the motion used by the analysis charts, the target dial
+   and the challenge panel. One list so reduced motion turns it all off. */
+.gauge-arc {
+  transition: stroke-dashoffset 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.bar-fill {
+  transition: width 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dial-knob {
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Each dot arrives after the one before it, so the plot assembles left to
+   right instead of blinking in as a block. The delay is set per dot inline. */
+/* `backwards`, not `both`: once a dot has faded in it must fall back to its own
+   opacity, because the chips dim it later. A forwards fill would pin every dot
+   at full strength. */
+.plot-dot {
+  animation: dot-in 380ms var(--ease-out) backwards;
+}
+
+@keyframes dot-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.challenge-open {
+  animation: enter-up 0.26s var(--ease-out) both;
+}
+
+.set-card {
+  animation: enter-up 0.4s var(--ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gauge-arc,
+  .bar-fill,
+  .dial-knob {
+    transition: none;
+  }
+
+  .challenge-open,
+  .set-card,
+  .plot-dot {
+    animation: none;
   }
 }

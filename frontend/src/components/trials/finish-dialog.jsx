@@ -3,14 +3,16 @@ import { createPortal } from 'react-dom'
 import { AlertCircle } from 'lucide-react'
 import SectionLabel from '../ui/section-label'
 
-// A small, deliberate confirmation before a paper is scored. It only appears
-// when something is still unchecked, so the common path stays frictionless.
+// A small, deliberate confirmation before something irreversible — scoring a
+// paper with blanks, or deleting an upload. Cancelling is the default action.
 export default function FinishDialog({
   open,
   title,
   body,
+  overline = 'Before you finish',
   confirmLabel = 'Finish and score',
   cancelLabel = 'Keep going',
+  tone = 'default',
   onCancel,
   onConfirm,
 }) {
@@ -59,7 +61,7 @@ export default function FinishDialog({
 
   return createPortal(
     <div
-      className="fixed inset-0 z-50 grid place-items-center bg-graphite/50 p-4 backdrop-blur-sm dark:bg-black/60"
+      className="dialog-backdrop fixed inset-0 z-50 grid place-items-center bg-graphite/50 p-4 backdrop-blur-sm dark:bg-black/60"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) onCancel()
       }}
@@ -69,9 +71,9 @@ export default function FinishDialog({
         role="dialog"
         aria-modal="true"
         aria-labelledby="finish-dialog-title"
-        className="w-full max-w-md border border-rule bg-paper card-inset-lg shadow-lift dark:border-rule-dark dark:bg-paper-dark"
+        className="dialog-panel w-full max-w-md border border-rule bg-paper card-inset-lg shadow-lift dark:border-rule-dark dark:bg-paper-dark"
       >
-        <SectionLabel>Before you finish</SectionLabel>
+        <SectionLabel>{overline}</SectionLabel>
         <div className="mt-3 flex items-start gap-3">
           <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center border border-school/25 bg-school-50 text-school dark:border-school-light/25 dark:bg-school-light/10 dark:text-school-light">
             <AlertCircle className="h-4 w-4" aria-hidden="true" />
@@ -99,7 +101,11 @@ export default function FinishDialog({
           <button
             type="button"
             onClick={onConfirm}
-            className="tap inline-flex h-9 items-center border border-graphite bg-graphite px-4 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            className={`tap inline-flex h-9 items-center border px-4 text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors ${
+              tone === 'danger'
+                ? 'border-red-600 bg-red-600 text-white hover:border-red-700 hover:bg-red-700'
+                : 'border-graphite bg-graphite text-paper hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light'
+            }`}
           >
             {confirmLabel}
           </button>

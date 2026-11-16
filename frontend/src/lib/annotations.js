@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
+import { KEYS, pushStudy } from './study.js'
 
-const HL_KEY = 'sms-highlights'
-const POS_KEY = 'sms-reading-position'
+const HL_KEY = KEYS.highlights
+const POS_KEY = KEYS.positions
 const EVENT = 'sms-annotations-changed'
 
 // Every id here needs a matching `.hl-<id>` rule in index.css. A highlight
@@ -23,6 +24,8 @@ function write(key, value) {
     // Private mode or a full quota: the change lasts for this view only.
   }
   window.dispatchEvent(new Event(EVENT))
+  // No-op while signed out; mirrors the list to the account once signed in.
+  pushStudy()
 }
 
 // Text is the anchor rather than a DOM node: note bodies are static Markdown,

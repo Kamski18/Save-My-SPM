@@ -10,7 +10,7 @@ import SectionLabel from '../components/ui/section-label'
 const COPY = {
   overline: 'Saved chapters',
   title: 'Your saved chapters.',
-  lead: 'This list is stored in your browser. No account needed.',
+  lead: 'Saved in this browser, and to your account once you sign in.',
   count: 'saved chapters',
   countOne: 'saved chapter',
   emptyTitle: 'No saved chapters yet.',

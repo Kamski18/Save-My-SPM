@@ -6,6 +6,7 @@ import FinishDialog from './finish-dialog'
 import SectionLabel from '../ui/section-label'
 import Markdown from '../Markdown'
 import QuizResults from '../QuizResults'
+import { useStopwatch } from '../../lib/hooks'
 import {
   finishAttempt,
   getPaperRecord,
@@ -64,6 +65,7 @@ export default function McqPaper({ trial, paper, questions }) {
     return Math.min(Math.max(saved, 0), questions.length - 1)
   })
   const [finished, setFinished] = useState(() => Boolean(draft?.finished))
+  const seconds = useStopwatch(!finished)
   const [best, setBest] = useState(() => initial?.best ?? null)
   const [confirmOpen, setConfirmOpen] = useState(false)
 
@@ -273,6 +275,12 @@ export default function McqPaper({ trial, paper, questions }) {
               answers={answers}
               onRestart={restart}
               testId="trial-mcq-results"
+              setKey={`trial/${trial.id}/${paper.id}`}
+              setLabel={`${trial.subject} · ${paper.name}`}
+              subject={trial.subject}
+              chapter={paper.name}
+              topic={`${trial.subject} · ${paper.name}`}
+              seconds={seconds}
             />
 
             <div className="mt-6">
