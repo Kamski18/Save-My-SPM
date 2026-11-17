@@ -1284,6 +1284,57 @@ html.dark .prose-spm .md-center-text {
   animation: panel-in 0.35s var(--ease-out) both;
 }
 
+/* A tab body that swaps in place. Shorter than a panel entrance so a click
+   reads as feedback, not a scene change. */
+.swap-in {
+  animation: panel-in 0.2s var(--ease-out) both;
+}
+
+/* Hero preview tabs: the underline slides to the chosen label and the body
+   crossfades inside one grid cell, so the card keeps a steady height. */
+.preview-stack {
+  display: grid;
+}
+
+.preview-panel {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  pointer-events: none;
+  transition:
+    opacity 0.2s var(--ease-out),
+    transform 0.2s var(--ease-out),
+    visibility 0s linear 0.2s;
+}
+
+.preview-panel[data-active='true'] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  pointer-events: auto;
+  transition:
+    opacity 0.2s var(--ease-out),
+    transform 0.2s var(--ease-out),
+    visibility 0s;
+}
+
+/* The flashcard is the shortest body; let it fill the shared row instead of
+   leaving a strip of paper under it. */
+.preview-stack .flip-card {
+  height: 100%;
+}
+
+.preview-tab-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  transition:
+    transform 0.22s var(--ease-out),
+    width 0.22s var(--ease-out);
+}
+
 /* Chapter reading chrome -------------------------------------------------- */
 
 .chapter-tabs {
@@ -1490,6 +1541,7 @@ html.dark .hero-grid {
   }
 
   .panel-in,
+  .swap-in,
   .page-in,
   .chapter-panel[data-active='true'],
   .note-body-in,
@@ -1499,6 +1551,12 @@ html.dark .hero-grid {
   .dialog-backdrop,
   .dialog-panel {
     animation: none !important;
+  }
+
+  .preview-panel,
+  .preview-panel[data-active='true'],
+  .preview-tab-indicator {
+    transition: none !important;
   }
 
   .reveal {

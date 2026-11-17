@@ -1,8 +1,8 @@
 {
   "frontend/package.json": {
-    "mtime": 1793922869.5817838,
-    "seen": 1794187157.190438,
-    "ast_hash": "f8ee5ed3148fe9c7d61305da303bc06f",
+    "mtime": 1794795834.4156182,
+    "seen": 1794881027.6084497,
+    "ast_hash": "e6d457125d71296bca0996f8c2d0c2fd",
     "semantic_hash": ""
   },
   "frontend/postcss.config.js": {
@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "frontend/src/App.jsx": {
-    "mtime": 1794185816.1878667,
-    "seen": 1794187157.1904504,
-    "ast_hash": "e489f5e3c04dd0f25760ddc6cbef6e87",
+    "mtime": 1794804057.40036,
+    "seen": 1794881027.6094446,
+    "ast_hash": "e30b43abec248955f0d807d75ee83ef5",
     "semantic_hash": ""
   },
   "frontend/src/components/AdaptiveCursor.jsx": {
@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "frontend/src/components/ChapterQuestions.jsx": {
-    "mtime": 1793927351.4827824,
-    "seen": 1794187157.1904554,
-    "ast_hash": "79070b2293d3c27f4a14957f68529105",
+    "mtime": 1794801859.0353222,
+    "seen": 1794881027.610135,
+    "ast_hash": "9a93908c2aa76dcc8d545c804c5c00d9",
     "semantic_hash": ""
   },
   "frontend/src/components/DownloadPdfMenu.jsx": {
@@ -102,15 +102,15 @@
     "semantic_hash": ""
   },
   "frontend/src/components/Navbar.jsx": {
-    "mtime": 1794460598.2094595,
-    "seen": 1794637974.4362528,
-    "ast_hash": "8126cf1e488acd4d7ec0f4424499fb05",
+    "mtime": 1794796422.3317363,
+    "seen": 1794881027.6125524,
+    "ast_hash": "d01691e639978edda590b4ce2c5bc314",
     "semantic_hash": ""
   },
   "frontend/src/components/QuizResults.jsx": {
-    "mtime": 1793842141.4876232,
-    "seen": 1794187157.1904657,
-    "ast_hash": "f46338b48ebaa083b3f1a864a02274d9",
+    "mtime": 1794802777.342227,
+    "seen": 1794881027.6129122,
+    "ast_hash": "c351c1429872ebbe22f2e55ecab302d3",
     "semantic_hash": ""
   },
   "frontend/src/components/SubjectCard.jsx": {
@@ -120,9 +120,9 @@
     "semantic_hash": ""
   },
   "frontend/src/components/TopicQuiz.jsx": {
-    "mtime": 1793589097.1321938,
-    "seen": 1794187157.1904678,
-    "ast_hash": "296ac37032965eef94c9e50eb59d1e00",
+    "mtime": 1794801837.3778756,
+    "seen": 1794881027.613178,
+    "ast_hash": "405b25527c78d91931056abbfad056df",
     "semantic_hash": ""
   },
   "frontend/src/components/TreeDiagram.jsx": {
@@ -144,15 +144,15 @@
     "semantic_hash": ""
   },
   "frontend/src/components/trials/finish-dialog.jsx": {
-    "mtime": 1793494161.6042385,
-    "seen": 1794187157.1904724,
-    "ast_hash": "ee8e9b63d4541fe33ec955b61fba1cb0",
+    "mtime": 1794807501.1565335,
+    "seen": 1794881027.6139622,
+    "ast_hash": "4e6d30df3c90af7c2897415bb7e86a6e",
     "semantic_hash": ""
   },
   "frontend/src/components/trials/mcq-paper.jsx": {
-    "mtime": 1793672307.2350266,
-    "seen": 1794187157.1904736,
-    "ast_hash": "eeff2f13a766d23a8c94b9f9bdcc72b2",
+    "mtime": 1794801859.0531428,
+    "seen": 1794881027.6139708,
+    "ast_hash": "c151dc6152f70046a2ca467a3c1cbea0",
     "semantic_hash": ""
   },
   "frontend/src/components/trials/topical-index.jsx": {
@@ -330,9 +330,9 @@
     "semantic_hash": ""
   },
   "frontend/src/lib/content.js": {
-    "mtime": 1793798248.9622712,
-    "seen": 1794187157.190502,
-    "ast_hash": "a14ede9705782cdddd8226a79ef3b7b5",
+    "mtime": 1794806407.5696545,
+    "seen": 1794881027.6216497,
+    "ast_hash": "dd1a0f9d474b75fa15b4d28517b18214",
     "semantic_hash": ""
   },
   "frontend/src/lib/econ-charts.js": {
@@ -348,15 +348,15 @@
     "semantic_hash": ""
   },
   "frontend/src/lib/hooks.js": {
-    "mtime": 1794275158.7055163,
-    "seen": 1794369502.014895,
-    "ast_hash": "f046fba44f70bfa761f02567ce5cccca",
+    "mtime": 1794801828.822484,
+    "seen": 1794881027.6222773,
+    "ast_hash": "392ccf28373afd67e8d77b2ee80e7ddc",
     "semantic_hash": ""
   },
   "frontend/src/lib/i18n.js": {
-    "mtime": 1793100744.5417354,
-    "seen": 1794187157.1905055,
-    "ast_hash": "c08e9d3d5ffe01b78d3c7160e94fe22c",
+    "mtime": 1794802663.5390508,
+    "seen": 1794881027.6222813,
+    "ast_hash": "9dc21d1b14937fb8761cea3fd593c39d",
     "semantic_hash": ""
   },
   "frontend/src/lib/markdown-processing.js": {
@@ -426,21 +426,21 @@
     "semantic_hash": ""
   },
   "frontend/src/main.jsx": {
-    "mtime": 1791699744.5141146,
-    "seen": 1794187157.190516,
-    "ast_hash": "e0bd338198a83c67372475dddeb2b107",
+    "mtime": 1794807315.6729412,
+    "seen": 1794881027.625794,
+    "ast_hash": "113966040dfc9d118907e661d46d61a6",
     "semantic_hash": ""
   },
   "frontend/src/pages/Bookmarks.jsx": {
-    "mtime": 1794275177.1771789,
-    "seen": 1794369502.0149534,
-    "ast_hash": "13b3b709e29667e880ebcb02518d856d",
+    "mtime": 1794800694.780727,
+    "seen": 1794881027.6258085,
+    "ast_hash": "f8c1a2dbc1c6f92512ef66e4a0cd5809",
     "semantic_hash": ""
   },
   "frontend/src/pages/Chapter.jsx": {
-    "mtime": 1794638452.412935,
-    "seen": 1794638739.752262,
-    "ast_hash": "2903bbe03dee5cb897e6c696e95d3143",
+    "mtime": 1794796102.296605,
+    "seen": 1794881027.6258154,
+    "ast_hash": "c263f034ff0e3915c449e314b068460e",
     "semantic_hash": ""
   },
   "frontend/src/pages/Home.jsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "frontend/src/pages/Landing.jsx": {
-    "mtime": 1794370648.5005045,
-    "seen": 1794446702.3897288,
-    "ast_hash": "3c0fc68e8ee1fd68cd48355b7a07f96a",
+    "mtime": 1794880815.6760771,
+    "seen": 1794881027.6260247,
+    "ast_hash": "26e2d93f99dbada6e1e43891861ac9fb",
     "semantic_hash": ""
   },
   "frontend/src/pages/NotFound.jsx": {
@@ -564,15 +564,15 @@
     "semantic_hash": ""
   },
   "frontend/vercel.json": {
-    "mtime": 1792567232.655734,
-    "seen": 1794187157.1905363,
-    "ast_hash": "b9e7f0834558bd64532773555a2598a8",
+    "mtime": 1794808097.289591,
+    "seen": 1794881027.630859,
+    "ast_hash": "faa441e54758a5497e878ce3ef87ee88",
     "semantic_hash": ""
   },
   "frontend/vite.config.js": {
-    "mtime": 1794640149.1860034,
-    "seen": 1794709467.3598828,
-    "ast_hash": "6cdfa07a61c71155d1c08762f4638e64",
+    "mtime": 1794803311.5481892,
+    "seen": 1794881027.6308625,
+    "ast_hash": "d4f86126f2db73a71317d160aad90e8f",
     "semantic_hash": ""
   },
   "verify_chapter.py": {
@@ -642,8 +642,8 @@
     "semantic_hash": ""
   },
   "frontend/index.html": {
-    "mtime": 1793096607.0146253,
-    "seen": 1794187157.1905472,
+    "mtime": 1794715079.0104394,
+    "seen": 1794881027.63314,
     "ast_hash": "b29ad2032cdb618f6a70f3f352da12c3",
     "semantic_hash": ""
   },
@@ -1920,621 +1920,621 @@
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/1.1-latar-belakang-negara-bangsa-sebelum-kedatangan-barat.md": {
-    "mtime": 1792567179.7975278,
-    "seen": 1794187157.1907282,
-    "ast_hash": "f7462f9199bf09703dc33b5a80b6bd06",
+    "mtime": 1794797675.44269,
+    "seen": 1794881027.7209132,
+    "ast_hash": "099a43bda91824c161d4ad5a6c1846bd",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/1.2-ciri-ciri-negara-bangsa-kesultanan-melayu-melaka.md": {
-    "mtime": 1794187955.5607843,
-    "seen": 1794369502.0160408,
-    "ast_hash": "ff977cf7d2b17a23f96713ce19548610",
+    "mtime": 1794797675.44269,
+    "seen": 1794881027.720918,
+    "ast_hash": "ababd2dcb077b8aecd83826103b4642a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/1.3-keunggulan-sistem-pentadbiran-dan-undang-undang.md": {
-    "mtime": 1792567179.799553,
-    "seen": 1794187157.19073,
-    "ast_hash": "c8d88592f59c2b886d1dc9497d1835db",
+    "mtime": 1794797702.79092,
+    "seen": 1794881027.720921,
+    "ast_hash": "8594952dd42784063867e5e4fc99bdef",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/1.4-golongan-pemerintah-dan-rakyat.md": {
-    "mtime": 1792567179.799553,
-    "seen": 1794187157.1907308,
-    "ast_hash": "f055ded731530c4dcb757c380da20d67",
+    "mtime": 1794798656.0764573,
+    "seen": 1794881027.7209249,
+    "ast_hash": "facffa286bfab6184191bde56e7394cc",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/10.1-pengertian-kemerdekaan.md": {
-    "mtime": 1794187949.758227,
-    "seen": 1794369502.0160522,
-    "ast_hash": "b7be42d49b4f837921fd6aa7e1af2b68",
+    "mtime": 1794798395.2190855,
+    "seen": 1794881027.7209284,
+    "ast_hash": "d24403f9807565110cc528ebc587eba7",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/10.2-persediaan-menyambut-pemasyhuran-kemerdekaan-negara.md": {
-    "mtime": 1792567179.8015976,
-    "seen": 1794187157.1907322,
-    "ast_hash": "1f1cb5586375d07b6901710f3d5b1c69",
+    "mtime": 1794798629.3061254,
+    "seen": 1794881027.7209318,
+    "ast_hash": "812fa2111d2d4e37862e50b2f398fc83",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/10.3-detik-pemasyhuran-kemerdekaan-negara.md": {
-    "mtime": 1792567179.8015976,
-    "seen": 1794187157.1907332,
-    "ast_hash": "aab589e7cdcf4faab384efedcb0a3a6f",
+    "mtime": 1794798437.697113,
+    "seen": 1794881027.7209353,
+    "ast_hash": "83c2757f16ae7e26fa82dcfe98b6798b",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/10.4-kesan-kemerdekaan-terhadap-negara-kita.md": {
-    "mtime": 1792567179.8026161,
-    "seen": 1794187157.1907341,
-    "ast_hash": "df3eb542502c043b672a12bb98df2c77",
+    "mtime": 1794798656.0780032,
+    "seen": 1794881027.720938,
+    "ast_hash": "5611073fa88c94c05d9aaafaba5c9633",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/10.5-prinsip-kedaulatan-persekutuan-tanah-melayu.md": {
-    "mtime": 1792567179.8036273,
-    "seen": 1794187157.1907349,
-    "ast_hash": "98146fc354baeccb1a454dc2b8f28876",
+    "mtime": 1794798656.0790117,
+    "seen": 1794881027.7209408,
+    "ast_hash": "089586e7ac43ea493a5a50ef8d187533",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/2.1-maksud-nasionalisme.md": {
-    "mtime": 1792567179.8036273,
-    "seen": 1794187157.1907356,
-    "ast_hash": "f1a2952561126e73e623a8e8d20e56e2",
+    "mtime": 1794797719.1233022,
+    "seen": 1794881027.7209444,
+    "ast_hash": "5ad27450365a4e5511a76fa7634eac88",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/2.2-perkembangan-idea-nasionalisme-di-barat.md": {
-    "mtime": 1792567179.8046417,
-    "seen": 1794187157.1907363,
-    "ast_hash": "841844ab4580c1d67546288be69e232a",
+    "mtime": 1794797719.1233022,
+    "seen": 1794881027.7209482,
+    "ast_hash": "a1aa4beaee76ae799757b6eb28804106",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/2.3-perkembangan-nasionalisme-di-asia.md": {
-    "mtime": 1792567179.80495,
-    "seen": 1794187157.1907375,
-    "ast_hash": "810cf6ee8ad863dcc2c6fb7410085880",
+    "mtime": 1794797745.7765136,
+    "seen": 1794881027.7209516,
+    "ast_hash": "0ba014541d4ae75dfd919000aadf09aa",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/2.4-perkembangan-nasionalisme-di-asia-tenggara.md": {
-    "mtime": 1792567179.8060462,
-    "seen": 1794187157.1907382,
-    "ast_hash": "6e77c52ba8f5751a04448ed2bb3504ef",
+    "mtime": 1794797745.7765136,
+    "seen": 1794881027.7209547,
+    "ast_hash": "ee52fe40ee86ed0eb376498718590118",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/2.5-kesedaran-nasionalisme-di-negara-kita.md": {
-    "mtime": 1792567179.807478,
-    "seen": 1794187157.190739,
-    "ast_hash": "89f886f6a06bd67c35abc0298dafcb93",
+    "mtime": 1794797763.930707,
+    "seen": 1794881027.7209592,
+    "ast_hash": "9a520b222cdc2505117f0de145a11672",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/2.6-faktor-kemunculan-gerakan-nasionalisme.md": {
-    "mtime": 1792567179.807478,
-    "seen": 1794187157.1907399,
-    "ast_hash": "d8f3a3f5a6868f4bd7b4248a987c2a8d",
+    "mtime": 1794797763.930707,
+    "seen": 1794881027.7209632,
+    "ast_hash": "6610003054d79677fe3e1fb6a7ae9dd4",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/2.7-perkembangan-nasionalisme.md": {
-    "mtime": 1792567179.80849,
-    "seen": 1794187157.1907408,
-    "ast_hash": "d8899c6688df6c884b87ba534091e3b3",
+    "mtime": 1794797787.6709142,
+    "seen": 1794881027.7209663,
+    "ast_hash": "dda94902177c9d0b668fe453d50731ea",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/2.8-kesan-perkembangan-nasionalisme.md": {
-    "mtime": 1792567179.8097126,
-    "seen": 1794187157.1907415,
-    "ast_hash": "248f3afe35b929dfdd238e69108f5f13",
+    "mtime": 1794798656.0790117,
+    "seen": 1794881027.7209702,
+    "ast_hash": "0325f578b3609840eb08852f3ad39cc3",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/3.2-latar-belakang-perang-dunia.md": {
-    "mtime": 1792567179.8097126,
-    "seen": 1794187157.1907425,
-    "ast_hash": "2d84fa4b0684b296b59982ee813c97cc",
+    "mtime": 1794797832.0710554,
+    "seen": 1794881027.7209735,
+    "ast_hash": "671a1b3db7a9541e2f79221c50a7c703",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/3.3-perang-dunia-kedua.md": {
-    "mtime": 1792567179.811226,
-    "seen": 1794187157.1907432,
-    "ast_hash": "93bc6caf68386ffc64d0fb0e285db8e7",
+    "mtime": 1794797848.758978,
+    "seen": 1794881027.7209764,
+    "ast_hash": "33ddb2b25aafbd47b799340d16b490ed",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/3.6-dasar-pendudukan-jepun-di-negara-kita.md": {
-    "mtime": 1792567179.8118567,
-    "seen": 1794187157.1907442,
-    "ast_hash": "c8b31ef61e009ee4ae144c83381b804d",
+    "mtime": 1794798656.0800114,
+    "seen": 1794881027.7209797,
+    "ast_hash": "a31f9fe1cf17466a2c1297af1ad7c399",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/3.7-perjuangan-rakyat-menentang-pendudukan-jepun.md": {
-    "mtime": 1792567179.8118567,
-    "seen": 1794187157.190745,
-    "ast_hash": "8cfa171bccc4ae2ffa8f7129309da68e",
+    "mtime": 1794798656.0800114,
+    "seen": 1794881027.7209845,
+    "ast_hash": "f23416220e06262ae710ab3da91bc4ef",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/3.8-perkembangan-gerakan-nasionalisme-tempatan-dan-pendudukan-jepun.md": {
-    "mtime": 1792567179.8128624,
-    "seen": 1794187157.1907458,
-    "ast_hash": "21e3eab3978f292ecfca0e66143c3ed2",
+    "mtime": 1794798656.0811455,
+    "seen": 1794881027.7209885,
+    "ast_hash": "03e410d916d3bfc50a21db6da3b82a67",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/3.9-keadaan-negara-kita-selepas-kekalahan-jepun.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907496,
-    "ast_hash": "a0f3897870fa70539dc329bc44086cb5",
+    "mtime": 1794798656.0811455,
+    "seen": 1794881027.720991,
+    "ast_hash": "b836a8885e6e9a32073b80265087dd41",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/4.1-british-military-administration.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907504,
-    "ast_hash": "34b3f81177777a89aa1b265be8be4aee",
+    "mtime": 1794798656.082497,
+    "seen": 1794881027.7209942,
+    "ast_hash": "fb719f7a6fc7ed398bc4b111adbe2941",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/4.2-gagasan-malayan-union.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907518,
-    "ast_hash": "503b3848ba5c03637ac06111fe50bef5",
+    "mtime": 1794798656.082497,
+    "seen": 1794881027.7209966,
+    "ast_hash": "d737f6b8d3ec7a7975412a711026374f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/4.4-penyerahan-sarawak-kepada-kerajaan-british.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907532,
-    "ast_hash": "ae85f90f72441e0d1beea36f29a4402e",
+    "mtime": 1794798656.082497,
+    "seen": 1794881027.721,
+    "ast_hash": "3910052a1fa2428f019c7e2ceda10c1d",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/4.5-reaksi-penduduk-tempatan-terhadap-penyerahan-sarawak.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907547,
-    "ast_hash": "8fdd0333969c773479e2025283f81ee7",
+    "mtime": 1794798656.0837739,
+    "seen": 1794881027.7210023,
+    "ast_hash": "a7fcd55ed1d14128caed6cc610c3d293",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/4.6-penyerahan-sabah-kepada-kerajaan-british.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907558,
-    "ast_hash": "a698e3e757dca316593637dcfcae8b6e",
+    "mtime": 1794798656.0837739,
+    "seen": 1794881027.7210047,
+    "ast_hash": "41cb62f1c70f5bb47a36153dfa2448f5",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/4.7-reaksi-penduduk-tempatan-terhadap-penyerahan-sabah.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.190757,
-    "ast_hash": "cfb999e1277f19e2b324a9936cd7b259",
+    "mtime": 1794798656.0847733,
+    "seen": 1794881027.7210073,
+    "ast_hash": "617e304e397bb8a2309a7099d07479e1",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/5.1-latar-belakang-penubuhan-persekutuan-tanah-melayu-1948.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907587,
-    "ast_hash": "d901a0cdbe899a95d730b30907e90573",
+    "mtime": 1794798656.0847733,
+    "seen": 1794881027.72101,
+    "ast_hash": "4981c76b49004cac338300291da4a0ce",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/5.2-faktor-penubuhan-persekutuan-tanah-melayu-1948.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.19076,
-    "ast_hash": "2b6cb375ffacfa32e4d8c37ef92aea7d",
+    "mtime": 1794798656.0847733,
+    "seen": 1794881027.7210128,
+    "ast_hash": "931c586139453ed5639626c951259416",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/5.3-ciri-ciri-persekutuan-tanah-melayu-1948.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907613,
-    "ast_hash": "45b57ae75cc1e107973276dc9b0dc445",
+    "mtime": 1794798656.086116,
+    "seen": 1794881027.7210155,
+    "ast_hash": "eaeacc64bfeaedfa5043ca53b1b08a91",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/5.4-kesan-penubuhan-persekutuan-tanah-melayu-1948.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907625,
-    "ast_hash": "153bb27f8dd86dcf0e401e5dbf9325b9",
+    "mtime": 1794798656.086116,
+    "seen": 1794881027.7210178,
+    "ast_hash": "5469aacf7d47c427b6452fcbe98a7598",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/6.1-kemasukan-pengaruh-komunis-di-negara-kita.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907637,
-    "ast_hash": "113494d7dd74081e52c98329a8ee61a0",
+    "mtime": 1794798656.086116,
+    "seen": 1794881027.721021,
+    "ast_hash": "e1d1017503c8dca783c06e6302b64df3",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/6.2-ancaman-komunis-di-negara-kita.md": {
-    "mtime": 1792567179.8139288,
-    "seen": 1794187157.1907654,
-    "ast_hash": "d81f9a436707f0df23358552f6e6cb27",
+    "mtime": 1794798656.0871336,
+    "seen": 1794881027.7210236,
+    "ast_hash": "a63e91d1737b5e5c3be7030d7c8f5e35",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/6.3-usaha-menangani-ancaman-komunis.md": {
-    "mtime": 1792567179.82332,
-    "seen": 1794187157.1907666,
-    "ast_hash": "ed9584d0b95712a58ff884ce55625be4",
+    "mtime": 1794798656.0871336,
+    "seen": 1794881027.7210271,
+    "ast_hash": "b2746e8771d4cf85891a67def78a11fc",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/6.4-kesan-zaman-darurat-terhadap-negara-kita.md": {
-    "mtime": 1792567179.82332,
-    "seen": 1794187157.1907682,
-    "ast_hash": "f8d7f7b1f7a9a2db41d0c8063aa4f038",
+    "mtime": 1794798656.0871336,
+    "seen": 1794881027.72103,
+    "ast_hash": "0a453418a2872cda367a7ea87c50ccfe",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/7.1-latar-belakang-idea-negara-merdeka.md": {
-    "mtime": 1792567179.8246589,
-    "seen": 1794187157.1907694,
-    "ast_hash": "9bdbcbd42ec3bdf303ad68337c250ac8",
+    "mtime": 1794798656.0881324,
+    "seen": 1794881027.7210329,
+    "ast_hash": "9ed938becb2844e06d7fb382aaa2417c",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/7.2-jawatankuasa-hubungan-antara-kaum.md": {
-    "mtime": 1792567179.8255837,
-    "seen": 1794187157.1907706,
-    "ast_hash": "bbc6dbcaf12e9eac2c4294ed97c0e735",
+    "mtime": 1794798656.0881324,
+    "seen": 1794881027.7210357,
+    "ast_hash": "22ddffa0dc94787e9308ade16d6e4847",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/7.3-sistem-ahli.md": {
-    "mtime": 1792567179.826588,
-    "seen": 1794187157.1907723,
-    "ast_hash": "dfb6b17bcc144f574f8560e430bdaaa2",
+    "mtime": 1794798656.0881324,
+    "seen": 1794881027.7210393,
+    "ast_hash": "fbe4eb8460919668d5d204ecec9fbb58",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/7.5-penubuhan-parti-politik.md": {
-    "mtime": 1792567179.8281226,
-    "seen": 1794187157.190774,
-    "ast_hash": "58487ffd04796b75cbd094955cd36b32",
+    "mtime": 1794798656.089533,
+    "seen": 1794881027.721042,
+    "ast_hash": "5c0cd756d4b0aec2f6eef74d18091243",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/8.1-perkembangan-pilihan-raya-di-persekutuan-tanah-melayu.md": {
-    "mtime": 1792567179.8286633,
-    "seen": 1794187157.1907754,
-    "ast_hash": "c0d31081c35833c9b4f14bc7e4d1cf95",
+    "mtime": 1794798656.089533,
+    "seen": 1794881027.7210453,
+    "ast_hash": "fd5b1a534fa19e1171fc27e4ad0666ca",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/8.2-proses-pilihan-raya-umum-pertama.md": {
-    "mtime": 1792567179.8286633,
-    "seen": 1794187157.1907766,
-    "ast_hash": "b8a09e70a8f32f14e53aef9811af8ffa",
+    "mtime": 1794798656.0907514,
+    "seen": 1794881027.7210484,
+    "ast_hash": "a6cf15f2d7ddaf697f66462a172298b4",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/8.3-penubuhan-majlis-perundangan-persekutuan.md": {
-    "mtime": 1792567179.8302133,
-    "seen": 1794187157.190778,
-    "ast_hash": "79bf43d2a3363c5165587cefedf5a74a",
+    "mtime": 1794798656.0907514,
+    "seen": 1794881027.721052,
+    "ast_hash": "725eeb4af38fc5aaffaf78c464272562",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/8.4-peranan-kabinet-pertama-persekutuan-tanah-melayu.md": {
-    "mtime": 1792567179.8302133,
-    "seen": 1794187157.19078,
-    "ast_hash": "6874cef514a0b6d330c50c6d93d88d68",
+    "mtime": 1794798656.0907514,
+    "seen": 1794881027.7210543,
+    "ast_hash": "6525b09c35af630122c3ef87ffff4352",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/9.1-usaha-rundingan-kemerdekaan.md": {
-    "mtime": 1792567179.831159,
-    "seen": 1794187157.1907806,
-    "ast_hash": "66e18a12731ea76239c12166c4515c07",
+    "mtime": 1794798656.0917506,
+    "seen": 1794881027.721057,
+    "ast_hash": "2839ba973b7e25ac0c88f943f815caf7",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/9.2-peranan-suruhanjaya-perlembagaan-persekutuan-tanah-melayu.md": {
-    "mtime": 1792567179.831159,
-    "seen": 1794187157.1907814,
-    "ast_hash": "9c32fb219694dd70d467ba50ed6892f4",
+    "mtime": 1794798656.0917506,
+    "seen": 1794881027.72106,
+    "ast_hash": "eb0ca25a4348c09ba6a3e1d0fd653067",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/9.3-langkah-penggubalan-perlembagaan-persekutuan-tanah-melayu-yang-merdeka.md": {
-    "mtime": 1792567179.831159,
-    "seen": 1794187157.1907823,
-    "ast_hash": "ae6084abc99382a4ed2ebd6e123b585d",
+    "mtime": 1794798656.0962868,
+    "seen": 1794881027.721063,
+    "ast_hash": "9a35caa964a847ee8f6aaf08442f17e0",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/9.4-perjanjian-persekutuan-tanah-melayu.md": {
-    "mtime": 1792567179.831159,
-    "seen": 1794187157.190783,
-    "ast_hash": "bb8bf63e46c754e5fa8c2cc095260cb4",
+    "mtime": 1794798325.5711966,
+    "seen": 1794881027.721065,
+    "ast_hash": "2ccd66916a255831ed82b0a332bd47c6",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/9.5-menghormati-keputusan-pemimpin-negara.md": {
-    "mtime": 1792567179.8351896,
-    "seen": 1794187157.190784,
-    "ast_hash": "5b1f72761f28a70ac532622c3e974a8a",
+    "mtime": 1794798656.0966394,
+    "seen": 1794881027.7210674,
+    "ast_hash": "d667c9c578cf2ea9632c32774a7c146a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/9.6-permuafakatan-untuk-kestabilan-negara.md": {
-    "mtime": 1792567179.8351896,
-    "seen": 1794187157.190785,
-    "ast_hash": "3d28fb95cde93bbb8a4a2e180578ec9e",
+    "mtime": 1794798656.0966394,
+    "seen": 1794881027.721071,
+    "ast_hash": "1d5974995daa5e9af6c01c4dc5fd4bdc",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/9.7-sikap-keterbukaan-untuk-kemajuan-negara.md": {
-    "mtime": 1792304129.1981432,
-    "seen": 1794187157.190786,
-    "ast_hash": "bf5fcbbbd87e1b702eb6ebb8a39ef2c5",
+    "mtime": 1794798656.09782,
+    "seen": 1794881027.721074,
+    "ast_hash": "8a6d80eeb8203cb2cc83ee0ca2331d43",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah-t4/9.8-menjunjung-keluhuran-perlembagaan.md": {
-    "mtime": 1792567179.8370206,
-    "seen": 1794187157.1907866,
-    "ast_hash": "e3728891b621847b4233f81f28b24d5b",
+    "mtime": 1794798656.09782,
+    "seen": 1794881027.7210774,
+    "ast_hash": "5da0e5feaa5ab46e5f2b6eb55890b746",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/1.1-konsep-kedaulatan.md": {
-    "mtime": 1792567179.7576888,
-    "seen": 1794187157.1907873,
-    "ast_hash": "82c7523f2d7f0756de1fc21d35d386c5",
+    "mtime": 1794796893.9365132,
+    "seen": 1794881027.7210803,
+    "ast_hash": "f495c10a2fc932ffef792d3a61d2558f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/1.2-ciri-ciri-negara-yang-berdaulat.md": {
-    "mtime": 1792567179.758802,
-    "seen": 1794187157.190788,
-    "ast_hash": "0be2af14332f55f3911d8247762c8246",
+    "mtime": 1794796893.9365132,
+    "seen": 1794881027.7210824,
+    "ast_hash": "d35eef439ae733930c28ea41ccdb463c",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/1.3-kepentingan-mewujudkan-negara-berdaulat.md": {
-    "mtime": 1792567179.758802,
-    "seen": 1794187157.1907892,
-    "ast_hash": "28d8d86b1c5494c7e8ee7e7cab43567c",
+    "mtime": 1794796893.9375577,
+    "seen": 1794881027.7210858,
+    "ast_hash": "546d0f9b2e691206ac4c2b5743edbc5f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/10.1-malaysia-dalam-isu-global-kontemporari.md": {
-    "mtime": 1792567179.7600687,
-    "seen": 1794187157.19079,
-    "ast_hash": "13a67c77760c537d56f3ddaec34cf9c8",
+    "mtime": 1794797566.7673068,
+    "seen": 1794881027.7210882,
+    "ast_hash": "1cf5f2470bcfdcc8120ea04cf790f32b",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/10.2-peranan-malaysia-dalam-hubungan-ekonomi-antarabangsa.md": {
-    "mtime": 1792567179.7600687,
-    "seen": 1794187157.190791,
-    "ast_hash": "daa9054ff9243b6e1220fddfc611fb72",
+    "mtime": 1794797566.7673068,
+    "seen": 1794881027.7210913,
+    "ast_hash": "6bde3734efe70c554b3bc6a81d62f783",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/10.3-pelibatan-rakyat-dalam-isu-kemanusiaan-dan-keamanan.md": {
-    "mtime": 1792567179.7616386,
-    "seen": 1794187157.1907916,
-    "ast_hash": "16d0b6b3c2842379214b459c660f7aa9",
+    "mtime": 1794797583.6350987,
+    "seen": 1794881027.721094,
+    "ast_hash": "091457f3df16cfe4cdf888a5b6abc8f8",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/10.4-usaha-mengekalkan-kelestarian-global.md": {
-    "mtime": 1792567179.7616386,
-    "seen": 1794187157.1907926,
-    "ast_hash": "0e066fe1eabe06f7bf46f111e438380a",
+    "mtime": 1794797583.6350987,
+    "seen": 1794881027.721097,
+    "ast_hash": "739f5c871f203e8edd4e750343bba769",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/10.5-wawasan-malaysia-menuju-masa-hadapan.md": {
-    "mtime": 1792567179.7616386,
-    "seen": 1794187157.1907933,
-    "ast_hash": "87253d52097561d93348638b103fa8f5",
+    "mtime": 1794798672.3079188,
+    "seen": 1794881027.7210994,
+    "ast_hash": "982d3cf3c07467ee93d7a3ae71819575",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/2.1-latar-belakang-sejarah-perlembagaan-persekutuan.md": {
-    "mtime": 1792567179.7616386,
-    "seen": 1794187157.1907942,
-    "ast_hash": "8861f5bf4719464a03dd3317f91df041",
+    "mtime": 1794796960.0836978,
+    "seen": 1794881027.7211018,
+    "ast_hash": "5bb5b8c98c78b3fb62ce1cbcffb9c6f0",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/2.2-sejarah-penggubalan-perlembagaan-persekutuan.md": {
-    "mtime": 1792304129.1317246,
-    "seen": 1794187157.190795,
-    "ast_hash": "d0529fd6b5ed62dedff9e13d0b23045b",
+    "mtime": 1794796950.5705805,
+    "seen": 1794881027.721104,
+    "ast_hash": "17442a71dd465e1f4250503c73c42e12",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/2.3-ciri-utama-perlembagaan-persekutuan.md": {
-    "mtime": 1792567179.7616386,
-    "seen": 1794187157.1907957,
-    "ast_hash": "662beeb7dc72d8016988b633f2973ad7",
+    "mtime": 1794796984.3900197,
+    "seen": 1794881027.7211068,
+    "ast_hash": "479f87d9837423813f4c7997b8cae9ce",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/2.4-pindaan-perlembagaan-persekutuan-1963-dan-1965.md": {
-    "mtime": 1792304129.1317246,
-    "seen": 1794187157.1907969,
-    "ast_hash": "4fd1916b957aab0e2c031d95f6b2b027",
+    "mtime": 1794796984.3910975,
+    "seen": 1794881027.721109,
+    "ast_hash": "488ba8592b4d1239fc2d3710d52937f4",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/2.5-kepentingan-perlembagaan-kepada-negara.md": {
-    "mtime": 1792304129.1317246,
-    "seen": 1794187157.1907976,
-    "ast_hash": "0d9ed2e441ca323bbf8c70b28d55311a",
+    "mtime": 1794796992.0661511,
+    "seen": 1794881027.7211108,
+    "ast_hash": "cbd96c15ec9c50580edb6fc56c0df9e3",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/2.6-mengapakah-perlembagaan-perlu-dipinda.md": {
-    "mtime": 1792304129.1317246,
-    "seen": 1794187157.1907983,
-    "ast_hash": "50cbb5f25875f0af0382c4762083b671",
+    "mtime": 1794796992.0661511,
+    "seen": 1794881027.721114,
+    "ast_hash": "8c21c8e332d6b9dbc6c8a57341aa06c5",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/3.1-latar-belakang-pemerintahan-beraja-dan-demokrasi-berparlimen.md": {
-    "mtime": 1792567179.7616386,
-    "seen": 1794187157.190799,
-    "ast_hash": "ad477d17063bae273c5afd81a473c827",
+    "mtime": 1794797034.3303812,
+    "seen": 1794881027.7211168,
+    "ast_hash": "ef9962e269009443bd0e633cfcad5c68",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/3.2-sejarah-dan-kedudukan-institusi-majlis-raja-raja.md": {
-    "mtime": 1792304129.1317246,
-    "seen": 1794187157.1908,
-    "ast_hash": "9026f5fb1b7348c267ae74ea5332cd67",
+    "mtime": 1794797070.396509,
+    "seen": 1794881027.7211187,
+    "ast_hash": "78755294cd2344703001815e8246a7b3",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/3.3-yang-di-pertuan-agong-dan-raja-dalam-perlembagaan-persekutuan.md": {
-    "mtime": 1792567179.7616386,
-    "seen": 1794187157.1908007,
-    "ast_hash": "3cda8fc315000fddfa55e149c3567a41",
+    "mtime": 1794797070.3975096,
+    "seen": 1794881027.7211213,
+    "ast_hash": "775c6628704aae22b340de246f667f5c",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/3.4-amalan-demokrasi-dan-pengasingan-kuasa.md": {
-    "mtime": 1792567179.7683606,
-    "seen": 1794187157.1908014,
-    "ast_hash": "50f810b4308d6c5e6f21466279b81105",
+    "mtime": 1794797051.4708953,
+    "seen": 1794881027.7211237,
+    "ast_hash": "3dcdb662be2748d44f79d424f9cbaee2",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/3.5-keunikan-amalan-demokrasi-berparlimen-di-negara-kita.md": {
-    "mtime": 1792567179.7683606,
-    "seen": 1794187157.190802,
-    "ast_hash": "f951441640de240f8ed975758fce0e4a",
+    "mtime": 1794797084.1586535,
+    "seen": 1794881027.721126,
+    "ast_hash": "4413c498b8a17756e164bb39137d2131",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/4.1-latar-belakang-sistem-persekutuan-di-negara-kita.md": {
-    "mtime": 1792567179.7696528,
-    "seen": 1794187157.1908033,
-    "ast_hash": "d4c12e6bed655642baa18606df5c0a02",
+    "mtime": 1794797128.7930484,
+    "seen": 1794881027.7211285,
+    "ast_hash": "510fbcbce7bb51f2297fc85eb00763a4",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/4.2-kuasa-kerajaan-persekutuan-dan-kerajaan-negeri.md": {
-    "mtime": 1792567179.7696528,
-    "seen": 1794187157.190804,
-    "ast_hash": "081440305b5dc944b6d103a9a9968f9b",
+    "mtime": 1794797150.9676101,
+    "seen": 1794881027.7211306,
+    "ast_hash": "ee4aeebdf1b52c9388562454074d2c68",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/4.3-kerjasama-kerajaan-persekutuan-dan-kerajaan-negeri.md": {
-    "mtime": 1792567179.771664,
-    "seen": 1794187157.1908047,
-    "ast_hash": "f555cc4b82814b45cb347105baf9a7e4",
+    "mtime": 1794797168.113939,
+    "seen": 1794881027.721133,
+    "ast_hash": "9efc669e53eb3f3e59ac06771a4ea0c8",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/4.4-faktor-yang-mengukuhkan-sistem-persekutuan.md": {
-    "mtime": 1792567179.771664,
-    "seen": 1794187157.1908054,
-    "ast_hash": "0e53a5cd54c7f81f6d18429f0c20acf9",
+    "mtime": 1794797128.7930484,
+    "seen": 1794881027.7211354,
+    "ast_hash": "e627e27c7832375acf3caa35903ca3d4",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/5.1-konsep-gagasan-malaysia.md": {
-    "mtime": 1792567179.77387,
-    "seen": 1794187157.1908066,
-    "ast_hash": "61d73cbbc03b801511e06fff2ac2a2ec",
+    "mtime": 1794797210.2816844,
+    "seen": 1794881027.721138,
+    "ast_hash": "6f6b26098b3e6e68afb0382a23294e69",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/5.2-perkembangan-idea-dan-usaha-pembentukan-malaysia.md": {
-    "mtime": 1792567179.77387,
-    "seen": 1794187157.1908073,
-    "ast_hash": "757bd6e168763953dfa897ad6e76881f",
+    "mtime": 1794797210.2816844,
+    "seen": 1794881027.7211401,
+    "ast_hash": "16017a6778fcc1ee00e1a059ad9a1cf1",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/5.3-reaksi-tempatan-dan-negara-jiran-terhadap-pembentukan-malaysia.md": {
-    "mtime": 1792567179.7755487,
-    "seen": 1794187157.1908083,
-    "ast_hash": "fa3f72ca0531608e0dc411fafe2c62fb",
+    "mtime": 1794797222.698956,
+    "seen": 1794881027.7211428,
+    "ast_hash": "f76e76f2e24481cf27b9c85d212bbb5a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/5.4-langkah-pembentukan-malaysia.md": {
-    "mtime": 1792567179.7755487,
-    "seen": 1794187157.190809,
-    "ast_hash": "8d1b26c374f56fe5c9b67ab3725da4c0",
+    "mtime": 1794797254.068118,
+    "seen": 1794881027.721146,
+    "ast_hash": "1369bea5c60f59968b924ddd4076af1d",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/5.5-perjanjian-julai-1963-dan-peristiwa-pengisytiharan-malaysia.md": {
-    "mtime": 1792567179.7781773,
-    "seen": 1794187157.19081,
-    "ast_hash": "4aa7b29108a756494cf1112b833e17f3",
+    "mtime": 1794797254.068118,
+    "seen": 1794881027.7211487,
+    "ast_hash": "5fcec03df20b18b01771dd97f55af218",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/5.6-konfrontasi-dan-usaha-menangani.md": {
-    "mtime": 1792567179.7786827,
-    "seen": 1794187157.1908107,
-    "ast_hash": "c7a3952a3ce7eb0f4e199753733cf717",
+    "mtime": 1794797268.8230214,
+    "seen": 1794881027.7211509,
+    "ast_hash": "8f3878d598e9930a279ddf5e4b56d5c0",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/6.1-cabaran-dalaman-malaysia.md": {
-    "mtime": 1792567179.7786827,
-    "seen": 1794187157.1908116,
-    "ast_hash": "01f9a702ecee0cd061a5a1dd03a0d903",
+    "mtime": 1794797293.1469777,
+    "seen": 1794881027.7211533,
+    "ast_hash": "01d22257b0d34b9426293758b8cb1670",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/6.2-pemisahan-singapura.md": {
-    "mtime": 1792567179.7786827,
-    "seen": 1794187157.1908123,
-    "ast_hash": "25b97321eaf6666c3946192ce97170b9",
+    "mtime": 1794797293.1469777,
+    "seen": 1794881027.7211564,
+    "ast_hash": "69e7e9173311dd24579e7ebc8c3482d1",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/6.3-menangani-ancaman-komunis.md": {
-    "mtime": 1792567179.7786827,
-    "seen": 1794187157.1908133,
-    "ast_hash": "5399341fcd60fa300b82d8f3a17cc099",
+    "mtime": 1794797312.9121764,
+    "seen": 1794881027.7211595,
+    "ast_hash": "8898d5e50af862c78e6359c36f1e1669",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/6.4-isu-pembangunan-dan-ekonomi.md": {
-    "mtime": 1792567179.7786827,
-    "seen": 1794187157.1908143,
-    "ast_hash": "1d98a37f1d4bf2aef76e96a17bf2afdf",
+    "mtime": 1794797339.1526074,
+    "seen": 1794881027.721162,
+    "ast_hash": "0ebdef8afdad46c1ec4466451af5ab26",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/6.5-tragedi-hubungan-antara-kaum.md": {
-    "mtime": 1792567179.7786827,
-    "seen": 1794187157.190815,
-    "ast_hash": "2c68014f094fb7827e8ee743f9ac8647",
+    "mtime": 1794797339.1526074,
+    "seen": 1794881027.7211642,
+    "ast_hash": "f11182cb812ba7945b86e6d269805557",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/7.1-perpaduan-dan-integrasi-nasional.md": {
-    "mtime": 1792567179.7786827,
-    "seen": 1794187157.1908157,
-    "ast_hash": "8f054ea01b278158d0eff2e65ee651df",
+    "mtime": 1794797366.4314609,
+    "seen": 1794881027.7211668,
+    "ast_hash": "2e54824f08d485681547004d79d5e9cf",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/7.2-dasar-pendidikan-kebangsaan.md": {
-    "mtime": 1792567179.7852108,
-    "seen": 1794187157.1908169,
-    "ast_hash": "5d8c8aec6cc1d5065ea7d14f9f8bf40b",
+    "mtime": 1794797366.4314609,
+    "seen": 1794881027.721169,
+    "ast_hash": "e5207022f06fe87d71496e05db0cace0",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/7.3-bahasa-melayu-sebagai-bahasa-ilmu-dan-bahasa-perpaduan.md": {
-    "mtime": 1792567179.7852108,
-    "seen": 1794187157.1908176,
-    "ast_hash": "19d1e0b94a8c87932b87205aca712656",
+    "mtime": 1794797376.8072536,
+    "seen": 1794881027.7211711,
+    "ast_hash": "9407a4eb88a4b54b874df1f2bdb64ca5",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/7.4-dasar-kebudayaan-kebangsaan.md": {
-    "mtime": 1792567179.7872694,
-    "seen": 1794187157.1908183,
-    "ast_hash": "d4ac3b34640fb4a0800aa0b7be35a573",
+    "mtime": 1794797395.1382706,
+    "seen": 1794881027.7211735,
+    "ast_hash": "ce0a93bea99e7a7b3cc4b80550b3656f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/7.5-sukan-sebagai-alat-perpaduan.md": {
-    "mtime": 1792567179.7872694,
-    "seen": 1794187157.190819,
-    "ast_hash": "0a2abfbaa408de20a1c328329d997c10",
+    "mtime": 1794797395.1382706,
+    "seen": 1794881027.721176,
+    "ast_hash": "fbb442d8b0955f7a97d9ef17fc617d4a",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/7.6-rukun-negara-sebagai-tonggak-kesejahteraan-negara.md": {
-    "mtime": 1792567179.7882798,
-    "seen": 1794187157.1908197,
-    "ast_hash": "277952a17093e2e0c3e2f92b18d1d759",
+    "mtime": 1794797425.6514187,
+    "seen": 1794881027.7211778,
+    "ast_hash": "ebf16c26da6e5ab865d573cc6dc578d7",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/8.1-pembentukan-dasar-ekonomi-baru-deb.md": {
-    "mtime": 1792567179.7882798,
-    "seen": 1794187157.190821,
-    "ast_hash": "bfed4b36a8258ee9205db63f885cf871",
+    "mtime": 1794797467.9089637,
+    "seen": 1794881027.7211807,
+    "ast_hash": "60d9f4bd5693a6843152498ea9a0767d",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/8.2-pelaksanaan-dasar-ekonomi-baru-deb.md": {
-    "mtime": 1792567179.7892902,
-    "seen": 1794187157.1908216,
-    "ast_hash": "b044db306e7ac329f14bbc9c812f3ed5",
+    "mtime": 1794797478.2364266,
+    "seen": 1794881027.7211835,
+    "ast_hash": "62f69a34de79276d2a3a731177097b22",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/8.3-pembentukan-dasar-pembangunan-nasional-dpn.md": {
-    "mtime": 1792567179.7892902,
-    "seen": 1794187157.1908224,
-    "ast_hash": "00152e3002a1e2c433d8b522621ccd01",
+    "mtime": 1794797489.6586232,
+    "seen": 1794881027.7211857,
+    "ast_hash": "372dcd846e20e39e3f507282abfd0a86",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/8.4-pelaksanaan-dasar-pembangunan-nasional-dpn.md": {
-    "mtime": 1792567179.7903552,
-    "seen": 1794187157.190823,
-    "ast_hash": "9994f81c380a77d77a759edf517bf940",
+    "mtime": 1794797489.6586232,
+    "seen": 1794881027.721188,
+    "ast_hash": "139bab0c72bce44bbad5ea47d2fcd3ec",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/8.5-pencapaian-dasar-ekonomi-baru-deb-dan-dasar-pembangunan-nasional-dpn.md": {
-    "mtime": 1792567179.791386,
-    "seen": 1794187157.190824,
-    "ast_hash": "b9f8b6a6508d136b9ede907155e6151c",
+    "mtime": 1794797502.1063614,
+    "seen": 1794881027.7211907,
+    "ast_hash": "bb5f494d9636f47a5a3b113100155a5b",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/9.2-asas-penggubalan-dasar-luar.md": {
-    "mtime": 1792567179.791386,
-    "seen": 1794187157.190825,
-    "ast_hash": "ee6ffdc9ce7fc44e1a1e99bf63101d66",
+    "mtime": 1794797524.3346784,
+    "seen": 1794881027.7211926,
+    "ast_hash": "c624cd30fc08ae09738c161ca1ea2b9d",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/9.5-cabaran-mengukuhkan-dasar-luar.md": {
-    "mtime": 1792567179.7924013,
-    "seen": 1794187157.1908257,
-    "ast_hash": "693e9289a0e0368e27a81618be9504a4",
+    "mtime": 1794797524.3346784,
+    "seen": 1794881027.7211962,
+    "ast_hash": "5a94b3a582922f5d0f344d5cb5b76fd1",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/9.6-malaysia-dalam-persatuan-negara-negara-asia-tenggara-asean.md": {
-    "mtime": 1792567179.7934182,
-    "seen": 1794187157.1908264,
-    "ast_hash": "2e8fba201219a62b67a25f0f81871810",
+    "mtime": 1794797541.743852,
+    "seen": 1794881027.7211993,
+    "ast_hash": "22ceb3deeddff41fe4993694ab6c70cf",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/9.7-malaysia-dalam-pergerakan-negara-negara-tanpa-pihak-nam.md": {
-    "mtime": 1792567179.7944398,
-    "seen": 1794187157.1908276,
-    "ast_hash": "d7381286fc86b7ced8e9f1452e07adae",
+    "mtime": 1794797541.743852,
+    "seen": 1794881027.7212017,
+    "ast_hash": "d234a0077376d7c3086bb2449d796a38",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/sejarah/9.8-malaysia-dalam-pertubuhan-kerjasama-islam-oic.md": {
-    "mtime": 1792567179.7965102,
-    "seen": 1794187157.1908283,
-    "ast_hash": "3ede26167716febe13f8fb5588141f3e",
+    "mtime": 1794797541.743852,
+    "seen": 1794881027.7212048,
+    "ast_hash": "3a31422babf506d37d184ff8c3d1c321",
     "semantic_hash": ""
   },
   "frontend/public/favicon.svg": {
@@ -4362,9 +4362,9 @@
     "semantic_hash": ""
   },
   "frontend/src/lib/annotations.js": {
-    "mtime": 1794281344.2190788,
-    "seen": 1794369502.0148766,
-    "ast_hash": "41b42e1efcfd5156284a594e1db66673",
+    "mtime": 1794800669.4371247,
+    "seen": 1794881027.6213136,
+    "ast_hash": "2f2b432a83c70420307bed3b94697a94",
     "semantic_hash": ""
   },
   "frontend/src/lib/annotations.test.js": {
@@ -4386,9 +4386,9 @@
     "semantic_hash": ""
   },
   "PROJECT.md": {
-    "mtime": 1794281707.1800044,
-    "seen": 1794369502.0150483,
-    "ast_hash": "5c72ad3a0f680889b8859d15b5bd92ae",
+    "mtime": 1794810081.2591553,
+    "seen": 1794881027.6312916,
+    "ast_hash": "152774958604f3165679c4a132681baa",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/physics-t4/1.1-physical-quantities.md": {
@@ -5424,9 +5424,9 @@
     "semantic_hash": ""
   },
   "frontend/src/content/biology-form-4.json": {
-    "mtime": 1794708106.7290907,
-    "seen": 1794709467.3597472,
-    "ast_hash": "0c14cb5e1b8b2320ac7b34578f09bea0",
+    "mtime": 1794713104.9530313,
+    "seen": 1794881027.6167428,
+    "ast_hash": "cb46f57e3e90d2009f179eb197afe541",
     "semantic_hash": ""
   },
   "frontend/src/lib/note-format.js": {
@@ -5436,9 +5436,9 @@
     "semantic_hash": ""
   },
   "frontend/tools/gen-biology-svgs.mjs": {
-    "mtime": 1794709547.89042,
-    "seen": 1794709615.640298,
-    "ast_hash": "a0c72ac91a38babd7ac5d6385e0a7ad6",
+    "mtime": 1794717168.6956851,
+    "seen": 1794881027.629909,
+    "ast_hash": "a5b0fbc01768c032ac8d649ce41b9636",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/biology-t4/1.1-fields-and-careers-in-biology.md": {
@@ -5544,9 +5544,9 @@
     "semantic_hash": ""
   },
   "frontend/src/content/notes/biology-t4/12.2-nervous-system.md": {
-    "mtime": 1794706482.5592387,
-    "seen": 1794709467.3599813,
-    "ast_hash": "6d33b8a1734b4f541f747cf461e76156",
+    "mtime": 1794715894.246612,
+    "seen": 1794881027.6416895,
+    "ast_hash": "a0e20992d916d7b47d1dba3594a31060",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/biology-t4/12.3-neurones-and-synapse.md": {
@@ -5688,9 +5688,9 @@
     "semantic_hash": ""
   },
   "frontend/src/content/notes/biology-t4/3.1-structure-of-plasma-membrane.md": {
-    "mtime": 1794708850.0477788,
-    "seen": 1794709467.360015,
-    "ast_hash": "1716418171907b50213748c57ff14e83",
+    "mtime": 1794715894.2350614,
+    "seen": 1794881027.6478064,
+    "ast_hash": "8862ca767f9f5e9f0d798ab58303942f",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/biology-t4/3.2-concept-of-movement-of-substances-across-a-plasma-membrane.md": {
@@ -5724,9 +5724,9 @@
     "semantic_hash": ""
   },
   "frontend/src/content/notes/biology-t4/4.3-proteins.md": {
-    "mtime": 1794706482.7030802,
-    "seen": 1794709467.3600242,
-    "ast_hash": "3976b9100c8580f3d9383ee44b19a45d",
+    "mtime": 1794715894.2350614,
+    "seen": 1794881027.6488152,
+    "ast_hash": "a6a1b85c8a2c7415818b234edce3d810",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/biology-t4/4.4-lipids.md": {
@@ -5868,117 +5868,1137 @@
     "semantic_hash": ""
   },
   "frontend/public/images/bio-10-2-1.svg": {
-    "mtime": 1794709553.533946,
-    "seen": 1794709615.6410108,
+    "mtime": 1794717176.3152342,
+    "seen": 1794881027.726049,
     "ast_hash": "63d1f904795829cd40302fb77c2638f5",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-12-3-1.svg": {
-    "mtime": 1794709553.5415728,
-    "seen": 1794709615.6410122,
-    "ast_hash": "83adf12794f335fd6a09e9584539d19d",
+    "mtime": 1794717176.3201082,
+    "seen": 1794881027.726057,
+    "ast_hash": "f913002732400f8aa519eafa51d35c5c",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-13-2-1.svg": {
-    "mtime": 1794709553.5477104,
-    "seen": 1794709615.6410136,
-    "ast_hash": "cacb71216e65c82cf158179c330f262e",
+    "mtime": 1794717176.3201082,
+    "seen": 1794881027.7260642,
+    "ast_hash": "ae87e51812023ead7ac623c12a7ad6d5",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-15-2-1.svg": {
-    "mtime": 1794709553.5576224,
-    "seen": 1794709615.6410146,
+    "mtime": 1794717176.3340454,
+    "seen": 1794881027.7260706,
     "ast_hash": "65cc5ca9aabc8b9291daefac4f3bb463",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-15-3-1.svg": {
-    "mtime": 1794709553.5576224,
-    "seen": 1794709615.6410158,
+    "mtime": 1794717176.3340454,
+    "seen": 1794881027.726077,
     "ast_hash": "928a119b4160f7f3abc31b5de9a41b63",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-2-1-1.svg": {
-    "mtime": 1794709553.4458575,
-    "seen": 1794709615.6410172,
-    "ast_hash": "607bbe1c2ca83bba235d69ea69c5697a",
+    "mtime": 1794717176.2172532,
+    "seen": 1794881027.726084,
+    "ast_hash": "3034823a34a5477d18d8393d63f4516b",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-3-1-1.svg": {
-    "mtime": 1794709553.4619884,
-    "seen": 1794709615.6410182,
+    "mtime": 1794717176.2271438,
+    "seen": 1794881027.7260902,
     "ast_hash": "ccedd029fd0f19f7539bd9411d68b108",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-3-2-1.svg": {
-    "mtime": 1794709553.476506,
-    "seen": 1794709615.641019,
+    "mtime": 1794717176.2410285,
+    "seen": 1794881027.726099,
     "ast_hash": "7729fa45d159835446ba74df29c2a8ab",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-4-2-1.svg": {
-    "mtime": 1794709553.4780147,
-    "seen": 1794709615.6410203,
+    "mtime": 1794717176.2506473,
+    "seen": 1794881027.7261047,
     "ast_hash": "4afb9bb2990fbaa4c1347cd59f4d19fb",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-5-2-1.svg": {
-    "mtime": 1794709553.4780147,
-    "seen": 1794709615.6410217,
+    "mtime": 1794717176.2590508,
+    "seen": 1794881027.7261126,
     "ast_hash": "ca5d9c2ac0f058114e51ea1aeaacb150",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-6-2-1.svg": {
-    "mtime": 1794709553.4940019,
-    "seen": 1794709615.641023,
+    "mtime": 1794717176.2656605,
+    "seen": 1794881027.7261195,
     "ast_hash": "c0fbf05d6252fd2601b17190ff9ed2c0",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-6-3-1.svg": {
-    "mtime": 1794709553.4940019,
-    "seen": 1794709615.6410244,
+    "mtime": 1794717176.2714598,
+    "seen": 1794881027.7261257,
     "ast_hash": "b5fed9af9a1cfc059fec6e017de4cf0a",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-7-2-1.svg": {
-    "mtime": 1794709553.4940019,
-    "seen": 1794709615.6410253,
+    "mtime": 1794717176.278518,
+    "seen": 1794881027.726132,
     "ast_hash": "7820d62a8271bdf0f0b1beaf9dcbfc35",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-7-3-1.svg": {
-    "mtime": 1794709553.5096538,
-    "seen": 1794709615.6410263,
+    "mtime": 1794717176.2854092,
+    "seen": 1794881027.7261405,
     "ast_hash": "8f694c4ae9bb974ad1c2dcd56cae4bf9",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-8-2-1.svg": {
-    "mtime": 1794709553.5146654,
-    "seen": 1794709615.6410272,
+    "mtime": 1794717176.2923238,
+    "seen": 1794881027.7261462,
     "ast_hash": "8e0f17ecc64fc608933d66639b4c3e53",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-8-3-1.svg": {
-    "mtime": 1794709553.521971,
-    "seen": 1794709615.6410286,
+    "mtime": 1794717176.3008578,
+    "seen": 1794881027.7261531,
     "ast_hash": "2f35ca5da764745d99eb83879a3a5eee",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-9-1-1.svg": {
-    "mtime": 1794709553.5274937,
-    "seen": 1794709615.6410298,
-    "ast_hash": "3cb84ae051a821e634381d569786c029",
+    "mtime": 1794717176.305298,
+    "seen": 1794881027.726161,
+    "ast_hash": "c2f66b911ad4baa0f87442f1df28f612",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-9-3-1.svg": {
-    "mtime": 1794709553.533946,
-    "seen": 1794709615.641031,
+    "mtime": 1794717176.3104038,
+    "seen": 1794881027.726169,
     "ast_hash": "04f5409397cc17c8ea29e00d5359b869",
     "semantic_hash": ""
   },
+  "brand/work/build_lockups.py": {
+    "mtime": 1794880781.0071905,
+    "seen": 1794881027.6084156,
+    "ast_hash": "c1195f04b6321cb7992e9b6341b7d2f6",
+    "semantic_hash": ""
+  },
+  "brand/work/export_png.mjs": {
+    "mtime": 1794879058.4854999,
+    "seen": 1794881027.6084278,
+    "ast_hash": "47f52966bdf9f4ce430adb797b08b236",
+    "semantic_hash": ""
+  },
+  "brand/work/make_variants.py": {
+    "mtime": 1794877996.3839204,
+    "seen": 1794881027.6084337,
+    "ast_hash": "56f896f952caddb73ec5637e40c796e4",
+    "semantic_hash": ""
+  },
+  "brand/work/make_wordmark.py": {
+    "mtime": 1794877570.6432865,
+    "seen": 1794881027.6084373,
+    "ast_hash": "2f42951de386dc5a8beae77e0e5958ee",
+    "semantic_hash": ""
+  },
+  "brand/work/outline_text.py": {
+    "mtime": 1794877562.984091,
+    "seen": 1794881027.608441,
+    "ast_hash": "ac150bab4eeaa8bfa4fc29d2cd051b1f",
+    "semantic_hash": ""
+  },
+  "brand/work/wordmark.json": {
+    "mtime": 1794877575.4395385,
+    "seen": 1794881027.6084445,
+    "ast_hash": "fa33185cfac2aa2c2b0e43238742376c",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ChallengeButton.jsx": {
+    "mtime": 1794801611.3301654,
+    "seen": 1794881027.6099095,
+    "ast_hash": "6efcbce51d180650dd52c13021e045c6",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/MathText.jsx": {
+    "mtime": 1794807932.2972538,
+    "seen": 1794881027.6125453,
+    "ast_hash": "12e1f0f68ced0e1a4a3efb19267b0168",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/NewChallenge.jsx": {
+    "mtime": 1794806711.4387672,
+    "seen": 1794881027.6125576,
+    "ast_hash": "37111fd60680d7a5b1990bc03a2a1e9c",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui/analysis-charts.jsx": {
+    "mtime": 1794877708.4638371,
+    "seen": 1794881027.6150446,
+    "ast_hash": "c2285153db5680d928bc922ee70a8850",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui/mark-dial.jsx": {
+    "mtime": 1794802777.3086312,
+    "seen": 1794881027.6154795,
+    "ast_hash": "0337f43720efe1da42b8711949efc064",
+    "semantic_hash": ""
+  },
+  "frontend/src/components/ui/not-configured.jsx": {
+    "mtime": 1794796134.8039868,
+    "seen": 1794881027.6154861,
+    "ast_hash": "fcecae65f6fba6666e651dfed3f3a877",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/account.js": {
+    "mtime": 1794812715.232293,
+    "seen": 1794881027.6213052,
+    "ast_hash": "fb91b1e470f8eeb281b488c8bae06043",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/admin.js": {
+    "mtime": 1794803972.250756,
+    "seen": 1794881027.6213098,
+    "ast_hash": "199d9a0a86df08b5cf0391983557e518",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/challenge.js": {
+    "mtime": 1794804789.4672375,
+    "seen": 1794881027.6216412,
+    "ast_hash": "061299cf5d5dc78702c9f9f35e752e5b",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/challenge.test.js": {
+    "mtime": 1794804949.483068,
+    "seen": 1794881027.6216455,
+    "ast_hash": "1bff216355fe38ad028929df6e820db0",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/dial.js": {
+    "mtime": 1794802420.521087,
+    "seen": 1794881027.6216536,
+    "ast_hash": "4f7e5eef3f7f111ba21fa7944d0a6460",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/dial.test.js": {
+    "mtime": 1794802420.575592,
+    "seen": 1794881027.6216567,
+    "ast_hash": "9ed077aa18a5c0b5ea1a338689e614f6",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/katex-text.js": {
+    "mtime": 1794807879.0066235,
+    "seen": 1794881027.6222847,
+    "ast_hash": "17ec561fd3b510c202cb664eb9394942",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/katex-text.test.js": {
+    "mtime": 1794807985.6221611,
+    "seen": 1794881027.6222882,
+    "ast_hash": "e8adaa0a4fbd6399339e70a1da52b55a",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/password.js": {
+    "mtime": 1794811073.0169272,
+    "seen": 1794881027.6231744,
+    "ast_hash": "eb8a932d1860270cabf1efd29dc69972",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/password.test.js": {
+    "mtime": 1794811088.8230147,
+    "seen": 1794881027.6231797,
+    "ast_hash": "d5b4fa1309f29552f2606b28595ad979",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/scoring.js": {
+    "mtime": 1794809869.338461,
+    "seen": 1794881027.6241052,
+    "ast_hash": "dfb9fa4faf18bb441069ce5f879c6d93",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/scoring.test.js": {
+    "mtime": 1794795821.3442683,
+    "seen": 1794881027.6241083,
+    "ast_hash": "85c9a076066dc27ce625f2ccdbea964a",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/study.js": {
+    "mtime": 1794800669.4211898,
+    "seen": 1794881027.6248908,
+    "ast_hash": "54c5fe04c2e1f62376df0c7ea26629ce",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/study.test.js": {
+    "mtime": 1794800556.9342163,
+    "seen": 1794881027.6248958,
+    "ast_hash": "65f91ed8eed64057860afd577f0d73ac",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/supabase.js": {
+    "mtime": 1794798799.685991,
+    "seen": 1794881027.6248991,
+    "ast_hash": "27682926433c872c5c35225c65b0fc07",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/username.js": {
+    "mtime": 1794800614.8852303,
+    "seen": 1794881027.6257865,
+    "ast_hash": "15e3a60034ddc3f514f7901166c0ad38",
+    "semantic_hash": ""
+  },
+  "frontend/src/lib/username.test.js": {
+    "mtime": 1794800614.890934,
+    "seen": 1794881027.62579,
+    "ast_hash": "3673a03b51552533dd9411c797790a00",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Account.jsx": {
+    "mtime": 1794812022.3699687,
+    "seen": 1794881027.625798,
+    "ast_hash": "dc548dccf18e2283735d5cb96c0beab5",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Admin.jsx": {
+    "mtime": 1794807072.5460167,
+    "seen": 1794881027.6258013,
+    "ast_hash": "f624d70b7d12e3dc54fc2332135ad866",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Analysis.jsx": {
+    "mtime": 1794809799.899539,
+    "seen": 1794881027.625805,
+    "ast_hash": "dd64fa3501f3f39e5b0d243d9d8f6952",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Challenges.jsx": {
+    "mtime": 1794808292.7768416,
+    "seen": 1794881027.6258113,
+    "ast_hash": "36909232e8be21a4e040ec3ecae00b0c",
+    "semantic_hash": ""
+  },
+  "frontend/src/pages/Community.jsx": {
+    "mtime": 1794809117.0118685,
+    "seen": 1794881027.6258194,
+    "ast_hash": "1960d58b891c0f32b38ed9ded48a627c",
+    "semantic_hash": ""
+  },
+  "brand/brand-board.html": {
+    "mtime": 1794880591.5707068,
+    "seen": 1794881027.631524,
+    "ast_hash": "c2fd04e089b084460a22c9d57c14318e",
+    "semantic_hash": ""
+  },
+  "brand/brand-guidelines.md": {
+    "mtime": 1794880884.561205,
+    "seen": 1794881027.6315284,
+    "ast_hash": "6c427159451405104b4ddb3f0048de03",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/1.1-fields-and-careers-in-biology.md": {
+    "mtime": 1794717068.81048,
+    "seen": 1794881027.637251,
+    "ast_hash": "e5a1645eb83c3e568890db965a6ba74f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/1.2-safety-and-rules-in-biology-laboratory.md": {
+    "mtime": 1794717086.565151,
+    "seen": 1794881027.637256,
+    "ast_hash": "04cbee69ad94c40ce8008ed53706ccfa",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/1.3-communicating-in-biology.md": {
+    "mtime": 1794710919.4961271,
+    "seen": 1794881027.637259,
+    "ast_hash": "b2a6b8898941036c5ee5984a1af5eb71",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/1.4-scientific-investigation-in-biology.md": {
+    "mtime": 1794717089.8565974,
+    "seen": 1794881027.637262,
+    "ast_hash": "21c7f3c709918c6a7f49f8c2ede59d19",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/10.1-types-of-circulatory-system.md": {
+    "mtime": 1794717145.817908,
+    "seen": 1794881027.637265,
+    "ast_hash": "e89754041e419e846c6d919f9e6abe01",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/10.2-circulatory-system-of-humans.md": {
+    "mtime": 1794712336.1647048,
+    "seen": 1794881027.637267,
+    "ast_hash": "003a0fc46d392a94ea0541acbaa3c2e5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/10.3-mechanism-of-heartbeat.md": {
+    "mtime": 1794712356.8547533,
+    "seen": 1794881027.6372695,
+    "ast_hash": "5cbe8881b56a3af6d0d95819d9a49812",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/10.4-mechanism-of-blood-clotting.md": {
+    "mtime": 1794712373.754796,
+    "seen": 1794881027.637272,
+    "ast_hash": "24d3503f16d5f1357a44982b6d39af66",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/10.5-blood-groups-of-humans.md": {
+    "mtime": 1794712397.3111608,
+    "seen": 1794881027.6372747,
+    "ast_hash": "43556f65e3d1c1f1ec5e0c28931a5e68",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/10.6-health-issues-related-to-the-human-circulatory-system.md": {
+    "mtime": 1794712413.9566529,
+    "seen": 1794881027.6372771,
+    "ast_hash": "42738b41190020863310d0b73be33050",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/10.7-lymphatic-system-of-humans.md": {
+    "mtime": 1794712443.3744273,
+    "seen": 1794881027.6372795,
+    "ast_hash": "c037d0e3fb36ce7ce5cfc2663780a079",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/10.8-health-issues-related-to-the-human-lymphatic-system.md": {
+    "mtime": 1794712454.9720178,
+    "seen": 1794881027.637282,
+    "ast_hash": "c4f18606e32ff50b493159980ab4088e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/11.1-body-defence.md": {
+    "mtime": 1794712490.025141,
+    "seen": 1794881027.6372836,
+    "ast_hash": "7a270a80c5d2f1a20357bf715ecfd30e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/11.2-actions-of-antibodies.md": {
+    "mtime": 1794712505.1203249,
+    "seen": 1794881027.637286,
+    "ast_hash": "a4dc4f1e8ed397b926c6eaf494ef987c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/11.3-types-of-immunity.md": {
+    "mtime": 1794712521.7874062,
+    "seen": 1794881027.637288,
+    "ast_hash": "d2997565cdc7bef687902f28236c0b3b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/11.4-health-issues-related-to-immunity.md": {
+    "mtime": 1794712539.3280914,
+    "seen": 1794881027.6372902,
+    "ast_hash": "8a3ec8f346b838a9a2a1c6ec1db234aa",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/12.1-coordination-and-response.md": {
+    "mtime": 1794712567.8958678,
+    "seen": 1794881027.637293,
+    "ast_hash": "3372d8783654f2c6f8399fe4c9329665",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/12.2-nervous-system.md": {
+    "mtime": 1794712590.5332148,
+    "seen": 1794881027.637295,
+    "ast_hash": "2de8338e0f043d129d1748a8a468e35e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/12.3-neurones-and-synapse.md": {
+    "mtime": 1794712619.5087886,
+    "seen": 1794881027.6372974,
+    "ast_hash": "a026cf4d6d1390f6c0b04868097945ce",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/12.4-voluntary-and-involuntary-actions.md": {
+    "mtime": 1794717149.0346828,
+    "seen": 1794881027.6372995,
+    "ast_hash": "ab19273aaf709316fa34d7430609bdec",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/12.5-health-issues-related-to-the-nervous-system.md": {
+    "mtime": 1794717158.453946,
+    "seen": 1794881027.6373017,
+    "ast_hash": "7fe20b6056c979f93bf349058a89320c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/12.6-the-endocrine-system.md": {
+    "mtime": 1794712688.2028315,
+    "seen": 1794881027.6373038,
+    "ast_hash": "4df5517c253e5e26482fc1359c623a98",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/12.7-health-issues-related-to-the-endocrine-system.md": {
+    "mtime": 1794717162.1496856,
+    "seen": 1794881027.637306,
+    "ast_hash": "e593a6b7fbc2963af47c4efe58597ef0",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/13.1-homeostasis.md": {
+    "mtime": 1794712749.1336827,
+    "seen": 1794881027.6373081,
+    "ast_hash": "d837c29ddb9a05ce956894466e60cb36",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/13.2-the-urinary-system.md": {
+    "mtime": 1794712789.488031,
+    "seen": 1794881027.6373103,
+    "ast_hash": "a5a745abe896908b234a201cac1c8ab1",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/13.3-health-issues-related-to-the-urinary-system.md": {
+    "mtime": 1794712797.8745615,
+    "seen": 1794881027.6373122,
+    "ast_hash": "fbaea4bfac512f6235135534b0294657",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/14.1-types-of-skeleton.md": {
+    "mtime": 1794712846.309122,
+    "seen": 1794881027.6373143,
+    "ast_hash": "85415f33ef5114ddcab93bb88f73d77d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/14.2-musculoskeletal-system-of-humans.md": {
+    "mtime": 1794712878.0662613,
+    "seen": 1794881027.6373167,
+    "ast_hash": "d551f8e389ce59add55f4918c3d3807f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/14.3-movement-and-locomotion.md": {
+    "mtime": 1794717153.9474132,
+    "seen": 1794881027.6373186,
+    "ast_hash": "c6837672b20f5af1c07f89dd78ea6050",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/14.4-health-issues-related-to-the-human-musculoskeletal-system.md": {
+    "mtime": 1794712917.784522,
+    "seen": 1794881027.6373208,
+    "ast_hash": "21ce42620ebd203e2b78037bee30830d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/15.1-reproductive-system-of-humans.md": {
+    "mtime": 1794712933.6638844,
+    "seen": 1794881027.637323,
+    "ast_hash": "8de578d5359083505dfd59abd5c6feef",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/15.2-gametogenesis-in-humans.md": {
+    "mtime": 1794712967.4036467,
+    "seen": 1794881027.6373253,
+    "ast_hash": "b7a74efc0890612b03456f675897993e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/15.3-menstrual-cycle.md": {
+    "mtime": 1794713009.2378192,
+    "seen": 1794881027.6373274,
+    "ast_hash": "b316e4e08cdfd81285f3bc825f54a35c",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/15.4-development-of-human-foetus.md": {
+    "mtime": 1794715884.864384,
+    "seen": 1794881027.6373296,
+    "ast_hash": "82e33cd398e5bae8830a1e1c7f9cecb6",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/15.5-formation-of-twins.md": {
+    "mtime": 1794713060.6201413,
+    "seen": 1794881027.637332,
+    "ast_hash": "d7fa198fb346788ba25115de691d9fc2",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/15.6-health-issues-related-to-the-human-reproductive-system.md": {
+    "mtime": 1794713067.289531,
+    "seen": 1794881027.6373348,
+    "ast_hash": "2e429bd4d36ca9cbaed835384946a2ab",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/15.7-growth-in-humans-and-animals.md": {
+    "mtime": 1794713099.7542887,
+    "seen": 1794881027.637337,
+    "ast_hash": "3d6ddd4840c575751a036ff83d4cf33f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/2.1-cell-structure-and-function.md": {
+    "mtime": 1794717093.1441426,
+    "seen": 1794881027.6373396,
+    "ast_hash": "29747b37c7f7d26bd9d40d1648e06dea",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/2.2-living-processes-in-unicellular-organisms.md": {
+    "mtime": 1794711499.7931592,
+    "seen": 1794881027.6373422,
+    "ast_hash": "9c419564a1cf4e8180dd207a3f387b27",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/2.3-living-processes-in-multicellular-organisms.md": {
+    "mtime": 1794711520.7080977,
+    "seen": 1794881027.637345,
+    "ast_hash": "20f375c109dc454d6df2c682aea5ebcd",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/2.4-levels-of-organisation-in-multicellular-organisms.md": {
+    "mtime": 1794717102.2695048,
+    "seen": 1794881027.6373487,
+    "ast_hash": "60ad7fd691583580939d30be8c1818da",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/3.1-structure-of-plasma-membrane.md": {
+    "mtime": 1794715894.2350614,
+    "seen": 1794881027.6373522,
+    "ast_hash": "c7a22b02212241c894551d8011c42ee5",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/3.2-concept-of-movement-of-substances-across-a-plasma-membrane.md": {
+    "mtime": 1794717112.9422438,
+    "seen": 1794881027.6373546,
+    "ast_hash": "7a8ea292ba22587cc54203538dd84d98",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/3.3-movement-of-substances-across-a-plasma-membrane-in-living-organisms.md": {
+    "mtime": 1794717124.4999363,
+    "seen": 1794881027.6373568,
+    "ast_hash": "392c7d33afd0345092982a3df97b82d1",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/3.4-movement-of-substances-across-a-plasma-membrane-and-its-application-in-daily-life.md": {
+    "mtime": 1794711598.6791022,
+    "seen": 1794881027.6373587,
+    "ast_hash": "8439d9ed174449dcca92dcebf3f3772b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/4.1-water.md": {
+    "mtime": 1794711640.5933473,
+    "seen": 1794881027.6373608,
+    "ast_hash": "b20116c5831f81836e16930fd652e96e",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/4.2-carbohydrates.md": {
+    "mtime": 1794711656.0646944,
+    "seen": 1794881027.6373627,
+    "ast_hash": "a70d177edcd43234be7bab48ecd6e467",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/4.3-proteins.md": {
+    "mtime": 1794715894.246612,
+    "seen": 1794881027.637365,
+    "ast_hash": "d2585bd484e6e78b52aba35646977f0b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/4.4-lipids.md": {
+    "mtime": 1794711685.6186123,
+    "seen": 1794881027.6373672,
+    "ast_hash": "14e75d9d64b078eaf0f484390e800b73",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/4.5-nucleic-acids.md": {
+    "mtime": 1794711700.9288461,
+    "seen": 1794881027.6373692,
+    "ast_hash": "3d5d3e3b1f3616db4f498b6d658ffa48",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/5.1-metabolism.md": {
+    "mtime": 1794711714.422777,
+    "seen": 1794881027.6373713,
+    "ast_hash": "6885202b6a3a13f63583bfcd6701c80d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/5.2-enzymes.md": {
+    "mtime": 1794717104.7401989,
+    "seen": 1794881027.6373734,
+    "ast_hash": "710b9e2025991b0f13cc2d9bb5b3c7e7",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/5.3-application-of-enzymes-in-daily-life.md": {
+    "mtime": 1794711755.5642347,
+    "seen": 1794881027.6373756,
+    "ast_hash": "70239361220b9fd8f0df4a2b243a93f9",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/6.1-cell-division.md": {
+    "mtime": 1794711968.9530022,
+    "seen": 1794881027.637378,
+    "ast_hash": "2f0f280b4af8810dc1f3f472bc96e659",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/6.2-cell-cycle-and-mitosis.md": {
+    "mtime": 1794717107.9078398,
+    "seen": 1794881027.6373804,
+    "ast_hash": "3d6ee0253cd86679918bbc2206d0415d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/6.3-meiosis.md": {
+    "mtime": 1794712007.562157,
+    "seen": 1794881027.6373825,
+    "ast_hash": "b5e1cf2a2494d41db600be093de23f76",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/6.4-issues-of-cell-division-on-human-health.md": {
+    "mtime": 1794712018.6297572,
+    "seen": 1794881027.6373844,
+    "ast_hash": "7049cd0e4265d991f5866b6ee7421578",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/7.1-energy-production-through-cellular-respiration.md": {
+    "mtime": 1794712030.8125973,
+    "seen": 1794881027.6373863,
+    "ast_hash": "32caba0bb995a90957c98c73907df9fb",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/7.2-aerobic-respiration.md": {
+    "mtime": 1794712048.5235667,
+    "seen": 1794881027.637388,
+    "ast_hash": "4717d6696771cd6938cd010dc6996e2d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/7.3-fermentation.md": {
+    "mtime": 1794717130.1672566,
+    "seen": 1794881027.6373906,
+    "ast_hash": "569434493cde7ebc02f1a30de779cc67",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/8.1-types-of-respiratory-system.md": {
+    "mtime": 1794717134.6342752,
+    "seen": 1794881027.6373925,
+    "ast_hash": "82a50ff56256af819a24e0fb6b5c736f",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/8.2-mechanisms-of-breathing.md": {
+    "mtime": 1794712102.4585383,
+    "seen": 1794881027.6373947,
+    "ast_hash": "8d4bafa0436b6921617e929b1009d83d",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/8.3-gaseous-exchange-in-humans.md": {
+    "mtime": 1794712117.235444,
+    "seen": 1794881027.6373966,
+    "ast_hash": "cedd420d742600bb5a3b324b8b211e88",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/8.4-health-issues-related-to-the-human-respiratory-system.md": {
+    "mtime": 1794712130.5960138,
+    "seen": 1794881027.6373987,
+    "ast_hash": "9572bcb1160b6c2fdf9d9de00c2b4d7b",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/9.1-digestive-system.md": {
+    "mtime": 1794712147.7661674,
+    "seen": 1794881027.6374006,
+    "ast_hash": "110df62722a896cf9c294c719d556979",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/9.2-digestion.md": {
+    "mtime": 1794717139.4882283,
+    "seen": 1794881027.6374025,
+    "ast_hash": "69ae2288a4210bc9e892ed49d5e15c16",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/9.3-absorption.md": {
+    "mtime": 1794712180.1101274,
+    "seen": 1794881027.6374047,
+    "ast_hash": "856317efa7fc8a4cdcf163f10081cd17",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/9.4-assimilation.md": {
+    "mtime": 1794712195.692019,
+    "seen": 1794881027.637407,
+    "ast_hash": "1147fc36ed7da71604381eade4940239",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/9.5-defaecation.md": {
+    "mtime": 1794712243.9076514,
+    "seen": 1794881027.637409,
+    "ast_hash": "f923d910a96545ba59dab1bff9a68657",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/9.6-balanced-diet.md": {
+    "mtime": 1794717142.7361639,
+    "seen": 1794881027.6374109,
+    "ast_hash": "415312edb5bd11bd9db2f7d20f386132",
+    "semantic_hash": ""
+  },
+  "frontend/src/content/notes/biology-t4-bm/9.7-health-issues-related-to-the-digestive-system-and-eating-habits.md": {
+    "mtime": 1794712279.7398558,
+    "seen": 1794881027.6374125,
+    "ast_hash": "4bb16874be192d12c3a840ed232b1795",
+    "semantic_hash": ""
+  },
+  "brand/brand-board.png": {
+    "mtime": 1794880839.83909,
+    "seen": 1794881027.721208,
+    "ast_hash": "054c133ce56ccfc1a57622ff4e1d5efb",
+    "semantic_hash": ""
+  },
+  "brand/png/favicon-180.png": {
+    "mtime": 1794880804.8494313,
+    "seen": 1794881027.7212117,
+    "ast_hash": "f04983905f29d82d71503a3598fe8fcc",
+    "semantic_hash": ""
+  },
+  "brand/png/favicon-32.png": {
+    "mtime": 1794880804.5701852,
+    "seen": 1794881027.721214,
+    "ast_hash": "1b5b46e2501a4088b92a24317d1dcc37",
+    "semantic_hash": ""
+  },
+  "brand/png/icon-180.png": {
+    "mtime": 1794880803.9949303,
+    "seen": 1794881027.721216,
+    "ast_hash": "0b797c87e655ed5d8b084fd7cfeefebb",
+    "semantic_hash": ""
+  },
+  "brand/png/icon-512.png": {
+    "mtime": 1794880804.2891302,
+    "seen": 1794881027.7212188,
+    "ast_hash": "0c6ebc94b5013065fa1c6ffc5307e52d",
+    "semantic_hash": ""
+  },
+  "brand/png/logo-horizontal-reversed.png": {
+    "mtime": 1794880805.4524868,
+    "seen": 1794881027.721222,
+    "ast_hash": "fc1085c401a966012d74eb493d4d90ba",
+    "semantic_hash": ""
+  },
+  "brand/png/logo-horizontal.png": {
+    "mtime": 1794880805.1608856,
+    "seen": 1794881027.7212248,
+    "ast_hash": "c9b12c699098bc64ee6bd938ccdf5ea6",
+    "semantic_hash": ""
+  },
+  "brand/png/logo-stacked-reversed.png": {
+    "mtime": 1794880806.0768492,
+    "seen": 1794881027.721228,
+    "ast_hash": "65d1a1b544dbe38a64665265fe25f413",
+    "semantic_hash": ""
+  },
+  "brand/png/logo-stacked.png": {
+    "mtime": 1794880805.748597,
+    "seen": 1794881027.7212307,
+    "ast_hash": "a857b512a4dea3032a05e67ce4cf3ecc",
+    "semantic_hash": ""
+  },
+  "brand/png/symbol-color-256.png": {
+    "mtime": 1794880803.1588666,
+    "seen": 1794881027.721233,
+    "ast_hash": "85821b21a30133fd167285de12e97eaf",
+    "semantic_hash": ""
+  },
+  "brand/png/symbol-color-512.png": {
+    "mtime": 1794880803.4431357,
+    "seen": 1794881027.7212355,
+    "ast_hash": "ede65951a31ba0e2b5eb3871ceea7128",
+    "semantic_hash": ""
+  },
+  "brand/png/symbol-reversed.png": {
+    "mtime": 1794880803.7166402,
+    "seen": 1794881027.7212377,
+    "ast_hash": "b23c76518a4fce1b0460c4c7fd94f47e",
+    "semantic_hash": ""
+  },
+  "brand/png/wordmark.png": {
+    "mtime": 1794880806.3929887,
+    "seen": 1794881027.7212408,
+    "ast_hash": "ed1229f69d53489b8179d4dd4b55b9d5",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-favicon.svg": {
+    "mtime": 1794880231.599663,
+    "seen": 1794881027.7212439,
+    "ast_hash": "63ead959783296c1b44c6bba6cb293ff",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-icon.svg": {
+    "mtime": 1794880231.5637329,
+    "seen": 1794881027.7212465,
+    "ast_hash": "13250428194085728b5a9d72f1ddea2f",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-logo-horizontal-black.svg": {
+    "mtime": 1794880802.301271,
+    "seen": 1794881027.721249,
+    "ast_hash": "a78b2d75b37e5e21575e04475399e6ae",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-logo-horizontal-mono-blue.svg": {
+    "mtime": 1794880802.3029184,
+    "seen": 1794881027.7212517,
+    "ast_hash": "56e0adbfd9dcefa5840ed02983e707c2",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-logo-horizontal-reversed.svg": {
+    "mtime": 1794880802.301911,
+    "seen": 1794881027.7212543,
+    "ast_hash": "520a3aceb4ab4fba236a8e328d0e9443",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-logo-horizontal.svg": {
+    "mtime": 1794880802.2210271,
+    "seen": 1794881027.721257,
+    "ast_hash": "96a945449fb3b6b59d7976a5f4a516f1",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-logo-stacked-black.svg": {
+    "mtime": 1794880802.3138547,
+    "seen": 1794881027.7212594,
+    "ast_hash": "6ab3cfe4e77fb3d5f111b58036454806",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-logo-stacked-mono-blue.svg": {
+    "mtime": 1794880802.314849,
+    "seen": 1794881027.7212613,
+    "ast_hash": "25af82bcec27f35882fce26b29abff33",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-logo-stacked-reversed.svg": {
+    "mtime": 1794880802.3138547,
+    "seen": 1794881027.7212632,
+    "ast_hash": "7ffef67ed2d4c510318d5ace68f3c26d",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-logo-stacked.svg": {
+    "mtime": 1794880802.2210271,
+    "seen": 1794881027.7212663,
+    "ast_hash": "852daaf07a7b21cfa91a84a9f7a4c78d",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-symbol-black.svg": {
+    "mtime": 1794880802.2934623,
+    "seen": 1794881027.721269,
+    "ast_hash": "1d7adbfe1819537699f9c80d65b245be",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-symbol-color.svg": {
+    "mtime": 1794880231.5241625,
+    "seen": 1794881027.7212715,
+    "ast_hash": "c2c63051d2c0fcbf5a5bfca618a235c5",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-symbol-mono-blue.svg": {
+    "mtime": 1794880802.2934623,
+    "seen": 1794881027.7212741,
+    "ast_hash": "e0fa64dae4166678544aa63e24a758b8",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-symbol-reversed.svg": {
+    "mtime": 1794880802.2934623,
+    "seen": 1794881027.7212765,
+    "ast_hash": "1536fff554bc4f1409f6a23e5b5c0320",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-wordmark-black.svg": {
+    "mtime": 1794880802.3257723,
+    "seen": 1794881027.7212787,
+    "ast_hash": "4e404648394992a95ff7b8d92aeb00b4",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-wordmark-mono-blue.svg": {
+    "mtime": 1794880802.326888,
+    "seen": 1794881027.7212813,
+    "ast_hash": "e2a938bac2d827401235679c59a0fd44",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-wordmark-reversed.svg": {
+    "mtime": 1794880802.3257723,
+    "seen": 1794881027.7212846,
+    "ast_hash": "8adf67849aa43932e8d70eba7255f339",
+    "semantic_hash": ""
+  },
+  "brand/svg/save-my-spm-wordmark.svg": {
+    "mtime": 1794880802.222221,
+    "seen": 1794881027.7212873,
+    "ast_hash": "61e7f58418f7fc8286d541f2308902e6",
+    "semantic_hash": ""
+  },
+  "brand/work/wordmark-test.png": {
+    "mtime": 1794877544.4242284,
+    "seen": 1794881027.7212892,
+    "ast_hash": "5d19ccf61b166fd3b603e3e2a4866db4",
+    "semantic_hash": ""
+  },
+  "brand/work/wordmark-test.svg": {
+    "mtime": 1794877575.569363,
+    "seen": 1794881027.7212915,
+    "ast_hash": "2e42b3d4a22c39c165c43d28d4c13b0c",
+    "semantic_hash": ""
+  },
+  "brand/work/wordmark-underline.png": {
+    "mtime": 1794877576.2384715,
+    "seen": 1794881027.7212944,
+    "ast_hash": "1778758b5284fec052d968b9538be8c5",
+    "semantic_hash": ""
+  },
+  "brand/work/wordmark-underline.svg": {
+    "mtime": 1794877575.569363,
+    "seen": 1794881027.7212975,
+    "ast_hash": "5d720abfd68dd9150ad9272cc9aa9f3a",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/catalogue.png": {
+    "mtime": 1794880572.1809847,
+    "seen": 1794881027.7213008,
+    "ast_hash": "704eff0611d77132c918a2f103e7e255",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/hero-dark.png": {
+    "mtime": 1794880938.058422,
+    "seen": 1794881027.7213027,
+    "ast_hash": "a07b6117aac0dbb73b911d462b3e3a28",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/hero-flashcards.png": {
+    "mtime": 1794880903.9078183,
+    "seen": 1794881027.7213056,
+    "ast_hash": "64e707f8732b390764e8d1af56fbe93d",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/hero-mobile-flash.png": {
+    "mtime": 1794880923.4986465,
+    "seen": 1794881027.7213085,
+    "ast_hash": "a4a8e8f5f27211882154e3da554399f9",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/hero-notes.png": {
+    "mtime": 1794880889.682738,
+    "seen": 1794881027.721312,
+    "ast_hash": "d67c782e4cd3547abc559f50a6770998",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/hero-practice.png": {
+    "mtime": 1794880890.5343344,
+    "seen": 1794881027.7213147,
+    "ast_hash": "8fdc00a3ae4c7ffb924ea6a962217c96",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/inside-practice.png": {
+    "mtime": 1794880905.7283924,
+    "seen": 1794881027.7213168,
+    "ast_hash": "030aa2c1d829ac95e2cb489257e9acb5",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/inside.png": {
+    "mtime": 1794880573.685076,
+    "seen": 1794881027.721319,
+    "ast_hash": "1a739e6a491f33653d7f1423b6a8e550",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/landing-after.png": {
+    "mtime": 1794880547.112583,
+    "seen": 1794881027.7213209,
+    "ast_hash": "27fc9358bfabad5eb26cc4e6db020589",
+    "semantic_hash": ""
+  },
+  "frontend/.playwright/landing.png": {
+    "mtime": 1794880521.349324,
+    "seen": 1794881027.7213228,
+    "ast_hash": "9f6f32d6da6565b3f05f09b4967e7dec",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-10-2-1-bm.svg": {
+    "mtime": 1794717176.7136388,
+    "seen": 1794881027.7260425,
+    "ast_hash": "6d78c5c8d9352801ebe9ccc321fbcc18",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-12-3-1-bm.svg": {
+    "mtime": 1794717176.7228384,
+    "seen": 1794881027.7260525,
+    "ast_hash": "d95467478f3c9962a6ecb384990dc8b8",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-13-2-1-bm.svg": {
+    "mtime": 1794717176.7303014,
+    "seen": 1794881027.7260604,
+    "ast_hash": "3151625f295938160207b765e2326ac5",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-15-2-1-bm.svg": {
+    "mtime": 1794717176.738893,
+    "seen": 1794881027.7260666,
+    "ast_hash": "19a753c7f32ee3ba70fd314b40ed658c",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-15-3-1-bm.svg": {
+    "mtime": 1794717176.7461553,
+    "seen": 1794881027.7260733,
+    "ast_hash": "42409ddb01d125b2b1d67247a48ea1a1",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-2-1-1-bm.svg": {
+    "mtime": 1794717176.5733738,
+    "seen": 1794881027.72608,
+    "ast_hash": "f73da46f692d04aae275614960e204c0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-3-1-1-bm.svg": {
+    "mtime": 1794717176.5950089,
+    "seen": 1794881027.7260864,
+    "ast_hash": "590dd81e4b7a9c156ff270b7fe80415a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-3-2-1-bm.svg": {
+    "mtime": 1794717176.6082385,
+    "seen": 1794881027.7260935,
+    "ast_hash": "471e9b560b947f086f8cf282adfd8afe",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-4-2-1-bm.svg": {
+    "mtime": 1794717176.635367,
+    "seen": 1794881027.7261012,
+    "ast_hash": "6b034c63e5a739e698144eafe6ef4696",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-5-2-1-bm.svg": {
+    "mtime": 1794717176.6408813,
+    "seen": 1794881027.7261083,
+    "ast_hash": "b769587f067e7925dea9df46246a348a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-6-2-1-bm.svg": {
+    "mtime": 1794717176.6498592,
+    "seen": 1794881027.7261147,
+    "ast_hash": "6cc66cdf7a5cf0e37df7390cdeee512a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-6-3-1-bm.svg": {
+    "mtime": 1794717176.6566105,
+    "seen": 1794881027.726122,
+    "ast_hash": "014d481176ded9d60c828667b13c3466",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-7-2-1-bm.svg": {
+    "mtime": 1794717176.665496,
+    "seen": 1794881027.7261286,
+    "ast_hash": "9bf972ed036c9b69c4c12c6521a4269b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-7-3-1-bm.svg": {
+    "mtime": 1794717176.6742423,
+    "seen": 1794881027.7261353,
+    "ast_hash": "98ca286255fbf864d8df0d2bce867b0b",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-8-2-1-bm.svg": {
+    "mtime": 1794717176.6875052,
+    "seen": 1794881027.726143,
+    "ast_hash": "79fca49f5cd2e7ffdd6801b166861b8e",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-8-3-1-bm.svg": {
+    "mtime": 1794717176.6978767,
+    "seen": 1794881027.7261486,
+    "ast_hash": "e4798ad59eee65c274513b5e4d109b1a",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-9-1-1-bm.svg": {
+    "mtime": 1794717176.7012932,
+    "seen": 1794881027.7261562,
+    "ast_hash": "3e2a08552d63916193c878c8ef7ed6f0",
+    "semantic_hash": ""
+  },
+  "frontend/public/images/bio-9-3-1-bm.svg": {
+    "mtime": 1794717176.7076466,
+    "seen": 1794881027.7261643,
+    "ast_hash": "7e76ff3e44fa0597b94d5d4cc7764b8d",
+    "semantic_hash": ""
+  },
   "frontend/package-lock.json": {
-    "mtime": 1793922869.6274085,
-    "seen": 1794187157.191096,
-    "ast_hash": "e02b1342cad33f4cb919748ec602d9df",
+    "mtime": 1794795834.5305436,
+    "seen": 1794881027.7920735,
+    "ast_hash": "83696bcd825ffac1f74ae46651809968",
     "semantic_hash": ""
   }
 }

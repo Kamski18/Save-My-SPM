@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Check, X, RotateCcw, ClipboardCheck, Target } from 'lucide-react'
 import { useLanguage } from '../lib/hooks'
@@ -244,19 +244,25 @@ export default function QuizResults({
   seconds = null,
 }) {
   const { lang } = useLanguage()
-  const { user } = useAccount()
+  const { ready } = useAccount()
   const graded = questions.some(isMcqQuestion)
   const score = scoreSet(questions, answers)
   const correctCount = score.correct
   const percentage = score.percentage
   const marksDiffer = score.total !== score.count
 
-  // The set is recorded once, when this screen first appears: opening it again
-  // (a re-read of the review) must not resubmit the same answers.
+  // The set is recorded once, when this screen first appears and the account
+  // store has settled: opening it again (a re-read of the review) must not
+  // resubmit the same answers. Waiting for `ready` matters — the results screen
+  // can mount before a stored session is applied, and the set was then dropped
+  // without a trace.
+  const recorded = useRef(false)
   useEffect(() => {
-    if (record && setKey) recordSet({ setKey, setLabel, subject, chapter, topic }, questions, answers)
+    if (!record || !setKey || !ready || recorded.current) return
+    recorded.current = true
+    recordSet({ setKey, setLabel, subject, chapter, topic }, questions, answers)
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [])
+  }, [ready, record, setKey])
 
   const verdict = verdictFor(percentage, lang)
   const perfect = percentage === 100 && questions.length > 0

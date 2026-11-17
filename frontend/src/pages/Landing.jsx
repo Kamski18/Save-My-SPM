@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useGSAP } from '@gsap/react'
 import {
@@ -376,7 +376,35 @@ function PreviewFlashcard({
 
 function HeroPreview() {
   const [tab, setTab] = useState('notes')
+  const tabListRef = useRef(null)
+  const [indicator, setIndicator] = useState(null)
   const chapterPath = `/subject/sejarah/${previewChapter?.slug || ''}`
+
+  // Follow the active label with one underline instead of toggling a border
+  // on each button. Measured after layout so the first paint is already placed.
+  useLayoutEffect(() => {
+    const list = tabListRef.current
+    if (!list) return undefined
+
+    let live = true
+    const place = () => {
+      if (!live) return
+      const active = list.querySelector('[data-active="true"]')
+      if (!active) return
+      const listRect = list.getBoundingClientRect()
+      const rect = active.getBoundingClientRect()
+      setIndicator({ left: rect.left - listRect.left, width: rect.width })
+    }
+
+    place()
+    const observer = new ResizeObserver(place)
+    observer.observe(list)
+    document.fonts?.ready.then(place).catch(() => {})
+    return () => {
+      live = false
+      observer.disconnect()
+    }
+  }, [tab])
 
   return (
     <div
@@ -409,97 +437,104 @@ function HeroPreview() {
         </div>
 
         <div className="p-4 sm:p-5">
-          <div className="flex border-b border-rule dark:border-rule-dark">
-            {[
-              ['notes', COPY.preview.notes],
-              ['practice', COPY.preview.practice],
-              ['flash', COPY.preview.flashcards],
-            ].map(([id, label]) => (
-              <button
-                key={id}
-                type="button"
-                onClick={() => setTab(id)}
-                className={`tap border-b-2 px-3 pb-2 pt-1 text-[11px] font-semibold transition-colors ${
-                  tab === id
-                    ? 'border-school text-graphite dark:border-school-light dark:text-paper'
-                    : 'border-transparent text-graphite-muted hover:text-graphite dark:text-paper/45 dark:hover:text-paper'
-                }`}
-              >
-                {label}
-              </button>
-            ))}
+          <div ref={tabListRef} className="relative">
+            <div className="flex border-b border-rule dark:border-rule-dark">
+              {[
+                ['notes', COPY.preview.notes],
+                ['practice', COPY.preview.practice],
+                ['flash', COPY.preview.flashcards],
+              ].map(([id, label]) => (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => setTab(id)}
+                  data-active={tab === id}
+                  className={`tap px-3 pb-2 pt-1 text-[11px] font-semibold transition-colors ${
+                    tab === id
+                      ? 'text-graphite dark:text-paper'
+                      : 'text-graphite-muted hover:text-graphite dark:text-paper/45 dark:hover:text-paper'
+                  }`}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            {indicator && (
+              <span
+                aria-hidden="true"
+                className="preview-tab-indicator bg-school dark:bg-school-light"
+                style={{
+                  width: indicator.width,
+                  transform: `translateX(${indicator.left}px)`,
+                }}
+              />
+            )}
           </div>
 
-          <div className="mt-4 min-h-[230px]">
-            {tab === 'notes' && (
-              <div className="panel-in">
-                <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
-                  {COPY.preview.notes} · {previewTopic.title}
-                </div>
-                <h3 className="mt-2 font-serif text-[1.55rem] leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
-                  {previewChapter?.title || 'Kedaulatan Negara'}
-                </h3>
-                <p className="mt-3 text-[13px] leading-6 text-graphite-soft dark:text-paper/65">
-                  {NOTE_EXCERPT}
-                </p>
-                <div className="mt-4 border-l-2 border-school bg-school-50 p-3 dark:border-school-light dark:bg-school-light/[0.06]">
-                  <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
-                    {COPY.preview.definition}
-                  </div>
-                  <p className="mt-1 text-[12px] font-medium leading-6 text-graphite dark:text-paper/80">
-                    Negara berdaulat mempunyai pemerintahan, sempadan, perundangan dan rakyat.
-                  </p>
-                </div>
+          <div className="preview-stack mt-4">
+            <div className="preview-panel" data-active={tab === 'notes'}>
+              <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
+                {COPY.preview.notes} · {previewTopic.title}
               </div>
-            )}
-
-            {tab === 'practice' && (
-              <div className="panel-in">
-                <div className="flex items-center justify-between">
-                  <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
-                    {COPY.preview.question}
-                  </span>
-                  <span className="text-[10px] font-semibold tabular-nums text-graphite-muted dark:text-paper/45">
-                    01 / {String(previewChapter?.questionCount || 0).padStart(2, '0')}
-                  </span>
+              <h3 className="mt-2 font-serif text-[1.55rem] leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
+                {previewChapter?.title || 'Kedaulatan Negara'}
+              </h3>
+              <p className="mt-3 text-[13px] leading-6 text-graphite-soft dark:text-paper/65">
+                {NOTE_EXCERPT}
+              </p>
+              <div className="mt-4 border-l-2 border-school bg-school-50 p-3 dark:border-school-light dark:bg-school-light/[0.06]">
+                <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
+                  {COPY.preview.definition}
                 </div>
-                <p className="mt-2 text-[13px] font-medium leading-snug text-graphite dark:text-paper">
-                  {previewQuestion.q}
+                <p className="mt-1 text-[12px] font-medium leading-6 text-graphite dark:text-paper/80">
+                  Negara berdaulat mempunyai pemerintahan, sempadan, perundangan dan rakyat.
                 </p>
-                <div className="mt-3 space-y-1.5">
-                  {previewQuestion.choices.map((choice, index) => {
-                    const correct = index === previewQuestion.answer
-                    return (
-                      <div
-                        key={choice}
-                        className={`flex items-start gap-2 border px-2.5 py-2 text-[11px] leading-snug ${
+              </div>
+            </div>
+
+            <div className="preview-panel" data-active={tab === 'practice'}>
+              <div className="flex items-center justify-between">
+                <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
+                  {COPY.preview.question}
+                </span>
+                <span className="text-[10px] font-semibold tabular-nums text-graphite-muted dark:text-paper/45">
+                  01 / {String(previewChapter?.questionCount || 0).padStart(2, '0')}
+                </span>
+              </div>
+              <p className="mt-2 text-[13px] font-medium leading-snug text-graphite dark:text-paper">
+                {previewQuestion.q}
+              </p>
+              <div className="mt-3 space-y-1.5">
+                {previewQuestion.choices.map((choice, index) => {
+                  const correct = index === previewQuestion.answer
+                  return (
+                    <div
+                      key={choice}
+                      className={`flex items-start gap-2 border px-2.5 py-2 text-[11px] leading-snug ${
+                        correct
+                          ? 'border-emerald-600/30 bg-emerald-50 text-graphite dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-paper'
+                          : 'border-rule text-graphite-soft dark:border-rule-dark dark:text-paper/55'
+                      }`}
+                    >
+                      <span
+                        className={`grid h-5 w-5 shrink-0 place-items-center text-[9px] font-bold ${
                           correct
-                            ? 'border-emerald-600/30 bg-emerald-50 text-graphite dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-paper'
-                            : 'border-rule text-graphite-soft dark:border-rule-dark dark:text-paper/55'
+                            ? 'bg-emerald-600 text-white'
+                            : 'bg-paper-warm text-graphite-muted dark:bg-white/5 dark:text-paper/45'
                         }`}
                       >
-                        <span
-                          className={`grid h-5 w-5 shrink-0 place-items-center text-[9px] font-bold ${
-                            correct
-                              ? 'bg-emerald-600 text-white'
-                              : 'bg-paper-warm text-graphite-muted dark:bg-white/5 dark:text-paper/45'
-                          }`}
-                        >
-                          {correct ? <Check className="h-3 w-3" /> : LETTERS[index]}
-                        </span>
-                        <span className="pt-0.5">{choice}</span>
-                      </div>
-                    )
-                  })}
-                </div>
+                        {correct ? <Check className="h-3 w-3" /> : LETTERS[index]}
+                      </span>
+                      <span className="pt-0.5">{choice}</span>
+                    </div>
+                  )
+                })}
               </div>
-            )}
+            </div>
 
-            {tab === 'flash' && (
-              <div className="panel-in">
-                <PreviewFlashcard label={COPY.preview.flashcards} />
-              </div>
-            )}
+            <div className="preview-panel" data-active={tab === 'flash'}>
+              <PreviewFlashcard label={COPY.preview.flashcards} />
+            </div>
           </div>
 
           <div className="mt-4 flex items-center justify-between border-t border-rule pt-3 dark:border-rule-dark">
@@ -741,7 +776,6 @@ function InsidePreview({ active, copy }) {
       id="inside-panel"
       role="tabpanel"
       aria-labelledby={`inside-tab-${active}`}
-      className="panel-in"
     >
       <div className="min-h-[360px] border border-rule bg-surface-light p-5 shadow-card dark:border-rule-dark dark:bg-surface-dark sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-rule pb-4 dark:border-rule-dark">
@@ -763,119 +797,121 @@ function InsidePreview({ active, copy }) {
           </span>
         </div>
 
-        {active === 0 && (
-          <div className="mt-5">
-            <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
-              {copy.noteLabel} · {previewTopic.title}
-            </div>
-            <p className="mt-2 max-w-2xl text-[15px] leading-7 text-graphite-soft dark:text-paper/70">
-              {NOTE_EXCERPT}
-            </p>
-            <div className="mt-4 border-l-2 border-school bg-school-50 p-4 dark:border-school-light dark:bg-school-light/[0.06]">
+        <div key={active} className="swap-in">
+          {active === 0 && (
+            <div className="mt-5">
               <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
-                {COPY.preview.definition}
+                {copy.noteLabel} · {previewTopic.title}
               </div>
-              <p className="mt-1 text-sm font-medium leading-6 text-graphite dark:text-paper/85">
-                Negara berdaulat mempunyai pemerintahan, sempadan, perundangan dan rakyat.
+              <p className="mt-2 max-w-2xl text-[15px] leading-7 text-graphite-soft dark:text-paper/70">
+                {NOTE_EXCERPT}
+              </p>
+              <div className="mt-4 border-l-2 border-school bg-school-50 p-4 dark:border-school-light dark:bg-school-light/[0.06]">
+                <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
+                  {COPY.preview.definition}
+                </div>
+                <p className="mt-1 text-sm font-medium leading-6 text-graphite dark:text-paper/85">
+                  Negara berdaulat mempunyai pemerintahan, sempadan, perundangan dan rakyat.
+                </p>
+              </div>
+              <p className="mt-4 text-sm leading-7 text-graphite-soft dark:text-paper/65">
+                Kedaulatan terbahagi kepada beberapa jenis: kedaulatan tradisional, moden,
+                undang-undang, politik dan antarabangsa. Setiap jenis menekankan cara kuasa
+                tertinggi itu diiktiraf dan dilaksanakan.
               </p>
             </div>
-            <p className="mt-4 text-sm leading-7 text-graphite-soft dark:text-paper/65">
-              Kedaulatan terbahagi kepada beberapa jenis: kedaulatan tradisional, moden,
-              undang-undang, politik dan antarabangsa. Setiap jenis menekankan cara kuasa
-              tertinggi itu diiktiraf dan dilaksanakan.
-            </p>
-          </div>
-        )}
+          )}
 
-        {active === 1 && (
-          <div className="mt-5">
-            <div className="flex items-center justify-between">
-              <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
-                {copy.practiceLabel}
-              </span>
-              <span className="text-[10px] font-semibold tabular-nums text-graphite-muted dark:text-paper/45">
-                01 / {String(previewChapter?.questionCount || 0).padStart(2, '0')}
-              </span>
-            </div>
-            <p className="mt-2 max-w-2xl text-base font-medium leading-snug text-graphite dark:text-paper">
-              {previewQuestion.q}
-            </p>
-            <div className="mt-4 space-y-2">
-              {previewQuestion.choices.map((choice, index) => {
-                const correct = index === previewQuestion.answer
-                return (
-                  <div
-                    key={choice}
-                    className={`flex items-start gap-2.5 border px-3 py-2.5 text-[13px] leading-relaxed ${
-                      correct
-                        ? 'border-emerald-600/30 bg-emerald-50 text-graphite dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-paper'
-                        : 'border-rule text-graphite-soft dark:border-rule-dark dark:text-paper/60'
-                    }`}
-                  >
-                    <span
-                      className={`grid h-6 w-6 shrink-0 place-items-center text-[10px] font-bold ${
+          {active === 1 && (
+            <div className="mt-5">
+              <div className="flex items-center justify-between">
+                <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
+                  {copy.practiceLabel}
+                </span>
+                <span className="text-[10px] font-semibold tabular-nums text-graphite-muted dark:text-paper/45">
+                  01 / {String(previewChapter?.questionCount || 0).padStart(2, '0')}
+                </span>
+              </div>
+              <p className="mt-2 max-w-2xl text-base font-medium leading-snug text-graphite dark:text-paper">
+                {previewQuestion.q}
+              </p>
+              <div className="mt-4 space-y-2">
+                {previewQuestion.choices.map((choice, index) => {
+                  const correct = index === previewQuestion.answer
+                  return (
+                    <div
+                      key={choice}
+                      className={`flex items-start gap-2.5 border px-3 py-2.5 text-[13px] leading-relaxed ${
                         correct
-                          ? 'bg-emerald-600 text-white'
-                          : 'bg-paper-warm text-graphite-muted dark:bg-white/5 dark:text-paper/45'
+                          ? 'border-emerald-600/30 bg-emerald-50 text-graphite dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-paper'
+                          : 'border-rule text-graphite-soft dark:border-rule-dark dark:text-paper/60'
                       }`}
                     >
-                      {correct ? <Check className="h-3.5 w-3.5" /> : LETTERS[index]}
-                    </span>
-                    <span>{choice}</span>
-                  </div>
-                )
-              })}
-            </div>
-          </div>
-        )}
-
-        {active === 2 && (
-          <div className="mt-5">
-            <PreviewFlashcard
-              label={`${copy.flashLabel} · 01`}
-              minHeight="min-h-[250px]"
-              padding="p-5"
-              titleClass="text-xl"
-              iconClass="h-4 w-4"
-            />
-          </div>
-        )}
-
-        {active === 3 && (
-          <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            <div className="border-t border-rule pt-4 dark:border-rule-dark">
-              <Bookmark className="h-4 w-4 text-school dark:text-school-light" aria-hidden="true" />
-              <div className="mt-3 font-serif text-lg text-graphite dark:text-paper">
-                {copy.saveLabel}
-              </div>
-              <p className="mt-1 text-xs leading-6 text-graphite-soft dark:text-paper/55">
-                {saved ? COPY.preview.saved : copy.saveHint}
-              </p>
-              <div className="mt-3">
-                {previewChapter && (
-                  <BookmarkButton subjectSlug="sejarah" chapterSlug={previewChapter.slug} size="sm" />
-                )}
+                      <span
+                        className={`grid h-6 w-6 shrink-0 place-items-center text-[10px] font-bold ${
+                          correct
+                            ? 'bg-emerald-600 text-white'
+                            : 'bg-paper-warm text-graphite-muted dark:bg-white/5 dark:text-paper/45'
+                        }`}
+                      >
+                        {correct ? <Check className="h-3.5 w-3.5" /> : LETTERS[index]}
+                      </span>
+                      <span>{choice}</span>
+                    </div>
+                  )
+                })}
               </div>
             </div>
-            <div className="border-t border-rule pt-4 dark:border-rule-dark">
-              <FileText className="h-4 w-4 text-school dark:text-school-light" aria-hidden="true" />
-              <div className="mt-3 font-serif text-lg text-graphite dark:text-paper">
-                {copy.pdfLabel}
-              </div>
-              <p className="mt-1 text-xs leading-6 text-graphite-soft dark:text-paper/55">
-                {copy.pdfHint}
-              </p>
-              <Link
-                to={chapterPath}
-                className="tap mt-3 inline-flex items-center gap-1.5 border-b border-graphite/30 pb-0.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-soft transition-colors hover:border-school hover:text-school dark:border-paper/25 dark:text-paper/65"
-              >
-                {copy.openChapter}
-                <ArrowRight className="h-3 w-3" aria-hidden="true" />
-              </Link>
-            </div>
-          </div>
-        )}
+          )}
 
+          {active === 2 && (
+            <div className="mt-5">
+              <PreviewFlashcard
+                label={`${copy.flashLabel} · 01`}
+                minHeight="min-h-[250px]"
+                padding="p-5"
+                titleClass="text-xl"
+                iconClass="h-4 w-4"
+              />
+            </div>
+          )}
+
+          {active === 3 && (
+            <div className="mt-5 grid gap-4 sm:grid-cols-2">
+              <div className="border-t border-rule pt-4 dark:border-rule-dark">
+                <Bookmark className="h-4 w-4 text-school dark:text-school-light" aria-hidden="true" />
+                <div className="mt-3 font-serif text-lg text-graphite dark:text-paper">
+                  {copy.saveLabel}
+                </div>
+                <p className="mt-1 text-xs leading-6 text-graphite-soft dark:text-paper/55">
+                  {saved ? COPY.preview.saved : copy.saveHint}
+                </p>
+                <div className="mt-3">
+                  {previewChapter && (
+                    <BookmarkButton subjectSlug="sejarah" chapterSlug={previewChapter.slug} size="sm" />
+                  )}
+                </div>
+              </div>
+              <div className="border-t border-rule pt-4 dark:border-rule-dark">
+                <FileText className="h-4 w-4 text-school dark:text-school-light" aria-hidden="true" />
+                <div className="mt-3 font-serif text-lg text-graphite dark:text-paper">
+                  {copy.pdfLabel}
+                </div>
+                <p className="mt-1 text-xs leading-6 text-graphite-soft dark:text-paper/55">
+                  {copy.pdfHint}
+                </p>
+                <Link
+                  to={chapterPath}
+                  className="tap mt-3 inline-flex items-center gap-1.5 border-b border-graphite/30 pb-0.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-soft transition-colors hover:border-school hover:text-school dark:border-paper/25 dark:text-paper/65"
+                >
+                  {copy.openChapter}
+                  <ArrowRight className="h-3 w-3" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          )}
+
+        </div>
         <div className="mt-5 flex items-center justify-between border-t border-rule pt-3 dark:border-rule-dark">
           <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
             {previewChapter?.topicCount || 0} topics · {previewChapter?.flashcardCount || 0} flashcards

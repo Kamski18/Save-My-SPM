@@ -40,6 +40,7 @@ skills-lock.json
 temp/
 tmp/
 frontend/tmp/
+frontend/.playwright/
 .cloud-attachments/
 .playwright-mcp/
 *.log
@@ -51,3 +52,6 @@ repomix-output.xml
 textbook/
 trials/sejarah/
 SETUP.md
+
+# --- Local brand exploration and draft logo work ----------------------------
+brand/

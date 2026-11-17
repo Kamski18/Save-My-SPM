@@ -11,7 +11,7 @@ import { AccuracyGauge, TopicPlot } from '../components/ui/analysis-charts'
 const COPY = {
   overline: 'Strength & weakness',
   title: 'Where the marks come from, and where they go.',
-  lead: `Every finished practice set and trial paper is scored by topic. A topic needs ${MIN_ATTEMPTS} answered questions before it counts, so one lucky guess cannot relabel it.`,
+  lead: `Every finished practice set and trial paper is scored by topic, and only your latest run of each set counts — practise again and the score moves. A topic needs ${MIN_ATTEMPTS} answered questions before it counts, so one lucky guess cannot relabel it.`,
   answered: 'Questions answered',
   tracked: 'Topics tracked',
   emptyTitle: 'No data yet.',
@@ -30,7 +30,7 @@ export default function Analysis() {
     let live = true
     supabase
       .from('attempts')
-      .select('topic,set_label,subject,marks,correct')
+      .select('topic,set_label,subject,marks,correct,created_at')
       .eq('user_id', user.id)
       .order('created_at', { ascending: false })
       .limit(2000)

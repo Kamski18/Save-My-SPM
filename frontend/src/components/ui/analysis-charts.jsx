@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { MIN_ATTEMPTS, STRONG_AT, WEAK_BELOW } from '../../lib/scoring'
 
 // Two graphics for /analysis, both plain SVG/CSS so they stay sharp on a phone
@@ -41,6 +41,7 @@ const LEGEND = [
 ]
 
 const PLOT_PAD = 4 // percent, so a dot on the limit is not clipped by the frame
+
 
 // Counts the figure up once, on a curve that settles rather than stops. Reduced
 // motion jumps straight to the answer: it is data, not decoration.
@@ -134,24 +135,83 @@ function spread(points) {
   })
 }
 
-// One continuous curve through the dots in the order they were practised. Percent
-// coordinates, so it can live in a 0–100 viewBox that stretches with the plot;
-// `vector-effect` keeps the stroke one pixel wide while the box changes shape.
+// One continuous curve through the dots in the order they were practised.
+//
+// A natural cubic spline in cumulative chord length — the smoothest curve that
+// still passes through every dot. Its curvature is continuous, so there is no
+// step in the bend where two pieces meet, which is what the eye reads as a kink
+// in the evenly spaced Catmull–Rom this replaces; that version also put its
+// handles a fixed sixth of the way to the neighbours, so a cluster of dots on
+// the same score folded the line back on itself.
+//
+// Percent coordinates, so it can live in a 0–100 viewBox that stretches with the
+// plot; `vector-effect` keeps the stroke one pixel wide while the box changes
+// shape. Handles are clamped to that box, so the run can never wander out over
+// the labels.
 function smoothPath(points) {
-  if (points.length < 2) return ''
   const ordered = [...points].sort((a, b) => a.x - b.x || a.y - b.y)
-  let d = `M ${ordered[0].x.toFixed(2)} ${ordered[0].y.toFixed(2)}`
 
-  for (let index = 0; index < ordered.length - 1; index += 1) {
-    const before = ordered[index - 1] || ordered[index]
-    const from = ordered[index]
-    const to = ordered[index + 1]
-    const after = ordered[index + 2] || to
-    const c1x = from.x + (to.x - before.x) / 6
-    const c1y = from.y + (to.y - before.y) / 6
-    const c2x = to.x - (after.x - from.x) / 6
-    const c2y = to.y - (after.y - from.y) / 6
-    d += ` C ${c1x.toFixed(2)} ${c1y.toFixed(2)}, ${c2x.toFixed(2)} ${c2y.toFixed(2)}, ${to.x.toFixed(2)} ${to.y.toFixed(2)}`
+  // A dot sitting exactly on another has no direction to travel in, and visiting
+  // the same place twice is the one thing that still makes a spline overshoot.
+  const knots = []
+  for (const point of ordered) {
+    const last = knots[knots.length - 1]
+    if (!last || Math.hypot(point.x - last.x, point.y - last.y) > 0.05) {
+      knots.push({ x: point.x, y: point.y })
+    }
+  }
+  if (knots.length < 2) return ''
+
+  const gaps = []
+  for (let index = 0; index < knots.length - 1; index += 1) {
+    gaps[index] = Math.max(Math.hypot(knots[index + 1].x - knots[index].x, knots[index + 1].y - knots[index].y), 0.001)
+  }
+
+  // Second derivatives at the knots, zero at both ends (the "natural" condition).
+  // The system is tridiagonal, so one forward pass and one back pass solve it.
+  function secondDerivatives(values) {
+    const second = new Array(values.length).fill(0)
+    if (values.length < 3) return second
+    const diagonal = []
+    const upper = []
+    const right = []
+    for (let index = 1; index < values.length - 1; index += 1) {
+      diagonal.push(2 * (gaps[index - 1] + gaps[index]))
+      upper.push(gaps[index])
+      right.push(6 * ((values[index + 1] - values[index]) / gaps[index] - (values[index] - values[index - 1]) / gaps[index - 1]))
+    }
+    for (let index = 1; index < diagonal.length; index += 1) {
+      const factor = gaps[index - 1] / diagonal[index - 1]
+      diagonal[index] -= factor * upper[index - 1]
+      right[index] -= factor * right[index - 1]
+    }
+    const solved = new Array(diagonal.length).fill(0)
+    solved[solved.length - 1] = right[right.length - 1] / diagonal[diagonal.length - 1]
+    for (let index = diagonal.length - 2; index >= 0; index -= 1) {
+      solved[index] = (right[index] - upper[index] * solved[index + 1]) / diagonal[index]
+    }
+    for (let index = 0; index < solved.length; index += 1) second[index + 1] = solved[index]
+    return second
+  }
+
+  const bendX = secondDerivatives(knots.map((knot) => knot.x))
+  const bendY = secondDerivatives(knots.map((knot) => knot.y))
+
+  const clamp = (value) => Math.min(100, Math.max(0, value))
+  const fixed = (value) => clamp(value).toFixed(2)
+
+  let d = `M ${fixed(knots[0].x)} ${fixed(knots[0].y)}`
+  for (let index = 0; index < knots.length - 1; index += 1) {
+    const from = knots[index]
+    const to = knots[index + 1]
+    const gap = gaps[index]
+    const slopeX = (to.x - from.x) / gap
+    const slopeY = (to.y - from.y) / gap
+    const outX = slopeX - (gap * (2 * bendX[index] + bendX[index + 1])) / 6
+    const outY = slopeY - (gap * (2 * bendY[index] + bendY[index + 1])) / 6
+    const inX = slopeX + (gap * (bendX[index] + 2 * bendX[index + 1])) / 6
+    const inY = slopeY + (gap * (bendY[index] + 2 * bendY[index + 1])) / 6
+    d += ` C ${fixed(from.x + (outX * gap) / 3)} ${fixed(from.y + (outY * gap) / 3)}, ${fixed(to.x - (inX * gap) / 3)} ${fixed(to.y - (inY * gap) / 3)}, ${fixed(to.x)} ${fixed(to.y)}`
   }
 
   return d
@@ -172,11 +232,14 @@ export function TopicPlot({ topics = [] }) {
   const strong = counted.filter((topic) => topic.percentage >= STRONG_AT).length
   const weak = counted.filter((topic) => topic.percentage < WEAK_BELOW).length
 
-  const maxAttempts = Math.max(MIN_ATTEMPTS, ...topics.map((topic) => topic.attempts))
+  // Each topic is scored on its latest run, so they are all usually the same
+  // size and the answered count made a useless x-axis: every dot landed on the
+  // same column. Dots now spread evenly, weakest on the left, strongest right.
+  const ranked = [...topics].sort((a, b) => a.percentage - b.percentage)
   const points = spread(
-    topics.map((topic) => ({
+    ranked.map((topic, index) => ({
       topic,
-      x: PLOT_PAD + (topic.attempts / maxAttempts) * (100 - PLOT_PAD * 2),
+      x: ranked.length > 1 ? PLOT_PAD + (index / (ranked.length - 1)) * (100 - PLOT_PAD * 2) : 50,
       y: PLOT_PAD + (1 - topic.percentage / 100) * (100 - PLOT_PAD * 2),
     })),
   )
@@ -190,14 +253,39 @@ export function TopicPlot({ topics = [] }) {
   const activeKey = hovered ?? pinned
   const active = topics.find((topic) => topic.key === activeKey) || null
 
-  // The ring is always mounted while a dot is active, and holds its last spot
-  // when nothing is, so it can glide from dot to dot instead of re-appearing.
+  // The plot reports which dot is nearest to the pointer, and the card is drawn
+  // on that dot, so a whole column counts as one reading.
   const activePoint = points.find((point) => point.topic.key === activeKey) || null
-  const ring = useRef(null)
-  useEffect(() => {
-    if (activePoint) ring.current = { x: activePoint.x, y: activePoint.y }
-  }, [activePoint])
-  const ringAt = activePoint || ring.current
+
+  function nearest(x) {
+    return points.reduce((best, point) => (Math.abs(point.x - x) < Math.abs(best.x - x) ? point : best), points[0])
+  }
+
+  function trackAt(event) {
+    if (!points.length) return
+    const rect = event.currentTarget.getBoundingClientRect()
+    const x = Math.min(100, Math.max(0, ((event.clientX - rect.left) / rect.width) * 100))
+    const closest = nearest(x)
+    // One reading at a time, like a chart tooltip with intersect:false: the card
+    // holds still while the pointer is inside a dot's column and slides to the
+    // next dot when the pointer crosses over, so it never shivers along the
+    // line. The plot only re-renders when that dot actually changes.
+    if (closest.topic.key !== hovered) setHovered(closest.topic.key)
+  }
+
+  // A tap anywhere in a dot's column pins it, which is the only way to read a
+  // value on a phone — there is no hover to leave behind once the finger lifts.
+  function handlePointerDown(event) {
+    if (!points.length) return
+    trackAt(event)
+    if (event.target.closest('.plot-dot')) return
+    const rect = event.currentTarget.getBoundingClientRect()
+    setPinned(nearest(((event.clientX - rect.left) / rect.width) * 100).topic.key)
+  }
+
+  function clearCursor() {
+    setHovered(null)
+  }
 
   function readout() {
     if (!active) {
@@ -264,7 +352,13 @@ export function TopicPlot({ topics = [] }) {
           ))}
         </div>
 
-        <div className="relative h-56 flex-1 border-b border-l border-rule dark:border-rule-dark sm:h-72">
+        <div
+          className="relative h-56 flex-1 touch-pan-y select-none border-b border-l border-rule dark:border-rule-dark sm:h-72"
+          onPointerMove={trackAt}
+          onPointerDown={handlePointerDown}
+          onPointerLeave={clearCursor}
+          onPointerCancel={clearCursor}
+        >
           {[STRONG_AT, WEAK_BELOW].map((tick) => (
             <span
               key={tick}
@@ -292,15 +386,7 @@ export function TopicPlot({ topics = [] }) {
             </svg>
           )}
 
-          {ringAt && (
-            <span
-              aria-hidden="true"
-              className={`pointer-events-none absolute h-9 w-9 -translate-x-1/2 -translate-y-1/2 rounded-full border border-school/50 bg-school/10 transition-[left,top,opacity] duration-300 ease-out motion-reduce:transition-none dark:border-school-light/45 dark:bg-school-light/10 ${
-                active ? 'opacity-100' : 'opacity-0'
-              }`}
-              style={{ left: `${ringAt.x}%`, top: `${ringAt.y}%` }}
-            />
-          )}
+
 
           {points.map(({ topic, x, y }, index) => {
             const band = bandOf(topic.percentage, topic.attempts)
@@ -311,15 +397,13 @@ export function TopicPlot({ topics = [] }) {
               <button
                 key={topic.key}
                 type="button"
-                className={`plot-dot group absolute grid h-7 w-7 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full transition-opacity duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 ${
+                className={`plot-dot group absolute grid h-11 w-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full transition-opacity duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 sm:h-7 sm:w-7 ${
                   dim ? 'pointer-events-none opacity-20' : 'opacity-100'
                 }`}
                 style={{ left: `${x}%`, top: `${y}%`, animationDelay: `${Math.min(index, 24) * 26}ms` }}
                 tabIndex={dim ? -1 : 0}
                 aria-pressed={selected}
                 aria-label={`${topic.label}: ${topic.percentage} percent, ${topic.earned} of ${topic.total} marks, ${topic.attempts} answered`}
-                onPointerEnter={() => setHovered(topic.key)}
-                onPointerLeave={() => setHovered(null)}
                 onFocus={() => setHovered(topic.key)}
                 onBlur={() => setHovered(null)}
                 onClick={() => setPinned(selected ? null : topic.key)}
@@ -336,6 +420,29 @@ export function TopicPlot({ topics = [] }) {
             )
           })}
 
+          {/* The detail, where the pointer is: a card on the nearest dot, like a
+              chart tooltip with intersect:false. It only moves when the reading
+              changes, so the left/top transition is a slide from one dot to the
+              next rather than a chase — which is why it never lags the cursor.
+              Slower than the dot's own hover so the slide reads as travel. */}
+          {activePoint && (
+            <div
+              aria-hidden="true"
+              className={`pointer-events-none absolute z-10 -translate-x-1/2 whitespace-nowrap rounded-sm bg-graphite px-2 py-1 text-[10px] leading-4 text-paper shadow-sm transition-[left,top] duration-[450ms] ease-out motion-reduce:transition-none dark:bg-paper dark:text-graphite ${
+                activePoint.y < 26 ? 'translate-y-2' : '-translate-y-[calc(100%+9px)]'
+              }`}
+              style={{
+                left: `${Math.min(86, Math.max(14, activePoint.x))}%`,
+                top: `${activePoint.y}%`,
+              }}
+            >
+              <span className="block font-semibold">{activePoint.topic.label}</span>
+              <span className="block tabular-nums opacity-75">
+                {activePoint.topic.percentage}% · {activePoint.topic.earned} / {activePoint.topic.total} marks
+              </span>
+            </div>
+          )}
+
           {!topics.length && (
             <p className="absolute inset-0 grid place-items-center px-6 text-center text-[12px] text-graphite-muted dark:text-paper/45">
               Nothing plotted yet — finish a practice set and it appears here.
@@ -345,9 +452,9 @@ export function TopicPlot({ topics = [] }) {
       </div>
 
       <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pl-8 text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
-        <span>Questions answered →</span>
+        <span>Weakest → strongest</span>
         <span className="normal-case tracking-normal">
-          {topics.length ? `1 to ${maxAttempts}` : ''}
+          {topics.length ? `${topics.length} topics` : ''}
         </span>
       </div>
 

@@ -227,7 +227,8 @@ export async function updateUsername(value) {
 // are tracked, and a failure here must never break the result screen.
 export async function recordSet({ setKey, setLabel, subject, chapter, topic }, questions, answers) {
   const user = state.user
-  if (!supabase || !user || !setKey) return
+  if (!supabase || !setKey) return { saved: false, reason: 'not-configured' }
+  if (!user) return { saved: false, reason: 'signed-out' }
 
   const rows = questions.flatMap((question, index) => {
     if (!Array.isArray(question?.choices)) return []
@@ -245,8 +246,16 @@ export async function recordSet({ setKey, setLabel, subject, chapter, topic }, q
     }]
   })
 
-  if (!rows.length) return
-  await supabase.from('attempts').insert(rows)
+  if (!rows.length) return { saved: false, reason: 'nothing-graded' }
+  // The result used to be dropped on the floor: a rejected write left the set
+  // showing a score and the analysis still empty, with nothing anywhere saying
+  // why. Failures are now reported so the reason is at least visible.
+  const { error } = await supabase.from('attempts').insert(rows)
+  if (error) {
+    console.warn('Could not save this set to the analysis:', error.message)
+    return { saved: false, reason: error.message }
+  }
+  return { saved: true, rows: rows.length }
 }
 
 export async function loadTarget(setKey) {

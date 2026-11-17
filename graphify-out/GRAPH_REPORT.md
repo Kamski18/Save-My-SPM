@@ -1,17 +1,17 @@
-# Graph Report - Save-My-SPM  (2026-11-15)
+# Graph Report - Save-My-SPM  (2026-11-17)
 
 ## Corpus Check
-- 623 files · ~1,664,352 words
+- 730 files · ~1,975,489 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 10 file(s) not represented in the graph (top: .otf 4, (none) 3, .woff2 2)
+- Unclassified: 14 file(s) not represented in the graph (top: .woff2 4, .otf 4, (none) 3)
 
 ## Summary
-- 4743 nodes · 5263 edges · 599 communities (495 shown, 104 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 73 edges (avg confidence: 0.93)
+- 5195 nodes · 5980 edges · 678 communities (549 shown, 129 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 76 edges (avg confidence: 0.92)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f1dbed59`
+- Built from commit: `a485ec8d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -21,8 +21,8 @@
 - Landing.jsx
 - 📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5
 - SectionLabel
-- ClozePaper
-- react
+- Community.jsx
+- QuizResults.jsx
 - Trials.jsx
 - Form 4 Additional Mathematics: Simplified Guide with Examples
 - Matematik Tambahan Tingkatan 4: Panduan Mudah Berserta Contoh
@@ -52,7 +52,7 @@
 - Vulcanisation of Rubber
 - f4-bab-2-1.md
 - 2.1 Keseimbangan Pasaran
-- Isu Global Kontemporari yang Dihadapi oleh Malaysia
+- 10.1-malaysia-dalam-isu-global-kontemporari.md
 - Bab 2: Asas Nombor
 - Bab 3: Matematik Pengguna: Insurans
 - Bab 4: Matematik Pengguna: Percukaian
@@ -93,7 +93,7 @@
 - 3.4-tenaga-elektrik-dan-kuasa.md
 - bm/4.3-transformer.md
 - 7.1-teori-kuantum-cahaya.md
-- Bidang Kuasa Yang di-Pertuan Agong
+- Taat Setia kepada Yang di-Pertuan Agong
 - 1.3-keunggulan-sistem-pentadbiran-dan-undang-undang.md
 - Bab 4: Operasi Set
 - Bab 8: Sukatan Serakan Data Tak Terkumpul
@@ -113,7 +113,7 @@
 - 3.2-rintangan.md
 - 4.1-daya-pada-konduktor-zum.md
 - Bentuk Kerjasama antara Kerajaan Persekutuan dan Kerajaan Negeri
-- Apakah yang Akan Terjadi Sekiranya Keharmonian Kaum Negara Kita Tidak Terpelihara
+- 3.9-keadaan-negara-kita-selepas-kekalahan-jepun.md
 - 2.4-isomers-and-naming-based-on-iupac-nomenclature.md
 - 5.2-cleaning-agents.md
 - 4.4-elements-in-group-1.md
@@ -133,7 +133,7 @@
 - 3.3-daya-gerak-elektrik-dan-rintangan-dalam.md
 - 5.1-elektron.md
 - 6.2-tenaga-nuklear.md
-- Ciri Tradisional
+- 2.3-ciri-utama-perlembagaan-persekutuan.md
 - 3.4-amalan-demokrasi-dan-pengasingan-kuasa.md
 - Bab 5: Rangkaian dalam Teori Graf
 - Bab 6: Ketaksamaan Linear dalam Dua Pemboleh Ubah
@@ -161,7 +161,7 @@
 - 1.3-daya-dalam-keseimbangan.md
 - 2.1-tekanan-dalam-cecair.md
 - 2.2-tekanan-atmosfera.md
-- Peranan Malaysia dalam Hubungan Ekonomi Antarabangsa
+- 10.2-peranan-malaysia-dalam-hubungan-ekonomi-antarabangsa.md
 - 4.2-kuasa-kerajaan-persekutuan-dan-kerajaan-negeri.md
 - 5.1-latar-belakang-penubuhan-persekutuan-tanah-melayu-1948.md
 - 9.2-peranan-suruhanjaya-perlembagaan-persekutuan-tanah-melayu.md
@@ -191,11 +191,11 @@
 - 2.4-prinsip-pascal.md
 - 2.6-prinsip-bernoulli.md
 - 9.2-asas-penggubalan-dasar-luar.md
-- Ciri-ciri Negara Bangsa Kerajaan Alam Melayu
+- 1.1-latar-belakang-negara-bangsa-sebelum-kedatangan-barat.md
 - 2.4-perkembangan-nasionalisme-di-asia-tenggara.md
-- Faktor Kemunculan dan Perkembangan Nasionalisme di Negara Kita pada Abad ke-20
+- 2.6-faktor-kemunculan-gerakan-nasionalisme.md
 - 2.7-perkembangan-nasionalisme.md
-- Kesan Kegiatan Anti-Jepun terhadap Nasionalisme dalam Kalangan Masyarakat di Negara Kita
+- 3.8-perkembangan-gerakan-nasionalisme-tempatan-dan-pendudukan-jepun.md
 - 7.5-penubuhan-parti-politik.md
 - 9.3-langkah-penggubalan-perlembagaan-persekutuan-tanah-melayu-yang-merdeka.md
 - 10.1 Perancangan dan Pengurusan Kewangan
@@ -219,9 +219,9 @@
 - 6.3-menangani-ancaman-komunis.md
 - Usaha Memperkasa Perpaduan dan Integrasi Nasional
 - 1.2-ciri-ciri-negara-bangsa-kesultanan-melayu-melaka.md
-- Kebangkitan Gerakan Penentangan terhadap Pendudukan Jepun di Tanah Melayu, Sarawak dan Sabah
+- 3.7-perjuangan-rakyat-menentang-pendudukan-jepun.md
 - 7.3-sistem-ahli.md
-- Inti Pati Perjanjian Persekutuan Tanah Melayu 1957
+- 9.4-perjanjian-persekutuan-tanah-melayu.md
 - vercel.json
 - 2.2 Basic Operations on Matrices
 - 5.3-food-additives.md
@@ -253,17 +253,16 @@
 - 3.1-statements.md
 - 4.3-combined-operations-on-sets.md
 - 10.5-wawasan-malaysia-menuju-masa-hadapan.md
-- 1.2-ciri-ciri-negara-yang-berdaulat.md
-- Pindaan Perlembagaan 1963
+- 2.4-pindaan-perlembagaan-persekutuan-1963-dan-1965.md
 - 4.4-faktor-yang-mengukuhkan-sistem-persekutuan.md
 - 5.4-langkah-pembentukan-malaysia.md
-- Faktor Pemisahan Singapura
+- 6.2-pemisahan-singapura.md
 - 7.5-sukan-sebagai-alat-perpaduan.md
 - 7.6-rukun-negara-sebagai-tonggak-kesejahteraan-negara.md
 - 8.2-pelaksanaan-dasar-ekonomi-baru-deb.md
 - 8.4-pelaksanaan-dasar-pembangunan-nasional-dpn.md
 - Peranan Malaysia dalam ASEAN
-- Peranan Malaysia dalam OIC
+- 9.8-malaysia-dalam-pertubuhan-kerjasama-islam-oic.md
 - 2.2-perkembangan-idea-nasionalisme-di-barat.md
 - 5.4-kesan-penubuhan-persekutuan-tanah-melayu-1948.md
 - 4.4-hukum-gas.md
@@ -287,8 +286,7 @@
 - 8.2-measures-of-dispersion.md
 - 1.2-resolution-of-force.md
 - 1.2-penguraian-daya.md
-- Bukti Komitmen Malaysia dalam Usaha Mengekalkan Kelestarian Global
-- 1.3-kepentingan-mewujudkan-negara-berdaulat.md
+- 10.4-usaha-mengekalkan-kelestarian-global.md
 - 2.1-latar-belakang-sejarah-perlembagaan-persekutuan.md
 - 2.2-sejarah-penggubalan-perlembagaan-persekutuan.md
 - 3.1-latar-belakang-pemerintahan-beraja-dan-demokrasi-berparlimen.md
@@ -297,10 +295,10 @@
 - Peranan Malaysia dalam NAM
 - 1.4-golongan-pemerintah-dan-rakyat.md
 - 2.3-perkembangan-nasionalisme-di-asia.md
-- Mengapakah Masyarakat Tempatan Menentang Jepun
+- 3.6-dasar-pendudukan-jepun-di-negara-kita.md
 - 5.3-ciri-ciri-persekutuan-tanah-melayu-1948.md
 - 6.1-kemasukan-pengaruh-komunis-di-negara-kita.md
-- Idea Negara Merdeka yang Dibawa oleh Ibrahim Haji Yaakob, Dr. Burhanuddin al-Helmi dan Dato' Onn Jaafar
+- 7.1-latar-belakang-idea-negara-merdeka.md
 - 7.2-jawatankuasa-hubungan-antara-kaum.md
 - 4.2-the-arrangement-in-the-periodic-table-of-elements.md
 - 6.10-effect-of-heat-on-salts.md
@@ -372,7 +370,7 @@
 - 10.3-pelibatan-rakyat-dalam-isu-kemanusiaan-dan-keamanan.md
 - 4.1-latar-belakang-sistem-persekutuan-di-negara-kita.md
 - 5.1-konsep-gagasan-malaysia.md
-- Pengertian Kemerdekaan
+- 10.1-pengertian-kemerdekaan.md
 - 10.3-detik-pemasyhuran-kemerdekaan-negara.md
 - 2.8-kesan-perkembangan-nasionalisme.md
 - 4.5-reaksi-penduduk-tempatan-terhadap-penyerahan-sarawak.md
@@ -391,7 +389,6 @@
 - 7.4-dasar-kebudayaan-kebangsaan.md
 - 8.3-pembentukan-dasar-pembangunan-nasional-dpn.md
 - 10.5-prinsip-kedaulatan-persekutuan-tanah-melayu.md
-- 2.1-maksud-nasionalisme.md
 - 2.5-kesedaran-nasionalisme-di-negara-kita.md
 - 4.4-penyerahan-sarawak-kepada-kerajaan-british.md
 - 4.6-penyerahan-sabah-kepada-kerajaan-british.md
@@ -526,7 +523,7 @@
 - Kepekatan
 - 8.2-komposisi-kaca-dan-kegunaannya.md
 - 6.3-kekuatan-asid-dan-alkali.md
-- Writing notes
+- account.js
 - quiz-choices.js
 - MarkdownBasic.jsx
 - 13.1-homeostasis.md
@@ -574,8 +571,8 @@
 - 7.3-fermentation.md
 - 9.4-assimilation.md
 - 9.6-balanced-diet.md
-- 4. Content model
-- count-up.jsx
+- Save My SPM — Brand Guidelines
+- annotations.js
 - 10.3-mechanism-of-heartbeat.md
 - 10.4-mechanism-of-blood-clotting.md
 - 12.2-nervous-system.md
@@ -604,35 +601,114 @@
 - 11.2-actions-of-antibodies.md
 - 12.7-health-issues-related-to-the-endocrine-system.md
 - 9.1-digestive-system.md
+- analysis-charts.jsx
+- dependencies
+- ref_node_assert
+- study.js
+- useCalloutReveal.js
+- MarkDial
+- biology-t4-bm/13.1-homeostasis.md
+- biology-t4-bm/1.2-safety-and-rules-in-biology-laboratory.md
+- biology-t4-bm/2.2-living-processes-in-unicellular-organisms.md
+- biology-t4-bm/5.2-enzymes.md
+- biology-t4-bm/8.1-types-of-respiratory-system.md
+- scripts
+- biology-t4-bm/10.7-lymphatic-system-of-humans.md
+- biology-t4-bm/3.3-movement-of-substances-across-a-plasma-membrane-in-living-organisms.md
+- biology-t4-bm/8.2-mechanisms-of-breathing.md
+- katex-text.js
+- biology-t4-bm/10.6-health-issues-related-to-the-human-circulatory-system.md
+- biology-t4-bm/11.1-body-defence.md
+- biology-t4-bm/11.3-types-of-immunity.md
+- biology-t4-bm/12.1-coordination-and-response.md
+- biology-t4-bm/12.4-voluntary-and-involuntary-actions.md
+- biology-t4-bm/13.2-the-urinary-system.md
+- biology-t4-bm/15.3-menstrual-cycle.md
+- biology-t4-bm/15.4-development-of-human-foetus.md
+- biology-t4-bm/15.7-growth-in-humans-and-animals.md
+- biology-t4-bm/1.3-communicating-in-biology.md
+- biology-t4-bm/3.4-movement-of-substances-across-a-plasma-membrane-and-its-application-in-daily-life.md
+- biology-t4-bm/4.2-carbohydrates.md
+- biology-t4-bm/4.5-nucleic-acids.md
+- biology-t4-bm/6.3-meiosis.md
+- biology-t4-bm/8.3-gaseous-exchange-in-humans.md
+- biology-t4-bm/8.4-health-issues-related-to-the-human-respiratory-system.md
+- biology-t4-bm/9.2-digestion.md
+- biology-t4-bm/10.1-types-of-circulatory-system.md
+- biology-t4-bm/10.2-circulatory-system-of-humans.md
+- biology-t4-bm/10.5-blood-groups-of-humans.md
+- biology-t4-bm/11.4-health-issues-related-to-immunity.md
+- biology-t4-bm/12.6-the-endocrine-system.md
+- biology-t4-bm/14.2-musculoskeletal-system-of-humans.md
+- biology-t4-bm/15.2-gametogenesis-in-humans.md
+- biology-t4-bm/15.6-health-issues-related-to-the-human-reproductive-system.md
+- biology-t4-bm/1.1-fields-and-careers-in-biology.md
+- biology-t4-bm/1.4-scientific-investigation-in-biology.md
+- biology-t4-bm/2.4-levels-of-organisation-in-multicellular-organisms.md
+- biology-t4-bm/3.2-concept-of-movement-of-substances-across-a-plasma-membrane.md
+- biology-t4-bm/4.4-lipids.md
+- biology-t4-bm/6.2-cell-cycle-and-mitosis.md
+- biology-t4-bm/7.2-aerobic-respiration.md
+- biology-t4-bm/7.3-fermentation.md
+- biology-t4-bm/9.4-assimilation.md
+- biology-t4-bm/9.6-balanced-diet.md
+- biology-t4-bm/10.3-mechanism-of-heartbeat.md
+- biology-t4-bm/10.4-mechanism-of-blood-clotting.md
+- biology-t4-bm/12.2-nervous-system.md
+- biology-t4-bm/12.3-neurones-and-synapse.md
+- biology-t4-bm/14.3-movement-and-locomotion.md
+- biology-t4-bm/15.1-reproductive-system-of-humans.md
+- biology-t4-bm/15.5-formation-of-twins.md
+- biology-t4-bm/2.1-cell-structure-and-function.md
+- biology-t4-bm/2.3-living-processes-in-multicellular-organisms.md
+- biology-t4-bm/3.1-structure-of-plasma-membrane.md
+- biology-t4-bm/4.3-proteins.md
+- biology-t4-bm/6.1-cell-division.md
+- biology-t4-bm/6.4-issues-of-cell-division-on-human-health.md
+- biology-t4-bm/7.1-energy-production-through-cellular-respiration.md
+- biology-t4-bm/9.3-absorption.md
+- biology-t4-bm/9.5-defaecation.md
+- biology-t4-bm/9.7-health-issues-related-to-the-digestive-system-and-eating-habits.md
+- biology-t4-bm/10.8-health-issues-related-to-the-human-lymphatic-system.md
+- biology-t4-bm/12.5-health-issues-related-to-the-nervous-system.md
+- biology-t4-bm/13.3-health-issues-related-to-the-urinary-system.md
+- biology-t4-bm/14.1-types-of-skeleton.md
+- biology-t4-bm/14.4-health-issues-related-to-the-human-musculoskeletal-system.md
+- biology-t4-bm/4.1-water.md
+- biology-t4-bm/5.1-metabolism.md
+- biology-t4-bm/5.3-application-of-enzymes-in-daily-life.md
+- biology-t4-bm/11.2-actions-of-antibodies.md
+- biology-t4-bm/12.7-health-issues-related-to-the-endocrine-system.md
+- biology-t4-bm/9.1-digestive-system.md
 
 ## God Nodes (most connected - your core abstractions)
-1. `SectionLabel()` - 38 edges
-2. `react` - 32 edges
-3. `lucide-react` - 30 edges
-4. `t()` - 26 edges
-5. `react-router-dom` - 24 edges
-6. `ClozePaper()` - 22 edges
-7. `Chapter()` - 22 edges
-8. `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` - 20 edges
-9. `App()` - 19 edges
-10. `Save My SPM — the whole project, explained` - 19 edges
+1. `SectionLabel()` - 50 edges
+2. `react` - 45 edges
+3. `lucide-react` - 37 edges
+4. `react-router-dom` - 30 edges
+5. `t()` - 27 edges
+6. `App()` - 24 edges
+7. `ClozePaper()` - 22 edges
+8. `Chapter()` - 22 edges
+9. `Account()` - 20 edges
+10. `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` - 20 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `5.1 Boot` --references--> `App()`  [INFERRED]
+  PROJECT.md → frontend/src/App.jsx
 - `Markdown the site supports` --references--> `MarkdownRenderer()`  [INFERRED]
   README.md → frontend/src/components/MarkdownRenderer.jsx
-- `10. Search` --references--> `preloadSearch()`  [INFERRED]
-  PROJECT.md → frontend/src/lib/hooks.js
 - `Markdown authoring conventions (critical)` --references--> `normalizeMarkdown()`  [INFERRED]
   CODEBASE-NOTES.md → frontend/src/lib/markdown-processing.js
 - `5.3 Routes (all `lazy()`)` --references--> `RouteLoading()`  [INFERRED]
   PROJECT.md → frontend/src/App.jsx
-- `5.1 Boot` --references--> `App()`  [INFERRED]
-  PROJECT.md → frontend/src/App.jsx
+- `8.3 Note diagrams` --references--> `EconChart()`  [INFERRED]
+  PROJECT.md → frontend/src/components/EconChart.jsx
 
 ## Import Cycles
 - None detected.
 
-## Communities (599 total, 104 thin omitted)
+## Communities (678 total, 129 thin omitted)
 
 ### Community 0 - "gen-physics-svgs.mjs"
 Cohesion: 0.07
@@ -643,28 +719,28 @@ Cohesion: 0.38
 Nodes (10): escapeHtml(), escapeLoneNumbers(), normalizeMarkdown(), preprocessCustomCommands(), preprocessImageSizes(), preprocessMarkdown(), preprocessRomanLists(), 8.1 `preprocessMarkdown()` — order matters (+2 more)
 
 ### Community 2 - "Landing.jsx"
-Cohesion: 0.09
-Nodes (43): BookmarkButton(), ChapterCard(), FormTabs(), ICONS, SubjectCard(), ContentLanguageBadge(), Reveal(), formLabel() (+35 more)
+Cohesion: 0.08
+Nodes (41): FormTabs(), ACTIVE, PAPERS, SOURCES, SubjectCard(), ContentLanguageBadge(), CountUp(), easeOut() (+33 more)
 
 ### Community 3 - "📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5"
 Cohesion: 0.04
 Nodes (46): 1.1 Konsep Kekurangan, Pilihan dan Kos Lepas, 1.1 Peranan Kerajaan dalam Ekonomi, 1.2 Faktor Pengeluaran, 1.2 Penunjuk Ekonomi, 1.3 Alat Dasar Ekonomi, 1.3 Keluk Kemungkinan Pengeluaran (KKP), 1.4 Jenis Barang, 1.5 Masalah Asas Ekonomi (+38 more)
 
 ### Community 4 - "SectionLabel"
-Cohesion: 0.20
-Nodes (21): FinishDialog(), LETTERS, Seal(), TrialCover(), TrialSummary(), verdict(), SectionLabel(), getTrial() (+13 more)
+Cohesion: 0.07
+Nodes (58): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+50 more)
 
-### Community 5 - "ClozePaper"
-Cohesion: 0.13
-Nodes (30): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+22 more)
+### Community 5 - "Community.jsx"
+Cohesion: 0.09
+Nodes (32): MathText(), isMcq(), NewChallenge(), label(), send(), NotConfigured(), recordSet(), useAccount() (+24 more)
 
-### Community 6 - "react"
-Cohesion: 0.14
-Nodes (22): ChapterQuestions(), DIFFICULTIES, optionClass(), Flashcard(), explanationOf(), isMcqQuestion(), LETTERS, QuizResults() (+14 more)
+### Community 6 - "QuizResults.jsx"
+Cohesion: 0.07
+Nodes (45): BookmarkButton(), ChapterCard(), ChapterQuestions(), DIFFICULTIES, inLang(), optionClass(), DownloadPdfMenu(), Flashcard() (+37 more)
 
 ### Community 7 - "Trials.jsx"
-Cohesion: 0.18
-Nodes (19): questionLabel(), TopicalIndex(), TopicRow(), groupTrials(), TRIALS, BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopic() (+11 more)
+Cohesion: 0.31
+Nodes (10): questionLabel(), TopicalIndex(), TopicRow(), BATU_PAHAT_2026, combinedTopicTotals(), getCombinedTopicGroups(), getCombinedTopics(), mergeTopics() (+2 more)
 
 ### Community 8 - "Form 4 Additional Mathematics: Simplified Guide with Examples"
 Cohesion: 0.07
@@ -675,28 +751,28 @@ Cohesion: 0.07
 Nodes (29): 1.1 Fungsi & Fungsi Gubahan, 1.2 Persamaan Kuadratik & Punca-Punca, 1.3 Titik Maksimum / Minimum & Penyempurnaan Kuasa Dua, 2.1 Persamaan Serentak (Linear & Tak Linear), 2.2 Hukum Logaritma, 3.1 Pembahagian Tembereng Garis ($m:n$), 4.1 Pembezaan (Mencari Kecerunan Tangen), 4.2 Pengamiran (Luas di Bawah Lengkung) (+21 more)
 
 ### Community 10 - "Save My SPM"
-Cohesion: 0.12
-Nodes (14): Adding a trial, At a glance, Build and deploy, Local data, Paper 1, Paper 2, Project structure, Quick start (+6 more)
+Cohesion: 0.06
+Nodes (28): Adding a subject, Adding a trial, At a glance, Build and deploy, Callout blocks, Charts, Checking content, Checklist for a new topic (+20 more)
 
 ### Community 11 - "optimize-images.py"
-Cohesion: 0.13
-Nodes (10): actual_image_names(), collect_references(), convert_png(), main(), source_files(), svg_size(), main(), norm() (+2 more)
+Cohesion: 0.06
+Nodes (13): build(), main(), parse_axes(), actual_image_names(), collect_references(), convert_png(), main(), source_files() (+5 more)
 
 ### Community 12 - "App.jsx"
-Cohesion: 0.11
-Nodes (29): react-dom@^18.3.1, App(), Bookmarks, Chapter, Home, Landing, NotFound, RENAMED (+21 more)
+Cohesion: 0.13
+Nodes (27): Account, Admin, AdminRoute(), Analysis, App(), Bookmarks, Challenges, Chapter (+19 more)
 
 ### Community 13 - "4.2 Produktiviti dan Eksternaliti"
 Cohesion: 0.22
 Nodes (9): 4.2.1 Konsep Produktiviti, 4.2.2 Faktor yang Mempengaruhi Produktiviti, 4.2.3 Eksternaliti, 4.2.4 Kos Sosial dan Faedah Sosial, 4.2.5 Langkah Mengatasi Eksternaliti Negatif, 4.2 Produktiviti dan Eksternaliti, Pasaran, Pengeluaran (+1 more)
 
 ### Community 14 - "package.json"
-Cohesion: 0.05
-Nodes (48): dependencies, gsap@^3.15.0, @gsap/react@^2.1.2, katex@^0.19.0, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-markdown@^10.1.0 (+40 more)
+Cohesion: 0.13
+Nodes (21): devDependencies, autoprefixer@^10.4.20, opentype.js@^2.0.0, postcss@^8.5.0, remark-parse@^11.0.0, tailwindcss@^3.4.17, unified@^11.0.5, vite@^5.4.11 (+13 more)
 
 ### Community 15 - "gen-biology-svgs.mjs"
-Cohesion: 0.06
-Nodes (48): dir, here, sets, targets, A(), asMath(), bilayer(), box() (+40 more)
+Cohesion: 0.05
+Nodes (53): { chromium }, JOBS, require, dir, here, sets, targets, A() (+45 more)
 
 ### Community 16 - "2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md"
 Cohesion: 0.12
@@ -707,11 +783,11 @@ Cohesion: 0.12
 Nodes (16): Aktiviti Makmal 2B — Penapaian, Aktiviti Makmal 2C, Eksperimen 2A — Membandingkan heksana dan heksena, Ester, I. Pembakaran, I. Pembakaran, II. Penggantian, II. Tindak balas penambahan (+8 more)
 
 ### Community 18 - "3.3-perang-dunia-kedua.md"
-Cohesion: 0.11
-Nodes (18): Berakhir Perang Dunia Kedua di Eropah, Berusaha Menyelesaikan Pertikaian melalui Rundingan, Faktor Perang Dunia Kedua di Eropah, Iktibar daripada Peperangan dalam Mengekalkan Keamanan Dunia, Kegagalan Liga Bangsa-Bangsa, Kemunculan Ideologi Baharu, Ketidakpuasan Hati terhadap Perjanjian Versailles, Mengapakah Perang Mengancam Kesejahteraan Hidup Warga Dunia (+10 more)
+Cohesion: 0.33
+Nodes (5): Berakhirnya Perang Dunia Kedua di Eropah, Faktor Perang Dunia Kedua di Eropah, Iktibar daripada Peperangan dalam Mengekalkan Keamanan Dunia, Mengapakah Perang Mengancam Kesejahteraan Hidup Warga Dunia, Peristiwa Perang Dunia Kedua di Eropah
 
 ### Community 19 - "vite.config.js"
-Cohesion: 0.16
+Cohesion: 0.13
 Nodes (9): SUBJECT_FILES, buildCatalog(), buildSearchIndex(), contentDir, __dirname, globalKatexFontsPath, katexFontsPath, notesDir (+1 more)
 
 ### Community 20 - "Bab 1: Fungsi dan Persamaan Kuadratik dalam Satu Pemboleh Ubah"
@@ -723,12 +799,12 @@ Cohesion: 0.11
 Nodes (18): 1.1 Quadratic Expressions, 1.2 Quadratic Functions, 1.3 Sketching the Graph of a Quadratic Function, 1.4 Quadratic Equations, 1.5 Solving Quadratic Equations, Axis of symmetry and vertex, Chapter 1: Quadratic Functions and Equations in One Variable, Effect of $b$ and $c$ (+10 more)
 
 ### Community 22 - "topical-study.jsx"
-Cohesion: 0.15
-Nodes (9): ClozeCard(), LETTERS, McqCard(), NUDGE, pickMessage(), PRAISE, questionLabel(), questionMax() (+1 more)
+Cohesion: 0.12
+Nodes (19): Blank(), ClozePart(), place(), tapBlank(), typeIn(), ClozeCard(), LETTERS, McqCard() (+11 more)
 
 ### Community 23 - "Chapter.jsx"
-Cohesion: 0.06
-Nodes (69): DownloadPdfMenu(), NoteActions(), StatChip(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence() (+61 more)
+Cohesion: 0.11
+Nodes (32): scrollToPosition(), CHAPTER_JSON, chapterCache, chapterLoader(), hasChapter(), hydrateChapterNotes(), loadChapter(), loadNoteFile() (+24 more)
 
 ### Community 24 - "Redox Reaction"
 Cohesion: 0.14
@@ -739,12 +815,12 @@ Cohesion: 0.14
 Nodes (13): Aktiviti Makmal 1A — Pemindahan elektron melalui jarak jauh, Aktiviti Makmal 1B — Penukaran $\ce{Fe^{2+} <-> Fe^{3+}}$, Buletin: Bunga api, Empat takrifan, Menerima/hilang hidrogen, Menerima/hilang oksigen, Menulis persamaan tindak balas separuh, Nombor pengoksidaan (keadaan pengoksidaan) (+5 more)
 
 ### Community 26 - "Aspek Sosial"
-Cohesion: 0.12
-Nodes (15): Aspek Ekonomi, Aspek Sosial, Kawasan Perindustrian Baharu, Kemunculan Golongan Pertengahan, Kenderaan Buatan Malaysia, Kepentingan Pelibatan Rakyat dalam Pembangunan Negara, Masyarakat Perdagangan dan Perindustrian Bumiputera, Merapatkan Jurang Pendapatan Desa dengan Bandar (+7 more)
+Cohesion: 0.14
+Nodes (13): Aspek Ekonomi, Aspek Sosial, Kawasan Perindustrian Baharu, Kemunculan Golongan Pertengahan, Kenderaan Buatan Malaysia, Kepentingan Pelibatan Rakyat dalam Pembangunan Negara, Masyarakat Perdagangan dan Perindustrian Bumiputera, Merapatkan Jurang Pendapatan Desa dengan Bandar (+5 more)
 
 ### Community 27 - "3.2-latar-belakang-perang-dunia.md"
-Cohesion: 0.12
-Nodes (15): Bagaimanakah Berlakunya Perang Dunia Pertama di Eropah, Faktor Perang Dunia Pertama, Kemunculan Negara Baharu, Keruntuhan Pemerintahan Beraja, Kesan Perang Dunia Pertama kepada Eropah, Kesan Perang Dunia Pertama terhadap Tanah Melayu, Ketegangan Hubungan Politik, Krisis Rantau Balkan (+7 more)
+Cohesion: 0.22
+Nodes (8): Faktor Perang Dunia Pertama, Kemunculan Negara Baharu, Keruntuhan Pemerintahan Beraja, Kesan Perang Dunia Pertama kepada Eropah, Kesan Perang Dunia Pertama terhadap Tanah Melayu, Kronologi Perang Dunia Pertama, Langkah Memastikan Konflik Dunia Tidak Berulang, Mengapakah Negara Kita Tidak Menyertai Pakatan Ketenteraan
 
 ### Community 28 - "mhchem-explanations.mjs"
 Cohesion: 0.19
@@ -759,8 +835,8 @@ Cohesion: 0.13
 Nodes (14): 1. Frekuensi ambang, 2. Tenaga kinetik maksimum bergantung pada frekuensi, 3. Bilangan fotoelektron bergantung pada intensiti, 4. Pembebasan adalah segera, Contoh Berinput: Tenaga Foton dan Fungsi Kerja, Empat Ciri Kesan Fotoelektrik, Fungsi Kerja dan Frekuensi Ambang, Graf arus melawan voltan (+6 more)
 
 ### Community 31 - "9.1-usaha-rundingan-kemerdekaan.md"
-Cohesion: 0.13
-Nodes (14): Kepentingan Perisytiharan Tarikh Kemerdekaan, Keunikan Rundingan Kemerdekaan Negara Kita, Mengapakah Tunku Abdul Rahman Merancang Perjalanan dengan Kapal Laut, Peranan Pendidikan dalam Menghargai Sejarah Kemerdekaan, Perjalanan Rombongan Rundingan Kemerdekaan ke London, Perkara yang Dirundingkan dan Disepakati di London, Perkara yang Dirundingkan dan Disepakati oleh Perwakilan Tanah Melayu, Perkara yang Dirundingkan dan Disepakati oleh Pihak British (+6 more)
+Cohesion: 0.17
+Nodes (11): Kepentingan Perisytiharan Tarikh Kemerdekaan, Keunikan Rundingan Kemerdekaan Negara Kita, Mengapakah Tunku Merancang Perjalanan dengan Kapal Laut, Peranan Pendidikan dalam Menghargai Sejarah Kemerdekaan, Perjalanan ke London, Perkara yang Dirundingkan dan Disepakati, Rundingan di London, Sambutan Kepulangan Rombongan (+3 more)
 
 ### Community 32 - "1.1 Peranan Kerajaan dalam Ekonomi"
 Cohesion: 0.33
@@ -778,9 +854,9 @@ Nodes (13): 2.1.10 Keseimbangan Pasaran, 2.1.11 Perubahan Keseimbangan Pasaran, 
 Cohesion: 0.14
 Nodes (14): 2.1.10 Keseimbangan Pasaran, 2.1.11 Perubahan Keseimbangan Pasaran, 2.1.12 Kawalan Harga oleh Kerajaan, 2.1.13 Kesan Cukai dan Subsidi, 2.1.1 Hukum Permintaan, 2.1.2 Keluk Permintaan Individu dan Pasaran, 2.1.3 Penentu Permintaan, 2.1.4 Perubahan Kuantiti Diminta (+6 more)
 
-### Community 36 - "Isu Global Kontemporari yang Dihadapi oleh Malaysia"
-Cohesion: 0.14
-Nodes (13): Isu Global Kontemporari yang Dihadapi oleh Malaysia, Kempen Antiminyak Sawit, Kempen Antiminyak Sawit, Kesan Sekiranya Kita Gagal Menangani Wabak Penyakit Berjangkit, Pemerdagangan Orang, Pemerdagangan Orang, Penyakit Berjangkit, Penyakit Berjangkit (+5 more)
+### Community 36 - "10.1-malaysia-dalam-isu-global-kontemporari.md"
+Cohesion: 0.50
+Nodes (3): Isu Global Kontemporari yang Dihadapi Malaysia, Kesan Kegagalan Menangani Wabak Penyakit Berjangkit, Peranan Malaysia Menangani Isu Global Kontemporari
 
 ### Community 37 - "Bab 2: Asas Nombor"
 Cohesion: 0.15
@@ -815,8 +891,8 @@ Cohesion: 0.15
 Nodes (13): 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$, 6.2 Graphs of Sine, Cosine and Tangent Functions, Chapter 6: Ratios and Graphs of Trigonometric Functions, Features, Finding angles from a ratio, Key points ($0^\circ \le \theta \le 360^\circ$), Reference angle $\alpha$, Self-Check 6 (+5 more)
 
 ### Community 45 - "MarkdownRenderer.jsx"
-Cohesion: 0.31
-Nodes (7): CodeBlock(), MarkdownRenderer(), NoteImage(), REHYPE_PLUGINS, REMARK_PLUGINS, ScrollTable(), customBlockClasses
+Cohesion: 0.20
+Nodes (10): react-markdown@^10.1.0, rehype-raw@^7.0.0, MarkdownRenderer(), NoteImage(), REHYPE_PLUGINS, REMARK_PLUGINS, ScrollTable(), customBlockClasses (+2 more)
 
 ### Community 46 - "1.4-electrolytic-cell.md"
 Cohesion: 0.18
@@ -942,13 +1018,13 @@ Nodes (11): Apakah itu Transformer?, Contoh Berinput: Kecekapan, Contoh Berinput
 Cohesion: 0.17
 Nodes (11): Belum Elektron, Contoh Berinput: Bilangan Foton Setiap Saat, Contoh Berinput: Panjang Gelombang de Broglie, Contoh Berinput: Tenaga Foton, Dualiti Gelombang-Zarah, Foton, Kegagalan Teori Klasik, Rumusan (+3 more)
 
-### Community 77 - "Bidang Kuasa Yang di-Pertuan Agong"
-Cohesion: 0.17
-Nodes (11): Agama, Hak dan Keistimewaan, Bidang Kuasa Yang di-Pertuan Agong, Cara Pemilihan Yang di-Pertuan Agong, Kuasa Eksekutif, Kuasa Kehakiman, Kuasa Pengampunan, Kuasa Perundangan, Langkah Menzahirkan Taat Setia kepada Yang di-Pertuan Agong (+3 more)
+### Community 77 - "Taat Setia kepada Yang di-Pertuan Agong"
+Cohesion: 0.29
+Nodes (6): Bidang Kuasa Yang di-Pertuan Agong, Cara Pemilihan Yang di-Pertuan Agong, Langkah menzahirkan taat setia, Mengapakah rakyat perlu mentaati baginda, Mengatasi isu penghinaan terhadap institusi beraja, Taat Setia kepada Yang di-Pertuan Agong
 
 ### Community 78 - "1.3-keunggulan-sistem-pentadbiran-dan-undang-undang.md"
-Cohesion: 0.17
-Nodes (11): Ekonomi, Hukum Kanun Melaka, Jenayah, Kekeluargaan, Kesan Pentadbiran Sistem Pembesar Empat Lipatan, Langkah Membendung Perbuatan Jenayah, Pentadbiran Peringkat Jajahan, Pentadbiran Peringkat Pusat (+3 more)
+Cohesion: 0.25
+Nodes (7): Hukum Kanun Melaka, Kesan Sistem Pembesar Empat Lipatan, Langkah Membendung Perbuatan Jenayah, Pentadbiran Peringkat Jajahan, Pentadbiran Peringkat Pusat, Sistem Pentadbiran, Undang-Undang Laut Melaka
 
 ### Community 79 - "Bab 4: Operasi Set"
 Cohesion: 0.18
@@ -1019,12 +1095,12 @@ Cohesion: 0.18
 Nodes (10): Aplikasi, Contoh Berinput: Daya pada Seutas Wayar, Contoh Berinput: Gelung Motor, Daya pada Konduktor Pembawa Arus, Garis Medan Magnet, Hukum Tangan Kiri Fleming, Jenis-jenis Motor, Magnitud Daya (+2 more)
 
 ### Community 96 - "Bentuk Kerjasama antara Kerajaan Persekutuan dan Kerajaan Negeri"
-Cohesion: 0.18
-Nodes (10): Bentuk Kerjasama antara Kerajaan Persekutuan dan Kerajaan Negeri, Kerjasama Menjamin Keselamatan dan Kedaulatan Negara, Kerjasama Pembangunan Sosioekonomi, Kerjasama Pemuliharaan Khazanah Negara, Kerjasama Penyediaan Perumahan Rakyat, Kerjasama Perumahan Selepas Merdeka, Mengapakah Negeri di Pantai Barat Tidak Terlibat dalam Pembangunan Koridor Wilayah, Pembangunan Koridor Wilayah (+2 more)
+Cohesion: 0.25
+Nodes (7): Bentuk Kerjasama antara Kerajaan Persekutuan dan Kerajaan Negeri, Keselamatan dan Kedaulatan Negara, Mengapakah Pantai Barat Tidak Terlibat dalam Koridor Wilayah, Pembangunan Koridor Wilayah, Pembangunan Sosioekonomi, Pemuliharaan Khazanah Negara, Perumahan Rakyat
 
-### Community 97 - "Apakah yang Akan Terjadi Sekiranya Keharmonian Kaum Negara Kita Tidak Terpelihara"
-Cohesion: 0.18
-Nodes (10): Apakah yang Akan Terjadi Sekiranya Keharmonian Kaum Negara Kita Tidak Terpelihara, Bagaimanakah Pemimpin Melayu Melindungi Orang Tempatan daripada Tindakan Bintang Tiga, Gerakan Fi-Sabilillah, Hak Asasi Rakyat Tidak Terjaga, Kekejaman Bintang Tiga, Mengancam Keselamatan Politik Negara, Menjalankan Undang-undang Sendiri, Menjejaskan Keamanan Negara (+2 more)
+### Community 97 - "3.9-keadaan-negara-kita-selepas-kekalahan-jepun.md"
+Cohesion: 0.33
+Nodes (5): Apakah yang Terjadi Sekiranya Keharmonian Kaum Tidak Terpelihara, Bagaimanakah Pemimpin Melayu Melindungi Orang Tempatan, Gerakan Fi-Sabilillah, Perundingan dengan Ketua Bintang Tiga, Tindakan Bintang Tiga Mengambil Alih Penguasaan
 
 ### Community 98 - "2.4-isomers-and-naming-based-on-iupac-nomenclature.md"
 Cohesion: 0.25
@@ -1102,13 +1178,9 @@ Nodes (9): Ciri-ciri sinar katod, Contoh Berinput: Elektron dalam Tiub Sinar Kat
 Cohesion: 0.20
 Nodes (9): Contoh Berinput: Cacan Jisim dalam Lakuran, Contoh Berinput: Tenaga daripada Pereputan, Kelebihan dan Kelemahan Tenaga Nuklear, Lakuran Nuklear, Pembelahan Nuklear, Reaktor Nuklear, Rumusan, Tenaga Nuklear (+1 more)
 
-### Community 117 - "Ciri Tradisional"
-Cohesion: 0.20
-Nodes (9): 1. Kerajaan Persekutuan, 1. Kesultanan atau Pemerintahan Beraja, 2. Agama Islam, 2. Sistem Demokrasi Berparlimen, 3. Bahasa Melayu, 3. Kewarganegaraan, 4. Kedudukan Orang Melayu dan Bumiputera, Ciri Moden (+1 more)
-
 ### Community 118 - "3.4-amalan-demokrasi-dan-pengasingan-kuasa.md"
 Cohesion: 0.20
-Nodes (9): Apakah Parlimen, Bagaimanakah Rakyat Menghormati Badan Perundangan, Fungsi Badan Eksekutif, Fungsi Badan Kehakiman, Fungsi Badan Perundangan, Kebebasan Asasi Berdasarkan Perlembagaan Persekutuan, Kebebasan Asasi Tidak Bersifat Mutlak, Mengapakah Rakyat Perlu Melaksanakan Tanggungjawab sebagai Pengundi (+1 more)
+Nodes (9): Badan Eksekutif, Badan Kehakiman, Badan Perundangan, Bagaimanakah Rakyat Menghormati Badan Perundangan, Kebebasan Asasi dalam Perlembagaan Persekutuan, Kebebasan Asasi Tidak Bersifat Mutlak, Mengapakah Rakyat Perlu Menjalankan Tanggungjawab sebagai Pengundi, Pengasingan Kuasa Mewujudkan Pemerintahan yang Sistematik (+1 more)
 
 ### Community 119 - "Bab 5: Rangkaian dalam Teori Graf"
 Cohesion: 0.22
@@ -1214,21 +1286,21 @@ Nodes (8): Aplikasi Tekanan Air, Contoh Berinput: Membandingkan Dua Cecair, Cont
 Cohesion: 0.22
 Nodes (8): Apakah itu Tekanan Atmosfera?, Barometer Merkuri, Contoh Berinput: Air Menggantikan Merkuri, Contoh Berinput: Menggunakan Barometer Merkuri, Jenis-jenis Barometer, Rumusan, Tekanan Atmosfera dan Altitud, Tekanan Atmosfera dan Kedalaman
 
-### Community 145 - "Peranan Malaysia dalam Hubungan Ekonomi Antarabangsa"
-Cohesion: 0.22
-Nodes (8): Bukti Kejayaan Malaysia Membangunkan Ekonomi Islam, Ciri-Ciri Pemimpin bagi Memajukan Ekonomi Malaysia di Peringkat Antarabangsa, Dominasi Ekonomi Negara Maju, Kerjasama Pembangunan Ekonomi Segi Tiga, Meluaskan Pasaran Ekonomi, Menangani Kemelesetan Ekonomi, Mengantarabangsakan Sistem Kewangan Islam, Peranan Malaysia dalam Hubungan Ekonomi Antarabangsa
+### Community 145 - "10.2-peranan-malaysia-dalam-hubungan-ekonomi-antarabangsa.md"
+Cohesion: 0.50
+Nodes (3): Bukti Kejayaan Malaysia Membangunkan Ekonomi Islam, Ciri Pemimpin bagi Memajukan Ekonomi Malaysia di Peringkat Antarabangsa, Peranan Malaysia dalam Hubungan Ekonomi Antarabangsa
 
 ### Community 146 - "4.2-kuasa-kerajaan-persekutuan-dan-kerajaan-negeri.md"
-Cohesion: 0.22
-Nodes (8): Bidang Kuasa Kerajaan Negeri, Bidang Kuasa Kerajaan Persekutuan, Ciri-Ciri Pentadbiran Kerajaan Tempatan, Fungsi Kerajaan Tempatan, Kepentingan Pembahagian Kuasa dalam Sistem Persekutuan, Senarai Bersama Kerajaan Persekutuan dan Kerajaan Negeri, Sumbangan Kerajaan Tempatan terhadap Penduduk Setempat, Tiga Peringkat Pentadbiran Kerajaan Malaysia
+Cohesion: 0.29
+Nodes (6): Bidang Kuasa Kerajaan Negeri, Bidang Kuasa Kerajaan Persekutuan, Kepentingan Pembahagian Kuasa dalam Sistem Persekutuan, Kerajaan Tempatan, Senarai Bersama, Tiga Peringkat Pentadbiran Kerajaan Malaysia
 
 ### Community 147 - "5.1-latar-belakang-penubuhan-persekutuan-tanah-melayu-1948.md"
 Cohesion: 0.22
-Nodes (8): Cadangan Jawatankuasa Kerja, Latar belakang penubuhan Jawatankuasa Kerja 1946, Matlamat perjuangan golongan nasionalis Melayu radikal, Perkara yang dicadangkan oleh PUTERA-AMCJA dalam Perlembagaan Rakyat, Sebab British menolak Perlembagaan Rakyat, Sebab gabungan PUTERA-AMCJA menolak penubuhan Jawatankuasa Kerja, Sumbangan golongan Melayu radikal dalam sejarah perjuangan kemerdekaan negara kita, Tindakan nasionalis Melayu radikal dan golongan bukan Melayu apabila British menolak Perlembagaan Rakyat
+Nodes (8): Cadangan Jawatankuasa Kerja, Jawatankuasa Kerja 1946, Matlamat Perjuangan Nasionalis Melayu Radikal, Perlembagaan Rakyat, Sebab British Menolak Perlembagaan Rakyat, Sebab PUTERA-AMCJA Menolak Jawatankuasa Kerja, Sumbangan Golongan Melayu Radikal, Tindakan Apabila British Menolak Perlembagaan Rakyat
 
 ### Community 148 - "9.2-peranan-suruhanjaya-perlembagaan-persekutuan-tanah-melayu.md"
-Cohesion: 0.22
-Nodes (8): Ahli Suruhanjaya Perlembagaan Persekutuan Tanah Melayu, Apakah Suruhanjaya Persekutuan Tanah Melayu (PTM) 1957, Gerak Kerja Suruhanjaya Perlembagaan Persekutuan Tanah Melayu, Suruhanjaya Reid Tidak Wajar Dianggotai Rakyat PTM, Suruhanjaya Reid Wajar Dianggotai Rakyat PTM, Terma Rujukan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu, Tugas dan Peranan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu, Wajarkah Suruhanjaya Reid Dianggotai oleh Rakyat Persekutuan Tanah Melayu
+Cohesion: 0.29
+Nodes (6): Ahli Suruhanjaya, Apakah Suruhanjaya Persekutuan Tanah Melayu 1957, Gerak Kerja Suruhanjaya, Terma Rujukan Suruhanjaya, Tugas dan Peranan Suruhanjaya, Wajarkah Suruhanjaya Reid Dianggotai Rakyat PTM
 
 ### Community 149 - "Bab 9: Kebarangkalian Peristiwa Bergabung"
 Cohesion: 0.25
@@ -1331,36 +1403,28 @@ Cohesion: 0.25
 Nodes (7): Aerofoil dan Daya Angkat, Aplikasi Prinsip Bernoulli, Contoh Berinput: Daya Angkat, Contoh Berinput: Sayap Kapal Terbang, Mengapa Langsir Bergerak ke Dalam?, Prinsip Bernoulli, Rumusan
 
 ### Community 174 - "9.2-asas-penggubalan-dasar-luar.md"
-Cohesion: 0.25
-Nodes (7): Kelebihan Dasar Berbaik-baik Malaysia dengan Semua Negara, Manfaat Pelibatan Malaysia dalam Pertubuhan Serantau, Matlamat Penggubalan Dasar Luar, Mencapai Matlamat Negara Maju, Meningkatkan Ekonomi Negara, Menjamin Kedaulatan Negara, Peranan Malaysia yang Lebih Aktif dalam Pertubuhan Antarabangsa
-
-### Community 175 - "Ciri-ciri Negara Bangsa Kerajaan Alam Melayu"
-Cohesion: 0.25
-Nodes (7): Ciri-ciri Negara Bangsa Kerajaan Alam Melayu, Empayar Srivijaya, Kemunculan Kerajaan Alam Melayu, Raja, Rakyat, Undang-undang, Wilayah Pengaruh
+Cohesion: 0.50
+Nodes (3): Kelebihan Dasar Berbaik-baik dengan Semua Negara, Manfaat Pelibatan dalam Pertubuhan Serantau, Peranan Malaysia yang Lebih Aktif dalam Pertubuhan Antarabangsa
 
 ### Community 176 - "2.4-perkembangan-nasionalisme-di-asia-tenggara.md"
-Cohesion: 0.25
-Nodes (7): Cara Thailand Mengekalkan Kemerdekaannya, Iktibar daripada Perjuangan Nasionalisme di Asia Tenggara, Perkembangan Nasionalisme di Burma, Perkembangan Nasionalisme di Filipina, Perkembangan Nasionalisme di Indonesia, Perkembangan Nasionalisme di Thailand, Perkembangan Nasionalisme di Vietnam
-
-### Community 177 - "Faktor Kemunculan dan Perkembangan Nasionalisme di Negara Kita pada Abad ke-20"
-Cohesion: 0.25
-Nodes (7): Faktor Agama, Faktor Kemunculan dan Perkembangan Nasionalisme di Negara Kita pada Abad ke-20, Faktor Kemunculan Golongan Intelektual, Faktor Media Cetak, Faktor Pengaruh Luar serta Serantau, Faktor Penulisan Kreatif, Faktor Sistem Pendidikan
+Cohesion: 0.50
+Nodes (3): Cara Thailand Mengekalkan Kemerdekaannya, Iktibar daripada Perjuangan Nasionalisme di Asia Tenggara, Perkembangan Nasionalisme di Asia Tenggara
 
 ### Community 178 - "2.7-perkembangan-nasionalisme.md"
-Cohesion: 0.25
-Nodes (7): Isu yang Dikemukakan dalam Akhbar Cina dan India sebelum Merdeka, Isu yang Dimuatkan dalam Akhbar Tempatan sebelum Merdeka, Kebaikan Pelajar Menyertai Kegiatan Persatuan pada Peringkat Sekolah, Peranan Institusi Maktab Perguruan Sultan Idris (SITC) dan Maktab Melayu Kuala Kangsar (MCKK), Perjuangan Nasionalisme melalui Persatuan sebelum Perang Dunia Kedua, Perkembangan Kegiatan Persatuan Masyarakat Cina dan India di Tanah Melayu, Suara Wartawan kepada Generasi Hari Ini
+Cohesion: 0.29
+Nodes (6): Isu dalam Akhbar Cina dan India, Isu dalam Akhbar Tempatan sebelum Merdeka, Peranan Pelajar dan Wartawan, Peranan SITC dan MCKK, Perjuangan Nasionalisme melalui Persatuan, Perkembangan Persatuan Masyarakat Cina dan India
 
-### Community 179 - "Kesan Kegiatan Anti-Jepun terhadap Nasionalisme dalam Kalangan Masyarakat di Negara Kita"
-Cohesion: 0.25
-Nodes (7): Impak Positif Pendudukan Jepun di Negara Kita, Kesan Kegiatan Anti-Jepun terhadap Nasionalisme dalam Kalangan Masyarakat di Negara Kita, Kesedaran Politik di Sarawak dan Sabah, Melahirkan Sifat Berdikari dalam Kalangan Rakyat, Pemimpin Tempatan Diberikan Peluang dalam Pentadbiran, Perjuangan Menuntut Kemerdekaan dalam Kalangan Orang Melayu, Perkembangan Semangat Antipenjajah
+### Community 179 - "3.8-perkembangan-gerakan-nasionalisme-tempatan-dan-pendudukan-jepun.md"
+Cohesion: 0.50
+Nodes (3): Giyu Gun, Giyu Tai dan KRIS, Impak Positif Pendudukan Jepun, Kesan Kegiatan Anti-Jepun terhadap Nasionalisme
 
 ### Community 180 - "7.5-penubuhan-parti-politik.md"
-Cohesion: 0.25
-Nodes (7): Kemunculan Parti Politik Selepas Perang Dunia Kedua, Kepentingan Usaha-usaha Mempertahankan Kedaulatan Negara, Mengapakah Perjuangan Parti Bercorak Kebangsaan Lebih Berkesan Berbanding Perjuangan Secara Individu, Perjuangan Angkatan Pemuda Insaf (API), Perjuangan Parti Kebangsaan Melayu Malaya (PKMM) Selepas Perang Dunia Kedua, Perjuangan Secara Berorganisasi Penting dalam Usaha Mencapai Kemerdekaan, Permuafakatan Menjadi Satu Aspek Penting dalam Menjamin Keharmonian Masyarakat
+Cohesion: 0.29
+Nodes (6): Kemunculan Parti Politik Selepas Perang Dunia Kedua, Kepentingan Perjuangan Secara Berorganisasi, Kepentingan Usaha Mempertahankan Kedaulatan Negara, Mengapakah Perjuangan Parti Lebih Berkesan daripada Perjuangan Individu, Perjuangan Parti Politik, Permuafakatan Menjamin Keharmonian Masyarakat
 
 ### Community 181 - "9.3-langkah-penggubalan-perlembagaan-persekutuan-tanah-melayu-yang-merdeka.md"
-Cohesion: 0.25
-Nodes (7): Draf Perlembagaan yang Dikeluarkan oleh Suruhanjaya, Langkah Seterusnya sehingga Perlembagaan Diluluskan, Memorandum daripada Parti Politik dan Pihak Awam: Bahasa dan Pendidikan, Memorandum daripada Parti Politik dan Pihak Awam: Soal Kewarganegaraan, Memorandum daripada Pelbagai Pihak kepada Suruhanjaya, Memorandum daripada Pihak Raja-Raja Melayu, Reaksi terhadap Draf Perlembagaan Persekutuan Tanah Melayu
+Cohesion: 0.40
+Nodes (4): Draf Perlembagaan yang Dikeluarkan Suruhanjaya, Langkah Seterusnya sehingga Perlembagaan Diluluskan, Memorandum daripada Pelbagai Pihak, Reaksi terhadap Draf Perlembagaan
 
 ### Community 182 - "10.1 Perancangan dan Pengurusan Kewangan"
 Cohesion: 0.29
@@ -1430,33 +1494,21 @@ Nodes (4): Comparison with Original Components, Composite Material, Concept Summ
 Cohesion: 0.29
 Nodes (6): Property assessment tax, Quit rent, Road tax, Sales tax and service tax, Self-Check 4, Wrapping Up
 
-### Community 199 - "1.1-konsep-kedaulatan.md"
-Cohesion: 0.29
-Nodes (6): Jenis Kedaulatan, Kedaulatan, Kedaulatan Antarabangsa, Kedaulatan Moden, Kedaulatan Tradisional, Kedaulatan Undang-undang
-
 ### Community 200 - "6.3-menangani-ancaman-komunis.md"
 Cohesion: 0.29
-Nodes (6): Bentuk Ancaman Komunis di Sarawak, Kegiatan Parti Komunis Malaya di Semenanjung Malaysia, Langkah Melindungi Rakyat daripada Ancaman Komunis di Semenanjung, Operasi Ketenteraan Mengatasi Ancaman Komunis di Sarawak, Tindakan Memastikan Keamanan Negara Terjamin, Usaha Kerajaan Menangani Ancaman Komunis di Sarawak
+Nodes (6): Ancaman Parti Komunis Malaya di Semenanjung, Bentuk Ancaman Komunis di Sarawak, Langkah Melindungi Rakyat di Semenanjung, Operasi Ketenteraan di Sarawak, Tindakan Memastikan Keamanan Negara, Usaha Menangani Ancaman Komunis di Sarawak
 
 ### Community 201 - "Usaha Memperkasa Perpaduan dan Integrasi Nasional"
 Cohesion: 0.29
 Nodes (6): Ekonomi, Maksud Perpaduan dan Integrasi Nasional, Politik, Punca Masalah Perpaduan Kaum Semasa Pentadbiran British, Sosial, Usaha Memperkasa Perpaduan dan Integrasi Nasional
 
-### Community 202 - "1.2-ciri-ciri-negara-bangsa-kesultanan-melayu-melaka.md"
-Cohesion: 0.29
-Nodes (6): Kedaulatan, Kerajaan, Lambang Kebesaran, Rakyat, Undang-undang, Wilayah Pengaruh
-
-### Community 203 - "Kebangkitan Gerakan Penentangan terhadap Pendudukan Jepun di Tanah Melayu, Sarawak dan Sabah"
-Cohesion: 0.29
-Nodes (6): Kebangkitan Gerakan Penentangan terhadap Pendudukan Jepun di Tanah Melayu, Sarawak dan Sabah, Malayan People's Anti-Japanese Army (MPAJA), Pemberontakan Jesselton di Sabah, Penentangan di Sarawak melalui Operasi Semut, Penentangan Individu, Rejimen Askar Melayu
+### Community 203 - "3.7-perjuangan-rakyat-menentang-pendudukan-jepun.md"
+Cohesion: 0.50
+Nodes (3): Pemberontakan Jesselton di Sabah, Penentangan di Sarawak, Penentangan di Tanah Melayu
 
 ### Community 204 - "7.3-sistem-ahli.md"
 Cohesion: 0.29
-Nodes (6): Ciri-ciri Sistem Ahli, Kepentingan Sistem Ahli kepada Pentadbiran Tanah Melayu, Mengapakah Sistem Ahli Diperkenalkan di Tanah Melayu, Pembentukan Sistem Ahli, Prinsip Kerjasama Kaum Dapat Diteruskan untuk Kemajuan Negara, Tokoh yang Terlibat dalam Sistem Ahli
-
-### Community 205 - "Inti Pati Perjanjian Persekutuan Tanah Melayu 1957"
-Cohesion: 0.29
-Nodes (6): Inti Pati Perjanjian Persekutuan Tanah Melayu 1957, Kedudukan Agama Islam, Kedudukan Bahasa Melayu, Kedudukan Istimewa Orang Melayu dan Kepentingan Sah Kaum Lain, Kepentingan Perlembagaan kepada Sesebuah Negara, Kewarganegaraan
+Nodes (6): Ciri-ciri Sistem Ahli, Kepentingan Sistem Ahli, Mengapakah Sistem Ahli Diperkenalkan, Pembentukan Sistem Ahli, Prinsip Kerjasama Kaum untuk Kemajuan Negara, Tokoh dalam Sistem Ahli
 
 ### Community 206 - "vercel.json"
 Cohesion: 0.29
@@ -1579,32 +1631,20 @@ Cohesion: 0.33
 Nodes (5): Complement of a union or intersection, Problem solving with Venn diagrams, Self-Check 4, Working with three sets, Wrapping Up
 
 ### Community 236 - "10.5-wawasan-malaysia-menuju-masa-hadapan.md"
-Cohesion: 0.33
-Nodes (5): Isu Keselamatan Makanan dan Usaha Negara Anggota ASEAN, Isu Keselamatan Makanan yang Dihadapi, Perjanjian Zon Bebas Senjata Nuklear Asia Tenggara (SEANWFZ), Usaha Komuniti ASEAN Menangani Isu Jerebu, Usaha yang Diambil oleh Negara Anggota ASEAN
-
-### Community 237 - "1.2-ciri-ciri-negara-yang-berdaulat.md"
-Cohesion: 0.33
-Nodes (5): Mempunyai Pemerintahan, Mempunyai Perundangan, Mempunyai Rakyat, Mempunyai Sempadan, Wilayah Persekutuan
-
-### Community 238 - "Pindaan Perlembagaan 1963"
-Cohesion: 0.33
-Nodes (5): 1. Struktur Mahkamah Atasan, 2. Pembentukan Mahkamah Tinggi Borneo, 3. Jawatan Yang di-Pertua Negeri, Pindaan Perlembagaan 1963, Pindaan Perlembagaan 1965
+Cohesion: 0.40
+Nodes (4): Isu Keselamatan Makanan, Perjanjian Zon Bebas Senjata Nuklear Asia Tenggara (SEANWFZ), Usaha Komuniti ASEAN Menangani Isu Jerebu, Usaha Negara Anggota ASEAN
 
 ### Community 239 - "4.4-faktor-yang-mengukuhkan-sistem-persekutuan.md"
 Cohesion: 0.33
-Nodes (5): Faktor-Faktor yang Memperkukuh Sistem Persekutuan, Hubungan Baik Kerajaan Negeri dengan Kerajaan Persekutuan, Kebaikan Penubuhan Sebuah Negara Persekutuan, Kepentingan Memperkukuh Sistem Persekutuan, Kepentingan Penyelarasan Pentadbiran antara Kerajaan Persekutuan dan Kerajaan Negeri
+Nodes (5): Faktor yang Memperkukuh Sistem Persekutuan, Hubungan Baik Kerajaan Negeri dengan Kerajaan Persekutuan, Kebaikan Negara Persekutuan, Kepentingan Memperkukuh Sistem Persekutuan, Kepentingan Penyelarasan Pentadbiran
 
 ### Community 240 - "5.4-langkah-pembentukan-malaysia.md"
 Cohesion: 0.33
-Nodes (5): Apakah Tujuan Penubuhan Jawatankuasa Setia Kawan Malaysia (JSKM), Langkah-Langkah Pembentukan Malaysia, Latar Belakang dan Laporan Suruhanjaya Cobbold, Pembentukan Malaysia Berasaskan Rundingan dan Keputusan Bersama Penduduk, Perkara yang Diusulkan oleh Jawatankuasa Antara Kerajaan (JAK)
-
-### Community 241 - "Faktor Pemisahan Singapura"
-Cohesion: 0.33
-Nodes (5): Ekonomi, Faktor Pemisahan Singapura, Kronologi Pemisahan Singapura daripada Malaysia, Masalah Perkauman, Politik
+Nodes (5): Jawatankuasa Setia Kawan Malaysia (JSKM), Langkah Pembentukan Malaysia, Mengapa Pembentukan Malaysia Berasaskan Rundingan, Perkara yang Diusulkan oleh JAK, Suruhanjaya Cobbold
 
 ### Community 242 - "7.5-sukan-sebagai-alat-perpaduan.md"
 Cohesion: 0.33
-Nodes (5): Kejayaan Malaysia Kebanggaan Bersama, Kepemimpinan Berwibawa, Laungan "Malaysia Boleh" dan Peranan Organisasi, Penganjuran Sukan dan Perpaduan, Sukan sebagai Alat Perpaduan
+Nodes (5): Kejayaan Malaysia Kebanggaan Bersama, Kepemimpinan Berwibawa, Laungan "Malaysia Boleh", Penganjuran Sukan dan Perpaduan, Sukan melalui Pendidikan
 
 ### Community 243 - "7.6-rukun-negara-sebagai-tonggak-kesejahteraan-negara.md"
 Cohesion: 0.33
@@ -1616,23 +1656,15 @@ Nodes (5): FELDA dan Pembangunan Tanah, Kepentingan Kemajuan Pendidikan, Meningk
 
 ### Community 245 - "8.4-pelaksanaan-dasar-pembangunan-nasional-dpn.md"
 Cohesion: 0.33
-Nodes (5): Pembangunan Wilayah, Pembasmian Kemiskinan, Penyusunan Semula Masyarakat, Penyusunan Semula Modal Saham, Strategi Dasar Pembangunan Nasional (DPN)
+Nodes (5): Pembangunan Wilayah, Pembasmian Kemiskinan, Penyusunan Semula Masyarakat, Penyusunan Semula Modal Saham, Strategi DPN
 
 ### Community 246 - "Peranan Malaysia dalam ASEAN"
 Cohesion: 0.33
 Nodes (5): Kerjasama Ekonomi, Kerjasama Sosial, Latar Belakang Penubuhan ASEAN, Penyelesaian Konflik Serantau, Peranan Malaysia dalam ASEAN
 
-### Community 247 - "Peranan Malaysia dalam OIC"
-Cohesion: 0.33
-Nodes (5): Latar Belakang Penubuhan OIC, Menangani Isu Politik Negara Islam, Pembangunan Ekonomi, Pembangunan Pendidikan, Peranan Malaysia dalam OIC
-
-### Community 248 - "2.2-perkembangan-idea-nasionalisme-di-barat.md"
-Cohesion: 0.33
-Nodes (5): Iktibar daripada Revolusi Amerika dan Revolusi Perancis, Latar Belakang Perkembangan Nasionalisme di Barat, Perkembangan Revolusi Perancis 1789, Sebab Berlakunya Revolusi Keagungan di England, Sebab Orang Amerika Menentang Penjajahan British
-
 ### Community 249 - "5.4-kesan-penubuhan-persekutuan-tanah-melayu-1948.md"
 Cohesion: 0.33
-Nodes (5): Bagaimanakah penubuhan PTM 1948 berjaya mengembalikan kuasa Raja-raja Melayu?, Kebaikan sistem pemerintahan bercorak persekutuan yang diamalkan di negara kita, Kepentingan Persekutuan Tanah Melayu 1948 dalam pembinaan negara dan bangsa Malaysia, Mengapakah orang Melayu menerima Perjanjian PTM 1948?, Peranan institusi beraja atau Raja Berperlembagaan dalam mengekalkan kedaulatan negara
+Nodes (5): Bagaimanakah PTM 1948 Mengembalikan Kuasa Raja-raja Melayu, Kebaikan Sistem Pemerintahan Persekutuan, Kepentingan PTM 1948 dalam Pembinaan Negara dan Bangsa, Mengapakah Orang Melayu Menerima PTM 1948, Peranan Institusi Beraja dalam Mengekalkan Kedaulatan
 
 ### Community 250 - "4.4-hukum-gas.md"
 Cohesion: 0.12
@@ -1671,8 +1703,8 @@ Cohesion: 0.40
 Nodes (4): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI)
 
 ### Community 264 - "Save My SPM — the whole project, explained"
-Cohesion: 0.18
-Nodes (11): 10. Search, 12. Design system & CSS, 13. Content tooling, 14. Tests, build, deploy, 17. Recipes (the short versions), 18. If you are an agent picking this up cold, 1. What the thing is, 2. The numbers that are true today (+3 more)
+Cohesion: 0.13
+Nodes (15): 12. Design system & CSS, 13. Content tooling, 14. Tests, build, deploy, 17. Recipes (the short versions), 18. If you are an agent picking this up cold, 1. What the thing is, 2. The numbers that are true today, 3. Repo map (+7 more)
 
 ### Community 265 - "1.2-quadratic-functions.md"
 Cohesion: 0.40
@@ -1698,25 +1730,17 @@ Nodes (4): Example 1: Resolving a Pulling Force, Example 2: Resolving the Weight
 Cohesion: 0.40
 Nodes (4): Contoh 1: Menguraikan Daya Tarikan, Contoh 2: Menguraikan Berat Bongkah pada Satah Condong, Kesimpulan, Mencari Magnitud Komponen
 
-### Community 271 - "Bukti Komitmen Malaysia dalam Usaha Mengekalkan Kelestarian Global"
-Cohesion: 0.40
-Nodes (4): Antartika sebagai Warisan Sejagat, Bukti Komitmen Malaysia dalam Usaha Mengekalkan Kelestarian Global, Mengisytiharkan Deklarasi Langkawi, Menyertai Sidang Kemuncak Bumi
-
-### Community 272 - "1.3-kepentingan-mewujudkan-negara-berdaulat.md"
-Cohesion: 0.40
-Nodes (4): Kesejahteraan Sosial, Memastikan Keberkesanan Pentadbiran, Mewujudkan Kecemerlangan Hubungan Luar Negara, Mewujudkan Kemakmuran Ekonomi
-
 ### Community 273 - "2.1-latar-belakang-sejarah-perlembagaan-persekutuan.md"
 Cohesion: 0.40
 Nodes (4): Asas Pembentukan Perlembagaan, Perlembagaan Sarawak dan Sabah, Undang-undang Inggeris, Undang-undang Negeri Melayu
 
 ### Community 274 - "2.2-sejarah-penggubalan-perlembagaan-persekutuan.md"
-Cohesion: 0.40
-Nodes (4): 1877 — Majlis Negeri Perak, 1946 — Undang-undang Mengikut Negeri, 1948 — Perjanjian Persekutuan Tanah Melayu, 1957 — Suruhanjaya Reid
+Cohesion: 0.50
+Nodes (3): Garis Masa Penggubalan, Kandungan Perjanjian Persekutuan Tanah Melayu 1948, Lima Terma Rujukan Perjanjian Persekutuan 1957
 
 ### Community 275 - "3.1-latar-belakang-pemerintahan-beraja-dan-demokrasi-berparlimen.md"
-Cohesion: 0.40
-Nodes (4): Ciri Pemerintahan Beraja Kesultanan Melayu Melaka, Kedudukan Raja-Raja Melayu dalam Malayan Union 1946 dan Persekutuan Tanah Melayu 1948, Mengapakah Sistem Raja Berperlembagaan dan Demokrasi Berparlimen Perlu Dipertahankan, Peranan Raja-Raja Melayu di NNMB dan NNMTB
+Cohesion: 0.33
+Nodes (5): Ciri Pemerintahan Beraja Kesultanan Melayu Melaka, Kedudukan Raja-raja Melayu: Malayan Union 1946 dan PTM 1948, Mengapakah Sistem Perlu Dipertahankan, Peranan Raja-raja Melayu di NNMB dan NNMTB, Perkembangan Pemerintahan Beraja
 
 ### Community 276 - "3.2-sejarah-dan-kedudukan-institusi-majlis-raja-raja.md"
 Cohesion: 0.40
@@ -1724,39 +1748,31 @@ Nodes (4): Bidang Kuasa Majlis Raja-Raja, Kebijaksanaan Raja-raja Melayu Mengeka
 
 ### Community 277 - "5.2-perkembangan-idea-dan-usaha-pembentukan-malaysia.md"
 Cohesion: 0.40
-Nodes (4): Faktor-Faktor Pembentukan Malaysia, Idea Pegawai British, Idea Penduduk Tempatan, Mengapakah Golongan Pedagang dan Pengusaha Industri di Singapura Menyokong Pembentukan Malaysia
+Nodes (4): Faktor Pembentukan Malaysia, Idea Pegawai British, Idea Penduduk Tempatan, Sokongan Pedagang dan Pengusaha Industri Singapura
 
 ### Community 278 - "Peranan Malaysia dalam NAM"
 Cohesion: 0.40
 Nodes (4): Dasar Keamanan dan Berkecuali, Isu Hak Asasi Manusia, Mengapakah Malaysia Menyertai NAM, Peranan Malaysia dalam NAM
 
-### Community 279 - "1.4-golongan-pemerintah-dan-rakyat.md"
-Cohesion: 0.40
-Nodes (4): Hubungan Baik antara Raja dengan Rakyat, Peranan Pembesar, Peranan Rakyat, Peranan Sultan
-
 ### Community 280 - "2.3-perkembangan-nasionalisme-di-asia.md"
 Cohesion: 0.40
-Nodes (4): Cara Empayar Uthmaniyah dan Mesir Mempertahankan Sistem Pemerintahan Islam, Cara Perjuangan Mahatma Gandhi, Perkembangan Nasionalisme di China, Ulasan tentang Perjuangan Mahatma Gandhi
+Nodes (4): Gerakan Islah dan Pan-Islamisme, Perjuangan Mahatma Gandhi di India, Perkembangan Nasionalisme di China, Ulasan tentang Perjuangan Mahatma Gandhi
 
-### Community 281 - "Mengapakah Masyarakat Tempatan Menentang Jepun"
+### Community 281 - "3.6-dasar-pendudukan-jepun-di-negara-kita.md"
 Cohesion: 0.40
-Nodes (4): Kebuluran atau Kekurangan Makanan, Layanan Berbeza-beza Mengikut Kaum, Mengapakah Masyarakat Tempatan Menentang Jepun, Pelaksanaan Pemerintahan Bercorak Ketenteraan
+Nodes (4): Dasar Ekonomi, Dasar Pentadbiran, Dasar Sosial, Mengapakah Masyarakat Tempatan Menentang Jepun
 
 ### Community 282 - "5.3-ciri-ciri-persekutuan-tanah-melayu-1948.md"
 Cohesion: 0.40
-Nodes (4): Ciri-ciri kewarganegaraan Persekutuan Tanah Melayu 1948, Ciri-ciri sistem pentadbiran Persekutuan Tanah Melayu 1948, Maksud Rakyat Raja dan Rakyat British, Mengapakah syarat kewarganegaraan perlu diperketatkan dalam undang-undang negara?
+Nodes (4): Ciri-ciri Kewarganegaraan, Ciri-ciri Pentadbiran Persekutuan Tanah Melayu 1948, Mengapakah Syarat Kewarganegaraan Diperketatkan, Rakyat Raja dan Rakyat British
 
 ### Community 283 - "6.1-kemasukan-pengaruh-komunis-di-negara-kita.md"
-Cohesion: 0.40
-Nodes (4): Apakah Komunisme?, Cara Penyebaran Ideologi Komunis di Negara Kita, Mengapakah Usaha Komunis Tidak Mendapat Sambutan daripada Orang Melayu?, Zaman Pendudukan Jepun Memberi Peluang kepada Parti Komunis Malaya Mengukuhkan Kedudukannya
-
-### Community 284 - "Idea Negara Merdeka yang Dibawa oleh Ibrahim Haji Yaakob, Dr. Burhanuddin al-Helmi dan Dato' Onn Jaafar"
-Cohesion: 0.40
-Nodes (4): Dato' Onn Jaafar, Dr. Burhanuddin al-Helmi, Ibrahim Haji Yaakob, Idea Negara Merdeka yang Dibawa oleh Ibrahim Haji Yaakob, Dr. Burhanuddin al-Helmi dan Dato' Onn Jaafar
+Cohesion: 0.50
+Nodes (3): Cara Penyebaran Ideologi Komunis di Negara Kita, Mengapakah Komunisme Tidak Mendapat Sambutan Orang Melayu, Zaman Pendudukan Jepun Mengukuhkan PKM
 
 ### Community 285 - "7.2-jawatankuasa-hubungan-antara-kaum.md"
 Cohesion: 0.40
-Nodes (4): Isu yang Perlu Diselesaikan oleh CLC, Penubuhan Jawatankuasa Hubungan Antara Kaum Penting dalam Usaha Mencapai Perpaduan Antara Kaum, Peranan Jawatankuasa Hubungan Antara Kaum (JHAK) dalam Menyelesaikan Isu Pertikaian Antara Kaum, Tujuan Penubuhan Jawatankuasa Hubungan Antara Kaum
+Nodes (4): Isu yang Perlu Diselesaikan CLC, Kepentingan CLC dalam Mencapai Perpaduan, Peranan CLC Menyelesaikan Isu Pertikaian Antara Kaum, Tujuan Penubuhan CLC
 
 ### Community 290 - "f4-bab-3-1.md"
 Cohesion: 0.50
@@ -1798,49 +1814,33 @@ Nodes (3): Apakah Daya Paduan?, Daya Paduan pada Objek dalam Pelbagai Keadaan Ge
 Cohesion: 0.50
 Nodes (3): House rules, Save My SPM — notes vault, Site-only syntax you'll see
 
-### Community 300 - "2.5-kepentingan-perlembagaan-kepada-negara.md"
-Cohesion: 0.50
-Nodes (3): Menjamin Kebebasan dan Hak Asasi Rakyat, Menjamin Keluhuran Perlembagaan, Menjamin Kestabilan Politik
-
-### Community 301 - "2.6-mengapakah-perlembagaan-perlu-dipinda.md"
-Cohesion: 0.50
-Nodes (3): Contoh Pindaan yang Pernah Dilakukan, Memperkukuh Keselamatan Negara, Supaya Sesuai dengan Keadaan Semasa Negara
-
 ### Community 302 - "3.5-keunikan-amalan-demokrasi-berparlimen-di-negara-kita.md"
-Cohesion: 0.50
-Nodes (3): Keunikan Gabungan Unsur Tradisional dan Moden, Mekanisme Semak dan Imbang dalam Pentadbiran, Ulasan tentang Kombinasi Raja Berperlembagaan dan Demokrasi Berparlimen
+Cohesion: 0.40
+Nodes (4): Gabungan Unsur Tradisional dan Moden, Kerjasama Politik, Kuasa Budi Bicara Raja, Mekanisme Semak dan Imbang
 
 ### Community 303 - "5.3-reaksi-tempatan-dan-negara-jiran-terhadap-pembentukan-malaysia.md"
-Cohesion: 0.50
-Nodes (3): Mengapakah Kita Perlu Menjaga Hubungan Baik dengan Negara Jiran, Reaksi Masyarakat terhadap Pembentukan Malaysia, Reaksi Parti Politik di Sarawak dan Sabah
+Cohesion: 0.40
+Nodes (4): Mengapakah Perlu Menjaga Hubungan Baik dengan Negara Jiran, Reaksi Masyarakat, Reaksi Negara Jiran, Reaksi Parti Politik di Sarawak dan Sabah
 
 ### Community 304 - "5.5-perjanjian-julai-1963-dan-peristiwa-pengisytiharan-malaysia.md"
-Cohesion: 0.50
-Nodes (3): Bagaimanakah Pembentukan Malaysia Menjamin Keharmonian Pelbagai Kaum, Inti Pati Perjanjian Malaysia, Kepentingan Perjanjian Malaysia 1963
+Cohesion: 0.40
+Nodes (4): Bagaimanakah Pembentukan Malaysia Menjamin Keharmonian Kaum, Inti Pati Perjanjian Malaysia, Kepentingan Perjanjian Malaysia 1963, Peristiwa Pengisytiharan Malaysia
 
 ### Community 305 - "5.6-konfrontasi-dan-usaha-menangani.md"
-Cohesion: 0.50
-Nodes (3): Mengapakah Indonesia Menentang Pembentukan Malaysia, Mengapakah Kita Perlu Berwaspada terhadap Anasir Luar, Usaha-Usaha Menangani Konfrontasi Indonesia
+Cohesion: 0.40
+Nodes (4): Kronologi Konfrontasi, Mengapakah Indonesia Menentang Pembentukan Malaysia, Mengapakah Perlu Berwaspada terhadap Anasir Luar, Usaha Menangani Konfrontasi Indonesia
 
 ### Community 306 - "6.1-cabaran-dalaman-malaysia.md"
-Cohesion: 0.50
-Nodes (3): Cabaran Perpaduan Kaum dan Integrasi Nasional, Cabaran Politik di Sarawak Selepas Pembentukan Malaysia, Mengapakah Konflik Perlu Diselesaikan Secara Perundingan
-
-### Community 307 - "6.4-isu-pembangunan-dan-ekonomi.md"
-Cohesion: 0.50
-Nodes (3): Bagaimanakah Golongan Muda Dapat Membantu Memajukan Ekonomi Negara, Bagaimanakah Kerajaan Menangani Isu Pembangunan dan Ekonomi, Isu Pembangunan dan Ekonomi Selepas Pembentukan Malaysia
+Cohesion: 0.40
+Nodes (4): Cabaran Pembangunan Sarawak dan Sabah, Cabaran Perpaduan Kaum dan Integrasi Nasional, Cabaran Politik di Sarawak, Mengapakah Konflik Perlu Diselesaikan Secara Perundingan
 
 ### Community 308 - "6.5-tragedi-hubungan-antara-kaum.md"
 Cohesion: 0.50
-Nodes (3): Faktor Berlakunya Peristiwa 13 Mei 1969, Mengapakah Persefahaman antara Kaum Menjadi Unsur Penting, Usaha Kerajaan Mengatasi Rusuhan Kaum 13 Mei 1969
+Nodes (3): Faktor Berlakunya Peristiwa 13 Mei 1969, Mengapakah Persefahaman antara Kaum Penting, Usaha Kerajaan Mengatasi Rusuhan Kaum
 
 ### Community 309 - "7.2-dasar-pendidikan-kebangsaan.md"
 Cohesion: 0.50
 Nodes (3): Laporan Jawatankuasa Kabinet, Laporan Rahman Talib, Pembentukan Dasar Pendidikan Kebangsaan
-
-### Community 310 - "8.1-pembentukan-dasar-ekonomi-baru-deb.md"
-Cohesion: 0.50
-Nodes (3): Isu Sosioekonomi, Latar Belakang Pembentukan DEB, Matlamat Dasar Ekonomi Baru (DEB)
 
 ### Community 311 - "9.5-cabaran-mengukuhkan-dasar-luar.md"
 Cohesion: 0.50
@@ -1848,7 +1848,7 @@ Nodes (3): Cabaran Keselamatan dan Pertahanan, Cabaran Politik Antarabangsa, Cab
 
 ### Community 312 - "Persediaan Menyambut Pemasyhuran Kemerdekaan Negara"
 Cohesion: 0.50
-Nodes (3): Peranan Jawatankuasa Persediaan Fizikal, Peranan Jawatankuasa Sambutan, Persediaan Menyambut Pemasyhuran Kemerdekaan Negara
+Nodes (3): Jawatankuasa Sambutan Kemerdekaan, Peranan Jawatankuasa Persediaan Fizikal, Peranan Jawatankuasa Sambutan
 
 ### Community 313 - "10.4-kesan-kemerdekaan-terhadap-negara-kita.md"
 Cohesion: 0.50
@@ -1856,31 +1856,51 @@ Nodes (3): Kesan Ekonomi, Kesan Politik, Kesan Sosial
 
 ### Community 314 - "4.1-british-military-administration.md"
 Cohesion: 0.50
-Nodes (3): Halangan British dalam Melaksanakan BMA di Tanah Melayu, Pengajaran daripada Pentadbiran BMA di Tanah Melayu, Sebab British Melaksanakan Pentadbiran BMA
+Nodes (3): Halangan BMA di Tanah Melayu, Pengajaran daripada Pentadbiran BMA, Sebab British Melaksanakan BMA
 
 ### Community 315 - "4.2-gagasan-malayan-union.md"
 Cohesion: 0.50
-Nodes (3): Cara Generasi Muda Mempertahankan Maruah Bangsa dan Negara, Ciri-Ciri Malayan Union, Latar Belakang Pembentukan Malayan Union
+Nodes (3): Cara Generasi Muda Mempertahankan Maruah Bangsa dan Negara, Ciri-ciri Malayan Union, Latar Belakang Pembentukan Malayan Union
 
 ### Community 316 - "5.2-faktor-penubuhan-persekutuan-tanah-melayu-1948.md"
 Cohesion: 0.50
-Nodes (3): Faktor penubuhan Persekutuan Tanah Melayu 1948, Tuntutan Raja-raja Melayu dalam Persekutuan Tanah Melayu 1948, Usaha ke arah pembentukan Persekutuan Tanah Melayu 1948
+Nodes (3): Faktor Penubuhan Persekutuan Tanah Melayu 1948, Tuntutan Raja-raja Melayu, Usaha ke Arah Pembentukan Persekutuan Tanah Melayu 1948
 
 ### Community 317 - "8.2-proses-pilihan-raya-umum-pertama.md"
 Cohesion: 0.50
-Nodes (3): Proses Pilihan Raya Majlis Perundangan Persekutuan 1955, Proses Rundingan Sebelum Pilihan Raya Umum Pertama, Syarat Menjadi Pengundi dan Calon dalam Pilihan Raya MPP 1955
+Nodes (3): Proses Pilihan Raya MPP 1955, Proses Rundingan Sebelum Pilihan Raya Umum Pertama, Syarat Pengundi dan Calon
 
 ### Community 318 - "8.3-penubuhan-majlis-perundangan-persekutuan.md"
 Cohesion: 0.50
-Nodes (3): Kepentingan Pilihan Raya sebagai Lambang Demokrasi, Kesan Pelaksanaan Pilihan Raya Majlis Perundangan Persekutuan 1955, Kesan Penubuhan Majlis Perundangan Persekutuan
+Nodes (3): Kepentingan Pilihan Raya sebagai Lambang Demokrasi, Kesan Penubuhan Majlis Perundangan Persekutuan, Kesan Pilihan Raya MPP 1955
 
 ### Community 319 - "8.4-peranan-kabinet-pertama-persekutuan-tanah-melayu.md"
 Cohesion: 0.50
-Nodes (3): Kepentingan Kepemimpinan yang Berwibawa, Kepentingan Perkongsian Kuasa dalam Kalangan Masyarakat Berbilang Kaum, Peranan Kabinet Pertama Persekutuan Tanah Melayu
+Nodes (3): Kepentingan Kepemimpinan yang Berwibawa, Kepentingan Perkongsian Kuasa dalam Masyarakat Berbilang Kaum, Peranan Kabinet Pertama Persekutuan Tanah Melayu
 
 ### Community 320 - "9.8-menjunjung-keluhuran-perlembagaan.md"
 Cohesion: 0.50
-Nodes (3): Bagaimanakah Warga Malaysia Menjunjung Keluhuran Perlembagaan Negara, Kepentingan Menjunjung Keluhuran Perlembagaan, Mengapakah Generasi Muda Perlu Menghormati Perlembagaan Negara
+Nodes (3): Cara Warga Malaysia Menjunjung Keluhuran Perlembagaan, Kepentingan Menjunjung Keluhuran Perlembagaan, Mengapakah Generasi Muda Perlu Menghormati Perlembagaan
+
+### Community 354 - "4.1-latar-belakang-sistem-persekutuan-di-negara-kita.md"
+Cohesion: 0.50
+Nodes (3): Konfederasi Negeri Sembilan 1895, Konsep Persekutuan, Pembentukan Sistem Persekutuan di Negara Kita
+
+### Community 359 - "4.5-reaksi-penduduk-tempatan-terhadap-penyerahan-sarawak.md"
+Cohesion: 0.50
+Nodes (3): Cara Mempertahankan Sarawak daripada Diserahkan kepada British, Golongan yang Menentang Penyerahan, Golongan yang Menyokong Penyerahan
+
+### Community 360 - "4.7-reaksi-penduduk-tempatan-terhadap-penyerahan-sabah.md"
+Cohesion: 0.50
+Nodes (3): Cara British Menghalang Gerakan Nasionalisme di Sabah, Pertubuhan di Sabah, Sebab Penyerahan Sabah Tidak Mendapat Tentangan
+
+### Community 379 - "6.2-ancaman-komunis-di-negara-kita.md"
+Cohesion: 0.50
+Nodes (3): Bilangan Korban, Mengapakah Pengisytiharan Darurat Wajar Dilaksanakan, Punca dan Bentuk Ancaman
+
+### Community 381 - "6.4-kesan-zaman-darurat-terhadap-negara-kita.md"
+Cohesion: 0.50
+Nodes (3): Kesan Politik, Kesan Sosioekonomi Darurat, Penamatan Darurat
 
 ### Community 396 - "4.2-specific-heat-capacity.md"
 Cohesion: 0.14
@@ -2043,8 +2063,8 @@ Cohesion: 0.20
 Nodes (9): Aplikasi Gelombang Elektromagnet, Bahaya dan Langkah Keselamatan, Ciri-ciri Gelombang Elektromagnet, Contoh Berpandu: Panjang Gelombang dalam Cecair, Gelombang yang Tidak Perlukan Medium, Ringkasan, Spektrum Elektromagnet, Sumber Gelombang Elektromagnet (+1 more)
 
 ### Community 436 - "EconChart.jsx"
-Cohesion: 0.27
-Nodes (8): EconChart(), linear(), PAD, path(), PLACEMENT, TONES, CHART_SPECS, chartNames
+Cohesion: 0.24
+Nodes (9): EconChart(), linear(), PAD, path(), PLACEMENT, TONES, CodeBlock(), CHART_SPECS (+1 more)
 
 ### Community 437 - "1.1-physical-quantities.md"
 Cohesion: 0.22
@@ -2135,7 +2155,7 @@ Cohesion: 0.16
 Nodes (15): bridge(), circle(), covBond(), cross(), dryMolecules, ionAt(), ionLattice(), L() (+7 more)
 
 ### Community 459 - "search-rank.test.js"
-Cohesion: 0.19
+Cohesion: 0.31
 Nodes (4): rankEntries(), addMath, chemistry, searchAll()
 
 ### Community 460 - "6.11-analisis-kualitatif.md"
@@ -2346,17 +2366,17 @@ Nodes (3): Kegunaan Garam, Sifat Fizik Hablur Garam, Takrif Garam
 Cohesion: 0.50
 Nodes (3): Jenis, Kegunaan Seramik (Jadual 8.5), Seramik
 
-### Community 521 - "Writing notes"
-Cohesion: 0.14
-Nodes (14): Adding a subject, Callout blocks, Charts, Checking content, Checklist for a new topic, Common mistakes, Content workflow, Images (+6 more)
+### Community 521 - "account.js"
+Cohesion: 0.09
+Nodes (39): RFC-2606, ChallengeButton(), send(), applySession(), checkCredentials(), checkUsername(), createChallenge(), createProfile() (+31 more)
 
 ### Community 522 - "quiz-choices.js"
 Cohesion: 0.31
 Nodes (7): correctIndex(), placeCorrect(), shuffleQuestion(), shuffleQuestions(), targetLetters(), mulberry32(), shuffleWithSeed()
 
 ### Community 523 - "MarkdownBasic.jsx"
-Cohesion: 0.43
-Nodes (6): Markdown(), ChartNote(), MarkdownBasic(), MarkdownRenderer, isNoteHtml(), NOTE_HTML_PREFIX
+Cohesion: 0.31
+Nodes (8): katex@^0.19.0, Markdown(), ChartNote(), MarkdownBasic(), MarkdownRenderer, isNoteHtml(), NOTE_HTML_PREFIX, katex
 
 ### Community 524 - "13.1-homeostasis.md"
 Cohesion: 0.25
@@ -2391,7 +2411,7 @@ Cohesion: 0.29
 Nodes (6): Breathing, Comparing the Mechanisms, Fish, Frogs, Humans, Insects
 
 ### Community 532 - "TreeDiagram.jsx"
-Cohesion: 0.60
+Cohesion: 0.52
 Nodes (4): TreeDiagram(), TreeNodes(), parseTree(), 8.3 Note diagrams
 
 ### Community 533 - "spotlight-card.jsx"
@@ -2538,13 +2558,13 @@ Nodes (4): Assimilation, Assimilation in Cells, Functions of the Liver, The Role
 Cohesion: 0.40
 Nodes (4): Balanced Diet, Diet Modifications for Specific Individuals, Energy Value of Food, Vitamin C Content of Juices
 
-### Community 569 - "4. Content model"
-Cohesion: 0.40
-Nodes (5): 4.1 Registries, 4.2 Subject JSON shape, 4.3 Note files, 4.4 Bilingual mechanics, 4. Content model
+### Community 569 - "Save My SPM — Brand Guidelines"
+Cohesion: 0.07
+Nodes (29): 1. The brand in one page, 2.1 Anatomy, 2.2 The system, 2.3 Clear space, 2.4 Minimum size, 2.5 Approved colour combinations, 2. The logo, 3.1 Contrast (+21 more)
 
-### Community 570 - "count-up.jsx"
-Cohesion: 0.83
-Nodes (3): CountUp(), easeOut(), prefersReduced()
+### Community 570 - "annotations.js"
+Cohesion: 0.17
+Nodes (25): NoteActions(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence(), flashRange(), HIGHLIGHT_COLORS (+17 more)
 
 ### Community 571 - "10.3-mechanism-of-heartbeat.md"
 Cohesion: 0.50
@@ -2614,23 +2634,297 @@ Nodes (3): Absorption of Water and Vitamins, Formation of Faeces, The Large Inte
 Cohesion: 0.50
 Nodes (3): Health Issues Related to Defaecation, Health Issues Related to Eating Habits, Modifying Digestive Organs: Gastric Bypass
 
+### Community 599 - "analysis-charts.jsx"
+Cohesion: 0.17
+Nodes (15): AccuracyGauge(), BAND_TEXT, bandOf(), inBand(), LEGEND, MARK_CLASS, smoothPath(), spread() (+7 more)
+
+### Community 600 - "dependencies"
+Cohesion: 0.12
+Nodes (16): dependencies, gsap@^3.15.0, @gsap/react@^2.1.2, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-dom@^18.3.1, react-router-dom@^7.18.4 (+8 more)
+
+### Community 601 - "ref_node_assert"
+Cohesion: 0.23
+Nodes (4): CLASSES, passwordStrength(), STRENGTH_LABELS, randomUsername()
+
+### Community 602 - "study.js"
+Cohesion: 0.35
+Nodes (9): KEYS, latest(), mergeStudy(), pullStudy(), pushStudy(), read(), snapshot(), union() (+1 more)
+
+### Community 603 - "useCalloutReveal.js"
+Cohesion: 0.29
+Nodes (8): CALLOUT_SELECTOR, cleanBox(), fmt(), outermost(), parseColor(), SIDES, useCalloutReveal(), VARS
+
+### Community 604 - "MarkDial"
+Cohesion: 0.36
+Nodes (6): MarkDial(), onKeyDown(), pick(), step(), TICKS, marksAtAngle()
+
+### Community 605 - "biology-t4-bm/13.1-homeostasis.md"
+Cohesion: 0.25
+Nodes (7): Apakah Homeostasis, Faktor yang Dikawal, Pengawalan Glukosa Darah, Pengawalan Suhu Badan, Pengawalan Tekanan Darah, Pengawalan Tekanan Separa Karbon Dioksida, Sistem Organ yang Terlibat
+
+### Community 606 - "biology-t4-bm/1.2-safety-and-rules-in-biology-laboratory.md"
+Cohesion: 0.25
+Nodes (7): Amalan Keselamatan, Bahan yang Boleh Dibuang ke Sink, Bahan yang Tidak Boleh Dibuang ke Sink, Kemalangan di Makmal, Mengapa Keselamatan Makmal Penting, Pengurusan Sisa Biologi (SOP), Peralatan Perlindungan Diri (APD)
+
+### Community 607 - "biology-t4-bm/2.2-living-processes-in-unicellular-organisms.md"
+Cohesion: 0.25
+Nodes (7): Gerak Balas terhadap Rangsangan, Pemakanan, Pembiakan, Pergerakan, Perkumuhan dan Osmoregulasi, Respirasi, Satu Sel, Semua Proses Hidup
+
+### Community 608 - "biology-t4-bm/5.2-enzymes.md"
+Cohesion: 0.25
+Nodes (7): Apakah Enzim, Ciri Umum Enzim, Enzim Intrasel dan Ekstrasel, Faktor yang Mempengaruhi Aktiviti Enzim, Hipotesis Kunci dan Kunci, Penamaan Enzim, Tenaga Pengaktifan
+
+### Community 609 - "biology-t4-bm/8.1-types-of-respiratory-system.md"
+Cohesion: 0.25
+Nodes (7): Adaptasi untuk Pertukaran Gas yang Cekap, Ikan: Insang, Katak: Kulit dan Peparu, Manusia: Alveolus, Membandingkan Struktur Respirasi, Permukaan Respirasi, Serangga: Sistem Trakea
+
+### Community 610 - "scripts"
+Cohesion: 0.29
+Nodes (7): scripts, build, dev, lint, preview, start, test
+
+### Community 611 - "biology-t4-bm/10.7-lymphatic-system-of-humans.md"
+Cohesion: 0.29
+Nodes (6): Bagaimana Limfa Bergerak, Komponen Sistem Limfa, Limfa dan Kandungannya, Mengalir Semula ke Dalam Darah, Mengapa Sistem Limfa Diperlukan, Pembentukan Bendalir Tisu
+
+### Community 612 - "biology-t4-bm/3.3-movement-of-substances-across-a-plasma-membrane-in-living-organisms.md"
+Cohesion: 0.29
+Nodes (6): Eksperimen yang Perlu Diketahui, Larutan Dibandingkan dengan Sel, Penyerapan di Akar, Pertukaran Gas di Alveolus, Sel Haiwan (Sel Darah Merah), Sel Tumbuhan
+
+### Community 613 - "biology-t4-bm/8.2-mechanisms-of-breathing.md"
+Cohesion: 0.29
+Nodes (6): Ikan, Katak, Manusia, Membandingkan Mekanisme, Pernafasan, Serangga
+
+### Community 614 - "katex-text.js"
+Cohesion: 0.48
+Nodes (4): ESCAPES, escapeUserHtml(), mathPattern(), renderMathInText()
+
+### Community 615 - "biology-t4-bm/10.6-health-issues-related-to-the-human-circulatory-system.md"
+Cohesion: 0.33
+Nodes (5): Angina dan Serangan Jantung, Arteriosklerosis, Aterosklerosis, Faktor Risiko, Keperluan Sistem Peredaran yang Sihat
+
+### Community 616 - "biology-t4-bm/11.1-body-defence.md"
+Cohesion: 0.33
+Nodes (5): Barisan Pertahanan Kedua, Barisan Pertahanan Ketiga, Barisan Pertahanan Pertama, Keimunan dan Peristilahannya, Tiga Barisan Pertahanan
+
+### Community 617 - "biology-t4-bm/11.3-types-of-immunity.md"
+Cohesion: 0.33
+Nodes (5): Dua Jenis Keimunan, Keimunan Aktif Buatan (Imunisasi), Keimunan Aktif Semula Jadi, Keimunan Pasif Buatan (Antiserum), Keimunan Pasif Semula Jadi
+
+### Community 618 - "biology-t4-bm/12.1-coordination-and-response.md"
+Cohesion: 0.33
+Nodes (5): Jenis Reseptor Deria, Komponen dan Laluan, Koordinasi dan Gerak Balas, Mengapa Gerak Balas Diperlukan, Rangsangan Luar dan Dalam
+
+### Community 619 - "biology-t4-bm/12.4-voluntary-and-involuntary-actions.md"
+Cohesion: 0.33
+Nodes (5): Arka refleks dua neuron (reaksi lutut), Arka refleks tiga neuron (jari tertusuk), Laluan Tindakan Sukarela, Tindakan Refleks, Tindakan Sukarela dan Tidak Sukarela
+
+### Community 620 - "biology-t4-bm/13.2-the-urinary-system.md"
+Cohesion: 0.33
+Nodes (5): Ginjal, Nefron, Osmoregulasi dan Suap Balik Negatif, Pembentukan Urin, Sistem Urinari
+
+### Community 621 - "biology-t4-bm/15.3-menstrual-cycle.md"
+Cohesion: 0.33
+Nodes (5): Hormon Kitar, Kehamilan dan Keguguran, Kitar Haid, Kitar Hari demi Hari, Sindrom Pramenstruasi dan Menopaus
+
+### Community 622 - "biology-t4-bm/15.4-development-of-human-foetus.md"
+Cohesion: 0.33
+Nodes (5): Mengapa Dua Peredaran Darah Kekal Berasingan, Peranan HCG, Perkembangan Awal hingga Penanaman, Persenyawaan, Plasenta dan Tali Pusat
+
+### Community 623 - "biology-t4-bm/15.7-growth-in-humans-and-animals.md"
+Cohesion: 0.33
+Nodes (5): Lengkung Pertumbuhan Sigmoid, Lengkung Pertumbuhan Terputus-putus, Mengukur Pertumbuhan, Pertumbuhan, Pertumbuhan Serangga
+
+### Community 624 - "biology-t4-bm/1.3-communicating-in-biology.md"
+Cohesion: 0.33
+Nodes (5): Graf, Jadual, Lukisan Biologi, Mengapa Ahli Biologi Berkomunikasi, Satah, Keratan dan Arah
+
+### Community 625 - "biology-t4-bm/3.4-movement-of-substances-across-a-plasma-membrane-and-its-application-in-daily-life.md"
+Cohesion: 0.33
+Nodes (5): Pengawetan Makanan, Penghantaran Ubat, Penulenan Air, Perubatan dan Kesihatan, Tumbuhan dan Baja
+
+### Community 626 - "biology-t4-bm/4.2-carbohydrates.md"
+Cohesion: 0.33
+Nodes (5): Apakah Karbohidrat, Disakarida, Kepentingan dalam Sel, Monosakarida, Polisakarida
+
+### Community 627 - "biology-t4-bm/4.5-nucleic-acids.md"
+Cohesion: 0.33
+Nodes (5): Apakah Asid Nukleik, DNA, Kod Genetik dan Sintesis Protein, Pembentukan Kromosom, RNA
+
+### Community 628 - "biology-t4-bm/6.3-meiosis.md"
+Cohesion: 0.33
+Nodes (5): Meiosis, Meiosis Dibandingkan dengan Mitosis, Meiosis I, Meiosis II, Mengapa Meiosis Diperlukan
+
+### Community 629 - "biology-t4-bm/8.3-gaseous-exchange-in-humans.md"
+Cohesion: 0.33
+Nodes (5): Pengangkutan Karbon Dioksida, Pengangkutan Oksigen, Respirasi Dalaman: Darah ke Tisu, Respirasi Luaran: Peparu ke Darah, Tekanan Separa dan Resapan
+
+### Community 630 - "biology-t4-bm/8.4-health-issues-related-to-the-human-respiratory-system.md"
+Cohesion: 0.33
+Nodes (5): Asma, Bronkitis Kronik, Emfisema, Kesan pada Sistem Respirasi, Penyakit Pulmonari Obstruktif Kronik (COPD)
+
+### Community 631 - "biology-t4-bm/9.2-digestion.md"
+Cohesion: 0.33
+Nodes (5): Di Esofagus, Di Mulut, Di Perut, Di Usus Kecil, Pencernaan
+
+### Community 632 - "biology-t4-bm/10.1-types-of-circulatory-system.md"
+Cohesion: 0.40
+Nodes (4): Bahan yang Diangkut, Empat Sistem Peredaran, Mengapa Organisma Multisel Perlu Sistem Pengangkutan, Sistem Terbuka dan Tertutup
+
+### Community 633 - "biology-t4-bm/10.2-circulatory-system-of-humans.md"
+Cohesion: 0.40
+Nodes (4): Komposisi Darah, Salur Darah, Struktur Jantung, Tiga Komponen
+
+### Community 634 - "biology-t4-bm/10.5-blood-groups-of-humans.md"
+Cohesion: 0.40
+Nodes (4): Faktor Rhesus, Faktor Rhesus dalam Kehamilan, Keserasian untuk Pemindahan Darah, Kumpulan Darah ABO
+
+### Community 635 - "biology-t4-bm/11.4-health-issues-related-to-immunity.md"
+Cohesion: 0.40
+Nodes (4): Bagaimana AIDS Berkembang, HIV dan AIDS, Pencegahan, Penyebaran HIV
+
+### Community 636 - "biology-t4-bm/12.6-the-endocrine-system.md"
+Cohesion: 0.40
+Nodes (4): Kelenjar Endokrin, "Lawan atau Lari", Sistem Endokrin, Sistem Saraf Dibandingkan dengan Sistem Endokrin
+
+### Community 637 - "biology-t4-bm/14.2-musculoskeletal-system-of-humans.md"
+Cohesion: 0.40
+Nodes (4): Jenis Vertebra, Otot, Tendon dan Ligamen, Rangka Manusia, Sendi
+
+### Community 638 - "biology-t4-bm/15.2-gametogenesis-in-humans.md"
+Cohesion: 0.40
+Nodes (4): Gametogenesis, Oogenesis, Spermatogenesis, Spermatogenesis Dibandingkan dengan Oogenesis
+
+### Community 639 - "biology-t4-bm/15.6-health-issues-related-to-the-human-reproductive-system.md"
+Cohesion: 0.40
+Nodes (4): Kemandulan, Punca pada Lelaki, Punca pada Wanita, Rawatan
+
+### Community 640 - "biology-t4-bm/1.1-fields-and-careers-in-biology.md"
+Cohesion: 0.40
+Nodes (4): Apakah Biologi, Bidang Kajian dalam Biologi, Kerjaya dalam Biologi, Sumbangan Biologi kepada Kehidupan Harian
+
+### Community 641 - "biology-t4-bm/1.4-scientific-investigation-in-biology.md"
+Cohesion: 0.40
+Nodes (4): Apa yang Dilakukan oleh Penyiasatan Ilmiah, Langkah dalam Penyiasatan Ilmiah, Membentangkan dan Membuat Kesimpulan, Pemboleh Ubah
+
+### Community 642 - "biology-t4-bm/2.4-levels-of-organisation-in-multicellular-organisms.md"
+Cohesion: 0.40
+Nodes (4): 11 Sistem Organ Manusia, Daripada Sel kepada Organisma, Jantung sebagai Contoh, Organisasi dalam Tumbuhan
+
+### Community 643 - "biology-t4-bm/3.2-concept-of-movement-of-substances-across-a-plasma-membrane.md"
+Cohesion: 0.40
+Nodes (4): Apa yang Menentukan Sama Ada Bahan Boleh Merentas, Pengangkutan Aktif, Pengangkutan Pasif, Pengangkutan Pasif berbanding Aktif
+
+### Community 644 - "biology-t4-bm/4.4-lipids.md"
+Cohesion: 0.40
+Nodes (4): Apakah Lipid, Jenis Lipid yang Lain, Kepentingan Lipid dalam Sel, Lemak dan Minyak (Trigliserida)
+
+### Community 645 - "biology-t4-bm/6.2-cell-cycle-and-mitosis.md"
+Cohesion: 0.40
+Nodes (4): Kitar Sel, Mengapa Mitosis Diperlukan, Mitosis, Sitokinesis dalam Sel Haiwan dan Sel Tumbuhan
+
+### Community 646 - "biology-t4-bm/7.2-aerobic-respiration.md"
+Cohesion: 0.40
+Nodes (4): Mengkaji Respirasi Aerobik (Respirometer), Pemindahan Tenaga Melalui ATP, Persamaan Perkataan, Respirasi Aerobik
+
+### Community 647 - "biology-t4-bm/7.3-fermentation.md"
+Cohesion: 0.40
+Nodes (4): Fermentasi, Fermentasi Alkohol, Fermentasi Asid Laktik, Respirasi Aerobik Dibandingkan dengan Fermentasi
+
+### Community 648 - "biology-t4-bm/9.4-assimilation.md"
+Cohesion: 0.40
+Nodes (4): Asimilasi, Asimilasi dalam Sel, Fungsi Hati, Peranan Sistem Peredaran Darah
+
+### Community 649 - "biology-t4-bm/9.6-balanced-diet.md"
+Cohesion: 0.40
+Nodes (4): Diet Seimbang, Kandungan Vitamin C dalam Jus, Nilai Tenaga Makanan, Pengubahsuaian Diet untuk Individu Tertentu
+
+### Community 650 - "biology-t4-bm/10.3-mechanism-of-heartbeat.md"
+Cohesion: 0.50
+Nodes (3): Daya yang Mengekalkan Peredaran Darah, Otot Jantung dan Perentak Jantung, Urutan Denyutan Jantung
+
+### Community 651 - "biology-t4-bm/10.4-mechanism-of-blood-clotting.md"
+Cohesion: 0.50
+Nodes (3): Isu Kesihatan Berkaitan Pembekuan, Mekanisme Pembekuan, Mengapa Darah Perlu Membeku
+
+### Community 652 - "biology-t4-bm/12.2-nervous-system.md"
+Cohesion: 0.50
+Nodes (3): Organisasi Sistem Saraf, Otak, Saraf Tunjang
+
+### Community 653 - "biology-t4-bm/12.3-neurones-and-synapse.md"
+Cohesion: 0.50
+Nodes (3): Sinaps, Struktur Neuron, Tiga Jenis Neuron
+
+### Community 654 - "biology-t4-bm/14.3-movement-and-locomotion.md"
+Cohesion: 0.50
+Nodes (3): Berjalan, Pergerakan Lengan Bawah Manusia, Pergerakan pada Haiwan
+
+### Community 655 - "biology-t4-bm/15.1-reproductive-system-of-humans.md"
+Cohesion: 0.50
+Nodes (3): Pembiakan Seksual, Sistem Pembiakan Lelaki, Sistem Pembiakan Wanita
+
+### Community 656 - "biology-t4-bm/15.5-formation-of-twins.md"
+Cohesion: 0.50
+Nodes (3): Kembar Fratern, Kembar Identik, Kembar Siam
+
+### Community 657 - "biology-t4-bm/2.1-cell-structure-and-function.md"
+Cohesion: 0.50
+Nodes (3): Komponen Sel dan Fungsinya, Sel sebagai Unit Asas, Sel Tumbuhan berbanding Sel Haiwan
+
+### Community 658 - "biology-t4-bm/2.3-living-processes-in-multicellular-organisms.md"
+Cohesion: 0.50
+Nodes (3): Kepadatan Komponen Sel Sejajar dengan Tugas, Sel Terkhusus, Tisu
+
+### Community 659 - "biology-t4-bm/3.1-structure-of-plasma-membrane.md"
+Cohesion: 0.50
+Nodes (3): Ketelapan, Mengapa Bahan Perlu Merentas Membran, Model Mozek Bendalir
+
+### Community 660 - "biology-t4-bm/4.3-proteins.md"
+Cohesion: 0.50
+Nodes (3): Apakah Protein, Asid Amino dan Ikatan Peptida, Kepentingan Protein dalam Sel
+
+### Community 661 - "biology-t4-bm/6.1-cell-division.md"
+Cohesion: 0.50
+Nodes (3): Istilah Penting, Pembahagian Sel, Sel Somatik dan Gamet
+
+### Community 662 - "biology-t4-bm/6.4-issues-of-cell-division-on-human-health.md"
+Cohesion: 0.50
+Nodes (3): Kawalan Pembahagian Sel, Meiosis Tidak Normal: Sindrom Down, Mitosis Tidak Normal: Tumor dan Kanser
+
+### Community 663 - "biology-t4-bm/7.1-energy-production-through-cellular-respiration.md"
+Cohesion: 0.50
+Nodes (3): Jenis Respirasi Sel, Mengapa Sel Perlu Tenaga, Substrat Utama
+
+### Community 664 - "biology-t4-bm/9.3-absorption.md"
+Cohesion: 0.50
+Nodes (3): Adaptasi Vilus, Kaedah Penyerapan, Penyerapan di Ileum
+
+### Community 665 - "biology-t4-bm/9.5-defaecation.md"
+Cohesion: 0.50
+Nodes (3): Pembentukan Najis, Penyerapan Air dan Vitamin, Usus Besar
+
+### Community 666 - "biology-t4-bm/9.7-health-issues-related-to-the-digestive-system-and-eating-habits.md"
+Cohesion: 0.50
+Nodes (3): Isu Kesihatan Berkaitan Defekasi, Isu Kesihatan Berkaitan Tabiat Pemakanan, Mengubah Suai Organ Pencernaan: Pintasan Gastrik
+
 ## Knowledge Gaps
-- **104 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1 isolated node(s):** `RFC-2606`
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3543 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **129 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `react` to `Landing.jsx`, `SectionLabel`, `ClozePaper`, `MarkdownBasic.jsx`, `App.jsx`, `package.json`, `EconChart.jsx`, `TreeDiagram.jsx`, `topical-study.jsx`, `Chapter.jsx`, `spotlight-card.jsx`, `count-up.jsx`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+- **Why does `react` connect `topical-study.jsx` to `Landing.jsx`, `SectionLabel`, `Community.jsx`, `QuizResults.jsx`, `analysis-charts.jsx`, `account.js`, `MarkdownBasic.jsx`, `App.jsx`, `package.json`, `EconChart.jsx`, `TreeDiagram.jsx`, `spotlight-card.jsx`, `Chapter.jsx`, `dependencies`, `annotations.js`, `useCalloutReveal.js`, `MarkDial`?**
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **What connects `RFC-2606` to the rest of the system?**
+  _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `gen-physics-svgs.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.06775510204081632 - nodes in this community are weakly interconnected._
-- **Why does `t()` connect `react` to `gen-chemistry-svgs.mjs`, `Landing.jsx`, `App.jsx`, `Chapter.jsx`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
-- **Should `Landing.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.08711433756805807 - nodes in this community are weakly interconnected._
 - **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`, `gen-chemistry-svgs.mjs`, `gen-biology-svgs.mjs`?**
-  _High betweenness centrality (0.005) - this node is a cross-community bridge._
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **Should `Landing.jsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.08055152394775036 - nodes in this community are weakly interconnected._
+- **Why does `t()` connect `QuizResults.jsx` to `gen-chemistry-svgs.mjs`, `Landing.jsx`, `App.jsx`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **Should `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` be split into smaller, more focused modules?**
   _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._
-- **Should `ClozePaper` be split into smaller, more focused modules?**
-  _Cohesion score 0.12660028449502134 - nodes in this community are weakly interconnected._

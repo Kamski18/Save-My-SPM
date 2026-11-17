@@ -66,6 +66,20 @@ test('summariseAttempts sorts strengths high to low and weaknesses low first', (
   assert.deepEqual(summary.weaknesses.map((group) => group.key), ['worse', 'bad'])
 })
 
+test('summariseAttempts scores only the newest run of a set', () => {
+  const rows = [
+    // Same created_at = the same finished set.
+    { topic: 't', correct: true, marks: 1, created_at: 'r2' },
+    { topic: 't', correct: true, marks: 1, created_at: 'r2' },
+    { topic: 't', correct: false, marks: 1, created_at: 'r1' },
+    { topic: 't', correct: false, marks: 1, created_at: 'r1' },
+  ]
+  const summary = summariseAttempts(rows)
+  assert.equal(summary.topics[0].percentage, 100)
+  assert.equal(summary.topics[0].attempts, 2)
+  assert.equal(summary.totalAnswered, 4)
+})
+
 test('summariseAttempts weights attempts by their marks', () => {
   const rows = [
     { topic: 't', correct: true, marks: 4 },

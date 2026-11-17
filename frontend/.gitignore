@@ -16,6 +16,7 @@ Thumbs.db
 .claude/
 tmp/
 *.log
+.tmp-*
 
 # Obsidian vault settings and the images junction (frontend/src/content/notes is
 # opened directly as a vault; images/ is a directory link to public/images)

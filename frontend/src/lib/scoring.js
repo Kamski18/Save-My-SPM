@@ -58,21 +58,36 @@ export function summariseAttempts(rows = []) {
   for (const row of rows) {
     const key = row.topic || row.set_label || row.set_key
     if (!key) continue
-    const group = groups.get(key) || {
-      key,
-      // The topic is the finer name ("Topic 3 · Trigonometry"); the set label
-      // carries the difficulty and is only a fallback for older rows.
-      label: row.topic || row.set_label || key,
-      subject: row.subject || '',
-      attempts: 0,
-      earned: 0,
-      total: 0,
+    if (!groups.has(key)) {
+      groups.set(key, {
+        key,
+        // The topic is the finer name ("Topic 3 · Trigonometry"); the set label
+        // carries the difficulty and is only a fallback for older rows.
+        label: row.topic || row.set_label || key,
+        subject: row.subject || '',
+        // Every row of one finished set is inserted together, so created_at
+        // identifies the run. Only the newest run is scored: averaging in every
+        // past run kept the topic near its old score forever, so a set answered
+        // at 80% still read 48% and improvement never appeared.
+        run: '',
+        attempts: 0,
+        earned: 0,
+        total: 0,
+      })
+    }
+    const group = groups.get(key)
+    const run = row.created_at || ''
+    if (run < group.run) continue
+    if (run > group.run) {
+      group.run = run
+      group.attempts = 0
+      group.earned = 0
+      group.total = 0
     }
     const marks = Number(row.marks) > 0 ? Number(row.marks) : 1
     group.attempts += 1
     group.total += marks
     group.earned += row.correct ? marks : 0
-    groups.set(key, group)
   }
 
   const all = [...groups.values()].map((group) => ({
