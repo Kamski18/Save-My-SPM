@@ -1,17 +1,17 @@
 # Graph Report - Save-My-SPM  (2026-11-17)
 
 ## Corpus Check
-- 730 files · ~1,975,489 words
+- 723 files · ~1,948,976 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 14 file(s) not represented in the graph (top: .woff2 4, .otf 4, (none) 3)
+- Unclassified: 11 file(s) not represented in the graph (top: .otf 4, (none) 3, .woff2 2)
 
 ## Summary
-- 5195 nodes · 5980 edges · 678 communities (549 shown, 129 thin omitted)
+- 5138 nodes · 5916 edges · 677 communities (548 shown, 129 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 76 edges (avg confidence: 0.92)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a485ec8d`
+- Built from commit: `6e969642`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -20,8 +20,8 @@
 - MarkdownRenderer.jsx
 - Landing.jsx
 - 📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5
-- SectionLabel
-- Community.jsx
+- mcq-paper.jsx
+- react
 - QuizResults.jsx
 - Trials.jsx
 - Form 4 Additional Mathematics: Simplified Guide with Examples
@@ -61,7 +61,7 @@
 - Chapter 3: Consumer Mathematics: Insurance
 - Chapter 4: Consumer Mathematics: Taxation
 - 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$
-- MarkdownRenderer.jsx
+- SectionLabel
 - 1.4-electrolytic-cell.md
 - Molecular Formula, Structural Formula and Nomenclature
 - 4.1-polymer.md
@@ -571,7 +571,7 @@
 - 7.3-fermentation.md
 - 9.4-assimilation.md
 - 9.6-balanced-diet.md
-- Save My SPM — Brand Guidelines
+- Community.jsx
 - annotations.js
 - 10.3-mechanism-of-heartbeat.md
 - 10.4-mechanism-of-blood-clotting.md
@@ -601,10 +601,9 @@
 - 11.2-actions-of-antibodies.md
 - 12.7-health-issues-related-to-the-endocrine-system.md
 - 9.1-digestive-system.md
-- analysis-charts.jsx
-- dependencies
+- QuizResults.jsx
 - ref_node_assert
-- study.js
+- hooks.js
 - useCalloutReveal.js
 - MarkDial
 - biology-t4-bm/13.1-homeostasis.md
@@ -694,49 +693,49 @@
 10. `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` - 20 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `5.1 Boot` --references--> `App()`  [INFERRED]
-  PROJECT.md → frontend/src/App.jsx
 - `Markdown the site supports` --references--> `MarkdownRenderer()`  [INFERRED]
   README.md → frontend/src/components/MarkdownRenderer.jsx
+- `10. Search` --references--> `preloadSearch()`  [INFERRED]
+  PROJECT.md → frontend/src/lib/hooks.js
 - `Markdown authoring conventions (critical)` --references--> `normalizeMarkdown()`  [INFERRED]
   CODEBASE-NOTES.md → frontend/src/lib/markdown-processing.js
 - `5.3 Routes (all `lazy()`)` --references--> `RouteLoading()`  [INFERRED]
   PROJECT.md → frontend/src/App.jsx
-- `8.3 Note diagrams` --references--> `EconChart()`  [INFERRED]
-  PROJECT.md → frontend/src/components/EconChart.jsx
+- `5.1 Boot` --references--> `App()`  [INFERRED]
+  PROJECT.md → frontend/src/App.jsx
 
 ## Import Cycles
 - None detected.
 
-## Communities (678 total, 129 thin omitted)
+## Communities (677 total, 129 thin omitted)
 
 ### Community 0 - "gen-physics-svgs.mjs"
 Cohesion: 0.07
 Nodes (41): A(), asMath(), biasLoop(), block(), cellH(), dashed(), dim(), diode() (+33 more)
 
 ### Community 1 - "MarkdownRenderer.jsx"
-Cohesion: 0.38
+Cohesion: 0.35
 Nodes (10): escapeHtml(), escapeLoneNumbers(), normalizeMarkdown(), preprocessCustomCommands(), preprocessImageSizes(), preprocessMarkdown(), preprocessRomanLists(), 8.1 `preprocessMarkdown()` — order matters (+2 more)
 
 ### Community 2 - "Landing.jsx"
-Cohesion: 0.08
-Nodes (41): FormTabs(), ACTIVE, PAPERS, SOURCES, SubjectCard(), ContentLanguageBadge(), CountUp(), easeOut() (+33 more)
+Cohesion: 0.09
+Nodes (40): FormTabs(), ICONS, SubjectCard(), ContentLanguageBadge(), CountUp(), easeOut(), prefersReduced(), Reveal() (+32 more)
 
 ### Community 3 - "📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5"
 Cohesion: 0.04
 Nodes (46): 1.1 Konsep Kekurangan, Pilihan dan Kos Lepas, 1.1 Peranan Kerajaan dalam Ekonomi, 1.2 Faktor Pengeluaran, 1.2 Penunjuk Ekonomi, 1.3 Alat Dasar Ekonomi, 1.3 Keluk Kemungkinan Pengeluaran (KKP), 1.4 Jenis Barang, 1.5 Masalah Asas Ekonomi (+38 more)
 
-### Community 4 - "SectionLabel"
-Cohesion: 0.07
-Nodes (58): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+50 more)
+### Community 4 - "mcq-paper.jsx"
+Cohesion: 0.11
+Nodes (34): ClozePaper(), finishNow(), marksFor(), requestFinish(), restart(), toggleQuestion(), prefersReducedMotion(), questionMax() (+26 more)
 
-### Community 5 - "Community.jsx"
-Cohesion: 0.09
-Nodes (32): MathText(), isMcq(), NewChallenge(), label(), send(), NotConfigured(), recordSet(), useAccount() (+24 more)
+### Community 5 - "react"
+Cohesion: 0.11
+Nodes (26): ChallengeButton(), send(), MathText(), ACTIVE, isMcq(), NewChallenge(), label(), send() (+18 more)
 
 ### Community 6 - "QuizResults.jsx"
-Cohesion: 0.07
-Nodes (45): BookmarkButton(), ChapterCard(), ChapterQuestions(), DIFFICULTIES, inLang(), optionClass(), DownloadPdfMenu(), Flashcard() (+37 more)
+Cohesion: 0.12
+Nodes (24): ChapterQuestions(), DIFFICULTIES, inLang(), optionClass(), DownloadPdfMenu(), Flashcard(), explanationOf(), isMcqQuestion() (+16 more)
 
 ### Community 7 - "Trials.jsx"
 Cohesion: 0.31
@@ -755,24 +754,24 @@ Cohesion: 0.06
 Nodes (28): Adding a subject, Adding a trial, At a glance, Build and deploy, Callout blocks, Charts, Checking content, Checklist for a new topic (+20 more)
 
 ### Community 11 - "optimize-images.py"
-Cohesion: 0.06
-Nodes (13): build(), main(), parse_axes(), actual_image_names(), collect_references(), convert_png(), main(), source_files() (+5 more)
+Cohesion: 0.13
+Nodes (10): actual_image_names(), collect_references(), convert_png(), main(), source_files(), svg_size(), main(), norm() (+2 more)
 
 ### Community 12 - "App.jsx"
-Cohesion: 0.13
-Nodes (27): Account, Admin, AdminRoute(), Analysis, App(), Bookmarks, Challenges, Chapter (+19 more)
+Cohesion: 0.10
+Nodes (30): Account, Admin, AdminRoute(), Analysis, App(), Bookmarks, Challenges, Chapter (+22 more)
 
 ### Community 13 - "4.2 Produktiviti dan Eksternaliti"
 Cohesion: 0.22
 Nodes (9): 4.2.1 Konsep Produktiviti, 4.2.2 Faktor yang Mempengaruhi Produktiviti, 4.2.3 Eksternaliti, 4.2.4 Kos Sosial dan Faedah Sosial, 4.2.5 Langkah Mengatasi Eksternaliti Negatif, 4.2 Produktiviti dan Eksternaliti, Pasaran, Pengeluaran (+1 more)
 
 ### Community 14 - "package.json"
-Cohesion: 0.13
-Nodes (21): devDependencies, autoprefixer@^10.4.20, opentype.js@^2.0.0, postcss@^8.5.0, remark-parse@^11.0.0, tailwindcss@^3.4.17, unified@^11.0.5, vite@^5.4.11 (+13 more)
+Cohesion: 0.07
+Nodes (41): dependencies, gsap@^3.15.0, @gsap/react@^2.1.2, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-dom@^18.3.1, react-markdown@^10.1.0 (+33 more)
 
 ### Community 15 - "gen-biology-svgs.mjs"
-Cohesion: 0.05
-Nodes (53): { chromium }, JOBS, require, dir, here, sets, targets, A() (+45 more)
+Cohesion: 0.06
+Nodes (50): dir, here, sets, targets, A(), asMath(), bilayer(), BM (+42 more)
 
 ### Community 16 - "2.3-chemical-properties-and-interconversion-of-compounds-between-homologous-series.md"
 Cohesion: 0.12
@@ -799,12 +798,12 @@ Cohesion: 0.11
 Nodes (18): 1.1 Quadratic Expressions, 1.2 Quadratic Functions, 1.3 Sketching the Graph of a Quadratic Function, 1.4 Quadratic Equations, 1.5 Solving Quadratic Equations, Axis of symmetry and vertex, Chapter 1: Quadratic Functions and Equations in One Variable, Effect of $b$ and $c$ (+10 more)
 
 ### Community 22 - "topical-study.jsx"
-Cohesion: 0.12
-Nodes (19): Blank(), ClozePart(), place(), tapBlank(), typeIn(), ClozeCard(), LETTERS, McqCard() (+11 more)
+Cohesion: 0.15
+Nodes (9): ClozeCard(), LETTERS, McqCard(), NUDGE, pickMessage(), PRAISE, questionLabel(), questionMax() (+1 more)
 
 ### Community 23 - "Chapter.jsx"
-Cohesion: 0.11
-Nodes (32): scrollToPosition(), CHAPTER_JSON, chapterCache, chapterLoader(), hasChapter(), hydrateChapterNotes(), loadChapter(), loadNoteFile() (+24 more)
+Cohesion: 0.10
+Nodes (35): BookmarkButton(), ChapterCard(), CHAPTER_JSON, chapterCache, chapterLoader(), hasChapter(), hydrateChapterNotes(), loadChapter() (+27 more)
 
 ### Community 24 - "Redox Reaction"
 Cohesion: 0.14
@@ -890,9 +889,9 @@ Nodes (13): 4.1 Taxation, 4.2 Income Tax, 4.3 Other Taxes, Chapter 4: Consumer M
 Cohesion: 0.15
 Nodes (13): 6.1 The Value of Sine, Cosine and Tangent for $0^\circ < \theta < 360^\circ$, 6.2 Graphs of Sine, Cosine and Tangent Functions, Chapter 6: Ratios and Graphs of Trigonometric Functions, Features, Finding angles from a ratio, Key points ($0^\circ \le \theta \le 360^\circ$), Reference angle $\alpha$, Self-Check 6 (+5 more)
 
-### Community 45 - "MarkdownRenderer.jsx"
-Cohesion: 0.20
-Nodes (10): react-markdown@^10.1.0, rehype-raw@^7.0.0, MarkdownRenderer(), NoteImage(), REHYPE_PLUGINS, REMARK_PLUGINS, ScrollTable(), customBlockClasses (+2 more)
+### Community 45 - "SectionLabel"
+Cohesion: 0.17
+Nodes (25): Seal(), TrialCover(), SectionLabel(), getTrial(), getTrialPaper(), groupTrials(), LOADERS, loadTrialPaper() (+17 more)
 
 ### Community 46 - "1.4-electrolytic-cell.md"
 Cohesion: 0.18
@@ -1703,8 +1702,8 @@ Cohesion: 0.40
 Nodes (4): 2.1.1 Maksud Globalisasi, 2.1.2 Syarikat Multinasional (MNC), 2.1.3 Faktor Penggalak Globalisasi, 2.1.4 Pelaburan Langsung Asing (FDI)
 
 ### Community 264 - "Save My SPM — the whole project, explained"
-Cohesion: 0.13
-Nodes (15): 12. Design system & CSS, 13. Content tooling, 14. Tests, build, deploy, 17. Recipes (the short versions), 18. If you are an agent picking this up cold, 1. What the thing is, 2. The numbers that are true today, 3. Repo map (+7 more)
+Cohesion: 0.12
+Nodes (16): 10. Search, 12. Design system & CSS, 13. Content tooling, 14. Tests, build, deploy, 17. Recipes (the short versions), 18. If you are an agent picking this up cold, 1. What the thing is, 2. The numbers that are true today (+8 more)
 
 ### Community 265 - "1.2-quadratic-functions.md"
 Cohesion: 0.40
@@ -2063,8 +2062,8 @@ Cohesion: 0.20
 Nodes (9): Aplikasi Gelombang Elektromagnet, Bahaya dan Langkah Keselamatan, Ciri-ciri Gelombang Elektromagnet, Contoh Berpandu: Panjang Gelombang dalam Cecair, Gelombang yang Tidak Perlukan Medium, Ringkasan, Spektrum Elektromagnet, Sumber Gelombang Elektromagnet (+1 more)
 
 ### Community 436 - "EconChart.jsx"
-Cohesion: 0.24
-Nodes (9): EconChart(), linear(), PAD, path(), PLACEMENT, TONES, CodeBlock(), CHART_SPECS (+1 more)
+Cohesion: 0.15
+Nodes (15): EconChart(), linear(), PAD, path(), PLACEMENT, TONES, CodeBlock(), MarkdownRenderer() (+7 more)
 
 ### Community 437 - "1.1-physical-quantities.md"
 Cohesion: 0.22
@@ -2367,16 +2366,16 @@ Cohesion: 0.50
 Nodes (3): Jenis, Kegunaan Seramik (Jadual 8.5), Seramik
 
 ### Community 521 - "account.js"
-Cohesion: 0.09
-Nodes (39): RFC-2606, ChallengeButton(), send(), applySession(), checkCredentials(), checkUsername(), createChallenge(), createProfile() (+31 more)
+Cohesion: 0.10
+Nodes (33): RFC-2606, applySession(), checkCredentials(), checkUsername(), createProfile(), emailFor(), LEGACY_DOMAIN, listeners (+25 more)
 
 ### Community 522 - "quiz-choices.js"
 Cohesion: 0.31
 Nodes (7): correctIndex(), placeCorrect(), shuffleQuestion(), shuffleQuestions(), targetLetters(), mulberry32(), shuffleWithSeed()
 
 ### Community 523 - "MarkdownBasic.jsx"
-Cohesion: 0.31
-Nodes (8): katex@^0.19.0, Markdown(), ChartNote(), MarkdownBasic(), MarkdownRenderer, isNoteHtml(), NOTE_HTML_PREFIX, katex
+Cohesion: 0.43
+Nodes (6): Markdown(), ChartNote(), MarkdownBasic(), MarkdownRenderer, isNoteHtml(), NOTE_HTML_PREFIX
 
 ### Community 524 - "13.1-homeostasis.md"
 Cohesion: 0.25
@@ -2558,13 +2557,13 @@ Nodes (4): Assimilation, Assimilation in Cells, Functions of the Liver, The Role
 Cohesion: 0.40
 Nodes (4): Balanced Diet, Diet Modifications for Specific Individuals, Energy Value of Food, Vitamin C Content of Juices
 
-### Community 569 - "Save My SPM — Brand Guidelines"
-Cohesion: 0.07
-Nodes (29): 1. The brand in one page, 2.1 Anatomy, 2.2 The system, 2.3 Clear space, 2.4 Minimum size, 2.5 Approved colour combinations, 2. The logo, 3.1 Contrast (+21 more)
+### Community 569 - "Community.jsx"
+Cohesion: 0.19
+Nodes (9): ACTIVE, blankPaper(), blankQuestion(), Community(), submit(), COPY, questionCount(), QuestionEditor() (+1 more)
 
 ### Community 570 - "annotations.js"
-Cohesion: 0.17
-Nodes (25): NoteActions(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence(), flashRange(), HIGHLIGHT_COLORS (+17 more)
+Cohesion: 0.16
+Nodes (27): NoteActions(), addHighlight(), anchorRange(), applyHighlights(), darkTint(), findOccurrence(), flashRange(), HIGHLIGHT_COLORS (+19 more)
 
 ### Community 571 - "10.3-mechanism-of-heartbeat.md"
 Cohesion: 0.50
@@ -2634,21 +2633,17 @@ Nodes (3): Absorption of Water and Vitamins, Formation of Faeces, The Large Inte
 Cohesion: 0.50
 Nodes (3): Health Issues Related to Defaecation, Health Issues Related to Eating Habits, Modifying Digestive Organs: Gastric Bypass
 
-### Community 599 - "analysis-charts.jsx"
-Cohesion: 0.17
-Nodes (15): AccuracyGauge(), BAND_TEXT, bandOf(), inBand(), LEGEND, MARK_CLASS, smoothPath(), spread() (+7 more)
-
-### Community 600 - "dependencies"
-Cohesion: 0.12
-Nodes (16): dependencies, gsap@^3.15.0, @gsap/react@^2.1.2, lenis@^1.3.27, lucide-react@^0.469.0, react@^18.3.1, react-dom@^18.3.1, react-router-dom@^7.18.4 (+8 more)
+### Community 599 - "QuizResults.jsx"
+Cohesion: 0.09
+Nodes (30): TargetRow(), save(), AccuracyGauge(), BAND_TEXT, bandOf(), inBand(), LEGEND, MARK_CLASS (+22 more)
 
 ### Community 601 - "ref_node_assert"
-Cohesion: 0.23
+Cohesion: 0.24
 Nodes (4): CLASSES, passwordStrength(), STRENGTH_LABELS, randomUsername()
 
-### Community 602 - "study.js"
-Cohesion: 0.35
-Nodes (9): KEYS, latest(), mergeStudy(), pullStudy(), pushStudy(), read(), snapshot(), union() (+1 more)
+### Community 602 - "hooks.js"
+Cohesion: 0.17
+Nodes (19): Navbar(), makeId(), preloadSearch(), read(), useBookmarks(), useContentSearch(), useTheme(), write() (+11 more)
 
 ### Community 603 - "useCalloutReveal.js"
 Cohesion: 0.29
@@ -2695,8 +2690,8 @@ Cohesion: 0.29
 Nodes (6): Ikan, Katak, Manusia, Membandingkan Mekanisme, Pernafasan, Serangga
 
 ### Community 614 - "katex-text.js"
-Cohesion: 0.48
-Nodes (4): ESCAPES, escapeUserHtml(), mathPattern(), renderMathInText()
+Cohesion: 0.33
+Nodes (6): katex@^0.19.0, ESCAPES, escapeUserHtml(), mathPattern(), renderMathInText(), katex
 
 ### Community 615 - "biology-t4-bm/10.6-health-issues-related-to-the-human-circulatory-system.md"
 Cohesion: 0.33
@@ -2908,23 +2903,23 @@ Nodes (3): Isu Kesihatan Berkaitan Defekasi, Isu Kesihatan Berkaitan Tabiat Pema
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `RFC-2606`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3543 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3505 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **129 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `react` connect `topical-study.jsx` to `Landing.jsx`, `SectionLabel`, `Community.jsx`, `QuizResults.jsx`, `analysis-charts.jsx`, `account.js`, `MarkdownBasic.jsx`, `App.jsx`, `package.json`, `EconChart.jsx`, `TreeDiagram.jsx`, `spotlight-card.jsx`, `Chapter.jsx`, `dependencies`, `annotations.js`, `useCalloutReveal.js`, `MarkDial`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **Why does `react` connect `react` to `Landing.jsx`, `mcq-paper.jsx`, `QuizResults.jsx`, `account.js`, `MarkdownBasic.jsx`, `App.jsx`, `package.json`, `TreeDiagram.jsx`, `spotlight-card.jsx`, `topical-study.jsx`, `Chapter.jsx`, `SectionLabel`, `EconChart.jsx`, `Community.jsx`, `annotations.js`, `QuizResults.jsx`, `hooks.js`, `useCalloutReveal.js`, `MarkDial`?**
+  _High betweenness centrality (0.010) - this node is a cross-community bridge._
 - **What connects `RFC-2606` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `gen-physics-svgs.mjs` be split into smaller, more focused modules?**
   _Cohesion score 0.06775510204081632 - nodes in this community are weakly interconnected._
 - **Why does `opentype.js` connect `package.json` to `gen-physics-svgs.mjs`, `gen-chemistry-svgs.mjs`, `gen-biology-svgs.mjs`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+  _High betweenness centrality (0.008) - this node is a cross-community bridge._
 - **Should `Landing.jsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.08055152394775036 - nodes in this community are weakly interconnected._
-- **Why does `t()` connect `QuizResults.jsx` to `gen-chemistry-svgs.mjs`, `Landing.jsx`, `App.jsx`?**
-  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+  _Cohesion score 0.0899854862119013 - nodes in this community are weakly interconnected._
+- **Why does `t()` connect `QuizResults.jsx` to `Landing.jsx`, `App.jsx`, `Chapter.jsx`, `QuizResults.jsx`, `gen-chemistry-svgs.mjs`, `hooks.js`?**
+  _High betweenness centrality (0.008) - this node is a cross-community bridge._
 - **Should `📚 MODUL NOTA EKONOMI KSSM TINGKATAN 4 & TINGKATAN 5` be split into smaller, more focused modules?**
   _Cohesion score 0.0425531914893617 - nodes in this community are weakly interconnected._

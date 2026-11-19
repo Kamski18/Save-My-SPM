@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Upload, Lock, Check, Clock, Plus, Trash2, Eye, EyeOff } from 'lucide-react'
 import { supabase } from '../lib/supabase'
@@ -10,6 +10,10 @@ import FinishDialog from '../components/trials/finish-dialog'
 import SectionLabel from '../components/ui/section-label'
 import NotConfigured from '../components/ui/not-configured'
 
+// A note body is reader Markdown, not pre-rendered build HTML, so the renderer
+// is only fetched when a note is opened.
+const Markdown = lazy(() => import('../components/Markdown'))
+
 // PostgREST answers a missing table with its own wording, which reads like a
 // client bug. Say what is actually wrong.
 const SETUP = 'The community tables are not in this Supabase project yet — run the SQL at the end of supabase/schema.sql.'
@@ -17,7 +21,7 @@ const SETUP = 'The community tables are not in this Supabase project yet — run
 const COPY = {
   overline: 'Community questions',
   title: 'Papers written by readers.',
-  lead: 'Upload a whole set at once — Paper 1 multiple-choice, Paper 2 written, or both in one paper. Choices are yours to write, so a question is not limited to four options. Every upload is held for approval before it appears here.',
+  lead: 'Upload a whole set at once — Paper 1 multiple-choice, Paper 2 written, or both in one paper — or send in notes you wrote yourself. Choices are yours to write, so a question is not limited to four options. Every upload is held for approval before it appears here.',
   formTitle: 'Upload a paper',
   subject: 'Subject',
   chapter: 'Chapter',
@@ -54,6 +58,22 @@ const COPY = {
   mixed: 'Paper 1 + 2',
   totalMarks: 'marks',
   questionWord: 'Question',
+  kind: 'What are you uploading?',
+  kindPaper: 'Question paper',
+  kindNote: 'Notes',
+  noteFormTitle: 'Upload notes',
+  noteLead: 'A summary, a method or a set of formulas you wrote yourself. Markdown and LaTeX are allowed, exactly like the site notes.',
+  noteTitleLabel: 'Note title',
+  noteTitleHint: 'How it appears in the list, e.g. "Quadratics, the short way".',
+  noteBody: 'Note',
+  noteBodyHint: 'Markdown and LaTeX allowed — headings, lists, tables and $x^2$ all render.',
+  noteSubmit: 'Send note for approval',
+  noteSent: 'Sent. The note appears below once approved.',
+  notesTitle: 'Notes from readers',
+  notesEmpty: 'No notes approved yet.',
+  noteWord: 'note',
+  readNote: 'Read note',
+  hideNote: 'Hide note',
 }
 
 const ACTIVE = SUBJECTS.filter((subject) => subject.active)
@@ -73,6 +93,64 @@ function blankPaper() {
     title: '',
     questions: [blankQuestion()],
   }
+}
+
+function blankNote() {
+  return { subject: ACTIVE[0]?.slug || '', chapter: '', title: '', body: '' }
+}
+
+// Subject, chapter and title are the same for a paper and a note, so both
+// forms share one set of controls.
+function MetaFields({ value, onChange, titleLabel, titleHint, placeholder }) {
+  const chapters = CATALOG[value.subject]?.chapters || []
+
+  return (
+    <>
+      <div className="grid grid-cols-2 gap-2">
+        <label className="block">
+          <span className={LABEL}>{COPY.subject}</span>
+          <select
+            value={value.subject}
+            onChange={(event) => onChange({ ...value, subject: event.target.value, chapter: '' })}
+            className={`mt-1 ${INPUT}`}
+          >
+            {ACTIVE.map((subject) => (
+              <option key={subject.slug} value={subject.slug}>
+                {subject.name.en}
+              </option>
+            ))}
+          </select>
+        </label>
+
+        <label className="block">
+          <span className={LABEL}>{COPY.chapter}</span>
+          <select
+            value={value.chapter}
+            onChange={(event) => onChange({ ...value, chapter: event.target.value })}
+            className={`mt-1 ${INPUT}`}
+          >
+            <option value="">{COPY.chapterAny}</option>
+            {chapters.map((chapter) => (
+              <option key={chapter.slug} value={chapter.title}>
+                {chapter.title}
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
+
+      <label className="block">
+        <span className={LABEL}>{titleLabel}</span>
+        <input
+          value={value.title}
+          onChange={(event) => onChange({ ...value, title: event.target.value })}
+          placeholder={placeholder}
+          className={`mt-1 ${INPUT}`}
+        />
+        <span className="mt-1 block text-[10px] text-graphite-muted dark:text-paper/40">{titleHint}</span>
+      </label>
+    </>
+  )
 }
 
 const INPUT =
@@ -225,6 +303,54 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
   )
 }
 
+function NoteCard({ item }) {
+  const [open, setOpen] = useState(false)
+
+  return (
+    <article className="set-card border border-rule bg-surface-light dark:border-rule-dark dark:bg-surface-dark">
+      <header className="flex flex-wrap items-start justify-between gap-2 border-b border-rule px-4 py-3 dark:border-rule-dark">
+        <div className="min-w-0">
+          <h3 className="font-serif text-[1.05rem] leading-snug text-graphite dark:text-paper">{item.title}</h3>
+          <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/45">
+            {item.subject}
+            {item.chapter ? ` · ${item.chapter}` : ''} · {COPY.noteWord}
+          </p>
+        </div>
+        <span className="shrink-0 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40">
+          {item.author_name}
+        </span>
+      </header>
+
+      {open && (
+        <div className="border-b border-rule px-4 py-3 dark:border-rule-dark">
+          <Suspense
+            fallback={<p className="text-[12px] text-graphite-muted dark:text-paper/45">Loading…</p>}
+          >
+            <Markdown className="prose-spm max-w-none text-[14px] leading-7 text-graphite-soft dark:text-paper">
+              {item.body}
+            </Markdown>
+          </Suspense>
+        </div>
+      )}
+
+      <footer className="flex items-center justify-between gap-3 px-4 py-2.5">
+        <button
+          type="button"
+          onClick={() => setOpen(!open)}
+          aria-expanded={open}
+          className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
+        >
+          {open ? <EyeOff className="h-3 w-3" aria-hidden="true" /> : <Eye className="h-3 w-3" aria-hidden="true" />}
+          {open ? COPY.hideNote : COPY.readNote}
+        </button>
+        <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
+          {new Date(item.created_at).toLocaleDateString()}
+        </span>
+      </footer>
+    </article>
+  )
+}
+
 function SetCard({ item }) {
   const [open, setOpen] = useState(false)
   const questions = item.questions || []
@@ -320,24 +446,41 @@ function SetCard({ item }) {
 export default function Community() {
   const { ready, user, username } = useAccount()
   const [approved, setApproved] = useState([])
+  const [approvedNotes, setApprovedNotes] = useState([])
   const [mine, setMine] = useState([])
   const [form, setForm] = useState(blankPaper)
   const [status, setStatus] = useState('')
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
   const [setupMissing, setSetupMissing] = useState(false)
+  const [notesSetup, setNotesSetup] = useState(false)
   const [mineError, setMineError] = useState('')
   const [confirming, setConfirming] = useState(null)
+  const [mode, setMode] = useState('paper')
+  const [noteForm, setNoteForm] = useState(blankNote)
+  const [noteStatus, setNoteStatus] = useState('')
+  const [noteError, setNoteError] = useState('')
+  const [noteBusy, setNoteBusy] = useState(false)
 
   async function loadApproved() {
-    const { data, error } = await supabase
-      .from('community_sets')
-      .select('*')
-      .eq('status', 'approved')
-      .order('created_at', { ascending: false })
-      .limit(30)
-    setSetupMissing(Boolean(error))
-    setApproved(data || [])
+    const [setsResult, notesResult] = await Promise.all([
+      supabase
+        .from('community_sets')
+        .select('*')
+        .eq('status', 'approved')
+        .order('created_at', { ascending: false })
+        .limit(30),
+      supabase
+        .from('community_notes')
+        .select('*')
+        .eq('status', 'approved')
+        .order('created_at', { ascending: false })
+        .limit(20),
+    ])
+    setSetupMissing(Boolean(setsResult.error))
+    setApproved(setsResult.data || [])
+    setNotesSetup(Boolean(notesResult.error))
+    setApprovedNotes(notesResult.data || [])
   }
 
   useEffect(() => {
@@ -348,18 +491,36 @@ export default function Community() {
   useEffect(() => {
     if (!supabase || !user) {
       setMine([])
-      return
+      return undefined
     }
-    supabase
-      .from('community_sets')
-      .select('*')
-      .eq('author', user.id)
-      .order('created_at', { ascending: false })
-      .limit(20)
-      .then(({ data }) => setMine(data || []))
-  }, [user, status])
+    let live = true
+    Promise.all([
+      supabase
+        .from('community_sets')
+        .select('*')
+        .eq('author', user.id)
+        .order('created_at', { ascending: false })
+        .limit(20),
+      supabase
+        .from('community_notes')
+        .select('*')
+        .eq('author', user.id)
+        .order('created_at', { ascending: false })
+        .limit(20),
+    ]).then(([setsResult, notesResult]) => {
+      if (!live) return
+      setMine(
+        [
+          ...(setsResult.data || []).map((row) => ({ ...row, kind: 'set' })),
+          ...(notesResult.data || []).map((row) => ({ ...row, kind: 'note' })),
+        ].sort((a, b) => new Date(b.created_at) - new Date(a.created_at)),
+      )
+    })
+    return () => {
+      live = false
+    }
+  }, [user, status, noteStatus])
 
-  const chapters = CATALOG[form.subject]?.chapters || []
   const allMcq = form.questions.every((question) => question.type === 'mcq')
   const allWritten = form.questions.every((question) => question.type === 'written')
   const paper = allMcq ? 'paper1' : allWritten ? 'paper2' : 'mixed'
@@ -368,7 +529,8 @@ export default function Community() {
   // "delete own sets" policy is what actually enforces that.
   async function removeMine(item) {
     setMineError('')
-    const { error: deleteError } = await supabase.from('community_sets').delete().eq('id', item.id)
+    const table = item.kind === 'note' ? 'community_notes' : 'community_sets'
+    const { error: deleteError } = await supabase.from(table).delete().eq('id', item.id)
     if (deleteError) {
       setMineError(deleteError.message)
       return
@@ -446,6 +608,45 @@ export default function Community() {
     setStatus(COPY.sent)
   }
 
+  async function submitNote(event) {
+    event.preventDefault()
+    setNoteError('')
+    const title = noteForm.title.trim()
+    if (title.length < 3) {
+      setNoteError('Give the note a title of at least 3 characters.')
+      return
+    }
+    const body = noteForm.body.trim()
+    if (body.length < 40) {
+      setNoteError('Write at least 40 characters of note.')
+      return
+    }
+
+    setNoteBusy(true)
+    const { error: insertError } = await supabase.from('community_notes').insert({
+      author: user.id,
+      author_name: username,
+      subject: noteForm.subject,
+      chapter: noteForm.chapter || null,
+      title,
+      body,
+    })
+    setNoteBusy(false)
+
+    if (insertError) {
+      setNoteError(
+        insertError.code === 'PGRST205'
+          ? SETUP
+          : insertError.code === '42501'
+            ? 'That is today\u2019s upload limit \u2014 try again tomorrow.'
+            : insertError.message,
+      )
+      return
+    }
+    setNoteForm(blankNote())
+    setNoteStatus(COPY.noteSent)
+  }
+
   if (!supabase) {
     return (
       <NotConfigured
@@ -487,6 +688,23 @@ export default function Community() {
             )}
           </div>
 
+          <div className="mt-9 border-b border-rule pb-2 dark:border-rule-dark">
+            <h2 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-graphite dark:text-paper">
+              {COPY.notesTitle}
+            </h2>
+          </div>
+          <div className="mt-3 space-y-3">
+            {notesSetup ? (
+              <p className="border border-red-500/30 bg-red-50 px-3 py-2 text-[12px] leading-5 text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300">
+                {SETUP}
+              </p>
+            ) : approvedNotes.length ? (
+              approvedNotes.map((item) => <NoteCard key={item.id} item={item} />)
+            ) : (
+              <p className="text-[13px] text-graphite-muted dark:text-paper/45">{COPY.notesEmpty}</p>
+            )}
+          </div>
+
           {user && mine.length > 0 && (
             <section className="mt-9">
               <div className="border-b border-rule pb-2 dark:border-rule-dark">
@@ -501,7 +719,8 @@ export default function Community() {
                     className="flex items-start justify-between gap-3 border border-rule bg-surface-light p-3 dark:border-rule-dark dark:bg-surface-dark"
                   >
                     <span className="min-w-0 flex-1 truncate text-[12px] text-graphite-soft dark:text-paper/60">
-                      {item.title} · {(item.questions || []).length} questions
+                      {item.title} ·{' '}
+                      {item.kind === 'note' ? COPY.noteWord : `${(item.questions || []).length} questions`}
                     </span>
                     <span className="flex shrink-0 items-center gap-2">
                       <span
@@ -545,7 +764,7 @@ export default function Community() {
           <div className="flex items-center gap-2">
             <Upload className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
             <h2 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-graphite dark:text-paper">
-              {COPY.formTitle}
+              {mode === 'paper' ? COPY.formTitle : COPY.noteFormTitle}
             </h2>
           </div>
 
@@ -561,50 +780,41 @@ export default function Community() {
               </Link>
             </div>
           ) : (
-            <form onSubmit={submit} className="mt-4 space-y-3">
-              <div className="grid grid-cols-2 gap-2">
-                <label className="block">
-                  <span className={LABEL}>{COPY.subject}</span>
-                  <select
-                    value={form.subject}
-                    onChange={(event) => setForm({ ...form, subject: event.target.value, chapter: '' })}
-                    className={`mt-1 ${INPUT}`}
+            <>
+              <div
+                role="group"
+                aria-label={COPY.kind}
+                className="mt-4 grid grid-cols-2 gap-0.5 border border-rule p-0.5 dark:border-rule-dark"
+              >
+                {[
+                  { key: 'paper', label: COPY.kindPaper },
+                  { key: 'note', label: COPY.kindNote },
+                ].map((option) => (
+                  <button
+                    key={option.key}
+                    type="button"
+                    aria-pressed={mode === option.key}
+                    onClick={() => setMode(option.key)}
+                    className={`tap h-8 text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors ${
+                      mode === option.key
+                        ? 'bg-graphite text-paper dark:bg-paper dark:text-graphite'
+                        : 'text-graphite-muted hover:text-graphite dark:text-paper/45 dark:hover:text-paper'
+                    }`}
                   >
-                    {ACTIVE.map((subject) => (
-                      <option key={subject.slug} value={subject.slug}>
-                        {subject.name.en}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-
-                <label className="block">
-                  <span className={LABEL}>{COPY.chapter}</span>
-                  <select
-                    value={form.chapter}
-                    onChange={(event) => setForm({ ...form, chapter: event.target.value })}
-                    className={`mt-1 ${INPUT}`}
-                  >
-                    <option value="">{COPY.chapterAny}</option>
-                    {chapters.map((chapter) => (
-                      <option key={chapter.slug} value={chapter.title}>
-                        {chapter.title}
-                      </option>
-                    ))}
-                  </select>
-                </label>
+                    {option.label}
+                  </button>
+                ))}
               </div>
 
-              <label className="block">
-                <span className={LABEL}>{COPY.titleLabel}</span>
-                <input
-                  value={form.title}
-                  onChange={(event) => setForm({ ...form, title: event.target.value })}
+              {mode === 'paper' ? (
+              <form onSubmit={submit} className="mt-3 space-y-3">
+                <MetaFields
+                  value={form}
+                  onChange={setForm}
+                  titleLabel={COPY.titleLabel}
+                  titleHint={COPY.titleHint}
                   placeholder="Form 4 · Chapter 2 set A"
-                  className={`mt-1 ${INPUT}`}
                 />
-                <span className="mt-1 block text-[10px] text-graphite-muted dark:text-paper/40">{COPY.titleHint}</span>
-              </label>
 
               <div className="flex items-center justify-between gap-2 border-t border-rule pt-3 dark:border-rule-dark">
                 <span className="inline-flex items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
@@ -660,20 +870,63 @@ export default function Community() {
               >
                 {busy ? COPY.sending : COPY.submit}
               </button>
-            </form>
+              </form>
+              ) : (
+                <form onSubmit={submitNote} className="mt-3 space-y-3">
+                  <MetaFields
+                    value={noteForm}
+                    onChange={setNoteForm}
+                    titleLabel={COPY.noteTitleLabel}
+                    titleHint={COPY.noteTitleHint}
+                    placeholder="Quadratics, the short way"
+                  />
+                  <p className="text-[11px] leading-5 text-graphite-soft dark:text-paper/55">{COPY.noteLead}</p>
+                  <label className="block">
+                    <span className={LABEL}>{COPY.noteBody}</span>
+                    <textarea
+                      value={noteForm.body}
+                      onChange={(event) => setNoteForm({ ...noteForm, body: event.target.value })}
+                      rows={10}
+                      className={`mt-1 ${AREA}`}
+                    />
+                    <span className="mt-1 block text-[10px] text-graphite-muted dark:text-paper/40">{COPY.noteBodyHint}</span>
+                  </label>
+                  {noteError && (
+                    <p role="alert" className="text-[11px] leading-5 text-red-600 dark:text-red-400">
+                      {noteError}
+                    </p>
+                  )}
+                  {noteStatus && (
+                    <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+                      <Check className="h-3 w-3" aria-hidden="true" />
+                      {noteStatus}
+                    </p>
+                  )}
+                  <button
+                    type="submit"
+                    disabled={noteBusy}
+                    className="tap inline-flex h-9 w-full items-center justify-center border border-graphite bg-graphite px-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                  >
+                    {noteBusy ? COPY.sending : COPY.noteSubmit}
+                  </button>
+                </form>
+              )}
+            </>
           )}
         </aside>
       </div>
 
       <FinishDialog
         open={Boolean(confirming)}
-        overline="Delete upload"
-        title="Delete this paper?"
+        overline={confirming?.kind === 'note' ? 'Delete note' : 'Delete upload'}
+        title={confirming?.kind === 'note' ? 'Delete this note?' : 'Delete this paper?'}
         body={
           confirming
-            ? `"${confirming.title}" and its ${(confirming.questions || []).length} question${
-                (confirming.questions || []).length === 1 ? '' : 's'
-              } will be removed for good. This cannot be undone.`
+            ? confirming.kind === 'note'
+              ? `"${confirming.title}" will be removed for good. This cannot be undone.`
+              : `"${confirming.title}" and its ${(confirming.questions || []).length} question${
+                  (confirming.questions || []).length === 1 ? '' : 's'
+                } will be removed for good. This cannot be undone.`
             : ''
         }
         confirmLabel="Delete"

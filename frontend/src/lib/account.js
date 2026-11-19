@@ -3,11 +3,12 @@ import { supabase, supabaseUrl, supabaseAnonKey, hasSupabase } from './supabase'
 import { grade } from './scoring'
 import { randomUsername } from './username'
 import { setStudyUser, pullStudy } from './study'
+import { checkAvatarFile } from './avatar'
 
 // One auth store for the whole tab. Pages subscribe with useAccount() instead of
 // each holding its own session; the store is fed by Supabase's auth listener so
 // a sign-in, sign-out or token refresh anywhere updates every page.
-let state = { ready: !hasSupabase, user: null, username: null }
+let state = { ready: !hasSupabase, user: null, username: null, avatar: null }
 const listeners = new Set()
 let profileCache = null
 
@@ -42,19 +43,25 @@ async function applySession(session) {
   pullStudy()
   if (!user) {
     profileCache = null
-    set({ ready: true, user: null, username: null })
+    set({ ready: true, user: null, username: null, avatar: null })
     return
   }
   // An empty cache entry means the profile row was not there yet (sign-up
   // inserts it a moment later), so it must be re-read instead of trusted.
   if (profileCache?.id === user.id && profileCache.username) {
-    set({ ready: true, user, username: profileCache.username })
+    set({ ready: true, user, username: profileCache.username, avatar: profileCache.avatar })
     return
   }
-  const { data } = await supabase.from('profiles').select('username').eq('id', user.id).maybeSingle()
+  // `avatar_path` arrives with the profile-photo SQL. Before that runs the
+  // select fails as a whole, so retry for the name alone rather than showing
+  // an account with no username.
+  let { data } = await supabase.from('profiles').select('username, avatar_path').eq('id', user.id).maybeSingle()
+  if (!data) {
+    ;({ data } = await supabase.from('profiles').select('username').eq('id', user.id).maybeSingle())
+  }
   const username = data?.username ?? (await createProfile(user))
-  profileCache = { id: user.id, username }
-  set({ ready: true, user, username })
+  profileCache = { id: user.id, username, avatar: data?.avatar_path ?? null }
+  set({ ready: true, user, username, avatar: profileCache.avatar })
 }
 
 if (supabase) {
@@ -202,7 +209,7 @@ export async function signInWithGoogle() {
 export async function signOut() {
   if (supabase) await supabase.auth.signOut()
   profileCache = null
-  set({ ready: true, user: null, username: null })
+  set({ ready: true, user: null, username: null, avatar: null })
   setStudyUser(null)
 }
 
@@ -217,9 +224,60 @@ export async function updateUsername(value) {
   // 23505 is the unique violation: profiles.username is unique.
   if (error) throw new Error(error.code === '23505' ? 'That username is already taken.' : error.message)
 
-  profileCache = { id: state.user.id, username: name }
+  profileCache = { ...profileCache, id: state.user.id, username: name }
   set({ username: name })
   return name
+}
+
+const AVATAR_SETUP =
+  'Profile photos are not set up on this project yet — run the newest SQL in supabase/schema.sql.'
+
+// The freshly uploaded file is named with a timestamp so every change gets a
+// new URL; a cached copy of the previous photo can then never be shown.
+// shortcut: old photos are deleted after the profile row points at the new one,
+// so a failed delete leaves an orphan file rather than a broken avatar.
+export async function setAvatar(file) {
+  if (!supabase || !state.user) throw new Error('Sign in first.')
+  const extension = await checkAvatarFile(file)
+  const path = `${state.user.id}/avatar-${Date.now()}.${extension}`
+
+  const { error } = await supabase
+    .storage.from('avatars')
+    .upload(path, file, { contentType: file.type, cacheControl: '3600', upsert: false })
+  if (error) throw new Error(/bucket/i.test(error.message) ? AVATAR_SETUP : error.message)
+
+  const previous = state.avatar
+  const { error: profileError } = await supabase
+    .from('profiles')
+    .update({ avatar_path: path })
+    .eq('id', state.user.id)
+  if (profileError) {
+    await supabase.storage.from('avatars').remove([path])
+    throw new Error(profileError.code === 'PGRST204' ? AVATAR_SETUP : profileError.message)
+  }
+
+  if (previous) await supabase.storage.from('avatars').remove([previous])
+  profileCache = { ...profileCache, id: state.user.id, avatar: path }
+  set({ avatar: path })
+  return path
+}
+
+export async function removeAvatar() {
+  if (!supabase || !state.user) throw new Error('Sign in first.')
+  const previous = state.avatar
+  const { error } = await supabase.from('profiles').update({ avatar_path: null }).eq('id', state.user.id)
+  if (error) throw new Error(error.message)
+
+  profileCache = { ...profileCache, id: state.user.id, avatar: null }
+  set({ avatar: null })
+  if (previous) await supabase.storage.from('avatars').remove([previous])
+}
+
+// Public bucket, so this is the plain object URL. Safe to cache and to store in
+// the profile row; nothing private is ever put in this bucket.
+export function avatarUrl(path) {
+  if (!supabase || !path) return ''
+  return supabase.storage.from('avatars').getPublicUrl(path).data.publicUrl
 }
 
 // Strength/weakness data. One row per graded question, written when a set is

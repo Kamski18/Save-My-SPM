@@ -1,0 +1,33 @@
+// Profile photos. The real limits live in Supabase: the `avatars` bucket has a
+// 2 MB cap, an allow-list of the three image types below, and storage policies
+// that only let a signed-in user write inside the folder named after their user
+// id. The checks here exist so a wrong file gets a readable message before the
+// upload starts, and the byte sniff stops a file that merely claims to be an
+// image (an SVG or HTML renamed to .jpg) from being accepted.
+export const AVATAR_TYPES = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp' }
+export const AVATAR_MAX_BYTES = 2 * 1024 * 1024
+export const AVATAR_ACCEPT = Object.keys(AVATAR_TYPES).join(',')
+
+const ascii = (bytes, from, to) => String.fromCharCode(...bytes.slice(from, to))
+
+export function sniffImageType(bytes) {
+  if (bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff) return 'image/jpeg'
+  if (bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47) return 'image/png'
+  if (ascii(bytes, 0, 4) === 'RIFF' && ascii(bytes, 8, 12) === 'WEBP') return 'image/webp'
+  return null
+}
+
+// Resolves to the file extension to save under. Throws with a sentence the
+// account page can show as-is.
+export async function checkAvatarFile(file) {
+  if (!file || !file.size) throw new Error('Choose a photo first.')
+  const extension = AVATAR_TYPES[file.type]
+  if (!extension) throw new Error('A profile photo must be a JPG, PNG or WebP image.')
+  if (file.size > AVATAR_MAX_BYTES) throw new Error('That photo is over 2 MB. Pick a smaller one.')
+
+  const head = new Uint8Array(await file.slice(0, 12).arrayBuffer())
+  if (sniffImageType(head) !== file.type) {
+    throw new Error('That file is not really a JPG, PNG or WebP image.')
+  }
+  return extension
+}

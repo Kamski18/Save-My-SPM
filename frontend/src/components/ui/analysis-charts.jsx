@@ -256,6 +256,10 @@ export function TopicPlot({ topics = [] }) {
   // The plot reports which dot is nearest to the pointer, and the card is drawn
   // on that dot, so a whole column counts as one reading.
   const activePoint = points.find((point) => point.topic.key === activeKey) || null
+  // A card centred on a dot near either edge would still hang outside the plot,
+  // so it is anchored to the dot's edge on that side and only centred in the
+  // middle. The maxWidth keeps the far end inside the plot as well.
+  const tipSide = !activePoint ? 'center' : activePoint.x < 40 ? 'left' : activePoint.x > 60 ? 'right' : 'center'
 
   function nearest(x) {
     return points.reduce((best, point) => (Math.abs(point.x - x) < Math.abs(best.x - x) ? point : best), points[0])
@@ -306,7 +310,7 @@ export function TopicPlot({ topics = [] }) {
   }
 
   return (
-    <section className="border border-rule bg-surface-light px-4 pb-4 pt-3.5 dark:border-rule-dark dark:bg-surface-dark sm:px-5">
+    <section className="min-w-0 border border-rule bg-surface-light px-4 pb-4 pt-3.5 dark:border-rule-dark dark:bg-surface-dark sm:px-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-graphite dark:text-paper">
           Topic map
@@ -428,11 +432,24 @@ export function TopicPlot({ topics = [] }) {
           {activePoint && (
             <div
               aria-hidden="true"
-              className={`pointer-events-none absolute z-10 -translate-x-1/2 whitespace-nowrap rounded-sm bg-graphite px-2 py-1 text-[10px] leading-4 text-paper shadow-sm transition-[left,top] duration-[450ms] ease-out motion-reduce:transition-none dark:bg-paper dark:text-graphite ${
-                activePoint.y < 26 ? 'translate-y-2' : '-translate-y-[calc(100%+9px)]'
-              }`}
+              className={`pointer-events-none absolute z-10 rounded-sm bg-graphite px-2 py-1 text-[10px] leading-4 text-paper shadow-sm transition-[left,right,top] duration-[450ms] ease-out motion-reduce:transition-none dark:bg-paper dark:text-graphite ${
+                tipSide === 'center' ? '-translate-x-1/2' : ''
+              } ${activePoint.y < 26 ? 'translate-y-2' : '-translate-y-[calc(100%+9px)]'}`}
               style={{
-                left: `${Math.min(86, Math.max(14, activePoint.x))}%`,
+                ...(tipSide === 'center'
+                  ? {
+                      left: `${activePoint.x}%`,
+                      maxWidth: `calc(${2 * Math.min(activePoint.x, 100 - activePoint.x)}% - 10px)`,
+                    }
+                  : tipSide === 'left'
+                    ? {
+                        left: `calc(${activePoint.x}% + 6px)`,
+                        maxWidth: `calc(${100 - activePoint.x}% - 16px)`,
+                      }
+                    : {
+                        right: `calc(${100 - activePoint.x}% + 6px)`,
+                        maxWidth: `calc(${activePoint.x}% - 16px)`,
+                      }),
                 top: `${activePoint.y}%`,
               }}
             >

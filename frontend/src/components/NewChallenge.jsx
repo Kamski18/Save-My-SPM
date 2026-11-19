@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react'
 import { Swords, Timer, Target, ChevronDown, Check } from 'lucide-react'
 import { supabase } from '../lib/supabase'
-import { SUBJECTS } from '../content/subjects'
+import { SUBJECTS, formLabel } from '../content/subjects'
 import { CATALOG } from 'virtual:content-catalog'
 import { TRIALS, loadTrialPaper } from '../content/trials'
 import { hasChapter, loadChapter } from '../lib/content'
 import { createChallenge, useAccount } from '../lib/account'
 import { marksOf } from '../lib/scoring'
+import { shuffleQuestions } from '../lib/quiz-choices'
 
 // A challenge no longer has to start from a result screen. Here the challenger
 // picks the questions first — a practice chapter, a trial Paper 1, or an
@@ -33,6 +34,31 @@ const PAPERS = TRIALS.flatMap((trial) =>
       label: `${trial.subject} · ${trial.state} ${trial.year} · ${paper.name} (${paper.count} questions)`,
     })),
 )
+
+// A subject's questions are all in one language, and the picker has to say
+// which: History and Economics are Bahasa Melayu, the DLP subjects are English.
+// Two subjects can share a name (History Form 4 and Form 5), so the form is
+// shown too.
+const languageOf = (slug) =>
+  CATALOG[slug]?.language === 'bm' ? 'Bahasa Melayu' : 'English'
+
+// The DLP question banks are English only. The Malay version that exists for
+// those subjects is the notes (every chapter carries a BM title, most topics a
+// BM mirror of the body), so the picker says that instead of leaving a bare
+// "English" that looks like half a choice.
+const hasMalayNotes = (slug) =>
+  CATALOG[slug]?.language !== 'bm' &&
+  (CATALOG[slug]?.chapters || []).some((chapter) => chapter.titleBm)
+
+const subjectOption = (item) =>
+  [
+    item.name.en,
+    formLabel(item.form),
+    `${languageOf(item.slug)} questions`,
+    hasMalayNotes(item.slug) ? 'BM notes' : '',
+  ]
+    .filter(Boolean)
+    .join(' · ')
 
 const isMcq = (question) =>
   Array.isArray(question?.choices) && question.choices.length > 1 && question.answer != null
@@ -172,12 +198,17 @@ export default function NewChallenge({ onSent }) {
       setError('Pick a set with at least one multiple-choice question.')
       return
     }
+    const meta = label()
     setBusy(true)
     try {
       await createChallenge({
         opponent,
-        ...label(),
-        questions,
+        ...meta,
+        // The chapter banks were authored with the correct option as A far more
+        // often than chance (Chemistry and Economics almost always), so the
+        // copied set is reordered here. The seed is fresh per send: both players
+        // get the same arrangement, and a rematch is in a different order.
+        questions: shuffleQuestions(questions, `challenge-${meta.key}-${Date.now()}`),
         minutes: Number(minutes) > 0 ? Number(minutes) : null,
         byTime,
         targetMarks: Number(target) > 0 ? Number(target) : null,
@@ -265,7 +296,7 @@ export default function NewChallenge({ onSent }) {
                   >
                     {ACTIVE.map((item) => (
                       <option key={item.slug} value={item.slug}>
-                        {item.name.en}
+                        {subjectOption(item)}
                       </option>
                     ))}
                   </select>
@@ -344,6 +375,13 @@ export default function NewChallenge({ onSent }) {
               <>
                 <span className="font-semibold text-graphite dark:text-paper">{questions.length}</span> multiple-choice
                 questions · {total} marks
+                {source === 'practice' ? (
+                  <>
+                    {' '}
+                    · {languageOf(subject)} questions
+                    {hasMalayNotes(subject) ? ' · notes also in Bahasa Melayu' : ''}
+                  </>
+                ) : null}
               </>
             ) : (
               'No multiple-choice questions in that set.'

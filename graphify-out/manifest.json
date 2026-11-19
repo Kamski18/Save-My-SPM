@@ -108,9 +108,9 @@
     "semantic_hash": ""
   },
   "frontend/src/components/QuizResults.jsx": {
-    "mtime": 1794802777.342227,
-    "seen": 1794881027.6129122,
-    "ast_hash": "c351c1429872ebbe22f2e55ecab302d3",
+    "mtime": 1794890805.8692715,
+    "seen": 1794896707.411654,
+    "ast_hash": "70d1ee63180f26ebe4ee62d3e602a031",
     "semantic_hash": ""
   },
   "frontend/src/components/SubjectCard.jsx": {
@@ -450,9 +450,9 @@
     "semantic_hash": ""
   },
   "frontend/src/pages/Landing.jsx": {
-    "mtime": 1794880815.6760771,
-    "seen": 1794881027.6260247,
-    "ast_hash": "26e2d93f99dbada6e1e43891861ac9fb",
+    "mtime": 1794881141.4874408,
+    "seen": 1794896707.4215612,
+    "ast_hash": "f092641c53893ba62fc08bc542374359",
     "semantic_hash": ""
   },
   "frontend/src/pages/NotFound.jsx": {
@@ -5975,42 +5975,6 @@
     "ast_hash": "04f5409397cc17c8ea29e00d5359b869",
     "semantic_hash": ""
   },
-  "brand/work/build_lockups.py": {
-    "mtime": 1794880781.0071905,
-    "seen": 1794881027.6084156,
-    "ast_hash": "c1195f04b6321cb7992e9b6341b7d2f6",
-    "semantic_hash": ""
-  },
-  "brand/work/export_png.mjs": {
-    "mtime": 1794879058.4854999,
-    "seen": 1794881027.6084278,
-    "ast_hash": "47f52966bdf9f4ce430adb797b08b236",
-    "semantic_hash": ""
-  },
-  "brand/work/make_variants.py": {
-    "mtime": 1794877996.3839204,
-    "seen": 1794881027.6084337,
-    "ast_hash": "56f896f952caddb73ec5637e40c796e4",
-    "semantic_hash": ""
-  },
-  "brand/work/make_wordmark.py": {
-    "mtime": 1794877570.6432865,
-    "seen": 1794881027.6084373,
-    "ast_hash": "2f42951de386dc5a8beae77e0e5958ee",
-    "semantic_hash": ""
-  },
-  "brand/work/outline_text.py": {
-    "mtime": 1794877562.984091,
-    "seen": 1794881027.608441,
-    "ast_hash": "ac150bab4eeaa8bfa4fc29d2cd051b1f",
-    "semantic_hash": ""
-  },
-  "brand/work/wordmark.json": {
-    "mtime": 1794877575.4395385,
-    "seen": 1794881027.6084445,
-    "ast_hash": "fa33185cfac2aa2c2b0e43238742376c",
-    "semantic_hash": ""
-  },
   "frontend/src/components/ChallengeButton.jsx": {
     "mtime": 1794801611.3301654,
     "seen": 1794881027.6099095,
@@ -6030,9 +5994,9 @@
     "semantic_hash": ""
   },
   "frontend/src/components/ui/analysis-charts.jsx": {
-    "mtime": 1794877708.4638371,
-    "seen": 1794881027.6150446,
-    "ast_hash": "c2285153db5680d928bc922ee70a8850",
+    "mtime": 1794896566.06701,
+    "seen": 1794896707.4128993,
+    "ast_hash": "e4f0b2b48916cdd66bd63fcee5d3ce58",
     "semantic_hash": ""
   },
   "frontend/src/components/ui/mark-dial.jsx": {
@@ -6048,9 +6012,9 @@
     "semantic_hash": ""
   },
   "frontend/src/lib/account.js": {
-    "mtime": 1794812715.232293,
-    "seen": 1794881027.6213052,
-    "ast_hash": "fb91b1e470f8eeb281b488c8bae06043",
+    "mtime": 1794890679.2249055,
+    "seen": 1794896707.4164279,
+    "ast_hash": "2f25fd248cf7d22f59231ea7dc8d4990",
     "semantic_hash": ""
   },
   "frontend/src/lib/admin.js": {
@@ -6108,15 +6072,15 @@
     "semantic_hash": ""
   },
   "frontend/src/lib/scoring.js": {
-    "mtime": 1794809869.338461,
-    "seen": 1794881027.6241052,
-    "ast_hash": "dfb9fa4faf18bb441069ce5f879c6d93",
+    "mtime": 1794891680.2501068,
+    "seen": 1794896707.4192593,
+    "ast_hash": "f292df59168e0eb1ad9d9fe77b037122",
     "semantic_hash": ""
   },
   "frontend/src/lib/scoring.test.js": {
-    "mtime": 1794795821.3442683,
-    "seen": 1794881027.6241083,
-    "ast_hash": "85c9a076066dc27ce625f2ccdbea964a",
+    "mtime": 1794891689.0495436,
+    "seen": 1794896707.4192622,
+    "ast_hash": "c8ba3d6e59801798804a2c2ef183822f",
     "semantic_hash": ""
   },
   "frontend/src/lib/study.js": {
@@ -6162,9 +6126,9 @@
     "semantic_hash": ""
   },
   "frontend/src/pages/Analysis.jsx": {
-    "mtime": 1794809799.899539,
-    "seen": 1794881027.625805,
-    "ast_hash": "dd64fa3501f3f39e5b0d243d9d8f6952",
+    "mtime": 1794891684.8438542,
+    "seen": 1794896707.421003,
+    "ast_hash": "d5d6ad78f0978c6e6bcc45415901bba7",
     "semantic_hash": ""
   },
   "frontend/src/pages/Challenges.jsx": {
@@ -6177,18 +6141,6 @@
     "mtime": 1794809117.0118685,
     "seen": 1794881027.6258194,
     "ast_hash": "1960d58b891c0f32b38ed9ded48a627c",
-    "semantic_hash": ""
-  },
-  "brand/brand-board.html": {
-    "mtime": 1794880591.5707068,
-    "seen": 1794881027.631524,
-    "ast_hash": "c2fd04e089b084460a22c9d57c14318e",
-    "semantic_hash": ""
-  },
-  "brand/brand-guidelines.md": {
-    "mtime": 1794880884.561205,
-    "seen": 1794881027.6315284,
-    "ast_hash": "6c427159451405104b4ddb3f0048de03",
     "semantic_hash": ""
   },
   "frontend/src/content/notes/biology-t4-bm/1.1-fields-and-careers-in-biology.md": {
@@ -6615,276 +6567,6 @@
     "mtime": 1794712279.7398558,
     "seen": 1794881027.6374125,
     "ast_hash": "4bb16874be192d12c3a840ed232b1795",
-    "semantic_hash": ""
-  },
-  "brand/brand-board.png": {
-    "mtime": 1794880839.83909,
-    "seen": 1794881027.721208,
-    "ast_hash": "054c133ce56ccfc1a57622ff4e1d5efb",
-    "semantic_hash": ""
-  },
-  "brand/png/favicon-180.png": {
-    "mtime": 1794880804.8494313,
-    "seen": 1794881027.7212117,
-    "ast_hash": "f04983905f29d82d71503a3598fe8fcc",
-    "semantic_hash": ""
-  },
-  "brand/png/favicon-32.png": {
-    "mtime": 1794880804.5701852,
-    "seen": 1794881027.721214,
-    "ast_hash": "1b5b46e2501a4088b92a24317d1dcc37",
-    "semantic_hash": ""
-  },
-  "brand/png/icon-180.png": {
-    "mtime": 1794880803.9949303,
-    "seen": 1794881027.721216,
-    "ast_hash": "0b797c87e655ed5d8b084fd7cfeefebb",
-    "semantic_hash": ""
-  },
-  "brand/png/icon-512.png": {
-    "mtime": 1794880804.2891302,
-    "seen": 1794881027.7212188,
-    "ast_hash": "0c6ebc94b5013065fa1c6ffc5307e52d",
-    "semantic_hash": ""
-  },
-  "brand/png/logo-horizontal-reversed.png": {
-    "mtime": 1794880805.4524868,
-    "seen": 1794881027.721222,
-    "ast_hash": "fc1085c401a966012d74eb493d4d90ba",
-    "semantic_hash": ""
-  },
-  "brand/png/logo-horizontal.png": {
-    "mtime": 1794880805.1608856,
-    "seen": 1794881027.7212248,
-    "ast_hash": "c9b12c699098bc64ee6bd938ccdf5ea6",
-    "semantic_hash": ""
-  },
-  "brand/png/logo-stacked-reversed.png": {
-    "mtime": 1794880806.0768492,
-    "seen": 1794881027.721228,
-    "ast_hash": "65d1a1b544dbe38a64665265fe25f413",
-    "semantic_hash": ""
-  },
-  "brand/png/logo-stacked.png": {
-    "mtime": 1794880805.748597,
-    "seen": 1794881027.7212307,
-    "ast_hash": "a857b512a4dea3032a05e67ce4cf3ecc",
-    "semantic_hash": ""
-  },
-  "brand/png/symbol-color-256.png": {
-    "mtime": 1794880803.1588666,
-    "seen": 1794881027.721233,
-    "ast_hash": "85821b21a30133fd167285de12e97eaf",
-    "semantic_hash": ""
-  },
-  "brand/png/symbol-color-512.png": {
-    "mtime": 1794880803.4431357,
-    "seen": 1794881027.7212355,
-    "ast_hash": "ede65951a31ba0e2b5eb3871ceea7128",
-    "semantic_hash": ""
-  },
-  "brand/png/symbol-reversed.png": {
-    "mtime": 1794880803.7166402,
-    "seen": 1794881027.7212377,
-    "ast_hash": "b23c76518a4fce1b0460c4c7fd94f47e",
-    "semantic_hash": ""
-  },
-  "brand/png/wordmark.png": {
-    "mtime": 1794880806.3929887,
-    "seen": 1794881027.7212408,
-    "ast_hash": "ed1229f69d53489b8179d4dd4b55b9d5",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-favicon.svg": {
-    "mtime": 1794880231.599663,
-    "seen": 1794881027.7212439,
-    "ast_hash": "63ead959783296c1b44c6bba6cb293ff",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-icon.svg": {
-    "mtime": 1794880231.5637329,
-    "seen": 1794881027.7212465,
-    "ast_hash": "13250428194085728b5a9d72f1ddea2f",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-logo-horizontal-black.svg": {
-    "mtime": 1794880802.301271,
-    "seen": 1794881027.721249,
-    "ast_hash": "a78b2d75b37e5e21575e04475399e6ae",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-logo-horizontal-mono-blue.svg": {
-    "mtime": 1794880802.3029184,
-    "seen": 1794881027.7212517,
-    "ast_hash": "56e0adbfd9dcefa5840ed02983e707c2",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-logo-horizontal-reversed.svg": {
-    "mtime": 1794880802.301911,
-    "seen": 1794881027.7212543,
-    "ast_hash": "520a3aceb4ab4fba236a8e328d0e9443",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-logo-horizontal.svg": {
-    "mtime": 1794880802.2210271,
-    "seen": 1794881027.721257,
-    "ast_hash": "96a945449fb3b6b59d7976a5f4a516f1",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-logo-stacked-black.svg": {
-    "mtime": 1794880802.3138547,
-    "seen": 1794881027.7212594,
-    "ast_hash": "6ab3cfe4e77fb3d5f111b58036454806",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-logo-stacked-mono-blue.svg": {
-    "mtime": 1794880802.314849,
-    "seen": 1794881027.7212613,
-    "ast_hash": "25af82bcec27f35882fce26b29abff33",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-logo-stacked-reversed.svg": {
-    "mtime": 1794880802.3138547,
-    "seen": 1794881027.7212632,
-    "ast_hash": "7ffef67ed2d4c510318d5ace68f3c26d",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-logo-stacked.svg": {
-    "mtime": 1794880802.2210271,
-    "seen": 1794881027.7212663,
-    "ast_hash": "852daaf07a7b21cfa91a84a9f7a4c78d",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-symbol-black.svg": {
-    "mtime": 1794880802.2934623,
-    "seen": 1794881027.721269,
-    "ast_hash": "1d7adbfe1819537699f9c80d65b245be",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-symbol-color.svg": {
-    "mtime": 1794880231.5241625,
-    "seen": 1794881027.7212715,
-    "ast_hash": "c2c63051d2c0fcbf5a5bfca618a235c5",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-symbol-mono-blue.svg": {
-    "mtime": 1794880802.2934623,
-    "seen": 1794881027.7212741,
-    "ast_hash": "e0fa64dae4166678544aa63e24a758b8",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-symbol-reversed.svg": {
-    "mtime": 1794880802.2934623,
-    "seen": 1794881027.7212765,
-    "ast_hash": "1536fff554bc4f1409f6a23e5b5c0320",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-wordmark-black.svg": {
-    "mtime": 1794880802.3257723,
-    "seen": 1794881027.7212787,
-    "ast_hash": "4e404648394992a95ff7b8d92aeb00b4",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-wordmark-mono-blue.svg": {
-    "mtime": 1794880802.326888,
-    "seen": 1794881027.7212813,
-    "ast_hash": "e2a938bac2d827401235679c59a0fd44",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-wordmark-reversed.svg": {
-    "mtime": 1794880802.3257723,
-    "seen": 1794881027.7212846,
-    "ast_hash": "8adf67849aa43932e8d70eba7255f339",
-    "semantic_hash": ""
-  },
-  "brand/svg/save-my-spm-wordmark.svg": {
-    "mtime": 1794880802.222221,
-    "seen": 1794881027.7212873,
-    "ast_hash": "61e7f58418f7fc8286d541f2308902e6",
-    "semantic_hash": ""
-  },
-  "brand/work/wordmark-test.png": {
-    "mtime": 1794877544.4242284,
-    "seen": 1794881027.7212892,
-    "ast_hash": "5d19ccf61b166fd3b603e3e2a4866db4",
-    "semantic_hash": ""
-  },
-  "brand/work/wordmark-test.svg": {
-    "mtime": 1794877575.569363,
-    "seen": 1794881027.7212915,
-    "ast_hash": "2e42b3d4a22c39c165c43d28d4c13b0c",
-    "semantic_hash": ""
-  },
-  "brand/work/wordmark-underline.png": {
-    "mtime": 1794877576.2384715,
-    "seen": 1794881027.7212944,
-    "ast_hash": "1778758b5284fec052d968b9538be8c5",
-    "semantic_hash": ""
-  },
-  "brand/work/wordmark-underline.svg": {
-    "mtime": 1794877575.569363,
-    "seen": 1794881027.7212975,
-    "ast_hash": "5d720abfd68dd9150ad9272cc9aa9f3a",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/catalogue.png": {
-    "mtime": 1794880572.1809847,
-    "seen": 1794881027.7213008,
-    "ast_hash": "704eff0611d77132c918a2f103e7e255",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/hero-dark.png": {
-    "mtime": 1794880938.058422,
-    "seen": 1794881027.7213027,
-    "ast_hash": "a07b6117aac0dbb73b911d462b3e3a28",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/hero-flashcards.png": {
-    "mtime": 1794880903.9078183,
-    "seen": 1794881027.7213056,
-    "ast_hash": "64e707f8732b390764e8d1af56fbe93d",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/hero-mobile-flash.png": {
-    "mtime": 1794880923.4986465,
-    "seen": 1794881027.7213085,
-    "ast_hash": "a4a8e8f5f27211882154e3da554399f9",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/hero-notes.png": {
-    "mtime": 1794880889.682738,
-    "seen": 1794881027.721312,
-    "ast_hash": "d67c782e4cd3547abc559f50a6770998",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/hero-practice.png": {
-    "mtime": 1794880890.5343344,
-    "seen": 1794881027.7213147,
-    "ast_hash": "8fdc00a3ae4c7ffb924ea6a962217c96",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/inside-practice.png": {
-    "mtime": 1794880905.7283924,
-    "seen": 1794881027.7213168,
-    "ast_hash": "030aa2c1d829ac95e2cb489257e9acb5",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/inside.png": {
-    "mtime": 1794880573.685076,
-    "seen": 1794881027.721319,
-    "ast_hash": "1a739e6a491f33653d7f1423b6a8e550",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/landing-after.png": {
-    "mtime": 1794880547.112583,
-    "seen": 1794881027.7213209,
-    "ast_hash": "27fc9358bfabad5eb26cc4e6db020589",
-    "semantic_hash": ""
-  },
-  "frontend/.playwright/landing.png": {
-    "mtime": 1794880521.349324,
-    "seen": 1794881027.7213228,
-    "ast_hash": "9f6f32d6da6565b3f05f09b4967e7dec",
     "semantic_hash": ""
   },
   "frontend/public/images/bio-10-2-1-bm.svg": {

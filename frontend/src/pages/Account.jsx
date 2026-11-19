@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
   LogIn,
@@ -10,7 +10,20 @@ import {
   ShieldCheck,
   ArrowRight,
 } from 'lucide-react'
-import { setPassword, signIn, signInWithGoogle, signOut, signUp, updateUsername, useAccount } from '../lib/account'
+import {
+  avatarUrl,
+  removeAvatar,
+  setAvatar,
+  setPassword,
+  signIn,
+  signInWithGoogle,
+  signOut,
+  signUp,
+  updateUsername,
+  useAccount,
+} from '../lib/account'
+import { AVATAR_ACCEPT } from '../lib/avatar'
+import { addFriend, listFriends, removeFriend } from '../lib/friends'
 import { passwordStrength } from '../lib/password'
 import { hasSupabase } from '../lib/supabase'
 import SectionLabel from '../components/ui/section-label'
@@ -32,6 +45,18 @@ const COPY = {
   usernameOrEmail: 'Username or email',
   password: 'Password',
   changeUsername: 'Change',
+  photoAdd: 'Add photo',
+  photoChange: 'Change photo',
+  photoRemove: 'Remove',
+  photoHint: 'JPG, PNG or WebP, up to 2 MB. Shown as your profile photo.',
+  friends: 'Friends',
+  friendAdd: 'Add by username',
+  friendPlaceholder: 'username',
+  friendSubmit: 'Add friend',
+  friendRemove: 'Remove',
+  friendEmpty: 'No friends yet. Add a username and it stays here.',
+  friendLoading: 'Loading your friends…',
+  friendHint: 'Your list is private: adding someone does not tell them.',
   save: 'Save',
   cancel: 'Cancel',
   hint: '3–20 letters, numbers or underscores. No email address is asked for when you sign up. Added a password to a Google account? Sign in with its email instead.',
@@ -148,7 +173,8 @@ function Row({ label, children, action }) {
 }
 
 export default function Account() {
-  const { ready, user, username } = useAccount()
+  const { ready, user, username, avatar } = useAccount()
+  const photoInput = useRef(null)
   const [mode, setMode] = useState('signin')
   const [form, setForm] = useState({ username: '', password: '' })
   const [error, setError] = useState('')
@@ -159,6 +185,26 @@ export default function Account() {
   const [newPassword, setNewPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
   const [passwordNotice, setPasswordNotice] = useState('')
+  const [friends, setFriends] = useState(null)
+  const [friendName, setFriendName] = useState('')
+  const [friendBusy, setFriendBusy] = useState(false)
+  const [friendError, setFriendError] = useState('')
+
+  const ownerId = user?.id
+  useEffect(() => {
+    if (!ownerId) return undefined
+    let live = true
+    listFriends(ownerId)
+      .then((list) => live && setFriends(list))
+      .catch((err) => {
+        if (!live) return
+        setFriends([])
+        setFriendError(err.message)
+      })
+    return () => {
+      live = false
+    }
+  }, [ownerId])
 
   async function google() {
     setBusy(true)
@@ -198,6 +244,62 @@ export default function Account() {
       setError(err.message)
     } finally {
       setBusy(false)
+    }
+  }
+
+  async function pickPhoto(event) {
+    const file = event.target.files?.[0]
+    // Cleared so choosing the same file again still fires onChange.
+    event.target.value = ''
+    if (!file) return
+    setBusy(true)
+    setError('')
+    try {
+      await setAvatar(file)
+    } catch (err) {
+      setError(err.message)
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  async function removePhoto() {
+    setBusy(true)
+    setError('')
+    try {
+      await removeAvatar()
+    } catch (err) {
+      setError(err.message)
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  async function submitFriend(event) {
+    event.preventDefault()
+    setFriendBusy(true)
+    setFriendError('')
+    try {
+      const friend = await addFriend(ownerId, friendName)
+      setFriends((list) => [...(list || []), friend])
+      setFriendName('')
+    } catch (err) {
+      setFriendError(err.message)
+    } finally {
+      setFriendBusy(false)
+    }
+  }
+
+  async function dropFriend(friend) {
+    setFriendBusy(true)
+    setFriendError('')
+    try {
+      await removeFriend(ownerId, friend.id)
+      setFriends((list) => (list || []).filter((item) => item.id !== friend.id))
+    } catch (err) {
+      setFriendError(err.message)
+    } finally {
+      setFriendBusy(false)
     }
   }
 
@@ -272,18 +374,31 @@ export default function Account() {
 
       <div className="page-container page-pad">
         {user ? (
+          <>
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
             <section>
               <SectionLabel>{COPY.profile}</SectionLabel>
 
               <div className="mt-4 divide-y divide-rule border border-rule dark:divide-rule-dark dark:border-rule-dark">
                 <div className="flex flex-wrap items-center gap-4 px-5 py-4">
-                  <span
-                    aria-hidden="true"
-                    className="grid h-12 w-12 shrink-0 place-items-center bg-graphite font-serif text-xl leading-none text-paper dark:bg-paper dark:text-graphite"
-                  >
-                    {initial}
-                  </span>
+                  <div className="h-12 w-12 shrink-0 overflow-hidden border border-rule bg-graphite dark:border-rule-dark dark:bg-paper">
+                    {avatar ? (
+                      <img
+                        src={avatarUrl(avatar)}
+                        alt=""
+                        width="48"
+                        height="48"
+                        className="h-12 w-12 object-cover"
+                      />
+                    ) : (
+                      <span
+                        aria-hidden="true"
+                        className="grid h-12 w-12 place-items-center font-serif text-xl leading-none text-paper dark:text-graphite"
+                      >
+                        {initial}
+                      </span>
+                    )}
+                  </div>
                   {editing ? (
                     <form onSubmit={rename} className="min-w-0 flex-1">
                       <Field
@@ -326,18 +441,45 @@ export default function Account() {
                         <div className="truncate font-serif text-xl leading-tight text-graphite dark:text-paper">
                           {username}
                         </div>
+                        <p className="mt-1 text-[10px] leading-4 text-graphite-muted dark:text-paper/40">
+                          {COPY.photoHint}
+                        </p>
                       </div>
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setDraft(username || '')
-                          setEditing(true)
-                          setError('')
-                        }}
-                        className={BUTTON_QUIET}
-                      >
-                        {COPY.changeUsername}
-                      </button>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <input
+                          ref={photoInput}
+                          type="file"
+                          accept={AVATAR_ACCEPT}
+                          aria-label={avatar ? COPY.photoChange : COPY.photoAdd}
+                          className="sr-only"
+                          onChange={pickPhoto}
+                          disabled={busy}
+                        />
+                        <button
+                          type="button"
+                          onClick={() => photoInput.current?.click()}
+                          disabled={busy}
+                          className={BUTTON_QUIET}
+                        >
+                          {avatar ? COPY.photoChange : COPY.photoAdd}
+                        </button>
+                        {avatar && (
+                          <button type="button" onClick={removePhoto} disabled={busy} className={BUTTON_QUIET}>
+                            {COPY.photoRemove}
+                          </button>
+                        )}
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setDraft(username || '')
+                            setEditing(true)
+                            setError('')
+                          }}
+                          className={BUTTON_QUIET}
+                        >
+                          {COPY.changeUsername}
+                        </button>
+                      </div>
                     </>
                   )}
                 </div>
@@ -527,6 +669,68 @@ export default function Account() {
               </div>
             </section>
           </div>
+
+          <section className="mt-10">
+            <SectionLabel>{COPY.friends}</SectionLabel>
+
+            <form
+              onSubmit={submitFriend}
+              className="mt-4 flex flex-wrap items-end gap-2 border border-rule p-5 dark:border-rule-dark"
+            >
+              <label className="min-w-0 flex-1">
+                <span className={MICRO}>{COPY.friendAdd}</span>
+                <input
+                  name="friend-username"
+                  autoCapitalize="none"
+                  autoComplete="off"
+                  spellCheck={false}
+                  maxLength={20}
+                  placeholder={COPY.friendPlaceholder}
+                  value={friendName}
+                  onChange={(event) => setFriendName(event.target.value)}
+                  className={`mt-1.5 ${INPUT_CLASS}`}
+                  required
+                />
+              </label>
+              <button type="submit" disabled={friendBusy} className={BUTTON_PRIMARY}>
+                {friendBusy ? COPY.working : COPY.friendSubmit}
+              </button>
+            </form>
+
+            <p className="mt-2 text-[11px] leading-4 text-graphite-muted dark:text-paper/45">{COPY.friendHint}</p>
+
+            {friendError && (
+              <div className="mt-3">
+                <ErrorNote>{friendError}</ErrorNote>
+              </div>
+            )}
+
+            {friends?.length ? (
+              <ul className="mt-3 divide-y divide-rule border border-rule dark:divide-rule-dark dark:border-rule-dark">
+                {friends.map((friend) => (
+                  <li key={friend.id} className="flex items-center justify-between gap-3 px-5 py-3">
+                    <span className="truncate text-[13px] font-semibold text-graphite dark:text-paper">
+                      {friend.username}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => dropFriend(friend)}
+                      disabled={friendBusy}
+                      aria-label={`${COPY.friendRemove} ${friend.username}`}
+                      className={BUTTON_QUIET}
+                    >
+                      {COPY.friendRemove}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="mt-3 text-[12px] leading-6 text-graphite-soft dark:text-paper/55">
+                {friends === null ? COPY.friendLoading : COPY.friendEmpty}
+              </p>
+            )}
+          </section>
+          </>
         ) : (
           <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-16">
             <div className="order-2 lg:order-1">

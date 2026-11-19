@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Swords, Lock, ArrowLeft, Check, Timer, Trophy } from 'lucide-react'
+import { Swords, Lock, ArrowLeft, Check, Timer, Trophy, X } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { useAccount } from '../lib/account'
 import { scoreSet } from '../lib/scoring'
@@ -32,7 +32,7 @@ const COPY = {
   noLimit: 'No time limit',
 }
 
-function ScoreLine({ challenge }) {
+function ScoreLine({ challenge, cancel = null }) {
   const verdict = challengeVerdict(challenge)
   const total = (challenge.questions || []).length
   const winner =
@@ -105,7 +105,82 @@ function ScoreLine({ challenge }) {
           </p>
         )
       )}
+
+      {cancel && (
+        <div className="mt-3 border-t border-rule pt-2 dark:border-rule-dark">{cancel}</div>
+      )}
     </div>
+  )
+}
+
+// The sender can take a challenge back until the other player answers. Two
+// clicks in the row beat a browser dialog, and the table's delete policy only
+// allows the sender anyway, so the buttons here are convenience, not security.
+function CancelButton({ challenge, onCancelled }) {
+  const [confirming, setConfirming] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState('')
+
+  async function remove() {
+    setBusy(true)
+    setError('')
+    const { error: deleteError } = await supabase
+      .from('challenges')
+      .delete()
+      .eq('id', challenge.id)
+      .eq('challenger', challenge.challenger)
+    setBusy(false)
+    if (deleteError) {
+      setError(deleteError.message)
+      setConfirming(false)
+      return
+    }
+    onCancelled(challenge.id)
+  }
+
+  return (
+    <>
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+        {confirming ? (
+          <>
+            <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+              Cancel this challenge?
+            </span>
+            <button
+              type="button"
+              onClick={remove}
+              disabled={busy}
+              className="tap inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-red-600 transition-colors hover:text-red-700 disabled:opacity-60 dark:text-red-400 dark:hover:text-red-300"
+            >
+              <X className="h-3 w-3" aria-hidden="true" />
+              {busy ? 'Cancelling…' : 'Yes, cancel'}
+            </button>
+            <button
+              type="button"
+              onClick={() => setConfirming(false)}
+              disabled={busy}
+              className="tap text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-graphite disabled:opacity-60 dark:text-paper/40 dark:hover:text-paper"
+            >
+              Keep it
+            </button>
+          </>
+        ) : (
+          <button
+            type="button"
+            onClick={() => setConfirming(true)}
+            className="tap inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/40 dark:hover:text-red-400"
+          >
+            <X className="h-3 w-3" aria-hidden="true" />
+            Cancel challenge
+          </button>
+        )}
+      </div>
+      {error && (
+        <p role="alert" className="mt-1.5 text-[11px] text-red-600 dark:text-red-400">
+          {error}
+        </p>
+      )}
+    </>
   )
 }
 
@@ -320,6 +395,11 @@ export default function Challenges() {
   )
   const played = (rows || []).filter((row) => !waiting.includes(row))
 
+  // Only the sender can delete, and only while the other player has not
+  // answered — once both results are in the challenge is a record.
+  const cancellable = (row) => row.challenger === user.id && row.opponent_correct == null
+  const dropped = (id) => setRows((prev) => (prev || []).filter((row) => row.id !== id))
+
   return (
     <div className="page-in bg-paper dark:bg-paper-dark">
       <header className="border-b border-rule dark:border-rule-dark">
@@ -367,7 +447,14 @@ export default function Challenges() {
                   waiting.map((row) => (
                     <div key={row.id} className="flex flex-wrap items-center gap-3">
                       <div className="min-w-0 flex-1">
-                        <ScoreLine challenge={row} />
+                        <ScoreLine
+                          challenge={row}
+                          cancel={
+                            cancellable(row) ? (
+                              <CancelButton challenge={row} onCancelled={dropped} />
+                            ) : null
+                          }
+                        />
                       </div>
                       <button
                         type="button"
@@ -392,7 +479,17 @@ export default function Challenges() {
               </div>
               <div className="mt-3 space-y-2.5">
                 {played.length ? (
-                  played.map((row) => <ScoreLine key={row.id} challenge={row} />)
+                  played.map((row) => (
+                    <ScoreLine
+                      key={row.id}
+                      challenge={row}
+                      cancel={
+                        cancellable(row) ? (
+                          <CancelButton challenge={row} onCancelled={dropped} />
+                        ) : null
+                      }
+                    />
+                  ))
                 ) : (
                   <p className="text-[13px] text-graphite-muted dark:text-paper/45">{COPY.none}</p>
                 )}
