@@ -8,16 +8,15 @@
       name="description"
       content="Free KSSM revision notes for Form 4 and Form 5, chapter by chapter. Read the notes, answer practice questions and revise with flashcards."
     />
-    <meta name="theme-color" content="#F6F0E4" />
+    <meta name="theme-color" content="#FFFEF7" />
     <title>Save My SPM — KSSM notes, chapter by chapter</title>
     <script>
       ;(() => {
         try {
-          const stored = localStorage.getItem('sms-theme')
-          if (
-            stored === 'dark' ||
-            (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)
-          ) {
+          // The notebook is the product: cream paper is the default, whatever
+          // the OS prefers. Dark is parked behind the toggle and only comes
+          // back when the reader has actually chosen it.
+          if (localStorage.getItem('sms-theme') === 'dark') {
             document.documentElement.classList.add('dark')
           }
         } catch {
@@ -25,13 +24,21 @@
         }
       })()
     </script>
-    <!-- Self-hosted variable fonts: preloading removes the third-party
-         stylesheet round-trip from the critical path. The Latin subsets cover
-         the English interface and the Malay/English note copy; missing glyphs
-         fall back to the system stack. -->
+    <!-- Self-hosted copies of the notebook faces (Caveat, Kalam, Patrick
+         Hand, Inter): preloading removes the third-party stylesheet round-trip
+         from the critical path. Latin subsets cover the interface and the
+         Malay/English note copy; missing glyphs fall back to the system
+         stack. -->
     <link
       rel="preload"
-      href="/fonts/fraunces-latin-var.woff2"
+      href="/fonts/caveat-latin-var.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/patrick-hand-latin.woff2"
       as="font"
       type="font/woff2"
       crossorigin
@@ -39,10 +46,19 @@
     />
     <link
       rel="preload"
-      href="/fonts/plus-jakarta-sans-latin-var.woff2"
+      href="/fonts/inter-latin-var.woff2"
       as="font"
       type="font/woff2"
       crossorigin
+      fetchpriority="low"
+    />
+    <link
+      rel="preload"
+      href="/fonts/kalam-latin-400.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      fetchpriority="low"
     />
     <!--route-chunk-preload-->
   </head>

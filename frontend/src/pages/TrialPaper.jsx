@@ -86,7 +86,7 @@ export default function TrialPaper() {
         </button>
         <Link
           to={`/trials/${trial.id}`}
-          className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
+          className="inline-flex items-center gap-1.5 text-[13px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
         >
           <ArrowLeft className="h-3 w-3" aria-hidden="true" />
           Trial overview
@@ -97,7 +97,7 @@ export default function TrialPaper() {
 
   if (!data) {
     return (
-      <div className="page-in bg-paper dark:bg-paper-dark">
+      <div className="page-in">
         <div className="border-b border-rule bg-surface-light dark:border-navy-line dark:bg-navy">
           <div className="page-container-trial page-pad-hero">
             <div className="h-2 w-24 bg-graphite/10 dark:bg-white/10" />

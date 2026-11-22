@@ -178,7 +178,7 @@ export default function ClozePaper({ trial, paper, data }) {
       : 'Ready to score'
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <TrialCover
         trial={trial}
         paper={paper}
@@ -206,16 +206,16 @@ export default function ClozePaper({ trial, paper, data }) {
       >
         <div className="page-container-trial flex h-14 items-center justify-between gap-4">
           <div className="flex min-w-0 items-center gap-4 sm:gap-6">
-            <span className="hidden text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35 sm:inline">
+            <span className="hidden text-[11px] font-print text-graphite-muted dark:text-paper/35 sm:inline">
               {paper.name}
             </span>
-            <span className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted dark:text-paper/40">
+            <span className="whitespace-nowrap text-[12px] font-print text-graphite-muted dark:text-paper/40">
               A <b className="ml-0.5 text-[12px] tabular-nums text-graphite dark:text-paper/80">{aMarks}</b>/{maxA}
             </span>
-            <span className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted dark:text-paper/40">
+            <span className="whitespace-nowrap text-[12px] font-print text-graphite-muted dark:text-paper/40">
               B <b className="ml-0.5 text-[12px] tabular-nums text-graphite dark:text-paper/80">{bMarks}</b>/{maxB}
             </span>
-            <span className="hidden items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/30 lg:inline-flex">
+            <span className="hidden items-center gap-1.5 text-[11px] font-print text-graphite-muted dark:text-paper/30 lg:inline-flex">
               <span
                 className={`h-1.5 w-1.5 ${
                   finished ? 'bg-emerald-500' : 'bg-school dark:bg-school-light'
@@ -238,7 +238,7 @@ export default function ClozePaper({ trial, paper, data }) {
               onClick={requestFinish}
               disabled={finished || !finishedSelected}
               title={finishHint}
-              className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-paper transition-colors hover:border-school hover:bg-school disabled:cursor-not-allowed disabled:border-rule disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-50 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light dark:disabled:border-rule-dark dark:disabled:bg-transparent dark:disabled:text-paper/30"
+              className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[11px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:cursor-not-allowed disabled:border-rule disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-50 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light dark:disabled:border-rule-dark dark:disabled:bg-transparent dark:disabled:text-paper/30"
             >
               {finished ? 'Finished' : 'Finish paper'}
             </button>
@@ -280,7 +280,7 @@ export default function ClozePaper({ trial, paper, data }) {
               {data.intro} Bahagian A is compulsory; in Bahagian B, choose any three questions. Only
               the three you include are scored.
             </p>
-            <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
+            <p className="mt-1 text-[12px] font-print text-graphite-muted dark:text-paper/35">
               Drafts and best scores are saved on this device.
             </p>
             <button
@@ -289,7 +289,7 @@ export default function ClozePaper({ trial, paper, data }) {
               aria-checked={typed}
               onClick={() => setTyped((value) => !value)}
               disabled={finished}
-              className={`tap mt-3 inline-flex h-8 items-center gap-2 border px-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] transition-colors disabled:cursor-default disabled:opacity-40 ${
+              className={`tap mt-3 inline-flex h-8 items-center gap-2 border px-2.5 text-[12px] font-print transition-colors disabled:cursor-default disabled:opacity-40 ${
                 typed
                   ? 'border-school bg-school text-white dark:border-school-light dark:bg-school-light dark:text-graphite'
                   : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
@@ -321,7 +321,7 @@ export default function ClozePaper({ trial, paper, data }) {
                 Bahagian A
               </h2>
             </div>
-            <div className="text-right text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40">
+            <div className="text-right text-[12px] font-print text-graphite-muted dark:text-paper/40">
               {maxA} marks · answer all
             </div>
           </div>
@@ -339,7 +339,7 @@ export default function ClozePaper({ trial, paper, data }) {
                       {String(question.n).padStart(2, '0')}
                     </span>
                     <div className="min-w-0">
-                      <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35">
+                      <div className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
                         Question {question.n}
                       </div>
                       {question.stimulus && (
@@ -349,7 +349,7 @@ export default function ClozePaper({ trial, paper, data }) {
                       )}
                     </div>
                   </div>
-                  <span className="shrink-0 border border-rule px-2 py-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:border-rule-dark dark:text-paper/40">
+                  <span className="shrink-0 border border-rule px-2 py-1 text-[11px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/40">
                     {questionMax(question)} marks
                   </span>
                 </div>
@@ -386,10 +386,10 @@ export default function ClozePaper({ trial, paper, data }) {
               </h2>
             </div>
             <div className="text-right">
-              <div className="text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40">
+              <div className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
                 {selected.length} of {choose} chosen
               </div>
-              <div className="mt-0.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/30">
+              <div className="mt-0.5 text-[12px] font-print text-graphite-muted dark:text-paper/30">
                 {bMarks} / {maxB} marks
               </div>
             </div>
@@ -420,7 +420,7 @@ export default function ClozePaper({ trial, paper, data }) {
                         {String(question.n).padStart(2, '0')}
                       </span>
                       <div className="min-w-0">
-                        <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35">
+                        <div className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
                           Question {question.n} · {questionMax(question)} marks
                         </div>
                         {question.stimulus && (
@@ -444,7 +444,7 @@ export default function ClozePaper({ trial, paper, data }) {
                               ? 'Remove this question from your three'
                               : 'Include this question'
                         }
-                        className={`tap inline-flex h-8 shrink-0 items-center gap-1.5 border px-2.5 text-[9px] font-semibold uppercase tracking-[0.1em] transition-colors ${
+                        className={`tap inline-flex h-8 shrink-0 items-center gap-1.5 border px-2.5 text-[11px] font-print transition-colors ${
                           included
                             ? 'border-school/40 bg-school-50 text-school dark:border-school-light/35 dark:bg-school-light/10 dark:text-school-light'
                             : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
@@ -490,7 +490,7 @@ export default function ClozePaper({ trial, paper, data }) {
                             className="flex items-baseline justify-between gap-4 border-b border-rule/60 pb-2 text-[12px] leading-5 text-graphite-soft last:border-0 last:pb-0 dark:border-rule-dark/60 dark:text-paper/55"
                           >
                             <span className="min-w-0">
-                              <b className="mr-1.5 text-[9px] font-bold uppercase tracking-[0.08em] text-school dark:text-school-light">
+                              <b className="mr-1.5 text-[11px] font-bold font-print text-school dark:text-school-light">
                                 {part.label}
                               </b>
                               {part.prompt}
@@ -507,7 +507,7 @@ export default function ClozePaper({ trial, paper, data }) {
                           type="button"
                           onClick={() => toggleQuestion(question.n)}
                           disabled={atLimit}
-                          className="tap mt-4 inline-flex h-8 items-center gap-1.5 border border-graphite px-3 text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper disabled:cursor-not-allowed disabled:border-rule disabled:text-graphite-muted disabled:opacity-50 dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite dark:disabled:border-rule-dark dark:disabled:text-paper/30"
+                          className="tap mt-4 inline-flex h-8 items-center gap-1.5 border border-graphite px-3 text-[11px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper disabled:cursor-not-allowed disabled:border-rule disabled:text-graphite-muted disabled:opacity-50 dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite dark:disabled:border-rule-dark dark:disabled:text-paper/30"
                         >
                           <Check className="h-3 w-3" aria-hidden="true" />
                           Choose question {question.n}
@@ -524,12 +524,12 @@ export default function ClozePaper({ trial, paper, data }) {
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
           <Link
             to={`/trials/${trial.id}`}
-            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
+            className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
           >
             <ArrowLeft className="h-3 w-3" aria-hidden="true" />
             Trial overview
           </Link>
-          <span className="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/30">
+          <span className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted dark:text-paper/30">
             <Trophy className="h-3 w-3" aria-hidden="true" />
             {best != null ? `Best ${best}%` : 'No best score yet'}
           </span>

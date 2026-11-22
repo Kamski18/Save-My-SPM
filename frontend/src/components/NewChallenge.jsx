@@ -65,7 +65,7 @@ const isMcq = (question) =>
 
 const INPUT =
   'mt-1 h-9 w-full border border-rule bg-surface-light px-2 text-[12px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
-const LABEL = 'text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45'
+const LABEL = 'text-[11px] font-print text-graphite-muted dark:text-paper/45'
 
 export default function NewChallenge({ onSent }) {
   const { user } = useAccount()
@@ -232,7 +232,7 @@ export default function NewChallenge({ onSent }) {
       <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
         <div className="flex items-center gap-2">
           <Swords className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-          <h2 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-graphite dark:text-paper">
+          <h2 className="text-[12px] font-print text-graphite dark:text-paper">
             New challenge
           </h2>
         </div>
@@ -250,7 +250,7 @@ export default function NewChallenge({ onSent }) {
               setError('')
             }}
             aria-expanded={open}
-            className="tap inline-flex h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            className="tap inline-flex h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
           >
             <ChevronDown
               className={`h-3 w-3 transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
@@ -270,7 +270,7 @@ export default function NewChallenge({ onSent }) {
                 type="button"
                 onClick={() => setSource(option.key)}
                 aria-pressed={source === option.key}
-                className={`tap rounded-full border px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors ${
+                className={`tap rounded-full border px-3 py-1 text-[12px] font-print transition-colors ${
                   source === option.key
                     ? 'border-graphite bg-graphite text-paper dark:border-paper dark:bg-paper dark:text-graphite'
                     : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
@@ -458,7 +458,7 @@ export default function NewChallenge({ onSent }) {
           <button
             type="submit"
             disabled={busy || !questions?.length}
-            className="tap mt-3 inline-flex h-9 items-center border border-graphite bg-graphite px-4 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-50 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            className="tap mt-3 inline-flex h-9 items-center border border-graphite bg-graphite px-4 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-50 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
           >
             {busy ? 'Sending…' : 'Send challenge'}
           </button>

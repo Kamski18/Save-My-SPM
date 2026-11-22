@@ -149,7 +149,7 @@ export default function ChapterQuestions({
       {/* Difficulty picker — only for questions that carry a difficulty tag */}
       {tagged && (
         <div className="flex flex-wrap items-center gap-2">
-          <span className="mr-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
+          <span className="mr-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
             {t(lang, 'difficulty')}
           </span>
           {DIFFICULTIES.map((item) => {
@@ -188,12 +188,12 @@ export default function ChapterQuestions({
       ) : (
         <div className="border border-rule bg-surface-light card-inset-lg shadow-card dark:border-rule-dark dark:bg-surface-dark">
           <div className="flex items-center justify-between gap-3">
-            <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+            <span className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
               {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')} /{' '}
               {String(list.length).padStart(2, '0')}
             </span>
             {tagged && (
-              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
+              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[11px] font-print text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
                 {t(lang, active)}
               </span>
             )}
@@ -316,7 +316,7 @@ export default function ChapterQuestions({
 
           {answered && explanation && (
             <div className="mt-3 rounded-xl border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
-              <div className="mb-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
+              <div className="mb-2 text-[11px] font-print text-school dark:text-school-light">
                 {t(lang, 'explanation')}
               </div>
               <Markdown>{explanation}</Markdown>

@@ -27,7 +27,7 @@ export default function ChapterCard({ subjectSlug, chapter, eyebrow = '', resume
 
       <div className="min-w-0">
         {eyebrow && (
-          <div className="mb-1.5 text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+          <div className="mb-1.5 text-[11px] font-print text-graphite-muted dark:text-paper/40">
             {eyebrow}
           </div>
         )}
@@ -47,7 +47,7 @@ export default function ChapterCard({ subjectSlug, chapter, eyebrow = '', resume
           </div>
         )}
 
-        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-rule pt-2.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:border-rule-dark dark:text-paper/40">
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-rule pt-2.5 text-[12px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/40">
           <span>
             {topicCount} {t('en', 'topics')}
           </span>

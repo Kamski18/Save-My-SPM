@@ -6,6 +6,7 @@ import { CATALOG } from 'virtual:content-catalog'
 import { SUBJECTS, formLabel } from '../content/subjects'
 import ChapterCard from '../components/ChapterCard'
 import SectionLabel from '../components/ui/section-label'
+import { PageDoodles } from '../components/ui/doodles'
 
 const COPY = {
   overline: 'Saved chapters',
@@ -37,9 +38,10 @@ export default function Bookmarks() {
     .filter(Boolean)
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <header className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark">
-        <div className="page-container page-pad-hero">
+        <div className="page-container page-pad-hero relative">
+          <PageDoodles />
           <SectionLabel>{COPY.overline}</SectionLabel>
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
             {COPY.title}
@@ -47,7 +49,7 @@ export default function Bookmarks() {
           <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">
             {COPY.lead}
           </p>
-          <div className="mt-5 flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+          <div className="mt-5 flex items-center gap-2 text-[12px] font-print text-graphite-muted dark:text-paper/45">
             <BookMarked className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
             {items.length} {items.length === 1 ? COPY.countOne : COPY.count}
           </div>

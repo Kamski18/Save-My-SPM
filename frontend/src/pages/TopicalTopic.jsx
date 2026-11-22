@@ -104,7 +104,7 @@ export default function TopicalTopic() {
   const total = topicQuestionCount(topic)
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <TrialCover
         trial={coverTrial}
         backTo="/trials#topical"
@@ -122,12 +122,12 @@ export default function TopicalTopic() {
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
           <Link
             to={`/subject/${topic.subjectSlug}/${topic.chapterSlug}`}
-            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-soft transition-colors hover:text-graphite dark:text-white/65 dark:hover:text-white"
+            className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-soft transition-colors hover:text-graphite dark:text-white/65 dark:hover:text-white"
           >
             <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
             Read the chapter
           </Link>
-          <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-white/30">
+          <span className="text-[12px] font-print text-graphite-muted dark:text-white/30">
             {total} {total === 1 ? 'question' : 'questions'} from{' '}
             {trials.length} {trials.length === 1 ? 'trial' : 'trials'}
           </span>
@@ -151,7 +151,7 @@ export default function TopicalTopic() {
             <button
               type="button"
               onClick={() => setReloadKey((value) => value + 1)}
-              className="tap mt-5 inline-flex min-h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+              className="tap mt-5 inline-flex min-h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[11px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
             >
               <RotateCw className="h-3 w-3" aria-hidden="true" />
               Try again
@@ -183,7 +183,7 @@ export default function TopicalTopic() {
               </div>
               <Link
                 to={`/subject/${topic.subjectSlug}/${topic.chapterSlug}`}
-                className="inline-flex shrink-0 items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-school dark:text-paper/45 dark:hover:text-school-light"
+                className="inline-flex shrink-0 items-center gap-1.5 text-[11px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/45 dark:hover:text-school-light"
               >
                 <BookOpen className="h-3 w-3" aria-hidden="true" />
                 Chapter notes
@@ -199,14 +199,14 @@ export default function TopicalTopic() {
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
           <Link
             to="/trials#topical"
-            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
+            className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
           >
             <ArrowLeft className="h-3 w-3" aria-hidden="true" />
             All topics
           </Link>
           <Link
             to="/trials"
-            className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-school dark:text-paper/40 dark:hover:text-school-light"
+            className="text-[11px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/40 dark:hover:text-school-light"
           >
             All trial papers
           </Link>

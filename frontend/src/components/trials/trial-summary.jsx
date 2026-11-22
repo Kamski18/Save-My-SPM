@@ -49,7 +49,7 @@ export default function TrialSummary({
     >
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-rule card-region py-3 dark:border-rule-dark">
         <SectionLabel>Paper result</SectionLabel>
-        <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/35">
+        <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
           {paper.name} · {paper.code}
         </span>
       </div>
@@ -74,7 +74,7 @@ export default function TrialSummary({
           </p>
 
           <div className="mt-5">
-            <div className="flex items-center justify-between gap-3 text-[10px] font-semibold uppercase tracking-[0.12em]">
+            <div className="flex items-center justify-between gap-3 text-[12px] font-print">
               <span className="text-graphite-muted dark:text-paper/40">Marks</span>
               <span className="tabular-nums text-graphite dark:text-paper/75">
                 {score} / {total}
@@ -90,7 +90,7 @@ export default function TrialSummary({
         </div>
 
         <div className="border-t border-rule card-region py-5 dark:border-rule-dark md:border-l md:border-t-0">
-          <div className="flex items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+          <div className="flex items-center gap-1.5 text-[11px] font-print text-graphite-muted dark:text-paper/40">
             <Trophy className="h-3 w-3 text-school dark:text-school-light" aria-hidden="true" />
             Section marks
           </div>
@@ -108,7 +108,7 @@ export default function TrialSummary({
             ))}
             {best != null && (
               <div className="flex items-baseline justify-between gap-3 border-t border-rule pt-3 dark:border-rule-dark">
-                <dt className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+                <dt className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
                   Best
                 </dt>
                 <dd className="text-[12px] font-semibold text-graphite dark:text-paper/75">{best}%</dd>
@@ -120,7 +120,7 @@ export default function TrialSummary({
 
       {breakdown.length > 0 && (
         <div className="border-t border-rule card-region py-4 dark:border-rule-dark">
-          <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+          <div className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
             By question
           </div>
           <div className="mt-2 grid grid-cols-2 gap-x-5 gap-y-1.5 sm:grid-cols-3 lg:grid-cols-5">
@@ -145,13 +145,13 @@ export default function TrialSummary({
       )}
 
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-rule card-region py-4 dark:border-rule-dark">
-        <span className="text-[10px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
+        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/35">
           Review the marking schemes below, then try the paper again.
         </span>
         <div className="flex items-center gap-3">
           <Link
             to={`/trials/${trial.id}`}
-            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
+            className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
           >
             Trial overview
             <ArrowRight className="h-3 w-3" aria-hidden="true" />
@@ -159,7 +159,7 @@ export default function TrialSummary({
           <button
             type="button"
             onClick={onRestart}
-            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
           >
             <RotateCcw className="h-3 w-3" aria-hidden="true" />
             Try again

@@ -18,6 +18,7 @@ import BookmarkButton from '../components/BookmarkButton'
 import DownloadPdfMenu from '../components/DownloadPdfMenu'
 import NoteActions from '../components/NoteActions'
 import SectionLabel from '../components/ui/section-label'
+import { Doodle } from '../components/ui/doodles'
 import StatChip from '../components/ui/stat-chip'
 import ContentLanguageBadge from '../components/ui/content-language-badge'
 import { positionIn, scrollToPosition, useAnnotations } from '../lib/annotations'
@@ -109,7 +110,7 @@ function ChapterLoading({ error, onRetry }) {
       className="panel-in border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark"
       aria-busy="true"
     >
-      <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
+      <p className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
         {COPY.loading}
       </p>
       <div className="mt-5 space-y-3" aria-hidden="true">
@@ -574,12 +575,23 @@ export default function Chapter() {
   )
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <header className="relative overflow-hidden border-b border-rule bg-surface-light text-graphite dark:border-navy-line dark:bg-navy dark:text-paper print:hidden">
         <div className="page-container relative page-pad-hero">
+          <Doodle
+            shape="star"
+            animation="twinkle"
+            className="right-[3%] top-4 hidden h-6 w-6 text-doodle-orange lg:block"
+          />
+          <Doodle
+            shape="squiggle"
+            animation="sway"
+            delay={0.7}
+            className="bottom-6 left-[46%] hidden h-4 w-20 text-doodle-red lg:block"
+          />
           <nav
             aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-white/40"
+            className="flex flex-wrap items-center gap-1.5 text-[12px] font-print text-graphite-muted dark:text-white/40"
           >
             <Link to="/home" className="transition-colors hover:text-graphite dark:hover:text-white">
               {copy.allSubjects}
@@ -606,7 +618,7 @@ export default function Chapter() {
                 {catalog.language === 'bm' ? (
                   <ContentLanguageBadge tone="dark" showLabel={false} />
                 ) : null}
-                <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-white/35">
+                <span className="text-[11px] font-print text-graphite-muted dark:text-white/35">
                   KSSM
                 </span>
               </div>
@@ -736,7 +748,7 @@ export default function Chapter() {
                     aria-pressed={active}
                     title={option.title}
                     onClick={() => setNoteLang(option.id)}
-                    className={`tap-row h-7 px-2 text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors ${
+                    className={`tap-row h-7 px-2 text-[12px] font-print transition-colors ${
                       active
                         ? 'bg-graphite text-paper dark:bg-paper dark:text-graphite'
                         : 'text-graphite-soft hover:text-graphite dark:text-paper/55 dark:hover:text-paper'
@@ -759,7 +771,7 @@ export default function Chapter() {
           <aside className="hidden lg:block print:hidden">
             <div className="sticky top-32 border-t border-rule pt-3 dark:border-rule-dark">
               <div className="flex items-center justify-between gap-3 px-1">
-                <div className="text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
+                <div className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
                   {copy.inThisChapter}
                 </div>
                 <span className="text-[10px] font-semibold tabular-nums text-graphite-muted dark:text-paper/35">
@@ -799,7 +811,7 @@ export default function Chapter() {
                     className="chapter-panel border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark print:border-0 print:p-0 print:shadow-none"
                   >
                     <div className="print-only mb-6">
-                      <div className="print-meta text-xs font-semibold uppercase tracking-[0.14em] text-graphite-muted">
+                      <div className="print-meta text-xs font-print text-graphite-muted">
                         Save My SPM · {subjectName} · {copy.chapter}{' '}
                         {String(view.id).padStart(2, '0')}
                       </div>
@@ -812,12 +824,12 @@ export default function Chapter() {
                     </div>
 
                     <div className="mb-5 flex items-center justify-between gap-4 border-b border-rule pb-3 dark:border-rule-dark print:hidden">
-                      <div className="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+                      <div className="flex items-center gap-2 text-[12px] font-print text-graphite-muted dark:text-paper/45">
                         <BookOpen className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
                         {copy.notes} · {topicCount} {copy.topics}
                       </div>
                       {readingMinutes > 0 && (
-                        <div className="flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+                        <div className="flex items-center gap-1.5 text-[12px] font-print text-graphite-muted dark:text-paper/40">
                           <Clock3 className="h-3 w-3" aria-hidden="true" />
                           {readingMinutes} {copy.readTime}
                         </div>
@@ -941,7 +953,7 @@ export default function Chapter() {
                     aria-hidden="true"
                   />
                   <span className="min-w-0">
-                    <span className="block text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+                    <span className="block text-[11px] font-print text-graphite-muted dark:text-paper/40">
                       {copy.prev}
                     </span>
                     <span className="mt-0.5 block truncate text-[13px] font-semibold text-graphite dark:text-paper">
@@ -960,7 +972,7 @@ export default function Chapter() {
                   className="tap-row group flex items-center justify-end gap-3 border-t border-rule py-4 text-right transition-colors hover:bg-surface-light/70 dark:border-rule-dark dark:hover:bg-white/[0.025] sm:border-l sm:border-t-0 sm:pl-6"
                 >
                   <span className="min-w-0">
-                    <span className="block text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+                    <span className="block text-[11px] font-print text-graphite-muted dark:text-paper/40">
                       {copy.next}
                     </span>
                     <span className="mt-0.5 block truncate text-[13px] font-semibold text-graphite dark:text-paper">
@@ -981,7 +993,7 @@ export default function Chapter() {
           <aside className="hidden xl:block print:hidden">
             <div className="sticky top-32 space-y-6">
               <div className="border-t border-rule pt-3 dark:border-rule-dark">
-                <div className="text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
+                <div className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
                   {copy.studyTools}
                 </div>
                 <div className="mt-2">
@@ -1015,7 +1027,7 @@ export default function Chapter() {
               </div>
 
               <div className="border-t border-rule pt-3 dark:border-rule-dark">
-                <div className="text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
+                <div className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
                   {subjectName}
                 </div>
                 <p className="mt-2 text-[12px] leading-relaxed text-graphite-soft dark:text-paper/50">

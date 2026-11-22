@@ -3,6 +3,7 @@ import { ArrowLeft, BookOpen, HelpCircle, Layers } from 'lucide-react'
 import ChapterCard from '../components/ChapterCard'
 import FormTabs from '../components/FormTabs'
 import SectionLabel from '../components/ui/section-label'
+import { Doodle } from '../components/ui/doodles'
 import StatChip from '../components/ui/stat-chip'
 import ContentLanguageBadge from '../components/ui/content-language-badge'
 import { CATALOG } from 'virtual:content-catalog'
@@ -55,7 +56,7 @@ export default function Subject() {
   const flashcardWord = flashcardCount === 1 ? 'flashcard' : 'flashcards'
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <header className="relative overflow-hidden border-b border-rule bg-surface-light text-graphite dark:border-navy-line dark:bg-navy dark:text-paper">
         <span
           aria-hidden="true"
@@ -65,10 +66,21 @@ export default function Subject() {
         </span>
 
         <div className="page-container page-pad-hero relative">
+          <Doodle
+            shape="star"
+            animation="twinkle"
+            className="right-[3%] top-8 hidden h-6 w-6 text-doodle-orange lg:block"
+          />
+          <Doodle
+            shape="squiggle"
+            animation="sway"
+            delay={0.8}
+            className="bottom-8 left-[24%] hidden h-4 w-20 text-doodle-red lg:block"
+          />
           <Link
             to="/home"
             data-testid="back-home"
-            className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted transition-colors hover:text-graphite dark:text-white/45 dark:hover:text-white"
+            className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-white/45 dark:hover:text-white"
           >
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             All subjects
@@ -95,10 +107,10 @@ export default function Subject() {
 
             <div className="w-full border-t border-rule pt-4 dark:border-white/15 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
               <div className="flex items-center justify-between gap-3">
-                <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-white/40">
+                <span className="text-[11px] font-print text-graphite-muted dark:text-white/40">
                   Form
                 </span>
-                <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-school dark:text-school-light">
+                <span className="text-[11px] font-print text-school dark:text-school-light">
                   {meta.code} · KSSM
                 </span>
               </div>
@@ -109,7 +121,7 @@ export default function Subject() {
                 {data.language === 'bm' ? (
                   <ContentLanguageBadge tone="dark" showLabel={false} />
                 ) : meta.dlp ? (
-                  <span className="inline-flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-white/45">
+                  <span className="inline-flex items-center gap-2 text-[11px] font-print text-graphite-muted dark:text-white/45">
                     <span className="h-px w-5 bg-graphite/25 dark:bg-white/25" aria-hidden="true" />
                     English · DLP
                   </span>
@@ -128,7 +140,7 @@ export default function Subject() {
               Choose a chapter.
             </h2>
           </div>
-          <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/45">
+          <span className="text-[13px] font-print text-graphite-muted dark:text-paper/45">
             {chapterCount} {chapterWord}
           </span>
         </div>

@@ -72,7 +72,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
             onClick={() => setOpen(!open)}
             data-testid="challenge-open"
             aria-expanded={open}
-            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite transition-colors hover:border-school hover:bg-school hover:text-white dark:border-paper/25 dark:text-paper dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite"
+            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite px-3 text-[12px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-white dark:border-paper/25 dark:text-paper dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite"
           >
             <Swords className="h-3 w-3" aria-hidden="true" />
             Challenge a friend
@@ -85,7 +85,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
             >
               <div className="flex flex-wrap items-end gap-2">
                 <label className="min-w-0 flex-1">
-                  <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+                  <span className="text-[11px] font-print text-graphite-muted dark:text-paper/45">
                     Their username
                   </span>
                   <input
@@ -99,7 +99,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
                 </label>
 
                 <label className="w-24 shrink-0">
-                  <span className="inline-flex items-center gap-1 text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+                  <span className="inline-flex items-center gap-1 text-[11px] font-print text-graphite-muted dark:text-paper/45">
                     <Timer className="h-2.5 w-2.5" aria-hidden="true" />
                     Limit
                   </span>
@@ -138,7 +138,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
               <button
                 type="submit"
                 disabled={busy}
-                className="tap mt-2.5 inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                className="tap mt-2.5 inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
               >
                 {busy ? 'Sending…' : 'Send challenge'}
               </button>

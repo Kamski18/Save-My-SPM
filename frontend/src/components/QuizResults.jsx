@@ -41,7 +41,7 @@ export function ResultCard({ q, index, chosen, lang }) {
       className="border border-rule bg-surface-light card-inset shadow-soft dark:border-rule-dark dark:bg-surface-dark"
     >
       <div className="flex items-center justify-between gap-3">
-        <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
           {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')}
           {' · '}
           {marksOf(q)} {t(lang, marksOf(q) > 1 ? 'marksLabel' : 'markLabel')}
@@ -95,7 +95,7 @@ export function ResultCard({ q, index, chosen, lang }) {
                   <Markdown className="!my-0">{choice}</Markdown>
                 </div>
                 {isPicked && (
-                  <span className="mt-1 shrink-0 rounded-sm bg-paper-warm px-2 py-0.5 text-[9px] font-semibold uppercase tracking-[0.08em] text-graphite-muted dark:bg-white/5 dark:text-paper/45">
+                  <span className="mt-1 shrink-0 rounded-sm bg-paper-warm px-2 py-0.5 text-[11px] font-print text-graphite-muted dark:bg-white/5 dark:text-paper/45">
                     {t(lang, 'yourAnswer')}
                   </span>
                 )}
@@ -111,7 +111,7 @@ export function ResultCard({ q, index, chosen, lang }) {
 
       {mcq && explanation && (
         <div className="mt-3 rounded-lg border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
-          <div className="mb-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
+          <div className="mb-1.5 text-[11px] font-print text-school dark:text-school-light">
             {t(lang, 'explanation')}
           </div>
           <Markdown>{explanation}</Markdown>
@@ -197,7 +197,7 @@ function TargetRow({ setKey, setLabel, score, lang }) {
       />
 
       <div className="min-w-0">
-        <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+        <span className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted dark:text-paper/45">
           <Target className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
           {t(lang, 'targetMarks')}
         </span>
@@ -279,7 +279,7 @@ export default function QuizResults({
               className="h-3.5 w-3.5 text-school dark:text-school-light"
               aria-hidden="true"
             />
-            <h3 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-graphite dark:text-paper">
+            <h3 className="text-[12px] font-print text-graphite dark:text-paper">
               {t(lang, 'results')}
             </h3>
           </div>
@@ -288,7 +288,7 @@ export default function QuizResults({
             type="button"
             onClick={onRestart}
             data-testid="quiz-try-again"
-            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
           >
             <RotateCcw className="h-3 w-3" aria-hidden="true" />
             {t(lang, 'tryAgain')}
@@ -308,11 +308,11 @@ export default function QuizResults({
                       %
                     </span>
                   </div>
-                  <p className="mt-3 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+                  <p className="mt-3 text-[12px] font-print text-graphite-muted dark:text-paper/45">
                     {correctCount} / {questions.length} {t(lang, 'resultCorrect')}
                   </p>
                   {marksDiffer && (
-                    <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+                    <p className="mt-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
                       {score.earned} / {score.total} {t(lang, 'marksLabel')}
                     </p>
                   )}
@@ -391,7 +391,7 @@ export default function QuizResults({
 
       <div className="mt-6 flex items-end justify-between gap-3 border-b border-rule pb-2 dark:border-rule-dark">
         <SectionLabel>{t(lang, 'review')}</SectionLabel>
-        <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
           {questions.length} {t(lang, 'questions')}
         </span>
       </div>

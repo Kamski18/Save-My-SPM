@@ -12,7 +12,7 @@ export default function ContentLanguageBadge({
     <span
       data-testid="content-language-badge"
       title="Notes, practice questions and flashcards are in Bahasa Melayu"
-      className={`inline-flex items-center gap-1.5 border px-2 py-1 text-[9px] font-semibold uppercase tracking-[0.14em] ${
+      className={`inline-flex items-center gap-1.5 border px-2 py-1 text-[11px] font-print ${
         dark
           ? 'border-rule text-graphite-muted dark:border-white/20 dark:text-white/65'
           : 'border-rule text-graphite-muted dark:border-rule-dark dark:text-paper/60'

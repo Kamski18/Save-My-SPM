@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
 import SectionLabel from '../ui/section-label'
 import ContentLanguageBadge from '../ui/content-language-badge'
+import { Doodle } from '../ui/doodles'
 
 // The exam-cover plate shared by the trial index, the trial overview and both
 // paper runners. It is navy in dark mode and the warm paper surface in light
@@ -16,10 +17,10 @@ function Seal({ trial, paper }) {
         <span className="mt-1 font-serif text-[2rem] leading-none tracking-[-0.04em] text-graphite dark:text-white">
           {trial.year}
         </span>
-        <span className="mt-0.5 text-[8px] font-semibold uppercase tracking-[0.3em] text-school dark:text-school-light">
+        <span className="mt-0.5 text-[8px] font-print text-school dark:text-school-light">
           Trial
         </span>
-        <span className="mb-1 text-[8px] font-semibold uppercase tracking-[0.18em] text-graphite-muted dark:text-white/45">
+        <span className="mb-1 text-[8px] font-print text-graphite-muted dark:text-white/45">
           {paper ? paper.code : trial.code} · {trial.district}
         </span>
       </div>
@@ -53,11 +54,22 @@ export default function TrialCover({
         aria-hidden="true"
         className="pointer-events-none absolute inset-y-0 right-[18%] hidden w-px bg-graphite/10 dark:bg-white/[0.06] lg:block"
       />
+      <Doodle
+        shape="sparkle"
+        animation="float"
+        className="right-[3%] top-6 hidden h-5 w-5 text-doodle-blue lg:block"
+      />
+      <Doodle
+        shape="squiggle"
+        animation="sway"
+        delay={1.1}
+        className="right-[23%] top-5 hidden h-3.5 w-16 text-doodle-orange lg:block"
+      />
 
       <div className="page-container-trial page-pad-hero relative">
         <Link
           to={backTo}
-          className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted transition-colors hover:text-graphite dark:text-white/45 dark:hover:text-white"
+          className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-white/45 dark:hover:text-white"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
           {backLabel}
@@ -84,7 +96,7 @@ export default function TrialCover({
               <dl className="mt-6 grid grid-cols-2 gap-y-4 border-t border-rule pt-4 dark:border-white/10 sm:grid-cols-4">
                 {meta.map((item) => (
                   <div key={item.label}>
-                    <dt className="text-[8px] font-semibold uppercase tracking-[0.2em] text-graphite-muted dark:text-white/35">
+                    <dt className="text-[8px] font-print text-graphite-muted dark:text-white/35">
                       {item.label}
                     </dt>
                     <dd className="mt-1 font-serif text-[15px] leading-tight text-graphite dark:text-white/85">

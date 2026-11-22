@@ -28,6 +28,7 @@ import { passwordStrength } from '../lib/password'
 import { hasSupabase } from '../lib/supabase'
 import SectionLabel from '../components/ui/section-label'
 import NotConfigured from '../components/ui/not-configured'
+import { PageDoodles } from '../components/ui/doodles'
 
 const COPY = {
   overline: 'Your account',
@@ -107,7 +108,7 @@ const BUTTON_PRIMARY =
   'tap inline-flex h-11 items-center justify-center gap-2 border border-graphite bg-graphite px-5 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light'
 const BUTTON_QUIET =
   'tap inline-flex h-9 items-center justify-center border border-rule px-3 text-[12px] font-semibold text-graphite-soft transition-colors hover:border-graphite hover:text-graphite disabled:opacity-60 dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/40 dark:hover:text-paper'
-const MICRO = 'text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45'
+const MICRO = 'text-[11px] font-print text-graphite-muted dark:text-paper/45'
 // The meter's four segments, weak to strong. Zero means "too short" and stays
 // grey rather than red, so an empty field is not shouting at anyone.
 const STRENGTH_BAR = [
@@ -359,9 +360,10 @@ export default function Account() {
   const readyToSave = newPassword.length >= 8 && confirmPassword === newPassword
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <header className="border-b border-rule dark:border-rule-dark">
-        <div className="page-container page-pad-hero">
+        <div className="page-container page-pad-hero relative">
+          <PageDoodles />
           <SectionLabel>{COPY.overline}</SectionLabel>
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
             {user ? username || COPY.overline : COPY.title}
@@ -537,7 +539,7 @@ export default function Account() {
                         </span>
                         <span
                           aria-live="polite"
-                          className={`w-20 shrink-0 whitespace-nowrap text-right text-[10px] font-semibold uppercase tracking-[0.1em] ${STRENGTH_TEXT[strength.score]}`}
+                          className={`w-20 shrink-0 whitespace-nowrap text-right text-[12px] font-print ${STRENGTH_TEXT[strength.score]}`}
                         >
                           {strength.label}
                         </span>
@@ -765,7 +767,7 @@ export default function Account() {
 
                 <div className="my-5 flex items-center gap-3" aria-hidden="true">
                   <span className="h-px flex-1 bg-rule dark:bg-rule-dark" />
-                  <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+                  <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
                     {COPY.divider}
                   </span>
                   <span className="h-px flex-1 bg-rule dark:bg-rule-dark" />

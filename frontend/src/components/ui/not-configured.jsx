@@ -4,7 +4,7 @@ import SectionLabel from './section-label'
 // without keys still browses instead of erroring.
 export default function NotConfigured({ overline, title, lead }) {
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <header className="border-b border-rule dark:border-rule-dark">
         <div className="page-container page-pad-hero">
           <SectionLabel>{overline}</SectionLabel>

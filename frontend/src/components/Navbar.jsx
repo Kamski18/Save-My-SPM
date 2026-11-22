@@ -5,28 +5,36 @@ import {
   Moon,
   Menu,
   X,
-  BookMarked,
-  House,
-  ScrollText,
   ArrowUpRight,
   UserRound,
-  ChartNoAxesColumn,
-  Swords,
-  Upload,
+  Pencil,
 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTheme, useContentSearch, preloadSearch } from '../lib/hooks'
 import { t } from '../lib/i18n'
 
+// The header is the notebook cover: a yellow pencil tile, the wordmark in the
+// marker hand and the primary action as a pink pill. Links are written in the
+// neat handwriting voice rather than a UI sans, which is what makes the bar
+// read as part of the page instead of chrome bolted on top of it.
+const NAV_ITEMS = [
+  { to: '/home', label: 'Subjects' },
+  { to: '/tools', label: 'Tools' },
+  { to: '/analysis', label: 'Analytics' },
+  { to: '/trials', label: 'Past papers' },
+  { to: '/bookmarks', label: 'Saved' },
+  { to: '/community', label: 'Community' },
+]
+
 const navLinkClass = ({ isActive }) =>
-  `tap inline-flex h-9 items-center gap-1.5 border-b-2 px-2.5 text-[12px] font-semibold transition-colors ${
+  `tap inline-flex h-10 items-center rounded-lg px-3 font-print text-[17px] leading-none transition-colors ${
     isActive
-      ? 'border-school text-graphite dark:border-school-light dark:text-paper'
-      : 'border-transparent text-graphite-muted hover:border-rule hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:text-paper'
+      ? 'bg-highlight-yellow/70 text-graphite dark:bg-highlight-yellow/20 dark:text-paper'
+      : 'text-graphite/80 hover:bg-highlight-yellow/45 hover:text-graphite dark:text-paper/65 dark:hover:bg-white/10 dark:hover:text-paper'
   }`
 
 const MOBILE_LINK_CLASS =
-  'tap inline-flex h-10 items-center justify-center border border-rule bg-surface-light text-[12px] font-semibold text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
+  'tap inline-flex h-11 items-center justify-center rounded-xl border-2 border-graphite/80 bg-paper font-print text-[15px] text-graphite dark:border-paper/25 dark:bg-surface-dark dark:text-paper'
 
 export default function Navbar() {
   const { theme, toggle } = useTheme()
@@ -38,6 +46,9 @@ export default function Navbar() {
   const navigate = useNavigate()
   const loc = useLocation()
   const { results, searching } = useContentSearch(q, 6)
+  // The landing hero carries its own search field, so the header search would
+  // be a second, competing entry point on that page only.
+  const isLanding = loc.pathname === '/'
 
   useEffect(() => {
     setMobileOpen(false)
@@ -109,121 +120,123 @@ export default function Navbar() {
   }
 
   return (
-    <header className="site-header sticky top-0 z-40 border-b border-rule bg-paper/95 text-graphite backdrop-blur dark:border-rule-dark dark:bg-paper-dark/95 dark:text-paper print:hidden">
+    <header className="site-header sticky top-0 z-40 border-b-2 border-graphite/15 bg-paper/95 text-graphite backdrop-blur dark:border-rule-dark dark:bg-paper-dark/95 dark:text-paper print:hidden">
       <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-0.5 overflow-hidden">
-        <div ref={progressRef} className="h-full origin-left scale-x-0 bg-school dark:bg-school-light" />
+        <div ref={progressRef} className="h-full origin-left scale-x-0 bg-doodle-blue" />
       </div>
 
-      <div className="page-container flex h-16 items-center gap-3">
+      <div className="page-container flex h-[72px] items-center gap-6">
         <Link
           to="/"
-          className="group flex shrink-0 items-center gap-2.5"
+          className="group flex shrink-0 items-center gap-3"
           data-testid="brand-link"
           aria-label="Save My SPM"
         >
-          <span className="grid h-9 w-9 place-items-center border border-graphite bg-graphite font-serif text-lg leading-none text-paper transition-colors group-hover:border-school group-hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite">
-            S
+          <span className="grid h-11 w-11 place-items-center rounded-xl border-2 border-graphite bg-highlight-yellow shadow-note transition-transform group-hover:-rotate-6 dark:border-paper/30">
+            <Pencil className="h-[22px] w-[22px] text-graphite" strokeWidth={2} aria-hidden="true" />
           </span>
-          <span className="min-w-0 leading-none">
-            <span className="block font-serif text-[17px] font-semibold tracking-[-0.02em] text-graphite dark:text-paper">
-              Save My SPM
-            </span>
-            <span className="mt-1 hidden text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45 sm:block">
-              {t('en', 'brandTag')}
-            </span>
+          <span className="font-hand text-[27px] font-bold leading-none text-graphite dark:text-paper">
+            Save My SPM
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Primary">
-          {[
-            { to: '/home', label: t('en', 'home'), Icon: House, testId: 'nav-home' },
-            { to: '/trials', label: 'Trials', Icon: ScrollText, testId: 'nav-trials' },
-            { to: '/bookmarks', label: 'Saved', Icon: BookMarked, testId: 'nav-bookmarks' },
-            { to: '/analysis', label: 'Analysis', Icon: ChartNoAxesColumn, testId: 'nav-analysis' },
-            { to: '/challenges', label: 'Challenges', Icon: Swords, testId: 'nav-challenges' },
-            { to: '/community', label: 'Community', Icon: Upload, testId: 'nav-community' },
-          ].map(({ to, label, Icon, testId }) => (
-            <NavLink key={to} to={to} data-testid={testId} className={navLinkClass}>
-              <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
+          {NAV_ITEMS.map(({ to, label }) => (
+            <NavLink
+              key={to}
+              to={to}
+              data-testid={`nav-${to.slice(1)}`}
+              className={navLinkClass}
+            >
               {label}
             </NavLink>
           ))}
         </nav>
 
-        <div ref={wrapRef} className="relative ml-auto hidden max-w-md flex-1 md:block lg:ml-4">
-          <div className="relative">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-graphite-muted dark:text-paper/40" />
-            <input
-              data-testid="search-input"
-              value={q}
-              onChange={(e) => {
-                setQ(e.target.value)
-                setOpen(true)
-              }}
-              onFocus={() => {
-                setOpen(true)
-                preloadSearch()
-              }}
-              placeholder={t('en', 'searchPlaceholder')}
-              className="h-9 w-full border border-rule bg-surface-light pl-9 pr-3 text-[13px] text-graphite outline-none focus-visible:outline-none transition-colors placeholder:text-graphite-muted/75 hover:border-graphite-muted/50 focus:border-school focus:ring-1 focus:ring-school/20 dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:hover:border-paper/25 dark:focus:border-school-light dark:focus:ring-school-light/20"
-            />
-          </div>
-          {open && q && (
-            <div
-              data-testid="search-results-panel"
-              className="panel-in absolute left-0 right-0 mt-2 overflow-hidden border border-rule bg-surface-light p-1 shadow-menu dark:border-rule-dark dark:bg-surface-dark"
-            >
-              {searching ? (
-                <div className="px-3 py-5 text-sm text-graphite-muted dark:text-paper/50">
-                  {t('en', 'searching')}
-                </div>
-              ) : results.length === 0 ? (
-                <div className="px-3 py-5 text-sm text-graphite-muted dark:text-paper/50">
-                  {t('en', 'noResults')}
-                </div>
-              ) : (
-                results.map((r) => (
-                  <button
-                    key={r.subjectSlug + r.chapter.slug}
-                    data-testid={`search-result-${r.chapter.slug}`}
-                    onClick={() => goToResult(r)}
-                    className="tap-row flex w-full items-center gap-3 px-3 py-2.5 text-left transition-colors hover:bg-paper-warm dark:hover:bg-white/5"
-                  >
-                    <span className="inline-flex h-7 w-7 shrink-0 items-center justify-center bg-school-50 font-serif text-[12px] font-semibold text-school dark:bg-school-light/10 dark:text-school-light">
-                      {String(r.chapter.id).padStart(2, '0')}
-                    </span>
-                    <span className="min-w-0 flex-1">
-                      <span className="block truncate text-[13px] font-semibold text-graphite dark:text-paper">
-                        {r.chapter.title}
-                      </span>
-                      <span className="mt-0.5 block truncate text-[11px] text-graphite-muted dark:text-paper/50">
-                        {r.subjectTitle}
-                      </span>
-                    </span>
-                    <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-graphite-muted dark:text-paper/40" />
-                  </button>
-                ))
-              )}
+        {!isLanding && (
+          <div ref={wrapRef} className="relative ml-auto hidden min-w-0 max-w-sm flex-1 md:block lg:hidden xl:block">
+            <div className="relative">
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-graphite/50 dark:text-paper/40" />
+              <input
+                data-testid="search-input"
+                value={q}
+                onChange={(e) => {
+                  setQ(e.target.value)
+                  setOpen(true)
+                }}
+                onFocus={() => {
+                  setOpen(true)
+                  preloadSearch()
+                }}
+                placeholder={t('en', 'searchPlaceholder')}
+                className="h-10 w-full min-w-0 rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[15px] text-graphite outline-none transition-colors placeholder:text-graphite/45 hover:border-graphite/30 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:focus:border-school-light"
+              />
             </div>
-          )}
-        </div>
+            {open && q && (
+              <div
+                data-testid="search-results-panel"
+                className="panel-in absolute left-0 right-0 mt-2 overflow-hidden rounded-xl border-2 border-graphite/20 bg-paper p-1.5 shadow-card dark:border-rule-dark dark:bg-surface-dark"
+              >
+                {searching ? (
+                  <div className="px-3 py-5 text-sm text-graphite-muted dark:text-paper/50">
+                    {t('en', 'searching')}
+                  </div>
+                ) : results.length === 0 ? (
+                  <div className="px-3 py-5 text-sm text-graphite-muted dark:text-paper/50">
+                    {t('en', 'noResults')}
+                  </div>
+                ) : (
+                  results.map((r) => (
+                    <button
+                      key={r.subjectSlug + r.chapter.slug}
+                      data-testid={`search-result-${r.chapter.slug}`}
+                      onClick={() => goToResult(r)}
+                      className="tap-row flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left transition-colors hover:bg-highlight-yellow/50 dark:hover:bg-white/5"
+                    >
+                      <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-graphite/15 bg-highlight-blue/40 font-hand text-[15px] text-graphite dark:border-paper/15 dark:text-paper">
+                        {String(r.chapter.id).padStart(2, '0')}
+                      </span>
+                      <span className="min-w-0 flex-1">
+                        <span className="block truncate font-print text-[15px] text-graphite dark:text-paper">
+                          {r.chapter.title}
+                        </span>
+                        <span className="mt-0.5 block truncate text-[12px] text-graphite-muted dark:text-paper/50">
+                          {r.subjectTitle}
+                        </span>
+                      </span>
+                      <ArrowUpRight className="h-4 w-4 shrink-0 text-graphite/40 dark:text-paper/40" />
+                    </button>
+                  ))
+                )}
+              </div>
+            )}
+          </div>
+        )}
 
-        <div className="hidden items-center gap-1.5 md:flex">
+        <div className={`${isLanding ? 'ml-auto' : ''} hidden items-center gap-2 md:flex`}>
           <button
-            data-testid="theme-toggle"
+            type="button"
             onClick={toggle}
             aria-label="Toggle theme"
-            className="tap grid h-9 w-9 place-items-center border border-transparent text-graphite-muted transition-colors hover:border-rule hover:bg-surface-light hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:bg-white/[0.04] dark:hover:text-paper"
+            className="tap grid h-10 w-10 place-items-center rounded-xl text-graphite/60 transition-colors hover:bg-highlight-yellow/50 hover:text-graphite dark:text-paper/55 dark:hover:bg-white/10 dark:hover:text-paper"
           >
-            {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            {theme === 'dark' ? <Sun className="h-[18px] w-[18px]" /> : <Moon className="h-[18px] w-[18px]" />}
           </button>
 
           <Link
             to="/account"
             aria-label="Account"
-            className="tap grid h-9 w-9 place-items-center border border-transparent text-graphite-muted transition-colors hover:border-rule hover:bg-surface-light hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:bg-white/[0.04] dark:hover:text-paper"
+            className="tap grid h-10 w-10 place-items-center rounded-xl text-graphite/60 transition-colors hover:bg-highlight-yellow/50 hover:text-graphite dark:text-paper/55 dark:hover:bg-white/10 dark:hover:text-paper"
           >
-            <UserRound className="h-4 w-4" aria-hidden="true" />
+            <UserRound className="h-[18px] w-[18px]" aria-hidden="true" />
+          </Link>
+
+          <Link
+            to="/home"
+            data-testid="nav-start"
+            className="tap ml-1 inline-flex h-11 items-center rounded-full border-2 border-graphite bg-highlight-pink px-5 font-print text-[17px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5 dark:border-paper/40"
+          >
+            Start studying
           </Link>
         </div>
 
@@ -231,13 +244,13 @@ export default function Navbar() {
           <Link
             to="/account"
             aria-label="Account"
-            className="tap grid h-9 w-9 place-items-center border border-rule bg-surface-light text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+            className="tap grid h-10 w-10 place-items-center rounded-xl border-2 border-graphite/15 text-graphite dark:border-rule-dark dark:text-paper"
           >
             <UserRound className="h-4 w-4" aria-hidden="true" />
           </Link>
           <button
             onClick={() => setMobileOpen((v) => !v)}
-            className="tap grid h-9 w-9 place-items-center border border-rule bg-surface-light text-graphite dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+            className="tap grid h-10 w-10 place-items-center rounded-xl border-2 border-graphite/15 text-graphite dark:border-rule-dark dark:text-paper"
             data-testid="mobile-menu-toggle"
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileOpen}
@@ -248,17 +261,17 @@ export default function Navbar() {
       </div>
 
       {mobileOpen && (
-        <div className="mobile-menu-in border-t border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark md:hidden">
+        <div className="mobile-menu-in border-t-2 border-graphite/15 bg-paper dark:border-rule-dark dark:bg-paper-dark md:hidden">
           <div className="space-y-4 p-4">
             <div className="relative">
-              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-graphite-muted dark:text-paper/40" />
+              <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-graphite/50 dark:text-paper/40" />
               <input
                 data-testid="mobile-search-input"
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
                 onFocus={preloadSearch}
                 placeholder={t('en', 'searchPlaceholder')}
-                className="h-11 w-full border border-rule bg-surface-light pl-9 pr-4 text-sm text-graphite outline-none focus-visible:outline-none placeholder:text-graphite-muted/75 focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:focus:border-school-light"
+                className="h-11 w-full rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[15px] text-graphite outline-none placeholder:text-graphite/45 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40"
               />
             </div>
 
@@ -277,39 +290,44 @@ export default function Navbar() {
                 <button
                   key={r.chapter.slug}
                   onClick={() => goToResult(r)}
-                  className="tap-row w-full border border-rule px-3 py-2.5 text-left text-sm text-graphite-soft transition-colors hover:bg-surface-light dark:border-rule-dark dark:text-paper/75 dark:hover:bg-white/5"
+                  className="tap-row w-full rounded-lg border border-graphite/15 px-3 py-2.5 text-left font-print text-[15px] text-graphite transition-colors hover:bg-highlight-yellow/40 dark:border-rule-dark dark:text-paper/80 dark:hover:bg-white/5"
                 >
-                  <span className="font-medium text-graphite dark:text-paper">{r.chapter.title}</span>
-                  <span className="mt-0.5 block text-[11px] text-graphite-muted dark:text-paper/40">
+                  {r.chapter.title}
+                  <span className="mt-0.5 block text-[12px] text-graphite-muted dark:text-paper/40">
                     {r.subjectTitle}
                   </span>
                 </button>
               ))}
 
-            <div className="grid grid-cols-3 gap-2 border-t border-rule pt-4 dark:border-rule-dark">
-              {[
-                { to: '/home', label: t('en', 'home') },
-                { to: '/trials', label: 'Trials' },
-                { to: '/bookmarks', label: 'Saved' },
-                { to: '/analysis', label: 'Analysis' },
-                { to: '/challenges', label: 'Challenges' },
-                { to: '/community', label: 'Community' },
-              ].map(({ to, label }) => (
-                <Link key={to} to={to} onClick={() => setMobileOpen(false)} className={MOBILE_LINK_CLASS}>
+            <div className="grid grid-cols-2 gap-2 border-t-2 border-graphite/10 pt-4 dark:border-rule-dark">
+              {NAV_ITEMS.map(({ to, label }) => (
+                <Link
+                  key={to}
+                  to={to}
+                  onClick={() => setMobileOpen(false)}
+                  className={MOBILE_LINK_CLASS}
+                >
                   {label}
                 </Link>
               ))}
+              <Link
+                to="/home"
+                onClick={() => setMobileOpen(false)}
+                className="tap col-span-2 inline-flex h-11 items-center justify-center rounded-full border-2 border-graphite bg-highlight-pink font-print text-[16px] text-graphite dark:border-paper/40"
+              >
+                Start studying
+              </Link>
             </div>
 
-            <div className="flex items-center justify-between border-t border-rule pt-4 dark:border-rule-dark">
-              <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+            <div className="flex items-center justify-between border-t-2 border-graphite/10 pt-4 dark:border-rule-dark">
+              <span className="font-print text-[15px] text-graphite/60 dark:text-paper/40">
                 Appearance
               </span>
               <button
                 type="button"
                 onClick={toggle}
                 aria-label="Toggle theme"
-                className="tap grid h-9 w-9 place-items-center border border-rule text-graphite-muted dark:border-rule-dark dark:text-paper/60"
+                className="tap grid h-9 w-9 place-items-center rounded-lg border-2 border-graphite/15 text-graphite/70 dark:border-rule-dark dark:text-paper/60"
               >
                 {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
               </button>

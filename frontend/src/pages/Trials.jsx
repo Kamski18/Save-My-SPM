@@ -36,7 +36,7 @@ function TrialRow({ trial, best }) {
           {trial.papers.map((paper) => (
             <span
               key={paper.id}
-              className="text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/45"
+              className="text-[12px] font-print text-graphite-muted dark:text-paper/45"
             >
               {paper.name} · {paper.marks} marks
             </span>
@@ -49,7 +49,7 @@ function TrialRow({ trial, best }) {
       </div>
 
       <div className="flex items-center justify-between gap-3 border-rule px-1 pb-5 dark:border-rule-dark md:flex-col md:items-end md:justify-center md:gap-2.5 md:border-l md:px-5 md:py-5">
-        <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
           {best == null ? 'Not started' : `Best ${best}%`}
         </span>
         <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-graphite transition-colors group-hover:text-school dark:text-paper/75 dark:group-hover:text-school-light">
@@ -103,7 +103,7 @@ export default function Trials() {
   }
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <TrialCover
         trial={coverTrial}
         backTo="/home"
@@ -127,7 +127,7 @@ export default function Trials() {
               Browse by subject, year and source.
             </h2>
           </div>
-          <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+          <span className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
             {countLabel(groups.length, 'subject')} · {countLabel(TRIALS.length, 'set')} ·{' '}
             {countLabel(paperCount, 'paper')}
           </span>
@@ -150,7 +150,7 @@ export default function Trials() {
                   <h3 className="font-serif text-3xl leading-none tracking-[-0.03em] text-graphite dark:text-paper">
                     {subject}
                   </h3>
-                  <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+                  <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
                     {countLabel(subjectCount, 'set')} · {countLabel(subjectYears.length, 'year')}
                   </span>
                 </div>
@@ -168,7 +168,7 @@ export default function Trials() {
                           <h4 className="font-serif text-2xl leading-none tracking-[-0.03em] text-graphite dark:text-paper">
                             {year}
                           </h4>
-                          <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+                          <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
                             {countLabel(yearCount, 'set')} · {countLabel(places.length, 'source')}
                           </span>
                         </div>
@@ -180,7 +180,7 @@ export default function Trials() {
                                 <span className="font-serif text-lg leading-none tracking-[-0.015em] text-graphite dark:text-paper/85">
                                   {place}
                                 </span>
-                                <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+                                <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
                                   {countLabel(trials.length, 'set')}
                                 </span>
                               </div>
@@ -220,7 +220,7 @@ export default function Trials() {
                   Study by syllabus topic.
                 </h2>
               </div>
-              <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+              <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
                 {topicalTotals.topics} topics · {topicalTotals.questions} questions
               </span>
             </div>
@@ -242,7 +242,7 @@ export default function Trials() {
           <div className="mt-5 grid gap-6 sm:grid-cols-3 sm:gap-8">
             {HOW.map((item) => (
               <div key={item.label} className="border-t border-graphite/15 pt-4 dark:border-paper/15">
-                <div className="flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-school dark:text-school-light">
+                <div className="flex items-center gap-2 text-[11px] font-print text-school dark:text-school-light">
                   <item.icon className="h-3.5 w-3.5" aria-hidden="true" />
                   {item.label}
                 </div>
@@ -256,7 +256,7 @@ export default function Trials() {
             ))}
           </div>
 
-          <p className="mt-8 border-t border-rule pt-4 text-[10px] uppercase tracking-[0.12em] text-graphite-muted dark:border-rule-dark dark:text-paper/35">
+          <p className="mt-8 border-t border-rule pt-4 text-[12px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/35">
             Source · School trial papers, rebuilt from their official marking schemes.
           </p>
         </div>

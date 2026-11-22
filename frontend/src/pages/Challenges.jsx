@@ -10,6 +10,7 @@ import MathText from '../components/MathText'
 import NewChallenge from '../components/NewChallenge'
 import SectionLabel from '../components/ui/section-label'
 import NotConfigured from '../components/ui/not-configured'
+import { PageDoodles } from '../components/ui/doodles'
 
 const COPY = {
   overline: 'Challenges',
@@ -48,7 +49,7 @@ function ScoreLine({ challenge, cancel = null }) {
         <span className="min-w-0 truncate text-[13px] font-semibold text-graphite dark:text-paper">
           {challenge.set_label}
         </span>
-        <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
           {new Date(challenge.created_at).toLocaleDateString()}
         </span>
       </div>
@@ -59,7 +60,7 @@ function ScoreLine({ challenge, cancel = null }) {
           {challenge.challenger_correct ?? '—'}
           <span className="text-[12px] text-graphite-muted dark:text-paper/40">/{total}</span>
         </span>
-        <span className="text-[10px] uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">{COPY.vs}</span>
+        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">{COPY.vs}</span>
         <span className="font-serif text-lg text-graphite dark:text-paper tabular-nums">
           {challenge.opponent_correct ?? '—'}
           <span className="text-[12px] text-graphite-muted dark:text-paper/40">/{total}</span>
@@ -67,7 +68,7 @@ function ScoreLine({ challenge, cancel = null }) {
         <span className="font-semibold text-graphite dark:text-paper">{challenge.opponent_name}</span>
       </div>
 
-      <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+      <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-print text-graphite-muted dark:text-paper/40">
         <span className="inline-flex items-center gap-1">
           <Timer className="h-2.5 w-2.5" aria-hidden="true" />
           {challenge.seconds_limit ? `${COPY.limit} ${formatSeconds(challenge.seconds_limit)}` : COPY.noLimit}
@@ -86,7 +87,7 @@ function ScoreLine({ challenge, cancel = null }) {
       </div>
 
       {verdict.state === 'pending' && (
-        <p className="mt-2 text-[11px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40">
+        <p className="mt-2 text-[13px] font-print text-graphite-muted dark:text-paper/40">
           Waiting for {challenge.challenger_correct == null ? challenge.challenger_name : challenge.opponent_name}
         </p>
       )}
@@ -143,14 +144,14 @@ function CancelButton({ challenge, onCancelled }) {
       <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
         {confirming ? (
           <>
-            <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+            <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
               Cancel this challenge?
             </span>
             <button
               type="button"
               onClick={remove}
               disabled={busy}
-              className="tap inline-flex items-center gap-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-red-600 transition-colors hover:text-red-700 disabled:opacity-60 dark:text-red-400 dark:hover:text-red-300"
+              className="tap inline-flex items-center gap-1 text-[12px] font-print text-red-600 transition-colors hover:text-red-700 disabled:opacity-60 dark:text-red-400 dark:hover:text-red-300"
             >
               <X className="h-3 w-3" aria-hidden="true" />
               {busy ? 'Cancelling…' : 'Yes, cancel'}
@@ -159,7 +160,7 @@ function CancelButton({ challenge, onCancelled }) {
               type="button"
               onClick={() => setConfirming(false)}
               disabled={busy}
-              className="tap text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-graphite disabled:opacity-60 dark:text-paper/40 dark:hover:text-paper"
+              className="tap text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite disabled:opacity-60 dark:text-paper/40 dark:hover:text-paper"
             >
               Keep it
             </button>
@@ -168,7 +169,7 @@ function CancelButton({ challenge, onCancelled }) {
           <button
             type="button"
             onClick={() => setConfirming(true)}
-            className="tap inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/40 dark:hover:text-red-400"
+            className="tap inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/40 dark:hover:text-red-400"
           >
             <X className="h-3 w-3" aria-hidden="true" />
             Cancel challenge
@@ -259,7 +260,7 @@ function PlayChallenge({ challenge, onSubmitted }) {
       <ScoreLine challenge={challenge} />
 
       <div className="flex flex-wrap items-center justify-between gap-2 border border-rule bg-paper/60 px-3 py-2 dark:border-rule-dark dark:bg-white/[0.03]">
-        <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/50">
+        <span className="inline-flex items-center gap-1.5 text-[13px] font-print text-graphite-muted dark:text-paper/50">
           <Timer className="h-3 w-3" aria-hidden="true" />
           {limit ? `${formatSeconds(left)} left` : formatSeconds(elapsed)}
         </span>
@@ -279,7 +280,7 @@ function PlayChallenge({ challenge, onSubmitted }) {
 
       {questions.map((question, index) => (
         <div key={index} className="border border-rule bg-surface-light p-4 dark:border-rule-dark dark:bg-surface-dark">
-          <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+          <div className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
             Question {index + 1} · {Number(question.marks) > 0 ? question.marks : 1} mark
             {Number(question.marks) > 1 ? 's' : ''}
           </div>
@@ -365,9 +366,10 @@ export default function Challenges() {
 
   if (ready && !user) {
     return (
-      <div className="page-in bg-paper dark:bg-paper-dark">
+      <div className="page-in">
         <header className="border-b border-rule dark:border-rule-dark">
-          <div className="page-container page-pad-hero">
+          <div className="page-container page-pad-hero relative">
+            <PageDoodles />
             <SectionLabel>{COPY.overline}</SectionLabel>
             <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
               {COPY.title}
@@ -401,9 +403,10 @@ export default function Challenges() {
   const dropped = (id) => setRows((prev) => (prev || []).filter((row) => row.id !== id))
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <header className="border-b border-rule dark:border-rule-dark">
-        <div className="page-container page-pad-hero">
+        <div className="page-container page-pad-hero relative">
+          <PageDoodles />
           <SectionLabel>{COPY.overline}</SectionLabel>
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
             {COPY.title}
@@ -418,7 +421,7 @@ export default function Challenges() {
             <button
               type="button"
               onClick={() => setPlaying(null)}
-              className="mb-5 inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
+              className="mb-5 inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
             >
               <ArrowLeft className="h-3 w-3" aria-hidden="true" />
               {COPY.back}
@@ -438,7 +441,7 @@ export default function Challenges() {
             <section className="mt-8">
               <div className="flex items-center gap-2 border-b border-rule pb-2 dark:border-rule-dark">
                 <Swords className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-                <h2 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-graphite dark:text-paper">
+                <h2 className="text-[12px] font-print text-graphite dark:text-paper">
                   {COPY.waiting}
                 </h2>
               </div>
@@ -459,7 +462,7 @@ export default function Challenges() {
                       <button
                         type="button"
                         onClick={() => setPlaying(row)}
-                        className="tap inline-flex h-10 items-center border border-graphite bg-graphite px-4 text-[11px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                        className="tap inline-flex h-10 items-center border border-graphite bg-graphite px-4 text-[13px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
                       >
                         {COPY.play}
                       </button>
@@ -473,7 +476,7 @@ export default function Challenges() {
 
             <section className="mt-9">
               <div className="border-b border-rule pb-2 dark:border-rule-dark">
-                <h2 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-graphite dark:text-paper">
+                <h2 className="text-[12px] font-print text-graphite dark:text-paper">
                   {COPY.mine}
                 </h2>
               </div>

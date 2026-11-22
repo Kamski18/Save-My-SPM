@@ -29,7 +29,7 @@ function TopicRow({ topic }) {
         <span className="block text-[13px] font-semibold leading-5 text-graphite dark:text-paper/85">
           {topic.title}
         </span>
-        <span className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40">
+        <span className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11px] font-print text-graphite-muted dark:text-paper/40">
           {topic.paper1.length > 0 && (
             <span>Paper 1 · {topic.paper1.length}</span>
           )}
@@ -76,11 +76,11 @@ export default function TopicalIndex({ className = '' }) {
                 >
                   {group.form}
                 </h3>
-                <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+                <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
                   {group.topics.length} topics
                 </span>
               </div>
-              <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+              <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
                 {questionLabel(total)}
               </span>
             </div>

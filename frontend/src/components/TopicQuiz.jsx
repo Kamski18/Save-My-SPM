@@ -117,7 +117,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
       {/* Topic picker — only needed when the chapter has several quiz topics */}
       {quizTopics.length > 1 && (
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="mr-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
+          <span className="mr-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
             {t(lang, 'chooseTopic')}
           </span>
           {quizTopics.map((item) => (
@@ -140,7 +140,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
 
       {/* Difficulty picker */}
       <div className="flex flex-wrap items-center gap-1.5">
-        <span className="mr-1 text-[10px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/45">
+        <span className="mr-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
           {t(lang, 'difficulty')}
         </span>
         {DIFFICULTIES.map((item) => {
@@ -183,7 +183,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
         <div className="border border-rule bg-surface-light card-inset-lg shadow-card dark:border-rule-dark dark:bg-surface-dark">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="min-w-0">
-              <div className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+              <div className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
                 Topic {topic?.id}
               </div>
               <div className="mt-0.5 truncate text-[13px] font-semibold text-graphite dark:text-paper">
@@ -191,11 +191,11 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
               </div>
             </div>
             <div className="flex items-center gap-2">
-              <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+              <span className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
                 {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')} /{' '}
                 {String(questions.length).padStart(2, '0')}
               </span>
-              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[9px] font-semibold uppercase tracking-[0.12em] text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
+              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[11px] font-print text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
                 {t(lang, difficulty)}
               </span>
             </div>

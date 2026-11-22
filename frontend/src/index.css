@@ -2,26 +2,61 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Variable fonts are self-hosted (public/fonts) and preloaded in index.html.
-   The Latin subset keeps the critical font payload small while covering the
-   English interface and the Malay/English note copy, punctuation and arrows. */
+/* The same four faces the notebook design uses, self-hosted from
+   public/fonts so there is no third-party request: Caveat (headings, the
+   marker hand), Kalam (doodle accents), Patrick Hand (labels, nav, eyebrows)
+   and Inter (body copy). Latin subsets keep the payload small; the interface
+   and the Malay note copy are covered by them. */
 @font-face {
-  font-family: 'Fraunces';
+  font-family: 'Caveat';
   font-style: normal;
   font-weight: 400 700;
   font-display: swap;
-  src: url('/fonts/fraunces-latin-var.woff2') format('woff2');
+  src: url('/fonts/caveat-latin-var.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
     U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
     U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: 'Plus Jakarta Sans';
+  font-family: 'Patrick Hand';
   font-style: normal;
-  font-weight: 400 800;
+  font-weight: 400;
   font-display: swap;
-  src: url('/fonts/plus-jakarta-sans-latin-var.woff2') format('woff2');
+  src: url('/fonts/patrick-hand-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Kalam';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/kalam-latin-400.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Kalam';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/kalam-latin-700.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/inter-latin-var.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
     U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
     U+2212, U+2215, U+FEFF, U+FFFD;
@@ -139,9 +174,14 @@ body,
 }
 
 body {
-  font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
-  background-color: #f6f0e4;
-  color: #14202b;
+  font-family: 'Inter', system-ui, sans-serif;
+  /* Cream paper with the notebook's bullet grid: a single layer of pale blue
+     dots on a 44px pitch, nothing else — the page reads as a student's dotted
+     notebook before a single card is drawn on it. */
+  background-color: #fffef7;
+  background-image: radial-gradient(circle, #cbd8e6 1.9px, transparent 2px);
+  background-size: 44px 44px;
+  color: #2b3a55;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -151,8 +191,20 @@ body {
 h1,
 h2,
 h3 {
-  font-family: 'Fraunces', ui-serif, Georgia, serif;
-  font-variation-settings: 'SOFT' 0, 'WONK' 1;
+  font-family: 'Caveat', ui-serif, cursive;
+  font-weight: 700;
+}
+
+/* Controls take the notebook's soft corner by default. This is the base
+   layer, so any `rounded-*` utility (or a pill) still overrides it, and the
+   hundreds of plain `border border-rule` buttons stop looking like boxes. */
+@layer base {
+  button,
+  input:not([type='checkbox']):not([type='radio']):not([type='range']),
+  select,
+  textarea {
+    border-radius: 0.625rem;
+  }
 }
 
 /* Touch devices: remove the 300ms tap delay, stop long-press selection on
@@ -224,14 +276,21 @@ h3 {
 }
 
 html.dark body {
-  background-color: #0f1418;
-  color: #f3ebdd;
+  background-color: #101722;
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.085) 1.9px, transparent 2px);
+  background-size: 44px 44px;
+  color: #f1ebdd;
 }
 
-/* Selection */
+/* Selection paints like a highlighter, not a system box. */
 ::selection {
-  background: #1d4ed8;
-  color: #ffffff;
+  background: #fff3b0;
+  color: #2b3a55;
+}
+
+html.dark ::selection {
+  background: #6b592c;
+  color: #fffef7;
 }
 
 /* Images & figures inside notes */
@@ -363,37 +422,42 @@ html.dark .prose-spm figcaption {
   color: rgba(243, 235, 221, 0.55);
 }
 
-/* Scrollbar (subtle) */
+/* Scrollbar, painted as notebook blue on cream. */
 ::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
+  width: 12px;
+  height: 12px;
 }
 
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: #fffef7;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(95, 107, 102, 0.32);
-  border-radius: 8px;
-  border: 2px solid transparent;
+  background: #bfe3f0;
+  border-radius: 10px;
+  border: 3px solid #fffef7;
   background-clip: padding-box;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(95, 107, 102, 0.52);
+  background: #9cc7d8;
   background-clip: padding-box;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #2a3a50;
+  border-color: #101722;
 }
 
 /* Focus */
 :focus-visible {
-  outline: 2px solid #1d4ed8;
+  outline: 2px solid #3a7bd5;
   outline-offset: 3px;
-  border-radius: 2px;
+  border-radius: 6px;
 }
 
 html.dark :focus-visible {
-  outline-color: #9db8ff;
+  outline-color: #9dc4ff;
 }
 
 /* Flashcard 3D flip */
@@ -485,29 +549,29 @@ html.dark :focus-visible {
   line-height: 1.5;
 }
 
+/* Caveat draws small for its point size, so the note headings step up a
+   little to keep the same optical weight as the old serif. */
 .prose-spm h2 {
-  font-family: 'Fraunces', ui-serif, Georgia, serif;
-  font-variation-settings: 'SOFT' 0, 'WONK' 1;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  font-size: 1.45rem;
-  line-height: 1.3;
+  font-family: 'Caveat', ui-serif, cursive;
+  font-weight: 700;
+  letter-spacing: 0;
+  font-size: 1.9rem;
+  line-height: 1.2;
   margin-top: 2.25rem;
   margin-bottom: 0.5rem;
 }
 
 .prose-spm h3 {
-  font-family: 'Fraunces', ui-serif, Georgia, serif;
-  font-variation-settings: 'SOFT' 0, 'WONK' 1;
-  font-weight: 600;
-  font-size: 1.2rem;
-  line-height: 1.4;
+  font-family: 'Caveat', ui-serif, cursive;
+  font-weight: 700;
+  font-size: 1.55rem;
+  line-height: 1.25;
   margin-top: 1.75rem;
   margin-bottom: 0.5rem;
 }
 
 .prose-spm h4 {
-  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-family: 'Inter', system-ui, sans-serif;
   font-weight: 700;
   font-size: 1rem;
   margin-top: 1.5rem;
@@ -805,10 +869,9 @@ html.dark .prose-spm strong {
   border-radius: 2px;
   background: #edf2ff;
   color: #102b6e;
-  font-family: 'Fraunces', ui-serif, Georgia, serif;
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-family: 'Caveat', ui-serif, cursive;
+  font-size: 1.15rem;
+  font-weight: 700;
   line-height: 1.3;
 }
 
@@ -1440,6 +1503,36 @@ html.dark .subject-spotlight {
   mask-image: linear-gradient(to bottom, #000 0%, transparent 82%);
 }
 
+/* Landing textures. The hero wears the dotted paper and dissolves into plain
+   cream as it scrolls away; everything below it wears the box grid, which
+   fades out again before the page ends. Both are single absolutely placed
+   layers (see Landing.jsx), so nothing else has to know they exist. */
+.tex-dots {
+  background-image: radial-gradient(circle, #cbd8e6 1.9px, transparent 2px);
+  background-size: 44px 44px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 100%);
+}
+
+html.dark .tex-dots {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.085) 1.9px, transparent 2px);
+}
+
+.tex-box {
+  background-image:
+    linear-gradient(to right, rgba(26, 68, 128, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 68, 128, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
+}
+
+html.dark .tex-box {
+  background-image:
+    linear-gradient(to right, rgba(155, 184, 217, 0.09) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(155, 184, 217, 0.09) 1px, transparent 1px);
+}
+
 html.dark .hero-grid {
   background-image:
     linear-gradient(to right, rgba(155, 184, 217, 0.08) 1px, transparent 1px),
@@ -1531,6 +1624,55 @@ html.dark .hero-grid {
   }
 }
 
+/* Margin doodles. They only ever translate or scale, never rotate, because the
+   caller's own rotation classes sit on the drawing itself. */
+@keyframes doodle-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes doodle-sway {
+  0%,
+  100% {
+    transform: translateX(-4px) rotate(-3deg);
+  }
+
+  50% {
+    transform: translateX(4px) rotate(3deg);
+  }
+}
+
+@keyframes doodle-twinkle {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: scale(1.16);
+    opacity: 1;
+  }
+}
+
+.doodle-float {
+  animation: doodle-float 6.5s ease-in-out infinite;
+}
+
+.doodle-sway {
+  animation: doodle-sway 7.5s ease-in-out infinite;
+}
+
+.doodle-twinkle {
+  animation: doodle-twinkle 4.2s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1538,6 +1680,12 @@ html.dark .hero-grid {
 
   .flip-card-inner {
     transition: none;
+  }
+
+  .doodle-float,
+  .doodle-sway,
+  .doodle-twinkle {
+    animation: none !important;
   }
 
   .panel-in,

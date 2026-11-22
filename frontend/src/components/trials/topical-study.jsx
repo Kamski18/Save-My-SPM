@@ -73,10 +73,10 @@ function McqCard({
       className="border border-rule bg-surface-light shadow-soft dark:border-rule-dark dark:bg-surface-dark"
     >
       <header className="flex flex-wrap items-center justify-between gap-2 border-b border-rule card-region py-4 dark:border-rule-dark">
-        <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35">
+        <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
           {question.trialLabel} · Paper 1 · Question {String(question.n).padStart(2, '0')}
         </span>
-        <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+        <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
           1 mark
         </span>
       </header>
@@ -167,12 +167,12 @@ function McqCard({
                 {message}
               </span>
             ) : (
-              <span className="text-[10px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
+              <span className="text-[12px] font-print text-graphite-muted dark:text-paper/35">
                 Choose one to mark it.
               </span>
             )}
             {checked && (
-              <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+              <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
                 Answer · <b className="text-graphite dark:text-paper/80">{LETTERS[correct]}</b>
               </span>
             )}
@@ -182,7 +182,7 @@ function McqCard({
             <button
               type="button"
               onClick={onTryAgain}
-              className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
+              className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[12px] font-print text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
             >
               <RotateCcw className="h-3 w-3" aria-hidden="true" />
               Try again
@@ -197,11 +197,11 @@ function McqCard({
                 type="button"
                 onClick={onToggleExplanation}
                 aria-expanded={explanation}
-                className="tap inline-flex min-h-9 items-center border border-graphite/30 px-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite transition-colors hover:border-school hover:text-school dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:text-school-light"
+                className="tap inline-flex min-h-9 items-center border border-graphite/30 px-3 text-[11px] font-print text-graphite transition-colors hover:border-school hover:text-school dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:text-school-light"
               >
                 {explanation ? 'Hide explanation' : 'Show explanation'}
               </button>
-              <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+              <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
                 {gotIt ? 'Recall confirmed' : 'Check the reason'}
               </span>
             </div>
@@ -234,7 +234,7 @@ function ClozeCard({
     >
       <header className="flex flex-wrap items-start justify-between gap-3 border-b border-rule card-region py-4 dark:border-rule-dark">
         <div className="min-w-0">
-          <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35">
+          <div className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
             {question.trialLabel} · Paper 2 · Bahagian {section} · Question{' '}
             {String(question.n).padStart(2, '0')}
           </div>
@@ -244,7 +244,7 @@ function ClozeCard({
             </p>
           )}
         </div>
-        <span className="shrink-0 border border-rule px-2 py-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:border-rule-dark dark:text-paper/40">
+        <span className="shrink-0 border border-rule px-2 py-1 text-[11px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/40">
           {questionMax(question)} marks
         </span>
       </header>
@@ -430,7 +430,7 @@ export default function TopicalStudy({ topic, sources }) {
             type="button"
             onClick={resetSet}
             disabled={doneItems === 0}
-            className="tap inline-flex min-h-9 items-center gap-1.5 border border-rule px-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-not-allowed disabled:opacity-40 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
+            className="tap inline-flex min-h-9 items-center gap-1.5 border border-rule px-3 text-[11px] font-print text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-not-allowed disabled:opacity-40 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
           >
             <RotateCcw className="h-3 w-3" aria-hidden="true" />
             Start over
@@ -439,7 +439,7 @@ export default function TopicalStudy({ topic, sources }) {
             <button
               type="button"
               onClick={toggleAllExplanations}
-              className="tap inline-flex min-h-9 items-center border border-graphite px-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite"
+              className="tap inline-flex min-h-9 items-center border border-graphite px-3 text-[11px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite"
             >
               {explanations.size ? 'Hide all explanations' : 'Review all explanations'}
             </button>
@@ -461,7 +461,7 @@ export default function TopicalStudy({ topic, sources }) {
         />
       </div>
 
-      <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+      <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] font-print text-graphite-muted dark:text-paper/40">
         {p1.length > 0 && (
           <span>
             Paper 1 · {questionLabel(p1.length)} · {p1Answered}/{p1.length} answered
@@ -512,7 +512,7 @@ export default function TopicalStudy({ topic, sources }) {
             >
               Paper 1
             </h3>
-            <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+            <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
               Pick a letter · 1 mark each
             </span>
           </div>
@@ -543,7 +543,7 @@ export default function TopicalStudy({ topic, sources }) {
             >
               Paper 2
             </h3>
-            <span className="text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+            <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
               Fill the blanks from the word bank
             </span>
           </div>

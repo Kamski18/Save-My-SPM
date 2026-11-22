@@ -6,7 +6,7 @@ export const T = {
   heroTitle: 'Save My SPM',
   heroLead:
     'KSSM notes for Form 4 and Form 5, chapter by chapter. Read the notes, answer practice questions and test yourself with flashcards.',
-  searchPlaceholder: 'Search chapters, topics or keywords…',
+  searchPlaceholder: 'Search chapters & topics',
   chooseForm: 'Choose form',
   chooseSubject: 'Choose subject',
   comingSoon: 'Not available yet',

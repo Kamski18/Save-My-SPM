@@ -20,6 +20,7 @@ const TrialPaper = lazy(() => import('./pages/TrialPaper'))
 const TopicalTopic = lazy(() => import('./pages/TopicalTopic'))
 const Account = lazy(() => import('./pages/Account'))
 const Analysis = lazy(() => import('./pages/Analysis'))
+const Tools = lazy(() => import('./pages/Tools'))
 const Challenges = lazy(() => import('./pages/Challenges'))
 const Community = lazy(() => import('./pages/Community'))
 const NotFound = lazy(() => import('./pages/NotFound'))
@@ -163,6 +164,7 @@ export default function App() {
             <Route path="/trials/topical/:topicId" element={<TopicalTopic />} />
             <Route path="/trials/:trialId/paper/:paperId" element={<TrialPaper />} />
             <Route path="/account" element={<Account />} />
+            <Route path="/tools" element={<Tools />} />
             <Route path="/analysis" element={<Analysis />} />
             <Route path="/challenges" element={<Challenges />} />
             <Route path="/community" element={<Community />} />

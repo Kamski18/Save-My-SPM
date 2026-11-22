@@ -15,10 +15,10 @@ function PaperCard({ trial, paper, best }) {
       className="tap-card group flex h-full flex-col border border-rule bg-surface-light shadow-soft transition-[border-color,box-shadow] hover:border-graphite/35 hover:shadow-lift dark:border-rule-dark dark:bg-surface-dark dark:hover:border-paper/25"
     >
       <div className="flex items-center justify-between gap-3 border-b border-rule card-region py-4 dark:border-rule-dark">
-        <span className="text-[9px] font-semibold uppercase tracking-[0.18em] text-school dark:text-school-light">
+        <span className="text-[11px] font-print text-school dark:text-school-light">
           {paper.name}
         </span>
-        <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/35">
+        <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
           {paper.code}
         </span>
       </div>
@@ -28,7 +28,7 @@ function PaperCard({ trial, paper, best }) {
           <span className="font-serif text-[3.6rem] leading-[0.8] tracking-[-0.05em] text-graphite dark:text-paper">
             {paper.marks}
           </span>
-          <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+          <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
             marks
           </span>
         </div>
@@ -66,7 +66,7 @@ function PaperCard({ trial, paper, best }) {
         </div>
 
         <div className="mt-auto flex items-center justify-between gap-3 border-t border-rule pt-3 dark:border-rule-dark">
-          <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+          <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
             {best == null ? 'Not started' : `Best ${best}%`}
           </span>
           <span className="inline-flex min-h-9 items-center gap-1.5 border border-graphite/25 bg-paper-warm/60 px-2.5 text-[11px] font-semibold text-graphite transition-colors group-hover:border-school/40 group-hover:text-school dark:border-paper/25 dark:bg-white/[0.05] dark:text-paper/80 dark:group-hover:border-school-light/40 dark:group-hover:text-school-light sm:min-h-0 sm:border-0 sm:bg-transparent sm:px-0">
@@ -109,7 +109,7 @@ export default function Trial() {
   const totalMarks = trial.papers.reduce((total, paper) => total + paper.marks, 0)
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <TrialCover
         trial={trial}
         backTo="/trials"
@@ -133,7 +133,7 @@ export default function Trial() {
               Choose a paper to begin.
             </h2>
           </div>
-          <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+          <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
             {trial.source}
           </span>
         </div>
@@ -155,7 +155,7 @@ export default function Trial() {
           </div>
           <div className="grid gap-5 sm:grid-cols-3">
             <div>
-              <div className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite dark:text-paper/70">
+              <div className="text-[12px] font-print text-graphite dark:text-paper/70">
                 Paper 1
               </div>
               <p className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
@@ -163,7 +163,7 @@ export default function Trial() {
               </p>
             </div>
             <div>
-              <div className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite dark:text-paper/70">
+              <div className="text-[12px] font-print text-graphite dark:text-paper/70">
                 Paper 2
               </div>
               <p className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
@@ -171,7 +171,7 @@ export default function Trial() {
               </p>
             </div>
             <div>
-              <div className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite dark:text-paper/70">
+              <div className="text-[12px] font-print text-graphite dark:text-paper/70">
                 Your score
               </div>
               <p className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
@@ -181,7 +181,7 @@ export default function Trial() {
           </div>
         </div>
 
-        <p className="mt-8 border-t border-rule pt-4 text-[10px] uppercase tracking-[0.12em] text-graphite-muted dark:border-rule-dark dark:text-paper/35">
+        <p className="mt-8 border-t border-rule pt-4 text-[12px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/35">
           Source · {trial.source}. Paper 2 is a study reconstruction of the official marking scheme.
         </p>
       </section>

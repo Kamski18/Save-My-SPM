@@ -167,7 +167,7 @@ export default function ClozePart({
             {part.prompt}
           </p>
         </div>
-        <span className="mt-0.5 shrink-0 border border-rule px-2 py-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:border-rule-dark dark:text-paper/45">
+        <span className="mt-0.5 shrink-0 border border-rule px-2 py-1 text-[11px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/45">
           {part.marks} {part.marks === 1 ? 'mark' : 'marks'}
         </span>
       </div>
@@ -209,10 +209,10 @@ export default function ClozePart({
       {!typed && (
         <div className="mt-4 border-t border-dashed border-rule pt-3 dark:border-rule-dark">
           <div className="flex items-center justify-between gap-3">
-          <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+          <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
             Word bank
           </span>
-          <span className="text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/30">
+          <span className="text-[11px] font-print text-graphite-muted dark:text-paper/30">
             {checked ? 'Marked' : filled ? 'Ready' : `${part.answers.length} blanks`}
           </span>
         </div>
@@ -258,11 +258,11 @@ export default function ClozePart({
               {score} / {part.marks} marks
             </span>
           ) : locked ? (
-            <span className="text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/35">
+            <span className="text-[12px] font-print text-graphite-muted dark:text-paper/35">
               Not checked · 0 marks
             </span>
           ) : (
-            <span className="text-[10px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
+            <span className="text-[12px] font-print text-graphite-muted dark:text-paper/35">
               {typed ? 'Type each missing word' : 'Tap a blank, then a word'}
             </span>
           )}
@@ -270,7 +270,7 @@ export default function ClozePart({
 
         {checked ? (
           hideRetry ? (
-            <span className="inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted dark:border-rule-dark dark:text-paper/50">
+            <span className="inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[12px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/50">
               <Check className="h-3 w-3" aria-hidden="true" />
               Checked
             </span>
@@ -279,7 +279,7 @@ export default function ClozePart({
               type="button"
               onClick={reset}
               disabled={locked}
-              className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-default disabled:opacity-40 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
+              className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[12px] font-print text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-default disabled:opacity-40 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
             >
               <RotateCcw className="h-3 w-3" aria-hidden="true" />
               Try part again
@@ -290,7 +290,7 @@ export default function ClozePart({
             type="button"
             onClick={onCheck}
             disabled={!filled || locked}
-            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school disabled:cursor-not-allowed disabled:border-rule disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light dark:disabled:border-rule-dark dark:disabled:bg-transparent dark:disabled:text-paper/30"
+            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:cursor-not-allowed disabled:border-rule disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light dark:disabled:border-rule-dark dark:disabled:bg-transparent dark:disabled:text-paper/30"
           >
             <Check className="h-3 w-3" aria-hidden="true" />
             Check
@@ -303,7 +303,7 @@ export default function ClozePart({
           open={score < part.marks}
           className="mt-3 border border-rule bg-paper-warm/45 dark:border-rule-dark dark:bg-white/[0.025]"
         >
-          <summary className="cursor-pointer px-3 py-2 text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted marker:text-school dark:text-paper/45 dark:marker:text-school-light">
+          <summary className="cursor-pointer px-3 py-2 text-[11px] font-print text-graphite-muted marker:text-school dark:text-paper/45 dark:marker:text-school-light">
             Marking scheme
           </summary>
           <div className="border-t border-rule px-3 pb-3 pt-2.5 dark:border-rule-dark">
@@ -319,7 +319,7 @@ export default function ClozePart({
               ))}
             </ul>
             {part.schemeNote && (
-              <p className="mt-2.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
+              <p className="mt-2.5 text-[12px] font-print text-graphite-muted dark:text-paper/35">
                 {part.schemeNote}
               </p>
             )}

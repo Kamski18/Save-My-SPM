@@ -112,7 +112,7 @@ export function AccuracyGauge({ value = 0 }) {
       <div className="pointer-events-none absolute inset-0 grid place-items-center">
         <div className="text-center leading-none">
           <div className="font-serif text-[1.9rem] text-graphite tabular-nums dark:text-paper">{shown}</div>
-          <div className="mt-1 text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+          <div className="mt-1 text-[11px] font-print text-graphite-muted dark:text-paper/40">
             % average
           </div>
         </div>
@@ -312,7 +312,7 @@ export function TopicPlot({ topics = [] }) {
   return (
     <section className="min-w-0 border border-rule bg-surface-light px-4 pb-4 pt-3.5 dark:border-rule-dark dark:bg-surface-dark sm:px-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-[10px] font-semibold uppercase tracking-[0.18em] text-graphite dark:text-paper">
+        <h2 className="text-[12px] font-print text-graphite dark:text-paper">
           Topic map
         </h2>
         <div className="flex flex-wrap gap-1">
@@ -322,7 +322,7 @@ export function TopicPlot({ topics = [] }) {
               type="button"
               onClick={() => setFilter(chip.key)}
               aria-pressed={filter === chip.key}
-              className={`tap rounded-full border px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors duration-200 ${
+              className={`tap rounded-full border px-2.5 py-1 text-[12px] font-print transition-colors duration-200 ${
                 filter === chip.key
                   ? 'border-graphite bg-graphite text-paper dark:border-paper dark:bg-paper dark:text-graphite'
                   : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
@@ -468,7 +468,7 @@ export function TopicPlot({ topics = [] }) {
         </div>
       </div>
 
-      <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pl-8 text-[9px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/40">
+      <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pl-8 text-[11px] font-print text-graphite-muted dark:text-paper/40">
         <span>Weakest → strongest</span>
         <span className="normal-case tracking-normal">
           {topics.length ? `${topics.length} topics` : ''}

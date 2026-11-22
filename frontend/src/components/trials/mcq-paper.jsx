@@ -151,7 +151,7 @@ export default function McqPaper({ trial, paper, questions }) {
   const unanswered = questions.length - answeredCount
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <TrialCover
         trial={trial}
         paper={paper}
@@ -179,17 +179,17 @@ export default function McqPaper({ trial, paper, questions }) {
       >
         <div className="page-container-trial flex h-14 items-center justify-between gap-4">
           <div className="flex min-w-0 items-center gap-4 sm:gap-6">
-            <span className="hidden text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35 sm:inline">
+            <span className="hidden text-[11px] font-print text-graphite-muted dark:text-paper/35 sm:inline">
               {paper.name}
             </span>
-            <span className="whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.08em] text-graphite-muted dark:text-paper/40">
+            <span className="whitespace-nowrap text-[12px] font-print text-graphite-muted dark:text-paper/40">
               Answered{' '}
               <b className="ml-0.5 text-[12px] tabular-nums text-graphite dark:text-paper/80">
                 {answeredCount}
               </b>
               /{questions.length}
             </span>
-            <span className="hidden items-center gap-1.5 text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/30 lg:inline-flex">
+            <span className="hidden items-center gap-1.5 text-[11px] font-print text-graphite-muted dark:text-paper/30 lg:inline-flex">
               <span
                 className={`h-1.5 w-1.5 ${
                   finished ? 'bg-emerald-500' : 'bg-school dark:bg-school-light'
@@ -209,7 +209,7 @@ export default function McqPaper({ trial, paper, questions }) {
                 </span>
               </span>
             ) : (
-              <span className="hidden text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/30 sm:inline">
+              <span className="hidden text-[11px] font-print text-graphite-muted dark:text-paper/30 sm:inline">
                 Unmarked
               </span>
             )}
@@ -217,7 +217,7 @@ export default function McqPaper({ trial, paper, questions }) {
               <button
                 type="button"
                 onClick={restart}
-                className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[11px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
               >
                 Retake
               </button>
@@ -225,7 +225,7 @@ export default function McqPaper({ trial, paper, questions }) {
               <button
                 type="button"
                 onClick={requestFinish}
-                className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[9px] font-semibold uppercase tracking-[0.12em] text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[11px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
               >
                 Finish paper
               </button>
@@ -259,7 +259,7 @@ export default function McqPaper({ trial, paper, questions }) {
               <div className="flex items-center gap-2">
                 <SectionLabel>Paper 1 marked</SectionLabel>
               </div>
-              <div className="flex items-center gap-4 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40">
+              <div className="flex items-center gap-4 text-[12px] font-print text-graphite-muted dark:text-paper/40">
                 <span>
                   {correctCount} / {questions.length} correct
                 </span>
@@ -286,7 +286,7 @@ export default function McqPaper({ trial, paper, questions }) {
             <div className="mt-6">
               <Link
                 to={`/trials/${trial.id}`}
-                className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
+                className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
               >
                 <ArrowLeft className="h-3 w-3" aria-hidden="true" />
                 Trial overview
@@ -301,14 +301,14 @@ export default function McqPaper({ trial, paper, questions }) {
             >
               <div className="flex items-start justify-between gap-3 border-b border-rule card-region py-4 dark:border-rule-dark">
                 <div>
-                  <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/35">
+                  <div className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
                     Question {String(index + 1).padStart(2, '0')} / {questions.length}
                   </div>
-                  <div className="mt-1 text-[10px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/30">
+                  <div className="mt-1 text-[12px] font-print text-graphite-muted dark:text-paper/30">
                     Choose one answer
                   </div>
                 </div>
-                <span className="shrink-0 border border-rule px-2 py-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:border-rule-dark dark:text-paper/40">
+                <span className="shrink-0 border border-rule px-2 py-1 text-[11px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/40">
                   1 mark
                 </span>
               </div>
@@ -362,13 +362,13 @@ export default function McqPaper({ trial, paper, questions }) {
                   type="button"
                   onClick={() => setIndex((current) => Math.max(0, current - 1))}
                   disabled={index === 0}
-                  className="tap inline-flex h-9 items-center gap-1.5 border border-rule px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-not-allowed disabled:opacity-35 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
+                  className="tap inline-flex h-9 items-center gap-1.5 border border-rule px-3 text-[12px] font-print text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-not-allowed disabled:opacity-35 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
                 >
                   <ArrowLeft className="h-3 w-3" aria-hidden="true" />
                   Previous
                 </button>
 
-                <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/35">
+                <span className="text-[12px] font-print text-graphite-muted dark:text-paper/35">
                   {answers[index] != null ? 'Answered' : 'Not answered'}
                 </span>
 
@@ -376,7 +376,7 @@ export default function McqPaper({ trial, paper, questions }) {
                   type="button"
                   onClick={() => setIndex((current) => Math.min(questions.length - 1, current + 1))}
                   disabled={index === questions.length - 1}
-                  className="tap inline-flex h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-paper transition-colors hover:border-school hover:bg-school disabled:cursor-not-allowed disabled:border-rule disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-40 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light dark:disabled:border-rule-dark dark:disabled:bg-transparent dark:disabled:text-paper/30"
+                  className="tap inline-flex h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:cursor-not-allowed disabled:border-rule disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-40 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light dark:disabled:border-rule-dark dark:disabled:bg-transparent dark:disabled:text-paper/30"
                 >
                   Next
                   <ArrowRight className="h-3 w-3" aria-hidden="true" />
@@ -386,7 +386,7 @@ export default function McqPaper({ trial, paper, questions }) {
 
             <aside className="lg:sticky lg:top-24">
               <details className="border border-rule bg-surface-light card-inset dark:border-rule-dark dark:bg-surface-dark lg:hidden">
-                <summary className="flex cursor-pointer items-center justify-between gap-3 text-[10px] font-semibold uppercase tracking-[0.12em] text-graphite dark:text-paper">
+                <summary className="flex cursor-pointer items-center justify-between gap-3 text-[12px] font-print text-graphite dark:text-paper">
                   <span>Answer sheet</span>
                   <span className="text-graphite-muted dark:text-paper/40">
                     {answeredCount} / {questions.length}
@@ -407,7 +407,7 @@ export default function McqPaper({ trial, paper, questions }) {
                 <div className="mt-3">
                   <SheetGrid questions={questions} answers={answers} index={index} onJump={jump} />
                 </div>
-                <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-[9px] uppercase tracking-[0.08em] text-graphite-muted dark:text-paper/35">
+                <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-[11px] font-print text-graphite-muted dark:text-paper/35">
                   <span className="inline-flex items-center gap-1">
                     <span className="h-2 w-2 bg-graphite dark:bg-paper/60" aria-hidden="true" />
                     Answered

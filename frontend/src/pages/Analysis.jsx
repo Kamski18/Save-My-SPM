@@ -6,6 +6,7 @@ import { useAccount } from '../lib/account'
 import { summariseAttempts, MIN_ATTEMPTS } from '../lib/scoring'
 import SectionLabel from '../components/ui/section-label'
 import NotConfigured from '../components/ui/not-configured'
+import { PageDoodles } from '../components/ui/doodles'
 import { AccuracyGauge, TopicPlot } from '../components/ui/analysis-charts'
 
 const COPY = {
@@ -54,9 +55,10 @@ export default function Analysis() {
 
   if (ready && !user) {
     return (
-      <div className="page-in bg-paper dark:bg-paper-dark">
+      <div className="page-in">
         <header className="border-b border-rule dark:border-rule-dark">
-          <div className="page-container page-pad-hero">
+          <div className="page-container page-pad-hero relative">
+            <PageDoodles />
             <SectionLabel>{COPY.overline}</SectionLabel>
             <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
               {COPY.title}
@@ -92,9 +94,10 @@ export default function Analysis() {
   }
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <header className="border-b border-rule dark:border-rule-dark">
-        <div className="page-container page-pad-hero">
+        <div className="page-container page-pad-hero relative">
+          <PageDoodles />
           <SectionLabel>{COPY.overline}</SectionLabel>
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
             {COPY.title}
@@ -134,7 +137,7 @@ export default function Analysis() {
                     { label: COPY.tracked, value: summary.tracked },
                   ].map((stat) => (
                     <div key={stat.label} className="flex items-baseline justify-between gap-3 py-2.5">
-                      <dt className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+                      <dt className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
                         {stat.label}
                       </dt>
                       <dd className="font-serif text-xl leading-none text-graphite tabular-nums dark:text-paper">

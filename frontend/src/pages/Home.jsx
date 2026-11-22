@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 import SectionLabel from '../components/ui/section-label'
+import { PageDoodles } from '../components/ui/doodles'
 import FormTabs from '../components/FormTabs'
 import SubjectCard from '../components/SubjectCard'
 import Reveal from '../components/ui/reveal'
@@ -44,12 +45,13 @@ export default function Home() {
     .join(', ')
 
   return (
-    <div className="page-in bg-paper dark:bg-paper-dark">
+    <div className="page-in">
       <section
         aria-labelledby="subjects-heading"
         className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark"
       >
-        <div className="page-container page-pad-hero">
+        <div className="page-container page-pad-hero relative">
+          <PageDoodles />
           <SectionLabel>{COPY.overline}</SectionLabel>
           <div className="mt-4 grid gap-5 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-12">
             <h1
@@ -64,7 +66,7 @@ export default function Home() {
           </div>
 
           <div className="mt-8 flex flex-col gap-5 border-t border-rule pt-5 dark:border-rule-dark sm:flex-row sm:items-end sm:justify-between">
-            <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/45">
+            <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2 text-[13px] font-print text-graphite-muted dark:text-paper/45">
               <span>
                 {formSubjects.length} {subjectWord}
               </span>
@@ -79,7 +81,7 @@ export default function Home() {
             </div>
 
             <div className="flex shrink-0 flex-col gap-2">
-              <span className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+              <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
                 {COPY.chooseForm}
               </span>
               <FormTabs active={form} onSelect={setForm} />
@@ -96,7 +98,7 @@ export default function Home() {
               {formLabel(form, 'en')}
             </h2>
           </div>
-          <span className="text-[11px] font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/45">
+          <span className="text-[13px] font-print text-graphite-muted dark:text-paper/45">
             {formSubjects.length} {subjectWord}
           </span>
         </div>
@@ -122,7 +124,7 @@ export default function Home() {
 
         {comingSoon.length > 0 && (
           <div className="mt-8 border-t border-rule pt-4 dark:border-rule-dark">
-            <div className="text-[9px] font-semibold uppercase tracking-[0.16em] text-graphite-muted dark:text-paper/40">
+            <div className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
               {COPY.comingSoon}
             </div>
             <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1.5 text-[12px] font-medium text-graphite-muted dark:text-paper/45">
@@ -148,7 +150,7 @@ export default function Home() {
             </p>
           </div>
           <div className="flex items-center justify-between gap-4 border-t border-rule pt-3 dark:border-rule-dark sm:flex-col sm:items-end sm:border-t-0 sm:pt-0">
-            <span className="text-[9px] font-semibold uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/40">
+            <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
               2 papers · 140 marks
             </span>
             <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-graphite transition-colors group-hover:text-school dark:text-paper/75 dark:group-hover:text-school-light">

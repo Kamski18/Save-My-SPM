@@ -94,14 +94,14 @@ export default function FinishDialog({
             type="button"
             onClick={onCancel}
             data-autofocus
-            className="tap inline-flex h-9 items-center border border-rule px-3 text-[10px] font-semibold uppercase tracking-[0.1em] text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/55 dark:hover:border-paper/30 dark:hover:text-paper"
+            className="tap inline-flex h-9 items-center border border-rule px-3 text-[12px] font-print text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/55 dark:hover:border-paper/30 dark:hover:text-paper"
           >
             {cancelLabel}
           </button>
           <button
             type="button"
             onClick={onConfirm}
-            className={`tap inline-flex h-9 items-center border px-4 text-[10px] font-semibold uppercase tracking-[0.1em] transition-colors ${
+            className={`tap inline-flex h-9 items-center border px-4 text-[12px] font-print transition-colors ${
               tone === 'danger'
                 ? 'border-red-600 bg-red-600 text-white hover:border-red-700 hover:bg-red-700'
                 : 'border-graphite bg-graphite text-paper hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light'
