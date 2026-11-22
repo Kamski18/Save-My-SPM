@@ -1,5 +1,19 @@
-import { useEffect, useState } from 'react'
-import { CalendarDays, GraduationCap, Minus, Pause, Play, Plus, RotateCcw, Timer } from 'lucide-react'
+import { useEffect, useRef, useState } from 'react'
+import {
+  CalendarPlus,
+  CalendarDays,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  GraduationCap,
+  Minus,
+  Pause,
+  Play,
+  Plus,
+  RotateCcw,
+  Timer,
+  X,
+} from 'lucide-react'
 import SectionLabel from '../components/ui/section-label'
 import { PageDoodles } from '../components/ui/doodles'
 
@@ -14,6 +28,8 @@ const COPY = {
   timerLead: 'One block of focus, then a short break. Repeat until the chapter is done.',
   countdownTitle: 'Exam countdown',
   countdownLead: 'Set the first paper date and keep the number where you can see it.',
+  plannerTitle: 'Study planner',
+  plannerLead: 'Put a task on a day, give it a colour, tick it off when it is done. Arrow keys move around the month.',
   pngTitle: 'PNG calculator',
   pngLead: 'Pick a grade for each subject to see your Purata Nilai Gred — the average SPM reports.',
   storedNote: 'Saved in this browser only. Clearing site data resets it.',
@@ -47,6 +63,23 @@ const MAX_SUBJECTS = 12
 
 const TIMER_KEY = 'sms-pomodoro'
 const EXAM_KEY = 'sms-exam-date'
+const PLANNER_KEY = 'sms-planner'
+
+const WEEKDAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+
+// One colour per kind of task. The class names are spelled out in full so
+// Tailwind keeps them in the build.
+const PLANNER_COLOURS = [
+  { id: 'red', label: 'Red', dot: 'bg-doodle-red', border: 'border-doodle-red', soft: 'bg-doodle-red/20', text: 'text-doodle-red' },
+  { id: 'orange', label: 'Orange', dot: 'bg-doodle-orange', border: 'border-doodle-orange', soft: 'bg-doodle-orange/20', text: 'text-doodle-orange' },
+  { id: 'green', label: 'Green', dot: 'bg-doodle-green', border: 'border-doodle-green', soft: 'bg-doodle-green/20', text: 'text-doodle-green' },
+  { id: 'blue', label: 'Blue', dot: 'bg-doodle-blue', border: 'border-doodle-blue', soft: 'bg-doodle-blue/20', text: 'text-doodle-blue' },
+  { id: 'purple', label: 'Purple', dot: 'bg-doodle-purple', border: 'border-doodle-purple', soft: 'bg-doodle-purple/20', text: 'text-doodle-purple' },
+]
+
+function colourOf(id) {
+  return PLANNER_COLOURS.find((item) => item.id === id) ?? PLANNER_COLOURS[0]
+}
 
 function readStored(key, fallback) {
   try {
@@ -311,6 +344,301 @@ function ExamCountdown() {
   )
 }
 
+function dayKey(date) {
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`
+}
+
+function Planner() {
+  const today = new Date()
+  const [cursor, setCursor] = useState(() => new Date(today.getFullYear(), today.getMonth(), 1))
+  const [selected, setSelected] = useState(() => dayKey(today))
+  const [tasks, setTasks] = useState(() => readStored(PLANNER_KEY, {}))
+  const [draft, setDraft] = useState('')
+  const [colour, setColour] = useState('red')
+  const gridRef = useRef(null)
+  const moveFocus = useRef(false)
+
+  // Arrow keys walk the month (left/right by a day, up/down by a week), rolling
+  // into the next or previous month when they cross the edge.
+  useEffect(() => {
+    if (!moveFocus.current) return
+    moveFocus.current = false
+    gridRef.current?.querySelector(`[data-day="${selected}"]`)?.focus()
+  }, [selected, cursor])
+
+  function onGridKeyDown(event) {
+    const step = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[event.key]
+    if (!step) return
+    event.preventDefault()
+    const current = new Date(`${selected}T00:00:00`)
+    const next = new Date(current.getFullYear(), current.getMonth(), current.getDate() + step)
+    moveFocus.current = true
+    setSelected(dayKey(next))
+    if (next.getMonth() !== cursor.getMonth() || next.getFullYear() !== cursor.getFullYear()) {
+      setCursor(new Date(next.getFullYear(), next.getMonth(), 1))
+    }
+  }
+
+  function save(next) {
+    setTasks(next)
+    writeStored(PLANNER_KEY, next)
+  }
+
+  // Move the cursor a month at a time and carry the chosen day with it, so the
+  // task panel never talks about a day that is off screen.
+  function shiftMonth(step) {
+    const next = new Date(cursor.getFullYear(), cursor.getMonth() + step, 1)
+    const daysInNext = new Date(next.getFullYear(), next.getMonth() + 1, 0).getDate()
+    const current = new Date(`${selected}T00:00:00`)
+    const sameMonth =
+      current.getFullYear() === next.getFullYear() && current.getMonth() === next.getMonth()
+    setCursor(next)
+    if (!sameMonth) {
+      setSelected(dayKey(new Date(next.getFullYear(), next.getMonth(), Math.min(current.getDate(), daysInNext))))
+    }
+  }
+
+  function addTask(event) {
+    event.preventDefault()
+    const text = draft.trim()
+    if (!text) return
+    const list = tasks[selected] ?? []
+    save({
+      ...tasks,
+      [selected]: [...list, { id: `${Date.now()}-${list.length}`, text, done: false, colour }],
+    })
+    setDraft('')
+  }
+
+  function toggleTask(id) {
+    const list = (tasks[selected] ?? []).map((task) =>
+      task.id === id ? { ...task, done: !task.done } : task,
+    )
+    save({ ...tasks, [selected]: list })
+  }
+
+  function removeTask(id) {
+    const list = (tasks[selected] ?? []).filter((task) => task.id !== id)
+    save({ ...tasks, [selected]: list })
+  }
+
+  const year = cursor.getFullYear()
+  const month = cursor.getMonth()
+  const startOffset = (new Date(year, month, 1).getDay() + 6) % 7
+  const dayCount = new Date(year, month + 1, 0).getDate()
+  const monthLabel = cursor.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })
+  const todayIso = dayKey(today)
+  const selectedDate = new Date(`${selected}T00:00:00`)
+  const selectedLabel = selectedDate.toLocaleDateString('en-GB', {
+    weekday: 'long',
+    day: 'numeric',
+    month: 'long',
+  })
+  const dayTasks = tasks[selected] ?? []
+
+  return (
+    <section className="rounded-[18px] border-2 border-graphite bg-paper p-6 shadow-note dark:border-paper/25 dark:bg-surface-dark lg:p-8">
+      <div className="flex items-start gap-3">
+        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border-2 border-graphite bg-highlight-blue text-graphite dark:border-paper/25">
+          <CalendarPlus className="h-4 w-4" aria-hidden="true" />
+        </span>
+        <div>
+          <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
+            {COPY.plannerTitle}
+          </h2>
+          <p className="mt-2 text-sm leading-6 text-graphite-soft dark:text-paper/60">{COPY.plannerLead}</p>
+        </div>
+      </div>
+
+      <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+        <div>
+          <div className="flex items-center justify-between gap-2">
+            <button
+              type="button"
+              onClick={() => shiftMonth(-1)}
+              aria-label="Previous month"
+              className="tap grid h-9 w-9 place-items-center rounded-lg border-2 border-graphite/30 text-graphite transition-colors hover:border-graphite hover:bg-highlight-yellow/40 dark:border-paper/20 dark:text-paper"
+            >
+              <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+            </button>
+            <span className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
+              {monthLabel}
+            </span>
+            <button
+              type="button"
+              onClick={() => shiftMonth(1)}
+              aria-label="Next month"
+              className="tap grid h-9 w-9 place-items-center rounded-lg border-2 border-graphite/30 text-graphite transition-colors hover:border-graphite hover:bg-highlight-yellow/40 dark:border-paper/20 dark:text-paper"
+            >
+              <ChevronRight className="h-4 w-4" aria-hidden="true" />
+            </button>
+          </div>
+
+          <div
+            ref={gridRef}
+            role="group"
+            aria-label={`${monthLabel} calendar`}
+            onKeyDown={onGridKeyDown}
+            className="mt-3 grid grid-cols-7 gap-1"
+          >
+            {WEEKDAYS.map((day) => (
+              <div
+                key={day}
+                className="pb-1 text-center font-print text-[11px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40"
+              >
+                {day}
+              </div>
+            ))}
+            {Array.from({ length: startOffset }).map((_, index) => (
+              <div key={`lead-${index}`} className="h-11 sm:h-14" aria-hidden="true" />
+            ))}
+            {Array.from({ length: dayCount }).map((_, index) => {
+              const day = index + 1
+              const key = dayKey(new Date(year, month, day))
+              const count = (tasks[key] ?? []).length
+              const dayColours = [...new Set((tasks[key] ?? []).map((task) => task.colour ?? 'red'))].slice(0, 3)
+              const isSelected = key === selected
+              const isToday = key === todayIso
+              return (
+                <button
+                  key={key}
+                  type="button"
+                  data-day={key}
+                  tabIndex={isSelected ? 0 : -1}
+                  onClick={() => setSelected(key)}
+                  aria-pressed={isSelected}
+                  aria-label={`${day} ${monthLabel}${count ? `, ${count} task${count === 1 ? '' : 's'}` : ''}`}
+                  className={[
+                    'tap relative grid h-11 place-items-center rounded-lg border-2 font-print text-[15px] leading-none transition-colors sm:h-14',
+                    isSelected
+                      ? 'border-graphite bg-highlight-yellow text-graphite dark:border-paper/60'
+                      : 'border-transparent text-graphite/80 hover:border-graphite/25 hover:bg-highlight-yellow/25 dark:text-paper/70',
+                    !isSelected && isToday ? 'border-dashed border-graphite/40' : '',
+                  ].join(' ')}
+                >
+                  {day}
+                  {dayColours.length > 0 && (
+                    <span aria-hidden="true" className="absolute bottom-1.5 flex gap-0.5">
+                      {dayColours.map((id) => (
+                        <span key={id} className={`h-1.5 w-1.5 rounded-full ${colourOf(id).dot}`} />
+                      ))}
+                    </span>
+                  )}
+                </button>
+              )
+            })}
+          </div>
+
+          <button
+            type="button"
+            onClick={() => {
+              const now = new Date()
+              setCursor(new Date(now.getFullYear(), now.getMonth(), 1))
+              setSelected(dayKey(now))
+            }}
+            className="tap mt-3 inline-flex h-8 items-center rounded-lg px-2 font-print text-[14px] text-graphite-muted underline decoration-graphite/30 underline-offset-4 transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
+          >
+            Jump to today
+          </button>
+        </div>
+
+        <div className="flex flex-col">
+          <h3 className="font-print text-[13px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+            {selectedLabel}
+          </h3>
+
+          <form onSubmit={addTask} className="mt-2 flex gap-2">
+            <input
+              value={draft}
+              onChange={(event) => setDraft(event.target.value)}
+              placeholder="What are you doing?"
+              aria-label="New task"
+              maxLength={120}
+              className="h-10 w-full min-w-0 rounded-lg border-2 border-graphite bg-paper px-3 font-print text-[15px] text-graphite placeholder:text-graphite/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-school dark:border-paper/25 dark:bg-transparent dark:text-paper dark:placeholder:text-paper/35"
+            />
+            <button
+              type="submit"
+              aria-label="Add task"
+              className="tap grid h-10 w-10 shrink-0 place-items-center rounded-lg border-2 border-graphite bg-highlight-yellow text-graphite transition-transform hover:-translate-y-0.5 dark:border-paper/25"
+            >
+              <Plus className="h-4 w-4" aria-hidden="true" />
+            </button>
+          </form>
+
+          <div className="mt-2 flex items-center gap-1.5" role="group" aria-label="Task colour">
+            {PLANNER_COLOURS.map((item) => (
+              <button
+                key={item.id}
+                type="button"
+                onClick={() => setColour(item.id)}
+                aria-pressed={colour === item.id}
+                aria-label={`${item.label} tasks`}
+                className={[
+                  'tap grid h-7 w-7 place-items-center rounded-full border-2 transition-colors',
+                  colour === item.id
+                    ? 'border-graphite dark:border-paper/70'
+                    : 'border-transparent hover:border-graphite/30',
+                ].join(' ')}
+              >
+                <span className={`h-4 w-4 rounded-full ${item.dot}`} aria-hidden="true" />
+              </button>
+            ))}
+            <span className="ml-1 font-print text-[12px] text-graphite-muted dark:text-paper/40">
+              colour
+            </span>
+          </div>
+
+          {dayTasks.length === 0 ? (
+            <p className="mt-4 text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
+              Nothing planned. Two chapters and a practice set is a good day.
+            </p>
+          ) : (
+            <ul className="mt-3 grid gap-1.5">
+              {dayTasks.map((task) => (
+                <li key={task.id} className="flex items-start gap-2">
+                  <button
+                    type="button"
+                    onClick={() => toggleTask(task.id)}
+                    aria-pressed={task.done}
+                    aria-label={task.done ? 'Mark as not done' : 'Mark as done'}
+                    className={[
+                      'tap mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-md border-2 transition-colors',
+                      colourOf(task.colour).border,
+                      task.done
+                        ? `${colourOf(task.colour).soft} ${colourOf(task.colour).text}`
+                        : 'text-transparent hover:opacity-70',
+                    ].join(' ')}
+                  >
+                    <Check className="h-3 w-3" aria-hidden="true" />
+                  </button>
+                  <span
+                    className={[
+                      'min-w-0 flex-1 break-words font-print text-[15px] leading-6',
+                      task.done
+                        ? 'text-graphite/45 line-through dark:text-paper/35'
+                        : 'text-graphite dark:text-paper',
+                    ].join(' ')}
+                  >
+                    {task.text}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => removeTask(task.id)}
+                    aria-label={`Delete ${task.text}`}
+                    className="tap mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-md text-graphite-muted transition-colors hover:text-doodle-red dark:text-paper/40"
+                  >
+                    <X className="h-3.5 w-3.5" aria-hidden="true" />
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function PngCalculator() {
   const [grades, setGrades] = useState(DEFAULT_GRADES)
 
@@ -417,6 +745,7 @@ export default function Tools() {
             <ExamCountdown />
             <PngCalculator />
           </div>
+          <Planner />
         </div>
       </div>
     </div>

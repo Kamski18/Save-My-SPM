@@ -1,5 +1,9 @@
 import { Link } from 'react-router-dom'
+import { Send } from 'lucide-react'
 import { t } from '../lib/i18n'
+
+// Paste the group's invite link here — the footer has no other Telegram URL.
+const TELEGRAM_INVITE = 'https://t.me/'
 
 export default function Footer() {
   return (
@@ -63,6 +67,15 @@ export default function Footer() {
           <p className="mt-4 break-words text-sm leading-7 text-graphite/70 dark:text-white/50">
             {t('en', 'contributeBody')}
           </p>
+          <a
+            href={TELEGRAM_INVITE}
+            target="_blank"
+            rel="noreferrer"
+            className="tap mt-4 inline-flex h-10 items-center gap-2 rounded-lg border-2 border-graphite bg-highlight-blue px-4 font-print text-[15px] leading-none text-graphite transition-transform hover:-translate-y-0.5 dark:border-paper/25"
+          >
+            <Send className="h-4 w-4" aria-hidden="true" />
+            Join the group
+          </a>
         </div>
       </div>
 

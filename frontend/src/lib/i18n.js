@@ -29,8 +29,9 @@ export const T = {
   aboutTitle: 'About Save My SPM',
   aboutBody:
     'Save My SPM is an SPM notes project. Every chapter follows the KSSM syllabus.',
-  contributeTitle: 'Spotted a mistake?',
-  contributeBody: 'Email corrections or suggestions to addinzafran1505@gmail.com.',
+  contributeTitle: 'Join our Telegram group',
+  contributeBody:
+    'Paper drops, corrections and study chatter, straight from us. Spot a mistake? Tell us there.',
   noResults: 'No matches',
   searching: 'Searching…',
   home: 'Home',
