@@ -2,8 +2,8 @@ import { Link } from 'react-router-dom'
 import { Send } from 'lucide-react'
 import { t } from '../lib/i18n'
 
-// Paste the group's invite link here — the footer has no other Telegram URL.
-const TELEGRAM_INVITE = 'https://t.me/'
+// The official group invite. The footer has no other Telegram URL.
+const TELEGRAM_INVITE = 'https://t.me/+gNiqcFtfTxAxMmQ1'
 
 export default function Footer() {
   return (
