@@ -447,7 +447,10 @@ export default function Account() {
                           {COPY.photoHint}
                         </p>
                       </div>
-                      <div className="flex flex-wrap items-center gap-2">
+                      {/* Full-width row on a phone; the buttons sat beside the
+                          name on small screens and squeezed the photo hint down
+                          to three words a line. */}
+                      <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
                         <input
                           ref={photoInput}
                           type="file"
