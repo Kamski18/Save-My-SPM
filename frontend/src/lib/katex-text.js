@@ -26,7 +26,11 @@ export async function renderMathInText(text) {
   if (!pattern.test(text)) return escapeUserHtml(text)
   pattern.lastIndex = 0
 
-  engine = engine || (await import('katex')).default
+  if (!engine) {
+    engine = (await import('katex')).default
+    // Uploaded notes can use mhchem's \ce{} for chemistry, like the built ones.
+    await import('katex/dist/contrib/mhchem.mjs')
+  }
 
   let out = ''
   let last = 0
@@ -34,8 +38,9 @@ export async function renderMathInText(text) {
   while (match) {
     out += escapeUserHtml(text.slice(last, match.index))
     try {
-      out += engine
-        .renderToString(match[1] ?? match[2], {
+      const source = match[1] ?? match[2]
+      const rendered = engine
+        .renderToString(source, {
           displayMode: Boolean(match[1]),
           throwOnError: false,
           strict: false,
@@ -46,6 +51,8 @@ export async function renderMathInText(text) {
         // emphasis unless they arrive as an entity.
         .replace(/\s*\n\s*/g, ' ')
         .replace(/_/g, '&#95;')
+      // Long formulas scroll on a phone, same as the built notes.
+      out += !match[1] && source.length >= 30 ? `<span class="math-scroll">${rendered}</span>` : rendered
     } catch {
       out += escapeUserHtml(match[0])
     }

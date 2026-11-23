@@ -12,7 +12,7 @@ import { CATALOG } from 'virtual:content-catalog'
 const COPY = {
   overline: 'Subject index',
   title: 'Subjects by form.',
-  lead: 'Every chapter has notes, practice questions and flashcards. Choose a form to begin.',
+  lead: 'Every chapter comes with questions and flashcards attached. Pick a form to start.',
   chooseForm: 'Form',
   subject: 'subject',
   subjects: 'subjects',

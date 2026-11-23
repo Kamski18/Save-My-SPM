@@ -76,7 +76,11 @@ export function renderNoteMath(source) {
       .replace(/_/g, '&#95;')
     let start = node.position.start.offset
     const end = node.position.end.offset
-    let replacement = html
+    // A long formula is one unbreakable box, so on a phone it used to be cut
+    // off at the right edge and the end of the equation was simply missing. Give
+    // the long ones their own scroll box instead; the prose keeps its place.
+    let replacement =
+      node.type !== 'math' && node.value.length >= 30 ? `<span class="math-scroll">${html}</span>` : html
     if (node.type === 'math') {
       // Re-add the leading blank line, but never consume the whitespace that
       // follows: consuming it pulls the next block (heading, table or fence)

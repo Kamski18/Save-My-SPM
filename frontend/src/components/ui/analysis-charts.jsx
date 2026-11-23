@@ -427,7 +427,7 @@ export function TopicPlot({ topics = [] }) {
           {/* The detail, where the pointer is: a card on the nearest dot, like a
               chart tooltip with intersect:false. It only moves when the reading
               changes, so the left/top transition is a slide from one dot to the
-              next rather than a chase — which is why it never lags the cursor.
+              next rather than a chase, which is why it never lags the cursor.
               Slower than the dot's own hover so the slide reads as travel. */}
           {activePoint && (
             <div
@@ -462,7 +462,7 @@ export function TopicPlot({ topics = [] }) {
 
           {!topics.length && (
             <p className="absolute inset-0 grid place-items-center px-6 text-center text-[12px] text-graphite-muted dark:text-paper/45">
-              Nothing plotted yet — finish a practice set and it appears here.
+              Nothing plotted yet. Finish a practice set and it appears here.
             </p>
           )}
         </div>

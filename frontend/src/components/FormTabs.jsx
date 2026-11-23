@@ -66,12 +66,12 @@ export default function FormTabs({
               type="button"
               disabled={disabled}
               title={
-                disabled ? `${form.label} — ${t('en', 'comingSoon')}` : form.label
+                disabled ? `${form.label} (${t('en', 'comingSoon')})` : form.label
               }
               onClick={!disabled && onSelect && !isActive ? () => onSelect(form.id) : undefined}
               data-testid={`form-tab-${form.id}`}
               aria-label={
-                disabled ? `${form.label} — ${t('en', 'comingSoon')}` : form.label
+                disabled ? `${form.label} (${t('en', 'comingSoon')})` : form.label
               }
               aria-pressed={isActive}
               className={shell}

@@ -230,7 +230,7 @@ export async function updateUsername(value) {
 }
 
 const AVATAR_SETUP =
-  'Profile photos are not set up on this project yet — run the newest SQL in supabase/schema.sql.'
+  'Profile photos are not set up on this project yet. Run the newest SQL in supabase/schema.sql.'
 
 // The freshly uploaded file is named with a timestamp so every change gets a
 // new URL; a cached copy of the previous photo can then never be shown.
@@ -384,12 +384,12 @@ export async function createChallenge({
   if (error) {
     // 42703 / PGRST204: the 2026-11 columns have not been added yet.
     if (error.code === '42703' || error.code === 'PGRST204') {
-      throw new Error('The challenges table is missing its new columns — run the SQL at the end of supabase/schema.sql.')
+      throw new Error('The challenges table is missing its new columns. Run the SQL at the end of supabase/schema.sql.')
     }
     // 42501 is the row-level security refusal; the only insert condition this
     // call does not already meet is the daily allowance.
     if (error.code === '42501') {
-      throw new Error('That is today’s challenge limit — try again tomorrow.')
+      throw new Error('That is today’s challenge limit. Try again tomorrow.')
     }
     throw new Error(error.message)
   }

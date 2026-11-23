@@ -12,12 +12,12 @@ import { AccuracyGauge, TopicPlot } from '../components/ui/analysis-charts'
 const COPY = {
   overline: 'Strength & weakness',
   title: 'Where the marks come from, and where they go.',
-  lead: `Every finished practice set and trial paper is scored by topic, and only your latest run of each set counts — practise again and the score moves. A topic needs ${MIN_ATTEMPTS} answered questions before it counts, so one lucky guess cannot relabel it.`,
+  lead: `Every finished practice set and trial paper is scored by topic, and only your latest run of each set counts, so practising again moves the score. A topic needs ${MIN_ATTEMPTS} answered questions before it counts, which stops one lucky guess relabelling it.`,
   answered: 'Questions answered',
   tracked: 'Topics tracked',
   emptyTitle: 'No data yet.',
   emptyLead:
-    'Finish a practice set while signed in — chapter practice, topic quizzes and trial Paper 1 all count. The analysis builds itself from there.',
+    'Finish a practice set while signed in. Chapter practice, topic quizzes and trial Paper 1 all count. The analysis builds itself from there.',
   signIn: 'Sign in',
   browse: 'Start practising',
 }

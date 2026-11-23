@@ -2,7 +2,7 @@
 // before any request. Kept apart from friends.js so they can be tested without
 // a Supabase client.
 export const FRIEND_SETUP =
-  'Friends are not set up on this project yet — run the newest SQL in supabase/schema.sql.'
+  'Friends are not set up on this project yet. Run the newest SQL in supabase/schema.sql.'
 
 export function checkFriendName(value) {
   const name = String(value || '').trim().toLowerCase()

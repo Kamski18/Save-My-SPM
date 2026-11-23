@@ -129,8 +129,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
                   onChange={(event) => setByTime(event.target.checked)}
                   className="mt-0.5 h-3.5 w-3.5 accent-school"
                 />
-                <span>
-                  Count time too — a tie on correct answers goes to whoever finished faster
+                <span>                      Count time too, so a tie on correct answers goes to whoever finished faster
                   {seconds != null ? ` (you: ${seconds}s)` : ''}.
                 </span>
               </label>

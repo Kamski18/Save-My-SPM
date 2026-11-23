@@ -206,7 +206,9 @@ export default function ChapterQuestions({
             />
           </div>
 
-          <div className="mt-5 font-serif text-xl leading-snug tracking-[-0.01em] text-graphite dark:text-paper sm:text-[1.35rem]">
+          {/* Question text is read, not sketched: a plain sans reads faster than
+              the handwriting face. */}
+          <div className="mt-5 font-sans text-[1.05rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.15rem]">
             <Markdown>{question.q}</Markdown>
           </div>
 
@@ -287,7 +289,7 @@ export default function ChapterQuestions({
                 >
                   {isCorrect
                     ? t(lang, 'correct')
-                    : `${t(lang, 'wrong')} — ${t(lang, 'correctAnswer')}: ${LETTERS[question.answer]}`}
+                    : `${t(lang, 'wrong')}. ${t(lang, 'correctAnswer')}: ${LETTERS[question.answer]}`}
                 </div>
               )}
             </>

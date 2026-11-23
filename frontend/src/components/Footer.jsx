@@ -33,27 +33,27 @@ export default function Footer() {
           </div>
           <ul className="mt-4 space-y-2.5 text-sm text-graphite/70 dark:text-white/55">
             <li>
-              <Link to="/home" className="transition-colors hover:text-graphite dark:hover:text-white">
+              <Link to="/home" className="inline-block py-1 transition-colors hover:text-graphite dark:hover:text-white">
                 {t('en', 'home')}
               </Link>
             </li>
             <li>
-              <Link to="/subject/sejarah" className="transition-colors hover:text-graphite dark:hover:text-white">
+              <Link to="/subject/sejarah" className="inline-block py-1 transition-colors hover:text-graphite dark:hover:text-white">
                 Form 5 History
               </Link>
             </li>
             <li>
-              <Link to="/subject/sejarah-t4" className="transition-colors hover:text-graphite dark:hover:text-white">
+              <Link to="/subject/sejarah-t4" className="inline-block py-1 transition-colors hover:text-graphite dark:hover:text-white">
                 Form 4 History
               </Link>
             </li>
             <li>
-              <Link to="/bookmarks" className="transition-colors hover:text-graphite dark:hover:text-white">
+              <Link to="/bookmarks" className="inline-block py-1 transition-colors hover:text-graphite dark:hover:text-white">
                 {t('en', 'bookmarksTitle')}
               </Link>
             </li>
             <li>
-              <Link to="/trials" className="transition-colors hover:text-graphite dark:hover:text-white">
+              <Link to="/trials" className="inline-block py-1 transition-colors hover:text-graphite dark:hover:text-white">
                 Trial papers
               </Link>
             </li>

@@ -74,7 +74,7 @@ const COPY = {
   methodPasswordHint: 'No email address is stored, so there is nothing to confirm.',
   password: 'Password',
   passwordWhy:
-    'You sign in with Google only. Add a password so losing access to that Google account cannot lock you out — after that you can sign in with your email here instead.',
+    'You sign in with Google only. Add a password so losing access to that Google account cannot lock you out. After that you can sign in with your email here instead.',
   addPassword: 'Add a password',
   newPassword: 'New password',
   confirmPassword: 'Type it again',

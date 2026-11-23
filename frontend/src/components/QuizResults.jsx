@@ -218,7 +218,7 @@ function TargetRow({ setKey, setLabel, score, lang }) {
           </p>
         ) : (
           <p className="mt-1 text-[12px] text-graphite-soft dark:text-paper/60">
-            Drag the ring — six o'clock is half the marks.
+            Drag the ring. Six o'clock is half the marks.
           </p>
         )}
         <p className="mt-1 text-[11px] text-graphite-muted dark:text-paper/40">

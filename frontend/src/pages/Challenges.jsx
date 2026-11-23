@@ -28,7 +28,7 @@ const COPY = {
   submit: 'Submit answers',
   answered: 'answered',
   faster: 'faster',
-  outOfTime: 'Time is up — your answers were submitted.',
+  outOfTime: 'Time is up. Your answers were submitted.',
   limit: 'Limit',
   noLimit: 'No time limit',
 }

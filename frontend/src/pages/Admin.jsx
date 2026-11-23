@@ -16,7 +16,7 @@ const FILTERS = [
   { key: 'rejected', label: 'Rejected' },
 ]
 
-const SETUP = 'The community tables are not in this Supabase project yet — run the SQL at the end of supabase/schema.sql.'
+const SETUP = 'The community tables are not in this Supabase project yet. Run the SQL at the end of supabase/schema.sql.'
 
 const CHIP = {
   pending: 'border-amber-500/40 text-amber-700 dark:border-amber-400/30 dark:text-amber-300',

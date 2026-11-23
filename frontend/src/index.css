@@ -770,22 +770,40 @@ html.dark .prose-spm strong {
   overflow-y: hidden;
 }
 
-/* An inline formula that is wider than a phone screen used to be clipped at the
-   right edge, so the end of the equation was simply missing. Give those their
-   own scroll box instead. Normal formulas still sit in the text flow. */
+/* Inline math at 1.1em can be wider than a phone screen, and a formula cannot
+   wrap without turning into nonsense, so the tail used to be clipped. Set it at
+   body size on small screens instead; the line metrics stay intact and the long
+   equations now fit. */
 @media (max-width: 640px) {
   .prose-spm .katex {
-    display: inline-block;
-    max-width: 100%;
-    overflow-x: auto;
-    overflow-y: hidden;
-    vertical-align: baseline;
+    font-size: 1em;
   }
+
 }
 
 .prose-spm .md-center-text,
 .prose-spm .md-center-box {
   overflow-x: auto;
+}
+
+/* Long inline formulas (see build/note-html.js) scroll inside their own box, so
+   an equation too wide for a phone can still be read to the end while the words
+   around it stay put. Short formulas are untouched and stay in the text flow. */
+.prose-spm .math-scroll {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: baseline;
+}
+
+/* Fade the edge only while the formula really is cut off, so the scroll that
+   hides the rest of the equation is visible as a scroll. */
+@media (max-width: 640px) {
+  .prose-spm .math-scroll.is-cut {
+    mask-image: linear-gradient(to right, #000 calc(100% - 20px), transparent);
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 20px), transparent);
+  }
 }
 
 /* \center and \definition hold display equations in practice, so their math
@@ -1486,6 +1504,127 @@ html.dark .prose-spm .md-center-text {
   transform: translate3d(0, 0, 0);
 }
 
+/* Split headlines (components/ui/split-words.jsx): each word starts low, turned
+   and soft, then settles into the line.
+
+   This deliberately does not clip. A masked rise slices every letter that is
+   halfway across the mask edge, and with a per-word stagger that reads as
+   broken text mid-animation; a short rise plus a blur that resolves to zero
+   gives the same arrival without ever cutting a glyph. */
+.split-mask {
+  display: inline-block;
+  vertical-align: bottom;
+  line-height: inherit;
+}
+
+.split-word {
+  display: inline-block;
+  line-height: inherit;
+  opacity: 0;
+  transform: translate3d(0, 0.58em, 0) rotate(2.5deg);
+  filter: blur(4px);
+}
+
+/* The line goes live when it is observed (or immediately when it starts on
+   screen). Each word carries its own index, so the stagger needs no scripting.
+   The resting values are the ones outside the keyframes and the fill mode only
+   looks backwards, so a landed word drops its blur instead of keeping a
+   `blur(0)` filter on every word for the life of the page. */
+.split[data-live='true'] .split-word {
+  opacity: 1;
+  transform: none;
+  filter: none;
+  animation: split-in 0.9s var(--ease-out) backwards;
+  animation-delay: calc(var(--split-delay, 0s) + var(--i, 0) * var(--split-stagger, 55ms));
+}
+
+@keyframes split-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 0.58em, 0) rotate(2.5deg);
+    filter: blur(4px);
+  }
+}
+
+/* Marker swipe behind an accent phrase, drawn left to right after the words
+   land. Kept in the page's highlighter palette rather than a generic fade. */
+.split-word.is-inked {
+  --split-ink: #ffe98a;
+  background-image: linear-gradient(var(--split-ink) 0 0);
+  background-repeat: no-repeat;
+  background-position: 0 88%;
+  background-size: 0% 52%;
+}
+
+html.dark .split-word.is-inked {
+  --split-ink: #6f6128;
+}
+
+/* The marker wipes across once the word has finished rising. */
+.split[data-live='true'] .split-word.is-inked {
+  background-size: 100% 52%;
+  animation:
+    split-in 0.9s var(--ease-out) backwards,
+    ink-sweep 0.5s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  animation-delay:
+    calc(var(--split-delay, 0s) + var(--i, 0) * var(--split-stagger, 55ms)),
+    calc(var(--split-delay, 0s) + var(--i, 0) * var(--split-stagger, 55ms) + 420ms);
+}
+
+@keyframes ink-sweep {
+  from {
+    background-size: 0% 52%;
+  }
+
+  to {
+    background-size: 100% 52%;
+  }
+}
+
+/* The hero underline draws itself once the headline words have landed. */
+.hero-scratch {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: scratch 0.5s var(--ease-out) 0.85s forwards;
+}
+
+@keyframes scratch {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* The landing is read as a sequence, so its blocks travel a little further as
+   they arrive than the same primitive does on the study pages. */
+.landing .reveal {
+  transform: translate3d(0, 22px, 0);
+}
+
+.landing .reveal-scale {
+  transform: translate3d(0, 16px, 0) scale(0.97);
+}
+
+.landing .reveal.is-visible {
+  transform: translate3d(0, 0, 0);
+}
+
+/* Each tour step swaps its screen into the sticky panel beside it. */
+@keyframes tour-swap {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.tour-swap {
+  animation: tour-swap 0.42s var(--ease-out) backwards;
+}
+
 /* The topic bars on the landing tour fill in once their card is revealed. */
 .score-bar {
   transform: scaleX(0);
@@ -1714,6 +1853,7 @@ html.dark .hero-grid {
 
   .panel-in,
   .swap-in,
+  .tour-swap,
   .page-in,
   .chapter-panel[data-active='true'],
   .note-body-in,
@@ -1731,10 +1871,30 @@ html.dark .hero-grid {
     transition: none !important;
   }
 
-  .reveal {
+  .reveal,
+  .landing .reveal {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+
+  .split-word,
+  .split[data-live='true'] .split-word,
+  .split[data-live='true'] .split-word.is-inked {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    animation: none;
+  }
+
+  .split-word.is-inked,
+  .split[data-live='true'] .split-word.is-inked {
+    background-size: 100% 52%;
+  }
+
+  .hero-scratch {
+    animation: none;
+    stroke-dashoffset: 0;
   }
 
   .score-bar {

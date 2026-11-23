@@ -17,12 +17,12 @@ const Markdown = lazy(() => import('../components/Markdown'))
 
 // PostgREST answers a missing table with its own wording, which reads like a
 // client bug. Say what is actually wrong.
-const SETUP = 'The community tables are not in this Supabase project yet — run the SQL at the end of supabase/schema.sql.'
+const SETUP = 'The community tables are not in this Supabase project yet. Run the SQL at the end of supabase/schema.sql.'
 
 const COPY = {
   overline: 'Community questions',
   title: 'Papers written by readers.',
-  lead: 'Upload a whole set at once — Paper 1 multiple-choice, Paper 2 written, or both in one paper — or send in notes you wrote yourself. Choices are yours to write, so a question is not limited to four options. Every upload is held for approval before it appears here.',
+  lead: 'Upload a whole paper at once (Paper 1 multiple-choice, Paper 2 written, or both) or send in notes you wrote yourself. Choices are yours to write, so a question is not limited to four options. Every upload is held for approval before it appears here.',
   formTitle: 'Upload a paper',
   subject: 'Subject',
   chapter: 'Chapter',
@@ -67,7 +67,7 @@ const COPY = {
   noteTitleLabel: 'Note title',
   noteTitleHint: 'How it appears in the list, e.g. "Quadratics, the short way".',
   noteBody: 'Note',
-  noteBodyHint: 'Markdown and LaTeX allowed — headings, lists, tables and $x^2$ all render.',
+  noteBodyHint: 'Markdown and LaTeX are allowed, so headings, lists, tables and $x^2$ all render.',
   noteSubmit: 'Send note for approval',
   noteSent: 'Sent. The note appears below once approved.',
   notesTitle: 'Notes from readers',

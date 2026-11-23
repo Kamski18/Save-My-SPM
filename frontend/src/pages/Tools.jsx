@@ -23,7 +23,7 @@ import { PageDoodles } from '../components/ui/doodles'
 const COPY = {
   overline: 'Study tools',
   title: 'Tools for the desk.',
-  lead: 'A timer that keeps you honest, a countdown to the big day, and your PNG worked out from the grades you expect. Everything runs in this browser.',
+  lead: 'Keep a timer on the desk, count down to your first paper and work out your PNG from the grades you expect. Everything runs in this browser, nothing needs an account.',
   timerTitle: 'Pomodoro timer',
   timerLead: 'One block of focus, then a short break. Repeat until the chapter is done.',
   countdownTitle: 'Exam countdown',
@@ -31,7 +31,7 @@ const COPY = {
   plannerTitle: 'Study planner',
   plannerLead: 'Put a task on a day, give it a colour, tick it off when it is done. Arrow keys move around the month.',
   pngTitle: 'PNG calculator',
-  pngLead: 'Pick a grade for each subject to see your Purata Nilai Gred — the average SPM reports.',
+  pngLead: 'Pick a grade for each subject to see your Purata Nilai Gred, the average SPM reports.',
   storedNote: 'Saved in this browser only. Clearing site data resets it.',
 }
 
@@ -149,7 +149,7 @@ function Pomodoro() {
       writeStored(TIMER_KEY, next)
       setMode('rest')
       setLeft(preset.rest * 60)
-      setStatus(`Block done — ${done} today. Take ${preset.rest} minutes: stand up and look out a window.`)
+      setStatus(`Block done. ${done} today. Take ${preset.rest} minutes: stand up and look out a window.`)
     } else {
       setMode('focus')
       setLeft(preset.focus * 60)
@@ -324,7 +324,7 @@ function ExamCountdown() {
       {days === null ? (
         <p className="mt-5 text-sm text-graphite-soft dark:text-paper/55">Pick a date to start counting.</p>
       ) : days < 0 ? (
-        <p className="mt-5 text-sm text-graphite-soft dark:text-paper/55">That date has passed — set the next paper.</p>
+        <p className="mt-5 text-sm text-graphite-soft dark:text-paper/55">That date has passed. Set the next paper.</p>
       ) : (
         <div className="mt-5 flex items-end gap-3">
           <span className="font-serif text-[4.2rem] font-bold leading-none tracking-[-0.03em] text-graphite dark:text-paper">
@@ -718,7 +718,7 @@ function PngCalculator() {
       </div>
 
       <p className="mt-3 text-[12px] leading-5 text-graphite-muted dark:text-paper/40">
-        Lower is better — 0.00 is every subject at A+. Only the subjects above are counted.
+        Lower is better: 0.00 is every subject at A+. Only the subjects above are counted.
       </p>
     </section>
   )

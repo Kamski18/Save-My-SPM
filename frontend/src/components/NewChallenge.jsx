@@ -366,11 +366,11 @@ export default function NewChallenge({ onSent }) {
                 </button>
               </span>
             ) : source === 'practice' && !chapters.length ? (
-              `This build has no practice questions for ${subjectName} — pick another subject.`
+              `This build has no practice questions for ${subjectName}. Pick another subject.`
             ) : questions === null ? (
               'Loading questions…'
             ) : source === 'community' && !approved.length ? (
-              'Nothing approved yet — a paper shows up here once it is approved.'
+              'Nothing approved yet. A paper shows up here once it is approved.'
             ) : questions.length ? (
               <>
                 <span className="font-semibold text-graphite dark:text-paper">{questions.length}</span> multiple-choice
@@ -446,7 +446,7 @@ export default function NewChallenge({ onSent }) {
               onChange={(event) => setByTime(event.target.checked)}
               className="mt-0.5 h-3.5 w-3.5 accent-school"
             />
-            <span>Count time too — a tie on correct answers goes to whoever finished faster.</span>
+            <span>Count time too, so a tie on correct answers goes to whoever finished faster.</span>
           </label>
 
           {error && (
