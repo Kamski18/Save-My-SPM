@@ -2,6 +2,16 @@ import { useState } from 'react'
 import { RotateCw } from 'lucide-react'
 import { t } from '../lib/i18n'
 
+// Card text containing $...$ leaves the build as KaTeX HTML (see `quizMath` in
+// vite.config.js), so it has to be injected; rendering it as a text node showed
+// the raw markup and stretched the card to thousands of pixels. Plain text, which
+// can contain symbols like "a < 0", stays a text node.
+const HTML_TAG = /<\/?[a-z][^>]*>/i
+const cardText = (value) =>
+  typeof value === 'string' && HTML_TAG.test(value)
+    ? { dangerouslySetInnerHTML: { __html: value } }
+    : { children: value }
+
 export default function Flashcard({ front, back, index }) {
   const [flipped, setFlipped] = useState(false)
   const flipLabel = t('en', 'flip')
@@ -25,9 +35,10 @@ export default function Flashcard({ front, back, index }) {
               <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
             </span>
           </div>
-          <div className="font-serif text-xl leading-snug tracking-[-0.01em] text-graphite dark:text-paper sm:text-[1.35rem]">
-            {front}
-          </div>
+          <div
+            className="font-sans text-lg font-medium leading-snug tracking-[-0.01em] text-graphite dark:text-paper sm:text-xl"
+            {...cardText(front)}
+          />
           <div className="inline-flex items-center gap-2 text-[11px] font-print text-graphite-muted dark:text-paper/40">
             <span className="h-px w-4 bg-school dark:bg-school-light" aria-hidden="true" />
             {flipLabel}
@@ -44,9 +55,10 @@ export default function Flashcard({ front, back, index }) {
               <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
             </span>
           </div>
-          <div className="text-[15px] font-medium leading-relaxed text-graphite dark:text-paper sm:text-base">
-            {back}
-          </div>
+          <div
+            className="text-[15px] font-medium leading-relaxed text-graphite dark:text-paper sm:text-base"
+            {...cardText(back)}
+          />
           <div className="inline-flex items-center gap-2 text-[11px] font-print text-graphite-muted dark:text-paper/40">
             <span className="h-px w-4 bg-school dark:bg-school-light" aria-hidden="true" />
             {flipLabel}

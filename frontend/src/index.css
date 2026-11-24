@@ -795,6 +795,22 @@ html.dark .prose-spm strong {
   overflow-x: auto;
   overflow-y: hidden;
   vertical-align: baseline;
+  /* No bar: KaTeX overhangs its own box by a few pixels, so the notebook-blue
+     thumb used to paint a stray pill under formulas that already fit the
+     column. Swiping or a trackpad still pans the tail, and the edge fade below
+     marks one that really is cut off. */
+  scrollbar-width: none;
+}
+
+.prose-spm .math-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Measured as fitting (see useCutFormulaFade): the few pixels KaTeX hangs past
+   its own box should paint over the space after the formula, not be clipped by
+   a scroll box the formula does not need. */
+.prose-spm .math-scroll.is-fitted {
+  overflow: visible;
 }
 
 /* Fade the edge only while the formula really is cut off, so the scroll that

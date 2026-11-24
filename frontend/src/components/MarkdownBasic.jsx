@@ -17,17 +17,22 @@ function ChartNote({ children, className = '' }) {
   return <MarkdownRenderer className={className}>{content}</MarkdownRenderer>
 }
 
-// A long formula scrolls sideways on a phone (see .math-scroll). Mark the ones
-// that are actually cut so the right edge can fade, otherwise the missing half
-// of an equation looks like the end of it. One pass per note, re-run when the
-// phone breakpoint is crossed.
+// A long formula scrolls sideways on a phone (see .math-scroll). Split the ones
+// that really are cut from the ones that only overhang by a hair: the cut ones
+// fade at the right edge instead of looking finished, the others stop clipping.
+// One pass per note, re-run when the phone breakpoint is crossed.
 function useCutFormulaFade(ref, html) {
   useEffect(() => {
     const root = ref.current
     if (!root) return undefined
     const mark = () => {
       for (const el of root.querySelectorAll('.math-scroll')) {
-        el.classList.toggle('is-cut', el.scrollWidth > el.clientWidth + 1)
+        // KaTeX hangs its last atom about 10px past its own box, which read as
+        // "cut": such a formula stops clipping (see .is-fitted) and paints over
+        // the space after it instead of looking chopped off.
+        const cut = el.scrollWidth > el.clientWidth + 12
+        el.classList.toggle('is-cut', cut)
+        el.classList.toggle('is-fitted', !cut)
       }
     }
     mark()
