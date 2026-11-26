@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" fill="none" font-family="Inter, system-ui, sans-serif">
+<rect x="1.5" y="1.5" width="757" height="397" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+<text x="380" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#334155">Continuous and discontinuous variation</text>
+
+<rect x="26" y="54" width="344" height="316" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="198" y="80" text-anchor="middle" font-size="12.5" font-weight="600" fill="#1e40af">Discontinuous: blood group</text>
+<line x1="76" y1="300" x2="320" y2="300" stroke="#475569" stroke-width="1.6"/>
+<line x1="76" y1="300" x2="76" y2="110" stroke="#475569" stroke-width="1.6"/>
+<g fill="#60a5fa" stroke="#2563eb" stroke-width="1.4">
+<rect x="96" y="196" width="42" height="104"/>
+<rect x="152" y="230" width="42" height="70"/>
+<rect x="208" y="240" width="42" height="60"/>
+<rect x="264" y="150" width="42" height="150"/>
+</g>
+<g font-size="12" fill="#1e3a8a" text-anchor="middle">
+<text x="117" y="320">A</text><text x="173" y="320">B</text><text x="229" y="320">AB</text><text x="285" y="320">O</text>
+</g>
+<g font-size="10.5" fill="#475569">
+<text x="86" y="104">number of students</text>
+<text x="86" y="104" font-style="italic"></text>
+<text x="36" y="356">clear groups, one gene, no in-between values</text>
+</g>
+<text x="76" y="336" font-size="10.5" fill="#475569">blood group</text>
+
+<rect x="390" y="54" width="344" height="316" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="562" y="80" text-anchor="middle" font-size="12.5" font-weight="600" fill="#065f46">Continuous: height in a class</text>
+<line x1="440" y1="300" x2="684" y2="300" stroke="#475569" stroke-width="1.6"/>
+<line x1="440" y1="300" x2="440" y2="110" stroke="#475569" stroke-width="1.6"/>
+<path d="M446 298 C500 296 508 150 562 150 C616 150 624 296 678 298 Z" fill="#a7f3d0" stroke="#059669" stroke-width="1.8"/>
+<line x1="562" y1="150" x2="562" y2="300" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="568" y="144" font-size="10.5" fill="#047857">mean</text>
+<g font-size="12" fill="#065f46" text-anchor="middle">
+<text x="470" y="320">150</text><text x="530" y="320">160</text><text x="586" y="320">170</text><text x="650" y="320">180</text>
+</g>
+<g font-size="10.5" fill="#475569">
+<text x="450" y="104">number of students</text>
+<text x="440" y="336">height (cm)</text>
+<text x="400" y="358">a range of values, many genes plus environment</text>
+</g>
+</svg>

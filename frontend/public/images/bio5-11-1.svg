@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" fill="none" font-family="Inter, system-ui, sans-serif">
+<rect x="1.5" y="1.5" width="757" height="397" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+<text x="380" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#334155">Monohybrid cross: Tt × Tt (tall × tall)</text>
+
+<text x="150" y="86" text-anchor="middle" font-size="12" fill="#334155">female gametes</text>
+<text x="262" y="112" text-anchor="middle" font-size="14" font-weight="600" fill="#1e40af">T</text>
+<text x="338" y="112" text-anchor="middle" font-size="14" font-weight="600" fill="#1e40af">t</text>
+<text x="196" y="168" text-anchor="middle" font-size="14" font-weight="600" fill="#1e40af">T</text>
+<text x="196" y="248" text-anchor="middle" font-size="14" font-weight="600" fill="#1e40af">t</text>
+<text x="96" y="164" text-anchor="middle" font-size="12" fill="#334155" transform="rotate(-90 96 164)">male gametes</text>
+
+<rect x="228" y="128" width="76" height="60" rx="6" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="266" y="165" text-anchor="middle" font-size="15" fill="#1e3a8a">TT</text>
+<rect x="304" y="128" width="76" height="60" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="342" y="165" text-anchor="middle" font-size="15" fill="#1e3a8a">Tt</text>
+<rect x="228" y="188" width="76" height="60" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+<text x="266" y="225" text-anchor="middle" font-size="15" fill="#1e3a8a">Tt</text>
+<rect x="304" y="188" width="76" height="60" rx="6" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.6"/>
+<text x="342" y="225" text-anchor="middle" font-size="15" fill="#991b1b">tt</text>
+
+
+<g font-size="12" fill="#334155">
+<text x="430" y="96" font-weight="600">Phenotype ratio</text>
+<text x="430" y="118">3 tall : 1 short</text>
+<text x="430" y="146" font-weight="600">Genotype ratio</text>
+<text x="430" y="168">1 TT : 2 Tt : 1 tt</text>
+<text x="430" y="196" font-weight="600">Each gamete carries one allele</text>
+<text x="430" y="216">because homologous chromosomes</text>
+<text x="430" y="234">separate in meiosis I (Mendel's</text>
+<text x="430" y="252">first law).</text>
+</g>
+
+<rect x="64" y="286" width="634" height="92" rx="12" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<g font-size="11.5" fill="#334155">
+<text x="84" y="310" font-weight="600">Reading it</text>
+<text x="84" y="332">T = dominant tall allele, t = recessive short allele. A short plant must be tt, so a tall plant of unknown</text>
+<text x="84" y="352">genotype is crossed with tt (test cross): all tall offspring means TT, a 1 : 1 mix means Tt.</text>
+<text x="84" y="370" font-size="10.5" fill="#475569">3 : 1 appears only when both parents are heterozygous and dominance is complete.</text>
+</g>
+</svg>

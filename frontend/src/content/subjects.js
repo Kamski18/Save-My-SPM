@@ -182,7 +182,11 @@ export const SUBJECTS = [
     icon: 'Dna',
     form: 'form-5',
     dlp: true,
-    active: false,
+    active: true,
+    blurb: {
+      bm: 'Nota Biologi Tingkatan 5 ikut KSSM (DLP): organisasi tisu tumbuhan dan pertumbuhan, struktur dan fungsi daun, pemakanan tumbuhan, pengangkutan, gerak balas, pembiakan seks tumbuhan berbunga, penyesuaian tumbuhan, biodiversiti, ekosistem, kelestarian alam sekitar, pewarisan, variasi dan teknologi genetik. Setiap bab ada nota, gambar rajah, soalan latihan dan flashcard.',
+      en: 'Form 5 Biology notes for KSSM (DLP): plant tissues and growth, leaf structure and function, plant nutrition, transport, response, sexual reproduction in flowering plants, plant adaptations, biodiversity, ecosystems, environmental sustainability, inheritance, variation and genetic technology. Each chapter has notes, diagrams, practice questions and flashcards.',
+    },
   },
   {
     slug: 'pendidikan-islam',

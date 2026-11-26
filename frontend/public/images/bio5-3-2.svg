@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" fill="none" font-family="Inter, system-ui, sans-serif">
+<defs>
+<marker id="blue" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0.5,0 L8,4 L0.5,8 L2.5,4 Z" fill="#2563eb"/></marker>
+<marker id="amber" markerWidth="9" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0.5,0 L8,4 L0.5,8 L2.5,4 Z" fill="#d97706"/></marker>
+</defs>
+<rect x="1.5" y="1.5" width="757" height="397" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+<text x="380" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#334155">Root hair cell: water and mineral salts</text>
+
+<rect x="0" y="52" width="760" height="348" fill="#f0f9ff"/>
+<rect x="470" y="52" width="290" height="348" fill="#ecfdf5"/>
+<line x1="470" y1="52" x2="470" y2="400" stroke="#86efac" stroke-width="2"/>
+<text x="620" y="76" text-anchor="middle" font-size="11.5" fill="#047857">root tissue</text>
+<text x="200" y="76" text-anchor="middle" font-size="11.5" fill="#0369a1">soil solution (higher water potential)</text>
+
+<path d="M470 196 q-120 -6 -230 0 q-14 0 -14 14 q0 14 14 14 q110 6 230 0 Z" fill="#e0f2fe" stroke="#0ea5e9" stroke-width="1.8"/>
+<path d="M240 196 q-92 -40 -160 -12" fill="none" stroke="#0ea5e9" stroke-width="1.8"/>
+<circle cx="400" cy="210" r="42" fill="#fff" stroke="#0ea5e9" stroke-width="1.5" opacity="0.85"/>
+<ellipse cx="404" cy="212" rx="26" ry="22" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+<circle cx="356" cy="196" r="9" fill="#c7d2fe" stroke="#4f46e5" stroke-width="1.4"/>
+<circle cx="352" cy="232" r="6" fill="#fca5a5" stroke="#dc2626" stroke-width="1.2"/>
+<circle cx="446" cy="236" r="6" fill="#fca5a5" stroke="#dc2626" stroke-width="1.2"/>
+<circle cx="452" cy="192" r="6" fill="#fca5a5" stroke="#dc2626" stroke-width="1.2"/>
+<text x="404" y="216" text-anchor="middle" font-size="10.5" fill="#334155">vacuole</text>
+
+<circle cx="120" cy="120" r="4" fill="#2563eb"/><circle cx="170" cy="146" r="4" fill="#2563eb"/>
+<circle cx="96" cy="176" r="4" fill="#2563eb"/><circle cx="150" cy="104" r="4" fill="#2563eb"/>
+<circle cx="215" cy="118" r="4" fill="#2563eb"/>
+<circle cx="250" cy="150" r="4" fill="#2563eb"/><circle cx="140" cy="262" r="4" fill="#2563eb"/>
+<text x="96" y="252" font-size="11" fill="#1d4ed8">H₂O</text>
+<circle cx="300" cy="120" r="5" fill="#d97706"/><circle cx="340" cy="152" r="5" fill="#d97706"/>
+<circle cx="292" cy="176" r="5" fill="#d97706"/>
+<text x="300" y="104" text-anchor="middle" font-size="11" fill="#b45309">K⁺, NO₃⁻</text>
+
+<line x1="150" y1="140" x2="236" y2="192" stroke="#2563eb" stroke-width="2.2" marker-end="url(#blue)"/>
+<line x1="252" y1="300" x2="378" y2="236" stroke="#d97706" stroke-width="2.2" marker-end="url(#amber)"/>
+<text x="96" y="326" font-size="11.5" fill="#1d4ed8" font-weight="600">water: osmosis, down the water potential gradient</text>
+<text x="96" y="348" font-size="11.5" fill="#b45309" font-weight="600">mineral ions: active transport, against the gradient</text>
+<text x="96" y="364" font-size="10.5" fill="#475569">using ATP from respiration; cell parts labelled: vacuole, nucleus, mitochondria</text>
+
+<g font-size="11" fill="#065f46">
+<text x="500" y="130">• long hair = large surface area</text>
+<text x="500" y="152">• thin wall = short diffusion path</text>
+<text x="500" y="174">• concentrated sap = water enters</text>
+<text x="500" y="196">• many mitochondria = ATP for</text>
+<text x="512" y="212">active transport</text>
+<text x="500" y="234">• no cuticle = nothing blocks uptake</text>
+</g>
+</svg>
