@@ -1,0 +1,149 @@
+import { useEffect, useState } from 'react'
+import { Check, Plus, X } from 'lucide-react'
+
+// One list, two places: the landing page pins it to the notebook card and the
+// tools page opens the same tasks at the top. Storage is this browser, no
+// account, same as bookmarks.
+
+const TODO_KEY = 'sms-landing-todos'
+
+const TODO_SEED = [
+  { id: 'seed-add-maths', label: 'Add maths notes', done: true },
+  { id: 'seed-chemistry-moles', label: 'Chemistry moles', done: true },
+  { id: 'seed-sejarah-bab-4', label: 'Sejarah Bab 4 (ugh)', done: false },
+  { id: 'seed-physics-circuits', label: 'Physics circuits', done: false },
+]
+
+function readTodos() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(TODO_KEY) || 'null')
+    if (Array.isArray(saved)) {
+      return saved
+        .filter((row) => row && typeof row.label === 'string')
+        .map((row, index) => ({
+          id: typeof row.id === 'string' ? row.id : `row-${index}`,
+          label: row.label,
+          done: Boolean(row.done),
+        }))
+    }
+  } catch {
+    // A blocked or corrupt store just starts from the sample list.
+  }
+  return TODO_SEED
+}
+
+// The notebook tone sits on the cream landing card; the page tone matches the
+// tool cards, which follow the light and dark themes.
+const TONES = {
+  notebook: {
+    row: 'min-h-9 gap-3 border-[#BFE3F0] py-1',
+    box: 'h-[21px] w-[21px] rounded-[5px] border-graphite',
+    idleBox: 'bg-paper hover:bg-highlight-green/40',
+    text: 'font-print text-[18px] leading-none',
+    idleText: 'text-graphite',
+    doneText: 'text-graphite/35 line-through',
+    remove: 'text-graphite/30 hover:bg-highlight-pink/50 hover:text-graphite focus-visible:text-graphite',
+  },
+  page: {
+    row: 'min-h-10 gap-3 border-rule py-1.5 dark:border-rule-dark',
+    box: 'h-5 w-5 rounded-md border-graphite dark:border-paper/40',
+    idleBox: 'bg-paper hover:bg-highlight-green/40 dark:bg-transparent',
+    text: 'font-print text-[15px] leading-6',
+    idleText: 'text-graphite dark:text-paper',
+    doneText: 'text-graphite/45 line-through dark:text-paper/35',
+    remove: 'text-graphite-muted hover:text-doodle-red focus-visible:text-doodle-red dark:text-paper/40',
+  },
+}
+
+export default function TodoList({ tone = 'notebook', className = '' }) {
+  const style = TONES[tone] ?? TONES.notebook
+  const [items, setItems] = useState(readTodos)
+  const [draft, setDraft] = useState('')
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(TODO_KEY, JSON.stringify(items))
+    } catch {
+      // Private mode: the list still works for this visit.
+    }
+  }, [items])
+
+  const add = (event) => {
+    event.preventDefault()
+    const label = draft.trim()
+    if (!label) return
+    setItems((list) => [
+      ...list,
+      { id: `todo-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`, label, done: false },
+    ])
+    setDraft('')
+  }
+
+  const toggle = (id) =>
+    setItems((list) =>
+      list.map((item) => (item.id === id ? { ...item, done: !item.done } : item)),
+    )
+
+  const remove = (id) => setItems((list) => list.filter((item) => item.id !== id))
+
+  return (
+    <ul className={className}>
+      {items.map((item) => (
+        <li key={item.id} className={`flex items-center border-b ${style.row}`}>
+          <button
+            type="button"
+            onClick={() => toggle(item.id)}
+            aria-pressed={item.done}
+            aria-label={item.done ? `Mark “${item.label}” as not done` : `Mark “${item.label}” as done`}
+            className={[
+              'grid shrink-0 place-items-center border-2 transition-colors',
+              style.box,
+              item.done ? 'bg-doodle-green' : style.idleBox,
+            ].join(' ')}
+          >
+            {item.done && <Check className="h-3.5 w-3.5 text-paper" strokeWidth={3.5} />}
+          </button>
+          <span className={[style.text, item.done ? style.doneText : style.idleText].join(' ')}>
+            {item.label}
+          </span>
+          <button
+            type="button"
+            onClick={() => remove(item.id)}
+            aria-label={`Remove “${item.label}”`}
+            className={`ml-auto grid h-6 w-6 shrink-0 place-items-center rounded-md transition-colors ${style.remove}`}
+          >
+            <X className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" />
+          </button>
+        </li>
+      ))}
+
+      <li className={`border-b ${style.row.split(' ').filter((token) => token.startsWith('border-')).join(' ')}`}>
+        <form onSubmit={add} className="flex min-h-9 items-center gap-3 py-1">
+          <span
+            aria-hidden="true"
+            className="grid h-[21px] w-[21px] shrink-0 place-items-center rounded-[5px] border-2 border-dashed border-graphite/40 text-graphite/40 dark:border-paper/25 dark:text-paper/35"
+          >
+            <Plus className="h-3 w-3" strokeWidth={3.5} />
+          </span>
+          {/* The button leads the field so it sits on the left of the row, clear
+              of the sticky notes taped over the right edge on the landing card. */}
+          <button
+            type="submit"
+            disabled={!draft.trim()}
+            className="shrink-0 rounded-md border-2 border-graphite px-2 py-1 font-print text-[12px] leading-none text-graphite transition-colors enabled:hover:bg-highlight-green disabled:border-graphite/20 disabled:text-graphite/25 dark:border-paper/30 dark:text-paper dark:enabled:hover:text-graphite dark:disabled:border-paper/15 dark:disabled:text-paper/25"
+          >
+            Add
+          </button>
+          <input
+            value={draft}
+            onChange={(event) => setDraft(event.target.value)}
+            placeholder="add a task…"
+            aria-label="Add a to-do"
+            maxLength={80}
+            className="min-w-0 flex-1 bg-transparent font-print text-[16px] leading-none text-graphite placeholder:text-graphite/35 focus:outline-none dark:text-paper dark:placeholder:text-paper/30"
+          />
+        </form>
+      </li>
+    </ul>
+  )
+}

@@ -6,7 +6,6 @@ import {
   CalendarDays,
   CalendarPlus,
   Calculator,
-  Check,
   Download,
   FileText,
   HelpCircle,
@@ -16,6 +15,7 @@ import {
 } from 'lucide-react'
 import { SUBJECTS, formLabel } from '../content/subjects'
 import { Doodle } from '../components/ui/doodles'
+import TodoList from '../components/TodoList'
 import Reveal from '../components/ui/reveal'
 import Parallax from '../components/ui/parallax'
 import CountUp from '../components/ui/count-up'
@@ -55,7 +55,7 @@ const totals = Object.values(CATALOG).reduce(
 
 const COPIES = {
   pill: 'Made by students, for students',
-  lead: 'This is a notebook for SPM. Chapter notes, past papers and the tools you reach for the night before, all in one place.',
+  lead: 'Your one stop website for notes, past papers and more',
   primary: 'Browse subjects',
   secondary: 'Past papers',
   proof: 'chapters, Form 4 and Form 5.',
@@ -76,13 +76,6 @@ const COPIES = {
   closingLead: 'Start with one chapter. Pick the subject you are avoiding the most.',
   closingCta: 'Start studying',
 }
-
-const TODO_ROWS = [
-  { label: 'Add maths notes', done: true },
-  { label: 'Chemistry moles', done: true },
-  { label: 'Sejarah Bab 4 (ugh)', done: false },
-  { label: 'Physics circuits', done: false },
-]
 
 /* A doodle that drifts with the scroll. Doodle paints itself as an absolutely
    positioned shape, so the wrapper owns the placement and the drawing fills it.
@@ -221,46 +214,32 @@ function ToDoCard() {
           </p>
 
           {/* Each row owns its rule, so the handwriting sits on the line exactly
-              like it would on paper. */}
-          <ul className="mt-4">
-            {TODO_ROWS.map((row) => (
-              <li
-                key={row.label}
-                className="flex min-h-9 items-center gap-3 border-b border-[#BFE3F0] py-1"
-              >
-                <span
-                  className={[
-                    'grid h-[21px] w-[21px] shrink-0 place-items-center rounded-[5px] border-2 border-graphite',
-                    row.done ? 'bg-doodle-green' : 'bg-paper',
-                  ].join(' ')}
-                >
-                  {row.done && <Check className="h-3.5 w-3.5 text-paper" strokeWidth={3.5} />}
-                </span>
-                <span
-                  className={[
-                    'font-print text-[18px] leading-none',
-                    row.done ? 'text-graphite/35 line-through' : 'text-graphite',
-                  ].join(' ')}
-                >
-                  {row.label}
-                </span>
-              </li>
-            ))}
-          </ul>
+              like it would on paper. Ticking, adding and removing are real. */}
+          <TodoList />
 
           <p className="pt-4 text-right font-doodle text-[19px] leading-none text-doodle-blue">
             you’ve got this!
           </p>
         </div>
 
-        {/* Sticky notes taped over the page edges. */}
-        <div className="absolute -right-4 -top-3 rotate-6 rounded-md border-2 border-graphite bg-highlight-pink px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-right-6">
+        {/* Sticky notes taped over the page edges. They sit above the rows, so
+            they must not swallow clicks meant for the list underneath. */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-4 -top-3 rotate-6 rounded-md border-2 border-graphite bg-highlight-pink px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-right-6"
+        >
           notes ✓
         </div>
-        <div className="absolute -right-4 top-[52%] -rotate-3 rounded-md border-2 border-graphite bg-highlight-blue px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-right-7">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-4 top-[52%] -rotate-3 rounded-md border-2 border-graphite bg-highlight-blue px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-right-7"
+        >
           papers ✓
         </div>
-        <div className="absolute -bottom-5 -left-4 -rotate-6 rounded-md border-2 border-graphite bg-highlight-yellow px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-left-7">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-5 -left-4 -rotate-6 rounded-md border-2 border-graphite bg-highlight-yellow px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-left-7"
+        >
           tips ✓
         </div>
       </div>

@@ -209,8 +209,51 @@ const BATU_PAHAT_2026 = [
   },
 ]
 
+// The Johor Bahru set tests the same chapters in the same question order as the
+// Batu Pahat set (questions 1-40 in Paper 1, 1-9 in Paper 2), so it shares the map.
+const JOHOR_BAHRU_2026 = BATU_PAHAT_2026
+
+// Kota Tinggi tests the same chapters as Batu Pahat in Paper 1 (questions 1-40),
+// but its Paper 2 questions sit on different chapters, so only Paper 2 is remapped.
+const KOTA_TINGGI_PAPER2 = {
+  't4-bab-1': [1],
+  't4-bab-4': [2],
+  't4-bab-6': [5],
+  't4-bab-7': [4],
+  't4-bab-10': [6],
+  't5-bab-2': [3],
+  't5-bab-4': [7],
+  't5-bab-6': [8],
+  't5-bab-10': [9],
+}
+
+const KOTA_TINGGI_2026 = BATU_PAHAT_2026.map((topic) => ({
+  ...topic,
+  paper2: KOTA_TINGGI_PAPER2[topic.id] || [],
+}))
+
+// Muar's Paper 2 matches Batu Pahat chapter for chapter; Paper 1 differs only on
+// the questions listed here, so the rest of the Paper 1 map is inherited.
+const MUAR_PAPER1 = {
+  't4-bab-5': [9],
+  't4-bab-7': [10, 13, 14, 16, 17, 18],
+  't4-bab-8': [15],
+  't4-bab-9': [],
+  't4-bab-10': [19, 20],
+  't5-bab-7': [33, 34],
+  't5-bab-8': [31, 35, 36],
+}
+
+const MUAR_2026 = BATU_PAHAT_2026.map((topic) => ({
+  ...topic,
+  paper1: topic.id in MUAR_PAPER1 ? MUAR_PAPER1[topic.id] : topic.paper1,
+}))
+
 export const TRIAL_TOPICS = {
   'sejarah-batu-pahat-2026': BATU_PAHAT_2026,
+  'sejarah-johor-bahru-2026': JOHOR_BAHRU_2026,
+  'sejarah-kota-tinggi-2026': KOTA_TINGGI_2026,
+  'sejarah-muar-2026': MUAR_2026,
 }
 
 export function topicQuestionCount(topic) {
