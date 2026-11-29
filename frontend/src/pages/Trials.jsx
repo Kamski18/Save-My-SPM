@@ -1,5 +1,6 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowUpRight, Blocks, FileCheck2, HardDrive } from 'lucide-react'
+import { ArrowUpRight, Blocks, ChevronDown, FileCheck2, HardDrive } from 'lucide-react'
 import SectionLabel from '../components/ui/section-label'
 import ContentLanguageBadge from '../components/ui/content-language-badge'
 import TrialCover from '../components/trials/trial-cover'
@@ -58,6 +59,44 @@ function TrialRow({ trial, best }) {
         </span>
       </div>
     </Link>
+  )
+}
+
+// Each source group folds away so a year with many school sets stays scannable;
+// the set count stays visible while it is closed.
+function PlaceGroup({ place, trials, records }) {
+  const [open, setOpen] = useState(true)
+
+  return (
+    <div>
+      <button
+        type="button"
+        onClick={() => setOpen((value) => !value)}
+        aria-expanded={open}
+        className="flex w-full flex-wrap items-center justify-between gap-2 border-b border-graphite/15 pb-1.5 text-left transition-colors hover:border-school/40 dark:border-paper/15 dark:hover:border-school-light/40"
+      >
+        <span className="inline-flex items-center gap-2 font-serif text-lg leading-none tracking-[-0.015em] text-graphite dark:text-paper/85">
+          <ChevronDown
+            className={`h-4 w-4 text-graphite-muted transition-transform dark:text-paper/35 ${
+              open ? '' : '-rotate-90'
+            }`}
+            aria-hidden="true"
+          />
+          {place}
+        </span>
+        <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
+          {countLabel(trials.length, 'set')}
+        </span>
+      </button>
+
+      {open && (
+        <div className="divide-y divide-rule/80 dark:divide-rule-dark/80">
+          {trials.map((trial) => (
+            <TrialRow key={trial.id} trial={trial} best={bestOf(records, trial)} />
+          ))}
+        </div>
+      )}
+    </div>
   )
 }
 
@@ -175,26 +214,12 @@ export default function Trials() {
 
                         <div className="mt-3 space-y-4">
                           {places.map(({ place, trials }) => (
-                            <div key={place}>
-                              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-graphite/15 pb-1.5 dark:border-paper/15">
-                                <span className="font-serif text-lg leading-none tracking-[-0.015em] text-graphite dark:text-paper/85">
-                                  {place}
-                                </span>
-                                <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
-                                  {countLabel(trials.length, 'set')}
-                                </span>
-                              </div>
-
-                              <div className="divide-y divide-rule/80 dark:divide-rule-dark/80">
-                                {trials.map((trial) => (
-                                  <TrialRow
-                                    key={trial.id}
-                                    trial={trial}
-                                    best={bestOf(records, trial)}
-                                  />
-                                ))}
-                              </div>
-                            </div>
+                            <PlaceGroup
+                              key={place}
+                              place={place}
+                              trials={trials}
+                              records={records}
+                            />
                           ))}
                         </div>
                       </div>

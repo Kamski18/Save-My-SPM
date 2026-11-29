@@ -484,8 +484,9 @@ Built at build time, shipped as its own lazy chunk:
 
 ## 11. Trial papers & topical study
 
-- Registry `src/content/trials/index.js`: `TRIALS` (one entry today —
-  `sejarah-batu-pahat-2026`, code `1249`, Johor/Batu Pahat, 2026, `language: 'bm'`),
+- Registry `src/content/trials/index.js`: `TRIALS` (four entries today —
+  `sejarah-batu-pahat-2026`, `sejarah-johor-bahru-2026`, `sejarah-kota-tinggi-2026` and
+  `sejarah-muar-2026`, code `1249`, Johor, 2026, `language: 'bm'`),
   metadata per paper (`kind: 'mcq' | 'cloze'`, duration, marks, count), `groupTrials()`
   for the archive (subject → year → place), `getTrial`, `getTrialPaper`, and **`LOADERS`**
   — `dynamic import()` of `<trial>.paper1.json` / `.paper2.json`, so a paper's JSON is
