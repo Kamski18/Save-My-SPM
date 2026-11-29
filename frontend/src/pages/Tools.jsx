@@ -5,6 +5,7 @@ import {
   Check,
   ChevronLeft,
   ChevronRight,
+  ClipboardList,
   GraduationCap,
   Minus,
   Pause,
@@ -16,6 +17,7 @@ import {
 } from 'lucide-react'
 import SectionLabel from '../components/ui/section-label'
 import { PageDoodles } from '../components/ui/doodles'
+import TodoList from '../components/TodoList'
 
 // Three desk tools that need no account, no network and no data of their own:
 // the timer state, the exam date and the last marks all live in this browser.
@@ -30,6 +32,8 @@ const COPY = {
   countdownLead: 'Set the first paper date and keep the number where you can see it.',
   plannerTitle: 'Study planner',
   plannerLead: 'Put a task on a day, give it a colour, tick it off when it is done. Arrow keys move around the month.',
+  todoTitle: 'To-do list',
+  todoLead: 'What you mean to get through, in the order you wrote it. Tick a task off when it is done, or add the next one.',
   pngTitle: 'PNG calculator',
   pngLead: 'Pick a grade for each subject to see your Purata Nilai Gred, the average SPM reports.',
   storedNote: 'Saved in this browser only. Clearing site data resets it.',
@@ -639,6 +643,31 @@ function Planner() {
   )
 }
 
+// First thing on the page, because it is the first thing a study session needs.
+function ToDoSection() {
+  return (
+    <section className="rounded-[18px] border-2 border-graphite bg-paper p-6 shadow-note dark:border-paper/25 dark:bg-surface-dark">
+      <div className="flex items-start gap-3">
+        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg border-2 border-graphite bg-highlight-green text-graphite dark:border-paper/25">
+          <ClipboardList className="h-4 w-4" aria-hidden="true" />
+        </span>
+        <div>
+          <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
+            {COPY.todoTitle}
+          </h2>
+          <p className="mt-2 text-sm leading-6 text-graphite-soft dark:text-paper/60">{COPY.todoLead}</p>
+        </div>
+      </div>
+
+      <TodoList tone="page" className="mt-5" />
+
+      <p className="mt-3 text-[12px] leading-5 text-graphite-muted dark:text-paper/40">
+        The same list as the landing page. {COPY.storedNote}
+      </p>
+    </section>
+  )
+}
+
 function PngCalculator() {
   const [grades, setGrades] = useState(DEFAULT_GRADES)
 
@@ -740,6 +769,7 @@ export default function Tools() {
 
       <div className="page-container page-pad">
         <div className="grid gap-6">
+          <ToDoSection />
           <Pomodoro />
           <div className="grid gap-6 lg:grid-cols-2">
             <ExamCountdown />
