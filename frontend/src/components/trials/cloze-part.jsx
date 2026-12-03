@@ -163,7 +163,8 @@ export default function ClozePart({
           <div className="text-[10px] font-semibold tracking-[0.12em] text-school dark:text-school-light">
             {part.label}
           </div>
-          <p className="mt-1 font-serif text-[1.05rem] leading-snug tracking-[-0.005em] text-graphite dark:text-paper sm:text-[1.15rem]">
+          {/* Read, not sketched: the prompt in the body face, like question text. */}
+          <p className="mt-1 font-sans text-[1.05rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.15rem]">
             {part.prompt}
           </p>
         </div>

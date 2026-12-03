@@ -277,6 +277,7 @@ export default function McqPaper({ trial, paper, questions }) {
               testId="trial-mcq-results"
               setKey={`trial/${trial.id}/${paper.id}`}
               setLabel={`${trial.subject} · ${paper.name}`}
+              explainHref={`/trials/${trial.id}/paper/${paper.id}`}
               subject={trial.subject}
               chapter={paper.name}
               topic={`${trial.subject} · ${paper.name}`}
@@ -314,7 +315,9 @@ export default function McqPaper({ trial, paper, questions }) {
               </div>
 
               <div className="card-region py-5">
-                <div className="font-serif text-xl leading-snug tracking-[-0.01em] text-graphite dark:text-paper sm:text-[1.35rem]">
+                {/* Question text is read, not sketched: a plain sans reads faster
+                    than the handwriting face, same as the chapter practice. */}
+                <div className="font-sans text-[1.05rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.15rem]">
                   <Markdown>{question.stem}</Markdown>
                 </div>
 

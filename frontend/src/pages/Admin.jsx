@@ -4,7 +4,6 @@ import { supabase } from '../lib/supabase'
 import SectionLabel from '../components/ui/section-label'
 import FinishDialog from '../components/trials/finish-dialog'
 import MathText from '../components/MathText'
-import Markdown from '../components/Markdown'
 
 // Moderation queue. Reached only through a direct address: no link points here,
 // and the route renders the ordinary 404 for anyone the database does not call
@@ -210,9 +209,9 @@ function NoteReviewCard({ item, busy, onStatus, onDelete }) {
 
       {open && (
         <div className="border-t border-rule px-4 py-3 dark:border-rule-dark">
-          <Markdown className="prose-spm max-w-none text-[13px] leading-7 text-graphite-soft dark:text-paper/70">
-            {item.body}
-          </Markdown>
+          <div className="prose-spm max-w-none text-[13px] leading-7 text-graphite-soft dark:text-paper/70">
+            <MathText>{item.body}</MathText>
+          </div>
         </div>
       )}
     </article>

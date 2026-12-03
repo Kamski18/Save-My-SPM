@@ -463,3 +463,155 @@
   drop policy if exists "twenty challenges a day" on public.challenges;
   create policy "twenty challenges a day" on public.challenges as restrictive for insert
     with check (public.challenges_today() < 20);
+
+  -- ------------------------------------------- community explanations, 2026-12 ---
+  -- A reader explains a question they have just met: a trial Paper 1 question or a
+  -- question inside someone's community paper. `question_key` is the set key plus
+  -- the question's position — "trial/<trial id>/paper1/3" or
+  -- "community/<set id>/2" — so the thread follows the question itself and not a
+  -- row that is renumbered when a paper changes.
+  --
+  -- Every explanation carries the writer's username, because credit is the point of
+  -- the feature. There is no approval step (a sentence under a question is not a
+  -- published paper); the daily cap and the admin delete policy keep it usable.
+  create table if not exists public.community_explanations (
+    id uuid primary key default gen_random_uuid(),
+    question_key text not null check (char_length(question_key) between 4 and 200),
+    subject text,
+    body text not null check (char_length(body) between 20 and 4000),
+    author uuid not null references auth.users (id) on delete cascade,
+    author_name text not null,
+    created_at timestamptz not null default now()
+  );
+
+  create index if not exists community_explanations_key_idx
+    on public.community_explanations (question_key, created_at desc);
+
+  alter table public.community_explanations enable row level security;
+
+  -- Anyone may read an explanation, including a signed-out visitor: the answer is
+  -- already on the page, so the explanation is not a secret.
+  drop policy if exists "explanations are public" on public.community_explanations;
+  create policy "explanations are public" on public.community_explanations
+    for select using (true);
+
+  drop policy if exists "explain as yourself" on public.community_explanations;
+  create policy "explain as yourself" on public.community_explanations for insert with check (
+    author = auth.uid() and author_name = public.my_username()
+  );
+
+  drop policy if exists "delete own explanation" on public.community_explanations;
+  create policy "delete own explanation" on public.community_explanations for delete
+    using (author = auth.uid());
+
+  drop policy if exists "admins delete any explanation" on public.community_explanations;
+  create policy "admins delete any explanation" on public.community_explanations for delete
+    using (public.is_admin());
+
+  -- ------------------------------------------------------------------ votes ---
+  -- One row per reader per explanation: +1 (helpful) or -1 (not). `voter` defaults
+  -- to auth.uid(), so the browser sends a vote and the database decides who cast
+  -- it; the policies then stop anyone writing a row in another reader's name.
+  -- Tapping the same button again removes the row, which is why "no vote" has no
+  -- row of its own.
+  create table if not exists public.explanation_votes (
+    explanation_id uuid not null references public.community_explanations (id) on delete cascade,
+    voter uuid not null default auth.uid() references auth.users (id) on delete cascade,
+    value smallint not null check (value in (-1, 1)),
+    created_at timestamptz not null default now(),
+    primary key (explanation_id, voter)
+  );
+
+  alter table public.explanation_votes enable row level security;
+
+  -- A reader sees their own votes only. The counts everyone sees come from the
+  -- view below, which publishes totals and never who voted.
+  drop policy if exists "read own votes" on public.explanation_votes;
+  create policy "read own votes" on public.explanation_votes for select using (voter = auth.uid());
+
+  drop policy if exists "vote as yourself" on public.explanation_votes;
+  create policy "vote as yourself" on public.explanation_votes for insert
+    with check (voter = auth.uid());
+
+  drop policy if exists "change own vote" on public.explanation_votes;
+  create policy "change own vote" on public.explanation_votes for update
+    using (voter = auth.uid()) with check (voter = auth.uid());
+
+  drop policy if exists "remove own vote" on public.explanation_votes;
+  create policy "remove own vote" on public.explanation_votes for delete using (voter = auth.uid());
+
+  -- Explanations with their totals, in one read. The view is owned by the role
+  -- that runs this script, so it may count the vote rows that the policy above
+  -- hides from the browser; only the two numbers are exposed.
+  create or replace view public.community_explanations_scored as
+    select
+      e.id,
+      e.question_key,
+      e.subject,
+      e.body,
+      e.author_name,
+      e.created_at,
+      (count(*) filter (where v.value = 1))::int as likes,
+      (count(*) filter (where v.value = -1))::int as dislikes
+    from public.community_explanations e
+    left join public.explanation_votes v on v.explanation_id = e.id
+    group by e.id;
+
+  grant select on public.community_explanations_scored to anon, authenticated;
+
+  -- ------------------------------------------------------------ leaderboard ---
+  -- Contributions per reader: questions sent in an approved community paper, and
+  -- explanations given, with the votes those explanations collected. Points are
+  -- computed in the app (3 per explanation, 1 per question, 2 per like, -1 per
+  -- dislike) so the formula can change without a migration.
+  -- Only approved papers count: work waiting in the moderation queue is not yet a
+  -- contribution to anyone else.
+  create or replace view public.community_leaderboard as
+    select
+      p.id as user_id,
+      p.username,
+      coalesce(s.questions, 0)::int as questions,
+      coalesce(x.explanations, 0)::int as explanations,
+      coalesce(x.likes, 0)::int as likes,
+      coalesce(x.dislikes, 0)::int as dislikes
+    from public.profiles p
+    left join (
+      select author, sum(jsonb_array_length(questions)) as questions
+      from public.community_sets
+      where status = 'approved'
+      group by author
+    ) s on s.author = p.id
+    left join (
+      select
+        e.author,
+        count(distinct e.id) as explanations,
+        count(*) filter (where v.value = 1) as likes,
+        count(*) filter (where v.value = -1) as dislikes
+      from public.community_explanations e
+      left join public.explanation_votes v on v.explanation_id = e.id
+      group by e.author
+    ) x on x.author = p.id
+    where coalesce(s.questions, 0) + coalesce(x.explanations, 0) > 0;
+
+  grant select on public.community_leaderboard to anon, authenticated;
+
+  -- Thirty explanations a day per account. Same shape as the upload limit: the
+  -- count runs through a security-definer function because a policy that reads
+  -- its own table cannot be planned.
+  create or replace function public.explanations_today()
+  returns int
+  language sql
+  stable
+  security definer
+  set search_path = public
+  as $$
+    select count(*)::int from public.community_explanations
+    where author = auth.uid() and created_at > now() - interval '24 hours'
+  $$;
+
+  revoke all on function public.explanations_today() from public;
+  grant execute on function public.explanations_today() to authenticated;
+
+  drop policy if exists "thirty explanations a day" on public.community_explanations;
+  create policy "thirty explanations a day" on public.community_explanations as restrictive for insert
+    with check (public.explanations_today() < 30);

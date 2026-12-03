@@ -7,7 +7,9 @@ import Markdown from './Markdown'
 import SectionLabel from './ui/section-label'
 import MarkDial from './ui/mark-dial'
 import ChallengeButton from './ChallengeButton'
+import ExplanationThread from './community/explanation-thread'
 import { loadTarget, recordSet, saveTarget, useAccount } from '../lib/account'
+import { explanationKey } from '../lib/explanations'
 import { marksOf, scoreSet } from '../lib/scoring'
 
 // Shared end-of-quiz result screen, used by every subject's quiz tab so the
@@ -30,7 +32,7 @@ export function explanationOf(question) {
 }
 
 // One item of the end-of-set summary.
-export function ResultCard({ q, index, chosen, lang }) {
+export function ResultCard({ q, index, chosen, lang, explain = null }) {
   const mcq = isMcqQuestion(q)
   const ok = mcq && chosen === q.answer
   const explanation = explanationOf(q)
@@ -116,6 +118,20 @@ export function ResultCard({ q, index, chosen, lang }) {
           </div>
           <Markdown>{explanation}</Markdown>
         </div>
+      )}
+
+      {/* Trial papers and community papers get a thread; chapter practice reads
+          its explanation from the notes instead. */}
+      {explain && mcq && (
+        <ExplanationThread
+          setKey={explain.setKey}
+          index={index}
+          question={q.q}
+          answer={q.choices?.[q.answer] || ''}
+          label={explain.label}
+          href={explain.href}
+          subject={explain.subject}
+        />
       )}
     </div>
   )
@@ -242,6 +258,7 @@ export default function QuizResults({
   record = true,
   allowChallenge = true,
   seconds = null,
+  explainHref = '',
 }) {
   const { lang } = useLanguage()
   const { ready } = useAccount()
@@ -266,6 +283,9 @@ export default function QuizResults({
 
   const verdict = verdictFor(percentage, lang)
   const perfect = percentage === 100 && questions.length > 0
+  const explain = explanationKey(setKey, 0)
+    ? { setKey, href: explainHref, label: setLabel, subject }
+    : null
 
   return (
     <>
@@ -404,6 +424,7 @@ export default function QuizResults({
             index={index}
             chosen={answers[index]}
             lang={lang}
+            explain={explain}
           />
         ))}
       </div>

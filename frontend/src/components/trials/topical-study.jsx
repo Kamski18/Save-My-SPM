@@ -82,7 +82,8 @@ function McqCard({
       </header>
 
       <div className="card-region py-5">
-        <div className="font-serif text-lg leading-snug tracking-[-0.01em] text-graphite dark:text-paper">
+        {/* Read, not sketched: the question text in the body face. */}
+        <div className="font-sans text-[1.05rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.15rem]">
           <Markdown>{question.stem}</Markdown>
         </div>
 

@@ -2186,3 +2186,15 @@ html.dark .resume-flash {
     animation: none;
   }
 }
+
+/* --------------------------------------------------------- small print floor ---
+   Labels authored at 8–11px were unreadable on a phone. Every one of them now
+   bottoms out at 12px; anything larger is left as authored. This sits after the
+   Tailwind utilities, so it wins at equal specificity — the only responsive
+   pair it flattens is 11px → sm:12px, which lands on 12px anyway. */
+.text-\[8px\],
+.text-\[9px\],
+.text-\[10px\],
+.text-\[11px\] {
+  font-size: 12px;
+}
