@@ -14,4 +14,6 @@ export const SUBJECT_FILES = {
   'add-math-t4': 'addmath_form4.json',
   ekonomi: 'ekonomi.json',
   'ekonomi-t4': 'ekonomi-t4.json',
+  'pendidikan-moral': 'pendidikan-moral.json',
+  'pendidikan-moral-t4': 'pendidikan-moral-t4.json',
 }
