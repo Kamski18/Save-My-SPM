@@ -1,0 +1,167 @@
+{
+  "subject": "pendidikan-moral-t4",
+  "form": "form-4",
+  "language": "bm",
+  "dlp": false,
+  "title": "Pendidikan Moral Tingkatan 4 (KSSM)",
+  "description": "Nota Pendidikan Moral Tingkatan 4 mengikut KSSM bagi Bidang 5 (Insan Bermoral) dan Bidang 6 (Jati Diri Moral), dengan ringkasan dan soalan lazim peperiksaan.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "unit-1-norma-masyarakat",
+      "title": "Norma Masyarakat Pemangkin Kesejahteraan",
+      "blurb": "Maksud norma masyarakat, contoh norma mengikut bidang, kepentingan amalan, kesan pengabaian, budaya hedonisme dan refleksi perasaan.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Norma Masyarakat: Maksud, Contoh, Kepentingan dan Kesan Pengabaian",
+          "notesFile": "pendidikan-moral/f4-bab-1-norma-masyarakat.md"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "unit-2-peribadi-mulia",
+      "title": "Peribadi Mulia Hiasan Diri",
+      "blurb": "Ciri individu berkeperibadian mulia, cara mempraktikkannya di setiap peringkat, kepentingan, banding beza dengan tingkah laku yang bukan berkeperibadian mulia, dan Inventori Personaliti Warna.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Keperibadian Mulia: Ciri, Amalan dan Kepentingan",
+          "notesFile": "pendidikan-moral/f4-bab-2-peribadi-mulia.md"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "unit-3-prinsip-keadilan",
+      "title": "Prinsip Keadilan dan Keprihatinan dalam Membuat Keputusan",
+      "blurb": "Prinsip keadilan dan keprihatinan, contoh amalan kedua-duanya, perbezaan, kepentingan dan strategi penyelesaian konflik dalam dilema moral.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Keadilan dan Keprihatinan: Contoh, Perbezaan dan Strategi",
+          "notesFile": "pendidikan-moral/f4-bab-3-prinsip-keadilan.md"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "unit-4-etika-tmk",
+      "title": "Penggunaan Teknologi Maklumat dan Komunikasi (TMK) Secara Beretika",
+      "blurb": "Maksud TMK, etika penggunaannya, kepentingan, cara beretika, kesan pengabaian dan hak cipta dalam dunia digital.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Etika Penggunaan TMK: Kepentingan, Cara dan Kesan",
+          "notesFile": "pendidikan-moral/f4-bab-4-etika-tmk.md"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "unit-5-integriti-individu",
+      "title": "Mantap Integriti Mantaplah Jati Diri",
+      "blurb": "Maksud integriti individu, kepentingannya, implikasi perbuatan tidak berintegriti dan integriti menurut perspektif agama.",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Integriti Individu: Maksud, Kepentingan dan Perspektif Agama",
+          "notesFile": "pendidikan-moral/f4-bab-5-integriti-individu.md"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "unit-6-integriti-keluarga",
+      "title": "Keluarga Berintegriti Keluarga Disegani",
+      "blurb": "Maksud dan ciri integriti keluarga, contoh amalan, cara memupuknya, implikasi perbuatan tidak berintegriti dan tiga gaya keibubapaan.",
+      "topics": [
+        {
+          "id": "6.1",
+          "title": "Integriti Keluarga: Ciri, Cara Memupuk dan Implikasi",
+          "notesFile": "pendidikan-moral/f4-bab-6-integriti-keluarga.md"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "unit-7-perikemanusiaan",
+      "title": "Berperikemanusiaan Membentuk Masyarakat Sejahtera",
+      "blurb": "Maksud perikemanusiaan, perlakuan berperikemanusiaan, kepentingannya, kesan pengabaian dan contoh NGO kemanusiaan dalam buku teks.",
+      "topics": [
+        {
+          "id": "7.1",
+          "title": "Perikemanusiaan: Maksud, Perlakuan dan Kesan Pengabaian",
+          "notesFile": "pendidikan-moral/f4-bab-7-perikemanusiaan.md"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "unit-8-hak-dan-tanggungjawab",
+      "title": "Hak dan Tanggungjawab Warganegara",
+      "blurb": "Hak dan tanggungjawab mengikut Perlembagaan Persekutuan, kepentingan, kesan pengabaian, batasan hak dan contoh amalan harian.",
+      "topics": [
+        {
+          "id": "8.1",
+          "title": "Hak dan Tanggungjawab: Perlembagaan, Batasan dan Amalan",
+          "notesFile": "pendidikan-moral/f4-bab-8-hak-dan-tanggungjawab.md"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "unit-9-perpaduan-masyarakat",
+      "title": "Perpaduan Masyarakat Asas Kemakmuran Negara",
+      "blurb": "Maksud perpaduan, contoh amalan, peranan JPNIN, Rukun Tetangga, JKKN dan Jabatan Penerangan, kepentingan serta cabaran membentuk perpaduan.",
+      "topics": [
+        {
+          "id": "9.1",
+          "title": "Perpaduan Masyarakat: Contoh, Agensi dan Cabaran",
+          "notesFile": "pendidikan-moral/f4-bab-9-perpaduan-masyarakat.md"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "unit-10-perbelanjaan-beretika",
+      "title": "Pengurusan Perbelanjaan Secara Beretika",
+      "blurb": "Maksud perbelanjaan beretika, cara mengurus perbelanjaan, hak pengguna FOMCA, kepentingan dan kesan perbelanjaan tidak beretika.",
+      "topics": [
+        {
+          "id": "10.1",
+          "title": "Perbelanjaan Beretika: Cara Mengurus dan Kesannya",
+          "notesFile": "pendidikan-moral/f4-bab-10-perbelanjaan-beretika.md"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "unit-11-keunikan-rakyat",
+      "title": "Keunikan Rakyat Malaysia",
+      "blurb": "Keunikan agama, bangsa, budaya dan bahasa, kepentingannya, cabaran seperti polarisasi kaum dan budaya luar, strategi diri, ibu bapa dan kerajaan, serta Dasar Kebudayaan Kebangsaan.",
+      "topics": [
+        {
+          "id": "11.1",
+          "title": "Keunikan Rakyat Malaysia: Kepentingan, Cabaran dan Strategi",
+          "notesFile": "pendidikan-moral/f4-bab-11-keunikan-rakyat.md"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "unit-12-kedaulatan-negara",
+      "title": "Kedaulatan Negara Tanggungjawab Bersama",
+      "blurb": "Ciri negara berdaulat, kepentingan mempertahankan kedaulatan, cabaran dan kesan pengabaiannya, serta prinsip Rukun Negara dan tiga cabang kuasa kerajaan.",
+      "topics": [
+        {
+          "id": "12.1",
+          "title": "Kedaulatan Negara: Ciri, Kepentingan dan Cabaran",
+          "notesFile": "pendidikan-moral/f4-bab-12-kedaulatan-negara.md"
+        }
+      ]
+    }
+  ]
+}

@@ -62,10 +62,48 @@ function TrialRow({ trial, best }) {
   )
 }
 
-// Each source group folds away so a year with many school sets stays scannable;
-// the set count stays visible while it is closed.
+// Years fold away first so a subject with several sittings opens on a short list,
+// and sources fold again inside the year. Both start closed, so the archive stays
+// one screen tall however many sets are added; the counts stay visible.
+function YearFolder({ year, places, records }) {
+  const [open, setOpen] = useState(false)
+  const setCount = places.reduce((total, place) => total + place.trials.length, 0)
+
+  return (
+    <div>
+      <button
+        type="button"
+        onClick={() => setOpen((value) => !value)}
+        aria-expanded={open}
+        className="flex w-full flex-wrap items-baseline justify-between gap-2 border-b border-graphite/15 pb-1.5 text-left transition-colors hover:border-school/40 dark:border-paper/15 dark:hover:border-school-light/40"
+      >
+        <span className="inline-flex items-baseline gap-2 font-serif text-2xl leading-none tracking-[-0.03em] text-graphite dark:text-paper">
+          <ChevronDown
+            className={`h-4 w-4 self-center text-graphite-muted transition-transform dark:text-paper/35 ${
+              open ? '' : '-rotate-90'
+            }`}
+            aria-hidden="true"
+          />
+          {year}
+        </span>
+        <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
+          {countLabel(setCount, 'set')} · {countLabel(places.length, 'source')}
+        </span>
+      </button>
+
+      {open && (
+        <div className="mt-4 space-y-4 border-l border-rule pl-4 dark:border-rule-dark">
+          {places.map(({ place, trials }) => (
+            <PlaceGroup key={place} place={place} trials={trials} records={records} />
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}
+
 function PlaceGroup({ place, trials, records }) {
-  const [open, setOpen] = useState(true)
+  const [open, setOpen] = useState(false)
 
   return (
     <div>
@@ -195,36 +233,9 @@ export default function Trials() {
                 </div>
 
                 <div className="mt-5 space-y-6">
-                  {subjectYears.map(({ year, places }) => {
-                    const yearCount = places.reduce(
-                      (total, place) => total + place.trials.length,
-                      0,
-                    )
-
-                    return (
-                      <div key={year}>
-                        <div className="flex flex-wrap items-baseline justify-between gap-2">
-                          <h4 className="font-serif text-2xl leading-none tracking-[-0.03em] text-graphite dark:text-paper">
-                            {year}
-                          </h4>
-                          <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
-                            {countLabel(yearCount, 'set')} · {countLabel(places.length, 'source')}
-                          </span>
-                        </div>
-
-                        <div className="mt-3 space-y-4">
-                          {places.map(({ place, trials }) => (
-                            <PlaceGroup
-                              key={place}
-                              place={place}
-                              trials={trials}
-                              records={records}
-                            />
-                          ))}
-                        </div>
-                      </div>
-                    )
-                  })}
+                  {subjectYears.map(({ year, places }) => (
+                    <YearFolder key={year} year={year} places={places} records={records} />
+                  ))}
                 </div>
               </section>
             )

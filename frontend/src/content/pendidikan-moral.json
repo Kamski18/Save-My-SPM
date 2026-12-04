@@ -1,0 +1,167 @@
+{
+  "subject": "pendidikan-moral",
+  "form": "form-5",
+  "language": "bm",
+  "dlp": false,
+  "title": "Pendidikan Moral Tingkatan 5 (KSSM)",
+  "description": "Nota Pendidikan Moral Tingkatan 5 mengikut KSSM bagi Bidang 5 (Insan Bermoral) dan Bidang 6 (Jati Diri Moral), dengan ringkasan dan soalan lazim peperiksaan.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "unit-1-norma-masyarakat-global",
+      "title": "Norma Masyarakat Global Membentuk Keharmonian Sejagat",
+      "blurb": "Maksud dan ciri norma masyarakat global, contoh norma mengikut bidang, kepentingan amalan dan kesan pengabaiannya.",
+      "topics": [
+        {
+          "id": "1.1",
+          "title": "Norma Masyarakat Global: Maksud, Contoh dan Kesan Pengabaian",
+          "notesFile": "pendidikan-moral/f5-bab-1-norma-masyarakat-global.md"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "unit-2-individu-glokal",
+      "title": "Ukir Nama di Mata Dunia, Jati Diri Berpisah Tiada",
+      "blurb": "Maksud individu glokal, ciri dan sikapnya, kepentingan menjadi individu glokal dan kesan jika tidak bersikap glokal.",
+      "topics": [
+        {
+          "id": "2.1",
+          "title": "Individu Glokal: Ciri, Sikap dan Kepentingan",
+          "notesFile": "pendidikan-moral/f5-bab-2-individu-glokal.md"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "unit-3-nilai-kerohanian",
+      "title": "Kerohanian Membentuk Individu Bermoral",
+      "blurb": "Maksud nilai kerohanian, ciri individu yang menghayatinya, cara meningkatkannya, kepentingan dan implikasi pengabaiannya.",
+      "topics": [
+        {
+          "id": "3.1",
+          "title": "Nilai Kerohanian: Ciri, Cara Meningkatkan dan Implikasi",
+          "notesFile": "pendidikan-moral/f5-bab-3-nilai-kerohanian.md"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "unit-4-sumber-dan-maklumat",
+      "title": "Penggunaan Sumber dan Penyebaran Maklumat demi Kesejahteraan Sejagat",
+      "blurb": "Sumber dan maklumat yang sahih, tatacara menyebarkan maklumat, penyebaran yang menggugat kesejahteraan dan implikasinya.",
+      "topics": [
+        {
+          "id": "4.1",
+          "title": "Sumber dan Penyebaran Maklumat: Tatacara dan Implikasi",
+          "notesFile": "pendidikan-moral/f5-bab-4-sumber-dan-maklumat.md"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "unit-5-integriti-organisasi",
+      "title": "Integriti Pemacu Kecemerlangan Organisasi",
+      "blurb": "Maksud integriti organisasi, cara melaksanakannya, kepentingan amalan integriti dan implikasi jika ia tidak dipraktikkan.",
+      "topics": [
+        {
+          "id": "5.1",
+          "title": "Integriti Organisasi: Cara, Kepentingan dan Implikasi",
+          "notesFile": "pendidikan-moral/f5-bab-5-integriti-organisasi.md"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "unit-6-integriti-pembangunan-negara",
+      "title": "Pembangunan Negara Bertunjangkan Integriti",
+      "blurb": "Integriti sebagai asas pembangunan negara, contoh dalam pentadbiran, ekonomi dan sosial, kepentingan, implikasi dan ciri tadbir urus yang baik.",
+      "topics": [
+        {
+          "id": "6.1",
+          "title": "Integriti dan Pembangunan Negara: Contoh, Kepentingan dan Implikasi",
+          "notesFile": "pendidikan-moral/f5-bab-6-integriti-pembangunan-negara.md"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "unit-7-perikemanusiaan-global",
+      "title": "Berperikemanusiaan Pemangkin Kesejahteraan Global",
+      "blurb": "Maksud kesejahteraan global, ciri dan contoh perlakuan berperikemanusiaan, kebaikannya serta kesan pengabaiannya.",
+      "topics": [
+        {
+          "id": "7.1",
+          "title": "Berperikemanusiaan dan Kesejahteraan Global: Ciri, Contoh dan Kesan",
+          "notesFile": "pendidikan-moral/f5-bab-7-perikemanusiaan-global.md"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "unit-8-penglibatan-komuniti",
+      "title": "Penglibatan Diri Peneraju Komuniti",
+      "blurb": "Maksud penglibatan diri dalam program komuniti, contoh bersama kerajaan dan NGO, cara melaksanakan, kepentingan dan implikasi kurang penglibatan.",
+      "topics": [
+        {
+          "id": "8.1",
+          "title": "Program Komuniti: Contoh, Cara dan Implikasi",
+          "notesFile": "pendidikan-moral/f5-bab-8-penglibatan-komuniti.md"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "unit-9-kerjasama-global",
+      "title": "Kerjasama Masyarakat Global",
+      "blurb": "Contoh kerjasama masyarakat global, kepentingannya, cabaran dan kesan pengabaian sikap kerjasama.",
+      "topics": [
+        {
+          "id": "9.1",
+          "title": "Kerjasama Masyarakat Global: Kepentingan dan Cabaran",
+          "notesFile": "pendidikan-moral/f5-bab-9-kerjasama-global.md"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "unit-10-pengurusan-kewangan",
+      "title": "Pengurusan Kewangan Secara Beretika Menjamin Keharmonian Hidup",
+      "blurb": "Sumber kewangan beretika, cara mengurus kewangan, kaedah AKPK, kepentingan dan kesan pengurusan kewangan tidak beretika.",
+      "topics": [
+        {
+          "id": "10.1",
+          "title": "Pengurusan Kewangan Beretika: Cara, Kepentingan dan Kesan",
+          "notesFile": "pendidikan-moral/f5-bab-10-pengurusan-kewangan.md"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "slug": "unit-11-malaysia-unggul",
+      "title": "Malaysia Unggul di Mata Dunia",
+      "blurb": "Contoh kejayaan negara dalam perindustrian, sukan, sains, pengangkutan dan pelancongan, Tapak Warisan Dunia UNESCO, cara, kepentingan dan cabaran mengharumkan nama negara.",
+      "topics": [
+        {
+          "id": "11.1",
+          "title": "Malaysia Unggul di Mata Dunia: Contoh, Cara dan Cabaran",
+          "notesFile": "pendidikan-moral/f5-bab-11-malaysia-unggul.md"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "unit-12-hubungan-antarabangsa",
+      "title": "Malaysia dalam Hubungan Antarabangsa",
+      "blurb": "Maksud hubungan antarabangsa, hubungan dua hala dan pelbagai hala, pertubuhan yang dianggotai Malaysia, bentuk kerjasama, kepentingan dan cabaran.",
+      "topics": [
+        {
+          "id": "12.1",
+          "title": "Hubungan Antarabangsa: Bentuk Kerjasama, Kepentingan dan Cabaran",
+          "notesFile": "pendidikan-moral/f5-bab-12-hubungan-antarabangsa.md"
+        }
+      ]
+    }
+  ]
+}

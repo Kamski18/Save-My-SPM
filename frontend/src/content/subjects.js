@@ -224,13 +224,32 @@ export const SUBJECTS = [
     },
   },
   {
+    slug: 'pendidikan-moral-t4',
+    name: { bm: 'Pendidikan Moral', en: 'Moral Education' },
+    code: 'PM',
+    icon: 'HeartHandshake',
+    form: 'form-4',
+    dlp: false,
+    active: true,
+    accent: 'from-rose-700 to-rose-500',
+    blurb: {
+      bm: 'Nota Pendidikan Moral Tingkatan 4 ikut KSSM, daripada norma masyarakat hingga kedaulatan negara tanggungjawab bersama, dengan ringkasan dan soalan lazim peperiksaan.',
+      en: 'Form 4 Moral Education notes for KSSM, from social norms to shared responsibility for national sovereignty, with summaries and exam-style questions.',
+    },
+  },
+  {
     slug: 'pendidikan-moral',
     name: { bm: 'Pendidikan Moral', en: 'Moral Education' },
     code: 'PM',
     icon: 'HeartHandshake',
     form: 'form-5',
     dlp: false,
-    active: false,
+    active: true,
+    accent: 'from-rose-700 to-rose-500',
+    blurb: {
+      bm: 'Nota Pendidikan Moral Tingkatan 5 ikut KSSM, daripada norma masyarakat global hingga Malaysia dalam hubungan antarabangsa, dengan ringkasan dan soalan lazim peperiksaan.',
+      en: 'Form 5 Moral Education notes for KSSM, from global social norms to Malaysia in international relations, with summaries and exam-style questions.',
+    },
   },
 ]
 
