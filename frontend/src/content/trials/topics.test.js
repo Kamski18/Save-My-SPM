@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { mergeTopics, topicQuestionCount } from './topics.js'
+import { readFileSync } from 'node:fs'
+import { TRIAL_TOPICS, mergeTopics, topicQuestionCount } from './topics.js'
 
 function topic(id, paper1, paper2) {
   return {
@@ -29,6 +30,40 @@ test('mergeTopics folds one topic from every trial into a single set', () => {
     merged[0].sources.map((source) => source.trialId),
     ['trial-a', 'trial-b'],
   )
+})
+
+// A topic index is only useful if every question is reachable exactly once:
+// a duplicate would show a question under two chapters, a gap would hide it.
+test('every trial topic map covers each question exactly once', () => {
+  for (const [trialId, topics] of Object.entries(TRIAL_TOPICS)) {
+    const paper1 = JSON.parse(
+      readFileSync(new URL(`./${trialId}.paper1.json`, import.meta.url), 'utf8'),
+    )
+    const paper2 = JSON.parse(
+      readFileSync(new URL(`./${trialId}.paper2.json`, import.meta.url), 'utf8'),
+    )
+
+    const paper1Numbers = topics
+      .flatMap((item) => item.paper1)
+      .sort((a, b) => a - b)
+    const paper2Numbers = topics
+      .flatMap((item) => item.paper2)
+      .sort((a, b) => a - b)
+
+    assert.deepEqual(
+      paper1Numbers,
+      paper1.questions.map((question) => question.n).sort((a, b) => a - b),
+      `${trialId} Paper 1`,
+    )
+    assert.deepEqual(
+      paper2Numbers,
+      paper2.sections
+        .flatMap((section) => section.questions)
+        .map((question) => question.n)
+        .sort((a, b) => a - b),
+      `${trialId} Paper 2`,
+    )
+  }
 })
 
 test('mergeTopics keeps topics that only one trial covers', () => {
