@@ -1,0 +1,918 @@
+{
+  "id": "sejarah-negeri-sembilan-2026",
+  "paperId": "paper-2",
+  "intro": "Complete each marking point with the words from the scheme. Every blank is worth one mark.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A",
+      "instruction": "Answer all questions.",
+      "marks": 40,
+      "questions": [
+        {
+          "n": 1,
+          "stimulus": "Kesultanan Melayu Melaka mempunyai sistem pentadbiran, peraturan, masyarakat yang tersusun dan corak politiknya yang tersendiri bagi membentuk negara bangsa.",
+          "parts": [
+            {
+              "id": "1a",
+              "label": "1 (a)",
+              "prompt": "Nyatakan ciri-ciri negara bangsa Kesultanan Melayu Melaka.",
+              "marks": 2,
+              "text": "Dua ciri negara bangsa Kesultanan Melayu Melaka ialah {{1}} dan {{2}}.",
+              "answers": [
+                "Kerajaan",
+                "Kedaulatan"
+              ],
+              "bank": [
+                "Kerajaan",
+                "Kedaulatan",
+                "Rakyat",
+                "Wilayah pengaruh",
+                "Undang-undang",
+                "Lambang kebesaran"
+              ],
+              "scheme": [
+                "F1: Kerajaan (1m)",
+                "F2: Rakyat (1m)",
+                "F3: Kedaulatan (1m)",
+                "F4: Wilayah pengaruh (1m)",
+                "F5: Undang-undang (1m)",
+                "F6: Lambang kebesaran (1m)"
+              ],
+              "schemeNote": "Mana-mana 2 x 1m."
+            },
+            {
+              "id": "1b",
+              "label": "1 (b)",
+              "prompt": "Jelaskan sistem pentadbiran dalam Kesultanan Melayu Melaka.",
+              "marks": 4,
+              "text": "Kesultanan Melayu Melaka mengamalkan Sistem {{1}} yang tersusun dan berhierarki dengan {{2}} mengetuai pemerintahan. Pada peringkat pusat, {{3}} bertindak sebagai ketua pentadbir dan penasihat sultan, manakala {{4}} dilantik menjaga keselamatan kota Melaka.",
+              "answers": [
+                "Pembesar Empat Lipatan",
+                "Sultan",
+                "Bendahara",
+                "Temenggung"
+              ],
+              "bank": [
+                "Pembesar Empat Lipatan",
+                "Sultan",
+                "Bendahara",
+                "Temenggung",
+                "Penghulu Bendahari",
+                "Laksamana",
+                "Syahbandar",
+                "kawasan pegangan"
+              ],
+              "scheme": [
+                "F1: Dikenali Sistem Pembesar Empat Lipatan",
+                "F2-F3: Sultan Melaka memberikan kuasa memerintah atau mentadbir sesuatu wilayah/sungai/pulau kepada Pembesar Berempat (kawasan pegangan)",
+                "F4-F6: Sistem pentadbiran tersusun dan berhierarki; Sultan mengetuai pemerintahan dan mempunyai kuasa dalam pemerintahan/peperangan/hubungan diplomatik/agama",
+                "F7-F10: Pembesar Berempat terdiri daripada Bendahara (ketua pentadbir/ketua turus angkatan tentera/menasihati sultan/pemangku sultan), Penghulu Bendahari, Temenggung dan Laksamana",
+                "F11-F15: Sistem kewangan teratur diuruskan Penghulu Bendahari; Syahbandar mengutip cukai di pelabuhan; pembesar lain mengutip cukai di kawasan pegangan",
+                "F16-F18: Sistem keselamatan kemas; Temenggung menjaga keselamatan kota Melaka; Laksamana sebagai panglima angkatan laut Melaka",
+                "F19-F23: Pentadbiran peringkat jajahan diuruskan pembesar lantikan sultan/Pembesar Berempat untuk menjaga keamanan dan mengutip cukai"
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            },
+            {
+              "id": "1c",
+              "label": "1 (c)",
+              "prompt": "Ulaskan pernyataan berikut.",
+              "context": "> \"Pemimpin berwibawa kunci kepada kestabilan pentadbiran negara.\"\n> — Sumber: Berita Harian, 11 November 2024",
+              "marks": 4,
+              "text": "Pemimpin berwibawa mengamalkan {{1}} serta ketelusan dalam pentadbiran dan mempunyai {{2}} yang jelas untuk memajukan negara. Selain itu, pemimpin yang membuat keputusan secara {{3}} mampu menangani krisis dengan berkesan demi memastikan {{4}} negara sentiasa terjamin.",
+              "answers": [
+                "integriti",
+                "visi",
+                "bijak",
+                "keamanan"
+              ],
+              "bank": [
+                "integriti",
+                "visi",
+                "bijak",
+                "keamanan",
+                "keharmonian",
+                "perancangan",
+                "rasional",
+                "krisis"
+              ],
+              "scheme": [
+                "F1: Mengamalkan integriti/ketelusan dalam pentadbiran",
+                "F2: Mempunyai visi/perancangan yang jelas",
+                "F3: Memastikan keamanan negara terjamin",
+                "F4: Mengutamakan keharmonian masyarakat",
+                "F5: Membuat keputusan bijak/rasional",
+                "F6: Mampu menangani krisis dengan berkesan"
+              ],
+              "schemeNote": "Mana-mana 4 x 1m (Fokus kepada pemimpin berwibawa)."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "stimulus": "Perang dunia berpunca daripada perkembangan nasionalisme dalam kalangan negara Eropah yang membawa persaingan antara kuasa imperialis.",
+          "parts": [
+            {
+              "id": "2a",
+              "label": "2 (a)",
+              "prompt": "Nyatakan dua negara yang terlibat dalam Perang Dunia Pertama.",
+              "marks": 2,
+              "text": "Dua negara yang terlibat dalam Perang Dunia Pertama ialah {{1}} dan {{2}}.",
+              "answers": [
+                "Jerman",
+                "Britain"
+              ],
+              "bank": [
+                "Jerman",
+                "Britain",
+                "Austria-Hungary",
+                "Perancis",
+                "Rusia",
+                "Empayar Uthmaniyah",
+                "Itali",
+                "Serbia"
+              ],
+              "scheme": [
+                "F1: Jerman",
+                "F2: Austria-Hungary",
+                "F3: Bulgaria",
+                "F4: Empayar Uthmaniyah",
+                "F5: Britain",
+                "F6: Perancis",
+                "F7: Rusia",
+                "F8-F12: Serbia, Itali, Romania, Portugal, Greece"
+              ],
+              "schemeNote": "Mana-mana 2 x 1m."
+            },
+            {
+              "id": "2b",
+              "label": "2 (b)",
+              "prompt": "Jelaskan faktor yang mencetuskan Perang Dunia Pertama.",
+              "marks": 4,
+              "text": "Perang Dunia Pertama tercetus akibat persaingan kuasa {{1}} untuk mendapatkan tanah jajahan bagi memperoleh bahan {{2}} dan memasarkan hasil industri. Pembentukan pakatan {{3}} seperti Kuasa Tengah dan Pakatan Bertiga turut meningkatkan ketegangan, manakala krisis di Rantau {{4}} memuncak apabila Archduke Ferdinand dibunuh oleh pemuda Serbia.",
+              "answers": [
+                "imperialis",
+                "mentah",
+                "ketenteraan",
+                "Balkan"
+              ],
+              "bank": [
+                "imperialis",
+                "mentah",
+                "ketenteraan",
+                "Balkan",
+                "Revolusi Industri",
+                "senjata",
+                "Austria-Hungary",
+                "jajahan"
+              ],
+              "scheme": [
+                "F1-F6: Persaingan kuasa imperialis disebabkan perkembangan Revolusi Industri untuk mendapatkan tanah jajahan bagi memperoleh bahan mentah (arang batu/petroleum/bijih timah) dan memasarkan hasil industri.",
+                "F7-F14: Pakatan ketenteraan (Kuasa Tengah/Pakatan Bertiga) menyebabkan permusuhan antara kuasa Eropah, ketidakstabilan politik dan persaingan menghasilkan senjata moden.",
+                "F15-F19: Krisis Rantau Balkan akibat permusuhan Austria-Hungary dengan Serbia serta pembunuhan Archduke Ferdinand (Putera Mahkota Austria-Hungary) dan isterinya Sophie oleh seorang pemuda Serbia."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            },
+            {
+              "id": "2c",
+              "label": "2 (c)",
+              "prompt": "Teliti petikan akhbar berikut. Jelaskan kesan sekiranya peperangan berterusan.",
+              "context": "> **Isyarat Perang Iran Tamat Legakan Pasaran, Mengukuhkan Ringgit.**\n> KUALA LUMPUR: Pengumuman gencatan senjata sementara membabitkan Iran dan Amerika Syarikat (AS) menjadi pemangkin utama kepada pengukuhan ringgit, sekali gus mengurangkan tekanan terhadap aliran keluar modal dan meningkatkan minat pelabur terhadap aset pasaran sedang pesat membangun.\n> — Sumber: http://www.bharian.com.my",
+              "marks": 4,
+              "text": "Sekiranya peperangan berterusan, nilai {{1}} negara akan jatuh dan tidak stabil akibat tekanan terhadap aliran {{2}}. Keadaan ini menyebabkan {{3}} hilang minat untuk melabur sehingga menjejaskan {{4}} negara dan mengakibatkan kenaikan harga barang.",
+              "answers": [
+                "mata wang",
+                "modal",
+                "pelabur",
+                "ekonomi"
+              ],
+              "bank": [
+                "mata wang",
+                "modal",
+                "pelabur",
+                "ekonomi",
+                "ringgit",
+                "harga",
+                "pasaran",
+                "perdagangan"
+              ],
+              "scheme": [
+                "F1: Nilai mata wang jatuh/susut nilai",
+                "F2: Ringgit tidak stabil",
+                "F3: Tekanan terhadap aliran modal",
+                "F4: Pelabur hilang minat",
+                "F5: Ekonomi negara terjejas",
+                "F6: Kenaikan harga barang"
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "stimulus": "Yang di-Pertuan Agong mempunyai kuasa atau peranan yang luas dalam pemerintahan negara.",
+          "parts": [
+            {
+              "id": "3a",
+              "label": "3 (a)",
+              "prompt": "Jelaskan kuasa Yang di-Pertuan Agong dalam aspek berikut: (i) Kuasa eksekutif (ii) Kuasa perundangan (iii) Kuasa kehakiman.",
+              "marks": 6,
+              "text": "Dalam kuasa eksekutif, Yang di-Pertuan Agong melantik {{1}} dan Jemaah Menteri serta bertindak sebagai Pemerintah Tertinggi {{2}} Malaysia. Dari segi kuasa perundangan, baginda memperkenan {{3}} yang diluluskan Parlimen serta berkuasa memanggil atau membubarkan {{4}}. Bagi kuasa kehakiman pula, baginda melantik hakim {{5}} atas nasihat Perdana Menteri serta berkuasa mengampunkan hukuman atas nasihat {{6}}.",
+              "answers": [
+                "Perdana Menteri",
+                "Angkatan Tentera",
+                "Rang Undang-Undang",
+                "Parlimen",
+                "Mahkamah Atasan",
+                "Lembaga Pengampunan"
+              ],
+              "bank": [
+                "Perdana Menteri",
+                "Angkatan Tentera",
+                "Rang Undang-Undang",
+                "Parlimen",
+                "Mahkamah Atasan",
+                "Lembaga Pengampunan",
+                "Peguam Negara",
+                "darurat",
+                "diplomat",
+                "Mahkamah Syariah"
+              ],
+              "scheme": [
+                "(i) Kuasa eksekutif (2m): F1 Bertindak mengikut nasihat Jemaah Menteri, F2-F4 Melantik Perdana Menteri dan Jemaah Menteri, F5-F6 Melantik jawatan penting (Peguam Negara/Panglima Angkatan Tentera/Ketua Audit Negara/Ahli SPR/Polis), F7-F8 Pemerintah Tertinggi Angkatan Tentera Malaysia, F9-F10 Melantik diplomat Malaysia dan menerima menghadap diplomat asing.",
+                "(ii) Kuasa perundangan (2m): F1 Memperkenan Rang Undang-Undang, F2-F3 Memanggil/memberhenti/membubarkan Parlimen, F4 Ketua agama Islam negeri baginda/Wilayah Persekutuan/Melaka/Pulau Pinang/Sarawak/Sabah, F5-F6 Melindungi kedudukan istimewa orang Melayu/bumiputera dan kepentingan sah kaum lain, F7-F8 Membuat pengisytiharan darurat.",
+                "(iii) Kuasa kehakiman (2m): F1-F3 Melantik hakim Mahkamah Atasan atas nasihat Perdana Menteri setelah dipertimbangkan Suruhanjaya Pelantikan Kehakiman dan berunding dengan Majlis Raja-Raja, F4-F6 Mengampun/menangguh/meringankan hukuman atas nasihat Lembaga Pengampunan."
+              ],
+              "schemeNote": "Mana-mana 2 x 1m bagi setiap ceraian (i), (ii) dan (iii)."
+            },
+            {
+              "id": "3b",
+              "label": "3 (b)",
+              "prompt": "Teliti poster berikut. Huraikan mesej yang terkandung dalam poster tersebut.",
+              "context": "**Lambang Perpaduan dan Lambang Kedaulatan**\n*Institusi beraja mesti dihormati oleh semua pihak bagi menjamin keamanan dan kesejahteraan negara*",
+              "marks": 4,
+              "text": "Poster menegaskan bahawa Yang di-Pertuan Agong merupakan lambang {{1}} rakyat berbilang kaum dan lambang {{2}} negara. Oleh itu, institusi {{3}} perlu dihormati oleh semua pihak bagi menjamin {{4}} serta kesejahteraan negara.",
+              "answers": [
+                "perpaduan",
+                "kedaulatan",
+                "beraja",
+                "keamanan"
+              ],
+              "bank": [
+                "perpaduan",
+                "kedaulatan",
+                "beraja",
+                "keamanan",
+                "keharmonian",
+                "ketua utama",
+                "pertikaian",
+                "bumiputera"
+              ],
+              "scheme": [
+                "F1: Yang di-Pertuan Agong merupakan ketua utama negara",
+                "F2: Lambang perpaduan rakyat berbilang kaum",
+                "F3: Lambang kedaulatan negara",
+                "F4: Institusi beraja perlu dihormati oleh semua pihak",
+                "F5: Menjamin keamanan/kesejahteraan negara",
+                "F6-F7: Melindungi kedudukan istimewa orang Melayu/bumiputera dan menjaga kepentingan sah kaum lain",
+                "F8-F9: Mengelakkan pertikaian/pergaduhan dan mengekalkan keharmonian negara"
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "stimulus": "Rukun Negara ialah ideologi yang dibentuk sebagai usaha kerajaan untuk menyatukan dan membimbing rakyat ke arah perpaduan.",
+          "parts": [
+            {
+              "id": "4a",
+              "label": "4 (a)",
+              "prompt": "Senaraikan dua matlamat pembentukan Rukun Negara.",
+              "marks": 2,
+              "text": "Dua matlamat pembentukan Rukun Negara ialah mewujudkan {{1}} dan membentuk masyarakat yang {{2}}.",
+              "answers": [
+                "negara bersatu",
+                "demokratik"
+              ],
+              "bank": [
+                "negara bersatu",
+                "demokratik",
+                "liberal",
+                "progresif",
+                "adil",
+                "harmoni"
+              ],
+              "scheme": [
+                "F1: Masyarakat demokratik",
+                "F2: Negara bersatu",
+                "F3: Masyarakat liberal",
+                "F4: Masyarakat progresif",
+                "F5: Masyarakat adil"
+              ],
+              "schemeNote": "Mana-mana 2 x 1m."
+            },
+            {
+              "id": "4b",
+              "label": "4 (b)",
+              "prompt": "Jelaskan matlamat di 4(a).",
+              "marks": 4,
+              "text": "Matlamat negara bersatu bertujuan mencipta satu bangsa dan negara yang {{1}} tanpa mengira keturunan atau kepercayaan serta memupuk cinta akan negara. Matlamat masyarakat demokratik pula memelihara cara hidup demokratik melalui {{2}} yang dilantik menerusi perlembagaan, manakala masyarakat liberal bebas mengamalkan {{3}} masing-masing dan masyarakat progresif bergerak maju mengikut kemajuan {{4}} dan teknologi.",
+              "answers": [
+                "bersatu padu",
+                "parlimen",
+                "agama",
+                "sains"
+              ],
+              "bank": [
+                "bersatu padu",
+                "parlimen",
+                "agama",
+                "sains",
+                "kekayaan",
+                "adat resam",
+                "ketuhanan",
+                "penindasan"
+              ],
+              "scheme": [
+                "Masyarakat Demokratik (F1-F4): Memelihara cara hidup demokratik melalui parlimen yang dilantik menerusi perlembagaan; menjamin kebebasan hak asasi dan kegiatan berpolitik mengikut undang-undang.",
+                "Negara Bersatu (F5-F7): Mencipta satu bangsa dan negara yang bersatu padu; menganggap diri sebagai rakyat Malaysia tanpa mengira keturunan/kepercayaan; kesetiaan dan cinta akan negara.",
+                "Masyarakat Liberal (F8-F9): Bebas mengamalkan agama, adat resam serta kebudayaan masing-masing sesuai dengan perpaduan negara.",
+                "Masyarakat Progresif (F10-F12): Bergerak maju mengikut kemajuan sains dan teknologi serta mengamalkan nilai-nilai ketuhanan.",
+                "Masyarakat Adil (F13-F16): Peluang yang sama untuk menikmati kekayaan negara dan membantu pihak yang lemah."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            },
+            {
+              "id": "4c",
+              "label": "4 (c)",
+              "prompt": "Maklumat berikut berkaitan prinsip Rukun Negara. Bagaimanakah prinsip tersebut dapat mengukuhkan perpaduan kaum di negara kita?",
+              "context": "- **Keluhuran Perlembagaan**\n- **Kedaulatan Undang-undang**\n- **Kesopanan dan Kesusilaan**",
+              "marks": 4,
+              "text": "Prinsip tersebut mengukuhkan perpaduan apabila rakyat memahami hak dan {{1}} sebagai warganegara serta tidak mempertikaikan perkara {{2}} secara melampau. Di samping itu, pihak berkuasa perlu bertindak {{3}} tanpa pilih kasih manakala masyarakat mengamalkan nilai {{4}} dan menggunakan bahasa yang sopan dalam pergaulan.",
+              "answers": [
+                "tanggungjawab",
+                "sensitif",
+                "adil",
+                "murni"
+              ],
+              "bank": [
+                "tanggungjawab",
+                "sensitif",
+                "adil",
+                "murni",
+                "perlembagaan",
+                "berhikmah",
+                "tegas",
+                "harmoni"
+              ],
+              "scheme": [
+                "F1: Memahami hak dan tanggungjawab sebagai warganegara",
+                "F2: Tidak mempertikai perkara sensitif secara melampau",
+                "F3: Semua pihak mematuhi perlembagaan dalam setiap tindakan",
+                "F4: Pihak berkuasa bertindak adil dan tegas tanpa pilih kasih",
+                "F5: Mengamalkan nilai murni dalam kehidupan bermasyarakat",
+                "F6: Menggunakan bahasa yang sopan/berhikmah dalam tindakan"
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B",
+      "instruction": "Answer three questions only.",
+      "marks": 60,
+      "choose": 3,
+      "questions": [
+        {
+          "n": 5,
+          "stimulus": "Komunis bertindak menggugat keamanan dan kestabilan negara walaupun Undang-Undang Darurat dikuatkuasakan di seluruh Tanah Melayu.",
+          "parts": [
+            {
+              "id": "5a",
+              "label": "5 (a)",
+              "prompt": "Jelaskan tindakan komunis tersebut.",
+              "marks": 4,
+              "text": "Komunis berusaha melumpuhkan {{1}} dengan menyerang 80 lombong bijih timah dan merosakkan ladang getah. Mereka juga mensabotaj {{2}} asas seperti mengebom landasan kereta api, mengancam keselamatan {{3}} dengan membunuh penduduk yang enggan bekerjasama serta menyerang {{4}} polis bagi mencetuskan huru-hara.",
+              "answers": [
+                "ekonomi",
+                "kemudahan",
+                "rakyat",
+                "balai"
+              ],
+              "bank": [
+                "ekonomi",
+                "kemudahan",
+                "rakyat",
+                "balai",
+                "infrastruktur",
+                "estet",
+                "telegraf",
+                "keselamatan"
+              ],
+              "scheme": [
+                "F1-F6 (Melumpuhkan ekonomi): Menyerang 80 lombong bijih timah di Perak/Selangor/Negeri Sembilan; merosakkan pokok getah/kilang estet/rumah kongsi; membunuh pekerja lombong/ladang.",
+                "F7-F13 (Merosakkan infrastruktur): Mensabotaj kemudahan asas/pengangkutan/perhubungan; mengebom landasan kereta api; menembak/membakar kenderaan; merosakkan paip air/telefon; menyerang pekerja awam.",
+                "F14-F17 (Mengancam keselamatan rakyat): Mengugut/menculik/membunuh penduduk yang enggan bekerjasama; mencampakkan bom tangan di Sheum Circus, Kampar.",
+                "F18-F21 (Mengancam pasukan keselamatan): Menyerang balai polis untuk mencetuskan huru-hara dan menunjukkan ketidakupayaan kerajaan."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            },
+            {
+              "id": "5b",
+              "label": "5 (b)",
+              "prompt": "Ancaman komunis memberi kesan terhadap negara kita. Huraikan.",
+              "marks": 8,
+              "text": "Kerajaan melonggarkan syarat {{1}} pada tahun 1952 yang membolehkan seramai 1.2 juta orang Cina dan 180 ribu orang India menjadi warganegara. Bagi menawan hati penduduk Cina, Sir Henry Gurney mendorong penubuhan {{2}} yang diterajui oleh Tan Cheng Lock untuk membantu penduduk di {{3}}. Ancaman komunis turut mempercepat {{4}} melalui kerjasama Parti Perikatan, meningkatkan kos perbelanjaan darurat sehingga {{5}} sehari, menyebabkan pengeluaran {{6}} berkurangan akibat perintah {{7}}, serta merenggangkan hubungan {{8}} kerana petempatan yang terasing.",
+              "answers": [
+                "kewarganegaraan",
+                "MCA",
+                "Kampung Baru",
+                "kemerdekaan",
+                "$250 ribu",
+                "makanan",
+                "berkurung",
+                "kaum"
+              ],
+              "bank": [
+                "kewarganegaraan",
+                "MCA",
+                "Kampung Baru",
+                "kemerdekaan",
+                "$250 ribu",
+                "makanan",
+                "berkurung",
+                "kaum",
+                "CLC",
+                "loteri",
+                "catuan",
+                "korban"
+              ],
+              "scheme": [
+                "F1-F4 (Peningkatan jumlah warganegara): Kelonggaran syarat kewarganegaraan 1952 menjadikan 1.2 juta orang Cina dan 180 ribu orang India warganegara PTM.",
+                "F5-F13 (Penubuhan MCA): Ditubuhkan oleh Tan Cheng Lock pada 27 Februari 1949; membantu kerajaan menempatkan 500 ribu penduduk di Kampung Baru dan mengutip derma $2.5 juta melalui jualan loteri kebajikan.",
+                "F14-F18 (Mempercepat kemerdekaan): Penubuhan CLC dan kemenangan Parti Perikatan dalam PRU 1955 meyakinkan British untuk memberikan kemerdekaan.",
+                "F19-F22 (Meningkatkan kos perbelanjaan): Purata kos darurat $250 ribu hingga $300 ribu sehari ($10 juta sebulan/$120 juta setahun) serta lebih $7 juta untuk pembangunan Kampung Baru.",
+                "F23-F33 (Penderitaan rakyat): Pengeluaran makanan berkurangan, harga barang melambung, peras ugut komunis, perintah berkurung dan catuan makanan.",
+                "F34-F43 (Merenggangkan hubungan kaum & jumlah korban): Pengasingan petempatan Kampung Baru dengan kampung Melayu merenggangkan hubungan kaum; ramai pasukan keselamatan/komunis/orang awam terkorban."
+              ],
+              "schemeNote": "Mana-mana 8 x 1m."
+            },
+            {
+              "id": "5c",
+              "label": "5 (c)",
+              "prompt": "Teliti petikan berikut. Huraikan mesej yang terkandung dalam petikan tersebut.",
+              "context": "> **Waspada Gerakan Hidupkan Ideologi Komunis di Negara Ini.**\n> KUALA LUMPUR: Pakar Kajian Strategik dan Anti Keganasan Universiti Malaysia Perlis (UniMAP), Prof Madya Dr Mizan Mohammad Aslam mendakwa, negara kini diancam kegiatan terancang kumpulan properjuangan subversif yang secara halus cuba menghidupkan kembali ideologi komunis. Sejarah dan bukti menunjukkan tindakan komunis terhadap orang awam lebih kejam berbanding kumpulan subversif lain di dunia ini.\n> Sehubungan dengan itu, kerajaan perlu menyatakan pendirian mereka dengan jelas terhadap gerakan komunis yang sedang menular di negara ini, selain tindakan tegas dilakukan terhadap individu yang cuba menghidupkan dan menyebarkannya. Malah, kelompok ini juga menggunakan media sosial dan media cetak untuk menyebarkan propaganda mereka secara halus.\n> Pihak berkuasa perlu mengambil tindakan tegas, menangkap serta mendakwa individu yang menghina kedaulatan dan mengancam keselamatan negara. Hal ini dapat mengekang daripada kejadian sama atau lebih teruk berulang.\n> — Sumber diubah suai: https://www.bharian.com.my",
+              "marks": 8,
+              "text": "Petikan mendedahkan bahawa negara diancam oleh kumpulan {{1}} yang cuba menghidupkan semula ideologi {{2}} menggunakan media sosial dan media cetak untuk menyebarkan {{3}} secara halus. Kerajaan perlu menyatakan pendirian yang jelas dan pihak berkuasa mesti mengambil tindakan tegas dengan menangkap serta mendakwa individu yang menghina {{4}} negara. Hal ini penting kerana ideologi tersebut pernah membawa {{5}} besar kepada masyarakat dan boleh menggugat {{6}} negara, di samping meningkatkan kesedaran rakyat agar mematuhi {{7}} serta memahami {{8}} perjuangan negara.",
+              "answers": [
+                "subversif",
+                "komunis",
+                "propaganda",
+                "kedaulatan",
+                "penderitaan",
+                "keamanan",
+                "undang-undang",
+                "sejarah"
+              ],
+              "bank": [
+                "subversif",
+                "komunis",
+                "propaganda",
+                "kedaulatan",
+                "penderitaan",
+                "keamanan",
+                "undang-undang",
+                "sejarah",
+                "agama",
+                "hukuman",
+                "iktibar",
+                "keselamatan"
+              ],
+              "scheme": [
+                "Maklumat daripada petikan: Negara diancam kumpulan prosubversif yang cuba mengembalikan ideologi komunis; tindakan komunis lebih kejam; kerajaan perlu menyatakan pendirian jelas; menyebarkan propaganda melalui media sosial dan media cetak; pihak berkuasa perlu menangkap dan mendakwa individu yang menghina kedaulatan dan mengancam keselamatan negara.",
+                "Huraian: Ideologi komunis pernah membawa penderitaan besar dan menggugat keamanan negara; pendirian tegas mengelakkan masyarakat terpengaruh dengan ideologi yang bercanggah dengan agama/budaya/sistem pemerintahan; hukuman menjadi amaran kepada pihak lain; meningkatkan kesedaran mematuhi undang-undang dan memahami sejarah perjuangan negara."
+              ],
+              "schemeNote": "Mana-mana 8 x 1m (Rubrik holistik Aras 1 hingga Aras 4)."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "stimulus": "Kerajaan British telah mengumumkan pembentukan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu pada 8 Mac 1956 setelah mendapat persetujuan Raja-raja Melayu.",
+          "parts": [
+            {
+              "id": "6a",
+              "label": "6 (a)",
+              "prompt": "Jelaskan Terma Rujukan Suruhanjaya Perlembagaan Persekutuan Tanah Melayu.",
+              "marks": 6,
+              "text": "Suruhanjaya ini ditugaskan merangka Perlembagaan Persekutuan Tanah Melayu yang merdeka berasaskan sistem Demokrasi {{1}} dengan dua Dewan Perundangan. Perlembagaan tersebut perlu mewujudkan kerajaan {{2}} yang kuat dengan kerajaan negeri mempunyai {{3}} tertentu, melindungi kedudukan Raja-raja Melayu sebagai Raja {{4}}, mencadangkan jawatan ketua negara iaitu {{5}}, serta mengadakan satu bentuk {{6}} di samping menjaga kedudukan istimewa orang Melayu dan kepentingan sah kaum lain.",
+              "answers": [
+                "Berparlimen",
+                "pusat",
+                "autonomi",
+                "Berperlembagaan",
+                "Yang di-Pertuan Agong",
+                "kewarganegaraan"
+              ],
+              "bank": [
+                "Berparlimen",
+                "pusat",
+                "autonomi",
+                "Berperlembagaan",
+                "Yang di-Pertuan Agong",
+                "kewarganegaraan",
+                "Komanwel",
+                "Ratu England",
+                "istimewa",
+                "Persekutuan"
+              ],
+              "scheme": [
+                "F1-F2: Membincangkan/menyusun/merangka Perlembagaan PTM yang merdeka dan memeriksa aturan perlembagaan sedia ada.",
+                "F3-F5: Mengambil kira kedudukan martabat Ratu England dan Raja-raja Melayu; mencadangkan Persekutuan sebagai unit tunggal/bebas dalam lingkungan Komanwel berdasarkan Demokrasi Berparlimen dengan dua Dewan Perundangan.",
+                "F6-F7: Mewujudkan kerajaan pusat yang kuat dan kerajaan negeri mempunyai autonomi tertentu.",
+                "F8-F9: Melindungi kedudukan Raja-raja Melayu sebagai Raja Berperlembagaan dan mencadangkan jawatan Yang di-Pertuan Agong.",
+                "F10-F12: Mengadakan satu bentuk kewarganegaraan, menjaga kedudukan istimewa orang Melayu dan menjaga kepentingan sah kaum lain."
+              ],
+              "schemeNote": "Mana-mana 6 x 1m."
+            },
+            {
+              "id": "6b",
+              "label": "6 (b)",
+              "prompt": "Huraikan langkah penggubalan Perlembagaan Persekutuan Tanah Melayu yang merdeka.",
+              "marks": 6,
+              "text": "Suruhanjaya menerima sebanyak 131 {{1}} bertulis daripada pelbagai pihak termasuk Parti Perikatan yang mengemukakan {{2}}. Setelah mengeluarkan {{3}} perlembagaan yang mencadangkan kewarganegaraan berasaskan {{4}}, timbul reaksi daripada pelbagai pihak seperti UMNO dan Dato' Onn Jaafar. Rombongan diketuai Tunku Abdul Rahman berlepas ke {{5}} untuk berbincang dengan kerajaan British dan hasil pindaan diluluskan oleh Majlis Perundangan Persekutuan sebelum berkuat kuasa pada {{6}}.",
+              "answers": [
+                "memorandum",
+                "Testament Amanah Politik Perikatan",
+                "draf",
+                "jus soli",
+                "London",
+                "31 Ogos 1957"
+              ],
+              "bank": [
+                "memorandum",
+                "Testament Amanah Politik Perikatan",
+                "draf",
+                "jus soli",
+                "London",
+                "31 Ogos 1957",
+                "kekananan",
+                "Majlis Raja-Raja",
+                "Parlimen British",
+                "bahasa rasmi"
+              ],
+              "scheme": [
+                "F1-F17: Menerima 131 memorandum bertulis daripada Raja-raja Melayu (cadangan Yang di-Pertuan Agong dipilih berdasarkan kekananan bagi tempoh 5 tahun), Parti Perikatan (Testament Amanah Politik Perikatan), dewan perniagaan, MCA, masyarakat India dan Serani.",
+                "F18-F23: Suruhanjaya mengeluarkan draf perlembagaan (kerajaan Persekutuan, jus soli, kedudukan istimewa orang Melayu, Raja Berperlembagaan, Parlimen dua dewan).",
+                "F24-F34: Reaksi terhadap draf perlembagaan daripada ahli UMNO, Dato' Onn Jaafar (Parti Negara), PAS, masyarakat Cina dan MIC.",
+                "F35-F41: Rundingan di London pada 9 Mei 1957; pindaan disembah perkenan Majlis Raja-Raja, dibahaskan di Majlis Perundangan Persekutuan dan diluluskan pada 27 Ogos 1957 sebelum berkuat kuasa pada 31 Ogos 1957."
+              ],
+              "schemeNote": "Mana-mana 6 x 1m (Nota: Skema mencetak [8 m] di bawah F41 namun kertas soalan memperuntukkan [6 markah])."
+            },
+            {
+              "id": "6c",
+              "label": "6 (c)",
+              "prompt": "Jelaskan kepentingan Perjanjian Persekutuan Tanah Melayu 1957 kepada negara kita.",
+              "marks": 8,
+              "text": "Perjanjian Persekutuan Tanah Melayu 1957 membolehkan pengamalan sistem Raja {{1}} dan Demokrasi {{2}} dengan pemilihan seorang raja sebagai {{3}}. Perjanjian ini menetapkan syarat {{4}} kepada penduduk yang lahir pada atau selepas hari merdeka, menjaga kedudukan {{5}} orang Melayu sambil memelihara hak masyarakat lain, serta mengiktiraf {{6}} sebagai agama Persekutuan. Kesannya, perjanjian ini berjaya mengukuhkan {{7}} kaum dan membawa negara mencapai {{8}}.",
+              "answers": [
+                "Berperlembagaan",
+                "Berparlimen",
+                "Yang di-Pertuan Agong",
+                "kewarganegaraan",
+                "istimewa",
+                "Agama Islam",
+                "perpaduan",
+                "kemerdekaan"
+              ],
+              "bank": [
+                "Berperlembagaan",
+                "Berparlimen",
+                "Yang di-Pertuan Agong",
+                "kewarganegaraan",
+                "istimewa",
+                "Agama Islam",
+                "perpaduan",
+                "kemerdekaan",
+                "naturalisasi",
+                "kewajipan",
+                "aman",
+                "perlembagaan"
+              ],
+              "scheme": [
+                "Pengamalan Raja Berperlembagaan dan Sistem Demokrasi Berparlimen",
+                "Pemilihan seorang raja sebagai Yang di-Pertuan Agong",
+                "Menjadi warganegara apabila dilahirkan dalam Persekutuan pada atau selepas hari merdeka (penguatkuasaan undang-undang/pendaftaran/naturalisasi)",
+                "Menjaga kedudukan istimewa orang Melayu",
+                "Semua rakyat mempunyai hak dan kewajipan yang sama serta hak masyarakat lain dipelihara/dilindungi",
+                "Agama Islam sebagai agama Persekutuan manakala agama lain boleh diamalkan dengan aman dan damai",
+                "Mengukuhkan perpaduan dan mencapai kemerdekaan"
+              ],
+              "schemeNote": "Mana-mana 8 x 1m (Rubrik holistik Aras 1 hingga Aras 4)."
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "stimulus": "Kerjasama antara Kerajaan Persekutuan dengan Kerajaan Negeri penting bagi kesejahteraan rakyat Malaysia.",
+          "parts": [
+            {
+              "id": "7a",
+              "label": "7 (a)",
+              "prompt": "Jelaskan kerjasama tersebut dalam aspek: (i) Pembangunan sosioekonomi (ii) Penyediaan perumahan rakyat (iii) Keselamatan dan kedaulatan negara.",
+              "marks": 12,
+              "text": "Dalam pembangunan sosioekonomi, Kerajaan Persekutuan menubuhkan {{1}} untuk mengurus pembukaan tanah baharu dan {{2}} bagi memulihkan tanah terbiar, di samping melaksanakan pembangunan wilayah seperti KEJORA serta pembangunan {{3}} seperti NCER dan ECER. Bagi penyediaan perumahan rakyat, Kerajaan Negeri menyediakan {{4}} pada harga rendah manakala Kerajaan Persekutuan melaksanakan Program Perumahan Rakyat ({{5}}) dan menubuhkan agensi perumahan mampu milik seperti {{6}} serta Rumah Mesra Rakyat. Dari segi keselamatan dan kedaulatan negara, kerjasama diwujudkan melalui penubuhan {{7}} di Sarawak bagi menangani ancaman {{8}} dengan melantik Ketua Menteri Sarawak sebagai Pengarah Operasi Negeri, serta penubuhan {{9}} di Pantai Timur Sabah ekoran pencerobohan pengganas di {{10}} menerusi pelancaran {{11}} yang melibatkan kerjasama strategik ATM, PDRM dan {{12}}.",
+              "answers": [
+                "FELDA",
+                "FELCRA",
+                "Koridor Wilayah",
+                "tanah",
+                "PPR",
+                "PR1MA",
+                "RASCOM",
+                "komunis",
+                "ESSCOM",
+                "Lahad Datu",
+                "Ops Daulat",
+                "APMM"
+              ],
+              "bank": [
+                "FELDA",
+                "FELCRA",
+                "Koridor Wilayah",
+                "tanah",
+                "PPR",
+                "PR1MA",
+                "RASCOM",
+                "komunis",
+                "ESSCOM",
+                "Lahad Datu",
+                "Ops Daulat",
+                "APMM",
+                "PKNS",
+                "ESSZONE",
+                "in-situ",
+                "SALCRA"
+              ],
+              "scheme": [
+                "(i) Pembangunan Sosioekonomi (4m): Pembangunan tanah (FELDA untuk pembukaan tanah baharu, FELCRA memulihkan tanah terbiar); Pembangunan wilayah (KEDA, PERDA, KESEDAR, KETENGAH, KEJORA, DARA, LKTS, SALCRA, SLDB); Pembangunan Koridor Wilayah (SJER, NCER, ECER, SCORE, SDC).",
+                "(ii) Penyediaan perumahan rakyat (4m): Perumahan kos rendah awal kemerdekaan (Kementerian Kerajaan Tempatan dan Perumahan, Kerajaan Negeri menyediakan tanah harga rendah); Perumahan mengatasi kemiskinan (PPR, PKNS, PAKR); Perumahan mampu milik (Majlis Perumahan Negara, PR1MA, Rumah Mesra Rakyat, Rumah Selangorku, Rumah Mampu Milik Johor).",
+                "(iii) Keselamatan dan kedaulatan negara (4m): RASCOM di Bahagian Ketiga Sarawak menangani ancaman komunis (Ketua Menteri Sarawak sebagai Pengarah Operasi Negeri, kemudian diselaraskan di bawah MKN); ESSCOM di Pantai Timur Sabah (ESSZONE) ekoran pencerobohan pengganas Kepulauan Sulu di Kampung Tanduo, Lahad Datu melalui Ops Daulat melibatkan ATM, PDRM dan APMM."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m bagi setiap ceraian (i), (ii) dan (iii)."
+            },
+            {
+              "id": "7b",
+              "label": "7 (b)",
+              "prompt": "Baca petikan berikut. Huraikan maklumat yang terkandung dalam petikan tersebut.",
+              "context": "> PUTRAJAYA: Kerajaan Persekutuan komited memperkukuh kerjasama dengan Kerajaan Negeri, khusus dalam penyelarasan dasar pembangunan secara bersama supaya sistem pentadbiran lebih tersusun dan berkesan. Perdana Menteri, Datuk Seri Anwar Ibrahim berkata, perkara itu menjadi tumpuan utama dalam Mesyuarat Menteri Besar dan Ketua Menteri ke-148 yang dipengerusikannya di bangunan parlimen.\n> Penekanan turut diberikan kepada aspek kebajikan dan kesejahteraan rakyat. Perbincangan dan kata sepakat perlu diambil supaya setiap keputusan dan perancangan yang digariskan dapat memberi manfaat kepada rakyat, terutamanya golongan yang memerlukan.\n> — Sumber ubah suai: https://www.bharian.com.my",
+              "marks": 8,
+              "text": "Petikan menyatakan komitmen Kerajaan Persekutuan memperkukuh kerjasama dengan Kerajaan Negeri dalam penyelarasan dasar {{1}} secara bersama menerusi Mesyuarat Menteri Besar dan Ketua Menteri ke-148 agar pentadbiran lebih {{2}}. Perbincangan dan kata {{3}} diambil dengan memberi penekanan kepada aspek {{4}} dan kesejahteraan rakyat yang memerlukan. Kerjasama ini menjadi garis panduan untuk melaksanakan projek secara {{5}}, mengurangkan {{6}} ekonomi antara negeri melalui majlis seperti Majlis Tanah Negara, mengelakkan {{7}} kuasa serta menjamin kestabilan {{8}}.",
+              "answers": [
+                "pembangunan",
+                "tersusun",
+                "sepakat",
+                "kebajikan",
+                "terancang",
+                "jurang",
+                "pertindihan",
+                "politik"
+              ],
+              "bank": [
+                "pembangunan",
+                "tersusun",
+                "sepakat",
+                "kebajikan",
+                "terancang",
+                "jurang",
+                "pertindihan",
+                "politik",
+                "manfaat",
+                "berkesan",
+                "kewangan",
+                "panduan"
+              ],
+              "scheme": [
+                "Maklumat dari petikan: Kerajaan Persekutuan komited memperkukuh kerjasama dengan Kerajaan Negeri dalam penyelarasan dasar pembangunan secara bersama; dilaksanakan dalam Mesyuarat Menteri Besar dan Ketua Menteri ke-148; memberi penekanan kepada kebajikan dan kesejahteraan rakyat; kata sepakat diambil agar perancangan memberi manfaat kepada golongan yang memerlukan.",
+                "Huraian: Menjadi garis panduan melaksanakan dasar secara tersusun; memajukan negara melalui projek pembangunan terancang; mengurangkan jurang ekonomi antara negeri (Majlis Tanah Negara/Majlis Kewangan Negara); mengelakkan pertindihan kuasa; menjamin kestabilan politik."
+              ],
+              "schemeNote": "Mana-mana 8 x 1m (Rubrik holistik Aras 1 hingga Aras 4; maklumat petikan sahaja maksimum 4m, huraian sahaja maksimum 4m)."
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "stimulus": "Pelbagai usaha dilaksanakan oleh kerajaan dalam Rancangan Malaysia Pertama bagi menangani isu pembangunan dan ekonomi negara.",
+          "parts": [
+            {
+              "id": "8a",
+              "label": "8 (a)",
+              "prompt": "Jelaskan isu yang perlu ditangani oleh pihak kerajaan.",
+              "marks": 6,
+              "text": "Negara terlalu bergantung pada eksport {{1}} dan bijih timah sehingga terjejas apabila berlaku kejatuhan {{2}} bahan mentah. Petani masih ketinggalan dari segi penggunaan {{3}} dan berpendapatan rendah, manakala peluang pekerjaan yang terhad menyebabkan kadar {{4}} meningkat. Selain itu, terdapat masalah kesihatan dan sosial apabila kemudahan kesihatan profesional kepada ibu {{5}} masih kurang sehingga menyebabkan kadar {{6}} yang tinggi.",
+              "answers": [
+                "getah",
+                "harga",
+                "teknologi",
+                "pengangguran",
+                "mengandung",
+                "kematian"
+              ],
+              "bank": [
+                "getah",
+                "harga",
+                "teknologi",
+                "pengangguran",
+                "mengandung",
+                "kematian",
+                "komersial",
+                "taraf hidup",
+                "kehamilan",
+                "peralatan"
+              ],
+              "scheme": [
+                "F1-F2: Terlalu bergantung pada eksport getah/bijih timah dan kejatuhan harga bahan mentah.",
+                "F3-F6: Penduduk pertanian ketinggalan penggunaan teknologi/peralatan, berpendapatan rendah, kurang pertanian komersial lain dan taraf hidup berbeza.",
+                "F7-F8: Peluang pekerjaan terhad dan kadar pengangguran meningkat.",
+                "F9-F12: Masalah kesihatan/sosial, keperluan asas/hak wanita dari segi kehamilan terhad, kurang kemudahan kesihatan profesional kepada ibu mengandung serta kadar kelahiran tidak normal/kematian yang tinggi."
+              ],
+              "schemeNote": "Mana-mana 6 x 1m."
+            },
+            {
+              "id": "8b",
+              "label": "8 (b)",
+              "prompt": "Bagaimanakah kerajaan menangani isu tersebut?",
+              "marks": 6,
+              "text": "Kerajaan bertindak mempelbagaikan bidang {{1}} terutama tanaman kelapa sawit dan koko di samping mencari {{2}} baharu bagi getah dan bijih timah. Kerajaan turut menggerakkan sektor {{3}} negara, mendapatkan bantuan kewangan daripada {{4}}, serta menubuhkan pusat latihan {{5}} untuk meluaskan peluang pekerjaan. Bagi mengatasi isu kesihatan dan sosial pula, kerajaan memperkenalkan program {{6}} serta menambah baik perkhidmatan kesihatan di kawasan luar bandar.",
+              "answers": [
+                "pertanian",
+                "pasaran",
+                "perkilangan",
+                "Bank Dunia",
+                "vokasional",
+                "Perancang Keluarga"
+              ],
+              "bank": [
+                "pertanian",
+                "pasaran",
+                "perkilangan",
+                "Bank Dunia",
+                "vokasional",
+                "Perancang Keluarga",
+                "komoditi",
+                "integrasi",
+                "kelahiran",
+                "pemprosesan"
+              ],
+              "scheme": [
+                "F1-F4: Mempelbagaikan kegiatan ekonomi pertanian/industri pemprosesan, mencari pasaran baharu bagi getah/bijih timah, mempelbagaikan pertanian (kelapa sawit/koko) dan pengeluaran komoditi.",
+                "F5-F8: Melancarkan program pembangunan bersepadu membuka kawasan baharu, menggerakkan perkilangan/pembuatan, mempercepat integrasi dan mendapatkan bantuan Bank Dunia.",
+                "F9-F10: Menubuhkan pusat latihan vokasional/teknikal dan meluaskan peluang pekerjaan.",
+                "F11-F13: Mengurangkan kadar kelahiran, memperkenalkan program Perancang Keluarga dan menambah baik perkhidmatan kesihatan di luar bandar."
+              ],
+              "schemeNote": "Mana-mana 6 x 1m."
+            },
+            {
+              "id": "8c",
+              "label": "8 (c)",
+              "prompt": "Teliti poster berikut. Jelaskan harapan anda terhadap Malaysia pada masa hadapan berdasarkan mesej yang terkandung dalam poster tersebut.",
+              "context": "**Pembangunan Mapan Negara Sejahtera — Bersatu membina Malaysia maju, makmur dan berdaya saing (TVET)**\n*(Memaparkan ilustrasi perubatan moden, pertanian pintar menggunakan dron, tenaga kerja pelbagai bidang dan graduan TVET)*",
+              "marks": 8,
+              "text": "Saya berharap Malaysia mencapai pembangunan {{1}} demi mewujudkan negara yang sejahtera melalui rakyat yang bersatu membina negara maju, makmur dan {{2}}. Dalam sektor kesihatan, kerajaan diharap menyediakan peralatan {{3}} yang lebih canggih dan moden, manakala sektor {{4}} memaksimumkan penggunaan teknologi terkini seperti dron. Selain itu, lebih banyak peluang {{5}} perlu dibuka dengan mempelbagaikan kursus latihan {{6}} dan kemahiran agar perkembangan {{7}} negara pesat serta menjadi tumpuan utama {{8}} luar.",
+              "answers": [
+                "mapan",
+                "berdaya saing",
+                "perubatan",
+                "pertanian",
+                "pekerjaan",
+                "teknikal",
+                "ekonomi",
+                "pelabur"
+              ],
+              "bank": [
+                "mapan",
+                "berdaya saing",
+                "perubatan",
+                "pertanian",
+                "pekerjaan",
+                "teknikal",
+                "ekonomi",
+                "pelabur",
+                "canggih",
+                "TVET",
+                "makmur",
+                "moden"
+              ],
+              "scheme": [
+                "Pembangunan mapan negara sejahtera",
+                "Bersatu membina negara maju, makmur dan berdaya saing",
+                "Menyediakan peralatan perubatan yang lebih canggih/terkini/moden",
+                "Memaksimumkan penggunaan teknologi dalam bidang pertanian",
+                "Membuka lebih banyak peluang pekerjaan dalam pelbagai bidang",
+                "Mempelbagaikan kursus/latihan dalam bidang teknikal/kemahiran",
+                "Perkembangan ekonomi pesat setanding negara maju dan Malaysia menjadi tumpuan utama pelabur luar"
+              ],
+              "schemeNote": "Mana-mana 8 x 1m (Rubrik holistik Aras 1 hingga Aras 4; maklumat poster sahaja maksimum 2m)."
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "stimulus": "Malaysia sentiasa berada di barisan hadapan dalam membangkitkan isu kemanusiaan dan keamanan.",
+          "parts": [
+            {
+              "id": "9a",
+              "label": "9 (a)",
+              "prompt": "Jelaskan pelibatan Malaysia dalam isu berikut: (i) Isu Palestin (ii) Isu Syria.",
+              "marks": 12,
+              "text": "Dalam isu Palestin, perjuangan membela hak rakyat Palestin disuarakan oleh semua Perdana Menteri Malaysia sejak zaman {{1}} serta digerakkan melalui NGO seperti {{2}} dan MAPIM yang mengadakan Hari Solidariti Rakyat Palestin. Selain itu, {{3}} yang diasaskan oleh Muhammad Nadir Al-Nuri menyalurkan bantuan di Gaza, manakala sukarelawan Malaysia menyertai misi kemanusiaan {{4}} seperti 12 sukarelawan di atas kapal {{5}} dan Dr. Fauziah Mohd Hasan dalam misi {{6}}. Bagi isu Syria pula, kerajaan mengumumkan kesediaan menerima seramai {{7}} orang pelarian Syria pada tahun 2015 secara sukarela. NGO seperti {{8}} melancarkan kempen i4Syria pada tahun 2011, manakala {{9}} menubuhkan {{10}} bagi menyediakan pendidikan percuma kepada anak-anak pelarian Syria. Di samping itu, {{11}} menghantar bantuan makanan dan perubatan serta rakyat Malaysia menyalurkan sumbangan melalui Tabung Kemanusiaan dan menghantar {{12}} bantahan kepada kedutaan Syria pada tahun 2017.",
+              "answers": [
+                "Tunku Abdul Rahman",
+                "Aman Palestin",
+                "Cinta Gaza Malaysia",
+                "Freedom Flotilla",
+                "Mavi Marmara",
+                "Women's Boat to Gaza",
+                "3000",
+                "MyCare",
+                "Cinta Syria Malaysia",
+                "Sekolah KITA",
+                "Global Peace Mission",
+                "memorandum"
+              ],
+              "bank": [
+                "Tunku Abdul Rahman",
+                "Aman Palestin",
+                "Cinta Gaza Malaysia",
+                "Freedom Flotilla",
+                "Mavi Marmara",
+                "Women's Boat to Gaza",
+                "3000",
+                "MyCare",
+                "Cinta Syria Malaysia",
+                "Sekolah KITA",
+                "Global Peace Mission",
+                "memorandum",
+                "Zaytouna Oliva",
+                "Al Awda",
+                "solidariti",
+                "tabung"
+              ],
+              "scheme": [
+                "(i) Isu Palestin (6m): F1-F3 Disuarakan semua Perdana Menteri sejak zaman Tunku Abdul Rahman bagi membela hak/keadilan rakyat Palestin; F4-F8 NGO Aman Palestin menyalurkan bantuan kebajikan; F9-F12 MAPIM mengadakan Hari Solidariti Rakyat Palestin; F13-F17 Cinta Gaza Malaysia (CGM) diasaskan Muhammad Nadir Al-Nuri Kamarulzaman menjalankan kutipan sumbangan dan projek Ramadan 2020; F18-F27 Demonstrasi, tabung Palestin dan misi Freedom Flotilla (12 sukarelawan kapal Mavi Marmara ditawan Israel Mei 2010, Dr Fauziah Mohd Hasan dalam Women's Boat to Gaza menaiki kapal Zaytouna Oliva, Dr Mohd Afandi Salleh menaiki kapal Al Awda).",
+                "(ii) Isu Syria (6m): F1 Kerajaan mengumumkan kesediaan menerima 3000 pelarian Syria dalam tempoh 3 tahun secara sukarela pada 2015; F2-F6 MyCare melancarkan kempen i4Syria 2011; F7-F10 Cinta Syria Malaysia (CSM) 2014 menubuhkan Sekolah KITA untuk pendidikan percuma anak pelarian Syria; F11-F13 Global Peace Mission (GPM) 2001 menyalurkan bantuan makanan/ubatan/peralatan; F14-F16 Sumbangan Tabung Kemanusiaan Program Penempatan Migran Syria, perhimpunan solidariti dan penghantaran memorandum bantahan ke kedutaan Syria di Kuala Lumpur 2017."
+              ],
+              "schemeNote": "Mana-mana 6 x 1m bagi (i) dan mana-mana 6 x 1m bagi (ii)."
+            },
+            {
+              "id": "9b",
+              "label": "9 (b)",
+              "prompt": "Infografik berikut berkaitan kerjasama pemimpin negara dalam mengekalkan keamanan dunia. Berdasarkan infografik tersebut, berikan pandangan anda.",
+              "context": "**KEAMANAN TANGGUNGJAWAB BERSAMA — Hentikan Keganasan, Pilihlah Kedamaian**\n1. Mengukuhkan hubungan diplomatik\n2. Menyelesaikan isu melalui rundingan\n3. Menghormati undang-undang antarabangsa\n4. Menghulurkan bantuan kemanusiaan",
+              "marks": 8,
+              "text": "Pada pandangan saya, keamanan dunia memerlukan {{1}} semua pemimpin negara dengan mengukuhkan hubungan {{2}} bagi mengelakkan salah faham dan {{3}} antara negara. Setiap pertikaian hendaklah diselesaikan melalui {{4}} secara aman serta bersatu hati menghentikan {{5}} demi memilih kedamaian. Selain itu, semua pihak wajib menghormati {{6}} antarabangsa dengan tidak mencampuri {{7}} negara lain serta menghulurkan {{8}} kemanusiaan kepada negara yang memerlukan.",
+              "answers": [
+                "kerjasama",
+                "diplomatik",
+                "konflik",
+                "rundingan",
+                "keganasan",
+                "undang-undang",
+                "urusan",
+                "bantuan"
+              ],
+              "bank": [
+                "kerjasama",
+                "diplomatik",
+                "konflik",
+                "rundingan",
+                "keganasan",
+                "undang-undang",
+                "urusan",
+                "bantuan",
+                "kedamaian",
+                "kemanusiaan",
+                "pemimpin",
+                "antarabangsa"
+              ],
+              "scheme": [
+                "Keamanan dunia memerlukan kerjasama semua pemimpin negara",
+                "Mengukuhkan hubungan diplomatik bagi mengelakkan salah faham/konflik antara negara",
+                "Membuat rundingan secara aman",
+                "Bersatu hati menghentikan keganasan dan berjiwa besar mementingkan kedamaian",
+                "Menghormati undang-undang antarabangsa dan tidak melanggar/mencampuri urusan negara lain",
+                "Menghulurkan bantuan kemanusiaan kepada negara yang memerlukan"
+              ],
+              "schemeNote": "Mana-mana 8 x 1m (Rubrik holistik Aras 1 hingga Aras 4)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
