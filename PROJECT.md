@@ -36,7 +36,12 @@ dot plot of every topic on `/analysis` (questions answered across, accuracy up, 
 marks behind it), challenges between two readers (started from a result screen or
 built on `/challenges` out of a practice chapter, a trial Paper 1 or a community paper; correct
 answers win, and the challenger can let the faster player take a tie) and community papers of any
-number of Paper 1 and Paper 2 questions. With no
+number of Paper 1 and Paper 2 questions. Every trial Paper 1 question and every community question
+carries a **community explanation thread** (`community_explanations` + `explanation_votes`): readers
+post an explanation under their username, upvote or downvote the useful ones, and `/community`
+ranks them on a leaderboard built from the `community_leaderboard` view. Any question or
+explanation can be saved from the thread and read later on `/bookmarks` (device-local,
+`sms-saves`). With no
 `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY` in `frontend/.env` the site builds and browses
 exactly as before and those four pages say they are not configured. Schema and one-off setup
 live in `supabase/schema.sql`; the client lives in `src/lib/account.js`, with scoring in

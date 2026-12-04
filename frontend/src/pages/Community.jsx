@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Upload, Lock, Check, Clock, Plus, Trash2, Eye, EyeOff } from 'lucide-react'
 import { supabase } from '../lib/supabase'
@@ -6,14 +6,12 @@ import { useAccount } from '../lib/account'
 import { SUBJECTS } from '../content/subjects'
 import { CATALOG } from 'virtual:content-catalog'
 import MathText from '../components/MathText'
+import ExplanationThread from '../components/community/explanation-thread'
+import Leaderboard from '../components/community/leaderboard'
 import FinishDialog from '../components/trials/finish-dialog'
 import SectionLabel from '../components/ui/section-label'
 import NotConfigured from '../components/ui/not-configured'
 import { PageDoodles } from '../components/ui/doodles'
-
-// A note body is reader Markdown, not pre-rendered build HTML, so the renderer
-// is only fetched when a note is opened.
-const Markdown = lazy(() => import('../components/Markdown'))
 
 // PostgREST answers a missing table with its own wording, which reads like a
 // client bug. Say what is actually wrong.
@@ -324,13 +322,11 @@ function NoteCard({ item }) {
 
       {open && (
         <div className="border-b border-rule px-4 py-3 dark:border-rule-dark">
-          <Suspense
-            fallback={<p className="text-[12px] text-graphite-muted dark:text-paper/45">Loading…</p>}
-          >
-            <Markdown className="prose-spm max-w-none text-[14px] leading-7 text-graphite-soft dark:text-paper">
-              {item.body}
-            </Markdown>
-          </Suspense>
+          {/* Reader Markdown: MathText escapes it and renders its $...$ in the
+              browser, so a formula in an uploaded note shows as a formula. */}
+          <div className="prose-spm max-w-none text-[14px] leading-7 text-graphite-soft dark:text-paper">
+            <MathText>{item.body}</MathText>
+          </div>
         </div>
       )}
 
@@ -414,16 +410,33 @@ function SetCard({ item }) {
                   )
                 })}
               </div>
-            ) : (
-              open &&
-              question.model && (
-                <div className="mt-2 border-l-2 border-emerald-500/40 bg-emerald-50/60 px-3 py-2 text-[13px] leading-6 text-graphite-soft dark:border-emerald-400/30 dark:bg-emerald-400/[0.07] dark:text-paper/70">
-                  <MathText>{question.model}</MathText>
-                </div>
-              )
-            )}
-          </div>
-        ))}
+                          ) : (
+                open &&
+                question.model && (
+                  <div className="mt-2 border-l-2 border-emerald-500/40 bg-emerald-50/60 px-3 py-2 text-[13px] leading-6 text-graphite-soft dark:border-emerald-400/30 dark:bg-emerald-400/[0.07] dark:text-paper/70">
+                    <MathText>{question.model}</MathText>
+                  </div>
+                )
+              )}
+
+              {/* Hidden with the answers: an explanation gives the answer away. */}
+              {open && (
+                <ExplanationThread
+                  setKey={`community/${item.id}`}
+                  index={index}
+                  question={question.q}
+                  answer={
+                    Array.isArray(question.choices)
+                      ? question.choices[question.answer] || ''
+                      : question.model || ''
+                  }
+                  label={item.title}
+                  href="/community"
+                  subject={item.subject}
+                />
+              )}
+            </div>
+          ))}
       </div>
 
       <footer className="flex items-center justify-between gap-3 px-4 py-2.5">
@@ -673,7 +686,9 @@ export default function Community() {
 
       <div className="page-container page-pad grid gap-10 lg:grid-cols-[minmax(0,1fr)_26rem] lg:items-start">
         <div>
-          <div className="border-b border-rule pb-2 dark:border-rule-dark">
+          <Leaderboard />
+
+          <div className="mt-9 border-b border-rule pb-2 dark:border-rule-dark">
             <h2 className="text-[12px] font-print text-graphite dark:text-paper">
               {COPY.approved}
             </h2>
