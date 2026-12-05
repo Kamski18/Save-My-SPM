@@ -226,13 +226,13 @@ function ToDoCard() {
             they must not swallow clicks meant for the list underneath. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-4 -top-3 rotate-6 rounded-md border-2 border-graphite bg-highlight-pink px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-right-6"
+          className="pointer-events-none absolute -right-4 -top-3 hidden rotate-6 rounded-md border-2 border-graphite bg-highlight-pink px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:block sm:-right-6"
         >
           notes ✓
         </div>
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-4 top-[52%] -rotate-3 rounded-md border-2 border-graphite bg-highlight-blue px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-right-7"
+          className="pointer-events-none absolute -right-4 top-[52%] hidden -rotate-3 rounded-md border-2 border-graphite bg-highlight-blue px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:block sm:-right-7"
         >
           papers ✓
         </div>
@@ -273,7 +273,7 @@ function Hero() {
         aria-hidden="true"
         className="tex-dots pointer-events-none absolute inset-x-0 -inset-y-20"
       />
-      <div className="page-container relative grid gap-14 pb-20 pt-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] lg:items-center lg:gap-10 lg:pb-24 lg:pt-16">
+      <div className="page-container relative grid grid-cols-1 gap-14 pb-20 pt-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] lg:items-center lg:gap-10 lg:pb-24 lg:pt-16">
         {/* The copy drifts against the page as soon as you start scrolling, so
             the first scroll already does something. */}
         <Parallax speed={-26} className="relative">
