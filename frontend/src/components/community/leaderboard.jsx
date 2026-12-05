@@ -12,8 +12,7 @@ const COPY = {
   note: '3 points per explanation, 1 per question, 2 per like, -1 per dislike.',
 }
 
-// One read of the aggregate view; ranking and points are computed here so the
-// weights live beside the code that explains them.
+// One read of the aggregate view; ranking is client-side.
 export default function Leaderboard() {
   const [rows, setRows] = useState(null)
 

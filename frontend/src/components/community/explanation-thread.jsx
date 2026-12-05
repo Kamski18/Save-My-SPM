@@ -11,15 +11,14 @@ import {
   postExplanation,
 } from '../../lib/explanations'
 import { useSaved } from '../../lib/saved'
-// Reader-written text, so the formulas are rendered in the browser (MathText),
-// not baked in at build time like the notes.
+// Reader-written text, so formulas render in the browser.
 import MathText from '../MathText'
 
 const COPY = {
   title: 'Community explanations',
   empty: 'Nobody has explained this one yet. Be the first.',
   loading: 'Loading…',
-  sorted: 'Most liked first — scroll for the rest.',
+  sorted: 'Most liked first. Scroll for the rest.',
   placeholder: 'Explain it the way you wish someone had explained it to you.',
   post: 'Post explanation',
   posting: 'Posting…',
@@ -95,7 +94,7 @@ export default function ExplanationThread({
       // 42501 is the row-level refusal; the only insert rule the form does not
       // already satisfy is the daily allowance.
       setError(
-        failure.code === '42501' ? 'That is today’s limit for explanations — try again tomorrow.' : failure.message,
+        failure.code === '42501' ? 'That is today’s limit for explanations. Try again tomorrow.' : failure.message,
       )
       return
     }

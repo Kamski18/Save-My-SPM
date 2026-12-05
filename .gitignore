@@ -37,8 +37,10 @@ opencode.jsonc
 skills-lock.json
 
 # --- Scratch space and generated artifacts ----------------------------------
+graphify-out/
 temp/
 tmp/
+/*.png
 frontend/tmp/
 frontend/.playwright/
 .cloud-attachments/

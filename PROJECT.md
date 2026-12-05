@@ -1,23 +1,11 @@
----
-tags: [project, save-my-spm, architecture]
-updated: 2026-11-10
----
+# Save My SPM
 
-# Save My SPM — the whole project, explained
+Save My SPM is a static revision site for Malaysian SPM students. This document explains the
+system end to end: data flow, every module, the traps, and the current state of the content.
+Facts were read out of the source on 2026-11-09 at commit `886acff`.
 
-> One file to hand to a future session (human or agent) so nothing has to be re-explained.
-> Facts here were read out of the source on **2026-11-09**, at commit `886acff`.
-> Where this file and [[CODEBASE-NOTES]] disagree, this file is right — that one was
-> written 2026-11-05 and parts of it are now stale (counts, "chemistry BM mid-flight",
-> "SVGs slated for redraw" — that redraw is done, bar five legacy figures, see §16).
-
-Companion docs in this vault:
-
-| File | What it is |
-| --- | --- |
-| [[README]] | Author-facing: routes, content workflow, every Markdown feature, trials, deploy. The long syntax tables live there. |
-| [[CODEBASE-NOTES]] | Older engineering snapshot. Useful for the BM terminology glossary only. |
-| `PROJECT.md` (this file) | The whole system end to end: data flow, every module, the traps, current state. |
+Author-facing workflow (routes, Markdown syntax, trials, deploy) is in `README.md`. Its
+content counts are older than the table in section 2.
 
 ---
 
@@ -83,8 +71,8 @@ The interface is **English-only**. Content language is a property of each *subje
 | Files in `public/images`           | 302 (297 at the root, 5 legacy figures in `physics/`) |
 | `dist/` after a build              | ≈ 56 MB (images dominate)                             |
 
-> ⚠️ The counts in [[README]] (62 chapters / 1,492 questions / 1,262 flashcards) are
-> stale. Trust the numbers above or recompute them from the JSON.
+The counts in `README.md` (62 chapters / 1,492 questions / 1,262 flashcards) are out of date.
+Trust the table above, or recompute them from the JSON.
 
 | slug | file | form | lang | ch | topics | ch. Q | quiz Q | cards | BM wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -111,10 +99,9 @@ normalises with `data.language === 'bm' ? 'bm' : 'en'`, so anything not `bm` is 
 Save-My-SPM/
 ├── .obsidian/                  ← this vault (repo root is the vault)
 ├── README.md                   ← author docs (routes, syntax, trials, deploy)
-├── CODEBASE-NOTES.md           ← older engineering notes
 ├── PROJECT.md                  ← this file
 ├── SETUP.md                    ← local-only setup notes (gitignored)
-├── CODEBASE-NOTES / claude_notes/, textbook/, trials/sejarah/   ← local source material, gitignored
+├── reference-notes/            ← source notes the content was written from
 ├── verify_chapter.py           ← content QA for one chapter
 └── frontend/
     ├── index.html              ← theme boot script, font preloads, route-preload marker
@@ -708,17 +695,13 @@ Physics through the shared `name.bm` (`Fizik`).
 
 ---
 
-## 18. If you are an agent picking this up cold
+## 18. Starting points
 
-1. Read this file, then [[README]] for syntax tables; skip [[CODEBASE-NOTES]] except its
-   BM glossary.
+1. Read this file first, then `README.md` for the syntax tables.
 2. `cd frontend && npm run dev` (port 3000, `strictPort`). Build check: `npm run build`,
    tests: `npm test`.
 3. Before editing content, check whether the file is *generated* (`public/images/ph-*.svg`,
-   `src/image-dimensions.json`, `virtual:*` modules) — those are never hand-edited.
-4. After content edits: verify the note renders (no `missing notes file`), `katex-error`
+   `src/image-dimensions.json`, `virtual:*` modules): those are never hand-edited.
+4. After content edits: verify the note renders (no `missing notes file`), the `katex-error`
    count stays 0, and the build passes.
-5. Don't commit or push unless asked. The tree already carries unrelated in-flight work
-   (§16) — stage only what you touched.
-6. Report honestly: what you checked, what you could not run, and any stale assumption you
-   had to make.
+5. Stage only the files you touched. The tree can carry unrelated work in progress (section 16).

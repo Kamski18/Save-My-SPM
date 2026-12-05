@@ -1,10 +1,7 @@
-// Explicit extension: the node test runner does not resolve extension-less imports.
+// node --test needs the extension.
 import { supabase } from './supabase.js'
 
-// A community thread belongs to a question, not to a paper: the key is the set
-// key the reader already answers under plus the question's position, so a trial
-// question keeps its explanations when the paper is re-read. Only trials and
-// community papers have a thread; chapter practice answers live in the notes.
+// A thread follows the question: <setKey>/<index>. Chapter practice has none.
 const EXPLAINABLE = /^(trial|community)\//
 
 export function explanationKey(setKey, index) {
@@ -12,8 +9,7 @@ export function explanationKey(setKey, index) {
   return `${setKey}/${index}`
 }
 
-// 3 for an explanation, 1 for a question in an approved paper, 2 per like and
-// -1 per dislike. Kept in the app so the weight can change without a migration.
+// 3 an explanation, 1 a question, 2 a like, -1 a dislike.
 export function pointsOf(row) {
   return (
     (row.questions || 0) +
