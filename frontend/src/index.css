@@ -1573,7 +1573,7 @@ html.dark .prose-spm .md-center-text {
 }
 
 html.dark .split-word.is-inked {
-  --split-ink: #6f6128;
+  --split-ink: rgba(255, 233, 138, 0.18); /* translucent: a solid olive block swallows purple/blue accent words */
 }
 
 /* The marker wipes across once the word has finished rising. */
