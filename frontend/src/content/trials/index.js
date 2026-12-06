@@ -801,8 +801,9 @@ export const TRIALS = [
   },
 ]
 
-// Archive order: subject, then newest year, then source place. `place` can name
-// a group like MRSM or SBP; otherwise the district, then the state, is used.
+// The name a trial is known by. `place` can name a group like MRSM or SBP;
+// otherwise the district, then the state, is used. State-wide sets carry no
+// district, so their state doubles as the place.
 export function trialPlace(trial) {
   return trial.place || trial.district || trial.state || 'Other'
 }
@@ -813,6 +814,7 @@ export function trialEyebrow(trial) {
   return [...new Set([trial.state, trialPlace(trial), trial.year].filter(Boolean))].join(' · ')
 }
 
+// Archive order: subject, then newest year, then source place.
 export function groupTrials(trials = TRIALS) {
   const subjects = new Map()
 

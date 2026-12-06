@@ -126,7 +126,7 @@ export default function Trials() {
   const coverTrial = {
     year: coverYears,
     code: `${TRIALS.length} ${TRIALS.length === 1 ? 'SET' : 'SETS'}`,
-    district: 'ALL SOURCES',
+    place: 'ALL SOURCES',
     language: null,
   }
   const placeCount = new Set(TRIALS.map(trialPlace)).size
