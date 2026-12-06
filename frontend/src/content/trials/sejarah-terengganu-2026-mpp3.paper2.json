@@ -1,0 +1,823 @@
+{
+  "id": "sejarah-terengganu-2026-mpp3",
+  "paperId": "paper-2",
+  "intro": "Complete each marking point with the words from the scheme. Every blank is worth one mark.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A",
+      "instruction": "Answer all questions.",
+      "marks": 40,
+      "questions": [
+        {
+          "n": 1,
+          "stimulus": "Tokoh penentangan secara individu terhadap kekejaman dan keganasan pentadbiran Jepun di negara kita (Gurchan Singh / 'Lion of Malaya', Sybil Medan Daly / Sybil Kathigasu, Albert Kwok).",
+          "parts": [
+            {
+              "id": "1a",
+              "label": "1 (a)",
+              "prompt": "Namakan dua tokoh tersebut.",
+              "marks": 2,
+              "text": "Dua tokoh tersebut ialah {{1}} Singh (atau 'Lion of Malaya') dan {{2}} Kathigasu (atau Sybil Medan Daly / Albert Kwok).",
+              "answers": [
+                "Gurchan",
+                "Sybil"
+              ],
+              "bank": [
+                "Gurchan",
+                "Sybil",
+                "Albert Kwok",
+                "Kathigasu",
+                "Medan Daly"
+              ],
+              "scheme": [
+                "F1: Gurchan Singh / 'Lion of Malaya' (1m)",
+                "F2: Sybil Medan Daly / Sybil Kathigasu (1m)",
+                "F3: Albert Kwok (1m)"
+              ],
+              "schemeNote": "Mana-mana 2 x 1m."
+            },
+            {
+              "id": "1b",
+              "label": "1 (b)",
+              "prompt": "Jelaskan sumbangan tokoh di 1 (a).",
+              "marks": 4,
+              "text": "Gurchan Singh menyebarkan risalah dan {{1}} secara teratur untuk menyampaikan fakta sebenar perang serta mendalangi {{2}} landasan kereta api. Sybil Kathigasu pula memberi bantuan {{3}} kepada mangsa perang dan gerila anti-Jepun, manakala Albert Kwok mengetuai Pemberontakan {{4}} di Sabah.",
+              "answers": [
+                "propaganda",
+                "sabotaj",
+                "perubatan",
+                "Jesselton"
+              ],
+              "bank": [
+                "propaganda",
+                "sabotaj",
+                "perubatan",
+                "Jesselton",
+                "risalah",
+                "radio",
+                "gerila",
+                "Double Tenth"
+              ],
+              "scheme": [
+                "F1-F8 (Gurchan Singh): Menyebarkan risalah & propaganda secara teratur/berkesan; memberitahu fakta sebenar perang/pendudukan Jepun; menghadiri sidang akhbar/menyamar sebagai wartawan; mendalangi sabotaj landasan kereta api & menjejaskan pengangkutan Jepun.",
+                "F9-F13 (Sybil Kathigasu): Jururawat berani/cekal; membantu mangsa perang & gerila anti-Jepun di Perak; bantuan ubat-ubatan/perubatan; menyembunyikan radio & berkongsi maklumat siaran radio British.",
+                "F14-F18 (Albert Kwok): Mengetuai Pemberontakan Jesselton/Double Tenth di Sabah; Gerila Kinabalu menyerang pejabat pentadbiran/balai polis/kemudahan Jepun; menyerah diri bagi menamatkan serangan terhadap orang awam."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            },
+            {
+              "id": "1c",
+              "label": "1 (c)",
+              "prompt": "Terangkan cabaran generasi muda masa kini dalam mempertahankan kedaulatan negara.",
+              "marks": 4,
+              "text": "Generasi muda menghadapi pengaruh {{1}} yang boleh menghakis jati diri dan semangat {{2}}, ancaman {{3}} serta penyalahgunaan data dan isu sensitif yang dimainkan di media sosial sehingga menggugat {{4}} negara.",
+              "answers": [
+                "globalisasi",
+                "patriotisme",
+                "siber",
+                "keharmonian"
+              ],
+              "bank": [
+                "globalisasi",
+                "patriotisme",
+                "siber",
+                "keharmonian",
+                "identiti",
+                "sejarah",
+                "perpecahan",
+                "keselamatan"
+              ],
+              "scheme": [
+                "F1-F4: Pengaruh globalisasi; menghakis jati diri dan identiti; kurangnya semangat patriotisme; kurang menghayati sejarah perjuangan negara.",
+                "F5-F10: Ancaman siber/dunia maya; penyalahgunaan data/propaganda digital yang menggugat keselamatan; penglibatan minimum dalam aktiviti kenegaraan; perpecahan kaum/agama; isu sensitif (3R) di media sosial; menggugat keharmonian negara (mana-mana jawapan munasabah)."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "stimulus": "Sebelum mencapai kemerdekaan, terdapat pelbagai usaha ke arah pembentukan sistem pendidikan kebangsaan melalui penubuhan jawatankuasa pelajaran di Tanah Melayu (1951 Laporan Barnes, 1951 Laporan Fenn-Wu, 1952 X, 1955 Y, 1956 Penyata Jawatankuasa Pelajaran).",
+          "parts": [
+            {
+              "id": "2a",
+              "label": "2 (a)",
+              "prompt": "Apakah X dan Y?",
+              "marks": 2,
+              "text": "X ialah {{1}} Pelajaran 1952 dan Y ialah Laporan {{2}} di Sarawak dan Sabah (1955).",
+              "answers": [
+                "Ordinan",
+                "Woodhead"
+              ],
+              "bank": [
+                "Ordinan",
+                "Woodhead",
+                "Barnes",
+                "Fenn-Wu",
+                "Razak"
+              ],
+              "scheme": [
+                "F1: Ordinan Pelajaran (1m)",
+                "F2: Laporan Woodhead di Sarawak dan Sabah (1m)"
+              ],
+              "schemeNote": "2 x 1m."
+            },
+            {
+              "id": "2b",
+              "label": "2 (b)",
+              "prompt": "Mengapakah sistem pendidikan kebangsaan yang seragam penting dalam memupuk integrasi dan perpaduan kaum?",
+              "marks": 4,
+              "text": "Sistem pendidikan yang seragam menyediakan persekolahan yang sama melibatkan semua bangsa dengan {{1}} kebangsaan sebagai bahasa pengantar utama serta {{2}} dan buku teks yang seragam. Selain itu, aktiviti {{3}} yang sama dan penghayatan nilai murni mewujudkan {{4}} serta sikap hormat-menghormati antara kaum.",
+              "answers": [
+                "bahasa",
+                "kurikulum",
+                "kokurikulum",
+                "interaksi"
+              ],
+              "bank": [
+                "bahasa",
+                "kurikulum",
+                "kokurikulum",
+                "interaksi",
+                "sekolah",
+                "sukan",
+                "perpaduan",
+                "kebangsaan"
+              ],
+              "scheme": [
+                "F1-F7: Sistem persekolahan yang sama bagi kanak-kanak; melibatkan semua bangsa; bahasa kebangsaan (BM) sebagai bahasa pengantar utama; kandungan kurikulum/buku teks yang seragam bercorak kebangsaan; aktiviti kokurikulum/sukan/persatuan/kelab yang sama; sikap hormat-menghormati/nilai murni; mewujudkan interaksi antara kaum (mana-mana yang berkaitan)."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            },
+            {
+              "id": "2c",
+              "label": "2 (c)",
+              "prompt": "Teliti petikan akhbar berikut.\n\n> KUALA LUMPUR: Rancangan Pendidikan Malaysia (RPM) 2026-2035 adalah pilihan kepada ibu bapa untuk mendaftarkan anak berusia enam tahun ke Tahun Satu secara sukarela bagi membolehkan anak-anak menyertai sektor pekerjaan pada usia lebih muda. (Sumber ubah suai: https://www.bharian.com.my)\n\nUlasan.",
+              "marks": 4,
+              "text": "Langkah ini membolehkan anak menyertai sektor {{1}} pada usia lebih muda serta menyediakan {{2}} kerja lebih awal. Selain itu, ia membantu melahirkan generasi berilmu dan berkemahiran tinggi yang {{3}}, meningkatkan kemajuan {{4}} negara serta membentuk masyarakat yang berdaya saing.",
+              "answers": [
+                "pekerjaan",
+                "tenaga",
+                "matang",
+                "ekonomi"
+              ],
+              "bank": [
+                "pekerjaan",
+                "tenaga",
+                "matang",
+                "ekonomi",
+                "berkemahiran",
+                "maju",
+                "sejahtera",
+                "generasi"
+              ],
+              "scheme": [
+                "F1-F7: Membolehkan anak-anak menyertai sektor pekerjaan pada usia muda; melahirkan individu yang cepat matang dan berkemahiran; menyediakan tenaga kerja pada usia yang lebih muda; melahirkan generasi berilmu/berkemahiran tinggi; meningkatkan kemajuan ekonomi negara; menjamin masa depan negara lebih maju/sejahtera; membentuk masyarakat yang berdaya saing (mana-mana yang berkaitan)."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "stimulus": "Di Malaysia, badan perundangan pada peringkat Kerajaan Persekutuan ialah Parlimen.",
+          "parts": [
+            {
+              "id": "3a",
+              "label": "3 (a)",
+              "prompt": "Nyatakan dua komponen yang terdapat di bawah Parlimen.",
+              "marks": 2,
+              "text": "Dua komponen di bawah Parlimen ialah Yang di-Pertuan {{1}} dan Dewan {{2}} (atau Dewan Negara).",
+              "answers": [
+                "Agong",
+                "Rakyat"
+              ],
+              "bank": [
+                "Agong",
+                "Rakyat",
+                "Negara",
+                "Undangan",
+                "Menteri"
+              ],
+              "scheme": [
+                "F1: Yang di-Pertuan Agong (1m)",
+                "F2: Dewan Rakyat (1m)",
+                "F3: Dewan Negara (1m)"
+              ],
+              "schemeNote": "Mana-mana 2 x 1m."
+            },
+            {
+              "id": "3b",
+              "label": "3 (b)",
+              "prompt": "Jelaskan fungsi Parlimen di negara kita.",
+              "marks": 4,
+              "text": "Parlimen merupakan badan perundangan {{1}} serta lambang demokrasi yang mencerminkan aspirasi rakyat. Fungsi utamanya termasuk {{2}} dan meminda undang-undang Persekutuan, menyemak dasar kerajaan serta meluluskan {{3}} kerajaan dan sistem {{4}} baharu.",
+              "answers": [
+                "tertinggi",
+                "menggubal",
+                "perbelanjaan",
+                "cukai"
+              ],
+              "bank": [
+                "tertinggi",
+                "menggubal",
+                "perbelanjaan",
+                "cukai",
+                "meminda",
+                "demokrasi",
+                "aspirasi",
+                "kerajaan"
+              ],
+              "scheme": [
+                "F1-F8: Badan perundangan tertinggi; lambang demokrasi; mencerminkan aspirasi rakyat melalui perwakilan yang dipilih; menggubal undang-undang; membuat pindaan undang-undang Persekutuan sedia ada; menyemak dasar kerajaan; meluluskan perbelanjaan kerajaan/bajet/kewangan; meluluskan sistem cukai baharu."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            },
+            {
+              "id": "3c",
+              "label": "3 (c)",
+              "prompt": "Negara demokrasi berparlimen perlu dipertahankan bagi memelihara kestabilan pemerintahan. Beri ulasan anda. (Sumber: Berita Harian, 25 April 2015)",
+              "marks": 4,
+              "text": "Sistem demokrasi berparlimen perlu dipertahankan kerana menjamin {{1}} asasi rakyat dan memberi hak kepada rakyat untuk {{2}} pemimpin serta membentuk kerajaan. Selain itu, kebolehan pemimpin dinilai oleh rakyat, kerajaan kekal {{3}} kepada rakyat dan pilihan raya dilaksanakan secara {{4}}.",
+              "answers": [
+                "kebebasan",
+                "memilih",
+                "bertanggungjawab",
+                "adil"
+              ],
+              "bank": [
+                "kebebasan",
+                "memilih",
+                "bertanggungjawab",
+                "adil",
+                "kerajaan",
+                "pemimpin",
+                "rakyat",
+                "permuafakatan"
+              ],
+              "scheme": [
+                "F1-F8: Kebebasan asasi rakyat terjamin; rakyat berpeluang membentuk kerajaan; rakyat berhak memilih pemimpin; kebolehan pemimpin dinilai oleh rakyat; kerajaan bertanggungjawab terhadap rakyat; permuafakatan antara kerajaan dengan rakyat; pilihan raya dilaksanakan dengan adil (mana-mana jawapan munasabah)."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "stimulus": "Rukun Negara membentuk masyarakat untuk mempunyai nilai kenegaraan yang tinggi.",
+          "parts": [
+            {
+              "id": "4a",
+              "label": "4 (a)",
+              "prompt": "Nyatakan latar belakang pembentukan Rukun Negara.",
+              "marks": 2,
+              "text": "Rukun Negara ialah ideologi negara untuk membimbing rakyat ke arah perpaduan yang dibentuk ekoran peristiwa {{1}} Mei 1969 hasil perbincangan Majlis Perundingan Negara ({{2}}) dan diisytiharkan pada 31 Ogos 1970.",
+              "answers": [
+                "13",
+                "MAPEN"
+              ],
+              "bank": [
+                "13",
+                "MAPEN",
+                "MAGERAN",
+                "1970",
+                "perpaduan"
+              ],
+              "scheme": [
+                "F1-F8: Ideologi/fahaman negara; membimbing rakyat ke arah perpaduan; dibentuk ekoran peristiwa 13 Mei 1969; hasil perbincangan/pemikiran Majlis Perundingan Negara (MAPEN); dibentuk MAGERAN 29 Januari 1970; diisytiharkan rasmi Yang di-Pertuan Agong IV 31 Ogos 1970; ulang tahun kemerdekaan ke-13; genap 50 tahun pada 2020."
+              ],
+              "schemeNote": "Mana-mana 2 x 1m."
+            },
+            {
+              "id": "4b",
+              "label": "4 (b)",
+              "prompt": "Jelaskan prinsip Rukun Negara berikut: (i) Keluhuran Perlembagaan (ii) Kesopanan dan kesusilaan.",
+              "marks": 4,
+              "text": "Keluhuran Perlembagaan merujuk kepada {{1}} perlembagaan dan keagungan undang-undang yang memberikan perlindungan serta hak kepada setiap anggota masyarakat agar rakyat mematuhi dan {{2}} kemuliaannya. Kesopanan dan Kesusilaan pula memastikan rakyat sentiasa {{3}} mulia, bersopan santun dan saling menghormati bagi melahirkan suasana yang {{4}} serta menjamin hubungan baik sesama kaum.",
+              "answers": [
+                "ketertinggian",
+                "mempertahankan",
+                "berakhlak",
+                "harmoni"
+              ],
+              "bank": [
+                "ketertinggian",
+                "mempertahankan",
+                "berakhlak",
+                "harmoni",
+                "perlindungan",
+                "perpaduan",
+                "hormat",
+                "amalan"
+              ],
+              "scheme": [
+                "4(b)(i) Keluhuran Perlembagaan (2m): Ketertinggian perlembagaan; keagungan undang-undang; memberikan perlindungan; memberi hak kepada setiap anggota masyarakat; rakyat menerima/mematuhi/mempertahankan kemuliaan perlembagaan.",
+                "4(b)(ii) Kesopanan dan Kesusilaan (2m): Memastikan rakyat sentiasa berakhlak mulia; hormat-menghormati/bersopan santun; menjamin hubungan baik/perpaduan; garis panduan amalan; disemai dalam diri; suasana harmoni/bertolak ansur; penghayatan nilai murni."
+              ],
+              "schemeNote": "Mana-mana 2 x 1m bagi setiap prinsip (Jumlah 4m)."
+            },
+            {
+              "id": "4c",
+              "label": "4 (c)",
+              "prompt": "Teliti slogan berikut.\n\n> MALAYSIA #sehatisejiwa (Sumber: https://www.slideshare.net/)\n\nBagaimanakah slogan di atas dapat memupuk perpaduan kaum di Malaysia?",
+              "marks": 4,
+              "text": "Slogan ini dapat mengeratkan hubungan antara kaum, memupuk semangat {{1}} dalam masyarakat serta mengelakkan {{2}} faham antara kaum. Selain itu, ia menanam semangat cinta akan negara, mengukuhkan semangat {{3}} serta membentuk masyarakat yang hidup {{4}} dan bersatu padu.",
+              "answers": [
+                "bekerjasama",
+                "perselisihan",
+                "patriotisme",
+                "harmoni"
+              ],
+              "bank": [
+                "bekerjasama",
+                "perselisihan",
+                "patriotisme",
+                "harmoni",
+                "perpaduan",
+                "keamanan",
+                "kemajuan",
+                "makmur"
+              ],
+              "scheme": [
+                "F1-F10: Mengeratkan hubungan antara kaum; memupuk semangat bekerjasama dalam masyarakat; menjamin keamanan dan kestabilan negara; melahirkan rakyat saling menghormati; mengelakkan perselisihan faham antara kaum; menanam semangat cinta akan negara; mengukuhkan semangat patriotisme; membentuk masyarakat harmoni dan bersatu padu; mengekalkan kemajuan; negara aman dan makmur (mana-mana jawapan munasabah)."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B",
+      "instruction": "Answer three questions only.",
+      "marks": 60,
+      "choose": 3,
+      "questions": [
+        {
+          "n": 5,
+          "stimulus": "Kemunculan kesedaran nasionalisme berlaku di negara kita dan kebanyakan negara-negara yang pernah dijajah terutama di Asia dan Asia Tenggara pada awal abad ke-20.",
+          "parts": [
+            {
+              "id": "5a",
+              "label": "5 (a)",
+              "prompt": "Jelaskan peranan golongan intelektual berpendidikan Melayu dalam membangkitkan semangat nasionalisme di negara kita.",
+              "marks": 4,
+              "text": "Penubuhan Maktab Perguruan Sultan Idris ({{1}}) melahirkan kesedaran bangsa melalui peranan guru seperti O.T. Dussek dan Harun Aminurrashid serta melahirkan ramai tokoh penulis dan {{2}}. Selain itu, Pejabat Karang Mengarang dengan Za'ba sebagai Ketua Penterjemah menghasilkan buku berkualiti, mendedahkan bahan bacaan luar dan keagungan empayar Melayu melalui mata pelajaran {{3}}, serta melahirkan persatuan radikal seperti Kesatuan Melayu {{4}}.",
+              "answers": [
+                "SITC",
+                "nasionalis",
+                "Sejarah",
+                "Muda"
+              ],
+              "bank": [
+                "SITC",
+                "nasionalis",
+                "Sejarah",
+                "Muda",
+                "Za'ba",
+                "Dussek",
+                "Melayu",
+                "guru"
+              ],
+              "scheme": [
+                "F1-F17: Penubuhan SITC melahirkan kesedaran bangsa; peranan guru (O.T. Dussek / Abdul Hadi Hassan / Abdul Hadi Abdul Manan / Harun Aminurrashid); meniupkan kesedaran pelajar SITC; melahirkan tokoh penulis & nasionalis; Pejabat Karang Mengarang; Za'ba Ketua Penterjemah; menghasilkan buku berkualiti; mengasah bakat/semangat kebangsaan; melahirkan Buyong Adil/Abdul Hadi Hassan; bahan bacaan Timur Tengah/Indonesia; pembaharuan negara luar; mata pelajaran Sejarah; keagungan empayar Melayu di Alam Melayu; Anyaman/Kesihatan/Sukan; Ikatan Pemuda Pelajar/Ikatan Semenanjung Borneo; Kesatuan Melayu Muda."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            },
+            {
+              "id": "5b",
+              "label": "5 (b)",
+              "prompt": "Terangkan kesan perkembangan nasionalisme di negara kita dari aspek sosial.",
+              "marks": 8,
+              "text": "Perkembangan nasionalisme mendorong masyarakat menuntut peluang {{1}} melalui akhbar, majalah dan persatuan serta meningkatkan kesedaran belajar di madrasah dan sekolah {{2}}. Bilangan lepasan SITC meningkat daripada 58 orang pada Mac 1924 kepada {{3}} orang pada September 1940 untuk berkhidmat sebagai guru, sementara kemunculan ramai guru {{4}} mendorong penerbitan majalah Bulan Melayu oleh Ibu {{5}} dan tabung derma pelajaran tinggi anak perempuan. Di samping itu, masyarakat India dan Ceylon menubuhkan persatuan menjaga kebajikan dengan E.E.C. Thuraisingham membantu perusahaan {{6}}, manakala masyarakat Cina menuntut penglibatan dalam jawatankuasa kerajaan serta bantuan kebajikan dan {{7}} pendidikan oleh Tan {{8}} Lock.",
+              "answers": [
+                "pendidikan",
+                "Melayu",
+                "141",
+                "wanita",
+                "Zain",
+                "getah",
+                "dana",
+                "Cheng"
+              ],
+              "bank": [
+                "pendidikan",
+                "Melayu",
+                "141",
+                "wanita",
+                "Zain",
+                "getah",
+                "dana",
+                "Cheng",
+                "58",
+                "Bulan Melayu",
+                "Thuraisingham",
+                "Cina"
+              ],
+              "scheme": [
+                "F1-F8: Menuntut peluang pendidikan; menyuarakan tuntutan melalui akhbar/majalah/persatuan; kesedaran belajar di madrasah/sekolah Melayu; mendorong menulis/menerajui majalah sendiri; meningkatkan lepasan SITC (58 Mac 1924 kepada 141 September 1940); berkhidmat sebagai guru; meningkatkan taraf pendidikan masyarakat.",
+                "F9-F15: Kemunculan ramai guru wanita; majalah Bulan Melayu di Johor Bahru; berita kemajuan/pendidikan wanita; tersebar di Tanah Melayu/Indonesia; Ibu Zain penggerak utama Bulan Melayu; kepentingan ilmu pengetahuan; Tabung Derma Pelajaran Tinggi untuk anak perempuan Melayu Semenanjung.",
+                "F16-F19: Masyarakat India/Ceylon menubuhkan persatuan menjaga kebajikan; E.E.C. Thuraisingham membantu meningkatkan perusahaan getah semasa kemelesetan ekonomi; masyarakat Cina meminta penglibatan dalam jawatankuasa kerajaan; Tan Cheng Lock menuntut kebajikan/dana belajar masyarakat Cina."
+              ],
+              "schemeNote": "Mana-mana 8 x 1m."
+            },
+            {
+              "id": "5c",
+              "label": "5 (c)",
+              "prompt": "Baca maklumat dalam petikan berikut.\n\n> Pendidikan patriotisme merupakan agen sosialisasi yang berkesan dalam memperkasakan semangat patriotisme rakyat, namun matlamat untuk mewujudkan rakyat yang patriotik sukar untuk dicapai sekiranya inti pati pendidikan tersebut tidak diberikan penghayatan yang maksimum.\n> Kejayaan pendidikan patriotisme dalam melahirkan rakyat berjiwa patriotik memerlukan kolaborasi semua pihak seperti pada peringkat kanak-kanak dan remaja perlu melibatkan ibu bapa, keluarga dan persekolahan, manakala peringkat dewasa melibatkan institusi pengajian tinggi dan seterusnya diperkukuhkan oleh pendidikan melalui saluran-saluran media massa.\n> Pendidikan patriotisme merupakan proses sepanjang hayat kerana ancaman kedaulatan negara tidak statik dan hadir dalam pelbagai bentuk seperti ancaman ekonomi, budaya dan militer. Oleh itu, semangat patriotisme perlu ditambah nilai daripada masa ke semasa secara konsisten agar semangat tersebut tidak mudah pudar dan terhakis dalam jiwa seseorang. (Sumber ubah suai: http://juku.um.edu.my/index.phd)\n\nHuraikan mesej yang terkandung dalam petikan tersebut dan kepentingan semangat patriotisme dalam mengukuhkan negara bangsa yang merdeka.",
+              "marks": 8,
+              "text": "Petikan menekankan bahawa pendidikan {{1}} ialah agen sosialisasi berkesan yang perlu dihayati secara maksimum dan memerlukan {{2}} semua pihak termasuk keluarga, sekolah, institusi pengajian tinggi serta media massa sebagai proses sepanjang {{3}} bagi menghadapi ancaman ekonomi, budaya dan militer. Melalui penghayatan ini, semangat jati diri dan rasa {{4}} terhadap raja serta negara dapat dipupuk sambil menghargai perjuangan tokoh terdahulu. Kepentingannya amat besar untuk {{5}} identiti negara yang berdaulat, {{6}} kemerdekaan negara, mengukuhkan {{7}} negara serta memelihara {{8}} masyarakat.",
+              "answers": [
+                "patriotisme",
+                "kolaborasi",
+                "hayat",
+                "setia",
+                "mengekalkan",
+                "mempertahankan",
+                "keselamatan",
+                "keharmonian"
+              ],
+              "bank": [
+                "patriotisme",
+                "kolaborasi",
+                "hayat",
+                "setia",
+                "mengekalkan",
+                "mempertahankan",
+                "keselamatan",
+                "keharmonian",
+                "jati diri",
+                "kemerdekaan",
+                "perpaduan",
+                "sosialisasi"
+              ],
+              "scheme": [
+                "Mesej: Pendidikan patriotisme agen sosialisasi berkesan; memupuk jati diri & menghargai perjuangan tokoh terdahulu; perlu penghayatan maksimum; memerlukan kolaborasi semua pihak (keluarga, sekolah, IPT, media massa); membentuk taat setia kepada raja & negara; proses sepanjang hayat menghadapi ancaman ekonomi/budaya/militer; melahirkan modal insan berkualiti.",
+                "Kepentingan: Mengekalkan identiti negara berdaulat; mempertahankan kemerdekaan negara; menghargai keamanan negara; mengukuhkan keselamatan negara; memelihara keharmonian masyarakat."
+              ],
+              "schemeNote": "Rubrik Aras 1–4 (8 markah)."
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "stimulus": "Undang-Undang Darurat telah dikuatkuasakan di seluruh Tanah Melayu pada Jun 1948 bagi membanteras ancaman komunis. Peristiwa ini telah memberikan kesan jangka panjang terhadap negara kita dari pelbagai aspek.",
+          "parts": [
+            {
+              "id": "6a",
+              "label": "6 (a)",
+              "prompt": "Jelaskan kesan darurat dari aspek berikut: (i) Kesan politik (ii) Kesan sosioekonomi.",
+              "marks": 6,
+              "text": "Dari aspek politik, syarat kewarganegaraan dilonggarkan sehingga meningkatkan jumlah warganegara termasuk {{1}} juta orang Cina dan 180 ribu orang India, selain penubuhan {{2}} yang membantu perjuangan kemerdekaan melalui kerjasama Parti Perikatan. Dari aspek sosioekonomi, darurat meningkatkan kos perbelanjaan kerajaan termasuk pembangunan {{3}} Baru, menjejaskan ladang, lombong dan {{4}} harian rakyat, mencatu makanan serta merenggangkan hubungan {{5}} akibat penempatan semula dan mengorbankan banyak {{6}}.",
+              "answers": [
+                "1.2",
+                "MCA",
+                "Kampung",
+                "keperluan",
+                "kaum",
+                "nyawa"
+              ],
+              "bank": [
+                "1.2",
+                "MCA",
+                "Kampung",
+                "keperluan",
+                "kaum",
+                "nyawa",
+                "180 ribu",
+                "Perikatan",
+                "makanan",
+                "perbelanjaan"
+              ],
+              "scheme": [
+                "6(a)(i) Kesan Politik (3m): Peningkatan jumlah warganegara (syarat dilonggarkan; 1.2 juta orang Cina & 180 ribu orang India jadi warganegara; pengorbanan orang Melayu); penubuhan MCA (Tan Cheng Lock; yakinkan British bukan semua Cina sokong komunis; kerjasama memerangi komunis; bantuan kewangan; 500 ribu ke Kampung Baru; loteri kebajikan kutip $2.5 juta); mempercepatkan kemerdekaan (CLC; Parti Perikatan; menang Pilihan Raya Umum 1955; British beri kemerdekaan).",
+                "6(a)(ii) Kesan Sosioekonomi (3m): Meningkatkan kos perbelanjaan ($250–$300 ribu sehari / lebih $10 juta sebulan / $120 juta setahun / lebih $7 juta Kampung Baru); penderitaan & kesengsaraan rakyat (ladang/lombong/kedai disasarkan; padi/makanan berkurang; harga melambung; peras ugut; perintah berkurung; catuan makanan/ubi kayu/keledek/jagung); merenggangkan hubungan kaum (Kampung Baru didominasi kaum tertentu, Melayu di kampung serba kekurangan, kawalan ketat); jumlah korban (pasukan keselamatan/komunis/orang awam terkorban)."
+              ],
+              "schemeNote": "Mana-mana 3 x 1m bagi setiap aspek (Jumlah 6m)."
+            },
+            {
+              "id": "6b",
+              "label": "6 (b)",
+              "prompt": "Teliti poster berikut.\n\n> PROKLAMASI DARURAT — PERINTAH KAWALAN PERGERAKAN | KESELAMATAN EKONOMI & KETENTERAMAN NEGARA TERANCAM | PANDEMIK COVID-19 SEMAKIN MENINGKAT | JAGA DIRI KITA, JAGA MASYARAKAT KITA, JAGA NEGARA KITA\n\nHuraikan mesej yang terkandung dalam poster tersebut.",
+              "marks": 8,
+              "text": "Poster menyampaikan mesej bahawa Proklamasi {{1}} dan Perintah Kawalan Pergerakan dilaksanakan bagi memastikan kelangsungan kehidupan rakyat apabila peningkatan pandemik {{2}} serta ancaman terhadap keselamatan {{3}} dan ketenteraman negara boleh meningkatkan kadar {{4}} serta menjejaskan {{5}} negara. Oleh itu, seruan menjaga diri, masyarakat dan negara menegaskan bahawa {{6}} dan tanggungjawab bersama seluruh rakyat amat penting untuk membendung penularan wabak, memulihkan {{7}} serta mengekalkan {{8}} dan keamanan negara.",
+              "answers": [
+                "Darurat",
+                "COVID-19",
+                "ekonomi",
+                "kematian",
+                "imej",
+                "kerjasama",
+                "ekonomi",
+                "ketenteraman"
+              ],
+              "bank": [
+                "Darurat",
+                "COVID-19",
+                "ekonomi",
+                "kematian",
+                "imej",
+                "kerjasama",
+                "ekonomi",
+                "ketenteraman",
+                "keamanan",
+                "rakyat",
+                "kelangsungan",
+                "keselamatan"
+              ],
+              "scheme": [
+                "Proklamasi darurat & Perintah Kawalan Pergerakan: Memastikan kelangsungan kehidupan rakyat.",
+                "Keselamatan ekonomi & ketenteraman negara terancam: Menjejaskan imej negara.",
+                "Pandemik COVID-19 semakin meningkat: Kadar kematian bertambah.",
+                "Jaga diri kita, jaga masyarakat kita, jaga negara kita: Kerjasama rakyat membantu mengekalkan keamanan negara (mana-mana jawapan berkaitan)."
+              ],
+              "schemeNote": "Rubrik Aras 1–4 (8 markah)."
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "stimulus": "Tunku Abdul Rahman Putra al-Haj mengumumkan pembentukan gagasan Malaysia pada 27 Mei 1961.",
+          "parts": [
+            {
+              "id": "7a",
+              "label": "7 (a)",
+              "prompt": "Bagaimanakah reaksi penduduk Sarawak dan Sabah terhadap gagasan Malaysia?",
+              "marks": 6,
+              "text": "Di Sarawak, terdapat parti yang menyokong seperti {{1}} dan PANAS, parti yang menentang seperti SUPP, serta {{2}} yang pada mulanya menentang sebelum menyokong melalui JSKM dan membentuk Parti {{3}}. Di Sabah pula, penduduk pada peringkat awal berasa curiga serta ingin kemerdekaan berasingan atau Kesatuan Negeri-negeri {{4}}, dan membentuk Barisan Bersatu sebelum parti seperti UNKO serta USNO menubuhkan {{5}} Alliance dan menyokong pembentukan {{6}}.",
+              "answers": [
+                "BERJASA",
+                "SNAP",
+                "Perikatan",
+                "Borneo",
+                "Sabah",
+                "Malaysia"
+              ],
+              "bank": [
+                "BERJASA",
+                "SNAP",
+                "Perikatan",
+                "Borneo",
+                "Sabah",
+                "Malaysia",
+                "PANAS",
+                "UNKO"
+              ],
+              "scheme": [
+                "Sarawak (F1-F13): Menyokong (BERJASA/Abdul Rahman Ya'kub/Tuanku Bujang; PANAS/Abang Haji Mustafa; PESAKA/Temenggung Jugah; Parti SCA); menentang (SUPP/Ong Kee Hui; SNAP/Stephen Kalong Ningkan); menentang kemudian menyokong (SNAP melalui cadangan JSKM; PANAS/SNAP/BERJASA/SCA/PESAKA bergabung membentuk Parti Perikatan / Sarawak Alliance).",
+                "Sabah (F14-F38): Peringkat awal curiga/bimbang (perdagangan berkembang, perkhidmatan awam baik, bebas menjalankan kegiatan, tentera British menjamin keselamatan, tiada keperluan bergabung); menyokong (UNKO, USNO/Datu Mustafa, Pasok Momogun, SCA Sabah, Sabah Alliance); menentang (mengejutkan pemimpin/penduduk, ingin kemerdekaan berasingan / Kesatuan Negeri-negeri Borneo, menganggap Tanah Melayu terasing seperti Indonesia/Filipina, menyesuaikan diri dengan politik/pilihan raya, jarak jauh dari KL, Barisan Bersatu/United Front mencabar rancangan, UNKO kemudian menyokong)."
+              ],
+              "schemeNote": "Mana-mana 6 x 1m."
+            },
+            {
+              "id": "7b",
+              "label": "7 (b)",
+              "prompt": "Jelaskan tindakan Indonesia terhadap pembentukan gagasan Malaysia.",
+              "marks": 6,
+              "text": "Pada peringkat awal, pemimpin Indonesia seperti Dr. Mohammad Hatta dan Dr. Subandrio tidak menentang, namun penentangan bermula selepas Pemberontakan {{1}} pada 7 Disember 1962 dan kenyataan Tunku mengenai penglibatan Indonesia. Partai {{2}} Indonesia menyelar gagasan ini sebagai neokolonialisme British, lalu Dr. Subandrio mengumumkan dasar {{3}} dan melancarkan kempen Ganyang {{4}}. Tindakan ketenteraan termasuk serangan gerila serta pendaratan di Tebedu di {{5}} dan Labis di {{6}}.",
+              "answers": [
+                "Brunei",
+                "Komunis",
+                "konfrontasi",
+                "Malaysia",
+                "Sarawak",
+                "Johor"
+              ],
+              "bank": [
+                "Brunei",
+                "Komunis",
+                "konfrontasi",
+                "Malaysia",
+                "Sarawak",
+                "Johor",
+                "Kalabakan",
+                "Subandrio"
+              ],
+              "scheme": [
+                "F1-F13: Peringkat awal tidak menentang (Dr. Mohammad Hatta/Dr. Subandrio mengalu-alukan); penentangan bermula selepas Pemberontakan Brunei 7 Disember 1962 & kenyataan Tunku tentang penglibatan Indonesia; PKI menyelar sebagai neokolonialisme British; Dr. Subandrio mengumumkan dasar konfrontasi (alasan mengancam kedudukan Indonesia); melancarkan konfrontasi/Ganyang Malaysia; serangan gerila (pendaratan di Tebedu, Sarawak; pendaratan 30 gerila di Labis, Johor; berbalas tembakan di Kalabakan, Sabah)."
+              ],
+              "schemeNote": "Mana-mana 6 x 1m."
+            },
+            {
+              "id": "7c",
+              "label": "7 (c)",
+              "prompt": "Lirik lagu berikut boleh dikaitkan dengan kejayaan Malaysia sebagai sebuah negara yang berdaulat.\n\n> Malaysia Berjaya — Malaysia kita sudah berjaya, Aman makmur bahagia, Malaysia abadi selamanya... Berbagai kaum sudah berikrar, Menjunjung cita-cita, Satu bangsa satu bahasa, Malaysia berjaya! Dari Perlis sampailah ke Sabah, Kita sudah merdeka, Negara makmur rakyat mewah... Pencipta lagu: Saiful Bahri\n\nJelaskan mesej yang terkandung dalam lirik tersebut.",
+              "marks": 8,
+              "text": "Lirik lagu menyampaikan mesej bahawa Malaysia telah mencapai kejayaan, keamanan dan {{1}} sebagai negara yang merdeka serta berdaulat dari Perlis hingga ke {{2}}. Walaupun terdiri daripada pelbagai {{3}}, rakyat berikrar hidup bersatu padu dan {{4}} dengan bahasa Melayu sebagai alat penyatuan demi {{5}} negara. Selain itu, lirik mengingatkan rakyat agar {{6}} nikmat kemerdekaan, mempertahankan {{7}} serta mengamalkan semangat kerjasama dan usaha bersungguh-sungguh untuk mengekalkan {{8}} negara.",
+              "answers": [
+                "kemakmuran",
+                "Sabah",
+                "kaum",
+                "harmoni",
+                "kemajuan",
+                "menghargai",
+                "perpaduan",
+                "kejayaan"
+              ],
+              "bank": [
+                "kemakmuran",
+                "Sabah",
+                "kaum",
+                "harmoni",
+                "kemajuan",
+                "menghargai",
+                "perpaduan",
+                "kejayaan",
+                "merdeka",
+                "aman",
+                "kerjasama",
+                "bahasa"
+              ],
+              "scheme": [
+                "Mesej: Negara Malaysia sudah berjaya; negara aman, makmur dan bersatu padu walaupun pelbagai kaum/budaya; semangat perpaduan tinggi; berikrar hidup harmoni demi kemajuan negara; bahasa Melayu alat penyatuan; kemerdekaan membawa kemajuan ekonomi/keamanan/kesejahteraan; menghargai nikmat kemerdekaan; mempertahankan perpaduan agar kekal aman/berjaya; semangat kerjasama & berusaha bersungguh-sungguh (mana-mana jawapan munasabah)."
+              ],
+              "schemeNote": "Rubrik Aras 1–4 (8 markah)."
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "stimulus": "Dasar Ekonomi Baru (DEB) diperkenalkan pada tahun 1971 bermatlamat untuk membasmi kemiskinan tanpa mengira kaum dan menyusun semula masyarakat di negara kita.",
+          "parts": [
+            {
+              "id": "8a",
+              "label": "8 (a)",
+              "prompt": "Terangkan usaha pelaksanaan Dasar Ekonomi Baru (DEB) berikut: (i) Meningkatkan taraf hidup rakyat (ii) Lembaga Kemajuan Tanah Persekutuan (FELDA) (iii) Pendidikan tenaga kerja mahir.",
+              "marks": 12,
+              "text": "Untuk meningkatkan taraf hidup rakyat, tumpuan di luar bandar diberikan kepada petani, pekebun getah dan kelapa, nelayan serta buruh melalui Gerakan {{1}}, program tanah baharu, subsidi dan khidmat nasihat, manakala di bandar tumpuan diberikan kepada golongan berpendapatan rendah melalui peluang pekerjaan, perumahan dan kemudahan {{2}}. Di bawah FELDA, pembukaan tanah baharu dilakukan secara teratur dengan peneroka diberi tanah seluas {{3}} ekar untuk tanaman kelapa sawit atau getah serta rumah kediaman dan kemudahan asas, melalui kerjasama negeri seperti Yayasan Sabah dan {{4}} di Sarawak serta melibatkan peneroka pelbagai kaum. Dalam pendidikan tenaga kerja mahir, latihan asas bermula di sekolah melalui mata pelajaran {{5}} Hidup, jurusan akademik dan vokasional di menengah atas serta penubuhan sekolah teknik dan vokasional, politeknik, UTM dan {{6}} bagi meningkatkan pendapatan.",
+              "answers": [
+                "Koperasi",
+                "asas",
+                "10",
+                "SALCRA",
+                "Kemahiran",
+                "UiTM"
+              ],
+              "bank": [
+                "Koperasi",
+                "asas",
+                "10",
+                "SALCRA",
+                "Kemahiran",
+                "UiTM",
+                "FELDA",
+                "UTM",
+                "kelapa sawit",
+                "vokasional"
+              ],
+              "scheme": [
+                "8(a)(i) Meningkatkan taraf hidup rakyat (4m): Luar bandar (penduduk miskin: petani/pekebun getah & kelapa/nelayan/buruh/kampung baharu; Gerakan Koperasi; penerokaan tanah baharu/peralatan/khidmat nasihat/subsidi benih & baja/kredit/pemasaran/pusat kemajuan peladang); Bandar (berpendapatan rendah/perumahan; perindustrian/perniagaan; peluang pekerjaan; pendapatan golongan miskin pelbagai kaum; kemudahan asas: pendidikan/air/elektrik/jalan raya/biasiswa/buku teks/makanan tambahan/rumah murah).",
+                "8(a)(ii) FELDA (4m): Pembukaan tanah baharu pertanian secara teratur; penduduk luar bandar miskin dipindahkan; tanah 10 ekar; kelapa sawit/getah/rumah kediaman; kemudahan klinik/sekolah/pengangkutan/koperasi FELDA; kerjasama kerajaan negeri (Yayasan Sabah: Felda Wilayah Sahabat Lahad Datu / Felda Umas Tawau; Sarawak: SALCRA); peluang kaum Cina & India (Felda Lurah Bilut / Keratong / Sendayan).",
+                "8(a)(iii) Pendidikan tenaga kerja mahir (4m): Tenaga kerja mahir pertanian/perindustrian; asas di sekolah melalui Kemahiran Hidup; menengah atas dua jurusan (akademik/vokasional); sekolah teknik & vokasional/Maktab Perguruan Teknik/politeknik/UTM/UiTM; kursus kemahiran menampung permintaan tenaga kerja mahir & meningkatkan taraf hidup/pendapatan."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m bagi setiap bahagian (Jumlah 12m)."
+            },
+            {
+              "id": "8b",
+              "label": "8 (b)",
+              "prompt": "Petikan berikut berkaitan dengan peranan rakyat dalam menjamin kesejahteraan negara.\n\n> Negara Malaysia telah berhasrat untuk menjadi sebuah negara yang maju dan gah di persada dunia dalam aspek politik, ekonomi dan sosial. Ini bermaksud rakyat Malaysia perlulah sedar akan peranan masing-masing demi menjamin kesejahteraan negara.\n> Langkah utama dalam memastikan kesejahteraan negara ialah rakyat haruslah menjalin perpaduan yang erat antara satu sama lain. Isu perpaduan telah dikenal pasti sebagai elemen yang signifikan ke arah mewujudkan masyarakat Malaysia yang unggul\n> Selain itu, rakyat perlulah sentiasa patriotik dan mensyukuri nikmat kemerdekaan serta kesejahteraan yang kita miliki. Rakyat juga perlulah menumpukan taat setia yang tidak berbelah bahagi kepada raja dan negara. (Sumber ubah suai: https://terusmaju2.wordpress.com)\n\nJelaskan maklumat yang terkandung dalam petikan tersebut.",
+              "marks": 8,
+              "text": "Petikan menegaskan bahawa rakyat perlu sedar akan {{1}} masing-masing demi menjamin kesejahteraan negara serta menjadikan tanggungjawab terhadap negara sebagai {{2}} untuk mengekalkan kedaulatan. Langkah utama ialah menjalin {{3}} yang erat bagi mewujudkan keamanan, keharmonian dan masyarakat unggul. Selain itu, rakyat perlu bersikap {{4}}, mensyukuri nikmat {{5}}, menanam rasa cinta akan negara, memperingati jasa tokoh pejuang serta menumpukan {{6}} setia yang tidak berbelah bahagi kepada {{7}} dan negara bagi mengeratkan hubungan rakyat dengan {{8}}.",
+              "answers": [
+                "peranan",
+                "keutamaan",
+                "perpaduan",
+                "patriotik",
+                "kemerdekaan",
+                "taat",
+                "raja",
+                "pemerintah"
+              ],
+              "bank": [
+                "peranan",
+                "keutamaan",
+                "perpaduan",
+                "patriotik",
+                "kemerdekaan",
+                "taat",
+                "raja",
+                "pemerintah",
+                "kedaulatan",
+                "keharmonian",
+                "pejuang",
+                "masyarakat"
+              ],
+              "scheme": [
+                "Maklumat petikan: Rakyat sedar peranan masing-masing menjamin kesejahteraan negara; tanggungjawab terhadap negara keutamaan; mengekalkan kedaulatan negara; menjalin perpaduan erat; mewujudkan keamanan & keharmonian; sentiasa patriotik & mensyukuri nikmat kemerdekaan; menanam rasa cinta negara; memperingati jasa tokoh pejuang kemerdekaan; taat setia tidak berbelah bahagi kepada raja & negara; mengeratkan hubungan rakyat dengan pemerintah (mana-mana jawapan berkaitan)."
+              ],
+              "schemeNote": "Rubrik Aras 1–4 (8 markah)."
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "stimulus": "Pengukuhan dasar luar dan pelibatan Malaysia dalam organisasi antarabangsa termasuk isu kemanusiaan seperti Palestin.",
+          "parts": [
+            {
+              "id": "9a",
+              "label": "9 (a)",
+              "prompt": "Jelaskan cabaran yang dihadapi Malaysia dalam mengukuhkan dasar luar.",
+              "marks": 4,
+              "text": "Malaysia menghadapi cabaran politik antarabangsa dan serantau seperti dasar berkecuali, hubungan dengan China melalui lawatan Tun Abdul Razak, peluasan komunis di {{1}} serta pelarian Vietnam yang dibincangkan di Sidang Kemuncak ASEAN di Bali 1976. Dari aspek keselamatan dan pertahanan, {{2}} digantikan dengan FPDA serta perjanjian sempadan dengan Thailand 1965, manakala cabaran ekonomi melibatkan dominasi negara maju terhadap harga komoditi sehingga mendorong penyertaan dalam ITC dan GATT serta penubuhan {{3}} pada tahun {{4}}.",
+              "answers": [
+                "Indochina",
+                "AMDA",
+                "PETRONAS",
+                "1974"
+              ],
+              "bank": [
+                "Indochina",
+                "AMDA",
+                "PETRONAS",
+                "1974",
+                "FPDA",
+                "Bali",
+                "GATT",
+                "ITC"
+              ],
+              "scheme": [
+                "F1-F20: Politik antarabangsa (dasar berkecuali; hubungan dengan negara luar tanpa mengira ideologi; hubungan dengan China melalui lawatan Tun Abdul Razak); Politik serantau (peluasan pengaruh komunis di Indochina; kebanjiran pendatang asing Vietnam; Sidang Kemuncak ASEAN di Bali 1976); Keselamatan & pertahanan (AMDA digantikan FPDA melibatkan Malaysia/Singapura/Britain/New Zealand/Australia; bantuan teknikal/latihan bersama; kerjasama ASEAN; perjanjian sempadan dengan Thailand 1965); Pembangunan ekonomi (dominasi negara maju menentukan harga bijih timah/getah/minyak/gas; anggota ITC/GATT; desakan kawalan harga; penubuhan PETRONAS)."
+              ],
+              "schemeNote": "Mana-mana 4 x 1m."
+            },
+            {
+              "id": "9b",
+              "label": "9 (b)",
+              "prompt": "Terangkan pelibatan Malaysia dalam Pertubuhan Kerjasama Islam (OIC).",
+              "marks": 8,
+              "text": "Tunku Abdul Rahman dilantik sebagai Setiausaha Agung {{1}} OIC yang pertama, manakala Tun Abdullah Ahmad Badawi menjadi Pengerusi OIC pada tahun {{2}} dengan mengetengahkan nilai kesederhanaan dan menangkis tohmahan 3K. Dalam pendidikan, Malaysia membina {{3}} dan memberi biasiswa kepada pelajar negara OIC. Dalam isu politik, Malaysia menjadi perantara konflik Iran-Iraq, menyertai tentera pemerhati {{4}}, menyokong kelahiran negara {{5}} dan PLO serta menyokong Mujahidin Afghanistan dengan membenarkan pejabat perwakilan di {{6}}. Dalam ekonomi, Malaysia menyokong Bank Pembangunan Islam ({{7}}) dan memajukan perbankan Islam seperti Bank Islam Malaysia {{8}}.",
+              "answers": [
+                "Agung",
+                "2003",
+                "UIAM",
+                "PBB",
+                "Palestin",
+                "Kuala Lumpur",
+                "IsDB",
+                "Berhad"
+              ],
+              "bank": [
+                "Agung",
+                "2003",
+                "UIAM",
+                "PBB",
+                "Palestin",
+                "Kuala Lumpur",
+                "IsDB",
+                "Berhad",
+                "Tunku Abdul Rahman",
+                "3K",
+                "PLO",
+                "Mujahidin"
+              ],
+              "scheme": [
+                "F1-F7 (Kepimpinan & Imej): Tunku Abdul Rahman Setiausaha Agung Pertama OIC (mengukuhkan OIC/pembelaan masyarakat Islam); Tun Abdullah Ahmad Badawi Pengerusi OIC 2003; menangkis tohmahan 3K (keganasan/kemiskinan/kemunduran); nilai kesederhanaan/menolak keganasan.",
+                "F8-F11 (Pendidikan): Pembiayaan pelajaran & kebajikan; membina UIAM; biasiswa pelajar negara OIC.",
+                "F12-F21 (Politik): Perantara konflik Iran-Iraq & tentera pemerhati PBB; menyokong kelahiran negara Palestin merdeka & PLO; tuan rumah persidangan Palestin; menyokong Mujahidin Afghanistan & menentang Rejim Kabul bantuan Rusia; pejabat perwakilan Mujahidin di Kuala Lumpur.",
+                "F22-F28 (Ekonomi): Membangunkan ekonomi anggota OIC; menyokong/menyertai Bank Pembangunan Islam (IsDB); pinjaman projek pembangunan; perkembangan sistem kewangan/perbankan Islam & penubuhan Bank Islam (Dubai Islamic Bank / Islamic Bank of Bahrain / Bank Islam Malaysia Berhad)."
+              ],
+              "schemeNote": "Mana-mana 8 x 1m."
+            },
+            {
+              "id": "9c",
+              "label": "9 (c)",
+              "prompt": "Teliti gambar di bawah.\n\n> MALAYSIA BERSAMA PALESTIN — 1. SOLIDARITI | 2. BANTUAN KEMANUSIAAN | 3. TABUNG KHAS (Tabung Peduli Palestin) | 4. DIPLOMATIK | Keadilan untuk Palestin. Kemanusiaan untuk semua.\n\nJelaskan mesej yang ingin disampaikan oleh Malaysia kepada masyarakat antarabangsa dalam menangani isu Palestin.",
+              "marks": 8,
+              "text": "Malaysia menyampaikan mesej bahawa negara ini menyokong perjuangan rakyat {{1}} dan membela hak asasi serta kebebasan mereka daripada {{2}}. Solidariti dizahirkan melalui perhimpunan aman dan kempen sokongan, manakala bantuan {{3}} seperti makanan, ubat-ubatan dan keperluan asas disalurkan melalui kerjasama {{4}} dan masyarakat. Selain itu, tabung {{5}} diwujudkan untuk menggalakkan orang ramai {{6}}, saluran {{7}} digunakan untuk membantu Palestin dan Malaysia menyeru {{8}} serta keadilan sejagat melalui platform seperti PBB, OIC dan NAM.",
+              "answers": [
+                "Palestin",
+                "penindasan",
+                "kemanusiaan",
+                "NGO",
+                "khas",
+                "menderma",
+                "diplomatik",
+                "keamanan"
+              ],
+              "bank": [
+                "Palestin",
+                "penindasan",
+                "kemanusiaan",
+                "NGO",
+                "khas",
+                "menderma",
+                "diplomatik",
+                "keamanan",
+                "solidariti",
+                "keadilan",
+                "PBB",
+                "OIC"
+              ],
+              "scheme": [
+                "Mesej: Menyokong perjuangan rakyat Palestin; membela hak asasi/kebebasan daripada penindasan; solidariti melalui perhimpunan aman/kempen sokongan; bantuan kemanusiaan (makanan/ubat-ubatan/keperluan asas) bersama NGO & masyarakat; tabung khas menggalakkan orang ramai menderma; menggunakan hubungan diplomatik; menyeru keamanan & keadilan dunia melalui PBB/OIC/NAM (mana-mana jawapan munasabah)."
+              ],
+              "schemeNote": "Rubrik Aras 1–4 (8 markah)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
