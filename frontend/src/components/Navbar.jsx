@@ -132,7 +132,7 @@ export default function Navbar() {
           data-testid="brand-link"
           aria-label="Save My SPM"
         >
-          <span className="grid h-11 w-11 place-items-center rounded-xl border-2 border-graphite bg-highlight-yellow shadow-note transition-transform group-hover:-rotate-6 dark:border-paper/30">
+          <span className="grid h-11 w-11 place-items-center rounded-xl border-2 border-graphite bg-highlight-yellow shadow-note transition-transform group-hover:-rotate-6">
             <Pencil className="h-[22px] w-[22px] text-graphite" strokeWidth={2} aria-hidden="true" />
           </span>
           <span className="font-hand text-[27px] font-bold leading-none text-graphite dark:text-paper">
@@ -234,7 +234,7 @@ export default function Navbar() {
           <Link
             to="/home"
             data-testid="nav-start"
-            className="tap ml-1 inline-flex h-11 items-center rounded-full border-2 border-graphite bg-highlight-pink px-5 font-print text-[17px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5 dark:border-paper/40"
+            className="tap ml-1 inline-flex h-11 items-center rounded-full border-2 border-graphite bg-highlight-pink px-5 font-print text-[17px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
           >
             Start studying
           </Link>
@@ -313,7 +313,7 @@ export default function Navbar() {
               <Link
                 to="/home"
                 onClick={() => setMobileOpen(false)}
-                className="tap col-span-2 inline-flex h-11 items-center justify-center rounded-full border-2 border-graphite bg-highlight-pink font-print text-[16px] text-graphite dark:border-paper/40"
+                className="tap col-span-2 inline-flex h-11 items-center justify-center rounded-full border-2 border-graphite bg-highlight-pink font-print text-[16px] text-graphite"
               >
                 Start studying
               </Link>

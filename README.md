@@ -2,9 +2,9 @@
 
 Save My SPM is a static KSSM revision site for SPM students. It provides chapter notes, practice questions, flashcards, trial papers, and topical trial study in one interface.
 
-The interface is in English. Subject content may be in Bahasa Melayu and is marked with a `BM` badge. The site has no backend and no account system; bookmarks, theme, and trial progress are stored in the browser.
+The interface is in English. Subject content may be in Bahasa Melayu and is marked with a `BM` badge. Accounts and the community layer are optional and stay off until Supabase keys are set; without them, bookmarks, theme, and trial progress are stored in the browser.
 
-**Stack:** React 18, Vite 5, Tailwind CSS, React Router, GSAP, Lenis.
+**Stack:** React 18, Vite 5, Tailwind CSS, React Router, GSAP, Lenis, optional Supabase for accounts.
 
 ---
 

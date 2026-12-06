@@ -43,6 +43,11 @@ const TONES = {
     idleText: 'text-graphite',
     doneText: 'text-graphite/35 line-through',
     remove: 'text-graphite/30 hover:bg-highlight-pink/50 hover:text-graphite focus-visible:text-graphite',
+    // The cream card stays paper in both themes, so its add row keeps ink.
+    addBox: 'border-graphite/40 text-graphite/40',
+    addButton:
+      'border-graphite text-graphite disabled:border-graphite/20 disabled:text-graphite/25',
+    addInput: 'text-graphite placeholder:text-graphite/35',
   },
   page: {
     row: 'min-h-10 gap-3 border-rule py-1.5 dark:border-rule-dark',
@@ -52,6 +57,10 @@ const TONES = {
     idleText: 'text-graphite dark:text-paper',
     doneText: 'text-graphite/45 line-through dark:text-paper/35',
     remove: 'text-graphite-muted hover:text-doodle-red focus-visible:text-doodle-red dark:text-paper/40',
+    addBox: 'border-graphite/40 text-graphite/40 dark:border-paper/25 dark:text-paper/35',
+    addButton:
+      'border-graphite text-graphite disabled:border-graphite/20 disabled:text-graphite/25 dark:border-paper/30 dark:text-paper dark:enabled:hover:text-graphite dark:disabled:border-paper/15 dark:disabled:text-paper/25',
+    addInput: 'text-graphite placeholder:text-graphite/35 dark:text-paper dark:placeholder:text-paper/30',
   },
 }
 
@@ -121,7 +130,7 @@ export default function TodoList({ tone = 'notebook', className = '' }) {
         <form onSubmit={add} className="flex min-h-9 items-center gap-3 py-1">
           <span
             aria-hidden="true"
-            className="grid h-[21px] w-[21px] shrink-0 place-items-center rounded-[5px] border-2 border-dashed border-graphite/40 text-graphite/40 dark:border-paper/25 dark:text-paper/35"
+            className={`grid h-[21px] w-[21px] shrink-0 place-items-center rounded-[5px] border-2 border-dashed ${style.addBox}`}
           >
             <Plus className="h-3 w-3" strokeWidth={3.5} />
           </span>
@@ -130,7 +139,7 @@ export default function TodoList({ tone = 'notebook', className = '' }) {
           <button
             type="submit"
             disabled={!draft.trim()}
-            className="shrink-0 rounded-md border-2 border-graphite px-2 py-1 font-print text-[12px] leading-none text-graphite transition-colors enabled:hover:bg-highlight-green disabled:border-graphite/20 disabled:text-graphite/25 dark:border-paper/30 dark:text-paper dark:enabled:hover:text-graphite dark:disabled:border-paper/15 dark:disabled:text-paper/25"
+            className={`shrink-0 rounded-md border-2 px-2 py-1 font-print text-[12px] leading-none transition-colors enabled:hover:bg-highlight-green ${style.addButton}`}
           >
             Add
           </button>
@@ -140,7 +149,7 @@ export default function TodoList({ tone = 'notebook', className = '' }) {
             placeholder="add a task…"
             aria-label="Add a to-do"
             maxLength={80}
-            className="min-w-0 flex-1 bg-transparent font-print text-[16px] leading-none text-graphite placeholder:text-graphite/35 focus:outline-none dark:text-paper dark:placeholder:text-paper/30"
+            className={`min-w-0 flex-1 bg-transparent font-print text-[16px] leading-none focus:outline-none ${style.addInput}`}
           />
         </form>
       </li>

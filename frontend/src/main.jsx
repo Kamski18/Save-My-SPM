@@ -4,19 +4,16 @@ import { BrowserRouter } from 'react-router-dom'
 import App from './App.jsx'
 import './index.css'
 
-// A deploy renames the hashed chunks, so a lazy route that a tab asks for after
-// the swap comes back 404 and the page keeps running old JavaScript. Recover in
-// bounded steps: reload once (fresh HTML), then try a URL the CDN cannot have a
-// cached copy of, then stop and say so. Without the cap, a CDN still serving the
-// previous index.html reloads the page forever — which is exactly what a reader
-// saw as "the past papers page keeps refreshing".
+// A deploy renames the hashed chunks; a tab holding old HTML then asks for files
+// that are gone. Recover in bounded steps, never in a loop: reload once, then try
+// a URL the CDN cannot have cached, then stop and say so.
 const CHUNK_KEY = 'chunk-recovery'
 const MAX_ATTEMPTS = 2
 
 function previousAttempt() {
   try {
     const saved = JSON.parse(sessionStorage.getItem(CHUNK_KEY) || 'null')
-    // A failure a minute ago says nothing about the deploy that just landed.
+    // Ignore attempts from before the latest deploy.
     if (!saved || Date.now() - saved.at > 60_000) return { tries: 0 }
     return { tries: Number(saved.tries) || 0 }
   } catch {
@@ -45,7 +42,7 @@ window.addEventListener('vite:preloadError', (event) => {
   try {
     sessionStorage.setItem(CHUNK_KEY, JSON.stringify({ tries: tries + 1, at: Date.now() }))
   } catch {
-    // Private mode: one reload still beats a page stuck on old JavaScript.
+    // Private mode: still worth one reload.
   }
 
   if (tries === 0) {

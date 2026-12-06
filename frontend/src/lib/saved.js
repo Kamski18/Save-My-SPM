@@ -1,10 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 
-// Questions and explanations a reader wants to come back to. Kept in this
-// browser under one key, next to the saved chapters; the shape is
-// { id, kind: 'question' | 'explanation', text, answer?, author?, label?, href?, at }.
-// shortcut: local only — these are not mirrored to study_state, so they do not
-// follow the reader to another device. Upgrade by adding a `saves` column.
+// Saved questions and explanations: { id, kind, text, answer?, author?, label?, href?, at }.
+// shortcut: device-local, not mirrored to study_state; upgrade with a `saves` column.
 export const SAVES_KEY = 'sms-saves'
 const EVENT = 'sms-saves-changed'
 
@@ -25,11 +22,11 @@ function write(list) {
   window.dispatchEvent(new Event(EVENT))
 }
 
-// Pure so the toggle is testable without a browser: newest first, one row per id.
+// Pure so a test can exercise it without a browser.
 export function toggleSaved(list, item) {
   if (!item?.id) return list
   if (list.some((row) => row.id === item.id)) return list.filter((row) => row.id !== item.id)
-  // Oldest fall off past 300 so the key cannot grow without limit.
+  // Keeps the key bounded.
   return [{ ...item, at: Date.now() }, ...list].slice(0, 300)
 }
 

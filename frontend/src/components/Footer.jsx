@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="page-container grid grid-cols-1 gap-10 page-pad md:grid-cols-12">
         <div className="md:col-span-5">
           <Link to="/" className="inline-flex items-center gap-2.5">
-            <span className="grid h-9 w-9 place-items-center rounded-lg border-2 border-graphite bg-highlight-yellow font-serif text-lg leading-none text-graphite dark:border-white/25 dark:bg-highlight-yellow dark:text-graphite">
+            <span className="grid h-9 w-9 place-items-center rounded-lg border-2 border-graphite bg-highlight-yellow font-serif text-lg leading-none text-graphite dark:bg-highlight-yellow dark:text-graphite">
               S
             </span>
             <span className="font-serif text-[17px] font-semibold tracking-[-0.02em]">
@@ -71,7 +71,7 @@ export default function Footer() {
             href={TELEGRAM_INVITE}
             target="_blank"
             rel="noreferrer"
-            className="tap mt-4 inline-flex h-10 items-center gap-2 rounded-lg border-2 border-graphite bg-highlight-blue px-4 font-print text-[15px] leading-none text-graphite transition-transform hover:-translate-y-0.5 dark:border-paper/25"
+            className="tap mt-4 inline-flex h-10 items-center gap-2 rounded-lg border-2 border-graphite bg-highlight-blue px-4 font-print text-[15px] leading-none text-graphite transition-transform hover:-translate-y-0.5"
           >
             <Send className="h-4 w-4" aria-hidden="true" />
             Join the group

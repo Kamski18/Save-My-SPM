@@ -226,13 +226,13 @@ function ToDoCard() {
             they must not swallow clicks meant for the list underneath. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-4 -top-3 rotate-6 rounded-md border-2 border-graphite bg-highlight-pink px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-right-6"
+          className="pointer-events-none absolute -right-4 -top-3 hidden rotate-6 rounded-md border-2 border-graphite bg-highlight-pink px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:block sm:-right-6"
         >
           notes ✓
         </div>
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-4 top-[52%] -rotate-3 rounded-md border-2 border-graphite bg-highlight-blue px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-right-7"
+          className="pointer-events-none absolute -right-4 top-[52%] hidden -rotate-3 rounded-md border-2 border-graphite bg-highlight-blue px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:block sm:-right-7"
         >
           papers ✓
         </div>
@@ -273,11 +273,11 @@ function Hero() {
         aria-hidden="true"
         className="tex-dots pointer-events-none absolute inset-x-0 -inset-y-20"
       />
-      <div className="page-container relative grid gap-14 pb-20 pt-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] lg:items-center lg:gap-10 lg:pb-24 lg:pt-16">
+      <div className="page-container relative grid grid-cols-1 gap-14 pb-20 pt-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,520px)] lg:items-center lg:gap-10 lg:pb-24 lg:pt-16">
         {/* The copy drifts against the page as soon as you start scrolling, so
             the first scroll already does something. */}
         <Parallax speed={-26} className="relative">
-          <div className="page-in inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[7px] font-print text-[15px] leading-none text-graphite dark:border-paper/40">
+          <div className="page-in inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[7px] font-print text-[15px] leading-none text-graphite">
             <Sparkles className="h-4 w-4" aria-hidden="true" />
             {COPIES.pill}
           </div>
@@ -390,7 +390,7 @@ function Subjects() {
         />
         <Parallax speed={16} className="max-w-2xl">
           <Reveal>
-            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-orange px-4 py-[6px] font-print text-[15px] leading-none text-graphite dark:border-paper/40">
+            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-orange px-4 py-[6px] font-print text-[15px] leading-none text-graphite">
               {COPIES.subjectsEyebrow}
             </div>
           </Reveal>
@@ -416,7 +416,7 @@ function Subjects() {
               <Link
                 to={`/subject/${group.subject.slug}`}
                 className={[
-                  'tap-card group relative flex h-full flex-col justify-between rounded-[18px] border-2 border-graphite p-5 shadow-note transition-transform hover:-translate-y-1 dark:border-paper/25',
+                  'tap-card group relative flex h-full flex-col justify-between rounded-[18px] border-2 border-graphite p-5 shadow-note transition-transform hover:-translate-y-1',
                   STICKY_COLORS[index % STICKY_COLORS.length],
                 ].join(' ')}
               >
@@ -498,7 +498,7 @@ function Inside() {
         />
         <Parallax speed={-12} className="max-w-2xl">
           <Reveal>
-            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[6px] font-print text-[15px] leading-none text-graphite dark:border-paper/40">
+            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[6px] font-print text-[15px] leading-none text-graphite">
               {COPIES.insideEyebrow}
             </div>
           </Reveal>
@@ -731,7 +731,7 @@ function GuidedTour() {
       <div className="page-container relative py-16 lg:py-20">
         <Parallax speed={18} className="max-w-2xl">
           <Reveal>
-            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-yellow px-4 py-[6px] font-print text-[15px] leading-none text-graphite dark:border-paper/40">
+            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-yellow px-4 py-[6px] font-print text-[15px] leading-none text-graphite">
               {COPIES.tourEyebrow}
             </div>
           </Reveal>
