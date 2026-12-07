@@ -108,7 +108,11 @@ export const SUBJECTS = [
     icon: 'FunctionSquare',
     form: 'form-5',
     dlp: true,
-    active: false,
+    active: true,
+    blurb: {
+      bm: 'Nota Matematik Tambahan Tingkatan 5 ikut KSSM: sukatan membulat, pembezaan dan pengamiran, pilih atur dan gabungan, taburan kebarangkalian, fungsi trigonometri, pengaturcaraan linear dan kinematik.',
+      en: 'KSSM Form 5 Additional Mathematics notes: circular measure, differentiation and integration, permutations and combinations, probability distributions, trigonometric functions, linear programming and kinematics.',
+    },
   },
   {
     slug: 'physics',
