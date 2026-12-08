@@ -1,6 +1,7 @@
 export const customBlockClasses = [
   'md-center-box',
   'md-center-text',
+  'md-arabic',
   'md-note',
   'md-important',
   'md-tip',
@@ -63,6 +64,7 @@ export function preprocessCustomCommands(text) {
   const commands = [
     { marker: '\\definition', cls: 'md-center-box' },
     { marker: '\\center',     cls: 'md-center-text' },
+    { marker: '\\arabic',     cls: 'md-arabic' },
     { marker: '\\note',       cls: 'md-note' },
     { marker: '\\important',  cls: 'md-important' },
     { marker: '\\tip',        cls: 'md-tip' },

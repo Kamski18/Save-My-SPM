@@ -62,6 +62,16 @@
     U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+@font-face {
+  font-family: 'Amiri Quran';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/amiri-quran-arabic.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+2010-2011,
+    U+204F, U+2E41, U+FB50-FDFF, U+FE70-FEFC;
+}
+
 /* The footer is part of the app shell and renders before route content. Keep
    it below the first viewport while a page chunk loads, otherwise it shifts by
    thousands of pixels once the chapter/landing content arrives (a large CLS). */
@@ -174,7 +184,9 @@ body,
 }
 
 body {
-  font-family: 'Inter', system-ui, sans-serif;
+  /* Amiri Quran sits behind Inter so Arabic in tables and inline text (PI notes)
+     gets the Quran face without affecting Latin copy. */
+  font-family: 'Inter', 'Amiri Quran', system-ui, sans-serif;
   /* Cream paper with the notebook's bullet grid: a single layer of pale blue
      dots on a 44px pitch, nothing else — the page reads as a student's dotted
      notebook before a single card is drawn on it. */
@@ -665,7 +677,8 @@ html.dark .prose-spm a {
   width: 100%;
   margin: 1.5rem 0;
   font-size: 0.9rem;
-  line-height: 1.5;
+  /* Arabic with harakat in a cell clips its marks at a tighter leading. */
+  line-height: 1.9;
   table-layout: auto;
 }
 
@@ -1036,6 +1049,19 @@ html.dark .prose-spm .md-tree-node .md-tree-node .md-tree-node > .md-tree-label 
   margin: 1.25rem 0;
 }
 
+/* \arabic{...} — ayat al-Quran and hadith text, right to left in Amiri Quran */
+.prose-spm .md-arabic {
+  direction: rtl;
+  text-align: right;
+  font-family: 'Amiri Quran', 'Traditional Arabic', serif;
+  font-size: 1.55rem;
+  line-height: 2.2;
+  margin: 1.25rem 0;
+  padding: 0.9rem 1.1rem;
+  border-right: 3px solid rgba(21, 128, 61, 0.4);
+  background: rgba(21, 128, 61, 0.05);
+}
+
 /* \tip{...} — tip / trick */
 .prose-spm .md-tip {
   border: 1px solid rgba(21, 128, 61, 0.24);
@@ -1082,6 +1108,11 @@ html.dark .prose-spm .md-warning {
 
 html.dark .prose-spm .md-info {
   background: rgba(14, 165, 233, 0.14);
+}
+
+html.dark .prose-spm .md-arabic {
+  background: rgba(22, 163, 74, 0.12);
+  border-right-color: rgba(74, 222, 128, 0.4);
 }
 
 html.dark .prose-spm .md-center-box {

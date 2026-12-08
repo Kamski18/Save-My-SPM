@@ -199,7 +199,11 @@ export const SUBJECTS = [
     icon: 'Moon',
     form: 'form-5',
     dlp: false,
-    active: false,
+    active: true,
+    blurb: {
+      bm: 'Nota Pendidikan Islam Tingkatan 5 ikut KSSM: bacaan dan hafazan surah at-Taubah serta al-Hasyr, hukum tajwid, hadis, akidah Ahl al-Sunnah wa al-Jamaah, solat sunat, perkahwinan, faraid, jenayah, Kerajaan Uthmaniyah dan akhlak. Ayat al-Quran dan hadis ditulis dalam tulisan Arab, dengan maksud, inti sari dan tip hafazan.',
+      en: 'Form 5 Islamic Studies notes for KSSM: recitation and memorisation of Surah at-Taubah and al-Hasyr, tajwid, hadith, Ahl al-Sunnah wa al-Jamaah creed, sunnah prayers, marriage, faraid, offences, the Ottoman Empire and akhlaq. Quranic verses and hadith are set in Arabic with translation, key points and memorisation tips.',
+    },
   },
   {
     slug: 'ekonomi',

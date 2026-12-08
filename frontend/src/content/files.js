@@ -15,6 +15,7 @@ export const SUBJECT_FILES = {
   'add-math': 'addmath_form5.json',
   ekonomi: 'ekonomi.json',
   'ekonomi-t4': 'ekonomi-t4.json',
+  'pendidikan-islam': 'pendidikan_islam.json',
   'pendidikan-moral': 'pendidikan-moral.json',
   'pendidikan-moral-t4': 'pendidikan-moral-t4.json',
 }
