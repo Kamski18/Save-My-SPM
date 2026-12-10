@@ -1,0 +1,3925 @@
+{
+  "subject": "science",
+  "form": "form-5",
+  "language": "en",
+  "dlp": true,
+  "title": "Science Form 5 (KSSM)",
+  "description": "Form 5 Science notes for KSSM (DLP), following the Malaysian textbook: microorganisms, nutrition and food technology, environmental sustainability, rate of reaction, carbon compounds, electrochemistry, light and optics, force and pressure, and space technology. Each chapter includes bilingual notes, practice questions and flashcards.",
+  "format": "kssm",
+  "chapters": [
+    {
+      "id": 1,
+      "slug": "chapter-1-microorganisms",
+      "title": "Microorganisms",
+      "titleBm": "Mikroorganisma",
+      "blurb": "The five groups of microorganisms, the factors that affect their growth, their useful applications, and how infectious diseases are prevented and treated.",
+      "topics": [
+        {
+          "id": 1.1,
+          "title": "The World of Microorganisms",
+          "titleBm": "Dunia Mikroorganisma",
+          "notesFile": "science-t5/1.1-the-world-of-microorganisms.md",
+          "notesFileBm": "science-t5/bm/1.1-dunia-mikroorganisma.md"
+        },
+        {
+          "id": 1.2,
+          "title": "Beneficial Microorganisms",
+          "titleBm": "Mikroorganisma Berfaedah",
+          "notesFile": "science-t5/1.2-beneficial-microorganisms.md",
+          "notesFileBm": "science-t5/bm/1.2-mikroorganisma-berfaedah.md"
+        },
+        {
+          "id": 1.3,
+          "title": "Preventing and Treating Diseases",
+          "titleBm": "Pencegahan dan Rawatan Penyakit",
+          "notesFile": "science-t5/1.3-preventing-and-treating-diseases.md",
+          "notesFileBm": "science-t5/bm/1.3-pencegahan-dan-rawatan-penyakit.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which group of microorganisms is **not made of cells**?",
+          "choices": [
+            "Fungi",
+            "Algae",
+            "Bacteria",
+            "Viruses"
+          ],
+          "answer": 3,
+          "difficulty": "easy",
+          "a": "A virus is not a cell. It consists only of a nucleic acid core surrounded by a protein coat."
+        },
+        {
+          "q": "The size of most bacteria is between...",
+          "choices": [
+            "0.02 μm and 1 μm",
+            "0.2 μm and 10 μm",
+            "10 μm and 100 μm",
+            "100 μm and 1000 μm"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Bacteria measure about 0.2 μm to 10 μm and can be seen with a high-power light microscope."
+        },
+        {
+          "q": "Which group contains **chlorophyll** and carries out photosynthesis?",
+          "choices": [
+            "Fungi",
+            "Algae",
+            "Protozoa",
+            "Viruses"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Algae are autotrophic. Their chlorophyll lets them make their own food by photosynthesis."
+        },
+        {
+          "q": "*Amoeba* sp. moves using...",
+          "choices": [
+            "cilia",
+            "flagella",
+            "pseudopodia",
+            "spores"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "*Amoeba* sp. pushes out pseudopodia (false feet) to move and to capture food."
+        },
+        {
+          "q": "Which of these is a **fungus**?",
+          "choices": [
+            "*Mucor* sp.",
+            "*Paramecium* sp.",
+            "*Spirogyra* sp.",
+            "*Escherichia coli*"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "*Mucor* sp. is a mould. *Spirogyra* is an alga, *Paramecium* a protozoan and *E. coli* a bacterium."
+        },
+        {
+          "q": "**Normal flora** are best described as...",
+          "choices": [
+            "microorganisms that always cause disease",
+            "microorganisms that live on or in the body without causing disease",
+            "viruses that infect bacteria",
+            "microorganisms found only in soil"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Normal flora live on the skin and in the body without harming the host, and they help compete against pathogens."
+        },
+        {
+          "q": "Which disease is caused by a **virus**?",
+          "choices": [
+            "Ringworm",
+            "Dengue",
+            "Cholera",
+            "Athlete's foot"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Dengue is caused by a virus spread by *Aedes* mosquitoes. Ringworm and athlete's foot are fungal; cholera is bacterial."
+        },
+        {
+          "q": "Antibiotics are substances produced mainly by...",
+          "choices": [
+            "viruses and protozoa",
+            "fungi and bacteria",
+            "algae and viruses",
+            "human red blood cells"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Antibiotics such as penicillin are produced by fungi or bacteria to kill or inhibit other microorganisms."
+        },
+        {
+          "q": "The main purpose of **aseptic technique** is to...",
+          "choices": [
+            "make microorganisms grow faster",
+            "keep equipment and living tissue free from pathogens",
+            "increase the temperature of a culture",
+            "add nutrients to a culture medium"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Aseptic technique prevents contamination by pathogens during experiments, food handling and medical procedures."
+        },
+        {
+          "q": "Which factor does **not** affect the growth of microorganisms?",
+          "choices": [
+            "Moisture",
+            "Temperature",
+            "pH",
+            "The colour of the culture bottle"
+          ],
+          "answer": 3,
+          "difficulty": "easy",
+          "a": "Nutrients, moisture, light, temperature and pH affect growth. The colour of the container does not."
+        },
+        {
+          "q": "A virus cannot reproduce outside a host cell because it...",
+          "choices": [
+            "has no nucleic acid",
+            "has no cytoplasm, ribosomes or enzymes for reproduction",
+            "is too large to enter a cell",
+            "has a cell wall that blocks reproduction"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A virus has no cell machinery. It must use the host cell's ribosomes and enzymes to make new viruses."
+        },
+        {
+          "q": "Which structure is **absent** in a bacterial cell?",
+          "choices": [
+            "Cell membrane",
+            "Cell wall",
+            "Nucleus",
+            "Cytoplasm"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Bacteria are prokaryotes, so they have no membrane-bound nucleus. Their DNA lies free in the cytoplasm."
+        },
+        {
+          "q": "Yeast reproduces asexually by...",
+          "choices": [
+            "binary fission",
+            "budding",
+            "spore formation",
+            "conjugation"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A small bud grows from the parent yeast cell, then separates to form a new cell."
+        },
+        {
+          "q": "A round bacterium is called a...",
+          "choices": [
+            "bacillus",
+            "coccus",
+            "spirillum",
+            "vibrio"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Coccus means round. Bacillus is rod-shaped, spirillum is spiral and vibrio is comma-shaped."
+        },
+        {
+          "q": "Why is an antibiotic **not** used to treat influenza?",
+          "choices": [
+            "Influenza is caused by a virus, and antibiotics act on bacteria",
+            "Influenza is caused by a fungus",
+            "Antibiotics are too expensive",
+            "Antibiotics only work at low temperatures"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Antibiotics target bacterial structures and processes. Viruses have different machinery, so antibiotics cannot kill them."
+        },
+        {
+          "q": "Which pair correctly matches the substance to its use?",
+          "choices": [
+            "Disinfectant — applied to skin",
+            "Antiseptic — applied to floors",
+            "Disinfectant — applied to non-living surfaces",
+            "Antibiotic — kills viruses"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Disinfectants are for objects and surfaces. Antiseptics are safe for skin. Antibiotics do not kill viruses."
+        },
+        {
+          "q": "An autoclave sterilises equipment by using...",
+          "choices": [
+            "steam under pressure above 130 °C",
+            "boiling water at 100 °C",
+            "ultraviolet light only",
+            "a filter with 0.1 μm pores"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Pressurised steam above 130 °C kills all microorganisms, including resistant spores."
+        },
+        {
+          "q": "70 % isopropyl alcohol is used as an antiseptic because it...",
+          "choices": [
+            "dissolves the skin",
+            "kills pathogens on the skin while being safe to apply",
+            "provides nutrients to bacteria",
+            "sterilises surgical instruments"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "At about 70 %, alcohol can penetrate microbial cells and denature their proteins without severely damaging skin."
+        },
+        {
+          "q": "An organism that feeds by secreting enzymes onto dead matter and absorbing the products is called a...",
+          "choices": [
+            "parasite",
+            "saprophyte",
+            "autotroph",
+            "pathogen"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Saprophytes digest dead organic matter externally and absorb the soluble nutrients."
+        },
+        {
+          "q": "Which activity is **not** a beneficial use of microorganisms?",
+          "choices": [
+            "Making yoghurt from milk",
+            "Producing antibiotics",
+            "Causing food to spoil",
+            "Fixing nitrogen in root nodules"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Food spoilage is harmful. The other three are beneficial applications of microorganisms."
+        },
+        {
+          "q": "Which pair of microorganisms **both** have a cell wall?",
+          "choices": [
+            "Fungi and bacteria",
+            "Viruses and protozoa",
+            "Protozoa and viruses",
+            "Algae and viruses"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Fungi have a chitin cell wall and bacteria have a cell wall. Protozoa have no cell wall, and viruses are not cells."
+        },
+        {
+          "q": "A culture of bacteria shows no growth after being kept at 70 °C for three days. The most likely reason is that...",
+          "choices": [
+            "the bacteria had no nucleus",
+            "the high temperature denatured their enzymes",
+            "the culture was exposed to light",
+            "the bacteria were too small to see"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "High temperature denatures enzymes and kills most bacteria. 70 °C is far above their optimum of about 35–40 °C."
+        },
+        {
+          "q": "Why does boiling at 100 °C **not** always sterilise a liquid?",
+          "choices": [
+            "Boiling adds nutrients to the liquid",
+            "Some bacterial spores can survive boiling",
+            "Boiling only kills viruses",
+            "Boiling removes all water"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Endospores are highly resistant and may survive boiling. An autoclave is needed to destroy them."
+        },
+        {
+          "q": "A patient has a fungal skin infection. The correct medicine is a(n)...",
+          "choices": [
+            "antibiotic",
+            "antifungal",
+            "antiviral",
+            "vaccine"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Antifungal medicine targets fungi. Antibiotics act on bacteria, and antivirals act on viruses."
+        },
+        {
+          "q": "Antibiotic resistance develops because...",
+          "choices": [
+            "bacteria learn to avoid the antibiotic",
+            "bacteria with resistance survive and reproduce, passing on the trait",
+            "the human body becomes immune to the antibiotic",
+            "antibiotics change into vitamins over time"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Natural selection favours resistant bacteria. They survive treatment and multiply, so the population becomes harder to kill."
+        },
+        {
+          "q": "How does a vaccine protect a person **before** they meet the pathogen?",
+          "choices": [
+            "It kills all bacteria in the body immediately",
+            "It stimulates the immune system to make antibodies and memory cells",
+            "It replaces the person's red blood cells",
+            "It prevents the pathogen from entering the country"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A vaccine exposes the immune system to a harmless form of the pathogen, creating memory cells that respond quickly later."
+        },
+        {
+          "q": "Which statement about viruses is **false**?",
+          "choices": [
+            "They can only reproduce inside a living host cell",
+            "They contain either DNA or RNA",
+            "They can be killed by antibiotics",
+            "They are smaller than bacteria"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Antibiotics do not affect viruses. Antiviral medicines are used instead."
+        },
+        {
+          "q": "Normal flora help protect the body mainly by...",
+          "choices": [
+            "producing antibiotics that kill all bacteria",
+            "competing with pathogens for nutrients and space",
+            "raising the body temperature",
+            "replacing damaged red blood cells"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Normal flora occupy surfaces and use nutrients, making it harder for pathogens to establish themselves."
+        },
+        {
+          "q": "A microorganism has a cell wall, no chlorophyll and reproduces by binary fission. It is most likely a...",
+          "choices": [
+            "bacterium",
+            "fungus",
+            "protozoan",
+            "virus"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A cell wall, no chlorophyll and binary fission are characteristic of bacteria. Fungi usually reproduce by spores or budding."
+        },
+        {
+          "q": "A student finds a microorganism with a cell wall, no chlorophyll and thread-like filaments that release spores. It is most likely a...",
+          "choices": [
+            "bacterium",
+            "fungus",
+            "protozoan",
+            "virus"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A cell wall, no chlorophyll and spore-forming filaments are characteristics of a mould, which is a fungus."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Microorganism",
+          "back": "A living organism that is too small to be seen clearly with the naked eye and can only be observed with a microscope."
+        },
+        {
+          "front": "Five groups of microorganisms",
+          "back": "Fungi, algae, protozoa, bacteria and viruses. Fungi, algae, protozoa and bacteria are cells; viruses are not."
+        },
+        {
+          "front": "Fungi: key features",
+          "back": "Cell wall of chitin, no chlorophyll, heterotrophic (saprophytic or parasitic), reproduce by spores or budding. Size 10–100 μm."
+        },
+        {
+          "front": "Algae: key features",
+          "back": "Have chlorophyll and photosynthesise, so they are autotrophic. Unicellular or multicellular. Size 1 μm to several hundred μm."
+        },
+        {
+          "front": "Protozoa: key features",
+          "back": "Unicellular eukaryotes with no cell wall. Heterotrophic. *Amoeba* uses pseudopodia; *Paramecium* uses cilia. Size 5–250 μm."
+        },
+        {
+          "front": "Bacteria: key features",
+          "back": "Unicellular prokaryotes with no nucleus. Shapes: coccus, bacillus, spirillum, vibrio. Reproduce by binary fission. Size 0.2–10 μm."
+        },
+        {
+          "front": "Virus: key features",
+          "back": "Not a cell: nucleic acid (DNA or RNA) plus a protein coat. An obligate parasite that needs a host cell to reproduce. Smaller than 0.5 μm."
+        },
+        {
+          "front": "Normal flora",
+          "back": "Microorganisms that live on or in the body without causing disease. They compete with pathogens and some produce vitamins."
+        },
+        {
+          "front": "Factors affecting microbial growth",
+          "back": "Nutrients, moisture, light, temperature and pH. Many pathogens grow best at 35–40 °C."
+        },
+        {
+          "front": "Aseptic technique",
+          "back": "Practices that keep equipment, surfaces and tissue free of pathogens: wash hands, sterilise instruments, flame loops, cover food, wear gloves."
+        },
+        {
+          "front": "Disinfectant vs antiseptic",
+          "back": "A disinfectant is applied to non-living objects and surfaces. An antiseptic is applied to skin or living tissue."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "chapter-2-nutrition-and-food-technology",
+      "title": "Nutrition and Food Technology",
+      "titleBm": "Nutrisi dan Teknologi Makanan",
+      "blurb": "A balanced diet and calorific value, plant nutrients and the nitrogen cycle, food production and processing, and health foods and supplements.",
+      "topics": [
+        {
+          "id": 2.1,
+          "title": "Balanced Diet and Calorific Value",
+          "titleBm": "Gizi Seimbang dan Nilai Kalori",
+          "notesFile": "science-t5/2.1-balanced-diet-and-calorific-value.md",
+          "notesFileBm": "science-t5/bm/2.1-gizi-seimbang-dan-nilai-kalori.md"
+        },
+        {
+          "id": 2.2,
+          "title": "Nutrient Requirements of Plants",
+          "titleBm": "Keperluan Nutrien oleh Tumbuhan",
+          "notesFile": "science-t5/2.2-nutrient-requirements-of-plants.md",
+          "notesFileBm": "science-t5/bm/2.2-keperluan-nutrien-tumbuhan.md"
+        },
+        {
+          "id": 2.3,
+          "title": "The Nitrogen Cycle",
+          "titleBm": "Kitar Nitrogen",
+          "notesFile": "science-t5/2.3-nitrogen-cycle.md",
+          "notesFileBm": "science-t5/bm/2.3-kitar-nitrogen.md"
+        },
+        {
+          "id": 2.4,
+          "title": "Food Production Technology",
+          "titleBm": "Teknologi Pengeluaran Makanan",
+          "notesFile": "science-t5/2.4-food-production-technology.md",
+          "notesFileBm": "science-t5/bm/2.4-teknologi-pengeluaran-makanan.md"
+        },
+        {
+          "id": 2.5,
+          "title": "Food Processing Technology",
+          "titleBm": "Teknologi Pemprosesan Makanan",
+          "notesFile": "science-t5/2.5-food-processing-technology.md",
+          "notesFileBm": "science-t5/bm/2.5-teknologi-pemprosesan-makanan.md"
+        },
+        {
+          "id": 2.6,
+          "title": "Health Foods and Health Supplements",
+          "titleBm": "Makanan Kesihatan dan Suplemen Kesihatan",
+          "notesFile": "science-t5/2.6-health-foods-and-supplements.md",
+          "notesFileBm": "science-t5/bm/2.6-makanan-kesihatan-dan-suplemen.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A balanced diet contains...",
+          "choices": [
+            "only carbohydrates and proteins",
+            "all classes of food in the correct quantities",
+            "as much fat as possible",
+            "only vitamins and minerals"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A balanced diet provides carbohydrates, proteins, fats, vitamins, minerals, fibre and water in the right proportions."
+        },
+        {
+          "q": "Which nutrient is needed in the **largest** quantity by plants?",
+          "choices": [
+            "Iron",
+            "Zinc",
+            "Nitrogen",
+            "Molybdenum"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Nitrogen is a macronutrient. Iron, zinc and molybdenum are micronutrients needed in tiny amounts."
+        },
+        {
+          "q": "The calorific value of food is measured in...",
+          "choices": [
+            "newtons per gram",
+            "kJ per gram",
+            "grams per cm³",
+            "degrees Celsius"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Calorific value is the energy released per gram of food, measured in kJ g⁻¹ or kcal g⁻¹."
+        },
+        {
+          "q": "The Malaysian Healthy Plate fills **half** the plate with...",
+          "choices": [
+            "rice",
+            "fish",
+            "fruits and vegetables",
+            "fried food"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Half the plate is fruits and vegetables; one quarter is carbohydrates and one quarter is protein."
+        },
+        {
+          "q": "Which bacterium fixes nitrogen in the root nodules of legumes?",
+          "choices": [
+            "*Nitrobacter*",
+            "*Rhizobium*",
+            "*Pseudomonas*",
+            "*Nitrosomonas*"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "*Rhizobium* lives in root nodules and converts nitrogen gas into ammonium compounds."
+        },
+        {
+          "q": "Which process converts ammonium into nitrite?",
+          "choices": [
+            "Nitrification",
+            "Denitrification",
+            "Ammonification",
+            "Leaching"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Nitrification is carried out by *Nitrosomonas* (ammonium to nitrite) and *Nitrobacter* (nitrite to nitrate)."
+        },
+        {
+          "q": "Which method preserves food by heating it to 63 °C for 30 minutes?",
+          "choices": [
+            "Canning",
+            "Freezing",
+            "Pasteurisation",
+            "Irradiation"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Pasteurisation kills pathogens without fully cooking the food. Milk is commonly pasteurised."
+        },
+        {
+          "q": "A lack of vitamin C causes...",
+          "choices": [
+            "rickets",
+            "scurvy",
+            "goitre",
+            "night blindness"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Scurvy causes bleeding gums and slow wound healing. It is prevented by eating fruits and vegetables."
+        },
+        {
+          "q": "Which of these is a **macronutrient** for plants?",
+          "choices": [
+            "Boron",
+            "Copper",
+            "Potassium",
+            "Molybdenum"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Potassium is a macronutrient, along with nitrogen, phosphorus, calcium, magnesium and sulphur."
+        },
+        {
+          "q": "Which food additive prevents fats from turning rancid?",
+          "choices": [
+            "Preservative",
+            "Antioxidant",
+            "Sweetener",
+            "Stabiliser"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Antioxidants slow oxidation, which is the process that makes fats rancid."
+        },
+        {
+          "q": "A 2 g food sample raises the temperature of 50 g of water by 10 °C. The energy released is...",
+          "choices": [
+            "420 J",
+            "840 J",
+            "2100 J",
+            "4200 J"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$E = 4.2 \\times 50 \\times 10 = 2100$ J."
+        },
+        {
+          "q": "Using the previous result, the calorific value of the food is...",
+          "choices": [
+            "420 J g⁻¹",
+            "1050 J g⁻¹",
+            "2100 J g⁻¹",
+            "4200 J g⁻¹"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$2100 \\div 2 = 1050$ J g⁻¹."
+        },
+        {
+          "q": "Which symptom is caused by a **nitrogen** deficiency in plants?",
+          "choices": [
+            "Yellowing leaves and stunted growth",
+            "Purple leaves and poor roots",
+            "Brown leaf edges",
+            "Curled new leaves"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Nitrogen is needed for chlorophyll and proteins, so a shortage causes pale yellow leaves and poor growth."
+        },
+        {
+          "q": "Which organism carries out denitrification?",
+          "choices": [
+            "*Rhizobium*",
+            "*Nitrosomonas*",
+            "*Pseudomonas*",
+            "*Nitrobacter*"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "*Pseudomonas* converts nitrate back into nitrogen gas, returning it to the atmosphere."
+        },
+        {
+          "q": "Biological control of pests is better than insecticides because it...",
+          "choices": [
+            "acts faster in all cases",
+            "is usually more specific and causes less pollution",
+            "kills every insect in the field",
+            "never needs management"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Biological control targets a particular pest and reduces chemical pollution, although it acts more slowly."
+        },
+        {
+          "q": "Canning preserves food by...",
+          "choices": [
+            "removing water",
+            "sealing the food and heating it above 115 °C under pressure",
+            "freezing it below 0 °C",
+            "adding antioxidants"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The sealed can is heated under pressure so that microorganisms inside are destroyed."
+        },
+        {
+          "q": "Which pair of nutrients is needed for healthy bones?",
+          "choices": [
+            "Vitamin C and iron",
+            "Vitamin D and calcium",
+            "Vitamin A and iodine",
+            "Vitamin B1 and sodium"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Vitamin D helps the body absorb calcium, and calcium hardens the bones. A shortage causes rickets."
+        },
+        {
+          "q": "Which law controls the production and sale of food in Malaysia?",
+          "choices": [
+            "Food Act 1983",
+            "Environmental Quality Act 1974",
+            "National Land Code",
+            "Education Act 1996"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The Food Act 1983 and the Food Regulations 1985 control food safety, composition and labelling."
+        },
+        {
+          "q": "A farmer plants a legume after harvesting cereal crops mainly to...",
+          "choices": [
+            "add nitrogen to the soil",
+            "remove all water from the soil",
+            "increase soil acidity",
+            "kill earthworms"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The root nodules of legumes contain *Rhizobium*, which fixes nitrogen and improves soil fertility."
+        },
+        {
+          "q": "Which processing method uses microorganisms to produce acid or alcohol?",
+          "choices": [
+            "Irradiation",
+            "Fermentation",
+            "Vacuum packaging",
+            "Freeze-drying"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Fermentation uses microorganisms such as yeast and *Lactobacillus* to produce bread, yoghurt, tempeh and vinegar."
+        },
+        {
+          "q": "Fat provides about 37.6 kJ g⁻¹, while carbohydrate provides 16.7 kJ g⁻¹. Why is a high-fat diet a risk for obesity?",
+          "choices": [
+            "Fat contains more energy per gram, so the same mass supplies more energy",
+            "Fat cannot be digested",
+            "Fat contains no carbon",
+            "Fat is converted directly into protein"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Fat supplies more than twice the energy of carbohydrate per gram, so excess fat is easily stored as body fat."
+        },
+        {
+          "q": "A 10 g sample of food releases 84 000 J when burned. Its calorific value is...",
+          "choices": [
+            "840 J g⁻¹",
+            "8.4 kJ g⁻¹",
+            "84 kJ g⁻¹",
+            "840 kJ g⁻¹"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$84\\,000 \\div 10 = 8400$ J g⁻¹ $= 8.4$ kJ g⁻¹."
+        },
+        {
+          "q": "Which sequence correctly shows part of the nitrogen cycle?",
+          "choices": [
+            "Nitrate → nitrogen gas → ammonium → nitrite",
+            "Nitrogen gas → ammonium → nitrite → nitrate",
+            "Ammonium → nitrogen gas → nitrite → nitrate",
+            "Nitrite → ammonium → nitrate → nitrogen gas"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Fixation produces ammonium, nitrification converts it to nitrite then nitrate, and denitrification returns nitrogen gas."
+        },
+        {
+          "q": "Pasteurised milk still has a shorter shelf life than UHT milk because pasteurisation...",
+          "choices": [
+            "kills all microorganisms including spores",
+            "kills pathogens but does not sterilise the milk",
+            "removes all the water",
+            "adds preservatives"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Pasteurisation reduces pathogens but some spoilage organisms remain, so the milk must be refrigerated."
+        },
+        {
+          "q": "Excess nitrogen fertiliser washed into a river is harmful mainly because it...",
+          "choices": [
+            "raises the water temperature",
+            "causes eutrophication and oxygen depletion",
+            "makes the water too salty to drink",
+            "kills all bacteria in the river"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Nitrate and phosphate cause algal blooms. When algae decompose, dissolved oxygen falls and aquatic animals die."
+        },
+        {
+          "q": "A supplement label claims to 'cure diabetes'. The best response is to...",
+          "choices": [
+            "buy it because it is natural",
+            "stop taking prescribed medicine immediately",
+            "treat the claim with suspicion and consult a doctor",
+            "take a double dose for faster results"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Health supplements are not medicines and cannot legally claim to cure diabetes. A doctor should manage the condition."
+        },
+        {
+          "q": "Why are fat-soluble vitamins more likely to reach toxic levels than water-soluble vitamins?",
+          "choices": [
+            "They are stored in body fat and the liver",
+            "They are excreted in urine every day",
+            "They are not absorbed by the body",
+            "They are destroyed by cooking"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Vitamins A, D, E and K are stored, so excess intake can accumulate. Water-soluble vitamins are mostly excreted."
+        },
+        {
+          "q": "Which change would **not** increase the quantity of food produced?",
+          "choices": [
+            "Using high-yield crop varieties",
+            "Improving irrigation",
+            "Leaving crop residues to burn in the field",
+            "Using efficient soil management"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Burning residues destroys organic matter and nutrients. The other three increase yield."
+        },
+        {
+          "q": "A person eats only polished rice for many months. Which deficiency is most likely?",
+          "choices": [
+            "Scurvy",
+            "Beri-beri",
+            "Goitre",
+            "Rickets"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Polished rice lacks vitamin B1 (thiamine), so a diet based only on it can cause beri-beri."
+        },
+        {
+          "q": "Which statement about food additives is correct?",
+          "choices": [
+            "They may be used in any amount",
+            "They must be used only at permitted levels and declared on the label",
+            "They are all harmful and banned",
+            "They replace the need for a balanced diet"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Food laws set maximum permitted levels and require additives to be listed on the label."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Balanced diet",
+          "back": "A diet containing all classes of food — carbohydrates, proteins, fats, vitamins, minerals, fibre and water — in the correct quantities."
+        },
+        {
+          "front": "Calorific value",
+          "back": "The energy released when 1 g of food is completely oxidised, in kJ g⁻¹ or kcal g⁻¹. Carbohydrate and protein: 16.7 kJ g⁻¹; fat: 37.6 kJ g⁻¹."
+        },
+        {
+          "front": "Pinggan Sihat Malaysia",
+          "back": "Quarter plate carbohydrates, quarter plate protein, half plate fruits and vegetables."
+        },
+        {
+          "front": "Macronutrients for plants",
+          "back": "Nitrogen, phosphorus, potassium, calcium, magnesium and sulphur — needed in large amounts."
+        },
+        {
+          "front": "Micronutrients for plants",
+          "back": "Boron, zinc, manganese, copper, iron and molybdenum — needed in very small amounts."
+        },
+        {
+          "front": "Nitrogen fixation",
+          "back": "Conversion of nitrogen gas into ammonium compounds by *Rhizobium*, *Azotobacter*, lightning or the Haber process."
+        },
+        {
+          "front": "Nitrification",
+          "back": "*Nitrosomonas* converts ammonium to nitrite; *Nitrobacter* converts nitrite to nitrate."
+        },
+        {
+          "front": "Denitrification",
+          "back": "*Pseudomonas* converts nitrate back into nitrogen gas, which returns to the atmosphere."
+        },
+        {
+          "front": "Pasteurisation",
+          "back": "Heating at 63 °C for 30 minutes or 72 °C for 15 seconds to kill pathogens without sterilising the food."
+        },
+        {
+          "front": "Biological control",
+          "back": "Using living organisms such as predators or *Bacillus thuringiensis* to control pests instead of chemical pesticides."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "chapter-3-environmental-sustainability",
+      "title": "Environmental Sustainability",
+      "titleBm": "Kelestarian Alam Sekitar",
+      "blurb": "Product life cycles and carbon footprints, the types and causes of pollution, and the preservation and conservation of the environment.",
+      "topics": [
+        {
+          "id": 3.1,
+          "title": "Product Life Cycle",
+          "titleBm": "Kitaran Hayat Produk",
+          "notesFile": "science-t5/3.1-product-life-cycle.md",
+          "notesFileBm": "science-t5/bm/3.1-kitaran-hayat-produk.md"
+        },
+        {
+          "id": 3.2,
+          "title": "Environmental Pollution",
+          "titleBm": "Pencemaran Alam Sekitar",
+          "notesFile": "science-t5/3.2-environmental-pollution.md",
+          "notesFileBm": "science-t5/bm/3.2-pencemaran-alam-sekitar.md"
+        },
+        {
+          "id": 3.3,
+          "title": "Preservation and Conservation",
+          "titleBm": "Pemeliharaan dan Pemuliharaan",
+          "notesFile": "science-t5/3.3-preservation-and-conservation.md",
+          "notesFileBm": "science-t5/bm/3.3-pemeliharaan-dan-pemuliharaan.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A **carbon footprint** measures...",
+          "choices": [
+            "the mass of a product",
+            "the greenhouse gases released by an activity or product",
+            "the area of forest cleared",
+            "the amount of water used"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A carbon footprint is the total greenhouse gas released, measured in kg CO₂ equivalent."
+        },
+        {
+          "q": "A **cradle-to-cradle** product is designed so that...",
+          "choices": [
+            "it is thrown away after one use",
+            "its materials can be reused or recycled into a new product",
+            "it cannot be repaired",
+            "it is made only from fossil fuels"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Cradle-to-cradle design keeps materials in use instead of sending them to landfill."
+        },
+        {
+          "q": "Which gas is the main greenhouse gas released by burning fossil fuels?",
+          "choices": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon dioxide",
+            "Helium"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Burning fossil fuels releases carbon dioxide, which traps heat in the atmosphere."
+        },
+        {
+          "q": "**BOD** stands for...",
+          "choices": [
+            "Biological Oxygen Deficit",
+            "Biochemical Oxygen Demand",
+            "Basic Organic Decomposition",
+            "Bacterial Oxygen Discharge"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Biochemical Oxygen Demand is the dissolved oxygen needed by microorganisms to decompose organic matter in water."
+        },
+        {
+          "q": "A high BOD value indicates that the water...",
+          "choices": [
+            "is very clean",
+            "contains little organic pollution",
+            "contains a lot of organic pollution",
+            "is at a high temperature"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "More organic matter means more oxygen is used by decomposers, so the BOD is high."
+        },
+        {
+          "q": "Which gas is mainly responsible for **acid rain**?",
+          "choices": [
+            "Carbon dioxide",
+            "Sulphur dioxide",
+            "Oxygen",
+            "Methane"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Sulphur dioxide and nitrogen oxides dissolve in rain to form acid rain."
+        },
+        {
+          "q": "Which practice follows the **3Rs**?",
+          "choices": [
+            "Buying a new phone every year",
+            "Reusing a glass jar for storage",
+            "Burning plastic waste",
+            "Leaving the tap running"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Reusing is one of the 3Rs: reduce, reuse and recycle."
+        },
+        {
+          "q": "**Eutrophication** is caused by...",
+          "choices": [
+            "too little oxygen in the water",
+            "excess nitrate and phosphate in the water",
+            "a sudden drop in temperature",
+            "an oil spill only"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Excess nutrients cause algal blooms, which later decompose and deplete oxygen."
+        },
+        {
+          "q": "**Conservation** means...",
+          "choices": [
+            "protecting nature from all human use",
+            "using and managing natural resources sustainably",
+            "clearing forests for agriculture",
+            "increasing pollution"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Conservation allows responsible use so that resources are not depleted."
+        },
+        {
+          "q": "Which gas depletes the ozone layer?",
+          "choices": [
+            "Carbon dioxide",
+            "Chlorofluorocarbons",
+            "Nitrogen",
+            "Water vapour"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "CFCs release chlorine atoms that break down ozone molecules in the stratosphere."
+        },
+        {
+          "q": "Water with a very high BOD is likely to have...",
+          "choices": [
+            "many fish and plants",
+            "a large amount of decaying organic matter",
+            "a very low temperature",
+            "no bacteria at all"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Decaying organic matter feeds bacteria, which use up dissolved oxygen and raise the BOD."
+        },
+        {
+          "q": "Acid rain damages buildings and lakes mainly because it...",
+          "choices": [
+            "contains dissolved oxygen",
+            "lowers the pH of soil and water",
+            "raises the pH of soil and water",
+            "contains too much nitrogen gas"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Acid rain lowers pH, which damages plants, aquatic life and limestone structures."
+        },
+        {
+          "q": "Which human activity increases the carbon footprint of a product the most?",
+          "choices": [
+            "Transporting it by air over a long distance",
+            "Recycling its packaging",
+            "Using it for many years",
+            "Buying it locally"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Long-distance air transport uses large amounts of fossil fuel and adds significantly to emissions."
+        },
+        {
+          "q": "Microplastics are plastic pieces smaller than...",
+          "choices": [
+            "5 mm",
+            "5 cm",
+            "5 m",
+            "5 μm"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Microplastics are pieces with a length of less than 5 mm; they are difficult to remove from water."
+        },
+        {
+          "q": "Which action is a **carbon handprint**?",
+          "choices": [
+            "Leaving a computer on all night",
+            "Installing solar panels to replace coal electricity",
+            "Burning rubbish in the garden",
+            "Buying a new phone every six months"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A carbon handprint is a positive reduction in emissions that an action makes possible."
+        },
+        {
+          "q": "The Paris Agreement (2015) aims to...",
+          "choices": [
+            "ban all forests from being used",
+            "keep global warming well below 2 °C",
+            "increase greenhouse gas emissions",
+            "remove all cars from the road"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The Paris Agreement seeks to limit warming to well below 2 °C and pursue 1.5 °C."
+        },
+        {
+          "q": "Which is an example of **preservation** rather than conservation?",
+          "choices": [
+            "A strict nature reserve with no logging or hunting",
+            "A forest managed for selective logging",
+            "A farm practising crop rotation",
+            "A recycling centre"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Preservation protects an area from human use; conservation allows sustainable use."
+        },
+        {
+          "q": "Thermal pollution from a power station mainly harms aquatic life because...",
+          "choices": [
+            "warm water holds less dissolved oxygen",
+            "warm water contains more salt",
+            "warm water has a lower pH",
+            "warm water freezes faster"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Warmer water has a lower dissolved oxygen concentration, so fish and other organisms suffocate."
+        },
+        {
+          "q": "The greenhouse effect is necessary because it...",
+          "choices": [
+            "keeps the Earth warm enough for life",
+            "cools the Earth's surface",
+            "blocks all sunlight",
+            "creates the ozone layer"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Greenhouse gases trap heat and keep the average temperature suitable for life. The problem is the enhanced effect."
+        },
+        {
+          "q": "Which method reduces the volume of waste sent to landfill the most?",
+          "choices": [
+            "Open burning",
+            "Recycling and composting",
+            "Burying waste in the garden",
+            "Dumping waste in a river"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Recycling and composting recover materials and nutrients instead of burying them."
+        },
+        {
+          "q": "Why does an algal bloom eventually cause fish to die?",
+          "choices": [
+            "The algae produce too much oxygen",
+            "Decomposing algae use up dissolved oxygen",
+            "The algae block all sunlight permanently",
+            "The algae lower the water temperature"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "When the bloom dies, bacteria decompose it and consume oxygen, so fish suffocate."
+        },
+        {
+          "q": "A product's carbon footprint includes...",
+          "choices": [
+            "only the electricity used when it is switched on",
+            "only the fuel used to transport it",
+            "every stage from raw material extraction to disposal",
+            "only the packaging"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The footprint covers extraction, manufacturing, distribution, use and disposal."
+        },
+        {
+          "q": "Which technology is a **negative emission** technology?",
+          "choices": [
+            "Coal-fired power station",
+            "Direct air capture of carbon dioxide",
+            "Petrol engine",
+            "Open burning of waste"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Negative emission technologies remove carbon dioxide from the atmosphere."
+        },
+        {
+          "q": "Planting trees alone cannot stop climate change because...",
+          "choices": [
+            "trees release more carbon than they absorb",
+            "forests take decades to store carbon and cannot absorb unlimited emissions",
+            "trees do not use carbon dioxide",
+            "trees increase the greenhouse effect"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Reducing emissions must come first; afforestation helps but cannot offset unlimited fossil fuel use."
+        },
+        {
+          "q": "Which pair correctly matches the agreement to its year?",
+          "choices": [
+            "Kyoto Protocol — 1997; Paris Agreement — 2015",
+            "Paris Agreement — 1997; Kyoto Protocol — 2015",
+            "Rio Summit — 2015; Kyoto Protocol — 1992",
+            "Kyoto Protocol — 1992; Paris Agreement — 1997"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The Kyoto Protocol was adopted in 1997; the Paris Agreement in 2015. The Rio Earth Summit was in 1992."
+        },
+        {
+          "q": "A river sample has a very low BOD. This suggests that the water...",
+          "choices": [
+            "contains little organic pollution",
+            "is heavily polluted with sewage",
+            "has no dissolved oxygen",
+            "is too warm for fish"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Low BOD means few microorganisms are consuming oxygen, so organic pollution is low."
+        },
+        {
+          "q": "Which action best reduces a household's carbon footprint?",
+          "choices": [
+            "Using energy-efficient appliances and public transport",
+            "Leaving appliances on standby",
+            "Buying more single-use plastics",
+            "Increasing the air-conditioner setting"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Energy efficiency and public transport directly reduce fossil fuel use and emissions."
+        },
+        {
+          "q": "Why is a cradle-to-grave product more wasteful than a cradle-to-cradle product?",
+          "choices": [
+            "It uses more recycled materials",
+            "Its materials end up in landfill instead of being reused",
+            "It cannot be manufactured",
+            "It lasts longer"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Cradle-to-grave ends with disposal, so the material value is lost; cradle-to-cradle recovers it."
+        },
+        {
+          "q": "Which statement about pollution is correct?",
+          "choices": [
+            "Pollution always stays in the place where it is released",
+            "Pollutants can travel through air and water and accumulate in organisms",
+            "Only factories cause pollution",
+            "Pollution only affects plants"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Pollutants move with wind and water and can bioaccumulate in food chains."
+        },
+        {
+          "q": "A company claims its product is 'carbon neutral'. What should be checked?",
+          "choices": [
+            "Whether the claim covers all life-cycle emissions and is independently verified",
+            "Whether the product is expensive",
+            "Whether the packaging is colourful",
+            "Whether the product is imported"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A credible claim must account for the full life cycle and be supported by transparent, verified data."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Carbon footprint",
+          "back": "The total greenhouse gases released by an activity, product or person, measured in kg CO₂ equivalent."
+        },
+        {
+          "front": "Carbon handprint",
+          "back": "The positive reduction in greenhouse gas emissions made possible by a product, service or action."
+        },
+        {
+          "front": "Cradle-to-grave",
+          "back": "A linear life cycle: raw materials → product → use → landfill or incineration."
+        },
+        {
+          "front": "Cradle-to-cradle",
+          "back": "A circular life cycle in which a product's materials are reused or recycled into a new product."
+        },
+        {
+          "front": "BOD",
+          "back": "Biochemical Oxygen Demand: the dissolved oxygen used by microorganisms to decompose organic matter. High BOD means high organic pollution."
+        },
+        {
+          "front": "Eutrophication",
+          "back": "Excess nitrate and phosphate cause an algal bloom; decomposition then depletes oxygen and kills aquatic life."
+        },
+        {
+          "front": "Greenhouse effect",
+          "back": "Greenhouse gases trap heat in the atmosphere, keeping the Earth warm. Human emissions enhance this effect."
+        },
+        {
+          "front": "Preservation vs conservation",
+          "back": "Preservation protects nature from human use; conservation allows responsible, sustainable use."
+        },
+        {
+          "front": "Rio, Kyoto and Paris",
+          "back": "Rio Earth Summit 1992 (sustainable development), Kyoto Protocol 1997 (emission targets), Paris Agreement 2015 (limit warming below 2 °C)."
+        },
+        {
+          "front": "Green technology",
+          "back": "Technology that reduces environmental damage, such as solar power, energy-efficient appliances and electric vehicles."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "chapter-4-rate-of-reaction",
+      "title": "Rate of Reaction",
+      "titleBm": "Kadar Tindak Balas",
+      "blurb": "Fast and slow reactions, measuring the rate, collision theory, the five factors that change the rate, and industrial applications such as the Haber and Contact processes.",
+      "topics": [
+        {
+          "id": 4.1,
+          "title": "Introduction to Rate of Reaction",
+          "titleBm": "Pengenalan Kadar Tindak Balas",
+          "notesFile": "science-t5/4.1-introduction-to-rate-of-reaction.md",
+          "notesFileBm": "science-t5/bm/4.1-pengenalan-kadar-tindak-balas.md"
+        },
+        {
+          "id": 4.2,
+          "title": "Factors Affecting the Rate of Reaction",
+          "titleBm": "Faktor yang Mempengaruhi Kadar Tindak Balas",
+          "notesFile": "science-t5/4.2-factors-affecting-rate-of-reaction.md",
+          "notesFileBm": "science-t5/bm/4.2-faktor-kadar-tindak-balas.md"
+        },
+        {
+          "id": 4.3,
+          "title": "Applications of the Rate of Reaction",
+          "titleBm": "Aplikasi Kadar Tindak Balas",
+          "notesFile": "science-t5/4.3-applications-of-rate-of-reaction.md",
+          "notesFileBm": "science-t5/bm/4.3-aplikasi-kadar-tindak-balas.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "The rate of reaction is the change in the quantity of a reactant or product...",
+          "choices": [
+            "per unit mass",
+            "per unit volume",
+            "per unit time",
+            "per unit temperature"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Rate is a change per unit time, for example cm³ s⁻¹ or g s⁻¹."
+        },
+        {
+          "q": "Which is a **fast** reaction?",
+          "choices": [
+            "Iron rusting",
+            "Burning petrol",
+            "Food spoiling",
+            "Fermentation of fruit"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Burning is complete in seconds or minutes; the others take hours, days or years."
+        },
+        {
+          "q": "Which is a **slow** reaction?",
+          "choices": [
+            "A firework exploding",
+            "Magnesium reacting with acid",
+            "Iron rusting",
+            "Baking powder rising"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Rusting takes weeks or months, depending on conditions."
+        },
+        {
+          "q": "A **catalyst** is a substance that...",
+          "choices": [
+            "is used up during a reaction",
+            "increases the rate without being used up",
+            "always decreases the rate",
+            "changes the products of a reaction"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A catalyst provides an alternative pathway with lower activation energy and is not consumed."
+        },
+        {
+          "q": "Powdering a solid reactant increases the rate because it increases the...",
+          "choices": [
+            "mass",
+            "total surface area",
+            "melting point",
+            "density"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Smaller particles expose more surface area, so collisions with the other reactant are more frequent."
+        },
+        {
+          "q": "Increasing the concentration of a reactant usually...",
+          "choices": [
+            "decreases the rate",
+            "increases the rate",
+            "has no effect",
+            "stops the reaction"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "More particles in the same volume means more frequent collisions and a faster reaction."
+        },
+        {
+          "q": "Which factor has a significant effect only on reactions involving gases?",
+          "choices": [
+            "Temperature",
+            "Concentration",
+            "Pressure",
+            "Catalyst"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Pressure changes the concentration of gas particles; liquids are almost incompressible."
+        },
+        {
+          "q": "The unit of average rate when a gas volume is measured is...",
+          "choices": [
+            "g s⁻¹",
+            "cm³ s⁻¹",
+            "mol dm⁻³",
+            "°C s⁻¹"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Volume of gas per unit time is measured in cm³ s⁻¹."
+        },
+        {
+          "q": "According to collision theory, a reaction occurs when particles collide with...",
+          "choices": [
+            "any speed at all",
+            "enough energy and the correct orientation",
+            "no activation energy",
+            "a catalyst only"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Only collisions with energy at least equal to the activation energy and a suitable orientation are effective."
+        },
+        {
+          "q": "Which change would **slow down** a reaction?",
+          "choices": [
+            "Heating the reactants",
+            "Adding a catalyst",
+            "Cooling the reactants",
+            "Grinding a solid into powder"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Cooling reduces particle kinetic energy, so fewer collisions have enough energy."
+        },
+        {
+          "q": "480 cm³ of gas is collected in 10 s. The average rate is...",
+          "choices": [
+            "4.8 cm³ s⁻¹",
+            "48 cm³ s⁻¹",
+            "480 cm³ s⁻¹",
+            "4800 cm³ s⁻¹"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$480 \\div 10 = 48$ cm³ s⁻¹."
+        },
+        {
+          "q": "Why does the rate of a reaction usually decrease as it proceeds?",
+          "choices": [
+            "The temperature always falls",
+            "The concentration of reactants decreases",
+            "The catalyst is destroyed",
+            "The products are always solids"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "As reactants are used up, their concentration falls, so collisions become less frequent."
+        },
+        {
+          "q": "On a graph of product formed against time, the **gradient** at a point gives the...",
+          "choices": [
+            "average rate",
+            "instantaneous rate",
+            "total yield",
+            "activation energy"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The tangent's gradient at a particular time is the instantaneous rate."
+        },
+        {
+          "q": "A catalyst increases the rate by...",
+          "choices": [
+            "increasing the activation energy",
+            "lowering the activation energy",
+            "increasing the temperature",
+            "changing the equilibrium position"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A lower activation energy means more collisions are effective."
+        },
+        {
+          "q": "Which statement about a catalyst is correct?",
+          "choices": [
+            "It increases the yield at equilibrium",
+            "It increases the rate but does not change the yield",
+            "It is used up in the reaction",
+            "It only works for exothermic reactions"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A catalyst speeds up both forward and reverse reactions equally, so equilibrium yield is unchanged."
+        },
+        {
+          "q": "Enzymes are...",
+          "choices": [
+            "inorganic catalysts",
+            "biological catalysts",
+            "reactants",
+            "products"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Enzymes are proteins that catalyse reactions in living cells."
+        },
+        {
+          "q": "Two reactions have the same average rate over 60 s. Which statement must be true?",
+          "choices": [
+            "They have the same instantaneous rate at every moment",
+            "They produce the same total amount of product in 60 s",
+            "They have the same activation energy",
+            "They use the same catalyst"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Average rate depends only on total change over total time; the rate at each instant may differ."
+        },
+        {
+          "q": "Which method can measure the rate of a reaction that produces a gas?",
+          "choices": [
+            "Measuring the loss in mass on a balance",
+            "Measuring the colour of the flame",
+            "Measuring the boiling point",
+            "Measuring the density of the container"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "As gas escapes, the mass of the reaction mixture decreases; the rate of mass loss gives the rate."
+        },
+        {
+          "q": "Raising the temperature by 10 °C usually...",
+          "choices": [
+            "halves the rate",
+            "roughly doubles the rate",
+            "has no effect",
+            "stops the reaction"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "More particles have energy above the activation energy, so the rate roughly doubles for many reactions."
+        },
+        {
+          "q": "Which pair of conditions is used in the Haber process?",
+          "choices": [
+            "450–550 °C, 200 atm, iron catalyst",
+            "Room temperature, 1 atm, copper catalyst",
+            "100 °C, 1 atm, vanadium(V) oxide",
+            "1000 °C, 500 atm, platinum"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The Haber process uses about 450–550 °C, 200 atm and an iron catalyst."
+        },
+        {
+          "q": "In the Contact process, the catalyst is...",
+          "choices": [
+            "iron",
+            "platinum",
+            "vanadium(V) oxide",
+            "nickel"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Vanadium(V) oxide, V₂O₅, catalyses the conversion of sulphur dioxide to sulphur trioxide."
+        },
+        {
+          "q": "Why is a moderate temperature used in the Haber process instead of a very low temperature?",
+          "choices": [
+            "A low temperature gives a higher yield but the rate would be too slow",
+            "A low temperature decomposes ammonia",
+            "A low temperature increases the pressure",
+            "A low temperature prevents the catalyst from working"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Lower temperature favours ammonia at equilibrium, but the reaction would be too slow to be economical."
+        },
+        {
+          "q": "Why does increasing pressure increase the rate of a gaseous reaction?",
+          "choices": [
+            "It increases the activation energy",
+            "It brings gas particles closer together, increasing collision frequency",
+            "It lowers the temperature",
+            "It removes the catalyst"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Higher pressure means a higher concentration of gas particles, so they collide more often."
+        },
+        {
+          "q": "Why does grinding a solid increase the rate even though the mass stays the same?",
+          "choices": [
+            "It increases the number of particles",
+            "It exposes more surface area for collisions",
+            "It raises the activation energy",
+            "It changes the product"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The same mass is divided into smaller pieces, so more reactant particles are exposed to collisions."
+        },
+        {
+          "q": "A graph of gas volume against time is steep at first and then flattens. This shows that...",
+          "choices": [
+            "the rate increases over time",
+            "the rate decreases as reactants are used up",
+            "the reaction never stops",
+            "the temperature is constant"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A decreasing gradient means the reaction slows down as the reactant concentration falls."
+        },
+        {
+          "q": "Which statement about the Contact process is correct?",
+          "choices": [
+            "It produces ammonia from nitrogen and hydrogen",
+            "It produces sulphur trioxide from sulphur dioxide and oxygen",
+            "It uses an iron catalyst at 200 atm",
+            "It does not use a catalyst"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The Contact process oxidises SO₂ to SO₃ using V₂O₅ at about 450 °C."
+        },
+        {
+          "q": "Why can a catalyst not change the equilibrium yield?",
+          "choices": [
+            "It speeds up only the forward reaction",
+            "It speeds up the forward and reverse reactions equally",
+            "It is used up before equilibrium",
+            "It changes the temperature"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Both directions are accelerated equally, so the position of equilibrium is unchanged."
+        },
+        {
+          "q": "A student adds more acid to the same mass of marble chips. The rate increases mainly because...",
+          "choices": [
+            "the surface area of the marble increases",
+            "the concentration of acid particles increases",
+            "the temperature falls",
+            "the catalyst is activated"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "More acid particles in the same volume means more frequent collisions with the marble surface."
+        },
+        {
+          "q": "Which condition would give the **fastest** reaction between zinc and hydrochloric acid?",
+          "choices": [
+            "Zinc granules in dilute acid at 20 °C",
+            "Zinc powder in concentrated acid at 40 °C",
+            "A large zinc strip in dilute acid at 20 °C",
+            "Zinc granules in concentrated acid at 10 °C"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Powder gives the largest surface area, concentrated acid gives the highest concentration, and 40 °C is the highest temperature."
+        },
+        {
+          "q": "A reaction is exothermic and reversible. Increasing the temperature will...",
+          "choices": [
+            "increase both the rate and the equilibrium yield",
+            "increase the rate but decrease the equilibrium yield",
+            "decrease both the rate and the yield",
+            "decrease the rate but increase the yield"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Higher temperature speeds up the reaction but shifts an exothermic equilibrium towards the reactants."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Rate of reaction",
+          "back": "The change in the quantity of a reactant or product per unit time, in units such as cm³ s⁻¹, g s⁻¹ or mol dm⁻³ s⁻¹."
+        },
+        {
+          "front": "Average vs instantaneous rate",
+          "back": "Average rate is total change ÷ total time. Instantaneous rate is the gradient of the tangent at one point on the graph."
+        },
+        {
+          "front": "Collision theory",
+          "back": "Particles must collide with at least the activation energy and in the correct orientation for a reaction to occur."
+        },
+        {
+          "front": "Effect of surface area",
+          "back": "Smaller pieces expose more surface area, so collisions are more frequent and the rate increases."
+        },
+        {
+          "front": "Effect of concentration",
+          "back": "More particles per unit volume means more frequent collisions and a faster rate."
+        },
+        {
+          "front": "Effect of temperature",
+          "back": "Particles move faster and more have energy above the activation energy, so the rate increases; many reactions roughly double for each 10 °C rise."
+        },
+        {
+          "front": "Effect of a catalyst",
+          "back": "Provides an alternative pathway with lower activation energy, increasing the rate without being used up."
+        },
+        {
+          "front": "Effect of pressure",
+          "back": "For gases, higher pressure brings particles closer together, increasing collision frequency and rate."
+        },
+        {
+          "front": "Haber process",
+          "back": "N₂ + 3H₂ ⇌ 2NH₃ at 450–550 °C and 200 atm with an iron catalyst."
+        },
+        {
+          "front": "Contact process",
+          "back": "2SO₂ + O₂ ⇌ 2SO₃ at about 450 °C and 1 atm with a vanadium(V) oxide catalyst."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "chapter-5-carbon-compounds",
+      "title": "Carbon Compounds",
+      "titleBm": "Sebatian Karbon",
+      "blurb": "Organic and inorganic carbon compounds, the carbon cycle, hydrocarbons and fractional distillation, alcohols, fats, and the chemistry and sustainability of palm oil.",
+      "topics": [
+        {
+          "id": 5.1,
+          "title": "Introduction to Carbon Compounds",
+          "titleBm": "Pengenalan Sebatian Karbon",
+          "notesFile": "science-t5/5.1-introduction-to-carbon-compounds.md",
+          "notesFileBm": "science-t5/bm/5.1-pengenalan-sebatian-karbon.md"
+        },
+        {
+          "id": 5.2,
+          "title": "Hydrocarbons",
+          "titleBm": "Hidrokarbon",
+          "notesFile": "science-t5/5.2-hydrocarbons.md",
+          "notesFileBm": "science-t5/bm/5.2-hidrokarbon.md"
+        },
+        {
+          "id": 5.3,
+          "title": "Alcohols",
+          "titleBm": "Alkohol",
+          "notesFile": "science-t5/5.3-alcohols.md",
+          "notesFileBm": "science-t5/bm/5.3-alkohol.md"
+        },
+        {
+          "id": 5.4,
+          "title": "Fats",
+          "titleBm": "Lemak",
+          "notesFile": "science-t5/5.4-fats.md",
+          "notesFileBm": "science-t5/bm/5.4-lemak.md"
+        },
+        {
+          "id": 5.5,
+          "title": "Palm Oil",
+          "titleBm": "Minyak Sawit",
+          "notesFile": "science-t5/5.5-palm-oil.md",
+          "notesFileBm": "science-t5/bm/5.5-minyak-sawit.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which of these is an **organic** carbon compound?",
+          "choices": [
+            "Carbon dioxide",
+            "Calcium carbonate",
+            "Ethanol",
+            "Carbonic acid"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Ethanol is an organic compound obtained from living processes. The others are inorganic carbon compounds."
+        },
+        {
+          "q": "A hydrocarbon contains only...",
+          "choices": [
+            "carbon and oxygen",
+            "carbon and hydrogen",
+            "carbon, hydrogen and oxygen",
+            "hydrogen and oxygen"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "By definition, a hydrocarbon contains only carbon and hydrogen."
+        },
+        {
+          "q": "The general formula of alkanes is...",
+          "choices": [
+            "CₙH₂ₙ",
+            "CₙH₂ₙ₊₂",
+            "CₙH₂ₙ₋₂",
+            "CₙHₙ"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Alkanes are saturated, so they have the maximum number of hydrogen atoms: CₙH₂ₙ₊₂."
+        },
+        {
+          "q": "The general formula of alkenes is...",
+          "choices": [
+            "CₙH₂ₙ₊₂",
+            "CₙH₂ₙ",
+            "CₙH₂ₙ₋₂",
+            "CₙH₂ₙ₊₁OH"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Alkenes have one double bond, giving the formula CₙH₂ₙ."
+        },
+        {
+          "q": "The alkane with four carbon atoms is...",
+          "choices": [
+            "ethane",
+            "propane",
+            "butane",
+            "pentane"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Methane C1, ethane C2, propane C3, butane C4, pentane C5, hexane C6."
+        },
+        {
+          "q": "Ethanol is produced by the fermentation of glucose by...",
+          "choices": [
+            "bacteria",
+            "yeast",
+            "algae",
+            "protozoa"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Yeast contains the enzyme zymase, which converts glucose into ethanol and carbon dioxide."
+        },
+        {
+          "q": "Which gas is released during the fermentation of glucose?",
+          "choices": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon dioxide",
+            "Hydrogen"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂. Carbon dioxide is released."
+        },
+        {
+          "q": "Fats are esters formed from glycerol and...",
+          "choices": [
+            "amino acids",
+            "fatty acids",
+            "nucleic acids",
+            "mineral salts"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A fat is a triglyceride: glycerol joined to three fatty acid molecules."
+        },
+        {
+          "q": "Palm oil is extracted from the...",
+          "choices": [
+            "kernel",
+            "mesocarp",
+            "endocarp",
+            "exocarp"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Palm oil comes from the fleshy mesocarp. The kernel produces palm kernel oil."
+        },
+        {
+          "q": "Which compound is an alcohol?",
+          "choices": [
+            "CH₄",
+            "C₂H₄",
+            "C₂H₅OH",
+            "C₃H₈"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "C₂H₅OH is ethanol, which contains the –OH group."
+        },
+        {
+          "q": "Which alkene has three carbon atoms?",
+          "choices": [
+            "ethene",
+            "propene",
+            "butene",
+            "pentene"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Propene, C₃H₆, has three carbon atoms."
+        },
+        {
+          "q": "Which test distinguishes an alkene from an alkane?",
+          "choices": [
+            "Bromine water is decolourised by an alkene",
+            "Alkanes turn limewater milky",
+            "Alkenes burn with a pop",
+            "Both react with sodium"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Alkenes decolourise brown bromine water; alkanes do not."
+        },
+        {
+          "q": "In fractional distillation, the fraction with the **lowest** boiling point...",
+          "choices": [
+            "collects at the bottom of the column",
+            "collects at the top of the column",
+            "is bitumen",
+            "is always a solid"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Low-boiling fractions rise to the top; high-boiling fractions stay near the bottom."
+        },
+        {
+          "q": "Which property of ethanol makes it useful as a solvent?",
+          "choices": [
+            "It is miscible with water and dissolves many substances",
+            "It is a solid at room temperature",
+            "It does not burn",
+            "It has a very high boiling point"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Ethanol mixes with water and many organic substances, making it a good solvent."
+        },
+        {
+          "q": "Ethanol reacts with ethanoic acid to form...",
+          "choices": [
+            "an ester",
+            "an alkane",
+            "a soap",
+            "a protein"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Esterification produces an ester and water; the ester often has a fruity smell."
+        },
+        {
+          "q": "Saponification is the reaction between a fat and...",
+          "choices": [
+            "water",
+            "concentrated alkali",
+            "oxygen",
+            "an acid"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A fat reacts with concentrated sodium or potassium hydroxide to form soap and glycerol."
+        },
+        {
+          "q": "Which is a source of **saturated** fat?",
+          "choices": [
+            "Olive oil",
+            "Sunflower oil",
+            "Butter",
+            "Fish oil"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Butter is an animal fat rich in saturated fatty acids. The others are mainly unsaturated."
+        },
+        {
+          "q": "Palm kernel oil is obtained from the...",
+          "choices": [
+            "outer skin",
+            "fleshy middle layer",
+            "seed inside the shell",
+            "stem of the palm"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Palm kernel oil comes from the kernel (seed) inside the endocarp shell."
+        },
+        {
+          "q": "Which process returns carbon dioxide to the atmosphere?",
+          "choices": [
+            "Photosynthesis",
+            "Respiration",
+            "Fossilisation",
+            "Nitrogen fixation"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Respiration in plants, animals and decomposers releases carbon dioxide."
+        },
+        {
+          "q": "Which is **not** a use of palm oil?",
+          "choices": [
+            "Cooking oil",
+            "Soap",
+            "Biodiesel",
+            "Producing oxygen for hospitals"
+          ],
+          "answer": 3,
+          "difficulty": "medium",
+          "a": "Palm oil is used in food, soap, cosmetics and biodiesel, but it is not a source of medical oxygen."
+        },
+        {
+          "q": "Why are alkenes more reactive than alkanes?",
+          "choices": [
+            "They have a carbon–carbon double bond that can undergo addition reactions",
+            "They contain more hydrogen atoms",
+            "They are always gases",
+            "They have no carbon atoms"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The double bond can open to add atoms, making alkenes more reactive than saturated alkanes."
+        },
+        {
+          "q": "Why must fermentation be carried out in the absence of oxygen?",
+          "choices": [
+            "Oxygen converts ethanol back to glucose",
+            "Yeast would respire aerobically and produce carbon dioxide and water instead of ethanol",
+            "Oxygen prevents yeast from growing at all",
+            "Oxygen makes ethanol evaporate"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "In aerobic conditions yeast respires aerobically, so little or no ethanol is produced."
+        },
+        {
+          "q": "A hydrocarbon has the formula C₄H₈. It is...",
+          "choices": [
+            "an alkane",
+            "an alkene",
+            "an alcohol",
+            "a carboxylic acid"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "CₙH₂ₙ with n = 4 fits the alkene formula. Butene is C₄H₈."
+        },
+        {
+          "q": "Why is fractional distillation able to separate crude oil?",
+          "choices": [
+            "The hydrocarbons have different boiling points",
+            "The hydrocarbons have the same density",
+            "All hydrocarbons are solids",
+            "The hydrocarbons react with each other"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Each fraction condenses at a different height because its boiling point is different."
+        },
+        {
+          "q": "Which statement about palm oil and palm kernel oil is correct?",
+          "choices": [
+            "Both are extracted from the mesocarp",
+            "Palm oil comes from the mesocarp and palm kernel oil from the kernel",
+            "Palm kernel oil is extracted from the skin",
+            "They are chemically identical"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "They come from different parts of the fruit and have different fatty acid compositions."
+        },
+        {
+          "q": "How does soap remove oil from a surface?",
+          "choices": [
+            "It dissolves oil in water completely",
+            "Its hydrophobic tails attach to oil and its hydrophilic heads keep the droplets in water",
+            "It reacts with water to form acid",
+            "It freezes the oil"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Soap is an emulsifier: it surrounds oil droplets and allows them to be washed away."
+        },
+        {
+          "q": "Why are trans fats considered more harmful than unsaturated fats?",
+          "choices": [
+            "They raise LDL cholesterol and lower HDL cholesterol",
+            "They contain no carbon",
+            "They are always found in vegetables",
+            "They cannot be digested at all"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Trans fats worsen the cholesterol balance, increasing the risk of heart disease."
+        },
+        {
+          "q": "Which change would **disturb** the balance of the carbon cycle the most?",
+          "choices": [
+            "Planting more trees",
+            "Burning large amounts of coal and oil",
+            "Composting food waste",
+            "Using solar energy"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Burning fossil fuels releases carbon stored underground for millions of years, adding extra CO₂ to the atmosphere."
+        },
+        {
+          "q": "Why is ethanol more volatile than water?",
+          "choices": [
+            "It has weaker intermolecular forces and a lower boiling point",
+            "It has a higher boiling point",
+            "It is an ionic compound",
+            "It contains more hydrogen bonds than water"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Ethanol's intermolecular forces are weaker than water's hydrogen bonds, so it evaporates more easily."
+        },
+        {
+          "q": "A fat is hydrolysed. The products are...",
+          "choices": [
+            "glycerol and fatty acids",
+            "glucose and oxygen",
+            "ethanol and carbon dioxide",
+            "amino acids and water"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Hydrolysis of a triglyceride gives glycerol and three fatty acids."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Organic vs inorganic carbon compounds",
+          "back": "Organic compounds come from living things and contain carbon and hydrogen (often with O, N or S). Inorganic carbon compounds include CO₂, CO and carbonates."
+        },
+        {
+          "front": "Hydrocarbon",
+          "back": "An organic compound containing only carbon and hydrogen."
+        },
+        {
+          "front": "Alkane",
+          "back": "A saturated hydrocarbon with only single C–C bonds and formula CₙH₂ₙ₊₂. Examples: methane, ethane, propane, butane."
+        },
+        {
+          "front": "Alkene",
+          "back": "An unsaturated hydrocarbon with one C=C double bond and formula CₙH₂ₙ. Examples: ethene, propene, butene."
+        },
+        {
+          "front": "Test for unsaturation",
+          "back": "Bromine water changes from brown to colourless when shaken with an alkene."
+        },
+        {
+          "front": "Fractional distillation",
+          "back": "Separation of crude oil into fractions by boiling point. Low-boiling fractions collect at the top; high-boiling fractions at the bottom."
+        },
+        {
+          "front": "Fermentation of glucose",
+          "back": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂, catalysed by zymase in yeast at 30–40 °C without oxygen."
+        },
+        {
+          "front": "Saturated vs unsaturated fat",
+          "back": "Saturated fats have only single bonds and are usually solid (animal fats). Unsaturated fats have double bonds and are usually liquid (plant oils)."
+        },
+        {
+          "front": "Saponification",
+          "back": "The reaction of a fat with concentrated alkali to produce soap and glycerol."
+        },
+        {
+          "front": "Palm oil vs palm kernel oil",
+          "back": "Palm oil is extracted from the mesocarp; palm kernel oil from the kernel. They have different fatty acid compositions."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "chapter-6-electrochemistry",
+      "title": "Electrochemistry",
+      "titleBm": "Elektrokimia",
+      "blurb": "Electrolytic cells and electrolysis, the factors that decide the products, industrial applications, and chemical cells that turn chemical energy into electricity.",
+      "topics": [
+        {
+          "id": 6.1,
+          "title": "Electrolytic Cells",
+          "titleBm": "Sel Elektrolitik",
+          "notesFile": "science-t5/6.1-electrolytic-cells.md",
+          "notesFileBm": "science-t5/bm/6.1-sel-elektrolitik.md"
+        },
+        {
+          "id": 6.2,
+          "title": "Chemical Cells",
+          "titleBm": "Sel Kimia",
+          "notesFile": "science-t5/6.2-chemical-cells.md",
+          "notesFileBm": "science-t5/bm/6.2-sel-kimia.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Electrochemistry is the study of the relationship between...",
+          "choices": [
+            "heat and chemical reactions",
+            "electricity and chemical reactions",
+            "light and chemical reactions",
+            "pressure and chemical reactions"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Electrochemistry links chemical changes with electrical energy."
+        },
+        {
+          "q": "An electrolytic cell converts...",
+          "choices": [
+            "chemical energy into electrical energy",
+            "electrical energy into chemical energy",
+            "light energy into chemical energy",
+            "heat energy into electrical energy"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A power supply drives a non-spontaneous chemical change, so electrical energy becomes chemical energy."
+        },
+        {
+          "q": "In an electrolytic cell, the anode is the...",
+          "choices": [
+            "negative electrode",
+            "positive electrode",
+            "salt bridge",
+            "electrolyte"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The anode is positive in an electrolytic cell; oxidation occurs there."
+        },
+        {
+          "q": "In an electrolytic cell, the cathode is the...",
+          "choices": [
+            "positive electrode",
+            "negative electrode",
+            "anion",
+            "power supply"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The cathode is negative; reduction occurs there."
+        },
+        {
+          "q": "Negative ions (anions) move towards the...",
+          "choices": [
+            "cathode",
+            "anode",
+            "power supply",
+            "salt bridge"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Anions are attracted to the positive anode."
+        },
+        {
+          "q": "Positive ions (cations) move towards the...",
+          "choices": [
+            "anode",
+            "cathode",
+            "electrolyte surface",
+            "positive terminal of the battery"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Cations are attracted to the negative cathode, where they gain electrons."
+        },
+        {
+          "q": "Oxidation occurs at the...",
+          "choices": [
+            "cathode",
+            "anode",
+            "electrolyte",
+            "ammeter"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Oxidation is the loss of electrons, which happens at the anode."
+        },
+        {
+          "q": "Reduction occurs at the...",
+          "choices": [
+            "anode",
+            "cathode",
+            "battery",
+            "salt bridge"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Reduction is the gain of electrons, which happens at the cathode."
+        },
+        {
+          "q": "A chemical cell converts...",
+          "choices": [
+            "electrical energy into chemical energy",
+            "chemical energy into electrical energy",
+            "mechanical energy into electrical energy",
+            "light energy into heat"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A spontaneous redox reaction in a chemical cell produces electricity."
+        },
+        {
+          "q": "The electrolyte in an electrolytic cell must...",
+          "choices": [
+            "be a solid insulator",
+            "contain mobile ions",
+            "contain no ions",
+            "be made of metal only"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Ions must be free to move, so the electrolyte is a molten ionic compound or an aqueous solution."
+        },
+        {
+          "q": "Electrolysis is best defined as...",
+          "choices": [
+            "the use of a chemical reaction to produce electricity",
+            "the breakdown of an ionic compound by an electric current",
+            "the mixing of two electrolytes",
+            "the heating of a metal until it melts"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Electrolysis uses electrical energy to decompose an ionic compound into its elements."
+        },
+        {
+          "q": "In molten lead(II) bromide, the product at the cathode is...",
+          "choices": [
+            "bromine",
+            "lead",
+            "oxygen",
+            "hydrogen"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Pb²⁺ ions gain electrons at the cathode and form lead metal."
+        },
+        {
+          "q": "In molten lead(II) bromide, the product at the anode is...",
+          "choices": [
+            "lead",
+            "bromine",
+            "hydrogen",
+            "oxygen"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Br⁻ ions lose electrons at the anode and form bromine molecules."
+        },
+        {
+          "q": "Which metal is the **negative** terminal in a simple cell?",
+          "choices": [
+            "The less reactive metal",
+            "The more reactive metal",
+            "The electrolyte",
+            "The metal with the larger area"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The more reactive metal loses electrons and becomes the negative terminal."
+        },
+        {
+          "q": "The voltage of a simple cell increases when...",
+          "choices": [
+            "the two metals are closer in reactivity",
+            "the two metals are further apart in the electrochemical series",
+            "the electrolyte is frozen",
+            "the electrodes are the same metal"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A greater difference in reactivity produces a larger voltage."
+        },
+        {
+          "q": "A dry cell uses...",
+          "choices": [
+            "zinc and carbon electrodes with an ammonium chloride paste",
+            "copper and zinc electrodes with dilute acid",
+            "lead and lead dioxide electrodes with sulphuric acid",
+            "two carbon electrodes with pure water"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The Leclanché dry cell has a zinc anode, a carbon cathode and an ammonium chloride paste."
+        },
+        {
+          "q": "Which cell is rechargeable?",
+          "choices": [
+            "Simple cell",
+            "Dry cell",
+            "Lead-acid accumulator",
+            "Leclanché cell"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Lead-acid accumulators (car batteries) can be recharged by reversing the current."
+        },
+        {
+          "q": "In the electrolysis of aqueous copper(II) sulphate with **carbon** electrodes, the product at the cathode is...",
+          "choices": [
+            "copper",
+            "hydrogen",
+            "oxygen",
+            "sulphur"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Cu²⁺ ions are discharged at the cathode and deposited as copper metal."
+        },
+        {
+          "q": "In the electrolysis of aqueous copper(II) sulphate with **copper** electrodes, the anode...",
+          "choices": [
+            "releases oxygen gas",
+            "dissolves into the electrolyte",
+            "gains mass",
+            "produces hydrogen gas"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "An active copper anode dissolves, which is the basis of copper refining and electroplating."
+        },
+        {
+          "q": "Which is **not** an application of electrolysis?",
+          "choices": [
+            "Extraction of aluminium",
+            "Purification of copper",
+            "Electroplating",
+            "Generating electricity from a dry cell"
+          ],
+          "answer": 3,
+          "difficulty": "medium",
+          "a": "A dry cell generates electricity from a chemical reaction; it does not use electrolysis."
+        },
+        {
+          "q": "Which factor can change the **product** at an electrode?",
+          "choices": [
+            "The concentration of the electrolyte",
+            "The size of the beaker",
+            "The colour of the wire",
+            "The shape of the power supply"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Concentration, position in the electrochemical series and electrode type all affect which ion is discharged."
+        },
+        {
+          "q": "Why is aluminium extracted by electrolysis rather than by heating its ore with carbon?",
+          "choices": [
+            "Aluminium is too reactive to be reduced by carbon",
+            "Aluminium ore contains no aluminium",
+            "Carbon reacts with aluminium to form a gas",
+            "Electrolysis is cheaper than any other method"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Aluminium is high in the reactivity series, so it must be reduced by electrolysis of molten aluminium oxide."
+        },
+        {
+          "q": "In electroplating a spoon with silver, the spoon should be...",
+          "choices": [
+            "the anode and silver the cathode",
+            "the cathode and silver the anode",
+            "the electrolyte",
+            "the power supply"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Metal ions are deposited on the cathode, so the spoon is the cathode and the silver anode dissolves."
+        },
+        {
+          "q": "Why does a simple cell stop working after some time?",
+          "choices": [
+            "The electrolyte freezes",
+            "The more reactive electrode dissolves and the reaction is used up",
+            "The electrodes become identical",
+            "The voltmeter stops the current"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "The negative electrode is consumed and the electrolyte changes, so the cell can no longer drive a current."
+        },
+        {
+          "q": "Which pair of metals would give the **highest** voltage in a simple cell?",
+          "choices": [
+            "Copper and silver",
+            "Zinc and copper",
+            "Magnesium and copper",
+            "Copper and copper"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Magnesium and copper are furthest apart in the electrochemical series, giving the largest voltage."
+        },
+        {
+          "q": "In the electrolysis of concentrated sodium chloride solution, the product at the anode is...",
+          "choices": [
+            "oxygen",
+            "chlorine",
+            "hydrogen",
+            "sodium"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Concentrated chloride ions are discharged at the anode, producing chlorine gas."
+        },
+        {
+          "q": "Electrocoagulation treats wastewater by...",
+          "choices": [
+            "boiling the water",
+            "using electricity to coagulate and remove pollutants",
+            "adding chlorine gas",
+            "filtering the water through sand"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "An electric current releases coagulating agents that clump pollutants together for removal."
+        },
+        {
+          "q": "Why must a short circuit be avoided in a chemical cell?",
+          "choices": [
+            "It stops all chemical reactions",
+            "It allows a very large current, causing overheating and possible fire",
+            "It reverses the electrodes",
+            "It makes the electrolyte freeze"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A direct connection has very low resistance, so the current is large and the cell overheats."
+        },
+        {
+          "q": "A fuel cell differs from a dry cell because a fuel cell...",
+          "choices": [
+            "stores all its reactants inside and cannot be recharged",
+            "is supplied continuously with reactants such as hydrogen and oxygen",
+            "produces only heat",
+            "uses no electrodes"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Fuel cells are fed continuously with fuel and oxidant, so they can run as long as the supply lasts."
+        },
+        {
+          "q": "Which statement about a rechargeable cell is correct?",
+          "choices": [
+            "It cannot be reused",
+            "Its chemical reaction can be reversed by supplying electrical energy",
+            "It uses only one metal electrode",
+            "It produces electricity from light"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Charging drives the reaction backwards, restoring the reactants so the cell can discharge again."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Electrochemistry",
+          "back": "The study of the relationship between chemical reactions and electricity."
+        },
+        {
+          "front": "Electrolytic cell",
+          "back": "A cell that uses electrical energy to drive a chemical reaction, converting electrical energy into chemical energy."
+        },
+        {
+          "front": "Anode and cathode in electrolysis",
+          "back": "Anode: positive electrode, oxidation (loss of electrons). Cathode: negative electrode, reduction (gain of electrons)."
+        },
+        {
+          "front": "Electrolysis",
+          "back": "The breakdown of an ionic compound into its elements by passing an electric current through it."
+        },
+        {
+          "front": "Chemical cell",
+          "back": "A cell that converts chemical energy into electrical energy through a spontaneous redox reaction. The more reactive metal is the negative terminal."
+        },
+        {
+          "front": "Electrochemical series",
+          "back": "A list of metals ordered by reactivity. A greater difference between two metals gives a higher cell voltage."
+        },
+        {
+          "front": "Factors affecting electrolysis products",
+          "back": "Position of the ions in the electrochemical series, concentration of the electrolyte and type of electrode."
+        },
+        {
+          "front": "Electroplating",
+          "back": "Coating an object with metal by making it the cathode in a cell containing ions of the coating metal."
+        },
+        {
+          "front": "Lead-acid accumulator",
+          "back": "A rechargeable cell with lead and lead dioxide electrodes in dilute sulphuric acid, used in car batteries."
+        },
+        {
+          "front": "Fuel cell",
+          "back": "A cell supplied continuously with reactants such as hydrogen and oxygen, producing electricity without burning fuel."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "chapter-7-light-and-optics",
+      "title": "Light and Optics",
+      "titleBm": "Cahaya dan Optik",
+      "blurb": "Convex and concave lenses, ray diagrams and image characteristics, and how microscopes, telescopes, cameras and other optical instruments form images.",
+      "topics": [
+        {
+          "id": 7.1,
+          "title": "Image Formation by Lenses",
+          "titleBm": "Pembentukan Imej oleh Kanta",
+          "notesFile": "science-t5/7.1-image-formation-by-lenses.md",
+          "notesFileBm": "science-t5/bm/7.1-pembentukan-imej-oleh-kanta.md"
+        },
+        {
+          "id": 7.2,
+          "title": "Optical Instruments",
+          "titleBm": "Peralatan Optik",
+          "notesFile": "science-t5/7.2-optical-instruments.md",
+          "notesFileBm": "science-t5/bm/7.2-peralatan-optik.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A convex lens is also called a...",
+          "choices": [
+            "diverging lens",
+            "converging lens",
+            "plane mirror",
+            "prism"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A convex lens is thicker in the middle and converges parallel rays to a focus."
+        },
+        {
+          "q": "A concave lens is also called a...",
+          "choices": [
+            "converging lens",
+            "diverging lens",
+            "magnifying glass",
+            "convex mirror"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A concave lens is thinner in the middle and spreads parallel rays apart."
+        },
+        {
+          "q": "The focal point of a convex lens is the point where...",
+          "choices": [
+            "parallel rays converge after refraction",
+            "the lens is thickest",
+            "the image is always formed",
+            "the principal axis ends"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Parallel rays parallel to the principal axis converge at the focal point F."
+        },
+        {
+          "q": "A ray passing through the optical centre of a thin lens...",
+          "choices": [
+            "bends towards the focal point",
+            "continues in a straight line without bending",
+            "reflects back",
+            "always becomes parallel to the axis"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The optical centre is not displaced, so a ray through O passes straight through."
+        },
+        {
+          "q": "A concave lens always forms an image that is...",
+          "choices": [
+            "real, inverted and magnified",
+            "virtual, upright and diminished",
+            "real, upright and diminished",
+            "virtual, inverted and magnified"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "For any object position, a concave lens forms a virtual, upright, diminished image."
+        },
+        {
+          "q": "A magnifying glass is a...",
+          "choices": [
+            "concave lens",
+            "convex lens",
+            "plane mirror",
+            "concave mirror"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A magnifying glass is a convex lens with the object between F and O."
+        },
+        {
+          "q": "A compound microscope uses...",
+          "choices": [
+            "one convex lens",
+            "two convex lenses",
+            "one concave lens",
+            "two concave lenses"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "It uses an objective lens and an eyepiece, both convex."
+        },
+        {
+          "q": "The final image produced by an astronomical telescope is...",
+          "choices": [
+            "real and upright",
+            "virtual and inverted",
+            "virtual and upright",
+            "real and diminished"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "The final image is virtual, inverted and magnified."
+        },
+        {
+          "q": "A **real** image can be...",
+          "choices": [
+            "seen only through the lens",
+            "caught on a screen",
+            "formed only by concave lenses",
+            "always upright"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Real images are formed by converging rays and can be projected onto a screen."
+        },
+        {
+          "q": "The distance from the optical centre to the focal point is called the...",
+          "choices": [
+            "image distance",
+            "object distance",
+            "focal length",
+            "magnification"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "Focal length f is the distance from O to F."
+        },
+        {
+          "q": "An object is placed beyond 2F of a convex lens. The image is...",
+          "choices": [
+            "real, inverted and diminished",
+            "real, inverted and magnified",
+            "virtual, upright and magnified",
+            "at infinity"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Beyond 2F, the image forms between F and 2F and is real, inverted and diminished."
+        },
+        {
+          "q": "An object is placed between F and 2F of a convex lens. The image is...",
+          "choices": [
+            "real, inverted and magnified",
+            "real, inverted and diminished",
+            "virtual, upright and diminished",
+            "at F"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Between F and 2F, the image forms beyond 2F and is real, inverted and magnified."
+        },
+        {
+          "q": "An object is placed between F and O of a convex lens. The image is...",
+          "choices": [
+            "real, inverted and magnified",
+            "virtual, upright and magnified",
+            "virtual, upright and diminished",
+            "real, upright and diminished"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "This is the magnifying-glass position: the image is virtual, upright and magnified."
+        },
+        {
+          "q": "Magnification is calculated as...",
+          "choices": [
+            "object height ÷ image height",
+            "image height ÷ object height",
+            "object distance × image distance",
+            "focal length ÷ object distance"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$m = \\dfrac{\\text{image height}}{\\text{object height}} = \\dfrac{v}{u}$."
+        },
+        {
+          "q": "In a microscope, the **objective lens** forms...",
+          "choices": [
+            "a virtual, upright image",
+            "a real, inverted, magnified image",
+            "a real, upright, diminished image",
+            "no image"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The objective lens forms a real, inverted, magnified image that the eyepiece then magnifies."
+        },
+        {
+          "q": "The magnification of a microscope is found by...",
+          "choices": [
+            "adding the magnifications of the two lenses",
+            "multiplying the magnifications of the objective and eyepiece",
+            "dividing the eyepiece magnification by the objective magnification",
+            "subtracting the focal lengths"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Total magnification = objective magnification × eyepiece magnification."
+        },
+        {
+          "q": "In a telescope at normal adjustment, the distance between the lenses is...",
+          "choices": [
+            "$f_o - f_e$",
+            "$f_o + f_e$",
+            "$f_o \\times f_e$",
+            "$f_o \\div f_e$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "At normal adjustment the focal points coincide, so the separation is $f_o + f_e$."
+        },
+        {
+          "q": "The magnification of a telescope is given by...",
+          "choices": [
+            "$f_o \\times f_e$",
+            "$f_o \\div f_e$",
+            "$f_e \\div f_o$",
+            "$f_o + f_e$"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A longer objective focal length and shorter eyepiece focal length give greater magnification, $f_o/f_e$."
+        },
+        {
+          "q": "A camera forms an image on its sensor that is...",
+          "choices": [
+            "virtual and upright",
+            "real and inverted",
+            "virtual and inverted",
+            "real and upright"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "A camera lens forms a real, inverted, diminished image on the sensor."
+        },
+        {
+          "q": "An LCD projector uses a convex lens to form...",
+          "choices": [
+            "a virtual image on the wall",
+            "a real, magnified image on a screen",
+            "a real, diminished image on the lens",
+            "no image"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The projector lens projects a real, magnified image onto the screen."
+        },
+        {
+          "q": "Which ray is **not** one of the three standard rays used for a convex lens ray diagram?",
+          "choices": [
+            "A ray parallel to the principal axis",
+            "A ray through the optical centre",
+            "A ray through the focal point",
+            "A ray that reflects back from the lens surface"
+          ],
+          "answer": 3,
+          "difficulty": "hard",
+          "a": "The three construction rays are parallel, through O, and through F. Reflected rays are not used."
+        },
+        {
+          "q": "Why can a virtual image not be caught on a screen?",
+          "choices": [
+            "The rays do not actually converge at the image position",
+            "The image is always too small",
+            "The image is always inverted",
+            "The screen absorbs all light"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A virtual image is formed by rays that only appear to diverge from a point, so no light actually meets there."
+        },
+        {
+          "q": "An object is placed exactly at the focal point of a convex lens. The image is...",
+          "choices": [
+            "at F",
+            "at 2F",
+            "at infinity",
+            "between F and O"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "The refracted rays emerge parallel, so they meet only at infinity and no image is formed on a screen."
+        },
+        {
+          "q": "Why does a telescope use a long-focus objective and a short-focus eyepiece?",
+          "choices": [
+            "To give greater magnification and a wider field of view",
+            "To make the image upright",
+            "To reduce the amount of light collected",
+            "To form the image on a screen"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Magnification is $f_o/f_e$, so a long objective and short eyepiece increase magnification."
+        },
+        {
+          "q": "The final image in a compound microscope is inverted. This means...",
+          "choices": [
+            "the specimen appears upside down and reversed",
+            "the specimen appears upright",
+            "the image is real",
+            "the image cannot be seen"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Both the objective and eyepiece contribute to the inversion, so the final image is upside down and left-right reversed."
+        },
+        {
+          "q": "A short-sighted person cannot see distant objects clearly. This is corrected with a...",
+          "choices": [
+            "convex lens",
+            "concave lens",
+            "plane mirror",
+            "prism"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "A concave (diverging) lens spreads the rays so the image focuses on the retina instead of in front of it."
+        },
+        {
+          "q": "A CCTV camera uses a convex lens to form an image. The image on its sensor is...",
+          "choices": [
+            "virtual and upright",
+            "real and inverted",
+            "virtual and inverted",
+            "real and upright"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Like any camera, it forms a real, inverted image on the sensor; electronics then display it the right way up."
+        },
+        {
+          "q": "An object 4 cm high forms an image 12 cm high. The magnification is...",
+          "choices": [
+            "0.33",
+            "3",
+            "8",
+            "48"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$m = 12 \\div 4 = 3$."
+        },
+        {
+          "q": "A telescope has an objective of focal length 30 cm and an eyepiece of focal length 5 cm. Its magnification is...",
+          "choices": [
+            "6",
+            "25",
+            "35",
+            "150"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "$m = f_o/f_e = 30/5 = 6$."
+        },
+        {
+          "q": "Why do smartphones use several camera lenses?",
+          "choices": [
+            "Each lens has a different focal length for different fields of view or zoom levels",
+            "One lens is needed for each colour",
+            "Only one lens can focus at a time",
+            "The extra lenses store the battery"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "Different focal lengths allow wide-angle, normal and telephoto photographs from the same phone."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Convex lens",
+          "back": "A converging lens, thicker in the middle. It can form real or virtual images depending on the object distance."
+        },
+        {
+          "front": "Concave lens",
+          "back": "A diverging lens, thinner in the middle. It always forms a virtual, upright, diminished image."
+        },
+        {
+          "front": "Principal axis and optical centre",
+          "back": "The principal axis is the line through the centre of the lens. The optical centre O is the centre; a ray through O passes straight through."
+        },
+        {
+          "front": "Focal point and focal length",
+          "back": "F is where parallel rays converge (convex) or appear to diverge from (concave). Focal length f is the distance from O to F."
+        },
+        {
+          "front": "Convex lens: object beyond 2F",
+          "back": "Image between F and 2F: real, inverted, diminished."
+        },
+        {
+          "front": "Convex lens: object between F and 2F",
+          "back": "Image beyond 2F: real, inverted, magnified."
+        },
+        {
+          "front": "Convex lens: object between F and O",
+          "back": "Image on the same side: virtual, upright, magnified (magnifying glass)."
+        },
+        {
+          "front": "Magnification",
+          "back": "$m = \\dfrac{\\text{image height}}{\\text{object height}} = \\dfrac{v}{u}$."
+        },
+        {
+          "front": "Microscope",
+          "back": "Two convex lenses. Objective forms a real, inverted, magnified image; eyepiece forms a virtual, inverted, magnified final image. Magnification = objective × eyepiece."
+        },
+        {
+          "front": "Telescope",
+          "back": "Long-focus objective and short-focus eyepiece. Final image virtual, inverted, magnified. Normal adjustment: $d = f_o + f_e$; magnification $= f_o/f_e$."
+        },
+        {
+          "front": "Real vs virtual image",
+          "back": "A real image is formed by rays that actually converge and can be caught on a screen. A virtual image is formed by rays that only appear to diverge and cannot be caught on a screen."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "chapter-8-force-and-pressure",
+      "title": "Force and Pressure",
+      "titleBm": "Daya dan Tekanan",
+      "blurb": "Pressure in liquids, Pascal's principle and hydraulic machines, Bernoulli's principle, the Venturi effect and their everyday applications.",
+      "topics": [
+        {
+          "id": 8.1,
+          "title": "Pressure in Fluids",
+          "titleBm": "Tekanan dalam Bendalir",
+          "notesFile": "science-t5/8.1-pressure-in-fluids.md",
+          "notesFileBm": "science-t5/bm/8.1-tekanan-dalam-bendalir.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Pressure is defined as...",
+          "choices": [
+            "force × area",
+            "force per unit area",
+            "area per unit force",
+            "mass per unit volume"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "$P = F/A$. Pressure is the force acting perpendicularly per unit area."
+        },
+        {
+          "q": "The S.I. unit of pressure is the...",
+          "choices": [
+            "newton",
+            "joule",
+            "pascal",
+            "watt"
+          ],
+          "answer": 2,
+          "difficulty": "easy",
+          "a": "One pascal (Pa) is one newton per square metre, N m⁻²."
+        },
+        {
+          "q": "Pressure in a liquid increases with...",
+          "choices": [
+            "depth",
+            "surface area",
+            "container width",
+            "colour"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The deeper you go, the more liquid is above you and the greater the pressure."
+        },
+        {
+          "q": "Pascal's principle applies to...",
+          "choices": [
+            "an open container",
+            "an enclosed fluid",
+            "a solid only",
+            "a vacuum"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Pressure applied to an enclosed fluid is transmitted equally in all directions."
+        },
+        {
+          "q": "A hydraulic jack works because of...",
+          "choices": [
+            "Bernoulli's principle",
+            "Pascal's principle",
+            "Archimedes' principle",
+            "Newton's third law"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A small force on a small piston creates a pressure that is transmitted to a large piston."
+        },
+        {
+          "q": "Bernoulli's principle states that a fluid moving faster has...",
+          "choices": [
+            "higher pressure",
+            "lower pressure",
+            "higher temperature",
+            "greater density"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "A region of faster fluid flow has lower pressure."
+        },
+        {
+          "q": "The Venturi effect is the change in pressure when a fluid flows through...",
+          "choices": [
+            "a wider section",
+            "a narrower section",
+            "a solid wall",
+            "a vacuum"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "In a narrow section the fluid speeds up and the pressure falls."
+        },
+        {
+          "q": "An aerofoil produces lift because air above the wing moves...",
+          "choices": [
+            "slower, giving higher pressure",
+            "faster, giving lower pressure",
+            "faster, giving higher pressure",
+            "at the same speed as below"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Faster air above the wing has lower pressure, so the higher pressure below pushes the wing up."
+        },
+        {
+          "q": "Why is a dam built thicker at the bottom?",
+          "choices": [
+            "Because pressure increases with depth",
+            "Because water is colder at the bottom",
+            "Because the dam is heavier at the top",
+            "Because pressure decreases with depth"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Water pressure increases with depth, so the lower part of the dam must withstand a larger force."
+        },
+        {
+          "q": "Which system uses Pascal's principle?",
+          "choices": [
+            "Hydraulic brake",
+            "Solar panel",
+            "Electric motor",
+            "Battery"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "Hydraulic brakes transmit pressure through brake fluid to apply the brakes."
+        },
+        {
+          "q": "A force of 20 N acts on an area of 0.5 m². The pressure is...",
+          "choices": [
+            "10 Pa",
+            "20 Pa",
+            "40 Pa",
+            "100 Pa"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$P = 20 \\div 0.5 = 40$ Pa."
+        },
+        {
+          "q": "A sharp knife cuts better than a blunt knife because it has...",
+          "choices": [
+            "more force",
+            "a smaller contact area and therefore higher pressure",
+            "more mass",
+            "a larger contact area"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "The same force over a smaller area gives a much higher pressure."
+        },
+        {
+          "q": "Water of density 1000 kg m⁻³ is 2 m deep. Take g = 10 N kg⁻¹. The pressure due to the water is...",
+          "choices": [
+            "2000 Pa",
+            "5000 Pa",
+            "10 000 Pa",
+            "20 000 Pa"
+          ],
+          "answer": 3,
+          "difficulty": "medium",
+          "a": "$P = h\\rho g = 2 \\times 1000 \\times 10 = 20\\,000$ Pa."
+        },
+        {
+          "q": "In a hydraulic system, a force of 10 N acts on an area of 5 cm². The pressure transmitted is...",
+          "choices": [
+            "0.5 N cm⁻²",
+            "2 N cm⁻²",
+            "5 N cm⁻²",
+            "50 N cm⁻²"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "$P = 10 \\div 5 = 2$ N cm⁻². The same pressure acts on the other piston."
+        },
+        {
+          "q": "A hydraulic jack has pistons of area 10 cm² and 200 cm². If 50 N is applied to the small piston, the force on the large piston is...",
+          "choices": [
+            "100 N",
+            "500 N",
+            "1000 N",
+            "2000 N"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "$F_2 = F_1(A_2/A_1) = 50 \\times (200/10) = 1000$ N."
+        },
+        {
+          "q": "The pressure at a given depth in a liquid is the same in all directions because...",
+          "choices": [
+            "the liquid is at rest and pressure acts equally in every direction",
+            "the container is always round",
+            "the liquid has no weight",
+            "gravity does not act on liquids"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "At a given depth, the pressure is the same in all directions; only depth, density and g matter."
+        },
+        {
+          "q": "A Bunsen burner draws air into the gas stream because...",
+          "choices": [
+            "fast-moving gas has lower pressure",
+            "the gas is colder than the air",
+            "the burner is sealed",
+            "air is heavier than gas"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Gas rushing through a narrow jet lowers the pressure and atmospheric air is pushed in."
+        },
+        {
+          "q": "Why is there a safety line along a train platform?",
+          "choices": [
+            "Fast air beside the train has lower pressure and can pull people towards it",
+            "The line marks where the train stops",
+            "The line keeps the platform clean",
+            "The train needs space to turn"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Bernoulli's principle: fast air has low pressure, so the higher pressure behind a person can push them towards the train."
+        },
+        {
+          "q": "A helicopter produces lift because its rotors...",
+          "choices": [
+            "push air downwards and create lower pressure above",
+            "heat the air",
+            "increase the density of air",
+            "block the wind"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The rotating blades create faster airflow and lower pressure above, giving an upward force."
+        },
+        {
+          "q": "A drone can hover because...",
+          "choices": [
+            "its rotors create a pressure difference that produces lift",
+            "it is lighter than air",
+            "it uses a balloon",
+            "it has no mass"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The rotors push air down; the reaction and the pressure difference keep the drone up."
+        },
+        {
+          "q": "Water of density 1000 kg m⁻³ is 5 m deep. Take g = 9.8 N kg⁻¹. The pressure due to the water is...",
+          "choices": [
+            "4900 Pa",
+            "9800 Pa",
+            "49 000 Pa",
+            "98 000 Pa"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "$P = 5 \\times 1000 \\times 9.8 = 49\\,000$ Pa."
+        },
+        {
+          "q": "A hydraulic jack has a small piston of area 4 cm² and a large piston of area 100 cm². If the small piston moves down 25 cm, the large piston rises by...",
+          "choices": [
+            "1 cm",
+            "2 cm",
+            "4 cm",
+            "25 cm"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The volume displaced is equal: $4 \\times 25 = 100 \\times d$, so $d = 1$ cm."
+        },
+        {
+          "q": "In a hydraulic system, the force is multiplied but the distance moved is reduced. This is consistent with...",
+          "choices": [
+            "conservation of energy",
+            "conservation of mass only",
+            "Bernoulli's principle",
+            "the law of reflection"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "The work done at both pistons is the same: a larger force moves a shorter distance."
+        },
+        {
+          "q": "A diver feels a pressure of 30 000 Pa at a certain depth. If the water density is 1000 kg m⁻³ and g = 10 N kg⁻¹, the depth is...",
+          "choices": [
+            "0.3 m",
+            "3 m",
+            "30 m",
+            "300 m"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$h = P/(\\rho g) = 30\\,000/(1000 \\times 10) = 3$ m."
+        },
+        {
+          "q": "Which statement about pressure in a liquid is **false**?",
+          "choices": [
+            "Pressure increases with depth",
+            "Pressure depends on the density of the liquid",
+            "Pressure at a given depth depends on the shape of the container",
+            "Pressure acts in all directions"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "At a given depth the pressure is the same regardless of the container's shape."
+        },
+        {
+          "q": "Air moves faster over the curved top of an aerofoil than below it. The result is...",
+          "choices": [
+            "higher pressure above and lower pressure below",
+            "lower pressure above and higher pressure below",
+            "equal pressure above and below",
+            "no pressure difference"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Faster air has lower pressure, so the pressure below is higher and produces lift."
+        },
+        {
+          "q": "Why does the pressure drop in the narrow part of a Venturi tube?",
+          "choices": [
+            "The fluid speeds up, so its pressure energy decreases",
+            "The fluid slows down",
+            "The tube becomes wider",
+            "The fluid becomes denser"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "By conservation of energy, an increase in kinetic energy is accompanied by a decrease in pressure energy."
+        },
+        {
+          "q": "A hydraulic lift uses a pump to raise a car. The input force is small, so the input piston must...",
+          "choices": [
+            "move a long distance",
+            "move a short distance",
+            "have a very large area",
+            "be made of rubber"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A small force moving a long distance does the same work as a large force moving a short distance."
+        },
+        {
+          "q": "Which observation is **not** explained by Bernoulli's principle?",
+          "choices": [
+            "A curtain is pulled into a shower",
+            "A roof lifts off in strong wind",
+            "A heavy object sinks in water",
+            "A spray bottle draws liquid up"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Sinking is explained by density and buoyancy, not by the pressure of a moving fluid."
+        },
+        {
+          "q": "Two containers have different shapes but the same liquid depth. The pressure at the bottom is...",
+          "choices": [
+            "greater in the wider container",
+            "greater in the taller container",
+            "the same in both",
+            "zero in both"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "Pressure at a given depth depends only on depth, density and g, not on the shape or width of the container."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Pressure",
+          "back": "$P = F/A$, in pascals (Pa). The same force on a smaller area gives a larger pressure."
+        },
+        {
+          "front": "Pressure in a liquid",
+          "back": "$P = h\\rho g$. It increases with depth and density, and is the same in all directions at a given depth."
+        },
+        {
+          "front": "Pascal's principle",
+          "back": "Pressure applied to an enclosed fluid is transmitted equally in all directions throughout the fluid."
+        },
+        {
+          "front": "Hydraulic system",
+          "back": "$\\dfrac{F_1}{A_1} = \\dfrac{F_2}{A_2}$. A small force on a small piston produces a large force on a large piston."
+        },
+        {
+          "front": "Hydraulic applications",
+          "back": "Hydraulic jack, hydraulic brakes, dental chair, hydraulic lift and excavator arm."
+        },
+        {
+          "front": "Bernoulli's principle",
+          "back": "A fluid moving with a higher velocity produces a lower pressure in that region."
+        },
+        {
+          "front": "Venturi effect",
+          "back": "In a narrow section of a pipe, the fluid speeds up and the pressure falls."
+        },
+        {
+          "front": "Aerofoil",
+          "back": "Faster air over the curved upper surface gives lower pressure above the wing, so the higher pressure below produces lift."
+        },
+        {
+          "front": "Bernoulli applications",
+          "back": "Aerofoil, helicopter, drone, Bunsen burner, spray bottle and the safety line at a train platform."
+        },
+        {
+          "front": "Hydraulic force and distance",
+          "back": "A hydraulic system multiplies force but reduces distance. The work done is the same at both pistons."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "slug": "chapter-9-space-technology",
+      "title": "Space Technology",
+      "titleBm": "Teknologi Angkasa Lepas",
+      "blurb": "Satellite orbits, apogee and perigee, launch vehicles, the International Space Station, space junk, and how GPS determines a position on Earth.",
+      "topics": [
+        {
+          "id": 9.1,
+          "title": "Satellites",
+          "titleBm": "Satelit",
+          "notesFile": "science-t5/9.1-satellites.md",
+          "notesFileBm": "science-t5/bm/9.1-satelit.md"
+        },
+        {
+          "id": 9.2,
+          "title": "The Global Positioning System",
+          "titleBm": "Sistem Penentu Sejagat",
+          "notesFile": "science-t5/9.2-global-positioning-system.md",
+          "notesFileBm": "science-t5/bm/9.2-sistem-penentu-sejagat.md"
+        }
+      ],
+      "questions": [
+        {
+          "q": "A satellite is an object that...",
+          "choices": [
+            "orbits a planet or star",
+            "stays fixed in space",
+            "travels in a straight line",
+            "only exists on Earth"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "A satellite orbits a planet or star. The Moon is a natural satellite of Earth."
+        },
+        {
+          "q": "The Moon is an example of a...",
+          "choices": [
+            "natural satellite",
+            "artificial satellite",
+            "launch vehicle",
+            "space station"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The Moon formed naturally and orbits the Earth."
+        },
+        {
+          "q": "Low Earth Orbit (LEO) is about...",
+          "choices": [
+            "180 – 2 000 km above the Earth",
+            "20 200 km above the Earth",
+            "35 786 km above the Earth",
+            "500 000 km above the Earth"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "LEO extends from about 180 km to about 2 000 km above the surface."
+        },
+        {
+          "q": "A geostationary satellite has a period of...",
+          "choices": [
+            "12 hours",
+            "24 hours",
+            "48 hours",
+            "365 days"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "It matches the Earth's rotation, so its period is 24 hours."
+        },
+        {
+          "q": "The point in an elliptical orbit **farthest** from the planet is the...",
+          "choices": [
+            "perigee",
+            "apogee",
+            "focus",
+            "axis"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Apogee is the farthest point; perigee is the nearest."
+        },
+        {
+          "q": "The point in an elliptical orbit **nearest** to the planet is the...",
+          "choices": [
+            "apogee",
+            "perigee",
+            "equator",
+            "zenith"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Perigee is the closest point, where the satellite moves fastest."
+        },
+        {
+          "q": "GPS satellites orbit in...",
+          "choices": [
+            "LEO",
+            "MEO",
+            "GEO",
+            "HEO"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "GPS satellites are in medium Earth orbit, about 20 200 km above the Earth."
+        },
+        {
+          "q": "GPS stands for...",
+          "choices": [
+            "Global Positioning System",
+            "General Positioning Satellite",
+            "Global Planetary System",
+            "Geostationary Position System"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "GPS is the Global Positioning System, a satellite navigation system."
+        },
+        {
+          "q": "The International Space Station orbits in...",
+          "choices": [
+            "LEO",
+            "MEO",
+            "GEO",
+            "HEO"
+          ],
+          "answer": 0,
+          "difficulty": "easy",
+          "a": "The ISS is in low Earth orbit, about 400 km above the surface."
+        },
+        {
+          "q": "Space junk refers to...",
+          "choices": [
+            "natural rocks in space",
+            "defunct human-made objects in orbit",
+            "satellites that are still working",
+            "the fuel in a rocket"
+          ],
+          "answer": 1,
+          "difficulty": "easy",
+          "a": "Space junk includes old satellites, rocket stages and fragments from collisions."
+        },
+        {
+          "q": "A geostationary satellite must orbit...",
+          "choices": [
+            "above the equator, in the same direction as the Earth's rotation",
+            "over the poles",
+            "at any height with a 12-hour period",
+            "in the opposite direction to the Earth's rotation"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "It must be above the equator, move with the Earth's rotation and have a 24-hour period."
+        },
+        {
+          "q": "As the height of a satellite's orbit increases, its orbital speed...",
+          "choices": [
+            "increases",
+            "decreases",
+            "stays the same",
+            "becomes zero"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Gravity is weaker farther away, so the satellite moves more slowly. LEO satellites are fastest."
+        },
+        {
+          "q": "A Hohmann transfer orbit is used to...",
+          "choices": [
+            "move a spacecraft between two circular orbits using the least energy",
+            "launch a satellite directly upward",
+            "keep a satellite above one point",
+            "track space junk"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The elliptical transfer orbit uses the least energy to change from one circular orbit to another."
+        },
+        {
+          "q": "An ELV is a launch vehicle that is...",
+          "choices": [
+            "reusable",
+            "used only once",
+            "always unmanned",
+            "powered by solar energy"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Expendable Launch Vehicles are used once; Reusable Launch Vehicles can be recovered."
+        },
+        {
+          "q": "GPS determines a position using signals from at least...",
+          "choices": [
+            "one satellite",
+            "two satellites",
+            "four satellites",
+            "twenty satellites"
+          ],
+          "answer": 2,
+          "difficulty": "medium",
+          "a": "Four satellites are needed for an accurate 3D position and to correct the receiver's clock."
+        },
+        {
+          "q": "The method used by GPS to find a position from distances to satellites is called...",
+          "choices": [
+            "triangulation",
+            "trilateration",
+            "reflection",
+            "diffraction"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Trilateration uses the distances from several satellites to locate the receiver."
+        },
+        {
+          "q": "Why do astronauts float inside the ISS?",
+          "choices": [
+            "There is no gravity in space",
+            "They and the station are in free fall together",
+            "The station's engines cancel gravity",
+            "They wear special anti-gravity suits"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "Gravity still acts, but everything falls around the Earth at the same rate, so nothing presses on the floor."
+        },
+        {
+          "q": "Which is a function of the International Space Station?",
+          "choices": [
+            "Scientific research in microgravity",
+            "Manufacturing cars",
+            "Producing fossil fuels",
+            "Controlling the weather"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "The ISS is a research laboratory for experiments in microgravity and technology testing."
+        },
+        {
+          "q": "Space junk is dangerous mainly because it...",
+          "choices": [
+            "travels at very high speed and can damage satellites",
+            "contains poisonous gas",
+            "reflects sunlight",
+            "is attracted to the Moon"
+          ],
+          "answer": 0,
+          "difficulty": "medium",
+          "a": "Even a small fragment moving at orbital speed can cause serious damage."
+        },
+        {
+          "q": "Which coordinate format uses degrees, minutes and seconds?",
+          "choices": [
+            "DD",
+            "DMS",
+            "UTM",
+            "GPS"
+          ],
+          "answer": 1,
+          "difficulty": "medium",
+          "a": "DMS stands for degrees, minutes and seconds; DD is decimal degrees."
+        },
+        {
+          "q": "A satellite in a higher orbit has a longer period because...",
+          "choices": [
+            "it has a larger orbit and moves more slowly",
+            "it is heavier",
+            "gravity is stronger at high altitude",
+            "it uses more fuel"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A larger orbit means a longer path, and the weaker gravitational pull gives a lower speed."
+        },
+        {
+          "q": "A satellite moves fastest at...",
+          "choices": [
+            "apogee",
+            "perigee",
+            "the equator",
+            "the poles"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "At perigee, gravitational potential energy is lowest and kinetic energy is highest, so the satellite moves fastest."
+        },
+        {
+          "q": "Why must a GPS receiver correct its clock?",
+          "choices": [
+            "The receiver's clock is not as accurate as the atomic clocks on the satellites",
+            "The satellites have no clocks",
+            "The speed of light changes",
+            "GPS uses sound waves"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "A tiny timing error becomes a large distance error, so the receiver solves for time as well as position."
+        },
+        {
+          "q": "Which orbit would be best for a satellite that must stay above the same point on the equator?",
+          "choices": [
+            "LEO",
+            "MEO",
+            "GEO",
+            "A polar orbit"
+          ],
+          "answer": 2,
+          "difficulty": "hard",
+          "a": "A geostationary orbit has a 24-hour period above the equator, so the satellite stays above one point."
+        },
+        {
+          "q": "Convert 1.5° to degrees and minutes.",
+          "choices": [
+            "1° 5′",
+            "1° 30′",
+            "1° 50′",
+            "15°"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$0.5^\\circ \\times 60 = 30'$, so 1.5° = 1° 30′."
+        },
+        {
+          "q": "A satellite's period is 8 times that of a satellite near the surface. Its orbital radius is...",
+          "choices": [
+            "2 times as large",
+            "4 times as large",
+            "8 times as large",
+            "16 times as large"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "$r \\propto T^{2/3}$, so $8^{2/3} = 4$."
+        },
+        {
+          "q": "Why does a satellite not fall straight down to Earth?",
+          "choices": [
+            "It has enough horizontal speed that it keeps missing the Earth as it falls",
+            "Gravity does not act on satellites",
+            "Its engines keep it up",
+            "The atmosphere holds it up"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "It is in free fall, but its horizontal velocity carries it around the Earth."
+        },
+        {
+          "q": "Which is **not** a limitation of GPS?",
+          "choices": [
+            "Signals can be blocked by tall buildings",
+            "It does not work well underground",
+            "It can be affected by atmospheric conditions",
+            "It only works during the day"
+          ],
+          "answer": 3,
+          "difficulty": "hard",
+          "a": "GPS works day and night. The other four are real limitations."
+        },
+        {
+          "q": "Space junk increases the risk of collisions because...",
+          "choices": [
+            "debris moves at orbital speed and a collision creates even more debris",
+            "debris attracts satellites",
+            "debris blocks radio signals",
+            "debris changes the weather"
+          ],
+          "answer": 0,
+          "difficulty": "hard",
+          "a": "High-speed collisions fragment objects, producing a cascade of more debris."
+        },
+        {
+          "q": "Which statement about GPS coordinates is correct?",
+          "choices": [
+            "Latitude measures east–west; longitude measures north–south",
+            "Latitude measures north–south; longitude measures east–west",
+            "Both measure altitude",
+            "Coordinates are measured only in metres"
+          ],
+          "answer": 1,
+          "difficulty": "hard",
+          "a": "Latitude is north or south of the equator; longitude is east or west of the prime meridian."
+        }
+      ],
+      "flashcards": [
+        {
+          "front": "Satellite",
+          "back": "An object that orbits a planet or star. Natural: the Moon. Artificial: built and launched by humans."
+        },
+        {
+          "front": "LEO, MEO and HEO",
+          "back": "LEO: 180–2 000 km. MEO: 2 000–35 780 km. HEO: above 35 780 km. Higher orbit means lower orbital speed."
+        },
+        {
+          "front": "Geostationary orbit",
+          "back": "About 35 786 km above the equator, moving with the Earth's rotation, with a 24-hour period, so it stays above one point."
+        },
+        {
+          "front": "Apogee and perigee",
+          "back": "Apogee is the farthest point of an elliptical orbit; perigee is the nearest. A satellite moves fastest at perigee."
+        },
+        {
+          "front": "ELV and RLV",
+          "back": "Expendable Launch Vehicle: used once. Reusable Launch Vehicle: recovered and used again."
+        },
+        {
+          "front": "Hohmann transfer orbit",
+          "back": "An elliptical orbit used to move between two circular orbits using the least energy."
+        },
+        {
+          "front": "Space junk",
+          "back": "Defunct human-made objects in orbit, such as old satellites and rocket stages. They can damage working satellites."
+        },
+        {
+          "front": "GPS",
+          "back": "Global Positioning System: satellites in MEO broadcast time signals; a receiver uses at least four satellites and trilateration to find latitude, longitude and altitude."
+        },
+        {
+          "front": "DMS vs DD",
+          "back": "DMS: degrees, minutes and seconds. DD: decimal degrees. 1° = 60′, 1′ = 60″."
+        },
+        {
+          "front": "ISS",
+          "back": "International Space Station: a research laboratory in LEO. Astronauts float because they and the station are in free fall together."
+        }
+      ]
+    }
+  ]
+}

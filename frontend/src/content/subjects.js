@@ -167,6 +167,19 @@ export const SUBJECTS = [
   },
   },
   {
+    slug: 'sains-t4',
+    name: { bm: 'Sains', en: 'Science' },
+    code: 'SAI',
+    icon: 'Atom',
+    form: 'form-4',
+    dlp: true,
+    active: true,
+    blurb: {
+      bm: 'Nota Sains Tingkatan 4 ikut KSSM (DLP): keselamatan makmal, bantuan kecemasan, parameter kesihatan, teknologi hijau, genetik, sokongan dan pergerakan, koordinasi badan, unsur dan bahan, kimia industri, kimia dalam perubatan, daya dan gerakan, serta tenaga nuklear. Setiap bab ada nota, gambar rajah buku teks, soalan latihan dan flashcard.',
+      en: 'Form 4 Science notes for KSSM (DLP): laboratory safety, emergency help, body health parameters, green technology, genetics, support and movement, body coordination, elements and substances, industrial chemistry, chemistry in medicine, force and motion, and nuclear energy. Each chapter has notes, textbook figures, practice questions and flashcards.',
+    },
+  },
+  {
     slug: 'biology-t4',
     name: { bm: 'Biologi', en: 'Biology' },
     code: 'BIO',
@@ -190,6 +203,20 @@ export const SUBJECTS = [
     blurb: {
       bm: 'Nota Biologi Tingkatan 5 ikut KSSM (DLP): organisasi tisu tumbuhan dan pertumbuhan, struktur dan fungsi daun, pemakanan tumbuhan, pengangkutan, gerak balas, pembiakan seks tumbuhan berbunga, penyesuaian tumbuhan, biodiversiti, ekosistem, kelestarian alam sekitar, pewarisan, variasi dan teknologi genetik. Setiap bab ada nota, gambar rajah, soalan latihan dan flashcard.',
       en: 'Form 5 Biology notes for KSSM (DLP): plant tissues and growth, leaf structure and function, plant nutrition, transport, response, sexual reproduction in flowering plants, plant adaptations, biodiversity, ecosystems, environmental sustainability, inheritance, variation and genetic technology. Each chapter has notes, diagrams, practice questions and flashcards.',
+    },
+  },
+  {
+    slug: 'science',
+    name: { bm: 'Sains', en: 'Science' },
+    code: 'SCI',
+    icon: 'Microscope',
+    form: 'form-5',
+    dlp: true,
+    active: true,
+    accent: 'from-teal-700 to-teal-500',
+    blurb: {
+      bm: 'Nota Sains Tingkatan 5 ikut KSSM (DLP): mikroorganisma, nutrisi dan teknologi makanan, kelestarian alam sekitar, kadar tindak balas, sebatian karbon, elektrokimia, cahaya dan optik, daya dan tekanan, serta teknologi angkasa lepas. Setiap bab ada nota dwibahasa, gambar rajah, soalan latihan dan flashcard.',
+      en: 'Form 5 Science notes for KSSM (DLP): microorganisms, nutrition and food technology, environmental sustainability, rate of reaction, carbon compounds, electrochemistry, light and optics, force and pressure, and space technology. Every chapter has bilingual notes, diagrams, practice questions and flashcards.',
     },
   },
   {
