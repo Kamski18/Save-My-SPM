@@ -251,7 +251,7 @@ const TopicNotes = memo(function TopicNotes({
         <SectionLabel>
           {copy.topic} {String(topic.id).padStart(2, '0')}
         </SectionLabel>
-        <h2 className="mt-2 max-w-3xl text-balance font-serif text-[1.65rem] leading-[1.15] tracking-[-0.025em] text-graphite dark:text-paper md:text-[1.9rem]">
+        <h2 className="mt-2 max-w-3xl text-balance font-serif text-[2rem] leading-[1.1] tracking-[-0.01em] text-graphite dark:text-paper md:text-[2.25rem]">
           {titleIn(topic, lang)}
         </h2>
       </div>
@@ -823,35 +823,27 @@ export default function Chapter() {
                       )}
                     </div>
 
-                    <div className="mb-5 flex items-center justify-between gap-4 border-b border-rule pb-3 dark:border-rule-dark print:hidden">
-                      <div className="flex items-center gap-2 text-[12px] font-print text-graphite-muted dark:text-paper/45">
-                        <BookOpen className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-                        {copy.notes} · {topicCount} {copy.topics}
-                      </div>
-                      {readingMinutes > 0 && (
-                        <div className="flex items-center gap-1.5 text-[12px] font-print text-graphite-muted dark:text-paper/40">
-                          <Clock3 className="h-3 w-3" aria-hidden="true" />
-                          {readingMinutes} {copy.readTime}
-                        </div>
-                      )}
+                    {/* The count and reading time already sit in the chapter header,
+                        so the notes body starts on the first topic instead of
+                        repeating them above every chapter. */}
+                    <div className="[&>article:first-child]:pt-0">
+                      {topics.map((topic, index) => (
+                        <TopicNotes
+                          key={`${chapter.slug}-${topic.id}`}
+                          topic={topic}
+                          copy={copy}
+                          subjectSlug={subjectSlug}
+                          chapterSlug={chapterSlug}
+                          lang={noteLang}
+                          force={renderAll}
+                          priority={
+                            index === 0 ||
+                            (typeof window !== 'undefined' &&
+                              window.location.hash === `#topic-${topic.id}`)
+                          }
+                        />
+                      ))}
                     </div>
-
-                    {topics.map((topic, index) => (
-                      <TopicNotes
-                        key={`${chapter.slug}-${topic.id}`}
-                        topic={topic}
-                        copy={copy}
-                        subjectSlug={subjectSlug}
-                        chapterSlug={chapterSlug}
-                        lang={noteLang}
-                        force={renderAll}
-                        priority={
-                          index === 0 ||
-                          (typeof window !== 'undefined' &&
-                            window.location.hash === `#topic-${topic.id}`)
-                        }
-                      />
-                    ))}
                   </div>
                 )}
 

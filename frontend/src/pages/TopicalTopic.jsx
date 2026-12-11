@@ -92,7 +92,10 @@ export default function TopicalTopic() {
   const coverTrial = {
     year: [...new Set(trials.map((trial) => trial.year))].join(' · '),
     code: 'Topical',
-    district: trials.length === 1 ? trials[0].district : `${trials.length} trials`,
+    district:
+      trials.length === 1
+        ? trials[0].place || trials[0].district || trials[0].state
+        : `${trials.length} trials`,
     language:
       trials.length > 0 && trials.every((trial) => trial.language === 'bm')
         ? 'bm'
@@ -134,24 +137,20 @@ export default function TopicalTopic() {
         </div>
       </TrialCover>
 
-      <main
-        id="topical-start"
-        className="page-container-trial page-pad"
-      >
+      <main id="topical-start" className="page-container-narrow page-pad">
         {error ? (
           <div className="border border-rule bg-paper-warm/55 card-region py-5 dark:border-rule-dark dark:bg-white/[0.03]">
-            <SectionLabel>Study set</SectionLabel>
-            <h2 className="mt-2 font-serif text-2xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
+            <h2 className="font-serif text-[1.9rem] leading-tight text-graphite dark:text-paper">
               The questions did not load.
             </h2>
-            <p className="mt-2 max-w-lg text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
+            <p className="mt-2 max-w-lg text-[13.5px] leading-6 text-graphite-soft dark:text-paper/60">
               This is usually a connection or cache problem. Your saved paper attempts are
               untouched.
             </p>
             <button
               type="button"
               onClick={() => setReloadKey((value) => value + 1)}
-              className="tap mt-5 inline-flex min-h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[11px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+              className="tap mt-5 inline-flex min-h-10 items-center gap-1.5 bg-graphite px-3.5 text-[12.5px] font-semibold text-paper transition-colors hover:bg-school dark:bg-paper dark:text-graphite dark:hover:bg-school-light"
             >
               <RotateCw className="h-3 w-3" aria-hidden="true" />
               Try again
@@ -170,20 +169,20 @@ export default function TopicalTopic() {
           </div>
         ) : (
           <>
-            <div className="mb-8 flex flex-wrap items-start justify-between gap-3 border border-rule bg-paper-warm/55 card-region py-4 dark:border-rule-dark dark:bg-white/[0.025]">
+            <div className="mb-8 flex flex-wrap items-start justify-between gap-3 border border-rule bg-paper-warm/60 card-region py-4 dark:border-rule-dark dark:bg-white/[0.03]">
               <div className="flex min-w-0 items-start gap-2.5">
                 <Info
-                  className="mt-0.5 h-3.5 w-3.5 shrink-0 text-school dark:text-school-light"
+                  className="mt-0.5 h-4 w-4 shrink-0 text-school dark:text-school-light"
                   aria-hidden="true"
                 />
-                <p className="text-[12px] leading-6 text-graphite-soft dark:text-paper/60">
+                <p className="text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
                   Answers are marked instantly. This session is not saved and does not change
                   any saved paper attempt.
                 </p>
               </div>
               <Link
                 to={`/subject/${topic.subjectSlug}/${topic.chapterSlug}`}
-                className="inline-flex shrink-0 items-center gap-1.5 text-[11px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/45 dark:hover:text-school-light"
+                className="inline-flex shrink-0 items-center gap-1.5 text-[12.5px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/50 dark:hover:text-school-light"
               >
                 <BookOpen className="h-3 w-3" aria-hidden="true" />
                 Chapter notes
@@ -199,14 +198,14 @@ export default function TopicalTopic() {
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
           <Link
             to="/trials#topical"
-            className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
+            className="inline-flex items-center gap-1.5 text-[12.5px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
           >
             <ArrowLeft className="h-3 w-3" aria-hidden="true" />
             All topics
           </Link>
           <Link
             to="/trials"
-            className="text-[11px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/40 dark:hover:text-school-light"
+            className="text-[12.5px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/45 dark:hover:text-school-light"
           >
             All trial papers
           </Link>

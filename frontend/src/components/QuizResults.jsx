@@ -50,7 +50,7 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
         </span>
         {mcq && (
           <span
-            className={`inline-flex items-center gap-1.5 rounded-sm border px-2.5 py-1 text-[10px] font-semibold ${
+            className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-[11px] font-semibold ${
               ok
                 ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
                 : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'
@@ -86,10 +86,10 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
             return (
               <div
                 key={choiceIndex}
-                className={`flex items-start gap-2.5 rounded-lg border px-3 py-2.5 ${choiceClass}`}
+                className={`flex items-start gap-2.5 border px-3 py-2.5 ${choiceClass}`}
               >
                 <span
-                  className={`inline-grid h-6 w-6 shrink-0 place-items-center rounded-md border text-[10px] font-bold ${badgeClass}`}
+                  className={`inline-grid h-6 w-6 shrink-0 place-items-center border text-[11px] font-bold ${badgeClass}`}
                 >
                   {LETTERS[choiceIndex]}
                 </span>
@@ -97,7 +97,7 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
                   <Markdown className="!my-0">{choice}</Markdown>
                 </div>
                 {isPicked && (
-                  <span className="mt-1 shrink-0 rounded-sm bg-paper-warm px-2 py-0.5 text-[11px] font-print text-graphite-muted dark:bg-white/5 dark:text-paper/45">
+                  <span className="mt-1 shrink-0 bg-paper-warm px-2 py-0.5 text-[11.5px] font-print text-graphite-muted dark:bg-white/5 dark:text-paper/45">
                     {t(lang, 'yourAnswer')}
                   </span>
                 )}
@@ -106,14 +106,14 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
           })}
         </div>
       ) : (
-        <div className="mt-3 rounded-lg border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
+        <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
           <Markdown>{q.a}</Markdown>
         </div>
       )}
 
       {mcq && explanation && (
-        <div className="mt-3 rounded-lg border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
-          <div className="mb-1.5 text-[11px] font-print text-school dark:text-school-light">
+        <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
+          <div className="mb-1.5 text-[12px] font-print text-school dark:text-school-light">
             {t(lang, 'explanation')}
           </div>
           <Markdown>{explanation}</Markdown>
@@ -299,7 +299,7 @@ export default function QuizResults({
               className="h-3.5 w-3.5 text-school dark:text-school-light"
               aria-hidden="true"
             />
-            <h3 className="text-[12px] font-print text-graphite dark:text-paper">
+            <h3 className="text-[13px] font-print text-graphite dark:text-paper">
               {t(lang, 'results')}
             </h3>
           </div>
@@ -308,7 +308,7 @@ export default function QuizResults({
             type="button"
             onClick={onRestart}
             data-testid="quiz-try-again"
-            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            className="tap inline-flex h-9 items-center gap-1.5 bg-graphite px-3.5 text-[12.5px] font-semibold text-paper transition-colors hover:bg-school dark:bg-paper dark:text-graphite dark:hover:bg-school-light"
           >
             <RotateCcw className="h-3 w-3" aria-hidden="true" />
             {t(lang, 'tryAgain')}
@@ -328,7 +328,7 @@ export default function QuizResults({
                       %
                     </span>
                   </div>
-                  <p className="mt-3 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+                  <p className="mt-3 text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
                     {correctCount} / {questions.length} {t(lang, 'resultCorrect')}
                   </p>
                   {marksDiffer && (
@@ -375,10 +375,7 @@ export default function QuizResults({
                     segment = 'bg-graphite/25 dark:bg-paper/25'
                   }
                   return (
-                    <span
-                      key={index}
-                      className={`h-full flex-1 rounded-full ${segment}`}
-                    />
+                                            <span key={index} className={`h-full flex-1 ${segment}`} />
                   )
                 })}
               </div>

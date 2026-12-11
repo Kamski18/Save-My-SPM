@@ -16,34 +16,33 @@ function TopicRow({ topic }) {
     <Link
       to={`/trials/topical/${topic.id}`}
       data-testid={`topical-topic-${topic.id}`}
-      className="tap-row group flex items-start gap-3 border-b border-rule/80 py-4 transition-colors hover:bg-surface-light/70 dark:border-rule-dark/80 dark:hover:bg-white/[0.025]"
+      className="tap-row group flex items-start gap-3 border-b border-rule/80 py-3.5 transition-colors hover:bg-surface-light/70 dark:border-rule-dark/80 dark:hover:bg-white/[0.03]"
     >
       <span
-        className="w-7 shrink-0 pt-0.5 font-serif text-lg leading-none tabular-nums text-graphite-muted/45 dark:text-paper/25"
+        className="w-6 shrink-0 pt-0.5 text-right text-[13px] font-semibold leading-5 tabular-nums text-graphite-muted dark:text-paper/40"
         aria-hidden="true"
       >
-        {String(topic.chapter).padStart(2, '0')}
+        {topic.chapter}
       </span>
 
       <span className="min-w-0 flex-1">
-        <span className="block text-[13px] font-semibold leading-5 text-graphite dark:text-paper/85">
+        <span className="block text-[14px] font-semibold leading-5 text-graphite dark:text-paper/90">
           {topic.title}
         </span>
-        <span className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11px] font-print text-graphite-muted dark:text-paper/40">
-          {topic.paper1.length > 0 && (
-            <span>Paper 1 · {topic.paper1.length}</span>
-          )}
+        <span className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+          {topic.paper1.length > 0 && <span>{topic.paper1.length} MCQs</span>}
           {topic.paper2.length > 0 && (
-            <span>Paper 2 · {topic.paper2.length}</span>
+            <span>
+              {topic.paper2.length} written
+              {topic.paper1.length > 0 ? ' · ' : ''}
+              {questionLabel(count)}
+            </span>
           )}
-          <span className="text-graphite-muted/65 dark:text-paper/25">
-            {questionLabel(count)}
-          </span>
         </span>
       </span>
 
       <ArrowUpRight
-        className="mt-1 h-3.5 w-3.5 shrink-0 text-graphite-muted/50 transition-[color,transform] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-school dark:text-paper/30 dark:group-hover:text-school-light motion-reduce:group-hover:translate-x-0 motion-reduce:group-hover:translate-y-0"
+        className="mt-1 h-4 w-4 shrink-0 text-graphite-muted/60 transition-[color,transform] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-school dark:text-paper/35 dark:group-hover:text-school-light motion-reduce:group-hover:translate-x-0 motion-reduce:group-hover:translate-y-0"
         aria-hidden="true"
       />
     </Link>
@@ -76,11 +75,11 @@ export default function TopicalIndex({ className = '' }) {
                 >
                   {group.form}
                 </h3>
-                <span className="text-[11px] font-print text-graphite-muted dark:text-paper/35">
+                <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
                   {group.topics.length} topics
                 </span>
               </div>
-              <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
+              <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
                 {questionLabel(total)}
               </span>
             </div>

@@ -803,11 +803,21 @@ export const TRIALS = [
 
 // Archive order: subject, then newest year, then source place. `place` can name
 // a group like MRSM or SBP; otherwise the district, then the state, is used.
+export function trialPlace(trial) {
+  return trial.place || trial.district || trial.state || 'Other'
+}
+
+// State-level sets have no district, so the state appears once — a cover line
+// that reads "Kedah · Kedah · 2026" is a data shape leaking into the page.
+export function trialEyebrow(trial) {
+  return [...new Set([trial.state, trialPlace(trial), trial.year].filter(Boolean))].join(' · ')
+}
+
 export function groupTrials(trials = TRIALS) {
   const subjects = new Map()
 
   for (const trial of trials) {
-    const place = trial.place || trial.district || trial.state || 'Other'
+    const place = trialPlace(trial)
     if (!subjects.has(trial.subject)) subjects.set(trial.subject, new Map())
     const years = subjects.get(trial.subject)
     if (!years.has(trial.year)) years.set(trial.year, new Map())

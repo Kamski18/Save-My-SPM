@@ -1,29 +1,29 @@
 import { Link } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
-import SectionLabel from '../ui/section-label'
-import ContentLanguageBadge from '../ui/content-language-badge'
-import { Doodle } from '../ui/doodles'
 
 // The exam-cover plate shared by the trial index, the trial overview and both
-// paper runners. It is navy in dark mode and the warm paper surface in light
-// mode, so every ink below carries both variants. The seal is typographic
-// rather than an illustration: a double-ruled stamp with the year, the paper
-// code and the district.
-function Seal({ trial, paper }) {
+// paper runners. The printed booklet in light mode, an ink field in dark; only
+// the typographic stamp is layered on it.
+function Stamp({ label, year, lines = [] }) {
   return (
-    <div className="hidden sm:block" aria-hidden="true">
-      <div className="relative grid h-32 w-32 -rotate-3 place-items-center border border-graphite/20 text-center dark:border-white/25">
-        <span className="absolute inset-1.5 border border-dashed border-graphite/15 dark:border-white/15" />
-        <span className="mt-1 font-serif text-[2rem] leading-none tracking-[-0.04em] text-graphite dark:text-white">
-          {trial.year}
-        </span>
-        <span className="mt-0.5 text-[8px] font-print text-school dark:text-school-light">
-          Trial
-        </span>
-        <span className="mb-1 text-[8px] font-print text-graphite-muted dark:text-white/45">
-          {paper ? paper.code : trial.code} · {trial.district}
-        </span>
+    <div
+      aria-hidden="true"
+      className="hidden -rotate-2 justify-self-start border-2 border-graphite/30 px-4 py-4 dark:border-paper/30 sm:block"
+    >
+      <div className="text-[12px] font-print leading-none text-graphite/55 dark:text-paper/55">
+        {label}
       </div>
+      <div className="mt-1.5 font-serif text-[2.6rem] leading-none text-graphite dark:text-paper">
+        {year}
+      </div>
+      {lines.filter(Boolean).map((line) => (
+        <div
+          key={line}
+          className="mt-1 text-[12px] font-print leading-snug text-graphite/60 dark:text-paper/60"
+        >
+          {line}
+        </div>
+      ))}
     </div>
   )
 }
@@ -37,69 +37,64 @@ export default function TrialCover({
   title,
   lead,
   meta = [],
+  stamp,
   children,
 }) {
+  const place = trial.district || trial.place || trial.state || ''
+  const stampData = stamp || {
+    label: 'School trial',
+    year: trial.year,
+    lines: [place, paper ? paper.code : trial.code],
+  }
+
   return (
     <header className="relative overflow-hidden border-b border-rule bg-surface-light text-graphite dark:border-navy-line dark:bg-navy dark:text-paper">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 text-graphite opacity-[0.05] dark:text-paper"
+        className="pointer-events-none absolute inset-0 text-graphite opacity-[0.07] dark:text-paper dark:opacity-[0.06]"
         style={{
           backgroundImage:
             'linear-gradient(to right, currentColor 1px, transparent 1px), linear-gradient(to bottom, currentColor 1px, transparent 1px)',
           backgroundSize: '64px 64px',
         }}
       />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-y-0 right-[18%] hidden w-px bg-graphite/10 dark:bg-white/[0.06] lg:block"
-      />
-      <Doodle
-        shape="sparkle"
-        animation="float"
-        className="right-[3%] top-6 hidden h-5 w-5 text-doodle-blue lg:block"
-      />
-      <Doodle
-        shape="squiggle"
-        animation="sway"
-        delay={1.1}
-        className="right-[23%] top-5 hidden h-3.5 w-16 text-doodle-orange lg:block"
-      />
 
       <div className="page-container-trial page-pad-hero relative">
         <Link
           to={backTo}
-          className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-white/45 dark:hover:text-white"
+          className="inline-flex items-center gap-2 text-[13px] font-print text-graphite/55 transition-colors hover:text-graphite dark:text-paper/60 dark:hover:text-paper"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
           {backLabel}
         </Link>
 
-        <div className="mt-8 grid gap-8 sm:grid-cols-[minmax(0,1fr)_8rem] sm:items-end">
+        <div className="mt-8 grid gap-10 sm:grid-cols-[minmax(0,1fr)_10rem] sm:items-end">
           <div className="min-w-0">
-            <div className="flex flex-wrap items-center gap-3">
-              <SectionLabel light>{eyebrow}</SectionLabel>
-              {trial.language === 'bm' && <ContentLanguageBadge tone="dark" showLabel={false} />}
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[13px] font-print text-graphite/65 dark:text-paper/60">
+              <span>{eyebrow}</span>
+              {trial.language === 'bm' && (
+                <span className="text-graphite/45 dark:text-paper/50">· Bahasa Melayu</span>
+              )}
             </div>
 
-            <h1 className="mt-3 max-w-3xl text-balance font-serif text-[2.6rem] leading-[0.95] tracking-[-0.045em] text-graphite dark:text-white sm:text-5xl lg:text-[3.6rem]">
+            <h1 className="mt-2 max-w-3xl text-balance font-serif text-[2.8rem] leading-[0.95] tracking-[-0.02em] text-graphite dark:text-paper sm:text-5xl lg:text-[4rem]">
               {title}
             </h1>
 
             {lead && (
-              <p className="mt-4 max-w-2xl text-[14px] leading-7 text-graphite-soft dark:text-white/55 sm:text-[15px]">
+              <p className="mt-4 max-w-2xl text-[15px] leading-7 text-graphite/70 dark:text-paper/70">
                 {lead}
               </p>
             )}
 
             {meta.length > 0 && (
-              <dl className="mt-6 grid grid-cols-2 gap-y-4 border-t border-rule pt-4 dark:border-white/10 sm:grid-cols-4">
+              <dl className="mt-7 grid grid-cols-2 gap-x-6 gap-y-5 border-t border-graphite/15 pt-5 dark:border-paper/15 sm:grid-cols-4">
                 {meta.map((item) => (
                   <div key={item.label}>
-                    <dt className="text-[8px] font-print text-graphite-muted dark:text-white/35">
+                    <dt className="text-[12px] font-print text-graphite/60 dark:text-paper/60">
                       {item.label}
                     </dt>
-                    <dd className="mt-1 font-serif text-[15px] leading-tight text-graphite dark:text-white/85">
+                    <dd className="mt-1 font-serif text-[1.35rem] leading-tight text-graphite dark:text-paper">
                       {item.value}
                     </dd>
                   </div>
@@ -110,7 +105,7 @@ export default function TrialCover({
             {children && <div className="mt-6">{children}</div>}
           </div>
 
-          <Seal trial={trial} paper={paper} />
+          <Stamp {...stampData} />
         </div>
       </div>
     </header>
