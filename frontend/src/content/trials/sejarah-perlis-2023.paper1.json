@@ -1,0 +1,466 @@
+{
+  "id": "sejarah-perlis-2023",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Senarai berikut merupakan ciri negara bangsa dalam kerajaan Alam Melayu.\n Raja  X  Wilayah Pengaruh  Rakyat\n\nApakah X?",
+      "choices": [
+        "Daulat",
+        "Pembesar",
+        "Undang-undang",
+        "Lambang kebesaran"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Kesultanan Melayu Melaka mempunyai pentadbiran yang sistematik. Apakah sistem pentadbiran tersebut?",
+      "choices": [
+        "Pembesar Empat Lipatan",
+        "Pemerintahan tempatan",
+        "Raja Berperlembagaan",
+        "Pentadbiran wilayah"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Mengapakah Revolusi Keagungan (Glorious Revolution) berlaku di England pada tahun 1688?",
+      "choices": [
+        "Menghapuskan pemerintahan beraja",
+        "Menegakkan kedaulatan parlimen",
+        "Menamatkan kuasa bangsawan",
+        "Mengukuhkan perpaduan rakyat"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Apakah peranan Maharaja Meiji dalam gerakan nasionalisme di Jepun pada tahun 1868?",
+      "choices": [
+        "Meluaskan sempadan",
+        "Memodenkan negara",
+        "Mengadakan perjanjian",
+        "Memperbesarkan tentera"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Apakah faktor tercetusnya Perang Dunia Kedua pada tahun 1939-1945?",
+      "choices": [
+        "Krisis rantau Balkan",
+        "Pakatan ketenteraan",
+        "Persaingan kuasa imperialis",
+        "Kemunculan ideologi baru"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Bintang Tiga menguasai Tanah Melayu lebih kurang 14 hari. Bagaimanakah penguasaan tersebut dilakukan?\nI Membuat kad catuan makanan II Membentuk kampung baharu III Membunuh pegawai daerah IV Menguasai balai polis",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Rajah berikut berkaitan sistem pemerintahan di Tanah Melayu pada tahun 1946.\nX\n\nDiketuai oleh Kewarga negaraan Gabenor British jus s oli Apakah X?",
+      "choices": [
+        "Negeri-negeri Melayu Bersekutu",
+        "Persekutuan Tanah Melayu",
+        "Gagasan Malayan Union",
+        "Negeri-negeri Selat"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sejarah-perlis-2023/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Bagaimanakah Raja-raja Melayu menentang Malayan Union?\nI Menghantar surat bantahan II Membawa kes ke mahkamah III Menubuhkan persatuan Melayu IV Menggunakan akhbar tempatan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Peristiwa berikut berkaitan protes tanpa keganasan yang dianjurkan oleh\nPUTERA-AMCJA.\nTarikh Peristiwa\n20 September 1947 Hari Hartal Se-Malaya Apakah kesan peristiwa tersebut?",
+      "choices": [
+        "Penutupan kedai oleh peniaga",
+        "Perhimpunan haram di bandar",
+        "Persidangan menyokong raja",
+        "Penentangan secara radikal"
+      ],
+      "answer": null
+    },
+    {
+      "n": 10,
+      "stem": "Bagaimanakah perpaduan antara kaum dapat diwujudkan dalam Persekutuan Tanah Melayu (PTM) 1948?",
+      "choices": [
+        "Pembentukan Majlis Raja-Raja Melayu",
+        "Penggubalan Perlembagaan Tanah Melayu",
+        "Pengenalan Majlis Perundangan Persekutuan",
+        "Penubuhan Jawatankuasa Hubungan Antara Kaum"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Maklumat berikut tentang sistem pendaftaran kebangsaan dan penggunaan kad pengenalan di Tanah Melayu.\n\nOrang awam yang berumur 12 tahun ke atas dikehendaki membawa kad pengenalan ke mana-mana sahaja mulai tahun 1948.\nApakah kebaikan program tersebut terhadap kerajaan?",
+      "choices": [
+        "Memutuskan hubungan dengan komunis",
+        "Mengelakkan penduduk menyokong komunis",
+        "Membezakan orang awam dengan komunis",
+        "Menawarkan pengampunan kepada komunis"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Perang saraf ialah rancangan yang dilakukan untuk menghapuskan komunis. Antara berikut yang manakah berkaitan dengan perang saraf?\nI Menawarkan hadiah wang tunai II Mengadakan perintah berkurung III Mengukuhkan pasukan tentera IV Melonggarkan syarat kerakyatan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Gambar berikut ialah seorang tokoh Sistem Ahli iaitu E.E.C Thuraisingham.\n\nE.E.C. Thuraisingham Apakah portfolio beliau ?",
+      "choices": [
+        "Ahli Pelajaran",
+        "Ahli Kesihatan",
+        "Ahli Hasil Bumi",
+        "Ahli Kerja Raya"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sejarah-perlis-2023/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Maklumat berikut berkaitan dengan sistem pendidikan kebangsaan.\nX\n\n Sekolah Umum (rendah) menggunakan bahasa Melayu.\n Sekolah Jenis Umum (rendah) menggunakan sama ada Bahasa Inggeris, Bahasa Cina atau bahasa Tamil.\n\nApakah X?",
+      "choices": [
+        "Ordinan Pelajaran 1952",
+        "Laporan Fenn-Wu 1951",
+        "Laporan Woodhead Sarawak 1955",
+        "Penyata Jawatankuasa Pelajaran 1956"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Pilihan raya majlis perbandaran yang pertama telah diadakan pada tahun 1951. Apakah kawasan pilihan raya tersebut?",
+      "choices": [
+        "Ipoh, Perak",
+        "Kuantan, Pahang",
+        "Johor Bahru, Johor",
+        "George Town, Pulau Pinang"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Apakah peranan kabinet pertama yang dibentuk selepas Pilihan Raya Majlis Perundangan Persekutuan 1955?",
+      "choices": [
+        "Membincangkan hal ehwal luar negara",
+        "Mengurangkan kuasa pentadbiran British",
+        "Mewujudkan hubungan muhibah antara kaum",
+        "Mengadakan perkongsian dalam pentadbiran"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Apakah intipati Perjanjian Persekutuan Tanah Melayu 1957?",
+      "choices": [
+        "Pelaksanaan pilihan raya umum",
+        "Kerajaan persekutuan yang kukuh",
+        "Persempadanan antara negeri",
+        "Kedudukan agama Islam"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Perjanjian Persekutuan Tanah Melayu antara Raja-raja Melayu dengan pihak British telah menjadi asas kemerdekaan negara.\n\nApakah nilai yang ditunjukkan melalui peristiwa tersebut?",
+      "choices": [
+        "Permuafakatan",
+        "Sedia berkorban",
+        "Tanggungjawab",
+        "Taat setia"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut berkaitan persediaan menyambut pemasyhuran kemerdekaan negara.\n\nSambutan kemerdekaan dinantikan oleh rakyat sehinggakan semua tiket Keretapi Tanah Melayu dan tiket bas habis ditempah.\nApakah yang boleh dirumuskan dengan situasi tersebut?",
+      "choices": [
+        "Berbangga menyambut kemerdekaan",
+        "Bergembira menyambut kemerdekaan",
+        "Bersatu hati menyambut kemerdekaan",
+        "Bersyukur menyambut kemerdekaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat berikut berkaitan dengan usaha kerajaan untuk membangunkan ekonomi negara.\n Pembangunan Luar Bandar  Rancangan Buku Merah\n\nApakah persamaan kedua-dua rancangan tersebut?",
+      "choices": [
+        "Penyediaan kemudahan asas",
+        "Peluang pekerjaan bertambah",
+        "Pembukaan tanah pertanian baru",
+        "Pembinaan perumahan kos rendah"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Antara berikut yang manakah berkaitan dengan takrif kedaulatan?\nBahasa Takrif kedaulatan\nI Bahasa Yunani Sovereignty II Bahasa Arab Daulah III Bahasa Melayu Daulat IV Bahasa Inggeris Superanus",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Gambar sampul surat berikut berkaitan keunikan rakyat Malaysia.\n\nBagaimanakah keunikan tersebut mengukuhkan negara kita?",
+      "choices": [
+        "Perkongsian cara hidup yang sama",
+        "Pengamalan adat resam yang berbeza",
+        "Kebebasan mutlak dalam bermasyarakat",
+        "Keharmonian dalam kalangan berbilang kaum"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sejarah-perlis-2023/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Undang-undang Inggeris berikut telah diperkenalkan di negara kita.\n Charter of Justice I  Charter of Justice II  Charter of Justice III\n\nDi manakah undang-undang tersebut diperkenalkan?",
+      "choices": [
+        "Negeri-negeri Borneo",
+        "Negeri-negeri Selat",
+        "Negeri-negeri Melayu Bersekutu",
+        "Negeri-negeri Melayu Tidak Bersekutu"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Apakah majlis yang menggubal undang-undang di negeri Melayu pada tahun 1877?",
+      "choices": [
+        "Maljis Negeri",
+        "Majlis Tertinggi",
+        "Majlis Persekutuan",
+        "Majlis Undangan Negeri"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Apakah yang dimaksudkan dengan Durbar?",
+      "choices": [
+        "Persidangan umum antara Raja Melayu dengan British",
+        "Persidangan umum antara Raja Melayu semua negeri",
+        "Persidangan umum Raja Melayu dengan Parti Perikatan",
+        "Persidangan umum Raja Melayu dengan pembesar Melayu"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Gambar berikut ialah cap Mohor Besar Raja-Raja.\n\nCap Mohor Besar Raja-Raja Apakah kepentingan cap mohor tersebut?",
+      "choices": [
+        "Mengesahkan kerajaan yang dipilih rakyat",
+        "Mengesahkan pelantikan kabinet pertama",
+        "Melambangkan kedaulatan Raja-raja Melayu",
+        "Melambangkan undang-undang pemerintahan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sejarah-perlis-2023/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Apakah strategi yang berjaya mengekalkan keamanan dan keselamatan di bahagian tengah Sarawak.",
+      "choices": [
+        "ESSCOM",
+        "RASCOM",
+        "SALCRA",
+        "PRIMA"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Apakah fungsi Majlis Tanah Negara?",
+      "choices": [
+        "Menguruskan kawasan petempatan",
+        "Mengawal kegiatan pertanian",
+        "Menyediakan bekalan benih",
+        "Meneroka tanah baru"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Mengapakah penyatuan Singapura dengan Persekutuan Tanah Melayu pada tahun 1963 penting?",
+      "choices": [
+        "Mengelakkan pencerobohan sempadan",
+        "Mengatasi kejatuhan ekonomi",
+        "Menyatukan pelbagai kaum",
+        "Menyelesaikan masalah komunis"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Mengapakah Indonesia mengumumkan dasar konfrontasi terhadap Malaysia?",
+      "choices": [
+        "Mengancam kedudukan",
+        "Menggugat kedaulatan",
+        "Menjejaskan keselamatan",
+        "Mencetuskan pemberontakan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Apakah cabaran dalaman yang dihadapi Malaysia selepas pembentukan Malaysia?",
+      "choices": [
+        "Meningkatkan hasil pendapatan",
+        "Mewujudkan pemimpin berwibawa",
+        "Mengukuhkan perpaduan kaum",
+        "Memantapkan pentadbiran negeri"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Maklumat berikut berkaitan cabaran untuk memajukan sistem pendidikan selepas pembentukan Malaysia.\n\nPenduduk pedalaman tidak mendapat peluang pendidikan secukupnya untuk bersekolah.\nBagaimanakah kerajaan Malaysia mengatasi cabaran tersebut?",
+      "choices": [
+        "Melatih tenaga guru baru",
+        "Memperkenalkan buku baru",
+        "Memperkenalkan silibus baru",
+        "Menyeragamkan kurikulum baru"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Apakah matlamat penubuhan Kolej Sultan Abdul Halim?",
+      "choices": [
+        "Meningkatkan tenaga kerja mahir",
+        "Mengukuhkan perpaduan kaum",
+        "Menyeragamkan sistem pendidikan",
+        "Memperkasakan Bahasa Melayu"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Gambar berikut berkaitan logo 1M1S.\n\nMengapakah dasar 1M1S diperkenalkan?",
+      "choices": [
+        "Semangat cinta negara",
+        "Semangat kenegerian",
+        "Semangat sukarelawan",
+        "Semangat setia kawan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sejarah-perlis-2023/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Garis panduan bagi kerjasama antara kaum dan integrasi nasional untuk memupuk identiti kebangsaan telah diadakan pada tahun 1970. Antara berikut yang manakah berkaitan dengan pernyataan tersebut?",
+      "choices": [
+        "Majlis Perundingan Negara (MAPEN)",
+        "Dasar Pembangunan Nasional (DPN)",
+        "Amanah Saham Bumiputera (ASB)",
+        "Majlis Amanah Rakyat (MARA)"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Antara berikut yang manakah strategi Dasar Ekonomi Baru (DEB) untuk mencapai perpaduan kaum?\nI Membasmi kemiskinan II Membuka industri baharu III Menawar peluang pekerjaan IV Menyusun semula penduduk",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Prinsip berikut berkaitan pendirian Malaysia dalam soal antarabangsa.\n“Hidup bersama secara aman”\n\nApakah bukti yang menunjukkan Malaysia berpendirian tersebut?",
+      "choices": [
+        "Mendukung Piagam PBB",
+        "Meneroka benua Antartika",
+        "Menyertai komuniti ASEAN",
+        "Menuntut Kepulauan Spratly"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Rancangan Colombo diperkenalkan dalam Komanwel pada tahun 1951. Mengapakah rancangan tersebut diperkenalkan?",
+      "choices": [
+        "Menyediakan kemudahan kredit",
+        "Menguruskan persidangan tahunan",
+        "Mewujudkan kerjasama pertahanan",
+        "Menyelesaikan masalah kemiskinan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 39,
+      "stem": "Mengapakah gerakan antiminyak kelapa sawit Malaysia dilancarkan oleh negara maju?",
+      "choices": [
+        "Menyekat pengeluaran negara pengeksport",
+        "Menjadi punca pencemaran alam sekitar",
+        "Menyaingi penjualan minyak kacang soya",
+        "Mendominasi penanaman secara ladang"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Malaysia telah melancarkan Dasar Teknologi Hijau Negara pada tahun 2009. Apakah tujuan pelancaran dasar tersebut?",
+      "choices": [
+        "Menangani masalah jerebu",
+        "Mengawal perubahan iklim",
+        "Memelihara warisan sejarah",
+        "Menjamin keperluan makanan"
+      ],
+      "answer": 1
+    }
+  ]
+}

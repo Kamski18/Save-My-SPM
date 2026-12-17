@@ -1,0 +1,534 @@
+{
+  "id": "fizik-perlis-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara graf berikut, yang manakah menunjukkan V bertambah secara linear dengan θ?\n\nWhich of the following graph shows that V is increasing linearly with θ?",
+      "choices": [
+        "Graf A\n\nGraph A",
+        "Graf B\n\nGraph B",
+        "Graf C\n\nGraph C",
+        "Graf D\n\nGraph D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/fizik-perlis-2026/q1-options.webp"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Seketul batu dibaling ke atas dan dibiarkan jatuh kembali ke atas lantai. Antara graf pecutan-masa yang berikut, yang manakah mewakili gerakan batu itu?\n\nA stone is thrown up and let falling back onto the floor. Which of the following acceleration-time graphs, represents the motion of the stone?",
+      "choices": [
+        "Graf A\n\nGraph A",
+        "Graf B\n\nGraph B",
+        "Graf C\n\nGraph C",
+        "Graf D\n\nGraph D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/fizik-perlis-2026/q2-options.webp"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 1 menunjukkan keadaan pemandu sebuah kereta yang memberhentikan keretanya apabila tiba di lampu merah. Antara yang berikut, penerangan yang manakah betul?\n\nDiagram 1 shows the state of a car driver who stopped his car when arriving at a red light. Which of the following explanations is correct?",
+      "choices": [
+        "Berat kereta menolak pemandu ke hadapan\n\nWeight of the car pushes the driver forward.",
+        "Daya badan pemandu bergerak ke hadapan\n\nForce of the driver's body move forward.",
+        "Momentum badan pemandu lebih besar\n\nThe momentum of the driver's body is greater.",
+        "Inersia kereta menolak pemandu ke hadapan\n\nInertia of the car pushes the driver forward."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Seorang budak lelaki menolak sebuah troli dengan daya 20 N. Troli tersebut berjisim 5 kg. Apakah pecutan troli tersebut?\n\nA boy pushes a trolley with a force of 20 N. The trolley has a mass of 5 kg. What is the acceleration of the trolley?",
+      "choices": [
+        "2 $\\text{m s}^{-2}$",
+        "4 $\\text{m s}^{-2}$",
+        "10 $\\text{m s}^{-2}$",
+        "25 $\\text{m s}^{-2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Antara yang berikut, pernyataan yang manakah betul tentang berat, W?\n\nWhich of the following statements is correct about weight, W?",
+      "choices": [
+        "Berat dan jisim sesuatu objek adalah sama.\n\nWeight and mass of an object is the same.",
+        "Berat objek kekal malar di mana-mana.\n\nWeight of an object remains constant everywhere.",
+        "Berat objek yang lebih besar jatuh lebih cepat.\n\nWeight of larger object falls faster.",
+        "Berat ialah kuantiti terbitan dan vektor.\n\nWeight is derived and vector quantity."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Berapakah tempoh masa dalam masa setahun jika jarak di antara Bumi dan Matahari digandakan?\n\nWhat would be the duration of the year if the distance between the Earth and the Sun is doubled?",
+      "choices": [
+        "730 hari\n\n730 days",
+        "129 hari\n\n129 days",
+        "365 hari\n\n365 days",
+        "1032 hari\n\n1032 days"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Tempoh orbit dan jejari orbit suatu planet mengelilingi Matahari adalah masing-masing T tahun dan r meter. Antara pernyataan berikut, yang manakah adalah betul?\n\nThe orbital period and the orbital radius of a planet around the Sun are T years and r metres respectively. Which of the following statements is correct?",
+      "choices": [
+        "T adalah berkadar terus dengan r\n\nT is directly proportional to r",
+        "T adalah berkadar songsang dengan r\n\nT is inversely proportional with r",
+        "$\\frac{r^{3}}{T^{2}}$ adalah suatu pemalar\n\n$\\frac{r^{3}}{T^{2}}$ is a constant",
+        "$\\frac{T^{3}}{r^{2}}$ adalah suatu pemalar\n\n$\\frac{T^{3}}{r^{2}}$ is a constant"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Antara pernyataan yang berikut, yang manakah betul tentang satelit geopegun?\n\nWhich of the following statements is true about geostationary satellite?",
+      "choices": [
+        "Satelit yang digunakan untuk komunikasi\n\nSatellite that is used for communication",
+        "Tempoh orbit lebih daripada 24 hours\n\nThe orbital period is more than 24 hours",
+        "Arah gerakan bertentangan dengan arah putaran Bumi\n\nDirection of motion is opposite to the direction of rotation of the Earth",
+        "Berada pada kedudukan geografi yang berlainan daripada Bumi apabila masa berlalu\n\nLocated at different geography positions from the Earth as the time passes"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 2 menunjukkan susu sejuk dituangkan ke dalam kopi panas. Antara pernyataan berikut, yang manakah betul apabila campuran itu berada dalam keseimbangan terma?\n\nDiagram 2 shows cold milk being poured into hot coffee. Which of the following statements is correct when the mixture is at the thermal equilibrium?",
+      "choices": [
+        "Suhu campuran itu lebih rendah daripada suhu susu sejuk.\n\nTemperature of the mixture is lower than the cold milk.",
+        "Suhu campuran itu lebih tinggi daripada susu kopi panas.\n\nTemperature of the mixture is higher than the hot coffee",
+        "Kadar pemindahan haba bersih antara susu sejuk dan kopi panas adalah sifar.\n\nNet rate of heat transfer between the cold milk and the hot coffee is zero.",
+        "Kadar pemindahan haba susu sejuk adalah lebih rendah daripada kopi panas.\n\nNet rate of heat transfer of the cold milk is lower than the hot coffee"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 3 menunjukkan beberapa kiub ais sedang mencair dalam sebuah mangkuk kaca. Sebanyak 200 000 J haba diperlukan untuk menukarkan kiub ais menjadi air pada suhu yang sama. Berapakah haba pendam tentu pelakuran ais itu?\n\nDiagram 3 shows some ice cubes are melting in a glass bowl. An amount of 200 000 J of heat is needed to change the ice cubes into water at the same temperature. What is the specific latent heat of fusion of ice?",
+      "choices": [
+        "50 000 $\\text{J kg}^{-1}$",
+        "100 000 $\\text{J kg}^{-1}$",
+        "200 000 $\\text{J kg}^{-1}$",
+        "400 000 $\\text{J kg}^{-1}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Satu gas mempunyai isipadu 100 $\\text{cm}^{3}$ pada tekanan 120 kPa. Jika tekanan gas meningkat kepada 200 kPa pada suhu malar, berapakah isipadu baharu gas itu?\n\nA gas has a volume of 100 $\\text{cm}^{3}$ at a pressure of 120 kPa. If the gas pressure increases to 200 kPa at constant temperature, what is the new volume of the gas?",
+      "choices": [
+        "40 $\\text{cm}^{3}$",
+        "50 $\\text{cm}^{3}$",
+        "60 $\\text{cm}^{3}$",
+        "80 $\\text{cm}^{3}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Antara berikut, gelombang yang manakah ialah gelombang membujur?\n\nWhich of the following wave is a longitudinal wave?",
+      "choices": [
+        "Gelombang cahaya\n\nLight wave",
+        "Gelombang air\n\nWater wave",
+        "Gelombang bunyi\n\nSound wave",
+        "Gelombang radio\n\nRadio wave"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 4 menunjukkan satu gelombang air laut yang bergerak dari kawasan tengah laut ke pantai. Antara yang berikut, yang manakah betul mengenai situasi itu?\n\nDiagram 4 shows a sea water wave propagates from middle of the sea region to the seashore. Which of the following is correct about the situation?",
+      "choices": [
+        "Laju bertambah dan panjang gelombang bertambah\n\nSpeed increases and wavelength increases",
+        "Laju berkurang dan panjang gelombang berkurang\n\nSpeed decreases and wavelength decreases",
+        "Laju bertambah dan frekuensi berkurang\n\nSpeed increases and frequency decreases",
+        "Frekuensi bertambah dan panjang gelombang bertambah\n\nFrequency increases and wavelength increases"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Apakah keadaan yang menghasilkan pembelauan gelombang yang paling ketara?\n\nWhat condition produces the most obvious wave diffraction?",
+      "choices": [
+        "Panjang gelombang lebih kecil daripada saiz celah\n\nWavelength is smaller than the size of the gap",
+        "Saiz celah jauh lebih besar daripada panjang gelombang\n\nThe gap size is much larger than the wavelength",
+        "Saiz celah hampir sama dengan panjang gelombang\n\nThe gap size is approximately equal to the wavelength",
+        "Magnitud amplitud gelombang adalah kecil\n\nMagnitude of amplitude of wave is small"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan corak interferens bagi gelombang air yang dihasilkan oleh dua sumber koheren S1 dan S2.\n\nDiagram 5 shows the interference pattern of water waves produced by two coherent sources S1 and S2.",
+      "choices": [
+        "P: Interferens membina\n\nP: Constructive interference",
+        "Q: Garisan antinod\n\nQ: Antinodal line",
+        "R: Garisan nod\n\nR: Nodal line",
+        "S: Interferens memusnah\n\nS: Destructive interference"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Antara berikut, yang manakah merupakan gelombang elektromagnet?\n\nWhich of the following is an electromagnetic wave?",
+      "choices": [
+        "Gelombang bunyi\n\nSound wave",
+        "Gelombang air\n\nWater wave",
+        "Cahaya tampak\n\nVisible light",
+        "Gelombang pada tali\n\nWave on a rope"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 6 menunjukkan satu sinar cahaya ditujukan secara normal pada permukaan PQ bagi sebuah prisma kaca. Diberi bahawa indeks biasan prisma kaca tersebut ialah 1.5. Antara lintasan A, B, C dan D yang berikut, yang manakah menunjukkan perambatan cahaya yang betul selepas melalui PR?\n\nDiagram 6 shows a light ray directed normal to the surface of PQ of a glass prism. Given that the refractive index of the glass prism is 1.5. Which of the following paths A, B, C or D, shows the correct light propagation after passing through PR?",
+      "choices": [
+        "Lintasan A\n\nPath A",
+        "Lintasan B\n\nPath B",
+        "Lintasan C\n\nPath C",
+        "Lintasan D\n\nPath D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 7 menunjukkan sinar cahaya daripada sumber X yang melalui kanta berlabel E, F dan G. Antara berikut, kanta yang manakah yang diwakili oleh E, F dan G?\n\nDiagram 7 shows light rays from source X that passing through lenses labelled E, F and G. Which of the following lenses represented by E, F and G?",
+      "choices": [
+        "| E | F | G |\n| --- | --- | --- |\n| Kanta cembung<br><br>Convex lens | Kanta cekung<br><br>Concave lens | Kanta cekung<br><br>Concave lens |",
+        "| E | F | G |\n| --- | --- | --- |\n| Kanta cembung<br><br>Convex lens | Kanta cembung<br><br>Convex lens | Kanta cekung<br><br>Concave lens |",
+        "| E | F | G |\n| --- | --- | --- |\n| Kanta cekung<br><br>Concave lens | Kanta cembung<br><br>Convex lens | Kanta cembung<br><br>Convex lens |",
+        "| E | F | G |\n| --- | --- | --- |\n| Kanta cekung<br><br>Concave lens | Kanta cekung<br><br>Concave lens | Kanta cembung<br><br>Convex lens |"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 8 menunjukkan suatu objek diletakkan pada jarak 50 cm di hadapan sebuah kanta cembung. Panjang fokus kanta cembung itu ialah 10 cm. Antara yang berikut, pasangan ciri yang manakah betul? I imej maya; II imej nyata; III songsang; IV tegak\n\nDiagram 8 shows an object is placed at a distance of 50 cm in front of a convex lens. The focal length of the convex lens is 10 cm. Which of the following pairs of characteristics is correct? I virtual image; II real image; III inverted; IV upright",
+      "choices": [
+        "I dan III\n\nI and III",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "II dan IV\n\nII and IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 9 menunjukkan rajah sinar bagi sebuah cermin cekung. Apakah kedudukan dan jarak imej yang dihasilkan oleh cermin itu?\n\nDiagram 9 shows a ray diagram of a concave mirror. What is the position and the distance of image formed by the mirror?",
+      "choices": [
+        "Di hadapan cermin dan $v=f$\n\nIn front of the mirror and $v=f$",
+        "Di hadapan cermin dan $f<v<2f$\n\nIn front of the mirror and $f<v<2f$",
+        "Di hadapan cermin dan $v=2f$\n\nIn front of the mirror and $v=2f$",
+        "Di hadapan cermin dan $v>2f$\n\nIn front of the mirror and $v>2f$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 10 menunjukkan sistem takal. Apabila objek X dilepaskan, objek Y akan bergerak di atas permukaan dengan pecutan 0.5 $\\text{m s}^{-2}$. Jika jisim objek X dan Y masing-masing ialah 5 kg dan 2 kg, apakah daya geseran yang bertindak ke atas objek Y?\n\nDiagram 10 shows a pulley system. When object X is released, object Y will move on the surface with an acceleration of 0.5 $\\text{m s}^{-2}$. If the masses of objects X and Y are 5 kg and 2 kg respectively, what is the frictional force acting on object Y?",
+      "choices": [
+        "25.75 N",
+        "32.15 N",
+        "40.85 N",
+        "45.55 N"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 11 menunjukkan sebuah blok kayu yang sedang menggelongsor menuruni satah condong yang licin dengan pecutan seragam. Antara yang berikut, yang manakah betul mengenai leraian daya bagi blok kayu itu?\n\nDiagram 11 shows a wooden block sliding down a smooth inclined plane with constant acceleration. Which of the following is correct about resolution of forces of the wooden block?",
+      "choices": [
+        "Rajah A\n\nDiagram A",
+        "Rajah B\n\nDiagram B",
+        "Rajah C\n\nDiagram C",
+        "Rajah D\n\nDiagram D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      },
+      "optionFigure": {
+        "src": "/trials/fizik-perlis-2026/q22-options.webp"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Antara susunan spring berikut, yang manakah menghasilkan pemanjangan spring paling kecil?\n\nWhich of the following spring arrangements produces the smallest spring extension?",
+      "choices": [
+        "Susunan A\n\nArrangement A",
+        "Susunan B\n\nArrangement B",
+        "Susunan C\n\nArrangement C",
+        "Susunan D\n\nArrangement D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/fizik-perlis-2026/q23-options.webp"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 12 menunjukkan suatu manometer tiub-U yang diisi dengan cecair X dan Y. Antara yang berikut, perbandingan yang manakah betul?\n\nDiagram 12 shows a U-tube manometer filled with liquid X and Y. Which of the following comparisons is correct?",
+      "choices": [
+        "| Tekanan di P dan Q<br><br>Pressure at P and Q | Ketumpatan cecair X dan Y<br><br>Density of liquid X and Y |\n| --- | --- |\n| $P = Q$ | $\\rho_x < \\rho_y$ |",
+        "| Tekanan di P dan Q<br><br>Pressure at P and Q | Ketumpatan cecair X dan Y<br><br>Density of liquid X and Y |\n| --- | --- |\n| $P < Q$ | $\\rho_x < \\rho_y$ |",
+        "| Tekanan di P dan Q<br><br>Pressure at P and Q | Ketumpatan cecair X dan Y<br><br>Density of liquid X and Y |\n| --- | --- |\n| $P = Q$ | $\\rho_x > \\rho_y$ |",
+        "| Tekanan di P dan Q<br><br>Pressure at P and Q | Ketumpatan cecair X dan Y<br><br>Density of liquid X and Y |\n| --- | --- |\n| $P > Q$ | $\\rho_x > \\rho_y$ |"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 13 menunjukkan sebuah barometer merkuri yang diletakkan di paras laut. Barometer merkuri itu dibawa naik ke puncak gunung yang tingginya 4050 m dari paras laut. (Diberi tekanan atmosfera bagi setiap 10 m ialah 1 mm Hg)\n\nDiagram 13 shows a mercury barometer placed at the sea level. The mercury barometer is carried to the mountain peak which height is 4050 m above sea level. (Given atmospheric pressure for each 10 m is 1 mm Hg)",
+      "choices": [
+        "355 mm Hg",
+        "405 mm Hg",
+        "760 mm Hg",
+        "1115 mm Hg"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 14 menunjukkan satu manometer yang disambungkan kepada sebotol gas. Antara berikut, yang manakah betul menerangkan tekanan gas yang terhasil?\n\nDiagram 14 below show a manometer connected to a bottle of gas. Which of the following is correct about the gas pressure produced?",
+      "choices": [
+        "Tekanan gas adalah sama dengan tekanan atmosfera\n\nGas pressure is same as atmospheric pressure",
+        "Tekanan gas adalah lebih kecil daripada tekanan atmosfera\n\nGas pressure is smaller than atmospheric pressure",
+        "Tekanan gas adalah lebih besar daripada tekanan atmosfera\n\nGas pressure is bigger than atmospheric pressure",
+        "Tekanan gas meningkat secara seragam\n\nGas pressure increases uniformly"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 15 menunjukkan sebuah belon udara panas yang terapung pada ketinggian malar. Antara berikut, yang manakah betul menghasilkan nilai yang sama dengan daya apungan?\n\nDiagram 15 shows a hot air balloon afloat at a constant height. Which of the following is correct in producing the same value as the buoyant force?",
+      "choices": [
+        "Jisim belon\n\nMass of the balloon",
+        "Isi padu belon\n\nVolume of the balloon",
+        "Momentum belon\n\nMomentum of the balloon",
+        "Berat udara yang disesarkan oleh belon\n\nWeight of air displaced by the balloon"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Apakah unit S.I bagi beza keupayaan?\n\nWhat is the S.I unit of potential difference?",
+      "choices": [
+        "Ampere (A)",
+        "Ohm (Ω)",
+        "Watt (W)",
+        "Volt (V)"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Antara berikut, faktor yang manakah akan mengurangkan rintangan bagi suatu dawai konduktor?\n\nWhich of the following factors will decrease the resistance of a conductor wire?",
+      "choices": [
+        "Menambahkan panjang dawai\n\nIncreases the length of the wire",
+        "Menggunakan dawai yang lebih nipis\n\nUsing a thinner wire",
+        "Menambahkan luas keratan rentas dawai\n\nIncreases the cross-sectional area of the wire",
+        "Menggunakan dawai s.w.g yang lebih besar\n\nUsing a wire with greater s.w.g"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 16 menunjukkan satu litar elektrik. Apabila suis ditutup, bacaan voltmeter adalah lebih rendah daripada bacaan voltmeter apabila suis terbuka. Mengapakah bacaan voltmeter dalam litar itu berkurang?\n\nDiagram 16 shows an electric circuit. When the switch is closed, the voltmeter reading is lower than the voltmeter reading when the switch is opened. Why does the reading of voltmeter in the circuit decreases?",
+      "choices": [
+        "Disebabkan kehilangan tenaga haba dalam sel kering\n\nDue to loss of heat energy in dry cell",
+        "Arus elektrik tidak mengalir melalui litar luar\n\nElectrical current does not flow through the external circuit",
+        "D.g.e., ε merentasi terminal sel kering lebih rendah berbanding beza keupayaan\n\nThe e.m.f. ε across the terminal of dry cell is lower than the potential difference",
+        "Rintangan berkesan dalam litar bertambah apabila suis ditutup\n\nThe effective resistance in the circuit increases when the switch is closed"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 17 menunjukkan sebuah cerek elektrik yang digunakan selama 15 minit untuk mendidihkan air. Berapakah jumlah tenaga haba yang dihasilkan oleh cerek elektrik itu?\n\nDiagram 17 shows an electric kettle that is used for 15 minutes to boil water. How much heat energy that is produced by the electrical kettle?",
+      "choices": [
+        "$3.0 \\times 10^{4}$ J",
+        "$3.2 \\times 10^{4}$ J",
+        "$1.8 \\times 10^{6}$ J",
+        "$7.2 \\times 10^{6}$ J"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Apakah fungsi komutator dalam sebuah motor arus terus?\n\nWhat is the function of the commutator in a direct current motor?",
+      "choices": [
+        "Meningkatkan kekuatan medan magnet\n\nIncrease the strength of the magnetic field",
+        "Menukarkan arah arus dalam gegelung setiap separuh putaran\n\nReverse the direction of current in the coil every half rotation",
+        "Mengurangkan geseran semasa putaran\n\nReduce friction during rotation",
+        "Menyambungkan gegelung kepada bekalan kuasa A.U\n\nConnect the coil to an A.C power supply"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 18 menunjukkan satu susunan litar yang menghasilkan aruhan d.g.e. Magnitud aruhan d.g.e yang terhasil adalah kecil apabila magnet bar ditolak dengan perlahan masuk ke dalam sebuah solenoid. Antara berikut, kaedah yang manakah dapat meningkatkan magnitud d.g.e. aruhan itu?\n\nDiagram 18 shows an arrangement of a circuit that produces an induced e.m.f. The magnitude of induced e.m.f produced is small when a bar magnet is pushed slowly into a solenoid. Which of the following method can increase the magnitude of induced e.m.f.?",
+      "choices": [
+        "Guna solenoid dengan bilangan gegelung yang kecil\n\nUse a solenoid with smaller number of coils",
+        "Kedudukan magnet bar mestilah pegun dalam solenoid\n\nPosition of bar magnet must be stationary in the solenoid",
+        "Guna wayar penyambung ke galvanometer yang pendek\n\nUse short connecting wire to galvanometer",
+        "Gerakan magnet bar yang lebih kerap dan pantas ke dalam solenoid\n\nMotion of the bar magnet that's more frequent and quicker into the solenoid"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Apakah yang dimaksudkan dengan pancaran termion?\n\nWhat is the meaning of thermionic emission?",
+      "choices": [
+        "Pembebasan elektron daripada permukaan logam apabila disinari cahaya\n\nThe release of electrons from a metal surface when exposed to light",
+        "Pembebasan elektron daripada permukaan logam apabila dipanaskan\n\nThe release of electrons from the metal surface when heated",
+        "Pergerakan elektron dalam wayar akibat perbezaan keupayaan\n\nThe movement of electrons in a wire due to a potential difference",
+        "Pembebasan proton daripada nukleus atom apabila dipanaskan\n\nThe release of protons from an atomic nucleus when heated"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Apakah jenis pembawa cas dalam suatu semikonduktor?\n\nWhat are the types of charge carriers in a semiconductor?",
+      "choices": [
+        "Proton dan elektron\n\nProton and electron",
+        "Proton dan lohong\n\nProton and hole",
+        "Anod dan katod\n\nAnode and cathode",
+        "Elektron dan lohong\n\nElectron and hole"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 19 menunjukkan satu litar transistor. Apakah bacaan V2 apabila rintangan X ialah 40 kΩ?\n\nDiagram 19 shows a transistor circuit. What is the reading of V2 when the resistance of X is 40 kΩ?",
+      "choices": [
+        "1.2 V",
+        "2.4 V",
+        "4.8 V",
+        "6.0 V"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perlis-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Apakah zarah-zarah yang terkandung dalam satu nukleus atom?\n\nWhat are the particles that are contained in the nucleus of an atom?",
+      "choices": [
+        "Elektron dan neutron\n\nElectrons and neutrons",
+        "Elektron dan proton\n\nElectrons and protons",
+        "Neutron dan proton\n\nNeutrons and protons",
+        "Neutron, proton dan elektron\n\nNeutrons, proton and electrons"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Apakah yang berlaku semasa pembelahan nukleus?\n\nWhat happens during nuclear fission?",
+      "choices": [
+        "Satu nukleus berat membelah kepada dua nukleus yang lebih ringan\n\nA heavy nucleus splits into two lighter nuclei",
+        "Satu neutron tidak stabil membelah kepada neutron yang stabil\n\nAn unstable neutron splits into stable neutrons",
+        "Satu nukleus membahagi menghasilkan dua nukleus bertenaga tinggi\n\nA nucleus splits producing high energy nuclei",
+        "Satu neutron membahagi pada suhu tinggi melebihi 1 000°C\n\nA neutron splits at high temperature exceeding 1 000°C"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Antara berikut, pernyataan yang manakah betul menerangkan spektrum sinaran jasad hitam menurut teori kuantum Max Planck?\n\nWhich of the following statement is correct explaining the spectrum of radiation of black body according to the Max Planck's theory of quantum?",
+      "choices": [
+        "Jasad hitam memancarkan sinaran dalam semua julat frekuensi dengan pertambahan tenaga apabila frekuensi bertambah\n\nBlack body emits radiation in all frequency ranges, with increasing energy as frequency increases",
+        "Tenaga diserap atau dipancarkan secara selanjar dan bukan dalam kuantiti yang tetap\n\nEnergy is absorbed or emitted continuously and not in fixed quantities",
+        "Sinaran yang dipancarkan adalah tidak selanjar tetapi dalam bentuk paket tenaga yang berturutan\n\nRadiation emitted is not continuous but in the form of successive energy packets",
+        "Keamatan sinaran bertambah apabila frekuensi bertambah\n\nIntensity of radiation increases when the frequency increases"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Antara berikut, pernyataan yang manakah betul menjelaskan persamaan yang diberikan? $W = hf - \\frac{1}{2}mv^{2}$. I W ialah tenaga minimum untuk membebaskan elektron daripada permukaan logam. II $\\frac{1}{2}mv^{2}$ ialah tenaga kinetik maksimum bagi fotoelektron. III f ialah frekuensi bagi tenaga hasil pembebasan elektron. IV hf ialah jumlah tenaga minimum untuk membebaskan elektron daripada permukaan logam.\n\nWhich of the following statement is correct explaining the given equation? $W = hf - \\frac{1}{2}mv^{2}$. I W is the minimum energy to release an electron from the metal surface. II $\\frac{1}{2}mv^{2}$ is the maximum kinetic energy of the photoelectron. III f is the frequency of the energy produced by the electron emission. IV hf is the total minimum energy to release an electron from a metal surface.",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 0
+    }
+  ]
+}

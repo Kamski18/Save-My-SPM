@@ -1,0 +1,446 @@
+{
+  "id": "matematik-kedah-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Nyatakan nilai digit bagi nombor yang bergaris dalam asas sepuluh.\n\nState the digit value of the underlined number in base ten.\n\n$$2\\underline{2}43_{5}$$",
+      "choices": [
+        "50",
+        "100",
+        "200",
+        "250"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Pada tahun 2025, jualan kereta di Malaysia mencatatkan rekod tertinggi sebanyak 820 743 unit dari bulan Januari hingga November. Hitung purata bilangan kereta yang dijual dalam masa sebulan dalam asas lapan.\n\nIn year 2025, car sales in Malaysia hit the highest record of 820 743 units from January to November. Calculate the average number of cars sold in a month in base eight.",
+      "choices": [
+        "$221\\ 565_{8}$",
+        "$205\\ 453_{8}$",
+        "$74\\ 163_{8}$",
+        "$65\\ 365_{8}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "$\\frac{3}{4}n^{-5} =$",
+      "choices": [
+        "$\\frac{3n^{5}}{4}$",
+        "$\\frac{3}{4n^{5}}$",
+        "$\\frac{4n^{5}}{3}$",
+        "$\\frac{4}{3n^{5}}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Nyatakan pola bagi jujukan $88, 76, 64, 52, 40, 28, \\dots$\n\nState the pattern of the sequence $88, 76, 64, 52, 40, 28, \\dots$",
+      "choices": [
+        "Menambah 8 dari nombor sebelumnya / Add 8 from the previous number",
+        "Menolak 8 dari nombor sebelumnya / Subtract 8 from the previous number",
+        "Menambah 12 dari nombor sebelumnya / Add 12 from the previous number",
+        "Menolak 12 dari nombor sebelumnya / Subtract 12 from the previous number"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 5 menunjukkan sebiji bola berbentuk sfera kepunyaan Hariz dengan diameter $23\\text{ cm}$. Hitung luas permukaan bola tersebut. Guna / Use $\\pi = \\frac{22}{7}$.\n\nDiagram 5 shows a ball with a sphere shape belonging to Hariz with diameter $23\\text{ cm}$. Calculate the surface area of the ball.",
+      "choices": [
+        "$144\\frac{4}{7}$",
+        "$289\\frac{1}{7}$",
+        "$1662\\frac{4}{7}$",
+        "$6650\\frac{2}{7}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Encik Helmy mempunyai pendapatan bulanan sebanyak RM3 600. Perbelanjaan tetap bulanannya adalah sebanyak RM1 775 dan perbelanjaan tidak tetap bulanannya pula adalah RM1 375. Dia juga menetapkan simpanan tetap sebanyak 10% daripada pendapatan bulanannya.\n\nEncik Helmy has a monthly salary of RM3 600. His monthly fixed expenses are RM1 775 and his monthly variable expenses are RM1 375. He also sets a fixed savings of 10% of his monthly salary.\n\nHitung aliran tunai Encik Helmy.\nCalculate Encik Helmy's cash flow.",
+      "choices": [
+        "RM810.00",
+        "RM450.00",
+        "RM180.00",
+        "RM90.00"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 7 menunjukkan maklumat berkaitan kediaman Jannah.\nDiagram 7 shows the information about Jannah's house.\n\n| Perkara / Item | Nilai / Value |\n| --- | --- |\n| Anggaran Sewa Setahun / Estimated Annual Rental | RM18 600 |\n| Kadar Cukai Pintu / Property Assessment Tax Rate | 4% |\n\nHitung cukai pintu yang perlu dibayar oleh Jannah untuk setengah setahun.\nCalculate the property assessment tax that Jannah has to pay for half a year.",
+      "choices": [
+        "RM 744",
+        "RM 732",
+        "RM 372",
+        "RM 186"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Diberi $4 - \\frac{1}{2}x = 4(x - 1)$, cari nilai $x$.\n\nGiven $4 - \\frac{1}{2}x = 4(x - 1)$, find the value of $x$.",
+      "choices": [
+        "$\\frac{16}{9}$",
+        "$\\frac{10}{11}$",
+        "$\\frac{5}{7}$",
+        "$\\frac{9}{5}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 9 menunjukkan graf fungsi kuadratik bagi $f(x) = x^{2} - 6x + 5$.\n\nDiagram 9 shows the graph of the quadratic function $f(x) = x^{2} - 6x + 5$.\n\nDiberi $P$ ialah titik minimum bagi graf fungsi tersebut. Tentukan koordinat bagi $P$.\nGiven $P$ is the minimum point of the graph of the function. Determine the coordinate of $P$.",
+      "choices": [
+        "$(2, -4)$",
+        "$(2, -5)$",
+        "$(3, -4)$",
+        "$(3, -5)$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 10 menunjukkan kereta Zainab melanggar motosikal Raju dalam suatu kemalangan. Raju mengalami kecederaan serius manakala Zainab mengalami kecederaan ringan. Kedua-dua kenderaan mengalami kerosakan.\n\nDiagram 10 shows Zainab's car colliding with Raju's motorcycle in an accident. Raju suffers serious injuries while Zainab sustains minor injuries. Both vehicles were damaged.\n\nBerdasarkan situasi di atas, tentukan tuntutan yang boleh dibuat oleh Zainab kepada syarikat insuransnya jika beliau menginsuranskan keretanya di bawah polisi pihak ketiga.\nBased on the situation above, determine the claim that can be made by Zainab to her insurance company if her car is insured under the third party policy.",
+      "choices": [
+        "Kos rawatan Zainab sahaja / The medical expenses of Zainab only",
+        "Kos rawatan Raju sahaja / The medical expenses of Raju only",
+        "Kos rawatan Raju dan kos membaiki motosikal Raju / The medical expenses of Raju and the cost of repairing Raju's motorcycle",
+        "Kos membaiki kereta Zainab, kos rawatan Raju dan kos membaiki motosikal Raju / The cost of repairing Zainab's car, the medical expenses of Raju and the cost of repairing Raju's motorcycle"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Ungkapkan $\\frac{x + 3}{x} - \\frac{1 - x}{2x}$ sebagai pecahan tunggal dalam bentuk termudah.\n\nExpress $\\frac{x + 3}{x} - \\frac{1 - x}{2x}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\frac{x + 2}{2x}$",
+        "$\\frac{3x + 5}{2x}$",
+        "$\\frac{x + 5}{2x}$",
+        "$\\frac{3x + 2}{2x}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 12 menunjukkan sebuah sisi empat selari $PQRS$ dengan $P(1, 8)$ dan $Q(11, m)$, dengan sisi $PQ$ selari dengan $SR$.\n\nDiagram 12 shows a parallelogram $PQRS$ with $P(1, 8)$ and $Q(11, m)$, where side $PQ$ is parallel to $SR$.\n\nDiberi persamaan garis lurus $SR$ ialah $5y = -2x + 15$. Tentukan nilai $m$.\nGiven the equation of the straight line $SR$ is $5y = -2x + 15$. Determine the value of $m$.",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Jadual 13 menunjukkan pengkadaran premium bawah Tarif Motor bagi polisi motor yang dikeluarkan di Sabah dan Sarawak.\nTable 13 shows the premium rates under the Motor Tariff for motor policies issued in Sabah and Sarawak.\n\n| Kapasiti enjin tidak melebihi (cc) / Engine capacity not exceeding (cc) | Polisi komprehensif (RM) / Comprehensive policy (RM) | Polisi pihak ketiga (RM) / Third party policy (RM) |\n| --- | --- | --- |\n| 1 650 | 220.00 | 75.60 |\n| 2 200 | 243.90 | 85.20 |\n\n*Bagi polisi komprehensif, kadar yang dikenakan adalah bagi RM1 000 pertama daripada jumlah yang diinsurankan. / For comprehensive policy, the rate charged is for the first RM1 000 of the sum insured.*\n\nUzma ingin memperbaharui insurans keretanya. Kapasiti enjin keretanya ialah 1 800 cc dan nilai Diskaun Tanpa Tuntutan (NCD) pada tahun itu ialah 45%. Hitung premium kasar yang akan dibayar oleh Uzma jika dia ingin membeli polisi insurans pihak ketiga.\n\nUzma wants to renew her car insurance. The engine capacity of her car is 1 800 cc and the No Claim Discount (NCD) value for that year is 45%. Calculate the gross premium that will be paid by Uzma if she wants to buy a third party policy.",
+      "choices": [
+        "RM 41.58",
+        "RM 45.38",
+        "RM 46.86",
+        "RM 121.00"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 14 menunjukkan rantau berlorek yang memuaskan sistem ketaksamaan $y \\le 6$ (garis padu), $y \\ge x$ (garis padu), dan $x + y > 4$ (garis sempang).\n\nDiagram 14 shows the shaded region that satisfies the system of inequalities $y \\le 6$ (solid line), $y \\ge x$ (solid line), and $x + y > 4$ (dashed line).\n\nAntara titik-titik berikut, manakah yang memuaskan sistem ketaksamaan tersebut?\nWhich of the following points satisfies the system of inequalities?",
+      "choices": [
+        "$(0, 4)$",
+        "$(2, 2)$",
+        "$(5, 3)$",
+        "$(6, 6)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 15 menunjukkan graf jarak-masa bagi suatu kereta dalam tempoh 80 minit: bergerak dari $(0, 75)$ ke $(30, 50)$ dan seterusnya ke $(80, 0)$.\n\nDiagram 15 shows the distance-time graph of a car over a period of 80 minutes: moving from $(0, 75)$ to $(30, 50)$ and then to $(80, 0)$.\n\nHitung beza laju kereta tersebut, dalam $\\text{km j}^{-1}$, dalam tempoh 30 minit pertama dan 50 minit terakhir.\nCalculate the difference in the speed of the car, in $\\text{km h}^{-1}$, during the first 30 minutes and the last 50 minutes.",
+      "choices": [
+        "10",
+        "25",
+        "50",
+        "60"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 16 menunjukkan graf laju-masa bagi suatu zarah dalam tempoh 10 saat: bergerak pada laju seragam $52\\text{ m s}^{-1}$ dari $t = 0\\text{ s}$ ke $t = d\\text{ s}$, kemudian menyahpecut seragam ke $(10, 0)$.\n\nDiagram 16 shows the speed-time graph of a particle over a period of 10 seconds: moving at constant speed $52\\text{ m s}^{-1}$ from $t = 0\\text{ s}$ to $t = d\\text{ s}$, then decelerating uniformly to $(10, 0)$.\n\nDiberi zarah itu bergerak sejauh $403\\text{ m}$ dalam tempoh 10 saat tersebut. Hitung nilai $d$.\nGiven that the particle travels $403\\text{ m}$ in 10 seconds. Calculate the value of $d$.",
+      "choices": [
+        "5.5",
+        "6.0",
+        "6.5",
+        "8.5"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Antara berikut, yang manakah menunjukkan $y$ berubah secara langsung dengan $x$?\n\nWhich of the following shows that $y$ varies directly as $x$?",
+      "choices": [
+        "| $x$ | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| $y$ | 36 | 18 | 12 | 9 |",
+        "| $x$ | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- |\n| $y$ | 125 | 64 | 27 | 8 |",
+        "| $x$ | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| $y$ | 3 | 24 | 81 | 192 |",
+        "| $x$ | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| $y$ | 6 | 12 | 18 | 24 |"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Masa yang diambil, $t$ jam untuk menjahit sehelai tudung berubah secara songsang dengan bilangan pekerja, $w$. Jika 4 orang pekerja mengambil masa 10 jam, ungkapkan $t$ dalam sebutan $w$.\n\nThe time taken, $t$ hours to sew a scarf varies inversely with the number of workers, $w$. If 4 workers take 10 hours, express $t$ in terms of $w$.",
+      "choices": [
+        "$t = 40w$",
+        "$t = \\frac{w}{40}$",
+        "$40 = \\frac{t}{w}$",
+        "$t = \\frac{40}{w}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "$P$ berubah secara langsung dengan $Q$, dan secara songsang dengan kuasa tiga $R$. Diberi $P = 3$ apabila $Q = 12$ dan $R = 6$. Cari nilai $R$ apabila $P = \\frac{3}{2}$ dan $Q = 6$.\n\n$P$ varies directly with $Q$, and inversely with the cube of $R$. Given $P = 3$ when $Q = 12$ and $R = 6$. Find the value of $R$ when $P = \\frac{3}{2}$ and $Q = 6$.",
+      "choices": [
+        "6",
+        "12",
+        "24",
+        "36"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Diberi $\\begin{bmatrix} -2 \\\\ x \\end{bmatrix} \\begin{bmatrix} 4 & y \\end{bmatrix} = \\begin{bmatrix} -8 & 2 \\\\ 2 & xy \\end{bmatrix}$, cari nilai $x$ dan nilai $y$.\n\nGiven $\\begin{bmatrix} -2 \\\\ x \\end{bmatrix} \\begin{bmatrix} 4 & y \\end{bmatrix} = \\begin{bmatrix} -8 & 2 \\\\ 2 & xy \\end{bmatrix}$, find the value of $x$ and $y$.",
+      "choices": [
+        "$x = 2$, $y = -1$",
+        "$x = 2$, $y = 2$",
+        "$x = \\frac{1}{2}$, $y = -1$",
+        "$x = \\frac{1}{2}$, $y = 2$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "$$\\begin{bmatrix} 4 & 6 \\\\ 3 & 1 \\end{bmatrix} + 2\\begin{bmatrix} 5 & 2 \\\\ -2 & 3 \\end{bmatrix} - \\begin{bmatrix} -1 & -5 \\\\ 8 & 4 \\end{bmatrix} =$$",
+      "choices": [
+        "$\\begin{bmatrix} 10 & 3 \\\\ -7 & 0 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 10 & 13 \\\\ -7 & 0 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 15 & 15 \\\\ -9 & 3 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 15 & 5 \\\\ -9 & 3 \\end{bmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Diberi $RSTUVW$ ialah heksagon sekata dan $NPQRW$ ialah pentagon sekata yang berkongsi sisi $RW$. $UTE$ dan $PQF$ ialah garis lurus yang bertemu sisi $EF$ pada sudut pedalaman $x$ ($\\angle FET$) dan $y$ ($\\angle EFQ$) bagi pentagon $EFQRS$ (dengan $TS$ dan $SR$ sebagai dua lagi sisinya).\n\nGiven $RSTUVW$ is a regular hexagon and $NPQRW$ is a regular pentagon sharing side $RW$. $UTE$ and $PQF$ are straight lines meeting side $EF$ at interior angles $x$ ($\\angle FET$) and $y$ ($\\angle EFQ$) of pentagon $EFQRS$ (with $TS$ and $SR$ as its other two sides).\n\nCari nilai $x + y$.\nFind the value of $x + y$.",
+      "choices": [
+        "$180^{\\circ}$",
+        "$216^{\\circ}$",
+        "$228^{\\circ}$",
+        "$240^{\\circ}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Dalam Rajah 23, $LNPR$ ialah sebuah segi empat sama dengan panjang sisi 4 meter. Diberi $M$, $T$, $Q$, dan $K$ masing-masing ialah titik tengah bagi $LN$, $NP$, $PR$, dan $RL$, dan $S$ ialah pusat segi empat sama itu (persilangan $MQ$ dan $KT$).\n\nIn Diagram 23, $LNPR$ is a square with side length 4 meters. Given that $M$, $T$, $Q$, and $K$ are the midpoints of $LN$, $NP$, $PR$, and $RL$ respectively, and $S$ is the centre of the square (intersection of $MQ$ and $KT$).\n\nAmin bergerak dengan jaraknya adalah sentiasa sama dari titik $L$ dan titik $N$. Pada masa yang sama, Bob pula bergerak dengan keadaan jaraknya adalah sentiasa 2 meter dari titik $S$.\n\nAmin moves with his distance always the same from point $L$ and point $N$. At the same time, Bob moves with his distance always 2 meters from point $S$.\n\nTentukan titik persilangan antara laluan Amin dan Bob.\nDetermine the intersection point between the paths of Amin and Bob.",
+      "choices": [
+        "$M$",
+        "$T$",
+        "$S$",
+        "$K$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 24 menunjukkan dua buah pentagon, $P$ dan $Q$, yang dilukis pada grid segi empat sama. Pentagon $Q$ ialah imej bagi pentagon $P$ di bawah suatu pembesaran (dengan $Q$ disongsangkan dan berskala $\\frac{1}{2}$ berbanding $P$; bucu atas $P$ pada $(5, 11)$ sepadan dengan bucu bawah $Q$ pada $(19, 5)$, bucu kiri $P$ pada $(1, 7)$ sepadan dengan bucu kanan $Q$ pada $(21, 7)$).\n\nDiagram 24 shows two pentagons, $P$ and $Q$, drawn on a square grid. Pentagon $Q$ is the image of pentagon $P$ under an enlargement (with $Q$ inverted and scaled by $\\frac{1}{2}$ relative to $P$; top vertex of $P$ at $(5, 11)$ maps to bottom vertex of $Q$ at $(19, 5)$, leftmost vertex of $P$ at $(1, 7)$ maps to rightmost vertex of $Q$ at $(21, 7)$).\n\nAntara titik $A(13, 8)$, $B(15, 7)$, $C(15, 9)$ dan $D(13, 10)$, yang manakah merupakan pusat pembesaran itu?\nAmong points $A(13, 8)$, $B(15, 7)$, $C(15, 9)$ and $D(13, 10)$, which is the centre of the enlargement?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, yang manakah bukan mewakili suatu teselasi?\n\nWhich of the following does not represent a tessellation?",
+      "choices": [
+        "Rajah jubin tunggal berbentuk oktagon yang dibahagikan kepada segi empat sama dan segi tiga (tidak berulang memenuhi satah)",
+        "Corak berulang oktagon sekata dan segi empat sama tanpa ruang atau pertindihan",
+        "Corak berulang kubus isometrik (tiga rombus bertemu di setiap bucu) memenuhi satah",
+        "Corak berulang poligon kongruen memenuhi satah tanpa ruang atau pertindihan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 26 menunjukkan tiga sisi empat yang dilukis pada grid segi empat sama: $Q$ dengan bucu $(-4, 6), (-1, 6), (-1, 5), (-2, 4)$; $R$ dengan bucu $(1, 6), (4, 6), (2, 4), (1, 5)$; dan $P$ dengan bucu $(-1, 2), (2, 2), (0, 0), (-1, 1)$. $R$ ialah imej bagi $Q$ di bawah transformasi $W$ dan $P$ ialah imej bagi $R$ di bawah transformasi $V$.\n\nDiagram 26 shows three quadrilaterals drawn on a square grid: $Q$ with vertices $(-4, 6), (-1, 6), (-1, 5), (-2, 4)$; $R$ with vertices $(1, 6), (4, 6), (2, 4), (1, 5)$; and $P$ with vertices $(-1, 2), (2, 2), (0, 0), (-1, 1)$. $R$ is the image of $Q$ under transformation $W$ and $P$ is the image of $R$ under transformation $V$.\n\nHuraikan transformasi $W$ dan $V$.\nDescribe the transformations $W$ and $V$.",
+      "choices": [
+        "$W$: Pantulan pada paksi-$y$ / Reflection on $y$-axis; $V$: Translasi / Translation $\\binom{2}{4}$",
+        "$W$: Translasi / Translation $\\binom{-2}{-4}$; $V$: Pantulan pada garis $y = x$ / Reflection on line $y = x$",
+        "$W$: Pantulan pada paksi-$y$ / Reflection on $y$-axis; $V$: Translasi / Translation $\\binom{-2}{-4}$",
+        "$W$: Translasi / Translation $\\binom{2}{4}$; $V$: Pantulan pada garis $y = x$ / Reflection on line $y = x$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 27 menunjukkan titik $R(-0.5, 0.87)$ yang terletak di atas lengkok satu bulatan unit.\n\nDiagram 27 shows point $R(-0.5, 0.87)$ which is located on the arc of a unit circle.\n\nCari nilai $\\text{kos } \\theta$.\nFind the value of $\\cos \\theta$.",
+      "choices": [
+        "$0.87$",
+        "$0.57$",
+        "$-0.5$",
+        "$-1.74$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Graf yang manakah mewakili $y = 2\\sin 2x - 1$ bagi $0^{\\circ} \\le x \\le 180^{\\circ}$?\n\nWhich graph represents $y = 2\\sin 2x - 1$ for $0^{\\circ} \\le x \\le 180^{\\circ}$?",
+      "choices": [
+        "Domain $0^{\\circ} \\le x \\le 180^{\\circ}$, mula dan tamat pada $y = -1$, maksimum $y = 1$, minimum $y = -3$",
+        "Domain $0^{\\circ} \\le x \\le 180^{\\circ}$, mula dan tamat pada $y = -2$, maksimum $y = 2$ pada $x = 90^{\\circ}$",
+        "Domain $0^{\\circ} \\le x \\le 360^{\\circ}$, mula dan tamat pada $y = -1$, maksimum $y = 1$, minimum $y = -3$",
+        "Domain $0^{\\circ} \\le x \\le 360^{\\circ}$, mula dan tamat pada $y = -2$, maksimum $y = 2$ pada $x = 180^{\\circ}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 29 menunjukkan suatu hujah yang tidak lengkap.\nDiagram 29 shows an incomplete argument.\n\n- **Premis 1 / Premise 1:** ...\n- **Premis 2 / Premise 2:** Poligon itu bukan suatu oktagon. / The polygon is not an octagon.\n- **Kesimpulan / Conclusion:** Poligon itu tidak mempunyai 8 sisi. / The polygon does not have 8 sides.\n\nAntara Premis 1 berikut, yang manakah menjadikan hujah tersebut hujah deduktif yang sah?\nWhich of the following Premise 1 makes the argument a valid deductive argument?",
+      "choices": [
+        "Jika suatu poligon tidak mempunyai 8 sisi, maka poligon itu bukan oktagon. / If a polygon does not have 8 sides, then it is not an octagon.",
+        "Jika suatu poligon itu bukan oktagon, maka poligon itu tidak mempunyai 8 sisi. / If a polygon is not an octagon, then it does not have 8 sides.",
+        "Jika suatu poligon mempunyai 8 sisi, maka poligon itu ialah suatu oktagon. / If a polygon has 8 sides, then it is an octagon.",
+        "Jika suatu poligon ialah oktagon, maka poligon itu mempunyai 8 sisi. / If a polygon is an octagon, then it has 8 sides."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 30 menunjukkan empat keping kad nombor yang disusun mengikut suatu jujukan.\nDiagram 30 shows four numbered cards that have been arranged according to a sequence.\n\n$$2, 8, 18, 32$$\n\nAntara berikut, tentukan pola bagi jujukan itu.\nAmong the following, determine the pattern of the sequence.",
+      "choices": [
+        "$2n + 2$, $n = 0, 1, 2, 3, \\dots$",
+        "$2n + 2$, $n = 1, 2, 3, 4, \\dots$",
+        "$2n^{2}$, $n = 0, 1, 2, 3, \\dots$",
+        "$2n^{2}$, $n = 1, 2, 3, 4, \\dots$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Diberi set $Z = \\{C, E, R, I, A\\}$. Cari bilangan subset bagi set $Z$.\n\nGiven that set $Z = \\{C, E, R, I, A\\}$. Find the number of subsets for set $Z$.",
+      "choices": [
+        "5",
+        "10",
+        "25",
+        "32"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Diberi / Given:\n\n- Set semesta / Universal set, $\\xi = \\{5, 10, 15, 20, 25, 30, 35, 40, 45\\}$\n- Set $F = \\{10, 20, 30, 40\\}$\n- Set $G = \\{15, 30\\}$\n\nSenaraikan unsur bagi set $F' \\cup G$.\nList the elements of $F' \\cup G$.",
+      "choices": [
+        "$\\{5, 25, 35, 45\\}$",
+        "$\\{5, 10, 20, 30, 40\\}$",
+        "$\\{5, 15, 25, 35, 45\\}$",
+        "$\\{5, 15, 25, 30, 35, 45\\}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 33 menunjukkan graf berpemberat terarah yang menghubungkan Kodiang dan tiga bandar yang lain menggunakan perkhidmatan kereta api:\n\n- Kodiang $\\rightarrow$ Alor Setar: RM3.30\n- Alor Setar $\\rightarrow$ Sungai Petani: RM5.00\n- Alor Setar $\\rightarrow$ Gurun: RM3.90\n- Kodiang $\\rightarrow$ Gurun: RM5.60\n- Gurun $\\rightarrow$ Sungai Petani: RM2.30\n\nDiagram 33 shows a directed weighted graph connecting Kodiang and three other cities using railway services.\n\nTentukan laluan dengan harga termurah dari Kodiang ke Sungai Petani.\nDetermine the route with the cheapest price from Kodiang to Sungai Petani.",
+      "choices": [
+        "Kodiang $\\rightarrow$ Alor Setar $\\rightarrow$ Gurun $\\rightarrow$ Sungai Petani",
+        "Kodiang $\\rightarrow$ Gurun $\\rightarrow$ Alor Setar $\\rightarrow$ Sungai Petani",
+        "Kodiang $\\rightarrow$ Alor Setar $\\rightarrow$ Sungai Petani",
+        "Kodiang $\\rightarrow$ Gurun $\\rightarrow$ Sungai Petani"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Jadual 34 menunjukkan tinggi 30 orang murid dalam kelas 5 Al-Kautsar.\nTable 34 shows the heights of 30 students in class of 5 Al-Kautsar.\n\n| Tinggi (cm) / Height (cm) | Bilangan murid / Number of students |\n| --- | --- |\n| 141–150 | 7 |\n| 151–160 | 10 |\n| 161–170 | 5 |\n| 171–180 | 8 |\n\nCari min tinggi bagi murid tersebut.\nFind the mean height for the students.",
+      "choices": [
+        "160.0",
+        "160.2",
+        "165.0",
+        "165.5"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Jadual 35 menunjukkan skor bagi sekumpulan pelajar dalam satu kuiz.\nTable 35 shows the scores of a group of students in a quiz.\n\n| Skor / Score | 0 | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- | --- |\n| Kekerapan / Frequency | 5 | 6 | 3 | 2 | 4 |\n\nCari median skor itu.\nFind the median score.",
+      "choices": [
+        "0",
+        "1",
+        "1.5",
+        "2.5"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Terdapat 12 biji epal dan beberapa jenis buah yang lain dalam sebuah bakul. Sebiji buah diambil dari bakul itu secara rawak. Kebarangkalian mengambil sebiji epal dari bakul itu ialah $\\frac{3}{8}$. Hitung jumlah bilangan buah-buahan dalam bakul itu.\n\nThere are 12 apples and several other types of fruit in a basket. A fruit is taken at random from the basket. The probability of getting an apple from the basket is $\\frac{3}{8}$. Calculate the total number of fruits in the basket.",
+      "choices": [
+        "16",
+        "20",
+        "32",
+        "64"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 37 menunjukkan plot titik bagi panjang, dalam cm, beberapa jenis sampel daun (nilai minimum $24.0\\text{ cm}$, nilai maksimum $26.5\\text{ cm}$).\n\nDiagram 37 shows a dot plot for the length, in cm, of several types of leaf samples (minimum value $24.0\\text{ cm}$, maximum value $26.5\\text{ cm}$).\n\nApakah beza panjang antara sampel daun terpanjang dengan sampel daun terpendek?\nWhat is the difference in length between the longest leaf sample and the shortest leaf sample?",
+      "choices": [
+        "1.0",
+        "2.5",
+        "3.0",
+        "4.5"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Suatu set data mengandungi tujuh nombor. Hasil tambah tujuh nombor ini ialah 84 dan hasil tambah kuasa dua bagi nombor-nombor ini ialah 1 920. Hitung varians bagi set data itu.\n\nA data set contains seven numbers. The sum of these seven numbers is 84 and the sum of the squares of these numbers is 1 920. Calculate the variance of this data set.",
+      "choices": [
+        "71.9",
+        "130.3",
+        "262.3",
+        "418.3"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Jadual 39 menunjukkan enrolmen sekumpulan pelajar dalam dua aliran.\nTable 39 shows the enrolment of a group of students in two streams.\n\n| Aliran / Stream | Lelaki / Male | Perempuan / Female |\n| --- | --- | --- |\n| Sains / Science | 22 | 20 |\n| Sastera / Art | 18 | 24 |\n\nSeorang pelajar dipilih secara rawak daripada kumpulan tersebut. Apakah kebarangkalian memilih seorang pelajar perempuan dari aliran Sastera?\nA student is chosen at random from the group. What is the probability of choosing a female student from the Art stream?",
+      "choices": [
+        "$\\frac{3}{14}$",
+        "$\\frac{5}{21}$",
+        "$\\frac{6}{11}$",
+        "$\\frac{2}{7}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 40 menunjukkan ogif bagi 100 orang (kekerapan longgokan: $20.5$: $2$, $30.5$: $12$, $40.5$: $39$, $50.5$: $64$, $60.5$: $84$, $70.5$: $93$, $80.5$: $97$, $90.5$: $100$; dengan $Q_{1} \\approx 35.5$ dan $Q_{3} \\approx 55.5$).\n\nDiagram 40 shows the ogive for 100 people (cumulative frequencies: $20.5$: $2$, $30.5$: $12$, $40.5$: $39$, $50.5$: $64$, $60.5$: $84$, $70.5$: $93$, $80.5$: $97$, $90.5$: $100$; with $Q_{1} \\approx 35.5$ and $Q_{3} \\approx 55.5$).\n\nHitungkan julat antara kuartil bagi taburan itu.\nCalculate the interquartile range of the distribution.",
+      "choices": [
+        "15",
+        "20",
+        "25",
+        "50"
+      ],
+      "answer": 1
+    }
+  ]
+}

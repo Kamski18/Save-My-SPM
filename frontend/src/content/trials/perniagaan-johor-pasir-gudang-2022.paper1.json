@@ -1,0 +1,490 @@
+{
+  "id": "perniagaan-johor-pasir-gudang-2022",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara yang berikut, yang manakah merupakan aktiviti berasaskan perkhidmatan?",
+      "choices": [
+        "Perusahaan Kicap ABC Enterprise",
+        "Perniagaan Elektrik Seng Sdn Bhd",
+        "Perusahaan Kerepek Mooni Enterprise",
+        "Perniagaan Siti Travel Sdn Bhd"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Gambar 1 berkaitan dengan sejenis bentuk pemilikan perniagaan.\nKEDAI DOBI AISYAH\nGambar 1\nMengapakah Aisyah memilih untuk membuka perniagaan tersebut?",
+      "choices": [
+        "Perniagaan tidak berterusan",
+        "Perniagaan boleh berkongsi kepakaran",
+        "Pemilik menanggung liabiliti tidak terhad",
+        "Pemilik mempunyai kawalan secara langsung ke atas perniagaan."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Gambar 2 menunjukkan aktiviti yang dijalankan oleh Encik Amir.\nApakah sektor perniagaan yang diceburi oleh Encik Amir?",
+      "choices": [
+        "Sektor Utama",
+        "Sektor Kedua",
+        "Sektor Tertier.",
+        "Sektor Sekunder"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut berkaitan dengan klasifikasi perniagaan perkhidmatan berdasarkan saiz.\nI II\nJualan tahunan RM 300,000 hingga Bilangan pekerja tetap 30 orang hingga kurang daripada RM 3 juta.\nkurang daripada 75 orang.\nKlasifikasi saiz manakah yang tepat?\nI II",
+      "choices": [
+        "Kecil Sederhana",
+        "Kecil Besar",
+        "Sederhana Besar",
+        "Besar Kecil"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Maklumat di bawah berkaitan dengan Encik Hamdan, seorang pengusaha kilang kerepek.\n\nEncik Hamdan ialah seorang pengusaha kilang kerepek di Batu Pahat, Johor. Beliau menghasilkan pelbagai jenis kerepek yang diedarkan melalui pemborong ke seluruh di Johor. Beliau menggaji seramai 16 orang pekerja tetap. Hasil jualan tahunannya adalah sebanyak RM 750,000.\n\nKlasifikasikan saiz dan skala perniagaan Encik Hamdan .\nSaiz Skala",
+      "choices": [
+        "Besar Negeri",
+        "Sederhana Tempatan",
+        "Kecil Negeri",
+        "Kecil Kebangsaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Gambar 3 menunjukkan logo sebuah agensi bahagian perkembangan aktiviti perniagaan.\nGambar 3\nApakah peranan agensi kerajaan tersebut?\nI. Menerajui pergerakan produktiviti dan kualiti.\nII. Mencari dan membangunkan kawasan perdagangan baharu III. Menemukan pengeksport Malaysia dengan pengimport dari luar Negara IV. Merancang kuantiti dan kualiti pengeluaran produk untuk perniagaan.",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Gambar 2 di bawah berkaitan dengan sebuah agensi kerajaan.\nGambar 2 Pernyataan yang manakah merupakan peranan agensi kerajaan di atas?",
+      "choices": [
+        "Menyediakan sumber kewangan kepada usahawan",
+        "Mempromosikan aktiviti perniagaan di Malaysia",
+        "Membuat penyelidikan dan pembangunan produk",
+        "Menjamin kedudukan kewangan pencarum pada usia tua"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 1 menunjukkan Trend persekitaran perniagaan bagi Syarikat Wheel Industry Sdn Bhd bagi tahun 2017-2018.\nRajah 1 Apakah faktor dalaman yang menyebabkan berlakunya tren tersebut?",
+      "choices": [
+        "Pengurusan sumber manusia yang baik.",
+        "Pasaran Ekonomi berkembang pesat.",
+        "Sosiobudaya masyarakat yang baik.",
+        "Sistem perundangan yang adil."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Apakah faktor luaran yang mempengaruhi tren persekitaran sesebuah perniagaan?",
+      "choices": [
+        "Teknologi Maklumat",
+        "Sosiobudaya",
+        "Pemasaran",
+        "Sumber manusia"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat berikut berkaitan dengan peranan Kerajaan Pusat dari aspek perundangan.\n Perniagaan perlu mengeluarkan produk yang sesuai dengan tujuan penggunaan seperti makanan yang tidak mengandungi pengawet yang boleh menjejaskan kesihatan\nMatlamat undang-undang perlindungan pengguna berkaitan dengan",
+      "choices": [
+        "Hak mendapat alam sekitar yang bersih dari pencemaran",
+        "Hak mendapatkan ganti rugi jika ada penipuan oleh peniaga",
+        "Hak mendapat perlindungan dari perniagaan yang mengancam kesihatan",
+        "Hak mendapat keselamatan dari amalan dan perkhidmatan yang tidak selamat"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Apakah faktor dalaman yang mempengaruhi perubahan visi, misi dan objektif perniagaan?",
+      "choices": [
+        "Teknologi",
+        "Kewangan",
+        "Demografi",
+        "Sosiologi"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Penyataan berikut berkaitan dengan faktor luaran yang membawa perubahan kepada persekitaran perniagaan.\nIKEA Asia Tenggara mengumumkan jalinan kontrak bersama Phoenix Solar Sendirian Berhad yang bertanggungjawab mereka bentuk dan membina sistem solar di atas bumbung premis perniagaan untuk memastikan pernigaannya kekal berdaya saing dengan imej yang baik dalam jangka masa yang panjang.\nBerdasarkan penyataan di atas, apakah faktor luaran yang mempengaruhi syarikat IKEA menjalinkan kontrak bersama Phoenix Solar?",
+      "choices": [
+        "Sosiobudaya masyarakat yang harmoni",
+        "Penggunaan teknologi yang terkini",
+        "Sumber kewangan yang mantap",
+        "Persaingan perniagaan yang baik"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Apakah maksud visi perniagaan?",
+      "choices": [
+        "Penetapan jangka masa panjang sesebuah organisasi",
+        "Penyataan ringkas menjelaskan tujuan sesebuah organisasi",
+        "Pembentukan maklumat yang lebih khusus dalam organisasi",
+        "Penetapan aktiviti perniagaan dalam sesebuah organisasi."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Visi, misi dan objektif sesebuah perniagaan ditetapkan supaya menjadi panduan kepada pihak pengurusan dalam mencapai tujuan perniagaan.\nPilih faktor yang manakah perlu dipertimbangkan untuk menghasilkan visi, misi dan objektif sesebuah perniagaan?\nI Pertumbuhan II Jualan III sosiekonomi IV Teknologi maklumat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 15,
+      "stem": "Berikut adalah misi sebuah organisasi kerajaan di Malaysia.\nMelebarkan keusahawanan Malaysia baharu terutama dari golongan berpendapatan rendah di setiap lapisan geopolitik\nMengapakah setiap organisasi perlu menetapkan misi?\nI Menerangkan aktiviti yang sedang dijalankan oleh organisasi II Mendorong semua pihak terlibat dalam mencapai sasaran syarikat III Memudahkan kefahaman semua pihak dalam usaha mencapai sasaran IV Memudahkan pihak pengurusan mengagihkan sumber dalam organisasi",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Antara yang berikut, yang manakah merupakan peranan fungsian jualan?\nI Mewujudkan permintaan terhadap produk II Menghantar barang jualan kepada pelanggan III Membuat aktiviti jualan secara bersemuka atau dalam talian IV Menyediakan sebut harga barang yang dikehendaki kepada pelanggan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Gambar di bawah menunjukkan aktiviti yang dijalankan di sebuah syarikat telekomunikasi.\nBahagian manakah yang menjalankan aktiviti di atas?",
+      "choices": [
+        "Bahagian Fungsian Pentadbiran",
+        "Bahagian Fungsian Pengeluaran",
+        "Bahagian Fungsian Khidmat Pelanggan",
+        "Bahagian Fungsian Penyelidikan dan Pembangunan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Apakah tujuan bahagian fungsian pentadbiran?",
+      "choices": [
+        "Merancang, mengorganisasi, memimpin dan mengawal demi mencapai matlamat organisasi",
+        "Menyelaras aktiviti organisasi bagi mencapai matlamat organisasi",
+        "Menjalankan aktiviti sokongan untuk seluruh organisasi",
+        "Merancang kewangan organisasi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Gambar di bawah berkaitan dengan aplikasi teknologi maklumat.\nBagaimankah penggunaan teknologi maklumat ini dapat mengintegrasi bahagian-bahagian fungsian dalam perniagaan?",
+      "choices": [
+        "Mengawal keselamatan sistem komputer",
+        "Mengurangkan gangguan dalam sistem komunikasi",
+        "Meningkatkan komunikasi yang baik pekerja dan majikan",
+        "Menghantar maklumat perniagaan dengan cepat dan mudah"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Apakah kepentingan pernigaan mengadakan hubungan dan interaksi dengan organisasi luar?\nI Menjalinkan Kerjasama strategik II Mewujudkan jaringan perniagaan III Meningkatkan imej perniagaan IV Menguasai syer pasaran",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Apakah yang dimaksudkan dengan pengurusan sumber manusia?",
+      "choices": [
+        "Usaha untuk membangunkan tenaga kerja dalam organisasi",
+        "Usaha untuk membina imej yang baik dalam organisasi",
+        "Usaha untuk mengurangkan risiko kerugian akibat kemerosotan",
+        "Usaha untuk meningkatkan kecekapan dalam sistem pentadbiran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Antara yang berikut, yang manakah merupakan aspek pengelolaan sumber manusia dalam pembangunan perniagaan yang mampan?",
+      "choices": [
+        "Kemahiran kebolehkerjaan",
+        "Latihan Peningkatan kemahiran",
+        "Struktur Organisasi",
+        "Prestasi pasukan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat berikut berkaitan dengan aspek pengelolaan sumber manusia.\n\nPekerja yang tidak mematuhi peraturan dan prosedur syarikat akan di ambil tindakan tegas oleh majikan.\n\nApakah aspek yang terlibat.",
+      "choices": [
+        "Sistem penggajian",
+        "Latihan dan kemahiran",
+        "Penghargaan dan hukuman",
+        "Penempatan pekerja dan fasiliti"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Gambar berikut menunjukkan contoh sumber teknologi.",
+      "choices": [
+        "Menjaga hasil ciptaan daripada ancaman cetak rompak tanpa kebenaran",
+        "Mengelakkan hasil ciptaan dari penggunaan tanpa kebenaran dari pihak lain",
+        "Melindungi hasil ciptaan supaya tidak salah guna untuk kepentingan pihak lain.",
+        "Menggalakkan hasil ciptaan untuk menambah pengeluaran lebih banyak."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Gambar di bawah berkaitan dengan prosedur mengurus sumber teknologi.\nApakah tindakan perniagaan tersebut untuk melindungi produknya daripada ditiru oleh perniagaan lain?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q25.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Antara yang berikut, yang manakah merupakan karya yang layak mendapat perlindungan I Karya lagu II Karya seni III Karya muzik IV Karya lirik",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Mengapakah sumber fizikal dan sumber teknologi sangat penting dalam sesebuah perniagaan?",
+      "choices": [
+        "Memudahkan operasi perniagaan berjalan dengan lancar dan cekap",
+        "Melindungi perniagaan daripada sebarang risiko",
+        "Membantu membuat keputusan dengan tepat",
+        "Melindungi nama baik perniagaan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat di bawah ini berkaitan dengan perniagaan MK Tshirt Printing Sdn.Bhd.\n\nPerniagaan MK Tshirt Printing Sdn.Bhd menyewa mesin pencetak dari salah sebuah syarikat di Johor Bahru kerana tidak mampu memilikinya kerana harganya mahal.\n\nApakah sumber pembiayaan yang digunakan oleh Perniagaan MK Tshirt Printing Sdn.Bhd?",
+      "choices": [
+        "Sewa beli",
+        "Pajakan",
+        "Overdraf",
+        "Pemfaktoran"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut berkaitan sumber pembiayaan perniagaan Encik Fattah Amin memulakan perniagaan kedai bunganya dengan menggunakan wang simpanan sendiri.\nApakah kekurangan menggunakan sumber pembiayaan tersebut?",
+      "choices": [
+        "Modal terhad",
+        "Persaingan sengit",
+        "Faedah yang tinggi",
+        "Memerlukan cagaran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Rajah menunjukkan prosedur mendapatkan sumber pembiayaan dari Agensi Kerajaan MARA.\nMenyediakan dokumen\nX\nMARA memproses permohonan Memperoleh surat kelulusan\nApakah prosedur yang sesuai bagi P?",
+      "choices": [
+        "Menyediakan rancangan perniagaan",
+        "Mendapatkan khidmat nasihat",
+        "Membayar yuran yang sewajarnya",
+        "Menyemak keperluan perniagaan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Antara yang berikut, yang manakah merupakan pihak berkepentingan yang memerlukan penyata kewangan perniagaan?\nI Pekerja II Pe6megang Saham III Pemiutang IV Penghutang",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Antara berikut, yang manakah kepentingan penyata kewangan ?\nI Meningkatkan jumlah keuntungan II Menilai kekuatan perniagaan III Meramal kemampuan perniagaan IV Mengukur prestasi perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Rajah menunjukkan titik pulang modal Perniagaan Keropok Lekor Kopok yang beroperasi di Kg Cahaya Baru, Pasir Gudang.\nApakah kesan kepada Perniagaan Keropok Lekor Kopok sekiranya pengeluaran berada di kawasan berlorek?",
+      "choices": [
+        "Perniagaan akan mendapat keuntungan",
+        "Perniagaan tidak mendapat keuntungan",
+        "Perniagaan akan mendapat keuntungan maksimum",
+        "Perniagaan tidak mendapat keuntungan atau kerugian"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-johor-pasir-gudang-2022/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Maklumat berikut berkaitan dengan ciri-ciri keperibadian seorang usahawan.\nSeorang pemaju perumahan pernah mengalami kegagalan semasa kegawatan ekonomi tetapi beliau masih berusaha untuk menyiapkan projek yang terbengkalai. Beliau menghadapi kemungkinan perumahan tersebut tidak dapat dijual dan terpaksa menanggung kerugian Berdasarkan pernyataan di atas, apakah ciri-ciri keperibadian ushawan tersebut?",
+      "choices": [
+        "Tabah",
+        "Berani mengambil risiko",
+        "Pandai mengambil peluang",
+        "Beriniasitif dan bertanggungjawab"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Antara yang berikut yang manakah bukan satu kelebihan berniaga sebagai satu peluang kerjaya dari aspek keberuntungan perniagaan ?",
+      "choices": [
+        "Memantapkan imej perniagaan",
+        "Melaksanakan tanggungjawab sosial",
+        "Memberi kepuasan diri",
+        "Meluaskan pasaran"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat berikut berkaitan bentuk pemilikan perniagaan.\n• Bilangan pemegang syer sehingga 50 orang • Menggunakan perkataan “Sendirian” sebagai sebahagian nama\nkedainya Apakah akta berkaitan dengan penubuhan perniagaan tersebut?",
+      "choices": [
+        "Akta Perkongsian Liabiliti Terhad 2016",
+        "Akta Pendaftaran Perniagaan 1956",
+        "Akta Koperasi 1993",
+        "Akta Syarikat 2016"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Dokumen perniagaan berikut diterima oleh Kedai Pakaian Annur setelah menerima barang-barang yang telah dipesannya.\nPilih pernyataan yang benar tentang dokumen di atas.",
+      "choices": [
+        "Dokumen yang mengandungi senarai pembelian secara tunai",
+        "Dokumen yang mengandungi senarai pembelian secara kredit",
+        "Dokumen yang mengesahkan bahawa jumlah bayaran telah diterima",
+        "Dokumen yang dikeluarkan oleh pihak bank kepada pemegang akaun semasa"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Apakah yang dimaksudkan dengan jualan?",
+      "choices": [
+        "Aktiviti merangka strategi bagi menyalurkan produk kepada pengguna",
+        "Aktiviti pertukaran hak milik sesuatu produk antara penjual dengan pembeli",
+        "Aktiviti menentukan kaedah yang berkesan bagi menyalurkan produk",
+        "Aktiviti pengagihan produk bagi memuaskan kehendak pengguna"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Apakah yang dimaksudkan dengan rancangan perniagaan?",
+      "choices": [
+        "Dokumen bertulis yang menerangkan tentang perniagaan",
+        "Dokumen perniagaan yang menunjukkan urus niaga perniagaan yang telah berlaku",
+        "Dokumen bertulis yang menerangkan maklumat perniagaan yang akan dijalankan",
+        "Dokumen bertulis yang menjelaskan secara terperinci tentang visi, misi dan objektif perniagaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut berkaitan butiran dalam Ringkasan Eksekutif.\nMaklumat Pemilik Nama Perniagaan Modal Permulaan Alamat Perniagaan\nX Y\nKegiatan utama produk/perkhidmatan X dan Y ialah\nX Y",
+      "choices": [
+        "Bentuk Perniagaan Jenis Produk",
+        "Jenis Perniagaan Jenis Produk",
+        "Bentuk Perniagaan Nombor Pendaftaran",
+        "Jenis Perniagaan Nombor Pendaftaran"
+      ],
+      "answer": 2
+    }
+  ]
+}

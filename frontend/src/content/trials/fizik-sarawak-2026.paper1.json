@@ -1,0 +1,565 @@
+{
+  "id": "fizik-sarawak-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara yang berikut, yang manakah merupakan kuantiti asas?\n\nWhich of the following is a base quantity?",
+      "choices": [
+        "Daya\n\nForce",
+        "Halaju\n\nVelocity",
+        "Suhu\n\nTemperature",
+        "Momentum"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan pita detik bagi sebuah troli yang sedang bergerak. Apakah jenis gerakan troli tersebut?\n\nDiagram 1 shows a ticker tape for a moving trolley. What is the type of motion of the trolley?",
+      "choices": [
+        "Pegun\n\nStationary",
+        "Halaju seragam\n\nUniform velocity",
+        "Pecutan seragam\n\nUniform acceleration",
+        "Halaju berkurang seragam\n\nUniform decreasing velocity"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 2 menunjukkan graf halaju-masa bagi sebuah motosikal. Berapakah jumlah sesaran yang dilalui oleh motosikal tersebut dalam masa 5 saat?\n\nDiagram 2 shows a velocity-time graph of a motorcycle. What is the total displacement travelled by the motorcycle in 5 seconds?",
+      "choices": [
+        "4 m",
+        "25 m",
+        "50 m",
+        "100 m"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Inersia bagi sesuatu objek bergantung kepada\n\nThe inertia of an object depends on its",
+      "choices": [
+        "Jisim\n\nMass",
+        "Halaju\n\nVelocity",
+        "Isi padu\n\nVolume",
+        "Berat\n\nWeight"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 3 menunjukkan pelancaran sebuah roket. Apakah prinsip fizik utama yang membolehkan roket tersebut bergerak ke atas?\n\nDiagram 3 shows the launching of a rocket. What is the main physics principle that allows the rocket to move upwards?",
+      "choices": [
+        "Keseimbangan Daya\n\nEquilibrium of Forces",
+        "Prinsip Keabadian Momentum\n\nPrinciple of Conservation of Momentum",
+        "Hukum Gerakan Newton Pertama\n\nNewton's First Law of Motion",
+        "Hukum Gerakan Newton Pertama\n\nNewton's First Law of Motion"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Seorang pelajar mengenakan daya bersih 20 N ke atas kotak pegun yang berjisim 4 kg di atas permukaan licin. Berdasarkan Hukum Gerakan Newton Kedua, apakah pecutan yang dihasilkan?\n\nA student applied a net force of 20 N to a stationary box with a mass of 4 kg on a smooth surface. According to Newton's Second Law of Motion, what is the acceleration produced?",
+      "choices": [
+        "0.2 $\\text{m s}^{-2}$",
+        "5.0 $\\text{m s}^{-2}$",
+        "40.0 $\\text{m s}^{-2}$",
+        "80.0 $\\text{m s}^{-2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 4 menunjukkan seorang pemain sofbol menggerakkan tangannya ke belakang semasa menangkap bola yang berkelajuan tinggi. Mengapakah pemain tersebut melakukan aksi sedemikian?\n\nDiagram 4 shows a softball player that moves his hand backward while catching a high-speed ball. Why does the player perform this action?",
+      "choices": [
+        "Untuk meningkatkan daya impuls\n\nTo increase the impulsive force",
+        "Untuk memanjangkan masa impak\n\nTo prolong the impact time",
+        "Untuk menambah impuls ke atas bola\n\nTo increase the impuls acting on the ball",
+        "Untuk mengurangkan perubahan momentum bola\n\nTo reduce the change in momentum of the ball"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Menurut Hukum Kegravitian Semesta Newton, apakah yang berlaku kepada daya graviti jika jarak antara pusat Bumi dan Bulan bertambah?\n\nAccording to Newton's Universal Law of Gravitation, what happens to the gravitational force if the distance between the centres of the Earth and Moon increases?",
+      "choices": [
+        "Daya graviti berkurang.\n\nThe gravitational force decreases.",
+        "Daya graviti bertambah.\n\nThe gravitational force increases.",
+        "Daya graviti menjadi sifar.\n\nThe gravitational force becomes zero.",
+        "Daya graviti tidak berubah.\n\nThe gravitational force remains unchanged."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 5 menunjukkan sebuah satelit pengimejan Bumi yang mengorbit pada ketinggian tertentu dengan laju linear, v. Apakah yang akan berlaku kepada satelit tersebut jika laju linearnya menjadi lebih rendah daripada laju orbit yang diperlukan?\n\nDiagram 5 shows an Earth imaging satellite orbiting at a specific height with a linear speed, v. What will happen to the satellite if its linear speed becomes lower than the required orbital speed?",
+      "choices": [
+        "Satelit akan terlepas ke angkasa lepas.\n\nThe satellite will escape into outer space.",
+        "Satelit akan bergerak dalam orbit yang lebih tinggi.\n\nThe satellite will move into a higher orbit.",
+        "Satelit akan jatuh ke orbit yang lebih rendah dan akhirnya memasuki atmosfera Bumi.\n\nThe satellite will fall into a lower orbit and eventually enter the Earth's atmosphere.",
+        "Satelit akan kekal pada kedudukan yang sama tetapi berputar dengan lebih perlahan.\n\nThe satellite will remain in the same position but rotate slower."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 6 menunjukkan sebuah termometer klinik yang diletakkan di bawah lidah seorang pesakit. Antara pernyataan berikut, yang manakah betul apabila keseimbangan terma tercapai?\n\nDiagram 6 shows a clinical thermometer that is placed under a patient's tongue. Which of the following statements is correct when the thermal equilibrium is achieved?",
+      "choices": [
+        "Merkuri di dalam termometer terus mengembang.\n\nThe mercury in the thermometer continues expanding.",
+        "Suhu merkuri lebih tinggi daripada suhu badan pesakit.\n\nThe temperature of the mercury is higher than the patient's body temperature.",
+        "Tenaga haba hanya mengalir dari badan pesakit ke termometer.\n\nHeat energy only flows from the patient's body to the thermometer.",
+        "Pemindahan haba bersih antara termometer dan badan pesakit adalah sifar.\n\nThe net heat transfer between the thermometer and the patient's body is zero."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 7 menunjukkan sebuah periuk memasak yang diperbuat daripada keluli. Mengapakah keluli digunakan sebagai badan periuk tersebut?\n\nDiagram 7 shows a cooking pot that is made of steel. Why is steel used as the body of the pot?",
+      "choices": [
+        "Ia merupakan penebat haba yang baik.\n\nIt is a good heat insulator.",
+        "Ia mempunyai ketumpatan yang tinggi.\n\nIt has a high density.",
+        "Ia mempunyai haba pendam tentu yang tinggi.\n\nIt has a high specific latent heat.",
+        "Ia mempunyai muatan haba tentu yang rendah.\n\nIt has a low specific heat capacity."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 8 menunjukkan kecederaan pada sebuah tangan yang disebabkan oleh stim. Antara pernyataan berikut, manakah menerangkan fenomena ini dengan paling tepat?\n\nDiagram 8 shows the injury on a hand that is caused by steam. Which of the following statement explains this phenomenon most accurately?",
+      "choices": [
+        "Stim menyerap haba daripada kulit dengan lebih cepat.\n\nSteam absorbs heat from the skin more rapidly.",
+        "Muatan haba tentu stim adalah lebih besar daripada air.\n\nThe specific heat capacity of steam is greater than water.",
+        "Stim mempunyai suhu yang lebih tinggi daripada air mendidih.\n\nSteam has a higher temperature than boiling water.",
+        "Stim membebaskan sejumlah besar haba pendam tentu semasa terkondensasi pada kulit.\n\nSteam releases a large amount of specific latent heat when it condenses on the skin."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 9 menunjukkan belon kaji cuaca yang diisi dengan gas Helium. Isi padu gas Helium meningkat daripada 2.00 $\\text{m}^{3}$ kepada 2.15 $\\text{m}^{3}$ apabila suhu meningkat daripada 280 K ke T pada tekanan malar. Apakah nilai T?\n\nDiagram 9 shows a weather balloon that is filled with Helium gas. The volume of Helium gas increases from 2.00 $\\text{m}^{3}$ to 2.15 $\\text{m}^{3}$ when the temperature increases from 280 K to T at constant pressure. What is the value of T?",
+      "choices": [
+        "13 K",
+        "28 K",
+        "260 K",
+        "301 K"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Gelombang mekanik memindahkan tenaga melalui getaran zarah dan memerlukan medium untuk merambat. Antara gelombang berikut, yang manakah merupakan gelombang mekanik?\n\nMechanical waves transfer energy through the vibration of particles and require a medium to propagate. Which of the following waves is a mechanical wave?",
+      "choices": [
+        "Gelombang radio\n\nRadio waves",
+        "Gelombang bunyi\n\nSound waves",
+        "Sinaran inframerah\n\nInfrared ray",
+        "Gelombang cahaya\n\nLight waves"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Gelombang air merambat di dalam tangki riak dan mengalami pantulan. Ciri gelombang yang manakah akan berubah?\n\nWater wave propagate in a ripple tank and experiences reflection. Which of the characteristic of waves will change?",
+      "choices": [
+        "Laju gelombang\n\nWave speed",
+        "Panjang gelombang\n\nWavelength",
+        "Frekuensi gelombang\n\nWave frequency",
+        "Arah perambatan gelombang\n\nDirection of wave propagation"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 10 menunjukkan corak interferens gelombang air yang dihasilkan oleh dua buah pencelup sfera bergetar secara sefasa pada frekuensi 5 Hz. Jika jarak antara lima garis antinod yang berturutan ialah 24 cm, berapakah laju gelombang air tersebut?\n\nDiagram 10 shows the interference pattern of water waves that is produced by two spherical dippers vibrate in phase at a frequency of 5 Hz. If the distance between five consecutive antinode lines is 24 cm, what is the speed of the water wave?",
+      "choices": [
+        "2 $\\text{cm s}^{-1}$",
+        "8 $\\text{cm s}^{-1}$",
+        "10 $\\text{cm s}^{-1}$",
+        "40 $\\text{cm s}^{-1}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Satu sinar cahaya merambat dari udara ke dalam sebuah blok perspeks. Antara pernyataan berikut, yang manakah benar mengenai perubahan ciri-ciri gelombang cahaya tersebut semasa memasuki blok perspeks itu? I Laju cahaya berkurang. II Panjang gelombang cahaya berkurang. III Frekuensi gelombang cahaya berkurang. IV Sinar cahaya terbias menjauhi garis normal.\n\nA ray of light travels from air into a perspex block. Which of the following statements are true about the change in the characteristics of the light wave when entering the perspex block? I The speed of light decreases. II The wavelength of light decreases. III The frequency of light waves decreases. IV Light ray is refracted away from the normal line.",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 11 menunjukkan cahaya merambat dari udara ke prisma kaca. Berapakah sudut genting kaca tersebut?\n\nDiagram 11 shows a light ray travelling from air into a glass prism. What is the critical angle of the glass?",
+      "choices": [
+        "40°",
+        "50°",
+        "60°",
+        "70°"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 12 menunjukkan rajah sinar sebuah mikroskop majmuk. Apakah fungsi kanta mata dalam membentuk imej akhir?\n\nDiagram 12 shows the ray diagram of a compound microscope. What is the function of the eyepiece lens in forming the final image?",
+      "choices": [
+        "Bertindak sebagai kanta pembesar\n\nAct as a magnifying glass",
+        "Menukarkan imej songsang menjadi imej tegak\n\nConvert the image from inverted into upright",
+        "Mengurangkan saiz imej untuk muat dalam medan penglihatan\n\nReduce the image size to fit within the field of view",
+        "Menukarkan imej maya daripada kanta objek menjadi imej nyata\n\nConvert the virtual image from the objective lens into a real image"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 13 menunjukkan cermin cembung yang dipasang di selekoh tajam. Apakah ciri-ciri imej yang dibentuk oleh cermin ini?\n\nDiagram 13 shows a convex mirror that is installed at a sharp corner. What are the characteristics of the image formed by this mirror?",
+      "choices": [
+        "Maya, tegak dan diperkecil\n\nVirtual, upright and diminished",
+        "Nyata, tegak dan diperbesar\n\nReal, upright and magnified",
+        "Maya, songsang dan diperbesar\n\nVirtual, inverted and magnified",
+        "Nyata, songsang dan diperkecil\n\nReal, inverted and diminished"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 14 menunjukkan sebuah dron yang memecut ke atas. Manakah antara berikut adalah benar mengenai pergerakan dron itu?\n\nDiagram 14 shows a drone that accelerates upward. Which of the following is true regarding the motion of the drone?",
+      "choices": [
+        "Daya tujah mesti sama dengan daya tarikan graviti.\n\nThrust must be equal to gravitational force.",
+        "Daya paduan yang bertindak ke atas roket adalah sifar.\n\nThe resultant force acting on the rocket is zero.",
+        "Daya tujah mesti lebih besar daripada daya tarikan graviti.\n\nThrust must be larger than gravitational force.",
+        "Daya tujah mesti lebih kecil daripada daya tarikan graviti.\n\nThrust must be smaller than gravitational force."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 15 menunjukkan baldi dalam keadaan pegun. Manakah pernyataan yang berikut adalah betul untuk menerangkan keadaan baldi itu? I Daya F = berat baldi II Komponen menegak tegangan tali = Daya F III Komponen mengufuk tegangan tali = Daya F IV Komponen menegak tegangan tali = berat baldi\n\nDiagram 15 shows a pail in the state of rest. Which of the following statements are correct to explain the pail's situation? I Force F = weight of bucket II Vertical component of rope tension = Force F III Horizontal component of rope tension = Force F IV Vertical component of rope tension = weight of bucket",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 16 menunjukkan seorang ahli gimnastik yang kekal pegun di atas palang selari. Antara pernyataan berikut, yang manakah menerangkan daya yang bertindak ke atas ahli gimnastik tersebut?\n\nDiagram 16 shows a gymnast staying at rest on parallel bars. Which of the following statement describes the forces acting on the gymnast?",
+      "choices": [
+        "Ahli gimnastik sedang memecut ke bawah.\n\nThe gymnast is accelerating downward.",
+        "Tiada daya bertindak ke atas ahli gimnastik tersebut.\n\nNo force acts on the gymnast.",
+        "Berat adalah lebih besar daripada tindak balas normal.\n\nThe weight is larger than the normal reaction.",
+        "Daya paduan yang bertindak ke atas ahli gimnastik adalah sifar.\n\nThe resultant force acting on the gymnast is zero."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 17 menunjukkan sebuah empangan air. Mengapa dinding empangan dibina lebih tebal di bahagian bawah?\n\nDiagram 17 shows a water dam. Why is the dam wall built thicker at the bottom?",
+      "choices": [
+        "Untuk meningkatkan kestabilan empangan\n\nTo increase the stability of the dam",
+        "Kerana tekanan air bertambah apabila kedalaman bertambah\n\nBecause water pressure increases as depth increases",
+        "Kerana ketumpatan air lebih tinggi di bahagian dasar empangan\n\nBecause water density is higher at the base of the dam",
+        "Untuk meningkatkan kelajuan aliran air yang keluar dari empangan\n\nTo increase the speed of water flowing out from the dam"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 18 menunjukkan sebuah botol kosong menjadi kemek apabila udara disedut keluar sepenuhnya. Mengapakah botol tersebut kemek?\n\nDiagram 18 shows a bottle becoming dented after the air is completely sucked out. Why is the bottle dented?",
+      "choices": [
+        "Tekanan di dalam botol bertambah.\n\nThe pressure inside the bottle increases.",
+        "Daya tarikan graviti Bumi bertindak dengan lebih kuat ke atas botol yang divakumkan.\n\nThe Earth's gravitational force acts stronger on the vacuumised bottle.",
+        "Tekanan atmosfera di luar botol adalah lebih besar daripada tekanan udara di dalam botol.\n\nThe atmospheric pressure outside the bottle is greater than the air pressure inside the bottle.",
+        "Zarah-zarah udara di luar botol melanggar dinding luar botol dengan kelajuan yang lebih tinggi.\n\nThe air particles outside the bottle collide with the outer wall of the bottle at a higher speed."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 19 menunjukkan sebuah belon kaji cuaca gas helium sedang terapung pada altitud tetap. Mengapakah belon tersebut terapung pada altitud tetap?\n\nDiagram 19 shows a helium gas weather balloon floating at a constant altitude. Why does the balloon float at constant altitude?",
+      "choices": [
+        "Tekanan gas di dalam belon sama dengan tekanan atmosfera di sekeliling.\n\nThe gas pressure inside the balloon is equal to the atmospheric pressure surrounding.",
+        "Daya apungan yang bertindak ke atas belon adalah sama dengan berat gas helium di dalamnya.\n\nThe buoyant force acting on the balloon is equal to the weight of the helium gas inside it.",
+        "Berat udara yang disesarkan oleh belon adalah sama dengan jumlah berat belon kaji cuaca itu.\n\nThe weight of the air displaced by the balloon is equal to the total weight of the weather balloon.",
+        "Ketumpatan gas helium di dalam belon adalah sama dengan ketumpatan udara pada altitud tersebut.\n\nThe density of the helium gas inside the balloon is equal to the density of the air at that altitude."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 20 menunjukkan sebiji bola sepak mengikut lintasan melengkung ke kiri selepas disepak dengan putaran ikut arah lawan jam. Pernyataan manakah yang benar untuk menerangkan keadaan tersebut?\n\nDiagram 20 shows a soccer ball following a curved trajectory to the left after being kicked with an anticlockwise spin. Which statement is correct to explain the situation?",
+      "choices": [
+        "Putaran menyebabkan udara di sebelah kanan bergerak lebih perlahan, menghasilkan tekanan tinggi yang menolak bola ke kiri.\n\nThe spin causes the air on the right side to move slower, producing higher pressure that pushes the ball to the left.",
+        "Putaran menyebabkan udara di sebelah kanan bergerak lebih cepat, menghasilkan tekanan rendah yang menolak bola ke kanan.\n\nThe spin causes the air on the right side to move faster, producing lower pressure that pushes the ball to the right.",
+        "Geseran udara pada permukaan bola yang berputar menyeret bola ke kanan.\n\nAir friction on the spinning surface drags the ball to the right.",
+        "Putaran menghasilkan daya ke bawah yang mengubah trajektori bola.\n\nThe spin creates a downward force that changes the ball's trajectory."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 21 menunjukkan output sebuah bank kuasa yang berlabel 5 V, 3.0 A. Apakah maksud 3.0 A tersebut?\n\nDiagram 21 shows output of a power bank being labelled 5 V, 3.0 A. What is the meaning of the 3.0 A?",
+      "choices": [
+        "3.0 J tenaga elektrik dibekalkan oleh bank kuasa dalam 1 saat.\n\n3.0 J of electrical energy is supplied by the power bank in 1 second.",
+        "3.0 cas elektrik mengalir melalui kabel pengecas dalam 1 saat.\n\n3.0 of electric charge flows through the charging cable in 1 second.",
+        "3.0 C cas elektrik mengalir melalui kabel pengecas dalam 1 saat.\n\n3.0 C of electric charge flows through the charging cable in 1 second.",
+        "3.0 Ω rintangan menentang pergerakan elektron semasa pengecasan.\n\n3.0 Ω of resistance opposes the movement of electrons during charging."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 22 menunjukkan elemen pemanas di dalam sebuah cerek elektrik. Seorang pereka produk ingin mengubah suai elemen pemanas tersebut supaya air di dalam pengukus dapat dididihkan dengan lebih pantas. Andaikan voltan bekalan kuasa adalah malar, perubahan manakah menyebabkan air dalam cerek elektrik dididihkan lebih pantas? I Menggunakan kuprum sebagai elemen pemanas II Menggunakan elemen pemanas yang lebih tebal III Menggunakan elemen pemanas yang lebih panjang IV Menggunakan elemen pemanas dengan luas keratan rentas yang lebih kecil\n\nDiagram 22 shows the heating element inside an electric kettle. A product designer wants to modify the heating element so that the water in the steamer can be boiled faster. Assuming the voltage of the power supply is constant, which changes cause the water in the electric kettle to be boiled faster? I Use copper as heating element II Use thicker heating element III Use a longer heating element IV Use a heating element with a smaller cross-sectional area",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 23 menunjukkan sistem litar ringkas dalam sebuah kereta. Motor penghidup memerlukan arus besar untuk berfungsi. Apabila suis S1 ditutup, lampu akan menyala dengan kecerahan normal. Apabila suis S2 ditutup untuk menghidupkan motor penghidup, lampu kereta menjadi malap sekejap. Terangkan situasi ini.\n\nDiagram 23 shows a simple circuit system for the headlight in a car. Starter motor requires large current to function. When switch S1 is closed, the headlight lights up with normal brightness. When switch S2 is closed to activate the starter motor, the headlight becomes dim for a while. Explain this situation.",
+      "choices": [
+        "Rintangan dalam, r bateri meningkat disebabkan oleh haba enjin kereta.\n\nThe internal resistance, r of the battery increases due to the heat of the car engine.",
+        "Keseluruhan daya gerak elektrik (d.g.e) bateri diubah kepada tenaga kinetik oleh motor penghidup, M sahaja.\n\nThe entire electromotive force (e.m.f) of the battery is converted into kinetic energy by the starter motor, M alone.",
+        "Susunan litar selari menyebabkan arus elektrik berpecah dua secara sama rata antara lampu dan motor penghidup, M.\n\nThe parallel circuit arrangement causes the electric current to split equally into two between the lights and the starter motor, M.",
+        "Motor penghidup, M yang berfungsi meningkatkan kejatuhan voltan bateri dan mengurangkan beza keupayaan terminal.\n\nThe functioning starter motor, M increases the voltage drop of battery and reduces the terminal potential difference."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 24 menunjukkan label pada sebuah cerek elektrik. Berapakah tenaga elektrik yang digunakan oleh cerek tersebut jika ia dihidupkan selama 2 minit?\n\nDiagram 24 shows the label on an electric kettle. How much electrical energy is consumed by the kettle if it is switched on for 2 minutes?",
+      "choices": [
+        "480 J",
+        "4 000 J",
+        "28 800 J",
+        "240 000 J"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 25 menunjukkan corak medan medan lastik, yang terhasil apabila suatu konduktor pembawa arus diletakkan di dalam medan magnet kekal. Antara pasangan berikut, yang manakah adalah betul?\n\nDiagram 25 shows the catapult field that is produced when a current-carrying conductor is placed in a permanent magnetic field. Which of the following pair is correct?",
+      "choices": [
+        "| Arah Arus<br><br>Direction of Current | Arah Gerakan<br><br>Direction of Motion |\n| --- | --- |\n| Keluar dari kertas<br><br>Out of the paper | Ke bawah<br><br>Downward |",
+        "| Arah Arus<br><br>Direction of Current | Arah Gerakan<br><br>Direction of Motion |\n| --- | --- |\n| Keluar dari kertas<br><br>Out of the paper | Ke atas<br><br>Upward |",
+        "| Arah Arus<br><br>Direction of Current | Arah Gerakan<br><br>Direction of Motion |\n| --- | --- |\n| Masuk ke dalam kertas<br><br>Into the paper | Ke atas<br><br>Upward |",
+        "| Arah Arus<br><br>Direction of Current | Arah Gerakan<br><br>Direction of Motion |\n| --- | --- |\n| Masuk ke dalam kertas<br><br>Into the paper | Ke bawah<br><br>Downward |"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 26 menunjukkan sebuah bar magnet digerakkan ke arah sebuah solenoid yang disambungkan kepada sebuah galvanometer berpusat sifar. Antara tindakan berikut, yang manakah akan meningkatkan sudut pesongan jarum galvanometer?\n\nDiagram 26 shows a bar magnet being moved towards a solenoid that is connected to a centre-zero galvanometer. Which of the following action will increase the angle of deflection of the galvanometer pointer?",
+      "choices": [
+        "Menggunakan magnet yang lebih tebal\n\nUsing a thicker magnet",
+        "Menukarkan kutub magnet yang digunakan\n\nReversing the poles of the magnet used",
+        "Menggerakkan magnet itu dengan laju lebih tinggi\n\nMoving the magnet at a higher speed",
+        "Menggunakan dawai solenoid yang berdiameter lebih kecil\n\nUsing a smaller diameter of solenoid wire"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Sebuah transformer ideal menyalakan sebuah lampu 12 V, 24 W pada kecerahan normal. Diberi voltan input ialah 240 V, berapakah arus yang mengalir dalam gegelung primer?\n\nAn ideal transformer lights up a 12 V, 24 W lamp at normal brightness. Given the input voltage is 240 V, what is the current flowing in the primary coil?",
+      "choices": [
+        "0.05 A",
+        "0.10 A",
+        "2.00 A",
+        "10.00 A"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 27 menunjukkan satu tiub sinar katod. Bekalan kuasa V.L.T ialah 2.5 kV. Berapakah tenaga kinetik maksimum bagi satu elektron apabila ia ditarik ke anod? [Cas satu elektron, e = $1.6 \\times 10^{-19}$ C]\n\nDiagram 27 shows a cathode ray tube. E.H.T power supply is 2.5 kV. What is the maximum kinetic energy of an electron when it is attracted to the anode? [Charge of one electron, e = $1.6 \\times 10^{-19}$ C]",
+      "choices": [
+        "$4.0 \\times 10^{-16}$ J",
+        "$5.0 \\times 10^{-17}$ J",
+        "$4.0 \\times 10^{-19}$ J",
+        "$5.0 \\times 10^{-20}$ J"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Antara litar berikut, yang manakah akan menyebabkan mentol menyala?\n\nWhich of the following circuit will cause the bulb to light up?",
+      "choices": [
+        "Litar A\n\nCircuit A",
+        "Litar B\n\nCircuit B",
+        "Litar C\n\nCircuit C",
+        "Litar D\n\nCircuit D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/fizik-sarawak-2026/q36-options.webp"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 28 menunjukkan satu litar transistor. Pasangan berikut yang manakah betul?\n\nDiagram 28 shows a transistor circuit. Which following pair is correct?",
+      "choices": [
+        "| Jenis transistor<br><br>Type of transistor | Hubungan antara Ib dan Ic<br><br>Relationship between Ib and Ic |\n| --- | --- |\n| pnp | $Ib < Ic$ |",
+        "| Jenis transistor<br><br>Type of transistor | Hubungan antara Ib dan Ic<br><br>Relationship between Ib and Ic |\n| --- | --- |\n| npn | $Ib < Ic$ |",
+        "| Jenis transistor<br><br>Type of transistor | Hubungan antara Ib dan Ic<br><br>Relationship between Ib and Ic |\n| --- | --- |\n| npn | $Ib > Ic$ |",
+        "| Jenis transistor<br><br>Type of transistor | Hubungan antara Ib dan Ic<br><br>Relationship between Ib and Ic |\n| --- | --- |\n| pnp | $Ib > Ic$ |"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Nukleus $^{230}_{91}\\text{X}$ mereput untuk membentuk nukleus Y dengan mengeluarkan satu zarah alfa dan satu zarah beta. Apakah Y?\n\nNucleus $^{230}_{91}\\text{X}$ decays to form nucleus Y by emitting one alpha particle and one beta particle. What is Y?",
+      "choices": [
+        "$^{226}_{89}\\text{Y}$",
+        "$^{226}_{90}\\text{Y}$",
+        "$^{230}_{92}\\text{Y}$",
+        "$^{226}_{88}\\text{Y}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Persamaan berikut menunjukkan satu reputan radioaktif: $^{226}_{88}\\text{Ra}$ → $^{222}_{86}\\text{Rn}$ + $^{4}_{2}\\text{He}$ + E. Diberi bahawa jisim $^{226}_{88}\\text{Ra}$ = x kg, jisim $^{222}_{86}\\text{Rn}$ = y kg, jisim $^{4}_{2}\\text{He}$ = z kg, E = tenaga, c = laju cahaya. Hubungan berikut yang manakah adalah betul tentang tenaga yang dibebaskan, E?\n\nThe following equation shows a radioactive decay: $^{226}_{88}\\text{Ra}$ → $^{222}_{86}\\text{Rn}$ + $^{4}_{2}\\text{He}$ + E. Given that mass of $^{226}_{88}\\text{Ra}$ = x kg, mass of $^{222}_{86}\\text{Rn}$ = y kg, mass of $^{4}_{2}\\text{He}$ = z kg, E = energy, c = speed of light. Which of the following relationship is true about the energy released, E?",
+      "choices": [
+        "$E = (x - y - z)c^2$",
+        "$E = (x - y - z)/c^2$",
+        "$E = (x - y + z)c^2$",
+        "$E = (x - y + z)/c^2$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 29 menunjukkan satu kesan fotoelektrik. Apakah yang akan berlaku kepada tenaga kinetik fotoelektron itu jika panjang gelombang cahaya yang menyinari permukaan logam itu dikurangkan?\n\nDiagram 29 shows a photoelectric effect. What will happen to the kinetic energy of the photoelectron if the wavelength of the light is illuminated on the metal surface is decreased?",
+      "choices": [
+        "Bertambah\n\nIncreases",
+        "Berkurang\n\nDecrease",
+        "Menjadi sifar\n\nBecome zero",
+        "Tidak berubah\n\nDoes not change"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-sarawak-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

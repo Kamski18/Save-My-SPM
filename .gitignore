@@ -50,6 +50,10 @@ nulls
 served.json
 repomix-output.xml
 
+# --- Downloaded trial papers and their logs (local only) ---------------------
+/papers/
+/logs/
+
 # --- Local source material (not required to run the app) --------------------
 textbook/
 trials/sejarah/
@@ -61,3 +65,6 @@ brand/
 
 # --- Database schema (kept on disk, not published) ---------------------------
 supabase/
+
+# Apple Vision helper binary, built on first use
+.cache/

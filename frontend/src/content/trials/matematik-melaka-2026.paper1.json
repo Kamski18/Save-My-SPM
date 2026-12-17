@@ -1,0 +1,446 @@
+{
+  "id": "matematik-melaka-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Bundarkan $50.08$ kepada 2 angka bererti.\n\nRound off $50.08$ to 2 significant figures.",
+      "choices": [
+        "50",
+        "50.0",
+        "50.1",
+        "50.00"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Diberi $341_{5} + k_{5} = 1202_{5}$. Cari nilai $k$.\n\nGiven $341_{5} + k_{5} = 1202_{5}$. Find the value of $k$.",
+      "choices": [
+        "$211_{5}$",
+        "$301_{5}$",
+        "$311_{5}$",
+        "$411_{5}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Ameera ingin membeli sebuah e-buku tentang pengurusan kewangan melalui sebuah aplikasi. Harga asal e-buku tersebut ialah RM45. Sebagai pengguna setia, Ameera mempunyai kod promo yang memberikan diskaun sebanyak 20%. Hitung jumlah wang, dalam RM, yang perlu dibayar oleh Ameera, dalam asas 3.\n\nAmeera wants to buy a financial management e-book through an online application. The original price of the e-book is RM45. As a loyal user, Ameera has a promo code that gives her a 20% discount. Calculate the total amount, in RM, that Ameera has to pay, in base 3.",
+      "choices": [
+        "$102_{3}$",
+        "$210_{3}$",
+        "$1100_{3}$",
+        "$1200_{3}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Antara berikut, manakah merupakan suatu pernyataan?\n\nWhich of the following is a statement?",
+      "choices": [
+        "Gunakan kata laluan yang kuat untuk keselamatan akaun media sosial anda. / Use a strong password for your social media account security.",
+        "Semua kecerdasan buatan (AI) memerlukan sambungan internet untuk berfungsi. / All artificial intelligence (AI) require an internet connection to function.",
+        "$7x - 4 > 10$",
+        "Adakah anda sudah menebus kredit e-Belia tahun ini? / Have you redeemed your e-Belia credit this year?"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Berikut merupakan satu jujukan mata ganjaran yang dikumpul oleh Afiq setiap kali dia menyelesaikan tugasan harian dalam sebuah aplikasi permainan video pada April 2026.\n\nThe following is a sequence of loyalty points collected by Afiq each time he completes a daily task in a video game application in April 2026.\n\n$$39, 48, 57, x, y$$\n\nAntara berikut, manakah merupakan nilai $x$ dan $y$?\nWhich of the following are the values of $x$ and $y$?",
+      "choices": [
+        "$x = 64$, $y = 74$",
+        "$x = 65$, $y = 74$",
+        "$x = 66$, $y = 72$",
+        "$x = 66$, $y = 75$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Sebuah tiang bendera setinggi $15\\text{ m}$ menghasilkan bayang-bayang sepanjang $20\\text{ m}$ di atas permukaan tanah yang rata. Hitung nilai $\\sin \\theta$, dengan keadaan $\\theta$ ialah sudut dongakan dari hujung bayang-bayang ke puncak tiang bendera.\n\nA flagpole of height $15\\text{ m}$ casts a shadow of length $20\\text{ m}$ on flat ground. Find the value of $\\sin \\theta$, where $\\theta$ is the angle of elevation from the tip of the shadow to the top of the flagpole.",
+      "choices": [
+        "$\\frac{3}{5}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{4}{5}$",
+        "$\\frac{5}{4}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Diberi $64 = 4^{x}$, nyatakan nilai $x$.\n\nGiven $64 = 4^{x}$, state the value of $x$.",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 1 menunjukkan satu set data.\nDiagram 1 shows a set of data.\n\n$$10, 11, 12, 28, 27, 26$$\n\nHitung julat bagi set data itu.\nCalculate the range of the set of data.",
+      "choices": [
+        "10",
+        "12",
+        "16",
+        "18"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 2 menunjukkan sebuah segi tiga $SPR$ dengan $Q$ terletak pada tapak $PR$ ($PR = 25\\text{ cm}$), $SQ \\perp PR$, dan $SR = 15\\text{ cm}$.\n\nDiagram 2 shows a triangle $SPR$ with $Q$ on base $PR$ ($PR = 25\\text{ cm}$), $SQ \\perp PR$, and $SR = 15\\text{ cm}$.\n\nDiberi $\\frac{QR}{QS} = \\frac{3}{4}$, cari panjang, dalam $\\text{cm}$, $PS$.\nGiven $\\frac{QR}{QS} = \\frac{3}{4}$, find the length, in $\\text{cm}$, of $PS$.",
+      "choices": [
+        "9",
+        "12",
+        "20",
+        "25"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Berdasarkan matriks $F = \\begin{bmatrix} -3 & 2 & 0 \\\\ 5 & -1 & 16 \\\\ 9 & 1 & 8 \\end{bmatrix}$, kenal pasti unsur $f_{32}$.\n\nBased on matrix $F = \\begin{bmatrix} -3 & 2 & 0 \\\\ 5 & -1 & 16 \\\\ 9 & 1 & 8 \\end{bmatrix}$, identify the element $f_{32}$.",
+      "choices": [
+        "-1",
+        "5",
+        "2",
+        "1"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Nyatakan faktor sepunya terbesar bagi $28$, $42$ dan $56$.\n\nState the highest common factor of $28$, $42$ and $56$.",
+      "choices": [
+        "14",
+        "12",
+        "7",
+        "4"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 3 menunjukkan satu graf berbilang tepi dan gelung tak berarah dengan bucu $P, Q, R, S, T$ dan tepi: $PS$, $PR$, $QR$, $QT$, dua tepi selari antara $S$ dan $T$, satu gelung di $Q$, dan satu gelung di $S$.\n\nDiagram 3 shows an undirected multigraph with loops with vertices $P, Q, R, S, T$ and edges: $PS$, $PR$, $QR$, $QT$, two parallel edges between $S$ and $T$, one loop at $Q$, and one loop at $S$.\n\nTentukan bilangan tepi.\nDetermine the number of edges.",
+      "choices": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Tentukan pasangan matriks yang memenuhi syarat untuk operasi penambahan dan penolakan matriks dilakukan.\n\nDetermine the pair of matrices that satisfies the conditions for matrix addition and subtraction.",
+      "choices": [
+        "$\\begin{bmatrix} 3 \\\\ 7 \\end{bmatrix}$ dan / and $\\begin{bmatrix} 16 & 2 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 2 & -5 & 3 \\\\ 12 & 8 & 7 \\end{bmatrix}$ dan / and $\\begin{bmatrix} 3 & 9 \\\\ 1 & -7 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 0 & 6 \\end{bmatrix}$ dan / and $\\begin{bmatrix} 8 & 12 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 9 & 7 \\end{bmatrix}$ dan / and $\\begin{bmatrix} 4 \\\\ 11 \\end{bmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "$$\\begin{bmatrix} 3 & 5 \\end{bmatrix} \\begin{bmatrix} 2 \\\\ 4 \\end{bmatrix} =$$",
+      "choices": [
+        "$\\begin{bmatrix} 15 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 16 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 25 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 26 \\end{bmatrix}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Apakah kepentingan membayar hutang dalam tempoh yang ditetapkan oleh bank?\n\nWhat is the importance of paying debts within the period set by the bank?",
+      "choices": [
+        "Untuk meningkatkan had kredit / To increase the credit limit",
+        "Untuk menikmati tempoh tanpa faedah / To enjoy an interest-free period",
+        "Untuk menambah jumlah hutang / To increase the amount of debt",
+        "Untuk mengelakkan penggunaan kad kredit / To avoid using a credit card"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 4 menunjukkan sebuah segi empat sama $TURS$ dengan panjang sisi $3\\text{ cm}$ ($U$ di kiri atas, $T$ di kanan atas, $R$ di kiri bawah, $S$ di kanan bawah). Garis tengah mendatar membahagi $UR$ dan $TS$ (titik $A$ pada $UR$, $C$ di pusat segi empat sama, $B$ pada lengkok berpusat $R$ berjejari $3\\text{ cm}$), manakala garis tengah menegak membahagi $UT$ dan $RS$ (bersilang lengkok itu pada $D$).\n\nDiagram 4 shows a square $TURS$ with side length $3\\text{ cm}$ ($U$ top-left, $T$ top-right, $R$ bottom-left, $S$ bottom-right). The horizontal midline bisects $UR$ and $TS$ ($A$ on $UR$, $C$ at the centre, $B$ on the arc centred at $R$ of radius $3\\text{ cm}$), while the vertical midline bisects $UT$ and $RS$ (meeting that arc at $D$).\n\nTitik $X$ bergerak di dalam segi empat sama $TURS$ dengan keadaan jaraknya dari $R$ ialah $3\\text{ cm}$. Manakala, titik $Y$ bergerak di dalam segi empat sama $TURS$ itu dengan keadaan jarak-jaraknya dari $R$ dan $S$ adalah sentiasa sama. Antara titik-titik $A$, $B$, $C$ dan $D$, yang manakah ialah titik persilangan bagi lokus $X$ dan lokus $Y$?\n\nPoint $X$ moves inside the square $TURS$ such that its distance from $R$ is $3\\text{ cm}$. Meanwhile, point $Y$ moves inside the square $TURS$ such that it is equidistant from $R$ and $S$. Which of the points $A$, $B$, $C$ and $D$ is the intersection point of locus $X$ and locus $Y$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 5 menunjukkan satu graf fungsi kuadratik berbentuk parabola terbuka ke bawah dengan titik maksimum pada $(0, 6)$.\n\nDiagram 5 shows a graph of a quadratic function opening downwards with maximum point at $(0, 6)$.\n\nAntara berikut, manakah persamaan yang mewakili graf di atas?\nWhich of the following represents the equation of the graph?",
+      "choices": [
+        "$y = -x^{2} + 6$",
+        "$y = x^{2} + 6$",
+        "$y = x^{3} + 6$",
+        "$y = -x^{3} + 6$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Permudahkan / Simplify\n\n$$\\frac{5}{m - 2} \\div \\frac{15p}{2m - 4}$$",
+      "choices": [
+        "$-\\frac{2}{3p}$",
+        "$\\frac{2}{3p}$",
+        "$-\\frac{3}{2p}$",
+        "$\\frac{3}{2p}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Diberi $5x = 6y + 2z$, hitung nilai $x$ apabila $y = 4$ dan $z = -2$.\n\nGiven $5x = 6y + 2z$, calculate the value of $x$ when $y = 4$ and $z = -2$.",
+      "choices": [
+        "4",
+        "4.8",
+        "5.6",
+        "15"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 6 menunjukkan sukuan $OTS$ berpusat $O$. $OWVU$ ialah sebuah segi empat tepat dengan $U$ pada $OS$ dan $W$ pada $OT$. Diberi $OS = 10\\text{ cm}$, $OW = 8\\text{ cm}$ dan $US = 4\\text{ cm}$.\n\nDiagram 6 shows a quadrant $OTS$ with centre $O$. $OWVU$ is a rectangle with $U$ on $OS$ and $W$ on $OT$. Given $OS = 10\\text{ cm}$, $OW = 8\\text{ cm}$ and $US = 4\\text{ cm}$.\n\nHitung luas, dalam $\\text{cm}^{2}$, kawasan yang berlorek (sukuan di luar segi empat tepat).\nCalculate the area, in $\\text{cm}^{2}$, of the shaded region (quadrant outside the rectangle).",
+      "choices": [
+        "$25\\pi - 12$",
+        "$100\\pi - 12$",
+        "$25\\pi - 48$",
+        "$100\\pi - 48$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Diberi bahawa garis lurus $6x + 9y = 27$ adalah selari dengan garis lurus $3x + ky = 18$. Hitung nilai $k$.\n\nGiven that straight line $6x + 9y = 27$ is parallel to straight line $3x + ky = 18$. Calculate the value of $k$.",
+      "choices": [
+        "6",
+        "$\\frac{9}{2}$",
+        "-6",
+        "$-\\frac{9}{2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "$S$ berubah secara langsung dengan $T$. Diberi $S = 3$ apabila $T = 2$. Hitung nilai $T$ apabila $S = 4$.\n\n$S$ varies directly with $T$. Given $S = 3$ when $T = 2$. Calculate the value of $T$ when $S = 4$.",
+      "choices": [
+        "$\\frac{8}{5}$",
+        "$\\frac{7}{5}$",
+        "$\\frac{6}{5}$",
+        "$\\frac{8}{3}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Diberi $P$ berubah secara langsung dengan kuasa tiga $Q$ dan secara songsang dengan punca kuasa dua $R$. Cari hubungan antara $P$, $Q$ dan $R$.\n\nGiven that $P$ varies directly as the cube of $Q$ and inversely as the square root of $R$. Find the relationship between $P$, $Q$ and $R$.",
+      "choices": [
+        "$P \\propto \\frac{\\sqrt{Q}}{R^{3}}$",
+        "$P \\propto \\frac{Q^{2}}{R^{2}}$",
+        "$P \\propto \\frac{\\sqrt[3]{Q}}{R^{3}}$",
+        "$P \\propto \\frac{Q^{3}}{\\sqrt{R}}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 24,
+      "stem": "Plot batang-dan-daun menunjukkan bil air bulanan bagi beberapa buah rumah di suatu kawasan perumahan.\nThe stem-and-leaf plot shows the monthly water bill of a few houses in a certain housing area.\n\n| Batang / Stem | Daun / Leaf |\n| --- | --- |\n| 1 | 0 2 4 |\n| 2 | 1 2 3 4 5 |\n| 3 | 2 3 4 5 7 8 |\n| 4 | 3 4 5 6 7 9 |\n| 5 | 1 2 4 8 |\n| 6 | 0 2 3 5 8 8 |\n\n*Kekunci: $2 \\mid 1$ bermaksud RM21 / Key: $2 \\mid 1$ means RM21*\n\nHitung peratusan bilangan rumah yang dikenakan bil air kurang daripada RM47.\nCalculate the percentage of the number of houses that have a water bill less than RM47.",
+      "choices": [
+        "50%",
+        "60%",
+        "70%",
+        "80%"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Diberi $\\xi = \\{x : x \\text{ ialah integer}, 1 < x \\le 12\\}$, set $A = \\{x : x \\text{ ialah gandaan } 4\\}$, set $B = \\{x : x \\text{ ialah suatu nombor kuasa dua sempurna}\\}$. Nyatakan semua unsur bagi set $A \\cup B$.\n\nIt is given that $\\xi = \\{x : x \\text{ is an integer}, 1 < x \\le 12\\}$, set $A = \\{x : x \\text{ is a multiple of } 4\\}$, set $B = \\{x : x \\text{ is a perfect square}\\}$. State all the elements of set $A \\cup B$.",
+      "choices": [
+        "$\\{4, 8, 9, 12\\}$",
+        "$\\{2, 4, 8, 9, 12\\}$",
+        "$\\{1, 4, 8, 9, 12\\}$",
+        "$\\{4\\}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 7 menunjukkan set semesta, $\\xi$, set $K$, set $P$ dan set $T$ dengan $P \\subset K$, $K$ bersilang dengan $T$: unsur dalam $K$ sahaja $= 6$, dalam $P$ sahaja $= x$, dalam $K \\cap T = 3$, dalam $T$ sahaja $= 5$, dan di luar $K \\cup T = 2$.\n\nDiagram 7 shows universal set $\\xi$, set $K$, set $P$ and set $T$ with $P \\subset K$ and $K$ intersecting $T$: elements in $K$ only $= 6$, in $P$ only $= x$, in $K \\cap T = 3$, in $T$ only $= 5$, and outside $K \\cup T = 2$.\n\nDiberi $n(K') = n(T')$, cari $n(P)$.\nGiven $n(K') = n(T')$, find $n(P)$.",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "7"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Arifah mempunyai sebuah kedai di Kuala Lumpur. Dianggarkan sewa bulanan kedainya sebanyak RM8 000 dengan kadar cukai taksiran sebanyak 9%. Kirakan cukai taksiran harta yang perlu dibayar oleh Arifah bagi setiap setengah tahun.\n\nArifah owns a shoplot in Kuala Lumpur. It is given that estimated monthly rental is RM8 000 and the property assessment tax rate is 9%. Calculate the property assessment tax payable by Arifah for every half-year.",
+      "choices": [
+        "RM8 640",
+        "RM4 320",
+        "RM720",
+        "RM360"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Di atas sebuah meja terdapat 7 gelas jus oren dan 10 gelas jus tembikai. Nina dan Lyra memilih minuman mereka masing-masing secara rawak dari meja itu. Cari kebarangkalian bahawa kedua-dua gelas yang dipilih ialah jus tembikai. Bundarkan jawapan anda kepada 2 tempat perpuluhan.\n\nOn a table, there are 7 glasses of orange juice and 10 glasses of watermelon juice. Nina and Lyra choose their drinks respectively at random from the table. Find the probability that both glasses chosen are watermelon juice. Round off your answer to two decimal places.",
+      "choices": [
+        "0.31",
+        "0.33",
+        "0.35",
+        "0.59"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Antara berikut, yang manakah benar mengenai cukai perkhidmatan di Malaysia?\nWhich of the following are true about service tax in Malaysia?\n\n- **I** Kadar cukai perkhidmatan yang dikenakan ke atas perkhidmatan serta pembekalan makanan dan minuman adalah 6% di bawah Akta Cukai Jualan 2018. / The service tax rate imposed on food and beverage services is 6% under Sales Tax Act 2018.\n- **II** Cukai Perkhidmatan mula dikuatkuasakan pada 1 September 2018. / Service Tax took effect on 1 September 2018.\n- **III** Cukai Perkhidmatan dikutip oleh Lembaga Hasil Dalam Negeri, LHDN. / Service Tax is collected by the Inland Revenue Board (IRB).\n- **IV** Pembekal perkhidmatan penyediaan makanan dan minuman dengan nilai perkhidmatan bercukai yang disediakan melebihi nilai ambang RM1 500 000 setahun, perlu didaftarkan bawah Akta Cukai Perkhidmatan 2018. / Food and beverage service providers with value of taxable services exceeding the threshold of RM1 500 000 per annum shall register under the Service Tax Act 2018.",
+      "choices": [
+        "I, II dan / and IV",
+        "I, III dan / and IV",
+        "II, III dan / and IV",
+        "II dan / and IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Ellie melukis gambar anak patungnya di atas kertas lukisan seperti yang ditunjukkan dalam Rajah 8 menggunakan skala $1 : n$. Tinggi lukisan ialah $35\\text{ cm}$ dan tinggi sebenar anak patung ialah $0.1\\text{ m}$.\n\nEllie draws her doll on the drawing paper as shown in Diagram 8 using a scale of $1 : n$. The drawing height is $35\\text{ cm}$ and the actual height of the doll is $0.1\\text{ m}$.\n\nCari nilai $n$.\nFind the value of $n$.",
+      "choices": [
+        "$\\frac{2}{7}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{5}{2}$",
+        "$\\frac{7}{2}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, manakah unjuran ortogon bagi objek berbentuk huruf U (tapak mendatar dengan dua dinding tegak sama tinggi di kedua-dua hujung) dalam Rajah 9 pada satah mencancang sebagaimana dilihat dari $X$ (menghadap sisi hadapan memanjang)?\n\nWhich of the following is the orthogonal projection of the U-shaped object (horizontal base with two equal vertical walls at both ends) in Diagram 9 on the vertical plane as viewed from $X$ (facing the long side)?",
+      "choices": [
+        "Bentuk U tegak (tapak mendatar penuh di bawah, dua dinding tegak di kiri dan kanan)",
+        "Bentuk U terbalik (palang mendatar penuh di atas, dua kaki tegak di kiri dan kanan)",
+        "Segi empat tepat dengan satu garis mendatar di bahagian bawah",
+        "Segi empat tepat dengan satu garis tegak di tengah"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Antara berikut, manakah bukan salah satu proses dalam pengurusan kewangan yang berkesan?\n\nWhich of the following is not one of the processes in effective financial management?",
+      "choices": [
+        "Menetapkan matlamat kewangan. / Setting financial goals.",
+        "Melaksanakan pelan kewangan. / Carrying out the financial plan.",
+        "Mengumpul dan menganalisis data kewangan. / Collecting and analysing financial data.",
+        "Mengkaji semula dan menyemak kemajuan kewangan. / Reviewing and revising financial progress."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Lim membeli dua jenis buku latihan daripada Kedai Buku Pintar. Buku latihan sains, $s$ berharga RM4.70 sebuah dan buku latihan matematik, $m$ berharga RM5.00 sebuah. Peruntukan kewangan untuk membeli buku latihan tersebut adalah sebanyak RM250. Nyatakan ketaksamaan linear yang memenuhi syarat tersebut.\n\nLim bought two types of exercise books from Kedai Buku Pintar. The science exercise book, $s$, costs RM4.70 each and the mathematics exercise book, $m$, costs RM5.00 each. The budget for buying these exercise books is RM250. State the linear inequality that satisfies this condition.",
+      "choices": [
+        "$4.7s + 5m < 250$",
+        "$4.7s + 5m \\le 250$",
+        "$4.7s + 5m \\ge 250$",
+        "$4.7s + 5m > 250$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 10 menunjukkan trapezium $RSPQ$ adalah imej bagi trapezium $UTPV$ di bawah suatu pembesaran. Pada grid segi empat sama, $P$ ialah bucu sepunya: $PQ = 2\\text{ unit}$, $PV = 6\\text{ unit}$, $QR = 2\\text{ unit}$, $VU = 6\\text{ unit}$, $SR = 1\\text{ unit}$, dan $TU = 3\\text{ unit}$.\n\nDiagram 10 shows trapezium $RSPQ$ is the image of trapezium $UTPV$ under an enlargement. On the square grid, $P$ is the common vertex: $PQ = 2\\text{ units}$, $PV = 6\\text{ units}$, $QR = 2\\text{ units}$, $VU = 6\\text{ units}$, $SR = 1\\text{ unit}$, and $TU = 3\\text{ units}$.\n\nCari pusat dan faktor skala bagi pembesaran itu.\nFind the centre and scale factor of the enlargement.",
+      "choices": [
+        "Pusat pembesaran / Centre: $P$, Faktor skala / Scale factor: $3$",
+        "Pusat pembesaran / Centre: $R$, Faktor skala / Scale factor: $3$",
+        "Pusat pembesaran / Centre: $R$, Faktor skala / Scale factor: $\\frac{1}{3}$",
+        "Pusat pembesaran / Centre: $P$, Faktor skala / Scale factor: $\\frac{1}{3}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 11 menunjukkan graf jarak-masa gerakan suatu zarah selama 15 saat: bergerak seragam dari $(0, 0)$ ke $(6, 12)$, kemudian pegun dari $(6, 12)$ ke $(15, 12)$.\n\nDiagram 11 shows the distance-time graph of a particle for 15 seconds: moving uniformly from $(0, 0)$ to $(6, 12)$, then stationary from $(6, 12)$ to $(15, 12)$.\n\nTentukan laju, dalam $\\text{m s}^{-1}$, pergerakan zarah tersebut dalam tempoh 3 saat pertama.\nDetermine the speed, in $\\text{m s}^{-1}$, of the particle during the first 3 seconds.",
+      "choices": [
+        "0",
+        "0.5",
+        "1",
+        "2"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Risiko yang dilindungi oleh insurans hayat adalah seperti di bawah, kecuali\nThe risks covered by life insurance are as follows, except",
+      "choices": [
+        "Keilatan / Disability",
+        "Penyakit kritikal / Critical illness",
+        "Kebakaran / Fire",
+        "Kematian / Death"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Diberi bahawa $\\tan \\theta = 0.7391$ dan $0^{\\circ} \\le \\theta \\le 360^{\\circ}$, hitung sudut $\\theta$.\n\nGiven that $\\tan \\theta = 0.7391$ and $0^{\\circ} \\le \\theta \\le 360^{\\circ}$, calculate the angle $\\theta$.",
+      "choices": [
+        "$36.5^{\\circ}$ atau / or $216.5^{\\circ}$",
+        "$36.5^{\\circ}$ atau / or $233.5^{\\circ}$",
+        "$36.4^{\\circ}$ atau / or $216.4^{\\circ}$",
+        "$36.4^{\\circ}$ atau / or $233.6^{\\circ}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 12 menunjukkan dua titik $M(-1, 2)$ dan $N(3, -2)$ pada satu satah Cartes.\n\nDiagram 12 shows two points $M(-1, 2)$ and $N(3, -2)$ on a Cartesian plane.\n\nHitung jarak di antara titik $M$ dan titik $N$.\nCalculate the distance between point $M$ and point $N$.",
+      "choices": [
+        "3.46",
+        "4.47",
+        "5.66",
+        "6.47"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 13 menunjukkan suatu graf sinus dengan $y = q \\sin px^{\\circ}$, $0^{\\circ} \\le x^{\\circ} \\le 360^{\\circ}$, yang melengkapkan 2 kitaran penuh dalam $360^{\\circ}$ dengan nilai maksimum $3$ dan nilai minimum $-3$.\n\nDiagram 13 shows a sine graph with $y = q \\sin px^{\\circ}$, $0^{\\circ} \\le x^{\\circ} \\le 360^{\\circ}$, completing 2 full cycles in $360^{\\circ}$ with maximum value $3$ and minimum value $-3$.\n\nDiberi $p$ dan $q$ adalah pemalar, cari nilai $p$ dan nilai $q$.\nGiven that $p$ and $q$ are constants, find the values of $p$ and $q$.",
+      "choices": [
+        "$p = 3$, $q = 2$",
+        "$p = 2$, $q = 3$",
+        "$p = -2$, $q = -3$",
+        "$p = -3$, $q = -2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 14 menunjukkan sebuah mangkuk berbentuk hemisfera berjejari $28\\text{ cm}$ yang diisi dengan adunan kek.\n\nDiagram 14 shows a hemispherical bowl of radius $28\\text{ cm}$ filled with cake mixture.\n\nAdunan itu kemudiannya dituang ke dalam acuan berbentuk silinder yang berjejari $21\\text{ cm}$ untuk menghasilkan 2 biji kek. Jika tinggi sebiji kek itu ialah $14\\text{ cm}$, hitung isi padu, dalam $\\text{cm}^{3}$, adunan yang tinggal. [Guna / Use $\\pi = \\frac{22}{7}$]\n\nThe mixture is then poured into a cylindrical mould with a radius of $21\\text{ cm}$ to produce 2 cakes. If the height of a cake is $14\\text{ cm}$, calculate the volume, in $\\text{cm}^{3}$, of left-over mixture. [Use $\\pi = \\frac{22}{7}$]",
+      "choices": [
+        "7 185.55",
+        "7 185.57",
+        "7 186.66",
+        "7 186.67"
+      ],
+      "answer": 3
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "id": "fizik-terengganu-mpp3-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Nyatakan jenis kuantiti fizik bagi \"Halaju, Ketumpatan, Tenaga dan Cas\".\n\nState the types of physical quantities for \"Velocity, Density, Energy and Charge\".",
+      "choices": [
+        "Kuantiti asas\n\nBase quantity",
+        "Kuantiti terbitan\n\nDerived quantity",
+        "Kuantiti skalar\n\nScalar quantity",
+        "Kuantiti vektor\n\nVector quantity"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Graf manakah menunjukkan P berkadar songsang dengan Q?\n\nWhich graph shows P is inversely proportional to Q?",
+      "choices": [
+        "Graf A\n\nGraph A",
+        "Graf B\n\nGraph B",
+        "Graf C\n\nGraph C",
+        "Graf D\n\nGraph D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q2-options.webp"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 1 menunjukkan sebahagian daripada keratan pita detik diambil dari gerakan sebuah troli dalam eksperimen menggunakan jangka masa detik dengan frekuensi 50 Hz. Hitungkan pecutan troli itu.\n\nDiagram 1 shows a section of the ticker tape taken from the motion of a trolley in an experiment using a ticker timer with frequency 50 Hz. Calculate the acceleration of the trolley.",
+      "choices": [
+        "-25.0 $\\text{cm s}^{-2}$",
+        "-3125 $\\text{cm s}^{-2}$",
+        "2500 $\\text{cm s}^{-2}$",
+        "3125 $\\text{cm s}^{-2}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 menunjukkan graf halaju-masa bagi pergerakan sebuah kereta dalam masa 14 s. Hitung jarak kereta bagi 4 s terakhir.\n\nDiagram 2 shows the velocity-time graph for the movement of a car in 14 s. Calculate the distance of the car for the last 4 s.",
+      "choices": [
+        "0 m",
+        "20 m",
+        "95 m",
+        "105 m"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 3 menunjukkan dua biji bola keluli P dan Q dijatuhkan serentak dari puncak bangunan ke tanah. Abaikan rintangan udara. Antara graf halaju-masa yang berikut yang manakah menunjukkan gerakan yang betul bagi P dan Q?\n\nDiagram 3 shows two steel balls, P and Q are dropped from top of a building to the ground. Assume the air resistance is negligible. Which of the following velocity-time graph shows the correct motion of P and Q?",
+      "choices": [
+        "Graf A\n\nGraph A",
+        "Graf B\n\nGraph B",
+        "Graf C\n\nGraph C",
+        "Graf D\n\nGraph D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      },
+      "optionFigure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q5-options.webp"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 4 menunjukkan keadaan pembonceng motosikal yang bergerak ke belakang apabila motosikal mula memecut. Nyatakan hukum yang menerangkan pergerakan pembonceng yang ke belakang.\n\nDiagram 4 shows a pillion rider moving backwards when the motorcycle accelerates. State the law that explains the backward movement of the pillion rider.",
+      "choices": [
+        "Hukum Gerakan Newton Pertama\n\nNewton's First Law of Motion",
+        "Hukum Gerakan Newton Kedua\n\nNewton's Second Law of Motion",
+        "Hukum Gerakan Newton Ketiga\n\nNewton's Third Law of Motion"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 5 menunjukkan perlanggaran di antara bola plastisin dan bola keluli. Nyatakan prinsip yang menerangkan situasi di atas.\n\nDiagram 5 shows a collision between plasticine and steel balls. State the principle that explains the above situation.",
+      "choices": [
+        "Prinsip Pascal\n\nPascal's Principle",
+        "Prinsip Bernoulli\n\nBernoulli's Principle",
+        "Prinsip Keabadian Tenaga\n\nPrinciple of Conservation of Energy",
+        "Prinsip Keabadian Momentum\n\nPrinciple of Conservation of Momentum"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 6 menunjukkan dua buah lori jenis yang sama tetapi berbeza muatan memecut selepas lampu isyarat hijau menyala. Hubungan manakah dapat menerangkan situasi di atas?\n\nDiagram 6 shows two lorries of the same type but with different loads accelerating after the green traffic light turns on. Which relationship describes above situation?",
+      "choices": [
+        "Pecutan berkadar terus dengan daya.\n\nAcceleration is directly proportional to force.",
+        "Pecutan berkadar terus dengan jisim.\n\nAcceleration is directly proportional to mass.",
+        "Pecutan berkadar songsang dengan daya.\n\nAcceleration is inversely proportional to force.",
+        "Pecutan berkadar songsang dengan jisim.\n\nAcceleration is inversely proportional to mass."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 7 menunjukkan seorang pemain ping pong bersedia memukul bola. Antara berikut yang manakah menghasilkan daya impuls yang tinggi?\n\nDiagram 7 shows a table-tennis player to hit a ball. Which of the following produces a high impulsive force?",
+      "choices": [
+        "Tindakan pemain menarik tangan sebelum memukul bola.\n\nThe action of a player pulling his hand back before hitting the ball.",
+        "Bola ping pong yang bergerak dengan halaju yang sangat tinggi.\n\nA ping pong ball moving at very high velocity.",
+        "Raket ping pong yang mempunyai permukaan getah yang lembut.\n\nA ping pong racket that has a soft rubber surface.",
+        "Perlanggaran antara bola ping pong dengan permukaan raket yang keras.\n\nThe collision between a ping pong ball and the hard surface of a racket."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Seorang angkasawan berjisim 75 kg boleh melompat 40 cm dari permukaan Bumi. Antara pernyataan berikut, yang manakah betul jika angkasawan tersebut melompat di Bulan? I Ketinggian lompatan bertambah. II Masa ketika mendarat bertambah. III Halaju ketika mendarat bertambah. IV Pecutan bertambah.\n\nAn astronaut with a mass of 75 kg can jump 40 cm from the surface of the Earth. Which of the following statements is correct if the astronaut jumped on the Moon? I The height of jumping increases. II The time of landing increases. III The velocity during landing increases. IV Acceleration increases.",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan III\n\nII and III",
+        "II dan IV\n\nII and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Pernyataan manakah yang memerihalkan Hukum Kepler Kedua?\n\nWhich statement describes Kepler's Second Law?",
+      "choices": [
+        "Orbit bagi setiap planet adalah elips dengan Matahari berada di satu daripada fokusnya.\n\nAll planets move in elliptical orbits with the Sun at one of focus.",
+        "Kuasa dua tempoh orbit planet adalah berkadar terus dengan kuasa tiga jejari orbitnya.\n\nThe square of the orbital period of any planet is directly proportional to the cube of the radius of its orbit.",
+        "Garis yang menyambungkan planet dengan Matahari akan mencakupi luas yang sama dalam selang masa yang sama apabila planet bergerak dalam orbitnya.\n\nA line that connects a planet to the Sun sweeps out equal areas in equal times.",
+        "Daya memusat yang bertindak ke atas planet adalah berkadar songsang dengan kuasa dua jarak di antara pusat planet dengan Matahari.\n\nThe centripetal force acting on a planet is inversely proportional to the square of the distance between the center of the planet and the Sun."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Antara yang berikut, yang manakah merupakan ciri bagi sebuah satelit geopegun?\n\nWhich of the following is a characteristic of a geostationary satellite?",
+      "choices": [
+        "Tempoh orbitnya kurang daripada 24 jam.\n\nIts orbital period is less than 24 hours.",
+        "Magnitud halaju satelit geopegun sentiasa berubah-ubah.\n\nThe magnitude of the velocity of geostationary satellites is constantly changing.",
+        "Arah gerakannya adalah bertentangan dengan arah putaran Bumi.\n\nIts direction of motion is opposite to the direction of Earth's rotation.",
+        "Ia sentiasa berada di atas kedudukan geografi yang sama di permukaan Bumi.\n\nIt is always located above the same geographical position on the Earth's surface."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut yang manakah unit S.I. bagi muatan haba tentu, c?\n\nWhich of the following is the S.I. unit for specific heat capacity, c?",
+      "choices": [
+        "$\\text{J kg}^{-1}$",
+        "$\\text{J K}^{-1}$",
+        "$\\text{J kg}^{-1}\\ ^\\circ\\text{C}^{-1}$",
+        "$\\text{J kg}^{-1}\\ \\text{K}^{-1}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Antara pernyataan berikut, yang manakah menerangkan apa yang berlaku semasa sesuatu bahan sedang melebur?\n\nWhich of the following statements describes what happens when a substance is melting?",
+      "choices": [
+        "Tenaga kinetik molekul bertambah.\n\nThe kinetic energy of the molecules increases.",
+        "Tenaga haba diserap untuk memutuskan ikatan antara zarah.\n\nHeat energy is absorbed to break the bonds between particles.",
+        "Suhu bahan meningkat dengan mendadak semasa proses itu.\n\nThe temperature of the substance increases sharply during the process.",
+        "Tenaga haba dibebaskan ke persekitaran untuk merapatkan jarak antara zarah.\n\nHeat energy is released to the surroundings to bring the particles closer together."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 8 menunjukkan graf tekanan, P, melawan suhu mutlak, T, bagi suatu gas berjisim tetap pada isi padu malar. Antara pernyataan berikut, yang manakah menunjukkan hubungan yang betul?\n\nDiagram 8 shows a graph of pressure, P, against absolute temperature, T, for a fixed mass of gas at constant volume. Which of the following statements shows the correct relationship?",
+      "choices": [
+        "Tekanan berkadar terus dengan suhu mutlak.\n\nPressure is directly proportional to the absolute temperature.",
+        "Tekanan berkadar songsang dengan suhu mutlak.\n\nPressure is inversely proportional to the absolute temperature.",
+        "Tekanan bertambah secara linear dengan suhu mutlak.\n\nPressure increases linearly with the absolute temperature.",
+        "Tekanan berkadar terus dengan suhu dalam darjah Celsius.\n\nPressure is directly proportional to the temperature in degrees Celsius."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 9(a) menunjukkan sebuah sistem ayunan spring yang mengalami pengurangan amplitud secara beransur-ansur sehingga ia berhenti. Rajah 9(b) menunjukkan graf sesaran lawan masa yang mewakili gerakan sistem ayunan tersebut. Antara pernyataan berikut, yang manakah menerangkan sebab berlakunya fenomena tersebut?\n\nDiagram 9(a) shows a spring oscillation system that undergoes a gradual reduction in amplitude until it stops. Diagram 9(b) shows a graph of displacement versus time that represents the motion of the oscillating system. Which of the following statements explains the cause of this phenomenon?",
+      "choices": [
+        "Tempoh ayunan sistem bertambah mengikut masa.\n\nThe period of the system's oscillation increases over time.",
+        "Frekuensi ayunan sistem berkurang secara beransur-ansur.\n\nThe frequency of the system's oscillation decreases gradually.",
+        "Kehilangan tenaga daripada sistem ayunan sebagai haba ke persekitaran.\n\nLoss of energy from the oscillating system as heat to the surroundings.",
+        "Daya luar yang bertindak ke atas sistem adalah sama dengan frekuensi asli.\n\nThe external force acting on the system is equal to the natural frequency."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 10 menunjukkan sinar cahaya bergerak dari medium X ke medium Y. Antara berikut, pernyataan manakah yang betul?\n\nDiagram 10 shows a light ray travelling from medium X to medium Y. Which of the following statements is correct?",
+      "choices": [
+        "Ketumpatan optik medium X = ketumpatan optik medium Y.\n\nThe optical density of medium X = the optical density of medium Y.",
+        "Ketumpatan optik medium X > ketumpatan optik medium Y.\n\nThe optical density of medium X > the optical density of medium Y.",
+        "Ketumpatan optik medium X < ketumpatan optik medium Y.\n\nThe optical density of medium X < the optical density of medium Y."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 11 menunjukkan gelombang air laut yang bergerak melalui satu celah sempit pada benteng penghalang. Antara berikut fenomena gelombang utama yang ditunjukkan di R?\n\nDiagram 11 shows seawater waves moving through a narrow gap in a retaining wall. Which of the following are the main wave phenomena shown at R?",
+      "choices": [
+        "Pantulan\n\nReflection",
+        "Interferens\n\nInterference",
+        "Pembiasan\n\nRefraction",
+        "Pembelauan\n\nDiffraction"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 12 menunjukkan satu susunan radas eksperimen dwicelah Young. Panjang gelombang cahaya monokromatik ialah $4.8 \\times 10^{-7}$ m. Jarak antara dua celah ialah $5.00 \\times 10^{-4}$ m. Hitung jarak antara dua pinggir gelap?\n\nDiagram 12 shows the apparatus set-up of Young's double slit experiment. The wavelength of the monochromatic light is $4.8 \\times 10^{-7}$ m. The distance between the two slits is $5.00 \\times 10^{-4}$ m. Calculate the distance between two dark fringes?",
+      "choices": [
+        "$2.94 \\times 10^{-3}$ m",
+        "$3.36 \\times 10^{-3}$ m",
+        "$6.86 \\times 10^{-3}$ m",
+        "$8.40 \\times 10^{-3}$ m"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 13 menunjukkan satu sinar cahaya merambat melalui gentian optik yang terdiri daripada teras dalam dan salutan luar. Antara kombinasi indeks biasan bagi teras dalam, ni dan salutan luar, no berikut, yang manakah membolehkan isyarat cahaya dipantulkan dengan paling cekap sepanjang gentian tersebut?\n\nDiagram 13 shows a light ray propagating through an optical fibre consisting of an inner core and an outer cladding. Which of the following combinations of refractive index for the inner core, ni and outer cladding, no allows the light signal to be reflected most efficiently along the fibre?",
+      "choices": [
+        "| Indeks biasan teras dalam (ni)<br><br>Refractive index for the inner core (ni) | Indeks biasan salutan luar (no)<br><br>Refractive index for outer cladding (no) |\n| --- | --- |\n| 1.33 | 1.33 |",
+        "| Indeks biasan teras dalam (ni)<br><br>Refractive index for the inner core (ni) | Indeks biasan salutan luar (no)<br><br>Refractive index for outer cladding (no) |\n| --- | --- |\n| 1.45 | 1.55 |",
+        "| Indeks biasan teras dalam (ni)<br><br>Refractive index for the inner core (ni) | Indeks biasan salutan luar (no)<br><br>Refractive index for outer cladding (no) |\n| --- | --- |\n| 1.72 | 1.48 |"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Apakah yang berlaku kepada sinar cahaya apabila ia melalui pusat optik suatu kanta nipis?\n\nWhat happens to a ray of light when it passes through the optical center of a thin lens?",
+      "choices": [
+        "Sinar cahaya akan dipantulkan semula.\n\nThe light rays will be reflected back.",
+        "Sinar cahaya akan bergerak lurus tanpa terbias.\n\nLight rays will travel straight without being refracted.",
+        "Sinar cahaya akan terbias menjauhi paksi utama.\n\nThe light rays will be refracted away from the principal axis.",
+        "Sinar cahaya akan terbias selari dengan paksi utama.\n\nThe light rays will be refracted parallel to the principal axis."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, yang manakah pengubahsuaian pada kanta mata yang dapat meningkatkan pembesaran linear sebuah teleskop?\n\nWhich of the following is a modification to the eyepiece that can increase the linear magnification of a telescope?",
+      "choices": [
+        "Mengurangkan jarak di antara dua kanta.\n\nReduce the distance between the two lenses.",
+        "Menggunakan kanta objek yang lebih nipis.\n\nUsing a thinner objective lens.",
+        "Menggunakan kanta mata dengan panjang fokus yang lebih besar.\n\nUsing an eyepiece with a longer focal length.",
+        "Menggunakan kanta mata dengan panjang fokus yang lebih pendek.\n\nUse an eyepiece with a shorter focal length."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 14 menunjukkan sebuah objek berjisim m, berada dalam keadaan pegun di atas satah condong yang licin pada sudut θ dengan ufuk. Apakah yang akan berlaku kepada daya, F yang menarik objek ke bawah satah itu jika kecondongan satah itu dikurangkan?\n\nDiagram 14 shows an object of mass, m, is at rest on a smooth inclined plane at an angle θ with the horizontal. What will happen to the force, F pulling an object down a plane if the inclination of the plane is reduced?",
+      "choices": [
+        "Daya akan menjadi sifar kerana tiada geseran.\n\nThe force will be zero because there is no friction.",
+        "Daya akan bertambah kerana graviti lebih kuat.\n\nThe force will increase because gravity is stronger.",
+        "Daya kekal sama kerana jisim objek tidak berubah.\n\nThe force remains the same because the mass of the object does not change.",
+        "Daya akan berkurang kerana komponen mg sin θ mengecil.\n\nThe force will decrease because the mg sin θ component decreases."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 15 menunjukkan sebuah lampu tergantung pegun pada siling dengan tali. Apakah yang akan berlaku pada tegangan tali jika lampu yang lebih ringan digunakan?\n\nDiagram 15 shows a lamp hangs stationary from the ceiling by a rope. What will happen to the tension of the string if a lighter lamp is used?",
+      "choices": [
+        "Tegangan tali sifar.\n\nThe tension of string is zero.",
+        "Tegangan tali bertambah.\n\nThe tension of string increases.",
+        "Tegangan tali berkurang.\n\nThe tension of string decreases.",
+        "Tegangan tali tidak berubah.\n\nThe tension of string does not changed."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Jadual 1 di bawah menunjukkan nilai pemalar spring bagi tiga jenis spring yang berbeza (X: 2.0 $\\text{N cm}^{-1}$, Y: 5.0 $\\text{N cm}^{-1}$, Z: 10.0 $\\text{N cm}^{-1}$). Spring manakah yang akan mengalami pemanjangan yang paling besar apabila beban 20 N dikenakan?\n\nTable 1 below shows the spring constant values for three different types of springs (X: 2.0 $\\text{N cm}^{-1}$, Y: 5.0 $\\text{N cm}^{-1}$, Z: 10.0 $\\text{N cm}^{-1}$). Which spring will experience the greatest extension when a load of 20 N is applied?",
+      "choices": [
+        "Spring Z",
+        "Spring X",
+        "Spring Y",
+        "Semua spring mengalami pemanjangan yang sama.\n\nAll springs experience the same extension."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 16 menunjukkan gelembung udara yang dilepaskan oleh seekor ikan di dalam kolam. Gelembung udara berada pada kedalaman 20 m. Jika tekanan atmosfera adalah 10 m air, berapakah nisbah isipadu gelembung udara di permukaan tasik berbanding isipadu di dasar tasik?\n\nDiagram 16 shows air bubbles released by a fish in a pond. The air bubbles are at a depth of 20 m. If the atmospheric pressure is 10 m of water, what is the ratio of the volume of air bubbles on the surface of the lake to the volume at the bottom of the lake?",
+      "choices": [
+        "1 : 3",
+        "2 : 1",
+        "3 : 1",
+        "1 : 2"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 17 menunjukkan sebuah lori yang menggunakan sistem hidraulik untuk menurunkan pasir di kawasan pembinaan. Apakah prinsip Fizik yang terlibat?\n\nDiagram 17 shows a lorry that uses a hydraulic system to unload sand at a construction site. What are the principles of physics involved?",
+      "choices": [
+        "Prinsip Pascal\n\nPascal's principle",
+        "Prinsip Bernoulli\n\nBernoulli's principle",
+        "Prinsip Archimedes\n\nArchimedes principle",
+        "Prinsip Keabadian Momentum\n\nPrinciple of Conservation of Momentum"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Satu bongkah kayu terapung di dalam sebuah bekas yang berisi air. Jika bekas tersebut dibawa ke Bulan di mana tarikan graviti adalah $\\frac{1}{6}$ daripada Bumi, apakah yang akan berlaku kepada bahagian bongkah yang tenggelam di bawah permukaan air?\n\nA block of wood floats in a container filled with water. If the container is taken to the Moon where the gravitational pulls $\\frac{1}{6}$ times that of Earth, what will happen to the part of the block that is submerged below the surface of the water?",
+      "choices": [
+        "Bahagian yang tenggelam bertambah.\n\nThe submerged portion increases.",
+        "Bahagian yang tenggelam $\\frac{1}{6}$ daripada di Bumi.\n\nThe submerged part is $\\frac{1}{6}$ of that on Earth.",
+        "Bahagian yang tenggelam tidak berubah.\n\nThe submerged portion does not change.",
+        "Bongkah akan tenggelam sepenuhnya ke dasar bekas.\n\nThe block will sink completely to the bottom of the container."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 18 menunjukkan aliran udara yang melalui sebuah tiub Venturi. Pada Rajah 18, manakah kedudukan yang mempunyai tekanan udara yang paling rendah?\n\nDiagram 18 shows the flow of air through a Venturi tube. In Diagram 18, which position has the lowest air pressure?",
+      "choices": [
+        "Kedudukan A\n\nPosition A",
+        "Kedudukan B\n\nPosition B",
+        "Kedudukan C\n\nPosition C"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 19 di bawah menunjukkan graf beza keupayaan, V, melawan arus, I, bagi dua konduktor yang berbeza, P dan Q. Berdasarkan graf tersebut, pernyataan manakah yang menunjukkan perbandingan yang tepat mengenai sifat fizikal dan bahan konduktor tersebut?\n\nDiagram 19 below shows a graph of potential difference, V, against current, I, for two different conductors, P and Q. Based on the graph, which statement shows the correct comparison of the physical properties and materials of the conductor?",
+      "choices": [
+        "Kerintangan P lebih tinggi daripada Q jika kedua-duanya mempunyai panjang dan luas keratan rentas yang sama.\n\nThe resistivity of P is higher than that of Q if both have the same length and cross-sectional area.",
+        "Luas keratan rentas konduktor P adalah lebih besar daripada Q jika jenis bahan dan panjang kedua-duanya adalah sama.\n\nThe cross-sectional area of conductor P is larger than Q if the type of material and the length of both are the same.",
+        "Konduktor P mempunyai rintangan yang lebih rendah kerana ia membenarkan arus yang lebih besar mengalir melaluinya pada beza keupayaan yang tetap.\n\nConductor P has a lower resistance because it allows a larger current to flow through it at a constant potential difference.",
+        "Konduktor P adalah lebih pendek daripada konduktor Q sekiranya kedua-duanya diperbuat daripada bahan yang sama dengan luas keratan rentas yang serupa.\n\nConductor P is shorter than conductor Q if both are made of the same material with similar cross-sectional area."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 20 menunjukkan label yang ada pada dua lampu berpendaflour yang berbeza. Antara berikut, pernyataan manakah yang betul?\n\nDiagram 20 shows the labels on two different fluorescent lamps. Which of the following statement is correct?",
+      "choices": [
+        "Rintangan tiub panjang lebih tinggi.\n\nLong tube resistance is higher.",
+        "Arus melalui tiub panjang lebih tinggi.\n\nThe current through the long tube is higher.",
+        "Tenaga terhasil tiub panjang lebih rendah.\n\nLong tube produces lower energy.",
+        "Keamatan cahaya tiub panjang lebih rendah.\n\nThe light intensity of long tubes is lower."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Antara peralatan berikut, peralatan manakah yang memerlukan medan lastik untuk berfungsi?\n\nWhich the following appliances require a catapult field to function?",
+      "choices": [
+        "Mikrofon\n\nMicrophone",
+        "Gitar elektrik\n\nElectric guitar",
+        "Kipas elektrik\n\nElectric fan",
+        "Dapur aruhan\n\nInduction cooker"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 21 menunjukkan aruhan elektromagnet terhasil apabila terdapat gerakan relatif bar magnet berhampiran konduktor gegelung. Antara berikut, yang manakah melengkapkan rajah di atas?\n\nDiagram 21 shows the electromagnetic induction produced when there is relative motion of a magnetic bar near a coil conductor. Which of the following completes the diagram above?",
+      "choices": [
+        "Pilihan A\n\nOption A",
+        "Pilihan B\n\nOption B",
+        "Pilihan C\n\nOption C",
+        "Pilihan D\n\nOption D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      },
+      "optionFigure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q33-options.webp"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 22 menunjukkan sebuah transformer injak turun. Berapakah bilangan lilitan gegelung primer jika bilangan lilitan gegelung sekunder ialah 40?\n\nDiagram 22 shows a step-down transformer. What is the number of turns in the primary coil if the number of turns in the secondary coil is 40?",
+      "choices": [
+        "72",
+        "80",
+        "720",
+        "800"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 23 menunjukkan sambungan diod dalam litar ringkas dan mentol tidak menyala. Antara berikut, pernyataan manakah menerangkan situasi di atas?\n\nDiagram 23 shows the connection of a diode in a simple circuit and the bulb does not light up. Which of the following statements best describes the situation above?",
+      "choices": [
+        "Litar pincang depan\n\nForward bias circuit",
+        "Lapisan susutan menipis\n\nDepletion layer narrower",
+        "Voltan simpang meningkat\n\nJunction voltage increase",
+        "Rintangan diod terlalu kecil\n\nDiode resistance is too small"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 24 menunjukkan sebuah litar transistor yang mengandungi perintang peka cahaya (PPC). Mentol akan menyala jika voltan minimum 5V melalui PPC. Berapakah nilai rintangan pada PPC semasa mentol menyala?\n\nDiagram 24 shows a transistor circuit containing a light dependent resistor (LDR). The bulb will light up if a minimum voltage of 5V is applied across the LDR. What is the resistance value at the LDR when the bulb is on?",
+      "choices": [
+        "2 kΩ",
+        "10 kΩ",
+        "30 kΩ",
+        "50 kΩ"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Satu bahan radioaktif mempunyai keaktifan awal 200 $\\text{s}^{-1}$. Berapakah keaktifannya selepas 40 hari, jika separuh hayat bagi bahan tersebut ialah 8 hari?\n\nA radioactive material has an initial activity of 200 $\\text{s}^{-1}$. What is its activity after 40 days, if the half-life of the substance is 8 days?",
+      "choices": [
+        "6.25 $\\text{s}^{-1}$",
+        "12.5 $\\text{s}^{-1}$",
+        "40.0 $\\text{s}^{-1}$",
+        "50.0 $\\text{s}^{-1}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 25 menunjukkan rod boron di dalam sebuah reaktor nuklear. Apakah fungsi rod boron?\n\nDiagram 25 shows a boron rod in a nuclear reactor. What is the function of boron rod?",
+      "choices": [
+        "Menyerap tenaga haba\n\nAbsorb heat energy",
+        "Memperlahankan neutron\n\nSlows down neutrons",
+        "Menyerap neutron berlebihan\n\nAbsorbs excess neutrons",
+        "Menghasilkan tenaga nuclear\n\nProducing nuclear energy"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Satu cahaya hijau mempunyai panjang gelombang 540 nm. Berapakah tenaga foton yang ada dalam cahaya tersebut? [Pemalar Planck, h = $6.63 \\times 10^{-34}$ J s] [Laju cahaya dalam vakum, c = $3.0 \\times 10^{8}$ $\\text{m}\\ \\text{s}^{-1}$]\n\nA green light has a wavelength of 540 nm. How much energy is in the photon of the light? [Planck's constant, h = $6.63 \\times 10^{-34}$ J s] [Speed of light in vacuum, c = $3.0 \\times 10^{8}$ $\\text{m}\\ \\text{s}^{-1}$]",
+      "choices": [
+        "$1.28 \\times 10^{-17}$ J",
+        "$3.68 \\times 10^{-19}$ J",
+        "$3.58 \\times 10^{-50}$ J",
+        "$1.19 \\times 10^{-58}$ J"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 26 menunjukkan kesan fotoelektron terhasil apabila suatu cahaya terkena pada logam cesium. Apakah yang akan berlaku jika panjang gelombang cahaya yang lebih rendah digunakan?\n\nDiagram 26 shows the photoelectric effect produced when light strikes caesium metal. What would happen if a lower wavelength of light was used?",
+      "choices": [
+        "Tiada elektron yang terhasil.\n\nNo electrons are produced.",
+        "Keamatan cahaya bertambah.\n\nThe light intensity increases.",
+        "Tenaga kinetik elektron bertambah.\n\nThe kinetic energy of the electron increases.",
+        "Bilangan elektron yang terhasil meningkat.\n\nThe number of electrons produced increases."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-terengganu-mpp3-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

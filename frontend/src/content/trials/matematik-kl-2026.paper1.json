@@ -1,0 +1,446 @@
+{
+  "id": "matematik-kl-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Diberi $8^{2k-3} \\times 8^{4} = 8^{3}$, cari nilai $k$.\n\nGiven $8^{2k-3} \\times 8^{4} = 8^{3}$, find the value of $k$.",
+      "choices": [
+        "$\\frac{15}{8}$",
+        "$\\frac{15}{2}$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Ungkapkan $3 \\times 7^{4} + 2 \\times 7^{2} + 6$ kepada nombor dalam asas tujuh.\n\nExpress $3 \\times 7^{4} + 2 \\times 7^{2} + 6$ to a number in base seven.",
+      "choices": [
+        "$326_7$",
+        "$3026_7$",
+        "$3206_7$",
+        "$30206_7$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Antara berikut, yang manakah bukan insurans am?\n\nWhich of the following is not general insurance?",
+      "choices": [
+        "Insurans motor / Motor insurance",
+        "Insurans kemalangan diri / Personal-accident insurance",
+        "Insurans perubatan dan kesihatan / Medical and health insurance",
+        "Insurans hayat / Life insurance"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "$1431_{9} - 582_{9} =$",
+      "choices": [
+        "$717_{9}$",
+        "$738_{9}$",
+        "$847_{9}$",
+        "$878_{9}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan proses pengurusan kewangan.\nDiagram 1 shows the financial management process.\n\n- Menetapkan matlamat kewangan / Setting financial goals\n- Menilai kedudukan kewangan / Evaluating financial status\n- Mewujudkan pelan kewangan / Creating financial plan\n- Melaksanakan pelan kewangan / Carrying out financial plan\n- **Y**\n\nNamakan proses Y.\nName the process of Y.",
+      "choices": [
+        "Menamatkan pelan kewangan / Terminating the financial plan",
+        "Melengkapkan pelan kewangan / Completing financial plan",
+        "Mengkaji semula dan menyemak kemajuan / Reviewing and revising the progress",
+        "Menyediakan pelan kewangan yang baharu / Preparing a new plan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan empat sebutan pertama bagi suatu jujukan nombor.\nDiagram 2 shows the first four terms of a number sequence.\n\n$$-2, 1, 4, 7, \\dots$$\n\nNyatakan pola bagi jujukan itu menggunakan ungkapan algebra.\nState the pattern of the sequence using an algebraic expression.",
+      "choices": [
+        "$-2 + 3n$, $n = 1, 2, 3, 4, \\dots$",
+        "$-2n + 3$, $n = 1, 2, 3, 4, \\dots$",
+        "$3n - 5$, $n = 1, 2, 3, 4, \\dots$",
+        "$3n + 5$, $n = 1, 2, 3, 4, \\dots$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "40 logam berbentuk kubus dileburkan untuk membentuk 20 logam sfera yang serupa. Diberi bahawa panjang sisi sebuah kubus itu ialah $80\\text{ cm}$. Cari isi padu, dalam $\\text{cm}^{3}$, untuk satu logam sfera.\n\n40 metal cubes are melted to form 20 identical metal spheres. It is given that the length of a cube is $80\\text{ cm}$. Find the volume, in $\\text{cm}^{3}$, of one metal sphere.",
+      "choices": [
+        "$1.024 \\times 10^{-6}$",
+        "$1.6 \\times 10^{-2}$",
+        "$1.6 \\times 10^{2}$",
+        "$1.024 \\times 10^{6}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Tentukan bilangan segi tiga sama sisi yang diperlukan untuk membentuk satu heksagon sekata.\n\nDetermine the number of equilateral triangles that is needed to form a regular hexagon.",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Ungkapkan $\\frac{2}{m - 3n} - \\frac{m + 3n}{m^{2} - 9n^{2}}$ sebagai pecahan tunggal dalam bentuk termudah.\n\nExpress $\\frac{2}{m - 3n} - \\frac{m + 3n}{m^{2} - 9n^{2}}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\frac{1}{m - 3n}$",
+        "$\\frac{1}{m + 3n}$",
+        "$\\frac{m + 15n}{m^{2} + 9n^{2}}$",
+        "$\\frac{m - 15n}{m^{2} - 9n^{2}}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Kembangkan / Expand:\n\n$$-5y(x - y)$$",
+      "choices": [
+        "$-5xy - y^{2}$",
+        "$-5xy + y^{2}$",
+        "$-5xy - 5y^{2}$",
+        "$-5xy + 5y^{2}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Diberi bahawa $rs - s^{2} = r - 5$. Ungkapkan $r$ dalam sebutan $s$.\n\nIt is given that $rs - s^{2} = r - 5$. Express $r$ in terms of $s$.",
+      "choices": [
+        "$r = s - 5$",
+        "$r = s + 5$",
+        "$r = \\frac{s^{2} - 5}{s - 1}$",
+        "$r = \\frac{s^{2} - 5}{s + 1}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "RM 640 dikongsi antara Yusuf, Yumna dan Haris dalam nisbah $8 : m : 3$. Jika bahagian Yusuf adalah RM 400, hitung wang yang diterima oleh Yumna.\n\nRM 640 is shared between Yusuf, Yumna and Haris in the ratio $8 : m : 3$. If Yusuf's share is RM 400, calculate the money received by Yumna.",
+      "choices": [
+        "90",
+        "150",
+        "240",
+        "400"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Hitung isi padu sebuah sfera dengan jejari $3\\text{ cm}$ dalam sebutan $\\pi$.\n\nCalculate the volume of a sphere with a radius of $3\\text{ cm}$ in terms of $\\pi$.",
+      "choices": [
+        "$9\\pi$",
+        "$12\\pi$",
+        "$27\\pi$",
+        "$36\\pi$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Rahman membeli sebuah kereta berharga RM 33 700 secara kredit. Dia membayar wang pendahuluan sebanyak 20% dan bakinya dibayar secara ansuran selama 5 tahun. Kadar faedah tetap yang dikenakan oleh bank ialah 4.3% setahun. Kira bayaran bulanan yang perlu dibayar.\n\nRahman bought a car for RM 33 700 on credit. He paid 20% of the down payment and the balance is payable by installments over 5 years. The flat interest rate imposed by the bank is 4.3% per annum. Calculate the monthly payment paid.",
+      "choices": [
+        "RM 468.65",
+        "RM 545.94",
+        "RM 585.82",
+        "RM 658.27"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 3 menunjukkan sebuah graf $y = -x^{2} + 25$ yang dilukis pada suatu satah Cartes dengan keadaan $h$ (pintasan-$x$ negatif) dan $k$ (pintasan-$y$) adalah pemalar.\n\nDiagram 3 shows a graph of $y = -x^{2} + 25$ drawn on a Cartesian plane such that $h$ (negative $x$-intercept) and $k$ ($y$-intercept) are constants.\n\nTentukan nilai $h$ dan nilai $k$.\nDetermine the value of $h$ and of $k$.",
+      "choices": [
+        "$h = -5$, $k = -25$",
+        "$h = -5$, $k = 25$",
+        "$h = 5$, $k = 25$",
+        "$h = 5$, $k = -25$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 4 menunjukkan graf fungsi bagi $f(x) = 2(x + 2)(x - 2)$ dan titik $(p, 10)$ berada pada graf fungsi $f(x)$ dengan $p > 0$.\n\nDiagram 4 shows a graph of function $f(x) = 2(x + 2)(x - 2)$ and point $(p, 10)$ lies on the graph of function $f(x)$ with $p > 0$.\n\nCari nilai $p$.\nFind the value of $p$.",
+      "choices": [
+        "1",
+        "3",
+        "4",
+        "9"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Titik $P$ berada dalam rantau yang memuaskan sistem ketaksamaan linear $x > 0$, $y > 0$ dan $y > 12 - 2x$. Antara berikut yang manakah titik $P$?\n\nPoint $P$ lies within the region that satisfies the systems of linear inequalities $x > 0$, $y > 0$ and $y > 12 - 2x$. Which of the following is point $P$?",
+      "choices": [
+        "$(2, 4)$",
+        "$(3, 4)$",
+        "$(4, 4)$",
+        "$(5, 4)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Zara memperuntukkan RM 146 bagi membeli beberapa buah buku latihan, $x$, dan set alat tulis, $y$, dari sebuah kedai buku. Diberi bahawa harga satu buku latihan dan satu set alat tulis masing-masing ialah RM 18 dan RM 23.\n\nZara allocates RM 146 to buy a few exercise books, $x$, and a few stationery sets, $y$, from a book shop. It is given that the price of a book and a stationery set are RM 18 and RM 23 respectively.\n\nAntara ketaksamaan berikut, yang manakah mewakili situasi tersebut?\nWhich of the following inequalities represents the situation?",
+      "choices": [
+        "$18x + 23y < 146$",
+        "$18x + 23y > 146$",
+        "$18x + 23y \\le 146$",
+        "$18x + 23y \\ge 146$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Rantau berlorek dalam Rajah 5 terletak di atas garis padu $2y = 3x + 7$ dan memuaskan suatu ketaksamaan linear.\n\nThe shaded region in Diagram 5 lies above the solid line $2y = 3x + 7$ and satisfies a linear inequality.\n\nTentukan ketaksamaan yang mewakili kawasan berlorek.\nDetermine the inequality that represents the shaded region.",
+      "choices": [
+        "$2y < 3x + 7$",
+        "$2y \\le 3x + 7$",
+        "$2y > 3x + 7$",
+        "$2y \\ge 3x + 7$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 6 menunjukkan graf jarak-masa bagi sebuah kereta mainan yang bergerak dari $(0, 3)$ ke $(20, 15)$, kekal pada $15\\text{ m}$ hingga $t = 70\\text{ s}$, dan kembali ke $(90, 0)$.\n\nDiagram 6 shows the distance-time graph of a toy car moving from $(0, 3)$ to $(20, 15)$, staying at $15\\text{ m}$ until $t = 70\\text{ s}$, and returning to $(90, 0)$.\n\nHitung kadar perubahan jarak, dalam $\\text{m/s}$, bagi 20 saat pertama.\nCalculate the rate of change of distance, in $\\text{m/s}$, in the first 20 seconds.",
+      "choices": [
+        "$-0.75$",
+        "$0.75$",
+        "$0.6$",
+        "$-0.6$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 7 menunjukkan graf laju-masa bagi pergerakan suatu zarah dalam tempoh masa 10 saat: memecut seragam dari $(0, 0)$ ke $(3, u)$, bergerak pada laju seragam $u$ dari $t = 3\\text{ s}$ ke $t = 8\\text{ s}$, dan memecut ke $(10, 15)$.\n\nDiagram 7 shows a speed-time graph for the movement of a particle for a period of 10 seconds: accelerating uniformly from $(0, 0)$ to $(3, u)$, moving at constant speed $u$ from $t = 3\\text{ s}$ to $t = 8\\text{ s}$, and accelerating to $(10, 15)$.\n\nDiberi jarak yang dilalui dalam tempoh 8 saat pertama ialah $55\\text{ m}$, cari nilai $u$.\nGiven the distance travelled in the first 8 seconds is $55\\text{ m}$, find the value of $u$.",
+      "choices": [
+        "$4.23$",
+        "$6.88$",
+        "$8.46$",
+        "$13.75$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Jadual 8 menunjukkan nilai-nilai bagi pemboleh ubah $x$ dan $y$.\nTable 8 shows some values of the variables $x$ and $y$.\n\n| $x$ | $4$ | $m$ |\n| --- | --- | --- |\n| $y$ | $8$ | $27$ |\n\nDiberi $y$ berubah secara langsung dengan kuasa tiga $x$, cari nilai $m$.\nGiven that $y$ varies directly with the cube of $x$, find the value of $m$.",
+      "choices": [
+        "$1.75$",
+        "$6$",
+        "$13.5$",
+        "$216$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Diberi bahawa $p$ berubah secara songsang dengan $q$ dan $p = 3$ apabila $q = 6$. Cari nilai $q$ apabila $p = 7$.\n\nIt is given that $p$ varies inversely as $q$ and $p = 3$ when $q = 6$. Find the value of $q$ when $p = 7$.",
+      "choices": [
+        "$\\frac{1}{7}$",
+        "$\\frac{7}{18}$",
+        "$\\frac{7}{2}$",
+        "$\\frac{18}{7}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 24,
+      "stem": "Peratusan ko-insurans $70/30$ bermaksud\n\nPercentage $70/30$ of co-insurance means",
+      "choices": [
+        "Pemegang polisi menanggung 70% daripada kos kerugian. / The policyholder bears 70% of the cost of the loss.",
+        "Pemegang polisi perlu membayar 30% daripada bayaran premium. / The policyholder has to pay 30% of the premium payment.",
+        "Pemegang polisi menanggung 30% daripada bayaran kos kerugian. / The policyholder bears 30% of the cost of loss payment.",
+        "Pemegang polisi akan menerima 70% daripada kos kerugian. / The policyholder will receive 70% of the cost of the loss."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, yang manakah merupakan matriks identiti, $I$, dengan peringkat $2 \\times 2$?\n\nWhich of the following is an identity matrix, $I$, with order $2 \\times 2$?",
+      "choices": [
+        "$\\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 1 & 1 \\\\ 1 & 1 \\end{bmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Hitung penentu matriks $M = \\begin{bmatrix} 4 & -2 \\\\ 3 & 2 \\end{bmatrix}$.\n\nCalculate the determinant of matrix $M = \\begin{bmatrix} 4 & -2 \\\\ 3 & 2 \\end{bmatrix}$.",
+      "choices": [
+        "2",
+        "7",
+        "8",
+        "14"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Pendapatan tahunan Hasya pada tahun 2025 ialah RM 110 200. Dia menderma RM 680 kepada sebuah badan kebajikan yang diiktiraf oleh kerajaan dan membayar zakat berjumlah RM 410 pada tahun tersebut. Jadual 9 menunjukkan pelepasan cukai yang dituntut oleh Hasya.\n\nHasya's annual income in 2025 was RM 110 200. She donated RM 680 to a government-recognised charitable organisation and paid zakat amounting to RM 410 during that year. Table 9 shows the tax reliefs claimed by Hasya.\n\n| Perkara / Item | Amaun (RM) / Amount (RM) |\n| --- | --- |\n| Individu / Individual | 9 000 |\n| Skim Simpanan Pendidikan Nasional (had RM 8 000) / National Education Savings Scheme (limited to RM 8 000) | 6 000 |\n| Insurans hayat dan KWSP (had RM 7 000) / Life insurance and EPF (limited to RM 7 000) | 5 500 |\n| Gaya hidup (had RM 2 500) / Lifestyle (limited to RM 2 500) | 1 200 |\n\nHitung pendapatan bercukai Hasya.\nCalculate Hasya's chargeable income.",
+      "choices": [
+        "RM 82 610",
+        "RM 83 020",
+        "RM 87 410",
+        "RM 87 820"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Sebuah bot bergerak dari jeti ke utara sejauh $9\\text{ km}$ dan kemudian membelok ke arah timur sejauh $12\\text{ km}$. Hitung jarak terpendek, dalam $\\text{km}$, bot itu dari jeti.\n\nA boat travels from a jetty towards the north for $9\\text{ km}$ and then turns towards the east for $12\\text{ km}$. Calculate the shortest distance, in $\\text{km}$, of the boat from the jetty.",
+      "choices": [
+        "$7.5$",
+        "$10.5$",
+        "$15$",
+        "$21$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Sebuah kotak mengandungi 10 biji guli biru, 7 biji guli kuning dan 6 biji guli putih. Sebiji guli diambil secara rawak daripada kotak tersebut. Cari kebarangkalian memilih sebiji guli yang bukan berwarna biru.\n\nA box contains 10 blue marbles, 7 yellow marbles and 6 white marbles. A marble is chosen at random from the box. Find the probability of choosing a marble that is not blue.",
+      "choices": [
+        "$\\frac{6}{23}$",
+        "$\\frac{7}{23}$",
+        "$\\frac{13}{23}$",
+        "$\\frac{17}{23}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 10 menunjukkan objek $G$ (tinggi menegak 6 unit) dan lukisan berskala $H$ (tinggi menegak 3 unit) yang dilukis pada grid segi empat sama.\n\nDiagram 10 shows object $G$ (vertical height 6 units) and a scale drawing $H$ (vertical height 3 units) drawn on a square grid.\n\nNyatakan skala yang digunakan.\nState the scale used.",
+      "choices": [
+        "$1 : 2$",
+        "$1 : 0.5$",
+        "$1 : 2.5$",
+        "$2 : 1$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 11 menunjukkan sisi empat $G$ ialah imej bagi sisi empat $H$ di bawah suatu pembesaran. Luas $H$ ialah $30\\text{ cm}^{2}$ dan faktor skala, $k = 2$.\n\nDiagram 11 shows quadrilateral $G$ is the image of quadrilateral $H$ under an enlargement. The area of $H$ is $30\\text{ cm}^{2}$ and the scale factor, $k = 2$.\n\nHitung luas, dalam $\\text{cm}^{2}$, bagi imej foto tersebut.\nCalculate the area, in $\\text{cm}^{2}$, of the image of the photo.",
+      "choices": [
+        "$7.5$",
+        "$15$",
+        "$60$",
+        "$120$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Antara pernyataan berikut, yang manakah salah tentang percukaian?\n\nWhich of the following statements is wrong about taxation?",
+      "choices": [
+        "Satu proses memungut hasil daripada individu atau syarikat. / A process of collecting revenue from individuals or companies.",
+        "Semua cukai yang dipungut adalah berdasarkan pada akta kerajaan. / All taxes are collected based on the government acts.",
+        "Percukaian ialah satu sumber pendapatan utama bagi kerajaan. / Taxation is a main source of government revenue.",
+        "Hanya individu dengan pendapatan sangat tinggi dikehendaki membayar cukai pendapatan. / Individuals with high income only need to pay income tax."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 12 menunjukkan sebuah bulatan dengan sisi empat kitaran $PQRS$, $SQ$ ialah perentas, $SP = PQ$ dan $\\angle PSQ = 40^{\\circ}$.\n\nDiagram 12 shows a circle with cyclic quadrilateral $PQRS$, $SQ$ is a chord, $SP = PQ$ and $\\angle PSQ = 40^{\\circ}$.\n\nCari nilai $x$ ($\\angle QRS$).\nFind the value of $x$ ($\\angle QRS$).",
+      "choices": [
+        "$40^{\\circ}$",
+        "$80^{\\circ}$",
+        "$100^{\\circ}$",
+        "$140^{\\circ}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 13 menunjukkan satu bulatan unit dengan sudut $\\theta$ berakhir pada titik $(0.8660, -0.5)$.\n\nDiagram 13 shows a unit circle and angle $\\theta$ terminating at $(0.8660, -0.5)$.\n\nCari nilai $\\text{kos } \\theta$.\nFind the value of $\\cos \\theta$.",
+      "choices": [
+        "$-0.5$",
+        "$0.5$",
+        "$0.8660$",
+        "$-0.8660$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Diberi / Given:\n\n- Set semesta / Universal set, $\\xi = P \\cup Q \\cup R$\n- Set $P = \\{h, i, j, k, l\\}$\n- Set $Q = \\{j, k, l, m\\}$\n- Set $R = \\{k, l, m, n\\}$\n\nSenaraikan semua unsur bagi $P' \\cap R$.\nList all the elements of $P' \\cap R$.",
+      "choices": [
+        "$\\{m, n\\}$",
+        "$\\{k, l\\}$",
+        "$\\{k, l, m, n\\}$",
+        "$\\{h, i, j, k, l, m, n\\}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Jadual 14 menunjukkan maklumat bagi markah Matematik dua kumpulan murid.\nTable 14 shows the information of Mathematics marks for two groups of pupils.\n\n| Kumpulan / Group | Bilangan murid / Number of students | $\\overline{x}$ |\n| --- | --- | --- |\n| $P$ | 19 | 50 |\n| $Q$ | 11 | 55 |\n\nSemua murid dari kumpulan $P$ dan kumpulan $Q$ akan digabungkan, hitung min markah yang baru.\nAll students in group $P$ and group $Q$ are combined, calculate the new mean marks.",
+      "choices": [
+        "$51.83$",
+        "$52.50$",
+        "$52.75$",
+        "$53.17$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 15 menunjukkan satu graf yang mempunyai 4 bucu, 1 gelung, dan berbilang tepi (7 tepi kesemuanya).\n\nDiagram 15 shows a graph with 4 vertices, 1 loop, and multiple edges (7 edges in total).\n\nTentukan bilangan tepi dan jumlah darjah bagi graf tersebut.\nDetermine the number of edges and sum of degree of the graph.",
+      "choices": [
+        "Bilangan tepi: 6, Jumlah darjah: 11",
+        "Bilangan tepi: 6, Jumlah darjah: 12",
+        "Bilangan tepi: 7, Jumlah darjah: 13",
+        "Bilangan tepi: 7, Jumlah darjah: 14"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Jadual 16 menunjukkan bilangan ahli pasukan tenis SMK Jaya.\nTable 16 shows the number of SMK Jaya's tennis team members.\n\n| Kategori / Category | Bilangan ahli perempuan / Number of female members |\n| --- | --- |\n| Bawah 15 tahun / Under 15 | 8 |\n| Bawah 18 tahun / Under 18 | $x$ |\n\nDua orang ahli dipilih secara rawak seorang demi seorang dari ahli perempuan dan kebarangkalian kedua-dua ahli bawah 18 tahun dipilih ialah $\\frac{5}{17}$. Hitung jumlah ahli bagi pasukan tenis sekolah itu.\n\nTwo members are selected at random one by one from the female members and the probability that both members who are under 18 are chosen is $\\frac{5}{17}$. Calculate the total number of tennis team members of the school.",
+      "choices": [
+        "10",
+        "11",
+        "18",
+        "19"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Sempadan bawah dan sempadan atas bagi suatu selang kelas masing-masing ialah $33.55$ dan $35.55$. Nyatakan selang kelas bagi data tersebut.\n\nThe lower boundary and the upper boundary of a class interval are $33.55$ and $35.55$ respectively. State the class interval of the data.",
+      "choices": [
+        "$33.50 - 35.60$",
+        "$33.55 - 35.55$",
+        "$33.60 - 35.50$",
+        "$33.65 - 35.65$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 17 ialah satu ogif yang menunjukkan skor murid aliran sains dalam satu kuiz (jumlah kekerapan 80; kekerapan kelas: $39.5\\text{–}49.5$: 5, $49.5\\text{–}59.5$: 10, $59.5\\text{–}69.5$: 20, $69.5\\text{–}79.5$: 30, $79.5\\text{–}89.5$: 15).\n\nDiagram 17 is an ogive that shows the scores of science stream students in a quiz (total frequency 80; class frequencies: $39.5\\text{–}49.5$: 5, $49.5\\text{–}59.5$: 10, $59.5\\text{–}69.5$: 20, $69.5\\text{–}79.5$: 30, $79.5\\text{–}89.5$: 15).\n\nAntara berikut, histogram manakah yang mewakili ogif tersebut?\nWhich of the following histograms represents the ogive?",
+      "choices": [
+        "Histogram berpaksi mencancang Kekerapan / Frequency dengan tinggi bar 5, 10, 20, 30, 15",
+        "Histogram berpaksi mencancang Kekerapan longgokan / Cumulative frequency dengan tinggi bar 5, 10, 20, 30, 15",
+        "Histogram berpaksi mencancang Kekerapan / Frequency dengan tinggi bar 5, 15, 35, 65, 80",
+        "Histogram berpaksi mencancang Kekerapan longgokan / Cumulative frequency dengan tinggi bar 5, 15, 35, 65, 80"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "id": "fizik-perak-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah pembolehubah yang biasanya diplot pada paksi-x dalam graf?\n\nWhich variable is usually plotted on the x-axis in a graph?",
+      "choices": [
+        "Pembolehubah dimalarkan\n\nConstant variable",
+        "Pembolehubah bergerak balas\n\nResponding variable",
+        "Pembolehubah dimanipulasikan\n\nManipulated variable"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan graf halaju-masa bagi suatu objek yang bergerak di sepanjang garis lurus. Berapakah sesaran objek itu dalam 6 saat pertama?\n\nDiagram 1 shows the velocity-time graph of a moving object along a straight line. What is the displacement of the object during first 6 seconds?",
+      "choices": [
+        "5 m",
+        "10 m",
+        "15 m",
+        "20 m"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Momentum sesuatu objek akan menjadi sifar apabila\n\nThe momentum of an object will become zero when",
+      "choices": [
+        "daya sifar\n\nthe force is zero",
+        "berat sifar\n\nthe weight is zero",
+        "halaju sifar\n\nthe velocity is zero",
+        "pecutan sifar\n\nthe acceleration is zero"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Antara yang berikut, yang manakah bukan kesan daya?\n\nWhich of the following is not the effect of force?",
+      "choices": [
+        "Mengubah jisim objek.\n\nChanging the mass of an object.",
+        "Mengubah halaju objek.\n\nChanging the velocity of an object.",
+        "Mengubah bentuk objek.\n\nChanging the shape of an object.",
+        "Mengubah arah gerakan objek.\n\nChanging the direction of motion of an object."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 2 di bawah menunjukkan seorang budak lelaki menggunakan teknik lompat jauh yang betul agar tidak mengalami kecederaan pada kakinya. Apakah sebab bagi situasi di atas?\n\nDiagram 2 shows a boy using the correct long jump technique to avoid injury to his legs. What is the reason for the above situation?",
+      "choices": [
+        "Meningkatkan daya.\n\nIncrease the force.",
+        "Meningkatkan impuls.\n\nIncrease the impuls.",
+        "Mengurangkan momentum.\n\nReduce the momentum.",
+        "Mengurangkan daya impuls.\n\nReduce the impulsive force."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Hukum Kegravitian Semesta Newton menyatakan bahawa\n\nNewton's Universal Law of Gravitation states that",
+      "choices": [
+        "Daya graviti antara dua jasad adalah berkadar terus dengan hasil darab jisim kedua-dua jasad dan berkadar songsang dengan kuasa dua jarak di antara pusat dua jasad tersebut.\n\nThe gravitational force between two bodies is directly proportional to the product of the masses of both bodies and inversely proportional to the square of the distance between the centers of the two bodies.",
+        "Garis yang menyambungkan planet dengan Matahari akan mencakupi luas yang sama dalam selang masa yang sama apabila planet bergerak dalam orbitnya.\n\nA line that connects a planet to the Sun sweeps out equal areas in equal times.",
+        "Orbit bagi setiap planet adalah elips dengan Matahari berada di satu daripada fokusnya.\n\nAll planets move in elliptical orbits with the Sun at one focus.",
+        "Kuasa dua tempoh orbit planet adalah berkadar terus dengan kuasa tiga jejari orbitnya.\n\nThe square of the orbital period of any planet is directly proportional to the cube of the radius of its orbit."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Mengikut Hukum Kepler Ketiga, hubungan antara tempoh orbit, T dan jejari orbit, r bagi suatu planet boleh dinyatakan sebagai\n\nAccording to Kepler's Third Law, the relationship between the orbital period, T and the radius of orbit, r of a planet can be stated as",
+      "choices": [
+        "$T \\propto r$",
+        "$T^{2} \\propto r$",
+        "$T^{2} \\propto r^{3}$",
+        "$T^{3} \\propto r^{2}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Satelit geopegun bermakna satelit tersebut adalah\n\nThe geostationary satellite means the satellite",
+      "choices": [
+        "tidak bergerak.\n\ndoes not move.",
+        "sentiasa di atas lokasi geografi yang sama.\n\nalways above the same geographical location.",
+        "jejari orbitnya sama dengan jejari bumi.\n\nthe radius of orbit same as the radius of Earth.",
+        "bergerak pada arah yang bertentangan dengan arah putaran bumi.\n\nmoves in the direction opposite to the Earth's rotation."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 3 menunjukkan dua blok kuprum, L dan M, yang bersentuhan secara terma. Suhu awal bagi L dan M masing-masing ialah 50°C dan 30°C. Pernyataan yang manakah betul semasa blok L dan M berada dalam keadaan keseimbangan terma?\n\nDiagram 3 shows two copper blocks, L and M, are in thermal contact. The initial temperatures of L and M are 50°C and 30°C respectively. Which statement is correct when blocks L and M are at thermal equilibrium?",
+      "choices": [
+        "Suhu L lebih tinggi daripada M.\n\nTemperature of L is higher than M.",
+        "Kuantiti haba dalam L sama dengan M.\n\nThe quantity of heat in L is the same as in M.",
+        "Kadar perubahan suhu L lebih besar daripada M.\n\nRate of change in temperature of L is bigger than that of M.",
+        "Pemindahan bersih haba antara L dan M adalah sifar.\n\nNet heat transfer between L and M is zero."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Mengapakah seseorang berasa sejuk selepas berenang di laut jika badan tidak segera dilap?\n\nWhy does a person feel cold after swimming in the sea if the body is not dried immediately?",
+      "choices": [
+        "Air menurunkan suhu badan.\n\nWater lowers the body temperature.",
+        "Air tersejat dan menyebabkan penyejukan.\n\nWater evaporates and causes cooling.",
+        "Air adalah konduktor haba yang baik.\n\nWater is good conductor of heat.",
+        "Air lebih sejuk daripada udara.\n\nWater is colder than the air."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Apakah yang berlaku kepada isipadu gas apabila suhunya meningkat pada tekanan malar?\n\nWhat happens to the volume of a gas when its temperature increases at constant pressure?",
+      "choices": [
+        "Isipadu berkurang.\n\nVolume decreases.",
+        "Isipadu bertambah.\n\nVolume increases.",
+        "Isipadu kekal.\n\nVolume remains constant.",
+        "Isipadu berubah secara rawak.\n\nVolume changes randomly."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Tekanan udara dalam tayar kereta ialah 200 kPa pada suhu 25 °C. Berapakah tekanan udara dalam tayar tersebut pada suhu 37°C? [Anggap isipadu udara dalam tayar adalah tetap]\n\nThe air pressure in a car tyre is 200 kPa at a temperature of 25°C. What is the air pressure in the tyre at a temperature of 37°C? [Assume the volume of the air in the tyre is constant]",
+      "choices": [
+        "135 kPa",
+        "190 kPa",
+        "192 kPa",
+        "208 kPa"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Suatu sistem ayunan mengalami pelembapan disebabkan oleh kewujudan\n\nAn oscillating system experiences damping due to the existence of",
+      "choices": [
+        "gerakan linear.\n\nlinear motion.",
+        "gerakan membulat.\n\ncircular motion.",
+        "daya geseran.\n\nfrictional force.",
+        "daya impuls.\n\nimpulsive force."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Apakah perubahan yang berlaku terhadap laju gelombang, panjang gelombang dan frekuensi apabila gelombang air merambat dari kawasan air dalam ke kawasan air cetek?\n\nWhat changes occur in the wave speed, wavelength and frequency when water waves propagate from deep water region to shallow water region?",
+      "choices": [
+        "| Laju gelombang<br><br>Wave speed | Panjang gelombang<br><br>Wavelength | Frekuensi<br><br>Frequency |\n| --- | --- | --- |\n| Bertambah<br><br>Increases | Berkurang<br><br>Decreases | Tidak berubah<br><br>No change |",
+        "| Laju gelombang<br><br>Wave speed | Panjang gelombang<br><br>Wavelength | Frekuensi<br><br>Frequency |\n| --- | --- | --- |\n| Berkurang<br><br>Decreases | Bertambah<br><br>Increases | Berkurang<br><br>Decreases |",
+        "| Laju gelombang<br><br>Wave speed | Panjang gelombang<br><br>Wavelength | Frekuensi<br><br>Frequency |\n| --- | --- | --- |\n| Bertambah<br><br>Increases | Bertambah<br><br>Increases | Bertambah<br><br>Increases |",
+        "| Laju gelombang<br><br>Wave speed | Panjang gelombang<br><br>Wavelength | Frekuensi<br><br>Frequency |\n| --- | --- | --- |\n| Berkurang<br><br>Decreases | Berkurang<br><br>Decreases | Tidak berubah<br><br>No change |"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 4 menunjukkan gelombang air merambat melalui suatu celah yang kecil. Ciri gelombang terbelau manakah yang betul?\n\nDiagram 4 shows water wave propagating through a small slit. Which characteristics of the diffracted wave is correct?",
+      "choices": [
+        "Panjang gelombang berkurang.\n\nThe wavelength decreases.",
+        "Amplitud berkurang.\n\nThe amplitude decreases.",
+        "Frekuensi bertambah.\n\nThe frequency increases.",
+        "Kelajuan berkurang.\n\nThe speed decreases."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Sinar ultraungu boleh digunakan untuk\n\nUltraviolet ray can be used to",
+      "choices": [
+        "memeriksa bagasi di lapangan terbang.\n\ncheck baggage at the airport.",
+        "menentukan kedalaman lautan.\n\ndetermine the depth of ocean.",
+        "mengesan wang kertas palsu.\n\ndetect counterfeit notes.",
+        "membunuh sel-sel kanser.\n\nkill cancer cells."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 5 menunjukkan satu sinar cahaya merambat dari udara ke dalam air. Apakah yang berlaku kepada sinar cahaya di dalam air?\n\nDiagram 5 shows a light ray propagating from air into water. What happens to the light ray in the water?",
+      "choices": [
+        "Dibiaskan ke arah garis normal.\n\nRefracts towards normal.",
+        "Dibiaskan menjauhi garis normal.\n\nRefracts away from normal.",
+        "Mengalami pantulan dalam penuh.\n\nExperiences total internal reflection.",
+        "Dipantulkan dengan sudut yang sama dengan sudut tuju.\n\nReflects with the same angle as the angle of incidence."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 6 menunjukkan satu periskop dengan dua prisma diletakkan dalam ruang X dan Y. Susunan manakah yang betul bagi prisma X dan Y supaya pemerhati itu dapat melihat imej objek itu?\n\nDiagram 6 shows a periscope with two prisms placed in space X and Y. Which arrangement of prisms X and Y is correct so that the observer can see the image of the object?",
+      "choices": [
+        "Susunan A\n\nArrangement A",
+        "Susunan B\n\nArrangement B",
+        "Susunan C\n\nArrangement C",
+        "Susunan D\n\nArrangement D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      },
+      "optionFigure": {
+        "src": "/trials/fizik-perak-2026/q18-options.webp"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 7 menunjukkan sinar cahaya bergerak melalui suatu kanta cembung. Antara titik, A, B, C dan D, yang manakah adalah titik fokus?\n\nDiagram 7 shows light rays passing through a convex lens. Which point, A, B, C or D, is the focal point?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 8 menunjukkan pembentukan imej oleh kanta bersaiz kecil dalam televisyen litar tertutup (CCTV). Antara pernyataan-pernyataan berikut, yang manakah benar?\n\nDiagram 8 shows the formation of an image by a small-sized lens in a closed-circuit television (CCTV). Which of the following statement is correct?",
+      "choices": [
+        "Ketebalan keseluruhan bekas CCTV tidak terhad kepada panjang fokus kanta CCTV tersebut.\n\nThe overall thickness of the CCTV casing is not limited to the focal length of the CCTV lens.",
+        "Jarak maksimum di antara sensor dengan pusat kanta haruslah sama dengan panjang fokus.\n\nThe maximum distance between the sensor and the center of the lens has to be the same as the focal length.",
+        "Imej yang terhasil adalah nyata, songsang dan diperkecilkan pada sensor.\n\nThe form of an image is real, inverted and diminished on the sensor.",
+        "Panjang fokus kanta CCTV boleh bernilai sifar.\n\nThe focal length of the CCTV lens can be zero."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Apakah itu daya paduan?\n\nWhat is resultant force?",
+      "choices": [
+        "Daya tunggal yang mewakili jumlah secara vektor dua atau lebih daya yang bertindak ke atas sesuatu objek.\n\nThe single force that represents the vector sum of two or more forces acting on an object.",
+        "Daya-daya yang bertentangan dengan magnitud yang berbeza.\n\nOpposing forces of different magnitudes.",
+        "Daya-daya yang bertentangan dengan magnitud yang sama.\n\nOpposing forces of equal magnitudes.",
+        "Daya tunggal yang bertindak ke atas sesuatu objek.\n\nA single force acting on an object."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 9 menunjukkan seorang pekebun menolak mesin rumput dengan daya F pada sudut 60° dari garis menegak, Fy. Apakah kesan komponen menegak daya, Fy, ke atas mesin rumput tersebut?\n\nDiagram 9 shows a gardener pushing a lawnmower with a force F at an angle of 60° from the vertical line, Fy. What is the effect of the vertical component of force, Fy, on the lawnmower?",
+      "choices": [
+        "Mengurangkan berat mesin rumput tersebut.\n\nReduce the weight of the lawnmower.",
+        "Menyebabkan mesin rumput memecut ke hadapan.\n\nCause the lawnmower to accelerate forward.",
+        "Menambah daya geseran antara roda dan tanah.\n\nIncrease the frictional force between the wheels and the ground.",
+        "Mengurangkan tekanan mesin rumput ke atas permukaan tanah.\n\nReduce the pressure of the lawnmower on the ground surface."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Antara fenomena berikut, yang manakah menunjukkan keseimbangan daya?\n\nWhich of the following phenomenon shows forces in equilibrium?",
+      "choices": [
+        "Sebiji kelapa jatuh dari pokok.\n\nA coconut falling from a tree.",
+        "Sebuah roket memecut ke atas.\n\nA rocket accelerates upwards.",
+        "Lif yang mula bergerak ke bawah.\n\nAn elevator starting to move downwards.",
+        "Sebuah bingkai gambar digantung pada dinding.\n\nA picture is hanging on the wall."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 10 menunjukkan seekor ikan di dalam laut. Apakah tekanan yang dikenakan oleh air ke atas ikan itu? [Ketumpatan air = 1000 $\\text{kg m}^{-3}$]\n\nDiagram 10 shows a fish in the sea. What is the pressure exerted by the water on the fish? [Density of water = 1000 $\\text{kg m}^{-3}$]",
+      "choices": [
+        "$6.87 \\times 10^{4}$ Pa",
+        "$6.87 \\times 10^{5}$ Pa",
+        "$6.87 \\times 10^{6}$ Pa",
+        "$6.87 \\times 10^{7}$ Pa"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 11 menunjukkan seorang pendaki gunung mendapati bahawa beg plastik makanannya telah menjadi kembung apabila sampai di puncak gunung. Mengapakah beg plastik tersebut menjadi kembung?\n\nDiagram 11 shows a mountain climber found that his food plastic bag has become bloated when he arrived at the mountain peak. Why does the plastic bag become bloated?",
+      "choices": [
+        "Suhu di puncak gunung sangat rendah.\n\nThe temperature at the mountain peak is very low.",
+        "Ketumpatan udara di dalam beg plastik bertambah.\n\nThe density of air in the plastic bag increased.",
+        "Tekanan udara di dalam beg plastik adalah sama dengan tekanan atmosfera.\n\nThe air pressure in the plastic bag is equal to the atmospheric pressure.",
+        "Tekanan atmosfera di puncak gunung lebih rendah daripada tekanan udara di dalam beg plastik.\n\nThe atmospheric pressure at the peak is lower than the air pressure in the plastic bag."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 12 menunjukkan keratan rentas sayap kapal terbang berbentuk aerofoil. Luas permukaan sayap kapal terbang itu ialah 30 $\\text{m}^{2}$. Apakah daya angkat yang bertindak ke atas sayap apabila kapal terbang bergerak?\n\nDiagram 12 shows a cross-section of an aeroplane wing with aerofoil shape. The surface area of the wing is 30 $\\text{m}^{2}$. What is the lift force acting on the wing when the aeroplane moves?",
+      "choices": [
+        "150 000 N",
+        "210 000 N",
+        "225000 N",
+        "4350 000 N"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 13 menunjukkan satu zarah bercas negatif dalam keadaan pegun di antara dua plat logam selari yang disambungkan ke bekalan kuasa Voltan Lampau Tinggi (V.L.T). Apakah yang akan berlaku kepada zarah tersebut jika voltan bekalan kuasa V.L.T ditingkatkan?\n\nDiagram 13 shows a negatively charged particle is stationary between two parallel metal plates connected to an Extra High Tension (E.H.T) power supply. What will happen to the particle if the voltage of the E.H.T power supply is increased?",
+      "choices": [
+        "Zarah kekal pegun.\n\nThe particle remains stationary.",
+        "Zarah memecut ke kiri.\n\nThe particle accelerates to the left.",
+        "Zarah terpesong ke arah plat atas.\n\nThe particle deflected towards the top plate.",
+        "Zarah terpesong ke arah plat bawah.\n\nThe particle deflected towards the bottom plate."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 14 menunjukkan dua jenis dawai nikrom, X dan Y, yang mempunyai panjang yang sama tetapi luas keratan rentas yang berbeza. Antara berikut, pernyataan yang manakah adalah betul tentang rintangan dawai X dan Y?\n\nDiagram 14 shows two types of nichrome wires, X and Y, which have the same length but different cross-sectional area. Which of the following statements is a correct about the resistance of wires X and Y?",
+      "choices": [
+        "Rintangan X < Rintangan Y\n\nResistance of X < Resistance of Y",
+        "Rintangan X > Rintangan Y\n\nResistance of X > Resistance of Y",
+        "Rintangan X = Rintangan Y\n\nResistance of X = Resistance of Y",
+        "Rintangan tidak bergantung kepada luas keratan rentas.\n\nResistance does not depend on the cross-sectional area."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 15 menunjukkan satu litar terbuka. Daya gerak elektrik, d.g.e. bateri ialah ε dan rintangan dalamnya ialah r. Apakah yang berlaku kepada bacaan voltmeter apabila suis ditutup?\n\nDiagram 15 shows an open circuit. The electromotive force, e.m.f of the battery is ε and the internal resistance is r. What happens to the reading of the voltmeter when the switch is closed?",
+      "choices": [
+        "Sama dengan sifar\n\nEqual to zero",
+        "Sama dengan ε\n\nSame as ε",
+        "Lebih daripada ε\n\nMore than ε",
+        "Kurang daripada ε\n\nLess than ε"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 16 menunjukkan konduktor pembawa arus yang diletakkan di antara dua magnet. Corak medan magnet yang manakah mewakili situasi di atas?\n\nDiagram 16 shows a current-carrying conductor that is placed between two magnets. What magnetic field pattern is represented by the situation above?",
+      "choices": [
+        "Corak A\n\nPattern A",
+        "Corak B\n\nPattern B",
+        "Corak C\n\nPattern C",
+        "Corak D\n\nPattern D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      },
+      "optionFigure": {
+        "src": "/trials/fizik-perak-2026/q30-options.webp"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 17 menunjukkan susunan solenoid dan magnet. Antara yang berikut, yang manakah bukan kaedah untuk menyalakan mentol di Rajah 17?\n\nDiagram 17 shows the arrangements of a solenoid and a magnet. Which of the following statement is not a method to light up the bulb in Diagram 17?",
+      "choices": [
+        "Magnet ditarik keluar dari solenoid.\n\nThe magnet is pulled out of the solenoid.",
+        "Magnet digerak masuk ke dalam solenoid.\n\nThe magnet is moved into the solenoid.",
+        "Solenoid digerakkan ke arah magnet.\n\nSolenoid is moved towards the magnet.",
+        "Magnet dan solenoid digerakkan dengan halaju yang sama.\n\nThe magnet and the solenoid are moved at the same velocity."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 18 menunjukkan sebuah transformer ringkas. Mentol menyala dengan kecerahan normal. Apa yang akan berlaku apabila bekalan input a.u. digantikan dengan bateri 6 V?\n\nDiagram 18 shows a simple transformer. The bulb lights up with normal brightness. What will happen when the a.c. input supply is replaced with a 6 V battery?",
+      "choices": [
+        "Kecerahan mentol tidak berubah.\n\nBrightness of bulb does not change.",
+        "Kecerahan mentol bertambah.\n\nBrightness of bulb increases.",
+        "Mentol tidak bernyala.\n\nBulb does not light up.",
+        "Mentol terbakar.\n\nBulb has blown."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 19 menunjukkan suatu katod yang dipanaskan oleh satu filamen. Antara berikut yang manakah bukan ciri sinar katod?\n\nDiagram 19 shows a cathode being heated by a filament. Which of the following is not a characteristic of cathode ray?",
+      "choices": [
+        "Bercas positif.\n\nPositively charged.",
+        "Bergerak dengan kelajuan yang tinggi.\n\nMoves with high velocity.",
+        "Boleh dipesongkan oleh medan elektrik.\n\nCan be deflected by an electric field.",
+        "Boleh dipesongkan oleh medan magnet.\n\nCan be deflected by a magnetic field."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 20 menunjukkan satu diod semikonduktor. Apakah yang berlaku pada kawasan J ketika pincang songsang berlaku?\n\nDiagram 20 shows a semiconductor diode. What happen to region J when reversed biased occur?",
+      "choices": [
+        "Kawasan J menebal.\n\nRegion J becomes thicker.",
+        "Kawasan J menipis.\n\nRegion J becomes thinner.",
+        "Kawasan J tidak berubah.\n\nRegion J unchanged.",
+        "Kawasan J terpisah menjadi dua bahagian.\n\nRegion J separates into two parts."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Pernyataan manakah yang betul mengenai suatu transistor?\n\nWhich statement is correct about a transistor?",
+      "choices": [
+        "Mempunyai dua terminal.\n\nHas two terminals.",
+        "Berfungsi sebagai rektifier gelombang penuh.\n\nWorks as full-wave rectifier.",
+        "Mempunyai bekalan tenaga sendiri.\n\nHas its own energy supply.",
+        "Berfungsi sebagai amplifier arus.\n\nWorks as current amplifier."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Antara yang berikut, yang manakah tidak benar mengenai reputan radioaktif?\n\nWhich of the following is not true about radioactive decay?",
+      "choices": [
+        "Menghasilkan sinaran radioaktif.\n\nProduces radioactive radiation.",
+        "Menghasilkan nukleus yang lebih stabil.\n\nProduce more stable nucleus.",
+        "Berlaku secara spontan dan rawak.\n\nOccurs spontaneously and randomly.",
+        "Meningkatkan jisim nukleus.\n\nIncrease the mass of the nucleus."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Dalam suatu pembelahan nukleus, tenaga haba, E yang terhasil ialah $4.8 \\times 10^{-10}$ J. Hitungkan cacat jisim, m bagi tindak balas nuklear dalam unit u.j.a. [1 u.j.a. = $1.66 \\times 10^{-27}$ kg]\n\nIn a nucleus fission, heat energy, E produced is $4.8 \\times 10^{-10}$ J. Calculate the mass defect of the nuclear reaction in a.m.u unit. [1 a.m.u. = $1.66 \\times 10^{-27}$ kg]",
+      "choices": [
+        "1.35 u.j.a.\n\n1.35 a.m.u.",
+        "0.98 u.j.a.\n\n0.98 a.m.u.",
+        "2.87 u.j.a.\n\n2.87 a.m.u.",
+        "3.21 u.j.a.\n\n3.21 a.m.u."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Satu elektron mempunyai laju 2v dan panjang gelombang de Broglie $\\frac{1}{2}\\lambda$. Jika laju elektron meningkat kepada 8v, hitungkan panjang gelombang de Broglie yang baharu.\n\nAn electron has speed 2v and de Broglie wavelength $\\frac{1}{2}\\lambda$. If the speed of electron increases to 8v, calculate the new de Broglie wavelength.",
+      "choices": [
+        "$\\frac{1}{16}\\lambda$",
+        "16 λ",
+        "$\\frac{1}{8}\\lambda$",
+        "8 λ"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 21 menunjukkan graf tenaga kinetik maksimum fotoelektron, Kmaks melawan frekuensi cahaya, f bagi logam A, B, C dan D. Antara logam A, B, C dan D, yang manakah mempunyai fungsi kerja yang paling rendah?\n\nDiagram 21 shows the graph of the maximum kinetic energy of photoelectron, Kmax against the frequency of light, f for metals A, B, C and D. Which of the metals A, B, C and D, that has the least work function?",
+      "choices": [
+        "Logam A\n\nMetal A",
+        "Logam B\n\nMetal B",
+        "Logam C\n\nMetal C",
+        "Logam D\n\nMetal D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 22 menunjukkan satu foton cahaya dipancarkan ke arah permukaan logam yang mempunyai fungsi kerja, W. Jika tiada elektron dibebaskan dari permukaan logam, pernyataan manakah adalah benar?\n\nDiagram 22 shows a photon of light aimed at a metal surface that has a work function, W. If no electrons are released from the metal surface, which of the following is true?",
+      "choices": [
+        "Panjang gelombang cahaya > panjang gelombang ambang\n\nWavelength of light > threshold wavelength",
+        "Frekuensi cahaya < frekuensi ambang\n\nFrequency of light < threshold frequency",
+        "Tenaga foton > fungsi kerja\n\nPhoton energy > Work function",
+        "Frekuensi cahaya > fungsi kerja\n\nFrequency of light > work function"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-perak-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "id": "biologi-perak-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara yang berikut, padanan manakah yang betul?\n\nWhich of the following is the correct match?",
+      "choices": [
+        "| Peralatan makmal<br><br>Laboratory equipment | Bahan yang dikendalikan<br><br>Material handled |\n| --- | --- |\n| Kabinet keselamatan biologi<br><br>Biological safety cabinet | Agar-agar nutrien steril<br><br>Sterile nutrient agar |",
+        "| Peralatan makmal<br><br>Laboratory equipment | Bahan yang dikendalikan<br><br>Material handled |\n| --- | --- |\n| Kabinet aliran lamina<br><br>Laminar flow cabinet | Darah tercemar<br><br>Contaminated blood |",
+        "| Peralatan makmal<br><br>Laboratory equipment | Bahan yang dikendalikan<br><br>Material handled |\n| --- | --- |\n| Kebuk wasap<br><br>Fume hood | Larutan klorin<br><br>Chlorine solution |"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Antara yang berikut, otot manakah yang terbina daripada tisu otot licin?\n\nWhich of the following muscles is made up of smooth muscle tissue?",
+      "choices": [
+        "Triseps\n\nTriceps",
+        "Sfinkter\n\nSphincter",
+        "Interkosta dalam\n\nInternal intercostal",
+        "Kuadriseps femoris\n\nQuadriceps femoris"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 1 menunjukkan satu organisma unisel. Apakah yang akan berlaku kepada organisma tersebut dalam persekitaran yang kering?\n\nDiagram 1 shows a unicellular organism. What will happen to the organism in dry environment?",
+      "choices": [
+        "Membentuk spora\n\nForms spores",
+        "Membahagi secara mitosis\n\nDivides through mitosis",
+        "Membiak secara konjugasi\n\nReproduces through conjugation",
+        "Menjalankan belahan dedua\n\nCarries out binary fission"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 menunjukkan satu pergerakan bahan merentasi membran plasma. Antara yang berikut, pergerakan bahan yang manakah adalah sama dengan Rajah 2?\n\nDiagram 2 shows a movement of substances across a plasma membrane. Which of the following movement of substances is the same as in Diagram 2?",
+      "choices": [
+        "Penyerapan fruktosa di vilus\n\nAbsorption of fructose in the villus",
+        "Penyerapan semula air melalui tubul renal\n\nReabsorption of water through the renal tubule",
+        "Penyerapan ion kalium oleh sel rambut akar\n\nAbsorption of potassium ions by root hair cell",
+        "Pengangkutan sukrosa dari daun ke tisu floem\n\nTransport of sucrose from the leaf to phloem tissue"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 3 menunjukkan sejenis liposom dalam sebuah produk kesihatan. Antara yang berikut, bahan aktif manakah yang mungkin mewakili X?\n\nDiagram 3 shows a type of liposome in a health product. Which of the following active substances is probably represent X?",
+      "choices": [
+        "Steroid",
+        "Vitamin A",
+        "Magnesium",
+        "Asid lemak omega-3\n\nOmega-3 fatty acid"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 4 menunjukkan dua struktur kimia bagi lemak. Antara yang berikut, padanan yang manakah betul bagi P dan Q?\n\nDiagram 4 shows two chemical structures of fats. Which of the following matches is correct for P and Q?",
+      "choices": [
+        "| P | Q |\n| --- | --- |\n| Membentuk ikatan kimia dengan atom hidrogen tambahan<br><br>Forms chemical bonds with additional hydrogen atoms | Tidak membentuk ikatan kimia dengan atom hidrogen tambahan<br><br>Does not form chemical bonds with additional hydrogen atoms |",
+        "| P | Q |\n| --- | --- |\n| Mempunyai ikatan tunggal sahaja antara karbon<br><br>Has single bonds only between carbon | Mempunyai sekurang-kurangnya satu ikatan ganda dua antara karbon<br><br>Has at least one double bond between carbon |",
+        "| P | Q |\n| --- | --- |\n| Mengandungi kumpulan hidroksil<br><br>Contains hydroxyl group | Tidak mengandungi kumpulan hidroksil<br><br>Does not contain hydroxyl group |",
+        "| P | Q |\n| --- | --- |\n| Lemak tepu<br><br>Saturated fat | Lemak tak tepu<br><br>Unsaturated fat |"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Maklumat berikut adalah mengenai peringkat terakhir dalam penghasilan satu enzim.\nR bergerak menuju ke membran plasma dan bercantum dengannya untuk membebaskan S.\nApakah R dan S?\n\nThe following information is about the final stage in an enzyme production.\nR moves towards the plasma membrane and fuses with it to release S.\nWhat are R and S?",
+      "choices": [
+        "| R | S |\n| --- | --- |\n| Vesikel angkutan<br><br>Transport vesicle | Enzim intrasel<br><br>Intracellular enzymes |",
+        "| R | S |\n| --- | --- |\n| Vesikel rembesan<br><br>Secretory vesicle | Enzim intrasel<br><br>Intracellular enzymes |",
+        "| R | S |\n| --- | --- |\n| Vesikel angkutan<br><br>Transport vesicle | Enzim ekstrasel<br><br>Extracellular enzymes |",
+        "| R | S |\n| --- | --- |\n| Vesikel rembesan<br><br>Secretory vesicle | Enzim ekstrasel<br><br>Extracellular enzymes |"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Jadual 1 menunjukkan kesan satu rawatan ke atas sel-sel kanser selepas 24 jam.\nPeratusan sel kanser berdasarkan fasa dalam kitar sel (%): G1 / S / G2/M\nTiada rawatan: 68.0 / 13.8 / 14.3\nMenerima suntikan dadah: 0.7 / 72.9 / 11.8\nAntara yang berikut, pernyataan manakah yang betul tentang dadah tersebut?\n\nTable 1 shows the effect of a treatment on the cancer cells after 24 hours.\nPercentage of cancer cells based on the phases in cell cycle (%): G1 / S / G2/M\nNo treatment: 68.0 / 13.8 / 14.3\nReceived a drug injection: 0.7 / 72.9 / 11.8\nWhich of the following statements is correct about the drug?",
+      "choices": [
+        "Menghalang sel daripada memasuki fasa G1\n\nPrevents cells from entering G1 phase",
+        "Menyekat replikasi DNA daripada selesai semasa fasa S\n\nBlocks DNA replication from completing during the S phase",
+        "Mempercepatkan proses pembahagian sel dalam fasa G2 / M\n\nAccelerates the process of cell division in G2 / M phase",
+        "Merangsang sel kanser untuk membahagi dengan lebih cepat melalui mitosis\n\nStimulates cancer cells to divide more rapidly through mitosis"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Antara yang berikut, penyakit genetik manakah adalah hasil daripada gamet yang mempunyai bilangan kromosom yang tidak normal?\n\nWhich of the following genetic diseases is the result of gamete having an abnormal number of chromosomes?",
+      "choices": [
+        "Sindrom Cri du chat\n\nCri du chat syndrome",
+        "Sindrom Jacob\n\nJacob syndrome",
+        "Sistik fibrosis\n\nCystic fibrosis",
+        "Albinisme\n\nAlbinism"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 5 menunjukkan susunan radas dan bahan bagi satu eksperimen. Apakah fungsi X?\n\nDiagram 5 shows the set-up of apparatus and materials for an experiment. What is the function of X?",
+      "choices": [
+        "Memastikan 150 kJ tenaga terhasil\n\nEnsure 150 kJ of energy is produced",
+        "Mengelakkan keadaan anaerob dalam tabung uji\n\nPrevent anaerobic condition in the test tube",
+        "Mengelakkan karbon dioksida melarut ke dalam campuran\n\nPrevent carbon dioxide dissolved into the mixture",
+        "Memastikan penguraian glukosa secara tidak lengkap berlaku\n\nEnsure incomplete breakdown of glucose occurs"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 6 menunjukkan tiga jenis organisma. Antara yang berikut, yang manakah betul tentang nisbah jumlah luas permukaan kepada isipadu yang tinggi bagi struktur respirasi organisma tersebut?\n\nDiagram 6 shows three types of organisms. Which of the following is correct about the high ratio of total surface area to volume for the respiratory structure of the organisms?",
+      "choices": [
+        "| X | Y | Z |\n| --- | --- | --- |\n| Bilangan alveolus yang banyak<br><br>Large number of alveoli | Bilangan trakeol yang banyak<br><br>Large number of tracheoles | Permukaan dalam peparu yang berlipat-lipat<br><br>The surface in the lungs is folded |",
+        "| X | Y | Z |\n| --- | --- | --- |\n| Bilangan trakeol yang banyak<br><br>Large number of tracheoles | Bilangan filamen dan lamella yang banyak<br><br>Large number of filaments and lamellae | Permukaan dalam peparu yang berlipat-lipat<br><br>The surface in the lungs is folded |",
+        "| X | Y | Z |\n| --- | --- | --- |\n| Bilangan trakeol yang banyak<br><br>Large number of tracheoles | Bilangan filamen dan lamella yang banyak<br><br>Large number of filaments and lamellae | Bilangan alveolus yang banyak<br><br>Large number of alveoli |",
+        "| X | Y | Z |\n| --- | --- | --- |\n| Bilangan alveolus yang banyak<br><br>Large number of alveoli | Bilangan filamen dan lamella yang banyak<br><br>Large number of filaments and lamellae | Permukaan dalam peparu yang berlipat-lipat<br><br>The surface in the lungs is folded |"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 7 menunjukkan keratan membujur bagi satu alveolus dan kapilari darah. Apakah tekanan separa bagi oksigen di X dan Y?\n\nDiagram 7 shows a longitudinal section of an alveolus and blood capillary. What is the partial pressure of oxygen at X and Y?",
+      "choices": [
+        "| X | Y |\n| --- | --- |\n| Tinggi<br><br>High | Rendah<br><br>Low |",
+        "| X | Y |\n| --- | --- |\n| Tinggi<br><br>High | Tinggi<br><br>High |",
+        "| X | Y |\n| --- | --- |\n| Rendah<br><br>Low | Rendah<br><br>Low |",
+        "| X | Y |\n| --- | --- |\n| Rendah<br><br>Low | Tinggi<br><br>High |"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 8 menunjukkan keratan membujur bagi satu vilus. Antara yang berikut, padanan manakah yang betul bagi M and N?\n\nDiagram 8 shows a longitudinal section of a villus. Which of the following is the correct match for M and N?",
+      "choices": [
+        "| M | N |\n| --- | --- |\n| Fruktosa dan asid amino<br><br>Fructose and amino acid | Asid lemak dan vitamin C<br><br>Fatty acid and vitamin C |",
+        "| M | N |\n| --- | --- |\n| Galaktosa dan asid amino<br><br>Galactose and amino acid | Gliserol dan vitamin K<br><br>Glycerol and vitamin K |",
+        "| M | N |\n| --- | --- |\n| Vitamin B dan asid lemak<br><br>Vitamin B and fatty acid | Asid amino dan gliserol<br><br>Amino acid and glycerol |",
+        "| M | N |\n| --- | --- |\n| Vitamin E dan asid lemak<br><br>Vitamin E and fatty acid | Fruktosa dan vitamin C<br><br>Fructose and vitamin C |"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Jadual 2 menunjukkan keputusan eksperimen untuk menentukan kepekatan vitamin C dalam jus sayur-sayuran.\nLarutan asid askorbik 0.1%: 1.1 ml (isipadu larutan / jus yang diperlukan untuk meluntur warna larutan DCPIP)\nJus lobak merah: 5.6 ml\nApakah kepekatan asid askorbik dalam jus lobak merah?\n\nTable 2 shows the results of experiment to determine the concentration of vitamin C in vegetable juice.\n0.1% ascorbic acid solution: 1.1 ml (volume of solution / juice needed to decolourise DCPIP solution)\nCarrot juice: 5.6 ml\nWhat is the concentration of ascorbic acid in the carrot juice?",
+      "choices": [
+        "0.02 mg ml-1",
+        "0.20 mg ml-1",
+        "0.51 mg ml-1",
+        "5.09 mg ml-1"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Antara yang berikut, yang manakah betul berkaitan jenis sel darah?\n\nWhich of the following is correct about the type of blood cells?",
+      "choices": [
+        "| Platlet<br><br>Platelet | Leukosit<br><br>Leucocyte |\n| --- | --- |\n| Bentuk tidak tetap<br><br>Irregular shape | Bentuk tetap<br><br>Regular shape |",
+        "| Platlet<br><br>Platelet | Leukosit<br><br>Leucocyte |\n| --- | --- |\n| Mempunyai nukleus<br><br>Contains nucleus | Tidak mempunyai nukleus<br><br>Does not have nucleus |",
+        "| Platlet<br><br>Platelet | Leukosit<br><br>Leucocyte |\n| --- | --- |\n| Dihasilkan dalam limpa<br><br>Produced in the lymph | Dihasilkan dalam sumsum tulang<br><br>Produced in the bone marrow |",
+        "| Platlet<br><br>Platelet | Leukosit<br><br>Leucocyte |\n| --- | --- |\n| Tempoh hayat lebih kurang seminggu<br><br>The life span is about one week | Tempoh hayat kurang daripada lima hari<br><br>The life span is less than five days |"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Encik J telah di masukkan ke hospital akibat angina. Doktor mendapati arteri koronari Encik J tersumbat. Apakah yang akan berlaku sekiranya Encik J mengalami angina buat kali kedua?\n\nMr. J was hospitalised as a result of angina. The doctor found that the coronary artery was clogged. What will happen if Mr. J experienced angina for the second time?",
+      "choices": [
+        "Angin ahmar akan berlaku\n\nStroke will occur",
+        "Aterosklerosis akan berlaku\n\nAtherosclerosis will occur",
+        "Arteriosklerosis akan berlaku\n\nArteriosclerosis will occur",
+        "Penginfarkan miokardium akan berlaku\n\nMyocardial infarction will occur"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Antibodi ibu meresap melalui plasenta ke dalam aliran darah fetus. Apakah jenis keimunan yang diperolehi oleh fetus tersebut?\n\nMother's antibodies diffuse through the placenta into the blood flow of the foetus. What is the type of immunity obtained by the foetus?",
+      "choices": [
+        "Keimunan pasif buatan\n\nArtificial passive immunity",
+        "Keimunan aktif buatan\n\nArtificial active immunity",
+        "Keimunan pasif semula jadi\n\nNatural passive immunity",
+        "Keimunan aktif semula jadi\n\nNatural active immunity"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 9 menunjukkan sejenis neuron. Apakah fungsi neuron tersebut?\n\nDiagram 9 shows a type of neurone. What is the function of the neurone?",
+      "choices": [
+        "Menghubungkan neuron deria kepada neuron motor\n\nConnect the sensory neurone to the motor neurone",
+        "Membawa impuls saraf dari sistem saraf pusat ke efektor\n\nCarries nerves impulses from the central nervous system to the effector",
+        "Membawa impuls saraf dari reseptor organ deria ke sistem saraf pusat\n\nCarries nerve impulses from the sensory organ receptors to the central nervous system",
+        "Menghantar impuls saraf dari neuron deria ke sistem saraf pusat dan dari sistem saraf pusat ke neuron motor\n\nSend nerve impulses from the sensory neurone to the central nervous system and from the central nervous system to the motor neurone"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Jadual 3 menunjukkan maklumat tentang tiga jenis penyakit yang berkaitan dengan sistem saraf manusia.\nPenyakit L: Kerosakan salut mielin\nPenyakit M: Kemerosotan dan kematian neuron motor\nPenyakit N: Penyusutan sistem saraf\nApakah L, M dan N?\n\nTable 3 shows the information about three types of diseases that is related to the human nervous system.\nDisease L: Damage of myelin sheath\nDisease M: Deterioration and death of motor neurone\nDisease N: Shrinkage of the nervous system\nWhat are L, M and N?",
+      "choices": [
+        "| L | M | N |\n| --- | --- | --- |\n| Sklerosis berganda<br><br>Multiple sclerosis | Lou Gehrig | Penyakit Parkinson<br><br>Parkinson's disease |",
+        "| L | M | N |\n| --- | --- | --- |\n| Lou Gehrig | Sklerosis berganda<br><br>Multiple sclerosis | Penyakit Parkinson<br><br>Parkinson's disease |",
+        "| L | M | N |\n| --- | --- | --- |\n| Sklerosis berganda<br><br>Multiple sclerosis | Penyakit Parkinson<br><br>Parkinson's disease | Lou Gehrig |",
+        "| L | M | N |\n| --- | --- | --- |\n| Penyakit Parkinson<br><br>Parkinson's disease | Lou Gehrig | Sklerosis berganda<br><br>Multiple sclerosis |"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 10.1 menunjukkan keadaan seorang lelaki selepas berjalan sejauh 5 km dan rajah 10.2 menunjukkan nefron lelaki tersebut. Antara yang berikut, yang manakah dijumpai dalam kuantiti yang banyak di P?\nI. Air\nII. Urea\nIII. Glukosa\nIV. Kreatinina\n\nDiagram 10.1 shows the condition of a man after walking for 5 km and diagram 10.2 shows his nephron. Which of the following are found in large quantity at P?\nI. Water\nII. Urea\nIII. Glucose\nIV. Creatinine",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 11 menunjukkan dua jenis vertebra. Antara yang berikut, perbezaan ciri manakah yang betul bagi Q and R?\n\nDiagram 11 shows two types of vertebrae. Which of the following differences in characteristic is correct for Q and R?",
+      "choices": [
+        "| Q | R |\n| --- | --- |\n| Cuaran spina panjang<br><br>Long spinous process | Cuaran spina pendek<br><br>Short spinous process |",
+        "| Q | R |\n| --- | --- |\n| Cuaran melintang panjang<br><br>Long transverse process | Cuaran melintang pendek<br><br>Short transverse process |",
+        "| Q | R |\n| --- | --- |\n| Tidak mempunyai foramen melintang<br><br>Has no transverse foramen | Mempunyai foramen melintang<br><br>Has transverse foramen |",
+        "| Q | R |\n| --- | --- |\n| Tiada muka sendi yang bersendi dengan tulang rusuk<br><br>No facet to articulate with ribs | Ada muka sendi yang bersendi dengan tulang rusuk<br><br>Has facet to articulate with ribs |"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara yang berikut, urutan manakah yang betul bagi peringkat-peringkat semasa spermatogenesis?\n\nWhich of the following is the correct sequence for the stages during spermatogenesis?",
+      "choices": [
+        "Spermatogonium → spermatosit primer → spermatosit sekunder → spermatid\n\nSpermatogonium → primary spermatocyte → secondary spermatocyte → spermatid",
+        "Spermatosit primer → spermatogonium → spermatosit sekunder → spermatid\n\nPrimary spermatocyte → spermatogonium → secondary spermatocyte → spermatid",
+        "Spermatogonium → spermatosit primer → spermatid → spermatosit sekunder\n\nSpermatogonium → primary spermatocyte → spermatid → secondary spermatocyte",
+        "Spermatosit primer → spermatosit sekunder → spermatid → spermatogonium\n\nPrimary spermatocyte → secondary spermatocyte → spermatid → spermatogonium"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Tempoh kehamilan bagi seorang wanita normal adalah 36 minggu sehingga 40 minggu. Struktur manakah yang merembeskan progesteron semasa lima bulan terakhir kehamilan?\n\nThe pregnancy period for a normal woman is 36 weeks to 40 weeks. Which structure secretes progesterone during the last five months of pregnancy?",
+      "choices": [
+        "Plasenta\n\nPlacenta",
+        "Tali pusat\n\nUmbilical cord",
+        "Korpus luteum\n\nCorpus luteum",
+        "Kelenjar pituitari\n\nPituitary gland"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 12 menunjukkan sejenis tisu meristem. Antara yang berikut, pernyataan manakah yang menerangkan tisu meristem tersebut?\n\nDiagram 12 shows a type of meristematic tissue. Which of the following statements explains the meristematic tissue?",
+      "choices": [
+        "Terlibat dalam proses pemvakuolan\n\nInvolved in the process of vacuolation",
+        "Mengalami pembezaan untuk membentuk tisu kekal\n\nUndergo differentiation to form permanent tissues",
+        "Aktif membahagi untuk menghasilkan sel- sel baharu\n\nActively divides to produce new cells"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Pernyataan berikut adalah mengenai struktur daun.\nY: Sel tersusun longgar\nZ: Lapisan berlilin, kalis air dan lutsinar\nApakah Y dan Z?\n\nThe following statements are about the structures of a leaf.\nY: Cells are loosely arranged\nZ: Waxy, waterproof and transparent layer\nWhat are Y and Z?",
+      "choices": [
+        "| Y | Z |\n| --- | --- |\n| Mesofil palisad<br><br>Palisade mesophyll | Epidermis atas<br><br>Upper epidermis |",
+        "| Y | Z |\n| --- | --- |\n| Mesofil palisad<br><br>Palisade mesophyll | Kutikel<br><br>Cuticle |",
+        "| Y | Z |\n| --- | --- |\n| Mesofil berspan<br><br>Spongy mesophyll | Epidermis atas<br><br>Upper epidermis |",
+        "| Y | Z |\n| --- | --- |\n| Mesofil berspan<br><br>Spongy mesophyll | Kutikel<br><br>Cuticle |"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 13 menunjukkan satu sel tumbuhan. Apakah keadaan X dan Y?\n\nDiagram 13 shows a plant cell. What are the condition of X and Y?",
+      "choices": [
+        "| X | Y |\n| --- | --- |\n| Flasid<br><br>Flaccid | Terbuka<br><br>Opened |",
+        "| X | Y |\n| --- | --- |\n| Flasid<br><br>Flaccid | Tertutup<br><br>Closed |",
+        "| X | Y |\n| --- | --- |\n| Segah<br><br>Turgid | Terbuka<br><br>Opened |",
+        "| X | Y |\n| --- | --- |\n| Segah<br><br>Turgid | Tertutup<br><br>Closed |"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 14 menunjukkan keratan rentas struktur Y pada suatu tumbuhan. Antara yang berikut, padanan manakah yang betul?\n\nDiagram 14 shows the cross section of structure Y in a plant. Which of the following matches is correct?",
+      "choices": [
+        "| Struktur Y | Jenis tumbuhan |\n| --- | --- |\n| Batang<br><br>Stem | Eudikot<br><br>Eudicot |",
+        "| Struktur Y | Jenis tumbuhan |\n| --- | --- |\n| Batang<br><br>Stem | Monokot<br><br>Monocot |",
+        "| Struktur Y | Jenis tumbuhan |\n| --- | --- |\n| Akar<br><br>Root | Monokot<br><br>Monocot |",
+        "| Struktur Y | Jenis tumbuhan |\n| --- | --- |\n| Akar<br><br>Root | Eudikot<br><br>Eudicot |"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 15 menunjukkan sejenis tisu tumbuhan. Apakah kepentingan S?\n\nDiagram 15 shows a type of plant tissue. What is the importance of S?",
+      "choices": [
+        "Untuk mengangkut hasil fotosintesis\n\nTo transport photosynthetic products",
+        "Untuk mengangkut air dan garam mineral\n\nTo transport water and mineral salts",
+        "Untuk memberikan kesegahan kepada tisu tumbuhan\n\nTo give turgidity to the plant tissue",
+        "Untuk memberikan kekuatan dan sokongan mekanikal\n\nTo give strength and mechanical support"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 16 menunjukkan tindakan yang dilakukan oleh seorang pekebun pada tanamannya. Apakah tujuan tindakan tersebut?\n\nDiagram 16 shows an action taken by a farmer to his crops. What is the purpose of the action?",
+      "choices": [
+        "Untuk melembutkan buah\n\nTo soften the fruit",
+        "Untuk memerangkap etilena\n\nTo trap ethylene",
+        "Untuk menghalang cahaya matahari\n\nTo block the sunlight",
+        "Untuk mengekalkan kelembapan udara\n\nTo maintain air humidity"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 17 menunjukkan keratan membujur sekuntum bunga. Bahagian manakah yang akan merosot dan membentuk parut pada dinding ovari?\n\nDiagram 17 shows a longitudinal section of a flower. Which parts will degenerate and forms a scar on the ovary wall?",
+      "choices": [
+        "P dan Q\n\nP and Q",
+        "P dan S\n\nP and S",
+        "Q dan R\n\nQ and R",
+        "R dan S\n\nR and S"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 18 menunjukkan sejenis tumbuhan. Apakah kepentingan T?\n\nDiagram 18 shows a type of plant. What is the importance of T?",
+      "choices": [
+        "Untuk memberi sokongan\n\nTo give support",
+        "Untuk menyingkirkan garam berlebihan\n\nTo eliminate excess salt",
+        "Untuk mengurangkan kehilangan air ke udara\n\nTo reduce water loss to the air",
+        "Untuk meningkatkan kecekapan pertukaran gas\n\nTo increase the efficiency of gaseous exchange"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Pembuangan sampah yang tidak terurus berlaku di suatu tapak pengumpulan sampah yang berdekatan dengan kawasan perumahan. Ini telah menyebabkan kawasan tersebut menjadi tempat pembiakan tikus. Antara yang berikut, kaedah manakah yang terbaik dan mesra alam untuk mengurangkan populasi tikus di kawasan tersebut dalam tempoh masa yang singkat?\n\nImproper disposal of waste occurs at a dumping site which is close to a residential area. This causes the area becomes a breeding place of rats. Which of the following is the best method and environment-friendly to reduce the population of rats in the area in short period of time?",
+      "choices": [
+        "Mengumpul sampah secara berkala\n\nCollect garbage regularly",
+        "Menggunakan racun perosak\n\nUse pesticides",
+        "Memasangkan perangkap klip\n\nFix clip trap",
+        "Membela kucing\n\nRear cats"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Pernyataan manakah merujuk kepada komuniti?\n\nWhich statement refers to community?",
+      "choices": [
+        "Sekumpulan organisma yang mempunyai ciri sama dan boleh saling membiak antara satu sama lain\n\nA group of organisms that have similar characteristics and can interbreed with each other",
+        "Sekumpulan organisma yang tinggal di habitat yang sama dan memainkan peranan yang sama\n\nA group of organisms that live in the same habitat and play the same role",
+        "Sekumpulan organisma yang sama spesies yang tinggal di habitat yang sama\n\nA group of organisms of the same species which live in the same habitat",
+        "Beberapa spesies yang berlainan yang tinggal di habitat yang sama\n\nSeveral different species living in the same habitat"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Jadual 4 menunjukkan keputusan kajian yang dijalankan untuk menganggarkan saiz populasi siput.\nTangkapan Pertama: bertanda 43, tidak bertanda -\nTangkapan Kedua: bertanda 7, tidak bertanda 25\nApakah anggaran saiz populasi siput tersebut?\n\nTable 4 shows the results of a study carried out to estimate the population size of snails.\nFirst capture: marked 43, unmarked -\nSecond capture: marked 7, unmarked 25\nWhich is the estimated population of the snails?",
+      "choices": [
+        "68",
+        "75",
+        "154",
+        "197"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Air longkang di sebuah kantin sekolah mempunyai tahap pencemaran air yang tinggi disebabkan pembuangan sisa makanan. Apakah kaedah terbaik untuk mengurangkan tahap pencemaran air tersebut?\n\nThe drain water at a school canteen has high water pollution level due to food waste thrown. What is the best method to reduce the water pollution level?",
+      "choices": [
+        "Menggunakan ekoenzim\n\nUse eco-enzymes",
+        "Mengamalkan pengkomposan\n\nPractise composting",
+        "Memasang perangkap sampah longkang\n\nFix drain trash traps"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Antara yang berikut, amalan manakah yang menyumbang ke arah kelestarian alam sekitar?\n\nWhich of the following practices contribute towards environmental sustainability?",
+      "choices": [
+        "Penggunaan kaedah upcycle bahan sisa\n\nUse of upcycle waste substances method",
+        "Penggunaan kenderaan sendiri\n\nUse of own vehicles",
+        "Penggunaan kawalan kimia\n\nUse of chemical control",
+        "Penggunaan bahan api fosil\n\nUse of fossil fuels"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Seorang ahli genetik ingin membantu seorang peladang untuk menghasilkan 50 % pokok durian tinggi dan 50 % pokok durian kerdil melalui kacukan monohibrid. T mewakili alel dominan bagi tinggi dan t mewakili alel resesif bagi kerdil. Antara yang berikut, pasangan genotip induk manakah yang harus dicadangkan oleh ahli genetik kepada peladang tersebut?\n\nA geneticist wants to assist a farmer to produce 50 % tall durian trees and 50 % dwarf durian trees through monohybrid cross. T represents the dominant allele for tall and t represents the recessive allele for dwarf. Which of the following pair of genotypes of the parents' should the geneticist suggest to the farmer?",
+      "choices": [
+        "TT dan Tt\n\nTT and Tt",
+        "TT dan tt\n\nTT and tt",
+        "Tt dan tt\n\nTt and tt",
+        "Tt dan Tt\n\nTt and Tt"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 19 menunjukkan salasilah keluarga bagi penyakit hemofilia. Jika individu Y berkahwin dengan perempuan yang mempunyai genotip yang sama dengan individu X, apakah kebarangkalian untuk mendapat anak perempuan penghidap hemofilia?\n\nDiagram 19 shows a family pedigree for haemophilia disease. If individual Y is married to a female who has the same genotype as individual X, what is the probability to get a haemophilic daughter?",
+      "choices": [
+        "25 %",
+        "50 %",
+        "75 %",
+        "100 %"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/biologi-perak-2026/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Antara yang berikut, ciri manakah yang dipengaruhi oleh faktor genetik sahaja?\n\nWhich of the following characteristics is influenced by genetic factor only?",
+      "choices": [
+        "Kepintaran\n\nIntelligence",
+        "Jenis rambut\n\nType of hair",
+        "Warna kulit\n\nSkin colour",
+        "Jisim badan\n\nBody mass"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut adalah sebahagian daripada langkah-langkah dalam pemprofilan DNA.\nK - Prob radioaktif ditambah kepada membran nilon\nL - Fragmen DNA dipindahkan ke membran nilon\nM - Filem X-ray diletakkan di atas membran nilon\nN - Fragmen DNA dipisahkan melalui elektroforesis gel\nAntara yang berikut, yang manakah menunjukkan urutan pemprofilan DNA yang betul?\n\nThe following information is a part of the steps in DNA profiling.\nK - Radioactive probes are added to the nylon membrane\nL - DNA fragments are transferred to the nylon membrane\nM - X-ray film is placed on top of the nylon membrane\nN - DNA fragments are separated by gel electrophoresis\nWhich of the following shows the correct sequence for a DNA profiling?",
+      "choices": [
+        "L, K, M, N",
+        "N, K, L, M",
+        "N, L, K, M",
+        "K, L, M, N"
+      ],
+      "answer": 2
+    }
+  ]
+}
