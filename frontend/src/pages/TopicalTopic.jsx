@@ -10,6 +10,11 @@ import {
   topicQuestionCount,
 } from '../content/trials/topics'
 
+// Matematik sets are Paper 1 only, so their topics skip the Paper 2 load.
+function hasPaper2(trialId) {
+  return Boolean(getTrial(trialId)?.papers.some((paper) => paper.id === 'paper-2'))
+}
+
 function Message({ eyebrow, title, body, children }) {
   return (
     <div className="page-in flex min-h-[65vh] items-center bg-paper dark:bg-paper-dark">
@@ -46,7 +51,7 @@ export default function TopicalTopic() {
       topic.sources.map((source) =>
         Promise.all([
           loadTrialPaper(source.trialId, 'paper-1'),
-          loadTrialPaper(source.trialId, 'paper-2'),
+          hasPaper2(source.trialId) ? loadTrialPaper(source.trialId, 'paper-2') : null,
         ]).then(([paper1, paper2]) => ({
           trialId: source.trialId,
           paper1Numbers: source.paper1,
@@ -101,10 +106,13 @@ export default function TopicalTopic() {
         ? 'bm'
         : null,
   }
-  const chapterLabel = String(topic.chapter).padStart(2, '0')
+  const chapterLabel = topic.chapter == null ? null : String(topic.chapter).padStart(2, '0')
   const p1Count = topic.paper1.length
   const p2Count = topic.paper2.length
   const total = topicQuestionCount(topic)
+  const chapterLink = topic.chapterSlug
+    ? `/subject/${topic.subjectSlug}/${topic.chapterSlug}`
+    : null
 
   return (
     <div className="page-in">
@@ -112,24 +120,32 @@ export default function TopicalTopic() {
         trial={coverTrial}
         backTo="/trials#topical"
         backLabel="All topics"
-        eyebrow={`Topical · ${topic.form} · Chapter ${chapterLabel}`}
+        eyebrow={`Topical · ${topic.form}${chapterLabel ? ` · Chapter ${chapterLabel}` : ''}`}
         title={topic.title}
-        lead="Answer every question tagged to this chapter across every trial, from both papers. Each answer is marked instantly, then you can check the explanation or marking scheme."
+        lead={`Answer every question tagged to ${
+          chapterLabel ? 'this chapter' : 'this topic'
+        } across every trial, from ${
+          p2Count > 0 ? 'both papers' : 'Paper 1'
+        }. Each answer is marked instantly, then you can check the explanation or marking scheme.`}
         meta={[
           { label: 'Form', value: topic.form },
-          { label: 'Chapter', value: chapterLabel },
+          ...(chapterLabel ? [{ label: 'Chapter', value: chapterLabel }] : []),
           { label: 'Paper 1', value: `${p1Count} ${p1Count === 1 ? 'question' : 'questions'}` },
-          { label: 'Paper 2', value: `${p2Count} ${p2Count === 1 ? 'question' : 'questions'}` },
+          ...(p2Count > 0
+            ? [{ label: 'Paper 2', value: `${p2Count} ${p2Count === 1 ? 'question' : 'questions'}` }]
+            : []),
         ]}
       >
         <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-          <Link
-            to={`/subject/${topic.subjectSlug}/${topic.chapterSlug}`}
-            className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-soft transition-colors hover:text-graphite dark:text-white/65 dark:hover:text-white"
-          >
-            <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-            Read the chapter
-          </Link>
+          {chapterLink && (
+            <Link
+              to={chapterLink}
+              className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-soft transition-colors hover:text-graphite dark:text-white/65 dark:hover:text-white"
+            >
+              <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+              Read the chapter
+            </Link>
+          )}
           <span className="text-[12px] font-print text-graphite-muted dark:text-white/30">
             {total} {total === 1 ? 'question' : 'questions'} from{' '}
             {trials.length} {trials.length === 1 ? 'trial' : 'trials'}
@@ -180,13 +196,15 @@ export default function TopicalTopic() {
                   any saved paper attempt.
                 </p>
               </div>
-              <Link
-                to={`/subject/${topic.subjectSlug}/${topic.chapterSlug}`}
-                className="inline-flex shrink-0 items-center gap-1.5 text-[12.5px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/50 dark:hover:text-school-light"
-              >
-                <BookOpen className="h-3 w-3" aria-hidden="true" />
-                Chapter notes
-              </Link>
+              {chapterLink && (
+                <Link
+                  to={chapterLink}
+                  className="inline-flex shrink-0 items-center gap-1.5 text-[12.5px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/50 dark:hover:text-school-light"
+                >
+                  <BookOpen className="h-3 w-3" aria-hidden="true" />
+                  Chapter notes
+                </Link>
+              )}
             </div>
 
             <div data-testid="topical-study">

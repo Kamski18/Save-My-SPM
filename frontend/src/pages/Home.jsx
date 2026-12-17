@@ -7,6 +7,7 @@ import FormTabs from '../components/FormTabs'
 import SubjectCard from '../components/SubjectCard'
 import Reveal from '../components/ui/reveal'
 import { SUBJECTS, FORMS, formLabel } from '../content/subjects'
+import { TRIALS } from '../content/trials'
 import { CATALOG } from 'virtual:content-catalog'
 
 const COPY = {
@@ -43,6 +44,7 @@ export default function Home() {
   const comingSoonNames = comingSoon
     .map((subject) => subject.name.en || subject.name.bm)
     .join(', ')
+  const trialPaperCount = TRIALS.reduce((total, trial) => total + trial.papers.length, 0)
 
   return (
     <div className="page-in">
@@ -66,7 +68,7 @@ export default function Home() {
           </div>
 
           <div className="mt-8 flex flex-col gap-5 border-t border-rule pt-5 dark:border-rule-dark sm:flex-row sm:items-end sm:justify-between">
-            <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2 text-[13px] font-print text-graphite-muted dark:text-paper/45">
+            <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2 text-[13px] font-print text-graphite-muted dark:text-paper/60">
               <span>
                 {formSubjects.length} {subjectWord}
               </span>
@@ -81,7 +83,7 @@ export default function Home() {
             </div>
 
             <div className="flex shrink-0 flex-col gap-2">
-              <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
+              <span className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
                 {COPY.chooseForm}
               </span>
               <FormTabs active={form} onSelect={setForm} />
@@ -98,7 +100,7 @@ export default function Home() {
               {formLabel(form, 'en')}
             </h2>
           </div>
-          <span className="text-[13px] font-print text-graphite-muted dark:text-paper/45">
+          <span className="text-[13px] font-print text-graphite-muted dark:text-paper/60">
             {formSubjects.length} {subjectWord}
           </span>
         </div>
@@ -124,10 +126,10 @@ export default function Home() {
 
         {comingSoon.length > 0 && (
           <div className="mt-8 border-t border-rule pt-4 dark:border-rule-dark">
-            <div className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
+            <div className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
               {COPY.comingSoon}
             </div>
-            <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1.5 text-[12px] font-medium text-graphite-muted dark:text-paper/45">
+            <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1.5 text-[12px] font-medium text-graphite-muted dark:text-paper/60">
               {comingSoonNames}
             </div>
           </div>
@@ -145,15 +147,15 @@ export default function Home() {
               Sit a real trial paper.
             </h2>
             <p className="mt-2 max-w-xl text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
-              2026 Johor · Batu Pahat Sejarah, Paper 1 and Paper 2, built around the official
-              marking scheme.
+              Trial papers from states across Malaysia, with Paper 1 multiple choice and structured
+              papers built around the official marking scheme.
             </p>
           </div>
           <div className="flex items-center justify-between gap-4 border-t border-rule pt-3 dark:border-rule-dark sm:flex-col sm:items-end sm:border-t-0 sm:pt-0">
-            <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
-              2 papers · 140 marks
+            <span className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
+              {TRIALS.length} sets · {trialPaperCount} papers
             </span>
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-graphite transition-colors group-hover:text-school dark:text-paper/75 dark:group-hover:text-school-light">
+            <span className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-graphite transition-colors group-hover:text-school dark:text-paper/75 dark:group-hover:text-school-light">
               Open trials
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
             </span>

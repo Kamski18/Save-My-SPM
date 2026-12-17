@@ -34,6 +34,8 @@ export function explanationOf(question) {
 // One item of the end-of-set summary.
 export function ResultCard({ q, index, chosen, lang, explain = null }) {
   const mcq = isMcqQuestion(q)
+  const hasChoices = Array.isArray(q?.choices) && q.choices.length > 0
+  const unkeyed = Boolean(q?.needsKey)
   const ok = mcq && chosen === q.answer
   const explanation = explanationOf(q)
 
@@ -48,16 +50,24 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
           {' · '}
           {marksOf(q)} {t(lang, marksOf(q) > 1 ? 'marksLabel' : 'markLabel')}
         </span>
-        {mcq && (
+        {hasChoices && (
           <span
             className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-[11px] font-semibold ${
-              ok
-                ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
-                : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'
+              unkeyed
+                ? 'border-rule bg-paper-warm text-graphite-muted dark:border-rule-dark dark:bg-white/5 dark:text-paper/55'
+                : ok
+                  ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
+                  : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'
             }`}
           >
-            {ok ? <Check className="h-3 w-3" aria-hidden="true" /> : <X className="h-3 w-3" aria-hidden="true" />}
-            {ok ? t(lang, 'correct') : t(lang, 'wrong')}
+            {unkeyed ? (
+              'Not marked'
+            ) : (
+              <>
+                {ok ? <Check className="h-3 w-3" aria-hidden="true" /> : <X className="h-3 w-3" aria-hidden="true" />}
+                {ok ? t(lang, 'correct') : t(lang, 'wrong')}
+              </>
+            )}
           </span>
         )}
       </div>
@@ -66,22 +76,26 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
         <Markdown>{q.q}</Markdown>
       </div>
 
-      {mcq ? (
+      {hasChoices ? (
         <div className="mt-3 space-y-1.5">
           {q.choices.map((choice, choiceIndex) => {
-            const isAnswer = choiceIndex === q.answer
+            const isAnswer = mcq && choiceIndex === q.answer
             const isPicked = choiceIndex === chosen
-            let choiceClass = 'border-rule/70 opacity-55 dark:border-rule-dark/70'
+            let choiceClass = 'border-rule/70 dark:border-rule-dark/70'
             let badgeClass =
               'border-rule bg-paper-warm text-graphite-muted dark:border-rule-dark dark:bg-white/5 dark:text-paper/55'
-            if (isAnswer) {
-              choiceClass =
-                'border-emerald-500/35 bg-emerald-50 dark:border-emerald-400/30 dark:bg-emerald-400/10'
-              badgeClass = 'border-emerald-600 bg-emerald-600 text-white'
-            } else if (isPicked) {
-              choiceClass =
-                'border-red-500/35 bg-red-50 dark:border-red-400/30 dark:bg-red-400/10'
-              badgeClass = 'border-red-600 bg-red-600 text-white'
+            if (!unkeyed) {
+              if (isAnswer) {
+                choiceClass =
+                  'border-emerald-500/35 bg-emerald-50 dark:border-emerald-400/30 dark:bg-emerald-400/10'
+                badgeClass = 'border-emerald-600 bg-emerald-600 text-white'
+              } else if (isPicked) {
+                choiceClass =
+                  'border-red-500/35 bg-red-50 dark:border-red-400/30 dark:bg-red-400/10'
+                badgeClass = 'border-red-600 bg-red-600 text-white'
+              } else {
+                choiceClass += ' opacity-55'
+              }
             }
             return (
               <div
@@ -91,7 +105,7 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
                 <span
                   className={`inline-grid h-6 w-6 shrink-0 place-items-center border text-[11px] font-bold ${badgeClass}`}
                 >
-                  {LETTERS[choiceIndex]}
+                  {String.fromCharCode(65 + choiceIndex)}
                 </span>
                 <div className="min-w-0 flex-1 text-[13px] leading-relaxed text-graphite-soft dark:text-paper/65">
                   <Markdown className="!my-0">{choice}</Markdown>
@@ -107,8 +121,19 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
         </div>
       ) : (
         <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
+          {typeof chosen === 'string' && chosen.trim() !== '' && (
+            <p className="mb-1.5 text-[12px] font-print text-graphite-muted dark:text-paper/50">
+              Your answer: {chosen}
+            </p>
+          )}
           <Markdown>{q.a}</Markdown>
         </div>
+      )}
+
+      {unkeyed && (
+        <p className="mt-3 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+          No answer key for this question. It is not marked.
+        </p>
       )}
 
       {mcq && explanation && (
@@ -329,7 +354,7 @@ export default function QuizResults({
                     </span>
                   </div>
                   <p className="mt-3 text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
-                    {correctCount} / {questions.length} {t(lang, 'resultCorrect')}
+                    {correctCount} / {score.count} {t(lang, 'resultCorrect')}
                   </p>
                   {marksDiffer && (
                     <p className="mt-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">

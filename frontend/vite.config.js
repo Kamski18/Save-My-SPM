@@ -201,7 +201,7 @@ function quizMath() {
       const cards = chapters.flatMap((chapter) => chapter.flashcards || [])
       const fields = []
       for (const question of questions) {
-        fields.push(question.q, question.a)
+        fields.push(question.q, question.a, question.stem)
         if (Array.isArray(question.choices)) fields.push(...question.choices)
       }
       for (const card of cards) fields.push(card.front, card.back)
@@ -221,6 +221,9 @@ function quizMath() {
       for (const question of questions) {
         question.q = render(question.q)
         question.a = render(question.a)
+        // Trial papers keep their wording in `stem` rather than `q`; render
+        // leaves a question without one untouched.
+        question.stem = render(question.stem)
         if (Array.isArray(question.choices)) question.choices = question.choices.map(render)
       }
       for (const card of cards) {

@@ -1,7 +1,8 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, ChevronDown } from 'lucide-react'
 import {
-  getCombinedTopicGroups,
+  getCombinedTopicSubjects,
   topicQuestionCount,
 } from '../../content/trials/topics'
 
@@ -18,18 +19,20 @@ function TopicRow({ topic }) {
       data-testid={`topical-topic-${topic.id}`}
       className="tap-row group flex items-start gap-3 border-b border-rule/80 py-3.5 transition-colors hover:bg-surface-light/70 dark:border-rule-dark/80 dark:hover:bg-white/[0.03]"
     >
-      <span
-        className="w-6 shrink-0 pt-0.5 text-right text-[13px] font-semibold leading-5 tabular-nums text-graphite-muted dark:text-paper/40"
-        aria-hidden="true"
-      >
-        {topic.chapter}
-      </span>
+      {topic.chapter != null && (
+        <span
+          className="w-6 shrink-0 pt-0.5 text-right text-[13px] font-semibold leading-5 tabular-nums text-graphite-muted dark:text-paper/40"
+          aria-hidden="true"
+        >
+          {topic.chapter}
+        </span>
+      )}
 
       <span className="min-w-0 flex-1">
         <span className="block text-[14px] font-semibold leading-5 text-graphite dark:text-paper/90">
           {topic.title}
         </span>
-        <span className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+        <span className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12px] font-print text-graphite-muted dark:text-paper/60">
           {topic.paper1.length > 0 && <span>{topic.paper1.length} MCQs</span>}
           {topic.paper2.length > 0 && (
             <span>
@@ -42,56 +45,99 @@ function TopicRow({ topic }) {
       </span>
 
       <ArrowUpRight
-        className="mt-1 h-4 w-4 shrink-0 text-graphite-muted/60 transition-[color,transform] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-school dark:text-paper/35 dark:group-hover:text-school-light motion-reduce:group-hover:translate-x-0 motion-reduce:group-hover:translate-y-0"
+        className="mt-1 h-4 w-4 shrink-0 text-graphite-muted/60 transition-[color,transform] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-school dark:text-paper/60 dark:group-hover:text-school-light motion-reduce:group-hover:translate-x-0 motion-reduce:group-hover:translate-y-0"
         aria-hidden="true"
       />
     </Link>
   )
 }
 
-// The combined topic list for every trial. Rows are grouped by form so a
-// student can scan the syllabus in the same order as the notes, while the paper
-// counts show what every trial covers together.
-export default function TopicalIndex({ className = '' }) {
-  const groups = getCombinedTopicGroups()
-  if (!groups.length) return null
+// One form's chapters. Topics are merged across every trial of the subject, so
+// the paper counts show what all its trials cover together.
+function FormGroup({ form, topics }) {
+  const total = topics.reduce((sum, topic) => sum + topicQuestionCount(topic), 0)
+  const id = `topical-${form.replace(/\s+/g, '-').toLowerCase()}`
 
   return (
-    <div className={`space-y-7 ${className}`}>
-      {groups.map((group) => {
-        const total = group.topics.reduce(
-          (sum, topic) => sum + topicQuestionCount(topic),
-          0,
-        )
-        const id = `topical-${group.form.replace(/\s+/g, '-').toLowerCase()}`
+    <section aria-labelledby={id}>
+      <div className="flex flex-wrap items-end justify-between gap-2 border-b border-graphite/15 pb-2 dark:border-paper/15">
+        <div className="flex items-baseline gap-2.5">
+          <h4
+            id={id}
+            className="font-serif text-lg leading-none tracking-[-0.02em] text-graphite dark:text-paper"
+          >
+            {form}
+          </h4>
+          <span className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
+            {topics.length} topics
+          </span>
+        </div>
+        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
+          {questionLabel(total)}
+        </span>
+      </div>
 
-        return (
-          <section key={group.form} aria-labelledby={id}>
-            <div className="flex flex-wrap items-end justify-between gap-2 border-b border-graphite/15 pb-2 dark:border-paper/15">
-              <div className="flex items-baseline gap-2.5">
-                <h3
-                  id={id}
-                  className="font-serif text-lg leading-none tracking-[-0.02em] text-graphite dark:text-paper"
-                >
-                  {group.form}
-                </h3>
-                <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
-                  {group.topics.length} topics
-                </span>
-              </div>
-              <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
-                {questionLabel(total)}
-              </span>
-            </div>
+      <div className="grid sm:grid-cols-2 sm:gap-x-10">
+        {topics.map((topic) => (
+          <TopicRow key={topic.id} topic={topic} />
+        ))}
+      </div>
+    </section>
+  )
+}
 
-            <div className="grid sm:grid-cols-2 sm:gap-x-10">
-              {group.topics.map((topic) => (
-                <TopicRow key={topic.id} topic={topic} />
-              ))}
-            </div>
-          </section>
-        )
-      })}
+// Subjects fold away like the archive's state folders, so the topical section
+// stays short until a student picks the subject they want.
+function SubjectFolder({ subject, forms }) {
+  const [open, setOpen] = useState(false)
+  const topics = forms.flatMap((group) => group.topics)
+  const total = topics.reduce((sum, topic) => sum + topicQuestionCount(topic), 0)
+  const id = `topical-${subject.toLowerCase()}`
+
+  return (
+    <section aria-labelledby={id}>
+      <button
+        type="button"
+        onClick={() => setOpen((value) => !value)}
+        aria-expanded={open}
+        className="flex w-full flex-wrap items-center justify-between gap-2 border-b border-graphite/15 pb-1.5 text-left transition-colors hover:border-school/40 dark:border-paper/15 dark:hover:border-school-light/40"
+      >
+        <span className="inline-flex items-center gap-2 font-serif text-lg leading-none tracking-[-0.015em] text-graphite dark:text-paper/85">
+          <ChevronDown
+            className={`h-4 w-4 text-graphite-muted transition-transform dark:text-paper/60 ${
+              open ? '' : '-rotate-90'
+            }`}
+            aria-hidden="true"
+          />
+          <span id={id}>{subject}</span>
+        </span>
+        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
+          {topics.length} topics · {questionLabel(total)}
+        </span>
+      </button>
+
+      {open && (
+        <div className="mt-4 space-y-6 border-l border-rule pl-4 dark:border-rule-dark">
+          {forms.map((group) => (
+            <FormGroup key={group.form} form={group.form} topics={group.topics} />
+          ))}
+        </div>
+      )}
+    </section>
+  )
+}
+
+// The combined topic list for every trial, folded by subject and grouped by form
+// so a student can scan the syllabus in the same order as the notes.
+export default function TopicalIndex({ className = '' }) {
+  const subjects = getCombinedTopicSubjects()
+  if (!subjects.length) return null
+
+  return (
+    <div className={`space-y-4 ${className}`}>
+      {subjects.map(({ subject, forms }) => (
+        <SubjectFolder key={subject} subject={subject} forms={forms} />
+      ))}
     </div>
   )
 }

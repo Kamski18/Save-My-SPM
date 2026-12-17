@@ -1,3 +1,5 @@
+import { getTrial } from './index.js'
+
 // Topical index for trial papers.
 //
 // Each topic points at one syllabus chapter and lists the question numbers in
@@ -677,7 +679,249 @@ const PASIR_GUDANG_2026 = mapTopics({
   't5-bab-10': { paper1: [39, 40], paper2: [9] },
 })
 
+// Matematik chapter titles match the notes catalogue, which is DLP, so the
+// topical index reads in the same words as the chapter it opens. Questions that
+// test earlier-secondary work carry no chapter: they sit in one Form 1–3 group.
+function matematikTopic(id, form, chapter, title, subjectSlug, chapterSlug) {
+  return { id, form, chapter, title, subjectSlug, chapterSlug, paper1: [], paper2: [] }
+}
+
+const MATEMATIK_TOPICS = [
+  matematikTopic('math-t4-1', 'Form 4', 1, 'Quadratic Functions and Equations in One Variable', 'mathematics-t4', 'chapter-1-quadratic-functions-and-equations-in-one-variable'),
+  matematikTopic('math-t4-2', 'Form 4', 2, 'Number Bases', 'mathematics-t4', 'chapter-2-number-bases'),
+  matematikTopic('math-t4-3', 'Form 4', 3, 'Logical Reasoning', 'mathematics-t4', 'chapter-3-logical-reasoning'),
+  matematikTopic('math-t4-4', 'Form 4', 4, 'Operations on Sets', 'mathematics-t4', 'chapter-4-operations-on-sets'),
+  matematikTopic('math-t4-5', 'Form 4', 5, 'Network in Graph Theory', 'mathematics-t4', 'chapter-5-network-in-graph-theory'),
+  matematikTopic('math-t4-6', 'Form 4', 6, 'Linear Inequalities in Two Variables', 'mathematics-t4', 'chapter-6-linear-inequalities-in-two-variables'),
+  matematikTopic('math-t4-7', 'Form 4', 7, 'Graphs of Motion', 'mathematics-t4', 'chapter-7-graphs-of-motion'),
+  matematikTopic('math-t4-8', 'Form 4', 8, 'Measures of Dispersion for Ungrouped Data', 'mathematics-t4', 'chapter-8-measures-of-dispersion-for-ungrouped-data'),
+  matematikTopic('math-t4-9', 'Form 4', 9, 'Probability of Combined Events', 'mathematics-t4', 'chapter-9-probability-of-combined-events'),
+  matematikTopic('math-t4-10', 'Form 4', 10, 'Consumer Mathematics: Financial Management', 'mathematics-t4', 'chapter-10-consumer-mathematics-financial-management'),
+  matematikTopic('math-t5-1', 'Form 5', 1, 'Variation', 'mathematics', 'chapter-1-variation'),
+  matematikTopic('math-t5-2', 'Form 5', 2, 'Matrices', 'mathematics', 'chapter-2-matrices'),
+  matematikTopic('math-t5-3', 'Form 5', 3, 'Consumer Mathematics: Insurance', 'mathematics', 'chapter-3-consumer-mathematics-insurance'),
+  matematikTopic('math-t5-4', 'Form 5', 4, 'Consumer Mathematics: Taxation', 'mathematics', 'chapter-4-consumer-mathematics-taxation'),
+  matematikTopic('math-t5-5', 'Form 5', 5, 'Congruency, Enlargement and Combined Transformations', 'mathematics', 'chapter-5-congruency-enlargement-combined-transformations'),
+  matematikTopic('math-t5-6', 'Form 5', 6, 'Ratios and Graphs of Trigonometric Functions', 'mathematics', 'chapter-6-ratios-and-graphs-of-trigonometric-functions'),
+  matematikTopic('math-t5-7', 'Form 5', 7, 'Measures of Dispersion for Grouped Data', 'mathematics', 'chapter-7-measures-of-dispersion-for-grouped-data'),
+  matematikTopic('math-t5-8', 'Form 5', 8, 'Mathematical Modeling', 'mathematics', 'chapter-8-mathematical-modeling'),
+  matematikTopic('math-f123-numbers', 'Form 1–3', null, 'Numbers and Factors'),
+  matematikTopic('math-f123-patterns', 'Form 1–3', null, 'Patterns and Sequences'),
+  matematikTopic('math-f123-ratio', 'Form 1–3', null, 'Ratio, Rate and Proportion'),
+  matematikTopic('math-f123-algebra', 'Form 1–3', null, 'Algebraic Expressions and Formulae'),
+  matematikTopic('math-f123-indices', 'Form 1–3', null, 'Indices'),
+  matematikTopic('math-f123-stdform', 'Form 1–3', null, 'Standard Form and Significant Figures'),
+  matematikTopic('math-f123-linear', 'Form 1–3', null, 'Linear Equations and Inequalities'),
+  matematikTopic('math-f123-lines', 'Form 1–3', null, 'Lines, Angles and Polygons'),
+  matematikTopic('math-f123-circles', 'Form 1–3', null, 'Circles'),
+  matematikTopic('math-f123-solids', 'Form 1–3', null, 'Three-Dimensional Shapes'),
+  matematikTopic('math-f123-graphs', 'Form 1–3', null, 'Graphs of Functions'),
+  matematikTopic('math-f123-coords', 'Form 1–3', null, 'Coordinates and Straight Lines'),
+  matematikTopic('math-f123-transforms', 'Form 1–3', null, 'Transformations'),
+  matematikTopic('math-f123-loci', 'Form 1–3', null, 'Loci in Two Dimensions'),
+  matematikTopic('math-f123-scale', 'Form 1–3', null, 'Scale Drawings and Plans'),
+  matematikTopic('math-f123-trigratio', 'Form 1–3', null, 'Trigonometric Ratios'),
+  matematikTopic('math-f123-pythagoras', 'Form 1–3', null, 'Pythagoras Theorem'),
+  matematikTopic('math-f123-consumer', 'Form 1–3', null, 'Consumer Mathematics: Savings and Debt'),
+]
+
+// Each state sat a different forty-question paper, so each one keeps its own
+// map: the id of every topic that paper tests, and its question numbers there.
+function matematikMap(questions) {
+  return MATEMATIK_TOPICS.map((topic) => ({
+    ...topic,
+    paper1: questions[topic.id] || [],
+  }))
+}
+
+const MATEMATIK_KEDAH_2026 = matematikMap({
+  'math-t4-2': [1, 2],
+  'math-t4-1': [9],
+  'math-t4-3': [29],
+  'math-t4-4': [31, 32],
+  'math-t4-5': [33],
+  'math-t4-6': [14],
+  'math-t4-7': [15, 16],
+  'math-t4-8': [34, 35, 37, 38],
+  'math-t4-9': [36, 39],
+  'math-t4-10': [6],
+  'math-t5-1': [17, 18, 19],
+  'math-t5-2': [20, 21],
+  'math-t5-3': [10, 13],
+  'math-t5-4': [7],
+  'math-t5-5': [24],
+  'math-t5-6': [27, 28],
+  'math-t5-7': [40],
+  'math-f123-patterns': [4, 30],
+  'math-f123-algebra': [11],
+  'math-f123-indices': [3],
+  'math-f123-linear': [8],
+  'math-f123-lines': [22],
+  'math-f123-solids': [5],
+  'math-f123-coords': [12],
+  'math-f123-transforms': [25, 26],
+  'math-f123-loci': [23],
+})
+
+const MATEMATIK_KELANTAN_2026 = matematikMap({
+  'math-t4-2': [23],
+  'math-t4-1': [11],
+  'math-t4-4': [22],
+  'math-t4-5': [24],
+  'math-t4-6': [28],
+  'math-t4-7': [35],
+  'math-t4-8': [10, 26],
+  'math-t4-9': [15, 27],
+  'math-t4-10': [36],
+  'math-t5-1': [31, 33],
+  'math-t5-2': [29, 30],
+  'math-t5-3': [34],
+  'math-t5-4': [37],
+  'math-t5-5': [38],
+  'math-t5-6': [40],
+  'math-t5-7': [39],
+  'math-f123-patterns': [1],
+  'math-f123-ratio': [2],
+  'math-f123-algebra': [3, 7, 8],
+  'math-f123-linear': [4, 5],
+  'math-f123-lines': [6, 9],
+  'math-f123-indices': [12],
+  'math-f123-circles': [13, 21],
+  'math-f123-solids': [14],
+  'math-f123-stdform': [16],
+  'math-f123-consumer': [17],
+  'math-f123-scale': [18],
+  'math-f123-trigratio': [19],
+  'math-f123-coords': [20],
+  'math-f123-loci': [25],
+  'math-f123-graphs': [32],
+})
+
+const MATEMATIK_KL_2026 = matematikMap({
+  'math-t4-2': [2, 4],
+  'math-t4-5': [37],
+  'math-t4-1': [15, 16],
+  'math-t4-6': [17, 18, 19],
+  'math-t4-7': [20, 21],
+  'math-t4-4': [35],
+  'math-t4-8': [36],
+  'math-t4-9': [29, 38],
+  'math-t4-10': [5],
+  'math-t5-1': [22, 23],
+  'math-t5-2': [25, 26],
+  'math-t5-3': [3, 24],
+  'math-t5-4': [27, 32],
+  'math-t5-5': [31],
+  'math-t5-6': [34],
+  'math-t5-7': [39, 40],
+  'math-f123-indices': [1],
+  'math-f123-patterns': [6],
+  'math-f123-ratio': [12],
+  'math-f123-algebra': [9, 10, 11],
+  'math-f123-solids': [7, 13],
+  'math-f123-lines': [8],
+  'math-f123-consumer': [14],
+  'math-f123-circles': [33],
+  'math-f123-scale': [30],
+  'math-f123-pythagoras': [28],
+})
+
+const MATEMATIK_MELAKA_2026 = matematikMap({
+  'math-t4-2': [2],
+  'math-t4-3': [4],
+  'math-t4-5': [12],
+  'math-t4-1': [17],
+  'math-t4-4': [25, 26],
+  'math-t4-8': [8, 24],
+  'math-t4-9': [28],
+  'math-t4-7': [35],
+  'math-t4-10': [32],
+  'math-t5-1': [22, 23],
+  'math-t5-2': [10, 13, 14],
+  'math-t5-3': [36],
+  'math-t5-4': [27, 29],
+  'math-t5-5': [34],
+  'math-t5-6': [37, 39],
+  'math-f123-numbers': [11],
+  'math-f123-patterns': [5],
+  'math-f123-algebra': [18, 19],
+  'math-f123-indices': [7],
+  'math-f123-stdform': [1],
+  'math-f123-linear': [33],
+  'math-f123-circles': [20],
+  'math-f123-solids': [40],
+  'math-f123-coords': [21, 38],
+  'math-f123-loci': [16],
+  'math-f123-scale': [30, 31],
+  'math-f123-trigratio': [6],
+  'math-f123-pythagoras': [9],
+  'math-f123-consumer': [3, 15],
+})
+
+const MATEMATIK_NEGERI_SEMBILAN_2026 = matematikMap({
+  'math-t4-2': [21],
+  'math-t4-1': [22],
+  'math-t4-3': [35],
+  'math-t4-4': [7, 37],
+  'math-t4-5': [31],
+  'math-t4-7': [9],
+  'math-t4-8': [15, 27],
+  'math-t4-9': [2, 38],
+  'math-t4-10': [32],
+  'math-t5-1': [3, 36],
+  'math-t5-2': [8, 40],
+  'math-t5-3': [6, 24],
+  'math-t5-4': [4],
+  'math-t5-6': [29, 30, 34],
+  'math-t5-7': [17],
+  'math-f123-indices': [5, 23],
+  'math-f123-stdform': [18, 25],
+  'math-f123-algebra': [10, 11],
+  'math-f123-linear': [14, 28],
+  'math-f123-lines': [26],
+  'math-f123-circles': [12, 19],
+  'math-f123-solids': [13],
+  'math-f123-coords': [1, 33],
+  'math-f123-trigratio': [16, 39],
+  'math-f123-consumer': [20],
+})
+
+const MATEMATIK_PAHANG_2026 = matematikMap({
+  'math-t4-2': [18],
+  'math-t4-1': [19],
+  'math-t4-3': [13, 14, 15],
+  'math-t4-4': [21, 22],
+  'math-t4-5': [16, 17],
+  'math-t4-6': [23],
+  'math-t4-7': [24],
+  'math-t4-8': [7, 25, 38, 39],
+  'math-t4-10': [26],
+  'math-t5-1': [27, 28],
+  'math-t5-2': [33, 34, 35, 36],
+  'math-t5-3': [30],
+  'math-t5-5': [31, 32],
+  'math-t5-6': [37],
+  'math-t5-7': [40],
+  'math-f123-numbers': [1, 2],
+  'math-f123-ratio': [3],
+  'math-f123-algebra': [5],
+  'math-f123-stdform': [9],
+  'math-f123-lines': [4],
+  'math-f123-circles': [6],
+  'math-f123-solids': [20],
+  'math-f123-coords': [12],
+  'math-f123-transforms': [8],
+  'math-f123-loci': [11],
+  'math-f123-consumer': [10, 29],
+})
+
 export const TRIAL_TOPICS = {
+  'matematik-kedah-2026': MATEMATIK_KEDAH_2026,
+  'matematik-kelantan-2026': MATEMATIK_KELANTAN_2026,
+  'matematik-kl-2026': MATEMATIK_KL_2026,
+  'matematik-melaka-2026': MATEMATIK_MELAKA_2026,
+  'matematik-negeri-sembilan-2026': MATEMATIK_NEGERI_SEMBILAN_2026,
+  'matematik-pahang-2026': MATEMATIK_PAHANG_2026,
   'sejarah-kedah-2026': KEDAH_2026,
   'sejarah-kelantan-2026': KELANTAN_2026,
   'sejarah-kl-2026': KL_2026,
@@ -737,14 +981,34 @@ export function getCombinedTopic(topicId) {
   return getCombinedTopics().find((topic) => topic.id === topicId) || null
 }
 
-export function getCombinedTopicGroups() {
-  const topics = getCombinedTopics().filter((topic) => topicQuestionCount(topic) > 0)
-  return ['Form 4', 'Form 5']
-    .map((form) => ({
-      form,
-      topics: topics.filter((topic) => topic.form === form),
-    }))
-    .filter((group) => group.topics.length > 0)
+const FORMS = ['Form 4', 'Form 5', 'Form 1–3']
+
+// Topics grouped by subject, then by form, so the topical index folds away per
+// subject. A topic only appears under a subject whose trials test it.
+export function getCombinedTopicSubjects() {
+  const bySubject = new Map()
+
+  for (const [trialId, topics] of Object.entries(TRIAL_TOPICS)) {
+    const subject = getTrial(trialId)?.subject || 'Other'
+    if (!bySubject.has(subject)) bySubject.set(subject, {})
+    bySubject.get(subject)[trialId] = topics
+  }
+
+  return [...bySubject]
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([subject, trialTopics]) => {
+      const topics = mergeTopics(trialTopics).filter(
+        (topic) => topicQuestionCount(topic) > 0,
+      )
+      return {
+        subject,
+        forms: FORMS.map((form) => ({
+          form,
+          topics: topics.filter((topic) => topic.form === form),
+        })).filter((group) => group.topics.length > 0),
+      }
+    })
+    .filter((group) => group.forms.length > 0)
 }
 
 export function combinedTopicTotals() {

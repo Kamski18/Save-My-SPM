@@ -153,7 +153,7 @@ function McqCard({
           <div aria-live="polite" className="flex items-center gap-2">
             {message ? (
               <span
-                className={`inline-flex items-center gap-1.5 text-[11px] font-semibold ${
+                className={`inline-flex items-center gap-1.5 text-[12px] font-semibold ${
                   gotIt
                     ? 'text-emerald-700 dark:text-emerald-300'
                     : 'text-red-700 dark:text-red-300'
@@ -172,7 +172,7 @@ function McqCard({
               </span>
             )}
             {checked && (
-              <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
+              <span className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
                 Answer · <b className="text-graphite dark:text-paper/80">{LETTERS[correct]}</b>
               </span>
             )}
@@ -311,7 +311,7 @@ export default function TopicalStudy({ topic, sources }) {
         const trial = getTrial(source.trialId)
         const trialLabel = trial ? `${trialPlace(trial)} ${trial.year}` : source.trialId
 
-        return source.paper2.sections
+        return (source.paper2?.sections ?? [])
           .flatMap((section) =>
             section.questions.map((question) => ({ ...question, section: section.id })),
           )

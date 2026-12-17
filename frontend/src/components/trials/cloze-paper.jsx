@@ -6,9 +6,13 @@ import ClozePart from './cloze-part'
 import TrialSummary from './trial-summary'
 import FinishDialog from './finish-dialog'
 import { trialEyebrow } from '../../content/trials'
+import { useStopwatch } from '../../lib/hooks'
 import {
   finishAttempt,
+  formatElapsed,
   getPaperRecord,
+  hasWordBank,
+  parseDuration,
   partScore,
   resetAttempt,
   saveDraft,
@@ -25,13 +29,24 @@ function questionMax(question) {
   return question.parts.reduce((total, part) => total + part.marks, 0)
 }
 
-export default function ClozePaper({ trial, paper, data }) {
+// Only parts with a word bank are scored. A written part keeps its marks in
+// the question header but adds nothing to the score.
+function scoredMax(question) {
+  return question.parts
+    .filter(hasWordBank)
+    .reduce((total, part) => total + part.marks, 0)
+}
+
+export default function ClozePaper({ trial, paper, data, next = null }) {
   const [initial] = useState(() => getPaperRecord(trial.id, paper.id))
   const draft = initial?.draft || null
 
   const sectionA = data.sections.find((section) => section.id === 'A')
   const sectionB = data.sections.find((section) => section.id === 'B')
-  const choose = sectionB?.choose ?? 0
+  const hasCloze = data.sections.some((section) =>
+    section.questions.some((question) => question.parts.some(hasWordBank)),
+  )
+  const choose = hasCloze ? (sectionB?.choose ?? 0) : 0
 
   const [values, setValues] = useState(() => draft?.values || {})
   const [checked, setChecked] = useState(() => draft?.checked || {})
@@ -43,7 +58,11 @@ export default function ClozePaper({ trial, paper, data }) {
   // Hard mode: type the answers instead of picking them from the word bank.
   const [typed, setTyped] = useState(() => Boolean(draft?.typed))
   const [finished, setFinished] = useState(() => Boolean(draft?.finished))
+  const seconds = useStopwatch(!finished)
+  const durationSeconds = parseDuration(paper.duration)
+  const timeUp = durationSeconds > 0 && seconds >= durationSeconds
   const [best, setBest] = useState(() => initial?.best ?? null)
+  const [last, setLast] = useState(() => initial?.last ?? null)
   const [confirmOpen, setConfirmOpen] = useState(false)
 
   useEffect(() => {
@@ -55,24 +74,30 @@ export default function ClozePaper({ trial, paper, data }) {
 
   function marksFor(question) {
     return question.parts.reduce((total, part) => {
+      if (!hasWordBank(part)) return total
       return total + (checked[part.id] ? partScore(part, values[part.id]) : 0)
     }, 0)
   }
 
   const aMarks = sectionA ? sectionA.questions.reduce((total, q) => total + marksFor(q), 0) : 0
-  const bQuestions = sectionB ? sectionB.questions.filter((q) => selectedSet.has(q.n)) : []
+  const bQuestions = sectionB
+    ? hasCloze
+      ? sectionB.questions.filter((q) => selectedSet.has(q.n))
+      : sectionB.questions
+    : []
   const bMarks = bQuestions.reduce((total, q) => total + marksFor(q), 0)
   const totalScore = aMarks + bMarks
-  const maxA = sectionA?.marks ?? 0
-  const maxB = sectionB?.marks ?? 0
+  const maxA = sectionA ? sectionA.questions.reduce((total, q) => total + scoredMax(q), 0) : 0
+  const maxB = sectionB && sectionB.questions.some((q) => scoredMax(q) > 0) ? sectionB.marks : 0
   const totalMax = maxA + maxB
+  const scored = totalMax > 0
 
   const countedParts = [
     ...(sectionA?.questions.flatMap((q) => q.parts) || []),
     ...bQuestions.flatMap((q) => q.parts),
   ]
-  const openParts = countedParts.filter((part) => !checked[part.id]).length
-  const finishedSelected = selectedSet.size === choose
+  const openParts = countedParts.filter((part) => hasWordBank(part) && !checked[part.id]).length
+  const finishedSelected = scored ? selectedSet.size === choose : true
 
   const breakdown = [
     ...(sectionA?.questions.map((q) => ({
@@ -138,6 +163,7 @@ export default function ClozePaper({ trial, paper, data }) {
       finished: true,
     })
     setBest(nextBest)
+    setLast(getPaperRecord(trial.id, paper.id)?.last ?? percentage)
     setFinished(true)
     setConfirmOpen(false)
     requestAnimationFrame(() => {
@@ -168,6 +194,7 @@ export default function ClozePaper({ trial, paper, data }) {
     setConfirmOpen(false)
     const record = getPaperRecord(trial.id, paper.id)
     setBest(record?.best ?? null)
+    setLast(record?.last ?? null)
     window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
   }
 
@@ -192,13 +219,14 @@ export default function ClozePaper({ trial, paper, data }) {
         }
         lead={paper.note}
         meta={[
-          { label: 'Marks', value: String(totalMax) },
+          { label: 'Marks', value: String(paper.marks ?? totalMax) },
           { label: 'Time', value: paper.duration },
           { label: 'Format', value: 'A · all · B · 3 of 5' },
-          { label: 'Best', value: best != null ? `${best}%` : 'Not set' },
+          ...(scored ? [{ label: 'Best', value: best != null ? `${best}%` : 'Not set' }] : []),
         ]}
       />
 
+      {scored && (
       <div
         aria-label="Paper progress"
         className="sticky top-16 z-30 border-b border-rule bg-paper/95 backdrop-blur dark:border-rule-dark dark:bg-paper-dark/95"
@@ -214,6 +242,17 @@ export default function ClozePaper({ trial, paper, data }) {
             <span className="whitespace-nowrap text-[13px] font-print text-graphite-muted dark:text-paper/45">
               B <b className="ml-0.5 text-[13px] tabular-nums text-graphite dark:text-paper/85">{bMarks}</b>/{maxB}
             </span>
+            <span
+              className="whitespace-nowrap text-[13px] font-print tabular-nums text-graphite-muted dark:text-paper/45"
+              aria-label={`Elapsed time ${formatElapsed(seconds)}`}
+            >
+              Time {formatElapsed(seconds)}
+            </span>
+            {timeUp && !finished && (
+              <span className="whitespace-nowrap text-[13px] font-semibold text-amber-600 dark:text-amber-400">
+                Time up
+              </span>
+            )}
             <span className="hidden items-center gap-1.5 text-[12.5px] font-print text-graphite-muted dark:text-paper/40 lg:inline-flex">
               <span
                 className={`h-2 w-2 ${
@@ -228,7 +267,7 @@ export default function ClozePaper({ trial, paper, data }) {
           <div className="flex shrink-0 items-center gap-3">
             <span className="font-serif text-2xl leading-none tabular-nums text-graphite dark:text-paper">
               {totalScore}
-              <span className="ml-0.5 font-sans text-[12px] font-semibold text-graphite-muted dark:text-paper/40">
+              <span className="ml-0.5 text-[12px] font-sans font-semibold text-graphite-muted dark:text-paper/60">
                 /{totalMax}
               </span>
             </span>
@@ -250,9 +289,10 @@ export default function ClozePaper({ trial, paper, data }) {
           />
         </div>
       </div>
+      )}
 
       <main id="paper-start" className="page-container-trial page-pad-compact">
-        {finished && (
+        {scored && finished && (
           <div className="mb-7">
             <TrialSummary
               trial={trial}
@@ -262,6 +302,8 @@ export default function ClozePaper({ trial, paper, data }) {
               sections={sections}
               breakdown={breakdown}
               best={best}
+              last={last}
+              next={next}
               onRestart={restart}
             />
           </div>
@@ -270,15 +312,30 @@ export default function ClozePaper({ trial, paper, data }) {
         <div className="flex items-start gap-3 border border-rule bg-paper-warm/70 px-4 py-4 dark:border-rule-dark dark:bg-white/[0.03]">
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
           <div className="min-w-0 flex-1">
-            <p className="font-serif text-[1.35rem] leading-tight text-graphite dark:text-paper">
-              Answer from the sentence, not the word bank.
-            </p>
-            <p className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/65">
-              Each blank is marked on the exact word the sentence needs, so a word that looks
-              plausible but does not fit the sentence is wrong. {data.intro} Bahagian A is
-              compulsory; in Bahagian B, choose any three questions. Only the three you include
-              are scored.
-            </p>
+            {scored ? (
+              <p className="font-serif text-[1.35rem] leading-tight text-graphite dark:text-paper">
+                Answer from the sentence, not the word bank.
+              </p>
+            ) : (
+              <p className="font-serif text-[1.35rem] leading-tight text-graphite dark:text-paper">
+                Written answers, marked with the scheme.
+              </p>
+            )}
+            {scored ? (
+              <p className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/65">
+                Each blank is marked on the exact word the sentence needs, so a word that looks
+                plausible but does not fit the sentence is wrong. {data.intro} Bahagian A is
+                compulsory; in Bahagian B, choose any three questions. Only the three you include
+                are scored.
+              </p>
+            ) : (
+              <p className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/65">
+                Write each answer, then open the marking scheme for that part. This paper is not
+                scored here. {data.intro} Bahagian A is compulsory. In Bahagian B, answer any three
+                of the five questions.
+              </p>
+            )}
+            {scored && (
             <div className="mt-3.5 flex flex-wrap items-center gap-x-5 gap-y-2">
               <button
                 type="button"
@@ -308,6 +365,7 @@ export default function ClozePaper({ trial, paper, data }) {
                 Drafts and best scores are saved on this device.
               </span>
             </div>
+            )}
           </div>
         </div>
 
@@ -380,21 +438,27 @@ export default function ClozePaper({ trial, paper, data }) {
             >
               Bahagian B
             </h2>
-            <div className="text-right text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
-              <div>
+            {scored ? (
+              <div className="text-right text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
                 {selected.length} of {choose} chosen · {bMarks} / {maxB} marks
               </div>
-            </div>
+            ) : (
+              <div className="text-right text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+                Answer any three · 20 marks each
+              </div>
+            )}
           </div>
-          <p className="mt-2 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
-            Answer any three questions. Choose them below; only your three are scored. Each
-            question is worth 20 marks.
-          </p>
+          {scored && (
+            <p className="mt-2 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
+              Answer any three questions. Choose them below; only your three are scored. Each
+              question is worth 20 marks.
+            </p>
+          )}
 
           <div className="mt-4 space-y-5">
             {sectionB?.questions.map((question) => {
-              const included = selectedSet.has(question.n)
-              const atLimit = !included && selected.length >= choose
+              const included = !scored || selectedSet.has(question.n)
+              const atLimit = scored && !included && selected.length >= choose
 
               return (
                 <article
@@ -423,7 +487,7 @@ export default function ClozePaper({ trial, paper, data }) {
                       </div>
                     </div>
 
-                    {!finished && (
+                    {scored && !finished && (
                       <button
                         type="button"
                         onClick={() => toggleQuestion(question.n)}
@@ -439,7 +503,7 @@ export default function ClozePaper({ trial, paper, data }) {
                         className={`tap inline-flex h-9 shrink-0 items-center gap-1.5 border px-3 text-[12.5px] font-print transition-colors ${
                           included
                             ? 'border-school/40 bg-school-50 text-school dark:border-school-light/35 dark:bg-school-light/10 dark:text-school-light'
-                            : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
+                            : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/30 dark:hover:text-paper'
                         } disabled:cursor-not-allowed disabled:opacity-35`}
                       >
                         <span
@@ -487,14 +551,14 @@ export default function ClozePaper({ trial, paper, data }) {
                               </b>
                               {part.prompt}
                             </span>
-                            <span className="shrink-0 text-[11.5px] font-semibold tabular-nums text-graphite-muted dark:text-paper/40">
+                            <span className="shrink-0 text-[12px] font-semibold tabular-nums text-graphite-muted dark:text-paper/60">
                               {part.marks}m
                             </span>
                           </li>
                         ))}
                       </ul>
 
-                      {!finished && (
+                      {scored && !finished && (
                         <button
                           type="button"
                           onClick={() => toggleQuestion(question.n)}
@@ -523,7 +587,9 @@ export default function ClozePaper({ trial, paper, data }) {
           </Link>
           <span className="inline-flex items-center gap-1.5 text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
             <Trophy className="h-3 w-3" aria-hidden="true" />
-            {best != null ? `Best ${best}%` : 'No best score yet'}
+            {best != null
+              ? `Best ${best}%${last != null ? ` · Last ${last}%` : ''}`
+              : 'No best score yet'}
           </span>
         </div>
       </main>

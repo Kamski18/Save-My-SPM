@@ -4,7 +4,7 @@ import { ArrowLeft, RotateCw } from 'lucide-react'
 import SectionLabel from '../components/ui/section-label'
 import McqPaper from '../components/trials/mcq-paper'
 import ClozePaper from '../components/trials/cloze-paper'
-import { getTrial, getTrialPaper, loadTrialPaper } from '../content/trials'
+import { getTrial, getTrialPaper, loadTrialPaper, nextPaperAfter } from '../content/trials'
 
 function PaperMessage({ eyebrow, title, body, children }) {
   return (
@@ -27,6 +27,7 @@ export default function TrialPaper() {
   const paper = getTrialPaper(trialId, paperId)
   const trialKey = trial?.id
   const paperKey = paper?.id
+  const next = nextPaperAfter(trialId, paperId)
 
   const [data, setData] = useState(null)
   const [error, setError] = useState(false)
@@ -125,8 +126,16 @@ export default function TrialPaper() {
   }
 
   if (paper.kind === 'mcq') {
-    return <McqPaper trial={trial} paper={paper} questions={data.questions} />
+    return (
+      <McqPaper
+        trial={trial}
+        paper={paper}
+        questions={data.questions}
+        passages={data.passages || []}
+        next={next}
+      />
+    )
   }
 
-  return <ClozePaper trial={trial} paper={paper} data={data} />
+  return <ClozePaper trial={trial} paper={paper} data={data} next={next} />
 }
