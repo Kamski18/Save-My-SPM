@@ -1,0 +1,474 @@
+{
+  "id": "geografi-selangor-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah maklumat yang berkaitan dengan pernyataan berikut?\n•\nDikenali sebagai barisfera\n•\nKaya dengan nikel dan besi",
+      "choices": [
+        "Mantel",
+        "Teras bumi",
+        "Kerak bumi",
+        "Astenosfera"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Bagaimanakah fenomena letusan gunung berapi memberi impak terhadap alam sekitar?",
+      "choices": [
+        "Memusnahkan kemudahan infrastruktur",
+        "Mengurangkan tenaga geoterma",
+        "Menjejaskan kualiti udara",
+        "Mengorbankan nyawa"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Antara berikut, yang manakah merupakan proses pembentukan batuan metamorfosis?",
+      "choices": [
+        "Penyejukan dan pemejalan magma dan lava",
+        "Terdapat batuan terobosan di permukaan bumi",
+        "Suhu dan tekanan yang tinggi dalam kerak bumi",
+        "Pemendapan, mampatan dan penyimenan serpihan batuan, cengkerang, sisa tumbuhan dan sedimen"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Apakah jenis batuan yang digunakan dalam pembinaan pengangkutan seperti dalam foto berikut?",
+      "choices": [
+        "Syal",
+        "Basalt",
+        "Marmar",
+        "Gipsum"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-selangor-2025/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Kombinasi manakah yang menunjukkan tentang jenis luluh hawa dan agen yang mempengaruhinya?\nJenis luluh hawa Agen",
+      "choices": [
+        "Kimia Suhu ekstrem",
+        "Fizikal Tindakan ibun",
+        "Biologi Hujan lebat",
+        "Mekanikal Transpirasi tumbuhan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Apakah jenis luluh hawa kimia yang membentuk pandang darat fizikal dalam foto berikut?",
+      "choices": [
+        "Larutan",
+        "Penghidratan",
+        "Pengoksidaan",
+        "Pengkarbonan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-selangor-2025/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Apakah yang menyebabkan gerakan jisim dalam foto berikut?\nI Hujan lebat II Pancaran terik matahari III Kawasan tadahan hujan IV Cerun curam",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-selangor-2025/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Apakah proses yang menghasilkan bentuk muka bumi berikut?\n•\nJeram\n•\nAir terjun",
+      "choices": [
+        "Hakisan melebar",
+        "Hakisan mengundur",
+        "Pemendapan sungai",
+        "Pengangkutan sungai"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Bagaimanakah aktiviti pertanian menyebabkan kualiti air sungai merosot?",
+      "choices": [
+        "Penggunaan racun serangga",
+        "Penanaman secara berteres",
+        "Pembuangan tinja tanpa dirawat",
+        "Pelepasan pelarut benzene dan toluene"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Apakah kesan tebus guna pinggir laut kepada alam sekitar?",
+      "choices": [
+        "Meningkatkan aras laut",
+        "Mendalamkan kawasan pinggir laut",
+        "Menghasilkan ombak kuat",
+        "Meningkatkan hakisan pantai"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Jadual di bawah menunjukkan suhu bulanan di Stesen R.\nBulan J F M A M J J O S O N D Suhu (°c) 26 27 27 28 28 30 30 29 29 28 27 27 Berapakah min suhu tahunan bagi Stesen R?",
+      "choices": [
+        "26°C",
+        "27°C",
+        "28°C",
+        "30°C"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Antara berikut, yang manakah menggambarkan kelajuan angin pada sesuatu masa?",
+      "choices": [
+        "Anemometer",
+        "Mawar angin",
+        "Skala Angin Beaufort",
+        "Penunjuk arah mata angin"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Bagaimanakah cara negara India membuat persediaan untuk menghadapi musim kemarau?\nI Membeli air dari luar negara II Mengitar semula air terpakai III Mengumpul air hujan IV Membina telaga tiub",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Apakah zon iklim yang berkaitan dengan maklumat berikut?\n•\nTerletak di antara latitud 30°U hingga 30°S\n•\nJulat suhu tahunan antara 1°C hingga 9°C",
+      "choices": [
+        "Panas sederhana",
+        "Panas",
+        "Sejuk",
+        "Sejuk sederhana"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Mengapakah aktiviti pelancongan dijalankan di Banjaran Alps, Switzerland?\nI Pemandangan glasier II Suhu rendah dan bersalji III Cuaca panas dan lembap IV Kawasan sederhana dan nyaman",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Apakah fenomena cuaca dan iklim berkaitan maklumat berikut?\n“Tindak balas gas-gas oksida dengan wap air membentuk asid nitrik dan asid sulfurik lemah”",
+      "choices": [
+        "Jerebu",
+        "Hujan asid",
+        "Pulau haba",
+        "Kesan rumah hijau"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Berdasarkan pernyataan berikut, apakah jenis iklim yang mempengaruhi ciri-ciri haiwan dan tumbuh-tumbuhan semula jadi?\n•\nHaiwan aktif pada waktu malam\n•\nTumbuhan jenis xerofit",
+      "choices": [
+        "Savana",
+        "Khatulistiwa",
+        "Gurun Panas",
+        "Monsun Tropika"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Antara berikut, yang manakah merupakan komponen biotik dalam ekosistem?\nI Tanih II Mineral III Bakteria IV Alga",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Apakah langkah pemeliharaan tumbuh-tumbuhan semula jadi dan hidupan liar di Malaysia?",
+      "choices": [
+        "Ladang Hutan",
+        "Taman Negara",
+        "Pusat Rehabilitasi",
+        "Penghutanan Semula"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Antara berikut, yang manakah kesan pembalakan terhadap alam sekitar?",
+      "choices": [
+        "Pengurangan gas karbon dioksida",
+        "Peningkatan kawasan tadahan hujan",
+        "Pengurangan habitat flora dan fauna",
+        "Peningkatan keluasan kawasan hutan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Apakah jenis taburan penduduk yang terdapat di kawasan berlorek pada peta berikut?",
+      "choices": [
+        "Padat",
+        "Jarang",
+        "Optimum",
+        "Sederhana"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-selangor-2025/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Bagaimanakah penduduk padat boleh menyebabkan kemerosotan kualiti hidup sesebuah kawasan?",
+      "choices": [
+        "Peluang pekerjaan kurang",
+        "Penyebaran wabak malaria",
+        "Pasaran barangan bertambah",
+        "Persaingan guna tanah di bandar"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Pernyataan manakah menunjukkan pertumbuhan penduduk semula jadi yang positif?",
+      "choices": [
+        "Imigrasi lebih besar daripada emigrasi",
+        "Kadar kematian melebihi kadar kelahiran",
+        "Migrasi bersih sama dengan jumlah kadar kematian",
+        "Kadar kelahiran lebih tinggi daripada kadar kematian Rajah berikut menunjukkan satu jenis piramid penduduk."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 24,
+      "stem": "Berdasarkan rajah tersebut, apakah jenis piramid penduduk yang ditunjukkan?",
+      "choices": [
+        "Piramid stabil",
+        "Piramid progresif",
+        "Piramid peralihan",
+        "Piramid terganggu"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, yang manakah merupakan faktor tarikan yang mempengaruhi imigrasi?\nI Politik stabil II Peluang pendidikan tinggi III Kekurangan kemudahan awam IV Kadar upah rendah",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Bagaimanakah Malaysia dapat mengurangkan kemasukan buruh asing tanpa menjejaskan kemajuan ekonomi negara?",
+      "choices": [
+        "Meluaskan kawasan pertanian",
+        "Meningkatkan aktiviti pelancongan",
+        "Memperbanyakkan kegiatan perindustrian",
+        "Menggalakkan penggunaan teknologi robotik"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Apakah faktor yang mempengaruhi perkembangan petempatan berikut?\n•\nMiri\n•\nKerteh",
+      "choices": [
+        "Tanih yang subur",
+        "Bentuk muka bumi tanah tinggi",
+        "Kegiatan ekonomi perlombongan",
+        "Kawasan agropelancongan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Mengapakah petempatan bandar penting kepada penduduk luar bandar?",
+      "choices": [
+        "Peluang pekerjaan",
+        "Bahan mentah industri",
+        "Kawasan ekopelancongan",
+        "Tempat pengumpulan hasil pertanian"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Apakah faktor yang menyebabkan kewujudan petempatan setinggan di bandar?\nI Taraf pendidikan rendah II Tanah mampu milik III Kos sewa rumah tinggi IV Persaingan guna tanah tinggi",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Foto berikut menunjukkan petempatan di Malaysia.\nApakah kesan perkembangan petempatan tersebut terhadap alam sekitar?",
+      "choices": [
+        "Peningkatan suhu",
+        "Peningkatan jenayah",
+        "Peningkatan harga tanah",
+        "Peningkatan taraf kesihatan"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-selangor-2025/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, yang manakah sumber tenaga tidak boleh baharu?\nI Hidro II Suria III Gas asli IV Arang batu",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV Foto berikut menunjukkan proses penjanaan sumber tenaga di kawasan gunung berapi."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Apakah punca penjanaan sumber tenaga tersebut?",
+      "choices": [
+        "Gas hidrogen",
+        "Sisa pertanian",
+        "Aliran air deras",
+        "Tekanan tinggi wap"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Mengapakah penggunaan sumber tenaga alternatif mendapat permintaan yang tinggi di seluruh dunia?",
+      "choices": [
+        "Tenaga buruh ramai",
+        "Bahan api fosil murah",
+        "Bekalan sumber berterusan",
+        "Peningkatan teknologi petrokimia"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Apakah kesan penerokaan sumber tenaga dalam foto berikut?",
+      "choices": [
+        "Kemusnahan habitat marin",
+        "Penipisan lapisan ozon",
+        "Kemusnahan flora",
+        "Hakisan pantai"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-selangor-2025/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut, yang manakah merupakan usaha penjimatan tenaga seiring dengan konsep mesra alam?",
+      "choices": [
+        "Penanaman pokok",
+        "Penggunaan kereta hibrid",
+        "Penggunaan petrol berplumbum",
+        "Pembinaan jalan raya bertingkat"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Apakah kegiatan ekonomi utama yang dijalankan di lokasi berikut?\n•\nPulau Redang\n•\nTaman Negara Mulu",
+      "choices": [
+        "Ekopelancongan",
+        "Agropelancongan",
+        "Pelancongan bertema",
+        "Pelancongan rekreasi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Faktor yang manakah mempengaruhi penanaman padi di Thailand?",
+      "choices": [
+        "Tanih aluvium",
+        "Min suhu 10°C",
+        "Hujan tahunan 500 mm",
+        "Musim sejuk yang nyata"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Apakah kesan penggunaan baja kimia dan racun serangga secara berlebihan dalam pertanian?",
+      "choices": [
+        "Jerebu",
+        "Hakisan tanah",
+        "Pencemaran air",
+        "Keasidan tanih menurun"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Apakah aktiviti manusia yang mungkin menyebabkan pencemaran seperti yang ditunjukkan dalam foto berikut?",
+      "choices": [
+        "Pembuangan sisa domestik",
+        "Penternakan ikan dalam sangkar",
+        "Pembinaan hotel di pinggir pantai",
+        "Penerokaan kawasan sumber mineral"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-selangor-2025/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Antara berikut, manakah usaha mengurangkan kesan kegiatan perlombongan terhadap alam sekitar?",
+      "choices": [
+        "Penyimenan cerun",
+        "Penebangan terpilih",
+        "Penggunaan insinerator",
+        "Penguatkuasaan undang-undang"
+      ],
+      "answer": 3
+    }
+  ]
+}

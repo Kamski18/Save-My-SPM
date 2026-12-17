@@ -1,0 +1,543 @@
+{
+  "id": "fizik-selangor-set-1-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Sebuah roket air berjisim 1.8 kg dilepaskan tegak ke atas dengan halaju 30 $\\text{m}\\ \\text{s}^{-1}$. Roket itu mencapai ketinggian maksimum dalam 8.5 saat. Antara kuantiti fizik yang terlibat dengan situasi tersebut, kuantiti fizik manakah yang diklasifikasi betul?\n\nA water rocket of mass 1.8 kg is launched vertically upwards with a velocity of 30 $\\text{m}\\ \\text{s}^{-1}$. The rocket reaches its maximum height in 8.5 seconds. Among the physical quantities involved in the situation, which physical quantity is classified correct?",
+      "choices": [
+        "| Kuantiti asas<br><br>Base quantity | Kuantiti vektor<br><br>Vector quantity |\n| --- | --- |\n| Jisim<br><br>Mass | Halaju, masa<br><br>Velocity, time |",
+        "| Kuantiti asas<br><br>Base quantity | Kuantiti vektor<br><br>Vector quantity |\n| --- | --- |\n| Halaju<br><br>Velocity | Sesaran, halaju<br><br>Displacement, velocity |",
+        "| Kuantiti asas<br><br>Base quantity | Kuantiti vektor<br><br>Vector quantity |\n| --- | --- |\n| Jisim, masa<br><br>Mass, time | Halaju<br><br>Velocity |",
+        "| Kuantiti asas<br><br>Base quantity | Kuantiti vektor<br><br>Vector quantity |\n| --- | --- |\n| Halaju, Sesaran<br><br>Velocity, Displacement | Jisim<br><br>Mass |"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Berikut merupakan persamaan bagi beza keupayaan merentasi sel kering, V: V = -Ir + ε. Antara yang berikut, graf manakah yang betul?\n\nThe following is the equation for the potential difference across a dry cell, V: V = -Ir + ε. Which of the following graphs is correct?",
+      "choices": [
+        "Graf A\n\nGraph A",
+        "Graf B\n\nGraph B",
+        "Graf C\n\nGraph C",
+        "Graf D\n\nGraph D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q2-options.webp"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Sebuah kereta bergerak dengan halaju 25 $\\text{m s}^{-1}$ selama 4 saat. Pernyataan manakah yang betul tentang gerakan kereta tersebut?\n\nA car moves with a velocity of 25 $\\text{m s}^{-1}$ for 4 seconds. Which statement is correct about the motion of the car?",
+      "choices": [
+        "Kereta mengalami pecutan\n\nThe car experiences acceleration",
+        "Kereta bergerak dengan pecutan sifar\n\nThe car moves with zero acceleration",
+        "Kereta mengalami perubahan halaju\n\nThe car experiences a change in velocity",
+        "Kereta bergerak dengan halaju yang bertambah\n\nThe car moves with increasing velocity"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan graf halaju-masa bagi gerakan sebuah kereta. Hitung jumlah sesaran yang dilalui oleh kereta tersebut.\n\nDiagram 1 shows a velocity-time graph for the motion of a car. Calculate the total displacement travelled by the car.",
+      "choices": [
+        "44 m",
+        "40 m",
+        "38 m",
+        "36 m"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Seorang angkasawan berasa lebih mudah menolak objek berat ketika berada di angkasa lepas. Namun objek tersebut masih sukar untuk dihentikan selepas bergerak. Pernyataan manakah yang betul?\n\nAn astronaut finds it easier to push a heavy object while in outer space. However, the object is still difficult to stop once it starts moving. Which statement is correct?",
+      "choices": [
+        "Objek tiada berat\n\nThe object has no weight",
+        "Objek tiada jisim\n\nThe object has no mass",
+        "Objek mempunyai inersia\n\nThe object has inertia",
+        "Tiada daya graviti bertindak ke atas objek\n\nNo gravitational force acts on the object"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan seorang lelaki berjisim 70 kg sedang bermain papan selaju dan berlanggar dengan seorang budak berjisim 40 kg yang berada dalam keadaan pegun. Kedua-duanya bergerak bersama sejurus selepas perlanggaran. Berapakah halaju akhir sepunya mereka?\n\nDiagram 2 shows a man with a mass of 70 kg riding a skateboard and colliding with a boy with a mass of 40 kg who is at rest. Both of them move together immediately after the collision. What is their common final velocity?",
+      "choices": [
+        "3.2 $\\text{m}\\ \\text{s}^{-1}$",
+        "-3.2 $\\text{m}\\ \\text{s}^{-1}$",
+        "5.0 $\\text{m}\\ \\text{s}^{-1}$",
+        "-5.0 $\\text{m}\\ \\text{s}^{-1}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Apakah maksud gerakan jatuh bebas?\n\nWhat is meant by free fall?",
+      "choices": [
+        "Objek jatuh dengan halaju malar\n\nAn object falls with constant velocity",
+        "Objek jatuh tanpa pengaruh daya graviti\n\nAn object falls without the influence of gravitational force",
+        "Objek jatuh hanya dipengaruhi oleh daya graviti\n\nAn object falls under the influence of gravitational force only",
+        "Objek jatuh dipengaruhi oleh rintangan udara sahaja\n\nAn object falls under the influence of air resistance only"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 3.1 menunjukkan seorang lelaki menghayun kayu pemukul dengan tinggi apabila memukul bola golf. Rajah 3.2 menunjukkan lelaki yang sama menghayun kayu pemukul dengan rendah apabila memukul bola golf yang sama. Antara berikut, manakah pernyataan yang betul?\n\nDiagram 3.1 shows a man swinging a club high when hitting a golf ball. Diagram 3.2 shows the same man swinging the club low when hitting the same golf ball. Which of the following is the correct statement?",
+      "choices": [
+        "| Rajah 3.1<br><br>Diagram 3.1 | Rajah 3.2<br><br>Diagram 3.2 |\n| --- | --- |\n| Impuls lebih tinggi<br><br>Higher impulse | Halaju bola golf lebih rendah<br><br>Lower velocity of golf ball |",
+        "| Rajah 3.1<br><br>Diagram 3.1 | Rajah 3.2<br><br>Diagram 3.2 |\n| --- | --- |\n| Impuls lebih rendah<br><br>Lower impulse | Halaju bola golf lebih tinggi<br><br>Higher velocity of golf ball |",
+        "| Rajah 3.1<br><br>Diagram 3.1 | Rajah 3.2<br><br>Diagram 3.2 |\n| --- | --- |\n| Halaju bola golf lebih rendah<br><br>Lower velocity of golf ball | Impuls lebih tinggi<br><br>Higher impulse |",
+        "| Rajah 3.1<br><br>Diagram 3.1 | Rajah 3.2<br><br>Diagram 3.2 |\n| --- | --- |\n| Halaju bola golf lebih tinggi<br><br>Higher velocity of golf ball | Impuls lebih rendah<br><br>Lower impulse |"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Apakah maksud kekuatan medan graviti?\n\nWhat is the meaning of gravitational field strength?",
+      "choices": [
+        "Daya graviti yang bertindak ke atas objek per unit jisim\n\nThe gravitational force acting on object per unit mass",
+        "Daya graviti yang bertindak ke atas objek yang jatuh dengan pecutan graviti\n\nThe gravitational force acting on an object that falls with the gravitational acceleration",
+        "Daya graviti antara dua objek per unit kuasa dua jarak antara pusat dua objek tersebut\n\nThe gravitational force between two objects per unit square of the distance between the centers of the two objects",
+        "Daya graviti yang bertindak ke atas objek di mana arah daya adalah sentiasa menuju ke pusat graviti\n\nThe gravitational force acting on an object where the direction of the force is always towards the center of gravity"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 4 menunjukkan jarak antara pusat sebiji epal dan sebiji oren adalah r. Antara berikut manakah pernyataan yang betul tentang daya graviti, F antara epal dan oren tersebut?\n\nDiagram 4 shows that the distance between the centers of an apple and an orange is r. Which of the following is the correct statement about the gravitational force, F between the apple and the orange?",
+      "choices": [
+        "F berkadar terus dengan hasil tambah jisim epal dan oren dan berkadar songsang dengan 2r\n\nF is directly proportional to the sum of the masses of the apple and orange and inversely proportional to 2r",
+        "F berkadar terus dengan hasil tambah jisim epal dan oren dan berkadar songsang dengan $r^2$\n\nF is directly proportional to the sum of the masses of the apple and orange and inversely proportional to $r^2$",
+        "F berkadar terus dengan hasil darab jisim epal dan oren dan berkadar songsang dengan 2r\n\nF is directly proportional to the product of the masses of the apple and orange and inversely proportional to 2r",
+        "F berkadar terus dengan hasil darab jisim epal dan oren dan berkadar songsang dengan $r^2$\n\nF is directly proportional to the product of the masses of the apple and orange and inversely proportional to $r^2$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 5 menunjukkan sebuah satelit dan Bulan mengorbit Bumi. Tempoh orbit satelit dan Bulan masing-masing adalah Ts dan Tb. Antara berikut manakah pernyataan yang betul?\n\nDiagram 5 shows a satellite and Moon orbiting the Earth. The orbital periods of the satellite and the Moon are Ts and Tb respectively. Which of the following statement is correct?",
+      "choices": [
+        "$\\frac{T_{s}^3}{T_{b}^3} = \\frac{r_{b}^2}{r_{s}^2}$",
+        "$\\frac{T_{s}^2}{T_{b}^2} = \\frac{r_{b}^3}{r_{s}^3}$",
+        "$\\frac{T_{s}^3}{T_{b}^3} = \\frac{r_{s}^2}{r_{b}^2}$",
+        "$\\frac{T_{s}^2}{T_{b}^2} = \\frac{r_{s}^3}{r_{b}^3}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Sup mendidih dituangkan ke dalam mangkuk keluli. Apakah yang berlaku apabila sup mendidih dan mangkuk keluli berada dalam keseimbangan terma?\n\nBoiling soup is poured into a steel bowl. What happens when the soup boils and the steel bowl is in thermal equilibrium?",
+      "choices": [
+        "Suhu sup berkurang\n\nThe temperature of the soup decreases",
+        "Suhu mangkuk keluli meningkat\n\nThe temperature of the steel bowl rises",
+        "Suhu sup dan mangkuk keluli adalah sama\n\nThe temperature of the soup and the steel bowl are the same",
+        "Tiada pengaliran haba antara sup dan mangkuk keluli\n\nNo heat conduction between the soup and the steel bowl"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Sebanyak 0.5 kg ais pada suhu 0 °C dipanaskan sehingga semua ais mencair menjadi air pada suhu 0 °C. Diberi haba pendam tentu pelakuran ais ialah $3.34 \\times 10^{5}$ $\\text{J kg}^{-1}$. Berapakah jumlah haba yang diperlukan untuk mencairkan ais tersebut?\n\n0.5 kg of ice at a temperature of 0 °C is heated until all the ice melts into water at 0 °C. Given the specific latent heat of fusion of ice is $3.34 \\times 10^{5}$ $\\text{J kg}^{-1}$. What is the total amount of heat required to melt the ice?",
+      "choices": [
+        "$1.67 \\times 10^{4}$ J",
+        "$1.67 \\times 10^{5}$ J",
+        "$3.34 \\times 10^{4}$ J",
+        "$3.34 \\times 10^{5}$ J"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Belon berisi gas dimampatkan pada suhu malar. Antara pernyataan berikut yang manakah adalah benar? I Bilangan molekul gas tidak berubah. II Jarak antara molekul gas bertambah. III Tenaga kinetik molekul gas berkurang. IV Kadar perlanggaran antara gas molekul dan dinding belon bertambah.\n\nBalloon fill with gas is compressed at constant temperature. Which of the following statement is true? I Number of gas molecules does not change. II The distance between gas molecules increases. III The kinetic energy of the gas molecules decreases. IV The rate of collisions between gas molecules and the balloon walls increases.",
+      "choices": [
+        "I dan III\n\nI and III",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "II dan IV\n\nII and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Manakah antara berikut merupakan contoh gelombang mekanik?\n\nWhich of the following are examples of mechanical waves?",
+      "choices": [
+        "Gelombang air dan gelombang radio\n\nWater wave and radio wave",
+        "Gelombang air dan gelombang bunyi\n\nWater wave and sound wave",
+        "Gelombang cahaya dan gelombang radio\n\nLight wave and radio wave",
+        "Gelombang cahaya dan gelombang bunyi\n\nLight wave and sound wave"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Tombol talaan pada sebuah penerima radio ringkas diubah supaya frekuensi asli penerima radio ringkas adalah sama dengan frekuensi gelombang radio dari stesen penyiaran X. Maka siaran radio dari stesen penyiaran X dapat didengari dengan jelas melalui pembesar suara penerima radio ringkas tersebut. Apakah konsep fizik yang terlibat?\n\nThe tuning knob on a simple radio receiver is changed so that the natural frequency of the simple radio receiver is the same as the radio wave frequency of broadcasting station X. Then the radio broadcast from broadcasting station X can be heard clearly through the speaker of the simple radio receiver. What is the physics concept involved?",
+      "choices": [
+        "Resonans\n\nResonance",
+        "Pelembapan\n\nDamping",
+        "Interferens gelombang\n\nInterference of waves",
+        "Pembelauan gelombang\n\nDiffraction of waves"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 6 menunjukkan sebuah studio rakaman dengan panel span tebal dipasang di seluruh dinding studio. Apakah tujuan utama pemasangan panel span tebal tersebut?\n\nDiagram 6 shows a recording studio with thick foam panels installed on all the walls of the studio. What is the main purpose of installing the thick foam panel?",
+      "choices": [
+        "Mengurangkan pantulan bunyi\n\nTo reduce reflection of sound",
+        "Meningkatkan frekuensi bunyi\n\nTo increase frequency of sound",
+        "Meningkatkan pembiasan bunyi\n\nTo increase refraction of sound",
+        "Mengurangkan penyerapan bunyi\n\nTo reduce absorption of sound"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 7 menunjukkan sebuah stesen pemancar radio menghantar dua jenis gelombang elektromagnet, P dan Q, ke sebuah rumah yang terletak di belakang sebuah bukit. Penghuni rumah mendapati gelombang P diterima dengan jelas, manakala gelombang Q tidak diterima. Antara yang berikut, pernyataan manakah yang betul?\n\nDiagram 7 shows a radio transmitting station sends two types of electromagnetic waves, P and Q, to a house located behind a hill. The occupants of the house find that wave P is received clearly, whereas wave Q is not received. Which of the following statements is correct?",
+      "choices": [
+        "Halaju gelombang P lebih besar daripada Q\n\nThe speed of wave P is greater than Q",
+        "Tenaga gelombang P lebih besar daripada Q\n\nThe energy of wave P is greater than Q",
+        "Panjang gelombang P lebih besar daripada Q\n\nThe wavelength of P is greater than Q",
+        "Frekuensi gelombang P lebih besar daripada Q\n\nThe frequency of wave P is greater than Q"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Manakah antara berikut merupakan aplikasi gelombang mikro?\n\nWhich of the following is an application of microwaves?",
+      "choices": [
+        "Alat pengesan duit palsu\n\nCounterfeit money detector",
+        "Alat kawalan jauh televisyen\n\nTelevision remote control",
+        "Penghantaran siaran radio FM\n\nTransmission of FM radio broadcasts",
+        "Penghantaran isyarat televisyen satelit\n\nTransmission of satellite television signals"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 8 menunjukkan suatu pola pinggir cahaya yang terhasil pada skrin dalam eksperimen dwicelah Young. Jarak pemisah dwicelah yang digunakan ialah 2 mm dan jarak antara dwicelah dengan skrin ialah 3 m. Panjang gelombang cahaya monokromatik yang digunakan ialah $6.85 \\times 10^{-7}$ m. Hitungkan nilai y.\n\nDiagram 8 shows a pattern of light fringes produced on a screen in Young's double-slit experiment. The separation distance of double-slit used is 2 mm and the distance between the double slit and the screen is 3 m. The wavelength of monochromatic light used is $6.85 \\times 10^{-7}$ m. Calculate the value of y.",
+      "choices": [
+        "$1.03 \\times 10^{-3}$ m",
+        "$3.08 \\times 10^{-3}$ m",
+        "$4.11 \\times 10^{-3}$ m",
+        "$3.08 \\times 10^{-6}$ m"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 9 menunjukkan suatu sinar cahaya P merambat dari minyak ke udara dengan sudut tuju 45°. Jika sudut genting minyak ialah 43°, lintasan cahaya manakah yang betul selepas melalui titik O?\n\nDiagram 9 shows a light ray P propagates from oil to air at an angle of incidence of 45°. If the critical angle of oil is 43°, which is the correct path of light after passing through point O?",
+      "choices": [
+        "Lintasan A\n\nPath A",
+        "Lintasan B\n\nPath B",
+        "Lintasan C\n\nPath C",
+        "Lintasan D\n\nPath D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 10 menunjukkan seekor kucing sedang memerhati seekor ikan yang kelihatan lebih dekat dengan permukaan air di dalam sebuah kolam. Pilih pernyataan yang betul untuk menerangkan situasi tersebut.\n\nDiagram 10 shows a cat observing a fish that appears closer to the surface of the water in a pond. Choose the correct statement to describe the situation.",
+      "choices": [
+        "Indeks biasan air lebih rendah daripada indeks biasan udara\n\nRefractive index of water is less than refractive index of air",
+        "Laju cahaya dalam air lebih rendah daripada laju cahaya dalam udara\n\nThe speed of light in water is lesser than the speed of light in air",
+        "Cahaya dibiaskan mendekati normal apabila memasuki medium berketumpatan rendah\n\nLight is refracted towards the normal when entering a less dense medium",
+        "Pantulan cahaya berlaku apabila cahaya merambat dari medium berketumpatan tinggi ke medium berketumpatan rendah\n\nReflection of light occurs when light propagates from a denser medium to a less dense medium"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Dua jenis kanta digunakan untuk membina sebuah teleskop ringkas. Antara berikut, yang manakah merupakan kanta tersebut?\n\nTwo type of lens are used to build a simple telescope. Which of the following are the lenses?",
+      "choices": [
+        "Kanta mata dan kanta cekung\n\nEyepiece lens and concave lens",
+        "Kanta objektif dan kanta mata\n\nObjective lens and eyepiece lens",
+        "Kanta pembesar dan kanta mata\n\nMagnifying glass and eyepiece lens",
+        "Kanta cekung dan kanta objektif\n\nConcave lens and objective lens"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 11 menunjukkan graf 1/v melawan 1/u bagi sebuah kanta cembung dalam satu eksperimen. Apakah yang berlaku kepada pintasan-y apabila kanta cembung yang lebih tebal digunakan?\n\nDiagram 11 shows the graph of 1/v against 1/u for a convex lens in an experiment. What happens to the y-intercept when a thicker convex lens is used?",
+      "choices": [
+        "Bertambah\n\nIncreases",
+        "Berkurang\n\nDecreases",
+        "Tidak berubah\n\nNo change"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 12 menunjukkan dua buah kereta, bergerak pada arah yang bertentangan, melalui suatu simpang. Satu cermin diletakkan di kedudukan X supaya pemandu dapat melihat halangan. Didapati imej halangan yang terhasil adalah diperkecilkan, tegak dan maya. Tentukan jenis cermin tersebut.\n\nDiagram 12 shows two cars, travelling in the opposite directions, passing through a junction. A mirror placed at X position so that the driver can see obstacles. It is found that the image of the obstacle formed is diminished, upright and virtual. Determine the type of mirror.",
+      "choices": [
+        "Cermin satah\n\nPlane mirror",
+        "Cermin cekung\n\nConcave mirror",
+        "Cermin cembung\n\nConvex mirror"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 13 menunjukkan satu pasu bunga digantung menggunakan dua tali. Sistem berada dalam keadaan keseimbangan daya. Persamaan manakah yang betul? I W = T = F II F = T sin θ III F = T cos θ IV W = T sin θ\n\nDiagram 13 shows a flower pot hanging from two strings. The system is in a state of force equilibrium. Which equation is correct? I W = T = F II F = T sin θ III F = T cos θ IV W = T sin θ",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 14 menunjukkan spring di dalam neraca spring diregangkan apabila neraca spring digunakan untuk mengukur berat objek. Antara berikut, manakah hukum fizik yang terlibat?\n\nDiagram 14 shows the spring in a spring balance being stretched when the spring balance is used to measure the weight of an object. Which of the following physics law involved?",
+      "choices": [
+        "Hukum Ohm\n\nOhm's Law",
+        "Hukum Snell\n\nSnell's Law",
+        "Hukum Hooke\n\nHooke's Law",
+        "Hukum Faraday\n\nFaraday's Law"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Apakah yang dimaksudkan dengan tekanan atmosfera?\n\nWhat is meant by atmospheric pressure?",
+      "choices": [
+        "Tekanan yang disebabkan oleh berat lapisan udara yang bertindak ke atas seunit luas permukaan Bumi\n\nPressure caused by the weight of the air layer acting on a unit of surface area of Earth",
+        "Tekanan yang disebabkan oleh tekanan lapisan udara yang bertindak ke atas seunit luas permukaan Bumi\n\nPressure caused by the pressure of the air layer acting on a unit of surface area of Earth",
+        "Tekanan yang disebabkan oleh ketebalan lapisan udara yang bertindak ke atas seunit luas permukaan Bumi\n\nPressure caused by the thickness of the air layer acting on a unit of surface area of Earth",
+        "Tekanan yang disebabkan oleh ketumpatan lapisan udara yang bertindak ke atas seunit luas permukaan Bumi\n\nPressure caused by the density of the air layer acting on a unit of surface area of Earth"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 15 menunjukkan sebuah manometer dan tolok tekanan yang disambung kepada bekas berisi gas. Apakah yang berlaku pada ketinggian merkuri, h, dan bacaan tolok tekanan jika omboh ditarik ke bawah?\n\nDiagram 15 shows a manometer and pressure gauge being connected to a container filled with gas. What happens to the height of mercury, h, and pressure gauge reading if the piston is pulled downward?",
+      "choices": [
+        "| Ketinggian merkuri, h<br><br>Height of mercury, h | Bacaan tolok tekanan<br><br>Pressure gauge reading |\n| --- | --- |\n| Bertambah<br><br>Increase | Bertambah<br><br>Increase |",
+        "| Ketinggian merkuri, h<br><br>Height of mercury, h | Bacaan tolok tekanan<br><br>Pressure gauge reading |\n| --- | --- |\n| Berkurang<br><br>Decrease | Bertambah<br><br>Increase |",
+        "| Ketinggian merkuri, h<br><br>Height of mercury, h | Bacaan tolok tekanan<br><br>Pressure gauge reading |\n| --- | --- |\n| Bertambah<br><br>Increase | Berkurang<br><br>Decrease |",
+        "| Ketinggian merkuri, h<br><br>Height of mercury, h | Bacaan tolok tekanan<br><br>Pressure gauge reading |\n| --- | --- |\n| Berkurang<br><br>Decrease | Berkurang<br><br>Decrease |"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 16 menunjukkan krim ubat mengalir keluar daripada tiub apabila dipicit. Nyatakan prinsip fizik yang terlibat.\n\nDiagram 16 shows the medicated cream flowing out of the tube when squeezed. State the physics principle involved.",
+      "choices": [
+        "Prinsip Pascal\n\nPascal's Principle",
+        "Prinsip Bernoulli\n\nBernoulli's Principle",
+        "Prinsip Archimedes\n\nArchimedes' Principle",
+        "Prinsip Keabadian Tenaga\n\nPrinciple of Conservation of Energy"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 17.1 menunjukkan garisan Plimsoll bagi Kapal A yang membawa muatan besar dalam air laut. Rajah 17.2 menunjukkan garisan Plimsoll bagi Kapal B yang mempunyai muatan yang sama dengan Kapal A, dalam air tawar. Berdasarkan pemerhatian anda, pilih pernyataan yang betul tentang situasi di atas.\n\nDiagram 17.1 shows the Plimsoll line of Ship A carrying a large load in seawater. Diagram 17.2 shows the Plimsoll line for Ship B which has the same load as Ship A, in fresh water. Based on your observations, choose the correct statement about the situation above.",
+      "choices": [
+        "Daya apungan yang bertindak ke atas Kapal A adalah lebih besar kerana ketumpatan air laut adalah lebih tinggi.\n\nThe buoyant force acting on Ship A is greater because the density of seawater is higher.",
+        "Daya apungan yang bertindak ke atas Kapal B adalah lebih besar kerana isipadu cecair yang disesarkan adalah lebih besar.\n\nThe buoyant force acting on Ship B is greater because the volume of liquid displaced is greater.",
+        "Daya apungan yang bertindak ke atas Kapal B adalah lebih besar kerana isipadu bahagian kapal yang tenggelam adalah lebih besar.\n\nThe buoyant force acting on Ship B is greater because the volume of the submerged part of the ship is greater.",
+        "Daya apungan yang bertindak ke atas Kapal A adalah sama dengan daya apungan yang bertindak ke atas Kapal B kerana kedua-dua kapal mempunyai berat yang sama.\n\nThe buoyant force acting on Ship A is the same as that acting on Ship B because both ships have the same weight."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 18 menunjukkan keratan rentas sisi badan sebuah kereta lumba. Manakah antara berikut menunjukkan gabungan yang betul bagi kuantiti fizik di bahagian P dan Q?\n\nDiagram 18 shows a cross-section of the side of a racing car. Which of the following shows the correct combination of physical quantities in section P and Q?",
+      "choices": [
+        "| Tekanan<br><br>Pressure | Halaju<br><br>Velocity | Arah daya<br><br>Force |\n| --- | --- | --- |\n| $P > Q$ | $P > Q$ | Ke atas<br><br>Upward |",
+        "| Tekanan<br><br>Pressure | Halaju<br><br>Velocity | Arah daya<br><br>Force |\n| --- | --- | --- |\n| $P < Q$ | $P > Q$ | Ke bawah<br><br>Downward |",
+        "| Tekanan<br><br>Pressure | Halaju<br><br>Velocity | Arah daya<br><br>Force |\n| --- | --- | --- |\n| $P > Q$ | $P < Q$ | Ke bawah<br><br>Downward |",
+        "| Tekanan<br><br>Pressure | Halaju<br><br>Velocity | Arah daya<br><br>Force |\n| --- | --- | --- |\n| $P < Q$ | $P < Q$ | Ke atas<br><br>Upward |"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 19 menunjukkan label kadar kuasa sebuah mentol lampu LED. Mentol lampu LED dalam Rajah 19 dinyalakan dalam masa 210 minit. Hitung jumlah tenaga elektrik yang digunakan dalam unit kWj.\n\nDiagram 19 shows the power rating label of an LED light bulb. The LED light bulb in Diagram 19 is turned on in 210 minutes. Calculate the amount of electrical energy used in kWh.",
+      "choices": [
+        "0.056",
+        "3.36",
+        "56",
+        "3360"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 20 menunjukkan sebuah motor elektrik ringkas. Apakah perubahan yang perlu dilakukan untuk menukarkan motor itu kepada penjana arus ulang alik?\n\nDiagram 20 shows a simple electric motor. What changes need to be made to convert the motor into an alternating current generator?",
+      "choices": [
+        "Menukarkan sel kering kepada mentol dan menukarkan polariti magnet.\n\nReplace the dry cell to a bulb and reverse the polarity of the magnet.",
+        "Menukarkan sel kering kepada mentol dan menukarkan komutator kepada gelang gelincir.\n\nReplace the dry cell to a bulb and replace the commutator to a slip ring.",
+        "Menukarkan sel kering kepada bekalan kuasa arus ulang alik dan menggunakan sebuah komutator.\n\nReplace the dry cell to an alternating current power supply and use a commutator.",
+        "Menukarkan sel kering kepada bekalan kuasa arus ulang alik dan menukarkan komutator kepada gelang gelincir.\n\nReplace the dry cell to an alternating current power supply and replace the commutator to a slip ring."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 21 menunjukkan sistem penghantaran dan pengagihan tenaga elektrik dari stesen kuasa ke rumah. Apakah fungsi transformer X?\n\nDiagram 21 shows the transmission and distribution system of electrical energy from a power station to homes. What is the function of transformer X?",
+      "choices": [
+        "Menyimpan tenaga elektrik\n\nStore electrical energy",
+        "Menghasilkan haba untuk memasak\n\nProduce heat for cooking",
+        "Mengurangkan voltan untuk kegunaan rumah\n\nReduce voltage for household use",
+        "Menukar arus ulang-alik kepada arus terus\n\nConvert alternating current to direct current"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Apakah proses yang menukarkan arus ulang-alik kepada arus terus menggunakan diod?\n\nWhat is the process that converts alternating current to direct current using a diode?",
+      "choices": [
+        "Rektifikasi\n\nRectification",
+        "Amplifier arus\n\nCurrent amplifier",
+        "Pincang hadapan\n\nForward biased",
+        "Pincang songsang\n\nReverse biased"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 22 menunjukkan keratan rentas sebuah tiub sinar katod. Apakah fungsi bahagian Z?\n\nDiagram 22 shows the cross-section of a cathode ray tube. What is the function of part Z?",
+      "choices": [
+        "Memanaskan katod\n\nTo heat the cathode",
+        "Menghasilkan elektron\n\nTo produce electrons",
+        "Memfokuskan alur elektron\n\nTo focus the electron beam",
+        "Memecutkan elektron ke anod\n\nTo accelerate electrons towards anode"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 23 menunjukkan keratan rentas sebuah reaktor nuklear. Antara berikut manakah adalah benar tentang fungsi komponen X dan Y?\n\nDiagram 23 shows a cross-section of a nuclear reactor. Which of the following is true about the functions of components X and Y?",
+      "choices": [
+        "| Rod X | Bahan Y<br><br>Material Y |\n| --- | --- |\n| Memperlahankan neutron<br><br>Slow down neutrons | Menyerap tenaga haba daripada tindak balas berantai<br><br>Absorb heat energy from chain reaction |",
+        "| Rod X | Bahan Y<br><br>Material Y |\n| --- | --- |\n| Menyerap neutron yang berlebihan<br><br>Absorb excess neutrons | Memperlahankan neutron<br><br>Slow down neutrons |",
+        "| Rod X | Bahan Y<br><br>Material Y |\n| --- | --- |\n| Bahan api menghasilkan tenaga nuclear<br><br>Fuel that produces nuclear energy | Menyerap neutron yang berlebihan<br><br>Absorb excess neutrons |",
+        "| Rod X | Bahan Y<br><br>Material Y |\n| --- | --- |\n| Menyerap tenaga haba daripada tindak balas berantai<br><br>Absorb heat energy from chain reaction | Bahan api menghasilkan tenaga nuclear<br><br>Fuel that produces nuclear energy |"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Suatu jasad unggul yang berupaya menyerap semua sinaran electromagnet yang jatuh padanya. Pernyataan tersebut adalah takrifan bagi\n\nAn idealized body that is able to absorb all electromagnetic radiation that falls on it. The statement is a definition of",
+      "choices": [
+        "Foton\n\nPhoton",
+        "Jasad hitam\n\nBlack body",
+        "Kuantum tenaga\n\nQuantum of energy",
+        "Pemancar jasad hitam\n\nBlack body radiator"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 24 menunjukkan graf tenaga kinetik maksimum melawan frekuensi cahaya bagi fotoelektron yang dipancarkan daripada plat logam perak. Hitung tenaga foton yang diperlukan untuk membebaskan fotoelektron yang mempunyai tenaga kinetik maksimum sifar dalam unit eV. [1 eV = $1.6 \\times 10^{-19}$ J]\n\nDiagram 24 below shows a graph of the maximum kinetic energy against the frequency of light for photoelectrons emitted from silver metal plate. Determine the photon energy required to just release the photoelectron with zero maximum kinetic energy in unit eV. [1 eV = $1.6 \\times 10^{-19}$ J]",
+      "choices": [
+        "2.00 eV",
+        "4.56 eV",
+        "4.97 eV",
+        "7.29 eV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-selangor-set-1-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

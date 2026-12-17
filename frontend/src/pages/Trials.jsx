@@ -23,7 +23,12 @@ function bestOf(records, trial) {
 // source before showing anything, which meant two clicks to read one row and a
 // screen that looked empty until you made them. A flat list keeps every set
 // visible and comparable.
-function TrialRow({ trial, best }) {
+function hasDraftOf(records, trial) {
+  const papers = records?.[trial.id] || {}
+  return Object.values(papers).some((paper) => paper?.draft && !paper.draft.finished)
+}
+
+function TrialRow({ trial, best, inProgress = false }) {
   const place = trialPlace(trial)
   const state = trial.state && trial.state !== place ? trial.state : null
   const paper1 = trial.papers[0]
@@ -47,7 +52,8 @@ function TrialRow({ trial, best }) {
           )}
         </div>
         <p className="mt-1.5 text-[12.5px] leading-5 text-graphite-soft dark:text-paper/60">
-          Paper 1 · {paper1.marks} marks · Paper 2 · {paper2.marks} marks
+          Paper 1 · {paper1.marks} marks
+          {paper2 ? ` · Paper 2 · ${paper2.marks} marks` : ''}
         </p>
       </div>
 
@@ -59,7 +65,13 @@ function TrialRow({ trial, best }) {
               : 'text-graphite dark:text-paper/80'
           }`}
         >
-          {best == null ? 'Not started' : `Best ${best}%`}
+          {best == null
+            ? inProgress
+              ? 'In progress'
+              : 'Not started'
+            : inProgress
+              ? `Best ${best}% · In progress`
+              : `Best ${best}%`}
         </span>
         <span className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-graphite-muted transition-colors group-hover:text-school dark:text-paper/70 dark:group-hover:text-school-light">
           {best == null ? 'Start' : 'Open'}
@@ -126,7 +138,7 @@ export default function Trials() {
   const coverTrial = {
     year: coverYears,
     code: `${TRIALS.length} ${TRIALS.length === 1 ? 'SET' : 'SETS'}`,
-    district: 'ALL SOURCES',
+    place: 'ALL SOURCES',
     language: null,
   }
   const placeCount = new Set(TRIALS.map(trialPlace)).size
@@ -237,7 +249,12 @@ export default function Trials() {
 
                 <div className="mt-1 grid lg:grid-cols-2 lg:gap-x-10">
                   {subjectTrials.map((trial) => (
-                    <TrialRow key={trial.id} trial={trial} best={bestOf(records, trial)} />
+                    <TrialRow
+                      key={trial.id}
+                      trial={trial}
+                      best={bestOf(records, trial)}
+                      inProgress={hasDraftOf(records, trial)}
+                    />
                   ))}
                 </div>
               </section>

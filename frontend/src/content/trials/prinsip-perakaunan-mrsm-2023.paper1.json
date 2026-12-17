@@ -1,0 +1,450 @@
+{
+  "id": "prinsip-perakaunan-mrsm-2023",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Berikut adalah petikan daripada sebuah akhbar.\nInstitut Akauntan Malaysia (MIA) telah melancarkan Anugerah Penggunaan Teknologi Digital (DTAA). DTAA berhasrat untuk meningkatkan kesedaran mengenai bagaimana akauntan menyumbang kepada perniagaan dan ekonomi menerusi penggunaan teknologi digital.\nSumber: BERNAMA, 14 Mac 2023 Apakah kod etika akauntan profesional dalam petikan tersebut?",
+      "choices": [
+        "Integriti",
+        "Objektiviti",
+        "Kompetensi",
+        "Sifat profesional"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Komponen manakah yang terkandung dalam Sistem Maklumat Perakaunan ( Accounting Information System-AIS )?\nI Manusia II Dokumen III Data sokongan IV Prosedur",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Pernyataan manakah yang betul tentang ciri sebuah organisasi?",
+      "choices": [
+        "Keanggotaan minimum bagi Koperasi Maju Berhad adalah 50 orang",
+        "Modal Syarikat Platinum Berhad dikumpul daripada para pekongsi",
+        "Klinik Mahesh dan Rakan-rakan menanggung liabiliti yang terhad",
+        "Digital Enterprise berdaftar di bawah Akta Syarikat 2016"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut diperoleh daripada Kedai Dobi Mewangi.\nBaki pinjaman: RM30 000 Tarikh matang: 31 Disember 2023 Apakah klasifikasi butiran pinjaman dalam Penyata Kedudukan Kewangan pada 30 Jun 2023?",
+      "choices": [
+        "Liabiliti Bukan Semasa",
+        "Aset Bukan Semasa",
+        "Liabiliti Semasa",
+        "Aset Semasa"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Urus niaga manakah yang tidak memberi kesan kepada modal perniagaan?",
+      "choices": [
+        "Pemilik membayar utiliti kediaman dengan cek perniagaan",
+        "Pemilik menggunakan wang peribadi untuk membeli barang niaga",
+        "Pemilik membawa masuk mesin pencetak untuk kegunaan perniagaan",
+        "Pemilik mengambil barang niaga untuk didermakan kepada rumah kebajikan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Berikut merupakan satu urus niaga di Butik Maliha.\nDua pasang baju kurung tradisional disewakan kepada Puan Fatin dengan harga RM150 sepasang secara tunai.\nApakah kesan urus niaga?",
+      "choices": [
+        "Untung bersih berkurang RM150, tunai berkurang RM150",
+        "Untung bersih bertambah RM150, tunai bertambah RM150",
+        "Untung bersih berkurang RM300, tunai berkurang RM300",
+        "Untung bersih bertambah RM300, tunai bertambah RM300"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Maklumat berikut diperoleh daripada Kumar Enterprise.\nBeli barang niaga daripada Pembekal Hashim secara kredit dan memulangkan sebahagian barangan yang rosak. Bayaran dijelaskan dengan cek.\nApakah aliran dokumen yang berlaku dalam urus niaga tersebut?",
+      "choices": [
+        "Invois asal Nota kredit asal Cek",
+        "Invois salinan Nota kredit salinan Cek",
+        "Invois asal Nota kredit asal Keratan Cek",
+        "Invois salinan Nota kredit salinan Keratan Cek"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Apakah urus niaga yang melibatkan nota debit salinan?",
+      "choices": [
+        "Invois belian terlebih nyata",
+        "Invois belian terkurang nyata",
+        "Kuantiti barangan yang dipesan pelanggan terlebih nyata",
+        "Kuantiti barangan yang dipesan pelanggan terkurang nyata"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Berikut adalah urus niaga daripada buku Kedai Alatan Sukan Power.\nPemilik mengambil sebuah rak pameran kedai untuk kediamannya.\nApakah catatan dalam Jurnal Am?\nDebit Kredit",
+      "choices": [
+        "Ambilan Kelengkapan",
+        "Kelengkapan Ambilan",
+        "Ambilan Belian",
+        "Belian Ambilan"
+      ],
+      "answer": null
+    },
+    {
+      "n": 10,
+      "stem": "Berikut adalah maklumat yang diperoleh daripada Perniagaan Intan.\n2022 Sep 4 Menghantar invois kepada Kedai Kamal RM6 500 pada harga senarai dengan diskaun niaga 15%.\n15 Kedai Kamal memulangkan barang niaga bernilai RM500 yang dijual kepadanya pada 4 September.\nApakah catatan dalam Jurnal Khas?",
+      "choices": [
+        "Jurnal Pulangan Belian\n\nTarikh Butir Jumlah\n\n2022 RM Sep 15 Kedai Kamal 500",
+        "Jurnal Pulangan Belian\n\nTarikh Butir Jumlah\n\n2022 RM Sep 15 Kedai Kamal 425",
+        "Jurnal Pulangan Jualan\n\nTarikh Butir Jumlah\n\n2022 RM Sep 15 Kedai Kamal 500",
+        "Jurnal Pulangan Jualan\n\nTarikh Butir Jumlah\n\n2022 RM Sep 15 Kedai Kamal 425"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Dokumen berikut diterima oleh Perniagaan Aqil Abasyi.\nMAKLUMAN KREDIT\nCIMB Bank Jalan Dato Paduka Alam 79015 Klang, Selangor\n\nKepada:\nPerniagaan Aqil Abasyi No 35 Jalan Perpaduan 79000 Klang, Selangor\nTarikh: 19 April 2023 No. Akaun: 8500520035\n\nAkaun tuan telah dikreditkan seperti berikut:\nJUMLAH BUTIR (RM)\nDividen atas pelaburan daripada Syarikat Maju Bhd. 560.00 Ringgit Malaysia: Lima ratus enam puluh sahaja\n\nAlly …………………..\nPengurus\nDokumen 1\n\nApakah catatan yang betul dalam Buku Tunai?",
+      "choices": [
+        "Debit lajur tunai RM560",
+        "Debit lajur bank RM560",
+        "Kredit lajur tunai RM560",
+        "Kredit lajur bank RM560"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat berikut diperolehi daripada Kedai Alat Tulis Nasrullah.\nPemilik menjual van peribadinya secara tunai RM20 000 dan dibankkan ke akaun perniagaan.\nApakah catatan bergu yang betul?",
+      "choices": [
+        "Akaun Tunai\n\nRM\n\nKenderaan 20 000\n\nAkaun Kenderaan RM\n\nTunai 20 000",
+        "Akaun Bank\n\nRM\n\nKenderaan 20 000\n\nAkaun Kenderaan RM\n\nBank 20 000",
+        "Akaun Tunai\n\nRM\n\nModal 20 000\n\nAkaun Modal RM\n\nTunai 20 000",
+        "Akaun Bank\n\nRM\n\nModal 20 000\n\nAkaun Modal RM\n\nBank 20 000"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Maklumat berikut diperolehi daripada Nisrina Trading.\nRM\nBaki Akaun Kawalan Belum Bayar pada 1 Mac 2023 4 690 Belian kredit 97 500 Tunai dibayar kepada pembekal 69 000 Diskaun diterima 600 Pulangan keluar 3 000 Pindahan dari Lejar Belian ke Lejar Jualan 190 Berapakah baki Akaun Kawalan Belum Bayar pada 31 Mac 2023?",
+      "choices": [
+        "RM20 020",
+        "RM20 400",
+        "RM29 400",
+        "RM29 780"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Berikut lejar yang diperoleh daripada Kedai Nasi Dagang Sedap.\nAkaun Komisen Diberi\n2022 RM 2022 RM Dis 31 R 600 Dis 31 S 600 600 600 Apakah butiran R dan S ?\nR S",
+      "choices": [
+        "Bank Akaun Perdagangan",
+        "Akaun Perdagangan Bank",
+        "Bank Akaun Untung Rugi",
+        "Akaun Untung Rugi Bank"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Berikut perbualan di antara pemilik Perniagaan Idora bersama pekerjanya.\nHmm… ini akan memberi\nPuan, saya mendapati nilai kesan kepada perniagaan kita.\ninventori akhir tahun ini rendah.\nRajah 1 Apakah kesan yang dimaksudkan oleh Puan Idora?",
+      "choices": [
+        "Kos barang untuk dijual rendah",
+        "Kos barang untuk dijual tinggi",
+        "Kos jualan rendah",
+        "Kos jualan tinggi"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-mrsm-2023/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Apakah ciri sewa belum terperoleh?",
+      "choices": [
+        "Belanja yang belum dibayar dalam tempoh perakaunan semasa",
+        "Hasil yang belum diterima dalam tempoh perakaunan semasa",
+        "Mengurangkan belanja yang dibayar bagi tahun semasa",
+        "Mengurangkan hasil yang diterima bagi tahun semasa"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berikut diperoleh daripada buku Perniagaan D’Mart Besout.\nAset Bukan Susut Nilai Nilai Buku Tarikh beli Kos Semasa Terkumpul 31 Dis 2022\nPerabot 1 Jan 2021 RM4 200 RM1 260 RM2 940 Polisi perniagaan menetapkan kadar susut nilai 15% setahun.\nApakah kaedah susut nilai yang digunakan perniagaan?",
+      "choices": [
+        "Garis Lurus",
+        "Perbandingan",
+        "Penilaian semula",
+        "Baki Berkurangan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat berikut diambil daripada buku Perniagaan Kasturi.\nImbangan Duga pada 31 Julai 2023 (petikan)\nDebit Kredit RM RM\nAkaun Belum Terima 47 400 Hutang Lapuk 1 450 Seorang pelanggan telah meninggal dunia dan hutangnya sebanyak RM3 100 dihapuskan. Peruntukan hutang ragu diwujudkan 2% atas Akaun Belum Terima.\nBerapakah nilai Peruntukan Hutang Ragu dalam Penyata Kedudukan Kewangan?",
+      "choices": [
+        "RM857",
+        "RM886",
+        "RM919",
+        "RM948"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut berkaitan Aset Bukan Semasa Kilang Beras Sekinchan.\nRM\nKos Jentera (1 Januari 2020) 35 000 Susut Nilai Terkumpul (31 Disember 2021) 12 600 Harga jualan Jentera (30 September 2022) 20 500 Kadar susut nilai 20% mengikut kaedah baki berkurangan.\nApakah kesan pelupusan ke atas untung bersih pada 31 Disember 2022?",
+      "choices": [
+        "Berkurang RM2 580",
+        "Berkurang RM1 460",
+        "Bertambah RM2 580",
+        "Bertambah RM1 460"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Urus niaga manakah yang menunjukkan kesilapan ketara?",
+      "choices": [
+        "Belian perabot RM800 dengan cek telah direkodkan dalam Akaun Belian.",
+        "Jualan kredit sebanyak RM480 kepada Imani telah direkodkan dalam Akaun Amani.",
+        "Ambilan barang niaga RM130 untuk tujuan derma telah didebitkan dalam Akaun Derma dan Akaun Belian.",
+        "Bayaran promosi RM200 secara tunai telah didebitkan dalam Buku Tunai dan dikreditkan dalam Akaun Promosi."
+      ],
+      "answer": null
+    },
+    {
+      "n": 21,
+      "stem": "Manakah padanan yang betul?\nNisbah Tujuan",
+      "choices": [
+        "Tokokan Mengukur kadar pertambahan kos barang bagi mendapatkan harga jualan.",
+        "Nisbah Semasa Mengukur kemampuan firma menjelaskan hutang jangka panjang.",
+        "Pulangan Atas Modal Mengukur kadar untung bersih yang diperoleh bagi setiap ringgit jualan bersih.",
+        "Margin Untung Bersih Mengukur kadar untung bersih atas setiap ringgit yang dilaburkan."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut diperoleh daripada perusahaan industri makanan kering.\nNisbah Perniagaan Aira Perniagaan Fendi\nKadar Pusing Ganti Inventori 10 kali 12 kali Apakah tafsiran yang tepat tentang pengurusan inventori?",
+      "choices": [
+        "Jualan Perniagaan Aira lebih tinggi daripada Perniagaan Fendi.",
+        "Pengurusan inventori Perniagaan Aira lebih efisien berbanding Perniagaan Fendi.",
+        "Perniagaan Aira mengeluarkan kos penyimpanan inventori yang lebih tinggi berbanding Perniagaan Fendi.",
+        "Perniagaan Aira menukar inventori setiap 10 bulan sekali manakala Perniagaan Fendi menukar inventori setiap 12 bulan sekali."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Berikut rumus sebuah perniagaan yang mengamalkan sistem catatan tunggal.\nX = Jumlah Aset – Jumlah Liabiliti\nApakah X ?",
+      "choices": [
+        "Modal",
+        "Modal kerja",
+        "Untung kasar",
+        "Untung bersih"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat berikut diperoleh daripada buku Perniagaan Adri.\n1 April 2022 31 Mac 2023 RM RM\nAkaun Belum Terima 1 600 2 500\n\nMaklumat tambahan:\n\n(i) Hutang lapuk RM200 dihapuskan.\n(ii) Peruntukan hutang ragu berjumlah RM80.\n(iii) Cek bernilai RM1 350 diterima daripada Akaun Belum Terima.\n(iv) Jualan tunai RM1 000.\nBerapakah jumlah jualan?",
+      "choices": [
+        "RM2 050",
+        "RM2 450",
+        "RM2 530",
+        "RM3 450"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Zila.\n1 Julai 2022 30 Jun 2023 RM RM\nSewa Belum Terima 600 1 200 Sewa Belum Terperoleh - 550\nMaklumat tambahan: Sewa yang diterima dengan cek ialah RM13 750\nBerapakah jumlah sewa dalam Akaun Untung Rugi?",
+      "choices": [
+        "RM12 600",
+        "RM13 700",
+        "RM13 800",
+        "RM14 900"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Maklumat berikut diambil daripada buku perniagaan Syamim Trading.\nBuku Tunai (petikan) Tarikh Butir No. Cek RM\n2023 Jan 9 Promosi 500032 255\nPenyata Bank (petikan) Tarikh Butir Debit Kredit Baki\n2023 RM RM RM Jan 12 Cek 500032 225 Apakah catatan dalam Buku Tunai dikemas kini?",
+      "choices": [
+        "Buku Tunai (Dikemas kini)\n\nTarikh Butir RM\n\n2023 Jan 31 Promosi 30",
+        "Buku Tunai (Dikemas kini)\n\nTarikh Butir RM\n\n2023 Jan 31 Promosi 225",
+        "Buku Tunai (Dikemas kini)\n\nTarikh Butir RM\n\n2023 Jan 31 Promosi 225",
+        "Buku Tunai (Dikemas kini)\n\nTarikh Butir RM\n\n2023 Jan 31 Promosi 30"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Petikan Penyata Bank berikut diperoleh daripada Alia Enterprise.\nPenyata Bank (petikan) Tarikh Butiran Debit Kredit Baki\n2023 RM RM RM Ogos 31 Baki akhir (12 785)\n\nMaklumat tambahan:\n\n(i) Sekeping cek yang diterima berjumlah RM300 dipulangkan oleh pihak bank dengan tanda ‘Rujuk Penyuruh Bayar’.\nBerapakah baki Buku Tunai selepas diselaraskan?",
+      "choices": [
+        "Debit RM12 485",
+        "Kredit RM12 485",
+        "Kredit RM13 085",
+        "Debit RM13 085"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut diperoleh daripada buku ABC Trading.\nBelanjawan Tunai bagi tiga bulan berakhir 30 Jun 2023 (petikan) Butiran April Mei Jun RM RM RM\nBaki b/b\nPenerimaan T Jumlah Penerimaan Pembayaran U Jumlah Pembayaran\nLebihan/(Kurangan) Baki h/b Apakah butiran U ?",
+      "choices": [
+        "Susut nilai mesin",
+        "Akaun Belum Bayar",
+        "Akaun Belum Terima",
+        "Peruntukan hutang ragu"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Antara berikut, manakah merupakan kandungan dalam Akta Perkongsian 1961?\nI Faedah atas modal dibayar kepada pekongsi mengikut nilai keuntungan II Gaji dibayar kepada pekongsi yang menguruskan perkongsian III Faedah atas pinjaman pekongsi dibayar sebanyak 8% setahun IV Untung atau rugi dibahagi secara sama rata antara pekongsi",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Antara berikut, manakah sebab-sebab pembubaran perkongsian?\nI Arahan mahkamah II Pekongsi kekurangan modal III Perkongsian mengalami kerugian IV Perkongsian telah mencapai matlamat penubuhan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Maklumat berikut diambil daripada buku Perkongsian Dinar.\nDin Arif Butir RM RM\nBaki awal Akaun Semasa (5 000) 10 000 Gaji pekongsi 12 000 - Ambilan - 3 000 Kongsi untung 16 120 16 120\n\nMaklumat tambahan:\n\n(i) Faedah atas ambilan 5% setahun.\n(ii) Gaji Din yang telah dibayar RM10 000.\nBerapakah baki akhir Akaun Semasa Din dan Arif?\nDin Arif RM RM",
+      "choices": [
+        "13 120 22 970",
+        "13 120 29 270",
+        "23 120 22 970",
+        "23 120 29 270"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Pada 10 Mac 2023, Syarikat RAMA Berhad telah menerbitkan 1 500 000 unit Syer Biasa pada harga RM2.00 sesyer kepada orang awam. Setelah permohonan ditutup, jumlah wang yang diterima berjumlah RM3 300 000. Wang lebihan langganan dipulangkan semula kepada pemohon yang tidak berjaya.\nApakah catatan lebihan langganan dalam Jurnal Am?\nDebit Kredit",
+      "choices": [
+        "Bank RM1 800 000 Permohonan Syer Biasa RM1 800 000",
+        "Bank RM300 000 Permohonan Syer Biasa RM300 000",
+        "Permohonan Syer Biasa RM1 800 000 Bank RM1 800 000",
+        "Permohonan Syer Biasa RM300 000 Bank RM300 000"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Apakah komponen ekuiti pemilik bagi Syarikat Baba Ali Berhad?",
+      "choices": [
+        "Dana Terkumpul",
+        "Akaun Modal dan Akaun Semasa",
+        "Modal Diterbitkan dan Berbayar Penuh",
+        "Modal Awal, Untung Bersih dan Ambilan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Syarikat Mesti Berjaya Berhad telah menerbitkan 250 000 unit Syer Biasa pada harga RM0.80 sesyer kepada orang awam. Tempoh perakaunan syarikat berakhir pada 30 November setiap tahun.\nSyarikat telah mengisytiharkan bayaran dividen interim sebanyak 2% dan dividen akhir sebanyak 5 sen seunit kepada pemegang Syer Biasa.\nBerapakah jumlah dividen?",
+      "choices": [
+        "RM17 500",
+        "RM16 500",
+        "RM6 000",
+        "RM5 000"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut, manakah padanan yang betul?\nKedai Runcit Mesra Kelab Futsal Taman Puteri",
+      "choices": [
+        "Untung Kasar Lebihan",
+        "Modal Dana Terkumpul",
+        "Buku Tunai Akaun Pendapatan dan Perbelanjaan",
+        "Akaun Untung Rugi Akaun Penerimaan dan Pembayaran"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat berikut diperoleh daripada buku Kelab Memasak Desa Wira.\nAkaun Penerimaan dan Pembayaran RM Penerimaan\nYuran ahli 2 150\n1 Januari 2022 31 Disember 2022 RM RM\nYuran belum terima 300 ?\nYuran belum terperoleh 350 -\n\nMaklumat tambahan:\n\n(i) Yuran tahunan RM50 setahun.\n(ii) Terdapat 4 orang ahli belum menjelaskan yuran pada tahun semasa.\nBerapakah jumlah yuran bagi tahun 2022?",
+      "choices": [
+        "RM1 900",
+        "RM2 300",
+        "RM2 400",
+        "RM2 600"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut diperoleh daripada buku akaun Kelab Seni Tari.\nRM\nJualan restoran 18 460 Belian restoran 12 300 Inventori awal restoran 4 720 Inventori akhir restoran 3 740 Upah pekerja 4 000\n\nMaklumat tambahan: 40% daripada upah pekerja adalah upah pekerja restoran.\n\nBerapakah untung restoran kelab?",
+      "choices": [
+        "RM9 180",
+        "RM6 780",
+        "RM3 580",
+        "RM1 180"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 38,
+      "stem": "Manakah padanan komponen kos yang betul?\nKos Bahan Langsung Kos Buruh Langsung Kos Overhed",
+      "choices": [
+        "Angkutan masuk Gaji operator kilang Insurans kilang",
+        "Angkutan keluar Gaji operator kilang Minyak pelincir kilang",
+        "Insurans atas belian Gaji pengurus kilang Belanja membaiki mesin",
+        "Duti import Gaji pengurus kilang Susut nilai alatan kilang"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut diambil daripada Kilang Kasut Ajmal pada 30 Jun 2022.\nRM\nRoyalti 7 000 Gaji operator kilang 95 000 Gaji pengurus kilang 36 000 Penyelenggaraan mesin kilang 8 900 Susut nilai mesin kilang 5 000 Kadar bayaran (20% pejabat) 12 000 Berapakah kos overhed?",
+      "choices": [
+        "RM52 300",
+        "RM59 500",
+        "RM147 300",
+        "RM154 500"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut diperoleh daripada Gerai Homemade Burger.\nRM\nRoti 0.50/unit Bahan-bahan lain 2.00/unit Kotak pembungkusan 0.50/unit Peralatan 300.00 Sewa tapak gerai 180.00 Harga jualan 4.00/unit\n\nMaklumat tambahan:\n\n(i) Harga jualan seunit meningkat sebanyak 25%.\n(ii) Untung sasaran RM2 500.\nBerapakah bilangan burger yang perlu dijual?",
+      "choices": [
+        "1 072 unit",
+        "1 340 unit",
+        "1 400 unit",
+        "1 490 unit"
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import { useTrialRecords } from '../lib/trials'
 
 // Each paper is a booklet half: an ink band with the paper name, the marks set
 // large, then only the facts a student needs before starting.
-function PaperCard({ trial, paper, best }) {
+function PaperCard({ trial, paper, best, inProgress = false }) {
   const isMcq = paper.kind === 'mcq'
   const facts = [
     ['Time', paper.duration],
@@ -56,11 +56,19 @@ function PaperCard({ trial, paper, best }) {
                 : 'text-graphite dark:text-paper/75'
             }`}
           >
-            {best != null && <Check className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />}
-            {best == null ? 'Not started' : `Best ${best}%`}
+            {best != null ? (
+              <Check className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
+            ) : null}
+            {best == null
+              ? inProgress
+                ? 'In progress'
+                : 'Not started'
+              : inProgress
+                ? `Best ${best}% · In progress`
+                : `Best ${best}%`}
           </span>
           <span className="inline-flex min-h-9 items-center gap-1.5 bg-graphite px-3.5 text-[12.5px] font-semibold text-paper transition-colors group-hover:bg-school dark:bg-paper dark:text-graphite dark:group-hover:bg-school-light">
-            {best == null ? 'Start paper' : 'Open paper'}
+            {best == null ? (inProgress ? 'Resume paper' : 'Start paper') : 'Open paper'}
             <ArrowRight
               className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:group-hover:translate-x-0"
               aria-hidden="true"
@@ -101,7 +109,7 @@ export default function Trial() {
 
   const place = trialPlace(trial)
   const totalMarks = trial.papers.reduce((total, paper) => total + paper.marks, 0)
-
+  const hasCloze = trial.papers.some((paper) => paper.kind !== 'mcq')
   return (
     <div className="page-in">
       <TrialCover
@@ -112,10 +120,12 @@ export default function Trial() {
         title={`${trial.subject}, ${place}.`}
         lead={trial.blurb}
         meta={[
-          { label: 'Paper 1', value: `${trial.papers[0].marks} marks` },
-          { label: 'Paper 2', value: `${trial.papers[1].marks} marks` },
+          ...trial.papers.map((paper) => ({
+            label: paper.name,
+            value: `${paper.marks} marks`,
+          })),
           { label: 'Total', value: `${totalMarks} marks` },
-          { label: 'Scheme', value: 'Included' },
+          ...(hasCloze ? [{ label: 'Scheme', value: 'Included' }] : []),
         ]}
       />
 
@@ -136,14 +146,20 @@ export default function Trial() {
               trial={trial}
               paper={paper}
               best={records?.[trial.id]?.[paper.id]?.best ?? null}
+              inProgress={Boolean(
+                records?.[trial.id]?.[paper.id]?.draft &&
+                  !records[trial.id][paper.id].draft.finished,
+              )}
             />
           ))}
         </div>
 
         <p className="mt-8 max-w-3xl border-t border-rule pt-4 text-[12.5px] leading-6 text-graphite-muted dark:border-rule-dark dark:text-paper/40">
           Drafts and best scores are saved in this browser, so you can leave a paper and pick it
-          up later. Paper 2 is a study reconstruction of the official marking scheme; the wording
-          of each marking point is the part worth memorising.
+          up later.
+          {hasCloze
+            ? ' Paper 2 is a study reconstruction of the official marking scheme; the wording of each marking point is the part worth memorising.'
+            : ''}
         </p>
       </section>
     </div>

@@ -1,0 +1,586 @@
+{
+  "id": "fizik-melaka-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara kuantiti fizik berikut, yang manakah ialah kuantiti terbitan?\n\nWhich of the following physical quantities is a derived quantity?",
+      "choices": [
+        "Panjang\n\nLength",
+        "Jisim\n\nMass",
+        "Masa\n\nTime",
+        "Halaju\n\nVelocity"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan graf jarak melawan masa bagi pergerakan sebuah troli. Berdasarkan graf dalam Rajah 1, apakah hubungan antara jarak dengan masa?\n\nDiagram 1 shows a distance against time graph for the motion of a trolley. Based on the graph in Diagram 1, what is the relationship between distance and time?",
+      "choices": [
+        "Jarak bertambah apabila masa bertambah.\n\nDistance increases when time increases.",
+        "Jarak bertambah secara linear dengan masa.\n\nDistance increase linearly with time.",
+        "Jarak berkadar terus dengan masa.\n\nDistance is directly proportional with time.",
+        "Jarak kekal malar apabila masa bertambah.\n\nDistance remains constant when time increases."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 2 menunjukkan seorang lelaki sedang menunggang sebuah motosikal bergerak dengan halaju awal, u = 10 $\\text{m s}^{-1}$ dan pecutan seragam, a = 2 $\\text{m s}^{-2}$ dalam masa, t = 2 saat. Berapakah halaju akhir v, motosikal itu?\n\nDiagram 2 shows a man riding a motorcycle with an initial velocity, u = 10 $\\text{m s}^{-1}$, and uniform acceleration, a = 2 $\\text{m s}^{-2}$ for a time, t = 2 seconds. What is the final velocity v, of the motorcycle?",
+      "choices": [
+        "10 $\\text{m s}^{-1}$",
+        "14 $\\text{m s}^{-1}$",
+        "25 $\\text{m s}^{-1}$",
+        "30 $\\text{m s}^{-1}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 3 menunjukkan dua ciri keselamatan kenderaan. Mengapakah zon remuk digunakan pada bahagian hadapan kenderaan?\n\nDiagram 3 shows two characteristics of safety vehicles. Why is a crumple zone used at the front part of a vehicle?",
+      "choices": [
+        "Untuk meningkatkan momentum kereta semasa pelanggaran.\n\nTo increase the momentum of the car during collision.",
+        "Untuk memendekkan masa pelanggaran supaya daya bertambah.\n\nTo shorten the collision time so that force increases.",
+        "Untuk memanjangkan masa pelanggaran supaya daya yang bertindak berkurang.\n\nTo lengthen the collision time so that the acting force decreases.",
+        "Untuk mengurangkan jisim kereta supaya halaju bertambah.\n\nTo reduce the mass of the car so that velocity increases."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 4 menunjukkan seorang murid menimbang beg sekolahnya menggunakan neraca spring. Apakah kesimpulan yang betul tentang berat beg sekolah tersebut?\n\nDiagram 4 shows a student measuring the weight of a school bag using a spring balance. What is the correct conclusion about the weight of the school bag?",
+      "choices": [
+        "Berat bergantung pada daya graviti.\n\nWeight depends on gravitational force.",
+        "Berat ialah isi padu objek.\n\nWeight is the volume of an object.",
+        "Berat sentiasa malar di semua tempat.\n\nWeight is always constant everywhere.",
+        "Berat dan jisim ialah kuantiti yang sama.\n\nWeight and mass are the same quantity."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 5 menunjukkan seorang angkasawan berdiri di dua planet yang berbeza, Planet X dan Planet Y. Angkasawan itu mendapati berat beban yang dibawanya berbeza di kedua-dua planet tersebut. Antara berikut, yang manakah kepentingan utama mengetahui nilai pecutan graviti setiap planet dalam Sistem Suria?\n\nDiagram 5 shows an astronaut standing on two different planets, Planet X and Planet Y. The astronaut finds that the weight of the load he carried is different on both planets. Which of the following is the most importance of knowing the value of gravitational acceleration on each planet in the Solar System?",
+      "choices": [
+        "Menentukan warna atmosfera planet.\n\nTo determine the colour of the planet's atmosphere.",
+        "Mengira berat objek di permukaan planet dengan tepat.\n\nTo calculate the accurate weight of objects on the planet's surface.",
+        "Menentukan jarak planet dari Matahari.\n\nTo determine the distance of the planet from the Sun.",
+        "Menentukan suhu permukaan planet.\n\nTo determine the surface temperature of the planet."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 6 menunjukkan dua buah planet, Planet A dan Planet B, yang mengorbit Matahari pada jejari orbit yang berbeza. Diberi bahawa tempoh orbit Planet B lebih panjang berbanding Planet A. Antara berikut, yang manakah mewakili Hukum Kepler III?\n\nDiagram 6 shows two planets, Planet A and Planet B, orbiting the Sun at different orbital radius. It is given that Planet B has a longer orbital period than Planet A. Which of the following represents Kepler's Third Law?",
+      "choices": [
+        "$T^{2} \\propto r$",
+        "$T \\propto r^{2}$",
+        "$T^{2} \\propto r^{3}$",
+        "$T \\propto r^{3}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 7 menunjukkan sebuah roket dilancarkan dari permukaan Bumi. Berapakah halaju lepas roket dari permukaan Bumi? [Diberi nilai jisim Bumi = $5.56 \\times 10^{24}$ kg dan jejari Bumi, R = $6.37 \\times 10^{6}$ m]\n\nDiagram 7 shows a rocket launched from the Earth's surface. What is the escape velocity of the rocket from the Earth's surface? [Given the mass of the Earth = $5.56 \\times 10^{24}$ kg and the radius of the Earth, R = $6.37 \\times 10^{6}$ m]",
+      "choices": [
+        "$7.92 \\times 10^{4}$ $\\text{m s}^{-1}$",
+        "$1.12 \\times 10^{4}$ $\\text{m s}^{-1}$",
+        "$1.93 \\times 10^{4}$ $\\text{m s}^{-1}$",
+        "$3.12 \\times 10^{4}$ $\\text{m s}^{-1}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 8 menunjukkan air dipanaskan menggunakan pemanas elektrik di dalam bikar. Air menyerap tenaga haba dan mengalami peningkatan suhu. Antara berikut, yang manakah definisi yang betul bagi muatan haba tentu, c?\n\nDiagram 8 shows water being heated using an electric heater in a beaker. The water absorbs heat energy and its temperature increases. Which of the following is the correct definition of specific heat capacity, c?",
+      "choices": [
+        "Tenaga haba yang diperlukan untuk menaikkan suhu 1 kg bahan sebanyak 1°C.\n\nThe heat energy required to raise the temperature of 1 kg of a substance by 1°C.",
+        "Tenaga haba yang diperlukan untuk menaikkan suhu 1 g bahan sebanyak 1°C.\n\nThe heat energy required to raise the temperature of 1 g of a substance by 1°C.",
+        "Tenaga haba yang diperlukan untuk menukarkan keadaan jirim bahan.\n\nThe heat energy required to change the state of matter of a substance.",
+        "Tenaga haba yang hilang oleh bahan apabila disejukkan.\n\nThe heat energy lost by a substance when it cools down."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 9 menunjukkan air dipanaskan menggunakan cerek elektrik sehingga menjadi wap air. Sebanyak 0.50 kg air pada suhu 100°C berubah menjadi wap pada 100°C. Berapakah tenaga haba, Q, yang diperlukan? [Diberi haba pendam tentu pengewapan air, $l_v$ = $2.26 \\times 10^{6}$ $\\text{J kg}^{-1}$]\n\nDiagram 9 shows water being heated by using electrical kettle until it changes into steam. A mass of 0.50 kg of water at 100°C is converted into steam at 100°C. How much heat energy, Q, required? [Given specific latent heat of vaporisation of water, $l_v$ = $2.26 \\times 10^{6}$ $\\text{J kg}^{-1}$]",
+      "choices": [
+        "$1.13 \\times 10^{6}$ J",
+        "$2.26 \\times 10^{6}$ J",
+        "$4.52 \\times 10^{6}$ J",
+        "$9.04 \\times 10^{5}$ J"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 10 menunjukkan seekor ikan yang berada pada kedalaman 6 m dari dasar laut, membebaskan gelembung udara yang berisi padu 10 $\\text{cm}^{3}$. Berapakah isi padu gelembung udara pada permukaan air? [Diberi nilai tekanan atmosfera : 10 m air]\n\nDiagram 10 shows a fish at a depth of 6 m from the seabed, releasing an air bubble of volume 10 $\\text{cm}^{3}$. What is the volume of the air bubble at the surface of the water? [Given the atmospheric pressure : 10 m water]",
+      "choices": [
+        "20 $\\text{cm}^{3}$",
+        "30 $\\text{cm}^{3}$",
+        "40 $\\text{cm}^{3}$",
+        "50 $\\text{cm}^{3}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 11 menunjukkan seorang budak lelaki bermain buaian. Antara gelombang berikut, yang manakah mewakili situasi di atas?\n\nDiagram 11 shows a boy playing a swing. Which of the following waves represents the situation above?",
+      "choices": [
+        "Gelombang A\n\nWave A",
+        "Gelombang B\n\nWave B",
+        "Gelombang C\n\nWave C",
+        "Gelombang D\n\nWave D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      },
+      "optionFigure": {
+        "src": "/trials/fizik-melaka-2026/q12-options.webp"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 12 menunjukkan satu sinar cahaya merambat dari udara ke kaca. Apakah indeks biasan kaca itu?\n\nDiagram 12 shows a light ray propagates from air to glass. What is the refractive index of the glass?",
+      "choices": [
+        "sin Y / sin W",
+        "sin W / sin Y",
+        "sin Z / sin X",
+        "sin X / sin Z"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 13 menunjukkan pelan pandangan atas sebuah rumah. Bunyi televisyen di ruang tamu boleh didengari oleh seseorang yang berada di dalam bilik tidur. Apakah fenomena yang menyebabkan bunyi merambat dari televisyen ke seseorang itu?\n\nDiagram 13 shows a top view plan of a house. The sound of television in the living room can be heard by a person in the bedroom. What is the phenomenon that causes sound to propagate from the television to the person?",
+      "choices": [
+        "Pembelauan\n\nDiffraction",
+        "Pembiasan\n\nRefraction",
+        "Pantulan\n\nReflection",
+        "Interferens\n\nInterference"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 14 menunjukkan corak interferens yang dihasilkan pada skrin dalam eksperimen dwicelah Young. Jika jarak pemisahan antara dwicelah dikurangkan, corak pinggir yang manakah akan terbentuk di atas skrin?\n\nDiagram 14 shows the interference pattern produced on a screen in Young's double slit experiment. If the separation of the double slits is decreased, which of the fringe patterns is formed on the screen?",
+      "choices": [
+        "Corak A\n\nPattern A",
+        "Corak B\n\nPattern B",
+        "Corak C\n\nPattern C",
+        "Corak D\n\nPattern D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      },
+      "optionFigure": {
+        "src": "/trials/fizik-melaka-2026/q15-options.webp"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 15 menunjukkan sebuah beg diperiksa di lapangan terbang. Apakah jenis gelombang elektromagnet yang digunakan di lapangan terbang untuk pemeriksaan beg penumpang?\n\nDiagram 15 shows a bag being checked at the airport. What type of electromagnetic waves is used in the airport to check the luggage of the passenger?",
+      "choices": [
+        "Sinaran gama\n\nGamma ray",
+        "Sinar-X\n\nX-ray",
+        "Sinaran inframerah\n\nInfrared ray",
+        "Gelombang radio\n\nRadio wave"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Antara gambar rajah sinar berikut, yang manakah menunjukkan sudut genting dengan betul?\n\nWhich of the following ray diagrams shows the critical angle correctly?",
+      "choices": [
+        "Rajah A\n\nDiagram A",
+        "Rajah B\n\nDiagram B",
+        "Rajah C\n\nDiagram C",
+        "Rajah D\n\nDiagram D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/fizik-melaka-2026/q17-options.webp"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 16 menunjukkan satu objek diletakkan di hadapan sekeping kanta cembung untuk mengkaji ciri-ciri pembentukan imej. Apakah ciri-ciri imej yang terbentuk jika panjang fokus kanta ialah 10 cm?\n\nDiagram 16 shows an object is placed in front of a convex lens to study the characteristics of the formation of images. What are the characteristics of the image formed if the focal length of the lens is 10 cm?",
+      "choices": [
+        "Nyata, songsang dan diperkecil\n\nReal, inverted and diminished",
+        "Nyata, songsang dan sama saiz dengan objek\n\nReal, inverted and same size as the object",
+        "Nyata, songsang dan diperbesar\n\nReal, inverted and magnified",
+        "Maya, tegak dan diperbesar\n\nVirtual, upright and magnified"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Antara persamaan berikut, yang manakah menunjukkan hubungan antara jarak objek, u, jarak imej, v, dan panjang fokus satu kanta nipis, f dengan betul?\n\nWhich of the following equation shows the relationship between object distance, u, image distance, v and focal length of a thin lens f, correctly?",
+      "choices": [
+        "$1/f = (u+v)/(uv)$",
+        "$1/f = (u+v)/u$",
+        "$1/f = (uv)/(u+v)$",
+        "$1/f = (u+v)/v$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 17 menunjukkan satu cermin pergigian yang digunakan oleh doktor gigi. Mengapakah cermin yang digunakan bukan cermin cembung?\n\nDiagram 17 shows a dental mirror used by a dentist. Why the mirror used does not a convex mirror?",
+      "choices": [
+        "Cermin cembung menghasilkan imej nyata, songsang dan diperkecil.\n\nA convex mirror produces real, inverted and diminished image.",
+        "Cermin cembung menghasilkan imej nyata, songsang dan diperbesar\n\nA convex mirror produces real, inverted and magnified image.",
+        "Cermin cembung menghasilkan imej maya, tegak dan diperkecil.\n\nA convex mirror produces virtual, upright and diminished image.",
+        "Cermin cembung menghasilkan imej maya, tegak dan diperbesar\n\nA convex mirror produces virtual, upright and magnified image."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Daya paduan dapat ditakrifkan sebagai\n\nThe resultant force can be defined as",
+      "choices": [
+        "Daya tunggal yang mewakili hasil tambah dua atau lebih daya - daya yang bertindak ke atas sesuatu objek.\n\nA single force that represents the sum of two or more forces acting on an object.",
+        "Daya tunggal yang mewakili hasil tolak dua atau lebih daya - daya yang bertindak ke atas sesuatu objek.\n\nA single force that represents the difference of two or more forces acting on an object.",
+        "Daya tunggal yang mewakili hasil tambah atau hasil tolak dua atau lebih daya - daya yang bertindak ke atas sesuatu objek.\n\nA single force that represents the addition or subtraction of two or more forces acting on an object.",
+        "Daya tunggal yang mewakili hasil tambah atau hasil tolak secara vektor dua atau lebih daya - daya yang bertindak ke atas sesuatu objek.\n\nA single force that represents the vector addition or subtraction of two or more forces that act on an object."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Rajah yang manakah menunjukkan hasil tambah daya 6 N dengan daya 8 N?\n\nWhich diagram shows the sum of a force of 6 N with a force of 8 N?",
+      "choices": [
+        "Rajah A\n\nDiagram A",
+        "Rajah B\n\nDiagram B",
+        "Rajah C\n\nDiagram C",
+        "Rajah D\n\nDiagram D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/fizik-melaka-2026/q22-options.webp"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 18 menunjukkan sebuah bingkai gambar digantung menggunakan dua tali. Pilih persamaan yang betul mewakili situasi di atas. I: T + F + W = 0. II: T = F = W. III: T cos θ = F. IV: T cos θ = W.\n\nThe diagram 18 shows a picture frame hung using two ropes. Choose the correct equations that represent the situation above. I: T + F + W = 0. II: T = F = W. III: T cos θ = F. IV: T cos θ = W.",
+      "choices": [
+        "I dan II sahaja\n\nI and II only",
+        "I dan III sahaja\n\nI and III only",
+        "II dan IV sahaja\n\nII and IV only",
+        "III dan IV sahaja\n\nIII and IV only"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 19 menunjukkan seorang budak perempuan sedang menunggang basikal dengan halaju malar. Situasi ini menunjukkan\n\nDiagram 19 shows a girl riding a bicycle with constant velocity. The situation shows that",
+      "choices": [
+        "ada daya bersih.\n\nhas net force.",
+        "pecutan berkurang.\n\nacceleration decreases.",
+        "tindak balas normal sifar.\n\nnormal reaction is zero.",
+        "daya - daya adalah dalam keseimbangan.\n\nthe forces are in equilibrium."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 20 menunjukkan sebuah penyedut getah yang dilekatkan pada dinding kaca untuk menggantung sebuah topi. Penyedut getah itu melekat pada dinding kaca kerana\n\nDiagram 20 shows a rubber sucker attached to a glass wall to hang a cap. The rubber sucker sticks to the glass wall because",
+      "choices": [
+        "tekanan atmosfera sama dengan tekanan di dalam penyedut getah.\n\nthe atmospheric pressure is equal to the pressure inside the rubber sucker.",
+        "tekanan atmosfera lebih rendah daripada tekanan di dalam penyedut getah.\n\nthe atmospheric pressure is lower than the pressure inside the rubber sucker.",
+        "tekanan atmosfera lebih tinggi daripada tekanan di dalam penyedut getah.\n\nthe atmospheric pressure is higher than the pressure inside the rubber sucker.",
+        "tekanan atmosfera menekan penyedut getah dengan lebih kuat daripada tekanan udara di dalam penyedut getah.\n\nthe atmospheric pressure pushes the rubber sucker more strongly than the air pressure inside the rubber sucker."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 21 menunjukkan gas yang terperangkap di dalam suatu silinder dimampatkan. Kuantiti fizik manakah yang akan berubah? I: Ketumpatan. II: Jisim. III: Tekanan. IV: Tenaga Kinetik.\n\nDiagram 21 shows a gas trapped in a cylinder being compressed. Which physical quantities will change? I: Density. II: Mass. III: Pressure. IV: Kinetic energy.",
+      "choices": [
+        "I dan II sahaja\n\nI and II only",
+        "I dan III sahaja\n\nI and III only",
+        "II dan IV sahaja\n\nII and IV only",
+        "III dan IV sahaja\n\nIII and IV only"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 22.1 dan Rajah 22.2 menunjukkan kapal yang serupa masing-masing berada dalam air musim sejuk dan air tawar. Manakah pernyataan berikut adalah benar?\n\nDiagram 22.1 and Diagram 22.2 shows identical ship in winter water and fresh water respectively. Which of the following statement is correct?",
+      "choices": [
+        "Berat air musim sejuk yang tersesar lebih berat daripada air tawar yang tersesar.\n\nThe weight of winter water displaced is greater than the weight of fresh water displaced.",
+        "Berat air musim sejuk yang tersesar adalah sama dengan berat air tawar yang tersesar.\n\nThe weight of winter water displaced is the same with the weight of fresh water displaced.",
+        "Berat air musim sejuk yang tersesar lebih kecil daripada air tawar yang tersesar.\n\nThe weight of winter water displaced is smaller than the weight of fresh water displaced.",
+        "Isipadu air musim sejuk yang tersesar adalah sama dengan isipadu air tawar yang tersesar.\n\nThe volume of winter water displaced is equal to the volume of fresh water displaced."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Kerja yang dilakukan untuk menggerakkan satu coulomb cas di antara dua titik ialah maksud bagi\n\nThe work done to move one coulomb of charge between two point is the meaning of",
+      "choices": [
+        "Daya gerak elektrik\n\nElectromotive force",
+        "Rintangan dalam\n\nInternal resistance",
+        "Arus elektrik\n\nElectric current",
+        "Beza keupayaan\n\nPotential difference"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 23 menunjukkan graf beza keupayaan, V melawan arus elektrik, I bagi dawai P, Q, R dan S. Dawai tersebut diperbuat daripada bahan yang sama dan mempunyai ketebalan yang sama. Dawai yang manakah paling panjang?\n\nDiagram 23 shows a graph of potential difference, V against electric current, I for wire P, Q, R and S. The wires are made of same material and same thickness. Which wire is the longest?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 24 menunjukkan suatu litar terbuka. Daya gerak elektrik, d.g.e bateri ialah ε. Apakah yang berlaku kepada bacaan voltmeter apabila suis di tutup?\n\nDiagram 24 shows an opened circuit. The electromotive force, e.m.f of the battery is ε. What happens to the reading of the voltmeter when the switch is closed?",
+      "choices": [
+        "Sama dengan sifar.\n\nEqual to zero.",
+        "Sama dengan daya gerak elektrik, ε.\n\nSame as the electromotive force, ε.",
+        "Kurang daripada daya gerak elektrik, ε.\n\nLess than the electromotive force, ε.",
+        "Lebih besar daripada daya gerak elektrik, ε.\n\nGreater than the electromotive force, ε."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 25 menunjukkan petua tangan kiri Fleming. Ibu jari mewakili\n\nDiagram 25 shows the Fleming's left-hand rule. The thumb represents",
+      "choices": [
+        "Medan elektromagnet\n\nElectromagnetic field",
+        "Medan magnet\n\nMagnetic field",
+        "Arus aruhan\n\nInduced Current",
+        "Daya\n\nForce"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 26 menunjukkan sebuah magnet bar dilepaskan ke dalam satu solenoid pada ketinggian berbeza. Pernyataan manakah yang betul apabila magnet yang lebih tinggi dilepaskan?\n\nDiagram 26 shows a bar magnet released into a solenoid at different heights. Which statements is correct when the magnet is released from higher position?",
+      "choices": [
+        "| Ketinggian<br><br>Height | Pesongan galvanometer<br><br>Deflection | Kadar pemotongan fluks magnet<br><br>Rate of cutting of magnetic flux |\n| --- | --- | --- |\n| Bertambah<br><br>Increase | Bertambah<br><br>Increase | Bertambah<br><br>Increase |",
+        "| Ketinggian<br><br>Height | Pesongan galvanometer<br><br>Deflection | Kadar pemotongan fluks magnet<br><br>Rate of cutting of magnetic flux |\n| --- | --- | --- |\n| Bertambah<br><br>Increase | Bertambah<br><br>Increase | Berkurang<br><br>Decrease |",
+        "| Ketinggian<br><br>Height | Pesongan galvanometer<br><br>Deflection | Kadar pemotongan fluks magnet<br><br>Rate of cutting of magnetic flux |\n| --- | --- | --- |\n| Bertambah<br><br>Increase | Berkurang<br><br>Decrease | Berkurang<br><br>Decrease |",
+        "| Ketinggian<br><br>Height | Pesongan galvanometer<br><br>Deflection | Kadar pemotongan fluks magnet<br><br>Rate of cutting of magnetic flux |\n| --- | --- | --- |\n| Berkurang<br><br>Decrease | Berkurang<br><br>Decrease | Bertambah<br><br>Increase |"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 27 menunjukkan sebuah transformer dengan kecekapan 85%. Hitung arus input dalam gegelung primer.\n\nDiagram 27 shows a transformer with 85% efficiency. Calculate the input current in primary coil.",
+      "choices": [
+        "2.25 A",
+        "2.45 A",
+        "3.43 A",
+        "4.25 A"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 28 menunjukkan proses pancaran elektron daripada permukaan katod yang panas ke anod dalam sebuah tiub sinar katod. Apakah proses yang menyebabkan pemancaran elektron bebas daripada permukaan logam yang dipanaskan?\n\nDiagram 28 shows the emmissions process of the electrons from a hot cathode surface to the anode in a cathode ray tube. What process causes the emission of free electrons from a heated metal surface?",
+      "choices": [
+        "Pancaran elektron.\n\nElectrons emission.",
+        "Pancaran termion.\n\nThermionic emission.",
+        "Sinar katod.\n\nCathode ray.",
+        "Fotoelektrik.\n\nPhotoelectric."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 29 menunjukkan sebuah litar elektronik yang mengandungi satu diod. Pernyataan manakah yang benar? I: Mentol menyala. II: Mentol tidak menyala. III: Diod adalah dalam pincang hadapan. IV: Diod adalah dalam pincang songsang.\n\nDiagram 29 shows an electronic circuit which consists of a diode. Which statement is correct? I: The bulb lights up. II: The bulb not lights up. III: Diode is in forward biased. IV: Diode is in reverse biased.",
+      "choices": [
+        "I dan III sahaja\n\nI and III only",
+        "I dan II sahaja\n\nI and II only",
+        "II dan III sahaja\n\nII and III only",
+        "II dan IV sahaja\n\nII and IV only"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 30 menunjukkan litar penggera kawalan suhu. Perintang, R mempunyai rintangan 10 kΩ. Beza keupayaan merentasi XY mestilah sekurang-kurangnya 5.5 V untuk menyalakan mentol 6 V, 60 mA. Berapakah rintangan termistor, RT apabila mentol itu menyala?\n\nDiagram 30 shows a temperature control alarm circuit. The resistor, R has a resistance of 10 kΩ. The potential difference across XY must be at least 5.5 V to light a 6 V, 60 mA bulb. What is the resistance of the thermistor, RT, when the bulb is light up?",
+      "choices": [
+        "5.00 V",
+        "1.00 V",
+        "0.91 V",
+        "0.09 V"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Persamaan berikut merupakan satu reputan radioaktif: Na-24 (nombor proton 11) → Mg-24 (nombor proton 12) + elektron (e, nombor nukleon 0, cas -1). Antara berikut, yang manakah mewakili reputan radioaktif bagi persamaan ini?\n\nThe following equation represents a radioactive decay: Na-24 (proton number 11) → Mg-24 (proton number 12) + electron (e, nucleon number 0, charge -1). Which of the following represents radioactive decay by this equation?",
+      "choices": [
+        "Proton",
+        "Neutron",
+        "Reputan alfa\n\nAlpha decay",
+        "Reputan beta\n\nBeta decay"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 31 menunjukkan sebuah reaktor nuklear. Apakah fungsi moderator?\n\nDiagram 31 shows a nuclear reactor. What is the function of moderator?",
+      "choices": [
+        "Mengawal kadar tindak balas.\n\nControl the reaction rate.",
+        "Memperlahankan pergerakan neutron.\n\nSlow down the fast moving neutron.",
+        "Sebagai bahan api untuk hasilkan tenaga.\n\nAs fuel to produce nuclear energy.",
+        "Menyerapkan tenaga haba daripada tidak balas berantai.\n\nAbsorb heat energy from the chain reaction."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Apakah idea yang telah diperkenalkan oleh Max Planck?\n\nWhat ideas was introduced by Max Planck?",
+      "choices": [
+        "Memperkenalkan idea kuantum iaitu tenaga yang diskrit.\n\nIntroducing the idea of quantum which is discrete energy.",
+        "Menerangkan penghasilan spektrum garis oleh atom hidrogen.\n\nExplain the production of line spectrum by hydrogen atoms.",
+        "Memperkenalkan konsep foton dan menjelaskan ciri-ciri kesan fotoelektrik.\n\nIntroducing the concept of photons and explain the characteristics of the photoelectric effect.",
+        "Memperkenalkan zarah bersifat gelombang dan idea sifat kedualan gelombang zarah.\n\nIntroducing the wave nature of particle and the idea of wave-particle duality."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 32 menunjukkan sebuah lampu berkuasa 80 W yang memancarkan cahaya merah dengan panjang gelombang 700 nm. Berapakah bilangan foton cahaya merah yang dipancarkan sesaat?\n\nDiagram 32 shows an 80 W lamp that emits red light with a wavelength of 700 nm. What is the number of photon emitted per second?",
+      "choices": [
+        "$3.82 \\times 10^{20}$ $\\text{s}^{-1}$",
+        "$2.83 \\times 10^{20}$ $\\text{s}^{-1}$",
+        "$1.80 \\times 10^{20}$ $\\text{s}^{-1}$",
+        "$1.31 \\times 10^{25}$ $\\text{s}^{-1}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-melaka-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

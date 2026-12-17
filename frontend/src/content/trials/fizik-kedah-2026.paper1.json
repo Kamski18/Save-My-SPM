@@ -1,0 +1,562 @@
+{
+  "id": "fizik-kedah-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah kuantiti terbitan?\n\nWhat is derived quantity?",
+      "choices": [
+        "Kuantiti fizik yang mempunyai magnitud sahaja\n\nPhysical quantity that has magnitude only",
+        "Kuantiti fizik yang mempunyai magnitud dan arah\n\nPhysical quantity that has both magnitude and direction",
+        "Kuantiti fizik yang tidak boleh diterbitkan daripada kuantiti fizik yang lain\n\nPhysical quantity which cannot be derived from another physical quantity",
+        "Kuantiti fizik yang diterbitkan daripada pendaraban atau pembahagian kuantiti asas atau kedua-dua operasi itu\n\nPhysical quantity which is derived from multiplication or division of base quantity or both operations"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan satu keratan pita detik yang dibuat oleh sebuah troli. Apakah jenis gerakan troli itu?\n\nDiagram 1 shows a strip of ticker tape by a moving trolley. What is type of motion of the trolley?",
+      "choices": [
+        "Nyahpecutan seragam\n\nUniform deceleration",
+        "Pecutan seragam\n\nUniform acceleration",
+        "Halaju seragam\n\nUniform velocity",
+        "Pegun\n\nStationary"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 2 menunjukkan sebiji bola keranjang dan sebiji bola tenis dijatuhkan di dalam vakum. Antara graf halaju-masa berikut, yang manakah menunjukkan gerakan bola keranjang dan bola tenis yang betul?\n\nDiagram 2 shows a basket ball and a tennis ball being dropped in a vacuum. Which of the following velocity-time graphs show the correct motion of the basket ball and the tennis ball?",
+      "choices": [
+        "Graf A\n\nGraph A",
+        "Graf B\n\nGraph B",
+        "Graf C\n\nGraph C",
+        "Graf D\n\nGraph D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      },
+      "optionFigure": {
+        "src": "/trials/fizik-kedah-2026/q3-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Satu objek akan kekal pegun atau terus bergerak dengan halaju seragam kecuali terdapat satu daya luar yang mengubah keadaan gerakannya. Apakah hukum fizik yang diterangkan oleh pernyataan di atas?\n\nAn object will remain at rest or continue moving with uniform velocity unless it is acted upon by an external force to change its state of motion. What physics law is explained by the statement above?",
+      "choices": [
+        "Hukum Gerakan Newton Pertama\n\nNewton's First Law of Motion",
+        "Hukum Gerakan Newton Kedua\n\nNewton's Second Law of Motion",
+        "Hukum Gerakan Newton Ketiga\n\nNewton's Third Law of Motion",
+        "Hukum Kegravitian Semesta Newton\n\nNewton's Universal Law of Gravitation"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut, yang manakah tidak akan berlaku apabila satu daya dikenakan ke atas suatu objek?\n\nWhich of the following does not occur when a force is applied to an object?",
+      "choices": [
+        "Laju objek meningkat\n\nThe speed of object increases",
+        "Bentuk objek berubah\n\nThe shape of the object changes",
+        "Jisim objek berkurang\n\nThe mass of the object decreases",
+        "Arah gerakan objek berubah\n\nThe direction of motion of object changes"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Apakah kesan graviti rendah terhadap manusia?\n\nWhat effect does low gravity have on humans?",
+      "choices": [
+        "Kerapuhan tulang berkurang\n\nBone fragility decreases",
+        "Ketumpatan tulang meningkat\n\nBone density increases",
+        "Tekanan darah berkurang\n\nBlood pressure decreases",
+        "Saiz paru-paru berkurang\n\nSize of lung decreases"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 3 menunjukkan planet Marikh mengorbit Matahari pada kelajuan purata 24.1 $\\text{km s}^{-1}$. Masa yang diambil dari P ke Q adalah sama dengan R ke S. Pernyataan manakah yang betul menerangkan pergerakan planet Marikh dalam orbitnya?\n\nDiagram 3 shows the planet Mars orbitting the Sun at an average speed of 24.1 $\\text{km s}^{-1}$. The time taken from P to Q is the same as R to S. Which statement is correct describing the movement of the planet Mars in its orbital?",
+      "choices": [
+        "Luas sektor RTS sama dengan PTQ\n\nThe area of sector RTS is same as PTQ",
+        "Pecutan dari P ke Q sama dengan R ke S\n\nAcceleration from P to Q same as R to S",
+        "Jarak dari P ke Q adalah sama dengan R ke S\n\nThe distance from P to Q is same as R to S",
+        "Laju purata dari P ke Q adalah sama dengan R ke S\n\nThe average speed from P to Q is same as R to S"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 4 menunjukkan sebuah satelit buatan Malaysia, RazakSAT. Satelit ini dilengkapi kamera beresolusi tinggi yang digunakan dalam pengimejan permukaan Bumi. Satelit ini dilancarkan pada 14 Julai 2009. Pernyataan manakah yang betul bagi ciri satelit tersebut?\n\nDiagram 4 shows a Malaysian-made satellite, RazakSAT. This satellite is equipped with a high-resolution camera used in imaging the Earth's surface. This satellite was launched on 14 July 2009. Which statements is correct characteristics of the satellite?",
+      "choices": [
+        "Mengorbit Bumi pada Orbit Bumi Geopegun\n\nOrbiting the Earth in Geostationary Earth Orbit",
+        "Tempoh orbit sama dengan tempoh putaran Bumi\n\nThe orbital period is the same as the Earth's rotation period",
+        "Mengorbit Bumi pada arah bertentangan dengan arah putaran Bumi\n\nOrbiting the Earth in the opposite to the direction of the Earth's rotation",
+        "Kedudukan geografi yang sentiasa berubah-ubah dari permukaan Bumi\n\nThe geographical location from the Earth's surface keeps changes"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 5 menunjukkan air panas dituang di dalam cawan. Air dalam cawan itu kemudiannya dibiarkan sehingga mencapai keseimbangan terma dengan persekitaran. Pernyataan manakah adalah benar setelah keseimbangan terma tercapai?\n\nDiagram 5 shows hot water poured into a cup. The water is left until it reaches thermal equilibrium with the surrounding. Which statement is true after thermal equilibrium is reached?",
+      "choices": [
+        "Suhu air lebih tinggi daripada suhu udara\n\nTemperature of water is higher than temperature of air",
+        "Kadar pemindahan haba bersih adalah sifar\n\nThe net rate of heat transfer is zero",
+        "Tiada pemindahan haba berlaku antara air dan udara\n\nNo heat transfer between water and air",
+        "Kadar pemindahan haba dari air ke udara adalah lebih tinggi\n\nThe rate of heat transfer from water to air is higher"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 6 menunjukkan ketulan ais yang sedang mencair di dalam gelas. Sepanjang proses tersebut, suhu ais di dalam gelas tersebut tidak berubah. Mengapakah suhu ais tidak meningkat walaupun berada dalam persekitaran yang panas?\n\nDiagram 6 shows the ice cubes melting in the glass. Throughout the process, the temperature of ice in the glass does not change. Why the temperature of ice does not increase even in the hot surrounding?",
+      "choices": [
+        "Haba diserap oleh ais untuk melemahkan ikatan antara molekul ais\n\nHeat absorbed by ice to weaken the molecular bond of the ice",
+        "Haba diserap oleh ais untuk memecahkan ikatan antara molekul ais\n\nHeat absorbed by ice to break the molecular bond of the ice",
+        "Haba diserap oleh ais untuk meningkatkan tenaga kinetik molekul ais\n\nHeat absorbed by ice to increase kinetic energy of ice molecule",
+        "Haba diserap oleh ais untuk mengurangkan tenaga kinetik molekul ais\n\nHeat absorbed by ice to decrease kinetic energy of ice molecule"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 7 menunjukkan satu tiub kapilari yang mengandungi udara terperangkap. Pada suhu 30 °C, ketinggian turus udara terperangkap itu adalah 12 cm. Tiub kapilari itu dipanaskan sehingga ketinggian turus udara terperangkap meningkat kepada 14 cm. Hitung suhu akhir bagi turus udara terperangkap itu.\n\nDiagram 7 shows a capillary tube containing trapped air. At temperature 30 °C, the height of trapped air column is 12 cm. The capillary tube is heated until the height of the trapped air column increases to 14 cm. Calculate the final temperature of the trapped air column.",
+      "choices": [
+        "33.5 °C",
+        "35.0 °C",
+        "80.5 °C",
+        "353.5 °C"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Gelombang manakah ialah gelombang membujur?\n\nWhich waves is longitudinal wave?",
+      "choices": [
+        "Gelombang air\n\nWater wave",
+        "Gelombang radio\n\nRadio wave",
+        "Gelombang cahaya\n\nLight wave",
+        "Gelombang ultrasonik\n\nUltrasonic wave"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 8 menunjukkan dua tala bunyi yang serupa, P dan Q diletakkan sebelah menyebelah. Apabila tala bunyi P diketuk, getaran yang terhasil telah memaksa tala bunyi Q bergetar dengan amplitud maksimum. Fenomena fizik manakah yang terlibat?\n\nDiagram 8 below shows two identical tuning forks, P and Q are placed side by side. When tuning fork P is knocked, the resulting vibration has forced the fork Q to oscillate with maximum amplitude. Which physics phenomena involved?",
+      "choices": [
+        "Pelembapan\n\nDamping",
+        "Resonans\n\nResonance",
+        "Pantulan\n\nReflection",
+        "Gema\n\nEcho"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 9 menunjukkan gelombang air merambat ke arah pemantul satah dalam suatu eksperimen menggunakan tangki riak. Perbandingan manakah yang betul antara gelombang tuju dengan gelombang pantulan?\n\nDiagram 9 shows water wave propagate towards a plane reflector in an experiment by using a ripple tank. Which comparison is correct between the incident wave and the reflected wave?",
+      "choices": [
+        "Sudut pantulan lebih besar daripada sudut tuju\n\nThe reflected angle is greater the the incident angle",
+        "Laju gelombang pantulan adalah sama dengan gelombang tuju\n\nThe speed of the reflected wave is the same as the speed of the incident wave",
+        "Frekuensi gelombang pantulan adalah lebih rendah daripada frekuensi gelombang tuju\n\nThe frequency of the reflected wave is lower than the frequency of the incident wave",
+        "Panjang gelombang bagi gelombang pantulan adalah kurang daripada panjang gelombang bagi gelombang tuju\n\nThe wavelength of the reflected wave is less than the wavelength of the incident wave"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 10 menunjukkan pembelauan gelombang air berlaku selepas melepasi satu penghalang. Kuantiti fizik manakah akan berubah selepas berlaku pembelauan?\n\nDiagram 10 shows diffraction of water waves occur after passing through an obstacle. Which physics quantity will change after diffraction occur?",
+      "choices": [
+        "Panjang gelombang\n\nWavelength",
+        "Frekuensi\n\nFrequency",
+        "Amplitud\n\nAmplitude",
+        "Laju\n\nSpeed"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 11 menunjukkan satu susunan radas eksperimen dwicelah Young. Panjang gelombang cahaya monokromatik ialah $6.5 \\times 10^{-7}$ m. Jarak antara dua celah ialah 0.02 mm dan jarak antara dwicelah dengan skrin ialah 3 m. Apakah jarak antara dua pinggir cerah berturutan?\n\nDiagram 11 shows an apparatus set-up of Young's double slit experiment. The wavelength of the monochromatic light is $6.5 \\times 10^{-7}$ m. The distance between the two slits is 0.02 mm and the distance between the double slits and the screen is 3 m. What is the distance between two consecutive bright fringes?",
+      "choices": [
+        "$7.95 \\times 10^{-3}$ m",
+        "$7.95 \\times 10^{-2}$ m",
+        "$9.75 \\times 10^{-3}$ m",
+        "$9.75 \\times 10^{-2}$ m"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 12 menunjukkan jenis gelombang elektromagnet R, S, T dan U membentuk satu spektrum selanjar yang dikenali sebagai spektrum electromagnet. Kedudukan manakah yang mewakili cahaya nampak?\n\nDiagram 12 shows the types of electromagnetic waves R, S, T and U forming a continuous spectrum known as the electromagnetic spectrum. Which position represent the visible light?",
+      "choices": [
+        "R",
+        "S",
+        "T",
+        "U"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 13 menunjukkan sebatang penyedut minuman yang dimasukkan ke dalam segelas air kelihatan bengkok pada permukaan air. Apakah sebab penyedut minuman tersebut kelihatan bengkok?\n\nDiagram 13 shows a drinking straw placed in a glass of water appearing bent at the water surface. What causes the drinking straw to appear bent?",
+      "choices": [
+        "Cahaya diserap oleh air\n\nLight is absorbed by the water",
+        "Cahaya dipantulkan pada permukaan air\n\nLight is reflected at the surface of the water",
+        "Cahaya dibiaskan apabila merambat dari air ke udara\n\nLight is refracted when it travels from water into air",
+        "Cahaya merambat dalam garis lurus tanpa perubahan arah\n\nLight travels in a straight line without changing direction"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Dalam sistem komunikasi moden seperti internet berkelajuan tinggi, cahaya dihantar melalui gentian optik yang mengaplikasikan pantulan dalam penuh. Apakah keadaan yang membolehkan pantulan dalam penuh berlaku?\n\nIn modern communication systems such as high-speed internet, light is transmitted through optical fibre which applies total internal reflection. Which condition allows total internal reflection to occur? I: The angle of incidence is equal to the critical angle. II: The angle of incidence is greater than the critical angle. III: Light propagates from lower optical density medium to a higher optical density medium. IV: Light propagates from higher optical density medium to a lower optical density medium.",
+      "choices": [
+        "I dan III sahaja\n\nI and III only",
+        "I dan IV sahaja\n\nI and IV only",
+        "II dan III sahaja\n\nII and III only",
+        "II dan IV sahaja\n\nII and IV only"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Sebuah mentol kecil diletakkan pada jarak 90 cm dari sebuah kanta cembung yang mempunyai panjang fokus 30 cm. Sebuah imej tajam terbentuk pada skrin di belakang kanta. Tentukan jarak imej dari kanta tersebut?\n\nA small bulb is placed at a distance of 90 cm from a convex lens with a focal length of 30 cm. A sharp image is formed on a screen placed behind the lens. Determine the image distance from the lens?",
+      "choices": [
+        "15 cm",
+        "30 cm",
+        "45 cm",
+        "60 cm"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Dalam pelarasan normal sebuah teleskop, di manakah imej akhir terbentuk?\n\nIn the normal adjustment of a telescope, where is the final image formed?",
+      "choices": [
+        "Pada jarak penglihatan terdekat mata\n\nAt the nearest point of the eye",
+        "Antara kanta objek dan kanta mata\n\nBetween the objective lens and eyepiece",
+        "Pada kanta mata\n\nAt the eyepiece",
+        "Di infiniti\n\nAt infinity"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 14.1 dan Rajah 14.2 menunjukkan imej sebuah kereta yang dilihat melalui cermin sisi sebuah kereta. Pernyataan manakah yang benar? I: Kedua-dua rajah menggunakan cermin cembung. II: Imej yang terbentuk dalam kedua-dua rajah ialah imej maya. III: Saiz imej bertambah apabila jarak objek dari cermin bertambah. IV: Imej dalam cermin terbentuk akibat pembiasan cahaya pada permukaan cermin.\n\nDiagram 14.1 and Diagram 14.2 show the image of a car seen through a car side mirror. Which of the following statements are correct? I: Both diagrams use a convex mirror. II: The image formed in both diagrams is virtual. III: The image size increases when the object distance from the mirror increases. IV: The image in the mirror is formed due to refraction of light at the mirror surface.",
+      "choices": [
+        "I dan II sahaja\n\nI and II only",
+        "I dan III sahaja\n\nI and III only",
+        "II dan IV sahaja\n\nII and IV only",
+        "III dan IV sahaja\n\nIII and IV only"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 15 menunjukkan sebuah kereta bergerak dengan halaju seragam di atas jalan raya. Hubungan daya-daya manakah yang betul?\n\nDiagram 15 shows a car moving with uniform velocity on a road. Which relationship of forces is correct?",
+      "choices": [
+        "$R > W$",
+        "$F_T = F_f$",
+        "$F_T > F_f$",
+        "$W = F_f$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 16 menunjukkan satu daya, F direlaikan kepada dua komponen berserenjang iaitu komponen daya mengufuk, Fx dan komponen daya menegak, Fy. Nyatakan rumus komponen daya mengufuk, Fx.\n\nDiagram 16 shows a force, F resolved into two perpendicular components, namely a horizontal force component, Fx and a vertical force component, Fy. State the formula for the component of horizontal force, Fx.",
+      "choices": [
+        "Fx = F kos θ\n\nFx = F cos θ",
+        "Fx = F sin θ",
+        "Fx = F tan θ",
+        "Fx = F tan^-1 θ"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 17 menunjukkan sebuah kotak dengan jisim 5 kg dalam keadaan rehat di atas sebuah landasan yang kasar. Hitungkan nilai daya geseran, FR.\n\nDiagram 17 shows a box with a mass of 5 kg at rest on a rough inclined plane. Calculate the value of the friction force, FR.",
+      "choices": [
+        "2.87 N",
+        "4.10 N",
+        "28.13 N",
+        "40.18 N"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 18 menunjukkan seekor ikan berada di bawah permukaan laut. Hitungkan tekanan sebenar yang bertindak ke atas ikan itu. [Ketumpatan air laut = $1.03 \\times 10^{3}$ $\\text{kg m}^{-3}$] [Tekanan atmosfera = $1.00 \\times 10^{5}$ Pa]\n\nDiagram 18 shows a fish below the surface of the sea. Calculate the actual pressure acting on the fish. [Density of sea water = $1.03 \\times 10^{3}$ $\\text{kg m}^{-3}$] [Atmospheric pressure = $1.00 \\times 10^{5}$ Pa]",
+      "choices": [
+        "$2.02 \\times 10^{4}$ Pa",
+        "$8.08 \\times 10^{4}$ Pa",
+        "$1.20 \\times 10^{5}$ Pa",
+        "$1.81 \\times 10^{5}$ Pa"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 19 menunjukkan sebuah alat yang digunakan untuk mengukur tekanan gas. Apakah nama alat pengukur itu?\n\nDiagram 19 shows an apparatus used to measure the pressure of gas. What is the name of the measuring instrument?",
+      "choices": [
+        "Barometer",
+        "Manometer",
+        "Tolok Bourdon\n\nBourdon gauge",
+        "Barometer Aneroid\n\nAneroid barometer"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 20 menunjukkan sebuah belon udara panas dengan daya apungan 4500 N dan berat 3000 N. Penyataan manakah menerangkan keadaan gerakan belon itu dengan betul?\n\nDiagram 20 shows a hot air balloon with a buoyant force of 4500 N and a weight of 3000 N. Which statements correctly describes the motion of the balloon?",
+      "choices": [
+        "Belon memecut ke atas kerana wujud daya paduan ke atas\n\nThe balloon accelerates upward because there is a resultant force acting upward",
+        "Belon memecut ke bawah kerana berat bertindak ke bawah\n\nThe balloon accelerates downward because weight acts downward",
+        "Belon bergerak ke atas dengan halaju seragam kerana daya apungan lebih besar daripada berat\n\nThe balloon moves upward with uniform velocity because the buoyant force is greater than its weight",
+        "Belon berada dalam keadaan keseimbangan kerana dua daya bertindak pada arah yang bertentangan\n\nThe balloon is in equilibrium because two forces act in opposite directions"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 21 menunjukkan keratan rentas sebuah spoiler yang dipasang pada sebuah kereta lumba Formula 1. Spoiler tersebut menghasilkan satu daya ke bawah apabila udara mengalir melaluinya. Prinsip fizik manakah yang berkaitan dengan fungsi spoiler tersebut?\n\nDiagram 21 shows a cross-section of a spoiler fitted to a Formula 1 racing car. The spoiler produces a downward force when air flows through it. Which physics principle is related to the function of the spoiler?",
+      "choices": [
+        "Prinsip Keabadian Momentum\n\nPrinciple of Conservation of Momentum",
+        "Prinsip Archimedes\n\nArchimedes' principle",
+        "Prinsip Bernoulli\n\nBernoulli's principle",
+        "Prinsip Pascal\n\nPascal's principle"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 22 menunjukkan sebuah komponen elektrik. Apakah fungsi komponen tersebut?\n\nDiagram 22 shows an electrical component. What is the function of the component?",
+      "choices": [
+        "Untuk menyimpan cas elektrik\n\nTo store electric charge",
+        "Untuk menjana tenaga elektrik\n\nTo generate electrical energy",
+        "Untuk menghadkan voltan dalam litar\n\nTo limit the voltage in the circuit",
+        "Untuk mengawal arus elektrik yang mengalir\n\nTo control the flow of electric current"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 23 menunjukkan satu litar elektrik disambungkan dengan empat perintang, R yang serupa. Apakah nilai R?\n\nDiagram 23 shows one electrical circuit connected with four identical resistors, R. What is the value of R?",
+      "choices": [
+        "0.5 Ω",
+        "2.8 Ω",
+        "4.8 Ω",
+        "6.5 Ω"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Jadual 1 menunjukkan maklumat penggunaan empat alat elektrik pada bekalan 240 V. Alatan elektrik manakah menggunakan tenaga elektrik paling rendah?\n\nTable 1 shows consumption information of four electrical appliances on 240 V supply. Which electrical appliance use the lowest electrical energy?\n\n| Alatan elektrik / Electrical appliance | Kuasa / Power | Masa penggunaan / Time of use |\n| --- | --- | --- |\n| Pemanas air / Water heater | 3000 W | 20 minit / 20 minutes |\n| Ketuhar elektrik / Electric oven | 1500 W | 45 minit / 45 minutes |\n| Penyaman udara / Air conditioner | 1200 W | 2 jam / 2 hours |\n| Mesin basuh automatik / Automatic washing machine | 500 W | 1 jam / 1 hour |",
+      "choices": [
+        "Pemanas air\n\nWater heater",
+        "Ketuhar elektrik\n\nElectric oven",
+        "Penyaman udara\n\nAir conditioner",
+        "Mesin basuh automatik\n\nAutomatic washing machine"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 24 menunjukkan garis-garis medan magnet apabila arus elektrik mengalir pada satu konduktor. Apakah hukum fizik yang digunakan untuk menentukan arah medan magnet?\n\nDiagram 24 shows magnetic field lines when electric current flows through a conductor. What physics law is used to determine the direction of the magnetic field?",
+      "choices": [
+        "Petua genggaman tangan kanan\n\nRight-hand grip rule",
+        "Petua tangan kiri Fleming\n\nFleming's left-hand rule",
+        "Hukum Faraday\n\nFaraday's law",
+        "Hukum Lenz\n\nLenz's law"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 25 menunjukkan dapur aruhan dan periuk feromagnetik. Apakah yang akan berlaku jika arus dalam gegelung dapur aruhan ditukar daripada arus ulang alik kepada arus terus?\n\nDiagram 25 shows an induction cooker and a ferromagnetic pot. What will happen if the current in the coil of an induction cooker is changed from alternating current to direct current?",
+      "choices": [
+        "Rintangan periuk meningkat menyebabkan haba bertambah\n\nThe resistance of the pot increases causing more heat",
+        "Tiada perubahan medan magnet dan arus aruhan tidak terhasil\n\nNo change in magnetic field and no induced current is produced",
+        "Periuk menjadi lebih panas kerana arus lebih stabil\n\nThe pot becomes hotter because the current more stable",
+        "Arus aruhan terhasil pada kadar lebih rendah\n\nAn induced current is produced at a lower rate"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Apakah yang dimaksudkan dengan sinar katod?\n\nWhat is meant by cathode rays?",
+      "choices": [
+        "Alur elektron yang berkelajuan tinggi\n\nHigh-speed electron beam",
+        "Aliran elektron dari keupayaan tinggi ke keupayaan rendah\n\nA flow of electron from high potential to low potential",
+        "Pancaran elektron dari permukaan logam yang dipanaskan\n\nEmission of electron from heated metal surface",
+        "Pembebasan elektron dari permukaan logam yang disinari cahaya.\n\nEmission of electron from metal surface illuminated by light."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 26 menunjukkan sebuah litar penggera kawalan suhu. Apakah yang berlaku kepada voltan merentasi termistor apabila suhu meningkat?\n\nDiagram 26 shows a temperature control alarm circuit. What happens to the voltage across the thermistor when the temperature increases?",
+      "choices": [
+        "Voltan meningkat\n\nThe voltage increases",
+        "Voltan berkurang\n\nThe voltage decreases",
+        "Voltan kekal\n\nThe voltage remains constant",
+        "Voltan menjadi sifar\n\nThe voltage becomes zero"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 27 menunjukkan siri reputan radioaktif daripada nukleus Uranium-238 kepada nukleus Radium-226. Berdasarkan perubahan nombor nukleon dan nombor proton, tentukan bilangan zarah alfa dan bilangan zarah beta yang dipancarkan sepanjang proses tersebut.\n\nDiagram 27 shows a series of radioactive decays from the nucleus of Uranium-238 to the nucleus of Radium-226. Based on the changes in nucleon number and proton number, determine the number of alpha particles and the number of beta particles emitted throughout the process.",
+      "choices": [
+        "Zarah alfa 4, zarah beta 1\n\nAlpha particles 4, beta particles 1",
+        "Zarah alfa 3, zarah beta 2\n\nAlpha particles 3, beta particles 2",
+        "Zarah alfa 2, zarah beta 3\n\nAlpha particles 2, beta particles 3",
+        "Zarah alfa 1, zarah beta 1\n\nAlpha particles 1, beta particles 1"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Dalam satu proses pembelahan nukleus, jumlah jisim sebelum tindak balas dan selepas tindak balas masing-masing adalah 236.053 u.j.a dan 236.051 u.j.a. Tentukan tenaga nuklear yang dibebaskan.\n\nIn a nuclear fission process, the total mass before the reaction and after the reaction is 236.053 amu and 236.051 amu, respectively. Determine the nuclear energy released.",
+      "choices": [
+        "$9.96 \\times 10^{-22}$ J",
+        "$2.99 \\times 10^{-13}$ J",
+        "$7.05 \\times 10^{-8}$ J",
+        "$1.34 \\times 10^{7}$ J"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Antara berikut, yang manakah menerangkan sifat kedualan gelombang-zarah?\n\nWhich of the following explains wave-particle duality?",
+      "choices": [
+        "Kuasa foton dipengaruhi oleh bilangan foton dan frekuensi cahaya yang disinarkan\n\nThe power of photons is influenced by the number of photons and the frequency of the illuminated light",
+        "Elektron mengalami pembelauan dan mempunyai momentum dalam masa yang sama\n\nElectrons undergo diffraction and possess momentum at the same time",
+        "Cahaya merambat dalam garis lurus dan mengalami semua fenomena gelombang\n\nLight propagates in straight lines and undergoes all wave phenomena",
+        "Tenaga kinetik elektron bergantung kepada tenaga foton dan fungsi kerja\n\nThe kinetic energy of electrons depends on the photon energy and the work function."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 28 menunjukkan graf frekuensi melawan tenaga kinetik. Persamaan manakah yang betul untuk menentukan pemalar Planck, h berdasarkan graf tersebut?\n\nDiagram 28 shows a graph of frequency against kinetic energy. Which equation is correct to determine the Planck's constant, h based on the graph?",
+      "choices": [
+        "h = P/Q",
+        "h = -P/Q",
+        "h = -Q/P",
+        "h = PQ"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kedah-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

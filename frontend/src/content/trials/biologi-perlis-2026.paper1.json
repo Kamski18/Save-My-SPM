@@ -1,0 +1,520 @@
+{
+  "id": "biologi-perlis-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara berikut, yang manakah bukan ciri-ciri lukisan biologi?\n\nWhich of the following is not characteristics of biological drawing?",
+      "choices": [
+        "Garis label mesti tertuju pada struktur dan mempunyai kepala anak panah\n\nLabel lines must be pointed to the correct structure and with an arrowhead",
+        "Garisan lukisan perlulah jelas, bersih dan berterusan dan tidak putus-putus\n\nLines drawn must be clear, clean and continuous",
+        "Besar dan tepat, menggunakan pensel yang tajam dari bukan pensel warna atau pen\n\nLarge and accurate, using a sharp pencil and not a colour pencil or pen",
+        "Tidak berlorek secara artistik\n\nNot shaded artistically"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan satu sel haiwan. Apakah P dan Q?\n\nDiagram 1 shows an animal cell. What are P and Q?",
+      "choices": [
+        "| P | Q |\n| --- | --- |\n| Jasad Golgi<br><br>Golgi apparatus | Mitokondria<br><br>Mitochonrion |",
+        "| P | Q |\n| --- | --- |\n| Jasad Golgi<br><br>Golgi apparatus | Nukleus<br><br>Nucleus |",
+        "| P | Q |\n| --- | --- |\n| Ribosom<br><br>Ribosome | Nukleus<br><br>Nucleus |",
+        "| P | Q |\n| --- | --- |\n| Ribosom<br><br>Ribosome | Mitokondria<br><br>Mitochonrion |"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 2 menunjukkan suatu proses yang berlaku pada Amoeba sp. Apakah komponen yang terlibat dalam proses ini?\n\nDiagram 2 shows a process that occurs in Amoeba sp. What is the component involved in this process?",
+      "choices": [
+        "Mitokondria\n\nMitochondrion",
+        "Ribosom\n\nRibosome",
+        "Lisosom\n\nLysosome",
+        "Nukleus\n\nNucleus"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 3 menunjukkan struktur membran plasma. Apakah fungsi P?\n\nDiagram 3 shows a structure of plasma membrane. What is the function of P?",
+      "choices": [
+        "Menstabilkan membran\n\nStabilize the membrane",
+        "Menjadikan dwilapisan fosfolipid lebih fleksibel\n\nMake the phospholipid bilayer more flexible",
+        "Menjadikan dwilapisan fosfolipid kurang fleksibel\n\nMake the phospholipid bilayer less flexible",
+        "Bertindak sebagai molekul reseptor untuk hormon\n\nActs as a receptor to hormones"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 4 menunjukkan sejenis pergerakan molekul Q merentasi membran plasma. Antara berikut yang manakah benar tentang pergerakkan molekul Q tersebut?\nI. Pergerakan molekul Q adalah secara resapan ringkas\nII. Pergerakan molekul Q adalah secara resapan berbantu\nIII. Pergerakan molekul Q adalah menuruni kecerunan kepekatan\nIV. Pergerakan molekul Q memerlukan tenaga daripada molekul ATP\n\nDiagram 4 shows a type of movement molecule Q across plasma membranes. Which of the following statements is correct about the movement of molecule Q?\nI. Movement of molecule Q is by simple diffusion\nII. Movement of molecule Q is by facilitated diffusion\nIII. Movement of molecule Q is down the concentration gradient\nIV. Movement of molecule Q requires energy from ATP molecules.",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 5 menunjukkan satu tindak balas metabolisme. Antara berikut, yang manakah menerangkan tindak balas tersebut?\nI. Tindak balas anabolisme\nII. Tindak balas katabolisme\nIII. Membebaskan tenaga\nIV. Menyerap tenaga\n\nDiagram 5 shows a metabolic reaction. Which of the following describes the reaction?\nI. Anabolic reaction\nII. Catabolic reaction\nIII. Release energy\nIV. Absorb energy",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 6 menunjukkan minuman jus buah yang dikomersialkan. Apakah pasangan enzim yang boleh digunakan untuk menghasilkan lebih banyak jus buah?\n\nDiagram 6 shows a commercialized fruit juice drink. What pair of enzymes can be used to produce more fruit juice?",
+      "choices": [
+        "Lipase dan tripsin\n\nLipase and trypsin",
+        "Amilase dan lipase\n\nAmylase and lipase",
+        "Protease dan pektinase\n\nProtease and pectinase",
+        "Selulase dan pektinase\n\nCellulase and pectinase"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Antara berikut yang manakah ciri tumor benigna?\n\nWhich of the following is the characteristic of a benign tumor?",
+      "choices": [
+        "Tidak berbahaya\n\nNot dangerous",
+        "Berlaku akibat tak disjungsi kromosom\n\nOccurs due to chromosomes nondisjunction",
+        "Menyebabkan perubahan pada bilangan kromosom\n\nCaused changes in the chromosomal number",
+        "Boleh merebak ke organ lain melalui salur limfa dan salur darah\n\nCan spread to others organ via lymph vessels and blood vessels"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 7 menunjukkan perlakuan kromosom semasa pembahagian sel. Antara pernyataan berikut, yang manakah menerangkan perlakuan kromosom tersebut?\n\nDiagram 7 shows chromosomal behavior during cell division. Which of the following statements describe the chromosome behavior?",
+      "choices": [
+        "Kromosom homolog berada di kutub bertentangan\n\nHomologous chromosomes are at the opposite poles",
+        "Kromosom homolog tersusun pada satah khatulistiwa\n\nHomologous chromosomes lined up the equatorial plate",
+        "Kromosom homolog berpisah dan tertarik ke kutub yang bertentangan\n\nHomologous chromosomes are separated and pulled to the opposite poles",
+        "Kromatid kembar berpisah dan tertarik ke kutub bertentangan oleh gentian gelendong\n\nThe sister chromatids are separated and attracted to the opposite poles by the spindle fibres"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 8 menunjukkan seekor haiwan akuatik. Antara berikut, yang manakah merupakan struktur respirasi haiwan tersebut?\n\nDiagram 8 shows an aquatic animal. Which of the following is the respiratory structure of the animal?",
+      "choices": [
+        "Trakeol\n\nTracheole",
+        "Alveolus",
+        "Filamen\n\nFilament",
+        "Kulit lembap\n\nMoist skin"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Persamaan di bawah menunjukkan tindakbalas yang berlaku apabila karbon dioksida larut dalam plasma darah.\n$\\text{CO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_2\\text{CO}_3 \\rightleftharpoons \\text{HCO}_3^{-} + \\text{H}^{+}$\nMengapakah karbon dioksida perlu disingkirkan daripada badan?\n\nThe equation below shows the reaction that occurs when carbon dioxide dissolves in blood plasma.\n$\\text{CO}_2 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_2\\text{CO}_3 \\rightleftharpoons \\text{HCO}_3^{-} + \\text{H}^{+}$\nWhy does carbon dioxide need to be excreted from the body?",
+      "choices": [
+        "Karbon dioksida meningkatkan pH darah\n\nCarbon dioxide raises blood pH",
+        "Karbon dioksida boleh membentuk keadaan berasid dalam darah\n\nCarbon dioxide can create an acidic state in the blood.",
+        "Karbon dioksida diperlukan untuk fotosintesis\n\nCarbon dioxide is needed for photosynthesis",
+        "Karbon dioksida menyebabkan tekanan darah meningkat\n\nCarbon dioxide causes increase in blood pressure"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Struktur vilus dalam usus kecil manusia terlibat dalam proses penyerapan hasil pencernaan makanan. Antara berikut, yang manakah menunjukkan padanan yang betul?\n\nThe structure of the villi in the human small intestine which are involved in the process of absorbing the digestive products of food. Which of the following shows the correct match?",
+      "choices": [
+        "| Bahan | Mekanisme penyerapan |\n| --- | --- |\n| Asid amino<br><br>Amino acids | Pengangkutan aktif<br><br>Active transport |",
+        "| Bahan | Mekanisme penyerapan |\n| --- | --- |\n| Fruktosa<br><br>Fructose | Resapan ringkas<br><br>Simple diffusion |",
+        "| Bahan | Mekanisme penyerapan |\n| --- | --- |\n| Glukosa<br><br>Glucose | Resapan berbantu<br><br>Facilitated diffusion |",
+        "| Bahan | Mekanisme penyerapan |\n| --- | --- |\n| Asid lemak dan gliserol<br><br>Fatty acid and glycerol | Pengangkutan aktif<br><br>Active transport |"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Jadual 1 menunjukkan eksperimen bagi menentukan kandungan vitamin C di dalam jus limau.\n0.1 % Asid askorbik: isipadu diperlukan untuk melunturkan 1.0 cm3 0.1% larutan DCPIP = 0.3\nJus limau nipis: 1.5\nBerapakah kepekatan vitamin C dalam jus limau nipis?\n\nTable 1 shows an experiment to determine the content of vitamin C in lime juice.\n0.1 % Ascorbic acid: volume required to bleach 1.0 cm3 of 0.1% DCPIP solution = 0.3\nLime juice: 1.5\nWhat is the concentration of vitamin C in lime juice?",
+      "choices": [
+        "0.2 mg/cm3",
+        "0.5 mg/cm3",
+        "0.3 mg/cm3",
+        "5.0 mg/cm3"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Organisma multisel ini mempunyai sistem peredaran seperti berikut:\n- Sistem peredaran pulmokutaneus\n- Sistem peredaran sistemik\nApakah organisma itu?\n\nThis multicellular organism has the following circulatory system:\n- Pulmocutaneous circulatory system\n- Systemic circulatory system\nWhat is the organism?",
+      "choices": [
+        "Manusia\n\nHuman",
+        "Katak\n\nFrog",
+        "Ikan\n\nFish",
+        "Kura kura\n\nTortoise"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Seorang pesakit AIDS didapati sering mengalami jangkitan kulat pada mulut walaupun berada dalam persekitaran yang bersih. Apakah yang menyebabkan keadaan tersebut?\n\nAn AIDS patient was found to frequently suffer from fungal infections in the mouth despite being in a clean environment. What caused this situation?",
+      "choices": [
+        "Sistem respirasi pesakit gagal berfungsi\n\nThe patient's respiratory system fails to function",
+        "Mikroorganisma normal menjadi patogen apabila sistem keimunan lemah\n\nNormal microorganisms become pathogens when the immune system is weak",
+        "HIV meningkatkan kadar pertumbuhan kulat dalam udara\n\nHIV increases the growth rate of airborne fungi",
+        "HIV memusnahkan sel darah merah yang melawan jangkitan\n\nHIV destroys red blood cells that fight infections"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 9 menunjukkan pesakit dengan nodus limfa yang membengkak akibat sejenis jangkitan. Mengapakah keadaan tersebut berlaku?\n\nDiagram 9 shows a patient with swollen lymph nodes due to a type of infection. Why did this situation happen?",
+      "choices": [
+        "Penghasilan eritrosit meningkat\n\nErythrocyte production increases",
+        "Pengumpulan limfosit untuk melawan patogen\n\nAccumulation of lymphocytes to fight pathogens",
+        "Pengumpulan bendalir tisu\n\nTissue fluid accumulation",
+        "Tekanan darah meningkat secara mendadak\n\nBlood pressure increases suddenly"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Seorang murid mengalami batuk selepas berada dalam persekitaran berhabuk. Antara berikut yang manakah akan menunjukkan gerak balas pada sistem pertahanan murid tersebut?\n\nA student developed a cough after being in a dusty environment. Which of the following represents the first line of defense?",
+      "choices": [
+        "Demam\n\nFever",
+        "Fagositosis\n\nPhagocytosis",
+        "Membran mukus\n\nMucous membrane",
+        "Keradangan\n\nInflammation"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 10 menunjukkan keratan akhbar berkaitan kemalangan jalan raya.\nBERNAMA | 14 Mei 2026 | 11:45 MYT\nPenunggang motosikal parah dilanggar pemandu mabuk lawan arus.\nKUALA LUMPUR – Seorang penunggang motosikal cedera parah selepas dirempuh sebuah kereta yang dipandu secara melawan arus trafik oleh seorang lelaki dipercayai berada di bawah pengaruh alkohol. Menurut pihak polis, kemalangan berlaku pada waktu malam dan siasatan mendapati pemandu terbabit mengalami gangguan koordinasi dan tindak balas akibat pengambilan alkohol berlebihan.\nKes disiasat mengikut Akta Pengangkutan Jalan 1987.\nApakah kesan alkohol terhadap sistem saraf pemandu tersebut?\n\nDiagram 10 shows newspaper clippings related to road accidents.\nBERNAMA | 14 May 2026 | 11:45 MYT\nMotorcyclist seriously injured after being hit by a drunk driver travelling against traffic flow.\nKUALA LUMPUR – A motorcyclist was seriously injured after being hit by a car driven against the flow of traffic by a man believed to be under the influence of alcohol. According to police, the accident occurred at night and investigations found that the driver suffered from impaired coordination and reaction due to excessive alcohol consumption.\nThe case is being investigated under the Road Transport Act 1987.\nWhat is the effect of alcohol on the driver's nervous system?",
+      "choices": [
+        "Meningkatkan koordinasi badan\n\nImproves body coordination",
+        "Mempercepat penghantaran impuls saraf\n\nSpeeds up the transmission of nerve impulses",
+        "Melambatkan gerak balas terhadap rangsangan\n\nSlowing down responses to stimuli",
+        "Merangsang penghasilan neuron baharu\n\nStimulates the production of new neurons"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Seorang atlet menjalani aktiviti fizikal yang intensif. Apakah perubahan yang berlaku pada tekanan separa karbon dioksida di sel badan atlet tersebut?\n\nAn athlete undergoes intense physical activity. What changes occur in the partial pressure of carbon dioxide in body cells of the athlete?",
+      "choices": [
+        "Menurun kerana respirasi berkurang\n\nDecreased due to decreased respiration",
+        "Meningkat kerana lebih banyak respirasi sel berlaku\n\nIncreases because more cellular respiration occurs",
+        "Kekal sama sepanjang aktiviti\n\nRemain the same throughout the activity",
+        "Menjadi lebih rendah daripada alveolus\n\nBeing lower than the alveolus"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Jadual 2 menunjukkan keputusan ujian urin seorang pesakit.\nGlukosa: Ada\nProtein plasma: Tiada\nSel darah merah: Tiada\nBerdasarkan keputusan tersebut, bahagian manakah pada struktur nefron yang mengalami masalah?\n\nTable 2 shows the urine test results of a patient.\nGlucose: Present\nPlasma protein: Absent\nRed blood cell: Absent\nBased on these results, which part of the nephron structure is experiencing problems?",
+      "choices": [
+        "Liku Henle\n\nLoop of Henle",
+        "Glomerulus",
+        "Tubul berlingkar distal\n\nDistal convoluted tubule",
+        "Tubul berlingkar proksimal\n\nProximal convoluted tubule"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 11 menunjukkan sebahagian daripada sistem rangka manusia. Apakah tulang yang berlabel S?\n\nDiagram 11 shows a section of the human skeletal system. What is the bone labelled S?",
+      "choices": [
+        "Rusuk\n\nRib",
+        "Sternum",
+        "Skapula\n\nScapula",
+        "Klavikel\n\nClavicle"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Wanita berusia lebih mudah mendapat osteoporosis. Osteoporosis terjadi apabila\n\nOlder women are more likely to get osteoporosis. Osteoporosis happens when",
+      "choices": [
+        "ligamen menjadi lemah dan hilang kekenyalan\n\nligaments become weak and lose elasticity",
+        "tulang menjadi lembut dan melengkung ke luar\n\nbones become soft and curve outwards",
+        "kepadatan tulang berkurang dan menjadi rapuh\n\nbone density decreases and becomes brittle",
+        "sendi menjadi haus dan bergesel antara satu sama lain\n\njoints become worn and rub against each other"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 12 menunjukkan kit ujian kehamilan. Kit ini menunjukkan keputusan positif kerana kandungan hormon X yang tinggi semasa fasa awal kehamilan. Apakah hormon X?\n\nDiagram 12 shows a pregnancy test kit. This kit shows a positive result due to the high levels of hormone X during the early phase of pregnancy. What is hormone X?",
+      "choices": [
+        "Hormon estrogen\n\nOestrogen hormone",
+        "Hormon progestron\n\nProgesterone hormone",
+        "Hormon perangsang folikel\n\nFollicle stimulating hormone",
+        "Hormon gonadotrofin korion manusia\n\nHuman chorionic gonadotrophin hormone"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat di bawah menunjukkan ciri-ciri bagi sejenis tumbuhan.\n- Tumbuh di kawasan beriklim sederhana.\n- Mempunyai fasa pertumbuhan tampang dan fasa pembiakan.\n- Mengambil masa dua tahun untuk melengkapkan kitar hidupnya\nPasangan tumbuhan manakah yang mempunyai ciri seperti dinyatakan di atas?\n\nThe information below shows the characteristics of a type of plant.\n- Grows in temperate climates.\n- Has vegetative growth phase and reproductive phase.\n- Takes two years to complete its life cycle\nWhich pair of plants has the characteristics stated above?",
+      "choices": [
+        "Tembikai dan labu\n\nWatermelon and pumpkin",
+        "Lobak merah dan laici\n\nCarrot and lychee",
+        "Kelapa dan kangkung\n\nCoconut and water spinach",
+        "Balung ayam dan kubis\n\nSilver cock's comb and cabbage"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 13 menunjukkan keratan akhbar berkaitan keadaan cuaca panas di kawasan utara Malaysia.\nKANGAR, 7 Februari- Berdasarkan laporan terkini Mac-April 2026, beberapa kawasan di Semenanjung Malaysia, terutamanya di Kedah dan Perlis, telah merekodkan suhu panas Tahap 2 (Gelombang Haba).\nTahap 2 (Gelombang haba) merujuk kepada suhu 37°C- 40°C. Bagaimanakah keadaan ini memberi kesan terhadap kadar fotosintesis?\n\nDiagram 13 shows a newspaper clipping regarding hot weather conditions in northern Malaysia.\nKANGAR, 7 February - Based on the latest reports for March-April 2026, several areas in Peninsular Malaysia, especially in Kedah and Perlis, have recorded Level 2 (Heat Wave) hot temperatures.\nLevel 2 (Heat wave) refers to temperatures of 37°C- 40°C. How does this condition affect the rate of photosynthesis?",
+      "choices": [
+        "Kadar fotosintesis bertambah\n\nThe rate of photosynthesis increases",
+        "Kadar fotosintesis kekal\n\nThe rate of photosynthesis remains constant",
+        "Kadar fotosintesis berkurang\n\nThe rate of photosynthesis decreases"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Encik M menambahkan baja fosforus dan magnesium kepada tumbuhannya setelah mendapati terdapat kesan kekurangan nutrien pada struktur daun tumbuhan tersebut. Apakah kesan kekurangan nutrien pada daun tersebut?\n\nMr. M added phosphorus and magnesium fertilizer to his plants after noticing an abnormality in the structure of the plant's leaves. What are the effects of nutrient deficiency on the leaves?",
+      "choices": [
+        "Mengalami klorosis\n\nExperience chlorosis",
+        "Mempunyai bintik merah\n\nHave red spots",
+        "Menjadi bercuping\n\nBecome lobed",
+        "Mempunyai kesan terbakar di pinggir daun\n\nHave burnt marks on the edges of the leaves"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 27,
+      "stem": "Manakah antara berikut penyesuaian pada pokok periuk kera untuk menjadi tumbuhan karnivor?\nI. Mempunyai kelongsong\nII. Mempunyai bau yang kuat\nIII. Mempunyai jus pencernaan\nIV. Mempunyai warna yang menarik\n\nWhich of the following is an adaptation of the pitcher plant to become a carnivorous plant?\nI. Has cup\nII. Has strong smell\nIII. Secrete digestive enzyme\nIV. Has attractive colour",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nII and III",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Translokasi akan membawa hasil fotosintesis ke organ simpanan. Bahagian manakah yang bertindak sebagai organ simpanan pada pokok di bawah?\n\nTranslocation will carry the products of photosynthesis to the storage organ. Which part acts as a storage organ in the tree below?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 14 menunjukkan kaedah yang digunakan oleh Puan N untuk menyimpan buah mangganya. Kaedah ini dapat memastikan semua mangga masak dengan serentak. Apakah faktor yang membantu pemasakan buah mangga tersebut?\n\nDiagram 14 shows the method used by Mrs. N to store her mangoes. This method ensures that all the mangoes ripen at the same time. What factor helps the mangoes to ripen?",
+      "choices": [
+        "Etilena yang tersebar sama rata\n\nEthylene is evenly distributed",
+        "Giberelin tersebar sama rata\n\nGibberellin is evenly distributed",
+        "Cahaya dapat menembusi bekas lutsinar\n\nLight can penetrate the transparent container",
+        "Gas karbon dioksida tidak terbebas ke persekitaran\n\nCarbon dioxide gas is not released into the environment"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Penyataan manakah menunjukkan pembentukan nukleus endosperma yang betul?\n\nWhich explanation best describes the formation of triploid endosperm nucleus?",
+      "choices": [
+        "Satu gamet jantan bercantum dengan dua sel antipodal\n\nOne male gamete fuses with two antipodal cells",
+        "Satu gamet jantan bercantum dengan dua sel sinergid\n\nOne male gamete fuses with two synergid cells",
+        "Satu gamet jantan bercantum dengan dua nukleus kutub\n\nOne male gamete fuses with two polar nuclei",
+        "Satu gamet jantan bercantum dengan dua sel telur\n\nOne male gamete fuses with two egg cells"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, yang manakah susunan yang betul bagi pembentukan pundi embrio?\n\nWhich of the following is the correct sequence for the formation of the embryo sac?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/biologi-perlis-2026/q31-options.webp"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 15 menunjukkan debunga yang melekat di atas stigma. Berapakah bilangan biji benih yang terhasil sekiranya semua debunga berjaya bercambah?\n\nDiagram 15 shows pollen grains that are attached onto the stigma. How many seeds are produced if all pollen grains are successful to germinate?",
+      "choices": [
+        "6",
+        "5",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Antara pernyataan berikut, yang manakah benar tentang eutrofikasi?\n\nWhich of the following statements is true about eutrophication?",
+      "choices": [
+        "Proses eutrofikasi tidak mempengaruhi BOD di kolam.\n\nThe eutrophication process does not affect BOD in the pond.",
+        "Peningkatan fosfat dan nitrat menggalakkan pertumbuhan alga di permukaan air.\n\nIncrease in phosphate and nitrate promote algae bloom at the water surface.",
+        "Proses eutrofikasi membantu meningkatkan populasi hidupan akuatik di dalam kolam.\n\nEutrophication process help to increase population of aquatic life in pond",
+        "Semasa eutrofikasi, bakteria pengurai menjalankan proses penguraian secara anaerobik.\n\nDuring eutrophication, decomposer bacteria decomposed anaerobically"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 16 menunjukkan struktur tisu khas yang terdapat pada sejenis tumbuhan. Antara berikut yang manakah jenis tumbuhan tersebut?\n\nDiagram 16 shows a structure of specialised tissue in a type of plant. Which of the following is the type of plant?",
+      "choices": [
+        "Xerofit\n\nXerophytes",
+        "Mesofit\n\nMesophytes",
+        "Halofit\n\nHalophytes",
+        "Hidrofit\n\nHydrophytes"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 17 menunjukkan sebahagian daripada kitar nitrogen. Antara proses A, B, C dan D, yang manakah mewakili proses pereputan?\n\nDiagram 17 shows part of the nitrogen cycle. Which of the processes A, B, C and D represents the decay process?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 18 menunjukkan hierarki taksonomi. Antara berikut, yang manakah betul?\n\nDiagram 18 shows the taxonomy hierarchy. Which of the following is correct?",
+      "choices": [
+        "| P | Q | R | S |\n| --- | --- | --- | --- |\n| Filum<br><br>Phylum | Kelas<br><br>Class | Famili<br><br>Family | Genus |",
+        "| P | Q | R | S |\n| --- | --- | --- | --- |\n| Kelas<br><br>Class | Order | Famili<br><br>Family | Spesies<br><br>Species |",
+        "| P | Q | R | S |\n| --- | --- | --- | --- |\n| Kelas<br><br>Class | Famili<br><br>Family | Genus | Spesies<br><br>Species |",
+        "| P | Q | R | S |\n| --- | --- | --- | --- |\n| Famili<br><br>Family | Kelas<br><br>Class | Genus | Spesies<br><br>Species |"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 19 menunjukkan satu piramid bilangan. Antara organisma berikut, yang manakah menduduki aras trof kedua?\n\nDiagram 19 shows a pyramid of numbers. Which of the following organisms occupies the second trophic level?",
+      "choices": [
+        "Arnab\n\nRabbit",
+        "Cendawan\n\nMushroom",
+        "Ular\n\nSnake",
+        "Rumput\n\nGrass"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/biologi-perlis-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Seorang bayi lelaki telah disahkan sebagai pengidap Klinefelter. Apakah yang menyebabkan keadaan ini berlaku?\n\nA baby boy has been confirmed to have Klinefelter's. What causes this condition?",
+      "choices": [
+        "Tak disjungsi kromosom X semasa anafasa\n\nNondisjunction X chromosome during anaphase",
+        "Tak disjungsi kromosom X semasa anafasa I\n\nNondisjunction X chromosome during anaphase I",
+        "Tak disjungsi kromosom X semasa metafasa I\n\nNondisjunction X chromosome during metaphase I",
+        "Tak disjungsi kromosom X semasa metafasa II\n\nNondisjunction X chromosome during metaphase II"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 20 ialah rajah skema yang menunjukkan kacukan antara dua pokok kacang pis.\nInduk: Bunga ungu (X) × Bunga putih (Y)\nNisbah fenotip: 1 bunga ungu : 1 bunga putih anak\nSifat bunga ungu pada pokok kacang pis dikawal oleh alel dominan 'B' dan bunga putih dikawal oleh alel resesif 'b'. Apakah genotip induk tersebut?\n\nDiagram 20 is a schematic diagram that shows a cross pollination between two pea plants.\nParent: Purple flower (X) × White flower (Y)\nPhenotypic ratio: 1 purple flower : 1 white flower of offspring\nIn pea plants, purple flower is controlled by dominant allele 'B' and white flower is controlled by recessive allele 'b'. What are the genotypes of the parents?",
+      "choices": [
+        "| Induk X<br><br>Parent X | Induk Y<br><br>Parent Y |\n| --- | --- |\n| Bb | bb |",
+        "| Induk X<br><br>Parent X | Induk Y<br><br>Parent Y |\n| --- | --- |\n| Bb | BB |",
+        "| Induk X<br><br>Parent X | Induk Y<br><br>Parent Y |\n| --- | --- |\n| BB | Bb |",
+        "| Induk X<br><br>Parent X | Induk Y<br><br>Parent Y |\n| --- | --- |\n| Bb | Bb |"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Pemprofilan DNA ialah teknik forensik yang digunakan untuk mengenal pasti individu berdasarkan DNA mereka. Ia lebih saintifik, tepat dan maju berbanding dengan cap jari dalam penyiasatan jenayah. Bagaimanakah teknik ini dapat mengenal pasti individu yang bersalah dengan tepat?\n\nDNA profiling is a technique used in forensic to identify individuals, based on their DNA. It is more scientific, accurate and advanced compared to the thumbprint in criminal investigation. How can this technique accurately identify the guilty individual?",
+      "choices": [
+        "DNA adalah serupa untuk individu dari spesies yang sama\n\nDNA is similar for individuals from the same species",
+        "Saintis forensik menguji sampel dan menganalisisnya mengikut pilihan mereka\n\nThe forensic scientist tests the sample and analyses it according to their preference",
+        "Mudah untuk mendapatkan sampel mengandungi DNA seperti pada senjata, pakaian dan peralatan\n\nIt is easy to get samples containing DNA such as on the weapon, clothing and equipment",
+        "Teknik ini dapat membandingkan sampel DNA pada bahan bukti dengan sampel DNA suspek\n\nThis technique can compare DNA samples in evidence with DNA samples from suspects"
+      ],
+      "answer": 3
+    }
+  ]
+}

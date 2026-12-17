@@ -1,0 +1,593 @@
+{
+  "id": "fizik-pahang-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara berikut, yang manakah merupakan suatu unit kuantiti terbitan?\n\nWhich of the following is a unit of derived quantity?",
+      "choices": [
+        "Mol\n\nMole",
+        "Joule",
+        "Kelvin",
+        "Candela"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan eksperimen untuk mengkaji hubungan antara isipadu, V dengan suhu, θ bagi suatu gas berjisim tetap. Apakah yang berlaku kepada V apabila θ bertambah?\n\nDiagram 1 shows an experiment to investigate the relationship between volume, V and temperature, θ of a fixed mass of gas. What happens to V when θ increases?",
+      "choices": [
+        "Seragam\n\nConstant",
+        "Berkurang\n\nDecreases",
+        "Bertambah\n\nIncreases",
+        "Tidak berubah\n\nUnchanged"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 2 menunjukkan pergerakan sebuah kereta. Antara penyataan berikut, yang manakah betul menerangkan pergerakan kereta tersebut? I Halaju berkurang; II Halaju bertambah; III Pecutan dalam arah yang sama dengan gerakan; IV Pecutan dalam arah bertentangan dengan gerakan\n\nDiagram 2 shows a motion of a car. Which of the following is correct to explain the motion of the car? I Decreases velocity; II Increases velocity; III Accelerates in the same direction of motion; IV Accelerates in opposite direction of motion",
+      "choices": [
+        "I dan III\n\nI and III",
+        "II dan III\n\nII and III",
+        "I dan IV\n\nI and IV",
+        "II dan IV\n\nII and IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 3 menunjukkan graf halaju-masa yang diplot berdasarkan gerakan linear van sekolah. Apakah jumlah sesaran bagi keseluruhan pergerakan van?\n\nDiagram 3 shows the velocity-time graph that is plotted based on the linear motion of a school van. What is the total displacement of the van travelled?",
+      "choices": [
+        "825 m",
+        "1125 m",
+        "1150 m",
+        "1175 m"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 4 menunjukkan sebiji buah kelapa yang jatuh dari pokok kelapa dengan rintangan udara diabaikan. Apakah konsep yang menerangkan situasi di atas?\n\nDiagram 4 shows a coconut falling from a coconut tree with air resistance can be neglected. What is the concept that explains the above situation?",
+      "choices": [
+        "Berat\n\nWeight",
+        "Inersia\n\nInertia",
+        "Daya impuls\n\nImpulsive force",
+        "Gerakan Jatuh Bebas\n\nFree Fall motion"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, situasi manakah yang menerangkan jumlah momentum diabadikan?\n\nWhich of the following situation that explains the total momentum is conserved?",
+      "choices": [
+        "Rajah A\n\nDiagram A",
+        "Rajah B\n\nDiagram B",
+        "Rajah C\n\nDiagram C",
+        "Rajah D\n\nDiagram D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/fizik-pahang-2026/q6-options.webp"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Pernyataan di bawah merujuk kepada satu kuantiti fizik. \"Kuantiti X boleh mengubah keadaan gerakan sesuatu objek\". Berdasarkan pernyataan di atas, apakah kuantiti X yang terlibat?\n\nThe statement below refers to a physical quantity. \"X quantity can change the state of motion of an object\". Based on statement above, what is the X quantity involved?",
+      "choices": [
+        "Masa\n\nTime",
+        "Daya\n\nForce",
+        "Jarak\n\nDistance",
+        "Tekanan\n\nPressure"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 5 menunjukkan batu lesung dan alu yang digunakan menumbuk ramuan masakan. Alu berjisim 1 kg bergerak pada halaju 5 $\\text{m s}^{-1}$ dihentikan oleh batu lesung yang keras dalam sela masa 5 ms, berapakah daya impuls yang dikenakan?\n\nDiagram 5 shows the mortar and pestle used to pound cooking ingredients. A mortar with a mass of 1 kg moving at a velocity of 5 $\\text{m s}^{-1}$ is stopped by a hard mortar in a time interval of 5 ms, what is the impulsive force exerted on it?",
+      "choices": [
+        "-1000 N",
+        "-1 N",
+        "1 N",
+        "1000 N"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 6 menunjukkan daya graviti antara Matahari, Bumi dan Bulan. Berdasarkan rajah di atas, apakah hukum yang terlibat?\n\nDiagram 6 shows the gravitational force between Sun, Earth and Moon. Based on diagram above, what is the law involved?",
+      "choices": [
+        "Hukum Gerakan Newton Pertama\n\nNewton's First Law of Motion",
+        "Hukum Gerakan Newton Kedua\n\nNewton's Second Law of Motion",
+        "Hukum Gerakan Newton Ketiga\n\nNewton's Third Law of Motion",
+        "Hukum Kegravitian Semesta Newton\n\nNewton's Universal Law of Gravitation"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 7 menunjukkan pergerakan planet dalam orbit yang mematuhi Hukum Kepler Kedua. Antara berikut perbandingan manakah yang betul?\n\nDiagram 7 shows a motion of planet that obeys Kepler's Second Law. Which of the following comparison is correct?",
+      "choices": [
+        "| Dari G ke H<br><br>From G to H | Dari J ke K<br><br>From J to K |\n| --- | --- |\n| Jarak lebih pendek<br><br>Shorter distance | Jarak lebih besar<br><br>Longer distance |",
+        "| Dari G ke H<br><br>From G to H | Dari J ke K<br><br>From J to K |\n| --- | --- |\n| Luas GFH lebih besar<br><br>Area of GFH is bigger | Luas JFK lebih kecil<br><br>Area of JFK is smaller |",
+        "| Dari G ke H<br><br>From G to H | Dari J ke K<br><br>From J to K |\n| --- | --- |\n| Laju linear lebih tinggi<br><br>Linear speed is higher | Laju linear lebih rendah<br><br>Linear speed is lower |",
+        "| Dari G ke H<br><br>From G to H | Dari J ke K<br><br>From J to K |\n| --- | --- |\n| Masa pergerakan lebih panjang<br><br>Longer time to move | Masa pergerakan lebih pendek<br><br>Shorter time to move |"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 8 menunjukkan Stesen Angkasa Antarabangsa, ISS sedang mengorbit Bumi. Antara berikut, satelit manakah mempunyai ciri-ciri yang sama seperti Stesen Angkasa Antarabangsa, ISS?\n\nDiagram 8 shows the International Space Station, ISS orbiting the Earth. Which of the following satellites has the same characteristics as the International Space Station, ISS?",
+      "choices": [
+        "Intelsat",
+        "MEASAT",
+        "RazakSAT",
+        "Telstar 12 VANTAGE"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 9 menunjukkan sebuah rumah tradisional yang diperbuat daripada kayu. Antara pernyataan berikut, manakah betul berkaitan sifat kayu yang digunakan dalam pembinaan rumah tersebut?\n\nDiagram 9 shows a traditional house made of wood. Which of the following statements is correct regarding the properties of the wood used in the construction of the house?",
+      "choices": [
+        "Kayu mempunyai muatan haba tentu rendah menyebabkan rumah menjadi sejuk pada siang hari\n\nWood has a low specific heat capacity, causing the house to be cool during the day",
+        "Kayu mempunyai muatan haba tentu tinggi dan menjadikan rumah tersebut cepat panas dan cepat sejuk\n\nWood has a high specific capacity and makes the house heat up and cool down quickly",
+        "Muatan haba tentu kayu adalah rendah menyebabkannya menjadi pengalir haba yang baik di dalam rumah\n\nThe specific heat capacity of wood is low, making it a good conductor of heat in the home",
+        "Muatan haba tentu kayu adalah tinggi dan menjadi penebat haba daripada bahang cahaya matahari masuk ke dalam rumah semasa siang hari\n\nThe specific heat capacity of wood is high and acts as a heat insulator from scorching sun entering the house during the day"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 10 menunjukkan seorang lelaki menekan pemegang pam basikal sambil menutup dengan jari di bahagian hujung pam. Lelaki itu dapat merasakan tekanan di jarinya bertambah apabila pemegang pam di tekan semakin ke bawah. Antara berikut, hukum fizik manakah menerangkan situasi di atas?\n\nDiagram 10 shows a man presses the handle of a bicycle pump while covering the end of the pump with his finger. The man can feel the pressure on his finger increase as the pump handle is pressed further down. Which of the following physics law explains the situation above?",
+      "choices": [
+        "Hukum Boyle\n\nBoyle's law",
+        "Hukum Charles\n\nCharles' law",
+        "Hukum Hooke\n\nHooke's law",
+        "Hukum Gay Lussac\n\nGay-Lussac's law"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 11 menunjukkan satu sistem penyerap hentak kereta. Sistem ini berfungsi untuk mengurangkan gegaran apabila kereta melalui jalan yang tidak rata. Antara berikut, fenomena manakah terlibat apabila penyerap hentak berfungsi?\n\nDiagram 11 shows a shock absorber system of a car. This system functions to reduce vibration when the car passes over uneven roads. Which of the following phenomena is involved when a shock absorber works?",
+      "choices": [
+        "Pantulan\n\nReflection",
+        "Resonans\n\nResonance",
+        "Pembiasan\n\nRefraction",
+        "Pelembapan\n\nDamping"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 12 menunjukkan sebuah bot nelayan menggunakan teknologi SONAR untuk mengesan kedudukan sekumpulan ikan. Antara berikut, pernyataan manakah adalah paling tepat menerangkan sistem SONAR berfungsi?\n\nDiagram 12 shows a fishing boat using SONAR technology to detect the position of a shoal of fish. Which of the following statements most accurately describes how the SONAR system works?",
+      "choices": [
+        "Gelombang yang dipancarkan mengalami interferens selepas terkena sekumpulan ikan\n\nThe emitted waves experience interference after being hit by a shoal of fish",
+        "Gelombang yang dipancarkan oleh transduser terbias menjauhi normal apabila terkena sekumpulan ikan\n\nThe waves emitted by the transducer are refracted away from the normal when they hit a shoal of fish",
+        "Gelombang radio yang mempunyai panjang gelombang yang tinggi digunakan dan dibelaukan selepas terkena sekumpulan ikan\n\nRadio waves with high wavelengths are used and be refracted after hitting a shoal of fish",
+        "Gelombang yang digunakan adalah gelombang ultrasonik yang berfrekuensi tinggi dan dipantulkan semula ke bot setelah terkena sekumpulan ikan\n\nThe waves used are high-frequency ultrasonic waves that are reflected back to the boat after hitting a shoal of fish"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 13 menunjukkan dua orang murid berdiri di tepi sebuah bangunan. Hanya budak lelaki dapat mendengar bunyi dengan jelas daripada pembesar suara yang mengeluarkan gelombang bunyi dengan frekuensi yang tinggi. Antara berikut, pernyataan manakah yang menerangkan situasi di atas?\n\nDiagram 13 shows two students stand on the edge of a building. Only a boy can hear a clear sound from a speaker that emits a sound wave with a high frequency. Which of the following statements describes the above situation?",
+      "choices": [
+        "Kesan pembelauan gelombang bunyi lebih ketara\n\nThe effect of sound wave diffraction is more significant",
+        "Laju gelombang bunyi berkurang selepas terbelau\n\nThe speed of sound waves decreases after diffraction",
+        "Kesan pembelauan gelombang bunyi adalah kurang ketara\n\nThe effect of sound wave diffraction is less significant",
+        "Frekuensi tinggi menghasilkan panjang gelombang yang tinggi\n\nHigh frequencies produce high wavelength"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 14 menunjukkan dua sumber penggetar, S1 dan S2 yang menghasilkan gelombang koheren. Antara berikut, yang manakah adalah benar tentang garisan X?\n\nDiagram 14 shows two vibrating sources, S1 and S2 that produce coherent waves. Which of the following is true about line X?",
+      "choices": [
+        "| Jenis garisan<br><br>Type of line | Jenis interferens<br><br>Type of interference |\n| --- | --- |\n| Antinod<br><br>Antinodal | Membina<br><br>Constructive |",
+        "| Jenis garisan<br><br>Type of line | Jenis interferens<br><br>Type of interference |\n| --- | --- |\n| Nod<br><br>Nodal | Membina<br><br>Constructive |",
+        "| Jenis garisan<br><br>Type of line | Jenis interferens<br><br>Type of interference |\n| --- | --- |\n| Antinod<br><br>Antinodal | Memusnah<br><br>Destructive |",
+        "| Jenis garisan<br><br>Type of line | Jenis interferens<br><br>Type of interference |\n| --- | --- |\n| Nod<br><br>Nodal | Memusnah<br><br>Destructive |"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 15 (a) menunjukkan seorang anggota polis trafik sedang menggunakan alat pemerangkap laju untuk mengesan laju kenderaan di lebuhraya. Rajah 15 (b) menunjukkan seorang pegawai polis sedang menggunakan alat pengesan logam untuk mengimbas badan penumpang di lapangan terbang. Antara berikut, pernyataan manakah benar?\n\nDiagram 15 (a) shows a traffic police officer using a speed trap device to detect vehicle speeds on the highway. Diagram 15 (b) shows a police officer using a metal detector device to scan a passenger's body at the airport. Which of the following statements is true?",
+      "choices": [
+        "Laju gelombang bagi alat pemerangkap laju adalah lebih tinggi daripada laju gelombang alat pengesan logam\n\nThe wave speed of the speed trap device is higher than the wave speed of the metal detector device",
+        "Jenis gelombang yang digunakan oleh alat pemerangkap laju adalah gelombang mikro manakala alat pengesan logam menggunakan gelombang radio\n\nThe type of wave used by speed trap device is microwaves while metal detector device use radio waves",
+        "Alat pemerangkap laju menggunakan gelombang berfrekuensi rendah manakala alat pengesan logam menggunakan gelombang berfrekuensi tinggi\n\nSpeed trap device use low-frequency waves while metal detector device uses high-frequency waves",
+        "Alat pemerangkap laju menggunakan gelombang yang mempunyai panjang gelombang yang tinggi manakala alat pengesan logam menggunakan gelombang yang mempunyai panjang gelombang yang rendah\n\nSpeed trap device use waves with high wavelengths while metal detector device use waves with low wavelengths"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 16 menunjukkan gambar seekor ikan serta imejnya apabila gambar diambil dari dalam air. Antara berikut, pernyataan manakah benar berkaitan fenomena di atas?\n\nDiagram 16 shows a picture of a fish and its image when the picture is taken from underwater. Which of the following statements is true regarding the phenomenon above?",
+      "choices": [
+        "Cahaya merambat pada sudut genting bagi air\n\nLight travels at a critical angle of water",
+        "Cahaya terbias menjauhi normal dan terbias pada sudut 90°\n\nLight is refracted away from the normal and refracted at an angle of 90°",
+        "Cahaya merambat dengan laju tinggi dan terpantul dengan laju yang berkurang\n\nLight travels at high speed and is reflected at lower speed",
+        "Cahaya merambat dari medium yang mempunyai indeks biasan lebih tinggi ke medium yang mempunyai indeks biasan rendah\n\nLight propagates from a medium with a higher refractive index to a medium with a lower refractive index"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 17 menunjukkan sebuah objek diletakkan pada 15 cm di hadapan sebuah kanta cembung yang mempunyai panjang fokus 10 cm. Objek itu kemudiannya digerakkan menjauhi kanta sejauh 20 cm dari kedudukan asal dalam masa 7 saat. Apakah laju imej bagi objek tersebut?\n\nDiagram 17 shows an object placed 15 cm in front of a convex lens with a focal length of 10 cm. The object is then moved 20 cm away from initial position in 7 seconds. What is the speed of the image of the object?",
+      "choices": [
+        "1.43 $\\text{cm s}^{-1}$",
+        "2.29 $\\text{cm s}^{-1}$",
+        "5.00 $\\text{cm s}^{-1}$",
+        "6.43 $\\text{cm s}^{-1}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 18 menunjukkan seorang lelaki menggunakan sebuah kanta pembesar untuk memerhati pergerakan semut. Apakah fenomena cahaya yang terlibat?\n\nDiagram 18 shows a man using a magnifying glass to observe the movement of ants. What is the phenomenon of light involved?",
+      "choices": [
+        "Pantulan cahaya\n\nReflection of light",
+        "Pembiasan cahaya\n\nRefraction of light",
+        "Pembelauan cahaya\n\nDiffraction of light",
+        "Interferens cahaya\n\nInterference of light"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 19 menunjukkan satu objek diletakkan 10 cm di hadapan sebuah cermin cekung yang mempunyai panjang fokus, f, 5 cm. Apakah ciri-ciri imej yang terbentuk?\n\nDiagram 19 shows an object that is placed 10 cm in front of a concave mirror of focal length, f, 5 cm. What are the characteristics of the image formed?",
+      "choices": [
+        "Nyata, sama saiz, songsang\n\nReal, same size, inverted",
+        "Nyata, diperkecil, songsang\n\nReal, diminished, inverted",
+        "Maya, sama saiz, tegak\n\nVirtual, same size, upright",
+        "Maya, diperkecil, tegak\n\nVirtual, diminished, upright"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 20 menunjukkan seorang budak dengan jisim 25 kg sedang menggelongsor ke bawah papan gelongsor yang dicondongkan pada sudut 40° dengan ufukan. Daya geseran, Fr yang bertindak pada budak itu ialah 18 N. Berapakah daya paduan yang bertindak pada budak itu?\n\nDiagram 20 shows a boy of with mass 25 kg sliding down a slide inclined at an angle of 40° with the horizontal. The frictional force, Fr acting on the boy is 18 N. What is the resultant force acting on the boy?",
+      "choices": [
+        "139.9 N",
+        "157.6 N",
+        "169.9 N",
+        "187.9 N"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 21 menunjukkan sebuah kapal terbang sedang terbang di udara pada ketinggian tetap. Antara berikut, yang manakah menghasilkan halaju bertambah?\n\nDiagram 21 shows an aeroplane is flying in the air at constant height. Which of the following produce velocity increases?",
+      "choices": [
+        "$T < D$ dan $L < W$\n\nT < D and L < W",
+        "$T > D$ dan $L = W$\n\nT > D and L = W",
+        "$T = D$ dan $L > W$\n\nT = D and L > W",
+        "$T = D$ dan $L = W$\n\nT = D and L = W"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 22 menunjukkan seorang budak lelaki sedang bermain trampolin. Hukum Fizik yang manakah boleh menerangkan situasi di atas?\n\nDiagram 22 shows a boy playing on a trampoline. Which Physics law can explain this situation?",
+      "choices": [
+        "Hukum Ohm\n\nOhm's Law",
+        "Hukum Hooke\n\nHooke's Law",
+        "Hukum Charles\n\nCharles' Law",
+        "Hukum Faraday\n\nFaraday's Law"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 23 menunjukkan aplikasi sebuah sifon dalam kehidupan seharian. Apakah prinsip yang terlibat dengan aplikasi itu?\n\nDiagram 23 shows the application of siphon in daily life. What is the principle involved in the application?",
+      "choices": [
+        "Prinsip Pascal\n\nPascal's Principle",
+        "Prinsip Bernoulli\n\nBernoulli's Principle",
+        "Prinsip Archimedes\n\nArchimedes' Principle",
+        "Tekanan dalam cecair\n\nPressure in liquids"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 24 menunjukkan sebuah manometer yang digunakan untuk menentukan tekanan gas oksigen di dalam tangki oksigen. [Tekanan atmosfera = 76 cm Hg] Apakah tekanan gas oksigen?\n\nDiagram 24 shows a manometer is used to determine the pressure of the oxygen gas in a oxygen tank. [Atmospheric pressure = 76 cm Hg] What is the pressure of the oxygen gas?",
+      "choices": [
+        "lebih daripada 76 cm Hg\n\nmore than 76 cm Hg",
+        "kurang daripada 76 cm Hg\n\nless than 76 cm Hg",
+        "sama dengan 0 cm Hg\n\nequals to 0 cm Hg",
+        "sama dengan 76 cm Hg\n\nequals to 76 cm Hg"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 25 menunjukkan sistem brek hidraulik bagi sebuah kereta. Seorang pemandu memijak pedal brek kereta itu. Pengubahsuaian manakah boleh menambah daya bertindak pada omboh Q?\n\nDiagram 25 shows a hydraulic brake system for a car. A driver steps on the brake pedal of the car. Which modification can increase the force acting on piston Q?",
+      "choices": [
+        "Menambah diameter hos brek\n\nIncrease the diameter of brake lines",
+        "Mengurangkan diameter hos brek\n\nDecrease the diameter of brake lines",
+        "Menambah luas permukaan omboh Q\n\nIncrease the surface area of piston Q",
+        "Mengurangkan luas permukaan omboh Q\n\nDecrease the surface area of piston Q"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 26 menunjukkan bola sepak yang ditendang ke hadapan sedang berputar dalam laluan melengkung. Apakah prinsip Fizik yang boleh menerangkan situasi di atas?\n\nDiagram 26 shows a football which is kicked forward in a spin moves in a curved path. What is the Physics principle can explain this situation?",
+      "choices": [
+        "Prinsip Pascal\n\nPascal's Principle",
+        "Prinsip Archimedes\n\nArchimedes' Principle",
+        "Prinsip Bernoulli\n\nBernoulli's Principle",
+        "Prinsip Keabadian Momentum\n\nPrinciple of conservation of Momentum"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 27 menunjukkan graf yang diperoleh daripada eksperimen. Antara berikut, apakah kuantiti fizik yang diperoleh daripada kecerunan graf?\n\nDiagram 27 shows a graph obtained from an experiment. Which of the following is the physical quantity obtained from the gradient of the graph?",
+      "choices": [
+        "Panjang\n\nLength",
+        "Rintangan\n\nResistance",
+        "Rintangan dalam\n\nInternal resistance",
+        "Daya gerak elektrik\n\nElectromotive force"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 28 menunjukkan bacaan voltmeter 1.5 V apabila suis terbuka. Apabila suis ditutup, bacaan ammeter 0.6 A. Apakah nilai rintangan dalam bagi sel kering tersebut?\n\nDiagram 28 shows a voltmeter reading of 1.5 V when the switch is open. When the switch is closed, the ammeter reading is 0.6 A. What is the internal resistance of the dry cell?",
+      "choices": [
+        "0.18 Ω",
+        "0.50 Ω",
+        "2.50 Ω",
+        "4.50 Ω"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 29 menunjukkan label penggunaan tenaga yang dikeluarkan oleh Suruhanjaya Tenaga Malaysia bagi dua jenis peti sejuk iaitu Produk J dan Produk K. Perbandingan yang manakah betul mengenai kedua-dua produk tersebut?\n\nDiagram 29 shows the energy consumption labels issued by the Malaysian Energy Commission for two types of refrigerators, Product J and Product K. Which comparison is correct regarding the two products?",
+      "choices": [
+        "Kecekapan tenaga produk K adalah lebih rendah daripada produk J\n\nThe energy efficiency of product K is lower than product J",
+        "Tenaga haba yang dijanakan oleh produk K adalah lebih tinggi daripada produk J\n\nThe heat energy generated by product K is higher than product J",
+        "Tenaga elektrik yang dilesapkan bagi produk K lebih tinggi daripada produk J\n\nThe electrical energy dissipated for product K is higher than product J",
+        "Tenaga yang hilang ke persekitaran oleh produk K adalah lebih rendah daripada produk J\n\nThe energy lost to the surrounding by product K is lower than product J"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 30 menunjukkan satu wayar QR digantung bebas di antara dua magnet yang kuat. Antara penyataan berikut yang manakah benar?\n\nDiagram 30 shows a wire QR hanging freely between two strong magnets. Which of the following is correct?",
+      "choices": [
+        "Semakin bertambah arus, semakin berkurang sudut pesongan\n\nThe higher the current, the lower the deflection angle",
+        "Semakin berkurang arus, semakin bertambah sudut pesongan\n\nThe lower the current, the higher the deflection angle",
+        "Semakin bertambah jarak antara dua magnet, semakin bertambah sudut pesongan\n\nThe higher the distance between two magnets, the higher the deflection angle",
+        "Semakin berkurang jarak antara dua magnet, semakin bertambah sudut pesongan\n\nThe lower the distance between two magnets, the higher the deflection angle"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 31 (a) dan 31 (b) menunjukkan pesongan jarum galvanometer apabila satu magnet bar digerakkan ke arah solenoid. Rajah 31 (b) menunjukkan kutub magnet diterbalikkan dan magnet bar digerakkan menjauhi solenoid. Apakah yang berlaku pada pesongan jarum galvanometer pada Rajah 31 (b)?\n\nDiagram 31 (a) and 31 (b) shows the deflection of the galvanometer needle when a bar magnet is moved towards the solenoid. Diagram 31 (b) shows the magnetic poles are reversed and the bar magnet is moved away from the solenoid. What happens to the deflection of the galvanometer needle in Diagram 31 (b)?",
+      "choices": [
+        "Jarum galvanometer tidak terpesong\n\nThe galvanometer needle is not deflected",
+        "Jarum galvanometer terpesong pada arah yang sama\n\nThe galvanometer needle deflects in the same direction",
+        "Jarum galvanometer terpesong ke kiri dan ke kanan\n\nThe galvanometer needle deflects to the left and right direction",
+        "Jarum galvanometer terpesong pada arah yang berlawanan\n\nThe galvanometer needle deflects in the opposite direction"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 32 menunjukkan sebuah transformer. Mentol didapati tidak menyala. Antara berikut yang manakah akan menyalakan mentol itu?\n\nDiagram 32 shows a transformer. The bulb does not light up. Which of the following will lights up the bulb?",
+      "choices": [
+        "Menggantikan sel kering 6 V dengan sel kering 9 V\n\nReplacing 6 V dry cells with 9 V dry cells",
+        "Mengurangkan bilangan lilitan bagi gegelung primer\n\nReduce the number of turns of the primary coil",
+        "Menambahkan bilangan lilitan bagi gegelung sekunder\n\nAdding the number of turns of the secondary coil",
+        "Menggantikan sel kering 6 V dengan bekalan arus ulang alik 6 V\n\nReplacing a 6 V dry cells with a 6 V alternating current supply"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 33 menunjukkan satu diod yang disambung secara pincang depan. Antara berikut apakah yang menyebabkan lapisan susutan menjadi nipis?\n\nDiagram 33 shows a diode connected in forward bias. Which of the following causes the depletion layer to become thinner?",
+      "choices": [
+        "Elektron dan lohong ditarik mendekati simpang p-n.\n\nElectrons and holes are attracted toward the p-n junction.",
+        "Elektron dan lohong ditarik menjauhi simpang p-n.\n\nElectrons and holes are attracted away from the p-n junction",
+        "Elektron dari semikonduktor jenis-n ditarik menjauhi simpang p-n\n\nElectrons from n-type semiconductor are attracted away from the p-n junction",
+        "Cas negatif mengalir dari terminal negatif ke semikonduktor jenis-p\n\nNegatively charge flows from the negative terminal to the p-type semiconductor"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 34 menunjukkan satu litar transistor. Antara berikut yang manakah benar?\n\nDiagram 34 shows a transistor circuit. Which of the following is true?",
+      "choices": [
+        "| Komponen X<br><br>Component X | Waktu mentol menyala<br><br>When the light bulb lights up |\n| --- | --- |\n| Perintang Peka Cahaya<br><br>Light Dependent Resistor | malam<br><br>night |",
+        "| Komponen X<br><br>Component X | Waktu mentol menyala<br><br>When the light bulb lights up |\n| --- | --- |\n| Perintang Peka Cahaya<br><br>Light Dependent Resistor | siang<br><br>day |",
+        "| Komponen X<br><br>Component X | Waktu mentol menyala<br><br>When the light bulb lights up |\n| --- | --- |\n| Termistor<br><br>Thermistor | malam<br><br>night |",
+        "| Komponen X<br><br>Component X | Waktu mentol menyala<br><br>When the light bulb lights up |\n| --- | --- |\n| Termistor<br><br>Thermistor | siang<br><br>day |"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Persamaan di bawah menunjukkan Uranium-238 mereput menjadi Thorium-234 dengan memancarkan zarah alfa. $^{238}_{92}\\text{U}$ → $^{234}_{90}\\text{Th}$ + $^{4}_{2}\\text{He}$. Diberi jisim $^{238}\\text{U}$ ialah 238.07 u.j.a, jisim $^{234}\\text{Th}$ ialah 234.01 u.j.a dan jisim $^{4}\\text{He}$ ialah 4.003 u.j.a. Hitungkan tenaga nuklear yang dibebaskan. [1 u.j.a = $1.66 \\times 10^{-27}$ kg dan halaju cahaya dalam vakum, c = $3.00 \\times 10^{8}$ $\\text{m s}^{-1}$]\n\nThe equation below shows Uranium-238 decaying into Thorium-234 by emitting alpha particles. $^{238}_{92}\\text{U}$ → $^{234}_{90}\\text{Th}$ + $^{4}_{2}\\text{He}$. Given that the mass of $^{238}\\text{U}$ is 238.07 a.m.u, the mass of $^{234}\\text{Th}$ is 234.01 a.m.u and the mass of $^{4}\\text{He}$ is 4.003 a.m.u. Calculate the nuclear energy released. [1 a.m.u = $1.66 \\times 10^{-27}$ kg and the speed of light in vacuum, c = $3.00 \\times 10^{8}$ $\\text{m s}^{-1}$]",
+      "choices": [
+        "$2.839 \\times 10^{-20}$ J",
+        "$2.022 \\times 10^{-18}$ J",
+        "$8.516 \\times 10^{-12}$ J",
+        "$6.066 \\times 10^{-10}$ J"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 35 menunjukkan suatu permukaan logam disinari alur cahaya yang mempunyai frekuensi tertentu. Antara berikut yang manakah menerangkan situasi ini?\n\nDiagram 35 shows a metal surface is illuminated by a light beam at a certain frequency. Which of the following can describes this situation?",
+      "choices": [
+        "Pancaran termion\n\nThermionic emission",
+        "Kesan fotoelektrik\n\nPhotoelectric effect",
+        "Frekuensi ambang\n\nThreshold frequency",
+        "Kedualan Gelombang zarah\n\nWave-particle duality"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 36 menunjukkan graf tenaga kinetik maksimum bagi fotoelektron, K maks melawan frekuensi cahaya, f. Apakah kuantiti fizik yang mewakili nilai pada Z?\n\nDiagram 36 shows a graph of the maximum kinetic energy of photoelectrons, K max against the light frequency, f. What is the physical quantity representing the value of Z?",
+      "choices": [
+        "Pemalar Planck\n\nPlanck's constant",
+        "Fungsi kerja\n\nWork function",
+        "Frekuensi ambang\n\nThreshold frequency",
+        "Tenaga kinetik maksimum\n\nMaximum kinetic energy"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-pahang-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

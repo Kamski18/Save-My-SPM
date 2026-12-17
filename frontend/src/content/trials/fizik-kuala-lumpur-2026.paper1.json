@@ -1,0 +1,573 @@
+{
+  "id": "fizik-kuala-lumpur-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah alat pengukur yang mengukur kuantiti vektor?\n\nWhat is the measuring instrument measures a vector quantity?",
+      "choices": [
+        "Alat A\n\nInstrument A (ammeter)",
+        "Alat B\n\nInstrument B (thermometer)",
+        "Alat C\n\nInstrument C (spring balance)",
+        "Alat D\n\nInstrument D (stopwatch)"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q1-options.webp"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Apakah definisi bagi kuantiti terbitan?\n\nWhat is the definition of derived quantity?",
+      "choices": [
+        "Kuantiti yang dihasilkan daripada gabungan kuantiti asas melalui pendaraban, pembahagian atau kedua-duanya.\n\nQuantity that is derived from a combination of base quantities through multiplication, division or both.",
+        "Kuantiti yang boleh diukur menggunakan pembaris meter.\n\nQuantity that can be measured using a metre rule.",
+        "Kuantiti yang tidak boleh ditakrifkan dalam sebutan kuantiti fizik yang lain.\n\nQuantity that cannot be defined in terms of other physical quantities.",
+        "Kuantiti yang mempunyai magnitud sahaja tanpa arah.\n\nQuantity that has magnitude only without direction."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Graf manakah menunjukkan P berkadar songsang dengan Q?\n\nWhich graph shows P is inversely proportional to Q?",
+      "choices": [
+        "Graf A\n\nGraph A",
+        "Graf B\n\nGraph B",
+        "Graf C\n\nGraph C",
+        "Graf D\n\nGraph D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q3-options.webp"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Situasi manakah yang menunjukkan Hukum Gerakan Newton Pertama?\n\nWhich of the following situations shows the Newton's First Law of Motion?",
+      "choices": [
+        "Situasi A\n\nSituation A (rocket launch)",
+        "Situasi B\n\nSituation B (motorcyclist thrown forward)",
+        "Situasi C\n\nSituation C (goalkeeper catching ball)",
+        "Situasi D\n\nSituation D (player kicking ball)"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q4-options.webp"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan dua buah troli yang ditolak dengan daya, F yang sama dalam masa 30 saat. Jarak yang dilalui oleh troli R dan troli S ialah 5 m dan 3 m masing-masing. Antara yang berikut, pernyataan manakah yang betul?\n\nDiagram 1 shows two trolleys being pushed with the same force, F in 30 seconds. The distance travelled by trolley R and trolley S is 5 m and 3 m respectively. Which of the following statements is correct?",
+      "choices": [
+        "Pengurangan jisim beban akan meningkatkan pecutan troli\n\nThe decreasing in mass will increase the acceleration of the trolley",
+        "Peningkatan jisim beban akan meningkatkan pecutan troli\n\nThe increasing of mass will increase the acceleration of the trolley",
+        "Pengurangan halaju akan meningkatkan pecutan troli\n\nThe decreasing of velocity will increase the acceleration of the trolley",
+        "Peningkatan halaju akan mengurangkan pecutan troli\n\nThe increasing of velocity will decrease the acceleration of the trolley"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan gelas kaca dibalut dengan pembungkus gelembung. Apakah tujuan membalut gelas kaca tersebut?\n\nDiagram 2 shows glass cups that is wrapped with bubble wraps. What is the purpose of wrapping the glass cup?",
+      "choices": [
+        "Memanjangkan masa perlanggaran.\n\nTo lengthen the time of impact.",
+        "Menambahkan daya impuls.\n\nTo increase the impulsive force.",
+        "Memendekkan masa perlanggaran.\n\nTo shorten the time of impact.",
+        "Menambahkan tekanan pada gelas kaca.\n\nTo increase the pressure exerted on the glass cup."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 3 menunjukkan seorang budak perempuan memukul sebiji bola dalam permainan pickle ball. Apakah yang perlu dilakukan untuk meningkatkan daya impuls?\n\nDiagram 3 shows a girl hitting a ball in the pickle ball game. What needs to be done to increase the impulsive force?",
+      "choices": [
+        "Bat menghentam bola.\n\nThe bat hits the ball.",
+        "Bola dipukul dengan tindakan ikut lajak.\n\nThe ball is hit with follow through action.",
+        "Pemain menghayun bat pada halaju yang tinggi.\n\nThe player swing bat at high velocity.",
+        "Bola dipukul dengan permukaan bat yang mempunyai kekenyalan yang tinggi.\n\nThe ball is hit with surface of bat with high elasticity."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Johannes Kepler, seorang ahli astronomi Jerman yang menemui hukum yang menghuraikan pergerakan planet mengelilingi Matahari iaitu: I: orbit bagi setiap planet adalah elips, dengan Matahari berada pada satu daripada fokusnya. II: garis yang menyambung planet dengan Matahari akan mencakupi luas yang sama dalam selang masa yang sama apabila planet bergerak dalam orbitnya. III: kuasa dua tempoh orbit planet adalah berkadar terus dengan kuasa dua jejari orbitnya. IV: kuasa dua tempoh orbit planet adalah berkadar terus dengan kuasa tiga jejari orbitnya. Antara yang berikut, manakah pernyataan yang betul?\n\nJohannes Kepler, a German astronomist who had discovered laws that describe the movement of planets around the Sun such that: I: all planets move in elliptical orbits, with the Sun at one focus. II: a line that connects a planet to the Sun sweeps out equal areas in equal times. III: the square of the period of any planet is directly proportional to the square of the radius of its orbit. IV: the square of the period of any planet is directly proportional to the cube of the radius of its orbit. Which of the following has the correct statement?",
+      "choices": [
+        "I dan II sahaja\n\nI and II only",
+        "I dan III sahaja\n\nI and III only",
+        "II dan III sahaja\n\nII and III only",
+        "I, II dan IV sahaja\n\nI, II and IV only"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 4 menunjukkan sebuah satelit geopegun sedang mengorbit Bumi. Pernyataan manakah yang betul mengenai satelit tersebut?\n\nDiagram 4 shows a geostationary satellite is orbiting the Earth. Which statement is correct about the satellite?",
+      "choices": [
+        "Tempoh orbit satelit adalah melebihi 24 jam.\n\nThe orbital period of the satellite is more than 24 hours.",
+        "Tempoh orbit satelit adalah kurang daripada 24 jam.\n\nThe orbital period of the satellite is less than 24 hours.",
+        "Satelit mempunyai arah gerakan sama dengan arah putaran Bumi.\n\nThe satellite has direction of motion same as the direction of Earth rotation.",
+        "Satelit berada di atas kedudukan geografi yang berlainan pada masa berlainan.\n\nThe satellite is located above different geographical positions at different time."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "\"Pemindahan haba bersih antara dua objek yang bersentuhan secara terma adalah sifar\" Manakah konsep yang menjelaskan tentang pernyataan di atas?\n\n\"The net heat transfer between two objects in thermal contact is zero\" Which of the concept explains the above statement?",
+      "choices": [
+        "Pemindahan haba\n\nHeat transfer",
+        "Muatan haba tentu\n\nSpecific heat capacity",
+        "Haba pendam tentu\n\nSpecific latent heat",
+        "Keseimbangan terma\n\nThermal equilibrium"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 5 menunjukkan empat blok P, Q, R dan S, dengan muatan haba tentu yang berbeza tetapi mempunyai jisim dan suhu awal yang serupa, dipanaskan di atas dapur dengan jumlah tenaga haba yang sama. Blok manakah yang akan mempunyai kenaikan suhu yang paling tinggi selepas dipanaskan selama 10 minit?\n\nDiagram 5 shows four blocks P, Q, R and S with different specific heat capacity but have the same mass and initial temperature, were heated on the stove by the same amount of heat energy. Which block will have the highest increase in temperature after being heated for 10 minutes?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 6 menunjukkan air sejuk digunakan untuk menyejukkan sebuah radiator dalam enjin kereta. Antara pasangan berikut, manakah ciri muatan haba tentu yang betul?\n\nDiagram 6 shows cold water used to cool down a radiator in a car engine. Which of the following pairs has the correct characteristics of specific heat capacity?",
+      "choices": [
+        "| Air<br><br>Water | Sirip penyejuk<br><br>Cooling fins |\n| --- | --- |\n| Rendah<br><br>Low | Tinggi<br><br>High |",
+        "| Air<br><br>Water | Sirip penyejuk<br><br>Cooling fins |\n| --- | --- |\n| Tinggi<br><br>High | Tinggi<br><br>High |",
+        "| Air<br><br>Water | Sirip penyejuk<br><br>Cooling fins |\n| --- | --- |\n| Rendah<br><br>Low | Rendah<br><br>Low |",
+        "| Air<br><br>Water | Sirip penyejuk<br><br>Cooling fins |\n| --- | --- |\n| Tinggi<br><br>High | Rendah<br><br>Low |"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 7 menunjukkan graf penyejukan suatu bahan. Apakah yang berlaku kepada tenaga kinetik molekul pada fasa XY?\n\nDiagram 7 shows the cooling graph of a substance. What happen to the kinetic energy of the molecules at phase XY?",
+      "choices": [
+        "Berkurang\n\nDecrease",
+        "Bertambah\n\nIncrease",
+        "Tetap\n\nConstant"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 8 menunjukkan udara terperangkap dalam sebuah botol yang terapung di permukaan tasik pada waktu tengah hari. Pada waktu malam, isipadu udara yang terperangkap berkurang. Hukum manakah yang menerangkan situasi ini?\n\nDiagram 8 shows air trapped in a bottle floating on the surface of a lake at noon. At night, the volume of trapped air decreases. Which Law explains this situation?",
+      "choices": [
+        "Hukum Snell\n\nSnell's Law",
+        "Hukum Charles\n\nCharles' Law",
+        "Hukum Boyle\n\nBoyle's Law",
+        "Hukum Gay-Lussac\n\nGay-Lussac's Law"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Graf manakah menunjukkan hubungan antara tekanan dan suhu suatu gas berjisim tetap pada isipadu tetap?\n\nWhich graph shows the relationship between the pressure and temperature of a fixed mass of gas at constant volume?",
+      "choices": [
+        "Graf A\n\nGraph A",
+        "Graf B\n\nGraph B",
+        "Graf C\n\nGraph C",
+        "Graf D\n\nGraph D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q15-options.webp"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 9 menunjukkan satu tala bunyi yang bergetar dipegang berdekatan sebuah tiub resonans untuk menghasilkan satu bunyi kuat. Apakah yang menyebabkan bunyi kuat dihasilkan dalam turus udara?\n\nDiagram 9 shows a vibrating tuning fork that is held near a resonance tube to produce a loud sound. What causes the loud sound to be produced in the air column?",
+      "choices": [
+        "Tala bunyi mempunyai jisim yang sama dengan turus udara.\n\nTuning fork has a mass that is equal to the mass of the air column.",
+        "Tala bunyi memindahkan tenaga kepada turus udara.\n\nTuning fork transfers energy to the air column.",
+        "Tala bunyi mempunyai panjang yang sama dengan turus udara.\n\nTuning fork has a length that is equal to the length of the air column.",
+        "Tala bunyi mempunyai frekuensi yang sama dengan frekuensi asli turus udara.\n\nTuning fork has a frequency that is equal to the natural frequency of the air column."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 10 menunjukkan gelombang bunyi yang dipantulkan oleh dinding konkrit. Manakah ciri gelombang yang akan berubah selepas dipantulkan?\n\nDiagram 10 shows the sound waves reflected by a concrete wall. Which characteristics of wave will change after reflected?",
+      "choices": [
+        "Laju\n\nSpeed",
+        "Frekuensi\n\nFrequency",
+        "Panjang gelombang\n\nWavelength",
+        "Arah perambatan gelombang\n\nPropagation of wave"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 11 menunjukkan perambatan gelombang dari kawasan P ke Q yang berbeza kedalaman. Jika laju gelombang di kawasan P ialah 2.4 $\\text{m s}^{-1}$, apakah laju gelombang di kawasan Q?\n\nDiagram 11 shows water wave propagates from region P to Q with different depth. If the wave speed at region P is 2.4 $\\text{m s}^{-1}$, what is the wave speed at region Q?",
+      "choices": [
+        "7.20 $\\text{m s}^{-1}$",
+        "0.18 $\\text{m s}^{-1}$",
+        "1.20 $\\text{m s}^{-1}$",
+        "1.80 $\\text{m s}^{-1}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 12 menunjukkan sebuah ambulans di atas jalan raya. Gelombang bunyi daripada siren ambulans itu boleh didengar kuat dan jelas pada waktu malam. Apakah yang menerangkan pernyataan di atas?\n\nDiagram 12 shows an ambulance on a road. The sound wave from the ambulance siren can be heard loudly and clearly at night. What explains the statement above?",
+      "choices": [
+        "Laju gelombang bunyi pada kawasan sejuk lebih tinggi berbanding kawasan panas.\n\nThe speed of sound waves in cold region is greater than warm region.",
+        "Panjang gelombang bunyi berdekatan dengan permukaan bumi lebih panjang berbanding di bahagian atas.\n\nThe wavelength of the sound waves is further apart at ground level than at the top.",
+        "Panjang gelombang bunyi pada bahagian atas lebih panjang berbanding berdekatan dengan permukaan bumi.\n\nThe wavelength of the sound waves is further apart at the top than at ground level.",
+        "Frekuensi bunyi berdekatan dengan permukaan bumi lebih tinggi berbanding di bahagian atas.\n\nThe frequency of the sound waves is higher at ground level than at the top."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 13 menunjukkan dua pembesar suara yang disambungkan kepada satu penjana isyarat audio. Pembesar suara menghasilkan siri bunyi kuat dan perlahan berselang seli. Antara berikut, yang manakah menyebabkan jarak di antara dua bunyi kuat yang berturutan bertambah?\n\nDiagram 13 shows two speakers connected to an audio signal generator. The speakers produced a series of loud and soft sounds alternately. Which of the following causes the distance between two consecutive loud sound increases?",
+      "choices": [
+        "Frekuensi bunyi berkurang.\n\nThe frequency of sound decreases.",
+        "Panjang gelombang berkurang.\n\nThe wavelength decreases.",
+        "Jarak di antara dua pembesar suara bertambah.\n\nThe distance between two speakers increases.",
+        "Jarak serenjang dari pembesar suara dan kedudukan di mana siri bunyi kuat dan perlahan dihasilkan berkurang.\n\nThe perpendicular distance from the speakers and the position where series of loud and soft sound produced decreases."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Antara sinaran elektromagnet berikut, yang manakah mempunyai tenaga paling tinggi?\n\nWhich of the following electromagnetic radiation has the highest energy?",
+      "choices": [
+        "Sinar X\n\nX-ray",
+        "Cahaya nampak\n\nVisible light",
+        "Gelombang radio\n\nRadio wave",
+        "Gelombang mikro\n\nMicrowave"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 14 menunjukkan satu alur cahaya yang ditujukan pada suatu bongkah kaca. Manakah nilai yang betul bagi sudut r?\n\nDiagram 14 shows a beam of light that is directed towards a glass block. Which is the correct value for angle r?",
+      "choices": [
+        "$r < 30°$",
+        "$r > 30°$",
+        "$r = 30°$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Satu objek diletakkan pada jarak 15.0 cm daripada satu kanta cembung dengan panjang fokus 10.0 cm. Apakah jarak imej?\n\nAn object is placed at a distance 15.0 cm from a convex lens with focal length 10.0 cm. What is image distance?",
+      "choices": [
+        "15.0 cm",
+        "20.0 cm",
+        "25.0 cm",
+        "30.0 cm"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 15 menunjukkan suatu objek di hadapan sebuah kanta cembung dan imejnya yang terhasil. Apakah panjang fokus kanta itu?\n\nDiagram 15 shows an object in front of a convex lens and its image. What is the focal length of the lens?",
+      "choices": [
+        "10.00 cm",
+        "11.25 cm",
+        "12.00 cm",
+        "18.00 cm"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 16 menunjukkan pembentukan imej daripada suatu objek oleh kanta cembung. Apakah tinggi objek itu?\n\nDiagram 16 shows the formation of an image from an object by a convex lens. What is the height of the object?",
+      "choices": [
+        "0.20 cm",
+        "1.33 cm",
+        "2.00 cm",
+        "13.33 cm"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 17 menunjukkan sebuah mikroskop majmuk. Apakah ciri-ciri imej akhir yang terbentuk?\n\nDiagram 17 shows a compound microscope. What are the characteristics of final image formed?",
+      "choices": [
+        "Diperbesarkan, tegak dan nyata\n\nMagnified, upright and real",
+        "Diperbesarkan, songsang dan maya\n\nMagnified, inverted and virtual",
+        "Diperkecilkan, tegak dan maya\n\nDiminished, upright and virtual",
+        "Diperkecilkan, songsang dan nyata\n\nDiminished, inverted and real"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 18 menunjukkan rajah sinar bagi sebuah cermin cekung. Apakah kedudukan dan jarak imej, v yang terhasil?\n\nDiagram 18 shows a ray diagram for a concave mirror. What is the position and image distance, v produced?",
+      "choices": [
+        "Di hadapan cermin dan $v = f$\n\nIn front of the mirror and $v = f$",
+        "Di hadapan cermin dan $v = 2f$\n\nIn front of the mirror and $v = 2f$",
+        "Di hadapan cermin dan $f < v < 2f$\n\nIn front of the mirror and $f < v < 2f$",
+        "Di hadapan cermin dan $v > 2f$\n\nIn front of the mirror and $v > 2f$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 19 menunjukkan suatu beban berjisim 5 kg berada dalam keadaan pegun pada satu satah condong yang licin. Apakah nilai T jika beban berada dalam keadaan pegun?\n\nDiagram 19 shows a load of mass 5 kg at stationary state on a smooth inclined plane. What is the value of T if the load is at rest?",
+      "choices": [
+        "35.0 N",
+        "40.5 N",
+        "49.0 N",
+        "42.5 N"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 20(a) menunjukkan susunan radas untuk mengkaji kekenyalan spring P dan Q. Rajah 20(b) menunjukkan hubungan antara panjang spring P dan Q apabila diregangkan oleh daya yang sama. Perbandingan manakah mengenai spring P dan spring Q adalah betul?\n\nDiagram 20(a) shows the arrangement of apparatus to investigate the elasticity of spring P and Q. Diagram 20(b) shows the relationship between the length of springs P and Q when stretched by same force. Which comparison between the spring P and spring Q is true?",
+      "choices": [
+        "Kekerasan spring P lebih tinggi daripada spring Q\n\nThe stiffness of spring P is higher than spring Q",
+        "Kekerasan spring Q lebih tinggi daripada spring P\n\nThe stiffness of spring Q is higher than spring P",
+        "Pemanjangan spring Q lebih besar daripada spring P\n\nThe extension of spring Q is greater than that of spring P"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      },
+      "figures": [
+        {
+          "src": "/trials/fizik-kuala-lumpur-2026/q29-2.webp",
+          "alt": "Rajah kedua bagi Soalan 29"
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 21 menunjukkan alat untuk mengukur tekanan atmosfera. Apakah nama alat tersebut?\n\nDiagram 21 shows the instrument to measure the atmospheric pressure. What is the name of this apparatus?",
+      "choices": [
+        "Manometer",
+        "Tolok Bourdon\n\nBourdon gauge",
+        "Barometer merkuri\n\nMercury barometer",
+        "Barometer aneroid\n\nAneroid barometer"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 22 menunjukkan seorang budak dengan jisim 25 kg di atas sebuah rakit yang sedang terapung. Jika daya apungan yang bertindak ke atas rakit ialah 1030 N, berapakah jisim rakit?\n\nDiagram 22 shows a boy with mass of 25 kg on a raft which is floating. If the buoyant force acted to the raft is 1030 N, what is the mass of the raft?",
+      "choices": [
+        "78 kg",
+        "80 kg",
+        "780 kg",
+        "800 kg"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 23 di bawah menunjukkan keratan rentas sebuah sistem brek hidraulik. Berat beban yang perlu diangkat oleh omboh kedua ialah $4.5 \\times 10^{4}$ N. Diberi nisbah luas permukaan omboh utama kepada omboh kedua ialah 1 : 20. Berapakah daya input minimum yang perlu dikenakan pada omboh utama untuk mengangkat beban tersebut?\n\nThe diagram 23 below shows a cross-section of a hydraulic jack system. The weight of the load to be lifted by the slave piston is $4.5 \\times 10^{4}$ N. Given the ratio of the surface area of the master piston to the slave piston is 1 : 20. What is the minimum input force that must be applied to the master piston to lift the load?",
+      "choices": [
+        "2 250 N",
+        "4 500 N",
+        "9 000 N",
+        "22 500 N"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 24 menunjukkan sebuah litar elektrik. Apabila suis ditutup, apakah nilai arus yang mengalir di dalam litar?\n\nDiagram 24 shows an electric circuit. When the switch is closed, what is the value of the current flows in the circuit?",
+      "choices": [
+        "1.00 A",
+        "1.17 A",
+        "0.64 A",
+        "0.53 A"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 25 di bawah menunjukkan tiga perintang yang disusun secara selari dalam satu litar elektrik yang disambungkan kepada bekalan kuasa 12 V. Berapakah jumlah kuasa yang dilesapkan oleh ketiga-tiga perintang tersebut?\n\nThe diagram 25 below shows three resistors arranged in parallel in an electric circuit connected to a 12 V power supply. What is the total power dissipated by the three resistors?",
+      "choices": [
+        "12 W",
+        "24 W",
+        "60 W",
+        "72 W"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Gabriel mengecas komputer ribanya menggunakan sebuah pengecas bateri. Pengecas mengandungi transformer seperti dalam Rajah 26. Berapakah bilangan lilitan gegelung sekunder?\n\nGabriel charged his notebook computer using a battery charger. The charger has a transformer as in the Diagram 26. What is the number of turns of the secondary coil?",
+      "choices": [
+        "11760",
+        "1000",
+        "50",
+        "12"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 27 di bawah menunjukkan satu proses di mana elektron dibebaskan daripada permukaan logam yang panas dalam sebuah tiub vakum. Apakah nama proses pelepasan elektron yang berlaku pada katod tersebut?\n\nThe diagram 27 below shows a process where electrons are released from a heated metal surface in a vacuum tube. What is the name of the electron emission process that occurs at the cathode?",
+      "choices": [
+        "Pengionan\n\nIonisation",
+        "Serapan tenaga\n\nEnergy absorption",
+        "Pancaran Termion\n\nThermionic emission",
+        "Pancaran Fotoelektrik\n\nPhotoelectric emission"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 28 di bawah menunjukkan satu litar penggera kawalan cahaya. Beza keupayaan merentasi XY mestilah sekurang-kurangnya 2.0 V untuk menghidupkan lampu tersebut. Apakah rintangan maksimum $R_{\\text{LDR}}$ untuk lampu menyala?\n\nThe diagram 28 below shows a light control alarm circuit. The potential difference across XY must be at least 2.0 V to turn on the light. What is the maximum resistance of the $R_{\\text{LDR}}$ for the light to turn on?",
+      "choices": [
+        "5 kΩ",
+        "10 kΩ",
+        "20 kΩ",
+        "30 kΩ"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kuala-lumpur-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Thorium-228 mereput dengan memancarkan zarah-α. Th-228 (nombor proton 90) → Ra-224 (nombor proton 88) + zarah α (He-4). Jisim nukleus Thorium-228 = 227.97929 u. Jisim nukleus Radium-224 + zarah-α = 227.97340 u. Apakah cacat jisim?\n\nThorium-228 decays by emitting α-particle. Th-228 (proton number 90) → Ra-224 (proton number 88) + α-particle (He-4). Mass of Thorium-228 nucleus = 227.97929 u. Mass of Radium-224 nucleus + α-particle = 227.97340 u. What is the mass defect?",
+      "choices": [
+        "$9.78 \\times 10^{-30}$ kg",
+        "$4.42 \\times 10^{-29}$ kg",
+        "$3.44 \\times 10^{-29}$ kg",
+        "$6.60 \\times 10^{-27}$ kg"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Suatu alur cahaya monokromatik telah ditujukan pada logam X menyebabkan terhasilnya fotoelektron. Kadar penghasilan fotoelektron akan berganda jika\n\nA beam of monochromatic light is incident on metal X causes production of photoelectrons. The rate of photoelectrons produced will be double if",
+      "choices": [
+        "suhu logam X digandakan\n\ntemperature of metal X is double",
+        "frekuensi cahaya tuju digandakan\n\nfrequency of the incident light is double",
+        "keamatan cahaya tuju digandakan\n\nintensity of the incident light is double",
+        "panjang gelombang cahaya tuju digandakan\n\nwavelength of the incident light is double"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Antara berikut, yang manakah bukan aplikasi kesan fotoelektrik?\n\nWhich of the following is not the application of photoelectron effect?",
+      "choices": [
+        "Penggera kecurian\n\nBurglar alarms",
+        "Loceng elektrik di rumah\n\nHouse electric bell",
+        "Mengira kenderaan yang melalui jalanraya\n\nTo count vehicles passing a road",
+        "Mengira bilangan item yang melalui tali sawat\n\nTo count item running on conveyer belt"
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { groupTrials } from './index.js'
+import { groupTrials, nextPaperAfter } from './index.js'
 
 function trial(id, subject, year, state, district, place) {
   return { id, subject, year, state, district, place }
@@ -41,4 +41,17 @@ test('groupTrials lets MRSM/SBP sets set their own group name', () => {
     trial('a', 'Sejarah', 2026, 'Johor', 'MRSM Tun Ghafar Baba', 'MRSM'),
   ])
   assert.equal(groups[0].years[0].places[0].place, 'MRSM')
+})
+
+test('nextPaperAfter moves to Paper 2, then to the next trial in the subject', () => {
+  const nextPaper = nextPaperAfter('sejarah-batu-pahat-2026', 'paper-1')
+  assert.equal(nextPaper.trial.id, 'sejarah-batu-pahat-2026')
+  assert.equal(nextPaper.paper.id, 'paper-2')
+
+  const nextSet = nextPaperAfter('sejarah-batu-pahat-2026', 'paper-2')
+  assert.notEqual(nextSet.trial.id, 'sejarah-batu-pahat-2026')
+  assert.equal(nextSet.trial.subject, 'Sejarah')
+  assert.equal(nextSet.paper.id, 'paper-1')
+
+  assert.equal(nextPaperAfter('missing', 'paper-1'), null)
 })

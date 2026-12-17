@@ -34,6 +34,8 @@ export default function TrialSummary({
   sections = [],
   breakdown = [],
   best = null,
+  last = null,
+  next = null,
   onRestart,
 }) {
   const percentage = total > 0 ? Math.round((score / total) * 100) : 0
@@ -59,7 +61,7 @@ export default function TrialSummary({
             <span className="font-serif text-[5rem] leading-[0.8] text-graphite dark:text-paper">
               {percentage}
             </span>
-            <span className="text-lg font-semibold text-graphite-muted dark:text-paper/40">%</span>
+            <span className="text-lg font-semibold text-graphite-muted dark:text-paper/60">%</span>
           </div>
 
           <h2
@@ -113,6 +115,11 @@ export default function TrialSummary({
                 </dt>
                 <dd className="text-[13px] font-semibold text-graphite dark:text-paper/80">
                   {best}%
+                  {last != null && (
+                    <span className="ml-2 font-normal text-graphite-muted dark:text-paper/60">
+                      Last {last}%
+                    </span>
+                  )}
                 </dd>
               </div>
             )}
@@ -158,6 +165,15 @@ export default function TrialSummary({
             Trial overview
             <ArrowRight className="h-3 w-3" aria-hidden="true" />
           </Link>
+          {next && (
+            <Link
+              to={`/trials/${next.trial.id}/paper/${next.paper.id}`}
+              className="tap inline-flex h-8 items-center gap-1.5 border border-graphite px-3 text-[12px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper dark:border-paper/25 dark:text-paper/80 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite"
+            >
+              {next.trial.id === trial.id ? `Next: ${next.paper.name}` : 'Next paper'}
+              <ArrowRight className="h-3 w-3" aria-hidden="true" />
+            </Link>
+          )}
           <button
             type="button"
             onClick={onRestart}

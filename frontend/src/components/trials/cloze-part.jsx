@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { Check, RotateCcw, X } from 'lucide-react'
 import {
   blankValues,
+  hasWordBank,
   isPartFilled,
   normalizeAnswer,
   partScore,
@@ -69,12 +70,80 @@ function Blank({ index, value, answer, checked, active, disabled, typed, onTap, 
         </button>
       )}
       {checked && !correct && (
-        <span className="ml-1 inline-flex items-center gap-1 align-baseline text-[10px] font-semibold text-emerald-700 dark:text-emerald-300">
+        <span className="ml-1 inline-flex items-center gap-1 align-baseline text-[12px] font-semibold text-emerald-700 dark:text-emerald-300">
           <Check className="h-3 w-3" aria-hidden="true" />
           {answer}
         </span>
       )}
     </span>
+  )
+}
+
+// A part with no word bank is an essay part. It shows the question, a place to
+// write, and the marking scheme. It never shows a score.
+function WrittenPart({ part, locked, value, onChange }) {
+  const answer = typeof value === 'string' ? value : ''
+
+  return (
+    <div className="py-6 first:pt-0 last:pb-0">
+      <div className="flex items-start justify-between gap-4">
+        <div className="min-w-0">
+          <div className="text-[12px] font-semibold tracking-[0.12em] text-school dark:text-school-light">
+            {part.label}
+          </div>
+          <p className="mt-1 font-sans text-[1.05rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.15rem]">
+            {part.prompt}
+          </p>
+        </div>
+        <span className="mt-0.5 shrink-0 border border-rule px-2 py-1 text-[12px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/60">
+          {part.marks} {part.marks === 1 ? 'mark' : 'marks'}
+        </span>
+      </div>
+
+      {part.context && (
+        <div className="mt-3 border-l-2 border-rule bg-paper-warm/55 callout-inset text-[12.5px] leading-6 text-graphite-soft dark:border-rule-dark dark:bg-white/[0.03] dark:text-paper/60">
+          {part.context.split('\n').map((line, index) => (
+            <p key={index} className={index > 0 ? 'mt-1' : ''}>
+              {line.replace(/^>\s?/, '')}
+            </p>
+          ))}
+        </div>
+      )}
+
+      <textarea
+        rows={4}
+        value={answer}
+        onChange={(event) => onChange(event.target.value)}
+        disabled={locked}
+        placeholder="Write your answer here."
+        aria-label={`Written answer for ${part.label}`}
+        className="mt-4 w-full resize-y border border-rule bg-paper px-3 py-2 text-[14px] leading-7 text-graphite outline-none transition-colors placeholder:text-graphite-muted/60 focus:border-school dark:border-rule-dark dark:bg-paper-dark dark:text-paper dark:placeholder:text-paper/30 dark:focus:border-school-light"
+      />
+
+      <details className="mt-3 border border-rule bg-paper-warm/45 dark:border-rule-dark dark:bg-white/[0.025]">
+        <summary className="cursor-pointer px-3 py-2 text-[12px] font-print text-graphite-muted marker:text-school dark:text-paper/60 dark:marker:text-school-light">
+          Marking scheme
+        </summary>
+        <div className="border-t border-rule px-3 pb-3 pt-2.5 dark:border-rule-dark">
+          <ul className="space-y-1.5">
+            {part.scheme.map((point, index) => (
+              <li
+                key={`${index}-${point}`}
+                className="flex gap-2 text-[12px] leading-5 text-graphite-soft dark:text-paper/60"
+              >
+                <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 bg-school dark:bg-school-light" />
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+          {part.schemeNote && (
+            <p className="mt-2.5 text-[12px] font-print text-graphite-muted dark:text-paper/60">
+              {part.schemeNote}
+            </p>
+          )}
+        </div>
+      </details>
+    </div>
   )
 }
 
@@ -89,11 +158,12 @@ export default function ClozePart({
   onCheck,
   onReset,
 }) {
-  const current = blankValues(part, values)
+  const written = !hasWordBank(part)
+  const current = written ? [] : blankValues(part, values)
   const [active, setActive] = useState(null)
   const rootRef = useRef(null)
-  const filled = isPartFilled(part, values)
-  const score = partScore(part, values)
+  const filled = written ? false : isPartFilled(part, values)
+  const score = written ? 0 : partScore(part, values)
   const bank = useMemo(() => shuffleWithSeed(part.bank, `${part.id}-bank`), [part])
   const disabled = checked || locked
 
@@ -101,7 +171,7 @@ export default function ClozePart({
   // outside the viewport. Only this part owns the cursor, so the page does
   // not jump while another question is being read.
   useEffect(() => {
-    if (active == null) return
+    if (written || active == null) return
     const el = rootRef.current?.querySelector(`[data-blank="${active}"]`)
     if (!el) return
     const rect = el.getBoundingClientRect()
@@ -151,6 +221,17 @@ export default function ClozePart({
     onChange([])
     setActive(0)
     onReset?.()
+  }
+
+  if (written) {
+    return (
+      <WrittenPart
+        part={part}
+        locked={locked}
+        value={typeof values === 'string' ? values : ''}
+        onChange={(text) => onChange(text)}
+      />
+    )
   }
 
   const tokens = part.text.split(PLACEHOLDER)
@@ -245,7 +326,7 @@ export default function ClozePart({
         <div aria-live="polite" className="min-h-[1.25rem]">
           {checked ? (
             <span
-              className={`inline-flex items-center gap-1.5 text-[11px] font-semibold ${
+              className={`inline-flex items-center gap-1.5 text-[12px] font-semibold ${
                 score === part.marks
                   ? 'text-emerald-700 dark:text-emerald-300'
                   : 'text-red-700 dark:text-red-300'

@@ -1,0 +1,446 @@
+{
+  "id": "matematik-pahang-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Faktor sepunya terbesar (FSTB) bagi $27$ dan $51$ ialah\n\nHighest common factor (HCF) for $27$ and $51$ is",
+      "choices": [
+        "1",
+        "3",
+        "9",
+        "27"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Semasa aktiviti mendaki bukit, paras kedudukan Aisy berubah mengikut keadaan laluan. Dia mendaki setinggi $\\frac{5}{6}\\text{ km}$, kemudian menuruni $\\frac{1}{3}\\text{ km}$ dan seterusnya mendaki lagi $\\frac{1}{4}\\text{ km}$. Apakah jumlah perubahan kedudukan Aisy?\n\nDuring the hill climbing activity, Aisy's position level changed according to the conditions of the path. He climbed $\\frac{5}{6}\\text{ km}$, then descended $\\frac{1}{3}\\text{ km}$ and climbed again for $\\frac{1}{4}\\text{ km}$. What was the total change in Aisy's position?",
+      "choices": [
+        "$\\frac{1}{2}$",
+        "$\\frac{3}{4}$",
+        "$\\frac{5}{12}$",
+        "$\\frac{9}{12}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Alya menggunakan $20$ cawan tepung untuk membuat $920$ biji kuih bahulu. Sempena musim perayaan, dia mendapat tempahan untuk menghasilkan $5\\ 428$ biji bahulu. Hitung bilangan cawan tepung yang diperlukan untuk memenuhi permintaan tersebut jika kadar penggunaan tepung tidak berubah.\n\nAlya used $20$ cups of flour to make $920$ pieces of bahulu cakes. During the festive season, she received an order to produce $5\\ 428$ pieces of bahulu cakes. Calculate the number of cups of flour needed to fulfill the order if the rate of flour used remains the same.",
+      "choices": [
+        "318",
+        "272",
+        "225",
+        "118"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan sebuah poligon sekata, $FGHJKL$ (heksagon sekata dengan sudut pedalaman $p$, $q$, $r$). $KLM$ ialah garis lurus dengan sudut peluaran $s$.\n\nDiagram 1 shows a regular polygon, $FGHJKL$ (regular hexagon with interior angles $p$, $q$, $r$). $KLM$ is a straight line with exterior angle $s$.\n\nHitung nilai $p + q + r + s$.\nCalculate the value of $p + q + r + s$.",
+      "choices": [
+        "360",
+        "390",
+        "420",
+        "720"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Satu lantai dewan yang berbentuk segi empat tepat mempunyai ukuran lebar $(2x - 3)$ meter dan panjang $(5x + 2)$ meter. Ungkapkan luas lantai dalam sebutan $x$.\n\nA rectangular hall floor has a width of $(2x - 3)$ meters and a length of $(5x + 2)$ meters. Express the area of the floor in terms of $x$.",
+      "choices": [
+        "$10x^{2} - 11x - 6$",
+        "$10x^{2} + 11x - 6$",
+        "$10x^{2} - 19x - 6$",
+        "$10x^{2} + 19x - 6$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan sektor $ORS$ dan $OPQ$, berpusat di $O$, dengan $\\angle ROS = 135^{\\circ}$ dan $\\angle POQ = 90^{\\circ}$.\n\nDiagram 2 shows sectors $ORS$ and $OPQ$, centred at $O$, with $\\angle ROS = 135^{\\circ}$ and $\\angle POQ = 90^{\\circ}$.\n\nDiberi panjang $OP$ dan $OR$ masing-masing ialah $20\\text{ cm}$ dan $15\\text{ cm}$. Hitung jumlah panjang, dalam $\\text{cm}$, lengkok $RS$ dan $PQ$. [Guna / Use $\\pi = \\frac{22}{7}$]\n\nGiven the lengths of $OP$ and $OR$ are $20\\text{ cm}$ and $15\\text{ cm}$ respectively. Calculate the total lengths, in $\\text{cm}$, of arcs $RS$ and $PQ$. [Use $\\pi = \\frac{22}{7}$]",
+      "choices": [
+        "104.82",
+        "109.29",
+        "129.64",
+        "169.64"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Jadual 1 menunjukkan plot batang-dan-daun mewakili jisim, dalam $\\text{kg}$, bagi $10$ orang murid.\nTable 1 shows a stem-and-leaf plot for the body mass, in $\\text{kg}$, of $10$ pupils.\n\n| Batang / Stem | Daun / Leaf |\n| --- | --- |\n| 4 | 2 6 8 |\n| 5 | 1 2 4 7 |\n| 6 | 2 6 9 |\n\n*Kekunci: $4 \\mid 2$ bermaksud $42\\text{ kg}$ / Key: $4 \\mid 2$ refers to $42\\text{ kg}$*\n\nTentukan jenis sukatan kecenderungan memusat yang sesuai.\nDetermine the suitable type of measure of central tendency.",
+      "choices": [
+        "Min kerana terdapat nilai ekstrem dalam set data. / Mean because there is an extreme value in the set of data.",
+        "Min kerana tiada nilai ekstrem dalam set data. / Mean because there is no extreme value in the set of data.",
+        "Median kerana tiada nilai ekstrem dalam set data. / Median because there is no extreme value in the set of data.",
+        "Median kerana terdapat nilai ekstrem dalam set data. / Median because there is an extreme value in the set of data."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 3 menunjukkan sebuah pentagon, $PQRST$, yang dilukis pada satu satah Cartes dengan titik $S(3, 1)$.\n\nDiagram 3 shows a pentagon, $PQRST$, drawn on a Cartesian plane with point $S(3, 1)$.\n\nNyatakan koordinat imej bagi titik $S$ di bawah pantulan pada garis $x = -1$.\nState the coordinates of the image of point $S$ under a reflection in the line $x = -1$.",
+      "choices": [
+        "$(-5, 1)$",
+        "$(1, -5)$",
+        "$(3, -3)$",
+        "$(-3, 3)$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "$$3.7 \\times 10^{-8} \\times 4.8 \\times 10^{3} =$$",
+      "choices": [
+        "$17.76 \\times 10^{-5}$",
+        "$17.76 \\times 10^{-11}$",
+        "$1.776 \\times 10^{-4}$",
+        "$1.776 \\times 10^{-10}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Ramesh menyimpan sebanyak RM21 000 di Bank Z dengan kadar faedah $3.2\\%$ setahun. Berapakah jumlah simpanan Ramesh selepas $4$ tahun?\n\nRamesh deposited RM21 000 in Bank Z with an interest rate of $3.2\\%$ per annum. What is Ramesh's total savings after $4$ years?",
+      "choices": [
+        "RM21 672",
+        "RM23 688",
+        "RM26 880",
+        "RM27 720"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 4 menunjukkan sebuah jam. Lokus $Q$ ialah pergerakan hujung jarum jam.\n\nDiagram 4 shows a clock. Locus $Q$ is the movement of the clock hand.\n\nAntara berikut, yang manakah lokus $Q$?\nWhich of the following is the locus of $Q$?",
+      "choices": [
+        "Bujur / Oval",
+        "Lengkung / Curve",
+        "Bulatan / Circle",
+        "Garis lurus / Straight line"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Nyatakan pintasan-$y$ bagi garis lurus $5y - 7x = 10$.\n\nState the $y$-intercept of the straight line $5y - 7x = 10$.",
+      "choices": [
+        "2",
+        "5",
+        "7",
+        "10"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut, yang manakah satu pernyataan?\n\nWhich of the following is a statement?",
+      "choices": [
+        "Tolong diam! / Keep quiet!",
+        "$3$ ialah faktor bagi $12$. / $3$ is a factor of $12$.",
+        "$x > 6$",
+        "$2 + 7w = 8$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 5 menunjukkan satu implikasi:\n\n$$\\text{Jika } 12 - 3 = 9, \\text{ maka } 12 - 3 \\times 5 = 45.$$\n\nDiagram 5 shows an implication:\n\n$$\\text{If } 12 - 3 = 9, \\text{ then } 12 - 3 \\times 5 = 45.$$\n\nAntara berikut, pasangan manakah yang betul?\nWhich of the following pairs is correct?",
+      "choices": [
+        "Kontrapositif / Contrapositive: Jika $12 - 3 \\ne 9$, maka $12 - 3 \\times 5 \\ne 45$. / If $12 - 3 \\ne 9$, then $12 - 3 \\times 5 \\ne 45$. | Nilai Kebenaran / Truth Value: Benar / True",
+        "Kontrapositif / Contrapositive: Jika $12 - 3 \\ne 9$, maka $12 - 3 \\times 5 \\ne 45$. / If $12 - 3 \\ne 9$, then $12 - 3 \\times 5 \\ne 45$. | Nilai Kebenaran / Truth Value: Palsu / False",
+        "Kontrapositif / Contrapositive: Jika $12 - 3 \\times 5 \\ne 45$, maka $12 - 3 \\ne 9$. / If $12 - 3 \\times 5 \\ne 45$, then $12 - 3 \\ne 9$. | Nilai Kebenaran / Truth Value: Benar / True",
+        "Kontrapositif / Contrapositive: Jika $12 - 3 \\times 5 \\ne 45$, maka $12 - 3 \\ne 9$. / If $12 - 3 \\times 5 \\ne 45$, then $12 - 3 \\ne 9$. | Nilai Kebenaran / Truth Value: Palsu / False"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Antara berikut, yang manakah kesimpulan umum secara induktif bagi urutan nombor $8, 29, 86, 197, \\dots$ yang mengikut pola berikut?\n\nWhich of the following is a general conclusion by induction for the sequence of numbers $8, 29, 86, 197, \\dots$ which follows the following pattern?\n\n$$8 = 3(1) + 5$$\n$$29 = 3(8) + 5$$\n$$86 = 3(27) + 5$$\n$$197 = 3(64) + 5$$",
+      "choices": [
+        "$3n + 5$, $n = 1, 8, 27, 64, \\dots$",
+        "$3n^{2} + 5$, $n = 1, 2, 3, 4, \\dots$",
+        "$3n^{3} + 5$, $n = 1, 2, 3, 4, \\dots$",
+        "$3n^{3} + 5$, $n = 1, 8, 27, 64, \\dots$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 6 menunjukkan sebuah graf tak terarah dengan bucu $P, Q, R, S$ dan tepi: dua tepi selari antara $P$ dan $Q$, satu tepi antara $Q$ dan $R$, satu tepi antara $Q$ dan $S$, satu tepi antara $R$ dan $S$, satu tepi melengkung antara $P$ dan $S$, dan satu gelung di $S$.\n\nDiagram 6 shows an undirected graph with vertices $P, Q, R, S$ and edges: two parallel edges between $P$ and $Q$, one edge between $Q$ and $R$, one edge between $Q$ and $S$, one edge between $R$ and $S$, one curved edge between $P$ and $S$, and one loop at $S$.\n\nTentukan nilai $d(S)$.\nDetermine the value of $d(S)$.",
+      "choices": [
+        "4",
+        "5",
+        "8",
+        "10"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 7 ialah graf tak terarah dan berpemberat yang menunjukkan harga tiket penerbangan antara bucu $P, Q, R, S, T$:\n- $PQ = \\text{RM169}$, $PT = \\text{RM210}$, $PS = \\text{RM135}$\n- $QT = \\text{RM99}$, $QR = \\text{RM110}$\n- $ST = \\text{RM129}$, $SR = \\text{RM255}$\n- $TR = \\text{RM145}$\n\nDiagram 7 is an undirected and weighted graph that shows flight ticket prices between vertices $P, Q, R, S, T$:\n- $PQ = \\text{RM169}$, $PT = \\text{RM210}$, $PS = \\text{RM135}$\n- $QT = \\text{RM99}$, $QR = \\text{RM110}$\n- $ST = \\text{RM129}$, $SR = \\text{RM255}$\n- $TR = \\text{RM145}$\n\nZafran menaiki penerbangan dari $P$ ke $R$ dengan melalui semua destinasi. Hitung kos, dalam RM, yang paling murah boleh dipilih olehnya.\n\nZafran takes a flight from $P$ to $R$ via all destinations. Calculate the cheapest cost, in RM, that he could choose.",
+      "choices": [
+        "355",
+        "390",
+        "473",
+        "652"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "$$2\\ 545_{6} + 501_{9} = X_{10}$$\n\nTentukan nilai $X$.\nDetermine the value of $X$.",
+      "choices": [
+        "4503",
+        "3046",
+        "1383",
+        "1047"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 8 menunjukkan graf fungsi kuadratik $f(x) = x^{2} + 3x - 4$ (parabola terbuka ke atas dengan pintasan-$x$ pada $-4$ dan $1$, serta pintasan-$y$ pada $-4$).\n\nDiagram 8 shows the graph of the quadratic function $f(x) = x^{2} + 3x - 4$ (parabola opening upwards with $x$-intercepts at $-4$ and $1$, and $y$-intercept at $-4$).\n\nAntara graf berikut, yang manakah menunjukkan perubahan apabila nilai $c$ ditambah?\nWhich of the following graphs shows the change when the value of $c$ is increased?",
+      "choices": [
+        "Parabola terbuka ke atas dengan pintasan-$y$ di bawah $-4$ (anjakan ke bawah)",
+        "Parabola terbuka ke atas dengan pintasan-$y$ di atas $-4$ (anjakan ke atas)",
+        "Parabola terbuka ke bawah melalui $(-4, 0)$ dan $(1, 0)$",
+        "Parabola terbuka ke bawah melalui $(-4, 0)$ dan $(1, 0)$ dengan pintasan-$y$ di bawah $-4$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 9 menunjukkan sebuah akuarium berbentuk kuboid dengan panjang $50\\text{ cm}$, lebar $x\\text{ cm}$, dan tinggi paras air $MN = (x - 2)\\text{ cm}$. Diberi isi padu air ialah $18\\ 000\\text{ cm}^{3}$.\n\nDiagram 9 shows a cuboid-shaped aquarium with length $50\\text{ cm}$, width $x\\text{ cm}$, and water level height $MN = (x - 2)\\text{ cm}$. Given that the volume of water is $18\\ 000\\text{ cm}^{3}$.\n\nHitung tinggi, dalam $\\text{cm}$, $MN$.\nCalculate the height, in $\\text{cm}$, of $MN$.",
+      "choices": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 10 ialah gambar rajah Venn yang menunjukkan makanan kegemaran tiga orang murid.\nDiberi:\n- set semesta, $\\xi = J \\cup K \\cup L$\n- set $J = \\{\\text{makanan kegemaran Jenny}\\} = \\{\\text{donat, burger, sosej}\\}$\n- set $K = \\{\\text{makanan kegemaran Kiran}\\} = \\{\\text{sosej, kek, karipap}\\}$\n- set $L = \\{\\text{makanan kegemaran Lina}\\} = \\{\\text{karipap}\\}$ (dengan $L \\subset K$)\n\nDiagram 10 is a Venn diagram that shows the favourite food of three pupils.\nGiven:\n- universal set, $\\xi = J \\cup K \\cup L$\n- set $J = \\{\\text{Jenny's favourite food}\\} = \\{\\text{doughnut, burger, sausage}\\}$\n- set $K = \\{\\text{Kiran's favourite food}\\} = \\{\\text{sausage, cake, curry puff}\\}$\n- set $L = \\{\\text{Lina's favourite food}\\} = \\{\\text{curry puff}\\}$ (with $L \\subset K$)\n\nSenaraikan semua unsur bagi set $(J \\cup L) \\cap K'$.\nList all the elements of set $(J \\cup L) \\cap K'$.",
+      "choices": [
+        "$\\{\\text{donat, burger}\\}$ / $\\{\\text{doughnut, burger}\\}$",
+        "$\\{\\text{donat, burger, sosej}\\}$ / $\\{\\text{doughnut, burger, sausage}\\}$",
+        "$\\{\\text{donat, burger, sosej, karipap}\\}$ / $\\{\\text{doughnut, burger, sausage, curry puff}\\}$",
+        "$\\{\\text{donat, burger, sosej, karipap, kek}\\}$ / $\\{\\text{doughnut, burger, sausage, curry puff, cake}\\}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 11 ialah gambar rajah Venn yang menunjukkan bilangan murid mengikut sukan kegemaran mereka.\nDiberi:\n- set $P = \\{\\text{murid yang gemar bermain ping pong}\\}$\n- set $Q = \\{\\text{murid yang gemar bermain skuasy}\\}$\n- $n(P \\cap Q) = 10$\n\nDiagram 11 is a Venn diagram showing the number of students according to their favourite sports.\nGiven:\n- set $P = \\{\\text{pupils who like to play ping pong}\\}$\n- set $Q = \\{\\text{pupils who like to play squash}\\}$\n- $n(P \\cap Q) = 10$\n\nDiberi $n(\\xi) = 50$, $n(P) = 35$ dan $n(Q) = 18$, hitung bilangan murid yang tidak menggemari kedua-dua sukan itu.\nGiven $n(\\xi) = 50$, $n(P) = 35$ and $n(Q) = 18$, calculate the number of pupils who do not like both sports.",
+      "choices": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Antara ketaksamaan linear berikut, yang manakah memuaskan titik $(3, 18)$?\n\nWhich of the following linear inequalities satisfies the point $(3, 18)$?",
+      "choices": [
+        "$y > 4x + 3$",
+        "$y > 4x + 8$",
+        "$2y < 3x - 12$",
+        "$3y < 5x + 36$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 12 menunjukkan graf jarak-masa bagi pergerakan satu zarah dalam tempoh $20$ saat:\n- dari $0\\text{ s}$ ke $5\\text{ s}$: jarak meningkat dari $0\\text{ m}$ ke $6\\text{ m}$\n- dari $5\\text{ s}$ ke $10\\text{ s}$: pegun pada jarak $6\\text{ m}$\n- dari $10\\text{ s}$ ke $12\\text{ s}$: jarak meningkat dari $6\\text{ m}$ ke $11\\text{ m}$\n- dari $12\\text{ s}$ ke $20\\text{ s}$: jarak menurun dari $11\\text{ m}$ ke $4\\text{ m}$\n\nDiagram 12 shows the distance-time graph for the movement of a particle in a period of $20$ seconds:\n- from $0\\text{ s}$ to $5\\text{ s}$: distance increases from $0\\text{ m}$ to $6\\text{ m}$\n- from $5\\text{ s}$ to $10\\text{ s}$: stationary at distance $6\\text{ m}$\n- from $10\\text{ s}$ to $12\\text{ s}$: distance increases from $6\\text{ m}$ to $11\\text{ m}$\n- from $12\\text{ s}$ to $20\\text{ s}$: distance decreases from $11\\text{ m}$ to $4\\text{ m}$\n\nTentukan jumlah jarak keseluruhan yang dilalui oleh zarah itu.\nDetermine the total distance travelled by the particle.",
+      "choices": [
+        "$4\\text{ m}$",
+        "$11\\text{ m}$",
+        "$15\\text{ m}$",
+        "$18\\text{ m}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Diberi min dan varians bagi satu set data masing-masing ialah $25$ dan $3.5$. Jika setiap cerapan data didarab $2$ dan kemudian ditambah $4$, hitung min dan varians baharunya.\n\nGiven the mean and variance of a set of data are $25$ and $3.5$ respectively. If each observation of the data is multiplied by $2$ and then $4$ is added, calculate the new mean and variance.",
+      "choices": [
+        "Min Baharu / New Mean: $50$ | Varians Baharu / New Variance: $7$",
+        "Min Baharu / New Mean: $50$ | Varians Baharu / New Variance: $14$",
+        "Min Baharu / New Mean: $54$ | Varians Baharu / New Variance: $7$",
+        "Min Baharu / New Mean: $54$ | Varians Baharu / New Variance: $14$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Antara berikut, yang manakah bukan langkah yang perlu diambil kira sebelum mewujudkan pelan kewangan?\n\nWhich of the following is not a step to consider before creating a financial plan?",
+      "choices": [
+        "Menetapkan matlamat kewangan. / Setting financial goals.",
+        "Menentukan strategi pendapatan yang akan membantu pelan kewangan. / Determine the income strategies that will help to achieve the financial goals.",
+        "Menganalisis tabiat perbelanjaan. / Analyse spending behaviour.",
+        "Membuat anggaran awal untuk mencapai matlamat. / Make an initial budget to achieve each goal."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 27,
+      "stem": "Jadual 3 menunjukkan beberapa nilai pemboleh ubah $P$, $Q$ dan $R$. Diberi $P$ berubah secara langsung dengan kuasa dua $Q$ dan secara songsang dengan $R$.\nTable 3 shows the values of variables $P$, $Q$ and $R$. Given $P$ varies directly as the square of $Q$ and inversely as $R$.\n\n| $P$ | $Q$ | $R$ |\n| --- | --- | --- |\n| $18$ | $9$ | $4$ |\n| $m$ | $6$ | $2$ |\n\nHitungkan nilai $m$.\nCalculate the value of $m$.",
+      "choices": [
+        "$\\frac{8}{3}$",
+        "$\\frac{16}{3}$",
+        "16",
+        "24"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Peratus murid $5$ Harmoni gagal dalam ujian Matematik, $G$, berubah secara songsang dengan peratus kehadiran murid ke sekolah, $H$. Dalam ujian bulan Mei, bilangan murid yang gagal ialah $12\\%$ apabila peratus kehadiran ialah $88\\%$.\n\nHitung peratus murid yang gagal pada ujian bulan Jun jika peratus kehadiran meningkat kepada $91\\%$.\n\nThe percentage of $5$ Harmoni's students who fail in the Mathematics test, $G$, varies inversely as the percentage of students' attendance to school, $H$. In the May monthly test, the percentage of students who failed was $12\\%$ when the percentage of attendance was $88\\%$.\n\nCalculate the percentage of students who fail the June monthly test if the percentage of attendance increases to $91\\%$.",
+      "choices": [
+        "12.41",
+        "12.40",
+        "11.61",
+        "11.60"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Suresh menyewa dua bilik di sebuah hotel dengan harga RM220 setiap bilik semalaman. Keluarga Suresh menginap di hotel itu selama tiga malam. Hitung cukai perkhidmatan yang perlu dibayar oleh Suresh jika hotel itu mengenakan cukai perkhidmatan sebanyak $6\\%$.\n\nSuresh rented two rooms at a hotel for RM220 each room per night. Suresh's family stayed at the hotel for three nights. Calculate the service tax payable by Suresh if the hotel charges $6\\%$ for the service tax.",
+      "choices": [
+        "RM26.40",
+        "RM39.60",
+        "RM52.80",
+        "RM79.20"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Jadual 4 menunjukkan maklumat polisi insurans perubatan yang dibeli oleh Asma. Diberi kos perubatan yang dilindungi oleh polisi itu ialah RM25 400.\nTable 4 shows the information of the medical insurance policy purchased by Asma. Given the medical cost covered by the policy is RM25 400.\n\n| Maklumat Polisi / Policy Information | Nilai / Value |\n| --- | --- |\n| Peruntukan deduktibel / Deductible provision | RM800 |\n| Peratusan Ko-insurans / Co-insurance percentage | $80/20$ |\n\nHitung kos yang ditanggung oleh syarikat insurans.\nCalculate the cost borne by the insurance company.",
+      "choices": [
+        "RM19 240",
+        "RM19 680",
+        "RM20 320",
+        "RM20 960"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Diberi bahawa dua segi tiga $LMN$ dan $PQR$ adalah kongruen dengan keadaan $\\angle MLN = \\angle QPR$, $\\angle LMN = \\angle PQR$ dan $MN = QR$.\n\nSifat kekongruenan segi tiga yang manakah digunakan untuk menyokong pernyataan di atas?\n\nGiven that two triangles $LMN$ and $PQR$ are congruent where $\\angle MLN = \\angle QPR$, $\\angle LMN = \\angle PQR$ and $MN = QR$.\n\nWhich property of triangle congruency is used to support the statement above?",
+      "choices": [
+        "Sudut-Sisi-Sudut (ASA) / Angle-Side-Angle (ASA)",
+        "Sisi-Sisi-Sisi (SSS) / Side-Side-Side (SSS)",
+        "Sisi-Sudut-Sisi (SAS) / Side-Angle-Side (SAS)",
+        "Sudut-Sudut-Sisi (AAS) / Angle-Angle-Side (AAS)"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 13 menunjukkan $T$ ialah imej bagi $R$ di bawah satu gabungan transformasi $PQ$, dengan $R$ terletak di sukuan kedua (bucu bawah di $y = 2$, puncak di $y = 4$, sisi mendatar dari $x = -4$ ke $x = -2$) dan $T$ terletak di sukuan keempat (bucu bawah di $y = -3$, puncak di $y = -1$, sisi mendatar dari $x = 4$ ke $x = 6$).\n\nDiagram 13 shows $T$ is the image of $R$ under a combined transformation $PQ$, with $R$ in the second quadrant (bottom edge at $y = 2$, peak at $y = 4$, horizontal span from $x = -4$ to $x = -2$) and $T$ in the fourth quadrant (bottom edge at $y = -3$, peak at $y = -1$, horizontal span from $x = 4$ to $x = 6$).\n\nDiberi bahawa transformasi $Q$ ialah pantulan pada paksi-$y$. Perihalkan transformasi $P$.\n\nGiven that transformation $Q$ is a reflection in the $y$-axis. Describe transformation $P$.",
+      "choices": [
+        "Translasi $\\begin{pmatrix} 2 \\\\ -5 \\end{pmatrix}$ / Translation $\\begin{pmatrix} 2 \\\\ -5 \\end{pmatrix}$",
+        "Translasi $\\begin{pmatrix} 0 \\\\ 5 \\end{pmatrix}$ / Translation $\\begin{pmatrix} 0 \\\\ 5 \\end{pmatrix}$",
+        "Pantulan pada garis $y = x$ / Reflection in the line $y = x$",
+        "Putaran $180^{\\circ}$ pada pusat $(1, 0)$ / Rotation $180^{\\circ}$ at centre $(1, 0)$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Cari matriks songsang bagi $\\begin{bmatrix} 2p & -q \\\\ r & rs \\end{bmatrix}$.\n\nFind the inverse matrix for $\\begin{bmatrix} 2p & -q \\\\ r & rs \\end{bmatrix}$.",
+      "choices": [
+        "$\\frac{1}{2prs - qr} \\begin{bmatrix} rs & -q \\\\ r & 2p \\end{bmatrix}$",
+        "$\\frac{1}{2prs + qr} \\begin{bmatrix} rs & q \\\\ -r & 2p \\end{bmatrix}$",
+        "$\\frac{1}{2prs + qr} \\begin{bmatrix} -rs & -q \\\\ r & -2p \\end{bmatrix}$",
+        "$\\frac{1}{-2prs - qr} \\begin{bmatrix} rs & q \\\\ -r & 2p \\end{bmatrix}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Diberi\n\n$$\\begin{bmatrix} 6 & x + y \\\\ 5 - x & -3 \\end{bmatrix} = \\begin{bmatrix} 6 & 10 \\\\ -2 & -3 \\end{bmatrix}$$\n\nHitung nilai $x$ dan $y$.\nCalculate the values of $x$ and $y$.",
+      "choices": [
+        "$x = -7$, $y = 17$",
+        "$x = -3$, $y = 13$",
+        "$x = 3$, $y = 7$",
+        "$x = 7$, $y = 3$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Tentukan peringkat matriks berikut.\nDetermine the order of the following matrix.\n\n$$\\begin{bmatrix} 4 & 2 & 1 \\\\ 5 & -8 & 4 \\end{bmatrix}$$",
+      "choices": [
+        "$2 \\times 2$",
+        "$2 \\times 3$",
+        "$3 \\times 2$",
+        "$3 \\times 3$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "$$\\begin{bmatrix} 2 & 6 & 8 \\\\ 1 & -4 & 5 \\end{bmatrix} \\begin{bmatrix} -3 \\\\ -8 \\\\ -2 \\end{bmatrix} =$$",
+      "choices": [
+        "$\\begin{bmatrix} -70 \\\\ 39 \\end{bmatrix}$",
+        "$\\begin{bmatrix} -70 \\\\ 19 \\end{bmatrix}$",
+        "$\\begin{bmatrix} -26 \\\\ -13 \\end{bmatrix}$",
+        "$\\begin{bmatrix} -26 \\\\ -45 \\end{bmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Antara graf berikut, yang manakah mewakili fungsi $y = \\sin x$ dengan keadaan $0^{\\circ} \\le x \\le 360^{\\circ}$?\n\nWhich of the following graphs represents the function $y = \\sin x$ where $0^{\\circ} \\le x \\le 360^{\\circ}$?",
+      "choices": [
+        "Gelombang sinus bermula dari $(0, 0)$, maksimum $1$ pada $90^{\\circ}$, sifar pada $180^{\\circ}$, minimum $-1$ pada $270^{\\circ}$, sifar pada $360^{\\circ}$",
+        "Gelombang kosinus bermula dari $(0, 1)$, sifar pada $90^{\\circ}$, minimum $-1$ pada $180^{\\circ}$, sifar pada $270^{\\circ}$, maksimum $1$ pada $360^{\\circ}$",
+        "Gelombang sinus terbalik bermula dari $(0, 0)$, minimum $-1$ pada $90^{\\circ}$, sifar pada $180^{\\circ}$, maksimum $1$ pada $270^{\\circ}$, sifar pada $360^{\\circ}$",
+        "Gelombang kosinus terbalik bermula dari $(0, -1)$, sifar pada $90^{\\circ}$, maksimum $1$ pada $180^{\\circ}$, sifar pada $270^{\\circ}$, minimum $-1$ pada $360^{\\circ}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 14 menunjukkan sebuah plot kotak dengan nilai minimum $15$, kuartil pertama $Q_{1} = 25$, kuartil ketiga $Q_{3} = 55$, dan nilai maksimum $65$.\n\nDiagram 14 shows a box plot with minimum value $15$, first quartile $Q_{1} = 25$, third quartile $Q_{3} = 55$, and maximum value $65$.\n\nNyatakan julat antara kuartil berdasarkan plot kotak di atas.\nState the interquartile range based on the box plot above.",
+      "choices": [
+        "15",
+        "25",
+        "30",
+        "49"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Cari varians bagi set data berikut.\nFind the variance of the following set of data.\n\n$$4, 5, 6, 6, 8$$",
+      "choices": [
+        "1.06",
+        "1.42",
+        "1.63",
+        "1.76"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 15 menunjukkan suatu ogif bagi jisim, dalam $\\text{g}$, bagi $90$ biji belimbing yang dicatatkan (nilai minimum $\\approx 80\\text{ g}$, $Q_{1} \\approx 108\\text{ g}$ pada kekerapan longgokan $22.5$, median $\\approx 115\\text{ g}$ pada $45$, $Q_{3} \\approx 123\\text{ g}$ pada $67.5$, dan nilai maksimum $= 150\\text{ g}$).\n\nDiagram 15 shows an ogive of the masses, in $\\text{g}$, of $90$ starfruits recorded (minimum value $\\approx 80\\text{ g}$, $Q_{1} \\approx 108\\text{ g}$ at cumulative frequency $22.5$, median $\\approx 115\\text{ g}$ at $45$, $Q_{3} \\approx 123\\text{ g}$ at $67.5$, and maximum value $= 150\\text{ g}$).\n\nAntara plot kotak berikut, yang manakah mewakili ogif di atas?\nWhich of the following box plots represents the ogive above?",
+      "choices": [
+        "Plot kotak dengan minimum $80$, $Q_{1} \\approx 108$, median $\\approx 115$, $Q_{3} \\approx 123$, maksimum $150$",
+        "Plot kotak dengan minimum $80$, $Q_{1} \\approx 102.5$, median $\\approx 115$, $Q_{3} \\approx 126$, maksimum $150$",
+        "Plot kotak dengan minimum $80$, $Q_{1} = 100$, median $= 115$, $Q_{3} = 130$, maksimum $150$",
+        "Plot kotak dengan minimum $80$, $Q_{1} = 90$, median $= 105$, $Q_{3} \\approx 122.5$, maksimum $150$"
+      ],
+      "answer": 0
+    }
+  ]
+}

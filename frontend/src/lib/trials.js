@@ -80,6 +80,28 @@ export function resetAttempt(trialId, paperId) {
   writeAll(all)
 }
 
+// A paper duration like "1 hour 15 minutes" in seconds. Zero when unknown.
+export function parseDuration(duration) {
+  if (typeof duration === 'number' && Number.isFinite(duration)) {
+    return Math.max(0, Math.round(duration))
+  }
+  const text = String(duration ?? '').toLowerCase()
+  const hours = text.match(/(\d+)\s*hour/)
+  const minutes = text.match(/(\d+)\s*min/)
+  if (!hours && !minutes) return 0
+  return (hours ? Number(hours[1]) * 3600 : 0) + (minutes ? Number(minutes[1]) * 60 : 0)
+}
+
+// mm:ss under an hour, h:mm:ss above it.
+export function formatElapsed(seconds) {
+  const total = Math.max(0, Math.floor(Number(seconds) || 0))
+  const hours = Math.floor(total / 3600)
+  const minutes = Math.floor((total % 3600) / 60)
+  const secs = total % 60
+  const pad = (value) => String(value).padStart(2, '0')
+  return hours > 0 ? `${hours}:${pad(minutes)}:${pad(secs)}` : `${pad(minutes)}:${pad(secs)}`
+}
+
 export function normalizeAnswer(value) {
   return String(value ?? '')
     .toLowerCase()
@@ -92,6 +114,50 @@ export function normalizeAnswer(value) {
 // slot is a missing word rather than a missing part.
 export function blankValues(part, values) {
   return part.answers.map((_, index) => values?.[index] ?? null)
+}
+
+// A part is a cloze only when it has both blanks and accepted answers. A
+// part with neither is answered in writing and is not scored.
+export function hasWordBank(part) {
+  return (
+    Array.isArray(part.answers) &&
+    part.answers.length > 0 &&
+    /\{\{\d+\}\}/.test(String(part.text ?? ''))
+  )
+}
+
+// A one-word written answer, like the summary in an English Paper 1. The paper
+// gives the answer and the other words it accepts.
+export function isFillQuestion(question) {
+  return question?.type === 'fill'
+}
+
+// The one rule for one-word marking. Every screen and the score use this.
+export function fillIsCorrect(question, value) {
+  const accepted = [question?.answer, ...(question?.accept || [])]
+    .filter(Boolean)
+    .map(normalizeAnswer)
+  return accepted.includes(normalizeAnswer(value))
+}
+
+// A question can be marked only when the paper gives an answer key. A fill
+// answer is keyed by its accepted words; an MCQ by its option index. A null
+// answer stays empty on purpose: a missing key is never guessed.
+export function hasAnswerKey(question) {
+  if (isFillQuestion(question)) {
+    return (
+      Boolean(normalizeAnswer(question?.answer)) ||
+      (Array.isArray(question?.accept) &&
+        question.accept.some((value) => normalizeAnswer(value)))
+    )
+  }
+  return Number.isInteger(question?.answer)
+}
+
+// A written answer counts as answered once it has a word in it.
+export function isQuestionAnswered(question, value) {
+  if (isFillQuestion(question)) return typeof value === 'string' && value.trim().length > 0
+  return value != null
 }
 
 export function isPartFilled(part, values) {

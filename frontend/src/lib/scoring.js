@@ -1,6 +1,8 @@
 // Scoring rules shared by the quiz result screens, the target-mark display and
 // the strength/weakness analysis. Pure functions only, so they are cheap to test.
 
+import { fillIsCorrect, hasAnswerKey } from './trials.js'
+
 // A question carries an optional `marks` value in the content JSON; every
 // question without one is worth a single mark.
 export function marksOf(question) {
@@ -8,15 +10,24 @@ export function marksOf(question) {
   return Number.isFinite(marks) && marks > 0 ? marks : 1
 }
 
-// Only multiple-choice questions can be graded automatically. Open-ended ones
-// are read and self-checked, so they are shown but never scored.
+// A one-word written answer ('fill') is graded against the words it accepts.
+function isFill(question) {
+  return question?.type === 'fill' && question.answer != null
+}
+
+// Multiple-choice and one-word answers can be graded automatically. Open-ended
+// ones are read and self-checked, so they are shown but never scored.
 export function isGraded(question) {
-  return Array.isArray(question?.choices) && question.choices.length > 0 && question.answer != null
+  const hasChoices = Array.isArray(question?.choices) && question.choices.length > 0
+  return (isFill(question) || hasChoices) && hasAnswerKey(question)
 }
 
 export function grade(question, chosen) {
   const marks = marksOf(question)
-  const correct = isGraded(question) && chosen === question.answer
+  // One-word answers use the same helper as the paper screens.
+  const correct = isFill(question)
+    ? fillIsCorrect(question, chosen)
+    : isGraded(question) && chosen === question.answer
   return { correct, marks, earned: correct ? marks : 0 }
 }
 

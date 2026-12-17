@@ -1,0 +1,532 @@
+{
+  "id": "fizik-kelantan-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Unit manakah yang merupakan suatu unit terbitan?\n\nWhich unit is a derived unit?",
+      "choices": [
+        "Ampere",
+        "Meter",
+        "Kelvin",
+        "Joule"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Manakah antara graf berikut menunjukkan P berkadar terus dengan 1/V ?\n\nWhich of the following graphs shows P is directly proportional to 1/V ?",
+      "choices": [
+        "Graf A\n\nGraph A",
+        "Graf B\n\nGraph B",
+        "Graf C\n\nGraph C",
+        "Graf D\n\nGraph D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/fizik-kelantan-2026/q2-options.webp"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Ahmad melontar sebiji batu secara menegak ke atas dengan halaju awal 20 $\\text{m s}^{-1}$. Berapakah tinggi maksimum yang boleh dicapai oleh batu tersebut jika rintangan udara diabaikan? [Pecutan graviti, g = 9.81 $\\text{m s}^{-2}$]\n\nAhmad throws a stone upwards vertically with an initial velocity of 20 $\\text{m s}^{-1}$. What is the maximum height that the stone can reach if the air resistance is neglected? [Gravitational acceleration, g = 9.81 $\\text{m s}^{-2}$]",
+      "choices": [
+        "10.39 m",
+        "20.39 m",
+        "30.39 m",
+        "40.49 m"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan tali pinggang keselamatan yang dipakai oleh penumpang ketika bermain roller coaster. Apakah hukum yang menerangkan keperluan penumpang memakai tali pinggang keselamatan tersebut?\n\nDiagram 1 shows the safety seatbelt worn by passengers when playing roller coaster. What is the law that explains the need for passengers to wear the safety seatbelt?",
+      "choices": [
+        "Hukum Gerakan Newton Pertama\n\nNewton's First Law of Motion",
+        "Hukum Gerakan Newton Kedua\n\nNewton's Second Law of Motion",
+        "Hukum Gerakan Newton Ketiga\n\nNewton's Third Law of Motion"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut, yang manakah merupakan pernyataan bagi Hukum Gerakan Newton Ketiga?\n\nWhich of the following is a statement of Newton's Third Law of Motion?",
+      "choices": [
+        "Objek akan kekal pegun jika tiada daya luar bertindak\n\nAn object will remain at rest if no external force acts on it",
+        "Daya berkadar terus dengan kadar perubahan momentum\n\nForce is directly proportional to the rate of change of momentum",
+        "Bagi setiap daya tindakan, terdapat satu daya tindak balas yang sama magnitud tetapi bertentangan arah\n\nFor every action force, there is a reaction force of equal magnitude but opposite direction",
+        "Jumlah momentum sebelum perlanggaran adalah sama dengan jumlah momentum selepas perlanggaran\n\nThe total momentum before the collision is equal to the total momentum after the collision"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Dalam bidang sukan, seorang pemain bola sepak akan mengikut lajak ketika menendang bola. Apakah tujuan utama tindakan ini dilakukan?\n\nIn sports, a soccer player will follow-through while kicking the ball. What is the main purpose of this action?",
+      "choices": [
+        "Untuk mengelakkan kecederaan pada sendi lutut pemain\n\nTo prevent injuries to the players' knee joint",
+        "Untuk memendekkan masa sentuhan antara kaki dan bola\n\nTo shorten the contact time between the foot and the ball",
+        "Untuk mengurangkan daya impuls yang bertindak pada kaki\n\nTo reduce the impulsive force acting on the foot",
+        "Untuk meningkatkan impuls supaya bola bergerak dengan halaju yang lebih tinggi\n\nTo increase the impulse so that the ball moves with a higher velocity"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Unit bagi kekuatan medan graviti adalah\n\nThe unit for gravitational field strength is",
+      "choices": [
+        "$\\text{kg m s}^{-1}$",
+        "$\\text{kg m s}^{-2}$",
+        "$\\text{N kg}^{-1}$",
+        "$\\text{N kg}^{-2}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Mengapakah daya graviti antara anda dengan rakan yang duduk di sebelah anda tidak dapat dirasai, sedangkan daya graviti antara Bumi dengan Bulan sangat kuat sehingga mempengaruhi pasang surut air laut?\n\nWhy is the gravitational force between you and the friend sitting next to you imperceptible, while the gravitational force between the Earth and the Moon is so strong that it affects the tides?",
+      "choices": [
+        "Daya graviti hanya wujud di ruang angkasa lepas\n\nGravitational force only exists in outer space",
+        "Jisim manusia terlalu kecil menyebabkan magnitud daya graviti adalah sangat kecil\n\nThe human mass is too small, causing the value of gravitational force to be very small",
+        "Jarak antara dua manusia adalah terlalu dekat untuk menghasilkan daya graviti\n\nThe distance between two humans is too close to produce gravitational force",
+        "Nilai pemalar kegravitian, G, berubah mengikut jisim objek yang terlibat\n\nThe value of the gravitational constant, G, varies according to the mass of the object involved"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Halaju lepas bagi sebuah planet adalah bergantung kepada\n\nThe escape velocity of a planet depends on",
+      "choices": [
+        "jejari planet\n\nthe radius of the planet",
+        "jisim planet\n\nthe mass of the planet",
+        "jejari planet dan jisim planet\n\nthe radius of the planet and the mass of the planet",
+        "kekuatan medan graviti planet\n\nthe gravitational field strength of the planet"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Mengapakah merkuri digunakan sebagai cecair dalam termometer?\n\nWhy is mercury used as a liquid in a thermometer?",
+      "choices": [
+        "Ketumpatannya yang rendah\n\nLow density",
+        "Kebolehannya membasahi tiub kaca\n\nIts ability to wet glass tube",
+        "Kebolehannya untuk mengembang dengan sekata\n\nIts ability to expand uniformly"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 2 menunjukkan empat blok, P, Q, R dan S dengan muatan haba tentu yang berbeza tetapi mempunyai jisim dan suhu awal yang serupa, dipanaskan di atas dapur dengan jumlah tenaga haba yang sama. Muatan haba tentu, c: P = 850, Q = 550, R = 350, S = 150 $\\text{J kg}^{-1}\\ ^\\circ\\text{C}^{-1}$. Blok manakah yang akan mempunyai kenaikan suhu yang paling rendah selepas dipanaskan selama 5 minit?\n\nDiagram 2 shows four blocks, P, Q, R and S with different specific heat capacity but have the same mass and initial temperature, were heated on the stove by the same amount of heat energy. Specific heat capacity, c: P = 850, Q = 550, R = 350, S = 150 $\\text{J kg}^{-1}\\ ^\\circ\\text{C}^{-1}$. Which block will have the lowest temperature increase after being heated for 5 minutes?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Tekanan udara dalam tayar van ialah 250 kPa pada suhu 30 °C. Berapakah tekanan dalam tayar tersebut pada suhu 38 °C? [Anggapkan isipadu udara dalam tayar adalah tetap]\n\nThe air pressure in a van tyre is 250 kPa at a temperature of 30 °C. What is the air pressure in the tyre when the temperature is 38 °C? [Assume that the volume of the air in the tyre is constant]",
+      "choices": [
+        "197.37 kPa",
+        "243.57 kPa",
+        "256.60 kPa",
+        "316.67 kPa"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 3 menunjukkan suatu graf perambatan gelombang. Apakah kuantiti fizik yang ditunjukkan oleh T dan U?\n\nDiagram 3 shows a graph of wave propagation. What physical quantities are shown by T and U?",
+      "choices": [
+        "| T | U |\n| --- | --- |\n| Panjang gelombang<br><br>Wavelength | Tempoh<br><br>Period |",
+        "| T | U |\n| --- | --- |\n| Panjang gelombang<br><br>Wavelength | Frekuensi<br><br>Frequency |",
+        "| T | U |\n| --- | --- |\n| Amplitud<br><br>Amplitude | Tempoh<br><br>Period |",
+        "| T | U |\n| --- | --- |\n| Amplitud<br><br>Amplitude | Panjang gelombang<br><br>Wavelength |"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Sebuah sistem radar memancarkan isyarat ke arah sebuah kapal terbang. Halaju isyarat itu ialah $3.0 \\times 10^{8}$ $\\text{m s}^{-1}$. Selepas $5.0 \\times 10^{-2}$ s, sistem radar itu mengesan isyarat yang dipantulkan. Berapakah jarak kapal terbang itu daripada sistem radar?\n\nA radar system transmits a signal towards an airplane. The velocity of the signal is $3.0 \\times 10^{8}$ $\\text{m s}^{-1}$. After $5.0 \\times 10^{-2}$ s the radar system detects the reflected signal. What is the distance of the airplane from the radar system?",
+      "choices": [
+        "$3.75 \\times 10^{6}$ m",
+        "$7.50 \\times 10^{6}$ m",
+        "$15.00 \\times 10^{6}$ m",
+        "$6.00 \\times 10^{9}$ m"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 4 menunjukkan satu gelombang air yang sedang bergerak dari kawasan dalam ke kawasan cetek. Yang manakah antara berikut akan berlaku apabila gelombang memasuki kawasan cetek? I: Laju gelombang berkurang. II: Frekuensi gelombang berkurang. III: Panjang gelombang berkurang. IV: Arah pergerakan membengkok mendekati garis normal.\n\nDiagram 4 shows water waves moving from deep region to a shallow region. Which of the following will happen when waves entering the shallow region? I: The wave speed decreases. II: The wave frequency decreases. III: The wavelength decreases. IV: The direction of movement bends towards the normal line.",
+      "choices": [
+        "I dan II sahaja\n\nI and II only",
+        "III dan IV sahaja\n\nIII and IV only",
+        "I, III dan IV sahaja\n\nI, III and IV only",
+        "I, II, III dan IV\n\nI, II, III and IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Syamil yang berada di dalam sebuah bilik dengan pintu tertutup boleh mendengar bunyi muzik dari televisyen di ruang tamu. Situasi ini disebabkan oleh\n\nSyamil who is in a room with a closed door can hear the sound of music from the television in the living room. This situation is caused by",
+      "choices": [
+        "Pantulan\n\nReflection",
+        "Pembiasan\n\nRefraction",
+        "Pembelauan\n\nDiffraction",
+        "Interferens\n\nInterference"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Rajah manakah menunjukkan interferens memusnah akan berlaku apabila gelombang-gelombang itu bertemu?\n\nWhich diagram shows destructive interference occur when the waves meet?",
+      "choices": [
+        "Rajah A\n\nDiagram A",
+        "Rajah B\n\nDiagram B",
+        "Rajah C\n\nDiagram C",
+        "Rajah D\n\nDiagram D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/fizik-kelantan-2026/q17-options.webp"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 5 menunjukkan lintasan cahaya dari P ke O. Diberi sudut genting air ialah 48°. Jika θ = 48°, lintasan cahaya manakah yang betul selepas melalui titik O?\n\nDiagram 5 shows the path of light from P to O. Given the critical angle of water is 48°. If θ = 48°, which is the correct path of light after passing through point O?",
+      "choices": [
+        "OR",
+        "OS",
+        "OT",
+        "OU"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 6 menunjukkan perambatan gelombang air dari kawasan dalam ke kawasan cetek. Nyatakan fenomena gelombang yang berlaku.\n\nDiagram 6 shows propagation of water waves from deep region to shallow region. State the wave phenomenon that occurs.",
+      "choices": [
+        "Pantulan\n\nReflection",
+        "Pembiasan\n\nRefraction",
+        "Pembelauan\n\nDiffraction",
+        "Interferens\n\nInterference"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Seorang murid menggunakan kanta cembung sebagai kanta pembesar untuk menghasilkan imej seekor semut yang maya, tegak dan dibesarkan. Dimanakah kedudukan objek, u, yang paling sesuai untuk situasi ini?\n\nA student uses a convex lens as a magnifying glass to produce an image of an ant which is virtual, upright and magnified. Where is the position of the object, u, that is most suitable for this situation?",
+      "choices": [
+        "$u < f$",
+        "$u = f$",
+        "$f < u < 2f$",
+        "$u > 2f$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 7 menunjukkan suatu objek ditarik oleh dua daya serentak, iaitu daya 90 N ke arah timur dan daya 120 N ke arah utara. Hitungkan daya paduan yang bertindak ke atas objek tersebut.\n\nDiagram 7 shows an object is pulled by two simultaneous forces, 90 N towards the east and 120 N towards the north. Calculate the resultant force acting on the object.",
+      "choices": [
+        "100 N",
+        "105 N",
+        "150 N",
+        "210 N"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, yang manakah merupakan definisi bagi leraian daya?\n\nWhich of the following is the definition of force resolution?",
+      "choices": [
+        "Proses menggabungkan dua daya menjadi satu daya paduan\n\nThe process of combining two forces into a single resultant force",
+        "Proses meleraikan satu daya tunggal kepada dua komponen daya\n\nThe process of resolving a single force into two component forces",
+        "Satu daya tunggal yang mewakili jumlah vektor bagi dua atau lebih daya\n\nA single force that represents the vector sum of two or more forces",
+        "Keadaan di mana daya paduan yang bertindak ke atas objek adalah sifar\n\nThe condition in which the resultant force acting on an object is zero"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 8 menunjukkan tiga susunan spring R, S dan T. Semua spring yang digunakan adalah serupa. Perbandingan bagi pemanjangan sistem spring R, S dan T manakah yang betul apabila beban 1 kg digantungkan?\n\nDiagram 8 shows three spring arrangements R, S and T. All springs used are identical. Which comparison of the length of spring system R, S and T is correct when a load of 1 kg is hung?",
+      "choices": [
+        "$R > S > T$",
+        "$T > R > S$",
+        "$R > T > S$",
+        "$T > S > R$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Antara pernyataan berikut, yang manakah adalah benar bagi menerangkan tekanan atmosfera? I: Dipengaruhi oleh berat lapisan udara di atmosfera bumi. II: Tekanan semakin berkurang apabila altitud meningkat. III: Tekanan atmosfera di puncak gunung adalah lebih tinggi berbanding di aras laut. IV: Tekanan atmosfera hanya bertindak dari arah atas ke bawah.\n\nWhich of the following statements is true to explain atmospheric pressure? I: Influenced by the weight of the air layer in the Earth's atmosphere. II: Pressure decreases as altitude increases. III: Atmospheric pressure at the top of a mountain is higher than at sea level. IV: Atmospheric pressure only acts from top to bottom.",
+      "choices": [
+        "I dan II sahaja\n\nI and II only",
+        "III dan IV sahaja\n\nIII and IV only",
+        "I, III dan IV sahaja\n\nI, III and IV only",
+        "I, II, III dan IV\n\nI, II, III and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Tekanan gas yang terhasil di dalam sebuah bekas yang tertutup dapat dijelaskan oleh\n\nThe pressure of a gas produced in a closed container can be explained by",
+      "choices": [
+        "Hukum Gas\n\nGas Law",
+        "Prinsip Bernoulli\n\nBernoulli's Principle",
+        "Teori Kinetik Jirim\n\nKinetic Theory of Molecule",
+        "Hukum Kegravitian Semesta Newton\n\nNewton's Universal Law of Gravitation"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 9 menunjukkan satu sistem hidraulik ringkas yang tertutup dimana daya, F1 dikenakan ke atas omboh kecil menghasilkan tekanan, P1. Tekanan, P1 dipindahkan ke omboh besar menghasilkan tekanan, P2 dan daya, F2. Perbandingan yang manakah adalah betul?\n\nDiagram 9 shows a simple closed hydraulic system where a force, F1 is applied to a small piston producing a pressure, P1. The pressure, P1 is transferred to a large piston producing a pressure, P2 and a force, F2. Which comparison is correct?",
+      "choices": [
+        "$F1 = F2$",
+        "$P1 = P2$",
+        "$F1 > F2$",
+        "$P1 > P2$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 10 menunjukkan bongkah ais terapung di permukaan laut. Antara pernyataan berikut, yang manakah betul?\n\nDiagram 10 shows an iceberg floating on the surface of the sea. Which of the following statements is correct?",
+      "choices": [
+        "Berat bongkah ais = Berat air laut tersesar\n\nWeight of ice block = Weight of seawater displaced",
+        "Isipadu bongkah ais = Isipadu air laut tersesar\n\nVolume of ice block = Volume of seawater displaced",
+        "Ketumpatan bongkah ais = Ketumpatan air laut tersesar\n\nDensity of ice block = Density of seawater displaced"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 11 menunjukkan seorang murid meniup dengan kuat di antara dua nyalaan lilin. Mengapakah nyalaan lilin itu mendekati antara satu sama lain apabila ditiup?\n\nDiagram 11 shows a student blowing strongly between two candle flames. Why do the candle flames come closer to each other when being blown?",
+      "choices": [
+        "Suhu di antara nyalaan lilin menjadi rendah\n\nTemperature between the candle flames becomes low",
+        "Wujud kawasan vakum di antara nyalaan lilin\n\nExist a vacuum area between the candle flames",
+        "Tekanan di antara nyalaan lilin menjadi rendah\n\nPressure between the candle flames becomes low",
+        "Udara panas di bahagian bawah lilin naik ke atas\n\nHot air in the bottom of the candles rises"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 12 menunjukkan suatu litar lengkap. Bacaan voltmeter adalah 4 V. Berapakah nilai arus yang mengalir melalui perintang R?\n\nDiagram 12 shows a complete electrical circuit. The voltmeter reading is 4 V. What is the value of the current flowing through the resistor R?",
+      "choices": [
+        "1.0 A",
+        "3.0 A",
+        "2.0 A",
+        "4.0 A"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 13 menunjukkan graf V melawan I bagi suatu eksperimen elektrik. Graf berkecerunan negatif pada Rajah 13 mewakili\n\nDiagram 13 shows a graph of V against I for an electrical experiment. Negative gradient of the graph in Diagram 13 represents",
+      "choices": [
+        "arus elektrik\n\nelectric current",
+        "beza keupayaan\n\npotential difference",
+        "daya gerak elektrik\n\nelectromotive force",
+        "rintangan dalam\n\ninternal resistance"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 14 menunjukkan suatu gegelung pembawa arus diletakkan dalam medan magnet kekal. Antara rajah berikut yang manakah menunjukkan corak medan lastik yang betul?\n\nDiagram 14 shows a current-carrying coil placed in a permanent magnetic field. Which of the following diagrams shows the correct pattern of a catapult field?",
+      "choices": [
+        "Rajah A\n\nDiagram A",
+        "Rajah B\n\nDiagram B",
+        "Rajah C\n\nDiagram C",
+        "Rajah D\n\nDiagram D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      },
+      "optionFigure": {
+        "src": "/trials/fizik-kelantan-2026/q31-options.webp"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 15 menunjukkan magnet bar bergerak ke arah solenoid. Tindakan manakah akan menambah pesongan jarum galvanometer?\n\nDiagram 15 shows a bar magnet moving towards the solenoid. Which action will increase the deflection of the galvanometer needle?",
+      "choices": [
+        "Menukar kutub magnet\n\nChanging the magnet pole",
+        "Mengurangkan bilangan lilitan solenoid\n\nDecreasing the number of turns of the solenoid",
+        "Mengurangkan bilangan magnet\n\nDecreasing the number of magnets",
+        "Menggerakkan magnet bar lebih laju\n\nMoving the bar magnet faster"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Kadar pancaran termion bertambah apabila\n\nThe rate of the thermionic emission increases when",
+      "choices": [
+        "logam itu disambungkan ke suatu bekalan kuasa bervoltan rendah\n\nthe metal is connected to a low voltage power supply",
+        "muatan haba tentu logam bertambah\n\nthe specific heat capacity of the metal increases",
+        "luas permukaan logam berkurang\n\nthe surface area of the metal decreases",
+        "suhu logam bertambah\n\nthe temperature of the metal increases"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 16 menunjukkan simbol bagi komponen elektronik. Apakah fungsi komponen elektronik yang ditunjukkan dalam Rajah 16?\n\nDiagram 16 shows a symbol of an electronic component. What is the function of the electronic component shown in Diagram 16?",
+      "choices": [
+        "Menyimpan cas elektrik\n\nStore electric charge",
+        "Bertindak sebagai suis automatik\n\nActs as an automatic switch",
+        "Memutuskan litar bila arus berlebihan mengalir\n\nSwitch off the circuit when excess current flow",
+        "Membenarkan arus mengalir dalam satu arah sahaja\n\nAllows the current to flow in one direction only"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 17 menunjukkan sebuah litar lampu automatik. Pasangan manakah yang benar menerangkan situasi dalam Rajah 17?\n\nDiagram 17 shows an automatic lamp circuit. Which pair correctly describes the situation shown in Diagram 17?",
+      "choices": [
+        "| Persekitaran | Rintangan LDR | Lampu |\n| --- | --- | --- |\n| Gelap<br><br>Dark | Rendah<br><br>Low | Tidak menyala<br><br>Does not light up |",
+        "| Persekitaran | Rintangan LDR | Lampu |\n| --- | --- | --- |\n| Gelap<br><br>Dark | Tinggi<br><br>High | Menyala<br><br>Light up |",
+        "| Persekitaran | Rintangan LDR | Lampu |\n| --- | --- | --- |\n| Cerah<br><br>Bright | Tinggi<br><br>High | Tidak menyala<br><br>Does not light up |",
+        "| Persekitaran | Rintangan LDR | Lampu |\n| --- | --- | --- |\n| Cerah<br><br>Bright | Rendah<br><br>Low | Menyala<br><br>Light up |"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 18 menunjukkan siri pereputan radioaktif bagi nukleus Uranium-238 kepada Radium-226. Berapakah bilangan zarah alfa dan zarah beta yang dipancarkan dalam proses ini?\n\nDiagram 18 shows a series of radioactive decays for the nucleus of Uranium-238 to nucleus Radium-226. What is the number of the alpha particles and beta particles emitted during this process?",
+      "choices": [
+        "Zarah alfa 1, zarah beta 1\n\nAlpha 1, beta 1",
+        "Zarah alfa 2, zarah beta 3\n\nAlpha 2, beta 3",
+        "Zarah alfa 3, zarah beta 2\n\nAlpha 3, beta 2",
+        "Zarah alfa 4, zarah beta 1\n\nAlpha 4, beta 1"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 19 menunjukkan proses pereputan Natrium-24. Berapakah jisim Natrium-24 yang belum mereput selepas 45 jam?\n\nDiagram 19 shows a Natrium-24 decay process. What is the mass of undecayed Natrium-24 after 45 hours?",
+      "choices": [
+        "12.0 g",
+        "9.0 g",
+        "6.0 g",
+        "4.5 g"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Dalam sebuah reaktor nuklear, kadar tindak balas berantai dikawal oleh\n\nIn a nuclear reactor, the rate of the chain reaction is controlled by",
+      "choices": [
+        "rod boron\n\nboron rod",
+        "rod uranium\n\nuranium rod",
+        "teras grafit\n\ngraphite core",
+        "dinding konkrit\n\nconcrete wall"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 20 menunjukkan penghasilan fotoelektron daripada kesan fotoelektrik. Antara yang berikut, yang manakah menerangkan fotoelektron?\n\nDiagram 20 shows photoelectron production from photoelectric effects. Which of the following describes the photoelectron?",
+      "choices": [
+        "Pergerakan elektron daripada pantulan cahaya\n\nThe movement of electrons from the reflection of lights",
+        "Pergerakan elektron daripada permukaan logam\n\nThe movement of electrons from the surface of the metal",
+        "Pancaran elektron daripada suatu permukaan logam yang dipanaskan\n\nThe emission of electrons from a heated metal surface",
+        "Pancaran elektron daripada suatu permukaan logam apabila permukaan logam disinari oleh suatu alur cahaya frekuensi tertentu.\n\nThe emission of electrons from a metal surface when the metal surface is illuminated by a beam of light at a certains frequency."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/fizik-kelantan-2026/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rumus di bawah menunjukkan persamaan Teori Fotoelektrik Einstein: $hf = W + \\frac{1}{2}mv^{2}_{\\text{maks}}$. Pernyataan yang manakah benar menerangkan persamaan di atas?\n\nThe formula below shows the equation of Einstein's Photoelectric Theory: hf = W + $\\frac{1}{2}mv^{2}_{\\text{max}}$. Which statement correctly explains the equation above?",
+      "choices": [
+        "$\\frac{1}{2}mv^{2}$ mewakili tenaga kinetik elektron yang terbebas\n\n$\\frac{1}{2}mv^{2}$ represents the kinetic energy of the released electrons",
+        "f = Frekuensi tenaga terhasil daripada pembebasan elektron\n\nf = Frequency of energy is produced from the release of electrons",
+        "hf = jumlah tenaga minimum untuk membebaskan elektron daripada permukaan logam\n\nhf = total minimum of energy to release electrons from the metal surface",
+        "W mewakili tenaga maksimum untuk membebaskan elektron daripada permukaan logam\n\nW represents the maximum energy to release electron from the metal surface"
+      ],
+      "answer": 0
+    }
+  ]
+}

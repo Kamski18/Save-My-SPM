@@ -1,7 +1,675 @@
 // Trial papers are a small, curated set: one JSON file per paper, loaded only
 // when a student opens that paper. The index stays tiny so the catalogue and
 // landing chunks do not carry a full trial.
+
+// Every Matematik set so far is the same paper — one 40-question Paper 1 —
+// differing only in state, so build each from its id slug and place name.
+function matematikTrial(slug, state) {
+  return {
+    id: `matematik-${slug}-2026`,
+    subject: 'Matematik',
+    subjectSlug: 'matematik',
+    code: '1449',
+    year: 2026,
+    state,
+    language: 'bm',
+    source: `2026 ${state} Matematik K1`,
+    blurb: `The full ${state} Mathematics trial, Paper 1: forty bilingual multiple-choice questions, marked at the end like the real paper.`,
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '1449/1',
+        kind: 'mcq',
+        duration: '1 hour 30 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  }
+}
+
+const MATEMATIK_2026 = [
+  ['kedah', 'Kedah'],
+  ['kelantan', 'Kelantan'],
+  ['kl', 'Kuala Lumpur'],
+  ['melaka', 'Melaka'],
+  ['negeri-sembilan', 'Negeri Sembilan'],
+  ['pahang', 'Pahang'],
+]
+
+import { BACKLOG_TRIALS, BACKLOG_LOADERS } from './backlog.js'
+
 export const TRIALS = [
+  ...MATEMATIK_2026.map(([slug, state]) => matematikTrial(slug, state)),
+  {
+    id: 'sains-batu-pahat-2022',
+    subject: 'Sains',
+    subjectSlug: 'sains',
+    code: '1511',
+    year: 2022,
+    state: 'Johor',
+    district: 'Batu Pahat',
+    language: 'bm',
+    source: '2022 Johor Batu Pahat Sains K1',
+    blurb:
+      'The full Batu Pahat Science trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams and picture options, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '1511/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-kedah-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Kedah',
+    language: 'bm',
+    source: '2026 Kedah Fizik K1',
+    blurb:
+      'The full Kedah Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-kelantan-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Kelantan',
+    language: 'bm',
+    source: '2026 Kelantan Fizik K1',
+    blurb:
+      'The full Kelantan Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-kuala-lumpur-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Kuala Lumpur',
+    language: 'bm',
+    source: '2026 Kuala Lumpur Fizik K1',
+    blurb:
+      'The full Kuala Lumpur Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-melaka-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Melaka',
+    language: 'bm',
+    source: '2026 Melaka Fizik K1',
+    blurb:
+      'The full Melaka Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-negeri-sembilan-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Negeri Sembilan',
+    language: 'bm',
+    source: '2026 Negeri Sembilan Fizik K1',
+    blurb:
+      'The full Negeri Sembilan Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-pahang-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Pahang',
+    language: 'bm',
+    source: '2026 Pahang Fizik K1',
+    blurb:
+      'The full Pahang Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-perak-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Perak',
+    language: 'bm',
+    source: '2026 Perak Fizik K1',
+    blurb:
+      'The full Perak Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-perlis-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Perlis',
+    language: 'bm',
+    source: '2026 Perlis Fizik K1',
+    blurb:
+      'The full Perlis Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-sarawak-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Sarawak',
+    language: 'bm',
+    source: '2026 Sarawak Fizik K1',
+    blurb:
+      'The full Sarawak Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-selangor-set-1-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Selangor',
+    language: 'bm',
+    source: '2026 Selangor Fizik K1 (Set 1)',
+    blurb:
+      'The full Selangor Set 1 Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'fizik-terengganu-mpp3-2026',
+    subject: 'Fizik',
+    subjectSlug: 'physics',
+    code: '4531',
+    year: 2026,
+    state: 'Terengganu',
+    language: 'bm',
+    source: '2026 Terengganu Fizik K1 (MPP3)',
+    blurb:
+      'The full Terengganu MPP3 Physics trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4531/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-johor-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Johor',
+    language: 'bm',
+    source: '2026 Johor Biologi K1',
+    blurb:
+      'The full Johor Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-kedah-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Kedah',
+    language: 'bm',
+    source: '2026 Kedah Biologi K1',
+    blurb:
+      'The full Kedah Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-kelantan-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Kelantan',
+    language: 'bm',
+    source: '2026 Kelantan Biologi K1',
+    blurb:
+      'The full Kelantan Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-kuala-lumpur-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Kuala Lumpur',
+    language: 'bm',
+    source: '2026 Kuala Lumpur Biologi K1',
+    blurb:
+      'The full Kuala Lumpur Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-melaka-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Melaka',
+    language: 'bm',
+    source: '2026 Melaka Biologi K1',
+    blurb:
+      'The full Melaka Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-negeri-sembilan-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Negeri Sembilan',
+    language: 'bm',
+    source: '2026 Negeri Sembilan Biologi K1',
+    blurb:
+      'The full Negeri Sembilan Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-pahang-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Pahang',
+    language: 'bm',
+    source: '2026 Pahang Biologi K1',
+    blurb:
+      'The full Pahang Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-perak-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Perak',
+    language: 'bm',
+    source: '2026 Perak Biologi K1',
+    blurb:
+      'The full Perak Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-perlis-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Perlis',
+    language: 'bm',
+    source: '2026 Perlis Biologi K1',
+    blurb:
+      'The full Perlis Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-sbp-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    place: 'SBP',
+    language: 'bm',
+    source: '2026 SBP Biologi K1',
+    blurb:
+      'The full SBP Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-selangor-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Selangor',
+    language: 'bm',
+    source: '2026 Selangor Biologi K1',
+    blurb:
+      'The full Selangor Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'biologi-terengganu-2026',
+    subject: 'Biologi',
+    subjectSlug: 'biology',
+    code: '4551',
+    year: 2026,
+    state: 'Terengganu',
+    language: 'bm',
+    source: '2026 Terengganu Biologi K1',
+    blurb:
+      'The full Terengganu Biology trial, Paper 1: forty bilingual multiple-choice questions with the paper’s own diagrams, marked at the end.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '4551/1',
+        kind: 'mcq',
+        duration: '1 hour 15 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 multiple-choice questions',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
+  {
+    id: 'bahasa-inggeris-johor-2026',
+    subject: 'Bahasa Inggeris',
+    subjectSlug: 'bahasa-inggeris',
+    code: '1119',
+    year: 2026,
+    state: 'Johor',
+    language: 'en',
+    source: '2026 Johor Bahasa Inggeris K1',
+    blurb:
+      'The full Johor English trial, Paper 1: five parts of reading and writing, with every passage kept as it was printed.',
+    papers: [
+      {
+        id: 'paper-1',
+        name: 'Paper 1',
+        code: '1119/1',
+        kind: 'mcq',
+        duration: '1 hour 30 minutes',
+        marks: 40,
+        count: 40,
+        description: '40 questions across five parts',
+        note: 'Answer all questions. Answers are marked at the end, like the real paper.',
+      },
+    ],
+  },
   {
     id: 'sejarah-batu-pahat-2026',
     subject: 'Sejarah',
@@ -33,7 +701,7 @@ export const TRIALS = [
         kind: 'cloze',
         duration: '2 hours 30 minutes',
         marks: 100,
-        count: 15,
+        count: 27,
         description: 'Structured questions and essays, rebuilt from the scheme',
         note: 'Bahagian A is compulsory. In Bahagian B, answer any three of the five questions.',
       },
@@ -799,10 +1467,38 @@ export const TRIALS = [
       },
     ],
   },
+  {
+    id: 'sejarah-sarawak-serian-2024',
+    subject: 'Sejarah',
+    subjectSlug: 'sejarah',
+    code: '1249',
+    year: 2024,
+    state: 'Sarawak',
+    district: 'Serian',
+    language: 'bm',
+    source: '2024 Sarawak Serian Sejarah K1 & K2',
+    blurb:
+      'The Serian trial Paper 2: nine structured questions, with every part and marking point kept from the official scheme.',
+    papers: [
+      {
+        id: 'paper-2',
+        name: 'Paper 2',
+        code: '1249/2',
+        kind: 'cloze',
+        duration: '2 hours 30 minutes',
+        marks: 100,
+        count: 27,
+        description: 'Structured questions and essays, rebuilt from the scheme',
+        note: 'Bahagian A is compulsory. In Bahagian B, answer any three of the five questions.',
+      },
+    ],
+  },
+  ...BACKLOG_TRIALS,
 ]
 
-// Archive order: subject, then newest year, then source place. `place` can name
-// a group like MRSM or SBP; otherwise the district, then the state, is used.
+// The name a trial is known by. `place` can name a group like MRSM or SBP;
+// otherwise the district, then the state, is used. State-wide sets carry no
+// district, so their state doubles as the place.
 export function trialPlace(trial) {
   return trial.place || trial.district || trial.state || 'Other'
 }
@@ -813,6 +1509,8 @@ export function trialEyebrow(trial) {
   return [...new Set([trial.state, trialPlace(trial), trial.year].filter(Boolean))].join(' · ')
 }
 
+// Archive order: subject, then newest year, then place. Sets sharing a place
+// (Sabah Set 1 and Set 2) stay in TRIALS order, since Array.sort is stable.
 export function groupTrials(trials = TRIALS) {
   const subjects = new Map()
 
@@ -850,7 +1548,51 @@ export function getTrialPaper(trialId, paperId) {
   return trial?.papers.find((paper) => paper.id === paperId) || null
 }
 
+// The paper shown after this one: the next paper in the same trial, then the
+// first paper of the next trial in the same subject. Null when there is none.
+export function nextPaperAfter(trialId, paperId) {
+  const trial = getTrial(trialId)
+  const paper = getTrialPaper(trialId, paperId)
+  if (!trial || !paper) return null
+
+  const paperIndex = trial.papers.findIndex((item) => item.id === paperId)
+  const nextPaper = trial.papers[paperIndex + 1]
+  if (nextPaper) return { trial, paper: nextPaper }
+
+  const sameSubject = TRIALS.filter((item) => item.subject === trial.subject)
+  const trialIndex = sameSubject.indexOf(trial)
+  for (let index = trialIndex + 1; index < sameSubject.length; index += 1) {
+    const nextTrial = sameSubject[index]
+    if (nextTrial.papers.length > 0) return { trial: nextTrial, paper: nextTrial.papers[0] }
+  }
+  return null
+}
+
 const LOADERS = {
+  'sains-batu-pahat-2022': {
+    'paper-1': () => import('./sains-batu-pahat-2022.paper1.json'),
+  },
+  'matematik-kedah-2026': {
+    'paper-1': () => import('./matematik-kedah-2026.paper1.json'),
+  },
+  'matematik-kelantan-2026': {
+    'paper-1': () => import('./matematik-kelantan-2026.paper1.json'),
+  },
+  'matematik-kl-2026': {
+    'paper-1': () => import('./matematik-kl-2026.paper1.json'),
+  },
+  'matematik-melaka-2026': {
+    'paper-1': () => import('./matematik-melaka-2026.paper1.json'),
+  },
+  'matematik-negeri-sembilan-2026': {
+    'paper-1': () => import('./matematik-negeri-sembilan-2026.paper1.json'),
+  },
+  'matematik-pahang-2026': {
+    'paper-1': () => import('./matematik-pahang-2026.paper1.json'),
+  },
+  'bahasa-inggeris-johor-2026': {
+    'paper-1': () => import('./bahasa-inggeris-johor-2026.paper1.json'),
+  },
   'sejarah-batu-pahat-2026': {
     'paper-1': () => import('./sejarah-batu-pahat-2026.paper1.json'),
     'paper-2': () => import('./sejarah-batu-pahat-2026.paper2.json'),
@@ -870,6 +1612,75 @@ const LOADERS = {
   'sejarah-pasir-gudang-2026': {
     'paper-1': () => import('./sejarah-pasir-gudang-2026.paper1.json'),
     'paper-2': () => import('./sejarah-pasir-gudang-2026.paper2.json'),
+  },
+  'fizik-kedah-2026': {
+    'paper-1': () => import('./fizik-kedah-2026.paper1.json'),
+  },
+  'fizik-kelantan-2026': {
+    'paper-1': () => import('./fizik-kelantan-2026.paper1.json'),
+  },
+  'fizik-kuala-lumpur-2026': {
+    'paper-1': () => import('./fizik-kuala-lumpur-2026.paper1.json'),
+  },
+  'fizik-melaka-2026': {
+    'paper-1': () => import('./fizik-melaka-2026.paper1.json'),
+  },
+  'fizik-negeri-sembilan-2026': {
+    'paper-1': () => import('./fizik-negeri-sembilan-2026.paper1.json'),
+  },
+  'fizik-pahang-2026': {
+    'paper-1': () => import('./fizik-pahang-2026.paper1.json'),
+  },
+  'fizik-perak-2026': {
+    'paper-1': () => import('./fizik-perak-2026.paper1.json'),
+  },
+  'fizik-perlis-2026': {
+    'paper-1': () => import('./fizik-perlis-2026.paper1.json'),
+  },
+  'fizik-sarawak-2026': {
+    'paper-1': () => import('./fizik-sarawak-2026.paper1.json'),
+  },
+  'fizik-selangor-set-1-2026': {
+    'paper-1': () => import('./fizik-selangor-set-1-2026.paper1.json'),
+  },
+  'fizik-terengganu-mpp3-2026': {
+    'paper-1': () => import('./fizik-terengganu-mpp3-2026.paper1.json'),
+  },
+  'biologi-johor-2026': {
+    'paper-1': () => import('./biologi-johor-2026.paper1.json'),
+  },
+  'biologi-kedah-2026': {
+    'paper-1': () => import('./biologi-kedah-2026.paper1.json'),
+  },
+  'biologi-kelantan-2026': {
+    'paper-1': () => import('./biologi-kelantan-2026.paper1.json'),
+  },
+  'biologi-kuala-lumpur-2026': {
+    'paper-1': () => import('./biologi-kuala-lumpur-2026.paper1.json'),
+  },
+  'biologi-melaka-2026': {
+    'paper-1': () => import('./biologi-melaka-2026.paper1.json'),
+  },
+  'biologi-negeri-sembilan-2026': {
+    'paper-1': () => import('./biologi-negeri-sembilan-2026.paper1.json'),
+  },
+  'biologi-pahang-2026': {
+    'paper-1': () => import('./biologi-pahang-2026.paper1.json'),
+  },
+  'biologi-perak-2026': {
+    'paper-1': () => import('./biologi-perak-2026.paper1.json'),
+  },
+  'biologi-perlis-2026': {
+    'paper-1': () => import('./biologi-perlis-2026.paper1.json'),
+  },
+  'biologi-sbp-2026': {
+    'paper-1': () => import('./biologi-sbp-2026.paper1.json'),
+  },
+  'biologi-selangor-2026': {
+    'paper-1': () => import('./biologi-selangor-2026.paper1.json'),
+  },
+  'biologi-terengganu-2026': {
+    'paper-1': () => import('./biologi-terengganu-2026.paper1.json'),
   },
   'sejarah-kedah-2026': {
     'paper-1': () => import('./sejarah-kedah-2026.paper1.json'),
@@ -939,6 +1750,10 @@ const LOADERS = {
     'paper-1': () => import('./sejarah-terengganu-2026-mpp3.paper1.json'),
     'paper-2': () => import('./sejarah-terengganu-2026-mpp3.paper2.json'),
   },
+  'sejarah-sarawak-serian-2024': {
+    'paper-2': () => import('./sejarah-sarawak-serian-2024.paper2.json'),
+  },
+  ...BACKLOG_LOADERS,
 }
 
 export function loadTrialPaper(trialId, paperId) {

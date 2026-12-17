@@ -1,0 +1,446 @@
+{
+  "id": "matematik-negeri-sembilan-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Diberi dua persamaan garis lurus iaitu $y - 2x = 3$ dan $y = 7 + (k - 2)x$. Jika kedua-dua garis ini adalah selari, apakah nilai $k$ yang mungkin.\n\nGiven two equations of a straight line namely $y - 2x = 3$ and $y = 7 + (k - 2)x$. If these two lines are parallel, what is the possible value of $k$.",
+      "choices": [
+        "$4$",
+        "$0$",
+        "$2$",
+        "$-4$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Dalam suatu pertandingan, peluang Ah Chong menang ialah $\\frac{1}{4}$ dan peluang Badri menang ialah $\\frac{3}{8}$. Jika hanya seorang pemenang dipilih dan kedua-duanya tidak boleh menang serentak, apakah kebarangkalian tiada seorang pun daripada mereka menang?\n\nIn a competition, the chance of Ah Chong winning is $\\frac{1}{4}$ and the chance of Badri winning is $\\frac{3}{8}$. If only one winner is chosen and both cannot win at the same time, what is the probability that neither of them wins?",
+      "choices": [
+        "$\\frac{1}{8}$",
+        "$\\frac{1}{4}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{3}{8}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Diberi bahawa $y \\propto \\frac{x^{q}}{z^{p}}$ dan $y$ berubah secara langsung dengan punca kuasa tiga $x$ dan secara songsang dengan punca kuasa dua dengan $z$. Hitung nilai $p - q$.\n\nIt is given that $y \\propto \\frac{x^{q}}{z^{p}}$ and $y$ varies directly as cube root of $x$ and inversely as square root of $z$. Calculate the value of $p - q$.",
+      "choices": [
+        "$\\frac{5}{6}$",
+        "$1$",
+        "$-1$",
+        "$\\frac{1}{6}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Rahim memiliki sebuah pangsapuri servis di Seremban dan sewanya dianggarkan RM900 sebulan. Setiap tahun beliau membayar cukai pintu sebanyak RM432. Hitung kadar cukai pintu bagi pangsapuri servis itu.\n\nRahim owns a serviced apartment in Seremban and the rent is estimated at RM900 per month. Every year he pays the property assessment tax of RM432. Calculate the property assessment tax rate of service apartment.",
+      "choices": [
+        "$4.0\\%$",
+        "$4.8\\%$",
+        "$8.3\\%$",
+        "$9.0\\%$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Diberi $\\frac{1}{y^{x}} = 4^{-3}$, cari nilai $y - x$.\n\nGiven $\\frac{1}{y^{x}} = 4^{-3}$, find the value of $y - x$.",
+      "choices": [
+        "$-7$",
+        "$-1$",
+        "$1$",
+        "$7$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Amin mempunyai polisi perubatan dengan deduktibel RM2 200 dan peratusan ko-insurans 70/30 dalam polisinya. Hitung bayaran kos yang ditanggung oleh Amin jika rawatan perubatannya ialah RM18 000?\n\nAmin has a medical policy with a deductible of RM2 200 and a co-insurance percentage of 70/30 in his policy. Calculate the cost borne by Amin if his medical treatment is RM18 000?",
+      "choices": [
+        "RM4 740",
+        "RM6 940",
+        "RM7 600",
+        "RM8 860"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Antara pernyataan berikut, yang manakah tidak benar?\n\nWhich of the following statements is not true?",
+      "choices": [
+        "$Q \\subset P \\cup Q$",
+        "$\\{\\} \\subset P \\cup Q$",
+        "$(P \\cup Q) \\subset (P \\cup Q)$",
+        "$Q' \\subset P \\cup Q$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Antara pasangan matriks berikut, yang manakah boleh didarabkan?\n\nWhich of the following pairs of matrices can be multiplied?",
+      "choices": [
+        "$\\begin{bmatrix} 5 & -1 \\end{bmatrix} \\begin{bmatrix} 3 \\\\ 4 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 9 \\\\ 3 \\end{bmatrix} \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\\\ -1 & -2 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 2 & 3 \\end{bmatrix} \\begin{bmatrix} 2 \\\\ 1 \\\\ 4 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 2 & 6 \\end{bmatrix} \\begin{bmatrix} 5 & 1 \\end{bmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 1 menunjukkan graf laju-masa gerakan suatu zarah untuk tempoh 25 saat: laju menyusut secara seragam dari $80\\text{ m s}^{-1}$ pada $t = 0\\text{ s}$ ke $20\\text{ m s}^{-1}$ pada $t = w\\text{ s}$, kemudian kekal seragam pada $20\\text{ m s}^{-1}$ sehingga $t = 25\\text{ s}$.\n\nDiagram 1 shows the speed-time graph of the motion of a particle for a period of 25 seconds: speed decreases uniformly from $80\\text{ m s}^{-1}$ at $t = 0\\text{ s}$ to $20\\text{ m s}^{-1}$ at $t = w\\text{ s}$, then remains constant at $20\\text{ m s}^{-1}$ until $t = 25\\text{ s}$.\n\nPecutan zarah itu dalam $w$ saat yang pertama ialah $-4\\text{ m s}^{-2}$. Hitung nilai $w$.\nThe acceleration of the particle in the first $w$ seconds is $-4\\text{ m s}^{-2}$. Calculate the value of $w$.",
+      "choices": [
+        "$20$",
+        "$15$",
+        "$10$",
+        "$5$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Faktorkan $112 - 63p^{2}$ dengan lengkapnya.\n\nFactorise $112 - 63p^{2}$ completely.",
+      "choices": [
+        "$-7(4 - 3p)(4 - 3p)$",
+        "$-7(4 + 3p)(4 - 3p)$",
+        "$7(4 - 3p)(4 + 3p)$",
+        "$7(4 - 3p)(4 - 3p)$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Permudahkan / Simplify\n\n$$\\frac{a^{2} - b^{2}}{3c + 3d} \\times \\frac{15c + 15d}{a - b}$$",
+      "choices": [
+        "$5(a - b)$",
+        "$\\frac{5(a + b)}{a - b}$",
+        "$5(a + b)$",
+        "$5(a - b)^{2}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Dalam Rajah 2, $RST$ dan $TQ$ ialah tangen kepada bulatan $PQS$ dengan pusat $O$ pada titik $S$ dan titik $Q$. Diberi $\\angle QPS = 50^{\\circ}$, $\\angle OQT = 110^{\\circ}$ (sudut refleks/pelengkap bagi tangen, di mana $OQT$ membentuk sisi empat $OQTS$ dengan $\\angle QTS = x^{\\circ}$ dan $\\angle OST = y^{\\circ}$).\n\nIn Diagram 2, $RST$ and $TQ$ are a tangent to the circle $PQS$ with centre $O$ at point $S$ and point $Q$. Given $\\angle QPS = 50^{\\circ}$, $\\angle QTS = x^{\\circ}$, and $\\angle OST = y^{\\circ}$.\n\nCari nilai $y - x$.\nFind the value of $y - x$.",
+      "choices": [
+        "$10$",
+        "$30$",
+        "$60$",
+        "$70$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Sebuah model kubus dibina daripada kad manila. Isi padu kubus itu ialah $\\frac{1}{8}(4x - 2)^{3}\\text{ cm}^{3}$. Cari jumlah luas permukaan kubus tersebut dalam sebutan $x$.\n\nA cube model is made using manila card. The volume of the cube is $\\frac{1}{8}(4x - 2)^{3}\\text{ cm}^{3}$. Find the total surface area of the cube in terms of $x$.",
+      "choices": [
+        "$6(2x - 1)^{2}$",
+        "$6(4x - 2)^{2}$",
+        "$3(4x - 2)^{2}$",
+        "$3(2x - 1)^{2}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Jumlah wang Borhan dan Devi ialah RM70. Wang Borhan ialah RM10 lebih daripada wang Devi. Selepas Borhan memberi RM5 kepada Devi, wang mereka menjadi sama banyak. Cari wang Borhan pada asalnya.\n\nThe total money of Borhan and Devi is RM70. Borhan has RM10 more than Devi. After Borhan gives RM5 to Devi, they have the same amount of money. Find Borhan's original amount of money.",
+      "choices": [
+        "RM30",
+        "RM35",
+        "RM40",
+        "RM45"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Set data berikut disusun mengikut tertib menaik. Min bagi data tersebut ialah 8 dan median ialah $x$.\n\n$$4, 6, x, x + 2, 12$$\n\nCari nilai $x$.\n\nThe following data are arranged in ascending order. The mean of the data is 8 and the median is $x$. Find the value of $x$.",
+      "choices": [
+        "$7$",
+        "$8$",
+        "$9$",
+        "$10$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Pada Rajah 3, $BCDE$ ialah satu segiempat tepat dan $ABF$ ialah satu segitiga bersudut tegak di $B$, dengan $F$ terletak pada $BE$. $AFD$ dan $ABC$ ialah garis lurus, $AB = 6\\text{ cm}$ dan $ED = 20\\text{ cm}$. Diberi bahawa $\\cos x = \\frac{1}{3}$ (di mana $x = \\angle BAF$), cari panjang, dalam cm, bagi $AD$.\n\nIn Diagram 3, $BCDE$ is a rectangle and $ABF$ is a right-angled triangle at $B$, with $F$ lying on $BE$. $AFD$ and $ABC$ are straight lines, $AB = 6\\text{ cm}$ and $ED = 20\\text{ cm}$. Given that $\\cos x = \\frac{1}{3}$ (where $x = \\angle BAF$), find the length, in cm, of $AD$.",
+      "choices": [
+        "$78$",
+        "$80$",
+        "$82$",
+        "$84$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Tiga kumpulan murid mengambil ujian Matematik. Markah yang diperoleh adalah seperti Jadual 1.\nThree groups of students sit for a Mathematics test. The scores obtained are as Table 1.\n\n| Kumpulan / Group | Markah / Score |\n| --- | --- |\n| P | $6, 8, 10, 12$ |\n| Q | $7, 8, 10, 11$ |\n| R | $5, 8, 11, 14$ |\n\nKumpulan manakah yang mempunyai prestasi paling konsisten?\nWhich group shows the most consistent performance?",
+      "choices": [
+        "Kumpulan P / Group P",
+        "Kumpulan Q / Group Q",
+        "Kumpulan R / Group R",
+        "Semua sama / All are the same"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Semua nombor berikut mempunyai tiga angka bererti kecuali\n\nAll the following numbers have three significant figures except",
+      "choices": [
+        "$0.06250$",
+        "$0.0633$",
+        "$6.10$",
+        "$58.0$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 4 menunjukkan sebuah bulatan dengan sisi empat kitaran $QSTU$. $PQR$ ialah tangen kepada bulatan pada titik $Q$, dengan $\\angle PQU = 78^{\\circ}$, $\\angle UQT = 2x$, dan $\\angle QST = 120^{\\circ}$.\n\nDiagram 4 shows a circle with cyclic quadrilateral $QSTU$. $PQR$ is a tangent to the circle at point $Q$, with $\\angle PQU = 78^{\\circ}$, $\\angle UQT = 2x$, and $\\angle QST = 120^{\\circ}$.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$45$",
+        "$30$",
+        "$21$",
+        "$18$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Andrian menyimpan wang sejumlah RM30 000 di Bank Maju. Pihak bank membayar faedah tahunan sebanyak $x\\%$ setahun dan dikompaunkan setiap 4 bulan sekali. Pada akhir tahun ketiga, jumlah faedah yang diperoleh adalah berjumlah RM5 328.96. Hitung nilai $x$.\n\nAndrian deposited RM30 000 in Bank Maju. The bank pays annual interest of $x\\%$ per year, compounded every 4 months. At the end of the third year, the total interest earned was RM5 328.96. Calculate the value of $x$.",
+      "choices": [
+        "$4.0$",
+        "$4.5$",
+        "$5.0$",
+        "$5.5$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Ungkapkan $1 \\times 7^{5} + 4 \\times 7^{3} + 3 \\times 7^{2} + 5 \\times 7$ sebagai suatu nombor asas tujuh.\n\nExpress $1 \\times 7^{5} + 4 \\times 7^{3} + 3 \\times 7^{2} + 5 \\times 7$ as a base seven number.",
+      "choices": [
+        "$14350_{7}$",
+        "$143500_{7}$",
+        "$104350_{7}$",
+        "$104035_{7}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Cari punca-punca bagi persamaan kuadratik $2x^{2} + 3x = \\frac{5}{3}\\left(9 + \\frac{12}{5}x\\right)$.\n\nFind the roots of the quadratic equation $2x^{2} + 3x = \\frac{5}{3}\\left(9 + \\frac{12}{5}x\\right)$.",
+      "choices": [
+        "$x = -3$, $x = \\frac{5}{2}$",
+        "$x = 5$, $x = -\\frac{3}{2}$",
+        "$x = -5$, $x = \\frac{3}{2}$",
+        "$x = 3$, $x = -\\frac{5}{2}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Diberi bahawa $(64x^{p})^{\\frac{1}{3}} \\div \\frac{4}{xy^{2}} = x^{3}y^{2}$, cari nilai $p$.\n\nGiven that $(64x^{p})^{\\frac{1}{3}} \\div \\frac{4}{xy^{2}} = x^{3}y^{2}$, find the value of $p$.",
+      "choices": [
+        "$6$",
+        "$7$",
+        "$8$",
+        "$9$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Sherly telah membeli insurans kebakaran untuk rumahnya. Syarikat insurans telah menetapkan bahawa nilai boleh insurans rumah tersebut ialah RM350 000. Polisi insurans yang dibeli itu mempunyai peruntukan ko-insurans untuk menginsuranskan 80% daripada nilai boleh insurans hartanya dan deduktibel sebanyak RM4 000. Rumah Sherly telah mengalami kebakaran dan jumlah kerugiannya adalah sebanyak RM35 000. Hitung jumlah insurans yang telah dibeli oleh Sherly jika dia menerima pampasan sebanyak RM22 875.\n\nSherly has purchased fire insurance for her house. The insurance company has determined that the insurable value of the house is RM350 000. The insurance policy purchased has a co-insurance provision to insure 80% of the insurable value of her property and a deductible of RM4 000. Sherly's house was damaged by fire and the total loss was RM35 000. Calculate the amount of insurance purchased by Sherly if she received compensation of RM22 875.",
+      "choices": [
+        "RM183 000",
+        "RM215 000",
+        "RM268 750",
+        "RM276 000"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Selesaikan / Solve\n\n$$\\frac{746.5 \\times 10^{-3}}{10^{-7}} =$$",
+      "choices": [
+        "$7.465 \\times 10^{7}$",
+        "$7.465 \\times 10^{6}$",
+        "$7.465 \\times 10^{-6}$",
+        "$7.465 \\times 10^{-7}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Dalam Rajah 5, $MNPQRSTUV$ ialah sebuah poligon sekata 9 sisi (nonagon sekata). $PNW$ dan $RMW$ ialah garis lurus yang bertemu di $W$ dengan $\\angle MWN = x^{\\circ}$.\n\nIn Diagram 5, $MNPQRSTUV$ is a regular 9-sided polygon (regular nonagon). $PNW$ and $RMW$ are straight lines meeting at $W$ with $\\angle MWN = x^{\\circ}$.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$5$",
+        "$10$",
+        "$15$",
+        "$20$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Jadual 2 menunjukkan skor yang diperoleh Kelvin dalam suatu permainan.\nTable 2 shows the score obtained by Kelvin in a game.\n\n| Skor / Score | 0 | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Kekerapan / Frequency | 3 | 7 | 8 | 7 | 3 | 3 |\n\nCari skor median.\nFind the median score.",
+      "choices": [
+        "$3$",
+        "$2$",
+        "$1$",
+        "$0$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Cari penyelesaian bagi $-3x \\le 2(x + 10)$.\n\nFind solution for $-3x \\le 2(x + 10)$.",
+      "choices": [
+        "$x \\le -2$",
+        "$x \\ge -2$",
+        "$x \\le -4$",
+        "$x \\ge -4$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 6 menunjukkan sebuah bulatan unit dengan pusat $O$, titik $P(-0.707, 0.707)$ pada sukuan II dan titik $Q(0.5, -0.866)$ pada sukuan IV.\n\nDiagram 6 shows a unit circle with centre $O$, point $P(-0.707, 0.707)$ in quadrant II and point $Q(0.5, -0.866)$ in quadrant IV.\n\nCari nilai sudut bagi sektor minor $POQ$.\nFind the value of the angle of the minor sector $POQ$.",
+      "choices": [
+        "$150^{\\circ}$",
+        "$165^{\\circ}$",
+        "$180^{\\circ}$",
+        "$190^{\\circ}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 7 menunjukkan graf fungsi $y = 2.2 \\text{ kos } x + c$ bagi $0^{\\circ} \\le x \\le 360^{\\circ}$, dengan nilai maksimum $y = 6.8$ dan nilai minimum $y = 2.4$.\n\nDiagram 7 shows a graph of function $y = 2.2 \\cos x + c$ for $0^{\\circ} \\le x \\le 360^{\\circ}$, with maximum value $y = 6.8$ and minimum value $y = 2.4$.\n\nTentukan nilai $c$.\nDetermine the value of $c$.",
+      "choices": [
+        "$3.4$",
+        "$4.4$",
+        "$4.6$",
+        "$5.6$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Satu pokok mempunyai 8 bucu dan $n$ tepi. Nyatakan nilai $n$.\n\nA tree has 8 vertices and $n$ edges. State the value of $n$.",
+      "choices": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$7$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Pada bulan Julai 2026, Adham menerima jumlah pendapatan sebanyak RM5 500. Perbelanjaan tetap dan perbelanjaan tidak tetap bulanan masing-masing ialah RM3 780 dan $\\text{RM}y$. Pada hujung bulan, Adham mempunyai aliran tunai negatif sebanyak RM690. Hitung nilai $y$.\n\nIn July 2026, Adham received a total income of RM5 500. The fixed expenses and variable expenses are RM3 780 and $\\text{RM}y$ respectively. At the end of the month, Adham had a negative cash flow of RM690. Calculate the value of $y$.",
+      "choices": [
+        "RM1 030",
+        "RM2 410",
+        "RM4 810",
+        "RM6 190"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Dalam Rajah 8, $PQ$ adalah garis lurus $y = x$ pada satah Cartes. Diberi titik $R(-2, 4)$ serta empat titik pilihan: $A(4, 1)$, $B(1, -2)$, $C(4, -2)$, dan $D(2, 0)$.\n\nIn Diagram 8, $PQ$ is the straight line $y = x$ on a Cartesian plane. Given point $R(-2, 4)$ and four option points: $A(4, 1)$, $B(1, -2)$, $C(4, -2)$, and $D(2, 0)$.\n\nAntara titik-titik A, B, C dan D, yang manakah imej bagi titik $R$ di bawah pantulan di garis $PQ$?\nWhich of the points A, B, C and D is the image of point $R$ under a reflection in the line $PQ$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Antara yang berikut, yang manakah mewakili graf $y = \\cos 4x^{\\circ}$ untuk $0^{\\circ} \\le x \\le 360^{\\circ}$?\n\nWhich of the following represents the graph of $y = \\cos 4x^{\\circ}$ for $0^{\\circ} \\le x \\le 360^{\\circ}$?",
+      "choices": [
+        "Graf sinus bermula pada $(0, 0)$ dengan amplitud $4$ ($-4 \\le y \\le 4$) dan 1 kitaran lengkap dalam $360^{\\circ}$ / Sine graph starting at $(0, 0)$ with amplitude $4$ ($-4 \\le y \\le 4$) and 1 complete cycle in $360^{\\circ}$",
+        "Graf sinus bermula pada $(0, 0)$ dengan amplitud $1$ ($-1 \\le y \\le 1$) dan 4 kitaran lengkap dalam $360^{\\circ}$ / Sine graph starting at $(0, 0)$ with amplitude $1$ ($-1 \\le y \\le 1$) and 4 complete cycles in $360^{\\circ}$",
+        "Graf kosinus bermula pada $(0, 1)$ dengan amplitud $1$ ($-1 \\le y \\le 1$) dan 4 kitaran lengkap dalam $360^{\\circ}$ / Cosine graph starting at $(0, 1)$ with amplitude $1$ ($-1 \\le y \\le 1$) and 4 complete cycles in $360^{\\circ}$",
+        "Graf kosinus bermula pada $(0, 4)$ dengan amplitud $4$ ($-4 \\le y \\le 4$) dan 1 kitaran lengkap dalam $360^{\\circ}$ / Cosine graph starting at $(0, 4)$ with amplitude $4$ ($-4 \\le y \\le 4$) and 1 complete cycle in $360^{\\circ}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "- **Premis 1 / Premise 1:** ...\n- **Premis 2 / Premise 2:** $(x + 4)(x + 10) = 0$\n- **Kesimpulan / Conclusion:** $x = -4$ atau $x = -10$ / $x = -4$ or $x = -10$\n\nBerdasarkan maklumat di atas, lengkapkan Premis 1.\nBased on the information above, complete Premise 1.",
+      "choices": [
+        "Jika $(x + 4)(x + 10) = 0$, maka $x = -4$ atau $x = -10$ / If $(x + 4)(x + 10) = 0$, then $x = -4$ or $x = -10$",
+        "Jika $(x + 4) = 0$, maka $x = -4$ / If $(x + 4) = 0$, then $x = -4$",
+        "Jika $(x + 4) = 0$, maka $(x + 10) = 0$ / If $(x + 4) = 0$, then $(x + 10) = 0$",
+        "Jika $(x + 10) = 0$, maka $(x + 4) = 0$ / If $(x + 10) = 0$, then $(x + 4) = 0$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Jadual 3 menunjukkan beberapa nilai bagi pembolehubah $C$ dan $D$.\nTable 3 shows some values of the variables $C$ and $D$.\n\n| $C$ | 52 | 86 |\n| --- | --- | --- |\n| $D$ | 26 | $n$ |\n\nDiberi bahawa $C$ berubah secara langsung dengan $D$. Cari nilai $n$.\nIt is given that $C$ varies directly as $D$. Find the value of $n$.",
+      "choices": [
+        "$86$",
+        "$60$",
+        "$43$",
+        "$15$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 9 menunjukkan sebuah gambar rajah Venn dengan set semesta $\\xi = \\{\\text{Pelajar-pelajar dalam kelas 5A}\\}$, set $M = \\{\\text{Pelajar-pelajar yang lulus dalam ujian Matematik}\\}$, dan set $N = \\{\\text{Pelajar-pelajar yang lulus dalam ujian Sains}\\}$.\n\nDiagram 9 shows a Venn diagram with the universal set $\\xi = \\{\\text{Students in class 5A}\\}$, set $M = \\{\\text{Students who passed the Mathematics test}\\}$ and set $N = \\{\\text{Students who passed the Science test}\\}$.\n\nDiberi $n(M) = 13$, $n(N) = 11$, $n(M \\cap N') = 9$, dan bilangan pelajar yang tidak lulus dalam kedua-dua ujian ialah 11 orang. Hitung jumlah bilangan pelajar dalam kelas 5A.\nGiven that $n(M) = 13$, $n(N) = 11$, $n(M \\cap N') = 9$, and the number of students who failed both of the tests is 11 persons. Calculate the total number of students in class 5A.",
+      "choices": [
+        "$24$",
+        "$31$",
+        "$35$",
+        "$44$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Sebuah kotak mengandungi 17 biji bola kuning dan 14 biji bola biru. Hock Seng memasukkan lagi 5 biji bola kuning dan 2 biji bola biru ke dalam kotak itu. Sebiji bola dipilih secara rawak daripada kotak itu. Cari kebarangkalian bahawa bola yang dipilih itu ialah sebiji bola kuning.\n\nA box contains 17 yellow balls and 14 blue balls. Hock Seng puts another 5 yellow balls and 2 blue balls into the box. A ball is chosen at random from the box. Find the probability that the ball chosen is a yellow ball.",
+      "choices": [
+        "$\\frac{1}{19}$",
+        "$\\frac{5}{31}$",
+        "$\\frac{5}{38}$",
+        "$\\frac{11}{19}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 39,
+      "stem": "Dalam Rajah 10, $CD$ ialah menara mencancang setinggi $11\\text{ m}$. $ABD$ adalah garis mengufuk dengan $AB = 7\\text{ m}$.\n\nIn Diagram 10, $CD$ is a vertical tower of height $11\\text{ m}$. $ABD$ is horizontal with $AB = 7\\text{ m}$.\n\nSudut tunduk $A$ dari $C$ ialah $30.1^{\\circ}$. Kira sudut dongakan $C$ dari $B$.\nThe angle of depression of $A$ from $C$ is $30.1^{\\circ}$. Calculate the angle of elevation of $C$ from $B$.",
+      "choices": [
+        "$32^{\\circ}\\ 28'$",
+        "$42^{\\circ}\\ 34'$",
+        "$47^{\\circ}\\ 26'$",
+        "$57^{\\circ}\\ 32'$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Selesaikan / Solve\n\n$$5\\begin{pmatrix} 5 & -3 \\\\ 3 & -10 \\end{pmatrix} - 4\\begin{pmatrix} 2 & -6 \\\\ 6 & -5 \\end{pmatrix} =$$",
+      "choices": [
+        "$\\begin{pmatrix} 17 & -39 \\\\ -9 & -30 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 17 & -39 \\\\ -9 & 20 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 17 & 9 \\\\ -9 & -30 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 33 & -39 \\\\ -9 & 20 \\end{pmatrix}$"
+      ],
+      "answer": 2
+    }
+  ]
+}
