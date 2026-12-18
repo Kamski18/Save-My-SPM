@@ -10,7 +10,7 @@ function Stamp({ label, year, lines = [] }) {
       aria-hidden="true"
       className="hidden -rotate-2 justify-self-start border-2 border-graphite/30 px-4 py-4 dark:border-paper/30 sm:block"
     >
-      <div className="text-[12px] font-print leading-none text-graphite/55 dark:text-paper/55">
+      <div className="text-[14.5px] font-print leading-none text-graphite/55 dark:text-paper/55">
         {label}
       </div>
       <div className="mt-1.5 font-serif text-[2.6rem] leading-none text-graphite dark:text-paper">
@@ -19,7 +19,7 @@ function Stamp({ label, year, lines = [] }) {
       {lines.filter(Boolean).map((line) => (
         <div
           key={line}
-          className="mt-1 text-[12px] font-print leading-snug text-graphite/60 dark:text-paper/60"
+          className="mt-1 text-[14.5px] font-print leading-snug text-graphite/60 dark:text-paper/60"
         >
           {line}
         </div>
@@ -62,7 +62,7 @@ export default function TrialCover({
       <div className="page-container-trial page-pad-hero relative">
         <Link
           to={backTo}
-          className="inline-flex items-center gap-2 text-[13px] font-print text-graphite/55 transition-colors hover:text-graphite dark:text-paper/60 dark:hover:text-paper"
+          className="inline-flex items-center gap-2 text-[15.5px] font-print text-graphite/55 transition-colors hover:text-graphite dark:text-paper/60 dark:hover:text-paper"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
           {backLabel}
@@ -70,7 +70,7 @@ export default function TrialCover({
 
         <div className="mt-8 grid gap-10 sm:grid-cols-[minmax(0,1fr)_10rem] sm:items-end">
           <div className="min-w-0">
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[13px] font-print text-graphite/65 dark:text-paper/60">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[15.5px] font-print text-graphite/65 dark:text-paper/60">
               <span>{eyebrow}</span>
               {trial.language === 'bm' && (
                 <span className="text-graphite/45 dark:text-paper/50">· Bahasa Melayu</span>
@@ -82,7 +82,7 @@ export default function TrialCover({
             </h1>
 
             {lead && (
-              <p className="mt-4 max-w-2xl text-[15px] leading-7 text-graphite/70 dark:text-paper/70">
+              <p className="mt-4 max-w-2xl text-[17.5px] leading-7 text-graphite/70 dark:text-paper/70">
                 {lead}
               </p>
             )}
@@ -91,10 +91,10 @@ export default function TrialCover({
               <dl className="mt-7 grid grid-cols-2 gap-x-6 gap-y-5 border-t border-graphite/15 pt-5 dark:border-paper/15 sm:grid-cols-4">
                 {meta.map((item) => (
                   <div key={item.label}>
-                    <dt className="text-[12px] font-print text-graphite/60 dark:text-paper/60">
+                    <dt className="text-[14.5px] font-print text-graphite/60 dark:text-paper/60">
                       {item.label}
                     </dt>
-                    <dd className="mt-1 font-serif text-[1.35rem] leading-tight text-graphite dark:text-paper">
+                    <dd className="mt-1 font-serif text-[1.5rem] leading-tight text-graphite dark:text-paper">
                       {item.value}
                     </dd>
                   </div>

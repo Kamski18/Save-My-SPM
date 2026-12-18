@@ -46,7 +46,7 @@ function Blank({ index, value, answer, checked, active, disabled, typed, onTap, 
           autoComplete="off"
           autoCapitalize="off"
           spellCheck={false}
-          className={`mx-0.5 min-h-[2.1rem] w-[8.5rem] max-w-full translate-y-[2px] border-b-2 bg-transparent px-2 text-[14px] font-semibold leading-tight outline-none transition-colors placeholder:font-normal placeholder:text-graphite-muted/60 focus:ring-2 focus:ring-school/20 dark:placeholder:text-paper/30 dark:focus:ring-school-light/20 ${tone}`}
+          className={`mx-0.5 min-h-[2.1rem] w-[8.5rem] max-w-full translate-y-[2px] border-b-2 bg-transparent px-2 text-[16.5px] font-semibold leading-tight outline-none transition-colors placeholder:font-normal placeholder:text-graphite-muted/60 focus:ring-2 focus:ring-school/20 dark:placeholder:text-paper/30 dark:focus:ring-school-light/20 ${tone}`}
         />
       ) : (
         <button
@@ -56,7 +56,7 @@ function Blank({ index, value, answer, checked, active, disabled, typed, onTap, 
           data-blank={index}
           data-active={active || undefined}
           aria-label={`Blank ${index + 1}${value ? `: ${value}` : ''}`}
-          className={`mx-0.5 inline-flex min-h-[2.1rem] min-w-[6rem] max-w-full translate-y-[2px] items-center justify-center border-b-2 px-2 text-[14px] font-semibold leading-tight transition-colors ${tone} ${
+          className={`mx-0.5 inline-flex min-h-[2.1rem] min-w-[6rem] max-w-full translate-y-[2px] items-center justify-center border-b-2 px-2 text-[16.5px] font-semibold leading-tight transition-colors ${tone} ${
             disabled ? 'cursor-default' : 'cursor-pointer'
           }`}
         >
@@ -70,7 +70,7 @@ function Blank({ index, value, answer, checked, active, disabled, typed, onTap, 
         </button>
       )}
       {checked && !correct && (
-        <span className="ml-1 inline-flex items-center gap-1 align-baseline text-[12px] font-semibold text-emerald-700 dark:text-emerald-300">
+        <span className="ml-1 inline-flex items-center gap-1 align-baseline text-[14.5px] font-semibold text-emerald-700 dark:text-emerald-300">
           <Check className="h-3 w-3" aria-hidden="true" />
           {answer}
         </span>
@@ -88,20 +88,20 @@ function WrittenPart({ part, locked, value, onChange }) {
     <div className="py-6 first:pt-0 last:pb-0">
       <div className="flex items-start justify-between gap-4">
         <div className="min-w-0">
-          <div className="text-[12px] font-semibold tracking-[0.12em] text-school dark:text-school-light">
+          <div className="text-[14.5px] font-semibold tracking-[0.12em] text-school dark:text-school-light">
             {part.label}
           </div>
-          <p className="mt-1 font-sans text-[1.05rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.15rem]">
+          <p className="mt-1 font-sans text-[1.2rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.3rem]">
             {part.prompt}
           </p>
         </div>
-        <span className="mt-0.5 shrink-0 border border-rule px-2 py-1 text-[12px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/60">
+        <span className="mt-0.5 shrink-0 border border-rule px-2 py-1 text-[14.5px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/60">
           {part.marks} {part.marks === 1 ? 'mark' : 'marks'}
         </span>
       </div>
 
       {part.context && (
-        <div className="mt-3 border-l-2 border-rule bg-paper-warm/55 callout-inset text-[12.5px] leading-6 text-graphite-soft dark:border-rule-dark dark:bg-white/[0.03] dark:text-paper/60">
+        <div className="mt-3 border-l-2 border-rule bg-paper-warm/55 callout-inset text-[15px] leading-6 text-graphite-soft dark:border-rule-dark dark:bg-white/[0.03] dark:text-paper/60">
           {part.context.split('\n').map((line, index) => (
             <p key={index} className={index > 0 ? 'mt-1' : ''}>
               {line.replace(/^>\s?/, '')}
@@ -117,11 +117,11 @@ function WrittenPart({ part, locked, value, onChange }) {
         disabled={locked}
         placeholder="Write your answer here."
         aria-label={`Written answer for ${part.label}`}
-        className="mt-4 w-full resize-y border border-rule bg-paper px-3 py-2 text-[14px] leading-7 text-graphite outline-none transition-colors placeholder:text-graphite-muted/60 focus:border-school dark:border-rule-dark dark:bg-paper-dark dark:text-paper dark:placeholder:text-paper/30 dark:focus:border-school-light"
+        className="mt-4 w-full resize-y border border-rule bg-paper px-3 py-2 text-[16.5px] leading-7 text-graphite outline-none transition-colors placeholder:text-graphite-muted/60 focus:border-school dark:border-rule-dark dark:bg-paper-dark dark:text-paper dark:placeholder:text-paper/30 dark:focus:border-school-light"
       />
 
       <details className="mt-3 border border-rule bg-paper-warm/45 dark:border-rule-dark dark:bg-white/[0.025]">
-        <summary className="cursor-pointer px-3 py-2 text-[12px] font-print text-graphite-muted marker:text-school dark:text-paper/60 dark:marker:text-school-light">
+        <summary className="cursor-pointer px-3 py-2 text-[14.5px] font-print text-graphite-muted marker:text-school dark:text-paper/60 dark:marker:text-school-light">
           Marking scheme
         </summary>
         <div className="border-t border-rule px-3 pb-3 pt-2.5 dark:border-rule-dark">
@@ -129,7 +129,7 @@ function WrittenPart({ part, locked, value, onChange }) {
             {part.scheme.map((point, index) => (
               <li
                 key={`${index}-${point}`}
-                className="flex gap-2 text-[12px] leading-5 text-graphite-soft dark:text-paper/60"
+                className="flex gap-2 text-[14.5px] leading-5 text-graphite-soft dark:text-paper/60"
               >
                 <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 bg-school dark:bg-school-light" />
                 <span>{point}</span>
@@ -137,7 +137,7 @@ function WrittenPart({ part, locked, value, onChange }) {
             ))}
           </ul>
           {part.schemeNote && (
-            <p className="mt-2.5 text-[12px] font-print text-graphite-muted dark:text-paper/60">
+            <p className="mt-2.5 text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
               {part.schemeNote}
             </p>
           )}
@@ -241,21 +241,21 @@ export default function ClozePart({
     <div ref={rootRef} className="py-6 first:pt-0 last:pb-0">
       <div className="flex items-start justify-between gap-4">
         <div className="min-w-0">
-          <div className="text-[12.5px] font-print text-school dark:text-school-light">
+          <div className="text-[15px] font-print text-school dark:text-school-light">
             {part.label}
           </div>
           {/* Read, not sketched: the prompt in the body face, like question text. */}
-          <p className="mt-1 font-sans text-[1.1rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.2rem]">
+          <p className="mt-1 font-sans text-[1.25rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.35rem]">
             {part.prompt}
           </p>
         </div>
-        <span className="mt-0.5 shrink-0 border border-graphite/20 px-2 py-1 text-[11.5px] font-print text-graphite-muted dark:border-paper/20 dark:text-paper/50">
+        <span className="mt-0.5 shrink-0 border border-graphite/20 px-2 py-1 text-[14px] font-print text-graphite-muted dark:border-paper/20 dark:text-paper/50">
           {part.marks} {part.marks === 1 ? 'mark' : 'marks'}
         </span>
       </div>
 
       {part.context && (
-        <div className="mt-3 border-l-2 border-rule bg-paper-warm/60 callout-inset text-[13px] leading-6 text-graphite-soft dark:border-rule-dark dark:bg-white/[0.03] dark:text-paper/60">
+        <div className="mt-3 border-l-2 border-rule bg-paper-warm/60 callout-inset text-[15.5px] leading-6 text-graphite-soft dark:border-rule-dark dark:bg-white/[0.03] dark:text-paper/60">
           {part.context.split('\n').map((line, index) => (
             <p key={index} className={index > 0 ? 'mt-1' : ''}>
               {line.replace(/^>\s?/, '')}
@@ -264,7 +264,7 @@ export default function ClozePart({
         </div>
       )}
 
-      <div className="mt-4 text-[15px] leading-[2.3] text-graphite-soft dark:text-paper/75">
+      <div className="mt-4 text-[17.5px] leading-[2.3] text-graphite-soft dark:text-paper/75">
         {tokens.map((token, index) => {
           const match = token.match(/^\{\{(\d+)\}\}$/)
           if (!match) return <span key={index}>{token}</span>
@@ -291,10 +291,10 @@ export default function ClozePart({
       {!typed && (
         <div className="mt-4 border-t border-dashed border-rule pt-3 dark:border-rule-dark">
           <div className="flex items-center justify-between gap-3">
-          <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/50">
+          <span className="text-[15px] font-print text-graphite-muted dark:text-paper/50">
             Word bank
           </span>
-          <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
+          <span className="text-[15px] font-print text-graphite-muted dark:text-paper/40">
             {checked ? 'Marked' : filled ? 'Ready' : `${part.answers.length} blanks`}
           </span>
         </div>
@@ -308,7 +308,7 @@ export default function ClozePart({
                 type="button"
                 onClick={() => place(word)}
                 disabled={used || disabled}
-                className={`tap inline-flex min-h-[2.25rem] items-center border px-3 text-[13px] font-medium transition-colors ${
+                className={`tap inline-flex min-h-[2.25rem] items-center border px-3 text-[15.5px] font-medium transition-colors ${
                   used
                     ? 'cursor-default border-rule/40 bg-transparent text-graphite-muted/30 dark:border-rule-dark/40 dark:text-paper/15'
                     : 'border-rule bg-surface-light text-graphite shadow-soft hover:border-school/45 hover:bg-school-50 hover:text-school active:translate-y-px dark:border-rule-dark dark:bg-surface-dark dark:text-paper/75 dark:hover:border-school-light/35 dark:hover:bg-school-light/[0.08] dark:hover:text-school-light'
@@ -326,7 +326,7 @@ export default function ClozePart({
         <div aria-live="polite" className="min-h-[1.25rem]">
           {checked ? (
             <span
-              className={`inline-flex items-center gap-1.5 text-[12px] font-semibold ${
+              className={`inline-flex items-center gap-1.5 text-[14.5px] font-semibold ${
                 score === part.marks
                   ? 'text-emerald-700 dark:text-emerald-300'
                   : 'text-red-700 dark:text-red-300'
@@ -340,11 +340,11 @@ export default function ClozePart({
               {score} / {part.marks} marks
             </span>
           ) : locked ? (
-            <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
+            <span className="text-[15px] font-print text-graphite-muted dark:text-paper/40">
               Not checked · 0 marks
             </span>
           ) : (
-            <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
+            <span className="text-[15px] font-print text-graphite-muted dark:text-paper/40">
               {typed ? 'Type each missing word' : 'Tap a blank, then a word'}
             </span>
           )}
@@ -352,7 +352,7 @@ export default function ClozePart({
 
         {checked ? (
           hideRetry ? (
-            <span className="inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[12px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/50">
+            <span className="inline-flex h-8 items-center gap-1.5 border border-rule px-2.5 text-[14.5px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/50">
               <Check className="h-3 w-3" aria-hidden="true" />
               Checked
             </span>
@@ -361,7 +361,7 @@ export default function ClozePart({
               type="button"
               onClick={reset}
               disabled={locked}
-              className="tap inline-flex h-9 items-center gap-1.5 border border-rule px-3 text-[12.5px] font-print text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-default disabled:opacity-40 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
+              className="tap inline-flex h-9 items-center gap-1.5 border border-rule px-3 text-[15px] font-print text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite disabled:cursor-default disabled:opacity-40 dark:border-rule-dark dark:text-paper/50 dark:hover:border-paper/30 dark:hover:text-paper"
             >
               <RotateCcw className="h-3 w-3" aria-hidden="true" />
               Try part again
@@ -372,7 +372,7 @@ export default function ClozePart({
             type="button"
             onClick={onCheck}
             disabled={!filled || locked}
-            className="tap inline-flex h-9 items-center gap-1.5 bg-graphite px-3.5 text-[12.5px] font-semibold text-paper transition-colors hover:bg-school disabled:cursor-not-allowed disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-60 dark:bg-paper dark:text-graphite dark:hover:bg-school-light dark:disabled:bg-transparent dark:disabled:text-paper/30"
+            className="tap inline-flex h-9 items-center gap-1.5 bg-graphite px-3.5 text-[15px] font-semibold text-paper transition-colors hover:bg-school disabled:cursor-not-allowed disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-60 dark:bg-paper dark:text-graphite dark:hover:bg-school-light dark:disabled:bg-transparent dark:disabled:text-paper/30"
           >
             <Check className="h-3 w-3" aria-hidden="true" />
             Check
@@ -385,7 +385,7 @@ export default function ClozePart({
           open={score < part.marks}
           className="mt-3 border border-rule bg-paper-warm/50 dark:border-rule-dark dark:bg-white/[0.025]"
         >
-          <summary className="cursor-pointer px-3 py-2 text-[12.5px] font-print text-graphite-muted marker:text-school dark:text-paper/50 dark:marker:text-school-light">
+          <summary className="cursor-pointer px-3 py-2 text-[15px] font-print text-graphite-muted marker:text-school dark:text-paper/50 dark:marker:text-school-light">
             Marking scheme
           </summary>
           <div className="border-t border-rule px-3 pb-3 pt-2.5 dark:border-rule-dark">
@@ -393,7 +393,7 @@ export default function ClozePart({
               {part.scheme.map((point) => (
                 <li
                   key={point}
-                  className="flex gap-2 text-[13px] leading-5 text-graphite-soft dark:text-paper/60"
+                  className="flex gap-2 text-[15.5px] leading-5 text-graphite-soft dark:text-paper/60"
                 >
                   <span aria-hidden="true" className="mt-2 h-1 w-1 shrink-0 bg-school dark:bg-school-light" />
                   <span>{point}</span>
@@ -401,7 +401,7 @@ export default function ClozePart({
               ))}
             </ul>
             {part.schemeNote && (
-              <p className="mt-2.5 text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
+              <p className="mt-2.5 text-[15px] font-print text-graphite-muted dark:text-paper/40">
                 {part.schemeNote}
               </p>
             )}

@@ -42,16 +42,16 @@ function TrialRow({ trial, best, inProgress = false }) {
     >
       <div className="min-w-0">
         <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-          <h3 className="font-serif text-[1.4rem] leading-none text-graphite dark:text-paper">
+          <h3 className="font-serif text-[1.55rem] leading-none text-graphite dark:text-paper">
             {place}
           </h3>
           {state && (
-            <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
+            <span className="text-[15px] font-print text-graphite-muted dark:text-paper/40">
               {state}
             </span>
           )}
         </div>
-        <p className="mt-1.5 text-[12.5px] leading-5 text-graphite-soft dark:text-paper/60">
+        <p className="mt-1.5 text-[15px] leading-5 text-graphite-soft dark:text-paper/60">
           Paper 1 · {paper1.marks} marks
           {paper2 ? ` · Paper 2 · ${paper2.marks} marks` : ''}
         </p>
@@ -59,7 +59,7 @@ function TrialRow({ trial, best, inProgress = false }) {
 
       <div className="flex items-center justify-between gap-5 sm:justify-end">
         <span
-          className={`text-[12.5px] font-print ${
+          className={`text-[15px] font-print ${
             best == null
               ? 'text-graphite-muted dark:text-paper/55'
               : 'text-graphite dark:text-paper/80'
@@ -73,7 +73,7 @@ function TrialRow({ trial, best, inProgress = false }) {
               ? `Best ${best}% · In progress`
               : `Best ${best}%`}
         </span>
-        <span className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-graphite-muted transition-colors group-hover:text-school dark:text-paper/70 dark:group-hover:text-school-light">
+        <span className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-graphite-muted transition-colors group-hover:text-school dark:text-paper/70 dark:group-hover:text-school-light">
           {best == null ? 'Start' : 'Open'}
           <ArrowRight
             className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:group-hover:translate-x-0"
@@ -170,7 +170,7 @@ export default function Trials() {
           <h2 className="font-serif text-[2.1rem] leading-none text-graphite dark:text-paper">
             Browse the archive.
           </h2>
-          <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+          <span className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
             {filtering
               ? `${countLabel(filtered.length, 'set')} shown`
               : `${countLabel(TRIALS.length, 'set')} from ${countLabel(placeCount, 'source')}`}
@@ -190,7 +190,7 @@ export default function Trials() {
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Search a state or school"
                 aria-label="Search trial papers"
-                className="w-full bg-transparent py-2.5 text-[13.5px] text-graphite outline-none placeholder:text-graphite-muted/70 focus-visible:outline-none dark:text-paper dark:placeholder:text-paper/35"
+                className="w-full bg-transparent py-2.5 text-[16px] text-graphite outline-none placeholder:text-graphite-muted/70 focus-visible:outline-none dark:text-paper dark:placeholder:text-paper/35"
               />
             </div>
 
@@ -202,7 +202,7 @@ export default function Trials() {
                     type="button"
                     onClick={() => setSubject(name)}
                     aria-pressed={subject === name}
-                    className={`border px-3 py-1.5 text-[12.5px] font-print transition-colors ${
+                    className={`border px-3 py-1.5 text-[15px] font-print transition-colors ${
                       subject === name
                         ? 'border-graphite bg-graphite text-paper dark:border-paper dark:bg-paper dark:text-navy'
                         : 'border-rule text-graphite-soft hover:border-graphite/40 dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/40'
@@ -216,7 +216,7 @@ export default function Trials() {
           </div>
 
           {groups.length === 0 && (
-            <p className="py-6 text-[13.5px] text-graphite-soft dark:text-paper/60">
+            <p className="py-6 text-[16px] text-graphite-soft dark:text-paper/60">
               No paper sets match “{query.trim()}”.{' '}
               <button
                 type="button"
@@ -241,7 +241,7 @@ export default function Trials() {
                   <h3 className="font-serif text-[1.7rem] leading-none text-graphite dark:text-paper">
                     {subjectName}
                   </h3>
-                  <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+                  <span className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
                     {subjectYears.map((year) => year.year).join(' · ')} ·{' '}
                     {countLabel(subjectTrials.length, 'set')}
                   </span>
@@ -273,12 +273,12 @@ export default function Trials() {
               <h2 className="font-serif text-[2.1rem] leading-none text-graphite dark:text-paper">
                 Study by topic.
               </h2>
-              <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+              <span className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
                 {topicalTotals.topics} topics · {topicalTotals.questions} questions
               </span>
             </div>
 
-            <p className="mt-3 max-w-2xl text-[14px] leading-6 text-graphite-soft dark:text-paper/60">
+            <p className="mt-3 max-w-2xl text-[16.5px] leading-6 text-graphite-soft dark:text-paper/60">
               Pull every question on one chapter into a single set, across every trial. Answer
               each question first; the explanation or marking scheme follows. Marks stay in the
               session and never touch a saved paper attempt.
@@ -296,12 +296,12 @@ export default function Trials() {
               <h2 className="max-w-xl font-serif text-[2.1rem] leading-[1.05] text-graphite dark:text-paper">
                 Two papers, marked like the real thing.
               </h2>
-              <p className="mt-3 max-w-xl text-[14px] leading-7 text-graphite-soft dark:text-paper/60">
+              <p className="mt-3 max-w-xl text-[16.5px] leading-7 text-graphite-soft dark:text-paper/60">
                 Every set is rebuilt from its official marking scheme. Paper 1 is scored at the
                 end; Paper 2 is scored blank by blank, so a lost mark always has a reason you can
                 read.
               </p>
-              <p className="mt-5 text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
+              <p className="mt-5 text-[15px] font-print text-graphite-muted dark:text-paper/40">
                 Source · School trial papers, rebuilt from their official marking schemes.
               </p>
             </div>
@@ -309,10 +309,10 @@ export default function Trials() {
             <dl className="divide-y divide-rule/70 dark:divide-rule-dark/70">
               {HOW.map((item) => (
                 <div key={item.title} className="py-4 first:pt-0 last:pb-0">
-                  <dt className="font-serif text-[1.3rem] leading-none text-graphite dark:text-paper">
+                  <dt className="font-serif text-[1.45rem] leading-none text-graphite dark:text-paper">
                     {item.title}
                   </dt>
-                  <dd className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
+                  <dd className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/55">
                     {item.body}
                   </dd>
                 </div>

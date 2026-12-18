@@ -64,8 +64,8 @@ const isMcq = (question) =>
   Array.isArray(question?.choices) && question.choices.length > 1 && question.answer != null
 
 const INPUT =
-  'mt-1 h-9 w-full border border-rule bg-surface-light px-2 text-[12px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
-const LABEL = 'text-[11px] font-print text-graphite-muted dark:text-paper/45'
+  'mt-1 h-9 w-full border border-rule bg-surface-light px-2 text-[13.5px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
+const LABEL = 'text-[12.5px] font-print text-graphite-muted dark:text-paper/45'
 
 export default function NewChallenge({ onSent }) {
   const { user } = useAccount()
@@ -232,13 +232,13 @@ export default function NewChallenge({ onSent }) {
       <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
         <div className="flex items-center gap-2">
           <Swords className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-          <h2 className="text-[12px] font-print text-graphite dark:text-paper">
+          <h2 className="text-[13.5px] font-print text-graphite dark:text-paper">
             New challenge
           </h2>
         </div>
         <div className="flex items-center gap-3">
           {status && !open && (
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+            <span className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-emerald-700 dark:text-emerald-300">
               <Check className="h-3 w-3" aria-hidden="true" />
               Sent to {status}
             </span>
@@ -250,7 +250,7 @@ export default function NewChallenge({ onSent }) {
               setError('')
             }}
             aria-expanded={open}
-            className="tap inline-flex h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            className="tap inline-flex h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
           >
             <ChevronDown
               className={`h-3 w-3 transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
@@ -270,7 +270,7 @@ export default function NewChallenge({ onSent }) {
                 type="button"
                 onClick={() => setSource(option.key)}
                 aria-pressed={source === option.key}
-                className={`tap rounded-full border px-3 py-1 text-[12px] font-print transition-colors ${
+                className={`tap rounded-full border px-3 py-1 text-[13.5px] font-print transition-colors ${
                   source === option.key
                     ? 'border-graphite bg-graphite text-paper dark:border-paper dark:bg-paper dark:text-graphite'
                     : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
@@ -350,7 +350,7 @@ export default function NewChallenge({ onSent }) {
             )}
           </div>
 
-          <p className="mt-2 text-[11px] text-graphite-muted dark:text-paper/45">
+          <p className="mt-2 text-[12.5px] text-graphite-muted dark:text-paper/45">
             {loadError ? (
               <span className="text-red-600 dark:text-red-400">
                 {loadError}{' '}
@@ -415,9 +415,9 @@ export default function NewChallenge({ onSent }) {
                   onChange={(event) => setMinutes(event.target.value)}
                   placeholder="—"
                   aria-label="Time limit in minutes"
-                  className="w-full min-w-0 bg-transparent text-[12px] text-graphite outline-none dark:text-paper"
+                  className="w-full min-w-0 bg-transparent text-[13.5px] text-graphite outline-none dark:text-paper"
                 />
-                <span className="pl-1 text-[10px] text-graphite-muted dark:text-paper/40">min</span>
+                <span className="pl-1 text-[12.5px] text-graphite-muted dark:text-paper/40">min</span>
               </span>
             </label>
             <label className="block">
@@ -439,7 +439,7 @@ export default function NewChallenge({ onSent }) {
             </label>
           </div>
 
-          <label className="mt-2.5 flex cursor-pointer items-start gap-2 text-[11px] leading-5 text-graphite-soft dark:text-paper/60">
+          <label className="mt-2.5 flex cursor-pointer items-start gap-2 text-[12.5px] leading-5 text-graphite-soft dark:text-paper/60">
             <input
               type="checkbox"
               checked={byTime}
@@ -450,7 +450,7 @@ export default function NewChallenge({ onSent }) {
           </label>
 
           {error && (
-            <p role="alert" className="mt-2 text-[11px] leading-5 text-red-600 dark:text-red-400">
+            <p role="alert" className="mt-2 text-[12.5px] leading-5 text-red-600 dark:text-red-400">
               {error}
             </p>
           )}
@@ -458,7 +458,7 @@ export default function NewChallenge({ onSent }) {
           <button
             type="submit"
             disabled={busy || !questions?.length}
-            className="tap mt-3 inline-flex h-9 items-center border border-graphite bg-graphite px-4 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-50 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+            className="tap mt-3 inline-flex h-9 items-center border border-graphite bg-graphite px-4 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-50 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
           >
             {busy ? 'Sending…' : 'Send challenge'}
           </button>

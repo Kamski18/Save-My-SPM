@@ -12,7 +12,7 @@ export default function ContentLanguageBadge({
     <span
       data-testid="content-language-badge"
       title="Notes, practice questions and flashcards are in Bahasa Melayu"
-      className={`inline-flex items-center gap-1.5 border px-2 py-1 text-[11px] font-print ${
+      className={`inline-flex items-center gap-1.5 border px-2 py-1 text-[12.5px] font-print ${
         dark
           ? 'border-rule text-graphite-muted dark:border-white/20 dark:text-white/65'
           : 'border-rule text-graphite-muted dark:border-rule-dark dark:text-paper/60'
@@ -20,7 +20,7 @@ export default function ContentLanguageBadge({
     >
       <span
         aria-hidden="true"
-        className={`grid h-4 min-w-4 place-items-center px-1 text-[9px] font-bold tracking-[0.08em] ${
+        className={`grid h-4 min-w-4 place-items-center px-1 text-[12.5px] font-bold tracking-[0.08em] ${
           dark ? 'bg-school text-white dark:bg-school-light dark:text-navy' : 'bg-school text-white'
         }`}
       >

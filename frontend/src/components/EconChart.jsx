@@ -58,7 +58,7 @@ function EconChart({ name }) {
       className="not-prose my-6 border border-rule bg-surface-light px-3.5 py-3.5 dark:border-rule-dark dark:bg-surface-dark sm:px-5 sm:py-4"
       data-testid={`econ-chart-${name}`}
     >
-      <figcaption className="font-serif text-[13.5px] font-semibold leading-snug text-graphite dark:text-paper">
+      <figcaption className="font-serif text-[15px] font-semibold leading-snug text-graphite dark:text-paper">
         {spec.title}
       </figcaption>
 
@@ -66,7 +66,7 @@ function EconChart({ name }) {
         {spec.series.map((series) => (
           <li
             key={series.label}
-            className="flex items-center gap-1.5 text-[10.5px] font-medium text-graphite-soft dark:text-paper/65"
+            className="flex items-center gap-1.5 text-[12.5px] font-medium text-graphite-soft dark:text-paper/65"
           >
             <span
               className={`h-0.5 w-4 ${TONES[series.tone] || TONES.demand}`}

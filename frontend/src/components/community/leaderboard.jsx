@@ -32,7 +32,7 @@ export default function Leaderboard() {
     return (
       <section>
         <Heading />
-        <p className="mt-2 text-[12px] leading-6 text-graphite-muted dark:text-paper/45">{COPY.empty}</p>
+        <p className="mt-2 text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">{COPY.empty}</p>
       </section>
     )
   }
@@ -47,7 +47,7 @@ export default function Leaderboard() {
       {top && (
         <div className="mt-3 flex items-center gap-2 border border-school/25 bg-school-50/60 px-3 py-2 dark:border-school-light/25 dark:bg-school-light/[0.07]">
           <Trophy className="h-3.5 w-3.5 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
-          <span className="min-w-0 truncate text-[12px] text-graphite dark:text-paper">
+          <span className="min-w-0 truncate text-[14.5px] text-graphite dark:text-paper">
             <span className="font-print text-graphite-muted dark:text-paper/50">{COPY.most} · </span>
             <b className="font-semibold">{top.username}</b> · {top.likes} {COPY.likes}
           </span>
@@ -56,7 +56,7 @@ export default function Leaderboard() {
 
       <table className="mt-3 w-full border-collapse text-left">
         <thead>
-          <tr className="border-b border-rule text-[10px] uppercase tracking-wide text-graphite-muted dark:border-rule-dark dark:text-paper/40">
+          <tr className="border-b border-rule text-[13.5px] uppercase tracking-wide text-graphite-muted dark:border-rule-dark dark:text-paper/40">
             <th scope="col" className="w-6 pb-1 font-print font-normal">
               #
             </th>
@@ -81,7 +81,7 @@ export default function Leaderboard() {
           {ranked.map((row, position) => (
             <tr
               key={row.user_id || row.username}
-              className="border-b border-rule/60 text-[12px] text-graphite-soft dark:border-rule-dark/60 dark:text-paper/65"
+              className="border-b border-rule/60 text-[14.5px] text-graphite-soft dark:border-rule-dark/60 dark:text-paper/65"
             >
               <td className="py-1.5 tabular-nums text-graphite-muted dark:text-paper/35">{position + 1}</td>
               <td className="max-w-[9rem] truncate py-1.5 font-print text-graphite dark:text-paper">
@@ -107,7 +107,7 @@ export default function Leaderboard() {
         </tbody>
       </table>
 
-      <p className="mt-2 text-[10px] leading-4 text-graphite-muted dark:text-paper/35">{COPY.note}</p>
+      <p className="mt-2 text-[13.5px] leading-4 text-graphite-muted dark:text-paper/35">{COPY.note}</p>
     </section>
   )
 }
@@ -116,8 +116,8 @@ function Heading() {
   return (
     <div className="flex items-center gap-2 border-b border-rule pb-2 dark:border-rule-dark">
       <Trophy className="h-3 w-3 text-school dark:text-school-light" aria-hidden="true" />
-      <h2 className="text-[12px] font-print text-graphite dark:text-paper">{COPY.title}</h2>
-      <span className="ml-auto hidden text-[10px] text-graphite-muted dark:text-paper/35 sm:inline">
+      <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">{COPY.title}</h2>
+      <span className="ml-auto hidden text-[13.5px] text-graphite-muted dark:text-paper/35 sm:inline">
         {COPY.lead}
       </span>
     </div>

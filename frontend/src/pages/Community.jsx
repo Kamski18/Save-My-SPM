@@ -146,17 +146,17 @@ function MetaFields({ value, onChange, titleLabel, titleHint, placeholder }) {
           placeholder={placeholder}
           className={`mt-1 ${INPUT}`}
         />
-        <span className="mt-1 block text-[10px] text-graphite-muted dark:text-paper/40">{titleHint}</span>
+        <span className="mt-1 block text-[13.5px] text-graphite-muted dark:text-paper/40">{titleHint}</span>
       </label>
     </>
   )
 }
 
 const INPUT =
-  'h-9 w-full border border-rule bg-surface-light px-2 text-[12px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
-const LABEL = 'text-[11px] font-print text-graphite-muted dark:text-paper/45'
+  'h-9 w-full border border-rule bg-surface-light px-2 text-[14.5px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
+const LABEL = 'text-[13.5px] font-print text-graphite-muted dark:text-paper/45'
 const AREA =
-  'w-full border border-rule bg-surface-light px-2 py-1.5 text-[12px] leading-5 text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
+  'w-full border border-rule bg-surface-light px-2 py-1.5 text-[14.5px] leading-5 text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
 
 // One question inside the paper being written. A question is either Paper 1
 // (choices, any number from 2 to 6, all authored here) or Paper 2 (no choices,
@@ -184,7 +184,7 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
   return (
     <div className="border border-rule bg-paper/50 p-3 dark:border-rule-dark dark:bg-white/[0.03]">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <span className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap text-[12px] font-print text-graphite-muted dark:text-paper/45">
+        <span className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
           {COPY.questionWord} {index + 1}
           <span className="inline-flex overflow-hidden rounded-full border border-rule dark:border-rule-dark">
             {[
@@ -196,7 +196,7 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
                 type="button"
                 onClick={() => set({ type: option.key })}
                 aria-pressed={question.type === option.key}
-                className={`whitespace-nowrap px-2 py-0.5 text-[11px] font-print transition-colors ${
+                className={`whitespace-nowrap px-2 py-0.5 text-[13.5px] font-print transition-colors ${
                   question.type === option.key
                     ? 'bg-graphite text-paper dark:bg-paper dark:text-graphite'
                     : 'text-graphite-muted hover:text-graphite dark:text-paper/45 dark:hover:text-paper'
@@ -212,7 +212,7 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
           <button
             type="button"
             onClick={onRemove}
-            className="inline-flex items-center gap-1 text-[12px] font-print text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/45 dark:hover:text-red-400"
+            className="inline-flex items-center gap-1 text-[14.5px] font-print text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/45 dark:hover:text-red-400"
           >
             <Trash2 className="h-3 w-3" aria-hidden="true" />
             {COPY.removeQuestion}
@@ -228,7 +228,7 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
           rows={3}
           className={`mt-1 ${AREA}`}
         />
-        <span className="mt-1 block text-[10px] text-graphite-muted dark:text-paper/40">{COPY.promptHint}</span>
+        <span className="mt-1 block text-[13.5px] text-graphite-muted dark:text-paper/40">{COPY.promptHint}</span>
       </label>
 
       {mcq ? (
@@ -249,7 +249,7 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
                   value={choice}
                   onChange={(event) => setChoice(choiceIndex, event.target.value)}
                   placeholder={`Choice ${String.fromCharCode(65 + choiceIndex)}`}
-                  className="h-8 min-w-0 flex-1 border border-rule bg-surface-light px-2 text-[12px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+                  className="h-8 min-w-0 flex-1 border border-rule bg-surface-light px-2 text-[14.5px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
                 />
                 <button
                   type="button"
@@ -267,7 +267,7 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
             <button
               type="button"
               onClick={() => set({ choices: [...question.choices, ''] })}
-              className="mt-1.5 inline-flex items-center gap-1 text-[12px] font-print text-school transition-colors hover:underline dark:text-school-light"
+              className="mt-1.5 inline-flex items-center gap-1 text-[14.5px] font-print text-school transition-colors hover:underline dark:text-school-light"
             >
               <Plus className="h-3 w-3" aria-hidden="true" />
               {COPY.addChoice}
@@ -283,7 +283,7 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
             rows={3}
             className={`mt-1 ${AREA}`}
           />
-          <span className="mt-1 block text-[10px] text-graphite-muted dark:text-paper/40">{COPY.modelHint}</span>
+          <span className="mt-1 block text-[13.5px] text-graphite-muted dark:text-paper/40">{COPY.modelHint}</span>
         </label>
       )}
 
@@ -295,7 +295,7 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
           max="20"
           value={question.marks}
           onChange={(event) => set({ marks: event.target.value })}
-          className="h-8 w-14 border border-rule bg-surface-light px-2 text-[12px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+          className="h-8 w-14 border border-rule bg-surface-light px-2 text-[14.5px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
         />
       </label>
     </div>
@@ -309,13 +309,13 @@ function NoteCard({ item }) {
     <article className="set-card border border-rule bg-surface-light dark:border-rule-dark dark:bg-surface-dark">
       <header className="flex flex-wrap items-start justify-between gap-2 border-b border-rule px-4 py-3 dark:border-rule-dark">
         <div className="min-w-0">
-          <h3 className="font-serif text-[1.05rem] leading-snug text-graphite dark:text-paper">{item.title}</h3>
-          <p className="mt-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+          <h3 className="font-serif text-[1.2rem] leading-snug text-graphite dark:text-paper">{item.title}</h3>
+          <p className="mt-1 text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
             {item.subject}
             {item.chapter ? ` · ${item.chapter}` : ''} · {COPY.noteWord}
           </p>
         </div>
-        <span className="shrink-0 text-[12px] font-print text-graphite-muted dark:text-paper/40">
+        <span className="shrink-0 text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
           {item.author_name}
         </span>
       </header>
@@ -324,7 +324,7 @@ function NoteCard({ item }) {
         <div className="border-b border-rule px-4 py-3 dark:border-rule-dark">
           {/* Reader Markdown: MathText escapes it and renders its $...$ in the
               browser, so a formula in an uploaded note shows as a formula. */}
-          <div className="prose-spm max-w-none text-[14px] leading-7 text-graphite-soft dark:text-paper">
+          <div className="prose-spm max-w-none text-[16.5px] leading-7 text-graphite-soft dark:text-paper">
             <MathText>{item.body}</MathText>
           </div>
         </div>
@@ -335,12 +335,12 @@ function NoteCard({ item }) {
           type="button"
           onClick={() => setOpen(!open)}
           aria-expanded={open}
-          className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
+          className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
         >
           {open ? <EyeOff className="h-3 w-3" aria-hidden="true" /> : <Eye className="h-3 w-3" aria-hidden="true" />}
           {open ? COPY.hideNote : COPY.readNote}
         </button>
-        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/35">
+        <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/35">
           {new Date(item.created_at).toLocaleDateString()}
         </span>
       </footer>
@@ -357,17 +357,17 @@ function SetCard({ item }) {
     <article className="set-card border border-rule bg-surface-light dark:border-rule-dark dark:bg-surface-dark">
       <header className="flex flex-wrap items-start justify-between gap-2 border-b border-rule px-4 py-3 dark:border-rule-dark">
         <div className="min-w-0">
-          <h3 className="font-serif text-[1.05rem] leading-snug text-graphite dark:text-paper">{item.title}</h3>
-          <p className="mt-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+          <h3 className="font-serif text-[1.2rem] leading-snug text-graphite dark:text-paper">{item.title}</h3>
+          <p className="mt-1 text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
             {item.subject}
             {item.chapter ? ` · ${item.chapter}` : ''} · {questionCount(questions.length)} · {total} {COPY.totalMarks}
           </p>
         </div>
         <div className="flex shrink-0 items-center gap-2">
-          <span className="border border-rule px-2 py-0.5 text-[11px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/45">
+          <span className="border border-rule px-2 py-0.5 text-[13.5px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/45">
             {COPY[item.paper] || item.paper}
           </span>
-          <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
+          <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
             {item.author_name}
           </span>
         </div>
@@ -377,13 +377,13 @@ function SetCard({ item }) {
         {questions.map((question, index) => (
           <div key={index} className="px-4 py-3">
             <div className="flex items-baseline gap-2">
-              <span className="text-[10px] font-semibold tabular-nums text-graphite-muted dark:text-paper/40">
+              <span className="text-[13.5px] font-semibold tabular-nums text-graphite-muted dark:text-paper/40">
                 {index + 1}.
               </span>
-              <div className="min-w-0 flex-1 font-serif text-[1.02rem] leading-snug text-graphite dark:text-paper">
+              <div className="min-w-0 flex-1 font-serif text-[1.15rem] leading-snug text-graphite dark:text-paper">
                 <MathText>{question.q}</MathText>
               </div>
-              <span className="shrink-0 text-[12px] font-print text-graphite-muted dark:text-paper/40">
+              <span className="shrink-0 text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
                 {Number(question.marks) || 1}m
               </span>
             </div>
@@ -395,7 +395,7 @@ function SetCard({ item }) {
                   return (
                     <div
                       key={choiceIndex}
-                      className={`flex items-start gap-2 border px-3 py-1.5 text-[13px] transition-colors ${
+                      className={`flex items-start gap-2 border px-3 py-1.5 text-[15.5px] transition-colors ${
                         open && isAnswer
                           ? 'border-emerald-500/40 bg-emerald-50 text-emerald-800 dark:border-emerald-400/30 dark:bg-emerald-400/10 dark:text-emerald-200'
                           : 'border-rule/70 text-graphite-soft dark:border-rule-dark/70 dark:text-paper/65'
@@ -413,7 +413,7 @@ function SetCard({ item }) {
                           ) : (
                 open &&
                 question.model && (
-                  <div className="mt-2 border-l-2 border-emerald-500/40 bg-emerald-50/60 px-3 py-2 text-[13px] leading-6 text-graphite-soft dark:border-emerald-400/30 dark:bg-emerald-400/[0.07] dark:text-paper/70">
+                  <div className="mt-2 border-l-2 border-emerald-500/40 bg-emerald-50/60 px-3 py-2 text-[15.5px] leading-6 text-graphite-soft dark:border-emerald-400/30 dark:bg-emerald-400/[0.07] dark:text-paper/70">
                     <MathText>{question.model}</MathText>
                   </div>
                 )
@@ -444,12 +444,12 @@ function SetCard({ item }) {
           type="button"
           onClick={() => setOpen(!open)}
           aria-expanded={open}
-          className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
+          className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
         >
           {open ? <EyeOff className="h-3 w-3" aria-hidden="true" /> : <Eye className="h-3 w-3" aria-hidden="true" />}
           {open ? COPY.hideAnswer : COPY.showAnswer}
         </button>
-        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/35">
+        <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/35">
           {new Date(item.created_at).toLocaleDateString()}
         </span>
       </footer>
@@ -680,7 +680,7 @@ export default function Community() {
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
             {COPY.title}
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
+          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
         </div>
       </header>
 
@@ -689,43 +689,43 @@ export default function Community() {
           <Leaderboard />
 
           <div className="mt-9 border-b border-rule pb-2 dark:border-rule-dark">
-            <h2 className="text-[12px] font-print text-graphite dark:text-paper">
+            <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
               {COPY.approved}
             </h2>
           </div>
           <div className="mt-3 space-y-3">
             {setupMissing ? (
-              <p className="border border-red-500/30 bg-red-50 px-3 py-2 text-[12px] leading-5 text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300">
+              <p className="border border-red-500/30 bg-red-50 px-3 py-2 text-[14.5px] leading-5 text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300">
                 {SETUP}
               </p>
             ) : approved.length ? (
               approved.map((item) => <SetCard key={item.id} item={item} />)
             ) : (
-              <p className="text-[13px] text-graphite-muted dark:text-paper/45">{COPY.empty}</p>
+              <p className="text-[15.5px] text-graphite-muted dark:text-paper/45">{COPY.empty}</p>
             )}
           </div>
 
           <div className="mt-9 border-b border-rule pb-2 dark:border-rule-dark">
-            <h2 className="text-[12px] font-print text-graphite dark:text-paper">
+            <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
               {COPY.notesTitle}
             </h2>
           </div>
           <div className="mt-3 space-y-3">
             {notesSetup ? (
-              <p className="border border-red-500/30 bg-red-50 px-3 py-2 text-[12px] leading-5 text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300">
+              <p className="border border-red-500/30 bg-red-50 px-3 py-2 text-[14.5px] leading-5 text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300">
                 {SETUP}
               </p>
             ) : approvedNotes.length ? (
               approvedNotes.map((item) => <NoteCard key={item.id} item={item} />)
             ) : (
-              <p className="text-[13px] text-graphite-muted dark:text-paper/45">{COPY.notesEmpty}</p>
+              <p className="text-[15.5px] text-graphite-muted dark:text-paper/45">{COPY.notesEmpty}</p>
             )}
           </div>
 
           {user && mine.length > 0 && (
             <section className="mt-9">
               <div className="border-b border-rule pb-2 dark:border-rule-dark">
-                <h2 className="text-[12px] font-print text-graphite dark:text-paper">
+                <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
                   {COPY.mine}
                 </h2>
               </div>
@@ -735,13 +735,13 @@ export default function Community() {
                     key={item.id}
                     className="flex items-start justify-between gap-3 border border-rule bg-surface-light p-3 dark:border-rule-dark dark:bg-surface-dark"
                   >
-                    <span className="min-w-0 flex-1 truncate text-[12px] text-graphite-soft dark:text-paper/60">
+                    <span className="min-w-0 flex-1 truncate text-[14.5px] text-graphite-soft dark:text-paper/60">
                       {item.title} ·{' '}
                       {item.kind === 'note' ? COPY.noteWord : `${(item.questions || []).length} questions`}
                     </span>
                     <span className="flex shrink-0 items-center gap-2">
                       <span
-                        className={`inline-flex items-center gap-1 border px-2 py-0.5 text-[11px] font-print ${
+                        className={`inline-flex items-center gap-1 border px-2 py-0.5 text-[13.5px] font-print ${
                           item.status === 'approved'
                             ? 'border-emerald-500/30 text-emerald-700 dark:border-emerald-400/30 dark:text-emerald-300'
                             : 'border-rule text-graphite-muted dark:border-rule-dark dark:text-paper/45'
@@ -758,7 +758,7 @@ export default function Community() {
                         <button
                           type="button"
                           onClick={() => setConfirming(item)}
-                          className="tap inline-flex h-6 items-center gap-1 border border-rule px-1.5 text-[11px] font-print text-graphite-muted transition-colors hover:border-red-500/50 hover:text-red-600 dark:border-rule-dark dark:text-paper/45 dark:hover:text-red-400"
+                          className="tap inline-flex h-6 items-center gap-1 border border-rule px-1.5 text-[13.5px] font-print text-graphite-muted transition-colors hover:border-red-500/50 hover:text-red-600 dark:border-rule-dark dark:text-paper/45 dark:hover:text-red-400"
                         >
                           <Trash2 className="h-2.5 w-2.5" aria-hidden="true" />
                           Delete
@@ -768,7 +768,7 @@ export default function Community() {
                   </div>
                 ))}
                 {mineError && (
-                  <p role="alert" className="text-[11px] leading-5 text-red-600 dark:text-red-400">
+                  <p role="alert" className="text-[13.5px] leading-5 text-red-600 dark:text-red-400">
                     {mineError}
                   </p>
                 )}
@@ -780,17 +780,17 @@ export default function Community() {
         <aside className="border border-rule bg-surface-light p-5 dark:border-rule-dark dark:bg-surface-dark">
           <div className="flex items-center gap-2">
             <Upload className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-            <h2 className="text-[12px] font-print text-graphite dark:text-paper">
+            <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
               {mode === 'paper' ? COPY.formTitle : COPY.noteFormTitle}
             </h2>
           </div>
 
           {ready && !user ? (
             <div className="mt-4">
-              <p className="text-[12px] leading-6 text-graphite-soft dark:text-paper/60">{COPY.signInLead}</p>
+              <p className="text-[14.5px] leading-6 text-graphite-soft dark:text-paper/60">{COPY.signInLead}</p>
               <Link
                 to="/account"
-                className="tap mt-3 inline-flex h-9 items-center gap-2 border border-graphite bg-graphite px-3 text-[11px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                className="tap mt-3 inline-flex h-9 items-center gap-2 border border-graphite bg-graphite px-3 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
               >
                 <Lock className="h-3 w-3" aria-hidden="true" />
                 Sign in
@@ -812,7 +812,7 @@ export default function Community() {
                     type="button"
                     aria-pressed={mode === option.key}
                     onClick={() => setMode(option.key)}
-                    className={`tap h-8 text-[12px] font-print transition-colors ${
+                    className={`tap h-8 text-[14.5px] font-print transition-colors ${
                       mode === option.key
                         ? 'bg-graphite text-paper dark:bg-paper dark:text-graphite'
                         : 'text-graphite-muted hover:text-graphite dark:text-paper/45 dark:hover:text-paper'
@@ -834,7 +834,7 @@ export default function Community() {
                 />
 
               <div className="flex items-center justify-between gap-2 border-t border-rule pt-3 dark:border-rule-dark">
-                <span className="inline-flex items-center gap-1.5 text-[11px] font-print text-graphite-muted dark:text-paper/45">
+                <span className="inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
                   {COPY[paper]} · {questionCount(form.questions.length)}
                 </span>
               </div>
@@ -861,7 +861,7 @@ export default function Community() {
                 <button
                   type="button"
                   onClick={() => setForm({ ...form, questions: [...form.questions, blankQuestion()] })}
-                  className="tap inline-flex h-9 w-full items-center justify-center gap-1.5 border border-dashed border-rule text-[12px] font-print text-graphite-muted transition-colors hover:border-school hover:text-school dark:border-rule-dark dark:text-paper/45 dark:hover:border-school-light dark:hover:text-school-light"
+                  className="tap inline-flex h-9 w-full items-center justify-center gap-1.5 border border-dashed border-rule text-[14.5px] font-print text-graphite-muted transition-colors hover:border-school hover:text-school dark:border-rule-dark dark:text-paper/45 dark:hover:border-school-light dark:hover:text-school-light"
                 >
                   <Plus className="h-3 w-3" aria-hidden="true" />
                   {COPY.addQuestion}
@@ -869,12 +869,12 @@ export default function Community() {
               )}
 
               {error && (
-                <p role="alert" className="text-[11px] leading-5 text-red-600 dark:text-red-400">
+                <p role="alert" className="text-[13.5px] leading-5 text-red-600 dark:text-red-400">
                   {error}
                 </p>
               )}
               {status && (
-                <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+                <p className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-emerald-700 dark:text-emerald-300">
                   <Check className="h-3 w-3" aria-hidden="true" />
                   {status}
                 </p>
@@ -883,7 +883,7 @@ export default function Community() {
               <button
                 type="submit"
                 disabled={busy}
-                className="tap inline-flex h-9 w-full items-center justify-center border border-graphite bg-graphite px-4 text-[13px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                className="tap inline-flex h-9 w-full items-center justify-center border border-graphite bg-graphite px-4 text-[15.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
               >
                 {busy ? COPY.sending : COPY.submit}
               </button>
@@ -897,7 +897,7 @@ export default function Community() {
                     titleHint={COPY.noteTitleHint}
                     placeholder="Quadratics, the short way"
                   />
-                  <p className="text-[11px] leading-5 text-graphite-soft dark:text-paper/55">{COPY.noteLead}</p>
+                  <p className="text-[13.5px] leading-5 text-graphite-soft dark:text-paper/55">{COPY.noteLead}</p>
                   <label className="block">
                     <span className={LABEL}>{COPY.noteBody}</span>
                     <textarea
@@ -906,15 +906,15 @@ export default function Community() {
                       rows={10}
                       className={`mt-1 ${AREA}`}
                     />
-                    <span className="mt-1 block text-[10px] text-graphite-muted dark:text-paper/40">{COPY.noteBodyHint}</span>
+                    <span className="mt-1 block text-[13.5px] text-graphite-muted dark:text-paper/40">{COPY.noteBodyHint}</span>
                   </label>
                   {noteError && (
-                    <p role="alert" className="text-[11px] leading-5 text-red-600 dark:text-red-400">
+                    <p role="alert" className="text-[13.5px] leading-5 text-red-600 dark:text-red-400">
                       {noteError}
                     </p>
                   )}
                   {noteStatus && (
-                    <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+                    <p className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-emerald-700 dark:text-emerald-300">
                       <Check className="h-3 w-3" aria-hidden="true" />
                       {noteStatus}
                     </p>
@@ -922,7 +922,7 @@ export default function Community() {
                   <button
                     type="submit"
                     disabled={noteBusy}
-                    className="tap inline-flex h-9 w-full items-center justify-center border border-graphite bg-graphite px-4 text-[13px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                    className="tap inline-flex h-9 w-full items-center justify-center border border-graphite bg-graphite px-4 text-[15.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
                   >
                     {noteBusy ? COPY.sending : COPY.noteSubmit}
                   </button>

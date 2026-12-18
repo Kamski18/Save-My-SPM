@@ -39,7 +39,7 @@ function inLang(question, lang) {
 
 function optionClass(active, disabled = false) {
   const base =
-    'tap inline-flex h-8 items-center rounded-lg border px-2.5 text-[11px] font-semibold transition-colors'
+    'tap inline-flex h-8 items-center rounded-lg border px-2.5 text-[12.5px] font-semibold transition-colors'
   if (disabled) {
     return `${base} cursor-not-allowed border-rule/60 text-graphite-muted/40 dark:border-rule-dark/60 dark:text-paper/20`
   }
@@ -149,7 +149,7 @@ export default function ChapterQuestions({
       {/* Difficulty picker — only for questions that carry a difficulty tag */}
       {tagged && (
         <div className="flex flex-wrap items-center gap-2">
-          <span className="mr-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+          <span className="mr-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
             {t(lang, 'difficulty')}
           </span>
           {DIFFICULTIES.map((item) => {
@@ -188,12 +188,12 @@ export default function ChapterQuestions({
       ) : (
         <div className="border border-rule bg-surface-light card-inset-lg shadow-card dark:border-rule-dark dark:bg-surface-dark">
           <div className="flex items-center justify-between gap-3">
-            <span className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
+            <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
               {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')} /{' '}
               {String(list.length).padStart(2, '0')}
             </span>
             {tagged && (
-              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[11px] font-print text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
+              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[12.5px] font-print text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
                 {t(lang, active)}
               </span>
             )}
@@ -254,11 +254,11 @@ export default function ChapterQuestions({
                       } ${choiceClass}`}
                     >
                       <span
-                        className={`inline-grid h-7 w-7 shrink-0 place-items-center rounded-md border text-[10px] font-bold ${badgeClass}`}
+                        className={`inline-grid h-7 w-7 shrink-0 place-items-center rounded-md border text-[12.5px] font-bold ${badgeClass}`}
                       >
                         {LETTERS[choiceIndex]}
                       </span>
-                      <div className="min-w-0 flex-1 text-[13px] leading-relaxed text-graphite-soft dark:text-paper/70 sm:text-sm">
+                      <div className="min-w-0 flex-1 text-[14.5px] leading-relaxed text-graphite-soft dark:text-paper/70 sm:text-sm">
                         <Markdown className="!my-0">{choice}</Markdown>
                       </div>
                       {answered && isAnswer && (
@@ -281,7 +281,7 @@ export default function ChapterQuestions({
               {answered && (
                 <div
                   data-testid={`quiz-feedback-${index}`}
-                  className={`mt-3 rounded-xl border callout-inset text-[13px] font-semibold ${
+                  className={`mt-3 rounded-xl border callout-inset text-[14.5px] font-semibold ${
                     isCorrect
                       ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
                       : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'
@@ -299,7 +299,7 @@ export default function ChapterQuestions({
                 type="button"
                 onClick={() => setShow((value) => !value)}
                 data-testid={`quiz-toggle-${index}`}
-                className="tap mt-5 inline-flex h-9 items-center gap-2 border border-rule bg-surface-light px-3 text-[12px] font-semibold text-graphite-soft transition-colors hover:border-school/40 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/65 dark:hover:border-school-light/30 dark:hover:text-school-light"
+                className="tap mt-5 inline-flex h-9 items-center gap-2 border border-rule bg-surface-light px-3 text-[13.5px] font-semibold text-graphite-soft transition-colors hover:border-school/40 hover:text-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper/65 dark:hover:border-school-light/30 dark:hover:text-school-light"
               >
                 {show ? (
                   <EyeOff className="h-4 w-4" aria-hidden="true" />
@@ -309,7 +309,7 @@ export default function ChapterQuestions({
                 {show ? t(lang, 'hideAnswer') : t(lang, 'showAnswer')}
               </button>
               {show && (
-                <div className="mt-3 rounded-xl border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
+                <div className="mt-3 rounded-xl border border-rule bg-paper-warm callout-inset text-[14.5px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
                   <Markdown>{question.a}</Markdown>
                 </div>
               )}
@@ -317,8 +317,8 @@ export default function ChapterQuestions({
           )}
 
           {answered && explanation && (
-            <div className="mt-3 rounded-xl border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
-              <div className="mb-2 text-[11px] font-print text-school dark:text-school-light">
+            <div className="mt-3 rounded-xl border border-rule bg-paper-warm callout-inset text-[14.5px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/70">
+              <div className="mb-2 text-[12.5px] font-print text-school dark:text-school-light">
                 {t(lang, 'explanation')}
               </div>
               <Markdown>{explanation}</Markdown>
@@ -331,7 +331,7 @@ export default function ChapterQuestions({
               onClick={next}
               data-testid="quiz-next"
               disabled={!answered}
-              className="tap inline-flex h-10 items-center gap-2 rounded-lg bg-school px-4 text-[11px] font-semibold text-white transition-colors hover:bg-school-hover disabled:cursor-not-allowed disabled:opacity-40"
+              className="tap inline-flex h-10 items-center gap-2 rounded-lg bg-school px-4 text-[12.5px] font-semibold text-white transition-colors hover:bg-school-hover disabled:cursor-not-allowed disabled:opacity-40"
             >
               {isLast ? t(lang, 'viewResult') : t(lang, 'nextQuestion')}
               <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />

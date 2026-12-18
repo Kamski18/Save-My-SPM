@@ -80,7 +80,7 @@ export default function Subject() {
           <Link
             to="/home"
             data-testid="back-home"
-            className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-white/45 dark:hover:text-white"
+            className="inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-white/45 dark:hover:text-white"
           >
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             All subjects
@@ -94,7 +94,7 @@ export default function Subject() {
               <h1 className="mt-3 max-w-3xl text-balance font-serif text-[3.2rem] leading-[0.94] tracking-[-0.04em] text-graphite dark:text-white sm:text-6xl lg:text-[4.5rem]">
                 {meta.name.en || meta.name.bm}
               </h1>
-              <p className="mt-4 max-w-2xl text-[15px] leading-7 text-graphite-soft dark:text-white/60">
+              <p className="mt-4 max-w-2xl text-[16.5px] leading-7 text-graphite-soft dark:text-white/60">
                 {meta.blurb?.en || meta.blurb?.bm || data.description}
               </p>
 
@@ -107,10 +107,10 @@ export default function Subject() {
 
             <div className="w-full border-t border-rule pt-4 dark:border-white/15 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
               <div className="flex items-center justify-between gap-3">
-                <span className="text-[11px] font-print text-graphite-muted dark:text-white/40">
+                <span className="text-[12.5px] font-print text-graphite-muted dark:text-white/40">
                   Form
                 </span>
-                <span className="text-[11px] font-print text-school dark:text-school-light">
+                <span className="text-[12.5px] font-print text-school dark:text-school-light">
                   {meta.code} · KSSM
                 </span>
               </div>
@@ -121,7 +121,7 @@ export default function Subject() {
                 {data.language === 'bm' ? (
                   <ContentLanguageBadge tone="dark" showLabel={false} />
                 ) : meta.dlp ? (
-                  <span className="inline-flex items-center gap-2 text-[11px] font-print text-graphite-muted dark:text-white/45">
+                  <span className="inline-flex items-center gap-2 text-[12.5px] font-print text-graphite-muted dark:text-white/45">
                     <span className="h-px w-5 bg-graphite/25 dark:bg-white/25" aria-hidden="true" />
                     English · DLP
                   </span>
@@ -140,7 +140,7 @@ export default function Subject() {
               Choose a chapter.
             </h2>
           </div>
-          <span className="text-[13px] font-print text-graphite-muted dark:text-paper/45">
+          <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
             {chapterCount} {chapterWord}
           </span>
         </div>

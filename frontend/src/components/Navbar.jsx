@@ -7,11 +7,11 @@ import {
   X,
   ArrowUpRight,
   UserRound,
-  Pencil,
 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTheme, useContentSearch, preloadSearch } from '../lib/hooks'
 import { t } from '../lib/i18n'
+import BrandMark from './BrandMark'
 
 // The header is the notebook cover: a yellow pencil tile, the wordmark in the
 // marker hand and the primary action as a pink pill. Links are written in the
@@ -27,14 +27,14 @@ const NAV_ITEMS = [
 ]
 
 const navLinkClass = ({ isActive }) =>
-  `tap inline-flex h-10 items-center rounded-lg px-3 font-print text-[17px] leading-none transition-colors ${
+  `tap inline-flex h-10 items-center rounded-lg px-3 font-print text-[18px] leading-none transition-colors ${
     isActive
       ? 'bg-highlight-yellow/70 text-graphite dark:bg-highlight-yellow/20 dark:text-paper'
       : 'text-graphite/80 hover:bg-highlight-yellow/45 hover:text-graphite dark:text-paper/65 dark:hover:bg-white/10 dark:hover:text-paper'
   }`
 
 const MOBILE_LINK_CLASS =
-  'tap inline-flex h-11 items-center justify-center rounded-xl border-2 border-graphite/80 bg-paper font-print text-[15px] text-graphite dark:border-paper/25 dark:bg-surface-dark dark:text-paper'
+  'tap inline-flex h-11 items-center justify-center rounded-xl border-2 border-graphite/80 bg-paper font-print text-[16.5px] text-graphite dark:border-paper/25 dark:bg-surface-dark dark:text-paper'
 
 export default function Navbar() {
   const { theme, toggle } = useTheme()
@@ -132,9 +132,7 @@ export default function Navbar() {
           data-testid="brand-link"
           aria-label="Save My SPM"
         >
-          <span className="grid h-11 w-11 place-items-center rounded-xl border-2 border-graphite bg-highlight-yellow shadow-note transition-transform group-hover:-rotate-6">
-            <Pencil className="h-[22px] w-[22px] text-graphite" strokeWidth={2} aria-hidden="true" />
-          </span>
+          <BrandMark className="h-9 w-9 transition-transform group-hover:-rotate-6" />
           <span className="font-hand text-[27px] font-bold leading-none text-graphite dark:text-paper">
             Save My SPM
           </span>
@@ -169,7 +167,7 @@ export default function Navbar() {
                   preloadSearch()
                 }}
                 placeholder={t('en', 'searchPlaceholder')}
-                className="h-10 w-full min-w-0 rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[15px] text-graphite outline-none transition-colors placeholder:text-graphite/45 hover:border-graphite/30 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:focus:border-school-light"
+                className="h-10 w-full min-w-0 rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[16.5px] text-graphite outline-none transition-colors placeholder:text-graphite/45 hover:border-graphite/30 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:focus:border-school-light"
               />
             </div>
             {open && q && (
@@ -193,14 +191,14 @@ export default function Navbar() {
                       onClick={() => goToResult(r)}
                       className="tap-row flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left transition-colors hover:bg-highlight-yellow/50 dark:hover:bg-white/5"
                     >
-                      <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-graphite/15 bg-highlight-blue/40 font-hand text-[15px] text-graphite dark:border-paper/15 dark:text-paper">
+                      <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-graphite/15 bg-highlight-blue/40 font-hand text-[16.5px] text-graphite dark:border-paper/15 dark:text-paper">
                         {String(r.chapter.id).padStart(2, '0')}
                       </span>
                       <span className="min-w-0 flex-1">
-                        <span className="block truncate font-print text-[15px] text-graphite dark:text-paper">
+                        <span className="block truncate font-print text-[16.5px] text-graphite dark:text-paper">
                           {r.chapter.title}
                         </span>
-                        <span className="mt-0.5 block truncate text-[12px] text-graphite-muted dark:text-paper/50">
+                        <span className="mt-0.5 block truncate text-[13.5px] text-graphite-muted dark:text-paper/50">
                           {r.subjectTitle}
                         </span>
                       </span>
@@ -234,7 +232,7 @@ export default function Navbar() {
           <Link
             to="/home"
             data-testid="nav-start"
-            className="tap ml-1 inline-flex h-11 items-center rounded-full border-2 border-graphite bg-highlight-pink px-5 font-print text-[17px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
+            className="tap ml-1 inline-flex h-11 items-center rounded-full border-2 border-graphite bg-highlight-pink px-5 font-print text-[18px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
           >
             Start studying
           </Link>
@@ -271,7 +269,7 @@ export default function Navbar() {
                 onChange={(e) => setQ(e.target.value)}
                 onFocus={preloadSearch}
                 placeholder={t('en', 'searchPlaceholder')}
-                className="h-11 w-full rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[15px] text-graphite outline-none placeholder:text-graphite/45 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40"
+                className="h-11 w-full rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[16.5px] text-graphite outline-none placeholder:text-graphite/45 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40"
               />
             </div>
 
@@ -290,10 +288,10 @@ export default function Navbar() {
                 <button
                   key={r.chapter.slug}
                   onClick={() => goToResult(r)}
-                  className="tap-row w-full rounded-lg border border-graphite/15 px-3 py-2.5 text-left font-print text-[15px] text-graphite transition-colors hover:bg-highlight-yellow/40 dark:border-rule-dark dark:text-paper/80 dark:hover:bg-white/5"
+                  className="tap-row w-full rounded-lg border border-graphite/15 px-3 py-2.5 text-left font-print text-[16.5px] text-graphite transition-colors hover:bg-highlight-yellow/40 dark:border-rule-dark dark:text-paper/80 dark:hover:bg-white/5"
                 >
                   {r.chapter.title}
-                  <span className="mt-0.5 block text-[12px] text-graphite-muted dark:text-paper/40">
+                  <span className="mt-0.5 block text-[13.5px] text-graphite-muted dark:text-paper/40">
                     {r.subjectTitle}
                   </span>
                 </button>
@@ -313,14 +311,14 @@ export default function Navbar() {
               <Link
                 to="/home"
                 onClick={() => setMobileOpen(false)}
-                className="tap col-span-2 inline-flex h-11 items-center justify-center rounded-full border-2 border-graphite bg-highlight-pink font-print text-[16px] text-graphite"
+                className="tap col-span-2 inline-flex h-11 items-center justify-center rounded-full border-2 border-graphite bg-highlight-pink font-print text-[17px] text-graphite"
               >
                 Start studying
               </Link>
             </div>
 
             <div className="flex items-center justify-between border-t-2 border-graphite/10 pt-4 dark:border-rule-dark">
-              <span className="font-print text-[15px] text-graphite/60 dark:text-paper/40">
+              <span className="font-print text-[16.5px] text-graphite/60 dark:text-paper/40">
                 Appearance
               </span>
               <button

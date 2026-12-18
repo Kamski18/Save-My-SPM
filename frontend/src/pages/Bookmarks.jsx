@@ -38,7 +38,7 @@ function SavedCard({ item, onRemove }) {
 
   return (
     <article className="border border-rule bg-surface-light p-3.5 dark:border-rule-dark dark:bg-surface-dark">
-      <div className="flex items-center gap-2 text-[11px] font-print text-graphite-muted dark:text-paper/45">
+      <div className="flex items-center gap-2 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
         {explanation ? (
           <MessageSquare className="h-3 w-3 shrink-0" aria-hidden="true" />
         ) : (
@@ -60,15 +60,15 @@ function SavedCard({ item, onRemove }) {
       </div>
 
       {explanation && item.author && (
-        <p className="mt-2 text-[11px] font-semibold text-graphite dark:text-paper">{item.author}</p>
+        <p className="mt-2 text-[13.5px] font-semibold text-graphite dark:text-paper">{item.author}</p>
       )}
 
-      <div className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/70">
+      <div className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/70">
         <MathText>{item.text}</MathText>
       </div>
 
       {!explanation && item.answer && (
-        <p className="mt-2 border-t border-rule pt-2 text-[12px] leading-5 text-graphite-soft dark:border-rule-dark dark:text-paper/60">
+        <p className="mt-2 border-t border-rule pt-2 text-[14.5px] leading-5 text-graphite-soft dark:border-rule-dark dark:text-paper/60">
           <span className="font-print text-graphite-muted dark:text-paper/40">{COPY.answer}: </span>
           <MathText>{item.answer}</MathText>
         </p>
@@ -77,7 +77,7 @@ function SavedCard({ item, onRemove }) {
       {item.href && (
         <Link
           to={item.href}
-          className="mt-2 inline-flex text-[11px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
+          className="mt-2 inline-flex text-[13.5px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
         >
           {COPY.open}
         </Link>
@@ -114,10 +114,10 @@ export default function Bookmarks() {
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
             {COPY.title}
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">
+          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">
             {COPY.lead}
           </p>
-          <div className="mt-5 flex items-center gap-2 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+          <div className="mt-5 flex items-center gap-2 text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
             <BookMarked className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
             {items.length} {items.length === 1 ? COPY.countOne : COPY.count}
           </div>
@@ -133,12 +133,12 @@ export default function Bookmarks() {
             <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
               {COPY.emptyTitle}
             </h2>
-            <p className="mt-2 max-w-md text-sm leading-7 text-graphite-soft dark:text-paper/55">
+            <p className="mt-2 max-w-md text-base leading-7 text-graphite-soft dark:text-paper/55">
               {COPY.emptyLead}
             </p>
             <Link
               to="/home"
-              className="tap mt-5 inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+              className="tap mt-5 inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
             >
               {COPY.browse}
             </Link>
@@ -160,8 +160,8 @@ export default function Bookmarks() {
         {savedQuestions.length > 0 && (
           <section className="mt-12">
             <div className="flex items-baseline justify-between gap-3 border-b border-rule pb-2 dark:border-rule-dark">
-              <h2 className="text-[12px] font-print text-graphite dark:text-paper">{COPY.questions}</h2>
-              <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
+              <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">{COPY.questions}</h2>
+              <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
                 {savedQuestions.length} · {COPY.localNote}
               </span>
             </div>
@@ -176,10 +176,10 @@ export default function Bookmarks() {
         {savedExplanations.length > 0 && (
           <section className="mt-10">
             <div className="flex items-baseline justify-between gap-3 border-b border-rule pb-2 dark:border-rule-dark">
-              <h2 className="text-[12px] font-print text-graphite dark:text-paper">
+              <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
                 {COPY.explanations}
               </h2>
-              <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
+              <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
                 {savedExplanations.length} · {COPY.localNote}
               </span>
             </div>

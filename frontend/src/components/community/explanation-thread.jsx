@@ -109,7 +109,7 @@ export default function ExplanationThread({
           type="button"
           onClick={open ? () => setOpen(false) : openThread}
           aria-expanded={open}
-          className="inline-flex min-w-0 items-center gap-1.5 text-[12px] font-print text-school dark:text-school-light"
+          className="inline-flex min-w-0 items-center gap-1.5 text-[14.5px] font-print text-school dark:text-school-light"
         >
           <MessageSquare className="h-3 w-3 shrink-0" aria-hidden="true" />
           <span className="truncate">{COPY.title}</span>
@@ -148,9 +148,9 @@ export default function ExplanationThread({
       {open && (
         <div className="space-y-3 border-t border-rule px-3 py-3 dark:border-rule-dark">
           {items === null ? (
-            <p className="text-[12px] text-graphite-muted dark:text-paper/45">{COPY.loading}</p>
+            <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{COPY.loading}</p>
           ) : items.length === 0 ? (
-            <p className="text-[12px] leading-6 text-graphite-muted dark:text-paper/45">{COPY.empty}</p>
+            <p className="text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">{COPY.empty}</p>
           ) : (
             // A thread can hold fifty explanations; the pane scrolls so one long
             // question does not push the next one off the page. Sorted by likes,
@@ -160,7 +160,7 @@ export default function ExplanationThread({
               className="max-h-80 space-y-3 overflow-y-auto overscroll-contain pr-1"
             >
             {items.length > 2 && (
-              <p className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
+              <p className="text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
                 {COPY.sorted}
               </p>
             )}
@@ -172,7 +172,7 @@ export default function ExplanationThread({
                   key={item.id}
                   className="border-l-2 border-school/30 pl-3 dark:border-school-light/30"
                 >
-                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] font-print text-graphite-muted dark:text-paper/45">
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
                     <span className="font-semibold text-graphite dark:text-paper">
                       {item.author_name}
                     </span>
@@ -247,7 +247,7 @@ export default function ExplanationThread({
                     </span>
                   </div>
 
-                  <div className="mt-1 text-[13px] leading-6 text-graphite-soft dark:text-paper/70">
+                  <div className="mt-1 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/70">
                     <MathText>{item.body}</MathText>
                   </div>
                 </div>
@@ -266,29 +266,29 @@ export default function ExplanationThread({
                   rows={3}
                   maxLength={4000}
                   placeholder={COPY.placeholder}
-                  className="w-full border border-rule bg-surface-light px-2 py-1.5 text-[13px] leading-6 text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+                  className="w-full border border-rule bg-surface-light px-2 py-1.5 text-[15.5px] leading-6 text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
                 />
               </label>
               <div className="mt-1.5 flex items-center justify-between gap-2">
-                <span className="text-[10px] text-graphite-muted dark:text-paper/40">
+                <span className="text-[13.5px] text-graphite-muted dark:text-paper/40">
                   Posted as {username}
                 </span>
                 <button
                   type="submit"
                   disabled={busy}
-                  className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[11px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                  className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
                 >
                   {busy ? COPY.posting : COPY.post}
                 </button>
               </div>
               {error && (
-                <p role="alert" className="mt-1.5 text-[11px] leading-5 text-red-600 dark:text-red-400">
+                <p role="alert" className="mt-1.5 text-[13.5px] leading-5 text-red-600 dark:text-red-400">
                   {error}
                 </p>
               )}
             </form>
           ) : (
-            <p className="text-[12px] leading-6 text-graphite-muted dark:text-paper/45">
+            <p className="text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">
               <Link
                 to="/account"
                 className="font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"

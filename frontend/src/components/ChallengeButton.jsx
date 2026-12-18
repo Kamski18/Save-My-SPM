@@ -21,7 +21,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
 
   if (!user) {
     return (
-      <p className="mt-4 text-[12px] text-graphite-muted dark:text-paper/45">
+      <p className="mt-4 text-[13.5px] text-graphite-muted dark:text-paper/45">
         <Link to="/account" className="font-semibold text-school underline-offset-4 hover:underline dark:text-school-light">
           Sign in
         </Link>{' '}
@@ -61,7 +61,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
   return (
     <div className="mt-4 border-t border-rule pt-3 dark:border-rule-dark">
       {status ? (
-        <p className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-emerald-700 dark:text-emerald-300">
+        <p className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-emerald-700 dark:text-emerald-300">
           <Check className="h-3.5 w-3.5" aria-hidden="true" />
           Challenge sent to {status}. You will see their score on the Challenges page.
         </p>
@@ -72,7 +72,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
             onClick={() => setOpen(!open)}
             data-testid="challenge-open"
             aria-expanded={open}
-            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite px-3 text-[12px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-white dark:border-paper/25 dark:text-paper dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite"
+            className="tap inline-flex h-8 items-center gap-1.5 border border-graphite px-3 text-[13.5px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-white dark:border-paper/25 dark:text-paper dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite"
           >
             <Swords className="h-3 w-3" aria-hidden="true" />
             Challenge a friend
@@ -85,7 +85,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
             >
               <div className="flex flex-wrap items-end gap-2">
                 <label className="min-w-0 flex-1">
-                  <span className="text-[11px] font-print text-graphite-muted dark:text-paper/45">
+                  <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
                     Their username
                   </span>
                   <input
@@ -94,12 +94,12 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
                     autoCapitalize="none"
                     spellCheck={false}
                     required
-                    className="mt-1 h-8 w-full border border-rule bg-surface-light px-2 text-[12px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+                    className="mt-1 h-8 w-full border border-rule bg-surface-light px-2 text-[13.5px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
                   />
                 </label>
 
                 <label className="w-24 shrink-0">
-                  <span className="inline-flex items-center gap-1 text-[11px] font-print text-graphite-muted dark:text-paper/45">
+                  <span className="inline-flex items-center gap-1 text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
                     <Timer className="h-2.5 w-2.5" aria-hidden="true" />
                     Limit
                   </span>
@@ -113,16 +113,16 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
                       onChange={(event) => setMinutes(event.target.value)}
                       placeholder="—"
                       aria-label="Time limit in minutes"
-                      className="w-full min-w-0 bg-transparent text-[12px] text-graphite outline-none dark:text-paper"
+                      className="w-full min-w-0 bg-transparent text-[13.5px] text-graphite outline-none dark:text-paper"
                     />
-                    <span className="pl-1 text-[10px] text-graphite-muted dark:text-paper/40">min</span>
+                    <span className="pl-1 text-[12.5px] text-graphite-muted dark:text-paper/40">min</span>
                   </span>
                 </label>
               </div>
 
               {/* Correct answers always decide a challenge; this only decides a
                   correct-for-correct tie. */}
-              <label className="mt-2.5 flex cursor-pointer items-start gap-2 text-[11px] leading-5 text-graphite-soft dark:text-paper/60">
+              <label className="mt-2.5 flex cursor-pointer items-start gap-2 text-[12.5px] leading-5 text-graphite-soft dark:text-paper/60">
                 <input
                   type="checkbox"
                   checked={byTime}
@@ -137,7 +137,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
               <button
                 type="submit"
                 disabled={busy}
-                className="tap mt-2.5 inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[12px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                className="tap mt-2.5 inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
               >
                 {busy ? 'Sending…' : 'Send challenge'}
               </button>
@@ -145,7 +145,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
           )}
 
           {error && (
-            <p role="alert" className="mt-2 text-[12px] text-red-600 dark:text-red-400">
+            <p role="alert" className="mt-2 text-[13.5px] text-red-600 dark:text-red-400">
               {error}
             </p>
           )}

@@ -23,7 +23,7 @@ function Message({ eyebrow, title, body, children }) {
         <h1 className="mt-3 font-serif text-4xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper sm:text-5xl">
           {title}
         </h1>
-        <p className="mt-3 max-w-md text-sm leading-7 text-graphite-soft dark:text-paper/60">
+        <p className="mt-3 max-w-md text-base leading-7 text-graphite-soft dark:text-paper/60">
           {body}
         </p>
         <div className="mt-7 flex flex-wrap items-center gap-3">{children}</div>
@@ -82,7 +82,7 @@ export default function TopicalTopic() {
       >
         <Link
           to="/trials#topical"
-          className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+          className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
           All topics
@@ -140,13 +140,13 @@ export default function TopicalTopic() {
           {chapterLink && (
             <Link
               to={chapterLink}
-              className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-soft transition-colors hover:text-graphite dark:text-white/65 dark:hover:text-white"
+              className="inline-flex items-center gap-1.5 text-[14.5px] font-print text-graphite-soft transition-colors hover:text-graphite dark:text-white/65 dark:hover:text-white"
             >
               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
               Read the chapter
             </Link>
           )}
-          <span className="text-[12px] font-print text-graphite-muted dark:text-white/30">
+          <span className="text-[14.5px] font-print text-graphite-muted dark:text-white/30">
             {total} {total === 1 ? 'question' : 'questions'} from{' '}
             {trials.length} {trials.length === 1 ? 'trial' : 'trials'}
           </span>
@@ -159,14 +159,14 @@ export default function TopicalTopic() {
             <h2 className="font-serif text-[1.9rem] leading-tight text-graphite dark:text-paper">
               The questions did not load.
             </h2>
-            <p className="mt-2 max-w-lg text-[13.5px] leading-6 text-graphite-soft dark:text-paper/60">
+            <p className="mt-2 max-w-lg text-[16px] leading-6 text-graphite-soft dark:text-paper/60">
               This is usually a connection or cache problem. Your saved paper attempts are
               untouched.
             </p>
             <button
               type="button"
               onClick={() => setReloadKey((value) => value + 1)}
-              className="tap mt-5 inline-flex min-h-10 items-center gap-1.5 bg-graphite px-3.5 text-[12.5px] font-semibold text-paper transition-colors hover:bg-school dark:bg-paper dark:text-graphite dark:hover:bg-school-light"
+              className="tap mt-5 inline-flex min-h-10 items-center gap-1.5 bg-graphite px-3.5 text-[15px] font-semibold text-paper transition-colors hover:bg-school dark:bg-paper dark:text-graphite dark:hover:bg-school-light"
             >
               <RotateCw className="h-3 w-3" aria-hidden="true" />
               Try again
@@ -191,7 +191,7 @@ export default function TopicalTopic() {
                   className="mt-0.5 h-4 w-4 shrink-0 text-school dark:text-school-light"
                   aria-hidden="true"
                 />
-                <p className="text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
+                <p className="text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
                   Answers are marked instantly. This session is not saved and does not change
                   any saved paper attempt.
                 </p>
@@ -199,7 +199,7 @@ export default function TopicalTopic() {
               {chapterLink && (
                 <Link
                   to={chapterLink}
-                  className="inline-flex shrink-0 items-center gap-1.5 text-[12.5px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/50 dark:hover:text-school-light"
+                  className="inline-flex shrink-0 items-center gap-1.5 text-[15px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/50 dark:hover:text-school-light"
                 >
                   <BookOpen className="h-3 w-3" aria-hidden="true" />
                   Chapter notes
@@ -216,14 +216,14 @@ export default function TopicalTopic() {
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
           <Link
             to="/trials#topical"
-            className="inline-flex items-center gap-1.5 text-[12.5px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
+            className="inline-flex items-center gap-1.5 text-[15px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
           >
             <ArrowLeft className="h-3 w-3" aria-hidden="true" />
             All topics
           </Link>
           <Link
             to="/trials"
-            className="text-[12.5px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/45 dark:hover:text-school-light"
+            className="text-[15px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/45 dark:hover:text-school-light"
           >
             All trial papers
           </Link>

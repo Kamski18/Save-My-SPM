@@ -63,10 +63,10 @@ export default function Analysis() {
             <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
               {COPY.title}
             </h1>
-            <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
+            <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
             <Link
               to="/account"
-              className="tap mt-5 inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+              className="tap mt-5 inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
             >
               <Lock className="h-3.5 w-3.5" aria-hidden="true" />
               {COPY.signIn}
@@ -102,7 +102,7 @@ export default function Analysis() {
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
             {COPY.title}
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
+          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
         </div>
       </header>
 
@@ -115,10 +115,10 @@ export default function Analysis() {
             <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
               {COPY.emptyTitle}
             </h2>
-            <p className="mt-2 max-w-md text-sm leading-7 text-graphite-soft dark:text-paper/55">{COPY.emptyLead}</p>
+            <p className="mt-2 max-w-md text-base leading-7 text-graphite-soft dark:text-paper/55">{COPY.emptyLead}</p>
             <Link
               to="/home"
-              className="tap mt-5 inline-flex h-10 items-center border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+              className="tap mt-5 inline-flex h-10 items-center border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
             >
               {COPY.browse}
             </Link>
@@ -137,7 +137,7 @@ export default function Analysis() {
                     { label: COPY.tracked, value: summary.tracked },
                   ].map((stat) => (
                     <div key={stat.label} className="flex items-baseline justify-between gap-3 py-2.5">
-                      <dt className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
+                      <dt className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
                         {stat.label}
                       </dt>
                       <dd className="font-serif text-xl leading-none text-graphite tabular-nums dark:text-paper">

@@ -21,7 +21,7 @@ function hasQuestions(topic, difficulty) {
 
 function optionClass(active, disabled = false) {
   const base =
-    'tap inline-flex h-8 items-center rounded-lg border px-2.5 text-[11px] font-semibold transition-colors active:bg-paper-warm dark:active:bg-white/5'
+    'tap inline-flex h-8 items-center rounded-lg border px-2.5 text-[12.5px] font-semibold transition-colors active:bg-paper-warm dark:active:bg-white/5'
   if (disabled) {
     return `${base} cursor-not-allowed border-rule/60 text-graphite-muted/40 dark:border-rule-dark/60 dark:text-paper/20`
   }
@@ -117,7 +117,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
       {/* Topic picker — only needed when the chapter has several quiz topics */}
       {quizTopics.length > 1 && (
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="mr-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+          <span className="mr-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
             {t(lang, 'chooseTopic')}
           </span>
           {quizTopics.map((item) => (
@@ -140,7 +140,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
 
       {/* Difficulty picker */}
       <div className="flex flex-wrap items-center gap-1.5">
-        <span className="mr-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+        <span className="mr-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
           {t(lang, 'difficulty')}
         </span>
         {DIFFICULTIES.map((item) => {
@@ -183,19 +183,19 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
         <div className="border border-rule bg-surface-light card-inset-lg shadow-card dark:border-rule-dark dark:bg-surface-dark">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="min-w-0">
-              <div className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
+              <div className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
                 Topic {topic?.id}
               </div>
-              <div className="mt-0.5 truncate text-[13px] font-semibold text-graphite dark:text-paper">
+              <div className="mt-0.5 truncate text-[14.5px] font-semibold text-graphite dark:text-paper">
                 {topic?.title}
               </div>
             </div>
             <div className="flex items-center gap-2">
-              <span className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
+              <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
                 {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')} /{' '}
                 {String(questions.length).padStart(2, '0')}
               </span>
-              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[11px] font-print text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
+              <span className="rounded-sm border border-school/15 bg-school-50 px-2.5 py-1 text-[12.5px] font-print text-school dark:border-school-light/15 dark:bg-school-light/10 dark:text-school-light">
                 {t(lang, difficulty)}
               </span>
             </div>
@@ -255,11 +255,11 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
                   } ${choiceClass}`}
                 >
                   <span
-                    className={`inline-grid h-7 w-7 shrink-0 place-items-center rounded-md border text-[10px] font-bold ${badgeClass}`}
+                    className={`inline-grid h-7 w-7 shrink-0 place-items-center rounded-md border text-[12.5px] font-bold ${badgeClass}`}
                   >
                     {LETTERS[choiceIndex]}
                   </span>
-                  <div className="min-w-0 flex-1 text-[13px] leading-relaxed text-graphite-soft dark:text-paper/70 sm:text-sm">
+                  <div className="min-w-0 flex-1 text-[14.5px] leading-relaxed text-graphite-soft dark:text-paper/70 sm:text-sm">
                     <Markdown className="!my-0">{choice}</Markdown>
                   </div>
                   {answered && isAnswer && (
@@ -279,7 +279,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
           {answered && (
             <div
               data-testid="quiz-feedback"
-              className={`mt-3 rounded-xl border callout-inset text-[13px] font-semibold ${
+              className={`mt-3 rounded-xl border callout-inset text-[14.5px] font-semibold ${
                 isCorrect
                   ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
                   : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'
@@ -297,7 +297,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
               onClick={next}
               data-testid="quiz-next"
               disabled={!answered}
-              className="tap inline-flex h-10 items-center gap-2 rounded-lg bg-school px-4 text-[11px] font-semibold text-white transition-colors hover:bg-school-hover disabled:cursor-not-allowed disabled:opacity-40"
+              className="tap inline-flex h-10 items-center gap-2 rounded-lg bg-school px-4 text-[12.5px] font-semibold text-white transition-colors hover:bg-school-hover disabled:cursor-not-allowed disabled:opacity-40"
             >
               {isLast ? t(lang, 'viewResult') : t(lang, 'nextQuestion')}
               <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
