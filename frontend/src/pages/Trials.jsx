@@ -37,8 +37,6 @@ function hasDraftOf(records, trial) {
 function TrialRow({ trial, best, inProgress = false }) {
   const place = trialPlace(trial)
   const state = trial.state && trial.state !== place ? trial.state : null
-  const paper1 = trial.papers[0]
-  const paper2 = trial.papers[1]
 
   return (
     <Link
@@ -58,8 +56,7 @@ function TrialRow({ trial, best, inProgress = false }) {
           )}
         </div>
         <p className="mt-1.5 text-[15px] leading-5 text-graphite-soft dark:text-paper/60">
-          Paper 1 · {paper1.marks} marks
-          {paper2 ? ` · Paper 2 · ${paper2.marks} marks` : ''}
+          {trial.papers.map((paper) => `${paper.name} · ${paper.marks} marks`).join(' · ')}
         </p>
       </div>
 
