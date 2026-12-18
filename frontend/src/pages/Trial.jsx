@@ -1,7 +1,14 @@
 import { Link, useParams } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, Check } from 'lucide-react'
 import TrialCover from '../components/trials/trial-cover'
-import { getTrial, trialEyebrow, trialPlace } from '../content/trials'
+import {
+  getTrial,
+  trialBlurb,
+  trialEyebrow,
+  trialPlace,
+  trialSource,
+  trialSubjectName,
+} from '../content/trials'
 import { useTrialRecords } from '../lib/trials'
 
 // Each paper is a booklet half: an ink band with the paper name, the marks set
@@ -117,8 +124,8 @@ export default function Trial() {
         backTo="/trials"
         backLabel="All trial papers"
         eyebrow={trialEyebrow(trial)}
-        title={`${trial.subject}, ${place}.`}
-        lead={trial.blurb}
+        title={`${trialSubjectName(trial.subject)}, ${place}.`}
+        lead={trialBlurb(trial)}
         meta={[
           ...trial.papers.map((paper) => ({
             label: paper.name,
@@ -135,7 +142,7 @@ export default function Trial() {
             Choose a paper.
           </h2>
           <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
-            {trial.source}
+            {trialSource(trial)}
           </span>
         </div>
 
