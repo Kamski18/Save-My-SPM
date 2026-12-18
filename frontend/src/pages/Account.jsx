@@ -105,10 +105,10 @@ const BENEFITS = [
 ]
 
 const BUTTON_PRIMARY =
-  'tap inline-flex h-11 items-center justify-center gap-2 border border-graphite bg-graphite px-5 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light'
+  'tap inline-flex h-11 items-center justify-center gap-2 border border-graphite bg-graphite px-5 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light'
 const BUTTON_QUIET =
-  'tap inline-flex h-9 items-center justify-center border border-rule px-3 text-[12px] font-semibold text-graphite-soft transition-colors hover:border-graphite hover:text-graphite disabled:opacity-60 dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/40 dark:hover:text-paper'
-const MICRO = 'text-[11px] font-print text-graphite-muted dark:text-paper/45'
+  'tap inline-flex h-9 items-center justify-center border border-rule px-3 text-[13.5px] font-semibold text-graphite-soft transition-colors hover:border-graphite hover:text-graphite disabled:opacity-60 dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/40 dark:hover:text-paper'
+const MICRO = 'text-[12.5px] font-print text-graphite-muted dark:text-paper/45'
 // The meter's four segments, weak to strong. Zero means "too short" and stays
 // grey rather than red, so an empty field is not shouting at anyone.
 const STRENGTH_BAR = [
@@ -143,7 +143,7 @@ function ErrorNote({ children }) {
   return (
     <p
       role="alert"
-      className="border border-red-500/30 bg-red-50 px-3 py-2 text-[12px] text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300"
+      className="border border-red-500/30 bg-red-50 px-3 py-2 text-[13.5px] text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300"
     >
       {children}
     </p>
@@ -167,7 +167,7 @@ function Row({ label, children, action }) {
   return (
     <div className="grid gap-1.5 px-5 py-4 sm:grid-cols-[9.5rem_minmax(0,1fr)_auto] sm:items-center sm:gap-4">
       <div className={MICRO}>{label}</div>
-      <div className="min-w-0 text-[13px] text-graphite dark:text-paper">{children}</div>
+      <div className="min-w-0 text-[14.5px] text-graphite dark:text-paper">{children}</div>
       {action}
     </div>
   )
@@ -413,14 +413,14 @@ export default function Account() {
                         value={draft}
                         onChange={(event) => setDraft(event.target.value)}
                       />
-                      <p className="mt-1.5 text-[11px] leading-4 text-graphite-muted dark:text-paper/45">
+                      <p className="mt-1.5 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">
                         {COPY.hint}
                       </p>
                       <div className="mt-2 flex gap-2">
                         <button
                           type="submit"
                           disabled={busy}
-                          className="tap inline-flex h-9 items-center justify-center border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                          className="tap inline-flex h-9 items-center justify-center border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
                         >
                           {busy ? COPY.working : COPY.save}
                         </button>
@@ -443,7 +443,7 @@ export default function Account() {
                         <div className="truncate font-serif text-xl leading-tight text-graphite dark:text-paper">
                           {username}
                         </div>
-                        <p className="mt-1 text-[10px] leading-4 text-graphite-muted dark:text-paper/40">
+                        <p className="mt-1 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/40">
                           {COPY.photoHint}
                         </p>
                       </div>
@@ -496,14 +496,14 @@ export default function Account() {
                       <>
                         {user.email && <span className="text-graphite-soft dark:text-paper/55">{user.email}</span>}
                         {user.email_confirmed_at && (
-                          <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-school dark:text-school-light">
+                          <span className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-school dark:text-school-light">
                             <ShieldCheck className="h-3 w-3" aria-hidden="true" />
                             {COPY.verified}
                           </span>
                         )}
                       </>
                     ) : (
-                      <span className="text-[12px] text-graphite-soft dark:text-paper/55">
+                      <span className="text-[13.5px] text-graphite-soft dark:text-paper/55">
                         {COPY.methodPasswordHint}
                       </span>
                     )}
@@ -542,7 +542,7 @@ export default function Account() {
                         </span>
                         <span
                           aria-live="polite"
-                          className={`w-20 shrink-0 whitespace-nowrap text-right text-[12px] font-print ${STRENGTH_TEXT[strength.score]}`}
+                          className={`w-20 shrink-0 whitespace-nowrap text-right text-[13.5px] font-print ${STRENGTH_TEXT[strength.score]}`}
                         >
                           {strength.label}
                         </span>
@@ -562,12 +562,12 @@ export default function Account() {
                       />
 
                       {mismatch && (
-                        <p className="mt-1 text-[11px] leading-4 text-red-600 dark:text-red-400">
+                        <p className="mt-1 text-[12.5px] leading-4 text-red-600 dark:text-red-400">
                           {COPY.passwordMismatch}
                         </p>
                       )}
 
-                      <p className="mt-1.5 text-[11px] leading-4 text-graphite-muted dark:text-paper/45">
+                      <p className="mt-1.5 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">
                         {COPY.passwordHint}
                       </p>
 
@@ -575,7 +575,7 @@ export default function Account() {
                         <button
                           type="submit"
                           disabled={busy || !readyToSave}
-                          className="tap inline-flex h-9 items-center justify-center border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+                          className="tap inline-flex h-9 items-center justify-center border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
                         >
                           {busy ? COPY.working : COPY.save}
                         </button>
@@ -596,15 +596,15 @@ export default function Account() {
                   ) : hasPassword ? (
                     <div className="flex flex-wrap items-start justify-between gap-3">
                       <div className="min-w-0 flex-1">
-                        <span className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-school dark:text-school-light">
+                        <span className="inline-flex items-center gap-1.5 text-[14.5px] font-semibold text-school dark:text-school-light">
                           <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
                           {COPY.passwordSet}
                         </span>
-                        <p className="mt-1 text-[12px] leading-5 text-graphite-soft dark:text-paper/55">
+                        <p className="mt-1 text-[13.5px] leading-5 text-graphite-soft dark:text-paper/55">
                           {viaGoogle ? COPY.passwordSetHint : COPY.passwordSetHintUsername}
                         </p>
                         {passwordNotice && (
-                          <p className="mt-1 text-[11px] font-semibold text-school dark:text-school-light">
+                          <p className="mt-1 text-[12.5px] font-semibold text-school dark:text-school-light">
                             {passwordNotice}
                           </p>
                         )}
@@ -615,7 +615,7 @@ export default function Account() {
                     </div>
                   ) : (
                     <div>
-                      <p className="max-w-xl text-[12px] leading-5 text-graphite-soft dark:text-paper/60">
+                      <p className="max-w-xl text-[13.5px] leading-5 text-graphite-soft dark:text-paper/60">
                         {COPY.passwordWhy}
                       </p>
                       <button type="button" onClick={openPassword} className={`${BUTTON_QUIET} mt-2`}>
@@ -631,14 +631,14 @@ export default function Account() {
                     <button
                       type="button"
                       onClick={() => signOut()}
-                      className="tap inline-flex h-9 items-center justify-center gap-2 border border-rule px-3 text-[12px] font-semibold text-graphite transition-colors hover:border-red-500/50 hover:text-red-600 dark:border-rule-dark dark:text-paper/75 dark:hover:border-red-400/40 dark:hover:text-red-400"
+                      className="tap inline-flex h-9 items-center justify-center gap-2 border border-rule px-3 text-[13.5px] font-semibold text-graphite transition-colors hover:border-red-500/50 hover:text-red-600 dark:border-rule-dark dark:text-paper/75 dark:hover:border-red-400/40 dark:hover:text-red-400"
                     >
                       <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
                       {COPY.signOut}
                     </button>
                   }
                 >
-                  <span className="text-[12px] text-graphite-soft dark:text-paper/55">{COPY.sessionHint}</span>
+                  <span className="text-[13.5px] text-graphite-soft dark:text-paper/55">{COPY.sessionHint}</span>
                 </Row>
               </div>
 
@@ -660,8 +660,8 @@ export default function Account() {
                   >
                     <Icon className="mt-0.5 h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
                     <span className="min-w-0 flex-1">
-                      <span className="block text-[13px] font-semibold text-graphite dark:text-paper">{label}</span>
-                      <span className="mt-0.5 block text-[11px] leading-5 text-graphite-soft dark:text-paper/55">
+                      <span className="block text-[14.5px] font-semibold text-graphite dark:text-paper">{label}</span>
+                      <span className="mt-0.5 block text-[12.5px] leading-5 text-graphite-soft dark:text-paper/55">
                         {body}
                       </span>
                     </span>
@@ -702,7 +702,7 @@ export default function Account() {
               </button>
             </form>
 
-            <p className="mt-2 text-[11px] leading-4 text-graphite-muted dark:text-paper/45">{COPY.friendHint}</p>
+            <p className="mt-2 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">{COPY.friendHint}</p>
 
             {friendError && (
               <div className="mt-3">
@@ -714,7 +714,7 @@ export default function Account() {
               <ul className="mt-3 divide-y divide-rule border border-rule dark:divide-rule-dark dark:border-rule-dark">
                 {friends.map((friend) => (
                   <li key={friend.id} className="flex items-center justify-between gap-3 px-5 py-3">
-                    <span className="truncate text-[13px] font-semibold text-graphite dark:text-paper">
+                    <span className="truncate text-[14.5px] font-semibold text-graphite dark:text-paper">
                       {friend.username}
                     </span>
                     <button
@@ -730,7 +730,7 @@ export default function Account() {
                 ))}
               </ul>
             ) : (
-              <p className="mt-3 text-[12px] leading-6 text-graphite-soft dark:text-paper/55">
+              <p className="mt-3 text-[13.5px] leading-6 text-graphite-soft dark:text-paper/55">
                 {friends === null ? COPY.friendLoading : COPY.friendEmpty}
               </p>
             )}
@@ -748,7 +748,7 @@ export default function Account() {
                     </span>
                     <div>
                       <div className="text-sm font-semibold text-graphite dark:text-paper">{label}</div>
-                      <p className="mt-1 max-w-xl text-[12px] leading-5 text-graphite-soft dark:text-paper/55">{body}</p>
+                      <p className="mt-1 max-w-xl text-[13.5px] leading-5 text-graphite-soft dark:text-paper/55">{body}</p>
                     </div>
                   </li>
                 ))}
@@ -762,7 +762,7 @@ export default function Account() {
                   onClick={google}
                   disabled={busy}
                   data-testid="google-auth"
-                  className="tap inline-flex h-11 w-full items-center justify-center gap-2.5 border border-graphite bg-surface-light px-4 text-[12px] font-semibold text-graphite transition-colors hover:border-school hover:bg-school-50 disabled:opacity-60 dark:border-paper/25 dark:bg-surface-dark dark:text-paper dark:hover:border-school-light dark:hover:bg-white/[0.06]"
+                  className="tap inline-flex h-11 w-full items-center justify-center gap-2.5 border border-graphite bg-surface-light px-4 text-[13.5px] font-semibold text-graphite transition-colors hover:border-school hover:bg-school-50 disabled:opacity-60 dark:border-paper/25 dark:bg-surface-dark dark:text-paper dark:hover:border-school-light dark:hover:bg-white/[0.06]"
                 >
                   <GoogleIcon />
                   {COPY.google}
@@ -770,7 +770,7 @@ export default function Account() {
 
                 <div className="my-5 flex items-center gap-3" aria-hidden="true">
                   <span className="h-px flex-1 bg-rule dark:bg-rule-dark" />
-                  <span className="text-[11px] font-print text-graphite-muted dark:text-paper/40">
+                  <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
                     {COPY.divider}
                   </span>
                   <span className="h-px flex-1 bg-rule dark:bg-rule-dark" />
@@ -796,7 +796,7 @@ export default function Account() {
                     value={form.password}
                     onChange={(event) => setForm({ ...form, password: event.target.value })}
                   />
-                  <p className="text-[11px] leading-4 text-graphite-muted dark:text-paper/45">{COPY.hint}</p>
+                  <p className="text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">{COPY.hint}</p>
 
                   <ErrorNote>{error}</ErrorNote>
 
@@ -812,7 +812,7 @@ export default function Account() {
                         setMode(mode === 'signup' ? 'signin' : 'signup')
                         setError('')
                       }}
-                      className="text-[12px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
+                      className="text-[13.5px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
                     >
                       {mode === 'signup' ? COPY.switchToSignIn : COPY.switchToCreate}
                     </button>

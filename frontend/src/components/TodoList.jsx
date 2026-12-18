@@ -39,7 +39,7 @@ const TONES = {
     row: 'min-h-9 gap-3 border-[#BFE3F0] py-1',
     box: 'h-[21px] w-[21px] rounded-[5px] border-graphite',
     idleBox: 'bg-paper hover:bg-highlight-green/40',
-    text: 'font-print text-[18px] leading-none',
+    text: 'font-print text-[19px] leading-none',
     idleText: 'text-graphite',
     doneText: 'text-graphite/35 line-through',
     remove: 'text-graphite/30 hover:bg-highlight-pink/50 hover:text-graphite focus-visible:text-graphite',
@@ -53,7 +53,7 @@ const TONES = {
     row: 'min-h-10 gap-3 border-rule py-1.5 dark:border-rule-dark',
     box: 'h-5 w-5 rounded-md border-graphite dark:border-paper/40',
     idleBox: 'bg-paper hover:bg-highlight-green/40 dark:bg-transparent',
-    text: 'font-print text-[15px] leading-6',
+    text: 'font-print text-[16.5px] leading-6',
     idleText: 'text-graphite dark:text-paper',
     doneText: 'text-graphite/45 line-through dark:text-paper/35',
     remove: 'text-graphite-muted hover:text-doodle-red focus-visible:text-doodle-red dark:text-paper/40',
@@ -139,7 +139,7 @@ export default function TodoList({ tone = 'notebook', className = '' }) {
           <button
             type="submit"
             disabled={!draft.trim()}
-            className={`shrink-0 rounded-md border-2 px-2 py-1 font-print text-[12px] leading-none transition-colors enabled:hover:bg-highlight-green ${style.addButton}`}
+            className={`shrink-0 rounded-md border-2 px-2 py-1 font-print text-[13.5px] leading-none transition-colors enabled:hover:bg-highlight-green ${style.addButton}`}
           >
             Add
           </button>
@@ -149,7 +149,7 @@ export default function TodoList({ tone = 'notebook', className = '' }) {
             placeholder="add a task…"
             aria-label="Add a to-do"
             maxLength={80}
-            className={`min-w-0 flex-1 bg-transparent font-print text-[16px] leading-none focus:outline-none ${style.addInput}`}
+            className={`min-w-0 flex-1 bg-transparent font-print text-[17px] leading-none focus:outline-none ${style.addInput}`}
           />
         </form>
       </li>

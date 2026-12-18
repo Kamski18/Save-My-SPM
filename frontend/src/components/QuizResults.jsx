@@ -45,14 +45,14 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
       className="border border-rule bg-surface-light card-inset shadow-soft dark:border-rule-dark dark:bg-surface-dark"
     >
       <div className="flex items-center justify-between gap-3">
-        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
+        <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
           {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')}
           {' · '}
           {marksOf(q)} {t(lang, marksOf(q) > 1 ? 'marksLabel' : 'markLabel')}
         </span>
         {hasChoices && (
           <span
-            className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-[11px] font-semibold ${
+            className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-[12.5px] font-semibold ${
               unkeyed
                 ? 'border-rule bg-paper-warm text-graphite-muted dark:border-rule-dark dark:bg-white/5 dark:text-paper/55'
                 : ok
@@ -72,7 +72,7 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
         )}
       </div>
 
-      <div className="mt-4 text-[15px] font-semibold leading-snug text-graphite dark:text-paper sm:text-base">
+      <div className="mt-4 text-[16.5px] font-semibold leading-snug text-graphite dark:text-paper sm:text-base">
         <Markdown>{q.q}</Markdown>
       </div>
 
@@ -103,15 +103,15 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
                 className={`flex items-start gap-2.5 border px-3 py-2.5 ${choiceClass}`}
               >
                 <span
-                  className={`inline-grid h-6 w-6 shrink-0 place-items-center border text-[11px] font-bold ${badgeClass}`}
+                  className={`inline-grid h-6 w-6 shrink-0 place-items-center border text-[12.5px] font-bold ${badgeClass}`}
                 >
                   {String.fromCharCode(65 + choiceIndex)}
                 </span>
-                <div className="min-w-0 flex-1 text-[13px] leading-relaxed text-graphite-soft dark:text-paper/65">
+                <div className="min-w-0 flex-1 text-[14.5px] leading-relaxed text-graphite-soft dark:text-paper/65">
                   <Markdown className="!my-0">{choice}</Markdown>
                 </div>
                 {isPicked && (
-                  <span className="mt-1 shrink-0 bg-paper-warm px-2 py-0.5 text-[11.5px] font-print text-graphite-muted dark:bg-white/5 dark:text-paper/45">
+                  <span className="mt-1 shrink-0 bg-paper-warm px-2 py-0.5 text-[13px] font-print text-graphite-muted dark:bg-white/5 dark:text-paper/45">
                     {t(lang, 'yourAnswer')}
                   </span>
                 )}
@@ -120,9 +120,9 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
           })}
         </div>
       ) : (
-        <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
+        <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[14.5px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
           {typeof chosen === 'string' && chosen.trim() !== '' && (
-            <p className="mb-1.5 text-[12px] font-print text-graphite-muted dark:text-paper/50">
+            <p className="mb-1.5 text-[13.5px] font-print text-graphite-muted dark:text-paper/50">
               Your answer: {chosen}
             </p>
           )}
@@ -131,14 +131,14 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
       )}
 
       {unkeyed && (
-        <p className="mt-3 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+        <p className="mt-3 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
           No answer key for this question. It is not marked.
         </p>
       )}
 
       {mcq && explanation && (
-        <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[13px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
-          <div className="mb-1.5 text-[12px] font-print text-school dark:text-school-light">
+        <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[14.5px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
+          <div className="mb-1.5 text-[13.5px] font-print text-school dark:text-school-light">
             {t(lang, 'explanation')}
           </div>
           <Markdown>{explanation}</Markdown>
@@ -208,7 +208,7 @@ function TargetRow({ setKey, setLabel, score, lang }) {
   // sign-in hint instead of an input that would forget their number.
   if (!user) {
     return (
-      <p className="mt-4 border-t border-rule pt-3 text-[12px] text-graphite-muted dark:border-rule-dark dark:text-paper/45">
+      <p className="mt-4 border-t border-rule pt-3 text-[13.5px] text-graphite-muted dark:border-rule-dark dark:text-paper/45">
         <Link to="/account" className="font-semibold text-school underline-offset-4 hover:underline dark:text-school-light">
           Sign in
         </Link>{' '}
@@ -238,7 +238,7 @@ function TargetRow({ setKey, setLabel, score, lang }) {
       />
 
       <div className="min-w-0">
-        <span className="inline-flex items-center gap-1.5 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+        <span className="inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
           <Target className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
           {t(lang, 'targetMarks')}
         </span>
@@ -247,7 +247,7 @@ function TargetRow({ setKey, setLabel, score, lang }) {
         </p>
         {target != null ? (
           <p
-            className={`mt-1 text-[12px] font-semibold ${
+            className={`mt-1 text-[13.5px] font-semibold ${
               gap >= 0 ? 'text-emerald-700 dark:text-emerald-300' : 'text-graphite-soft dark:text-paper/60'
             }`}
           >
@@ -258,11 +258,11 @@ function TargetRow({ setKey, setLabel, score, lang }) {
                 : `${Math.abs(gap)} ${t(lang, Math.abs(gap) === 1 ? 'targetShortOne' : 'targetShort')}`}
           </p>
         ) : (
-          <p className="mt-1 text-[12px] text-graphite-soft dark:text-paper/60">
+          <p className="mt-1 text-[13.5px] text-graphite-soft dark:text-paper/60">
             Drag the ring. Six o'clock is half the marks.
           </p>
         )}
-        <p className="mt-1 text-[11px] text-graphite-muted dark:text-paper/40">
+        <p className="mt-1 text-[12.5px] text-graphite-muted dark:text-paper/40">
           Arrow keys nudge it; shift + arrow jumps five.
         </p>
       </div>
@@ -324,7 +324,7 @@ export default function QuizResults({
               className="h-3.5 w-3.5 text-school dark:text-school-light"
               aria-hidden="true"
             />
-            <h3 className="text-[13px] font-print text-graphite dark:text-paper">
+            <h3 className="text-[14.5px] font-print text-graphite dark:text-paper">
               {t(lang, 'results')}
             </h3>
           </div>
@@ -333,7 +333,7 @@ export default function QuizResults({
             type="button"
             onClick={onRestart}
             data-testid="quiz-try-again"
-            className="tap inline-flex h-9 items-center gap-1.5 bg-graphite px-3.5 text-[12.5px] font-semibold text-paper transition-colors hover:bg-school dark:bg-paper dark:text-graphite dark:hover:bg-school-light"
+            className="tap inline-flex h-9 items-center gap-1.5 bg-graphite px-3.5 text-[14px] font-semibold text-paper transition-colors hover:bg-school dark:bg-paper dark:text-graphite dark:hover:bg-school-light"
           >
             <RotateCcw className="h-3 w-3" aria-hidden="true" />
             {t(lang, 'tryAgain')}
@@ -353,11 +353,11 @@ export default function QuizResults({
                       %
                     </span>
                   </div>
-                  <p className="mt-3 text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+                  <p className="mt-3 text-[14px] font-print text-graphite-muted dark:text-paper/45">
                     {correctCount} / {score.count} {t(lang, 'resultCorrect')}
                   </p>
                   {marksDiffer && (
-                    <p className="mt-1 text-[12px] font-print text-graphite-muted dark:text-paper/45">
+                    <p className="mt-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
                       {score.earned} / {score.total} {t(lang, 'marksLabel')}
                     </p>
                   )}
@@ -373,7 +373,7 @@ export default function QuizResults({
                   >
                     {verdict.title}
                   </p>
-                  <p className="mt-1.5 max-w-md text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
+                  <p className="mt-1.5 max-w-md text-[14.5px] leading-6 text-graphite-soft dark:text-paper/60">
                     {verdict.body}
                   </p>
                 </div>
@@ -423,7 +423,7 @@ export default function QuizResults({
               <p className="font-serif text-[1.2rem] leading-snug tracking-[-0.01em] text-graphite dark:text-paper">
                 All {questions.length} questions reviewed.
               </p>
-              <p className="mt-1.5 max-w-md text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
+              <p className="mt-1.5 max-w-md text-[14.5px] leading-6 text-graphite-soft dark:text-paper/60">
                 The answers below are here for a second read. Try the set again for a fresh order.
               </p>
             </div>
@@ -433,7 +433,7 @@ export default function QuizResults({
 
       <div className="mt-6 flex items-end justify-between gap-3 border-b border-rule pb-2 dark:border-rule-dark">
         <SectionLabel>{t(lang, 'review')}</SectionLabel>
-        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/40">
+        <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
           {questions.length} {t(lang, 'questions')}
         </span>
       </div>

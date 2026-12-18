@@ -2218,14 +2218,13 @@ html.dark .resume-flash {
   }
 }
 
-/* --------------------------------------------------------- small print floor ---
-   Labels authored at 8–11px were unreadable on a phone. Every one of them now
-   bottoms out at 12px; anything larger is left as authored. This sits after the
-   Tailwind utilities, so it wins at equal specificity — the only responsive
-   pair it flattens is 11px → sm:12px, which lands on 12px anyway. */
-.text-\[8px\],
-.text-\[9px\],
-.text-\[10px\],
-.text-\[11px\] {
-  font-size: 12px;
+/* ------------------------------------------------------------- reading size ---
+   Type was bumped a step across the site (nothing below 12.5px now), and the
+   notes get one more step on phones, where they are read most. The doubled
+   class beats the text-[Npx] utility the pages set on the prose container. */
+@media (max-width: 640px) {
+  .prose-spm.prose-spm {
+    font-size: 17px;
+    line-height: 1.8;
+  }
 }

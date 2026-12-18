@@ -21,7 +21,7 @@ function TopicRow({ topic }) {
     >
       {topic.chapter != null && (
         <span
-          className="w-6 shrink-0 pt-0.5 text-right text-[13px] font-semibold leading-5 tabular-nums text-graphite-muted dark:text-paper/40"
+          className="w-6 shrink-0 pt-0.5 text-right text-[15.5px] font-semibold leading-5 tabular-nums text-graphite-muted dark:text-paper/40"
           aria-hidden="true"
         >
           {topic.chapter}
@@ -29,10 +29,10 @@ function TopicRow({ topic }) {
       )}
 
       <span className="min-w-0 flex-1">
-        <span className="block text-[14px] font-semibold leading-5 text-graphite dark:text-paper/90">
+        <span className="block text-[16.5px] font-semibold leading-5 text-graphite dark:text-paper/90">
           {topic.title}
         </span>
-        <span className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12px] font-print text-graphite-muted dark:text-paper/60">
+        <span className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
           {topic.paper1.length > 0 && <span>{topic.paper1.length} MCQs</span>}
           {topic.paper2.length > 0 && (
             <span>
@@ -68,11 +68,11 @@ function FormGroup({ form, topics }) {
           >
             {form}
           </h4>
-          <span className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
+          <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
             {topics.length} topics
           </span>
         </div>
-        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
+        <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
           {questionLabel(total)}
         </span>
       </div>
@@ -111,7 +111,7 @@ function SubjectFolder({ subject, forms }) {
           />
           <span id={id}>{subject}</span>
         </span>
-        <span className="text-[12px] font-print text-graphite-muted dark:text-paper/60">
+        <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
           {topics.length} topics · {questionLabel(total)}
         </span>
       </button>

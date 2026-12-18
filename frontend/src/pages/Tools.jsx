@@ -194,7 +194,7 @@ function Pomodoro() {
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
             {COPY.timerTitle}
           </h2>
-          <p className="mt-2 text-sm leading-6 text-graphite-soft dark:text-paper/60">{COPY.timerLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.timerLead}</p>
         </div>
       </div>
 
@@ -208,7 +208,7 @@ function Pomodoro() {
                 onClick={() => choosePreset(item)}
                 aria-pressed={preset.id === item.id}
                 className={[
-                  'tap inline-flex h-9 items-center rounded-full border-2 border-graphite px-3 font-print text-[14px] leading-none transition-colors dark:border-paper/25',
+                  'tap inline-flex h-9 items-center rounded-full border-2 border-graphite px-3 font-print text-[16.5px] leading-none transition-colors dark:border-paper/25',
                   preset.id === item.id
                     ? 'bg-highlight-blue text-graphite'
                     : 'bg-paper text-graphite/75 hover:bg-highlight-blue/40 dark:bg-transparent dark:text-paper/70',
@@ -223,7 +223,7 @@ function Pomodoro() {
             <span className="font-serif text-[5.4rem] font-bold leading-none tracking-[-0.03em] text-graphite dark:text-paper">
               {clock(left)}
             </span>
-            <span className="mb-3 font-print text-[13px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+            <span className="mb-3 font-print text-[15.5px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
               {isFocus ? 'focus' : 'break'}
             </span>
           </div>
@@ -232,7 +232,7 @@ function Pomodoro() {
             <button
               type="button"
               onClick={() => setRunning((value) => !value)}
-              className="tap inline-flex h-11 items-center gap-2 rounded-xl border-2 border-graphite bg-highlight-yellow px-5 font-print text-[16px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5 dark:border-paper/25"
+              className="tap inline-flex h-11 items-center gap-2 rounded-xl border-2 border-graphite bg-highlight-yellow px-5 font-print text-[18px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5 dark:border-paper/25"
             >
               {running ? <Pause className="h-4 w-4" aria-hidden="true" /> : <Play className="h-4 w-4" aria-hidden="true" />}
               {running ? 'Pause' : left === 0 ? 'Restart' : 'Start'}
@@ -240,7 +240,7 @@ function Pomodoro() {
             <button
               type="button"
               onClick={reset}
-              className="tap inline-flex h-11 items-center gap-2 rounded-xl border-2 border-graphite bg-paper px-4 font-print text-[16px] leading-none text-graphite transition-colors hover:bg-highlight-blue/40 dark:border-paper/25 dark:bg-transparent dark:text-paper"
+              className="tap inline-flex h-11 items-center gap-2 rounded-xl border-2 border-graphite bg-paper px-4 font-print text-[18px] leading-none text-graphite transition-colors hover:bg-highlight-blue/40 dark:border-paper/25 dark:bg-transparent dark:text-paper"
             >
               <RotateCcw className="h-4 w-4" aria-hidden="true" />
               Reset
@@ -252,7 +252,7 @@ function Pomodoro() {
                   type="button"
                   onClick={() => toggleMode(value)}
                   className={[
-                    'tap inline-flex h-9 items-center rounded-lg px-2.5 font-print text-[14px] leading-none',
+                    'tap inline-flex h-9 items-center rounded-lg px-2.5 font-print text-[16.5px] leading-none',
                     mode === value
                       ? 'text-graphite underline decoration-doodle-red decoration-2 underline-offset-4 dark:text-paper'
                       : 'text-graphite-muted hover:text-graphite dark:text-paper/45 dark:hover:text-paper',
@@ -266,22 +266,22 @@ function Pomodoro() {
         </div>
 
         <div className="rounded-xl border-2 border-graphite/25 bg-paper-warm/40 p-4 dark:border-paper/15 dark:bg-white/[0.03]">
-          <div className="font-print text-[13px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+          <div className="font-print text-[15.5px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
             Blocks today
           </div>
           <div className="mt-1 font-serif text-5xl font-bold leading-none text-graphite dark:text-paper">
             {rounds.count}
           </div>
-          <p className="mt-3 text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
+          <p className="mt-3 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/55">
             {rounds.count === 0
               ? 'One block is 25 minutes. Start it, then leave the phone face down.'
               : 'Every finished block counts here until midnight.'}
           </p>
-          <p className="mt-3 text-[12px] leading-5 text-graphite-muted dark:text-paper/40">{COPY.storedNote}</p>
+          <p className="mt-3 text-[14.5px] leading-5 text-graphite-muted dark:text-paper/40">{COPY.storedNote}</p>
         </div>
       </div>
 
-      <p role="status" className="mt-5 min-h-5 text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
+      <p role="status" className="mt-5 min-h-5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
         {status}
       </p>
     </section>
@@ -311,36 +311,36 @@ function ExamCountdown() {
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
             {COPY.countdownTitle}
           </h2>
-          <p className="mt-2 text-sm leading-6 text-graphite-soft dark:text-paper/60">{COPY.countdownLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.countdownLead}</p>
         </div>
       </div>
 
-      <label className="mt-5 block font-print text-[13px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+      <label className="mt-5 block font-print text-[15.5px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
         First paper
         <input
           type="date"
           value={date}
           onChange={(event) => update(event.target.value)}
-          className="mt-2 block h-11 w-full rounded-lg border-2 border-graphite bg-paper px-3 font-print text-[15px] normal-case tracking-normal text-graphite focus:outline-none focus-visible:ring-2 focus-visible:ring-school dark:border-paper/25 dark:bg-transparent dark:text-paper"
+          className="mt-2 block h-11 w-full rounded-lg border-2 border-graphite bg-paper px-3 font-print text-[17.5px] normal-case tracking-normal text-graphite focus:outline-none focus-visible:ring-2 focus-visible:ring-school dark:border-paper/25 dark:bg-transparent dark:text-paper"
         />
       </label>
 
       {days === null ? (
-        <p className="mt-5 text-sm text-graphite-soft dark:text-paper/55">Pick a date to start counting.</p>
+        <p className="mt-5 text-base text-graphite-soft dark:text-paper/55">Pick a date to start counting.</p>
       ) : days < 0 ? (
-        <p className="mt-5 text-sm text-graphite-soft dark:text-paper/55">That date has passed. Set the next paper.</p>
+        <p className="mt-5 text-base text-graphite-soft dark:text-paper/55">That date has passed. Set the next paper.</p>
       ) : (
         <div className="mt-5 flex items-end gap-3">
           <span className="font-serif text-[4.2rem] font-bold leading-none tracking-[-0.03em] text-graphite dark:text-paper">
             {days}
           </span>
-          <span className="mb-2 font-print text-[14px] text-graphite-muted dark:text-paper/50">
+          <span className="mb-2 font-print text-[16.5px] text-graphite-muted dark:text-paper/50">
             {days === 0 ? 'paper today' : days === 1 ? 'day to go' : 'days to go'}
           </span>
         </div>
       )}
       {days > 0 && (
-        <p className="mt-1 font-print text-[13px] text-graphite-muted dark:text-paper/45">
+        <p className="mt-1 font-print text-[15.5px] text-graphite-muted dark:text-paper/45">
           about {Math.max(1, Math.round(days / 7))} {Math.max(1, Math.round(days / 7)) === 1 ? 'week' : 'weeks'}
         </p>
       )}
@@ -450,7 +450,7 @@ function Planner() {
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
             {COPY.plannerTitle}
           </h2>
-          <p className="mt-2 text-sm leading-6 text-graphite-soft dark:text-paper/60">{COPY.plannerLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.plannerLead}</p>
         </div>
       </div>
 
@@ -488,7 +488,7 @@ function Planner() {
             {WEEKDAYS.map((day) => (
               <div
                 key={day}
-                className="pb-1 text-center font-print text-[11px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40"
+                className="pb-1 text-center font-print text-[13.5px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40"
               >
                 {day}
               </div>
@@ -513,7 +513,7 @@ function Planner() {
                   aria-pressed={isSelected}
                   aria-label={`${day} ${monthLabel}${count ? `, ${count} task${count === 1 ? '' : 's'}` : ''}`}
                   className={[
-                    'tap relative grid h-11 place-items-center rounded-lg border-2 font-print text-[15px] leading-none transition-colors sm:h-14',
+                    'tap relative grid h-11 place-items-center rounded-lg border-2 font-print text-[17.5px] leading-none transition-colors sm:h-14',
                     isSelected
                       ? 'border-graphite bg-highlight-yellow text-graphite dark:border-paper/60'
                       : 'border-transparent text-graphite/80 hover:border-graphite/25 hover:bg-highlight-yellow/25 dark:text-paper/70',
@@ -540,14 +540,14 @@ function Planner() {
               setCursor(new Date(now.getFullYear(), now.getMonth(), 1))
               setSelected(dayKey(now))
             }}
-            className="tap mt-3 inline-flex h-8 items-center rounded-lg px-2 font-print text-[14px] text-graphite-muted underline decoration-graphite/30 underline-offset-4 transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
+            className="tap mt-3 inline-flex h-8 items-center rounded-lg px-2 font-print text-[16.5px] text-graphite-muted underline decoration-graphite/30 underline-offset-4 transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
           >
             Jump to today
           </button>
         </div>
 
         <div className="flex flex-col">
-          <h3 className="font-print text-[13px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+          <h3 className="font-print text-[15.5px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
             {selectedLabel}
           </h3>
 
@@ -558,7 +558,7 @@ function Planner() {
               placeholder="What are you doing?"
               aria-label="New task"
               maxLength={120}
-              className="h-10 w-full min-w-0 rounded-lg border-2 border-graphite bg-paper px-3 font-print text-[15px] text-graphite placeholder:text-graphite/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-school dark:border-paper/25 dark:bg-transparent dark:text-paper dark:placeholder:text-paper/35"
+              className="h-10 w-full min-w-0 rounded-lg border-2 border-graphite bg-paper px-3 font-print text-[17.5px] text-graphite placeholder:text-graphite/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-school dark:border-paper/25 dark:bg-transparent dark:text-paper dark:placeholder:text-paper/35"
             />
             <button
               type="submit"
@@ -587,13 +587,13 @@ function Planner() {
                 <span className={`h-4 w-4 rounded-full ${item.dot}`} aria-hidden="true" />
               </button>
             ))}
-            <span className="ml-1 font-print text-[12px] text-graphite-muted dark:text-paper/40">
+            <span className="ml-1 font-print text-[14.5px] text-graphite-muted dark:text-paper/40">
               colour
             </span>
           </div>
 
           {dayTasks.length === 0 ? (
-            <p className="mt-4 text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
+            <p className="mt-4 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/55">
               Nothing planned. Two chapters and a practice set is a good day.
             </p>
           ) : (
@@ -617,7 +617,7 @@ function Planner() {
                   </button>
                   <span
                     className={[
-                      'min-w-0 flex-1 break-words font-print text-[15px] leading-6',
+                      'min-w-0 flex-1 break-words font-print text-[17.5px] leading-6',
                       task.done
                         ? 'text-graphite/45 line-through dark:text-paper/35'
                         : 'text-graphite dark:text-paper',
@@ -655,13 +655,13 @@ function ToDoSection() {
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
             {COPY.todoTitle}
           </h2>
-          <p className="mt-2 text-sm leading-6 text-graphite-soft dark:text-paper/60">{COPY.todoLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.todoLead}</p>
         </div>
       </div>
 
       <TodoList tone="page" className="mt-5" />
 
-      <p className="mt-3 text-[12px] leading-5 text-graphite-muted dark:text-paper/40">
+      <p className="mt-3 text-[14.5px] leading-5 text-graphite-muted dark:text-paper/40">
         The same list as the landing page. {COPY.storedNote}
       </p>
     </section>
@@ -690,21 +690,21 @@ function PngCalculator() {
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
             {COPY.pngTitle}
           </h2>
-          <p className="mt-2 text-sm leading-6 text-graphite-soft dark:text-paper/60">{COPY.pngLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.pngLead}</p>
         </div>
       </div>
 
       <div className="mt-5 grid gap-2 sm:grid-cols-2">
         {grades.map((grade, index) => (
           <div key={index} className="flex items-center gap-2">
-            <span className="w-5 shrink-0 text-right font-print text-[13px] text-graphite-muted dark:text-paper/40">
+            <span className="w-5 shrink-0 text-right font-print text-[15.5px] text-graphite-muted dark:text-paper/40">
               {index + 1}
             </span>
             <select
               value={grade}
               onChange={(event) => setGrade(index, event.target.value)}
               aria-label={`Subject ${index + 1} grade`}
-              className="h-10 w-full min-w-0 rounded-lg border-2 border-graphite bg-paper px-2 font-print text-[15px] text-graphite focus:outline-none focus-visible:ring-2 focus-visible:ring-school dark:border-paper/25 dark:bg-transparent dark:text-paper"
+              className="h-10 w-full min-w-0 rounded-lg border-2 border-graphite bg-paper px-2 font-print text-[17.5px] text-graphite focus:outline-none focus-visible:ring-2 focus-visible:ring-school dark:border-paper/25 dark:bg-transparent dark:text-paper"
             >
               {GRADE_POINTS.map((item) => (
                 <option key={item.grade} value={item.grade}>
@@ -729,7 +729,7 @@ function PngCalculator() {
         type="button"
         onClick={() => setGrades((list) => [...list, 'A-'])}
         disabled={grades.length >= MAX_SUBJECTS}
-        className="tap mt-3 inline-flex h-9 items-center gap-1.5 rounded-lg border-2 border-dashed border-graphite/40 px-3 font-print text-[14px] leading-none text-graphite transition-colors hover:border-graphite hover:bg-highlight-yellow/40 disabled:opacity-40 dark:border-paper/25 dark:text-paper"
+        className="tap mt-3 inline-flex h-9 items-center gap-1.5 rounded-lg border-2 border-dashed border-graphite/40 px-3 font-print text-[16.5px] leading-none text-graphite transition-colors hover:border-graphite hover:bg-highlight-yellow/40 disabled:opacity-40 dark:border-paper/25 dark:text-paper"
       >
         <Plus className="h-4 w-4" aria-hidden="true" />
         Add subject
@@ -737,7 +737,7 @@ function PngCalculator() {
 
       <div className="mt-5 flex items-end gap-3 rounded-xl border-2 border-graphite/25 bg-paper-warm/40 p-4 dark:border-paper/15 dark:bg-white/[0.03]">
         <div>
-          <div className="font-print text-[12px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
+          <div className="font-print text-[14.5px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
             PNG over {grades.length} {grades.length === 1 ? 'subject' : 'subjects'}
           </div>
           <div className="mt-1 font-serif text-5xl font-bold leading-none tracking-[-0.02em] text-graphite dark:text-paper">
@@ -746,7 +746,7 @@ function PngCalculator() {
         </div>
       </div>
 
-      <p className="mt-3 text-[12px] leading-5 text-graphite-muted dark:text-paper/40">
+      <p className="mt-3 text-[14.5px] leading-5 text-graphite-muted dark:text-paper/40">
         Lower is better: 0.00 is every subject at A+. Only the subjects above are counted.
       </p>
     </section>
@@ -763,7 +763,7 @@ export default function Tools() {
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
             {COPY.title}
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
+          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
         </div>
       </header>
 

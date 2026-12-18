@@ -24,7 +24,7 @@ export default function StatChip({
         {value}
       </span>
       <span
-        className={`text-[11px] font-print ${
+        className={`text-[12.5px] font-print ${
           dark ? 'text-graphite-muted dark:text-white/45' : 'text-graphite-muted dark:text-paper/50'
         }`}
       >

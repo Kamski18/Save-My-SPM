@@ -120,7 +120,8 @@ Save-My-SPM/
     ├── public/
     │   ├── images/             ← 298 diagrams & photos, served at /images/*
     │   ├── fonts/              ← Fraunces + Plus Jakarta Sans (self-hosted variable)
-    │   └── favicon.svg
+    │   ├── favicon.png
+    │   └── apple-touch-icon.png
     └── src/
         ├── main.jsx            ← ReactDOM root + BrowserRouter + index.css
         ├── App.jsx             ← shell: Lenis, GSAP scroll sync, routes, redirects

@@ -14,7 +14,7 @@ function PaperMessage({ eyebrow, title, body, children }) {
         <h1 className="mt-3 font-serif text-4xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper sm:text-5xl">
           {title}
         </h1>
-        <p className="mt-3 max-w-md text-sm leading-7 text-graphite-soft dark:text-paper/60">{body}</p>
+        <p className="mt-3 max-w-md text-base leading-7 text-graphite-soft dark:text-paper/60">{body}</p>
         <div className="mt-7 flex flex-wrap items-center gap-3">{children}</div>
       </div>
     </div>
@@ -61,7 +61,7 @@ export default function TrialPaper() {
       >
         <Link
           to="/trials"
-          className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+          className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
           All trial papers
@@ -80,14 +80,14 @@ export default function TrialPaper() {
         <button
           type="button"
           onClick={() => setReloadKey((value) => value + 1)}
-          className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[12px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+          className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
         >
           <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
           Try again
         </button>
         <Link
           to={`/trials/${trial.id}`}
-          className="inline-flex items-center gap-1.5 text-[13px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
+          className="inline-flex items-center gap-1.5 text-[15.5px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
         >
           <ArrowLeft className="h-3 w-3" aria-hidden="true" />
           Trial overview

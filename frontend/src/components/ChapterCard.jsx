@@ -27,7 +27,7 @@ export default function ChapterCard({ subjectSlug, chapter, eyebrow = '', resume
 
       <div className="min-w-0">
         {eyebrow && (
-          <div className="mb-1.5 text-[11px] font-print text-graphite-muted dark:text-paper/40">
+          <div className="mb-1.5 text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
             {eyebrow}
           </div>
         )}
@@ -36,18 +36,18 @@ export default function ChapterCard({ subjectSlug, chapter, eyebrow = '', resume
           {chapter.title}
         </h3>
 
-        <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-6 text-graphite-soft dark:text-paper/55">
+        <p className="mt-1.5 line-clamp-2 text-[14px] leading-6 text-graphite-soft dark:text-paper/55">
           {chapter.blurb}
         </p>
 
         {resume && (
-          <div className="mt-2 inline-flex max-w-full items-center gap-1.5 text-[11px] font-semibold text-school dark:text-school-light">
+          <div className="mt-2 inline-flex max-w-full items-center gap-1.5 text-[12.5px] font-semibold text-school dark:text-school-light">
             <Bookmark className="h-3 w-3 shrink-0" aria-hidden="true" />
             <span className="truncate">{resume}</span>
           </div>
         )}
 
-        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-rule pt-2.5 text-[12px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/40">
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-rule pt-2.5 text-[13.5px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/40">
           <span>
             {topicCount} {t('en', 'topics')}
           </span>

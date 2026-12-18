@@ -112,7 +112,7 @@ export function AccuracyGauge({ value = 0 }) {
       <div className="pointer-events-none absolute inset-0 grid place-items-center">
         <div className="text-center leading-none">
           <div className="font-serif text-[1.9rem] text-graphite tabular-nums dark:text-paper">{shown}</div>
-          <div className="mt-1 text-[11px] font-print text-graphite-muted dark:text-paper/40">
+          <div className="mt-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
             % average
           </div>
         </div>
@@ -312,7 +312,7 @@ export function TopicPlot({ topics = [] }) {
   return (
     <section className="min-w-0 border border-rule bg-surface-light px-4 pb-4 pt-3.5 dark:border-rule-dark dark:bg-surface-dark sm:px-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-[12px] font-print text-graphite dark:text-paper">
+        <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
           Topic map
         </h2>
         <div className="flex flex-wrap gap-1">
@@ -322,7 +322,7 @@ export function TopicPlot({ topics = [] }) {
               type="button"
               onClick={() => setFilter(chip.key)}
               aria-pressed={filter === chip.key}
-              className={`tap rounded-full border px-2.5 py-1 text-[12px] font-print transition-colors duration-200 ${
+              className={`tap rounded-full border px-2.5 py-1 text-[14.5px] font-print transition-colors duration-200 ${
                 filter === chip.key
                   ? 'border-graphite bg-graphite text-paper dark:border-paper dark:bg-paper dark:text-graphite'
                   : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
@@ -338,7 +338,7 @@ export function TopicPlot({ topics = [] }) {
           tap all write here, so nothing on a phone depends on hover. */}
       <p
         aria-live="polite"
-        className="mt-2.5 min-h-[1.25rem] truncate text-[12px] leading-5 text-graphite-soft dark:text-paper/60"
+        className="mt-2.5 min-h-[1.25rem] truncate text-[14.5px] leading-5 text-graphite-soft dark:text-paper/60"
       >
         {readout()}
       </p>
@@ -348,7 +348,7 @@ export function TopicPlot({ topics = [] }) {
           {[100, STRONG_AT, WEAK_BELOW, 0].map((tick) => (
             <span
               key={tick}
-              className="absolute right-1.5 -translate-y-1/2 text-[9px] font-semibold tabular-nums text-graphite-muted dark:text-paper/35"
+              className="absolute right-1.5 -translate-y-1/2 text-[13.5px] font-semibold tabular-nums text-graphite-muted dark:text-paper/35"
               style={{ top: `${PLOT_PAD + (1 - tick / 100) * (100 - PLOT_PAD * 2)}%` }}
             >
               {tick}
@@ -432,7 +432,7 @@ export function TopicPlot({ topics = [] }) {
           {activePoint && (
             <div
               aria-hidden="true"
-              className={`pointer-events-none absolute z-10 rounded-sm bg-graphite px-2 py-1 text-[10px] leading-4 text-paper shadow-sm transition-[left,right,top] duration-[450ms] ease-out motion-reduce:transition-none dark:bg-paper dark:text-graphite ${
+              className={`pointer-events-none absolute z-10 rounded-sm bg-graphite px-2 py-1 text-[13.5px] leading-4 text-paper shadow-sm transition-[left,right,top] duration-[450ms] ease-out motion-reduce:transition-none dark:bg-paper dark:text-graphite ${
                 tipSide === 'center' ? '-translate-x-1/2' : ''
               } ${activePoint.y < 26 ? 'translate-y-2' : '-translate-y-[calc(100%+9px)]'}`}
               style={{
@@ -461,14 +461,14 @@ export function TopicPlot({ topics = [] }) {
           )}
 
           {!topics.length && (
-            <p className="absolute inset-0 grid place-items-center px-6 text-center text-[12px] text-graphite-muted dark:text-paper/45">
+            <p className="absolute inset-0 grid place-items-center px-6 text-center text-[14.5px] text-graphite-muted dark:text-paper/45">
               Nothing plotted yet. Finish a practice set and it appears here.
             </p>
           )}
         </div>
       </div>
 
-      <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pl-8 text-[11px] font-print text-graphite-muted dark:text-paper/40">
+      <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pl-8 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
         <span>Weakest → strongest</span>
         <span className="normal-case tracking-normal">
           {topics.length ? `${topics.length} topics` : ''}
@@ -479,13 +479,13 @@ export function TopicPlot({ topics = [] }) {
         {LEGEND.map(({ band, label }) => (
           <span
             key={band}
-            className="inline-flex items-center gap-1.5 text-[10px] text-graphite-muted dark:text-paper/45"
+            className="inline-flex items-center gap-1.5 text-[13.5px] text-graphite-muted dark:text-paper/45"
           >
             <span className={`block h-2 w-2 rounded-full ${MARK_CLASS[band]}`} aria-hidden="true" />
             {label}
           </span>
         ))}
-        <span className="text-[10px] text-graphite-muted dark:text-paper/35">
+        <span className="text-[13.5px] text-graphite-muted dark:text-paper/35">
           Dashed lines: {STRONG_AT}% and {WEAK_BELOW}%
         </span>
       </div>

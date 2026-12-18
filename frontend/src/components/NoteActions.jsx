@@ -186,7 +186,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
       <button
         type="button"
         onClick={bookmark}
-        className={`tap inline-flex items-center gap-1.5 px-2 text-[11px] font-semibold text-graphite-soft transition-colors hover:text-school dark:text-paper/70 dark:hover:text-school-light ${
+        className={`tap inline-flex items-center gap-1.5 px-2 text-[12.5px] font-semibold text-graphite-soft transition-colors hover:text-school dark:text-paper/70 dark:hover:text-school-light ${
           coarse ? 'h-10' : 'h-8'
         }`}
       >
@@ -200,7 +200,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
             removeHighlight(menu.id)
             close()
           }}
-          className={`tap inline-flex items-center gap-1.5 px-2 text-[11px] font-semibold text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/50 dark:hover:text-red-400 ${
+          className={`tap inline-flex items-center gap-1.5 px-2 text-[12.5px] font-semibold text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/50 dark:hover:text-red-400 ${
             coarse ? 'h-10' : 'h-8'
           }`}
         >

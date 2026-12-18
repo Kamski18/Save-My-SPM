@@ -71,7 +71,7 @@ export default function SubjectCard({
       </span>
 
       <div className="min-w-0">
-        <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[11px] font-print text-graphite-muted dark:text-paper/40">
+        <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
           <Icon className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
           <span>{subject.code}</span>
           <span aria-hidden="true">·</span>
@@ -91,13 +91,13 @@ export default function SubjectCard({
           {name}
         </h3>
 
-        <p className="mt-2 line-clamp-2 max-w-xl text-[13px] leading-6 text-graphite-soft dark:text-paper/55">
+        <p className="mt-2 line-clamp-2 max-w-xl text-[14.5px] leading-6 text-graphite-soft dark:text-paper/55">
           {isActive && subject.blurb
             ? subject.blurb.en || subject.blurb.bm
             : "Notes for this subject aren't available yet."}
         </p>
 
-        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[12px] font-print text-graphite-muted dark:text-paper/40">
+        <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
           <span>
             {isActive
               ? `${chapterCount} ${t('en', chapterCount === 1 ? 'chapter' : 'chapters')}`

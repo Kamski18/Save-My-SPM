@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { Send } from 'lucide-react'
 import { t } from '../lib/i18n'
+import BrandMark from './BrandMark'
 
 // The official group invite. The footer has no other Telegram URL.
 const TELEGRAM_INVITE = 'https://t.me/+gNiqcFtfTxAxMmQ1'
@@ -11,24 +12,22 @@ export default function Footer() {
       <div className="page-container grid grid-cols-1 gap-10 page-pad md:grid-cols-12">
         <div className="md:col-span-5">
           <Link to="/" className="inline-flex items-center gap-2.5">
-            <span className="grid h-9 w-9 place-items-center rounded-lg border-2 border-graphite bg-highlight-yellow font-serif text-lg leading-none text-graphite dark:bg-highlight-yellow dark:text-graphite">
-              S
-            </span>
-            <span className="font-serif text-[17px] font-semibold tracking-[-0.02em]">
+            <BrandMark className="h-7 w-7" />
+            <span className="font-serif text-[18px] font-semibold tracking-[-0.02em]">
               Save My SPM
             </span>
           </Link>
           <p className="mt-4 max-w-sm text-sm leading-7 text-graphite/70 dark:text-white/50">
             {t('en', 'aboutBody')}
           </p>
-          <div className="mt-5 flex items-center gap-2.5 font-print text-[13px] text-graphite/60 dark:text-white/40">
+          <div className="mt-5 flex items-center gap-2.5 font-print text-[14.5px] text-graphite/60 dark:text-white/40">
             <span className="h-[2px] w-6 rounded-full bg-school dark:bg-school-light" aria-hidden="true" />
             KSSM · Form 4 &amp; 5
           </div>
         </div>
 
         <div className="md:col-span-3">
-          <div className="font-print text-[13px] text-graphite/50 dark:text-white/35">
+          <div className="font-print text-[14.5px] text-graphite/50 dark:text-white/35">
             {t('en', 'aboutTitle')}
           </div>
           <ul className="mt-4 space-y-2.5 text-sm text-graphite/70 dark:text-white/55">
@@ -61,7 +60,7 @@ export default function Footer() {
         </div>
 
         <div className="md:col-span-4">
-          <div className="font-print text-[13px] text-graphite/50 dark:text-white/35">
+          <div className="font-print text-[14.5px] text-graphite/50 dark:text-white/35">
             {t('en', 'contributeTitle')}
           </div>
           <p className="mt-4 break-words text-sm leading-7 text-graphite/70 dark:text-white/50">
@@ -71,7 +70,7 @@ export default function Footer() {
             href={TELEGRAM_INVITE}
             target="_blank"
             rel="noreferrer"
-            className="tap mt-4 inline-flex h-10 items-center gap-2 rounded-lg border-2 border-graphite bg-highlight-blue px-4 font-print text-[15px] leading-none text-graphite transition-transform hover:-translate-y-0.5"
+            className="tap mt-4 inline-flex h-10 items-center gap-2 rounded-lg border-2 border-graphite bg-highlight-blue px-4 font-print text-[16.5px] leading-none text-graphite transition-transform hover:-translate-y-0.5"
           >
             <Send className="h-4 w-4" aria-hidden="true" />
             Join the group
@@ -80,7 +79,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-rule dark:border-white/10">
-        <div className="page-container flex flex-col items-center justify-between gap-2 py-4 text-[12px] font-print text-graphite/50 dark:text-white/30 sm:flex-row">
+        <div className="page-container flex flex-col items-center justify-between gap-2 py-4 text-[13.5px] font-print text-graphite/50 dark:text-white/30 sm:flex-row">
           <div>© {new Date().getFullYear()} Save My SPM</div>
           <div>For SPM students</div>
         </div>

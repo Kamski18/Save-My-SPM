@@ -234,27 +234,27 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
       >
         <div className="page-container-trial flex h-16 items-center justify-between gap-4">
           <div className="flex min-w-0 items-center gap-4 sm:gap-6">
-            <span className="hidden text-[12.5px] font-print text-graphite-muted dark:text-paper/40 sm:inline">
+            <span className="hidden text-[15px] font-print text-graphite-muted dark:text-paper/40 sm:inline">
               {paper.name}
             </span>
-            <span className="whitespace-nowrap text-[13px] font-print text-graphite-muted dark:text-paper/45">
-              A <b className="ml-0.5 text-[13px] tabular-nums text-graphite dark:text-paper/85">{aMarks}</b>/{maxA}
+            <span className="whitespace-nowrap text-[15.5px] font-print text-graphite-muted dark:text-paper/45">
+              A <b className="ml-0.5 text-[15.5px] tabular-nums text-graphite dark:text-paper/85">{aMarks}</b>/{maxA}
             </span>
-            <span className="whitespace-nowrap text-[13px] font-print text-graphite-muted dark:text-paper/45">
-              B <b className="ml-0.5 text-[13px] tabular-nums text-graphite dark:text-paper/85">{bMarks}</b>/{maxB}
+            <span className="whitespace-nowrap text-[15.5px] font-print text-graphite-muted dark:text-paper/45">
+              B <b className="ml-0.5 text-[15.5px] tabular-nums text-graphite dark:text-paper/85">{bMarks}</b>/{maxB}
             </span>
             <span
-              className="whitespace-nowrap text-[13px] font-print tabular-nums text-graphite-muted dark:text-paper/45"
+              className="whitespace-nowrap text-[15.5px] font-print tabular-nums text-graphite-muted dark:text-paper/45"
               aria-label={`Elapsed time ${formatElapsed(seconds)}`}
             >
               Time {formatElapsed(seconds)}
             </span>
             {timeUp && !finished && (
-              <span className="whitespace-nowrap text-[13px] font-semibold text-amber-600 dark:text-amber-400">
+              <span className="whitespace-nowrap text-[15.5px] font-semibold text-amber-600 dark:text-amber-400">
                 Time up
               </span>
             )}
-            <span className="hidden items-center gap-1.5 text-[12.5px] font-print text-graphite-muted dark:text-paper/40 lg:inline-flex">
+            <span className="hidden items-center gap-1.5 text-[15px] font-print text-graphite-muted dark:text-paper/40 lg:inline-flex">
               <span
                 className={`h-2 w-2 ${
                   finished ? 'bg-emerald-500' : 'bg-school dark:bg-school-light'
@@ -268,7 +268,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
           <div className="flex shrink-0 items-center gap-3">
             <span className="font-serif text-2xl leading-none tabular-nums text-graphite dark:text-paper">
               {totalScore}
-              <span className="ml-0.5 text-[12px] font-sans font-semibold text-graphite-muted dark:text-paper/60">
+              <span className="ml-0.5 text-[14.5px] font-sans font-semibold text-graphite-muted dark:text-paper/60">
                 /{totalMax}
               </span>
             </span>
@@ -277,7 +277,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
               onClick={requestFinish}
               disabled={finished || !finishedSelected}
               title={finishHint}
-              className="tap inline-flex h-10 items-center bg-graphite px-4 text-[12.5px] font-semibold text-paper transition-colors hover:bg-school disabled:cursor-not-allowed disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-50 dark:bg-paper dark:text-graphite dark:hover:bg-school-light dark:disabled:bg-transparent dark:disabled:text-paper/30"
+              className="tap inline-flex h-10 items-center bg-graphite px-4 text-[15px] font-semibold text-paper transition-colors hover:bg-school disabled:cursor-not-allowed disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-50 dark:bg-paper dark:text-graphite dark:hover:bg-school-light dark:disabled:bg-transparent dark:disabled:text-paper/30"
             >
               {finished ? 'Finished' : 'Finish paper'}
             </button>
@@ -314,23 +314,23 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
           <Info className="mt-0.5 h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
           <div className="min-w-0 flex-1">
             {scored ? (
-              <p className="font-serif text-[1.35rem] leading-tight text-graphite dark:text-paper">
+              <p className="font-serif text-[1.5rem] leading-tight text-graphite dark:text-paper">
                 Answer from the sentence, not the word bank.
               </p>
             ) : (
-              <p className="font-serif text-[1.35rem] leading-tight text-graphite dark:text-paper">
+              <p className="font-serif text-[1.5rem] leading-tight text-graphite dark:text-paper">
                 Written answers, marked with the scheme.
               </p>
             )}
             {scored ? (
-              <p className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/65">
+              <p className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/65">
                 Each blank is marked on the exact word the sentence needs, so a word that looks
                 plausible but does not fit the sentence is wrong. {data.intro} Bahagian A is
                 compulsory; in Bahagian B, choose any three questions. Only the three you include
                 are scored.
               </p>
             ) : (
-              <p className="mt-1.5 text-[13px] leading-6 text-graphite-soft dark:text-paper/65">
+              <p className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/65">
                 Write each answer, then open the marking scheme for that part. This paper is not
                 scored here. {data.intro} Bahagian A is compulsory. In Bahagian B, answer any three
                 of the five questions.
@@ -344,7 +344,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                 aria-checked={typed}
                 onClick={() => setTyped((value) => !value)}
                 disabled={finished}
-                className={`tap inline-flex h-9 items-center gap-2 border px-3 text-[12.5px] font-print transition-colors disabled:cursor-default disabled:opacity-40 ${
+                className={`tap inline-flex h-9 items-center gap-2 border px-3 text-[15px] font-print transition-colors disabled:cursor-default disabled:opacity-40 ${
                   typed
                     ? 'border-school bg-school text-white dark:border-school-light dark:bg-school-light dark:text-graphite'
                     : 'border-graphite/25 text-graphite-soft hover:border-graphite/45 hover:text-graphite dark:border-paper/25 dark:text-paper/60 dark:hover:border-paper/40 dark:hover:text-paper'
@@ -362,7 +362,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                 </span>
                 Hard mode: type the answers
               </button>
-              <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
+              <span className="text-[15px] font-print text-graphite-muted dark:text-paper/40">
                 Drafts and best scores are saved on this device.
               </span>
             </div>
@@ -378,7 +378,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
             >
               Bahagian A
             </h2>
-            <div className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+            <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
               Section A · {maxA} marks · answer all
             </div>
           </div>
@@ -396,17 +396,17 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                       {String(question.n).padStart(2, '0')}
                     </span>
                     <div className="min-w-0">
-                      <div className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+                      <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
                         Question {question.n}
                       </div>
                       {question.stimulus && (
-                        <p className="mt-1 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
+                        <p className="mt-1 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
                           {question.stimulus}
                         </p>
                       )}
                     </div>
                   </div>
-                  <span className="mt-0.5 shrink-0 border border-graphite/20 px-2 py-1 text-[11.5px] font-print text-graphite-muted dark:border-paper/20 dark:text-paper/50">
+                  <span className="mt-0.5 shrink-0 border border-graphite/20 px-2 py-1 text-[14px] font-print text-graphite-muted dark:border-paper/20 dark:text-paper/50">
                     {questionMax(question)} marks
                   </span>
                 </div>
@@ -440,17 +440,17 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
               Bahagian B
             </h2>
             {scored ? (
-              <div className="text-right text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+              <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
                 {selected.length} of {choose} chosen · {bMarks} / {maxB} marks
               </div>
             ) : (
-              <div className="text-right text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+              <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
                 Answer any three · 20 marks each
               </div>
             )}
           </div>
           {scored && (
-            <p className="mt-2 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
+            <p className="mt-2 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
               Answer any three questions. Choose them below; only your three are scored. Each
               question is worth 20 marks.
             </p>
@@ -477,11 +477,11 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                         {String(question.n).padStart(2, '0')}
                       </span>
                       <div className="min-w-0">
-                        <div className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
+                        <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
                           Question {question.n} · {questionMax(question)} marks
                         </div>
                         {question.stimulus && (
-                          <p className="mt-1 max-w-2xl text-[13px] leading-6 text-graphite-soft dark:text-paper/60">
+                          <p className="mt-1 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
                             {question.stimulus}
                           </p>
                         )}
@@ -501,7 +501,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                               ? 'Remove this question from your three'
                               : 'Include this question'
                         }
-                        className={`tap inline-flex h-9 shrink-0 items-center gap-1.5 border px-3 text-[12.5px] font-print transition-colors ${
+                        className={`tap inline-flex h-9 shrink-0 items-center gap-1.5 border px-3 text-[15px] font-print transition-colors ${
                           included
                             ? 'border-school/40 bg-school-50 text-school dark:border-school-light/35 dark:bg-school-light/10 dark:text-school-light'
                             : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/30 dark:hover:text-paper'
@@ -544,15 +544,15 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                         {question.parts.map((part) => (
                           <li
                             key={part.id}
-                            className="flex items-baseline justify-between gap-4 border-b border-rule/60 pb-2 text-[13px] leading-5 text-graphite-soft last:border-0 last:pb-0 dark:border-rule-dark/60 dark:text-paper/55"
+                            className="flex items-baseline justify-between gap-4 border-b border-rule/60 pb-2 text-[15.5px] leading-5 text-graphite-soft last:border-0 last:pb-0 dark:border-rule-dark/60 dark:text-paper/55"
                           >
                             <span className="min-w-0">
-                              <b className="mr-1.5 text-[12px] font-bold font-print text-school dark:text-school-light">
+                              <b className="mr-1.5 text-[14.5px] font-bold font-print text-school dark:text-school-light">
                                 {part.label}
                               </b>
                               {part.prompt}
                             </span>
-                            <span className="shrink-0 text-[12px] font-semibold tabular-nums text-graphite-muted dark:text-paper/60">
+                            <span className="shrink-0 text-[14.5px] font-semibold tabular-nums text-graphite-muted dark:text-paper/60">
                               {part.marks}m
                             </span>
                           </li>
@@ -564,7 +564,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                           type="button"
                           onClick={() => toggleQuestion(question.n)}
                           disabled={atLimit}
-                          className="tap mt-4 inline-flex h-9 items-center gap-1.5 border border-graphite/70 px-3 text-[12.5px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper disabled:cursor-not-allowed disabled:border-rule disabled:text-graphite-muted disabled:opacity-50 dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite dark:disabled:border-rule-dark dark:disabled:text-paper/30"
+                          className="tap mt-4 inline-flex h-9 items-center gap-1.5 border border-graphite/70 px-3 text-[15px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper disabled:cursor-not-allowed disabled:border-rule disabled:text-graphite-muted disabled:opacity-50 dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite dark:disabled:border-rule-dark dark:disabled:text-paper/30"
                         >
                           <Check className="h-3 w-3" aria-hidden="true" />
                           Choose question {question.n}
@@ -581,12 +581,12 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
           <Link
             to={`/trials/${trial.id}`}
-            className="inline-flex items-center gap-1.5 text-[12.5px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
+            className="inline-flex items-center gap-1.5 text-[15px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
           >
             <ArrowLeft className="h-3 w-3" aria-hidden="true" />
             Trial overview
           </Link>
-          <span className="inline-flex items-center gap-1.5 text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
+          <span className="inline-flex items-center gap-1.5 text-[15px] font-print text-graphite-muted dark:text-paper/40">
             <Trophy className="h-3 w-3" aria-hidden="true" />
             {best != null
               ? `Best ${best}%${last != null ? ` · Last ${last}%` : ''}`

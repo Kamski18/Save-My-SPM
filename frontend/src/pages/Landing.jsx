@@ -226,19 +226,19 @@ function ToDoCard() {
             they must not swallow clicks meant for the list underneath. */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-4 -top-3 hidden rotate-6 rounded-md border-2 border-graphite bg-highlight-pink px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:block sm:-right-6"
+          className="pointer-events-none absolute -right-4 -top-3 hidden rotate-6 rounded-md border-2 border-graphite bg-highlight-pink px-3 py-1.5 font-print text-[15.5px] leading-none text-graphite shadow-note sm:block sm:-right-6"
         >
           notes ✓
         </div>
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -right-4 top-[52%] hidden -rotate-3 rounded-md border-2 border-graphite bg-highlight-blue px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:block sm:-right-7"
+          className="pointer-events-none absolute -right-4 top-[52%] hidden -rotate-3 rounded-md border-2 border-graphite bg-highlight-blue px-3 py-1.5 font-print text-[15.5px] leading-none text-graphite shadow-note sm:block sm:-right-7"
         >
           papers ✓
         </div>
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute -bottom-5 -left-4 -rotate-6 rounded-md border-2 border-graphite bg-highlight-yellow px-3 py-1.5 font-print text-[14px] leading-none text-graphite shadow-note sm:-left-7"
+          className="pointer-events-none absolute -bottom-5 -left-4 -rotate-6 rounded-md border-2 border-graphite bg-highlight-yellow px-3 py-1.5 font-print text-[15.5px] leading-none text-graphite shadow-note sm:-left-7"
         >
           tips ✓
         </div>
@@ -277,7 +277,7 @@ function Hero() {
         {/* The copy drifts against the page as soon as you start scrolling, so
             the first scroll already does something. */}
         <Parallax speed={-26} className="relative">
-          <div className="page-in inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[7px] font-print text-[15px] leading-none text-graphite">
+          <div className="page-in inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[7px] font-print text-[16.5px] leading-none text-graphite">
             <Sparkles className="h-4 w-4" aria-hidden="true" />
             {COPIES.pill}
           </div>
@@ -318,7 +318,7 @@ function Hero() {
           </h1>
 
           <p
-            className="page-in mt-7 max-w-[34rem] text-[17px] leading-[1.75] text-graphite-soft dark:text-paper/70"
+            className="page-in mt-7 max-w-[34rem] text-[18px] leading-[1.75] text-graphite-soft dark:text-paper/70"
             style={{ animationDelay: '140ms' }}
           >
             {COPIES.lead}
@@ -331,14 +331,14 @@ function Hero() {
             <Link
               to="/home"
               data-testid="landing-hero-cta"
-              className="tap inline-flex h-[52px] items-center gap-2.5 rounded-xl border-2 border-graphite bg-highlight-yellow px-6 font-print text-[18px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
+              className="tap inline-flex h-[52px] items-center gap-2.5 rounded-xl border-2 border-graphite bg-highlight-yellow px-6 font-print text-[19px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
             >
               {COPIES.primary}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <Link
               to="/trials"
-              className="tap inline-flex h-[52px] items-center gap-2.5 rounded-xl border-2 border-graphite bg-paper px-6 font-print text-[18px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
+              className="tap inline-flex h-[52px] items-center gap-2.5 rounded-xl border-2 border-graphite bg-paper px-6 font-print text-[19px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
             >
               <Download className="h-4 w-4" aria-hidden="true" />
               {COPIES.secondary}
@@ -350,13 +350,13 @@ function Hero() {
               {AVATARS.map((color, index) => (
                 <span
                   key={color}
-                  className={`grid h-11 w-11 place-items-center rounded-full border-2 border-graphite ${color} font-print text-[15px] text-graphite`}
+                  className={`grid h-11 w-11 place-items-center rounded-full border-2 border-graphite ${color} font-print text-[16.5px] text-graphite`}
                 >
                   {['A', 'S', 'M', 'N'][index]}
                 </span>
               ))}
             </div>
-            <p className="font-print text-[16px] leading-tight text-graphite/80 dark:text-paper/70">
+            <p className="font-print text-[17px] leading-tight text-graphite/80 dark:text-paper/70">
               <span className="font-bold text-graphite dark:text-paper">{totals.chapters}</span> {COPIES.proof}
             </p>
           </div>
@@ -390,7 +390,7 @@ function Subjects() {
         />
         <Parallax speed={16} className="max-w-2xl">
           <Reveal>
-            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-orange px-4 py-[6px] font-print text-[15px] leading-none text-graphite">
+            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-orange px-4 py-[6px] font-print text-[16.5px] leading-none text-graphite">
               {COPIES.subjectsEyebrow}
             </div>
           </Reveal>
@@ -404,7 +404,7 @@ function Subjects() {
             />
           </h2>
           <Reveal delay={170}>
-            <p className="mt-4 text-[15px] leading-7 text-graphite-soft dark:text-paper/65">
+            <p className="mt-4 text-[16.5px] leading-7 text-graphite-soft dark:text-paper/65">
               {COPIES.subjectsLead}
             </p>
           </Reveal>
@@ -428,23 +428,23 @@ function Subjects() {
                 />
                 <div>
                   <div className="flex items-center justify-between gap-3">
-                    <span className="rounded-full border border-graphite/40 px-2 py-0.5 font-print text-[13px] leading-none text-graphite/80">
+                    <span className="rounded-full border border-graphite/40 px-2 py-0.5 font-print text-[14.5px] leading-none text-graphite/80">
                       {group.subject.code}
                     </span>
-                    <span className="font-print text-[13px] leading-none text-graphite/60">
+                    <span className="font-print text-[14.5px] leading-none text-graphite/60">
                       {group.chapters} {group.chapters === 1 ? 'chapter' : 'chapters'}
                     </span>
                   </div>
                   <h3 className="mt-4 font-hand text-[1.9rem] font-bold leading-none text-graphite">
                     {group.subject.name.en}
                   </h3>
-                  <p className="mt-2 font-print text-[14px] leading-snug text-graphite/70">
+                  <p className="mt-2 font-print text-[15.5px] leading-snug text-graphite/70">
                     {group.rows.length > 1
                       ? `${group.rows.map((row) => formLabel(row.form, 'en')).join(' & ')}`
                       : formLabel(group.subject.form, 'en')}
                   </p>
                 </div>
-                <span className="mt-5 inline-flex items-center gap-1.5 font-print text-[15px] leading-none text-graphite">
+                <span className="mt-5 inline-flex items-center gap-1.5 font-print text-[16.5px] leading-none text-graphite">
                   Open notes
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                 </span>
@@ -498,7 +498,7 @@ function Inside() {
         />
         <Parallax speed={-12} className="max-w-2xl">
           <Reveal>
-            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[6px] font-print text-[15px] leading-none text-graphite">
+            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[6px] font-print text-[16.5px] leading-none text-graphite">
               {COPIES.insideEyebrow}
             </div>
           </Reveal>
@@ -506,7 +506,7 @@ function Inside() {
             <SplitWords text={COPIES.insideTitle} />
           </h2>
           <Reveal delay={170}>
-            <p className="mt-4 text-[15px] leading-7 text-graphite-soft dark:text-paper/65">
+            <p className="mt-4 text-[16.5px] leading-7 text-graphite-soft dark:text-paper/65">
               {COPIES.insideLead}
             </p>
           </Reveal>
@@ -527,7 +527,7 @@ function Inside() {
               <h3 className="mt-4 font-hand text-[1.7rem] font-bold leading-none text-graphite dark:text-paper">
                 {title}
               </h3>
-              <p className="mt-2 font-print text-[15px] leading-snug text-graphite/75 dark:text-paper/70">
+              <p className="mt-2 font-print text-[16.5px] leading-snug text-graphite/75 dark:text-paper/70">
                 {body}
               </p>
             </Reveal>
@@ -551,7 +551,7 @@ const TOOL_LINKS = [
 function ShelfMini() {
   return (
     <div className="rounded-xl border-2 border-graphite/70 bg-paper p-3 dark:border-paper/20 dark:bg-white/[0.04]">
-      <div className="flex items-center justify-between font-print text-[11px] uppercase tracking-[0.08em] text-graphite/50 dark:text-paper/40">
+      <div className="flex items-center justify-between font-print text-[12.5px] uppercase tracking-[0.08em] text-graphite/50 dark:text-paper/40">
         <span>The shelf</span>
         <span>{totals.subjects} subjects</span>
       </div>
@@ -561,10 +561,10 @@ function ShelfMini() {
             key={group.subject.code}
             className="flex items-center justify-between gap-2 border-b border-graphite/15 px-0.5 py-2 last:border-0 dark:border-paper/10"
           >
-            <span className="truncate font-print text-[13px] leading-none text-graphite dark:text-paper">
+            <span className="truncate font-print text-[14.5px] leading-none text-graphite dark:text-paper">
               {group.subject.name.en}
             </span>
-            <span className="shrink-0 font-print text-[11px] leading-none text-graphite/45 dark:text-paper/40">
+            <span className="shrink-0 font-print text-[12.5px] leading-none text-graphite/45 dark:text-paper/40">
               {group.chapters} ch
             </span>
           </li>
@@ -579,7 +579,7 @@ const SWATCHES = ['bg-doodle-red', 'bg-doodle-orange', 'bg-doodle-green', 'bg-do
 function HighlightMini() {
   return (
     <div className="rounded-xl border-2 border-graphite/70 bg-[#FFFDF3] p-3 dark:border-paper/20 dark:bg-white/[0.04]">
-      <p className="font-print text-[14px] leading-7 text-graphite dark:text-paper">
+      <p className="font-print text-[15.5px] leading-7 text-graphite dark:text-paper">
         The mole is{' '}
         <mark className="bg-highlight-yellow px-0.5 text-graphite">the amount of substance</mark> that
         holds{' '}
@@ -590,7 +590,7 @@ function HighlightMini() {
         {SWATCHES.map((color) => (
           <span key={color} className={`h-3.5 w-3.5 rounded-full border border-graphite/50 ${color}`} />
         ))}
-        <span className="ml-auto rounded-full border border-graphite/30 px-2 py-0.5 font-print text-[11px] leading-none text-graphite/60 dark:border-paper/25 dark:text-paper/50">
+        <span className="ml-auto rounded-full border border-graphite/30 px-2 py-0.5 font-print text-[12.5px] leading-none text-graphite/60 dark:border-paper/25 dark:text-paper/50">
           hold a line
         </span>
       </div>
@@ -606,13 +606,13 @@ const MINI_SCORES = [
 function AnalysisMini() {
   return (
     <div className="rounded-xl border-2 border-graphite/70 bg-paper p-3 dark:border-paper/20 dark:bg-white/[0.04]">
-      <div className="font-print text-[11px] uppercase tracking-[0.08em] text-graphite/50 dark:text-paper/40">
+      <div className="font-print text-[12.5px] uppercase tracking-[0.08em] text-graphite/50 dark:text-paper/40">
         Latest run by topic
       </div>
       <ul className="mt-2 space-y-2">
         {MINI_SCORES.map((row) => (
           <li key={row.label}>
-            <div className="flex items-center justify-between gap-2 font-print text-[12px] leading-none text-graphite/70 dark:text-paper/60">
+            <div className="flex items-center justify-between gap-2 font-print text-[13.5px] leading-none text-graphite/70 dark:text-paper/60">
               <span className="truncate">{row.label}</span>
               <span className="shrink-0">
                 <CountUp value={row.value} />%
@@ -633,7 +633,7 @@ const PAPER_ROWS = ['Oxidation number', 'Redox equation', 'Electrode potential']
 function PaperMini() {
   return (
     <div className="rounded-xl border-2 border-graphite/70 bg-paper p-3 dark:border-paper/20 dark:bg-white/[0.04]">
-      <div className="flex items-center justify-between font-print text-[11px] uppercase tracking-[0.08em] text-graphite/50 dark:text-paper/40">
+      <div className="flex items-center justify-between font-print text-[12.5px] uppercase tracking-[0.08em] text-graphite/50 dark:text-paper/40">
         <span>Paper 1</span>
         <span>1 h 15</span>
       </div>
@@ -643,10 +643,10 @@ function PaperMini() {
             key={row}
             className="flex items-center justify-between gap-2 border-b border-graphite/15 py-1.5 last:border-0 dark:border-paper/10"
           >
-            <span className="truncate font-print text-[13px] leading-none text-graphite/75 dark:text-paper/60">
+            <span className="truncate font-print text-[14.5px] leading-none text-graphite/75 dark:text-paper/60">
               {index + 1}. {row}
             </span>
-            <span className="shrink-0 font-print text-[11px] leading-none text-graphite/40 dark:text-paper/35">
+            <span className="shrink-0 font-print text-[12.5px] leading-none text-graphite/40 dark:text-paper/35">
               40 q
             </span>
           </li>
@@ -731,7 +731,7 @@ function GuidedTour() {
       <div className="page-container relative py-16 lg:py-20">
         <Parallax speed={18} className="max-w-2xl">
           <Reveal>
-            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-yellow px-4 py-[6px] font-print text-[15px] leading-none text-graphite">
+            <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-yellow px-4 py-[6px] font-print text-[16.5px] leading-none text-graphite">
               {COPIES.tourEyebrow}
             </div>
           </Reveal>
@@ -740,7 +740,7 @@ function GuidedTour() {
             <SplitWords className="text-doodle-purple" text={COPIES.tourAccent} delay={0.22} ink />
           </h2>
           <Reveal delay={170}>
-            <p className="mt-4 text-[15px] leading-7 text-graphite-soft dark:text-paper/65">
+            <p className="mt-4 text-[16.5px] leading-7 text-graphite-soft dark:text-paper/65">
               {COPIES.tourLead}
             </p>
           </Reveal>
@@ -782,12 +782,12 @@ function GuidedTour() {
                       text={title}
                       stagger={0.04}
                     />
-                    <p className="mt-2 font-print text-[15px] leading-snug text-graphite/75 dark:text-paper/70 lg:mt-3 lg:max-w-md lg:text-[16px] lg:leading-7">
+                    <p className="mt-2 font-print text-[16.5px] leading-snug text-graphite/75 dark:text-paper/70 lg:mt-3 lg:max-w-md lg:text-[17px] lg:leading-7">
                       {body}
                     </p>
                     <Link
                       to={to}
-                      className="mt-4 inline-flex items-center gap-1.5 font-print text-[15px] leading-none text-graphite underline-offset-4 hover:underline dark:text-paper"
+                      className="mt-4 inline-flex items-center gap-1.5 font-print text-[16.5px] leading-none text-graphite underline-offset-4 hover:underline dark:text-paper"
                     >
                       {cta}
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -803,7 +803,7 @@ function GuidedTour() {
           <div aria-hidden="true" className="hidden lg:block">
             <div className="sticky top-28">
               <div className="flex min-h-[34vh] flex-col rounded-[22px] border-2 border-graphite bg-[#FFFDF3] p-4 shadow-note dark:border-paper/25 dark:bg-surface-dark">
-                <div className="flex items-center justify-between font-print text-[12px] uppercase tracking-[0.1em] text-graphite/50 dark:text-paper/45">
+                <div className="flex items-center justify-between font-print text-[13.5px] uppercase tracking-[0.1em] text-graphite/50 dark:text-paper/45">
                   <span>{current.panel}</span>
                   <span className="tabular-nums">
                     {current.n} / {String(TOUR.length).padStart(2, '0')}
@@ -814,7 +814,7 @@ function GuidedTour() {
                     <current.Visual />
                   </div>
                 </div>
-                <p className="mt-3 flex items-center justify-between gap-3 font-print text-[12px] leading-none text-graphite/45 dark:text-paper/40">
+                <p className="mt-3 flex items-center justify-between gap-3 font-print text-[13.5px] leading-none text-graphite/45 dark:text-paper/40">
                   Keep scrolling
                   <ArrowRight className="h-3 w-3 rotate-90" aria-hidden="true" />
                 </p>
@@ -825,7 +825,7 @@ function GuidedTour() {
                 {TOUR.map((step, index) => (
                   <li
                     key={step.n}
-                    className={`flex items-center gap-2.5 font-print text-[13px] leading-none transition-opacity duration-300 ${
+                    className={`flex items-center gap-2.5 font-print text-[14.5px] leading-none transition-opacity duration-300 ${
                       index === active ? 'opacity-100' : 'opacity-35'
                     }`}
                   >
@@ -845,12 +845,12 @@ function GuidedTour() {
 
         <Reveal delay={120} className="mt-6 rounded-[18px] border-2 border-dashed border-graphite/35 p-4 dark:border-paper/20">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="font-print text-[15px] leading-snug text-graphite/75 dark:text-paper/65">
+            <p className="font-print text-[16.5px] leading-snug text-graphite/75 dark:text-paper/65">
               {COPIES.toolsLead}
             </p>
             <Link
               to="/tools"
-              className="inline-flex items-center gap-1.5 font-print text-[15px] leading-none text-graphite underline-offset-4 hover:underline dark:text-paper"
+              className="inline-flex items-center gap-1.5 font-print text-[16.5px] leading-none text-graphite underline-offset-4 hover:underline dark:text-paper"
             >
               Open the tools
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -865,10 +865,10 @@ function GuidedTour() {
                 >
                   <Icon className="mt-0.5 h-4 w-4 shrink-0 text-graphite dark:text-paper" aria-hidden="true" />
                   <span>
-                    <span className="block font-print text-[14px] leading-tight text-graphite dark:text-paper">
+                    <span className="block font-print text-[15.5px] leading-tight text-graphite dark:text-paper">
                       {label}
                     </span>
-                    <span className="mt-1 block font-print text-[13px] leading-snug text-graphite/60 dark:text-paper/50">
+                    <span className="mt-1 block font-print text-[14.5px] leading-snug text-graphite/60 dark:text-paper/50">
                       {line}
                     </span>
                   </span>
@@ -902,21 +902,21 @@ function Closing() {
           stagger={0.09}
         />
         <Reveal delay={160} className="mt-4 max-w-lg">
-          <p className="font-print text-[17px] leading-snug text-graphite/75 dark:text-paper/70">
+          <p className="font-print text-[18px] leading-snug text-graphite/75 dark:text-paper/70">
             {COPIES.closingLead}
           </p>
         </Reveal>
         <Reveal delay={240} className="mt-7">
           <Link
             to="/home"
-            className="tap inline-flex h-[52px] items-center gap-2.5 rounded-full border-2 border-graphite bg-highlight-pink px-7 font-print text-[18px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
+            className="tap inline-flex h-[52px] items-center gap-2.5 rounded-full border-2 border-graphite bg-highlight-pink px-7 font-print text-[19px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
           >
             {COPIES.closingCta}
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </Reveal>
         <Reveal delay={320} className="mt-8">
-          <p className="font-print text-[15px] leading-none text-graphite/55 dark:text-paper/45">
+          <p className="font-print text-[16.5px] leading-none text-graphite/55 dark:text-paper/45">
             {totals.chapters} chapters · {totals.questions} questions · {totals.flashcards} flashcards
           </p>
         </Reveal>

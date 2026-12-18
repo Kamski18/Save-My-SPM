@@ -25,7 +25,7 @@ export default function FormTabs({
           const href = !isActive && linkFor && form.active ? linkFor(form.id) : null
           const disabled = !form.active
 
-          const shell = `tap inline-flex h-9 shrink-0 items-center border-b-2 px-1.5 text-[11px] font-semibold transition-colors sm:px-2 ${
+          const shell = `tap inline-flex h-9 shrink-0 items-center border-b-2 px-1.5 text-[12.5px] font-semibold transition-colors sm:px-2 ${
             isActive
               ? dark
                 ? 'border-school text-graphite dark:border-school-light dark:text-white'

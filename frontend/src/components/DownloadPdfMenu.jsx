@@ -81,7 +81,7 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
           onClick={() => pick('light')}
           data-testid="download-pdf"
           title={t('en', 'downloadPdfHint')}
-          className={`tap inline-flex h-full items-center gap-2 pl-3 pr-2.5 text-[11px] font-semibold transition-colors ${
+          className={`tap inline-flex h-full items-center gap-2 pl-3 pr-2.5 text-[12.5px] font-semibold transition-colors ${
             dark
               ? 'text-graphite-soft hover:text-graphite dark:text-white/65 dark:hover:text-white'
               : 'text-graphite-soft hover:text-graphite dark:text-paper/65 dark:hover:text-paper'

@@ -97,7 +97,7 @@ function ChapterLoading({ error, onRetry }) {
         <button
           type="button"
           onClick={onRetry}
-          className="tap mt-4 h-10 border border-graphite bg-graphite px-4 text-[11px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+          className="tap mt-4 h-10 border border-graphite bg-graphite px-4 text-[12.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
         >
           {COPY.retry}
         </button>
@@ -110,7 +110,7 @@ function ChapterLoading({ error, onRetry }) {
       className="panel-in border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark"
       aria-busy="true"
     >
-      <p className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
+      <p className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
         {COPY.loading}
       </p>
       <div className="mt-5 space-y-3" aria-hidden="true">
@@ -263,7 +263,7 @@ const TopicNotes = memo(function TopicNotes({
                   diffing a tree that has reader <mark>s inside it. */}
               <Markdown
                 key={lang}
-                className="prose-spm max-w-none text-[15px] leading-7 text-graphite-soft dark:text-paper"
+                className="prose-spm max-w-none text-[16.5px] leading-7 text-graphite-soft dark:text-paper"
               >
                 {source}
               </Markdown>
@@ -557,13 +557,13 @@ export default function Chapter() {
               href={`#topic-${topic.id}`}
               onClick={(event) => jumpToTopic(event, topic.id)}
               aria-current={active ? 'location' : undefined}
-              className={`tap-row grid grid-cols-[1.5rem_1fr] gap-2 border-l-2 px-2.5 py-2 text-[13px] leading-snug transition-colors ${
+              className={`tap-row grid grid-cols-[1.5rem_1fr] gap-2 border-l-2 px-2.5 py-2 text-[14.5px] leading-snug transition-colors ${
                 active
                   ? 'border-school bg-school-50 font-semibold text-school dark:border-school-light dark:bg-school-light/10 dark:text-school-light'
                   : 'border-transparent text-graphite-soft hover:border-rule hover:bg-surface-light hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:bg-white/5 dark:hover:text-paper'
               }`}
             >
-              <span className="pt-0.5 text-[10px] font-semibold tabular-nums opacity-60">
+              <span className="pt-0.5 text-[12.5px] font-semibold tabular-nums opacity-60">
                 {String(topic.id).padStart(2, '0')}
               </span>
               <span>{titleIn(topic, noteLang)}</span>
@@ -591,7 +591,7 @@ export default function Chapter() {
           />
           <nav
             aria-label="Breadcrumb"
-            className="flex flex-wrap items-center gap-1.5 text-[12px] font-print text-graphite-muted dark:text-white/40"
+            className="flex flex-wrap items-center gap-1.5 text-[13.5px] font-print text-graphite-muted dark:text-white/40"
           >
             <Link to="/home" className="transition-colors hover:text-graphite dark:hover:text-white">
               {copy.allSubjects}
@@ -618,7 +618,7 @@ export default function Chapter() {
                 {catalog.language === 'bm' ? (
                   <ContentLanguageBadge tone="dark" showLabel={false} />
                 ) : null}
-                <span className="text-[11px] font-print text-graphite-muted dark:text-white/35">
+                <span className="text-[12.5px] font-print text-graphite-muted dark:text-white/35">
                   KSSM
                 </span>
               </div>
@@ -626,7 +626,7 @@ export default function Chapter() {
               <h1 className="mt-3 text-balance font-serif text-[2.4rem] leading-[1.02] tracking-[-0.035em] text-graphite dark:text-white sm:text-4xl lg:text-5xl">
                 {titleIn(view, noteLang)}
               </h1>
-              <p className="mt-3 max-w-2xl text-[15px] leading-7 text-graphite-soft dark:text-white/60">
+              <p className="mt-3 max-w-2xl text-[16.5px] leading-7 text-graphite-soft dark:text-white/60">
                 {view.blurb}
               </p>
 
@@ -652,7 +652,7 @@ export default function Chapter() {
                     scrollToPosition(position)
                   }}
                   data-testid="continue-reading"
-                  className="tap inline-flex h-10 items-center gap-2 border border-school/40 bg-school-50 px-3 text-[11px] font-semibold text-school transition-colors hover:border-school hover:bg-school hover:text-white dark:border-school-light/45 dark:bg-school-light/10 dark:text-school-light dark:hover:bg-school-light dark:hover:text-graphite"
+                  className="tap inline-flex h-10 items-center gap-2 border border-school/40 bg-school-50 px-3 text-[12.5px] font-semibold text-school transition-colors hover:border-school hover:bg-school hover:text-white dark:border-school-light/45 dark:bg-school-light/10 dark:text-school-light dark:hover:bg-school-light dark:hover:text-graphite"
                 >
                   <Bookmark className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span className="max-w-[10rem] truncate">
@@ -708,7 +708,7 @@ export default function Chapter() {
                   onKeyDown={(event) =>
                     onTabKeyDown(event, TABS.findIndex((tabItem) => tabItem.id === item.id))
                   }
-                  className={`tap-row inline-flex h-9 items-center justify-center gap-1.5 border-b-2 px-1.5 text-[11px] font-semibold transition-colors sm:h-10 sm:gap-2 sm:px-3 sm:text-[12px] ${
+                  className={`tap-row inline-flex h-9 items-center justify-center gap-1.5 border-b-2 px-1.5 text-[12.5px] font-semibold transition-colors sm:h-10 sm:gap-2 sm:px-3 sm:text-[13.5px] ${
                     active
                       ? 'border-school text-graphite dark:border-school-light dark:text-paper'
                       : 'border-transparent text-graphite-muted hover:border-rule hover:text-graphite dark:text-paper/50 dark:hover:border-rule-dark dark:hover:text-paper'
@@ -718,7 +718,7 @@ export default function Chapter() {
                   <span>{item.label}</span>
                   {count > 0 && (
                     <span
-                      className={`hidden text-[10px] font-semibold tabular-nums sm:inline ${
+                      className={`hidden text-[12.5px] font-semibold tabular-nums sm:inline ${
                         active ? 'text-school dark:text-school-light' : 'text-graphite-muted/80 dark:text-paper/35'
                       }`}
                     >
@@ -748,7 +748,7 @@ export default function Chapter() {
                     aria-pressed={active}
                     title={option.title}
                     onClick={() => setNoteLang(option.id)}
-                    className={`tap-row h-7 px-2 text-[12px] font-print transition-colors ${
+                    className={`tap-row h-7 px-2 text-[13.5px] font-print transition-colors ${
                       active
                         ? 'bg-graphite text-paper dark:bg-paper dark:text-graphite'
                         : 'text-graphite-soft hover:text-graphite dark:text-paper/55 dark:hover:text-paper'
@@ -771,10 +771,10 @@ export default function Chapter() {
           <aside className="hidden lg:block print:hidden">
             <div className="sticky top-32 border-t border-rule pt-3 dark:border-rule-dark">
               <div className="flex items-center justify-between gap-3 px-1">
-                <div className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
+                <div className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
                   {copy.inThisChapter}
                 </div>
-                <span className="text-[10px] font-semibold tabular-nums text-graphite-muted dark:text-paper/35">
+                <span className="text-[12.5px] font-semibold tabular-nums text-graphite-muted dark:text-paper/35">
                   {String(topics.length).padStart(2, '0')}
                 </span>
               </div>
@@ -785,7 +785,7 @@ export default function Chapter() {
           <button
             type="button"
             onClick={() => setDrawerOpen(true)}
-            className="tap inline-flex h-10 items-center gap-2 self-start border border-rule bg-surface-light px-3 text-[11px] font-semibold text-graphite-soft dark:border-rule-dark dark:bg-surface-dark dark:text-paper/65 lg:hidden print:hidden"
+            className="tap inline-flex h-10 items-center gap-2 self-start border border-rule bg-surface-light px-3 text-[12.5px] font-semibold text-graphite-soft dark:border-rule-dark dark:bg-surface-dark dark:text-paper/65 lg:hidden print:hidden"
             data-testid="open-toc"
           >
             <Menu className="h-4 w-4" aria-hidden="true" />
@@ -945,10 +945,10 @@ export default function Chapter() {
                     aria-hidden="true"
                   />
                   <span className="min-w-0">
-                    <span className="block text-[11px] font-print text-graphite-muted dark:text-paper/40">
+                    <span className="block text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
                       {copy.prev}
                     </span>
-                    <span className="mt-0.5 block truncate text-[13px] font-semibold text-graphite dark:text-paper">
+                    <span className="mt-0.5 block truncate text-[14.5px] font-semibold text-graphite dark:text-paper">
                       {titleIn(prev, noteLang)}
                     </span>
                   </span>
@@ -964,10 +964,10 @@ export default function Chapter() {
                   className="tap-row group flex items-center justify-end gap-3 border-t border-rule py-4 text-right transition-colors hover:bg-surface-light/70 dark:border-rule-dark dark:hover:bg-white/[0.025] sm:border-l sm:border-t-0 sm:pl-6"
                 >
                   <span className="min-w-0">
-                    <span className="block text-[11px] font-print text-graphite-muted dark:text-paper/40">
+                    <span className="block text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
                       {copy.next}
                     </span>
-                    <span className="mt-0.5 block truncate text-[13px] font-semibold text-graphite dark:text-paper">
+                    <span className="mt-0.5 block truncate text-[14.5px] font-semibold text-graphite dark:text-paper">
                       {titleIn(next, noteLang)}
                     </span>
                   </span>
@@ -985,33 +985,33 @@ export default function Chapter() {
           <aside className="hidden xl:block print:hidden">
             <div className="sticky top-32 space-y-6">
               <div className="border-t border-rule pt-3 dark:border-rule-dark">
-                <div className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
+                <div className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
                   {copy.studyTools}
                 </div>
                 <div className="mt-2">
                   <button
                     type="button"
                     onClick={() => selectTab('quiz')}
-                    className="tap-row flex w-full items-center justify-between gap-2 border-b border-rule py-2.5 text-left text-[12px] font-semibold text-graphite transition-colors hover:text-school dark:border-rule-dark dark:text-paper dark:hover:text-school-light"
+                    className="tap-row flex w-full items-center justify-between gap-2 border-b border-rule py-2.5 text-left text-[13.5px] font-semibold text-graphite transition-colors hover:text-school dark:border-rule-dark dark:text-paper dark:hover:text-school-light"
                   >
                     <span className="flex items-center gap-2">
                       <HelpCircle className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
                       {copy.practiceCta}
                     </span>
-                    <span className="text-[10px] tabular-nums text-graphite-muted dark:text-paper/40">
+                    <span className="text-[12.5px] tabular-nums text-graphite-muted dark:text-paper/40">
                       {questionCount}
                     </span>
                   </button>
                   <button
                     type="button"
                     onClick={() => selectTab('flash')}
-                    className="tap-row flex w-full items-center justify-between gap-2 border-b border-rule py-2.5 text-left text-[12px] font-semibold text-graphite transition-colors hover:text-school dark:border-rule-dark dark:text-paper dark:hover:text-school-light"
+                    className="tap-row flex w-full items-center justify-between gap-2 border-b border-rule py-2.5 text-left text-[13.5px] font-semibold text-graphite transition-colors hover:text-school dark:border-rule-dark dark:text-paper dark:hover:text-school-light"
                   >
                     <span className="flex items-center gap-2">
                       <Layers className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
                       {copy.flashCta}
                     </span>
-                    <span className="text-[10px] tabular-nums text-graphite-muted dark:text-paper/40">
+                    <span className="text-[12.5px] tabular-nums text-graphite-muted dark:text-paper/40">
                       {flashcardCount}
                     </span>
                   </button>
@@ -1019,15 +1019,15 @@ export default function Chapter() {
               </div>
 
               <div className="border-t border-rule pt-3 dark:border-rule-dark">
-                <div className="text-[12px] font-print text-graphite-muted dark:text-paper/45">
+                <div className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
                   {subjectName}
                 </div>
-                <p className="mt-2 text-[12px] leading-relaxed text-graphite-soft dark:text-paper/50">
+                <p className="mt-2 text-[13.5px] leading-relaxed text-graphite-soft dark:text-paper/50">
                   {meta.blurb?.en || meta.blurb?.bm}
                 </p>
                 <Link
                   to={`/subject/${subjectSlug}`}
-                  className="tap mt-3 inline-flex items-center gap-1.5 border-b border-graphite/30 pb-0.5 text-[11px] font-semibold text-graphite-soft transition-colors hover:border-school hover:text-school dark:border-paper/25 dark:text-paper/60 dark:hover:border-school-light dark:hover:text-school-light"
+                  className="tap mt-3 inline-flex items-center gap-1.5 border-b border-graphite/30 pb-0.5 text-[12.5px] font-semibold text-graphite-soft transition-colors hover:border-school hover:text-school dark:border-paper/25 dark:text-paper/60 dark:hover:border-school-light dark:hover:text-school-light"
                 >
                   {copy.allChapters}
                   <ArrowRight className="h-3 w-3" aria-hidden="true" />

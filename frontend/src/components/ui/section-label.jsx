@@ -5,7 +5,7 @@
 export default function SectionLabel({ children, light = false, className = '' }) {
   return (
     <div
-      className={`inline-flex items-center gap-2.5 font-print text-[13px] leading-none ${
+      className={`inline-flex items-center gap-2.5 font-print text-[14.5px] leading-none ${
         light ? 'text-graphite-muted dark:text-white/60' : 'text-graphite-muted dark:text-paper/55'
       } ${className}`}
     >
