@@ -10,24 +10,25 @@ import {
 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTheme, useContentSearch, preloadSearch } from '../lib/hooks'
-import { t } from '../lib/i18n'
+import { useT } from '../lib/i18n'
 import BrandMark from './BrandMark'
+import LanguageSwitcher from './LanguageSwitcher'
 
 // The header is the notebook cover: a yellow pencil tile, the wordmark in the
 // marker hand and the primary action as a pink pill. Links are written in the
 // neat handwriting voice rather than a UI sans, which is what makes the bar
 // read as part of the page instead of chrome bolted on top of it.
 const NAV_ITEMS = [
-  { to: '/home', label: 'Subjects' },
-  { to: '/tools', label: 'Tools' },
-  { to: '/analysis', label: 'Analytics' },
-  { to: '/trials', label: 'Past papers' },
-  { to: '/bookmarks', label: 'Saved' },
-  { to: '/community', label: 'Community' },
+  { to: '/home', label: 'navSubjects' },
+  { to: '/tools', label: 'navTools' },
+  { to: '/analysis', label: 'navAnalytics' },
+  { to: '/trials', label: 'navPastPapers' },
+  { to: '/bookmarks', label: 'navSaved' },
+  { to: '/community', label: 'navCommunity' },
 ]
 
 const navLinkClass = ({ isActive }) =>
-  `tap inline-flex h-10 items-center rounded-lg px-3 font-print text-[18px] leading-none transition-colors ${
+  `tap inline-flex h-10 items-center whitespace-nowrap rounded-lg px-3 font-print text-[18px] leading-none transition-colors ${
     isActive
       ? 'bg-highlight-yellow/70 text-graphite dark:bg-highlight-yellow/20 dark:text-paper'
       : 'text-graphite/80 hover:bg-highlight-yellow/45 hover:text-graphite dark:text-paper/65 dark:hover:bg-white/10 dark:hover:text-paper'
@@ -38,6 +39,7 @@ const MOBILE_LINK_CLASS =
 
 export default function Navbar() {
   const { theme, toggle } = useTheme()
+  const { t } = useT()
   const [mobileOpen, setMobileOpen] = useState(false)
   const [q, setQ] = useState('')
   const [open, setOpen] = useState(false)
@@ -146,7 +148,7 @@ export default function Navbar() {
               data-testid={`nav-${to.slice(1)}`}
               className={navLinkClass}
             >
-              {label}
+              {t(label)}
             </NavLink>
           ))}
         </nav>
@@ -166,7 +168,7 @@ export default function Navbar() {
                   setOpen(true)
                   preloadSearch()
                 }}
-                placeholder={t('en', 'searchPlaceholder')}
+                placeholder={t('searchPlaceholder')}
                 className="h-10 w-full min-w-0 rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[16.5px] text-graphite outline-none transition-colors placeholder:text-graphite/45 hover:border-graphite/30 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:focus:border-school-light"
               />
             </div>
@@ -177,11 +179,11 @@ export default function Navbar() {
               >
                 {searching ? (
                   <div className="px-3 py-5 text-sm text-graphite-muted dark:text-paper/50">
-                    {t('en', 'searching')}
+                    {t('searching')}
                   </div>
                 ) : results.length === 0 ? (
                   <div className="px-3 py-5 text-sm text-graphite-muted dark:text-paper/50">
-                    {t('en', 'noResults')}
+                    {t('noResults')}
                   </div>
                 ) : (
                   results.map((r) => (
@@ -212,10 +214,11 @@ export default function Navbar() {
         )}
 
         <div className={`${isLanding ? 'ml-auto' : ''} hidden items-center gap-2 md:flex`}>
+          <LanguageSwitcher compact />
           <button
             type="button"
             onClick={toggle}
-            aria-label="Toggle theme"
+            aria-label={t('toggleTheme')}
             className="tap grid h-10 w-10 place-items-center rounded-xl text-graphite/60 transition-colors hover:bg-highlight-yellow/50 hover:text-graphite dark:text-paper/55 dark:hover:bg-white/10 dark:hover:text-paper"
           >
             {theme === 'dark' ? <Sun className="h-[18px] w-[18px]" /> : <Moon className="h-[18px] w-[18px]" />}
@@ -223,25 +226,27 @@ export default function Navbar() {
 
           <Link
             to="/account"
-            aria-label="Account"
+            aria-label={t('account')}
             className="tap grid h-10 w-10 place-items-center rounded-xl text-graphite/60 transition-colors hover:bg-highlight-yellow/50 hover:text-graphite dark:text-paper/55 dark:hover:bg-white/10 dark:hover:text-paper"
           >
             <UserRound className="h-[18px] w-[18px]" aria-hidden="true" />
           </Link>
 
+          {/* Between lg and xl the six nav links and the language pill fill the
+              bar; Subjects already leads to the same page, so the pill steps out. */}
           <Link
             to="/home"
             data-testid="nav-start"
-            className="tap ml-1 inline-flex h-11 items-center rounded-full border-2 border-graphite bg-highlight-pink px-5 font-print text-[18px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
+            className="tap ml-1 inline-flex h-11 items-center whitespace-nowrap rounded-full lg:hidden xl:inline-flex border-2 border-graphite bg-highlight-pink px-5 font-print text-[18px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
           >
-            Start studying
+            {t('startStudying')}
           </Link>
         </div>
 
         <div className="ml-auto flex items-center gap-1.5 md:hidden">
           <Link
             to="/account"
-            aria-label="Account"
+            aria-label={t('account')}
             className="tap grid h-10 w-10 place-items-center rounded-xl border-2 border-graphite/15 text-graphite dark:border-rule-dark dark:text-paper"
           >
             <UserRound className="h-4 w-4" aria-hidden="true" />
@@ -250,7 +255,7 @@ export default function Navbar() {
             onClick={() => setMobileOpen((v) => !v)}
             className="tap grid h-10 w-10 place-items-center rounded-xl border-2 border-graphite/15 text-graphite dark:border-rule-dark dark:text-paper"
             data-testid="mobile-menu-toggle"
-            aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+            aria-label={mobileOpen ? t('closeMenu') : t('openMenu')}
             aria-expanded={mobileOpen}
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -268,19 +273,19 @@ export default function Navbar() {
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
                 onFocus={preloadSearch}
-                placeholder={t('en', 'searchPlaceholder')}
+                placeholder={t('searchPlaceholder')}
                 className="h-11 w-full rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[16.5px] text-graphite outline-none placeholder:text-graphite/45 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40"
               />
             </div>
 
             {q && searching && (
               <div className="text-sm text-graphite-muted dark:text-paper/45">
-                {t('en', 'searching')}
+                {t('searching')}
               </div>
             )}
             {q && !searching && results.length === 0 && (
               <div className="text-sm text-graphite-muted dark:text-paper/45">
-                {t('en', 'noResults')}
+                {t('noResults')}
               </div>
             )}
             {q &&
@@ -305,7 +310,7 @@ export default function Navbar() {
                   onClick={() => setMobileOpen(false)}
                   className={MOBILE_LINK_CLASS}
                 >
-                  {label}
+                  {t(label)}
                 </Link>
               ))}
               <Link
@@ -313,18 +318,25 @@ export default function Navbar() {
                 onClick={() => setMobileOpen(false)}
                 className="tap col-span-2 inline-flex h-11 items-center justify-center rounded-full border-2 border-graphite bg-highlight-pink font-print text-[17px] text-graphite"
               >
-                Start studying
+                {t('startStudying')}
               </Link>
             </div>
 
             <div className="flex items-center justify-between border-t-2 border-graphite/10 pt-4 dark:border-rule-dark">
               <span className="font-print text-[16.5px] text-graphite/60 dark:text-paper/40">
-                Appearance
+                {t('language')}
+              </span>
+              <LanguageSwitcher />
+            </div>
+
+            <div className="flex items-center justify-between border-t-2 border-graphite/10 pt-4 dark:border-rule-dark">
+              <span className="font-print text-[16.5px] text-graphite/60 dark:text-paper/40">
+                {t('appearance')}
               </span>
               <button
                 type="button"
                 onClick={toggle}
-                aria-label="Toggle theme"
+                aria-label={t('toggleTheme')}
                 className="tap grid h-9 w-9 place-items-center rounded-lg border-2 border-graphite/15 text-graphite/70 dark:border-rule-dark dark:text-paper/60"
               >
                 {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}

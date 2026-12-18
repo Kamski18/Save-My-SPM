@@ -13,25 +13,8 @@ import {
 import { useSaved } from '../../lib/saved'
 // Reader-written text, so formulas render in the browser.
 import MathText from '../MathText'
+import { useT } from '../../lib/i18n'
 
-const COPY = {
-  title: 'Community explanations',
-  empty: 'Nobody has explained this one yet. Be the first.',
-  loading: 'Loading…',
-  sorted: 'Most liked first. Scroll for the rest.',
-  placeholder: 'Explain it the way you wish someone had explained it to you.',
-  post: 'Post explanation',
-  posting: 'Posting…',
-  tooShort: 'Write at least 20 characters.',
-  signIn: 'Sign in',
-  signInTail: 'to add your explanation or vote on someone else’s.',
-  saveQuestion: 'Save this question',
-  savedQuestion: 'Question saved',
-  saveExplanation: 'Save this explanation',
-  savedExplanation: 'Explanation saved',
-  like: 'Helpful',
-  dislike: 'Not helpful',
-}
 
 // The thread under one question: who explained it, how many readers found it
 // helpful, and a box to add your own. Collapsed until asked for, because a trial
@@ -45,6 +28,7 @@ export default function ExplanationThread({
   href = '',
   subject = '',
 }) {
+  const { t } = useT()
   const key = explanationKey(setKey, index)
   // The saved row names the paper and the question, because a bare question text
   // is hard to place weeks later.
@@ -84,7 +68,7 @@ export default function ExplanationThread({
     event.preventDefault()
     setError('')
     if (body.trim().length < 20) {
-      setError(COPY.tooShort)
+      setError(t('explain_tooShort'))
       return
     }
     setBusy(true)
@@ -94,7 +78,7 @@ export default function ExplanationThread({
       // 42501 is the row-level refusal; the only insert rule the form does not
       // already satisfy is the daily allowance.
       setError(
-        failure.code === '42501' ? 'That is today’s limit for explanations. Try again tomorrow.' : failure.message,
+        failure.code === '42501' ? t('explain_dailyLimit') : failure.message,
       )
       return
     }
@@ -112,7 +96,7 @@ export default function ExplanationThread({
           className="inline-flex min-w-0 items-center gap-1.5 text-[14.5px] font-print text-school dark:text-school-light"
         >
           <MessageSquare className="h-3 w-3 shrink-0" aria-hidden="true" />
-          <span className="truncate">{COPY.title}</span>
+          <span className="truncate">{t('explain_title')}</span>
           {items && items.length > 0 && (
             <span className="shrink-0 tabular-nums text-graphite-muted dark:text-paper/45">
               {items.length}
@@ -130,8 +114,8 @@ export default function ExplanationThread({
             toggle({ id: key, kind: 'question', text: question, answer, label: savedLabel, href })
           }
           aria-pressed={savedQuestion}
-          aria-label={savedQuestion ? COPY.savedQuestion : COPY.saveQuestion}
-          title={savedQuestion ? COPY.savedQuestion : COPY.saveQuestion}
+          aria-label={savedQuestion ? t('explain_savedQuestion') : t('explain_saveQuestion')}
+          title={savedQuestion ? t('explain_savedQuestion') : t('explain_saveQuestion')}
           className={`tap shrink-0 rounded-sm border p-1 transition-colors ${
             savedQuestion
               ? 'border-school text-school dark:border-school-light dark:text-school-light'
@@ -148,9 +132,9 @@ export default function ExplanationThread({
       {open && (
         <div className="space-y-3 border-t border-rule px-3 py-3 dark:border-rule-dark">
           {items === null ? (
-            <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{COPY.loading}</p>
+            <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{t('explain_loading')}</p>
           ) : items.length === 0 ? (
-            <p className="text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">{COPY.empty}</p>
+            <p className="text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">{t('explain_empty')}</p>
           ) : (
             // A thread can hold fifty explanations; the pane scrolls so one long
             // question does not push the next one off the page. Sorted by likes,
@@ -161,7 +145,7 @@ export default function ExplanationThread({
             >
             {items.length > 2 && (
               <p className="text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
-                {COPY.sorted}
+                {t('explain_sorted')}
               </p>
             )}
             {items.map((item) => {
@@ -185,8 +169,8 @@ export default function ExplanationThread({
                         onClick={() => vote(item, 1)}
                         disabled={!user}
                         aria-pressed={mine === 1}
-                        aria-label={`${COPY.like}: ${item.author_name}`}
-                        title={user ? COPY.like : `${COPY.signIn} to vote`}
+                        aria-label={`${t('explain_like')}: ${item.author_name}`}
+                        title={user ? t('explain_like') : `${t('explain_signIn')} to vote`}
                         className={`tap inline-flex items-center gap-0.5 rounded-sm border px-1 py-0.5 tabular-nums transition-colors disabled:opacity-40 ${
                           mine === 1
                             ? 'border-emerald-500/50 text-emerald-700 dark:border-emerald-400/40 dark:text-emerald-300'
@@ -204,8 +188,8 @@ export default function ExplanationThread({
                         onClick={() => vote(item, -1)}
                         disabled={!user}
                         aria-pressed={mine === -1}
-                        aria-label={`${COPY.dislike}: ${item.author_name}`}
-                        title={user ? COPY.dislike : `${COPY.signIn} to vote`}
+                        aria-label={`${t('explain_dislike')}: ${item.author_name}`}
+                        title={user ? t('explain_dislike') : `${t('explain_signIn')} to vote`}
                         className={`tap inline-flex items-center gap-0.5 rounded-sm border px-1 py-0.5 tabular-nums transition-colors disabled:opacity-40 ${
                           mine === -1
                             ? 'border-red-500/50 text-red-700 dark:border-red-400/40 dark:text-red-300'
@@ -231,8 +215,8 @@ export default function ExplanationThread({
                           })
                         }
                         aria-pressed={saved}
-                        aria-label={saved ? COPY.savedExplanation : COPY.saveExplanation}
-                        title={saved ? COPY.savedExplanation : COPY.saveExplanation}
+                        aria-label={saved ? t('explain_savedExplanation') : t('explain_saveExplanation')}
+                        title={saved ? t('explain_savedExplanation') : t('explain_saveExplanation')}
                         className={`tap rounded-sm border p-1 transition-colors ${
                           saved
                             ? 'border-school text-school dark:border-school-light dark:text-school-light'
@@ -259,26 +243,26 @@ export default function ExplanationThread({
           {user ? (
             <form onSubmit={post}>
               <label className="block">
-                <span className="sr-only">{COPY.title}</span>
+                <span className="sr-only">{t('explain_title')}</span>
                 <textarea
                   value={body}
                   onChange={(event) => setBody(event.target.value)}
                   rows={3}
                   maxLength={4000}
-                  placeholder={COPY.placeholder}
+                  placeholder={t('explain_placeholder')}
                   className="w-full border border-rule bg-surface-light px-2 py-1.5 text-[15.5px] leading-6 text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
                 />
               </label>
               <div className="mt-1.5 flex items-center justify-between gap-2">
                 <span className="text-[13.5px] text-graphite-muted dark:text-paper/40">
-                  Posted as {username}
+                  {t('explain_postedAs', { name: username })}
                 </span>
                 <button
                   type="submit"
                   disabled={busy}
                   className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
                 >
-                  {busy ? COPY.posting : COPY.post}
+                  {busy ? t('explain_posting') : t('explain_post')}
                 </button>
               </div>
               {error && (
@@ -293,9 +277,9 @@ export default function ExplanationThread({
                 to="/account"
                 className="font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
               >
-                {COPY.signIn}
+                {t('explain_signIn')}
               </Link>{' '}
-              {COPY.signInTail}
+              {t('explain_signInTail')}
             </p>
           )}
         </div>

@@ -18,26 +18,11 @@ import {
 import SectionLabel from '../components/ui/section-label'
 import { PageDoodles } from '../components/ui/doodles'
 import TodoList from '../components/TodoList'
+import { useT, dateLocale } from '../lib/i18n'
 
 // Three desk tools that need no account, no network and no data of their own:
 // the timer state, the exam date and the last marks all live in this browser.
 
-const COPY = {
-  overline: 'Study tools',
-  title: 'Tools for the desk.',
-  lead: 'Keep a timer on the desk, count down to your first paper and work out your PNG from the grades you expect. Everything runs in this browser, nothing needs an account.',
-  timerTitle: 'Pomodoro timer',
-  timerLead: 'One block of focus, then a short break. Repeat until the chapter is done.',
-  countdownTitle: 'Exam countdown',
-  countdownLead: 'Set the first paper date and keep the number where you can see it.',
-  plannerTitle: 'Study planner',
-  plannerLead: 'Put a task on a day, give it a colour, tick it off when it is done. Arrow keys move around the month.',
-  todoTitle: 'To-do list',
-  todoLead: 'What you mean to get through, in the order you wrote it. Tick a task off when it is done, or add the next one.',
-  pngTitle: 'PNG calculator',
-  pngLead: 'Pick a grade for each subject to see your Purata Nilai Gred, the average SPM reports.',
-  storedNote: 'Saved in this browser only. Clearing site data resets it.',
-}
 
 const PRESETS = [
   { id: '25-5', label: '25 / 5', focus: 25, rest: 5 },
@@ -69,7 +54,8 @@ const TIMER_KEY = 'sms-pomodoro'
 const EXAM_KEY = 'sms-exam-date'
 const PLANNER_KEY = 'sms-planner'
 
-const WEEKDAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+// Locale keys weekday_mon … weekday_sun.
+const WEEKDAYS = ['mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun']
 
 // One colour per kind of task. The class names are spelled out in full so
 // Tailwind keeps them in the build.
@@ -127,6 +113,7 @@ function defaultExamDate() {
 }
 
 function Pomodoro() {
+  const { t } = useT()
   const [preset, setPreset] = useState(PRESETS[0])
   const [mode, setMode] = useState('focus')
   const [left, setLeft] = useState(PRESETS[0].focus * 60)
@@ -153,11 +140,11 @@ function Pomodoro() {
       writeStored(TIMER_KEY, next)
       setMode('rest')
       setLeft(preset.rest * 60)
-      setStatus(`Block done. ${done} today. Take ${preset.rest} minutes: stand up and look out a window.`)
+      setStatus(t('tools_blockDone', { n: done, rest: preset.rest }))
     } else {
       setMode('focus')
       setLeft(preset.focus * 60)
-      setStatus('Break over. Back to the chapter.')
+      setStatus(t('tools_breakOver'))
     }
   }, [left, mode, preset, rounds, running])
 
@@ -179,7 +166,7 @@ function Pomodoro() {
   function reset() {
     setRunning(false)
     setLeft((mode === 'focus' ? preset.focus : preset.rest) * 60)
-    setStatus('Timer reset.')
+    setStatus(t('tools_timerReset'))
   }
 
   const isFocus = mode === 'focus'
@@ -192,9 +179,9 @@ function Pomodoro() {
         </span>
         <div>
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
-            {COPY.timerTitle}
+            {t('tools_timerTitle')}
           </h2>
-          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.timerLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{t('tools_timerLead')}</p>
         </div>
       </div>
 
@@ -224,7 +211,7 @@ function Pomodoro() {
               {clock(left)}
             </span>
             <span className="mb-3 font-print text-[15.5px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
-              {isFocus ? 'focus' : 'break'}
+              {isFocus ? t('tools_focusLower') : t('tools_breakLower')}
             </span>
           </div>
 
@@ -235,7 +222,7 @@ function Pomodoro() {
               className="tap inline-flex h-11 items-center gap-2 rounded-xl border-2 border-graphite bg-highlight-yellow px-5 font-print text-[18px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5 dark:border-paper/25"
             >
               {running ? <Pause className="h-4 w-4" aria-hidden="true" /> : <Play className="h-4 w-4" aria-hidden="true" />}
-              {running ? 'Pause' : left === 0 ? 'Restart' : 'Start'}
+              {running ? t('tools_pause') : left === 0 ? t('tools_restart') : t('trials_start')}
             </button>
             <button
               type="button"
@@ -243,7 +230,7 @@ function Pomodoro() {
               className="tap inline-flex h-11 items-center gap-2 rounded-xl border-2 border-graphite bg-paper px-4 font-print text-[18px] leading-none text-graphite transition-colors hover:bg-highlight-blue/40 dark:border-paper/25 dark:bg-transparent dark:text-paper"
             >
               <RotateCcw className="h-4 w-4" aria-hidden="true" />
-              Reset
+              {t('tools_reset')}
             </button>
             <div className="flex items-center gap-1">
               {['focus', 'rest'].map((value) => (
@@ -258,7 +245,7 @@ function Pomodoro() {
                       : 'text-graphite-muted hover:text-graphite dark:text-paper/45 dark:hover:text-paper',
                   ].join(' ')}
                 >
-                  {value === 'focus' ? 'Focus' : 'Break'}
+                  {value === 'focus' ? t('tools_focus') : t('tools_break')}
                 </button>
               ))}
             </div>
@@ -267,17 +254,17 @@ function Pomodoro() {
 
         <div className="rounded-xl border-2 border-graphite/25 bg-paper-warm/40 p-4 dark:border-paper/15 dark:bg-white/[0.03]">
           <div className="font-print text-[15.5px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
-            Blocks today
+            {t('tools_blocksToday')}
           </div>
           <div className="mt-1 font-serif text-5xl font-bold leading-none text-graphite dark:text-paper">
             {rounds.count}
           </div>
           <p className="mt-3 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/55">
             {rounds.count === 0
-              ? 'One block is 25 minutes. Start it, then leave the phone face down.'
-              : 'Every finished block counts here until midnight.'}
+              ? t('tools_blocksEmpty')
+              : t('tools_blocksNote')}
           </p>
-          <p className="mt-3 text-[14.5px] leading-5 text-graphite-muted dark:text-paper/40">{COPY.storedNote}</p>
+          <p className="mt-3 text-[14.5px] leading-5 text-graphite-muted dark:text-paper/40">{t('tools_storedNote')}</p>
         </div>
       </div>
 
@@ -289,6 +276,7 @@ function Pomodoro() {
 }
 
 function ExamCountdown() {
+  const { t } = useT()
   const [date, setDate] = useState(() => readStored(EXAM_KEY, defaultExamDate()))
 
   function update(value) {
@@ -309,14 +297,14 @@ function ExamCountdown() {
         </span>
         <div>
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
-            {COPY.countdownTitle}
+            {t('tools_countdownTitle')}
           </h2>
-          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.countdownLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{t('tools_countdownLead')}</p>
         </div>
       </div>
 
       <label className="mt-5 block font-print text-[15.5px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
-        First paper
+        {t('tools_firstPaper')}
         <input
           type="date"
           value={date}
@@ -326,22 +314,22 @@ function ExamCountdown() {
       </label>
 
       {days === null ? (
-        <p className="mt-5 text-base text-graphite-soft dark:text-paper/55">Pick a date to start counting.</p>
+        <p className="mt-5 text-base text-graphite-soft dark:text-paper/55">{t('tools_pickDate')}</p>
       ) : days < 0 ? (
-        <p className="mt-5 text-base text-graphite-soft dark:text-paper/55">That date has passed. Set the next paper.</p>
+        <p className="mt-5 text-base text-graphite-soft dark:text-paper/55">{t('tools_datePassed')}</p>
       ) : (
         <div className="mt-5 flex items-end gap-3">
           <span className="font-serif text-[4.2rem] font-bold leading-none tracking-[-0.03em] text-graphite dark:text-paper">
             {days}
           </span>
           <span className="mb-2 font-print text-[16.5px] text-graphite-muted dark:text-paper/50">
-            {days === 0 ? 'paper today' : days === 1 ? 'day to go' : 'days to go'}
+            {days === 0 ? t('tools_paperToday') : days === 1 ? t('tools_dayToGo') : t('tools_daysToGo')}
           </span>
         </div>
       )}
       {days > 0 && (
         <p className="mt-1 font-print text-[15.5px] text-graphite-muted dark:text-paper/45">
-          about {Math.max(1, Math.round(days / 7))} {Math.max(1, Math.round(days / 7)) === 1 ? 'week' : 'weeks'}
+          {t(Math.max(1, Math.round(days / 7)) === 1 ? 'tools_aboutWeek' : 'tools_aboutWeeks', { n: Math.max(1, Math.round(days / 7)) })}
         </p>
       )}
     </section>
@@ -353,6 +341,7 @@ function dayKey(date) {
 }
 
 function Planner() {
+  const { t, lang } = useT()
   const today = new Date()
   const [cursor, setCursor] = useState(() => new Date(today.getFullYear(), today.getMonth(), 1))
   const [selected, setSelected] = useState(() => dayKey(today))
@@ -430,10 +419,10 @@ function Planner() {
   const month = cursor.getMonth()
   const startOffset = (new Date(year, month, 1).getDay() + 6) % 7
   const dayCount = new Date(year, month + 1, 0).getDate()
-  const monthLabel = cursor.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })
+  const monthLabel = cursor.toLocaleDateString(dateLocale(lang), { month: 'long', year: 'numeric' })
   const todayIso = dayKey(today)
   const selectedDate = new Date(`${selected}T00:00:00`)
-  const selectedLabel = selectedDate.toLocaleDateString('en-GB', {
+  const selectedLabel = selectedDate.toLocaleDateString(dateLocale(lang), {
     weekday: 'long',
     day: 'numeric',
     month: 'long',
@@ -448,9 +437,9 @@ function Planner() {
         </span>
         <div>
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
-            {COPY.plannerTitle}
+            {t('tools_plannerTitle')}
           </h2>
-          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.plannerLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{t('tools_plannerLead')}</p>
         </div>
       </div>
 
@@ -460,7 +449,7 @@ function Planner() {
             <button
               type="button"
               onClick={() => shiftMonth(-1)}
-              aria-label="Previous month"
+              aria-label={t('tools_prevMonth')}
               className="tap grid h-9 w-9 place-items-center rounded-lg border-2 border-graphite/30 text-graphite transition-colors hover:border-graphite hover:bg-highlight-yellow/40 dark:border-paper/20 dark:text-paper"
             >
               <ChevronLeft className="h-4 w-4" aria-hidden="true" />
@@ -471,7 +460,7 @@ function Planner() {
             <button
               type="button"
               onClick={() => shiftMonth(1)}
-              aria-label="Next month"
+              aria-label={t('tools_nextMonth')}
               className="tap grid h-9 w-9 place-items-center rounded-lg border-2 border-graphite/30 text-graphite transition-colors hover:border-graphite hover:bg-highlight-yellow/40 dark:border-paper/20 dark:text-paper"
             >
               <ChevronRight className="h-4 w-4" aria-hidden="true" />
@@ -481,7 +470,7 @@ function Planner() {
           <div
             ref={gridRef}
             role="group"
-            aria-label={`${monthLabel} calendar`}
+            aria-label={t('tools_calendar', { month: monthLabel })}
             onKeyDown={onGridKeyDown}
             className="mt-3 grid grid-cols-7 gap-1"
           >
@@ -490,7 +479,7 @@ function Planner() {
                 key={day}
                 className="pb-1 text-center font-print text-[13.5px] uppercase tracking-[0.1em] text-graphite-muted dark:text-paper/40"
               >
-                {day}
+                {t(`weekday_${day}`)}
               </div>
             ))}
             {Array.from({ length: startOffset }).map((_, index) => (
@@ -511,7 +500,7 @@ function Planner() {
                   tabIndex={isSelected ? 0 : -1}
                   onClick={() => setSelected(key)}
                   aria-pressed={isSelected}
-                  aria-label={`${day} ${monthLabel}${count ? `, ${count} task${count === 1 ? '' : 's'}` : ''}`}
+                  aria-label={`${day} ${monthLabel}${count ? `, ${t(count === 1 ? 'tools_taskCountOne' : 'tools_taskCount', { n: count })}` : ''}`}
                   className={[
                     'tap relative grid h-11 place-items-center rounded-lg border-2 font-print text-[17.5px] leading-none transition-colors sm:h-14',
                     isSelected
@@ -542,7 +531,7 @@ function Planner() {
             }}
             className="tap mt-3 inline-flex h-8 items-center rounded-lg px-2 font-print text-[16.5px] text-graphite-muted underline decoration-graphite/30 underline-offset-4 transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
           >
-            Jump to today
+            {t('tools_jumpToday')}
           </button>
         </div>
 
@@ -555,14 +544,14 @@ function Planner() {
             <input
               value={draft}
               onChange={(event) => setDraft(event.target.value)}
-              placeholder="What are you doing?"
-              aria-label="New task"
+              placeholder={t('tools_taskPlaceholder')}
+              aria-label={t('tools_newTask')}
               maxLength={120}
               className="h-10 w-full min-w-0 rounded-lg border-2 border-graphite bg-paper px-3 font-print text-[17.5px] text-graphite placeholder:text-graphite/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-school dark:border-paper/25 dark:bg-transparent dark:text-paper dark:placeholder:text-paper/35"
             />
             <button
               type="submit"
-              aria-label="Add task"
+              aria-label={t('tools_addTask')}
               className="tap grid h-10 w-10 shrink-0 place-items-center rounded-lg border-2 border-graphite bg-highlight-yellow text-graphite transition-transform hover:-translate-y-0.5 dark:border-paper/25"
             >
               <Plus className="h-4 w-4" aria-hidden="true" />
@@ -576,7 +565,7 @@ function Planner() {
                 type="button"
                 onClick={() => setColour(item.id)}
                 aria-pressed={colour === item.id}
-                aria-label={`${item.label} tasks`}
+                aria-label={t('tools_colourTasks', { colour: t(`plannerColour_${item.id}`) })}
                 className={[
                   'tap grid h-7 w-7 place-items-center rounded-full border-2 transition-colors',
                   colour === item.id
@@ -594,7 +583,7 @@ function Planner() {
 
           {dayTasks.length === 0 ? (
             <p className="mt-4 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/55">
-              Nothing planned. Two chapters and a practice set is a good day.
+              {t('tools_nothingPlanned')}
             </p>
           ) : (
             <ul className="mt-3 grid gap-1.5">
@@ -604,7 +593,7 @@ function Planner() {
                     type="button"
                     onClick={() => toggleTask(task.id)}
                     aria-pressed={task.done}
-                    aria-label={task.done ? 'Mark as not done' : 'Mark as done'}
+                    aria-label={task.done ? t('tools_markNotDone') : t('tools_markDone')}
                     className={[
                       'tap mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-md border-2 transition-colors',
                       colourOf(task.colour).border,
@@ -628,7 +617,7 @@ function Planner() {
                   <button
                     type="button"
                     onClick={() => removeTask(task.id)}
-                    aria-label={`Delete ${task.text}`}
+                    aria-label={t('tools_delete', { task: task.text })}
                     className="tap mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-md text-graphite-muted transition-colors hover:text-doodle-red dark:text-paper/40"
                   >
                     <X className="h-3.5 w-3.5" aria-hidden="true" />
@@ -645,6 +634,7 @@ function Planner() {
 
 // First thing on the page, because it is the first thing a study session needs.
 function ToDoSection() {
+  const { t } = useT()
   return (
     <section className="rounded-[18px] border-2 border-graphite bg-paper p-6 shadow-note dark:border-paper/25 dark:bg-surface-dark">
       <div className="flex items-start gap-3">
@@ -653,22 +643,23 @@ function ToDoSection() {
         </span>
         <div>
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
-            {COPY.todoTitle}
+            {t('tools_todoTitle')}
           </h2>
-          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.todoLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{t('tools_todoLead')}</p>
         </div>
       </div>
 
       <TodoList tone="page" className="mt-5" />
 
       <p className="mt-3 text-[14.5px] leading-5 text-graphite-muted dark:text-paper/40">
-        The same list as the landing page. {COPY.storedNote}
+        {t('tools_sameList')} {t('tools_storedNote')}
       </p>
     </section>
   )
 }
 
 function PngCalculator() {
+  const { t } = useT()
   const [grades, setGrades] = useState(DEFAULT_GRADES)
 
   const points = grades.map(
@@ -688,9 +679,9 @@ function PngCalculator() {
         </span>
         <div>
           <h2 className="font-hand text-2xl font-bold leading-none text-graphite dark:text-paper">
-            {COPY.pngTitle}
+            {t('tools_pngTitle')}
           </h2>
-          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{COPY.pngLead}</p>
+          <p className="mt-2 text-base leading-6 text-graphite-soft dark:text-paper/60">{t('tools_pngLead')}</p>
         </div>
       </div>
 
@@ -703,7 +694,7 @@ function PngCalculator() {
             <select
               value={grade}
               onChange={(event) => setGrade(index, event.target.value)}
-              aria-label={`Subject ${index + 1} grade`}
+              aria-label={t('tools_subjectGrade', { n: index + 1 })}
               className="h-10 w-full min-w-0 rounded-lg border-2 border-graphite bg-paper px-2 font-print text-[17.5px] text-graphite focus:outline-none focus-visible:ring-2 focus-visible:ring-school dark:border-paper/25 dark:bg-transparent dark:text-paper"
             >
               {GRADE_POINTS.map((item) => (
@@ -716,7 +707,7 @@ function PngCalculator() {
               type="button"
               onClick={() => setGrades((list) => list.filter((_, position) => position !== index))}
               disabled={grades.length === 1}
-              aria-label={`Remove subject ${index + 1}`}
+              aria-label={t('tools_removeSubject', { n: index + 1 })}
               className="tap grid h-10 w-9 shrink-0 place-items-center rounded-lg border-2 border-graphite/30 text-graphite-muted transition-colors hover:border-doodle-red hover:text-doodle-red disabled:opacity-40 dark:border-paper/20 dark:text-paper/50"
             >
               <Minus className="h-4 w-4" aria-hidden="true" />
@@ -732,13 +723,13 @@ function PngCalculator() {
         className="tap mt-3 inline-flex h-9 items-center gap-1.5 rounded-lg border-2 border-dashed border-graphite/40 px-3 font-print text-[16.5px] leading-none text-graphite transition-colors hover:border-graphite hover:bg-highlight-yellow/40 disabled:opacity-40 dark:border-paper/25 dark:text-paper"
       >
         <Plus className="h-4 w-4" aria-hidden="true" />
-        Add subject
+        {t('tools_addSubject')}
       </button>
 
       <div className="mt-5 flex items-end gap-3 rounded-xl border-2 border-graphite/25 bg-paper-warm/40 p-4 dark:border-paper/15 dark:bg-white/[0.03]">
         <div>
           <div className="font-print text-[14.5px] uppercase tracking-[0.14em] text-graphite-muted dark:text-paper/45">
-            PNG over {grades.length} {grades.length === 1 ? 'subject' : 'subjects'}
+            {t(grades.length === 1 ? 'tools_pngOverOne' : 'tools_pngOver', { n: grades.length })}
           </div>
           <div className="mt-1 font-serif text-5xl font-bold leading-none tracking-[-0.02em] text-graphite dark:text-paper">
             {png.toFixed(2)}
@@ -747,23 +738,24 @@ function PngCalculator() {
       </div>
 
       <p className="mt-3 text-[14.5px] leading-5 text-graphite-muted dark:text-paper/40">
-        Lower is better: 0.00 is every subject at A+. Only the subjects above are counted.
+        {t('tools_pngNote')}
       </p>
     </section>
   )
 }
 
 export default function Tools() {
+  const { t } = useT()
   return (
     <div className="page-in">
       <header className="border-b border-rule dark:border-rule-dark">
         <div className="page-container page-pad-hero relative">
           <PageDoodles />
-          <SectionLabel>{COPY.overline}</SectionLabel>
+          <SectionLabel>{t('tools_overline')}</SectionLabel>
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-            {COPY.title}
+            {t('tools_title')}
           </h1>
-          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
+          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{t('tools_lead')}</p>
         </div>
       </header>
 

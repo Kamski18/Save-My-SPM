@@ -1,94 +1,142 @@
-// English interface strings. Subject content may still be in Bahasa Melayu;
-// that is surfaced through the subject's content-language badge, never by
-// switching the interface language.
-export const T = {
-  tagline: 'Notes by chapter, made for revision',
-  heroTitle: 'Save My SPM',
-  heroLead:
-    'KSSM notes for Form 4 and Form 5, chapter by chapter. Read the notes, answer practice questions and test yourself with flashcards.',
-  searchPlaceholder: 'Search chapters & topics',
-  chooseForm: 'Choose form',
-  chooseSubject: 'Choose subject',
-  comingSoon: 'Not available yet',
-  chapter: 'chapter',
-  chapters: 'chapters',
-  topics: 'topics',
-  bookmark: 'Save chapter',
-  removeBookmark: 'Remove from saved',
-  bookmarked: 'Saved',
-  notes: 'Notes',
-  practice: 'Practice questions',
-  flashcards: 'Flashcards',
-  showAnswer: 'Show answer',
-  hideAnswer: 'Hide answer',
-  flip: 'Click the card to flip',
-  next: 'Next',
-  prev: 'Previous',
-  backToChapters: 'Back to chapters',
-  inThisChapter: 'In this chapter',
-  aboutTitle: 'About Save My SPM',
-  aboutBody:
-    'Save My SPM is an SPM notes project. Every chapter follows the KSSM syllabus.',
-  contributeTitle: 'Join our Telegram group',
-  contributeBody:
-    'Paper drops, corrections and study chatter, straight from us. Spot a mistake? Tell us there.',
-  noResults: 'No matches',
-  searching: 'Searching…',
-  home: 'Home',
-  bookmarksTitle: 'Saved chapters',
-  noBookmarks: 'No saved chapters yet. Tap the heart on a chapter to keep it here.',
-  practiceHelp: 'Pick an answer. The explanation appears after that.',
-  difficulty: 'Level',
-  easy: 'Easy',
-  medium: 'Medium',
-  hard: 'Hard',
-  chooseTopic: 'Topic',
-  questionProgress: 'Question',
-  nextQuestion: 'Next question',
-  correct: 'Correct',
-  wrong: 'Incorrect',
-  correctAnswer: 'Correct answer',
-  explanation: 'Explanation',
-  viewResult: 'View results',
-  results: 'Results',
-  review: 'Review',
-  questions: 'questions',
-  resultCorrect: 'correct',
-  marksLabel: 'marks',
-  markLabel: 'mark',
-  targetMarks: 'Target',
-  targetSignIn: 'to set a target for this set.',
-  targetMet: 'target met',
-  targetShort: 'marks under target',
-  targetShortOne: 'mark under target',
-  yourAnswer: 'Your pick',
-  notAnswered: 'Not answered',
-  tryAgain: 'Try again',
-  resultFullTitle: 'Full marks.',
-  resultFullBody:
-    'Every answer is right. Move on to the next chapter, or run this set again later.',
-  resultStrongTitle: 'Strong result.',
-  resultStrongBody:
-    'Go back over the questions you missed below, then try the set again.',
-  resultHalfTitle: 'Halfway there.',
-  resultHalfBody:
-    'The review below shows which answers slipped. Fix those, then try again.',
-  resultStartTitle: 'A start.',
-  resultStartBody: 'Read through the review below, then run this set again.',
-  resultNoneTitle: 'Nothing scored yet.',
-  resultNoneBody: 'Read the review below, then run this set again.',
-  noQuiz: 'No questions for this topic yet.',
-  flashHelp: 'Flip a card to see the answer.',
-  downloadPdf: 'Download PDF',
-  downloadPdfHint: 'Choose "Save as PDF" in the print window.',
-  downloadPdfMenu: 'Choose PDF theme',
-  downloadPdfLight: 'Light (for printing)',
-  downloadPdfDark: 'Dark (for screen)',
-  overlineFreeNotes: 'Revision notes · KSSM',
-  brandTag: 'KSSM notes & practice',
-  open: 'Open',
+import { useCallback, useSyncExternalStore } from 'react'
+import en from '../locales/en.js'
+import ms from '../locales/ms.js'
+
+// Interface languages. To add one: write src/locales/<code>.js with the same
+// keys as en.js (anything missing falls back to English), import it above, add
+// it to DICTIONARIES and add a row here. The switcher, the saved choice and the
+// <html lang> attribute all read from this list.
+//
+// Subject content (notes, questions) has its own language and is not switched
+// by this; a chapter with Malay notes only opens on them by default when the
+// interface is in Malay.
+export const LANGUAGES = [
+  { code: 'en', label: 'English', short: 'EN', htmlLang: 'en', dateLocale: 'en-GB' },
+  { code: 'ms', label: 'Bahasa Melayu', short: 'BM', htmlLang: 'ms', dateLocale: 'ms-MY' },
+]
+
+const DICTIONARIES = { en, ms }
+
+export const DEFAULT_LANGUAGE = 'en'
+const STORAGE_KEY = 'sms-lang'
+
+export function isLanguage(code) {
+  return LANGUAGES.some((language) => language.code === code)
 }
 
-export function t(_lang, key) {
-  return T[key] || key
+// Fill {name} placeholders from vars. Unknown placeholders are left as written.
+function fill(text, vars) {
+  if (!vars) return text
+  return text.replace(/\{(\w+)\}/g, (match, name) =>
+    vars[name] === undefined || vars[name] === null ? match : String(vars[name]),
+  )
+}
+
+// Look a key up in the language, then in English, then fall back to the key
+// itself so a missing string is visible rather than blank.
+export function translate(lang, key, vars) {
+  const dictionary = DICTIONARIES[lang] || DICTIONARIES[DEFAULT_LANGUAGE]
+  const text = dictionary[key] ?? DICTIONARIES[DEFAULT_LANGUAGE][key] ?? key
+  return fill(text, vars)
+}
+
+// Older call sites pass the language first: t('en', 'notes').
+export const t = translate
+
+// Pick singular or plural key by count: plural(lang, n, 'chapter', 'chapters').
+export function plural(lang, count, one, other, vars) {
+  return translate(lang, count === 1 ? one : other, { n: count, ...vars })
+}
+
+/* ---------- current language store ---------- */
+
+function initialLanguage() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY)
+    if (isLanguage(saved)) return saved
+  } catch {
+    // Storage blocked: fall through to the browser language.
+  }
+  const preferred = typeof navigator === 'undefined' ? [] : navigator.languages || [navigator.language]
+  for (const tag of preferred) {
+    const base = String(tag || '').toLowerCase().split('-')[0]
+    if (base === 'ms' || base === 'zsm') return 'ms'
+    if (isLanguage(base)) return base
+  }
+  return DEFAULT_LANGUAGE
+}
+
+let current = typeof window === 'undefined' ? DEFAULT_LANGUAGE : initialLanguage()
+const listeners = new Set()
+
+function applyDocumentLanguage(lang) {
+  if (typeof document === 'undefined') return
+  const language = LANGUAGES.find((item) => item.code === lang)
+  document.documentElement.lang = language ? language.htmlLang : lang
+}
+
+applyDocumentLanguage(current)
+
+export function getLanguage() {
+  return current
+}
+
+export function setLanguage(lang) {
+  if (!isLanguage(lang) || lang === current) return
+  current = lang
+  try {
+    localStorage.setItem(STORAGE_KEY, lang)
+  } catch {
+    // Still switch for this visit.
+  }
+  applyDocumentLanguage(lang)
+  listeners.forEach((listener) => listener())
+}
+
+function subscribe(listener) {
+  listeners.add(listener)
+  return () => listeners.delete(listener)
+}
+
+// Another tab changed the language: follow it.
+if (typeof window !== 'undefined') {
+  window.addEventListener('storage', (event) => {
+    if (event.key === STORAGE_KEY && isLanguage(event.newValue) && event.newValue !== current) {
+      current = event.newValue
+      applyDocumentLanguage(current)
+      listeners.forEach((listener) => listener())
+    }
+  })
+}
+
+export function useLanguage() {
+  const lang = useSyncExternalStore(subscribe, getLanguage, () => DEFAULT_LANGUAGE)
+  return [lang, setLanguage]
+}
+
+// const { t, lang } = useT();  t('notes'), t('chaptersCount', { n: 3 })
+export function useT() {
+  const [lang] = useLanguage()
+  const bound = useCallback((key, vars) => translate(lang, key, vars), [lang])
+  return { t: bound, lang }
+}
+
+// Locale for dates and numbers, e.g. toLocaleDateString(dateLocale(lang), ...).
+export function dateLocale(lang) {
+  return LANGUAGES.find((item) => item.code === lang)?.dateLocale || 'en-GB'
+}
+
+/* ---------- bilingual content fields ---------- */
+
+// Subject data stores Malay under `bm` (e.g. name: { bm, en }). The interface
+// code for Malay is the standard `ms`, so map between the two here.
+export function contentKey(lang) {
+  return lang === 'ms' ? 'bm' : lang
+}
+
+// Pick the field for the language from { en, bm, ... }, falling back to
+// English, then Malay. Plain strings pass through unchanged.
+export function localized(value, lang) {
+  if (!value || typeof value !== 'object') return value
+  return value[contentKey(lang)] ?? value.en ?? value.bm ?? ''
 }

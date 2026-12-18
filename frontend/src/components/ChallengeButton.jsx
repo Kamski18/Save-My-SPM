@@ -3,12 +3,14 @@ import { Link } from 'react-router-dom'
 import { Swords, Check, Timer } from 'lucide-react'
 import { createChallenge, useAccount } from '../lib/account'
 import { hasSupabase } from '../lib/supabase'
+import { useT } from '../lib/i18n'
 
 // "Challenge a friend" sits on the result screen because that is the moment the
 // reader owns a score worth comparing. The questions and answers are copied into
 // the challenge row, so the other player gets this exact set.
 export default function ChallengeButton({ setKey, setLabel, questions = [], answers = {}, score, seconds = null }) {
   const { user } = useAccount()
+  const { t } = useT()
   const [open, setOpen] = useState(false)
   const [opponent, setOpponent] = useState('')
   const [minutes, setMinutes] = useState('')
@@ -23,9 +25,9 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
     return (
       <p className="mt-4 text-[13.5px] text-graphite-muted dark:text-paper/45">
         <Link to="/account" className="font-semibold text-school underline-offset-4 hover:underline dark:text-school-light">
-          Sign in
+          {t('signIn')}
         </Link>{' '}
-        to challenge a friend with this set.
+        {t('challengeSignIn')}
       </p>
     )
   }
@@ -63,7 +65,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
       {status ? (
         <p className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-emerald-700 dark:text-emerald-300">
           <Check className="h-3.5 w-3.5" aria-hidden="true" />
-          Challenge sent to {status}. You will see their score on the Challenges page.
+          {t('challengeSent', { name: status })}
         </p>
       ) : (
         <>
@@ -75,7 +77,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
             className="tap inline-flex h-8 items-center gap-1.5 border border-graphite px-3 text-[13.5px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-white dark:border-paper/25 dark:text-paper dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite"
           >
             <Swords className="h-3 w-3" aria-hidden="true" />
-            Challenge a friend
+            {t('challengeFriend')}
           </button>
 
           {open && (
@@ -86,7 +88,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
               <div className="flex flex-wrap items-end gap-2">
                 <label className="min-w-0 flex-1">
                   <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
-                    Their username
+                    {t('theirUsername')}
                   </span>
                   <input
                     value={opponent}
@@ -101,7 +103,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
                 <label className="w-24 shrink-0">
                   <span className="inline-flex items-center gap-1 text-[12.5px] font-print text-graphite-muted dark:text-paper/45">
                     <Timer className="h-2.5 w-2.5" aria-hidden="true" />
-                    Limit
+                    {t('limit')}
                   </span>
                   <span className="mt-1 flex h-8 items-center border border-rule bg-surface-light px-2 focus-within:border-school dark:border-rule-dark dark:bg-surface-dark">
                     <input
@@ -112,10 +114,10 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
                       value={minutes}
                       onChange={(event) => setMinutes(event.target.value)}
                       placeholder="—"
-                      aria-label="Time limit in minutes"
+                      aria-label={t('timeLimitMinutes')}
                       className="w-full min-w-0 bg-transparent text-[13.5px] text-graphite outline-none dark:text-paper"
                     />
-                    <span className="pl-1 text-[12.5px] text-graphite-muted dark:text-paper/40">min</span>
+                    <span className="pl-1 text-[12.5px] text-graphite-muted dark:text-paper/40">{t('minutesShort')}</span>
                   </span>
                 </label>
               </div>
@@ -129,8 +131,8 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
                   onChange={(event) => setByTime(event.target.checked)}
                   className="mt-0.5 h-3.5 w-3.5 accent-school"
                 />
-                <span>                      Count time too, so a tie on correct answers goes to whoever finished faster
-                  {seconds != null ? ` (you: ${seconds}s)` : ''}.
+                <span>                  {t('countTimeToo')}
+                  {seconds != null ? ` ${t('youSeconds', { n: seconds })}` : ''}.
                 </span>
               </label>
 
@@ -139,7 +141,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
                 disabled={busy}
                 className="tap mt-2.5 inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
               >
-                {busy ? 'Sending…' : 'Send challenge'}
+                {busy ? t('sending') : t('sendChallenge')}
               </button>
             </form>
           )}

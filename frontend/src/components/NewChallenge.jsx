@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Swords, Timer, Target, ChevronDown, Check } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { SUBJECTS, formLabel } from '../content/subjects'
+import { useT, localized } from '../lib/i18n'
 import { CATALOG } from 'virtual:content-catalog'
 import { TRIALS, loadTrialPaper, trialSubjectName } from '../content/trials'
 import { hasChapter, loadChapter } from '../lib/content'
@@ -15,9 +16,9 @@ import { shuffleQuestions } from '../lib/quiz-choices'
 // and who to send it to. Both players sit the same copied questions; whoever
 // answers more correctly wins, and the tick lets the faster player take a tie.
 const SOURCES = [
-  { key: 'practice', label: 'Practice' },
-  { key: 'trial', label: 'Trial paper' },
-  { key: 'community', label: 'Community' },
+  { key: 'practice', label: 'nc_practice' },
+  { key: 'trial', label: 'nc_trial' },
+  { key: 'community', label: 'navCommunity' },
 ]
 
 const ACTIVE = SUBJECTS.filter((subject) => subject.active)
@@ -39,8 +40,7 @@ const PAPERS = TRIALS.flatMap((trial) =>
 // which: History and Economics are Bahasa Melayu, the DLP subjects are English.
 // Two subjects can share a name (History Form 4 and Form 5), so the form is
 // shown too.
-const languageOf = (slug) =>
-  CATALOG[slug]?.language === 'bm' ? 'Bahasa Melayu' : 'English'
+const languageOf = (slug) => (CATALOG[slug]?.language === 'bm' ? 'bm' : 'en')
 
 // The DLP question banks are English only. The Malay version that exists for
 // those subjects is the notes (every chapter carries a BM title, most topics a
@@ -50,12 +50,12 @@ const hasMalayNotes = (slug) =>
   CATALOG[slug]?.language !== 'bm' &&
   (CATALOG[slug]?.chapters || []).some((chapter) => chapter.titleBm)
 
-const subjectOption = (item) =>
+const subjectOption = (item, t, lang) =>
   [
-    item.name.en,
-    formLabel(item.form),
-    `${languageOf(item.slug)} questions`,
-    hasMalayNotes(item.slug) ? 'BM notes' : '',
+    localized(item.name, lang),
+    formLabel(item.form, lang),
+    t(languageOf(item.slug) === 'bm' ? 'nc_questionsBm' : 'nc_questionsEn'),
+    hasMalayNotes(item.slug) ? t('nc_bmNotes') : '',
   ]
     .filter(Boolean)
     .join(' · ')
@@ -68,6 +68,7 @@ const INPUT =
 const LABEL = 'text-[12.5px] font-print text-graphite-muted dark:text-paper/45'
 
 export default function NewChallenge({ onSent }) {
+  const { t, lang } = useT()
   const { user } = useAccount()
   const [open, setOpen] = useState(false)
   const [source, setSource] = useState('practice')
@@ -111,7 +112,7 @@ export default function NewChallenge({ onSent }) {
       .then(({ data, error: loadFailure }) => {
         if (!live) return
         setSets(data || [])
-        if (loadFailure) setLoadError('Community papers could not be loaded.')
+        if (loadFailure) setLoadError(t('nc_communityLoadFailed'))
       })
     return () => {
       live = false
@@ -145,7 +146,7 @@ export default function NewChallenge({ onSent }) {
               return
             }
             console.warn('[challenge] chapter load failed', subject, slug, error)
-            setLoadError('That chapter could not be loaded.')
+            setLoadError(t('nc_chapterLoadFailed'))
           })
       }
       run(1)
@@ -162,7 +163,7 @@ export default function NewChallenge({ onSent }) {
             })),
           ),
         )
-        .catch(() => live && setLoadError('That trial paper could not be loaded.'))
+        .catch(() => live && setLoadError('trial-load-failed'))
     } else {
       done(selectedSet?.questions || [])
     }
@@ -195,7 +196,7 @@ export default function NewChallenge({ onSent }) {
     setError('')
     setStatus('')
     if (!questions?.length) {
-      setError('Pick a set with at least one multiple-choice question.')
+      setError(t('nc_pickSet'))
       return
     }
     const meta = label()
@@ -233,14 +234,14 @@ export default function NewChallenge({ onSent }) {
         <div className="flex items-center gap-2">
           <Swords className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
           <h2 className="text-[13.5px] font-print text-graphite dark:text-paper">
-            New challenge
+            {t('nc_title')}
           </h2>
         </div>
         <div className="flex items-center gap-3">
           {status && !open && (
             <span className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-emerald-700 dark:text-emerald-300">
               <Check className="h-3 w-3" aria-hidden="true" />
-              Sent to {status}
+              {t('nc_sentTo', { name: status })}
             </span>
           )}
           <button
@@ -256,7 +257,7 @@ export default function NewChallenge({ onSent }) {
               className={`h-3 w-3 transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
               aria-hidden="true"
             />
-            {open ? 'Close' : 'Send a challenge'}
+            {open ? t('close') : t('nc_send')}
           </button>
         </div>
       </div>
@@ -276,7 +277,7 @@ export default function NewChallenge({ onSent }) {
                     : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
                 }`}
               >
-                {option.label}
+                {t(option.label)}
               </button>
             ))}
           </div>
@@ -285,7 +286,7 @@ export default function NewChallenge({ onSent }) {
             {source === 'practice' ? (
               <div className="grid gap-2 sm:grid-cols-2">
                 <label className="block">
-                  <span className={LABEL}>Subject</span>
+                  <span className={LABEL}>{t('community_subject')}</span>
                   <select
                     value={subject}
                     onChange={(event) => {
@@ -296,13 +297,13 @@ export default function NewChallenge({ onSent }) {
                   >
                     {ACTIVE.map((item) => (
                       <option key={item.slug} value={item.slug}>
-                        {subjectOption(item)}
+                        {subjectOption(item, t, lang)}
                       </option>
                     ))}
                   </select>
                 </label>
                 <label className="block">
-                  <span className={LABEL}>Chapter</span>
+                  <span className={LABEL}>{t('community_chapter')}</span>
                   <select
                     value={selectedChapter?.slug || ''}
                     onChange={(event) => setChapter(event.target.value)}
@@ -318,7 +319,7 @@ export default function NewChallenge({ onSent }) {
               </div>
             ) : source === 'trial' ? (
               <label className="block">
-                <span className={LABEL}>Paper 1</span>
+                <span className={LABEL}>{t('community_paper1')}</span>
                 <select value={selectedPaper?.value || ''} onChange={(event) => setPaper(event.target.value)} className={INPUT}>
                   {PAPERS.map((item) => (
                     <option key={item.value} value={item.value}>
@@ -329,7 +330,7 @@ export default function NewChallenge({ onSent }) {
               </label>
             ) : (
               <label className="block">
-                <span className={LABEL}>Approved paper</span>
+                <span className={LABEL}>{t('nc_approvedPaper')}</span>
                 <select
                   value={selectedSet?.id || ''}
                   onChange={(event) => setCommunity(event.target.value)}
@@ -343,7 +344,7 @@ export default function NewChallenge({ onSent }) {
                       </option>
                     ))
                   ) : (
-                    <option value="">No approved paper has multiple-choice questions yet</option>
+                    <option value="">{t('nc_noApproved')}</option>
                   )}
                 </select>
               </label>
@@ -353,7 +354,7 @@ export default function NewChallenge({ onSent }) {
           <p className="mt-2 text-[12.5px] text-graphite-muted dark:text-paper/45">
             {loadError ? (
               <span className="text-red-600 dark:text-red-400">
-                {loadError}{' '}
+                {loadError === 'trial-load-failed' ? t('nc_trialLoadFailed') : loadError}{' '}
                 <button
                   type="button"
                   onClick={() => {
@@ -362,35 +363,34 @@ export default function NewChallenge({ onSent }) {
                   }}
                   className="font-semibold underline underline-offset-4"
                 >
-                  Try again
+                  {t('tryAgain')}
                 </button>
               </span>
             ) : source === 'practice' && !chapters.length ? (
-              `This build has no practice questions for ${subjectName}. Pick another subject.`
+              t('nc_noPractice', { subject: subjectName })
             ) : questions === null ? (
-              'Loading questions…'
+              t('nc_loading')
             ) : source === 'community' && !approved.length ? (
-              'Nothing approved yet. A paper shows up here once it is approved.'
+              t('nc_nothingApproved')
             ) : questions.length ? (
               <>
-                <span className="font-semibold text-graphite dark:text-paper">{questions.length}</span> multiple-choice
-                questions · {total} marks
+                {t('nc_summary', { n: questions.length, total })}
                 {source === 'practice' ? (
                   <>
                     {' '}
-                    · {languageOf(subject)} questions
-                    {hasMalayNotes(subject) ? ' · notes also in Bahasa Melayu' : ''}
+                    · {t(languageOf(subject) === 'bm' ? 'nc_questionsBm' : 'nc_questionsEn')}
+                    {hasMalayNotes(subject) ? ` · ${t('nc_notesAlsoBm')}` : ''}
                   </>
                 ) : null}
               </>
             ) : (
-              'No multiple-choice questions in that set.'
+              t('nc_noMcq')
             )}
           </p>
 
           <div className="mt-3 grid gap-2 sm:grid-cols-[minmax(0,1fr)_7rem_7rem]">
             <label className="block">
-              <span className={LABEL}>Their username</span>
+              <span className={LABEL}>{t('theirUsername')}</span>
               <input
                 value={opponent}
                 onChange={(event) => setOpponent(event.target.value)}
@@ -403,7 +403,7 @@ export default function NewChallenge({ onSent }) {
             <label className="block">
               <span className={`${LABEL} inline-flex items-center gap-1`}>
                 <Timer className="h-2.5 w-2.5" aria-hidden="true" />
-                Limit
+                {t('limit')}
               </span>
               <span className="mt-1 flex h-9 items-center border border-rule bg-surface-light px-2 focus-within:border-school dark:border-rule-dark dark:bg-surface-dark">
                 <input
@@ -414,16 +414,16 @@ export default function NewChallenge({ onSent }) {
                   value={minutes}
                   onChange={(event) => setMinutes(event.target.value)}
                   placeholder="—"
-                  aria-label="Time limit in minutes"
+                  aria-label={t('timeLimitMinutes')}
                   className="w-full min-w-0 bg-transparent text-[13.5px] text-graphite outline-none dark:text-paper"
                 />
-                <span className="pl-1 text-[12.5px] text-graphite-muted dark:text-paper/40">min</span>
+                <span className="pl-1 text-[12.5px] text-graphite-muted dark:text-paper/40">{t('minutesShort')}</span>
               </span>
             </label>
             <label className="block">
               <span className={`${LABEL} inline-flex items-center gap-1`}>
                 <Target className="h-2.5 w-2.5" aria-hidden="true" />
-                Target
+                {t('targetMarks')}
               </span>
               <input
                 type="number"
@@ -433,7 +433,7 @@ export default function NewChallenge({ onSent }) {
                 value={target}
                 onChange={(event) => setTarget(event.target.value)}
                 placeholder={`/${total || '—'}`}
-                aria-label="Target marks"
+                aria-label={t('nc_targetMarks')}
                 className={INPUT}
               />
             </label>
@@ -446,7 +446,7 @@ export default function NewChallenge({ onSent }) {
               onChange={(event) => setByTime(event.target.checked)}
               className="mt-0.5 h-3.5 w-3.5 accent-school"
             />
-            <span>Count time too, so a tie on correct answers goes to whoever finished faster.</span>
+            <span>{t('countTimeToo')}.</span>
           </label>
 
           {error && (
@@ -460,7 +460,7 @@ export default function NewChallenge({ onSent }) {
             disabled={busy || !questions?.length}
             className="tap mt-3 inline-flex h-9 items-center border border-graphite bg-graphite px-4 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-50 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
           >
-            {busy ? 'Sending…' : 'Send challenge'}
+            {busy ? t('sending') : t('sendChallenge')}
           </button>
         </form>
       )}

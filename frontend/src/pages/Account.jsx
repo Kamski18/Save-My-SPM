@@ -29,79 +29,20 @@ import { hasSupabase } from '../lib/supabase'
 import SectionLabel from '../components/ui/section-label'
 import NotConfigured from '../components/ui/not-configured'
 import { PageDoodles } from '../components/ui/doodles'
+import { useT } from '../lib/i18n'
 
-const COPY = {
-  overline: 'Your account',
-  title: 'Sign in to keep your progress.',
-  lead: 'A username and a password is all this needs. Your highlights, saved chapters, reading positions, targets, analysis and uploads are stored with your account, not in this browser.',
-  signedInLead: 'Everything you save lives with this account, not in this browser.',
-  signOut: 'Sign out',
-  signIn: 'Sign in',
-  create: 'Create account',
-  google: 'Continue with Google',
-  divider: 'or use a username',
-  switchToCreate: 'New here? Create an account',
-  switchToSignIn: 'Already have an account? Sign in',
-  username: 'Username',
-  usernameOrEmail: 'Username or email',
-  password: 'Password',
-  changeUsername: 'Change',
-  photoAdd: 'Add photo',
-  photoChange: 'Change photo',
-  photoRemove: 'Remove',
-  photoHint: 'JPG, PNG or WebP, up to 2 MB. Shown as your profile photo.',
-  friends: 'Friends',
-  friendAdd: 'Add by username',
-  friendPlaceholder: 'username',
-  friendSubmit: 'Add friend',
-  friendRemove: 'Remove',
-  friendEmpty: 'No friends yet. Add a username and it stays here.',
-  friendLoading: 'Loading your friends…',
-  friendHint: 'Your list is private: adding someone does not tell them.',
-  save: 'Save',
-  cancel: 'Cancel',
-  hint: '3–20 letters, numbers or underscores. No email address is asked for when you sign up. Added a password to a Google account? Sign in with its email instead.',
-  working: 'Working…',
-  notConfigured: 'Accounts are not set up on this build.',
-  notConfiguredLead:
-    'Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to frontend/.env, then run the SQL in supabase/schema.sql. Everything else on the site keeps working without them.',
-  profile: 'Profile',
-  study: 'Your study',
-  benefits: 'Why sign in',
-  method: 'Signing in with',
-  methodGoogle: 'Google',
-  methodPassword: 'Username & password',
-  methodPasswordHint: 'No email address is stored, so there is nothing to confirm.',
-  password: 'Password',
-  passwordWhy:
-    'You sign in with Google only. Add a password so losing access to that Google account cannot lock you out. After that you can sign in with your email here instead.',
-  addPassword: 'Add a password',
-  newPassword: 'New password',
-  confirmPassword: 'Type it again',
-  passwordMismatch: 'The two passwords are different.',
-  passwordHint: 'At least 8 characters. Google sign-in keeps working.',
-  passwordSet: 'Set',
-  passwordSetHint:
-    'Sign in with your email and this password, or keep using Google. Stored as a one-way hash, so it can be replaced but never shown.',
-  passwordSetHintUsername:
-    'Sign in with your username and this password. Stored as a one-way hash, so it can be replaced but never shown.',
-  changePassword: 'Change',
-  passwordSaved: 'Password changed.',
-  verified: 'Email verified',
-  session: 'This browser',
-  sessionHint: 'Signing out clears the session here. Your saved work stays on your account.',
-}
 
+// label and body are locale keys.
 const LINKS = [
-  { to: '/analysis', label: 'Strength & weakness', body: 'Where you score, where you lose marks.', icon: ChartNoAxesColumn },
-  { to: '/challenges', label: 'Challenges', body: 'Take the same set as another reader.', icon: Swords },
-  { to: '/community', label: 'Community questions', body: 'Upload a question, practise approved ones.', icon: Upload },
+  { to: '/analysis', label: 'analysis_overline', body: 'account_linkAnalysis', icon: ChartNoAxesColumn },
+  { to: '/challenges', label: 'challenges_overline', body: 'account_linkChallenges', icon: Swords },
+  { to: '/community', label: 'community_overline', body: 'account_linkCommunity', icon: Upload },
 ]
 
 const BENEFITS = [
-  { icon: BookmarkCheck, label: 'Picks up where you left off', body: 'Highlights, saved chapters and reading positions follow the account to any device.' },
-  { icon: ChartNoAxesColumn, label: 'Shows where you lose marks', body: 'Every finished set is scored per topic, so the analysis page knows your weak spots.' },
-  { icon: Swords, label: 'Plays with other readers', body: 'Challenges, community papers and the uploads you have sent for review.' },
+  { icon: BookmarkCheck, label: 'account_benefit1', body: 'account_benefit1Body' },
+  { icon: ChartNoAxesColumn, label: 'account_benefit2', body: 'account_benefit2Body' },
+  { icon: Swords, label: 'account_benefit3', body: 'account_benefit3Body' },
 ]
 
 const BUTTON_PRIMARY =
@@ -174,6 +115,7 @@ function Row({ label, children, action }) {
 }
 
 export default function Account() {
+  const { t } = useT()
   const { ready, user, username, avatar } = useAccount()
   const photoInput = useRef(null)
   const [mode, setMode] = useState('signin')
@@ -317,7 +259,7 @@ export default function Account() {
     // Enter can submit the form even with the button disabled, so the pair is
     // checked here too rather than trusting the button state.
     if (newPassword.length < 8 || newPassword !== confirmPassword) {
-      setError(COPY.passwordMismatch)
+      setError(t('account_passwordMismatch'))
       return
     }
     setBusy(true)
@@ -327,7 +269,7 @@ export default function Account() {
       setNewPassword('')
       setConfirmPassword('')
       setEditingPassword(false)
-      setPasswordNotice(COPY.passwordSaved)
+      setPasswordNotice(t('account_passwordSaved'))
     } catch (err) {
       setError(err.message)
     } finally {
@@ -336,7 +278,7 @@ export default function Account() {
   }
 
   if (!hasSupabase) {
-    return <NotConfigured overline={COPY.overline} title={COPY.notConfigured} lead={COPY.notConfiguredLead} />
+    return <NotConfigured overline={t('account_overline')} title={t('account_notConfigured')} lead={t('account_notConfiguredLead')} />
   }
 
   if (!ready) {
@@ -364,12 +306,12 @@ export default function Account() {
       <header className="border-b border-rule dark:border-rule-dark">
         <div className="page-container page-pad-hero relative">
           <PageDoodles />
-          <SectionLabel>{COPY.overline}</SectionLabel>
+          <SectionLabel>{t('account_overline')}</SectionLabel>
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-            {user ? username || COPY.overline : COPY.title}
+            {user ? username || t('account_overline') : t('account_title')}
           </h1>
           <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">
-            {user ? COPY.signedInLead : COPY.lead}
+            {user ? t('account_signedInLead') : t('account_lead')}
           </p>
         </div>
       </header>
@@ -379,7 +321,7 @@ export default function Account() {
           <>
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
             <section>
-              <SectionLabel>{COPY.profile}</SectionLabel>
+              <SectionLabel>{t('account_profile')}</SectionLabel>
 
               <div className="mt-4 divide-y divide-rule border border-rule dark:divide-rule-dark dark:border-rule-dark">
                 <div className="flex flex-wrap items-center gap-4 px-5 py-4">
@@ -404,7 +346,7 @@ export default function Account() {
                   {editing ? (
                     <form onSubmit={rename} className="min-w-0 flex-1">
                       <Field
-                        label={COPY.username}
+                        label={t('account_username')}
                         name="new-username"
                         autoCapitalize="none"
                         spellCheck={false}
@@ -414,7 +356,7 @@ export default function Account() {
                         onChange={(event) => setDraft(event.target.value)}
                       />
                       <p className="mt-1.5 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">
-                        {COPY.hint}
+                        {t('account_hint')}
                       </p>
                       <div className="mt-2 flex gap-2">
                         <button
@@ -422,7 +364,7 @@ export default function Account() {
                           disabled={busy}
                           className="tap inline-flex h-9 items-center justify-center border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
                         >
-                          {busy ? COPY.working : COPY.save}
+                          {busy ? t('account_working') : t('account_save')}
                         </button>
                         <button
                           type="button"
@@ -432,19 +374,19 @@ export default function Account() {
                           }}
                           className={BUTTON_QUIET}
                         >
-                          {COPY.cancel}
+                          {t('account_cancel')}
                         </button>
                       </div>
                     </form>
                   ) : (
                     <>
                       <div className="min-w-0 flex-1">
-                        <div className={MICRO}>{COPY.username}</div>
+                        <div className={MICRO}>{t('account_username')}</div>
                         <div className="truncate font-serif text-xl leading-tight text-graphite dark:text-paper">
                           {username}
                         </div>
                         <p className="mt-1 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/40">
-                          {COPY.photoHint}
+                          {t('account_photoHint')}
                         </p>
                       </div>
                       {/* Full-width row on a phone; the buttons sat beside the
@@ -455,7 +397,7 @@ export default function Account() {
                           ref={photoInput}
                           type="file"
                           accept={AVATAR_ACCEPT}
-                          aria-label={avatar ? COPY.photoChange : COPY.photoAdd}
+                          aria-label={avatar ? t('account_photoChange') : t('account_photoAdd')}
                           className="sr-only"
                           onChange={pickPhoto}
                           disabled={busy}
@@ -466,11 +408,11 @@ export default function Account() {
                           disabled={busy}
                           className={BUTTON_QUIET}
                         >
-                          {avatar ? COPY.photoChange : COPY.photoAdd}
+                          {avatar ? t('account_photoChange') : t('account_photoAdd')}
                         </button>
                         {avatar && (
                           <button type="button" onClick={removePhoto} disabled={busy} className={BUTTON_QUIET}>
-                            {COPY.photoRemove}
+                            {t('account_photoRemove')}
                           </button>
                         )}
                         <button
@@ -482,41 +424,41 @@ export default function Account() {
                           }}
                           className={BUTTON_QUIET}
                         >
-                          {COPY.changeUsername}
+                          {t('account_changeUsername')}
                         </button>
                       </div>
                     </>
                   )}
                 </div>
 
-                <Row label={COPY.method}>
+                <Row label={t('account_method')}>
                   <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1">
-                    <span className="font-semibold">{viaGoogle ? COPY.methodGoogle : COPY.methodPassword}</span>
+                    <span className="font-semibold">{viaGoogle ? t('account_methodGoogle') : t('account_methodPassword')}</span>
                     {viaGoogle ? (
                       <>
                         {user.email && <span className="text-graphite-soft dark:text-paper/55">{user.email}</span>}
                         {user.email_confirmed_at && (
                           <span className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-school dark:text-school-light">
                             <ShieldCheck className="h-3 w-3" aria-hidden="true" />
-                            {COPY.verified}
+                            {t('account_verified')}
                           </span>
                         )}
                       </>
                     ) : (
                       <span className="text-[13.5px] text-graphite-soft dark:text-paper/55">
-                        {COPY.methodPasswordHint}
+                        {t('account_methodPasswordHint')}
                       </span>
                     )}
                   </span>
                 </Row>
 
                 <div className="grid gap-3 px-5 py-4 sm:grid-cols-[9.5rem_minmax(0,1fr)] sm:gap-4">
-                  <div className={MICRO}>{COPY.password}</div>
+                  <div className={MICRO}>{t('account_password')}</div>
 
                   {editingPassword ? (
                     <form onSubmit={savePassword} className="min-w-0">
                       <input
-                        aria-label={COPY.newPassword}
+                        aria-label={t('account_newPassword')}
                         className={INPUT_CLASS}
                         name="new-password"
                         type="password"
@@ -524,7 +466,7 @@ export default function Account() {
                         autoFocus
                         required
                         minLength={8}
-                        placeholder={COPY.newPassword}
+                        placeholder={t('account_newPassword')}
                         value={newPassword}
                         onChange={(event) => setNewPassword(event.target.value)}
                       />
@@ -544,18 +486,18 @@ export default function Account() {
                           aria-live="polite"
                           className={`w-20 shrink-0 whitespace-nowrap text-right text-[13.5px] font-print ${STRENGTH_TEXT[strength.score]}`}
                         >
-                          {strength.label}
+                          {t(`passwordStrength${strength.score}`)}
                         </span>
                       </div>
 
                       <input
-                        aria-label={COPY.confirmPassword}
+                        aria-label={t('account_confirmPassword')}
                         aria-invalid={mismatch}
                         className={`mt-3 ${INPUT_CLASS} ${mismatch ? 'border-red-500/60 dark:border-red-400/50' : ''}`}
                         name="confirm-password"
                         type="password"
                         autoComplete="new-password"
-                        placeholder={COPY.confirmPassword}
+                        placeholder={t('account_confirmPassword')}
                         required
                         value={confirmPassword}
                         onChange={(event) => setConfirmPassword(event.target.value)}
@@ -563,12 +505,12 @@ export default function Account() {
 
                       {mismatch && (
                         <p className="mt-1 text-[12.5px] leading-4 text-red-600 dark:text-red-400">
-                          {COPY.passwordMismatch}
+                          {t('account_passwordMismatch')}
                         </p>
                       )}
 
                       <p className="mt-1.5 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">
-                        {COPY.passwordHint}
+                        {t('account_passwordHint')}
                       </p>
 
                       <div className="mt-2 flex gap-2">
@@ -577,7 +519,7 @@ export default function Account() {
                           disabled={busy || !readyToSave}
                           className="tap inline-flex h-9 items-center justify-center border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
                         >
-                          {busy ? COPY.working : COPY.save}
+                          {busy ? t('account_working') : t('account_save')}
                         </button>
                         <button
                           type="button"
@@ -589,7 +531,7 @@ export default function Account() {
                           }}
                           className={BUTTON_QUIET}
                         >
-                          {COPY.cancel}
+                          {t('account_cancel')}
                         </button>
                       </div>
                     </form>
@@ -598,10 +540,10 @@ export default function Account() {
                       <div className="min-w-0 flex-1">
                         <span className="inline-flex items-center gap-1.5 text-[14.5px] font-semibold text-school dark:text-school-light">
                           <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-                          {COPY.passwordSet}
+                          {t('account_passwordSet')}
                         </span>
                         <p className="mt-1 text-[13.5px] leading-5 text-graphite-soft dark:text-paper/55">
-                          {viaGoogle ? COPY.passwordSetHint : COPY.passwordSetHintUsername}
+                          {viaGoogle ? t('account_passwordSetHint') : t('account_passwordSetHintUsername')}
                         </p>
                         {passwordNotice && (
                           <p className="mt-1 text-[12.5px] font-semibold text-school dark:text-school-light">
@@ -610,23 +552,23 @@ export default function Account() {
                         )}
                       </div>
                       <button type="button" onClick={openPassword} className={BUTTON_QUIET}>
-                        {COPY.changePassword}
+                        {t('account_changePassword')}
                       </button>
                     </div>
                   ) : (
                     <div>
                       <p className="max-w-xl text-[13.5px] leading-5 text-graphite-soft dark:text-paper/60">
-                        {COPY.passwordWhy}
+                        {t('account_passwordWhy')}
                       </p>
                       <button type="button" onClick={openPassword} className={`${BUTTON_QUIET} mt-2`}>
-                        {COPY.addPassword}
+                        {t('account_addPassword')}
                       </button>
                     </div>
                   )}
                 </div>
 
                 <Row
-                  label={COPY.session}
+                  label={t('account_session')}
                   action={
                     <button
                       type="button"
@@ -634,11 +576,11 @@ export default function Account() {
                       className="tap inline-flex h-9 items-center justify-center gap-2 border border-rule px-3 text-[13.5px] font-semibold text-graphite transition-colors hover:border-red-500/50 hover:text-red-600 dark:border-rule-dark dark:text-paper/75 dark:hover:border-red-400/40 dark:hover:text-red-400"
                     >
                       <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
-                      {COPY.signOut}
+                      {t('account_signOut')}
                     </button>
                   }
                 >
-                  <span className="text-[13.5px] text-graphite-soft dark:text-paper/55">{COPY.sessionHint}</span>
+                  <span className="text-[13.5px] text-graphite-soft dark:text-paper/55">{t('account_sessionHint')}</span>
                 </Row>
               </div>
 
@@ -650,7 +592,7 @@ export default function Account() {
             </section>
 
             <section>
-              <SectionLabel>{COPY.study}</SectionLabel>
+              <SectionLabel>{t('account_study')}</SectionLabel>
               <div className="mt-4 divide-y divide-rule border border-rule dark:divide-rule-dark dark:border-rule-dark">
                 {LINKS.map(({ to, label, body, icon: Icon }) => (
                   <Link
@@ -660,9 +602,9 @@ export default function Account() {
                   >
                     <Icon className="mt-0.5 h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
                     <span className="min-w-0 flex-1">
-                      <span className="block text-[14.5px] font-semibold text-graphite dark:text-paper">{label}</span>
+                      <span className="block text-[14.5px] font-semibold text-graphite dark:text-paper">{t(label)}</span>
                       <span className="mt-0.5 block text-[12.5px] leading-5 text-graphite-soft dark:text-paper/55">
-                        {body}
+                        {t(body)}
                       </span>
                     </span>
                     <ArrowRight
@@ -676,21 +618,21 @@ export default function Account() {
           </div>
 
           <section className="mt-10">
-            <SectionLabel>{COPY.friends}</SectionLabel>
+            <SectionLabel>{t('account_friends')}</SectionLabel>
 
             <form
               onSubmit={submitFriend}
               className="mt-4 flex flex-wrap items-end gap-2 border border-rule p-5 dark:border-rule-dark"
             >
               <label className="min-w-0 flex-1">
-                <span className={MICRO}>{COPY.friendAdd}</span>
+                <span className={MICRO}>{t('account_friendAdd')}</span>
                 <input
                   name="friend-username"
                   autoCapitalize="none"
                   autoComplete="off"
                   spellCheck={false}
                   maxLength={20}
-                  placeholder={COPY.friendPlaceholder}
+                  placeholder={t('account_friendPlaceholder')}
                   value={friendName}
                   onChange={(event) => setFriendName(event.target.value)}
                   className={`mt-1.5 ${INPUT_CLASS}`}
@@ -698,11 +640,11 @@ export default function Account() {
                 />
               </label>
               <button type="submit" disabled={friendBusy} className={BUTTON_PRIMARY}>
-                {friendBusy ? COPY.working : COPY.friendSubmit}
+                {friendBusy ? t('account_working') : t('account_friendSubmit')}
               </button>
             </form>
 
-            <p className="mt-2 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">{COPY.friendHint}</p>
+            <p className="mt-2 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">{t('account_friendHint')}</p>
 
             {friendError && (
               <div className="mt-3">
@@ -721,17 +663,17 @@ export default function Account() {
                       type="button"
                       onClick={() => dropFriend(friend)}
                       disabled={friendBusy}
-                      aria-label={`${COPY.friendRemove} ${friend.username}`}
+                      aria-label={`${t('account_friendRemove')} ${friend.username}`}
                       className={BUTTON_QUIET}
                     >
-                      {COPY.friendRemove}
+                      {t('account_friendRemove')}
                     </button>
                   </li>
                 ))}
               </ul>
             ) : (
               <p className="mt-3 text-[13.5px] leading-6 text-graphite-soft dark:text-paper/55">
-                {friends === null ? COPY.friendLoading : COPY.friendEmpty}
+                {friends === null ? t('account_friendLoading') : t('account_friendEmpty')}
               </p>
             )}
           </section>
@@ -739,7 +681,7 @@ export default function Account() {
         ) : (
           <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-16">
             <div className="order-2 lg:order-1">
-              <SectionLabel>{COPY.benefits}</SectionLabel>
+              <SectionLabel>{t('account_benefits')}</SectionLabel>
               <ul className="mt-5 space-y-6">
                 {BENEFITS.map(({ icon: Icon, label, body }) => (
                   <li key={label} className="flex gap-3.5 border-t border-rule pt-5 first:border-0 first:pt-0 dark:border-rule-dark">
@@ -747,8 +689,8 @@ export default function Account() {
                       <Icon className="h-4 w-4" aria-hidden="true" />
                     </span>
                     <div>
-                      <div className="text-sm font-semibold text-graphite dark:text-paper">{label}</div>
-                      <p className="mt-1 max-w-xl text-[13.5px] leading-5 text-graphite-soft dark:text-paper/55">{body}</p>
+                      <div className="text-sm font-semibold text-graphite dark:text-paper">{t(label)}</div>
+                      <p className="mt-1 max-w-xl text-[13.5px] leading-5 text-graphite-soft dark:text-paper/55">{t(body)}</p>
                     </div>
                   </li>
                 ))}
@@ -765,20 +707,20 @@ export default function Account() {
                   className="tap inline-flex h-11 w-full items-center justify-center gap-2.5 border border-graphite bg-surface-light px-4 text-[13.5px] font-semibold text-graphite transition-colors hover:border-school hover:bg-school-50 disabled:opacity-60 dark:border-paper/25 dark:bg-surface-dark dark:text-paper dark:hover:border-school-light dark:hover:bg-white/[0.06]"
                 >
                   <GoogleIcon />
-                  {COPY.google}
+                  {t('account_google')}
                 </button>
 
                 <div className="my-5 flex items-center gap-3" aria-hidden="true">
                   <span className="h-px flex-1 bg-rule dark:bg-rule-dark" />
                   <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
-                    {COPY.divider}
+                    {t('account_divider')}
                   </span>
                   <span className="h-px flex-1 bg-rule dark:bg-rule-dark" />
                 </div>
 
                 <form onSubmit={submit} className="space-y-4">
                   <Field
-                    label={mode === 'signup' ? COPY.username : COPY.usernameOrEmail}
+                    label={mode === 'signup' ? t('account_username') : t('account_usernameOrEmail')}
                     name="username"
                     autoComplete="username"
                     autoCapitalize="none"
@@ -788,7 +730,7 @@ export default function Account() {
                     onChange={(event) => setForm({ ...form, username: event.target.value })}
                   />
                   <Field
-                    label={COPY.password}
+                    label={t('account_password')}
                     name="password"
                     type="password"
                     autoComplete={mode === 'signup' ? 'new-password' : 'current-password'}
@@ -796,13 +738,13 @@ export default function Account() {
                     value={form.password}
                     onChange={(event) => setForm({ ...form, password: event.target.value })}
                   />
-                  <p className="text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">{COPY.hint}</p>
+                  <p className="text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">{t('account_hint')}</p>
 
                   <ErrorNote>{error}</ErrorNote>
 
                   <button type="submit" disabled={busy} data-testid="account-submit" className={`${BUTTON_PRIMARY} w-full`}>
                     <LogIn className="h-3.5 w-3.5" aria-hidden="true" />
-                    {busy ? COPY.working : mode === 'signup' ? COPY.create : COPY.signIn}
+                    {busy ? t('account_working') : mode === 'signup' ? t('account_create') : t('account_signIn')}
                   </button>
 
                   <p className="pt-1 text-center">
@@ -814,7 +756,7 @@ export default function Account() {
                       }}
                       className="text-[13.5px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
                     >
-                      {mode === 'signup' ? COPY.switchToSignIn : COPY.switchToCreate}
+                      {mode === 'signup' ? t('account_switchToSignIn') : t('account_switchToCreate')}
                     </button>
                   </p>
                 </form>

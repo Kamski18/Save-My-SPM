@@ -14,6 +14,7 @@ import {
   Timer,
 } from 'lucide-react'
 import { SUBJECTS, formLabel } from '../content/subjects'
+import { useT, localized } from '../lib/i18n'
 import { Doodle } from '../components/ui/doodles'
 import TodoList from '../components/TodoList'
 import Reveal from '../components/ui/reveal'
@@ -53,29 +54,6 @@ const totals = Object.values(CATALOG).reduce(
   { chapters: 0, questions: 0, flashcards: 0, subjects: 0 },
 )
 
-const COPIES = {
-  pill: 'Made by students, for students',
-  lead: 'Your one stop website for notes, past papers and more',
-  primary: 'Browse subjects',
-  secondary: 'Past papers',
-  proof: 'chapters, Form 4 and Form 5.',
-  subjectsEyebrow: 'The subject shelf',
-  subjectsTitle: 'Pick a subject,',
-  subjectsAccent: 'start a chapter.',
-  subjectsLead: `${subjectGroups.length} subjects, ${totals.chapters} chapters, ${totals.questions} practice questions and ${totals.flashcards} flashcards. Form 4 and Form 5, KSSM.`,
-  insideEyebrow: 'Inside every chapter',
-  insideTitle: 'A chapter, opened up.',
-  insideLead: 'The same pieces turn up in every chapter, in the same order.',
-  tourEyebrow: 'How it works',
-  tourTitle: 'How a session goes,',
-  tourAccent: 'start to finish.',
-  tourLead:
-    'Open a chapter, mark the lines that matter, then answer questions until the topic feels settled. The scores collect themselves as you go.',
-  toolsLead: 'Four small tools, no account needed:',
-  closingTitle: 'You’ve got this.',
-  closingLead: 'Start with one chapter. Pick the subject you are avoiding the most.',
-  closingCta: 'Start studying',
-}
 
 /* A doodle that drifts with the scroll. Doodle paints itself as an absolutely
    positioned shape, so the wrapper owns the placement and the drawing fills it.
@@ -171,6 +149,7 @@ function CurvedArrow({ className = '' }) {
 }
 
 function ToDoCard() {
+  const { t } = useT()
   return (
     <div className="relative mx-auto w-full max-w-[480px] px-6 sm:px-2">
       {/* Book propped on the top-left corner, the way it sits on a real desk. */}
@@ -210,7 +189,7 @@ function ToDoCard() {
 
         <div className="relative pl-[62px] pr-3 pt-7 sm:pl-[76px] sm:pr-5">
           <p className="font-doodle text-[23px] leading-none text-doodle-red">
-            To-do: SPM revision
+            {t('landing_todoTitle')}
           </p>
 
           {/* Each row owns its rule, so the handwriting sits on the line exactly
@@ -218,7 +197,7 @@ function ToDoCard() {
           <TodoList />
 
           <p className="pt-4 text-right font-doodle text-[19px] leading-none text-doodle-blue">
-            you’ve got this!
+            {t('landing_gotThis')}
           </p>
         </div>
 
@@ -228,19 +207,19 @@ function ToDoCard() {
           aria-hidden="true"
           className="pointer-events-none absolute -right-4 -top-3 hidden rotate-6 rounded-md border-2 border-graphite bg-highlight-pink px-3 py-1.5 font-print text-[15.5px] leading-none text-graphite shadow-note sm:block sm:-right-6"
         >
-          notes ✓
+          {t('landing_stickyNotes')} ✓
         </div>
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -right-4 top-[52%] hidden -rotate-3 rounded-md border-2 border-graphite bg-highlight-blue px-3 py-1.5 font-print text-[15.5px] leading-none text-graphite shadow-note sm:block sm:-right-7"
         >
-          papers ✓
+          {t('landing_stickyPapers')} ✓
         </div>
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -bottom-5 -left-4 -rotate-6 rounded-md border-2 border-graphite bg-highlight-yellow px-3 py-1.5 font-print text-[15.5px] leading-none text-graphite shadow-note sm:-left-7"
         >
-          tips ✓
+          {t('landing_stickyTips')} ✓
         </div>
       </div>
 
@@ -265,6 +244,7 @@ function ToDoCard() {
 const AVATARS = ['bg-highlight-pink', 'bg-highlight-green', 'bg-highlight-blue', 'bg-highlight-orange']
 
 function Hero() {
+  const { t } = useT()
   return (
     <section className="relative overflow-hidden">
       {/* Taller than the hero so the parallax drift never exposes a bare edge. */}
@@ -279,7 +259,7 @@ function Hero() {
         <Parallax speed={-26} className="relative">
           <div className="page-in inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[7px] font-print text-[16.5px] leading-none text-graphite">
             <Sparkles className="h-4 w-4" aria-hidden="true" />
-            {COPIES.pill}
+            {t('landing_pill')}
           </div>
 
           <span
@@ -292,9 +272,9 @@ function Hero() {
           {/* Words rise out of their line boxes one at a time, then the red
               underline draws itself underneath. */}
           <h1 className="mt-7 font-hand text-[clamp(3rem,7.4vw,5.4rem)] font-bold leading-[0.92] tracking-[-0.02em] text-graphite dark:text-paper">
-            <SplitWords text="Don’t panic." stagger={0.08} />
+            <SplitWords text={t('landing_hero1')} stagger={0.08} />
             <br />
-            <SplitWords text="Let’s save your" stagger={0.08} delay={0.12} />
+            <SplitWords text={t('landing_hero2')} stagger={0.08} delay={0.12} />
             <br />
             <span className="relative inline-block">
               <SplitWords text="SPM." stagger={0.08} delay={0.26} />
@@ -321,7 +301,7 @@ function Hero() {
             className="page-in mt-7 max-w-[34rem] text-[18px] leading-[1.75] text-graphite-soft dark:text-paper/70"
             style={{ animationDelay: '140ms' }}
           >
-            {COPIES.lead}
+            {t('landing_lead')}
           </p>
 
           <div
@@ -333,7 +313,7 @@ function Hero() {
               data-testid="landing-hero-cta"
               className="tap inline-flex h-[52px] items-center gap-2.5 rounded-xl border-2 border-graphite bg-highlight-yellow px-6 font-print text-[19px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
             >
-              {COPIES.primary}
+              {t('landing_primary')}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
             <Link
@@ -341,7 +321,7 @@ function Hero() {
               className="tap inline-flex h-[52px] items-center gap-2.5 rounded-xl border-2 border-graphite bg-paper px-6 font-print text-[19px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
             >
               <Download className="h-4 w-4" aria-hidden="true" />
-              {COPIES.secondary}
+              {t('landing_secondary')}
             </Link>
           </div>
 
@@ -357,7 +337,7 @@ function Hero() {
               ))}
             </div>
             <p className="font-print text-[17px] leading-tight text-graphite/80 dark:text-paper/70">
-              <span className="font-bold text-graphite dark:text-paper">{totals.chapters}</span> {COPIES.proof}
+              <span className="font-bold text-graphite dark:text-paper">{totals.chapters}</span> {t('landing_proof')}
             </p>
           </div>
         </Parallax>
@@ -371,6 +351,7 @@ function Hero() {
 }
 
 function Subjects() {
+  const { t, lang } = useT()
   return (
     <section id="subjects" className="border-t-2 border-graphite/10 dark:border-white/10">
       <div className="page-container relative py-16 lg:py-20">
@@ -391,21 +372,21 @@ function Subjects() {
         <Parallax speed={16} className="max-w-2xl">
           <Reveal>
             <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-orange px-4 py-[6px] font-print text-[16.5px] leading-none text-graphite">
-              {COPIES.subjectsEyebrow}
+              {t('landing_subjectsEyebrow')}
             </div>
           </Reveal>
           <h2 className="mt-5 font-hand text-[clamp(2.4rem,4.6vw,3.6rem)] font-bold leading-[0.95] tracking-[-0.02em] text-graphite dark:text-paper">
-            <SplitWords text={COPIES.subjectsTitle} />{' '}
+            <SplitWords text={t('landing_subjectsTitle')} />{' '}
             <SplitWords
               className="text-doodle-blue dark:text-school-light"
-              text={COPIES.subjectsAccent}
+              text={t('landing_subjectsAccent')}
               delay={0.22}
               ink
             />
           </h2>
           <Reveal delay={170}>
             <p className="mt-4 text-[16.5px] leading-7 text-graphite-soft dark:text-paper/65">
-              {COPIES.subjectsLead}
+              {t('landing_subjectsLead', { subjects: subjectGroups.length, chapters: totals.chapters, questions: totals.questions, flashcards: totals.flashcards })}
             </p>
           </Reveal>
         </Parallax>
@@ -432,20 +413,20 @@ function Subjects() {
                       {group.subject.code}
                     </span>
                     <span className="font-print text-[14.5px] leading-none text-graphite/60">
-                      {group.chapters} {group.chapters === 1 ? 'chapter' : 'chapters'}
+                      {t(group.chapters === 1 ? 'chapterCountOne' : 'chapterCount', { n: group.chapters })}
                     </span>
                   </div>
                   <h3 className="mt-4 font-hand text-[1.9rem] font-bold leading-none text-graphite">
-                    {group.subject.name.en}
+                    {localized(group.subject.name, lang)}
                   </h3>
                   <p className="mt-2 font-print text-[15.5px] leading-snug text-graphite/70">
                     {group.rows.length > 1
-                      ? `${group.rows.map((row) => formLabel(row.form, 'en')).join(' & ')}`
-                      : formLabel(group.subject.form, 'en')}
+                      ? `${group.rows.map((row) => formLabel(row.form, lang)).join(' & ')}`
+                      : formLabel(group.subject.form, lang)}
                   </p>
                 </div>
                 <span className="mt-5 inline-flex items-center gap-1.5 font-print text-[16.5px] leading-none text-graphite">
-                  Open notes
+                  {t('landing_openNotes')}
                   <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                 </span>
               </Link>
@@ -461,30 +442,31 @@ const INSIDE = [
   {
     icon: BookOpen,
     color: 'bg-highlight-yellow',
-    title: 'Short notes',
-    body: 'Definitions and key facts, topic by topic, written the way you would write them in the margin.',
+    title: 'landing_inside1',
+    body: 'landing_inside1Body',
   },
   {
     icon: HelpCircle,
     color: 'bg-highlight-green',
-    title: 'Practice questions',
-    body: 'Questions with answers and explanations, so a wrong answer still teaches you something.',
+    title: 'landing_inside2',
+    body: 'landing_inside2Body',
   },
   {
     icon: Layers,
     color: 'bg-highlight-blue',
-    title: 'Flashcards',
-    body: 'Cards for the terms worth memorising, ready to flip in the five minutes before class.',
+    title: 'landing_inside3',
+    body: 'landing_inside3Body',
   },
   {
     icon: FileText,
     color: 'bg-highlight-pink',
-    title: 'Save & export',
-    body: 'Keep a chapter for later, or print the notes to PDF for the desk.',
+    title: 'landing_inside4',
+    body: 'landing_inside4Body',
   },
 ]
 
 function Inside() {
+  const { t } = useT()
   return (
     <section id="inside" className="border-t-2 border-graphite/10 bg-paper-warm/40 dark:border-white/10 dark:bg-white/[0.03]">
       <div className="page-container relative py-16 lg:py-20">
@@ -499,15 +481,15 @@ function Inside() {
         <Parallax speed={-12} className="max-w-2xl">
           <Reveal>
             <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-green px-4 py-[6px] font-print text-[16.5px] leading-none text-graphite">
-              {COPIES.insideEyebrow}
+              {t('landing_insideEyebrow')}
             </div>
           </Reveal>
           <h2 className="mt-5 font-hand text-[clamp(2.4rem,4.6vw,3.6rem)] font-bold leading-[0.95] tracking-[-0.02em] text-graphite dark:text-paper">
-            <SplitWords text={COPIES.insideTitle} />
+            <SplitWords text={t('landing_insideTitle')} />
           </h2>
           <Reveal delay={170}>
             <p className="mt-4 text-[16.5px] leading-7 text-graphite-soft dark:text-paper/65">
-              {COPIES.insideLead}
+              {t('landing_insideLead')}
             </p>
           </Reveal>
         </Parallax>
@@ -525,10 +507,10 @@ function Inside() {
                 <Icon className="h-5 w-5 text-graphite" aria-hidden="true" />
               </span>
               <h3 className="mt-4 font-hand text-[1.7rem] font-bold leading-none text-graphite dark:text-paper">
-                {title}
+                {t(title)}
               </h3>
               <p className="mt-2 font-print text-[16.5px] leading-snug text-graphite/75 dark:text-paper/70">
-                {body}
+                {t(body)}
               </p>
             </Reveal>
           ))}
@@ -542,18 +524,19 @@ function Inside() {
    miniature of the screen it happens on, so the page teaches the app instead
    of describing it. */
 const TOOL_LINKS = [
-  { icon: Timer, label: 'Pomodoro timer', line: '25 on, 5 off, streak kept.' },
-  { icon: CalendarDays, label: 'Exam countdown', line: 'Days left to the first paper.' },
-  { icon: Calculator, label: 'PNG calculator', line: 'Grades in, grade point out.' },
-  { icon: CalendarPlus, label: 'Study planner', line: 'Colour-coded month, arrow keys.' },
+  { icon: Timer, label: 'tools_timerTitle', line: 'landing_toolTimer' },
+  { icon: CalendarDays, label: 'tools_countdownTitle', line: 'landing_toolCountdown' },
+  { icon: Calculator, label: 'tools_pngTitle', line: 'landing_toolPng' },
+  { icon: CalendarPlus, label: 'tools_plannerTitle', line: 'landing_toolPlanner' },
 ]
 
 function ShelfMini() {
+  const { t, lang } = useT()
   return (
     <div className="rounded-xl border-2 border-graphite/70 bg-paper p-3 dark:border-paper/20 dark:bg-white/[0.04]">
       <div className="flex items-center justify-between font-print text-[12.5px] uppercase tracking-[0.08em] text-graphite/50 dark:text-paper/40">
-        <span>The shelf</span>
-        <span>{totals.subjects} subjects</span>
+        <span>{t('landing_shelf')}</span>
+        <span>{t('landing_subjectsCount', { n: totals.subjects })}</span>
       </div>
       <ul className="mt-2 space-y-1.5">
         {subjectGroups.slice(0, 3).map((group) => (
@@ -562,10 +545,10 @@ function ShelfMini() {
             className="flex items-center justify-between gap-2 border-b border-graphite/15 px-0.5 py-2 last:border-0 dark:border-paper/10"
           >
             <span className="truncate font-print text-[14.5px] leading-none text-graphite dark:text-paper">
-              {group.subject.name.en}
+              {localized(group.subject.name, lang)}
             </span>
             <span className="shrink-0 font-print text-[12.5px] leading-none text-graphite/45 dark:text-paper/40">
-              {group.chapters} ch
+              {t('landing_chShort', { n: group.chapters })}
             </span>
           </li>
         ))}
@@ -577,21 +560,22 @@ function ShelfMini() {
 const SWATCHES = ['bg-doodle-red', 'bg-doodle-orange', 'bg-doodle-green', 'bg-doodle-blue']
 
 function HighlightMini() {
+  const { t } = useT()
   return (
     <div className="rounded-xl border-2 border-graphite/70 bg-[#FFFDF3] p-3 dark:border-paper/20 dark:bg-white/[0.04]">
       <p className="font-print text-[15.5px] leading-7 text-graphite dark:text-paper">
-        The mole is{' '}
-        <mark className="bg-highlight-yellow px-0.5 text-graphite">the amount of substance</mark> that
-        holds{' '}
+        {t('landing_mole1')}{' '}
+        <mark className="bg-highlight-yellow px-0.5 text-graphite">{t('landing_mole2')}</mark>{' '}
+        {t('landing_mole3')}{' '}
         <mark className="whitespace-nowrap bg-highlight-blue px-0.5 text-graphite">6.02 × 10²³</mark>{' '}
-        particles.
+        {t('landing_mole4')}
       </p>
       <div className="mt-3 flex items-center gap-1.5">
         {SWATCHES.map((color) => (
           <span key={color} className={`h-3.5 w-3.5 rounded-full border border-graphite/50 ${color}`} />
         ))}
         <span className="ml-auto rounded-full border border-graphite/30 px-2 py-0.5 font-print text-[12.5px] leading-none text-graphite/60 dark:border-paper/25 dark:text-paper/50">
-          hold a line
+          {t('landing_holdLine')}
         </span>
       </div>
     </div>
@@ -599,21 +583,22 @@ function HighlightMini() {
 }
 
 const MINI_SCORES = [
-  { label: 'Chemical formulae', value: 82, bar: 'bg-doodle-green' },
-  { label: 'Electrolysis', value: 38, bar: 'bg-doodle-red' },
+  { label: 'landing_scoreFormulae', value: 82, bar: 'bg-doodle-green' },
+  { label: 'landing_scoreElectrolysis', value: 38, bar: 'bg-doodle-red' },
 ]
 
 function AnalysisMini() {
+  const { t } = useT()
   return (
     <div className="rounded-xl border-2 border-graphite/70 bg-paper p-3 dark:border-paper/20 dark:bg-white/[0.04]">
       <div className="font-print text-[12.5px] uppercase tracking-[0.08em] text-graphite/50 dark:text-paper/40">
-        Latest run by topic
+        {t('landing_latestRun')}
       </div>
       <ul className="mt-2 space-y-2">
         {MINI_SCORES.map((row) => (
           <li key={row.label}>
             <div className="flex items-center justify-between gap-2 font-print text-[13.5px] leading-none text-graphite/70 dark:text-paper/60">
-              <span className="truncate">{row.label}</span>
+              <span className="truncate">{t(row.label)}</span>
               <span className="shrink-0">
                 <CountUp value={row.value} />%
               </span>
@@ -628,14 +613,15 @@ function AnalysisMini() {
   )
 }
 
-const PAPER_ROWS = ['Oxidation number', 'Redox equation', 'Electrode potential']
+const PAPER_ROWS = ['landing_paperRow1', 'landing_paperRow2', 'landing_paperRow3']
 
 function PaperMini() {
+  const { t } = useT()
   return (
     <div className="rounded-xl border-2 border-graphite/70 bg-paper p-3 dark:border-paper/20 dark:bg-white/[0.04]">
       <div className="flex items-center justify-between font-print text-[12.5px] uppercase tracking-[0.08em] text-graphite/50 dark:text-paper/40">
-        <span>Paper 1</span>
-        <span>1 h 15</span>
+        <span>{t('community_paper1')}</span>
+        <span>{t('landing_duration')}</span>
       </div>
       <ul className="mt-2">
         {PAPER_ROWS.map((row, index) => (
@@ -644,7 +630,7 @@ function PaperMini() {
             className="flex items-center justify-between gap-2 border-b border-graphite/15 py-1.5 last:border-0 dark:border-paper/10"
           >
             <span className="truncate font-print text-[14.5px] leading-none text-graphite/75 dark:text-paper/60">
-              {index + 1}. {row}
+              {index + 1}. {t(row)}
             </span>
             <span className="shrink-0 font-print text-[12.5px] leading-none text-graphite/40 dark:text-paper/35">
               40 q
@@ -659,38 +645,38 @@ function PaperMini() {
 const TOUR = [
   {
     n: '01',
-    title: 'Pick a subject, open a chapter.',
-    body: 'The shelf lists every subject with its chapter count, Form 4 and Form 5 side by side. Open one and the notes are already split by topic, in syllabus order.',
+    title: 'landing_tour1',
+    body: 'landing_tour1Body',
     to: '/home',
-    cta: 'Browse the shelf',
-    panel: 'The shelf',
+    cta: 'landing_tour1Cta',
+    panel: 'landing_shelf',
     Visual: ShelfMini,
   },
   {
     n: '02',
-    title: 'Highlight what actually matters.',
-    body: 'Hold a line in a note, or drag across it, and a small menu opens. Pick one of four colours, drop a bookmark where you stopped, or rub the highlight out again.',
+    title: 'landing_tour2',
+    body: 'landing_tour2Body',
     to: '/subject/chemistry',
-    cta: 'Try it in a note',
-    panel: 'Highlights',
+    cta: 'landing_tour2Cta',
+    panel: 'landing_tour2Panel',
     Visual: HighlightMini,
   },
   {
     n: '03',
-    title: 'Practise, then read the numbers.',
-    body: 'A finished practice set is scored by topic. Only your latest run of each set counts, so a topic you have fixed stops dragging the gauge down.',
+    title: 'landing_tour3',
+    body: 'landing_tour3Body',
     to: '/analysis',
-    cta: 'See your analytics',
-    panel: 'Analytics',
+    cta: 'landing_tour3Cta',
+    panel: 'navAnalytics',
     Visual: AnalysisMini,
   },
   {
     n: '04',
-    title: 'Sit a real paper under the clock.',
-    body: 'Past papers from real schools, with a timer if you want one. Finish a set and the topic scores land in the same place as your practice runs.',
+    title: 'landing_tour4',
+    body: 'landing_tour4Body',
     to: '/trials',
-    cta: 'Open past papers',
-    panel: 'Past papers',
+    cta: 'landing_tour4Cta',
+    panel: 'navPastPapers',
     Visual: PaperMini,
   },
 ]
@@ -723,6 +709,7 @@ function useActiveStep(count) {
 }
 
 function GuidedTour() {
+  const { t } = useT()
   const [active, stepRefs] = useActiveStep(TOUR.length)
   const current = TOUR[active]
 
@@ -732,16 +719,16 @@ function GuidedTour() {
         <Parallax speed={18} className="max-w-2xl">
           <Reveal>
             <div className="inline-flex items-center gap-2 rounded-full border-2 border-graphite bg-highlight-yellow px-4 py-[6px] font-print text-[16.5px] leading-none text-graphite">
-              {COPIES.tourEyebrow}
+              {t('landing_tourEyebrow')}
             </div>
           </Reveal>
           <h2 className="mt-5 font-hand text-[clamp(2.4rem,4.6vw,3.6rem)] font-bold leading-[0.95] tracking-[-0.02em] text-graphite dark:text-paper">
-            <SplitWords text={COPIES.tourTitle} />{' '}
-            <SplitWords className="text-doodle-purple" text={COPIES.tourAccent} delay={0.22} ink />
+            <SplitWords text={t('landing_tourTitle')} />{' '}
+            <SplitWords className="text-doodle-purple" text={t('landing_tourAccent')} delay={0.22} ink />
           </h2>
           <Reveal delay={170}>
             <p className="mt-4 text-[16.5px] leading-7 text-graphite-soft dark:text-paper/65">
-              {COPIES.tourLead}
+              {t('landing_tourLead')}
             </p>
           </Reveal>
         </Parallax>
@@ -779,17 +766,17 @@ function GuidedTour() {
                     <SplitWords
                       as="h3"
                       className="mt-4 font-hand text-[1.55rem] font-bold leading-none text-graphite dark:text-paper lg:text-[2.1rem]"
-                      text={title}
+                      text={t(title)}
                       stagger={0.04}
                     />
                     <p className="mt-2 font-print text-[16.5px] leading-snug text-graphite/75 dark:text-paper/70 lg:mt-3 lg:max-w-md lg:text-[17px] lg:leading-7">
-                      {body}
+                      {t(body)}
                     </p>
                     <Link
                       to={to}
                       className="mt-4 inline-flex items-center gap-1.5 font-print text-[16.5px] leading-none text-graphite underline-offset-4 hover:underline dark:text-paper"
                     >
-                      {cta}
+                      {t(cta)}
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
                   </div>
@@ -804,7 +791,7 @@ function GuidedTour() {
             <div className="sticky top-28">
               <div className="flex min-h-[34vh] flex-col rounded-[22px] border-2 border-graphite bg-[#FFFDF3] p-4 shadow-note dark:border-paper/25 dark:bg-surface-dark">
                 <div className="flex items-center justify-between font-print text-[13.5px] uppercase tracking-[0.1em] text-graphite/50 dark:text-paper/45">
-                  <span>{current.panel}</span>
+                  <span>{t(current.panel)}</span>
                   <span className="tabular-nums">
                     {current.n} / {String(TOUR.length).padStart(2, '0')}
                   </span>
@@ -815,7 +802,7 @@ function GuidedTour() {
                   </div>
                 </div>
                 <p className="mt-3 flex items-center justify-between gap-3 font-print text-[13.5px] leading-none text-graphite/45 dark:text-paper/40">
-                  Keep scrolling
+                  {t('landing_keepScrolling')}
                   <ArrowRight className="h-3 w-3 rotate-90" aria-hidden="true" />
                 </p>
               </div>
@@ -835,7 +822,7 @@ function GuidedTour() {
                         index <= active ? 'bg-doodle-red' : 'bg-graphite/20 dark:bg-paper/20'
                       }`}
                     />
-                    <span className="text-graphite/70 dark:text-paper/60">{step.panel}</span>
+                    <span className="text-graphite/70 dark:text-paper/60">{t(step.panel)}</span>
                   </li>
                 ))}
               </ol>
@@ -846,13 +833,13 @@ function GuidedTour() {
         <Reveal delay={120} className="mt-6 rounded-[18px] border-2 border-dashed border-graphite/35 p-4 dark:border-paper/20">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <p className="font-print text-[16.5px] leading-snug text-graphite/75 dark:text-paper/65">
-              {COPIES.toolsLead}
+              {t('landing_toolsLead')}
             </p>
             <Link
               to="/tools"
               className="inline-flex items-center gap-1.5 font-print text-[16.5px] leading-none text-graphite underline-offset-4 hover:underline dark:text-paper"
             >
-              Open the tools
+              {t('landing_openTools')}
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
           </div>
@@ -866,10 +853,10 @@ function GuidedTour() {
                   <Icon className="mt-0.5 h-4 w-4 shrink-0 text-graphite dark:text-paper" aria-hidden="true" />
                   <span>
                     <span className="block font-print text-[15.5px] leading-tight text-graphite dark:text-paper">
-                      {label}
+                      {t(label)}
                     </span>
                     <span className="mt-1 block font-print text-[14.5px] leading-snug text-graphite/60 dark:text-paper/50">
-                      {line}
+                      {t(line)}
                     </span>
                   </span>
                 </Link>
@@ -883,6 +870,7 @@ function GuidedTour() {
 }
 
 function Closing() {
+  const { t } = useT()
   return (
     <section id="start" className="border-t-2 border-graphite/10 dark:border-white/10">
       <div className="page-container relative flex flex-col items-center py-16 text-center lg:py-20">
@@ -898,12 +886,12 @@ function Closing() {
         <SplitWords
           as="h2"
           className="mt-4 font-hand text-[clamp(2.8rem,6vw,4.4rem)] font-bold leading-none text-graphite dark:text-paper"
-          text={COPIES.closingTitle}
+          text={t('landing_closingTitle')}
           stagger={0.09}
         />
         <Reveal delay={160} className="mt-4 max-w-lg">
           <p className="font-print text-[18px] leading-snug text-graphite/75 dark:text-paper/70">
-            {COPIES.closingLead}
+            {t('landing_closingLead')}
           </p>
         </Reveal>
         <Reveal delay={240} className="mt-7">
@@ -911,13 +899,13 @@ function Closing() {
             to="/home"
             className="tap inline-flex h-[52px] items-center gap-2.5 rounded-full border-2 border-graphite bg-highlight-pink px-7 font-print text-[19px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
           >
-            {COPIES.closingCta}
+            {t('landing_closingCta')}
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </Reveal>
         <Reveal delay={320} className="mt-8">
           <p className="font-print text-[16.5px] leading-none text-graphite/55 dark:text-paper/45">
-            {totals.chapters} chapters · {totals.questions} questions · {totals.flashcards} flashcards
+            {t('landing_totals', { chapters: totals.chapters, questions: totals.questions, flashcards: totals.flashcards })}
           </p>
         </Reveal>
         <DriftDoodle

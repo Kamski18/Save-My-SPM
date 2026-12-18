@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { FORMS } from '../content/subjects'
-import { t } from '../lib/i18n'
+import { useT } from '../lib/i18n'
+import { formLabel } from '../content/subjects'
 
 // `active` marks the form being viewed. Two ways to make the others usable:
 //   linkFor(formId) -> href   navigates (used on a subject page)
@@ -13,6 +14,7 @@ export default function FormTabs({
   tone = 'light',
 }) {
   const dark = tone === 'dark'
+  const { t, lang } = useT()
 
   return (
     <div
@@ -39,10 +41,11 @@ export default function FormTabs({
 
           // The coming-soon note is intentionally kept out of the tab label:
           // five full labels plus the note cannot fit the subject header column.
+          const label = formLabel(form.id, lang)
           const inner = (
             <>
-              {form.label}
-              {disabled && <span className="sr-only">, {t('en', 'comingSoon')}</span>}
+              {lang === 'ms' ? form.bmTabLabel || label : label}
+              {disabled && <span className="sr-only">, {t('comingSoon')}</span>}
             </>
           )
 
@@ -52,7 +55,7 @@ export default function FormTabs({
                 key={form.id}
                 to={href}
                 data-testid={`form-tab-${form.id}`}
-                aria-label={form.label}
+                aria-label={label}
                 className={shell}
               >
                 {inner}
@@ -66,12 +69,12 @@ export default function FormTabs({
               type="button"
               disabled={disabled}
               title={
-                disabled ? `${form.label} (${t('en', 'comingSoon')})` : form.label
+                disabled ? `${label} (${t('comingSoon')})` : label
               }
               onClick={!disabled && onSelect && !isActive ? () => onSelect(form.id) : undefined}
               data-testid={`form-tab-${form.id}`}
               aria-label={
-                disabled ? `${form.label} (${t('en', 'comingSoon')})` : form.label
+                disabled ? `${label} (${t('comingSoon')})` : label
               }
               aria-pressed={isActive}
               className={shell}

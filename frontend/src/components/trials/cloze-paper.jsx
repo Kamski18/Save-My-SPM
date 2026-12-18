@@ -17,6 +17,7 @@ import {
   resetAttempt,
   saveDraft,
 } from '../../lib/trials'
+import { useT } from '../../lib/i18n'
 
 function prefersReducedMotion() {
   return (
@@ -38,6 +39,7 @@ function scoredMax(question) {
 }
 
 export default function ClozePaper({ trial, paper, data, next = null }) {
+  const { t } = useT()
   const [initial] = useState(() => getPaperRecord(trial.id, paper.id))
   const draft = initial?.draft || null
 
@@ -199,10 +201,10 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
   }
 
   const finishHint = !finishedSelected
-    ? `Choose ${choose - selected.length} more question${choose - selected.length === 1 ? '' : 's'} for Bahagian B`
+    ? t(choose - selected.length === 1 ? 'cloze_chooseMoreOne' : 'cloze_chooseMore', { n: choose - selected.length })
     : openParts > 0
-      ? `${openParts} part${openParts === 1 ? '' : 's'} still unchecked`
-      : 'Ready to score'
+      ? t(openParts === 1 ? 'cloze_uncheckedOne' : 'cloze_unchecked', { n: openParts })
+      : t('mcq_ready')
 
   return (
     <div className="page-in">
@@ -210,7 +212,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
         trial={trial}
         paper={paper}
         backTo={`/trials/${trial.id}`}
-        backLabel="Trial overview"
+        backLabel={t('trialOverview')}
         eyebrow={trialEyebrow(trial)}
         title={
           <>
@@ -220,16 +222,16 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
         }
         lead={paper.note}
         meta={[
-          { label: 'Marks', value: String(paper.marks ?? totalMax) },
-          { label: 'Time', value: paper.duration },
-          { label: 'Format', value: 'A · all · B · 3 of 5' },
-          ...(scored ? [{ label: 'Best', value: best != null ? `${best}%` : 'Not set' }] : []),
+          { label: t('community_marks'), value: String(paper.marks ?? totalMax) },
+          { label: t('trial_time'), value: paper.duration },
+          { label: t('trial_format'), value: t('trial_formatCloze') },
+          ...(scored ? [{ label: t('summary_best'), value: best != null ? `${best}%` : t('mcq_notSet') }] : []),
         ]}
       />
 
       {scored && (
       <div
-        aria-label="Paper progress"
+        aria-label={t('mcq_paperProgress')}
         className="sticky top-16 z-30 border-b border-rule bg-paper/95 backdrop-blur dark:border-rule-dark dark:bg-paper-dark/95"
       >
         <div className="page-container-trial flex h-16 items-center justify-between gap-4">
@@ -245,13 +247,13 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
             </span>
             <span
               className="whitespace-nowrap text-[15.5px] font-print tabular-nums text-graphite-muted dark:text-paper/45"
-              aria-label={`Elapsed time ${formatElapsed(seconds)}`}
+              aria-label={t('mcq_elapsed', { time: formatElapsed(seconds) })}
             >
-              Time {formatElapsed(seconds)}
+              {t('trial_time')} {formatElapsed(seconds)}
             </span>
             {timeUp && !finished && (
               <span className="whitespace-nowrap text-[15.5px] font-semibold text-amber-600 dark:text-amber-400">
-                Time up
+                {t('mcq_timeUp')}
               </span>
             )}
             <span className="hidden items-center gap-1.5 text-[15px] font-print text-graphite-muted dark:text-paper/40 lg:inline-flex">
@@ -261,7 +263,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                 }`}
                 aria-hidden="true"
               />
-              {finished ? 'Finished' : finishHint}
+              {finished ? t('cloze_finished') : finishHint}
             </span>
           </div>
 
@@ -279,7 +281,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
               title={finishHint}
               className="tap inline-flex h-10 items-center bg-graphite px-4 text-[15px] font-semibold text-paper transition-colors hover:bg-school disabled:cursor-not-allowed disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-50 dark:bg-paper dark:text-graphite dark:hover:bg-school-light dark:disabled:bg-transparent dark:disabled:text-paper/30"
             >
-              {finished ? 'Finished' : 'Finish paper'}
+              {finished ? t('cloze_finished') : t('mcq_finish')}
             </button>
           </div>
         </div>
@@ -315,25 +317,20 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
           <div className="min-w-0 flex-1">
             {scored ? (
               <p className="font-serif text-[1.5rem] leading-tight text-graphite dark:text-paper">
-                Answer from the sentence, not the word bank.
+                {t('cloze_scoredTitle')}
               </p>
             ) : (
               <p className="font-serif text-[1.5rem] leading-tight text-graphite dark:text-paper">
-                Written answers, marked with the scheme.
+                {t('cloze_writtenTitle')}
               </p>
             )}
             {scored ? (
               <p className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/65">
-                Each blank is marked on the exact word the sentence needs, so a word that looks
-                plausible but does not fit the sentence is wrong. {data.intro} Bahagian A is
-                compulsory; in Bahagian B, choose any three questions. Only the three you include
-                are scored.
+                {t('cloze_scoredLead1')} {data.intro} {t('cloze_scoredLead2')}
               </p>
             ) : (
               <p className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/65">
-                Write each answer, then open the marking scheme for that part. This paper is not
-                scored here. {data.intro} Bahagian A is compulsory. In Bahagian B, answer any three
-                of the five questions.
+                {t('cloze_writtenLead1')} {data.intro} {t('cloze_writtenLead2')}
               </p>
             )}
             {scored && (
@@ -360,10 +357,10 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                 >
                   {typed && <Check className="h-3 w-3" />}
                 </span>
-                Hard mode: type the answers
+                {t('cloze_hardMode')}
               </button>
               <span className="text-[15px] font-print text-graphite-muted dark:text-paper/40">
-                Drafts and best scores are saved on this device.
+                {t('cloze_savedNote')}
               </span>
             </div>
             )}
@@ -379,7 +376,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
               Bahagian A
             </h2>
             <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-              Section A · {maxA} marks · answer all
+              {t('cloze_sectionA', { n: maxA })}
             </div>
           </div>
 
@@ -397,7 +394,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                     </span>
                     <div className="min-w-0">
                       <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                        Question {question.n}
+                        {t('questionWord')} {question.n}
                       </div>
                       {question.stimulus && (
                         <p className="mt-1 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
@@ -441,18 +438,17 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
             </h2>
             {scored ? (
               <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                {selected.length} of {choose} chosen · {bMarks} / {maxB} marks
+                {t('cloze_chosen', { done: selected.length, n: choose, marks: bMarks, max: maxB })}
               </div>
             ) : (
               <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                Answer any three · 20 marks each
+                {t('cloze_anyThree')}
               </div>
             )}
           </div>
           {scored && (
             <p className="mt-2 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
-              Answer any three questions. Choose them below; only your three are scored. Each
-              question is worth 20 marks.
+              {t('cloze_anyThreeLead')}
             </p>
           )}
 
@@ -478,7 +474,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                       </span>
                       <div className="min-w-0">
                         <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                          Question {question.n} · {questionMax(question)} marks
+                          {t('questionWord')} {question.n} · {t('marksCount', { n: questionMax(question) })}
                         </div>
                         {question.stimulus && (
                           <p className="mt-1 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
@@ -496,10 +492,10 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                         aria-pressed={included}
                         title={
                           atLimit
-                            ? 'You have already chosen three questions'
+                            ? t('cloze_atLimit')
                             : included
-                              ? 'Remove this question from your three'
-                              : 'Include this question'
+                              ? t('cloze_removeFromThree')
+                              : t('cloze_include')
                         }
                         className={`tap inline-flex h-9 shrink-0 items-center gap-1.5 border px-3 text-[15px] font-print transition-colors ${
                           included
@@ -517,7 +513,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                         >
                           {included && <Check className="h-2.5 w-2.5" />}
                         </span>
-                        {included ? 'Included' : 'Choose'}
+                        {included ? t('trial_included') : t('cloze_choose')}
                       </button>
                     )}
                   </div>
@@ -567,7 +563,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                           className="tap mt-4 inline-flex h-9 items-center gap-1.5 border border-graphite/70 px-3 text-[15px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper disabled:cursor-not-allowed disabled:border-rule disabled:text-graphite-muted disabled:opacity-50 dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite dark:disabled:border-rule-dark dark:disabled:text-paper/30"
                         >
                           <Check className="h-3 w-3" aria-hidden="true" />
-                          Choose question {question.n}
+                          {t('cloze_chooseQuestion', { n: question.n })}
                         </button>
                       )}
                     </div>
@@ -584,21 +580,21 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
             className="inline-flex items-center gap-1.5 text-[15px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
           >
             <ArrowLeft className="h-3 w-3" aria-hidden="true" />
-            Trial overview
+            {t('trialOverview')}
           </Link>
           <span className="inline-flex items-center gap-1.5 text-[15px] font-print text-graphite-muted dark:text-paper/40">
             <Trophy className="h-3 w-3" aria-hidden="true" />
             {best != null
-              ? `Best ${best}%${last != null ? ` · Last ${last}%` : ''}`
-              : 'No best score yet'}
+              ? `${t('trials_best', { n: best })}${last != null ? ` · ${t('summary_last', { n: last })}` : ''}`
+              : t('cloze_noBest')}
           </span>
         </div>
       </main>
 
       <FinishDialog
         open={confirmOpen && !finished}
-        title={`${openParts} ${openParts === 1 ? 'part is' : 'parts are'} still unchecked.`}
-        body="Unchecked parts score zero. You can keep going and check them, or finish now and review the marking scheme after."
+        title={t(openParts === 1 ? 'cloze_confirmTitleOne' : 'cloze_confirmTitle', { n: openParts })}
+        body={t('cloze_confirmBody')}
         onCancel={() => setConfirmOpen(false)}
         onConfirm={finishNow}
       />

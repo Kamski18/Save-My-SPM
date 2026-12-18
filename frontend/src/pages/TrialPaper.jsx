@@ -5,6 +5,7 @@ import SectionLabel from '../components/ui/section-label'
 import McqPaper from '../components/trials/mcq-paper'
 import ClozePaper from '../components/trials/cloze-paper'
 import { getTrial, getTrialPaper, loadTrialPaper, nextPaperAfter } from '../content/trials'
+import { useT } from '../lib/i18n'
 
 function PaperMessage({ eyebrow, title, body, children }) {
   return (
@@ -22,6 +23,7 @@ function PaperMessage({ eyebrow, title, body, children }) {
 }
 
 export default function TrialPaper() {
+  const { t } = useT()
   const { trialId, paperId } = useParams()
   const trial = getTrial(trialId)
   const paper = getTrialPaper(trialId, paperId)
@@ -56,15 +58,15 @@ export default function TrialPaper() {
     return (
       <PaperMessage
         eyebrow="404"
-        title="Paper not found."
-        body="This trial paper may have moved, or the address may be incomplete."
+        title={t('paper_notFound')}
+        body={t('paper_notFoundBody')}
       >
         <Link
           to="/trials"
           className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-          All trial papers
+          {t('allTrialPapers')}
         </Link>
       </PaperMessage>
     )
@@ -74,8 +76,8 @@ export default function TrialPaper() {
     return (
       <PaperMessage
         eyebrow={paper.code}
-        title="The paper did not load."
-        body="This is usually a connection or cache problem. Try the paper again; your saved progress has not been touched."
+        title={t('paper_loadFailed')}
+        body={t('paper_loadFailedBody')}
       >
         <button
           type="button"
@@ -83,14 +85,14 @@ export default function TrialPaper() {
           className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
         >
           <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
-          Try again
+          {t('tryAgain')}
         </button>
         <Link
           to={`/trials/${trial.id}`}
           className="inline-flex items-center gap-1.5 text-[15.5px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
         >
           <ArrowLeft className="h-3 w-3" aria-hidden="true" />
-          Trial overview
+          {t('trialOverview')}
         </Link>
       </PaperMessage>
     )
@@ -118,7 +120,7 @@ export default function TrialPaper() {
           <div className="h-16 animate-pulse border border-rule bg-surface-light motion-reduce:animate-none dark:border-rule-dark dark:bg-surface-dark" />
           <div className="mt-5 h-72 animate-pulse border border-rule bg-surface-light motion-reduce:animate-none dark:border-rule-dark dark:bg-surface-dark" />
           <p className="sr-only" role="status">
-            Loading {paper.name}…
+            {t('paper_loading', { name: paper.name })}
           </p>
         </div>
       </div>

@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { Bookmark, Eraser } from 'lucide-react'
 import { useBookmarks } from '../lib/hooks'
+import { useT } from '../lib/i18n'
 import {
   HIGHLIGHT_COLORS,
   addHighlight,
@@ -21,6 +22,7 @@ const SIZE = 34
 export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, source }) {
   const { highlights } = useAnnotations()
   const { add: addSavedChapter } = useBookmarks()
+  const { t } = useT()
   const [menu, setMenu] = useState(null)
   // The note body can land after the first paint (lazy Markdown, Suspense), so
   // the stored highlights are re-applied whenever the body's text changes.
@@ -136,7 +138,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
     <div
       data-no-anchor
       role="toolbar"
-      aria-label="Note actions"
+      aria-label={t('noteActions')}
       // Keeps the browser from collapsing the selection before the click lands.
       onPointerDown={(event) => event.preventDefault()}
       style={coarse ? undefined : { top: menu.top, left: menu.left }}
@@ -151,8 +153,8 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
           key={color}
           type="button"
           onClick={() => highlight(color)}
-          aria-label={`Highlight in ${color}`}
-          title={`Highlight in ${color}`}
+          aria-label={t('highlightIn', { color: t(`colour_${color}`) })}
+          title={t('highlightIn', { color: t(`colour_${color}`) })}
           className={`tap grid place-items-center transition-transform hover:scale-105 ${
             coarse ? 'h-10 w-10' : 'h-8 w-8'
           }`}
@@ -166,7 +168,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
         className={`tap relative grid cursor-pointer place-items-center ${
           coarse ? 'h-10 w-10' : 'h-8 w-8'
         }`}
-        title="Pick a colour"
+        title={t('pickColour')}
       >
         <span className="hl-dot hl-dot-wheel" aria-hidden="true" />
         {/* Native `change` only fires when the picker is confirmed. React's
@@ -174,7 +176,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
             pixel of the drag and close the picker under the reader's finger. */}
         <input
           type="color"
-          aria-label="Pick a highlight colour"
+          aria-label={t('pickHighlightColour')}
           defaultValue="#f6e3b4"
           ref={(node) => {
             if (node) node.onchange = (event) => highlight(event.target.value)
@@ -191,7 +193,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
         }`}
       >
         <Bookmark className="h-3.5 w-3.5" aria-hidden="true" />
-        Bookmark
+        {t('bookmarkAction')}
       </button>
       {menu.id ? (
         <button
@@ -205,7 +207,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
           }`}
         >
           <Eraser className="h-3.5 w-3.5" aria-hidden="true" />
-          Remove
+          {t('remove')}
         </button>
       ) : null}
     </div>,
