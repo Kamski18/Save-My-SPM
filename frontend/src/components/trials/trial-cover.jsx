@@ -73,7 +73,7 @@ export default function TrialCover({
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[13px] font-print text-graphite/65 dark:text-paper/60">
               <span>{eyebrow}</span>
               {trial.language === 'bm' && (
-                <span className="text-graphite/45 dark:text-paper/50">· Bahasa Melayu</span>
+                <span className="text-graphite/45 dark:text-paper/50">· Malay</span>
               )}
             </div>
 
