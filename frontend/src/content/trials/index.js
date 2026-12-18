@@ -14,7 +14,7 @@ function matematikTrial(slug, state) {
     state,
     language: 'bm',
     source: `2026 ${state} Matematik K1`,
-    blurb: `The full ${state} Mathematics trial, Paper 1: forty bilingual multiple-choice questions, marked at the end like the real paper.`,
+    blurb: `The full ${state} Maths trial, Paper 1: forty bilingual multiple-choice questions, marked at the end like the real paper.`,
     papers: [
       {
         id: 'paper-1',
@@ -1496,6 +1496,51 @@ export const TRIALS = [
   ...BACKLOG_TRIALS,
 ]
 
+// Display names for the subjects that appear in trial data. The raw subject
+// values stay in the data as grouping keys; the UI shows these English labels.
+const TRIAL_SUBJECT_NAMES = {
+  Sejarah: 'History',
+  Matematik: 'Maths',
+  'Matematik Tambahan': 'Additional Maths',
+  Sains: 'Science',
+  'Sains Komputer': 'Computer Science',
+  Fizik: 'Physics',
+  Kimia: 'Chemistry',
+  Biologi: 'Biology',
+  'Bahasa Inggeris': 'English',
+  'Bahasa Melayu': 'Malay',
+  Geografi: 'Geography',
+  Ekonomi: 'Economics',
+  Perniagaan: 'Business',
+  'Prinsip Perakaunan': 'Accounting',
+  'Pendidikan Islam': 'Islamic Studies',
+  'Pendidikan Moral': 'Moral Education',
+}
+
+const SUBJECT_WORDS = Object.entries(TRIAL_SUBJECT_NAMES)
+  .sort(([a], [b]) => b.length - a.length)
+  .map(([from, to]) => [new RegExp(`\\b${from}\\b`, 'g'), to])
+
+export function trialSubjectName(subject) {
+  return TRIAL_SUBJECT_NAMES[subject] || subject
+}
+
+function withEnglishSubjects(text = '') {
+  return SUBJECT_WORDS.reduce(
+    (value, [pattern, to]) => value.replace(pattern, to),
+    String(text || ''),
+  )
+}
+
+// Trial titles and descriptions name the subject in the data; show it in English.
+export function trialSource(trial) {
+  return withEnglishSubjects(trial.source)
+}
+
+export function trialBlurb(trial) {
+  return withEnglishSubjects(trial.blurb)
+}
+
 // The name a trial is known by. `place` can name a group like MRSM or SBP;
 // otherwise the district, then the state, is used. State-wide sets carry no
 // district, so their state doubles as the place.
@@ -1525,7 +1570,7 @@ export function groupTrials(trials = TRIALS) {
   }
 
   return [...subjects]
-    .sort(([a], [b]) => String(a).localeCompare(String(b)))
+    .sort(([a], [b]) => trialSubjectName(a).localeCompare(trialSubjectName(b)))
     .map(([subject, years]) => ({
       subject,
       years: [...years]

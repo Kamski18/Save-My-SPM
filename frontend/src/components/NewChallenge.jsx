@@ -3,7 +3,7 @@ import { Swords, Timer, Target, ChevronDown, Check } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { SUBJECTS, formLabel } from '../content/subjects'
 import { CATALOG } from 'virtual:content-catalog'
-import { TRIALS, loadTrialPaper } from '../content/trials'
+import { TRIALS, loadTrialPaper, trialSubjectName } from '../content/trials'
 import { hasChapter, loadChapter } from '../lib/content'
 import { createChallenge, useAccount } from '../lib/account'
 import { marksOf } from '../lib/scoring'
@@ -31,7 +31,7 @@ const PAPERS = TRIALS.flatMap((trial) =>
       value: `${trial.id}::${paper.id}`,
       trial,
       paper,
-      label: `${trial.subject} · ${trial.state} ${trial.year} · ${paper.name} (${paper.count} questions)`,
+      label: `${trialSubjectName(trial.subject)} · ${trial.state} ${trial.year} · ${paper.name} (${paper.count} questions)`,
     })),
 )
 
@@ -178,7 +178,7 @@ export default function NewChallenge({ onSent }) {
     if (source === 'trial' && selectedPaper) {
       return {
         key: `trial/${selectedPaper.trial.id}/${selectedPaper.paper.id}`,
-        label: `${selectedPaper.trial.subject} · ${selectedPaper.trial.state} ${selectedPaper.trial.year} · ${selectedPaper.paper.name}`,
+        label: `${trialSubjectName(selectedPaper.trial.subject)} · ${selectedPaper.trial.state} ${selectedPaper.trial.year} · ${selectedPaper.paper.name}`,
       }
     }
     if (source === 'community' && selectedSet) {
