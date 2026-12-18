@@ -3,7 +3,13 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, Search } from 'lucide-react'
 import TrialCover from '../components/trials/trial-cover'
 import TopicalIndex from '../components/trials/topical-index'
-import { TRIALS, groupTrials, trialPlace } from '../content/trials'
+import {
+  TRIALS,
+  groupTrials,
+  trialPlace,
+  trialSource,
+  trialSubjectName,
+} from '../content/trials'
 import { combinedTopicTotals } from '../content/trials/topics'
 import { useTrialRecords } from '../lib/trials'
 
@@ -107,7 +113,14 @@ const ALL = 'All'
 // a second view.
 function matches(trial, query) {
   if (!query) return true
-  return [trial.subject, trialPlace(trial), trial.state, trial.year, trial.source]
+  return [
+    trialSubjectName(trial.subject),
+    trial.subject,
+    trialPlace(trial),
+    trial.state,
+    trial.year,
+    trialSource(trial),
+  ]
     .filter(Boolean)
     .join(' ')
     .toLowerCase()
@@ -119,9 +132,10 @@ export default function Trials() {
   const [query, setQuery] = useState('')
   const [subject, setSubject] = useState(ALL)
   const q = query.trim().toLowerCase()
-  const subjects = [...new Set(TRIALS.map((trial) => trial.subject))].sort()
+  const subjects = [...new Set(TRIALS.map((trial) => trialSubjectName(trial.subject)))].sort()
   const filtered = TRIALS.filter(
-    (trial) => (subject === ALL || trial.subject === subject) && matches(trial, q),
+    (trial) =>
+      (subject === ALL || trialSubjectName(trial.subject) === subject) && matches(trial, q),
   )
   const groups = groupTrials(filtered)
   const filtering = q !== '' || subject !== ALL
@@ -239,7 +253,7 @@ export default function Trials() {
               <section key={subjectName}>
                 <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-graphite/20 pb-2 dark:border-paper/20">
                   <h3 className="font-serif text-[1.7rem] leading-none text-graphite dark:text-paper">
-                    {subjectName}
+                    {trialSubjectName(subjectName)}
                   </h3>
                   <span className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
                     {subjectYears.map((year) => year.year).join(' · ')} ·{' '}

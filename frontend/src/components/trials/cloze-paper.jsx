@@ -5,7 +5,7 @@ import TrialCover from './trial-cover'
 import ClozePart from './cloze-part'
 import TrialSummary from './trial-summary'
 import FinishDialog from './finish-dialog'
-import { trialEyebrow } from '../../content/trials'
+import { trialEyebrow, trialSubjectName } from '../../content/trials'
 import { useStopwatch } from '../../lib/hooks'
 import {
   finishAttempt,
@@ -214,7 +214,8 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
         eyebrow={trialEyebrow(trial)}
         title={
           <>
-            {trial.subject} <span className="text-paper/45">{paper.name}</span>
+            {trialSubjectName(trial.subject)}{' '}
+            <span className="text-paper/45">{paper.name}</span>
           </>
         }
         lead={paper.note}

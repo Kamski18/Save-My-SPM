@@ -16,10 +16,10 @@ test('groupTrials nests subject, newest year, then source place', () => {
 
   assert.deepEqual(
     groups.map((group) => group.subject),
-    ['Physics', 'Sejarah'],
+    ['Sejarah', 'Physics'],
   )
 
-  const sejarah = groups[1]
+  const sejarah = groups[0]
   assert.deepEqual(
     sejarah.years.map((year) => year.year),
     [2026, 2025],

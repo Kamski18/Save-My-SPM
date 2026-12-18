@@ -1,4 +1,4 @@
-import { getTrial } from './index.js'
+import { getTrial, trialSubjectName } from './index.js'
 
 // Topical index for trial papers.
 //
@@ -989,7 +989,7 @@ export function getCombinedTopicSubjects() {
   const bySubject = new Map()
 
   for (const [trialId, topics] of Object.entries(TRIAL_TOPICS)) {
-    const subject = getTrial(trialId)?.subject || 'Other'
+    const subject = trialSubjectName(getTrial(trialId)?.subject || 'Other')
     if (!bySubject.has(subject)) bySubject.set(subject, {})
     bySubject.get(subject)[trialId] = topics
   }

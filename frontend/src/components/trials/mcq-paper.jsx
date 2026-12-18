@@ -6,7 +6,7 @@ import { extraFiguresOf, figureOf } from './mcq-figure'
 import FinishDialog from './finish-dialog'
 import Markdown from '../Markdown'
 import QuizResults from '../QuizResults'
-import { trialEyebrow, trialPlace } from '../../content/trials'
+import { trialEyebrow, trialPlace, trialSubjectName } from '../../content/trials'
 import { useStopwatch } from '../../lib/hooks'
 import {
   fillIsCorrect,
@@ -211,7 +211,8 @@ export default function McqPaper({ trial, paper, questions, passages = [], next 
         eyebrow={trialEyebrow(trial)}
         title={
           <>
-            {trial.subject} <span className="text-paper/45">{paper.name}</span>
+            {trialSubjectName(trial.subject)}{' '}
+            <span className="text-paper/45">{paper.name}</span>
           </>
         }
         lead={paper.note}
@@ -377,11 +378,11 @@ export default function McqPaper({ trial, paper, questions, passages = [], next 
               onRestart={restart}
               testId="trial-mcq-results"
               setKey={`trial/${trial.id}/${paper.id}`}
-              setLabel={`${trial.subject} · ${paper.name}`}
+              setLabel={`${trialSubjectName(trial.subject)} · ${paper.name}`}
               explainHref={`/trials/${trial.id}/paper/${paper.id}`}
-              subject={trial.subject}
+              subject={trialSubjectName(trial.subject)}
               chapter={paper.name}
-              topic={`${trial.subject} · ${paper.name}`}
+              topic={`${trialSubjectName(trial.subject)} · ${paper.name}`}
               seconds={seconds}
             />
 
@@ -401,7 +402,7 @@ export default function McqPaper({ trial, paper, questions, passages = [], next 
                   Next:{' '}
                   {next.trial.id === trial.id
                     ? next.paper.name
-                    : `${next.trial.subject} · ${trialPlace(next.trial)}`}
+                    : `${trialSubjectName(next.trial.subject)} · ${trialPlace(next.trial)}`}
                   <ArrowRight className="h-3 w-3" aria-hidden="true" />
                 </Link>
               )}
