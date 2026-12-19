@@ -5,9 +5,9 @@ import TrialCover from '../components/trials/trial-cover'
 import TopicalIndex from '../components/trials/topical-index'
 import {
   TRIALS,
-  groupTrials,
+  groupTrialsByYear,
+  trialMatches,
   trialPlace,
-  trialSource,
   trialSubjectName,
 } from '../content/trials'
 import { combinedTopicTotals } from '../content/trials/topics'
@@ -37,8 +37,6 @@ function hasDraftOf(records, trial) {
 function TrialRow({ trial, best, inProgress = false }) {
   const place = trialPlace(trial)
   const state = trial.state && trial.state !== place ? trial.state : null
-  const paper1 = trial.papers[0]
-  const paper2 = trial.papers[1]
 
   return (
     <Link
@@ -58,8 +56,7 @@ function TrialRow({ trial, best, inProgress = false }) {
           )}
         </div>
         <p className="mt-1.5 text-[15px] leading-5 text-graphite-soft dark:text-paper/60">
-          Paper 1 · {paper1.marks} marks
-          {paper2 ? ` · Paper 2 · ${paper2.marks} marks` : ''}
+          {trial.papers.map((paper) => `${paper.name} · ${paper.marks} marks`).join(' · ')}
         </p>
       </div>
 
@@ -108,37 +105,52 @@ const HOW = [
 
 const ALL = 'All'
 
-// Search and a subject switch keep the archive usable once there are more than
-// a couple of subjects; both filter the same list, so nothing is hidden behind
-// a second view.
-function matches(trial, query) {
-  if (!query) return true
-  return [
-    trialSubjectName(trial.subject),
-    trial.subject,
-    trialPlace(trial),
-    trial.state,
-    trial.year,
-    trialSource(trial),
-  ]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase()
-    .includes(query)
+function FilterRow({ label, options, value, onChange, allLabel }) {
+  if (options.length < 2) return null
+  return (
+    <div className="flex flex-wrap gap-1.5" role="group" aria-label={label}>
+      {[ALL, ...options].map((option) => (
+        <button
+          key={option}
+          type="button"
+          onClick={() => onChange(option)}
+          aria-pressed={value === option}
+          className={`border px-3 py-1.5 text-[15px] font-print transition-colors ${
+            value === option
+              ? 'border-graphite bg-graphite text-paper dark:border-paper dark:bg-paper dark:text-navy'
+              : 'border-rule text-graphite-soft hover:border-graphite/40 dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/40'
+          }`}
+        >
+          {option === ALL ? allLabel : option}
+        </button>
+      ))}
+    </div>
+  )
 }
 
+// Search, a year switch and a subject switch filter the same list, so nothing
+// is hidden behind a second view. Year sections show every subject at once.
 export default function Trials() {
   const records = useTrialRecords()
   const [query, setQuery] = useState('')
   const [subject, setSubject] = useState(ALL)
+  const [year, setYear] = useState(ALL)
   const q = query.trim().toLowerCase()
   const subjects = [...new Set(TRIALS.map((trial) => trialSubjectName(trial.subject)))].sort()
+  const yearOptions = [...new Set(TRIALS.map((trial) => trial.year))].sort((a, b) => b - a)
   const filtered = TRIALS.filter(
     (trial) =>
-      (subject === ALL || trialSubjectName(trial.subject) === subject) && matches(trial, q),
+      (subject === ALL || trialSubjectName(trial.subject) === subject) &&
+      (year === ALL || String(trial.year) === String(year)) &&
+      trialMatches(trial, q),
   )
-  const groups = groupTrials(filtered)
-  const filtering = q !== '' || subject !== ALL
+  const yearGroups = groupTrialsByYear(filtered)
+  const filtering = q !== '' || subject !== ALL || year !== ALL
+  const clearFilters = () => {
+    setQuery('')
+    setSubject(ALL)
+    setYear(ALL)
+  }
   const paperCount = TRIALS.reduce((total, trial) => total + trial.papers.length, 0)
   const marksCount = TRIALS.reduce(
     (total, trial) =>
@@ -184,10 +196,19 @@ export default function Trials() {
           <h2 className="font-serif text-[2.1rem] leading-none text-graphite dark:text-paper">
             Browse the archive.
           </h2>
-          <span className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
+          <span className="flex flex-wrap items-center gap-3 text-[15px] font-print text-graphite-muted dark:text-paper/45">
             {filtering
               ? `${countLabel(filtered.length, 'set')} shown`
               : `${countLabel(TRIALS.length, 'set')} from ${countLabel(placeCount, 'source')}`}
+            {filtering && (
+              <button
+                type="button"
+                onClick={clearFilters}
+                className="min-h-9 border border-rule px-3 text-graphite-soft transition-colors hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/40 dark:hover:text-paper"
+              >
+                Clear filters
+              </button>
+            )}
           </span>
         </div>
 
@@ -202,42 +223,34 @@ export default function Trials() {
                 type="search"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="Search a state or school"
+                placeholder="Search subject, year, state, paper or set"
                 aria-label="Search trial papers"
                 className="w-full bg-transparent py-2.5 text-[16px] text-graphite outline-none placeholder:text-graphite-muted/70 focus-visible:outline-none dark:text-paper dark:placeholder:text-paper/35"
               />
             </div>
 
-            {subjects.length > 1 && (
-              <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter by subject">
-                {[ALL, ...subjects].map((name) => (
-                  <button
-                    key={name}
-                    type="button"
-                    onClick={() => setSubject(name)}
-                    aria-pressed={subject === name}
-                    className={`border px-3 py-1.5 text-[15px] font-print transition-colors ${
-                      subject === name
-                        ? 'border-graphite bg-graphite text-paper dark:border-paper dark:bg-paper dark:text-navy'
-                        : 'border-rule text-graphite-soft hover:border-graphite/40 dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/40'
-                    }`}
-                  >
-                    {name}
-                  </button>
-                ))}
-              </div>
-            )}
+            <FilterRow
+              label="Filter by year"
+              options={yearOptions}
+              value={year}
+              onChange={setYear}
+              allLabel="All years"
+            />
+            <FilterRow
+              label="Filter by subject"
+              options={subjects}
+              value={subject}
+              onChange={setSubject}
+              allLabel="All subjects"
+            />
           </div>
 
-          {groups.length === 0 && (
+          {yearGroups.length === 0 && (
             <p className="py-6 text-[16px] text-graphite-soft dark:text-paper/60">
-              No paper sets match “{query.trim()}”.{' '}
+              {query.trim() ? `No paper sets match “${query.trim()}”.` : 'No paper sets match these filters.'}{' '}
               <button
                 type="button"
-                onClick={() => {
-                  setQuery('')
-                  setSubject(ALL)
-                }}
+                onClick={clearFilters}
                 className="underline underline-offset-2 hover:text-graphite dark:hover:text-paper"
               >
                 Clear filters
@@ -245,30 +258,47 @@ export default function Trials() {
             </p>
           )}
 
-          {groups.map(({ subject: subjectName, years: subjectYears }) => {
-            const subjectTrials = subjectYears.flatMap((year) =>
-              year.places.flatMap((place) => place.trials),
-            )
+          {yearGroups.map(({ year: sectionYear, subjects: sectionSubjects }) => {
+            const yearTrials = sectionSubjects.flatMap((group) => group.trials)
             return (
-              <section key={subjectName}>
-                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-graphite/20 pb-2 dark:border-paper/20">
-                  <h3 className="font-serif text-[1.7rem] leading-none text-graphite dark:text-paper">
-                    {trialSubjectName(subjectName)}
+              <section key={sectionYear} aria-labelledby={`year-${sectionYear}`}>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 border-b-2 border-graphite/25 pb-2 dark:border-paper/25">
+                  <h3
+                    id={`year-${sectionYear}`}
+                    className="font-serif text-[1.7rem] leading-none text-graphite dark:text-paper"
+                  >
+                    {sectionYear}
                   </h3>
                   <span className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                    {subjectYears.map((year) => year.year).join(' · ')} ·{' '}
-                    {countLabel(subjectTrials.length, 'set')}
+                    {sectionSubjects.length}{' '}
+                    {sectionSubjects.length === 1 ? 'subject' : 'subjects'} ·{' '}
+                    {countLabel(yearTrials.length, 'set')}
                   </span>
                 </div>
 
-                <div className="mt-1 grid lg:grid-cols-2 lg:gap-x-10">
-                  {subjectTrials.map((trial) => (
-                    <TrialRow
-                      key={trial.id}
-                      trial={trial}
-                      best={bestOf(records, trial)}
-                      inProgress={hasDraftOf(records, trial)}
-                    />
+                <div className="mt-4 space-y-6">
+                  {sectionSubjects.map(({ subject: subjectName, trials }) => (
+                    <div key={subjectName}>
+                      <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-graphite/15 pb-1.5 dark:border-paper/15">
+                        <h4 className="font-serif text-[1.35rem] leading-none text-graphite dark:text-paper">
+                          {trialSubjectName(subjectName)}
+                        </h4>
+                        <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
+                          {countLabel(trials.length, 'set')}
+                        </span>
+                      </div>
+
+                      <div className="mt-1 grid lg:grid-cols-2 lg:gap-x-10">
+                        {trials.map((trial) => (
+                          <TrialRow
+                            key={trial.id}
+                            trial={trial}
+                            best={bestOf(records, trial)}
+                            inProgress={hasDraftOf(records, trial)}
+                          />
+                        ))}
+                      </div>
+                    </div>
                   ))}
                 </div>
               </section>

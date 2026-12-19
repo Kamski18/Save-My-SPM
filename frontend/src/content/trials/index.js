@@ -1584,6 +1584,97 @@ export function groupTrials(trials = TRIALS) {
     }))
 }
 
+// Archive order by year: newest first, then subject, then place. Year sections
+// let a student see every paper for one year across all subjects at once.
+export function groupTrialsByYear(trials = TRIALS) {
+  const years = new Map()
+
+  for (const trial of trials) {
+    if (!years.has(trial.year)) years.set(trial.year, new Map())
+    const subjects = years.get(trial.year)
+    if (!subjects.has(trial.subject)) subjects.set(trial.subject, [])
+    subjects.get(trial.subject).push(trial)
+  }
+
+  return [...years]
+    .sort(([a], [b]) => Number(b) - Number(a))
+    .map(([year, subjects]) => ({
+      year,
+      subjects: [...subjects]
+        .sort(([a], [b]) => trialSubjectName(a).localeCompare(trialSubjectName(b)))
+        .map(([subject, list]) => ({
+          subject,
+          trials: [...list].sort((a, b) =>
+            trialPlace(a).localeCompare(trialPlace(b)),
+          ),
+        })),
+    }))
+}
+
+// What a student can type to find a paper set: English subject name, year,
+// state or place, paper name and number, and the trial set name.
+export function trialSearchText(trial) {
+  const papers = (trial.papers || []).flatMap((paper) => [
+    paper.name,
+    paper.code,
+    paper.id,
+    paper.description,
+  ])
+
+  return [
+    trialSubjectName(trial.subject),
+    trial.subject,
+    trial.year,
+    trial.state,
+    trial.district,
+    trial.place,
+    trialSource(trial),
+    trial.id,
+    trial.code,
+    ...papers,
+  ]
+    .filter(Boolean)
+    .join(' ')
+    .toLowerCase()
+}
+
+// Every word must appear, so "2025 johor" works in any order. A number word
+// must stand alone, so "paper 2" does not match the "2" inside 2026.
+function searchHasWord(text, word) {
+  if (!/^\d+$/.test(word)) return text.includes(word)
+  return new RegExp(`(^|\\D)${word}(\\D|$)`).test(text)
+}
+
+export function trialMatches(trial, query) {
+  let rest = String(query || '').trim().toLowerCase()
+  if (!rest) return true
+
+  // "paper 2" or "paper2" asks for that paper, so a set name like "Set 2"
+  // must not count as a Paper 2 match.
+  const paperNumbers = []
+  rest = rest.replace(/\bpaper\s*(\d+)\b/g, (_, number) => {
+    paperNumbers.push(number)
+    return ' '
+  })
+  if (paperNumbers.length) {
+    const papers = trial.papers || []
+    const hasPapers = paperNumbers.every((number) =>
+      papers.some(
+        (paper) =>
+          paper.id === `paper-${number}` ||
+          String(paper.name || '').toLowerCase() === `paper ${number}`,
+      ),
+    )
+    if (!hasPapers) return false
+  }
+
+  const text = trialSearchText(trial)
+  return rest
+    .split(/\s+/)
+    .filter(Boolean)
+    .every((word) => searchHasWord(text, word))
+}
+
 export function getTrial(id) {
   return TRIALS.find((trial) => trial.id === id) || null
 }
