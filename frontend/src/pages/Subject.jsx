@@ -88,7 +88,7 @@ export default function Subject() {
             {t('allSubjects')}
           </Link>
 
-          <div className="mt-8 grid gap-9 lg:grid-cols-[minmax(0,1fr)_300px] lg:items-end lg:gap-14">
+          <div className="mt-8 grid gap-9 lg:grid-cols-[minmax(0,1fr)_345px] lg:items-end lg:gap-14">
             <div className="min-w-0">
               <SectionLabel light>
                 {meta.code} · {formLabel(meta.form, lang)} · KSSM

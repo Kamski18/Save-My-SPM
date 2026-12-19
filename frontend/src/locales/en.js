@@ -826,4 +826,6 @@ export default {
   landing_tourSwipe: 'How it works, swipe for the next step',
   landing_stepOf: '{n} of {total}',
   landing_stepLabel: 'Step {n}: {title}',
+  chapterNotFound: 'Chapter not found.',
+  breadcrumb: 'Breadcrumb',
 }

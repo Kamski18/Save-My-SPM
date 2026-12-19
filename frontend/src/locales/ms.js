@@ -825,4 +825,6 @@ export default {
   landing_tourSwipe: 'Cara ia berfungsi, leret untuk langkah seterusnya',
   landing_stepOf: '{n} daripada {total}',
   landing_stepLabel: 'Langkah {n}: {title}',
+  chapterNotFound: 'Bab tidak dijumpai.',
+  breadcrumb: 'Laluan halaman',
 }
