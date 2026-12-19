@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Check, Plus, X } from 'lucide-react'
+import { useT } from '../lib/i18n'
 
 // One list, two places: the landing page pins it to the notebook card and the
 // tools page opens the same tasks at the top. Storage is this browser, no
@@ -7,14 +8,16 @@ import { Check, Plus, X } from 'lucide-react'
 
 const TODO_KEY = 'sms-landing-todos'
 
+// The sample rows are written in the reader's language the first time only;
+// after that they are the reader's own list and stay as saved.
 const TODO_SEED = [
-  { id: 'seed-add-maths', label: 'Add maths notes', done: true },
-  { id: 'seed-chemistry-moles', label: 'Chemistry moles', done: true },
-  { id: 'seed-sejarah-bab-4', label: 'Sejarah Bab 4 (ugh)', done: false },
-  { id: 'seed-physics-circuits', label: 'Physics circuits', done: false },
+  { id: 'seed-add-maths', key: 'todoSeedAddMaths', done: true },
+  { id: 'seed-chemistry-moles', key: 'todoSeedChemistry', done: true },
+  { id: 'seed-sejarah-bab-4', key: 'todoSeedSejarah', done: false },
+  { id: 'seed-physics-circuits', key: 'todoSeedPhysics', done: false },
 ]
 
-function readTodos() {
+function readTodos(t) {
   try {
     const saved = JSON.parse(localStorage.getItem(TODO_KEY) || 'null')
     if (Array.isArray(saved)) {
@@ -29,7 +32,7 @@ function readTodos() {
   } catch {
     // A blocked or corrupt store just starts from the sample list.
   }
-  return TODO_SEED
+  return TODO_SEED.map(({ key, ...row }) => ({ ...row, label: t(key) }))
 }
 
 // The notebook tone sits on the cream landing card; the page tone matches the
@@ -66,7 +69,8 @@ const TONES = {
 
 export default function TodoList({ tone = 'notebook', className = '' }) {
   const style = TONES[tone] ?? TONES.notebook
-  const [items, setItems] = useState(readTodos)
+  const { t } = useT()
+  const [items, setItems] = useState(() => readTodos(t))
   const [draft, setDraft] = useState('')
 
   useEffect(() => {
@@ -103,7 +107,7 @@ export default function TodoList({ tone = 'notebook', className = '' }) {
             type="button"
             onClick={() => toggle(item.id)}
             aria-pressed={item.done}
-            aria-label={item.done ? `Mark “${item.label}” as not done` : `Mark “${item.label}” as done`}
+            aria-label={t(item.done ? 'todoMarkNotDone' : 'todoMarkDone', { task: item.label })}
             className={[
               'grid shrink-0 place-items-center border-2 transition-colors',
               style.box,
@@ -118,7 +122,7 @@ export default function TodoList({ tone = 'notebook', className = '' }) {
           <button
             type="button"
             onClick={() => remove(item.id)}
-            aria-label={`Remove “${item.label}”`}
+            aria-label={t('todoRemove', { task: item.label })}
             className={`ml-auto grid h-6 w-6 shrink-0 place-items-center rounded-md transition-colors ${style.remove}`}
           >
             <X className="h-3.5 w-3.5" strokeWidth={3} aria-hidden="true" />
@@ -141,13 +145,13 @@ export default function TodoList({ tone = 'notebook', className = '' }) {
             disabled={!draft.trim()}
             className={`shrink-0 rounded-md border-2 px-2 py-1 font-print text-[13.5px] leading-none transition-colors enabled:hover:bg-highlight-green ${style.addButton}`}
           >
-            Add
+            {t('add')}
           </button>
           <input
             value={draft}
             onChange={(event) => setDraft(event.target.value)}
-            placeholder="add a task…"
-            aria-label="Add a to-do"
+            placeholder={t('todoPlaceholder')}
+            aria-label={t('todoAddLabel')}
             maxLength={80}
             className={`min-w-0 flex-1 bg-transparent font-print text-[17px] leading-none focus:outline-none ${style.addInput}`}
           />

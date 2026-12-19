@@ -1,6 +1,6 @@
 import { Heart } from 'lucide-react'
 import { useBookmarks } from '../lib/hooks'
-import { t } from '../lib/i18n'
+import { useT } from '../lib/i18n'
 
 export default function BookmarkButton({
   subjectSlug,
@@ -10,10 +10,11 @@ export default function BookmarkButton({
   testId = `bookmark-btn-${chapterSlug}`,
 }) {
   const { isBookmarked, toggle } = useBookmarks()
+  const { t } = useT()
   const active = isBookmarked(subjectSlug, chapterSlug)
   const sizeClass = size === 'sm' ? 'h-8 w-8 rounded-sm' : 'h-10 w-10 rounded-sm'
   const iconSize = size === 'sm' ? 'h-3.5 w-3.5' : 'h-4 w-4'
-  const label = t('en', active ? 'removeBookmark' : 'bookmark')
+  const label = t(active ? 'removeBookmark' : 'bookmark')
   const dark = tone === 'dark'
 
   const idle = dark

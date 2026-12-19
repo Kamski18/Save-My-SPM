@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom' // CHANGED
 import { ChevronDown, Download, Moon, Sun } from 'lucide-react'
-import { t } from '../lib/i18n'
+import { useT } from '../lib/i18n'
 
 const MENU_WIDTH = 224 // CHANGED: matches w-56
 
@@ -10,6 +10,7 @@ const MENU_WIDTH = 224 // CHANGED: matches w-56
 // accidentally prints a black page. `tone="dark"` means the control sits on
 // the page masthead, which is navy only in dark mode.
 export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
+  const { t } = useT()
   const [open, setOpen] = useState(false)
   const [pos, setPos] = useState({ top: 0, left: 0 }) // CHANGED
   const wrapRef = useRef(null)
@@ -63,8 +64,8 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
   }
 
   const options = [
-    { mode: 'light', icon: Sun, label: t('en', 'downloadPdfLight'), testid: 'download-pdf-light' },
-    { mode: 'dark', icon: Moon, label: t('en', 'downloadPdfDark'), testid: 'download-pdf-dark' },
+    { mode: 'light', icon: Sun, label: t('downloadPdfLight'), testid: 'download-pdf-light' },
+    { mode: 'dark', icon: Moon, label: t('downloadPdfDark'), testid: 'download-pdf-dark' },
   ]
 
   return (
@@ -80,7 +81,7 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
           type="button"
           onClick={() => pick('light')}
           data-testid="download-pdf"
-          title={t('en', 'downloadPdfHint')}
+          title={t('downloadPdfHint')}
           className={`tap inline-flex h-full items-center gap-2 pl-3 pr-2.5 text-[12.5px] font-semibold transition-colors ${
             dark
               ? 'text-graphite-soft hover:text-graphite dark:text-white/65 dark:hover:text-white'
@@ -88,7 +89,7 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
           }`}
         >
           <Download className="h-3.5 w-3.5" aria-hidden="true" />
-          {t('en', 'downloadPdf')}
+          {t('downloadPdf')}
         </button>
         <span
           className={`h-5 w-px ${dark ? 'bg-rule dark:bg-white/15' : 'bg-rule dark:bg-rule-dark'}`}
@@ -100,7 +101,7 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
           data-testid="download-pdf-menu"
           aria-haspopup="menu"
           aria-expanded={open}
-          aria-label={t('en', 'downloadPdfMenu')}
+          aria-label={t('downloadPdfMenu')}
           className={`tap inline-flex h-full items-center pl-1.5 pr-2.5 transition-colors ${
             dark
               ? 'text-graphite-muted hover:text-school dark:text-white/45 dark:hover:text-white'

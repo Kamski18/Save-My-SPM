@@ -32,7 +32,8 @@ export function explanationOf(question) {
 }
 
 // One item of the end-of-set summary.
-export function ResultCard({ q, index, chosen, lang, explain = null }) {
+export function ResultCard({ q, index, chosen, explain = null }) {
+  const { lang } = useLanguage()
   const mcq = isMcqQuestion(q)
   const hasChoices = Array.isArray(q?.choices) && q.choices.length > 0
   const unkeyed = Boolean(q?.needsKey)
@@ -61,7 +62,7 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
             }`}
           >
             {unkeyed ? (
-              'Not marked'
+              t(lang, 'notMarked')
             ) : (
               <>
                 {ok ? <Check className="h-3 w-3" aria-hidden="true" /> : <X className="h-3 w-3" aria-hidden="true" />}
@@ -123,7 +124,7 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
         <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[14.5px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
           {typeof chosen === 'string' && chosen.trim() !== '' && (
             <p className="mb-1.5 text-[13.5px] font-print text-graphite-muted dark:text-paper/50">
-              Your answer: {chosen}
+              {t(lang, 'yourAnswerIs', { answer: chosen })}
             </p>
           )}
           <Markdown>{q.a}</Markdown>
@@ -132,7 +133,7 @@ export function ResultCard({ q, index, chosen, lang, explain = null }) {
 
       {unkeyed && (
         <p className="mt-3 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-          No answer key for this question. It is not marked.
+          {t(lang, 'noAnswerKey')}
         </p>
       )}
 
@@ -210,7 +211,7 @@ function TargetRow({ setKey, setLabel, score, lang }) {
     return (
       <p className="mt-4 border-t border-rule pt-3 text-[13.5px] text-graphite-muted dark:border-rule-dark dark:text-paper/45">
         <Link to="/account" className="font-semibold text-school underline-offset-4 hover:underline dark:text-school-light">
-          Sign in
+          {t(lang, 'signIn')}
         </Link>{' '}
         {t(lang, 'targetSignIn')}
       </p>
@@ -243,7 +244,7 @@ function TargetRow({ setKey, setLabel, score, lang }) {
           {t(lang, 'targetMarks')}
         </span>
         <p className="mt-1.5 font-serif text-[1.15rem] leading-snug tracking-[-0.01em] text-graphite dark:text-paper">
-          {target != null ? `${target} / ${score.total}` : 'No target yet'}
+          {target != null ? `${target} / ${score.total}` : t(lang, 'noTargetYet')}
         </p>
         {target != null ? (
           <p
@@ -259,11 +260,11 @@ function TargetRow({ setKey, setLabel, score, lang }) {
           </p>
         ) : (
           <p className="mt-1 text-[13.5px] text-graphite-soft dark:text-paper/60">
-            Drag the ring. Six o'clock is half the marks.
+            {t(lang, 'dialHelp')}
           </p>
         )}
         <p className="mt-1 text-[12.5px] text-graphite-muted dark:text-paper/40">
-          Arrow keys nudge it; shift + arrow jumps five.
+          {t(lang, 'dialKeysHelp')}
         </p>
       </div>
     </div>
@@ -421,10 +422,10 @@ export default function QuizResults({
           ) : (
             <div>
               <p className="font-serif text-[1.2rem] leading-snug tracking-[-0.01em] text-graphite dark:text-paper">
-                All {questions.length} questions reviewed.
+                {t(lang, 'allReviewed', { n: questions.length })}
               </p>
               <p className="mt-1.5 max-w-md text-[14.5px] leading-6 text-graphite-soft dark:text-paper/60">
-                The answers below are here for a second read. Try the set again for a fresh order.
+                {t(lang, 'reviewOnlyBody')}
               </p>
             </div>
           )}

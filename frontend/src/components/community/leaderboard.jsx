@@ -1,19 +1,11 @@
 import { useEffect, useState } from 'react'
 import { ArrowBigDown, ArrowBigUp, Trophy } from 'lucide-react'
 import { loadLeaderboard, mostLiked, rankLeaderboard } from '../../lib/explanations'
-
-const COPY = {
-  title: 'Leaderboard',
-  lead: 'Readers who send questions and explain them well.',
-  most: 'Most liked',
-  likes: 'likes',
-  points: 'Points',
-  empty: 'Nobody has contributed yet. The first explanation puts you here.',
-  note: '3 points per explanation, 1 per question, 2 per like, -1 per dislike.',
-}
+import { useT } from '../../lib/i18n'
 
 // One read of the aggregate view; ranking is client-side.
 export default function Leaderboard() {
+  const { t } = useT()
   const [rows, setRows] = useState(null)
 
   useEffect(() => {
@@ -32,7 +24,7 @@ export default function Leaderboard() {
     return (
       <section>
         <Heading />
-        <p className="mt-2 text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">{COPY.empty}</p>
+        <p className="mt-2 text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">{t('leaderboard_empty')}</p>
       </section>
     )
   }
@@ -48,8 +40,8 @@ export default function Leaderboard() {
         <div className="mt-3 flex items-center gap-2 border border-school/25 bg-school-50/60 px-3 py-2 dark:border-school-light/25 dark:bg-school-light/[0.07]">
           <Trophy className="h-3.5 w-3.5 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
           <span className="min-w-0 truncate text-[14.5px] text-graphite dark:text-paper">
-            <span className="font-print text-graphite-muted dark:text-paper/50">{COPY.most} · </span>
-            <b className="font-semibold">{top.username}</b> · {top.likes} {COPY.likes}
+            <span className="font-print text-graphite-muted dark:text-paper/50">{t('leaderboard_most')} · </span>
+            <b className="font-semibold">{top.username}</b> · {top.likes} {t('leaderboard_likes')}
           </span>
         </div>
       )}
@@ -73,7 +65,7 @@ export default function Leaderboard() {
               Votes
             </th>
             <th scope="col" className="pb-1 text-right font-print font-normal">
-              {COPY.points}
+              {t('leaderboard_points')}
             </th>
           </tr>
         </thead>
@@ -107,18 +99,19 @@ export default function Leaderboard() {
         </tbody>
       </table>
 
-      <p className="mt-2 text-[13.5px] leading-4 text-graphite-muted dark:text-paper/35">{COPY.note}</p>
+      <p className="mt-2 text-[13.5px] leading-4 text-graphite-muted dark:text-paper/35">{t('leaderboard_note')}</p>
     </section>
   )
 }
 
 function Heading() {
+  const { t } = useT()
   return (
     <div className="flex items-center gap-2 border-b border-rule pb-2 dark:border-rule-dark">
       <Trophy className="h-3 w-3 text-school dark:text-school-light" aria-hidden="true" />
-      <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">{COPY.title}</h2>
+      <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">{t('leaderboard_title')}</h2>
       <span className="ml-auto hidden text-[13.5px] text-graphite-muted dark:text-paper/35 sm:inline">
-        {COPY.lead}
+        {t('leaderboard_lead')}
       </span>
     </div>
   )

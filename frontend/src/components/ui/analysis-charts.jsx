@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { MIN_ATTEMPTS, STRONG_AT, WEAK_BELOW } from '../../lib/scoring'
+import { useT } from '../../lib/i18n'
 
 // Two graphics for /analysis, both plain SVG/CSS so they stay sharp on a phone
 // and no charting dependency comes in for them.
@@ -34,10 +35,10 @@ const MARK_CLASS = {
 }
 
 const LEGEND = [
-  { band: 'good', label: 'Strong' },
-  { band: 'mid', label: 'Building' },
-  { band: 'bad', label: 'Needs work' },
-  { band: 'thin', label: 'Too few answers' },
+  { band: 'good', label: 'chart_strong' },
+  { band: 'mid', label: 'chart_building' },
+  { band: 'bad', label: 'chart_needsWork' },
+  { band: 'thin', label: 'chart_tooFew' },
 ]
 
 const PLOT_PAD = 4 // percent, so a dot on the limit is not clipped by the frame
@@ -71,6 +72,7 @@ function useCountUp(target, duration = 900) {
 // quarter turn is 25%. The number in the middle is the one that matters, so the
 // arc is only there to make the level readable at a glance.
 export function AccuracyGauge({ value = 0 }) {
+  const { t } = useT()
   const [swept, setSwept] = useState(0)
   const shown = useCountUp(value)
 
@@ -85,7 +87,7 @@ export function AccuracyGauge({ value = 0 }) {
   const band = bandOf(value, 99)
 
   return (
-    <div className="relative h-32 w-32 shrink-0" role="img" aria-label={`${value}% average`}>
+    <div className="relative h-32 w-32 shrink-0" role="img" aria-label={t('chart_averageLabel', { n: value })}>
       <svg viewBox="0 0 140 140" className="h-full w-full">
         <circle
           cx="70"
@@ -113,7 +115,7 @@ export function AccuracyGauge({ value = 0 }) {
         <div className="text-center leading-none">
           <div className="font-serif text-[1.9rem] text-graphite tabular-nums dark:text-paper">{shown}</div>
           <div className="mt-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-            % average
+            {t('chart_percentAverage')}
           </div>
         </div>
       </div>
@@ -224,6 +226,7 @@ function inBand(topic, filter) {
 }
 
 export function TopicPlot({ topics = [] }) {
+  const { t } = useT()
   const [filter, setFilter] = useState('all')
   const [hovered, setHovered] = useState(null)
   const [pinned, setPinned] = useState(null)
@@ -245,9 +248,9 @@ export function TopicPlot({ topics = [] }) {
   )
 
   const chips = [
-    { key: 'all', label: 'All topics', count: topics.length },
-    { key: 'strengths', label: 'Strengths', count: strong },
-    { key: 'weak', label: 'Needs work', count: weak },
+    { key: 'all', label: t('chart_allTopics'), count: topics.length },
+    { key: 'strengths', label: t('chart_strengths'), count: strong },
+    { key: 'weak', label: t('chart_needsWork'), count: weak },
   ]
 
   const activeKey = hovered ?? pinned
@@ -294,16 +297,16 @@ export function TopicPlot({ topics = [] }) {
   function readout() {
     if (!active) {
       return counted.length
-        ? `${topics.length} topics · ${strong} strong · ${weak} needs work`
-        : 'Finish a set to start plotting topics.'
+        ? t('chart_readout', { n: topics.length, strong, weak })
+        : t('chart_readoutEmpty')
     }
     const short = MIN_ATTEMPTS - active.attempts
     return [
       active.label,
       `${active.percentage}%`,
-      `${active.earned} / ${active.total} marks`,
-      `${active.attempts} answered`,
-      short > 0 ? `needs ${short} more to count` : null,
+      t('chart_marks', { earned: active.earned, total: active.total }),
+      t('chart_answered', { n: active.attempts }),
+      short > 0 ? t('chart_needsMore', { n: short }) : null,
     ]
       .filter(Boolean)
       .join(' · ')
@@ -313,7 +316,7 @@ export function TopicPlot({ topics = [] }) {
     <section className="min-w-0 border border-rule bg-surface-light px-4 pb-4 pt-3.5 dark:border-rule-dark dark:bg-surface-dark sm:px-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
-          Topic map
+          {t('chart_topicMap')}
         </h2>
         <div className="flex flex-wrap gap-1">
           {chips.map((chip) => (
@@ -407,7 +410,7 @@ export function TopicPlot({ topics = [] }) {
                 style={{ left: `${x}%`, top: `${y}%`, animationDelay: `${Math.min(index, 24) * 26}ms` }}
                 tabIndex={dim ? -1 : 0}
                 aria-pressed={selected}
-                aria-label={`${topic.label}: ${topic.percentage} percent, ${topic.earned} of ${topic.total} marks, ${topic.attempts} answered`}
+                aria-label={t('chart_dotLabel', { topic: topic.label, pct: topic.percentage, earned: topic.earned, total: topic.total, n: topic.attempts })}
                 onFocus={() => setHovered(topic.key)}
                 onBlur={() => setHovered(null)}
                 onClick={() => setPinned(selected ? null : topic.key)}
@@ -455,23 +458,23 @@ export function TopicPlot({ topics = [] }) {
             >
               <span className="block font-semibold">{activePoint.topic.label}</span>
               <span className="block tabular-nums opacity-75">
-                {activePoint.topic.percentage}% · {activePoint.topic.earned} / {activePoint.topic.total} marks
+                {activePoint.topic.percentage}% · {t('chart_marks', { earned: activePoint.topic.earned, total: activePoint.topic.total })}
               </span>
             </div>
           )}
 
           {!topics.length && (
             <p className="absolute inset-0 grid place-items-center px-6 text-center text-[14.5px] text-graphite-muted dark:text-paper/45">
-              Nothing plotted yet. Finish a practice set and it appears here.
+              {t('chart_nothing')}
             </p>
           )}
         </div>
       </div>
 
       <div className="mt-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pl-8 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-        <span>Weakest → strongest</span>
+        <span>{t('chart_axis')}</span>
         <span className="normal-case tracking-normal">
-          {topics.length ? `${topics.length} topics` : ''}
+          {topics.length ? t('topicsCount', { n: topics.length }) : ''}
         </span>
       </div>
 
@@ -482,11 +485,11 @@ export function TopicPlot({ topics = [] }) {
             className="inline-flex items-center gap-1.5 text-[13.5px] text-graphite-muted dark:text-paper/45"
           >
             <span className={`block h-2 w-2 rounded-full ${MARK_CLASS[band]}`} aria-hidden="true" />
-            {label}
+            {t(label)}
           </span>
         ))}
         <span className="text-[13.5px] text-graphite-muted dark:text-paper/35">
-          Dashed lines: {STRONG_AT}% and {WEAK_BELOW}%
+          {t('chart_dashed', { strong: STRONG_AT, weak: WEAK_BELOW })}
         </span>
       </div>
     </section>

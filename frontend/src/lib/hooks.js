@@ -1,6 +1,7 @@
 import { useEffect, useState, useCallback } from 'react'
 import { flushSync } from 'react-dom'
 import { KEYS, pushStudy } from './study'
+import { useLanguage as useI18nLanguage } from './i18n'
 
 const KEY = KEYS.bookmarks
 
@@ -161,6 +162,9 @@ export function useContentSearch(query, limit = 6) {
 // subject (Sejarah is BM; Physics and Chemistry are English), not a UI switch.
 // Keeping the hook's return shape avoids threading a new prop through every
 // copy call, while making the single interface language explicit.
+// The interface language. The store lives in lib/i18n; this keeps the older
+// `const { lang } = useLanguage()` call sites working.
 export function useLanguage() {
-  return { lang: 'en' }
+  const [lang, setLang] = useI18nLanguage()
+  return { lang, setLang }
 }

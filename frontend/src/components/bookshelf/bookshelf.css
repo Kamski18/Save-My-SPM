@@ -1,0 +1,423 @@
+/* The homepage bookshelf and the pull-out that opens a book. Flat shapes, no
+   outlines: the books carry the colour and the plank is a single brown line. */
+
+.shelf {
+  --wood: #834f3d;
+  container-type: inline-size;
+  margin-top: 2rem;
+}
+
+html.dark .shelf {
+  --wood: #a56c55;
+}
+
+/* Every size on the shelf is a multiple of --u, so the arrangement scales as
+   one drawing. Below tablet width it is two planks, above it is one. */
+.shelf-rows {
+  --u: min(100cqw / 556, 1px);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--u) * 44);
+}
+
+.shelf-row {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: calc(var(--u) * 7);
+  min-height: calc(var(--u) * 330);
+  padding: 0 calc(var(--u) * 14) 12px;
+  list-style: none;
+}
+
+.shelf-row::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--wood);
+}
+
+.shelf-slot {
+  flex: none;
+  width: calc(var(--u) * var(--w));
+  height: calc(var(--u) * var(--h));
+}
+
+.shelf-slot[data-lean='-1'] {
+  margin-left: calc(var(--u) * var(--reach));
+}
+
+.shelf-slot[data-lean='1'] {
+  margin-right: calc(var(--u) * var(--reach));
+}
+
+.shelf-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  transform: rotate(var(--angle));
+}
+
+/* A leaning book turns on the corner that stays on the plank. */
+.shelf-slot[data-lean='-1'] .shelf-link {
+  transform-origin: 0 100%;
+}
+
+.shelf-slot[data-lean='1'] .shelf-link {
+  transform-origin: 100% 100%;
+}
+
+.shelf-stack > ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  list-style: none;
+}
+
+/* The same upright spine, laid on its side inside a landscape slot. */
+.shelf-slot.is-flat {
+  position: relative;
+  width: calc(var(--u) * var(--h));
+  height: calc(var(--u) * var(--w));
+}
+
+.is-flat:nth-child(odd) {
+  left: calc(var(--u) * -4);
+}
+
+.is-flat:nth-child(even) {
+  left: calc(var(--u) * 5);
+}
+
+.is-flat .shelf-link {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(var(--u) * var(--w));
+  height: calc(var(--u) * var(--h));
+  transform: translate(-50%, -50%) rotate(var(--angle));
+}
+
+.shelf-idle,
+.book-spine {
+  display: block;
+  height: 100%;
+}
+
+.book-spine {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--cover);
+  color: var(--text);
+  transition: transform 0.28s var(--ease-out);
+}
+
+.book-title {
+  position: absolute;
+  inset: 17% 0 13%;
+  display: grid;
+  place-items: center;
+  writing-mode: vertical-rl;
+  font: 700 calc(var(--u) * 33) / 1 'Caveat', cursive;
+  white-space: nowrap;
+}
+
+.is-lying .book-title {
+  inset-block: 13% 10%;
+  font-size: calc(var(--u) * 26);
+}
+
+/* Trim: capped ends, pairs of stripes, or a block with a stud. */
+.book-spine::before,
+.book-spine::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+}
+
+.spine-caps::before {
+  top: 6%;
+  height: 8%;
+  background: var(--trim);
+}
+
+.spine-caps::after {
+  bottom: 5%;
+  height: 6%;
+  background: var(--trim);
+}
+
+.spine-stripes::before,
+.spine-stripes::after {
+  height: 4.5%;
+  border-block: calc(var(--u) * 4) solid var(--trim);
+}
+
+.spine-stripes::before {
+  top: 7%;
+}
+
+.spine-stripes::after {
+  bottom: 5%;
+}
+
+.spine-block::before {
+  top: 5%;
+  height: 10%;
+  background: radial-gradient(circle, var(--cover) calc(var(--u) * 4.5), transparent calc(var(--u) * 5)), var(--trim);
+}
+
+.spine-block::after {
+  bottom: 6%;
+  height: calc(var(--u) * 6);
+  background: var(--trim);
+}
+
+.shelf-plant {
+  flex: 1 1 0;
+  min-width: 0;
+  display: none;
+}
+
+.shelf-plant svg {
+  display: block;
+  height: calc(var(--u) * 128);
+  margin: 0 auto;
+}
+
+.plant-leaves {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+
+.shelf[data-live='true'] .plant-leaves {
+  animation: plant-sway 5s ease-in-out infinite;
+}
+
+@keyframes plant-sway {
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+/* Books slide along their own spine, whichever way they happen to be lying. */
+@media (hover: hover) {
+  .shelf-link:hover .book-spine {
+    transform: translateY(calc(var(--u) * -24));
+  }
+}
+
+.shelf-link:focus-visible .book-spine {
+  transform: translateY(calc(var(--u) * -24));
+  box-shadow: 0 0 0 3px #fffef7, 0 0 0 6px #3a7bd5;
+}
+
+.shelf-link:active .book-spine {
+  transform: translateY(calc(var(--u) * -14));
+}
+
+/* Books land one after another, then one at a time peeks out of the row. */
+.shelf[data-shown='false'] .shelf-idle {
+  opacity: 0;
+}
+
+.shelf[data-shown='true'] .shelf-idle {
+  animation:
+    book-land 0.62s var(--ease-out) calc(var(--i) * 80ms) backwards,
+    book-peek calc(var(--n) * 1.6s) ease-in-out calc(2.4s + var(--i) * 1.6s) infinite;
+}
+
+.shelf[data-live='false'] .shelf-idle,
+.shelf:hover .shelf-idle,
+.shelf:focus-within .shelf-idle {
+  animation-play-state: running, paused;
+}
+
+@keyframes book-land {
+  0% {
+    opacity: 0;
+    transform: translateY(-70px) rotate(-4deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(0) rotate(1.5deg);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+@keyframes book-peek {
+  0%,
+  10%,
+  100% {
+    transform: none;
+  }
+  4%,
+  6% {
+    transform: translateY(calc(var(--u) * -13));
+  }
+}
+
+@media (min-width: 768px) {
+  .shelf {
+    margin-top: 2.5rem;
+  }
+
+  .shelf-rows {
+    --u: calc(100cqw / 1200);
+    flex-direction: row;
+    gap: 0;
+  }
+
+  /* One plank: the two lists meet with no seam. */
+  .shelf-row:first-child {
+    padding-right: calc(var(--u) * 7);
+  }
+
+  .shelf-row:last-child {
+    flex: 1;
+    padding-left: 0;
+  }
+
+  .shelf-row:first-child::after {
+    right: -1px;
+  }
+
+  .shelf-plant {
+    display: block;
+  }
+}
+
+/* --- the pull-out -------------------------------------------------------- */
+
+.pull-layer {
+  --paper: #fffef7;
+  --rule: #cfe1ec;
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  overflow: hidden;
+}
+
+html.dark .pull-layer {
+  --paper: #101722;
+  --rule: #2a3a50;
+}
+
+.pull-shade,
+.pull-sheet {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.pull-shade {
+  background: rgba(16, 23, 34, 0.45);
+}
+
+.pull-sheet {
+  background: var(--paper);
+}
+
+.pull-stage {
+  position: absolute;
+  perspective: 1500px;
+  /* Level with the spine's right edge, so the cover starts exactly edge-on. */
+  perspective-origin: 100% 50%;
+}
+
+.pull-book,
+.pull-cover {
+  transform-style: preserve-3d;
+}
+
+.pull-book {
+  position: absolute;
+  inset: 0;
+}
+
+.pull-spine,
+.pull-page,
+.pull-cover,
+.pull-front,
+.pull-inside {
+  position: absolute;
+  top: 0;
+  height: 100%;
+}
+
+.pull-spine {
+  inset: 0;
+}
+
+.pull-page,
+.pull-cover {
+  transform: rotateY(90deg);
+  transform-origin: 0 50%;
+}
+
+.pull-page {
+  /* A hair behind the cover. */
+  transform: translateX(-2px) rotateY(90deg);
+  border-radius: 2px 8px 8px 2px;
+  background: repeating-linear-gradient(transparent 0 27px, var(--rule) 27px 28px), var(--paper);
+}
+
+.pull-front,
+.pull-inside {
+  inset: 0;
+  border-radius: 2px 8px 8px 2px;
+  background: var(--cover);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.pull-inside {
+  background: linear-gradient(rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.45)), var(--cover);
+  transform: rotateY(180deg);
+}
+
+.pull-front {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.3em 1.2em 1.2em 1.7em;
+  background: linear-gradient(90deg, rgba(31, 42, 64, 0.22) 0 5%, transparent 5%), var(--cover);
+  color: var(--text);
+}
+
+.pull-front-code,
+.pull-front-form {
+  font: 400 0.95em/1.2 'Patrick Hand', cursive;
+}
+
+.pull-front-title {
+  padding: 0.45em 0.5em;
+  border-block: 0.16em solid var(--trim);
+  background: #fff8e6;
+  color: #1f2a40;
+  font: 700 1.9em/0.95 'Caveat', cursive;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shelf .shelf-idle {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+
+  .shelf .plant-leaves {
+    animation: none;
+  }
+
+  .shelf .book-spine {
+    transition: none;
+  }
+}

@@ -1,29 +1,10 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, RotateCcw } from 'lucide-react'
+import { useT } from '../../lib/i18n'
 
-function verdict(percentage) {
-  if (percentage >= 80) {
-    return {
-      title: 'A strong paper.',
-      body: 'The scheme is clearly familiar. Keep the exact wording in mind for the real paper.',
-    }
-  }
-  if (percentage >= 60) {
-    return {
-      title: 'A working pass.',
-      body: 'The main points are there. Review the marking points you missed, then sit the paper again.',
-    }
-  }
-  if (percentage >= 40) {
-    return {
-      title: 'Halfway there.',
-      body: 'Open the marking scheme after each part. The wording is what the examiner is looking for.',
-    }
-  }
-  return {
-    title: 'Start with the scheme.',
-    body: 'Read the marking points first, then rebuild the paper. The second attempt will feel different.',
-  }
+function verdict(percentage, t) {
+  const band = percentage >= 80 ? 'strong' : percentage >= 60 ? 'pass' : percentage >= 40 ? 'half' : 'start'
+  return { title: t(`summary_${band}Title`), body: t(`summary_${band}Body`) }
 }
 
 export default function TrialSummary({
@@ -38,8 +19,9 @@ export default function TrialSummary({
   next = null,
   onRestart,
 }) {
+  const { t } = useT()
   const percentage = total > 0 ? Math.round((score / total) * 100) : 0
-  const note = verdict(percentage)
+  const note = verdict(percentage, t)
 
   return (
     <section
@@ -49,7 +31,7 @@ export default function TrialSummary({
       className="scroll-mt-24 border border-rule bg-surface-light shadow-card outline-none focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark"
     >
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-rule bg-paper-warm/45 card-region py-3 dark:border-rule-dark dark:bg-white/[0.025]">
-        <p className="text-[15.5px] font-print text-graphite dark:text-paper/80">Paper result</p>
+        <p className="text-[15.5px] font-print text-graphite dark:text-paper/80">{t('summary_paperResult')}</p>
         <span className="text-[15px] font-print text-graphite-muted dark:text-paper/40">
           {paper.name} · {paper.code}
         </span>
@@ -76,7 +58,7 @@ export default function TrialSummary({
 
           <div className="mt-5">
             <div className="flex items-center justify-between gap-3 text-[15px] font-print">
-              <span className="text-graphite-muted dark:text-paper/45">Marks</span>
+              <span className="text-graphite-muted dark:text-paper/45">{t('community_marks')}</span>
               <span className="tabular-nums text-graphite dark:text-paper/75">
                 {score} / {total}
               </span>
@@ -92,7 +74,7 @@ export default function TrialSummary({
 
         <div className="border-t border-rule card-region py-6 dark:border-rule-dark md:border-l md:border-t-0">
           <p className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-            Section marks
+            {t('summary_sectionMarks')}
           </p>
           <dl className="mt-3 space-y-3">
             {sections.map((section) => (
@@ -111,13 +93,13 @@ export default function TrialSummary({
             {best != null && (
               <div className="flex items-baseline justify-between gap-3 border-t border-rule pt-3 dark:border-rule-dark">
                 <dt className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                  Best
+                  {t('summary_best')}
                 </dt>
                 <dd className="text-[15.5px] font-semibold text-graphite dark:text-paper/80">
                   {best}%
                   {last != null && (
                     <span className="ml-2 font-normal text-graphite-muted dark:text-paper/60">
-                      Last {last}%
+                      {t('summary_last', { n: last })}
                     </span>
                   )}
                 </dd>
@@ -130,7 +112,7 @@ export default function TrialSummary({
       {breakdown.length > 0 && (
         <div className="border-t border-rule card-region py-4 dark:border-rule-dark">
           <p className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-            By question
+            {t('summary_byQuestion')}
           </p>
           <div className="mt-2 grid grid-cols-2 gap-x-5 gap-y-1.5 sm:grid-cols-3 lg:grid-cols-5">
             {breakdown.map((item) => (
@@ -142,7 +124,7 @@ export default function TrialSummary({
               >
                 <span className="font-semibold text-graphite-muted dark:text-paper/45">
                   {item.label}
-                  {item.selected === false && ' · not counted'}
+                  {item.selected === false && ` · ${t('summary_notCounted')}`}
                 </span>
                 <span className="tabular-nums font-semibold text-graphite dark:text-paper/75">
                   {item.marks}/{item.max}
@@ -155,14 +137,14 @@ export default function TrialSummary({
 
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-rule card-region py-4 dark:border-rule-dark">
         <span className="text-[15px] font-print text-graphite-muted dark:text-paper/40">
-          Review the marking schemes below, then try the paper again.
+          {t('summary_review')}
         </span>
         <div className="flex items-center gap-4">
           <Link
             to={`/trials/${trial.id}`}
             className="inline-flex items-center gap-1.5 text-[15px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
           >
-            Trial overview
+            {t('trialOverview')}
             <ArrowRight className="h-3 w-3" aria-hidden="true" />
           </Link>
           {next && (
@@ -170,7 +152,7 @@ export default function TrialSummary({
               to={`/trials/${next.trial.id}/paper/${next.paper.id}`}
               className="tap inline-flex h-8 items-center gap-1.5 border border-graphite px-3 text-[14.5px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper dark:border-paper/25 dark:text-paper/80 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite"
             >
-              {next.trial.id === trial.id ? `Next: ${next.paper.name}` : 'Next paper'}
+              {next.trial.id === trial.id ? t('summary_nextNamed', { name: next.paper.name }) : t('summary_nextPaper')}
               <ArrowRight className="h-3 w-3" aria-hidden="true" />
             </Link>
           )}
@@ -180,7 +162,7 @@ export default function TrialSummary({
             className="tap inline-flex h-10 items-center gap-1.5 bg-graphite px-4 text-[15px] font-semibold text-paper transition-colors hover:bg-school dark:bg-paper dark:text-graphite dark:hover:bg-school-light"
           >
             <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
-            Try again
+            {t('tryAgain')}
           </button>
         </div>
       </div>

@@ -10,15 +10,17 @@ import {
   trialSubjectName,
 } from '../content/trials'
 import { useTrialRecords } from '../lib/trials'
+import { useT } from '../lib/i18n'
 
 // Each paper is a booklet half: an ink band with the paper name, the marks set
 // large, then only the facts a student needs before starting.
 function PaperCard({ trial, paper, best, inProgress = false }) {
+  const { t } = useT()
   const isMcq = paper.kind === 'mcq'
   const facts = [
-    ['Time', paper.duration],
-    ['Marked', isMcq ? 'At the end' : 'Every blank'],
-    ['Format', isMcq ? '40 questions' : 'A · all, B · 3 of 5'],
+    [t('trial_time'), paper.duration],
+    [t('trial_marked'), isMcq ? t('trial_atEnd') : t('trial_everyBlank')],
+    [t('trial_format'), isMcq ? t('trials_questionsCount', { n: 40 }) : t('trial_formatCloze')],
   ]
 
   return (
@@ -38,7 +40,7 @@ function PaperCard({ trial, paper, best, inProgress = false }) {
             {paper.marks}
           </span>
           <span className="text-[15.5px] font-print text-graphite-muted dark:text-paper/45">
-            marks
+            {t('marksLabel')}
           </span>
         </div>
 
@@ -68,14 +70,14 @@ function PaperCard({ trial, paper, best, inProgress = false }) {
             ) : null}
             {best == null
               ? inProgress
-                ? 'In progress'
-                : 'Not started'
+                ? t('trials_inProgress')
+                : t('trials_notStarted')
               : inProgress
-                ? `Best ${best}% · In progress`
-                : `Best ${best}%`}
+                ? `${t('trials_best', { n: best })} · ${t('trials_inProgress')}`
+                : t('trials_best', { n: best })}
           </span>
           <span className="inline-flex min-h-9 items-center gap-1.5 bg-graphite px-3.5 text-[15px] font-semibold text-paper transition-colors group-hover:bg-school dark:bg-paper dark:text-graphite dark:group-hover:bg-school-light">
-            {best == null ? (inProgress ? 'Resume paper' : 'Start paper') : 'Open paper'}
+            {best == null ? (inProgress ? t('trial_resume') : t('trial_startPaper')) : t('trial_openPaper')}
             <ArrowRight
               className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:group-hover:translate-x-0"
               aria-hidden="true"
@@ -88,6 +90,7 @@ function PaperCard({ trial, paper, best, inProgress = false }) {
 }
 
 export default function Trial() {
+  const { t } = useT()
   const { trialId } = useParams()
   const trial = getTrial(trialId)
   const records = useTrialRecords()
@@ -97,17 +100,17 @@ export default function Trial() {
       <div className="page-in flex min-h-[65vh] items-center bg-paper dark:bg-paper-dark">
         <div className="page-container-narrow page-pad">
           <p className="text-[15.5px] font-print text-graphite-muted dark:text-paper/45">
-            Trial not found
+            {t('trial_notFound')}
           </p>
           <h1 className="mt-2 font-serif text-5xl leading-tight text-graphite dark:text-paper">
-            This trial has moved.
+            {t('trial_moved')}
           </h1>
           <Link
             to="/trials"
             className="mt-7 inline-flex items-center gap-2 text-base font-semibold text-school dark:text-school-light"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            All trial papers
+            {t('allTrialPapers')}
           </Link>
         </div>
       </div>
@@ -122,24 +125,24 @@ export default function Trial() {
       <TrialCover
         trial={trial}
         backTo="/trials"
-        backLabel="All trial papers"
+        backLabel={t('allTrialPapers')}
         eyebrow={trialEyebrow(trial)}
         title={`${trialSubjectName(trial.subject)}, ${place}.`}
         lead={trialBlurb(trial)}
         meta={[
           ...trial.papers.map((paper) => ({
             label: paper.name,
-            value: `${paper.marks} marks`,
+            value: t('marksCount', { n: paper.marks }),
           })),
-          { label: 'Total', value: `${totalMarks} marks` },
-          ...(hasCloze ? [{ label: 'Scheme', value: 'Included' }] : []),
+          { label: t('trial_total'), value: t('marksCount', { n: totalMarks }) },
+          ...(hasCloze ? [{ label: t('trial_scheme'), value: t('trial_included') }] : []),
         ]}
       />
 
       <section className="page-container-trial page-pad">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <h2 className="font-serif text-[2.1rem] leading-none text-graphite dark:text-paper">
-            Choose a paper.
+            {t('trial_choosePaper')}
           </h2>
           <span className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
             {trialSource(trial)}
@@ -162,11 +165,8 @@ export default function Trial() {
         </div>
 
         <p className="mt-8 max-w-3xl border-t border-rule pt-4 text-[15px] leading-6 text-graphite-muted dark:border-rule-dark dark:text-paper/40">
-          Drafts and best scores are saved in this browser, so you can leave a paper and pick it
-          up later.
-          {hasCloze
-            ? ' Paper 2 is a study reconstruction of the official marking scheme; the wording of each marking point is the part worth memorising.'
-            : ''}
+          {t('trial_draftNote')}
+          {hasCloze ? ` ${t('trial_clozeNote')}` : ''}
         </p>
       </section>
     </div>

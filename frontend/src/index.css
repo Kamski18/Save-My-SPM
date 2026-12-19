@@ -2228,3 +2228,13 @@ html.dark .resume-flash {
     line-height: 1.8;
   }
 }
+
+/* Swipe rows on phones (homepage tour): the cards and dots already show there
+   is more, so the native bar is only noise. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

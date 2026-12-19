@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
+import { useT } from '../../lib/i18n'
 
 // The exam-cover plate shared by the trial index, the trial overview and both
 // paper runners. The printed booklet in light mode, an ink field in dark; only
@@ -32,7 +33,7 @@ export default function TrialCover({
   trial,
   paper = null,
   backTo = '/trials',
-  backLabel = 'All trial papers',
+  backLabel: backLabelProp,
   eyebrow,
   title,
   lead,
@@ -40,9 +41,11 @@ export default function TrialCover({
   stamp,
   children,
 }) {
+  const { t } = useT()
+  const backLabel = backLabelProp ?? t('allTrialPapers')
   const place = trial.district || trial.place || trial.state || ''
   const stampData = stamp || {
-    label: 'School trial',
+    label: t('schoolTrial'),
     year: trial.year,
     lines: [place, paper ? paper.code : trial.code],
   }
@@ -73,7 +76,7 @@ export default function TrialCover({
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[15.5px] font-print text-graphite/65 dark:text-paper/60">
               <span>{eyebrow}</span>
               {trial.language === 'bm' && (
-                <span className="text-graphite/45 dark:text-paper/50">· Malay</span>
+                <span className="text-graphite/45 dark:text-paper/50">· {t('malay')}</span>
               )}
             </div>
 

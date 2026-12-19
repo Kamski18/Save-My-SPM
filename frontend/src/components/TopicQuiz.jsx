@@ -184,7 +184,7 @@ export default function TopicQuiz({ topics = [], activeTopicId = null, setMeta =
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div className="min-w-0">
               <div className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
-                Topic {topic?.id}
+                {t(lang, 'topicNumber', { n: topic?.id })}
               </div>
               <div className="mt-0.5 truncate text-[14.5px] font-semibold text-graphite dark:text-paper">
                 {topic?.title}
