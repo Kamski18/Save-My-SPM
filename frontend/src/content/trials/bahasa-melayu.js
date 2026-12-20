@@ -1,0 +1,175 @@
+// Bahasa Melayu 2026 trial sets (Kertas 2, fill-in-the-blank puzzles), built from the spmpaper.me 2026/Bahasa Melayu folder.
+
+export const BAHASA_MELAYU_TRIALS = [
+  {
+    "id": "bahasa-melayu-kedah-2026",
+    "subject": "Bahasa Melayu",
+    "subjectSlug": "bahasa-melayu",
+    "code": "1103",
+    "year": 2026,
+    "state": "Kedah",
+    "language": "bm",
+    "source": "2026 Kedah Bahasa Melayu K2",
+    "blurb": "The Kedah Malay trial, Paper 2 (Pemahaman dan rumusan), rebuilt from the scheme as fill-in-the-blank puzzles.",
+    "papers": [
+      {
+        "id": "paper-2",
+        "name": "Paper 2",
+        "code": "1103/2",
+        "kind": "cloze",
+        "duration": "2 hours 30 minutes",
+        "marks": 100,
+        "count": 16,
+        "description": "Pemahaman dan rumusan, rebuilt from the scheme as fill-in-the-blank puzzles",
+        "note": "Answer all questions in Bahagian A, B and C.",
+        "format": "A, B, C · all questions"
+      }
+    ]
+  },
+  {
+    "id": "bahasa-melayu-kl-2026",
+    "subject": "Bahasa Melayu",
+    "subjectSlug": "bahasa-melayu",
+    "code": "1103",
+    "year": 2026,
+    "state": "Kuala Lumpur",
+    "language": "bm",
+    "source": "2026 Kuala Lumpur Bahasa Melayu K2",
+    "blurb": "The Kuala Lumpur Malay trial, Paper 2 (Pemahaman dan rumusan), rebuilt from the scheme as fill-in-the-blank puzzles.",
+    "papers": [
+      {
+        "id": "paper-2",
+        "name": "Paper 2",
+        "code": "1103/2",
+        "kind": "cloze",
+        "duration": "2 hours 30 minutes",
+        "marks": 100,
+        "count": 16,
+        "description": "Pemahaman dan rumusan, rebuilt from the scheme as fill-in-the-blank puzzles",
+        "note": "Answer all questions in Bahagian A, B and C.",
+        "format": "A, B, C · all questions"
+      }
+    ]
+  },
+  {
+    "id": "bahasa-melayu-melaka-2026",
+    "subject": "Bahasa Melayu",
+    "subjectSlug": "bahasa-melayu",
+    "code": "1103",
+    "year": 2026,
+    "state": "Melaka",
+    "language": "bm",
+    "source": "2026 Melaka Bahasa Melayu K2",
+    "blurb": "The Melaka Malay trial, Paper 2 (Pemahaman dan rumusan), rebuilt from the scheme as fill-in-the-blank puzzles.",
+    "papers": [
+      {
+        "id": "paper-2",
+        "name": "Paper 2",
+        "code": "1103/2",
+        "kind": "cloze",
+        "duration": "2 hours 30 minutes",
+        "marks": 100,
+        "count": 16,
+        "description": "Pemahaman dan rumusan, rebuilt from the scheme as fill-in-the-blank puzzles",
+        "note": "Answer all questions in Bahagian A, B and C.",
+        "format": "A, B, C · all questions"
+      }
+    ]
+  },
+  {
+    "id": "bahasa-melayu-perak-set-1-2026",
+    "subject": "Bahasa Melayu",
+    "subjectSlug": "bahasa-melayu",
+    "code": "1103",
+    "year": 2026,
+    "state": "Perak",
+    "language": "bm",
+    "source": "2026 Perak Set 1 Bahasa Melayu K2",
+    "blurb": "The Perak Set 1 Malay trial, Paper 2 (Pemahaman dan rumusan), rebuilt from the scheme as fill-in-the-blank puzzles.",
+    "papers": [
+      {
+        "id": "paper-2",
+        "name": "Paper 2",
+        "code": "1103/2",
+        "kind": "cloze",
+        "duration": "2 hours 30 minutes",
+        "marks": 100,
+        "count": 16,
+        "description": "Pemahaman dan rumusan, rebuilt from the scheme as fill-in-the-blank puzzles",
+        "note": "Answer all questions in Bahagian A, B and C.",
+        "format": "A, B, C · all questions"
+      }
+    ]
+  },
+  {
+    "id": "bahasa-melayu-perlis-2026",
+    "subject": "Bahasa Melayu",
+    "subjectSlug": "bahasa-melayu",
+    "code": "1103",
+    "year": 2026,
+    "state": "Perlis",
+    "language": "bm",
+    "source": "2026 Perlis Bahasa Melayu K2",
+    "blurb": "The Perlis Malay trial, Paper 2 (Pemahaman dan rumusan), rebuilt from the scheme as fill-in-the-blank puzzles.",
+    "papers": [
+      {
+        "id": "paper-2",
+        "name": "Paper 2",
+        "code": "1103/2",
+        "kind": "cloze",
+        "duration": "2 hours 30 minutes",
+        "marks": 100,
+        "count": 16,
+        "description": "Pemahaman dan rumusan, rebuilt from the scheme as fill-in-the-blank puzzles",
+        "note": "Answer all questions in Bahagian A, B and C.",
+        "format": "A, B, C · all questions"
+      }
+    ]
+  },
+  {
+    "id": "bahasa-melayu-pulau-pinang-2026",
+    "subject": "Bahasa Melayu",
+    "subjectSlug": "bahasa-melayu",
+    "code": "1103",
+    "year": 2026,
+    "state": "Pulau Pinang",
+    "language": "bm",
+    "source": "2026 Pulau Pinang Bahasa Melayu K2",
+    "blurb": "The Pulau Pinang Malay trial, Paper 2 (Pemahaman dan rumusan), rebuilt from the scheme as fill-in-the-blank puzzles.",
+    "papers": [
+      {
+        "id": "paper-2",
+        "name": "Paper 2",
+        "code": "1103/2",
+        "kind": "cloze",
+        "duration": "2 hours 30 minutes",
+        "marks": 100,
+        "count": 16,
+        "description": "Pemahaman dan rumusan, rebuilt from the scheme as fill-in-the-blank puzzles",
+        "note": "Answer all questions in Bahagian A, B and C.",
+        "format": "A, B, C · all questions"
+      }
+    ]
+  }
+]
+
+export const BAHASA_MELAYU_LOADERS = {
+  'bahasa-melayu-kedah-2026': {
+    'paper-2': () => import('./bahasa-melayu-kedah-2026.paper2.json'),
+  },
+  'bahasa-melayu-kl-2026': {
+    'paper-2': () => import('./bahasa-melayu-kl-2026.paper2.json'),
+  },
+  'bahasa-melayu-melaka-2026': {
+    'paper-2': () => import('./bahasa-melayu-melaka-2026.paper2.json'),
+  },
+  'bahasa-melayu-perak-set-1-2026': {
+    'paper-2': () => import('./bahasa-melayu-perak-set-1-2026.paper2.json'),
+  },
+  'bahasa-melayu-perlis-2026': {
+    'paper-2': () => import('./bahasa-melayu-perlis-2026.paper2.json'),
+  },
+  'bahasa-melayu-pulau-pinang-2026': {
+    'paper-2': () => import('./bahasa-melayu-pulau-pinang-2026.paper2.json'),
+  },
+}

@@ -19,8 +19,8 @@ function PaperCard({ trial, paper, best, inProgress = false }) {
   const isMcq = paper.kind === 'mcq'
   const facts = [
     [t('trial_time'), paper.duration],
-    [t('trial_marked'), isMcq ? t('trial_atEnd') : t('trial_everyBlank')],
-    [t('trial_format'), isMcq ? t('trials_questionsCount', { n: 40 }) : t('trial_formatCloze')],
+    [t('trial_marked'), paper.marked || (isMcq ? t('trial_atEnd') : t('trial_everyBlank'))],
+    [t('trial_format'), paper.format || (isMcq ? t('trials_questionsCount', { n: 40 }) : t('trial_formatCloze'))],
   ]
 
   return (

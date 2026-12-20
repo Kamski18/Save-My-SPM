@@ -45,6 +45,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
 
   const sectionA = data.sections.find((section) => section.id === 'A')
   const sectionB = data.sections.find((section) => section.id === 'B')
+  const extraSections = data.sections.filter((section) => section.id !== 'A' && section.id !== 'B')
   const hasCloze = data.sections.some((section) =>
     section.questions.some((question) => question.parts.some(hasWordBank)),
   )
@@ -83,20 +84,32 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
 
   const aMarks = sectionA ? sectionA.questions.reduce((total, q) => total + marksFor(q), 0) : 0
   const bQuestions = sectionB
-    ? hasCloze
+    ? choose > 0
       ? sectionB.questions.filter((q) => selectedSet.has(q.n))
       : sectionB.questions
     : []
   const bMarks = bQuestions.reduce((total, q) => total + marksFor(q), 0)
-  const totalScore = aMarks + bMarks
+  const extraMarks = extraSections.reduce(
+    (total, section) => total + section.questions.reduce((sum, q) => sum + marksFor(q), 0),
+    0,
+  )
+  const extraMax = extraSections.reduce((total, section) => {
+    const hasScored = section.questions.some((q) => scoredMax(q) > 0)
+    const max = hasScored
+      ? section.marks ?? section.questions.reduce((sum, q) => sum + questionMax(q), 0)
+      : 0
+    return total + max
+  }, 0)
+  const totalScore = aMarks + bMarks + extraMarks
   const maxA = sectionA ? sectionA.questions.reduce((total, q) => total + scoredMax(q), 0) : 0
   const maxB = sectionB && sectionB.questions.some((q) => scoredMax(q) > 0) ? sectionB.marks : 0
-  const totalMax = maxA + maxB
+  const totalMax = maxA + maxB + extraMax
   const scored = totalMax > 0
 
   const countedParts = [
     ...(sectionA?.questions.flatMap((q) => q.parts) || []),
     ...bQuestions.flatMap((q) => q.parts),
+    ...extraSections.flatMap((section) => section.questions.flatMap((q) => q.parts)),
   ]
   const openParts = countedParts.filter((part) => hasWordBank(part) && !checked[part.id]).length
   const finishedSelected = scored ? selectedSet.size === choose : true
@@ -116,11 +129,28 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
       max: questionMax(q),
       selected: selectedSet.has(q.n),
     })) || []),
+    ...extraSections.flatMap((section) =>
+      section.questions.map((q) => ({
+        key: `${section.id.toLowerCase()}-${q.n}`,
+        label: `Q${q.n}`,
+        marks: marksFor(q),
+        max: questionMax(q),
+        selected: true,
+      })),
+    ),
   ]
 
   const sections = [
     { id: 'A', label: 'Bahagian A', marks: aMarks, max: maxA },
     { id: 'B', label: 'Bahagian B', marks: bMarks, max: maxB },
+    ...extraSections.map((section) => ({
+      id: section.id,
+      label: section.title || `Bahagian ${section.id}`,
+      marks: section.questions.reduce((total, q) => total + marksFor(q), 0),
+      max: section.questions.some((q) => scoredMax(q) > 0)
+        ? section.marks ?? section.questions.reduce((total, q) => total + questionMax(q), 0)
+        : 0,
+    })),
   ]
 
   function changePart(partId, next) {
@@ -224,7 +254,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
         meta={[
           { label: t('community_marks'), value: String(paper.marks ?? totalMax) },
           { label: t('trial_time'), value: paper.duration },
-          { label: t('trial_format'), value: t('trial_formatCloze') },
+          { label: t('trial_format'), value: paper.format || t('trial_formatCloze') },
           ...(scored ? [{ label: t('summary_best'), value: best != null ? `${best}%` : t('mcq_notSet') }] : []),
         ]}
       />
@@ -245,6 +275,21 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
             <span className="whitespace-nowrap text-[15.5px] font-print text-graphite-muted dark:text-paper/45">
               B <b className="ml-0.5 text-[15.5px] tabular-nums text-graphite dark:text-paper/85">{bMarks}</b>/{maxB}
             </span>
+            {extraSections.map((section) => {
+              const marks = section.questions.reduce((total, q) => total + marksFor(q), 0)
+              const max = section.questions.some((q) => scoredMax(q) > 0)
+                ? section.marks ?? section.questions.reduce((total, q) => total + questionMax(q), 0)
+                : 0
+              return (
+                <span
+                  key={section.id}
+                  className="whitespace-nowrap text-[15.5px] font-print text-graphite-muted dark:text-paper/45"
+                >
+                  {section.id}{' '}
+                  <b className="ml-0.5 text-[15.5px] tabular-nums text-graphite dark:text-paper/85">{marks}</b>/{max}
+                </span>
+              )
+            })}
             <span
               className="whitespace-nowrap text-[15.5px] font-print tabular-nums text-graphite-muted dark:text-paper/45"
               aria-label={t('mcq_elapsed', { time: formatElapsed(seconds) })}
@@ -326,7 +371,8 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
             )}
             {scored ? (
               <p className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/65">
-                {t('cloze_scoredLead1')} {data.intro} {t('cloze_scoredLead2')}
+                {t('cloze_scoredLead1')} {data.intro}{' '}
+                {choose > 0 ? t('cloze_scoredLead2') : t('cloze_scoredLeadAll')}
               </p>
             ) : (
               <p className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/65">
@@ -373,12 +419,17 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
               id="section-a-title"
               className="font-serif text-[2rem] leading-none text-graphite dark:text-paper sm:text-[2.2rem]"
             >
-              Bahagian A
+              {sectionA?.title || 'Bahagian A'}
             </h2>
             <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-              {t('cloze_sectionA', { n: maxA })}
+              {scored ? t('cloze_sectionA', { n: maxA }) : t('marksCount', { n: sectionA?.marks ?? 0 })}
             </div>
           </div>
+          {!scored && sectionA?.instruction && (
+            <p className="mt-2 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
+              {sectionA.instruction}
+            </p>
+          )}
 
           <div className="mt-4 space-y-5">
             {sectionA?.questions.map((question) => (
@@ -434,7 +485,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
               id="section-b-title"
               className="font-serif text-[2rem] leading-none text-graphite dark:text-paper sm:text-[2.2rem]"
             >
-              Bahagian B
+              {sectionB?.title || 'Bahagian B'}
             </h2>
             {scored ? (
               <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
@@ -442,20 +493,24 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
               </div>
             ) : (
               <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                {t('cloze_anyThree')}
+                {t('marksCount', { n: sectionB?.marks ?? 0 })}
               </div>
             )}
           </div>
-          {scored && (
+          {scored ? (
             <p className="mt-2 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
               {t('cloze_anyThreeLead')}
             </p>
-          )}
+          ) : sectionB?.instruction ? (
+            <p className="mt-2 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
+              {sectionB.instruction}
+            </p>
+          ) : null}
 
           <div className="mt-4 space-y-5">
             {sectionB?.questions.map((question) => {
-              const included = !scored || selectedSet.has(question.n)
-              const atLimit = scored && !included && selected.length >= choose
+              const included = !scored || choose === 0 || selectedSet.has(question.n)
+              const atLimit = scored && choose > 0 && !included && selected.length >= choose
 
               return (
                 <article
@@ -484,7 +539,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                       </div>
                     </div>
 
-                    {scored && !finished && (
+                    {scored && choose > 0 && !finished && (
                       <button
                         type="button"
                         onClick={() => toggleQuestion(question.n)}
@@ -573,6 +628,71 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
             })}
           </div>
         </section>
+
+        {extraSections.map((section) => (
+          <section key={section.id} aria-labelledby={`section-${section.id}-title`} className="mt-10">
+            <div className="flex flex-wrap items-end justify-between gap-3 border-b border-graphite/20 pb-3 dark:border-paper/15">
+              <h2
+                id={`section-${section.id}-title`}
+                className="font-serif text-[2rem] leading-none text-graphite dark:text-paper sm:text-[2.2rem]"
+              >
+                {section.title || `Bahagian ${section.id}`}
+              </h2>
+              {section.marks != null && (
+                <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
+                  {t('marksCount', { n: section.marks })}
+                </div>
+              )}
+            </div>
+            {section.instruction && (
+              <p className="mt-2 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
+                {section.instruction}
+              </p>
+            )}
+            <div className="mt-4 space-y-5">
+              {section.questions.map((question) => (
+                <article
+                  key={question.n}
+                  id={`question-${question.n}`}
+                  className="scroll-mt-36 border border-rule bg-surface-light shadow-soft dark:border-rule-dark dark:bg-surface-dark"
+                >
+                  <div className="flex flex-wrap items-start justify-between gap-3 border-b border-rule bg-paper-warm/45 card-region py-3.5 dark:border-rule-dark dark:bg-white/[0.025]">
+                    <div className="flex min-w-0 items-baseline gap-3">
+                      <span className="font-serif text-[1.7rem] leading-none tabular-nums text-graphite dark:text-paper">
+                        {String(question.n).padStart(2, '0')}
+                      </span>
+                      <div className="min-w-0">
+                        <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
+                          {t('questionWord')} {question.n} · {t('marksCount', { n: questionMax(question) })}
+                        </div>
+                        {question.stimulus && (
+                          <p className="mt-1 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
+                            {question.stimulus}
+                          </p>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                  <div className="card-region divide-y divide-rule/70 dark:divide-rule-dark/70">
+                    {question.parts.map((part) => (
+                      <ClozePart
+                        key={part.id}
+                        part={part}
+                        values={values[part.id]}
+                        checked={Boolean(checked[part.id])}
+                        locked={finished}
+                        typed={typed}
+                        onChange={(next) => changePart(part.id, next)}
+                        onCheck={() => checkPart(part.id)}
+                        onReset={() => resetPart(part.id)}
+                      />
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        ))}
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
           <Link

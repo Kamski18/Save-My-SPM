@@ -1,0 +1,790 @@
+{
+  "id": "bahasa-melayu-kedah-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah ini dengan teliti. Kenal pasti dan senaraikan empat kata bilangan. Kemudian, bina satu ayat anda sendiri daripada setiap kata bilangan tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya. Anda tidak boleh menambahkan imbuhan atau menggunakan perkataan itu sebagai peribahasa atau nama khas.",
+              "marks": 8,
+              "text": "Petikan mengandungi beberapa kata bilangan. Antaranya:\n\n1. {{1}} bermaksud {{2}} (digunakan untuk manusia sahaja).\n2. {{3}} bermaksud tiap-tiap / tidak terkecuali satu pun dalam sesuatu kumpulan.\n3. {{4}} bermaksud semua sekali tanpa terkecuali (biasanya untuk benda atau hal).\n4. {{5}} bermaksud {{6}} / keseluruhan bilangan atau jumlah.\n5. {{7}} bermaksud {{8}} / berbagai-bagai.\n\nMana-mana empat kata bilangan diterima. Bina satu ayat bagi setiap kata bilangan yang dipilih.",
+              "answers": [
+                "seorang",
+                "satu orang",
+                "setiap",
+                "segala",
+                "semua",
+                "seluruh",
+                "pelbagai",
+                "bermacam-macam"
+              ],
+              "bank": [
+                "seorang",
+                "satu orang",
+                "setiap",
+                "segala",
+                "semua",
+                "seluruh",
+                "pelbagai",
+                "bermacam-macam",
+                "dua orang",
+                "sesetengah",
+                "sebahagian",
+                "beberapa",
+                "kebanyakan",
+                "hanya"
+              ],
+              "scheme": [
+                "1. seorang: satu orang (digunakan untuk manusia sahaja).",
+                "2. setiap: tiap-tiap / tidak terkecuali satu pun dalam sesuatu kumpulan.",
+                "3. segala: semua sekali tanpa terkecuali (biasanya untuk benda atau hal).",
+                "4. semua: seluruh / keseluruhan bilangan atau jumlah.",
+                "5. pelbagai: bermacam-macam / berbagai-bagai / berjenis-jenis / aneka jenis."
+              ],
+              "schemeNote": "Mana-mana 4 kata bilangan x 1 markah. Bina ayat x 1 markah setiap satu.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q1-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian, pisahkan ayat-ayat majmuk yang bergaris kepada enam ayat tunggal tanpa mengubah maksud asal petikan.",
+              "marks": 6,
+              "text": "Pisahkan ayat majmuk kepada enam ayat tunggal:\n\n(i) Malaysia mempunyai masyarakat {{1}}.\n(ii) Masyarakat majmuk {{2}} daripada berbilang kaum.\n(iii) Mekanisme pendedahan {{3}} aspek terpenting dalam mengukuhkan pemahaman masyarakat terhadap prinsip Rukun Negara.\n(iv) Mekanisme {{4}} merupakan aspek terpenting dalam mengukuhkan pemahaman masyarakat terhadap prinsip Rukun Negara.\n(v) Sejarah dapat memberikan penekanan terhadap {{5}} pengetahuan sejarah.\n(vi) Sejarah dapat memupuk semangat {{6}} dalam kalangan masyarakat.",
+              "answers": [
+                "majmuk",
+                "terdiri",
+                "merupakan",
+                "pembelajaran",
+                "ilmu",
+                "patriotisme"
+              ],
+              "bank": [
+                "majmuk",
+                "terdiri",
+                "merupakan",
+                "pembelajaran",
+                "ilmu",
+                "patriotisme",
+                "kaum",
+                "berbilang",
+                "aspek",
+                "pemahaman",
+                "penekanan",
+                "budaya"
+              ],
+              "scheme": [
+                "(i) Malaysia mempunyai masyarakat majmuk.",
+                "(ii) Masyarakat majmuk terdiri daripada berbilang kaum.",
+                "(iii) Mekanisme pendedahan merupakan aspek terpenting dalam mengukuhkan pemahaman masyarakat terhadap prinsip Rukun Negara.",
+                "(iv) Mekanisme pembelajaran merupakan aspek terpenting dalam mengukuhkan pemahaman masyarakat terhadap prinsip Rukun Negara.",
+                "(v) Sejarah dapat memberikan penekanan terhadap ilmu pengetahuan sejarah.",
+                "(vi) Sejarah dapat memupuk semangat patriotisme dalam kalangan masyarakat."
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q2-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan-bahan di bawah mengandungi beberapa kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut. Anda perlu menulis kesalahan-kesalahan yang dikenal pasti dan membuat pembetulannya. Anda tidak perlu menyalin bahan-bahan tersebut.",
+              "marks": 11,
+              "text": "Bahan 1:\n1. Kemasukan secara percuma kepada semua {{1}} Malaysia.\n2. Pengunjung hendaklah menebus pas percuma dengan {{2}} kad pengenalan di kaunter bayaran.\n3. Pengunjung tidak dibenarkan membawa kamera {{3}} dan membuat siaran langsung di {{4}} dalam kawasan zoo.\n4. Pihak pengurusan Zoo Melaka berhak mengusir pengunjung sekiranya terdapat {{5}} peraturan-peraturan yang ditetapkan.\n\nBahan 2:\n1. Lawatan maya yang dianjurkan adalah {{6}} dana pengurusan haiwan di taman tersebut.\n2. Program tersebut {{7}} dalam laman Facebook Taman Buaya dan Rekreasi Melaka.\n3. Pihak pengurusan Taman Buaya dan Rekreasi Melaka juga {{8}} Program Adopsi Terbuka Haiwan.\n4. Program lawatan maya diadakan pada hari Jumaat, Sabtu dan Ahad {{9}} dua sesi.\n5. Setiap sesi mengambil masa kira-kira {{10}}.\n6. Harga {{11}} lawatan maya ialah RM7.00 seorang.",
+              "answers": [
+                "warganegara",
+                "menunjukkan",
+                "dron",
+                "media sosial",
+                "pelanggaran",
+                "untuk mendapatkan",
+                "diumumkan",
+                "menganjurkan",
+                "sebanyak",
+                "satu jam setengah",
+                "tiket"
+              ],
+              "bank": [
+                "warganegara",
+                "menunjukkan",
+                "dron",
+                "media sosial",
+                "pelanggaran",
+                "untuk mendapatkan",
+                "diumumkan",
+                "menganjurkan",
+                "sebanyak",
+                "satu jam setengah",
+                "tiket",
+                "warga negara",
+                "menunjukan",
+                "drone",
+                "sosial media",
+                "perlanggaran",
+                "mendapatkan",
+                "diungkapkan",
+                "anjurkan",
+                "selama",
+                "satu setengah jam",
+                "ticket"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "1. warga negara -> warganegara (ejaan)",
+                "2. menunjukan -> menunjukkan (imbuhan)",
+                "3. drone -> dron (ejaan)",
+                "4. sosial media -> media sosial (bahasa)",
+                "5. perlanggaran -> pelanggaran (imbuhan)",
+                "6. cantik -> baik / mengizinkan / elok (istilah)",
+                "Bahan 2:",
+                "1. mendapatkan -> untuk mendapatkan (bahasa)",
+                "2. diungkapkan -> diumumkan / diiklankan / dipromosikan (istilah)",
+                "3. anjurkan -> menganjurkan (imbuhan)",
+                "4. selama -> sebanyak (istilah)",
+                "5. satu setengah jam -> satu jam setengah (bahasa)",
+                "6. ticket -> tiket (ejaan)"
+              ],
+              "schemeNote": "Bahan 1: Maksimum 5 markah. Bahan 2: Maksimum 6 markah. Jumlah 11 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q3-bahan1.webp",
+                "alt": "Notis pemberitahuan Zoo Melaka",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2026/q3-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah struktur dan maksud asalnya.",
+              "marks": 4,
+              "text": "Sultan Muzaffar Syah tersenyum; lalu baginda {{1}} kepada Tuan Sidi Arab, \"{{2}} benar Cau Pandan telah mati, benarlah tuan seorang yang hebat.\"\n\nPada ketika itu, Cau Pandan yang masih berada di benua Siam, berasa sakit di dadanya seperti {{3}} panah, Cau Pandan jatuh sakit {{4}} darah lalu mati. Pihak Siam tidak jadi menyerang Melaka, disebabkan kematian Cau Pandan.",
+              "answers": [
+                "bertitah",
+                "Jika",
+                "terkena",
+                "memuntahkan"
+              ],
+              "bank": [
+                "bertitah",
+                "Jika",
+                "terkena",
+                "memuntahkan",
+                "bertanya",
+                "Jikalau",
+                "kena",
+                "muntah",
+                "Adapun",
+                "dititahkan",
+                "menghirup"
+              ],
+              "scheme": [
+                "Sultan Muzaffar Syah tersenyum; lalu baginda bertitah kepada Tuan Sidi Arab, \"Jika benar Cau Pandan telah mati, benarlah tuan seorang yang hebat / luar biasa / mulia.\"",
+                "Pada ketika itu, Cau Pandan yang masih berada di benua / negeri Siam, berasa sakit di dadanya seperti terkena panah, Cau Pandan jatuh sakit memuntahkan darah lalu mati / meninggal dunia. Pihak Siam tidak jadi menyerang Melaka, disebabkan kematian Cau Pandan."
+              ],
+              "schemeNote": "[Maksimum: 4 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q4-petikan.webp",
+                "alt": "Petikan bahasa Melayu klasik",
+                "caption": "Petikan bahasa Melayu klasik"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan tiga peribahasa yang terdapat dalam petikan tersebut. Kemudian berikan maksud peribahasa tersebut.",
+              "marks": 6,
+              "text": "1. {{1}} bermaksud setiap orang mempunyai pendapat, tabiat atau kelakuan yang {{2}}.\n2. bagai hujan jatuh ke pasir bermaksud {{3}} yang {{4}} kerana tidak memberikan sebarang kesan atau hasil.\n3. {{5}} bermaksud berada dalam keadaan yang sangat tidak selesa atau {{6}}.",
+              "answers": [
+                "banyak udang banyak garam, banyak orang banyak ragam",
+                "berbeza",
+                "usaha",
+                "sia-sia",
+                "bagai duduk dalam duri",
+                "menderita"
+              ],
+              "bank": [
+                "banyak udang banyak garam, banyak orang banyak ragam",
+                "berbeza",
+                "usaha",
+                "sia-sia",
+                "bagai duduk dalam duri",
+                "menderita",
+                "bagai aur dengan tebing",
+                "sama",
+                "tenaga",
+                "berjaya",
+                "bagai katak di bawah tempurung",
+                "gembira"
+              ],
+              "scheme": [
+                "1. banyak udang banyak garam, banyak orang banyak ragam: setiap orang mempunyai pendapat, tabiat atau kelakuan yang berbeza.",
+                "2. bagai hujan jatuh ke pasir: usaha yang sia-sia kerana tidak memberikan sebarang kesan atau hasil.",
+                "3. bagai duduk dalam duri: berada dalam keadaan yang sangat tidak selesa atau menderita."
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q5-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud rangkai kata khasiat penting.",
+              "marks": 2,
+              "text": "Rangkai kata 'khasiat penting' bermaksud {{1}} atau manfaat yang {{2}} / mustahak.",
+              "answers": [
+                "kebaikan",
+                "utama"
+              ],
+              "bank": [
+                "kebaikan",
+                "utama",
+                "penyakit",
+                "pahit",
+                "segera",
+                "ringan",
+                "tumbuhan",
+                "manis"
+              ],
+              "scheme": [
+                "Maksud khasiat penting ialah faedah/ kebaikan/ keistimewaan/ manfaat mustahak/ utama/ signifikan/ berguna/ berharga/ vital."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q6-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2026/q6-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Berdasarkan semua bahan, nyatakan faedah-faedah sayur peria kepada kesihatan manusia.",
+              "marks": 3,
+              "text": "Antara faedah sayur peria kepada kesihatan manusia ialah dapat {{1}} diabetes, membantu mengurangkan {{2}} badan, serta mempunyai sifat antikulat, antibakteria dan {{3}}.",
+              "answers": [
+                "merawat",
+                "berat",
+                "antiradang"
+              ],
+              "bank": [
+                "merawat",
+                "berat",
+                "antiradang",
+                "mencegah",
+                "menambah",
+                "tumbuh",
+                "menguatkan",
+                "membesarkan",
+                "mengeraskan"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "- merawat diabetes",
+                "- membantu mengurangkan berat badan",
+                "Bahan 2:",
+                "- antikulat, antibakteria dan antiradang",
+                "- membantu merangsang penghasilan enzim penghadaman yang penting dalam proses pencernaan"
+              ],
+              "schemeNote": "[Maksimum: 3 markah]"
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Tidak dapat dinafikan bahawa pengambilan makanan berkhasiat amat penting untuk menjamin kesihatan tubuh badan.\n\nPada pendapat anda, apakah kebaikan-kebaikannya?",
+              "marks": 4,
+              "text": "Makanan berkhasiat dapat meningkatkan tahap {{1}}, menguatkan sistem {{2}} badan, mengurangkan risiko penyakit {{3}} dan membekalkan {{4}} kepada kita.",
+              "answers": [
+                "kesihatan",
+                "imun",
+                "kronik",
+                "tenaga"
+              ],
+              "bank": [
+                "kesihatan",
+                "imun",
+                "kronik",
+                "tenaga",
+                "penyakit",
+                "lemah",
+                "biasa",
+                "kotor",
+                "kepenatan",
+                "udara"
+              ],
+              "scheme": [
+                "- meningkatkan tahap kesihatan / menguatkan sistem imun badan",
+                "- mengurangkan risiko penyakit kronik",
+                "- mengekalkan berat badan yang ideal / mengelakkan masalah kegemukan / obesiti",
+                "- membekalkan tenaga",
+                "- meningkatkan kecerdasan minda / daya tumpuan",
+                "- menjimatkan kos rawatan perubatan",
+                "- meningkatkan kualiti hidup / menjalani kehidupan yang lebih produktif"
+              ],
+              "schemeNote": "[Maksimum: 4 markah]"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Rakan anda mengadu bahawa anaknya terlalu gemar mengambil makanan segera dan makanan diproses sehingga kurang mengambil makanan yang berkhasiat. Keadaan ini menyebabkan rakan anda berasa bimbang akan tahap kesihatan anaknya.\n\nSebagai seorang rakan yang prihatin, berikan cadangan-cadangan untuk membantu rakan anda menggalakkan anaknya mengamalkan pemakanan yang lebih sihat.",
+              "marks": 4,
+              "text": "Sebagai rakan yang prihatin, anda boleh memberikan {{1}} tentang kepentingan pemakanan sihat, melibatkan anak dalam aktiviti menyediakan makanan {{2}}, menjadi contoh {{3}} dengan mengamalkan pemakanan sihat, dan mengehadkan pengambilan makanan {{4}}.",
+              "answers": [
+                "pendidikan",
+                "sihat",
+                "teladan",
+                "segera"
+              ],
+              "bank": [
+                "pendidikan",
+                "sihat",
+                "teladan",
+                "segera",
+                "hukuman",
+                "mahal",
+                "buruk",
+                "sejuk",
+                "hadiah",
+                "paksaan"
+              ],
+              "scheme": [
+                "- memberikan pendedahan / pendidikan tentang kepentingan pemakanan sihat / kesan buruk makanan segera terhadap kesihatan",
+                "- melibatkan anak dalam aktiviti membeli / menyediakan makanan sihat",
+                "- menjadi contoh teladan dengan mengamalkan pemakanan sihat",
+                "- mengehadkan / mengawal pemakanan makanan segera / makanan diproses",
+                "- menyediakan bekal makanan sihat ke sekolah / menyediakan makanan seimbang yang menarik / menghidangkan buah-buahan / snek berkhasiat",
+                "- mendapatkan nasihat pakar pemakanan / menghadiri program kesedaran kesihatan",
+                "- memberikan ganjaran atau pujian"
+              ],
+              "schemeNote": "[Maksimum: 4 markah]"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, apakah kepentingan bahasa?",
+              "marks": 2,
+              "text": "Menurut Bahan 1, bahasa ialah '{{1}}'. Bangsa yang bijak tidak akan {{2}} bahasanya walau apa-apa alasan sekalipun.",
+              "answers": [
+                "bahasa jiwa bangsa",
+                "membuang"
+              ],
+              "bank": [
+                "bahasa jiwa bangsa",
+                "membuang",
+                "warisan ibu",
+                "mengabaikan",
+                "melupakan",
+                "menyimpan",
+                "bahasa rasmi",
+                "mempelajari"
+              ],
+              "scheme": [
+                "- bahasa jiwa bangsa",
+                "- bangsa yang bijak tidak akan membuang bahasanya walau apa-apa alasan sekalipun."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q7-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2026/q7-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, nyatakan pesanan bonda.",
+              "marks": 3,
+              "text": "Bonda berpesan supaya jangan sesekali mengabaikan perintah {{1}}, memelihara {{2}} kita, sentiasa rajin {{3}} ilmu dan berpegang kepada agama.",
+              "answers": [
+                "agama",
+                "bahasa ibunda",
+                "menuntut"
+              ],
+              "bank": [
+                "agama",
+                "bahasa ibunda",
+                "menuntut",
+                "ibu bapa",
+                "sahabat",
+                "mencari",
+                "membaca",
+                "bahasa asing",
+                "pekerjaan"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "- perintah agama jangan sesekali kamu abaikan",
+                "- peliharalah bahasa ibunda kita kerana itulah sahaja warisan kita yang tinggal",
+                "Bahan 2:",
+                "- sentiasa / rajin menuntut ilmu",
+                "- sentiasa berpegang kepada agama (Jangan lupa agama di dada)"
+              ],
+              "schemeNote": "[Maksimum: 3 markah]"
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Generasi muda kini sanggup berhijrah ke ibu kota untuk mencari pekerjaan walaupun menghadapi pelbagai cabaran.\n\nPada pendapat anda, apakah cabaran-cabaran tersebut?",
+              "marks": 3,
+              "text": "Antara cabaran generasi muda yang berhijrah ke ibu kota ialah kos sara hidup yang {{1}}, masalah tempat tinggal, persaingan mendapatkan {{2}} dan masalah {{3}} seperti kesesakan lalu lintas.",
+              "answers": [
+                "tinggi",
+                "pekerjaan",
+                "pengangkutan"
+              ],
+              "bank": [
+                "tinggi",
+                "pekerjaan",
+                "pengangkutan",
+                "rendah",
+                "murah",
+                "pendidikan",
+                "kewangan",
+                "makanan",
+                "perumahan"
+              ],
+              "scheme": [
+                "- kos sara hidup yang tinggi / masalah kewangan / sewa rumah / makanan / barang keperluan yang mahal",
+                "- masalah tempat tinggal / berkongsi bilik",
+                "- persaingan mendapatkan pekerjaan",
+                "- masalah pengangkutan / kesesakan lalu lintas / tempat kerja yang jauh",
+                "- masalah kejutan budaya / masalah sosial"
+              ],
+              "schemeNote": "[Maksimum: 3 markah]"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Ramai individu tertarik dengan tawaran pekerjaan di luar negara kerana gaji yang lumayan. Namun, terdapat kes penipuan oleh agensi pekerjaan yang tidak bertanggungjawab sehingga menyebabkan ramai yang menjadi mangsa.\n\nSebagai seorang pegawai penguat kuasa yang berpengalaman, apakah nasihat-nasihat anda untuk mengatasi masalah tersebut?",
+              "marks": 4,
+              "text": "Untuk mengatasi penipuan agensi pekerjaan luar negara, kita hendaklah tidak mudah percaya tawaran bergaji {{1}}, menyemak {{2}} syarikat, mengelakkan membuat bayaran {{3}} dan melaporkan tawaran mencurigakan kepada pihak {{4}}.",
+              "answers": [
+                "tinggi",
+                "kesahihan",
+                "pendahuluan",
+                "polis"
+              ],
+              "bank": [
+                "tinggi",
+                "kesahihan",
+                "pendahuluan",
+                "polis",
+                "rendah",
+                "kecantikan",
+                "penuh",
+                "mahkamah",
+                "kebenaran",
+                "bulanan"
+              ],
+              "scheme": [
+                "- jangan mudah percaya tawaran kerja luar negara yang bergaji tinggi / sangat lumayan",
+                "- semak kesahihan syarikat / guna agensi pekerjaan yang berdaftar",
+                "- elak membuat bayaran pendahuluan",
+                "- laporkan kepada pihak polis tawaran yang mencurigakan",
+                "- dapatkan pandangan daripada orang yang lebih berpengalaman",
+                "- jangan mudah berkongsi maklumat peribadi"
+              ],
+              "schemeNote": "[Maksimum: 4 markah]"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Mengapakah Aqram tidak berjaya menjejaki Farisha?",
+              "marks": 4,
+              "text": "Aqram tidak berjaya menjejaki Farisha kerana Farisha sudah berpindah {{1}} beberapa kali, menukar nombor {{2}}, alamat e-mel yang lama sudah tidak {{3}} dan dia telah menghapuskan akaun Facebook, Twitter serta blog {{4}}.",
+              "answers": [
+                "rumah",
+                "telefon",
+                "aktif",
+                "peribadi"
+              ],
+              "bank": [
+                "rumah",
+                "telefon",
+                "aktif",
+                "peribadi",
+                "kampung",
+                "kereta",
+                "selamat",
+                "sosial",
+                "pejabat",
+                "baharu"
+              ],
+              "scheme": [
+                "- Farisha sudah berpindah rumah beberapa kali",
+                "- menukar nombor telefon",
+                "- alamat e-mel yang lama sudah tidak aktif",
+                "- dia juga sudah menghapuskan akaun Facebook, Twitter dan blog peribadi",
+                "- dia tidak pernah menghubungi rakan-rakan di tempat kerja lama."
+              ],
+              "schemeNote": "[Maksimum: 4 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q8-bahan1.webp",
+                "alt": "Petikan novel",
+                "caption": "Petikan novel"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang boleh menjadi ikutan kepada pembaca dalam mengekalkan keharmonian masyarakat.",
+              "marks": 6,
+              "text": "Novel Jendela Menghadap Jalan: Peristiwa Danel {{1}} Lili yang diculik dan disembunyikan di sebuah pondok usang oleh Rafik dan Haziq. Huraian: Amalan membantu orang yang dalam kesusahan tanpa mengira {{2}} dapat mengekalkan keharmonian masyarakat.\n\nNovel Songket Berbenang Emas: Peristiwa Haji Sulaiman dan petugas kesihatan membawa {{3}} ke hospital untuk mendapatkan rawatan. Huraian: Sikap saling {{4}} dalam masyarakat dapat mengekalkan keharmonian. Peristiwa penduduk kampung bergotong-royong menjayakan majlis sambutan {{5}} di balai raya. Huraian: Masyarakat tanpa mengira bangsa sanggup {{6}} untuk mengekalkan keharmonian.",
+              "answers": [
+                "menyelamatkan",
+                "bangsa",
+                "Saleha",
+                "membantu",
+                "Maulidur Rasul",
+                "bekerjasama"
+              ],
+              "bank": [
+                "menyelamatkan",
+                "bangsa",
+                "Saleha",
+                "membantu",
+                "Maulidur Rasul",
+                "bekerjasama",
+                "menculik",
+                "agama",
+                "Dahlia",
+                "bermusuhan",
+                "Hari Raya",
+                "bersaing"
+              ],
+              "scheme": [
+                "Novel Jendela Menghadap Jalan karya Ruhaini Matdarin:",
+                "1. Peristiwa Danel menyelamatkan Lili yang diculik dan disembunyikan di sebuah pondok usang di dalam hutan oleh Rafik dan Haziq. Huraian: Amalan membantu orang yang dalam kesusahan tanpa mengira bangsa dapat mengekalkan keharmonian masyarakat.",
+                "2. Peristiwa Lili membantu menyelesaikan konflik keganasan rumah tangga yang dialami oleh Che Jah dan anak-anaknya. Huraian: Sikap prihatin, bertanggungjawab dan ambil peduli dalam kehidupan bermasyarakat dapat melahirkan masyarakat yang aman dan harmoni.",
+                "3. Peristiwa penduduk kampung datang menziarahi nenek setelah mengetahui Lili diculik. Mereka melahirkan rasa simpati dan mengadakan solat hajat untuk keselamatan Lili. Huraian: Sikap ambil berat, prihatin dan cakna akan kesusahan jiran dapat melahirkan masyarakat yang harmoni.",
+                "4. Peristiwa Lili dan keluarganya memaafkan Rafik dan Haziq atas kesilapan mereka sekali gus memberi peluang kepada mereka untuk berubah. Huraian: Sifat saling memaafkan dan tidak berdendam akan mewujudkan keharmonian dalam masyarakat.",
+                "5. Peristiwa masyarakat Kampung Sentosa berbincang dengan tenang untuk menyelesaikan isu peletakan kubah masjid bagi mengelakkan perpecahan. Huraian: Perbincangan secara aman dan berhemah dapat menyelesaikan banyak isu dalam masyarakat untuk mengekalkan keharmonian.",
+                "Novel Songket Berbenang Emas karya Khairuddin Ayip:",
+                "1. Peristiwa Haji Sulaiman dan petugas kesihatan membawa Saleha ke hospital untuk mendapatkan rawatan. Huraian: Sikap saling membantu dalam masyarakat dapat mengekalkan keharmonian.",
+                "2. Peristiwa Dahlia tidak berdendam walaupun sering dihina, dicemuh dan difitnah oleh Aton. Huraian: Sikap pemaaf dan berlapang dada dapat mengelakkan permusuhan untuk mewujudkan keharmonian masyarakat.",
+                "3. Peristiwa Tauke Lim, jiran berbangsa Tionghua yang selalu membantu keluarga Embong dari segi kewangan. Huraian: Perbezaan bangsa, keturunan dan agama bukanlah halangan untuk saling menyayangi, menghormati dan hidup harmoni dalam masyarakat.",
+                "4. Peristiwa penduduk Kampung Parit Haji Rais bergotong-royong menjayakan majlis sambutan Maulidur Rasul di balai raya. Huraian: Masyarakat tanpa mengira bangsa sanggup bekerjasama untuk mengekalkan keharmonian.",
+                "5. Penduduk kampung bekerjasama membina semula rumah keluarga Dahlia yang musnah akibat banjir besar. Huraian: Keharmonian dalam masyarakat dapat dikekalkan sekiranya saling bekerjasama dan tolong-menolong."
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q8-bahan2.webp",
+                "alt": "Senarai novel",
+                "caption": "Senarai novel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan. Kemudian, buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal setiap bahan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal setiap bahan.",
+              "marks": 30,
+              "text": "Kereta elektrik semakin {{1}} sebagai alternatif kepada kenderaan konvensional. Antara {{2}} kereta elektrik ialah tidak menggunakan enjin pembakaran {{3}} yang mengeluarkan asap {{4}}, beroperasi dengan lebih {{5}} dan kurang {{6}}, dilengkapi teknologi canggih iaitu {{7}} brek {{8}}, serta bateri yang lebih tahan {{9}} dan tahan {{10}}.\n\nKereta elektrik juga mempunyai {{11}} yang banyak. Antaranya, dapat mengurangkan pencemaran {{12}} dan pencemaran {{13}}, serta menggalakkan {{14}} mesra {{15}}.\n\nWalau bagaimanapun, penggunaan kereta elektrik menghadapi pelbagai {{16}}. Antaranya, kekurangan {{17}} pengecasan, pengguna berasa tidak {{18}} memandu jarak jauh, pemasangan unit pengecas peribadi menghadapi {{19}} daripada pengurusan {{20}}, dan bayaran {{21}} yang tinggi.\n\nKesimpulannya, kereta elektrik perlu terus {{22}} kerana dapat {{23}} alam sekitar. Semua pihak hendaklah {{24}} tanggungjawab untuk {{25}} kualiti {{26}}, mengurangkan {{27}} dan memastikan {{28}} tenaga yang lebih {{29}} serta {{30}}.",
+              "answers": [
+                "mendapat perhatian",
+                "ciri",
+                "dalaman",
+                "ekzos",
+                "senyap",
+                "getaran",
+                "sistem",
+                "regeneratif",
+                "lama",
+                "lasak",
+                "kebaikan",
+                "udara",
+                "bunyi",
+                "mobiliti",
+                "alam",
+                "cabaran",
+                "infrastruktur",
+                "yakin",
+                "halangan",
+                "bangunan",
+                "pendahuluan",
+                "digalakkan",
+                "melindungi",
+                "memikul",
+                "meningkatkan",
+                "hidup",
+                "pencemaran",
+                "penggunaan",
+                "cekap",
+                "lestari"
+              ],
+              "bank": [
+                "mendapat perhatian",
+                "ciri",
+                "dalaman",
+                "ekzos",
+                "senyap",
+                "getaran",
+                "sistem",
+                "regeneratif",
+                "lama",
+                "lasak",
+                "kebaikan",
+                "udara",
+                "bunyi",
+                "mobiliti",
+                "alam",
+                "cabaran",
+                "infrastruktur",
+                "yakin",
+                "halangan",
+                "bangunan",
+                "pendahuluan",
+                "digalakkan",
+                "melindungi",
+                "memikul",
+                "meningkatkan",
+                "hidup",
+                "pencemaran",
+                "penggunaan",
+                "cekap",
+                "lestari",
+                "diesel",
+                "mahal",
+                "cepat",
+                "rosak",
+                "kelemahan",
+                "faedah",
+                "menjejaskan",
+                "mengabaikan",
+                "menurunkan",
+                "membazir",
+                "lemah",
+                "kerap"
+              ],
+              "scheme": [
+                "Fokus 1: ciri-ciri / kriteria-kriteria kereta elektrik",
+                "1. tidak menggunakan enjin pembakaran dalaman yang mengeluarkan asap ekzos",
+                "2. beroperasi dengan lebih senyap dan kurang getaran",
+                "3. dilengkapi teknologi canggih iaitu sistem brek regeneratif",
+                "4. dilengkapi dengan bateri yang lebih tahan lama dan tahan lasak",
+                "Fokus 2: kebaikan-kebaikan / kelebihan-kelebihan / manfaat-manfaat / faedah-faedah",
+                "1. membantu untuk mengurangkan pencemaran udara (Bahan 1)",
+                "2. mengurangkan pencemaran bunyi (Bahan 1)",
+                "3. menggalakkan mobiliti mesra alam (Bahan 2)",
+                "Fokus 3: cabaran-cabaran / masalah-masalah / kekangan-kekangan / halangan-halangan",
+                "1. kekurangan infrastruktur pengecasan (Bahan 1)",
+                "2. pengguna sering kali berasa tidak yakin untuk menggunakan kereta elektrik dalam perjalanan jauh (Bahan 1)",
+                "3. pemasangan unit pengecas peribadi sering menghadapi halangan daripada pihak pengurusan bangunan (Bahan 1)",
+                "4. bayaran pendahuluan agak tinggi (Bahan 3)"
+              ],
+              "schemeNote": "Markah Isi: 20 markah (8 isi lengkap). Markah Bahasa: 10 markah. Jumlah 30 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2026/q9-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2026/q9-bahan2.webp",
+                  "alt": "Iklan kereta elektrik EV",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2026/q9-bahan3.webp",
+                  "alt": "Perbualan Khairul dan Azli tentang pameran kereta elektrik",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

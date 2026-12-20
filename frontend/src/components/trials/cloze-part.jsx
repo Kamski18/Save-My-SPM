@@ -150,6 +150,24 @@ function WrittenPart({ part, locked, value, onChange }) {
   )
 }
 
+function Figure({ figure }) {
+  return (
+    <figure className="mt-4 border border-rule bg-paper-warm/40 p-2 dark:border-rule-dark dark:bg-white/[0.02]">
+      {figure.caption && (
+        <figcaption className="mb-2 text-[14.5px] font-print font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/50">
+          {figure.caption}
+        </figcaption>
+      )}
+      <img
+        src={figure.src}
+        alt={figure.alt || figure.caption || 'Bahan'}
+        loading="lazy"
+        className="mx-auto block h-auto max-h-[30rem] w-auto max-w-full"
+      />
+    </figure>
+  )
+}
+
 export default function ClozePart({
   part,
   values,
@@ -168,7 +186,10 @@ export default function ClozePart({
   const rootRef = useRef(null)
   const filled = written ? false : isPartFilled(part, values)
   const score = written ? 0 : partScore(part, values)
-  const bank = useMemo(() => shuffleWithSeed(part.bank, `${part.id}-bank`), [part])
+  const bank = useMemo(
+    () => (written ? [] : shuffleWithSeed(part.bank, `${part.id}-bank`)),
+    [part, written],
+  )
   const disabled = checked || locked
 
   // Keep the active blank in view when a tap advances to a blank that is
@@ -238,6 +259,8 @@ export default function ClozePart({
     )
   }
 
+  const leadFigure = part.figure?.src ? part.figure : null
+  const figures = (part.figures || []).filter((item) => item?.src)
   const tokens = part.text.split(PLACEHOLDER)
   let blankIndex = -1
 
@@ -258,6 +281,8 @@ export default function ClozePart({
         </span>
       </div>
 
+      {leadFigure && <Figure figure={leadFigure} />}
+
       {part.context && (
         <div className="mt-3 border-l-2 border-rule bg-paper-warm/60 callout-inset text-[15.5px] leading-6 text-graphite-soft dark:border-rule-dark dark:bg-white/[0.03] dark:text-paper/60">
           {part.context.split('\n').map((line, index) => (
@@ -267,6 +292,10 @@ export default function ClozePart({
           ))}
         </div>
       )}
+
+      {figures.map((item, index) => (
+        <Figure key={`${item.src}-${index}`} figure={item} />
+      ))}
 
       <div className="mt-4 text-[17.5px] leading-[2.3] text-graphite-soft dark:text-paper/75">
         {tokens.map((token, index) => {

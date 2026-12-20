@@ -1,0 +1,707 @@
+{
+  "id": "bahasa-melayu-pulau-pinang-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Tukarkan perkataan yang bergaris kepada kata dasar dan senaraikan empat kata dasar tersebut. Kemudian bina satu ayat anda sendiri daripada setiap kata dasar tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Empat kata dasar yang dikenal pasti ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Contoh ayat bagi kata dasar tersebut ialah: {{5}}, {{6}}, {{7}}, dan {{8}}.",
+              "answers": [
+                "kawal",
+                "guna",
+                "sedih",
+                "corak",
+                "Kita perlu mengawal emosi agar tidak mudah marah",
+                "Ibu menggunakan pisau untuk memotong sayur",
+                "Janganlah kita bersedih atas kegagalan yang lalu",
+                "Corak batik itu sangat cantik dan unik"
+              ],
+              "bank": [
+                "kawal",
+                "guna",
+                "sedih",
+                "corak",
+                "Kita perlu mengawal emosi agar tidak mudah marah",
+                "Ibu menggunakan pisau untuk memotong sayur",
+                "Janganlah kita bersedih atas kegagalan yang lalu",
+                "Corak batik itu sangat cantik dan unik",
+                "tindak",
+                "pilih",
+                "nilai",
+                "capai",
+                "Saya suka makan nasi",
+                "Dia sedang berlari",
+                "Buku itu tebal",
+                "Rumah itu besar"
+              ],
+              "scheme": [
+                "1. kawal: mengawasi atau mengendalikan sesuatu supaya berada dalam keadaan terkawal atau teratur",
+                "2. guna: memakai atau memanfaatkan sesuatu untuk tujuan tertentu",
+                "3. sedih: sedu sedan, teresak-esak, tersedu-sedu, tangis",
+                "4. corak: bunga-bunga pada kain, warna pada tanah kain, membentuk sifat, rupa, cara"
+              ],
+              "schemeNote": "Maksimum: 8 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian bina enam ayat tanya yang lengkap dengan menggunakan kata tanya yang betul.",
+              "marks": 6,
+              "text": "Ayat tanya yang dibina ialah: {{1}}, {{2}}, {{3}}, {{4}}, {{5}}, dan {{6}}.",
+              "answers": [
+                "Bagaimanakah kerajaan berusaha mengukuhkan identiti negara?",
+                "Siapakah yang telah mengisytiharkan bunga raya sebagai bunga kebangsaan?",
+                "Berapakah spesies bunga raya di seluruh dunia?",
+                "Bilakah Rukun Negara telah diperkenalkan?",
+                "Di manakah Sukan Komanwel 1998 berlangsung?",
+                "Mengapakah Jabatan Landskap Negara telah mengeluarkan panduan teknik penanaman bunga raya?"
+              ],
+              "bank": [
+                "Bagaimanakah kerajaan berusaha mengukuhkan identiti negara?",
+                "Siapakah yang telah mengisytiharkan bunga raya sebagai bunga kebangsaan?",
+                "Berapakah spesies bunga raya di seluruh dunia?",
+                "Bilakah Rukun Negara telah diperkenalkan?",
+                "Di manakah Sukan Komanwel 1998 berlangsung?",
+                "Mengapakah Jabatan Landskap Negara telah mengeluarkan panduan teknik penanaman bunga raya?",
+                "Apakah warna bunga raya?",
+                "Siapakah Perdana Menteri kedua?",
+                "Di manakah letaknya negara kita?",
+                "Bilakah kita merdeka?",
+                "Mengapa kita perlu belajar?",
+                "Bagaimana cara menanam pokok?"
+              ],
+              "scheme": [
+                "1. Bagaimanakah kerajaan berusaha mengukuhkan identiti negara?",
+                "2. Siapakah yang telah mengisytiharkan bunga raya sebagai bunga kebangsaan?",
+                "3. Berapakah spesies bunga raya di seluruh dunia?",
+                "4. Bilakah Rukun Negara telah diperkenalkan?",
+                "5. Di manakah Sukan Komanwel 1998 berlangsung?",
+                "6. Mengapakah Jabatan Landskap Negara telah mengeluarkan panduan teknik penanaman bunga raya?"
+              ],
+              "schemeNote": "Maksimum: 6 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan-bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 11,
+              "text": "Kesalahan dan pembetulan bagi Bahan 1 ialah: {{1}}, {{2}}, {{3}}, {{4}}, dan {{5}}. Kesalahan dan pembetulan bagi Bahan 2 ialah: {{6}}, {{7}}, {{8}}, {{9}}, {{10}}, dan {{11}}.",
+              "answers": [
+                "di musim -> pada musim",
+                "lalat hinggap -> dihinggap oleh lalat",
+                "lab -> lap",
+                "mengelakan -> mengelakkan",
+                "menghalau -> menghalang",
+                "Febuari -> Februari",
+                "lima kenderaan -> lima buah kenderaan",
+                "membawa -> membawa pulang",
+                "mendapatkan -> mendapati",
+                "bersama -> bersama-sama",
+                "terhumban -> tercampak"
+              ],
+              "bank": [
+                "di musim -> pada musim",
+                "lalat hinggap -> dihinggap oleh lalat",
+                "lab -> lap",
+                "mengelakan -> mengelakkan",
+                "menghalau -> menghalang",
+                "Febuari -> Februari",
+                "lima kenderaan -> lima buah kenderaan",
+                "membawa -> membawa pulang",
+                "mendapatkan -> mendapati",
+                "bersama -> bersama-sama",
+                "terhumban -> tercampak",
+                "banjir -> air",
+                "motosikal -> kereta",
+                "Kampar -> Ipoh",
+                "wanita -> lelaki",
+                "terbalik -> tegak"
+              ],
+              "scheme": [
+                "Bahan 1: 1. di musim -> pada musim, 2. lalat hinggap -> dihinggap oleh lalat, 3. lab -> lap, 4. mengelakan -> mengelakkan, 5. menghalau -> menghalang/mengelakkan",
+                "Bahan 2: 1. Febuari -> Februari, 2. lima kenderaan -> lima buah kenderaan, 3. membawa -> membawa pulang, 4. mendapatkan -> mendapati, 5. bersama -> bersama-sama/bersama dengan, 6. terhumban -> tercampak"
+              ],
+              "schemeNote": "Maksimum: 11 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/3-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-pulau-pinang-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu Klasik di bawah dengan teliti. Kemudian tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah bentuk dan maksud asalnya.",
+              "marks": 4,
+              "text": "Petikan bahasa Melayu standard ialah: {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "Ke mana-mana sahaja tuan tersebut pergi, panah itu akan dibawanya.",
+                "Pada ketika itu Tuan Sidi Arab menghadap Sultan Muzaffar Syah.",
+                "Setelah tuan Sidi Arab mendengar berita bahawa Cau Pandan akan datang ke Melaka, tuan Sidi Arab pun berdiri di hadapan baginda.",
+                "Beliau menghalakan panahnya itu ke arah benua Siam dan berkata sambil menarik panahnya itu, \"Mati engkau, Cau Pandan.\""
+              ],
+              "bank": [
+                "Ke mana-mana sahaja tuan tersebut pergi, panah itu akan dibawanya.",
+                "Pada ketika itu Tuan Sidi Arab menghadap Sultan Muzaffar Syah.",
+                "Setelah tuan Sidi Arab mendengar berita bahawa Cau Pandan akan datang ke Melaka, tuan Sidi Arab pun berdiri di hadapan baginda.",
+                "Beliau menghalakan panahnya itu ke arah benua Siam dan berkata sambil menarik panahnya itu, \"Mati engkau, Cau Pandan.\"",
+                "Tuan itu pergi membawa panah.",
+                "Sidi Arab berjumpa Sultan.",
+                "Cau Pandan mahu ke Melaka.",
+                "Sidi Arab memanah Siam."
+              ],
+              "scheme": [
+                "Ke mana-mana sahaja tuan tersebut pergi, panah itu akan dibawanya. Pada ketika itu Tuan Sidi Arab menghadap Sultan Muzaffar Syah. Setelah tuan Sidi Arab mendengar berita bahawa Cau Pandan akan datang ke Melaka, tuan Sidi Arab pun berdiri di hadapan baginda. Beliau menghalakan panahnya itu ke arah benua Siam. Tuan Sidi Arab berkata sambil menarik panahnya itu, \"Mati engkau, Cau Pandan.\""
+              ],
+              "schemeNote": "Maksimum: 4 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian, nyatakan tiga peribahasa yang sesuai dengan situasi di bawah.",
+              "marks": 6,
+              "text": "Peribahasa yang sesuai ialah: {{1}}, {{2}}, dan {{3}}. Maksudnya ialah: {{4}}, {{5}}, dan {{6}}.",
+              "answers": [
+                "di mana bumi dipijak, di situ langit dijunjung",
+                "usaha tangga kejayaan",
+                "pemuda harapan bangsa, pemudi tiang negara",
+                "kita perlu mengikut adat resam tempat yang kita diami",
+                "kejayaan hanya akan dicapai dengan usaha yang gigih",
+                "golongan muda merupakan aset penting untuk kemajuan negara"
+              ],
+              "bank": [
+                "di mana bumi dipijak, di situ langit dijunjung",
+                "usaha tangga kejayaan",
+                "pemuda harapan bangsa, pemudi tiang negara",
+                "kita perlu mengikut adat resam tempat yang kita diami",
+                "kejayaan hanya akan dicapai dengan usaha yang gigih",
+                "golongan muda merupakan aset penting untuk kemajuan negara",
+                "bagai aur dengan tebing",
+                "sediakan payung sebelum hujan",
+                "berat sama dipikul",
+                "ringan sama dijinjing",
+                "hidup bermasyarakat",
+                "bersedia awal"
+              ],
+              "scheme": [
+                "1. di mana bumi dipijak, di situ langit dijunjung",
+                "2. usaha tangga kejayaan",
+                "3. pemuda harapan bangsa, pemudi tiang negara"
+              ],
+              "schemeNote": "Maksimum: 6 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud mengangkat reputasi.",
+              "marks": 2,
+              "text": "Maksud mengangkat reputasi ialah {{1}} atau {{2}}.",
+              "answers": [
+                "menaikkan nama baik",
+                "meninggikan reputasi"
+              ],
+              "bank": [
+                "menaikkan nama baik",
+                "meninggikan reputasi",
+                "menjatuhkan maruah",
+                "menurunkan taraf",
+                "mencemarkan nama",
+                "menghina negara"
+              ],
+              "scheme": [
+                "menaikkan/meninggikan nama baik",
+                "menaikkan/meninggikan reputasi"
+              ],
+              "schemeNote": "Maksimum: 2 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/6i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              }
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Merujuk semua bahan, nyatakan langkah-langkah untuk memajukan e-sukan di Malaysia.",
+              "marks": 4,
+              "text": "Langkah-langkahnya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "menganjurkan kejohanan bertaraf dunia",
+                "menyediakan latihan khusus melalui TVET",
+                "menubuhkan kelab e-sukan di sekolah rendah",
+                "kerjasama kerajaan dan swasta menyediakan pusat latihan"
+              ],
+              "bank": [
+                "menganjurkan kejohanan bertaraf dunia",
+                "menyediakan latihan khusus melalui TVET",
+                "menubuhkan kelab e-sukan di sekolah rendah",
+                "kerjasama kerajaan dan swasta menyediakan pusat latihan",
+                "mengharamkan permainan video",
+                "mengurangkan dana sukan",
+                "menutup pusat latihan",
+                "mengabaikan bakat muda"
+              ],
+              "scheme": [
+                "komitmen menganjurkan kejohanan bertaraf dunia",
+                "sokongan TVET/latihan khusus",
+                "menubuhkan kelab e-sukan di sekolah rendah",
+                "kerjasama kerajaan dan swasta menyediakan pusat latihan"
+              ],
+              "schemeNote": "Maksimum: 4 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/6i-2.webp",
+                "alt": "Bahan 2",
+                "caption": "Bahan 2"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-pulau-pinang-2026/6i-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Pada pendapat anda, apakah sebab-sebab ibu bapa mempunyai tanggapan negatif terhadap e-sukan?",
+              "marks": 3,
+              "text": "Sebab-sebabnya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "bimbang anak mengabaikan pelajaran",
+                "risau masalah kesihatan seperti rabun",
+                "kurang pendedahan tentang kerjaya e-sukan"
+              ],
+              "bank": [
+                "bimbang anak mengabaikan pelajaran",
+                "risau masalah kesihatan seperti rabun",
+                "kurang pendedahan tentang kerjaya e-sukan",
+                "e-sukan sangat murah",
+                "anak menjadi lebih bijak",
+                "tiada kesan negatif",
+                "manfaat"
+              ],
+              "scheme": [
+                "bimbang anak mengabaikan pelajaran",
+                "risau masalah kesihatan",
+                "kurang pendedahan tentang kerjaya e-sukan"
+              ],
+              "schemeNote": "Maksimum: 3 markah"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Sebagai rakan yang prihatin, cadangkan tindakan-tindakan yang sepatutnya anda lakukan bagi mengatasi masalah tersebut.",
+              "marks": 4,
+              "text": "Tindakan yang boleh dilakukan ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "menasihati rakan membahagikan masa",
+                "mengajak rakan bertemu kaunselor",
+                "meminta ibu bapa memantau aktiviti",
+                "mengajak rakan mengulang kaji bersama"
+              ],
+              "bank": [
+                "menasihati rakan membahagikan masa",
+                "mengajak rakan bertemu kaunselor",
+                "meminta ibu bapa memantau aktiviti",
+                "mengajak rakan mengulang kaji bersama",
+                "membiarkan rakan terus bermain",
+                "menggalakkan rakan ponteng sekolah",
+                "membeli permainan video baharu",
+                "tidak mempedulikan rakan"
+              ],
+              "scheme": [
+                "menasihati rakan membahagikan masa",
+                "mengajak rakan bertemu kaunselor",
+                "meminta ibu bapa memantau aktiviti",
+                "mengajak rakan mengulang kaji bersama"
+              ],
+              "schemeNote": "Maksimum: 4 markah"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, apakah tindakan Nejra setelah mendengar jeritan rakan-rakannya?",
+              "marks": 2,
+              "text": "Tindakan Nejra ialah {{1}} dan {{2}}.",
+              "answers": [
+                "bangun dan berlari keluar",
+                "tergamam melihat kepulan debu"
+              ],
+              "bank": [
+                "bangun dan berlari keluar",
+                "tergamam melihat kepulan debu",
+                "terus tidur",
+                "menutup telinga",
+                "bersembunyi di bawah katil",
+                "menelefon polis"
+              ],
+              "scheme": [
+                "Nejra segera bangun dan berlari keluar dari rumah",
+                "Dia tergamam melihat kepulan debu"
+              ],
+              "schemeNote": "Maksimum: 2 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/7i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              }
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, apakah perkara-perkara yang perlu disyukuri dalam hidup?",
+              "marks": 3,
+              "text": "Perkara yang perlu disyukuri ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "rakan dan keluarga yang ramah",
+                "ilmu duniawi dan ukhrawi",
+                "badan yang sihat"
+              ],
+              "bank": [
+                "rakan dan keluarga yang ramah",
+                "ilmu duniawi dan ukhrawi",
+                "badan yang sihat",
+                "harta yang banyak",
+                "kereta mewah",
+                "pangkat tinggi",
+                "manfaat"
+              ],
+              "scheme": [
+                "rakan dan keluarga yang ramah",
+                "ilmu duniawi dan ukhrawi",
+                "badan yang sihat"
+              ],
+              "schemeNote": "Maksimum: 3 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/7i-2.webp",
+                "alt": "Bahan 2",
+                "caption": "Bahan 2"
+              }
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pada pendapat anda, apakah kepentingan sikap berakhlak mulia?",
+              "marks": 3,
+              "text": "Kepentingannya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "mewujudkan sikap saling menghormati",
+                "melahirkan generasi berakhlak mulia",
+                "memupuk kerjasama masyarakat"
+              ],
+              "bank": [
+                "mewujudkan sikap saling menghormati",
+                "melahirkan generasi berakhlak mulia",
+                "memupuk kerjasama masyarakat",
+                "meningkatkan jenayah",
+                "menyebabkan perbalahan",
+                "memecahbelahkan kaum",
+                "manfaat"
+              ],
+              "scheme": [
+                "mewujudkan sikap saling menghormati",
+                "melahirkan generasi berakhlak mulia",
+                "memupuk kerjasama masyarakat"
+              ],
+              "schemeNote": "Maksimum: 3 markah"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Sebagai seorang pengerusi PRS, cadangkan aktiviti-aktiviti yang boleh dilaksanakan bagi menjayakan kempen Budi Bahasa Budaya Kita.",
+              "marks": 4,
+              "text": "Aktiviti yang dicadangkan ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "pertandingan poster budi bahasa",
+                "menghasilkan video sketsa berbudi bahasa",
+                "sistem ganjaran murid beradab",
+                "program mentor mentee PRS"
+              ],
+              "bank": [
+                "pertandingan poster budi bahasa",
+                "menghasilkan video sketsa berbudi bahasa",
+                "sistem ganjaran murid beradab",
+                "program mentor mentee PRS",
+                "pertandingan sukan lasak",
+                "kempen membuang sampah",
+                "aktiviti ponteng sekolah",
+                "pameran senjata"
+              ],
+              "scheme": [
+                "pertandingan poster budi bahasa",
+                "menghasilkan video sketsa berbudi bahasa",
+                "sistem ganjaran murid beradab",
+                "program mentor mentee PRS"
+              ],
+              "schemeNote": "Maksimum: 4 markah"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan sebab-sebab manusia tidak peduli tentang pencemaran yang berlaku di persekitarannya.",
+              "marks": 4,
+              "text": "Sebab-sebabnya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "air datang dari paip",
+                "semua orang berada di dalam rumah berhawa dingin",
+                "sampah diuruskan oleh orang lain",
+                "manusia terpisah daripada sisa yang dihasilkan"
+              ],
+              "bank": [
+                "air datang dari paip",
+                "semua orang berada di dalam rumah berhawa dingin",
+                "sampah diuruskan oleh orang lain",
+                "manusia terpisah daripada sisa yang dihasilkan",
+                "manusia sangat prihatin",
+                "sungai sangat bersih",
+                "udara sangat segar",
+                "tiada sampah dihasilkan"
+              ],
+              "scheme": [
+                "air datang dari paip",
+                "semua orang berada di dalam rumah dan kereta dengan penyaman udara",
+                "sampah diuruskan oleh orang lain",
+                "manusia terpisah daripada sisa yang dihasilkan"
+              ],
+              "schemeNote": "Maksimum: 4 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/8i-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang menggambarkan semangat kerjasama dalam kalangan masyarakat sehingga dapat menyelesaikan sesuatu masalah.",
+              "marks": 6,
+              "text": "Peristiwa kerjasama dalam novel ialah {{1}}, {{2}}, {{3}}, {{4}}, {{5}}, dan {{6}}.",
+              "answers": [
+                "penduduk kampung menangkap Seman",
+                "masalah jenayah dapat diselesaikan",
+                "penduduk kampung membina semula rumah Embong",
+                "masalah kehilangan tempat tinggal selesai",
+                "penduduk kampung mengumpul wang untuk Dahlia",
+                "masalah kewangan pendidikan selesai"
+              ],
+              "bank": [
+                "penduduk kampung menangkap Seman",
+                "masalah jenayah dapat diselesaikan",
+                "penduduk kampung membina semula rumah Embong",
+                "masalah kehilangan tempat tinggal selesai",
+                "penduduk kampung mengumpul wang untuk Dahlia",
+                "masalah kewangan pendidikan selesai",
+                "watak utama berlawan sendirian",
+                "tiada bantuan diberikan",
+                "masalah semakin buruk",
+                "tiada kerjasama"
+              ],
+              "scheme": [
+                "Jendela Menghadap Jalan: Penduduk kampung bekerjasama menangkap Seman (masalah jenayah selesai)",
+                "Songket Berbenang Emas: Penduduk kampung membina semula rumah Embong (masalah tempat tinggal selesai)",
+                "Songket Berbenang Emas: Penduduk kampung mengumpul wang untuk Dahlia (masalah kewangan selesai)"
+              ],
+              "schemeNote": "Maksimum: 6 markah"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan tentang aktiviti berpasukan.",
+              "marks": 30,
+              "text": "Rumusan membincangkan {{1}} aktiviti berpasukan, {{2}} pelaksanaannya, dan {{3}} menjayakannya. Kepentingan aktiviti berpasukan ialah {{4}}, {{5}}, {{6}}, {{7}}, {{8}}, {{9}}, dan {{10}}. Cabaran yang dihadapi pula ialah {{11}}, {{12}}, {{13}}, {{14}}, dan {{15}}. Langkah-langkah untuk menjayakannya ialah {{16}}, {{17}}, {{18}}, {{19}}, {{20}}, {{21}}, {{22}}, dan {{23}}. Kesimpulannya, aktiviti berpasukan perlu {{24}} agar {{25}} dapat {{26}} dalam kalangan {{27}} demi {{28}} yang {{29}} dan {{30}}.",
+              "answers": [
+                "kepentingan",
+                "cabaran",
+                "langkah",
+                "menggalakkan persefahaman kaum",
+                "membina interaksi berkesan",
+                "mencapai matlamat bersama",
+                "mengetengahkan potensi murid",
+                "memberi pengalaman baharu",
+                "mewujudkan suasana mesra",
+                "meningkatkan kemahiran sosial",
+                "sikap ahli pasif",
+                "kurang keyakinan diri",
+                "suka menyendiri",
+                "kurang fasih bahasa",
+                "tidak suka bergaul",
+                "menyusun tujuan",
+                "membahagi tugas",
+                "berbincang mencari solusi",
+                "saling menyokong",
+                "diperkasakan",
+                "perpaduan",
+                "dipupuk",
+                "murid",
+                "mencapai",
+                "matlamat",
+                "cemerlang",
+                "harmoni",
+                "sekolah",
+                "berjaya",
+                "positif"
+              ],
+              "bank": [
+                "kepentingan",
+                "cabaran",
+                "langkah",
+                "menggalakkan persefahaman kaum",
+                "membina interaksi berkesan",
+                "mencapai matlamat bersama",
+                "mengetengahkan potensi murid",
+                "memberi pengalaman baharu",
+                "mewujudkan suasana mesra",
+                "meningkatkan kemahiran sosial",
+                "sikap ahli pasif",
+                "kurang keyakinan diri",
+                "suka menyendiri",
+                "kurang fasih bahasa",
+                "tidak suka bergaul",
+                "menyusun tujuan",
+                "membahagi tugas",
+                "berbincang mencari solusi",
+                "saling menyokong",
+                "diperkasakan",
+                "perpaduan",
+                "dipupuk",
+                "murid",
+                "mencapai",
+                "matlamat",
+                "cemerlang",
+                "harmoni",
+                "sekolah",
+                "berjaya",
+                "positif",
+                "perpecahan",
+                "permusuhan",
+                "malas",
+                "tidak peduli",
+                "kegagalan",
+                "kerugian"
+              ],
+              "scheme": [
+                "Kepentingan: menggalakkan persefahaman kaum, membina interaksi berkesan, mencapai matlamat bersama, mengetengahkan potensi murid, memberi pengalaman baharu, mewujudkan suasana mesra, meningkatkan kemahiran sosial",
+                "Cabaran: sikap ahli pasif, kurang keyakinan diri, suka menyendiri, kurang fasih bahasa, tidak suka bergaul",
+                "Langkah: menyusun tujuan, membahagi tugas, berbincang mencari solusi, saling menyokong"
+              ],
+              "schemeNote": "Maksimum: 30 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pulau-pinang-2026/9-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-pulau-pinang-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-pulau-pinang-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

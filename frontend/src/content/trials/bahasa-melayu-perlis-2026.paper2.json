@@ -1,0 +1,781 @@
+{
+  "id": "bahasa-melayu-perlis-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A - Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan empat kata bilangan. Kemudian, bina satu ayat anda sendiri daripada setiap kata bilangan tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Antara kata bilangan yang terdapat dalam petikan ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Penggunaan kata bilangan tersebut dalam ayat anda mestilah gramatis seperti {{5}}, {{6}}, {{7}}, dan {{8}}.",
+              "answers": [
+                "satu",
+                "semua",
+                "pelbagai",
+                "masing-masing",
+                "setiap",
+                "beberapa",
+                "segala",
+                "para"
+              ],
+              "bank": [
+                "satu",
+                "semua",
+                "pelbagai",
+                "masing-masing",
+                "setiap",
+                "beberapa",
+                "segala",
+                "para",
+                "kedua",
+                "separuh",
+                "seluruh",
+                "banyak",
+                "sesetengah"
+              ],
+              "scheme": [
+                "Kata bilangan:",
+                "(i) satu",
+                "(ii) semua",
+                "(iii) pelbagai",
+                "(iv) masing-masing",
+                "(v) setiap",
+                "[Maksimum : 8 markah]"
+              ],
+              "schemeNote": "Beri 1 markah bagi setiap kata bilangan yang betul. Berikan 1 markah bagi setiap ayat yang betul dan gramatis.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perlis-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian, tukarkan ayat susunan songsang yang bergaris di bawah kepada ayat susunan biasa tanpa mengubah maksud asalnya.",
+              "marks": 6,
+              "text": "Ayat susunan songsang ditukarkan kepada ayat susunan biasa. (i) Teknologi digital mampu membentuk persekitaran {{1}} dalam dunia yang semakin {{2}}. (ii) Kemajuan teknologi digital berpotensi untuk menyokong pembangunan sektor pertanian melalui peningkatan produktiviti dan {{3}} perniagaan pertanian. (iii) Perkembangan dunia digital kini semakin memperlihatkan jurang yang ketara dalam kehidupan di {{4}} dengan di luar {{5}}. Keterbatasan ini menjadi penghalang besar bagi masyarakat desa untuk meningkatkan hasil kerja dan kemampuan untuk {{6}}.",
+              "answers": [
+                "menyokong",
+                "mencabar",
+                "kecekapan",
+                "bandar",
+                "desa",
+                "bersaing"
+              ],
+              "bank": [
+                "menyokong",
+                "mencabar",
+                "kecekapan",
+                "bandar",
+                "desa",
+                "bersaing",
+                "pendigitalan",
+                "pekerja",
+                "pertanian",
+                "revolusi",
+                "pembangunan",
+                "masyarakat"
+              ],
+              "scheme": [
+                "(i) - Teknologi digital mampu membentuk persekitaran yang menyokong penubuhan hubungan timbal balik dalam dunia yang semakin mencabar.",
+                "- Teknologi digital dalam dunia yang semakin mencabar mampu membentuk persekitaran yang menyokong penubuhan hubungan timbal balik.",
+                "(ii) - Kemajuan teknologi digital dalam era revolusi perindustrian 4.0 berpotensi untuk menyokong pembangunan sektor pertanian melalui peningkatan produktiviti dan kecekapan perniagaan pertanian.",
+                "- Kemajuan teknologi digital dalam era revolusi perindustrian 4.0 melalui peningkatan produktiviti dan kecekapan perniagaan pertanian berpotensi untuk menyokong pembangunan sektor pertanian.",
+                "(iii) - Perkembangan dunia digital kini semakin memperlihatkan jurang yang ketara dalam kehidupan di bandar dengan di luar bandar.",
+                "- Perkembangan dunia digital kini dalam kehidupan di bandar dengan di luar bandar semakin memperlihatkan jurang yang ketara.",
+                "[Maksimum: 6 markah]"
+              ],
+              "schemeNote": "Menukarkan ayat susunan songsang kepada susunan biasa.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perlis-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Catatan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 10,
+              "text": "Kesalahan bahasa dalam catatan perlu dikenal pasti dan dibetulkan: (1) disurongkan dibetulkan kepada {{1}}, (2) pada dibetulkan kepada {{2}}, (3) lesen dibetulkan kepada {{3}}, (4) di antara dibetulkan kepada {{4}}, (5) dilakukan oleh kami dibetulkan kepada {{5}}, (6) menjalankan dibetulkan kepada {{6}}, (7) sebahagian dibetulkan kepada {{7}}, (8) Bagaimana dibetulkan kepada {{8}}, (9) telahpun dibetulkan kepada {{9}}, (10) jeket dibetulkan kepada {{10}}.",
+              "answers": [
+                "disorongkan",
+                "kepada",
+                "permit",
+                "antara",
+                "kami lakukan",
+                "menjalani",
+                "separuh",
+                "Bagaimanakah",
+                "telah pun",
+                "jaket"
+              ],
+              "bank": [
+                "disorongkan",
+                "kepada",
+                "permit",
+                "antara",
+                "kami lakukan",
+                "menjalani",
+                "separuh",
+                "Bagaimanakah",
+                "telah pun",
+                "jaket",
+                "disorong",
+                "di",
+                "surat",
+                "tengah",
+                "kita",
+                "melalui",
+                "semua",
+                "Mengapa",
+                "sudah",
+                "sweater"
+              ],
+              "scheme": [
+                "(i) disurongkan -> disorongkan",
+                "(ii) pada -> kepada",
+                "(iii) lesen -> permit",
+                "(iv) di antara -> antara",
+                "(v) dilakukan oleh kami -> kami lakukan",
+                "(vi) menjalankan -> menjalani",
+                "(vii) sebahagian -> separuh",
+                "(viii) Bagaimana -> Bagaimanakah",
+                "(ix) telahpun -> telah pun",
+                "(x) jeket -> jaket",
+                "(xi) paling tertinggi -> tertinggi / paling tinggi",
+                "[Maksimum: 10 markah]"
+              ],
+              "schemeNote": "Penyuntingan kesalahan bahasa.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perlis-2026/3-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah struktur dan maksud asalnya.",
+              "marks": 5,
+              "text": "Terjemahan petikan bahasa Melayu klasik kepada bahasa Melayu standard: Setelah hari malam, Awi Dicu {{1}}. Bendahara Paduka Raja menyuruh semua pohon kayu bakau, nyirih dan tumpu api-api {{2}} puntung api. Apabila hulubalang Siam melihat kelengkapan perahu yang banyak, mereka berkata, \"Jika mereka datang apakah {{3}} kita? Sedangkan sebuah perahunya tadi tidak dapat {{4}} oleh kita.\" Awi Dicu berkata, \"Benarlah seperti kata kamu itu; marilah kita kembali sementara hari belum {{5}}.\"",
+              "answers": [
+                "tiba",
+                "ditambati",
+                "nasib",
+                "dilawan",
+                "siang"
+              ],
+              "bank": [
+                "tiba",
+                "ditambati",
+                "nasib",
+                "dilawan",
+                "siang",
+                "pulang",
+                "pergi",
+                "keadaan",
+                "dirosakkan",
+                "malam",
+                "datang"
+              ],
+              "scheme": [
+                "Setelah / Sesudah malam, Awi Dicu tiba / datang / sampai. Bendahara Paduka Raja menyuruh semua pohon kayu bakau, nyirih dan tumpu api-api ditambati / ditambat puntung api. Setelah / Sesudah orang Siam melihat api yang tidak terkira banyaknya, hulubalang Siam berkata, \"Terlalu banyak kelengkapan perahu Melaka, tidak terkira lagi. Jika mereka datang apakah nasib kita? Sedangkan sebuah perahunya tadi tidak dapat kita lawan.\"",
+                "Awi Dicu berkata, \"Betullah / Benarlah seperti kata kamu itu; marilah kita pulang sementara hari belum siang.\"",
+                "[Maksimum: 5 markah]"
+              ],
+              "schemeNote": "Penterjemahan bahasa Melayu klasik kepada bahasa Melayu standard.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perlis-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian nyatakan tiga peribahasa yang sesuai dengan situasi dalam petikan tersebut.",
+              "marks": 6,
+              "text": "Situasi dalam petikan berkaitan pelancongan dan kerjasama boleh dikaitkan dengan peribahasa {{1}} yang bermaksud ada rezeki di situlah tempatnya, peribahasa {{2}} yang bermaksud bertindak atau bersedia sebelum sesuatu bencana atau malapetaka berlaku, serta peribahasa {{3}} yang bermaksud semangat tolong-menolong dan {{4}} antara satu sama lain untuk mencapai kejayaan, ditambah dengan sifat {{5}} dan semangat {{6}}.",
+              "answers": [
+                "ada gula, ada semut",
+                "sediakan payung sebelum hujan",
+                "bagai aur dengan tebing",
+                "bekerjasama",
+                "rajin",
+                "muafakat"
+              ],
+              "bank": [
+                "ada gula, ada semut",
+                "sediakan payung sebelum hujan",
+                "bagai aur dengan tebing",
+                "bekerjasama",
+                "rajin",
+                "muafakat",
+                "bagai kaca terhempas ke batu",
+                "ingat sebelum kena, jimat sebelum habis",
+                "berat sama dipikul",
+                "sesat di hujung jalan",
+                "biar mati anak jangan mati adat"
+              ],
+              "scheme": [
+                "Tiga peribahasa yang sesuai dengan situasi:",
+                "(i) Ada gula, ada semut / Ada padi masak, adalah pipit / Ada padang, ada belalang",
+                "(ii) Sediakan payung sebelum hujan / Ingat sementara belum kena, jimat sementara belum habis",
+                "(iii) Bagai aur dengan tebing / Berat sama dipikul, ringan sama dijinjing / Ke bukit sama didaki, ke lurah sama dituruni",
+                "[Maksimum: 6 markah]"
+              ],
+              "schemeNote": "Menyatakan tiga peribahasa yang sesuai.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perlis-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B - Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 2, berikan maksud rangkai kata memupuk perpaduan.",
+              "marks": 2,
+              "text": "Berdasarkan Bahan 2, rangkai kata memupuk perpaduan membawa maksud {{1}} penyatuan serta {{2}} perpaduan dalam kalangan masyarakat.",
+              "answers": [
+                "menyemai",
+                "membina"
+              ],
+              "bank": [
+                "menyemai",
+                "membina",
+                "merosakkan",
+                "menyekat",
+                "menolak",
+                "memisahkan",
+                "mengabaikan",
+                "menghapuskan"
+              ],
+              "scheme": [
+                "- memupuk penyatuan / penggabungan",
+                "- menyubur / menyemai / membina perpaduan",
+                "[Maksimum : 2 markah]"
+              ],
+              "schemeNote": "Memberikan maksud rangkai kata.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perlis-2026/6i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-perlis-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk Bahan 1 dan Bahan 2, nyatakan kepentingan-kepentingan jati diri dalam kehidupan masyarakat kini.",
+              "marks": 3,
+              "text": "Berdasarkan Bahan 1, kepentingan jati diri ialah untuk {{1}} kejayaan hidup dan membina hubungan yang baik. Manakala berdasarkan Bahan 2, jati diri dapat {{2}} semangat patriotik melalui rasa cinta kepada negara serta {{3}} nilai-nilai murni.",
+              "answers": [
+                "mencapai",
+                "meningkatkan",
+                "menerapkan"
+              ],
+              "bank": [
+                "mencapai",
+                "meningkatkan",
+                "menerapkan",
+                "merosakkan",
+                "menjatuhkan",
+                "meninggalkan",
+                "mengabaikan",
+                "menghalang"
+              ],
+              "scheme": [
+                "Bahan 1",
+                "P1 mencapai kejayaan hidup",
+                "P2 membina hubungan yang baik",
+                "P3 menjadi individu yang dihormati dalam masyarakat",
+                "Bahan 2",
+                "P4 dapat meningkatkan semangat patriotisme melalui pemupukan rasa cinta dan taat setia kepada negara",
+                "P5 menerapkan nilai-nilai murni sebagai warganegara",
+                "P6 memahami sejarah dan perjuangan kemerdekaan",
+                "[Maksimum : 3 markah]"
+              ],
+              "schemeNote": "Isi cukup : 2 isi (mengambil kira kedua-dua bahan)."
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Jati diri perlu diterapkan sejak kecil kerana pada usia ini, kanak-kanak berada dalam fasa pembentukan peribadi dan nilai hidup. Pada pendapat anda, apakah peranan ibu bapa untuk menerapkan jati diri kepada anak-anak?",
+              "marks": 3,
+              "text": "Antara peranan ibu bapa untuk menerapkan jati diri kepada anak-anak termasuklah memberikan {{1}} agama dan moral sejak kecil, menunjukkan {{2}} yang baik sebagai suri teladan, serta mengawasi {{3}} sosial anak-anak.",
+              "answers": [
+                "didikan",
+                "teladan",
+                "persekitaran"
+              ],
+              "bank": [
+                "didikan",
+                "teladan",
+                "persekitaran",
+                "hukuman",
+                "paksaan",
+                "bebanan",
+                "halangan",
+                "ugutan"
+              ],
+              "scheme": [
+                "P1 memberi didikan agama dan moral sejak kecil",
+                "P2 menunjukkan teladan yang baik / suri teladan",
+                "P3 mewujudkan komunikasi terbuka",
+                "P4 mengawal persekitaran sosial anak",
+                "P5 memberi sokongan dan pujian",
+                "P6 menetapkan disiplin dan peraturan yang jelas",
+                "[Maksimum : 3 markah]"
+              ],
+              "schemeNote": "Isi cukup : 2 isi."
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Rakan anda terlibat dalam kegiatan buli akibat terpengaruh dengan rakan sebaya. Sebagai rakan yang prihatin, cadangkan tindakan-tindakan anda untuk membantu rakan anda mengatasi masalah yang sedang dihadapinya.",
+              "marks": 4,
+              "text": "Sebagai rakan yang prihatin, saya akan {{1}} dan menegur perbuatannya, mendengarkan serta memahami masalah yang dihadapinya, mengajak dia berkawan dengan rakan yang {{2}}, serta membawa rakan tersebut bertemu dengan guru atau {{3}} untuk mendapatkan {{4}} yang sewajarnya.",
+              "answers": [
+                "menasihati",
+                "positif",
+                "kaunselor",
+                "bantuan"
+              ],
+              "bank": [
+                "menasihati",
+                "positif",
+                "kaunselor",
+                "bantuan",
+                "membiarkan",
+                "memukul",
+                "menyisihkan",
+                "mengejek",
+                "menghukum"
+              ],
+              "scheme": [
+                "P1 menasihati dan menegurnya",
+                "P2 mendengar dan memahami masalah rakan",
+                "P3 mengajaknya berkawan dengan rakan yang positif",
+                "P4 menunjukkan teladan yang baik",
+                "P5 mengajak rakan belajar bersama-sama",
+                "P6 mengajaknya melakukan aktiviti yang berfaedah",
+                "P7 memaklumkan kepada ibu bapa rakan",
+                "P8 membawa rakan bertemu dengan guru atau kaunselor",
+                "[Maksimum : 4 markah]"
+              ],
+              "schemeNote": "Isi cukup : 3 isi."
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 2, apakah peranan sains dan teknologi dalam kehidupan manusia berdasarkan puisi tersebut?",
+              "marks": 2,
+              "text": "Berdasarkan Bahan 2, peranan sains dan teknologi ialah {{1}} dunia moden serta mencipta kehidupan yang lebih {{2}} dan maju.",
+              "answers": [
+                "membina",
+                "sempurna"
+              ],
+              "bank": [
+                "membina",
+                "sempurna",
+                "merosakkan",
+                "mengundurkan",
+                "menghapuskan",
+                "memusnahkan"
+              ],
+              "scheme": [
+                "- membina dunia moden",
+                "- mencipta kehidupan yang lebih sempurna dan maju",
+                "[Maksimum : 2 markah]"
+              ],
+              "schemeNote": "Pemahaman berdasarkan puisi.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perlis-2026/7i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-perlis-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, apakah kebaikan-kebaikan yang diperoleh daripada perkembangan teknologi?",
+              "marks": 3,
+              "text": "Berdasarkan Bahan 1, teknologi nano dapat digunakan dalam bidang {{1}}, teknologi berat, dan telekomunikasi. Manakala berdasarkan Bahan 2, perkembangan sains dan teknologi menghasilkan pelbagai {{2}} untuk manusia bagi melahirkan kehidupan yang lebih {{3}}.",
+              "answers": [
+                "perubatan",
+                "kemudahan",
+                "sempurna"
+              ],
+              "bank": [
+                "perubatan",
+                "kemudahan",
+                "sempurna",
+                "kerosakan",
+                "masalah",
+                "kesusahan",
+                "penyakit"
+              ],
+              "scheme": [
+                "Bahan 1",
+                "P1 dapat digunakan dalam bidang perubatan",
+                "P2 teknologi berat",
+                "P3 telekomunikasi",
+                "P4 bidang penyediaan makanan, industri fabrik, sukan",
+                "Bahan 2",
+                "P5 pelbagai kemudahan dihasilkan/dibuat untuk manusia",
+                "P6 kehidupan yang lebih baik / sempurna",
+                "[Maksimum : 3 markah]"
+              ],
+              "schemeNote": "Isi cukup : 2 isi (merangkumi kedua-dua bahan)."
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Kepesatan teknologi maklumat dan komunikasi mendorong perkembangan dalam bidang pendidikan. Namun demikian, terdapat cabaran penggunaan teknologi maklumat dan komunikasi dalam pendidikan. Pada pendapat anda, apakah cabaran-cabaran penggunaan teknologi maklumat dan komunikasi dalam bidang tersebut?",
+              "marks": 4,
+              "text": "Antara cabaran penggunaan TMK dalam pendidikan ialah masalah capaian Internet yang {{1}}, kemahiran digital guru dan murid yang {{2}}, ketiadaan peralatan yang mencukupi seperti komputer dan tablet, serta kos membeli dan menyelenggara peralatan ICT yang {{3}}, di samping risiko gangguan {{4}}.",
+              "answers": [
+                "lemah",
+                "terhad",
+                "tinggi",
+                "mental"
+              ],
+              "bank": [
+                "lemah",
+                "terhad",
+                "tinggi",
+                "mental",
+                "pantas",
+                "hebat",
+                "murah",
+                "percuma"
+              ],
+              "scheme": [
+                "P1 masalah capaian Internet yang lemah",
+                "P2 kemahiran digital guru dan murid yang terhad",
+                "P3 ketiadaan peralatan yang mencukupi (komputer, projektor, tablet)",
+                "P4 guru kurang mahir menggunakan aplikasi pembelajaran digital",
+                "P5 murid tidak biasa dengan platform e-pembelajaran",
+                "P6 kos membeli dan menyelenggara peralatan ICT tinggi",
+                "P7 guru dan murid yang kurang berminat menggunakan TMK",
+                "[Maksimum : 4 markah]"
+              ],
+              "schemeNote": "Isi cukup : 3 isi."
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Abang anda bakal menghadapi peperiksaan SPM tidak lama lagi. Namun, dia terlalu leka dengan telefon pintar sehingga menjejaskan pembelajarannya. Sebagai adik yang prihatin, apakah tindakan-tindakan anda untuk menyedarkan abang anda agar dia tidak terus leka dengan telefon pintar?",
+              "marks": 4,
+              "text": "Sebagai adik yang prihatin, saya akan {{1}} tentang kesan penggunaan telefon pintar yang berlebihan, mengajaknya melakukan hobi atau aktiviti yang {{2}}, meminta ibu bapa membuat {{3}} masa penggunaan telefon pintar di dalam rumah, serta sentiasa {{4}} waktu ulang kajinya.",
+              "answers": [
+                "menasihati",
+                "berfaedah",
+                "jadual",
+                "mengingatkan"
+              ],
+              "bank": [
+                "menasihati",
+                "berfaedah",
+                "jadual",
+                "mengingatkan",
+                "membiarkan",
+                "menyokong",
+                "merosakkan",
+                "memarahi"
+              ],
+              "scheme": [
+                "P1 menasihati / menegur abang tentang kesan penggunaan telefon pintar",
+                "P2 mengajaknya melakukan hobi atau aktiviti yang berfaedah",
+                "P3 mengongsikan artikel / iklan / poster tentang kesan penggunaan telefon pintar yang berlebihan",
+                "P4 menjadi suri teladan",
+                "P5 memberitahu / melaporkan kepada ibu bapa",
+                "P6 meminta ibu bapa membuat jadual masa penggunaan telefon pintar di dalam rumah",
+                "[Maksimum : 4 markah]"
+              ],
+              "schemeNote": "Isi cukup : 3 isi."
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Apakah konflik antara nenek dengan penulis sejak datuk tiada?",
+              "marks": 4,
+              "text": "Antara konflik yang dialami oleh penulis dengan neneknya sejak datuk tiada termasuklah penulis berusaha mendekatkan diri tetapi nenek menganggap segala usahanya {{1}}, apabila duit hilang penulis dituduh {{2}}, apabila getah hilang adik-adiknya dituduh {{3}}, serta apabila tanaman rosak dituduh kambingnya yang {{4}}.",
+              "answers": [
+                "salah",
+                "mencurinya",
+                "menjualnya",
+                "merodoknya"
+              ],
+              "bank": [
+                "salah",
+                "mencurinya",
+                "menjualnya",
+                "merodoknya",
+                "betul",
+                "membeli",
+                "memelihara",
+                "menjaga"
+              ],
+              "scheme": [
+                "P1 Dia berusaha untuk mendekatkannya tetapi ada sahaja yang tidak kena",
+                "P2 Duit hilang dikatakan dia yang mencurinya",
+                "P3 Getah hilang, dituduh adik-adiknya yang menjualnya",
+                "P4 Tanaman rosak, kambingnya yang merodoknya",
+                "[Maksimum : 4 markah]"
+              ],
+              "schemeNote": "Isi cukup : 3 isi.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perlis-2026/8i-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang memaparkan kesabaran watak dalam menghadapi dugaan hidup bagi setiap novel.",
+              "marks": 6,
+              "text": "Berdasarkan novel Songket Berbenang Emas, peristiwa Dahlia sabar menghadapi {{1}} dan sikap {{2}} yang sering membencinya, serta sabar menguruskan {{3}} ketika ibu dimasukkan ke hospital. Huraiannya adalah memaparkan kesabaran seorang anak dalam menunaikan tanggungjawab serta sabar dalam berbuat baik. Manakala dalam novel Jendela Menghadap Jalan, peristiwa Lili sabar menghadapi kerenah {{4}} untuk pulang ke kampung dan sabar ketika ditahan di pondok buruk. Huraiannya adalah memaparkan kesabaran watak dalam menghadapi dugaan hidup dan akur dengan {{5}} keluarga, di samping menasihati {{6}} seperjuangan.",
+              "answers": [
+                "tuduhan",
+                "Nek Kiah",
+                "adik-adiknya",
+                "ibunya",
+                "permintaan",
+                "rakan"
+              ],
+              "bank": [
+                "tuduhan",
+                "Nek Kiah",
+                "adik-adiknya",
+                "ibunya",
+                "permintaan",
+                "rakan",
+                "ayahnya",
+                "guru",
+                "masyarakat",
+                "jiran",
+                "saudara"
+              ],
+              "scheme": [
+                "Novel Jendela Menghadap Jalan karya Ruhaini Matdarin:",
+                "1. Peristiwa Lili sabar menghadapi kerenah ibunya untuk pulang ke kampung datuk dan neneknya pada cuti sekolah.",
+                "2. Peristiwa Lili sabar ketika Lili ditahan, dikurung dan diikat oleh Rafik dan Haziq di sebuah pondok buruk.",
+                "3. Peristiwa Che Jah sabar dengan perangai suaminya yang suka memukulnya dan anak-anaknya.",
+                "Novel Songket Berbenang Emas karya Khairuddin Ayip:",
+                "1. Peristiwa Dahlia sabar dengan tuduhan yang dilemparkan oleh Nek Kiah kepada keluarganya.",
+                "2. Peristiwa Dahlia sabar menguruskan adik-adiknya kerana ibunya, Saleha, dimasukkan ke hospital.",
+                "3. Peristiwa Dahlia sabar dengan tohmahan dan hinaan daripada Aton.",
+                "[Maksimum : 6 markah]"
+              ],
+              "schemeNote": "Pemarkahan novel: 4 markah isi & huraian (2 markah setiap novel), 2 markah bahasa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C - Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan tentang kesan-kesan kesihatan mental dan langkah-langkah menjaganya.",
+              "marks": 30,
+              "text": "Rumusan membincangkan kesan-kesan masalah kesihatan mental dan langkah-langkah menanganinya. Antara kesan masalah kesihatan mental ialah {{1}} kepada kehilangan produktiviti ekonomi global, individu mengalami masalah {{2}}, dan meningkatkan tingkah laku {{3}} dalam kalangan remaja. Antara langkah untuk mengatasinya termasuklah kerajaan memperluas akses kepada {{4}} psikologi, meningkatkan kapasiti Pusat Kecemerlangan Kesihatan Mental Kebangsaan, serta KKM melaksanakan kempen Let's TALK dan {{5}} Siri Jelajah Minda Sihat. Selain itu, individu perlu mengelakkan daripada {{6}} tanda-tanda awal kemurungan, mendapatkan bantuan {{7}}, mendapatkan {{8}} secukupnya, menjaga pemakanan, meluangkan masa dengan diri sendiri, serta mengurangkan tekanan {{9}}. Kesimpulannya, kesihatan mental mestilah dijaga agar tidak menjejaskan emosi dan {{10}} hidup seseorang demi kualiti hidup yang {{11}}, di samping menghapuskan {{12}} masyarakat, memperkasakan {{13}} kaunseling, menyokong {{14}} emosi, memupuk {{15}} positif, mengamalkan {{16}} sihat, mendapatkan {{17}} secukupnya, mengelakkan {{18}} terpencil, menyertai {{19}} komuniti, mengurangkan {{20}} skrin, mengamalkan {{21}} kendiri, mendapatkan {{22}} keluarga, menghindari {{23}} toksik, meningkatkan {{24}} kendiri, mengamalkan {{25}} keseimbangan, menetapkan {{26}} masa, memperkukuh {{27}} rohani, membina {{28}} sosial, mengamalkan {{29}} terbuka dan mengekalkan {{30}} minda.",
+              "answers": [
+                "menyumbang",
+                "kemurungan",
+                "bunuh diri",
+                "rawatan",
+                "mengadakan",
+                "mengabaikan",
+                "profesional",
+                "rehat",
+                "media sosial",
+                "kualiti",
+                "sejahtera",
+                "stigma",
+                "perkhidmatan",
+                "sokongan",
+                "minda",
+                "gaya",
+                "tidur",
+                "diri",
+                "aktiviti",
+                "masa",
+                "penjagaan",
+                "kasih sayang",
+                "pergaulan",
+                "keyakinan",
+                "elemen",
+                "matlamat",
+                "aspek",
+                "jaringan",
+                "komunikasi",
+                "ketenangan"
+              ],
+              "bank": [
+                "menyumbang",
+                "kemurungan",
+                "bunuh diri",
+                "rawatan",
+                "mengadakan",
+                "mengabaikan",
+                "profesional",
+                "rehat",
+                "media sosial",
+                "kualiti",
+                "sejahtera",
+                "stigma",
+                "perkhidmatan",
+                "sokongan",
+                "minda",
+                "gaya",
+                "tidur",
+                "diri",
+                "aktiviti",
+                "masa",
+                "penjagaan",
+                "kasih sayang",
+                "pergaulan",
+                "keyakinan",
+                "elemen",
+                "matlamat",
+                "aspek",
+                "jaringan",
+                "komunikasi",
+                "ketenangan",
+                "merosakkan",
+                "penyakit",
+                "kematian",
+                "ubat",
+                "menjual",
+                "kerja",
+                "telefon",
+                "taraf",
+                "zuriat",
+                "tekanan",
+                "beban",
+                "masalah"
+              ],
+              "scheme": [
+                "Fokus 1: kesan-kesan / akibat-akibat / implikasi-implikasi kesihatan mental",
+                "A1 menyumbang kepada kehilangan produktiviti ekonomi global",
+                "A2 mengalami masalah kemurungan",
+                "A3 meningkatkan tingkah laku bunuh diri dalam kalangan remaja",
+                "Fokus 2: langkah-langkah / usaha-usaha / cara-cara menjaga kesihatan mental",
+                "B1 kerajaan memperluas akses kepada rawatan psikologi",
+                "B2 kerajaan meningkatkan kapasiti Pusat Kecemerlangan Kesihatan Mental Kebangsaan",
+                "B3 KKM melaksanakan kempen Let's TALK dan Hentikan Stigma, Kesihatan Mental Milik Semua",
+                "B4 KKM melaksanakan Siri Jelajah Minda Sihat",
+                "C1 jangan abai tanda-tanda awal kemurungan",
+                "C2 dapatkan bantuan profesional",
+                "D1 rehat secukupnya",
+                "D2 jaga pemakanan",
+                "D3 luangkan masa dengan diri sendiri",
+                "D4 kurangkan tekanan media sosial",
+                "Kesimpulan: Kesihatan mental mestilah dijaga agar tidak menjejaskan emosi dan kualiti hidup seseorang.",
+                "[Maksimum : 30 markah]"
+              ],
+              "schemeNote": "Markah Isi: 20 markah. Markah Bahasa: 10 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perlis-2026/9-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-perlis-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-perlis-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
