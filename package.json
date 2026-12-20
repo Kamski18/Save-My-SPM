@@ -1,0 +1,20 @@
+{
+  "name": "save-my-spm-tools",
+  "private": true,
+  "type": "module",
+  "description": "Local tooling for the Save My SPM project (the app itself lives in frontend/).",
+  "scripts": {
+    "papers:download": "node tools/papers/download.mjs",
+    "papers:to-json": "node tools/papers/to-json.mjs",
+    "papers:backlog": "node tools/papers/backlog.mjs",
+    "papers:agent:install": "sh tools/papers/install-agent.sh",
+    "papers:agent:uninstall": "sh tools/papers/uninstall-agent.sh"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "sharp": "^0.35.6"
+  }
+}

@@ -1,0 +1,64 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { getTrial, getTrialPaper } from './index.js'
+import { fillIsCorrect, isFillQuestion, isQuestionAnswered } from '../../lib/trials.js'
+import { scoreSet } from '../../lib/scoring.js'
+
+const paper = JSON.parse(
+  readFileSync(new URL('./bahasa-inggeris-johor-2026.paper1.json', import.meta.url), 'utf8'),
+)
+
+test('the Johor English paper is registered as a 40-question Paper 1', () => {
+  assert.ok(getTrial('bahasa-inggeris-johor-2026'))
+  assert.equal(getTrialPaper('bahasa-inggeris-johor-2026', 'paper-1')?.count, 40)
+  assert.equal(paper.questions.length, 40)
+})
+
+test('every English question has a stem, and every choice question has a valid key', () => {
+  for (const question of paper.questions) {
+    assert.ok(question.stem.trim(), `question ${question.n} has no stem`)
+    if (isFillQuestion(question)) {
+      assert.ok(question.answer, `question ${question.n} has no answer`)
+      continue
+    }
+    assert.ok(question.choices.length >= 3, `question ${question.n} has too few choices`)
+    assert.ok(
+      Number.isInteger(question.answer) &&
+        question.answer >= 0 &&
+        question.answer < question.choices.length,
+      `question ${question.n} has no valid key`,
+    )
+  }
+})
+
+test('every question that names a passage can find it', () => {
+  const ids = new Set(paper.passages.map((passage) => passage.id))
+  for (const question of paper.questions) {
+    if (!question.passage) continue
+    assert.ok(ids.has(question.passage), `question ${question.n} points at a missing passage`)
+  }
+})
+
+test('a written summary answer is marked against the words it accepts', () => {
+  const fill = paper.questions.filter(isFillQuestion)
+  assert.equal(fill.length, 4)
+  assert.ok(fillIsCorrect(fill[0], ' House '))
+  assert.ok(!fillIsCorrect(fill[0], 'home'))
+  assert.equal(isQuestionAnswered(fill[0], ''), false)
+  assert.equal(isQuestionAnswered(fill[0], 'house'), true)
+})
+
+test('the result card scores the written summary answer too', () => {
+  const questions = paper.questions.map((question) => ({
+    q: question.stem,
+    choices: question.choices || [],
+    answer: question.answer,
+    type: question.type,
+    accept: question.accept,
+  }))
+  const answers = { 36: 'house', 0: paper.questions[0].answer }
+  const score = scoreSet(questions, answers)
+  assert.equal(score.correct, 2)
+  assert.equal(score.total, 40)
+})

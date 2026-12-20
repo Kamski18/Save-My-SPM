@@ -42,7 +42,9 @@ export default function Home() {
         className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark"
       >
         <div className="page-container page-pad-hero relative">
-          <PageDoodles />
+          {/* The red squiggle lands under the form tabs on this hero, where it
+              reads as a second, red scroll bar beside the blue tab underline. */}
+          <PageDoodles squiggle={false} />
           <SectionLabel>{t('home_overline')}</SectionLabel>
           <div className="mt-4 grid gap-5 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-12">
             <h1

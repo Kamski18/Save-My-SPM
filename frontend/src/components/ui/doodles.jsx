@@ -96,7 +96,7 @@ export function Doodle({
 // One arrangement, dropped into a page's hero so every screen has the same
 // margin notes. Kept to the right-hand margin where heroes are empty, and only
 // on wide screens so it can never sit on top of body text.
-export function PageDoodles({ className = '' }) {
+export function PageDoodles({ className = '', squiggle = true }) {
   return (
     <div
       aria-hidden="true"
@@ -113,12 +113,14 @@ export function PageDoodles({ className = '' }) {
         delay={1.2}
         className="right-[1.5%] top-[54%] h-5 w-5 text-doodle-blue"
       />
-      <Doodle
-        shape="squiggle"
-        animation="sway"
-        delay={0.5}
-        className="bottom-[12%] right-[11%] h-4 w-20 text-doodle-red"
-      />
+      {squiggle && (
+        <Doodle
+          shape="squiggle"
+          animation="sway"
+          delay={0.5}
+          className="bottom-[12%] right-[11%] h-4 w-20 text-doodle-red"
+        />
+      )}
       <Doodle
         shape="heart"
         animation="float"

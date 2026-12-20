@@ -1,0 +1,488 @@
+{
+  "id": "kimia-pahang-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara pasangan berikut, yang manakah dipadankan dengan betul?\n\nWhich of the following pairs is matched correctly?",
+      "choices": [
+        "Bidang: Makanan; Bahan kimia: Antiseptik\n\nField: Food; Chemical: Antiseptic",
+        "Bidang: Pertanian; Bahan kimia: Pengawet\n\nField: Agriculture; Chemical: Preservative",
+        "Bidang: Perubatan; Bahan kimia: Penstabil\n\nField: Medicine; Chemical: Stabiliser",
+        "Bidang: Perindustrian; Bahan kimia: Detergen\n\nField: Industry; Chemical: Detergent"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Siapakah saintis yang menemui zarah yang dipanggil atom?\n\nWho was the scientist who discovered the particle called the atom?",
+      "choices": [
+        "John Dalton",
+        "J. J. Thomson",
+        "James Chadwick",
+        "Ernest Rutherford"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Apakah nama lain bagi unsur-unsur yang terletak antara Kumpulan 3 dan Kumpulan 12 dalam Jadual Berkala?\n\nWhat is the other name for the elements placed between Group 3 and Group 12 in the Periodic Table?",
+      "choices": [
+        "Halogen",
+        "Logam alkali\n\nAlkali metal",
+        "Unsur peralihan\n\nTransition element",
+        "Logam alkali bumi\n\nAlkaline earth metal"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Ikatan berikut terhasil daripada perkongsian elektron **kecuali**\n\nThe following bonds are formed from the sharing of electrons **except**",
+      "choices": [
+        "Ikatan datif\n\nDative bond",
+        "Ikatan kovalen\n\nCovalent bond",
+        "Ikatan hidrogen\n\nHydrogen bond"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Jadual 1 menunjukkan nilai pH bagi larutan I, II, III dan IV. Larutan manakah yang merupakan alkali kuat?\n\nTable 1 shows the pH values of solutions I, II, III and IV. Which solution is a strong alkali?\n\n| Larutan / Solution | I | II | III | IV |\n| --- | --- | --- | --- | --- |\n| Nilai pH / pH value | 1 | 4 | 9 | 14 |",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, yang manakah garam terlarutkan?\n\nWhich of the following is a soluble salt?",
+      "choices": [
+        "Barium sulfat\n\nBarium sulphate",
+        "Kalsium sulfat\n\nCalcium sulphate",
+        "Argentum sulfat\n\nSilver sulphate",
+        "Plumbum(II) sulfat\n\nLead(II) sulphate"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Tindak balas manakah yang mempunyai kadar tindak balas yang paling tinggi?\n\nWhich reaction has the highest rate of reaction?",
+      "choices": [
+        "Penapaian\n\nFermentation",
+        "Sel elektrik\n\nElectric cell",
+        "Pengaratan\n\nRusting",
+        "Fotosintesis\n\nPhotosynthesis"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Antara berikut, yang manakah menunjukkan susunan atom dalam aloi?\n\nWhich of the following shows the arrangement of atoms in an alloy?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/kimia-pahang-2026/q8-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Antara berikut, yang manakah berlaku dalam tindak balas pengoksidaan?\n\nI Terima elektron\nII Terima oksigen\nIII Terima hidrogen\nIV Pertambahan nombor pengoksidaan\n\nWhich of the following occur in an oxidation reaction?\n\nI Gain of electrons\nII Gain of oxygen\nIII Gain of hydrogen\nIV Increase in oxidation number",
+      "choices": [
+        "I dan II\n\nI and II",
+        "II dan IV\n\nII and IV",
+        "I dan III\n\nI and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Apakah bahan yang terhasil apabila propana terbakar dalam oksigen berlebihan?\n\nI Air\nII Karbon\nIII Karbon dioksida\nIV Karbon monoksida\n\nWhat are the products formed when propane is burnt in excess oxygen?\n\nI Water\nII Carbon\nIII Carbon dioxide\nIV Carbon monoxide",
+      "choices": [
+        "I dan II\n\nI and II",
+        "II dan IV\n\nII and IV",
+        "I dan III\n\nI and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 1 menunjukkan aras tenaga bagi satu tindak balas. Apakah jenis tindak balas itu?\n\nDiagram 1 shows the energy level of a reaction. What is the type of the reaction?",
+      "choices": [
+        "Endotermik\n\nEndothermic",
+        "Eksotermik\n\nExothermic",
+        "Pengoksidaan\n\nOxidation",
+        "Penurunan\n\nReduction"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-pahang-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Isoprena merupakan unit asas bagi polimer X. Apakah polimer X?\n\nIsoprene is the basic unit of polymer X. What is polymer X?",
+      "choices": [
+        "Kanji\n\nStarch",
+        "Protein",
+        "Getah asli\n\nNatural rubber",
+        "Polivinil klorida\n\nPolyvinyl chloride"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Antara bahan tambah dalam detergen berikut, yang manakah digunakan untuk menukar kotoran kepada bahan tanpa warna pada pakaian?\n\nWhich additive in detergent is used to change dirt into a colourless substance on clothes?",
+      "choices": [
+        "Pemutih optik\n\nOptical whitener",
+        "Agen pemutih\n\nWhitening agent",
+        "Enzim biologi\n\nBiological enzyme",
+        "Agen antienapan\n\nAnti-suspension agent"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 2 menunjukkan sebuah jambatan yang rosak selepas enam bulan beroperasi. Antara bahan-bahan berikut, yang manakah paling sesuai untuk membina semula struktur jambatan itu?\n\nDiagram 2 shows a damaged bridge after six months of operation. Which of these materials is the most suitable to rebuild the bridge structure?",
+      "choices": [
+        "Besi\n\nIron",
+        "Zink\n\nZinc",
+        "Keluli\n\nSteel",
+        "Loyang\n\nBrass"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-pahang-2026/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Apakah nama proses untuk menghasilkan alkohol daripada jus buah-buahan?\n\nWhat is the name of the process to produce alcohol from fruit juice?",
+      "choices": [
+        "Penapaian\n\nFermentation",
+        "Pengesteran\n\nEsterification",
+        "Pengoksidaan\n\nOxidation",
+        "Pendehidratan\n\nDehydration"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Unsur R mempunyai takat didih 45 °C. Apakah keadaan fizik bagi unsur R pada suhu bilik?\n\nElement R has a boiling point of 45 °C. What is the physical state of element R at room temperature?",
+      "choices": [
+        "Gas",
+        "Cecair\n\nLiquid",
+        "Pepejal\n\nSolid"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Jisim formula relatif bagi Y₃(PO₄)₂ ialah 310. Tentukan jisim atom relatif bagi unsur Y.\n[Jisim atom relatif: O = 16, P = 31]\n\nThe relative formula mass of Y₃(PO₄)₂ is 310. Find the relative atomic mass of element Y.\n[Relative atomic mass: O = 16, P = 31]",
+      "choices": [
+        "12",
+        "23",
+        "40",
+        "65"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Berapakah bilangan mol kuprum(II) nitrat dalam 56.4 g kuprum(II) nitrat, Cu(NO₃)₂?\n[Jisim atom relatif: Cu = 64, N = 14, O = 16]\n\nWhat is the number of moles of copper(II) nitrate in 56.4 g of copper(II) nitrate, Cu(NO₃)₂?\n[Relative atomic mass: Cu = 64, N = 14, O = 16]",
+      "choices": [
+        "0.30 mol",
+        "0.32 mol",
+        "0.40 mol",
+        "0.45 mol"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 3 menunjukkan beberapa unsur yang diwakili oleh I, II, III dan IV dalam Jadual Berkala. Antara berikut, yang manakah tidak menderma, menerima atau berkongsi elektron dengan atom yang lain?\n\nDiagram 3 shows several elements represented by I, II, III and IV in the Periodic Table. Which of the following does not donate, receive or share electrons with other atoms?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-pahang-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Antara garam berikut, yang manakah boleh disediakan melalui kaedah penguraian ganda dua?\n\nWhich of the following salts can be prepared by the double decomposition method?",
+      "choices": [
+        "Magnesium sulfat\n\nMagnesium sulphate",
+        "Ammonium klorida\n\nAmmonium chloride",
+        "Kuprum(II) nitrat\n\nCopper(II) nitrate",
+        "Plumbum(II) iodida\n\nLead(II) iodide"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Antara berikut, tindak balas yang manakah kadar tindak balasnya dapat ditentukan dengan mengukur perubahan isipadu gas per unit masa?\n\nWhich of the following reactions has a rate of reaction that can be determined by measuring the change in volume of gas per unit time?",
+      "choices": [
+        "Kalsium karbonat dengan asid hidroklorik\n\nCalcium carbonate with hydrochloric acid",
+        "Larutan natrium hidroksida dengan asid sulfurik pekat\n\nSodium hydroxide solution with concentrated sulphuric acid",
+        "Larutan kalium manganat(VII) berasid dengan butena\n\nAcidified potassium manganate(VII) solution with butene",
+        "Larutan kalsium nitrat dengan larutan natrium karbonat\n\nCalcium nitrate solution with sodium carbonate solution"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, yang manakah berlaku pada atom ferum apabila mengalami pengaratan?\n\nWhich of the following occurs to an iron atom when it undergoes rusting?",
+      "choices": [
+        "Kehilangan elektron\n\nLoss of electron",
+        "Menerima hidrogen\n\nGain hydrogen",
+        "Kehilangan oksigen\n\nLoss of oxygen",
+        "Pengurangan nombor pengoksidaan\n\nDecrease in oxidation number"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 4 menunjukkan susunan elektron bagi sebatian yang terbentuk antara atom P dan atom Q. Antara pernyataan berikut, yang manakah benar mengenai sebatian tersebut?\n\nDiagram 4 shows the electron arrangement of a compound formed between atom P and atom Q. Which of the following statements is true about the compound?",
+      "choices": [
+        "Sebatian tersebut tidak stabil\n\nThe compound is not stable",
+        "Semua atom telah mencapai susunan elektron oktet\n\nAll atoms have achieved octet electron arrangement",
+        "Atom Q berkongsi elektron valens dengan atom P\n\nQ atoms share their valence electrons with P atom",
+        "Sebatian terbentuk melalui pemindahan elektron\n\nThe compound is formed by transfer of electrons"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-pahang-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Apakah nilai pH bagi larutan kalium hidroksida dengan kepekatan 0.1 mol dm⁻³?\n\nWhat is the pH value for potassium hydroxide solution with a concentration of 0.1 mol dm⁻³?",
+      "choices": [
+        "1",
+        "10",
+        "13",
+        "14"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Jadual 2 menunjukkan nilai keupayaan elektrod piawai bagi beberapa bahan yang digunakan untuk membina suatu sel kimia.\n\nTable 2 shows the standard electrode potential values of a few substances that are used to build a chemical cell.\n\n| Persamaan sel setengah / Half cell equation | E⁰ (V) |\n| --- | --- |\n| Z²⁺ + 2e⁻ → Z | −0.14 |\n| Y²⁺ + 2e⁻ → Y | −0.44 |\n| X²⁺ + 2e⁻ → X | −0.76 |\n| W²⁺ + 2e⁻ → W | −2.38 |\n\nAntara berikut, pasangan logam dan terminal manakah yang dipadankan dengan betul?\n\nWhich of the following pairs of metals and the terminals are matched correctly?",
+      "choices": [
+        "Logam W dan X: terminal positif W, terminal negatif X\n\nMetals W and X: positive terminal W, negative terminal X",
+        "Logam X dan Y: terminal positif X, terminal negatif Y\n\nMetals X and Y: positive terminal X, negative terminal Y",
+        "Logam Y dan Z: terminal positif Y, terminal negatif Z\n\nMetals Y and Z: positive terminal Y, negative terminal Z",
+        "Logam W dan Z: terminal positif Z, terminal negatif W\n\nMetals W and Z: positive terminal Z, negative terminal W"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 5 menunjukkan sebuah periuk. Apakah bahan S?\n\nDiagram 5 shows a pot. What is substance S?",
+      "choices": [
+        "Kaca plumbum\n\nLead glass",
+        "Kaca soda kapur\n\nSoda lime glass",
+        "Kaca borosilikat\n\nBorosilicate glass",
+        "Kaca fotokromik\n\nPhotochromic glass"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-pahang-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Antara berikut, langkah yang manakah perlu dilakukan untuk mendapatkan hasil penyaduran yang baik?\n\nWhich of the following steps should be taken to obtain good electroplating results?",
+      "choices": [
+        "Menggunakan arus voltan tinggi secara berterusan\n\nUse high voltage continuously",
+        "Menggunakan elektrolit dengan kepekatan yang tinggi\n\nUse electrolyte with high concentration",
+        "Putar objek yang ingin disadur sepanjang masa penyaduran dijalankan\n\nRotate object to be electroplated during the electroplating process",
+        "Menyambungkan objek yang ingin disadur pada terminal positif bateri\n\nConnect the object to be electroplated at positive terminal of the battery"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 6 menunjukkan formula struktur suatu monomer. Antara berikut, yang manakah persamaan antara monomer tersebut dengan polimernya?\n\nDiagram 6 shows a structural formula of a monomer. Which of the following is the similarity between the monomer and its polymer?",
+      "choices": [
+        "Formula molekul ialah C₂H₃Cl\n\nMolecular formula is C₂H₃Cl",
+        "Bilangan atom karbon dalam molekul\n\nNumber of carbon atoms in the molecule",
+        "Mempunyai ikatan ganda dua antara atom-atom karbon\n\nHave double bond between carbon atoms",
+        "Mempunyai atom karbon, atom hidrogen dan atom klorin\n\nContain carbon atom, hydrogen atom and chlorine atom"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-pahang-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Seorang pesakit menunjukkan gejala dapat melihat atau mendengar perkara yang tidak nyata. Antara ubat berikut, yang manakah sesuai diambil oleh pesakit tersebut?\n\nA patient shows symptoms of seeing or hearing things that are not real. Which of the following medicines is suitable to be taken by the patient?",
+      "choices": [
+        "Streptomisin\n\nStreptomycin",
+        "Antihistamin\n\nAntihistamines",
+        "Prednisolone",
+        "Klorpromazin\n\nChlorpromazine"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Jadual 3 menunjukkan haba pembakaran bagi empat jenis alkohol.\n\nTable 3 shows the heat of combustion for four types of alcohol.\n\n| Alkohol / Alcohol | Formula molekul / Molecular formula | Haba pembakaran / Heat of combustion, kJ mol⁻¹ |\n| --- | --- | --- |\n| W | CH₃OH | −710 |\n| X | C₂H₅OH | −1370 |\n| Y | C₃H₇OH | −2020 |\n| Z | C₄H₉OH | −2670 |\n\nAntara berikut, pernyataan manakah yang menerangkan perbezaan nilai haba pembakaran dari alkohol W ke alkohol Z?\n\nWhich of the following statements explains the difference in heat of combustion from alcohol W to alcohol Z?",
+      "choices": [
+        "Panjang rantai karbon bertambah\n\nLength of carbon chain increases",
+        "Bilangan atom karbon per molekul bertambah\n\nNumber of carbon atoms per molecule increases",
+        "Bilangan atom hidrogen per molekul bertambah\n\nNumber of hydrogen atoms per molecule increases",
+        "Bilangan molekul karbon dioksida dan air terhasil bertambah\n\nThe number of carbon dioxide and water molecules produced increases"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Atom X mempunyai susunan elektron 2.8.7. Antara pernyataan berikut yang manakah benar mengenai X?\n\nI Terletak dalam Kumpulan 17 dalam Jadual Berkala Unsur\nII Berada dalam Kala 3 dalam Jadual Berkala Unsur\nIII Membentuk ion dengan cas −1\nIV Ialah sejenis logam\n\nAtom X has an electron arrangement of 2.8.7. Which of the following statements about X are correct?\n\nI Located in Group 17 in the Periodic Table of Elements\nII Is in Period 3 of the Periodic Table of Elements\nIII Forms an ion with a charge of −1\nIV Is a type of metal",
+      "choices": [
+        "I, II dan III\n\nI, II and III",
+        "I, II dan IV\n\nI, II and IV",
+        "I, III dan IV\n\nI, III and IV",
+        "I, II, III dan IV\n\nI, II, III and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Tindak balas antara kalsium karbonat, CaCO₃ dan asid hidroklorik, HCl menghasilkan gas karbon dioksida. Jika eksperimen diulangi dengan menggunakan asid nitrik, HNO₃ dengan kepekatan dan isi padu yang sama, apakah yang akan berlaku?\n\nThe reaction between calcium carbonate, CaCO₃ and hydrochloric acid, HCl produces carbon dioxide gas. If the experiment is repeated using nitric acid, HNO₃ with the same concentration and volume, what will happen?",
+      "choices": [
+        "Kadar tindak balas bertambah\n\nThe rate of reaction increases",
+        "Kadar tindak balas berkurang\n\nThe rate of reaction decreases",
+        "Isi padu maksimum gas CO₂ berkurang\n\nThe maximum volume of CO₂ gas decreases",
+        "Kadar tindak balas dan isi padu maksimum gas sama\n\nThe rate of reaction and the maximum volume of gas are the same"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Maklumat berikut menunjukkan notasi sel dan nilai E⁰ sel bagi sebuah sel kimia yang menggunakan logam X dan logam Y.\n\nX(p) | X³⁺(ak) ‖ Y²⁺(ak) | Y(p), E⁰ sel = +1.53 V\n\nDiberi:\n\nY²⁺(ak) + 2e⁻ → Y(p)   E⁰ sel = −0.13 V\n\nTentukan nilai keupayaan elektrod piawai, E⁰ bagi logam X.\n\nThe following information shows the cell notation and E⁰ cell value for a chemical cell that uses metal X and metal Y.\n\nX(s) | X³⁺(aq) ‖ Y²⁺(aq) | Y(s), E⁰ cell = +1.53 V\n\nGiven:\n\nY²⁺(aq) + 2e⁻ → Y(s)   E⁰ cell = −0.13 V\n\nDetermine the value of the standard electrode potential, E⁰ of metal X.",
+      "choices": [
+        "−1.40 V",
+        "−1.66 V",
+        "+1.40 V",
+        "+1.66 V"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "1.02 g unsur X bertindak balas dengan 0.8 g oksigen untuk menghasilkan sejenis oksida dengan formula empirik X₂O₅. Tentukan jisim atom relatif bagi unsur X.\n[Jisim atom relatif: O = 16]\n\n1.02 g of element X reacts with 0.8 g of oxygen to form an oxide with empirical formula X₂O₅. Determine the relative atomic mass of element X.\n[Relative atomic mass: O = 16]",
+      "choices": [
+        "31",
+        "51",
+        "55",
+        "56"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Susunan elektron unsur X ialah 2.6. Unsur X bertindak balas dengan unsur Y bagi menghasilkan suatu sebatian kovalen dengan formula Y₂X. Nombor proton unsur Y ialah\n\nThe electron arrangement of element X is 2.6. The element X reacts with the element Y to form a covalent compound with formula Y₂X. The proton number of element Y could be",
+      "choices": [
+        "11",
+        "14",
+        "15",
+        "17"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Suatu asid diprotik, H₂X mempunyai kepekatan 1.0 mol dm⁻³. Berapakah isi padu H₂X yang diperlukan untuk meneutralkan 50.0 cm³ larutan natrium hidroksida, NaOH 0.5 mol dm⁻³?\n\nA diprotic acid, H₂X has a concentration of 1.0 mol dm⁻³. What is the volume of H₂X needed to neutralise 50.0 cm³ of 0.5 mol dm⁻³ sodium hydroxide solution, NaOH?",
+      "choices": [
+        "12.5 cm³",
+        "50.0 cm³",
+        "25.0 cm³",
+        "100.0 cm³"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 7 menunjukkan susunan radas bagi dua eksperimen. Antara padanan berikut, yang manakah betul bagi jenis larutan yang digunakan dan pemerhatian di katod dalam setiap set?\n\nDiagram 7 shows the apparatus sets up of two experiments. Which of the following matches is correct for the types of solutions used and the observations at the cathode in each set?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-pahang-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      },
+      "optionFigure": {
+        "src": "/trials/kimia-pahang-2026/q37-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Berapakah jisim air yang terhasil apabila 2.1 g gas propena terbakar dengan lengkap dalam oksigen berlebihan?\n[Jisim atom relatif: H = 1; C = 12; O = 16]\n\nWhat is the mass of water produced when 2.1 g of propene gas is burnt completely in excess oxygen?\n[Relative atomic mass: H = 1; C = 12; O = 16]",
+      "choices": [
+        "0.90 g",
+        "2.70 g",
+        "3.60 g",
+        "5.40 g"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Jadual 4 menunjukkan pemerhatian suatu eksperimen bagi oksida unsur P, Q dan R dalam Kala 3 bagi Jadual Berkala. Antara berikut, yang manakah kedudukan yang betul bagi unsur P, Q dan R dalam Jadual Berkala?\n\nTable 4 shows the observations of an experiment for the oxides of element P, Q and R in Period 3 of the Periodic Table. Which of the following is the correct position of elements P, Q and R in the Periodic Table?",
+      "choices": [
+        "P: Kumpulan 1, Q: Kumpulan 13, R: Kumpulan 17\n\nP: Group 1, Q: Group 13, R: Group 17",
+        "P: Kumpulan 13, Q: Kumpulan 1, R: Kumpulan 17\n\nP: Group 13, Q: Group 1, R: Group 17",
+        "P: Kumpulan 17, Q: Kumpulan 1, R: Kumpulan 13\n\nP: Group 17, Q: Group 1, R: Group 13",
+        "P: Kumpulan 13, Q: Kumpulan 17, R: Kumpulan 1\n\nP: Group 13, Q: Group 17, R: Group 1"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-pahang-2026/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Jadual 5 menunjukkan maklumat tentang tiga set eksperimen menggunakan X g serbuk zink dengan asid sulfurik Y mol dm⁻³ berlebihan. Setiap set eksperimen menggunakan isipadu asid sulfurik yang berbeza dan ditambahkan dengan isipadu air yang berlainan.\n\nTable 5 shows the information about three sets of experiments using X g of zinc powder with excess Y mol dm⁻³ of sulphuric acid. Each set of experiment uses different volumes of sulphuric acid and added with different volumes of water.\n\n| Set | Isipadu asid sulfurik / Volume of sulphuric acid, cm³ | Isipadu air / Volume of water, cm³ | Kehadiran mangkin / Presence of catalyst |\n| --- | --- | --- | --- |\n| I | 100 | 300 | Ya / Yes |\n| II | 400 | 0 | Ya / Yes |\n| III | 100 | 300 | Tiada / No |\n\nBerdasarkan Jadual 5, graf manakah yang menunjukkan lengkung yang betul bagi setiap set eksperimen?\n\nBased on Table 5, which graph shows the correct curve for each set of experiments?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/kimia-pahang-2026/q40-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 40"
+      }
+    }
+  ]
+}

@@ -177,9 +177,9 @@ function chapterSlices() {
   }
 }
 
-// Quiz and flashcard text lives in the chapter JSON, not in note files, so it
-// never passes through noteSource. Render its LaTeX here too; otherwise the
-// practice cards show the raw $...$ source instead of the formula.
+// Quiz, flashcard and written trial text lives in content JSON, not in note
+// files, so it never passes through noteSource. Render its LaTeX here too;
+// otherwise the cards and trial parts show the raw $...$ source.
 function quizMath() {
   return {
     name: 'quiz-math',
@@ -200,9 +200,16 @@ function quizMath() {
       ])
       const cards = chapters.flatMap((chapter) => chapter.flashcards || [])
       const fields = []
+      const formulaGroups = Array.isArray(data.formulae) ? data.formulae : []
       for (const question of questions) {
         fields.push(question.q, question.a, question.stem)
         if (Array.isArray(question.choices)) fields.push(...question.choices)
+        if (Array.isArray(question.parts)) {
+          for (const part of question.parts) fields.push(part?.text)
+        }
+      }
+      for (const group of formulaGroups) {
+        if (Array.isArray(group.items)) fields.push(...group.items)
       }
       for (const card of cards) fields.push(card.front, card.back)
       // `$` is also a currency symbol. A parsed LaTeX field still carries its
@@ -225,6 +232,14 @@ function quizMath() {
         // leaves a question without one untouched.
         question.stem = render(question.stem)
         if (Array.isArray(question.choices)) question.choices = question.choices.map(render)
+        if (Array.isArray(question.parts)) {
+          question.parts = question.parts.map((part) =>
+            part && typeof part.text === 'string' ? { ...part, text: render(part.text) } : part,
+          )
+        }
+      }
+      for (const group of formulaGroups) {
+        if (Array.isArray(group.items)) group.items = group.items.map(render)
       }
       for (const card of cards) {
         card.front = render(card.front)
