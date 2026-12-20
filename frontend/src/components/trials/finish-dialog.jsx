@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { createPortal } from 'react-dom'
 import { AlertCircle } from 'lucide-react'
 import SectionLabel from '../ui/section-label'
+import { useT } from '../../lib/i18n'
 
 // A small, deliberate confirmation before something irreversible — scoring a
 // paper with blanks, or deleting an upload. Cancelling is the default action.
@@ -9,13 +10,17 @@ export default function FinishDialog({
   open,
   title,
   body,
-  overline = 'Before you finish',
-  confirmLabel = 'Finish and score',
-  cancelLabel = 'Keep going',
+  overline: overlineProp,
+  confirmLabel: confirmProp,
+  cancelLabel: cancelProp,
   tone = 'default',
   onCancel,
   onConfirm,
 }) {
+  const { t } = useT()
+  const overline = overlineProp ?? t('beforeYouFinish')
+  const confirmLabel = confirmProp ?? t('finishAndScore')
+  const cancelLabel = cancelProp ?? t('keepGoing')
   const panelRef = useRef(null)
   const previousFocus = useRef(null)
 

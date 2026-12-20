@@ -12,9 +12,11 @@ import {
 } from '../content/trials'
 import { combinedTopicTotals } from '../content/trials/topics'
 import { useTrialRecords } from '../lib/trials'
+import { useT } from '../lib/i18n'
 
-function countLabel(count, noun) {
-  return `${count} ${noun}${count === 1 ? '' : 's'}`
+// noun is a locale key stem: count_set / count_sets, count_source / count_sources.
+function countLabel(t, count, noun) {
+  return t(count === 1 ? `count_${noun}` : `count_${noun}s`, { n: count })
 }
 
 function bestOf(records, trial) {
@@ -35,6 +37,7 @@ function hasDraftOf(records, trial) {
 }
 
 function TrialRow({ trial, best, inProgress = false }) {
+  const { t } = useT()
   const place = trialPlace(trial)
   const state = trial.state && trial.state !== place ? trial.state : null
 
@@ -56,7 +59,11 @@ function TrialRow({ trial, best, inProgress = false }) {
           )}
         </div>
         <p className="mt-1.5 text-[15px] leading-5 text-graphite-soft dark:text-paper/60">
-          {trial.papers.map((paper) => `${paper.name} · ${paper.marks} marks`).join(' · ')}
+          {trial.papers
+            .map((paper) =>
+              t('trials_paperMarks', { paper: paper.name.replace(/^Paper /, ''), n: paper.marks }),
+            )
+            .join(' · ')}
         </p>
       </div>
 
@@ -70,14 +77,14 @@ function TrialRow({ trial, best, inProgress = false }) {
         >
           {best == null
             ? inProgress
-              ? 'In progress'
-              : 'Not started'
+              ? t('trials_inProgress')
+              : t('trials_notStarted')
             : inProgress
-              ? `Best ${best}% · In progress`
-              : `Best ${best}%`}
+              ? `${t('trials_best', { n: best })} · ${t('trials_inProgress')}`
+              : t('trials_best', { n: best })}
         </span>
         <span className="inline-flex items-center gap-1.5 text-[15px] font-semibold text-graphite-muted transition-colors group-hover:text-school dark:text-paper/70 dark:group-hover:text-school-light">
-          {best == null ? 'Start' : 'Open'}
+          {best == null ? t('trials_start') : t('open')}
           <ArrowRight
             className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 motion-reduce:group-hover:translate-x-0"
             aria-hidden="true"
@@ -89,18 +96,9 @@ function TrialRow({ trial, best, inProgress = false }) {
 }
 
 const HOW = [
-  {
-    title: 'Paper 1',
-    body: 'Forty multiple-choice questions. Nothing is marked until you finish, so the score means something.',
-  },
-  {
-    title: 'Paper 2',
-    body: 'Complete each marking point from the word bank. Every blank is one mark, exactly like the scheme.',
-  },
-  {
-    title: 'Progress',
-    body: 'Drafts and best scores stay in this browser. Close the tab and the paper is still where you left it.',
-  },
+  { title: 'community_paper1', body: 'trials_howP1' },
+  { title: 'community_paper2', body: 'trials_howP2' },
+  { title: 'trials_progress', body: 'trials_howProgress' },
 ]
 
 const ALL = 'All'
@@ -131,6 +129,7 @@ function FilterRow({ label, options, value, onChange, allLabel }) {
 // Search, a year switch and a subject switch filter the same list, so nothing
 // is hidden behind a second view. Year sections show every subject at once.
 export default function Trials() {
+  const { t } = useT()
   const records = useTrialRecords()
   const [query, setQuery] = useState('')
   const [subject, setSubject] = useState(ALL)
@@ -174,39 +173,39 @@ export default function Trials() {
       <TrialCover
         trial={coverTrial}
         backTo="/home"
-        backLabel="All subjects"
-        eyebrow={`Trial papers · ${coverYears}`}
-        title="Trial papers."
-        lead="School trial papers, rebuilt as practice. Sit Paper 1 under exam conditions, or reconstruct Paper 2 from the official marking scheme, one point at a time."
+        backLabel={t('allSubjects')}
+        eyebrow={`${t('trialPapers')} · ${coverYears}`}
+        title={t('trials_title')}
+        lead={t('trials_lead')}
         meta={[
-          { label: 'Paper sets', value: String(TRIALS.length) },
-          { label: 'Papers', value: String(paperCount) },
-          { label: 'Marks', value: marksCount.toLocaleString('en-MY') },
-          { label: 'Sources', value: String(placeCount) },
+          { label: t('trials_paperSets'), value: String(TRIALS.length) },
+          { label: t('trials_papers'), value: String(paperCount) },
+          { label: t('community_marks'), value: marksCount.toLocaleString('en-MY') },
+          { label: t('trials_sources'), value: String(placeCount) },
         ]}
         stamp={{
-          label: 'School trials',
+          label: t('trials_schoolTrials'),
           year: coverYears,
-          lines: [`${TRIALS.length} sets`, `${paperCount} papers`],
+          lines: [countLabel(t, TRIALS.length, 'set'), countLabel(t, paperCount, 'paper')],
         }}
       />
 
       <section className="page-container-trial page-pad">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <h2 className="font-serif text-[2.1rem] leading-none text-graphite dark:text-paper">
-            Browse the archive.
+            {t('trials_browse')}
           </h2>
           <span className="flex flex-wrap items-center gap-3 text-[15px] font-print text-graphite-muted dark:text-paper/45">
             {filtering
-              ? `${countLabel(filtered.length, 'set')} shown`
-              : `${countLabel(TRIALS.length, 'set')} from ${countLabel(placeCount, 'source')}`}
+              ? t('trials_shown', { sets: countLabel(t, filtered.length, 'set') })
+              : t('trials_from', { sets: countLabel(t, TRIALS.length, 'set'), sources: countLabel(t, placeCount, 'source') })}
             {filtering && (
               <button
                 type="button"
                 onClick={clearFilters}
                 className="min-h-9 border border-rule px-3 text-graphite-soft transition-colors hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/40 dark:hover:text-paper"
               >
-                Clear filters
+                {t('trials_clearFilters')}
               </button>
             )}
           </span>
@@ -223,37 +222,37 @@ export default function Trials() {
                 type="search"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="Search subject, year, state, paper or set"
-                aria-label="Search trial papers"
+                placeholder={t('trials_searchPlaceholder')}
+                aria-label={t('trials_searchLabel')}
                 className="w-full bg-transparent py-2.5 text-[16px] text-graphite outline-none placeholder:text-graphite-muted/70 focus-visible:outline-none dark:text-paper dark:placeholder:text-paper/35"
               />
             </div>
 
             <FilterRow
-              label="Filter by year"
+              label={t('trials_filterYear')}
               options={yearOptions}
               value={year}
               onChange={setYear}
-              allLabel="All years"
+              allLabel={t('trials_allYears')}
             />
             <FilterRow
-              label="Filter by subject"
+              label={t('trials_filterSubject')}
               options={subjects}
               value={subject}
               onChange={setSubject}
-              allLabel="All subjects"
+              allLabel={t('trials_allSubjects')}
             />
           </div>
 
           {yearGroups.length === 0 && (
             <p className="py-6 text-[16px] text-graphite-soft dark:text-paper/60">
-              {query.trim() ? `No paper sets match “${query.trim()}”.` : 'No paper sets match these filters.'}{' '}
+              {query.trim() ? t('trials_noMatch', { query: query.trim() }) : t('trials_noMatchFilters')}{' '}
               <button
                 type="button"
                 onClick={clearFilters}
                 className="underline underline-offset-2 hover:text-graphite dark:hover:text-paper"
               >
-                Clear filters
+                {t('trials_clearFilters')}
               </button>
             </p>
           )}
@@ -270,9 +269,8 @@ export default function Trials() {
                     {sectionYear}
                   </h3>
                   <span className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                    {sectionSubjects.length}{' '}
-                    {sectionSubjects.length === 1 ? 'subject' : 'subjects'} ·{' '}
-                    {countLabel(yearTrials.length, 'set')}
+                    {countLabel(t, sectionSubjects.length, 'subject')} ·{' '}
+                    {countLabel(t, yearTrials.length, 'set')}
                   </span>
                 </div>
 
@@ -284,7 +282,7 @@ export default function Trials() {
                           {trialSubjectName(subjectName)}
                         </h4>
                         <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
-                          {countLabel(trials.length, 'set')}
+                          {countLabel(t, trials.length, 'set')}
                         </span>
                       </div>
 
@@ -315,17 +313,15 @@ export default function Trials() {
           <div className="page-container-trial page-pad">
             <div className="flex flex-wrap items-end justify-between gap-3">
               <h2 className="font-serif text-[2.1rem] leading-none text-graphite dark:text-paper">
-                Study by topic.
+                {t('trials_byTopic')}
               </h2>
               <span className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                {topicalTotals.topics} topics · {topicalTotals.questions} questions
+                {t('topicsCount', { n: topicalTotals.topics })} · {t('trials_questionsCount', { n: topicalTotals.questions })}
               </span>
             </div>
 
             <p className="mt-3 max-w-2xl text-[16.5px] leading-6 text-graphite-soft dark:text-paper/60">
-              Pull every question on one chapter into a single set, across every trial. Answer
-              each question first; the explanation or marking scheme follows. Marks stay in the
-              session and never touch a saved paper attempt.
+              {t('trials_byTopicLead')}
             </p>
 
             <TopicalIndex className="mt-8" />
@@ -338,15 +334,13 @@ export default function Trials() {
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-16">
             <div>
               <h2 className="max-w-xl font-serif text-[2.1rem] leading-[1.05] text-graphite dark:text-paper">
-                Two papers, marked like the real thing.
+                {t('trials_howTitle')}
               </h2>
               <p className="mt-3 max-w-xl text-[16.5px] leading-7 text-graphite-soft dark:text-paper/60">
-                Every set is rebuilt from its official marking scheme. Paper 1 is scored at the
-                end; Paper 2 is scored blank by blank, so a lost mark always has a reason you can
-                read.
+                {t('trials_howLead')}
               </p>
               <p className="mt-5 text-[15px] font-print text-graphite-muted dark:text-paper/40">
-                Source · School trial papers, rebuilt from their official marking schemes.
+                {t('trials_source')}
               </p>
             </div>
 
@@ -354,10 +348,10 @@ export default function Trials() {
               {HOW.map((item) => (
                 <div key={item.title} className="py-4 first:pt-0 last:pb-0">
                   <dt className="font-serif text-[1.45rem] leading-none text-graphite dark:text-paper">
-                    {item.title}
+                    {t(item.title)}
                   </dt>
                   <dd className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/55">
-                    {item.body}
+                    {t(item.body)}
                   </dd>
                 </div>
               ))}

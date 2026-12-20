@@ -293,5 +293,5 @@ export const SUBJECTS = [
 export function formLabel(formId, lang = 'en') {
   const f = FORMS.find((x) => x.id === formId)
   if (!f) return formId
-  return lang === 'bm' ? f.bmLabel : f.label
+  return lang === 'bm' || lang === 'ms' ? f.bmLabel : f.label
 }

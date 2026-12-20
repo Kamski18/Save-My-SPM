@@ -9,6 +9,7 @@ import {
   getCombinedTopic,
   topicQuestionCount,
 } from '../content/trials/topics'
+import { useT } from '../lib/i18n'
 
 // Matematik sets are Paper 1 only, so their topics skip the Paper 2 load.
 function hasPaper2(trialId) {
@@ -33,6 +34,7 @@ function Message({ eyebrow, title, body, children }) {
 }
 
 export default function TopicalTopic() {
+  const { t, lang } = useT()
   const { topicId } = useParams()
   const topic = getCombinedTopic(topicId)
   const topicKey = topic?.id
@@ -77,15 +79,15 @@ export default function TopicalTopic() {
     return (
       <Message
         eyebrow="404"
-        title="Topic not found."
-        body="This study set may have moved, or the topic is not part of any trial yet."
+        title={t('topical_notFound')}
+        body={t('topical_notFoundBody')}
       >
         <Link
           to="/trials#topical"
           className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-          All topics
+          {t('allTopics')}
         </Link>
       </Message>
     )
@@ -100,12 +102,13 @@ export default function TopicalTopic() {
     district:
       trials.length === 1
         ? trials[0].place || trials[0].district || trials[0].state
-        : `${trials.length} trials`,
+        : t('topical_trialsCount', { n: trials.length }),
     language:
       trials.length > 0 && trials.every((trial) => trial.language === 'bm')
         ? 'bm'
         : null,
   }
+  const formName = lang === 'ms' ? String(topic.form).replace(/^Form\b/, 'Tingkatan') : topic.form
   const chapterLabel = topic.chapter == null ? null : String(topic.chapter).padStart(2, '0')
   const p1Count = topic.paper1.length
   const p2Count = topic.paper2.length
@@ -119,20 +122,20 @@ export default function TopicalTopic() {
       <TrialCover
         trial={coverTrial}
         backTo="/trials#topical"
-        backLabel="All topics"
-        eyebrow={`Topical · ${topic.form}${chapterLabel ? ` · Chapter ${chapterLabel}` : ''}`}
+        backLabel={t('allTopics')}
+        eyebrow={`${t('topical_word')} · ${formName}${chapterLabel ? ` · ${t('chapter_chapter')} ${chapterLabel}` : ''}`}
         title={topic.title}
-        lead={`Answer every question tagged to ${
-          chapterLabel ? 'this chapter' : 'this topic'
-        } across every trial, from ${
-          p2Count > 0 ? 'both papers' : 'Paper 1'
-        }. Each answer is marked instantly, then you can check the explanation or marking scheme.`}
+        lead={t(
+          chapterLabel
+            ? p2Count > 0 ? 'topical_leadChapterBoth' : 'topical_leadChapterP1'
+            : p2Count > 0 ? 'topical_leadTopicBoth' : 'topical_leadTopicP1',
+        )}
         meta={[
-          { label: 'Form', value: topic.form },
-          ...(chapterLabel ? [{ label: 'Chapter', value: chapterLabel }] : []),
-          { label: 'Paper 1', value: `${p1Count} ${p1Count === 1 ? 'question' : 'questions'}` },
+          { label: t('form'), value: formName },
+          ...(chapterLabel ? [{ label: t('chapter_chapter'), value: chapterLabel }] : []),
+          { label: t('community_paper1'), value: t(p1Count === 1 ? 'questionCountOne' : 'trials_questionsCount', { n: p1Count }) },
           ...(p2Count > 0
-            ? [{ label: 'Paper 2', value: `${p2Count} ${p2Count === 1 ? 'question' : 'questions'}` }]
+            ? [{ label: t('community_paper2'), value: t(p2Count === 1 ? 'questionCountOne' : 'trials_questionsCount', { n: p2Count }) }]
             : []),
         ]}
       >
@@ -143,12 +146,14 @@ export default function TopicalTopic() {
               className="inline-flex items-center gap-1.5 text-[14.5px] font-print text-graphite-soft transition-colors hover:text-graphite dark:text-white/65 dark:hover:text-white"
             >
               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-              Read the chapter
+              {t('topical_readChapter')}
             </Link>
           )}
           <span className="text-[14.5px] font-print text-graphite-muted dark:text-white/30">
-            {total} {total === 1 ? 'question' : 'questions'} from{' '}
-            {trials.length} {trials.length === 1 ? 'trial' : 'trials'}
+            {t('topical_fromTrials', {
+              questions: t(total === 1 ? 'questionCountOne' : 'trials_questionsCount', { n: total }),
+              trials: t(trials.length === 1 ? 'topical_trialsCountOne' : 'topical_trialsCount', { n: trials.length }),
+            })}
           </span>
         </div>
       </TrialCover>
@@ -157,11 +162,10 @@ export default function TopicalTopic() {
         {error ? (
           <div className="border border-rule bg-paper-warm/55 card-region py-5 dark:border-rule-dark dark:bg-white/[0.03]">
             <h2 className="font-serif text-[1.9rem] leading-tight text-graphite dark:text-paper">
-              The questions did not load.
+              {t('topical_loadFailed')}
             </h2>
             <p className="mt-2 max-w-lg text-[16px] leading-6 text-graphite-soft dark:text-paper/60">
-              This is usually a connection or cache problem. Your saved paper attempts are
-              untouched.
+              {t('topical_loadFailedBody')}
             </p>
             <button
               type="button"
@@ -169,7 +173,7 @@ export default function TopicalTopic() {
               className="tap mt-5 inline-flex min-h-10 items-center gap-1.5 bg-graphite px-3.5 text-[15px] font-semibold text-paper transition-colors hover:bg-school dark:bg-paper dark:text-graphite dark:hover:bg-school-light"
             >
               <RotateCw className="h-3 w-3" aria-hidden="true" />
-              Try again
+              {t('tryAgain')}
             </button>
           </div>
         ) : !data ? (
@@ -180,7 +184,7 @@ export default function TopicalTopic() {
               <div className="h-40 animate-pulse border border-rule bg-surface-light motion-reduce:animate-none dark:border-rule-dark dark:bg-surface-dark" />
             </div>
             <p className="sr-only" role="status">
-              Loading study set…
+              {t('topical_loading')}
             </p>
           </div>
         ) : (
@@ -192,8 +196,7 @@ export default function TopicalTopic() {
                   aria-hidden="true"
                 />
                 <p className="text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
-                  Answers are marked instantly. This session is not saved and does not change
-                  any saved paper attempt.
+                  {t('topical_instant')}
                 </p>
               </div>
               {chapterLink && (
@@ -202,7 +205,7 @@ export default function TopicalTopic() {
                   className="inline-flex shrink-0 items-center gap-1.5 text-[15px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/50 dark:hover:text-school-light"
                 >
                   <BookOpen className="h-3 w-3" aria-hidden="true" />
-                  Chapter notes
+                  {t('topical_chapterNotes')}
                 </Link>
               )}
             </div>
@@ -219,13 +222,13 @@ export default function TopicalTopic() {
             className="inline-flex items-center gap-1.5 text-[15px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
           >
             <ArrowLeft className="h-3 w-3" aria-hidden="true" />
-            All topics
+            {t('allTopics')}
           </Link>
           <Link
             to="/trials"
             className="text-[15px] font-print text-graphite-muted transition-colors hover:text-school dark:text-paper/45 dark:hover:text-school-light"
           >
-            All trial papers
+            {t('allTrialPapers')}
           </Link>
         </div>
       </main>

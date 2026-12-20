@@ -16,7 +16,7 @@ import {
   ChevronDown,
 } from 'lucide-react'
 import { formLabel } from '../content/subjects'
-import { t } from '../lib/i18n'
+import { useT, localized } from '../lib/i18n'
 import ContentLanguageBadge from './ui/content-language-badge'
 import SpotlightCard from './ui/spotlight-card'
 
@@ -48,11 +48,12 @@ export default function SubjectCard({
   formCount = 0,
 }) {
   const Icon = ICONS[subject.icon] || BookOpen
+  const { t, lang } = useT()
   const isActive = subject.active && chapterCount > 0
-  const name = subject.name.en || subject.name.bm
+  const name = localized(subject.name, lang)
   const choosesForm = typeof onSelect === 'function'
   const metaForm =
-    formCount > 1 ? `${formCount} forms` : formLabel(subject.form, 'en')
+    formCount > 1 ? t('formsCount', { n: formCount }) : formLabel(subject.form, lang)
 
   const content = (
     <div
@@ -93,19 +94,19 @@ export default function SubjectCard({
 
         <p className="mt-2 line-clamp-2 max-w-xl text-[14.5px] leading-6 text-graphite-soft dark:text-paper/55">
           {isActive && subject.blurb
-            ? subject.blurb.en || subject.blurb.bm
-            : "Notes for this subject aren't available yet."}
+            ? localized(subject.blurb, lang)
+            : t('subjectNotReady')}
         </p>
 
         <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
           <span>
             {isActive
-              ? `${chapterCount} ${t('en', chapterCount === 1 ? 'chapter' : 'chapters')}`
-              : t('en', 'comingSoon')}
+              ? t(chapterCount === 1 ? 'chapterCountOne' : 'chapterCount', { n: chapterCount })
+              : t('comingSoon')}
           </span>
           {isActive ? (
             <span className="inline-flex items-center gap-1 text-school dark:text-school-light">
-              {choosesForm ? 'Choose form' : t('en', 'open')}
+              {choosesForm ? t('chooseForm') : t('open')}
               {choosesForm ? null : (
                 <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
               )}

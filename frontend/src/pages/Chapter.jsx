@@ -24,6 +24,7 @@ import ContentLanguageBadge from '../components/ui/content-language-badge'
 import { positionIn, scrollToPosition, useAnnotations } from '../lib/annotations'
 import { printNotes } from '../lib/print'
 import useCalloutReveal from '../lib/useCalloutReveal'
+import { useT, localized } from '../lib/i18n'
 
 // Practice, flashcards and the Markdown renderer are only needed once the
 // Notes tab has content. Keeping them out of the initial Chapter chunk lets the
@@ -42,9 +43,9 @@ const preloadQuiz = () =>
 const preloadFlashcards = () => import('../components/Flashcard').catch(() => {})
 
 const TABS = [
-  { id: 'notes', label: 'Notes', icon: BookOpen },
-  { id: 'quiz', label: 'Practice', icon: HelpCircle },
-  { id: 'flash', label: 'Flashcards', icon: Layers },
+  { id: 'notes', label: 'chapter_notes', icon: BookOpen },
+  { id: 'quiz', label: 'chapter_practice', icon: HelpCircle },
+  { id: 'flash', label: 'chapter_flash', icon: Layers },
 ]
 
 // The note language picks the heading language too, so a BM body never sits
@@ -54,52 +55,19 @@ const titleIn = (item, lang) =>
 
 
 
-const COPY = {
-  notes: 'Notes',
-  notesLanguage: 'Notes language',
-  notesLanguageEn: 'English notes',
-  notesLanguageBm: 'Bahasa Melayu notes',
-  practice: 'Practice',
-  practiceTitle: 'Test yourself.',
-  practiceHelp: 'Pick an answer. The explanation appears after that.',
-  practiceHelpOpen: 'Reveal each answer when you are ready. The questions are shuffled every visit.',
-  practiceCta: 'Practice questions',
-  flash: 'Flashcards',
-  flashTitle: 'Review the key terms and ideas.',
-  flashHelp: 'Flip a card to see the answer.',
-  flashCta: 'Review flashcards',
-  allSubjects: 'All subjects',
-  allChapters: 'All chapters',
-  chapter: 'Chapter',
-  topic: 'Topic',
-  topics: 'topics',
-  questions: 'questions',
-  flashcards: 'flashcards',
-  readTime: 'min read',
-  prev: 'Previous',
-  next: 'Next',
-  loading: 'Loading notes…',
-  loadError: 'Could not load these notes.',
-  retry: 'Try again',
-  chooseTab: 'Choose chapter view',
-  closeTopics: 'Close topic list',
-  studyTools: 'Study tools',
-  inThisChapter: 'In this chapter',
-  chapterSummary: 'Chapter summary',
-  continue: 'Continue reading',
-}
 
 function ChapterLoading({ error, onRetry }) {
+  const { t } = useT()
   if (error) {
     return (
       <div className="panel-in border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark">
-        <p className="text-sm text-graphite-soft dark:text-paper/65">{COPY.loadError}</p>
+        <p className="text-sm text-graphite-soft dark:text-paper/65">{t('chapter_loadError')}</p>
         <button
           type="button"
           onClick={onRetry}
           className="tap mt-4 h-10 border border-graphite bg-graphite px-4 text-[12.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
         >
-          {COPY.retry}
+          {t('chapter_retry')}
         </button>
       </div>
     )
@@ -111,7 +79,7 @@ function ChapterLoading({ error, onRetry }) {
       aria-busy="true"
     >
       <p className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-        {COPY.loading}
+        {t('chapter_loading')}
       </p>
       <div className="mt-5 space-y-3" aria-hidden="true">
         <div className="h-7 w-2/3 rounded bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
@@ -314,10 +282,15 @@ const TopicNotes = memo(function TopicNotes({
 
 export default function Chapter() {
   const { subjectSlug, chapterSlug } = useParams()
+  const { t, lang } = useT()
   const catalog = CATALOG[subjectSlug]
   const catalogChapter = catalog?.chapters.find((item) => item.slug === chapterSlug)
   const meta = SUBJECTS.find((item) => item.slug === subjectSlug)
-  const copy = COPY
+  // Page strings, read as copy.title etc.; each one comes from the locale file.
+  const copy = useMemo(
+    () => new Proxy({}, { get: (_, key) => (typeof key === 'string' ? t(`chapter_${key}`) : undefined) }),
+    [t],
+  )
   const [chapter, setChapter] = useState(null)
   const [loadError, setLoadError] = useState(false)
   const [reloadKey, setReloadKey] = useState(0)
@@ -331,7 +304,14 @@ export default function Chapter() {
   // DLP subjects carry a Malay mirror of every note body. The switch is
   // chapter-level, not a site-wide toggle: it only appears on chapters that
   // actually have the parallel files.
-  const [noteLang, setNoteLang] = useState('en')
+  // When the site is in Malay, chapters with Malay notes open on them; topics
+  // without a Malay file still fall back to English. Changing the site language
+  // moves the notes with it, and the switch can still override it per chapter.
+  const preferredNoteLang = lang === 'ms' ? 'bm' : 'en'
+  const [noteLang, setNoteLang] = useState(preferredNoteLang)
+  useEffect(() => {
+    setNoteLang(preferredNoteLang)
+  }, [preferredNoteLang])
   // The topic the reader is currently looking at, so the Practice tab can open
   // on it. Kept in sync by the IntersectionObserver below.
   const [activeTopicId, setActiveTopicId] = useState(null)
@@ -519,14 +499,14 @@ export default function Chapter() {
         <div className="page-container-narrow page-pad">
           <SectionLabel>404</SectionLabel>
           <h1 className="mt-3 font-serif text-5xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper">
-            Chapter not found.
+            {t('chapterNotFound')}
           </h1>
           <Link
             to="/home"
             className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-school dark:text-school-light"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            Back to notes
+            {t('backToNotes')}
           </Link>
         </div>
       </div>
@@ -540,7 +520,7 @@ export default function Chapter() {
   const questionCount =
     chapter?.questions?.length || catalogChapter.topicQuizCount || view.questionCount || 0
   const flashcardCount = chapter?.flashcards?.length ?? view.flashcardCount ?? 0
-  const subjectName = meta.name.en || meta.name.bm
+  const subjectName = localized(meta.name, lang)
   const positionTitle =
     titleIn(
       topics.find((topic) => String(topic.id) === String(position?.topic)),
@@ -590,7 +570,7 @@ export default function Chapter() {
             className="bottom-6 left-[46%] hidden h-4 w-20 text-doodle-red lg:block"
           />
           <nav
-            aria-label="Breadcrumb"
+            aria-label={t('breadcrumb')}
             className="flex flex-wrap items-center gap-1.5 text-[13.5px] font-print text-graphite-muted dark:text-white/40"
           >
             <Link to="/home" className="transition-colors hover:text-graphite dark:hover:text-white">
@@ -715,7 +695,7 @@ export default function Chapter() {
                   }`}
                 >
                   <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  <span>{item.label}</span>
+                  <span className="whitespace-nowrap">{t(item.label)}</span>
                   {count > 0 && (
                     <span
                       className={`hidden text-[12.5px] font-semibold tabular-nums sm:inline ${
@@ -1023,7 +1003,7 @@ export default function Chapter() {
                   {subjectName}
                 </div>
                 <p className="mt-2 text-[13.5px] leading-relaxed text-graphite-soft dark:text-paper/50">
-                  {meta.blurb?.en || meta.blurb?.bm}
+                  {localized(meta.blurb, lang)}
                 </p>
                 <Link
                   to={`/subject/${subjectSlug}`}

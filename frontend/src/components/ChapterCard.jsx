@@ -3,9 +3,10 @@ import { ArrowRight, Bookmark } from 'lucide-react'
 import BookmarkButton from './BookmarkButton'
 import { preloadChapter } from '../lib/content'
 import { preloadChapterPage } from '../lib/route-preload'
-import { t } from '../lib/i18n'
+import { useT } from '../lib/i18n'
 
 export default function ChapterCard({ subjectSlug, chapter, eyebrow = '', resume = '' }) {
+  const { t } = useT()
   const topicCount = chapter.topicCount ?? chapter.topics?.length ?? 0
   const questionCount =
     chapter.questionCount || chapter.topicQuizCount || chapter.questions?.length || 0
@@ -49,18 +50,18 @@ export default function ChapterCard({ subjectSlug, chapter, eyebrow = '', resume
 
         <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 border-t border-rule pt-2.5 text-[13.5px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/40">
           <span>
-            {topicCount} {t('en', 'topics')}
+            {t('topicsCount', { n: topicCount })}
           </span>
           <span aria-hidden className="h-2.5 w-px bg-rule dark:bg-rule-dark" />
           <span>
-            {questionCount} {t('en', 'practice').toLowerCase()}
+            {t('practiceCount', { n: questionCount })}
           </span>
           <span aria-hidden className="hidden h-2.5 w-px bg-rule dark:bg-rule-dark sm:block" />
           <span className="hidden sm:inline">
-            {flashcardCount} {t('en', 'flashcards').toLowerCase()}
+            {t('flashcardsCount', { n: flashcardCount })}
           </span>
           <span className="ml-auto inline-flex items-center gap-1 text-school transition-colors dark:text-school-light">
-            {t('en', 'open')}
+            {t('open')}
             <ArrowRight
               className="h-3 w-3 transition-transform group-hover:translate-x-0.5"
               aria-hidden="true"

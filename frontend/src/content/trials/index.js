@@ -41,6 +41,7 @@ const MATEMATIK_2026 = [
 ]
 
 import { BACKLOG_TRIALS, BACKLOG_LOADERS } from './backlog.js'
+import { KIMIA_2026_TRIALS, KIMIA_2026_LOADERS } from './kimia-2026.js'
 
 export const TRIALS = [
   ...MATEMATIK_2026.map(([slug, state]) => matematikTrial(slug, state)),
@@ -1493,6 +1494,7 @@ export const TRIALS = [
       },
     ],
   },
+  ...KIMIA_2026_TRIALS,
   ...BACKLOG_TRIALS,
 ]
 
@@ -1889,6 +1891,7 @@ const LOADERS = {
   'sejarah-sarawak-serian-2024': {
     'paper-2': () => import('./sejarah-sarawak-serian-2024.paper2.json'),
   },
+  ...KIMIA_2026_LOADERS,
   ...BACKLOG_LOADERS,
 }
 

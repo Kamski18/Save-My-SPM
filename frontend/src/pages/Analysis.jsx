@@ -8,21 +8,11 @@ import SectionLabel from '../components/ui/section-label'
 import NotConfigured from '../components/ui/not-configured'
 import { PageDoodles } from '../components/ui/doodles'
 import { AccuracyGauge, TopicPlot } from '../components/ui/analysis-charts'
+import { useT } from '../lib/i18n'
 
-const COPY = {
-  overline: 'Strength & weakness',
-  title: 'Where the marks come from, and where they go.',
-  lead: `Every finished practice set and trial paper is scored by topic, and only your latest run of each set counts, so practising again moves the score. A topic needs ${MIN_ATTEMPTS} answered questions before it counts, which stops one lucky guess relabelling it.`,
-  answered: 'Questions answered',
-  tracked: 'Topics tracked',
-  emptyTitle: 'No data yet.',
-  emptyLead:
-    'Finish a practice set while signed in. Chapter practice, topic quizzes and trial Paper 1 all count. The analysis builds itself from there.',
-  signIn: 'Sign in',
-  browse: 'Start practising',
-}
 
 export default function Analysis() {
+  const { t } = useT()
   const { ready, user } = useAccount()
   const [rows, setRows] = useState(null)
 
@@ -46,9 +36,9 @@ export default function Analysis() {
   if (!supabase) {
     return (
       <NotConfigured
-        overline={COPY.overline}
-        title="Accounts are not set up on this build."
-        lead="Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to frontend/.env, then run the SQL in supabase/schema.sql."
+        overline={t('analysis_overline')}
+        title={t('account_notConfigured')}
+        lead={t('account_notConfiguredLead')}
       />
     )
   }
@@ -59,17 +49,17 @@ export default function Analysis() {
         <header className="border-b border-rule dark:border-rule-dark">
           <div className="page-container page-pad-hero relative">
             <PageDoodles />
-            <SectionLabel>{COPY.overline}</SectionLabel>
+            <SectionLabel>{t('analysis_overline')}</SectionLabel>
             <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-              {COPY.title}
+              {t('analysis_title')}
             </h1>
-            <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
+            <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{t('analysis_lead', { min: MIN_ATTEMPTS })}</p>
             <Link
               to="/account"
               className="tap mt-5 inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
             >
               <Lock className="h-3.5 w-3.5" aria-hidden="true" />
-              {COPY.signIn}
+              {t('analysis_signIn')}
             </Link>
           </div>
         </header>
@@ -98,11 +88,11 @@ export default function Analysis() {
       <header className="border-b border-rule dark:border-rule-dark">
         <div className="page-container page-pad-hero relative">
           <PageDoodles />
-          <SectionLabel>{COPY.overline}</SectionLabel>
+          <SectionLabel>{t('analysis_overline')}</SectionLabel>
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-            {COPY.title}
+            {t('analysis_title')}
           </h1>
-          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
+          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{t('analysis_lead', { min: MIN_ATTEMPTS })}</p>
         </div>
       </header>
 
@@ -113,14 +103,14 @@ export default function Analysis() {
               <ChartNoAxesColumn className="h-4 w-4" aria-hidden="true" />
             </span>
             <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
-              {COPY.emptyTitle}
+              {t('analysis_emptyTitle')}
             </h2>
-            <p className="mt-2 max-w-md text-base leading-7 text-graphite-soft dark:text-paper/55">{COPY.emptyLead}</p>
+            <p className="mt-2 max-w-md text-base leading-7 text-graphite-soft dark:text-paper/55">{t('analysis_emptyLead')}</p>
             <Link
               to="/home"
               className="tap mt-5 inline-flex h-10 items-center border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
             >
-              {COPY.browse}
+              {t('analysis_browse')}
             </Link>
           </div>
         ) : (
@@ -133,8 +123,8 @@ export default function Analysis() {
 
                 <dl className="mt-5 divide-y divide-rule border-t border-rule dark:divide-rule-dark dark:border-rule-dark">
                   {[
-                    { label: COPY.answered, value: summary.totalAnswered },
-                    { label: COPY.tracked, value: summary.tracked },
+                    { label: t('analysis_answered'), value: summary.totalAnswered },
+                    { label: t('analysis_tracked'), value: summary.tracked },
                   ].map((stat) => (
                     <div key={stat.label} className="flex items-baseline justify-between gap-3 py-2.5">
                       <dt className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">

@@ -11,29 +11,11 @@ import NewChallenge from '../components/NewChallenge'
 import SectionLabel from '../components/ui/section-label'
 import NotConfigured from '../components/ui/not-configured'
 import { PageDoodles } from '../components/ui/doodles'
+import { useT } from '../lib/i18n'
 
-const COPY = {
-  overline: 'Challenges',
-  title: 'Same questions. More correct answers wins.',
-  lead: 'Pick a set from practice, a trial paper or the community and send it to a username. Both players answer the same copied questions: more correct answers wins, and when the challenger asked for it, the faster player takes a tie.',
-  waiting: 'Waiting for you',
-  mine: 'Sent and played',
-  none: 'No challenges yet. Finish any practice set and send one from its result screen.',
-  noneWaiting: 'Nothing waiting for you right now.',
-  play: 'Play',
-  vs: 'vs',
-  winner: 'Winner',
-  draw: 'Draw',
-  back: 'Back to challenges',
-  submit: 'Submit answers',
-  answered: 'answered',
-  faster: 'faster',
-  outOfTime: 'Time is up. Your answers were submitted.',
-  limit: 'Limit',
-  noLimit: 'No time limit',
-}
 
 function ScoreLine({ challenge, cancel = null }) {
+  const { t } = useT()
   const verdict = challengeVerdict(challenge)
   const total = (challenge.questions || []).length
   const winner =
@@ -60,7 +42,7 @@ function ScoreLine({ challenge, cancel = null }) {
           {challenge.challenger_correct ?? '—'}
           <span className="text-[13.5px] text-graphite-muted dark:text-paper/40">/{total}</span>
         </span>
-        <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">{COPY.vs}</span>
+        <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">{t('challenges_vs')}</span>
         <span className="font-serif text-lg text-graphite dark:text-paper tabular-nums">
           {challenge.opponent_correct ?? '—'}
           <span className="text-[13.5px] text-graphite-muted dark:text-paper/40">/{total}</span>
@@ -71,12 +53,12 @@ function ScoreLine({ challenge, cancel = null }) {
       <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
         <span className="inline-flex items-center gap-1">
           <Timer className="h-2.5 w-2.5" aria-hidden="true" />
-          {challenge.seconds_limit ? `${COPY.limit} ${formatSeconds(challenge.seconds_limit)}` : COPY.noLimit}
+          {challenge.seconds_limit ? `${t('challenges_limit')} ${formatSeconds(challenge.seconds_limit)}` : t('challenges_noLimit')}
         </span>
-        {challenge.by_time && <span>Time breaks a tie</span>}
+        {challenge.by_time && <span>{t('ch_timeBreaksTie')}</span>}
         {challenge.target_marks ? (
           <span>
-            Target {challenge.target_marks}/{total}
+            {t('targetMarks')} {challenge.target_marks}/{total}
           </span>
         ) : null}
         {challenge.challenger_seconds != null && challenge.opponent_seconds != null && (
@@ -88,21 +70,21 @@ function ScoreLine({ challenge, cancel = null }) {
 
       {verdict.state === 'pending' && (
         <p className="mt-2 text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
-          Waiting for {challenge.challenger_correct == null ? challenge.challenger_name : challenge.opponent_name}
+          {t('ch_waitingFor', { name: challenge.challenger_correct == null ? challenge.challenger_name : challenge.opponent_name })}
         </p>
       )}
 
       {verdict.state === 'draw' ? (
         <p className="mt-2 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-graphite-soft dark:text-paper/60">
           <Check className="h-3 w-3" aria-hidden="true" />
-          {COPY.draw}
+          {t('challenges_draw')}
         </p>
       ) : (
         winner && (
           <p className="mt-2 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-emerald-700 dark:text-emerald-300">
             <Trophy className="h-3 w-3" aria-hidden="true" />
-            {COPY.winner}: {winner}
-            {verdict.reason === 'time' && ` · ${COPY.faster}`}
+            {t('challenges_winner')}: {winner}
+            {verdict.reason === 'time' && ` · ${t('challenges_faster')}`}
           </p>
         )
       )}
@@ -118,6 +100,7 @@ function ScoreLine({ challenge, cancel = null }) {
 // clicks in the row beat a browser dialog, and the table's delete policy only
 // allows the sender anyway, so the buttons here are convenience, not security.
 function CancelButton({ challenge, onCancelled }) {
+  const { t } = useT()
   const [confirming, setConfirming] = useState(false)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
@@ -145,7 +128,7 @@ function CancelButton({ challenge, onCancelled }) {
         {confirming ? (
           <>
             <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-              Cancel this challenge?
+              {t('ch_cancelConfirm')}
             </span>
             <button
               type="button"
@@ -154,7 +137,7 @@ function CancelButton({ challenge, onCancelled }) {
               className="tap inline-flex items-center gap-1 text-[13.5px] font-print text-red-600 transition-colors hover:text-red-700 disabled:opacity-60 dark:text-red-400 dark:hover:text-red-300"
             >
               <X className="h-3 w-3" aria-hidden="true" />
-              {busy ? 'Cancelling…' : 'Yes, cancel'}
+              {busy ? t('ch_cancelling') : t('ch_yesCancel')}
             </button>
             <button
               type="button"
@@ -162,7 +145,7 @@ function CancelButton({ challenge, onCancelled }) {
               disabled={busy}
               className="tap text-[13.5px] font-print text-graphite-muted transition-colors hover:text-graphite disabled:opacity-60 dark:text-paper/40 dark:hover:text-paper"
             >
-              Keep it
+              {t('keepIt')}
             </button>
           </>
         ) : (
@@ -172,7 +155,7 @@ function CancelButton({ challenge, onCancelled }) {
             className="tap inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/40 dark:hover:text-red-400"
           >
             <X className="h-3 w-3" aria-hidden="true" />
-            Cancel challenge
+            {t('ch_cancel')}
           </button>
         )}
       </div>
@@ -189,6 +172,7 @@ function CancelButton({ challenge, onCancelled }) {
 // job here and a single submit keeps the state small. The clock runs from the
 // first render; a limit caps the attempt and submits what is on the sheet.
 function PlayChallenge({ challenge, onSubmitted }) {
+  const { t } = useT()
   const { user } = useAccount()
   const [answers, setAnswers] = useState({})
   const [busy, setBusy] = useState(false)
@@ -262,10 +246,10 @@ function PlayChallenge({ challenge, onSubmitted }) {
       <div className="flex flex-wrap items-center justify-between gap-2 border border-rule bg-paper/60 px-3 py-2 dark:border-rule-dark dark:bg-white/[0.03]">
         <span className="inline-flex items-center gap-1.5 text-[14.5px] font-print text-graphite-muted dark:text-paper/50">
           <Timer className="h-3 w-3" aria-hidden="true" />
-          {limit ? `${formatSeconds(left)} left` : formatSeconds(elapsed)}
+          {limit ? t('ch_timeLeft', { time: formatSeconds(left) }) : formatSeconds(elapsed)}
         </span>
         <span className="text-[12.5px] text-graphite-muted dark:text-paper/45">
-          {answered} / {questions.length} {COPY.answered}
+          {answered} / {questions.length} {t('challenges_answered')}
         </span>
       </div>
 
@@ -319,7 +303,7 @@ function PlayChallenge({ challenge, onSubmitted }) {
       )}
 
       {expired && (
-        <p className="text-[13.5px] font-semibold text-red-600 dark:text-red-400">{COPY.outOfTime}</p>
+        <p className="text-[13.5px] font-semibold text-red-600 dark:text-red-400">{t('challenges_outOfTime')}</p>
       )}
 
       <button
@@ -328,13 +312,14 @@ function PlayChallenge({ challenge, onSubmitted }) {
         disabled={busy || done}
         className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
       >
-        {busy ? 'Sending…' : COPY.submit}
+        {busy ? 'Sending…' : t('challenges_submit')}
       </button>
     </div>
   )
 }
 
 export default function Challenges() {
+  const { t } = useT()
   const { ready, user, username } = useAccount()
   const [rows, setRows] = useState(null)
   const [playing, setPlaying] = useState(null)
@@ -357,9 +342,9 @@ export default function Challenges() {
   if (!supabase) {
     return (
       <NotConfigured
-        overline={COPY.overline}
-        title="Accounts are not set up on this build."
-        lead="Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to frontend/.env, then run the SQL in supabase/schema.sql."
+        overline={t('challenges_overline')}
+        title={t('account_notConfigured')}
+        lead={t('account_notConfiguredLead')}
       />
     )
   }
@@ -370,17 +355,17 @@ export default function Challenges() {
         <header className="border-b border-rule dark:border-rule-dark">
           <div className="page-container page-pad-hero relative">
             <PageDoodles />
-            <SectionLabel>{COPY.overline}</SectionLabel>
+            <SectionLabel>{t('challenges_overline')}</SectionLabel>
             <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-              {COPY.title}
+              {t('challenges_title')}
             </h1>
-            <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
+            <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{t('challenges_lead')}</p>
             <Link
               to="/account"
               className="tap mt-5 inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
             >
               <Lock className="h-3.5 w-3.5" aria-hidden="true" />
-              Sign in
+              {t('signIn')}
             </Link>
           </div>
         </header>
@@ -407,11 +392,11 @@ export default function Challenges() {
       <header className="border-b border-rule dark:border-rule-dark">
         <div className="page-container page-pad-hero relative">
           <PageDoodles />
-          <SectionLabel>{COPY.overline}</SectionLabel>
+          <SectionLabel>{t('challenges_overline')}</SectionLabel>
           <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-            {COPY.title}
+            {t('challenges_title')}
           </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{COPY.lead}</p>
+          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{t('challenges_lead')}</p>
         </div>
       </header>
 
@@ -424,7 +409,7 @@ export default function Challenges() {
               className="mb-5 inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
             >
               <ArrowLeft className="h-3 w-3" aria-hidden="true" />
-              {COPY.back}
+              {t('challenges_back')}
             </button>
             <PlayChallenge
               challenge={playing}
@@ -442,7 +427,7 @@ export default function Challenges() {
               <div className="flex items-center gap-2 border-b border-rule pb-2 dark:border-rule-dark">
                 <Swords className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
                 <h2 className="text-[13.5px] font-print text-graphite dark:text-paper">
-                  {COPY.waiting}
+                  {t('challenges_waiting')}
                 </h2>
               </div>
               <div className="mt-3 space-y-2.5">
@@ -464,12 +449,12 @@ export default function Challenges() {
                         onClick={() => setPlaying(row)}
                         className="tap inline-flex h-10 items-center border border-graphite bg-graphite px-4 text-[14.5px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
                       >
-                        {COPY.play}
+                        {t('challenges_play')}
                       </button>
                     </div>
                   ))
                 ) : (
-                  <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{COPY.noneWaiting}</p>
+                  <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{t('challenges_noneWaiting')}</p>
                 )}
               </div>
             </section>
@@ -477,7 +462,7 @@ export default function Challenges() {
             <section className="mt-9">
               <div className="border-b border-rule pb-2 dark:border-rule-dark">
                 <h2 className="text-[13.5px] font-print text-graphite dark:text-paper">
-                  {COPY.mine}
+                  {t('challenges_mine')}
                 </h2>
               </div>
               <div className="mt-3 space-y-2.5">
@@ -494,7 +479,7 @@ export default function Challenges() {
                     />
                   ))
                 ) : (
-                  <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{COPY.none}</p>
+                  <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{t('challenges_none')}</p>
                 )}
               </div>
             </section>

@@ -1,0 +1,509 @@
+{
+  "id": "kimia-kedah-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah yang ditakrifkan sebagai pemalar Avogadro, Nₐ?\n\nWhat is defined as Avogadro's constant, Nₐ?",
+      "choices": [
+        "Jisim yang terkandung dalam satu mol bahan\n\nThe mass contained in one mole of a substance",
+        "Isi padu yang terkandung dalam satu mol bahan\n\nThe volume contained in one mole of a substance",
+        "Tekanan yang terkandung dalam satu mol bahan\n\nThe pressure contained in one mole of a substance",
+        "Bilangan zarah yang terkandung dalam satu mol bahan\n\nThe number of particles contained in one mole of a substance"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Apakah formula kimia bagi nitrogen monoksida?\n\nWhat is the chemical formula of nitrogen monoxide?",
+      "choices": [
+        "NO",
+        "NO₂",
+        "N₂O",
+        "N₂O₃"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Sebatian manakah mempunyai ikatan kovalen ganda dua?\n\nWhich substance contains a double covalent bond?",
+      "choices": [
+        "Gas oksigen\n\nOxygen gas",
+        "Gas nitrogen\n\nNitrogen gas",
+        "Gas hidrogen\n\nHydrogen gas",
+        "Gas hidrogen klorida\n\nHydrogen chloride gas"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Pernyataan manakah benar tentang kadar tindak balas purata?\n\nWhich statement is correct about the average rate of reaction?",
+      "choices": [
+        "Kadar tindak balas yang berlaku pada satu ketika sahaja\n\nRate of reaction at a particular point of time",
+        "Kadar tindak balas yang berlaku dalam satu tempoh masa tertentu\n\nRate of reaction that occurs in a particular time interval",
+        "Ditentukan dengan menggunakan graf sahaja\n\nDetermined by using the graph only",
+        "Ditentukan dengan mengukur kecerunan tangen lengkung pada masa tertentu\n\nDetermined by measuring the gradient of the tangent to the curve at that point of time"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Apakah bahan utama dalam kaca?\n\nWhat is the main substance in glass?",
+      "choices": [
+        "Silikon dioksida\n\nSilicon dioxide",
+        "Aluminium oksida\n\nAluminium oxide",
+        "Boron oksida\n\nBoron oxide",
+        "Plumbum(II) oksida\n\nLead(II) oxide"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut yang manakah betul tentang tindak balas penurunan?\n\nI Penerimaan elektron\nII Penambahan nombor pengoksidaan\nIII Kehilangan oksigen\nIV Kehilangan hidrogen\n\nWhich of the following are correct about the reduction reaction?\n\nI Gain of electrons\nII Increase in oxidation number\nIII Loss of oxygen\nIV Loss of hydrogen",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Petroleum ialah campuran hidrokarbon sama ada yang ringkas atau yang berantai panjang dan tidak dapat digunakan sebelum diproses. Bagaimanakah hidrokarbon ini diasingkan untuk kegunaan harian?\n\nPetroleum is a mixture of simple or long-chain hydrocarbons and cannot be used before processing. How are these hydrocarbons separated for daily use?",
+      "choices": [
+        "Melalui proses peretakan\n\nThrough the cracking process",
+        "Melalui proses penyulingan berperingkat\n\nThrough the fractional distillation process",
+        "Melalui proses elektrolisis\n\nThrough the electrolysis process",
+        "Melalui penyulingan dan pendehidratan\n\nThrough distillation and dehydration"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Antara berikut yang manakah tindak balas endotermik?\n\nWhich of the following is an endothermic reaction?",
+      "choices": [
+        "Membakar kayu api\n\nBurning of wood",
+        "Memanggang ayam\n\nRoasting chicken",
+        "Mengimpal landasan kereta api\n\nWelding of railway track",
+        "Tin panas untuk memanaskan makanan\n\nHot can to heat food"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Antara kriteria berikut yang manakah perlu diutamakan semasa seseorang memilih detergen yang berkesan?\n\nWhich of the following criteria should be prioritised when someone is choosing an effective detergent?",
+      "choices": [
+        "Bahan tambah dalam detergen\n\nAdditives in the detergent",
+        "Antioksida dalam detergen\n\nAntioxidant in the detergent",
+        "Keadaan fizik detergen\n\nPhysical state of the detergent",
+        "Warna detergen\n\nColour of the detergent"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Bahan manakah yang mempunyai takat didih yang paling tinggi?\n\nWhich substance has the highest boiling point?",
+      "choices": [
+        "Etanol\n\nEthanol",
+        "Klorin\n\nChlorine",
+        "Asid hidroklorik\n\nHydrochloric acid",
+        "Etana\n\nEthane"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Bes Q dilarutkan dalam air untuk menghasilkan larutan Q. Kemudian larutan Q diuji dengan penunjuk metil jingga. Apakah warna penunjuk dan ion yang bertanggungjawab terhadap perubahan warna tersebut dalam larutan Q?\n\nBase Q is dissolved in water to make solution Q. Then solution Q is tested with methyl orange indicator. What is the colour of the indicator and the ion responsible for that colour change in solution Q?",
+      "choices": [
+        "Warna: Jingga, Ion: O²⁻\n\nColour: Orange, Ion: O²⁻",
+        "Warna: Jingga, Ion: OH⁻\n\nColour: Orange, Ion: OH⁻",
+        "Warna: Kuning, Ion: O²⁻\n\nColour: Yellow, Ion: O²⁻",
+        "Warna: Kuning, Ion: OH⁻\n\nColour: Yellow, Ion: OH⁻"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 1 menunjukkan bahan X yang diperbuat daripada bahan komposit W. Apakah bahan matriks dan bahan pengukuhan dalam bahan komposit W?\n\nDiagram 1 shows a material X that is made of composite material W. What are the matrix substance and the strengthening substance in composite material W?",
+      "choices": [
+        "Matriks: Kaca gentian, Pengukuhan: Plastik\n\nMatrix: Fibre glass, Strengthening: Plastic",
+        "Matriks: Plastik, Pengukuhan: Kaca gentian\n\nMatrix: Plastic, Strengthening: Fibre glass",
+        "Matriks: Plastik, Pengukuhan: Gentian kaca\n\nMatrix: Plastic, Strengthening: Glass fibre",
+        "Matriks: Gentian kaca, Pengukuhan: Plastik\n\nMatrix: Glass fibre, Strengthening: Plastic"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Logam manakah yang tidak boleh diekstrak daripada bijihnya melalui tindak balas penurunan oleh karbon?\n\nWhich metal cannot be extracted from its ore by reduction with carbon?",
+      "choices": [
+        "Magnesium",
+        "Kuprum\n\nCopper",
+        "Argentum\n\nSilver",
+        "Stanum\n\nTin"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Pempolimeran kondensasi merupakan salah satu daripada tindak balas untuk menghasilkan polimer. Antara berikut, polimer manakah yang dihasilkan melalui tindak balas ini?\n\nI PVC\nII Nilon\nIII Terilena\nIV Polistirena\n\nCondensation polymerisation is one of the reactions used to produce polymers. Which of the following polymers are produced through this reaction?\n\nI PVC\nII Nylon\nIII Terylene\nIV Polystyrene",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Bahan manakah terdiri daripada atom?\n\nWhich substance consists of atoms?",
+      "choices": [
+        "Gas argon\n\nArgon gas",
+        "Gas hidrogen\n\nHydrogen gas",
+        "Gas ammonia\n\nAmmonia gas"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 2 menunjukkan lengkung pemanasan bagi pepejal Y. Pernyataan manakah yang boleh dideduksikan daripada Rajah 2?\n\nDiagram 2 shows the heating curve of solid Y. Which statement can be deduced from Diagram 2?",
+      "choices": [
+        "Takat lebur bagi bahan Y ialah 100 °C\n\nThe melting point of substance Y is 100 °C",
+        "Semua bahan Y adalah dalam keadaan cecair pada t₂\n\nAll of substance Y is in the liquid state at t₂",
+        "Haba diserap untuk mengatasi daya antara molekul dari t₂ kepada t₃\n\nHeat is absorbed to overcome the intermolecular forces from t₂ to t₃",
+        "Tenaga kinetik zarah-zarah dalam bahan Y berkurang dari t₃ kepada t₄\n\nThe kinetic energy of particles in substance Y decreases from t₃ to t₄"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Gas adi manakah yang diisi dalam lampu rumah api?\n\nWhich noble gas is filled in lighthouse lamps?",
+      "choices": [
+        "Xe",
+        "Kr",
+        "Ar",
+        "Ne"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Apakah perubahan bagi unsur magnesium, aluminium dan sulfur apabila merentasi Kala 3 dari kiri ke kanan dalam Jadual Berkala Unsur?\n\nWhat is the change in the elements magnesium, aluminium and sulphur when going across Period 3 from left to right in the Periodic Table of Elements?",
+      "choices": [
+        "Bilangan elektron valens semakin berkurang\n\nThe number of valence electrons decreases",
+        "Saiz atom semakin bertambah\n\nThe atomic size increases",
+        "Keelektronegatifan semakin bertambah\n\nThe electronegativity increases",
+        "Ketumpatan atom semakin berkurang\n\nThe atomic density decreases"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Jadual 1 menunjukkan nilai pH bagi dua asid yang mempunyai kepekatan yang sama. Apakah yang boleh dilakukan untuk mengubah nilai pH asid Y supaya sama dengan nilai pH asid X?\n\nTable 1 shows the pH values of two acids with the same concentration. What can be done to change the pH value of acid Y to be the same as the pH value of acid X?\n\n| Asid / Acid | Nilai pH / pH value |\n| --- | --- |\n| Asid X / Acid X | 3 |\n| Asid Y / Acid Y | 1 |",
+      "choices": [
+        "Panaskan asid Y\n\nHeat acid Y",
+        "Kurangkan isi padu asid Y\n\nDecrease the volume of acid Y",
+        "Tambahkan air ke dalam asid Y\n\nAdd water into acid Y",
+        "Campurkan asid Y dengan asid X\n\nMix acid Y with acid X"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 3 menunjukkan susunan radas untuk mengkaji tindak balas penyesaran logam. Apakah pemerhatian yang boleh diperoleh selepas 20 minit?\n\nDiagram 3 shows the apparatus set-up to study the displacement reaction of metals. What is the observation that can be obtained after 20 minutes?",
+      "choices": [
+        "Kepingan logam menjadi nipis\n\nMetal strip becomes thinner",
+        "Larutan biru terhasil\n\nBlue solution is produced",
+        "Pepejal kelabu kelihatan\n\nGrey solid is seen",
+        "Tiada perubahan\n\nNo change"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 4 menunjukkan gambar rajah profil tenaga bagi tindak balas antara asid hidroklorik dan natrium hidroksida. Antara berikut, yang manakah haba tindak balas, ΔH bagi tindak balas itu?\n\nDiagram 4 shows the energy profile diagram for the reaction between hydrochloric acid and sodium hydroxide. Which of the following is the heat of reaction, ΔH, for the reaction?",
+      "choices": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 5 menunjukkan contoh dan ciri bagi Polimer A dan Polimer B. Apakah jenis Polimer A dan Polimer B?\n\nDiagram 5 shows examples and characteristics of Polymer A and Polymer B. What are the types of Polymer A and Polymer B?",
+      "choices": [
+        "A: Elastomer, B: Termoplastik\n\nA: Elastomer, B: Thermoplastic",
+        "A: Termoplastik, B: Termoset\n\nA: Thermoplastic, B: Thermosetting",
+        "A: Termoset, B: Elastomer\n\nA: Thermosetting, B: Elastomer"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 6 menunjukkan perwakilan piawai bagi atom P, Q dan R. Apakah susunan elektron bagi ion-ion P, Q dan atom R?\n\nDiagram 6 shows the standard representation of atoms P, Q and R. What is the electron arrangement for ions P, Q and atom R?",
+      "choices": [
+        "Ion P: 2.1, Ion Q: 2.6, Atom R: 2.8",
+        "Ion P: 2, Ion Q: 2.8, Atom R: 2.8.2",
+        "Ion P: 2.5, Ion Q: 2.8.6, Atom R: 2.8.8.6",
+        "Ion P: 2.8, Ion Q: 2.8.8, Atom R: 2.8.2"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 7 menunjukkan susunan radas untuk menentukan kadar tindak balas. Apakah perubahan yang paling sesuai untuk menentukan kadar tindak balas tersebut?\n\nDiagram 7 shows the apparatus set-up to determine the rate of reaction. What is the most suitable change to determine the rate of reaction?",
+      "choices": [
+        "Jisim mendakan yang terbentuk\n\nMass of precipitate formed",
+        "Kepekatan asid hidroklorik\n\nConcentration of hydrochloric acid",
+        "Isi padu gas yang dibebaskan\n\nVolume of gas produced",
+        "Saiz ketulan marmar\n\nSize of the marble chips"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 8 menunjukkan susunan radas bagi suatu tindak balas kimia. Antara berikut, yang manakah bahan X dan hasil bagi tindak balas tersebut?\n\nDiagram 8 shows the apparatus set-up for a chemical reaction. Which of the following is substance X and the product of the reaction?",
+      "choices": [
+        "Bahan X: Asid sulfurik pekat, Hasil: C₃H₇COOC₂H₅\n\nSubstance X: Concentrated sulphuric acid, Product: C₃H₇COOC₂H₅",
+        "Bahan X: Asid fosforik pekat, Hasil: C₃H₇COOC₂H₅\n\nSubstance X: Concentrated phosphoric acid, Product: C₃H₇COOC₂H₅",
+        "Bahan X: Asid fosforik pekat, Hasil: CH₃COOC₄H₉\n\nSubstance X: Concentrated phosphoric acid, Product: CH₃COOC₄H₉",
+        "Bahan X: Asid sulfurik pekat, Hasil: CH₃COOC₄H₉\n\nSubstance X: Concentrated sulphuric acid, Product: CH₃COOC₄H₉"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 9 menunjukkan gambar rajah aras tenaga bagi dua tindak balas yang berbeza. Antara yang berikut, yang manakah betul tentang tindak balas A dan tindak balas B?\n\nDiagram 9 shows energy level diagrams for two different reactions. Which of the following is correct about reaction A and reaction B?",
+      "choices": [
+        "A: Endotermik; B: Eksotermik\n\nA: Endothermic; B: Exothermic",
+        "A: Menyerap haba dari persekitaran; B: Membebaskan haba ke persekitaran\n\nA: Absorbs heat from the environment; B: Releases heat to the environment",
+        "A: Jumlah kandungan tenaga hasil tindak balas lebih tinggi daripada bahan tindak balas; B: Jumlah kandungan tenaga hasil tindak balas lebih rendah daripada bahan tindak balas\n\nA: The total energy content of the products is higher than the reactants; B: The total energy content of the products is lower than the reactants",
+        "A: Tenaga haba yang dibebaskan semasa pembentukan ikatan dalam hasil tindak balas lebih besar berbanding tenaga haba yang diserap untuk memutuskan ikatan dalam bahan tindak balas; B: Tenaga haba yang diserap untuk memutuskan ikatan dalam bahan tindak balas lebih besar berbanding tenaga haba yang dibebaskan semasa pembentukan ikatan dalam hasil tindak balas\n\nA: The heat energy released during bond formation in the products is greater than the heat energy absorbed to break the bonds in the reactants; B: The heat energy absorbed to break bonds in the reactants is greater than the heat energy released during bond formation in the products"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Amani menjalankan eksperimen untuk menentukan formula empirik kuprum(II) oksida di dalam makmal. Semasa eksperimen sedang berjalan, aliran gas hidrogen tiba-tiba terhenti. Ramalkan apa yang akan berlaku.\n\nAmani is conducting an experiment to determine the empirical formula of copper(II) oxide in the laboratory. While the experiment is in progress, the flow of hydrogen gas suddenly stops. Predict what would happen.",
+      "choices": [
+        "Kuprum terbakar\n\nCopper burns",
+        "Air yang terhasil akan menyejat semula\n\nThe water produced will evaporate again",
+        "Jisim kuprum yang terhasil menjadi lebih kecil\n\nThe mass of copper produced becomes smaller",
+        "Kuprum yang terbentuk bertindak balas semula dengan oksigen\n\nThe copper formed reacts again with oxygen"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Jadual 2 menunjukkan sifat fizik bagi bahan P dan bahan Q.\n\nTable 2 shows the physical properties of substance P and substance Q.\n\n| Bahan / Substance | Takat lebur / Melting point (°C) | Takat didih / Boiling point (°C) | Kekonduksian elektrik, pepejal / Electrical conductivity, solid | Kekonduksian elektrik, leburan / Electrical conductivity, molten |\n| --- | --- | --- | --- | --- |\n| P | 714 | 1412 | ✗ | ✓ |\n| Q | 78 | 218 | ✗ | ✗ |\n\nAntara pernyataan berikut, yang manakah benar menerangkan bahan P dan bahan Q?\n\nI Zarah bahan P ditarik oleh daya tarikan Van der Waals manakala zarah bahan Q ditarik dengan daya tarikan elektrostatik\nII Bahan P mengkonduksikan elektrik dalam keadaan leburan kerana mempunyai ion-ion yang bebas bergerak manakala bahan Q tidak boleh mengkonduksikan elektrik kerana tiada ion-ion yang bebas bergerak\nIII Pada suhu bilik, bahan P wujud sebagai cecair manakala bahan Q wujud sebagai pepejal\nIV Bahan P memerlukan haba yang lebih tinggi berbanding bahan Q untuk mengatasi daya tarikan antara zarah\n\nWhich of the following statements correctly explain substance P and substance Q?\n\nI Particles in substance P are attracted by Van der Waals forces while particles in substance Q are attracted by electrostatic forces\nII Substance P conducts electricity in the molten state because it has freely moving ions while substance Q cannot conduct electricity because it has no freely moving ions\nIII At room temperature, substance P exists as a liquid while substance Q exists as a solid\nIV Substance P needs more heat than substance Q to overcome the forces of attraction between particles",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Jadual 3 menunjukkan kedalaman lekuk selepas satu pemberat dijatuhkan ke atas permukaan aloi dan logam tulennya. Apakah X dan Y?\n\nTable 3 shows the depth of the dent after a weight is dropped on the surface of an alloy and its pure metal. What are X and Y?",
+      "choices": [
+        "X: Duralumin, Y: Besi\n\nX: Duralumin, Y: Iron",
+        "X: Besi, Y: Duralumin\n\nX: Iron, Y: Duralumin",
+        "X: Piuter, Y: Stanum\n\nX: Pewter, Y: Tin",
+        "X: Stanum, Y: Piuter\n\nX: Tin, Y: Pewter"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 10 menunjukkan proses rawatan air sisa. Antara lokasi A, B, C dan D, di manakah berlakunya proses elektro-penggumpalan?\n\nDiagram 10 shows the wastewater treatment process. Among locations A, B, C and D, where does the electrocoagulation process occur?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Puan Siti memerlukan bahan api yang tidak menyebabkan permukaan periuk barunya menjadi hitam. Antara bahan-bahan berikut, sebatian manakah yang sesuai digunakan sebagai bahan api untuk mengurangkan permukaan periuk menjadi hitam?\n[Jisim atom relatif: H = 1, C = 12, O = 16]\n\nPuan Siti needs a fuel which does not cause the surface of her new pot to become black. Which compound is suitable to be used as fuel to reduce the surface of the pot becoming black?\n[Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "Butana\n\nButane",
+        "Butena\n\nButene",
+        "Butuna\n\nButyne"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Ali menjalankan dua set eksperimen bagi menentukan kadar tindak balas seperti maklumat dalam Jadual 4. Apakah nilai Y?\n\nAli carried out two sets of experiments to determine the rate of reaction as shown by the information in Table 4. What is the value of Y?\n\n| Eksperimen / Experiment | Bahan tindak balas / Reactants | Suhu / Temperature (°C) | Jumlah isi padu gas hidrogen / Total volume of hydrogen gas (cm³) |\n| --- | --- | --- | --- |\n| I | 1.2 g magnesium + 100 cm³ asid sulfurik / sulphuric acid, 0.5 mol dm⁻³ | 30.0 | 1200 |\n| II | 1.2 g magnesium + 200 cm³ asid sulfurik / sulphuric acid, 0.5 mol dm⁻³ | 60.0 | Y |",
+      "choices": [
+        "450 cm³",
+        "600 cm³",
+        "1200 cm³",
+        "2400 cm³"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Ammar merupakan pengusaha produk kosmetik yang berdepan dengan masalah tentang pelembap wajah terbaharu yang dikeluarkan oleh syarikatnya kurang mendapat sambutan kerana teksturnya yang kering. Apakah tindakan yang perlu dilakukan oleh Ammar bagi mengatasi masalah tersebut?\n\nAmmar is a cosmetics product entrepreneur who is facing a problem: the latest facial moisturiser released by his company is not well received due to its dry texture. What action does Ammar need to take to overcome this problem?",
+      "choices": [
+        "Tingkatkan kandungan air\n\nIncrease the water content",
+        "Tambah ferum(III) oksida\n\nAdd iron(III) oxide",
+        "Tambah natrium laktat\n\nAdd sodium lactate",
+        "Tambah minyak pati\n\nAdd essential oil"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Persamaan kimia di bawah menunjukkan tindak balas penguraian hidrogen peroksida dalam aktiviti menghasilkan \"ubat gigi gajah\" semasa pelancaran karnival STEM di sekolah.\n\nThe chemical equation below shows the decomposition reaction of hydrogen peroxide in producing \"elephant toothpaste\" during the school STEM carnival launch.\n\n2H₂O₂ —(PbO₂)→ 2H₂O + O₂\n\nAntara berikut, manakah benar tentang plumbum(IV) oksida dalam tindak balas ini?\n\nWhich of the following statements is correct about lead(IV) oxide in this reaction?",
+      "choices": [
+        "Meningkatkan hasil tindak balas\n\nIncreases the yield of the reaction",
+        "Menghasilkan larutan yang berwarna\n\nProduces a coloured solution",
+        "Memperlahankan tindak balas penguraian\n\nSlows down the decomposition reaction",
+        "Meningkatkan kadar tindak balas penguraian\n\nIncreases the rate of the decomposition reaction"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Sebuah botol berisi 450 cm³ asid H₂Z 8 mol dm⁻³ telah jatuh dan pecah di atas lantai makmal. Serbuk penaik, NaHCO₃ boleh digunakan untuk meneutralkan asid yang tumpah seperti persamaan di bawah.\n\nA bottle containing 450 cm³ of 8 mol dm⁻³ H₂Z acid has fallen and broken on the laboratory floor. Baking powder, NaHCO₃, can be used to neutralise the spilled acid as in the equation below.\n\nH₂Z + 2NaHCO₃ → Na₂Z + 2CO₂ + 2H₂O\n\nHitung jisim minimum serbuk penaik yang diperlukan untuk meneutralkan asid tersebut.\n[Jisim molar serbuk penaik: 84 g mol⁻¹]\n\nCalculate the minimum mass of baking powder needed to neutralise the acid.\n[Molar mass of baking powder: 84 g mol⁻¹]",
+      "choices": [
+        "0.1680 kg",
+        "0.3024 kg",
+        "0.3600 kg",
+        "0.6048 kg"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 11 menunjukkan formula struktur bagi pembentukan getah tervulkan. Antara pernyataan berikut, manakah merujuk kepentingan bahagian berlabel Z kepada sifat getah tervulkan?\n\nDiagram 11 shows the structural formula for the formation of vulcanised rubber. Which of the following statements refers to the importance of the part labelled Z to the properties of vulcanised rubber?",
+      "choices": [
+        "Menjadi lebih reaktif\n\nBecomes more reactive",
+        "Menjadikan getah ini tahan haba\n\nMakes the rubber heat resistant",
+        "Menjadi lebih lembut\n\nBecomes softer",
+        "Membolehkan arus elektrik mengalir\n\nAllows electric current to flow"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Sitral ialah sebatian organik yang terdapat dalam minyak pati serai. Rajah 12 menunjukkan peratusan mengikut jisim bagi unsur dalam sitral. Jisim molekul relatif sitral ialah 152. Apakah formula molekul bagi sitral?\n[Jisim atom relatif: H = 1, C = 12, O = 16]\n\nCitral is an organic compound found in lemongrass essential oil. Diagram 12 shows the percentage by mass of the elements in citral. The relative molecular mass of citral is 152. What is the molecular formula of citral?\n[Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "C₅H₈O",
+        "C₁₀H₁₆O",
+        "C₁₂H₂₀O",
+        "C₁₅H₂₄O"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 13.1 menunjukkan susunan radas bagi eksperimen yang digunakan oleh murid untuk menentukan nilai keupayaan elektrod piawai bagi logam zink. Kemudian, murid tersebut menggunakan logam zink di dalam suatu sel kimia yang lain bersama elektrod P, seperti dalam Rajah 13.2.\n\nBerdasarkan Rajah 13.2, apakah bacaan voltan bagi sel kimia ini? Diberi nilai E⁰ bagi P²⁺ + 2e⁻ ⇌ P ialah +0.34 V.\n\nDiagram 13.1 shows the apparatus set-up used by a student to determine the standard electrode potential of zinc metal. Then, the student uses the zinc metal in another chemical cell with electrode P, as in Diagram 13.2.\n\nBased on Diagram 13.2, what is the voltage reading of this chemical cell? Given that the E⁰ value for P²⁺ + 2e⁻ ⇌ P is +0.34 V.",
+      "choices": [
+        "+0.42 V",
+        "+1.10 V",
+        "−0.42 V",
+        "−1.10 V"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      },
+      "figures": [
+        {
+          "src": "/trials/kimia-kedah-2026/q38-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 38"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 14 menunjukkan carta alir bagi beberapa siri tindak balas dalam penghasilan Mg(NO₃)₂. Oksida X adalah\n\nDiagram 14 shows a flow chart for a series of reactions in the production of Mg(NO₃)₂. Oxide X is",
+      "choices": [
+        "SiO₂",
+        "MgO",
+        "Na₂O",
+        "Al₂O₃"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-kedah-2026/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 15 menunjukkan persamaan termokimia yang mewakili dua tindak balas peneutralan antara asid kuat dan alkali kuat.\n\nDiagram 15 shows thermochemical equations representing two neutralisation reactions between a strong acid and a strong alkali.\n\n| | Persamaan / Equation | ΔH |\n| --- | --- | --- |\n| Tindak balas X / Reaction X | Asid A + Alkali C → Garam + Air / Acid A + Alkali C → Salt + Water | −57 kJ mol⁻¹ |\n| Tindak balas Y / Reaction Y | Asid B + Alkali C → Garam + Air / Acid B + Alkali C → Salt + Water | −114 kJ |\n\nAntara yang berikut, yang manakah benar tentang Rajah 15?\n\nWhich of the following is true about Diagram 15?",
+      "choices": [
+        "Asid A / Acid A: HCl, Asid B / Acid B: H₂SO₄, Alkali C: KOH",
+        "Asid A / Acid A: HNO₃, Asid B / Acid B: H₂SO₄, Alkali C: NH₃",
+        "Asid A / Acid A: HCl, Asid B / Acid B: HNO₃, Alkali C: KOH",
+        "Asid A / Acid A: HCl, Asid B / Acid B: HNO₃, Alkali C: NH₃"
+      ],
+      "answer": 0
+    }
+  ]
+}

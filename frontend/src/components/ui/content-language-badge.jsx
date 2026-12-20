@@ -1,17 +1,19 @@
-// Content-language stamp. This is deliberately not an interface language
-// switch: the site is English, and only subjects whose notes/questions/
-// flashcards are in Bahasa Melayu get this marker.
+import { useT } from '../../lib/i18n'
+
+// Content-language stamp: marks subjects whose notes/questions/flashcards are
+// written in Bahasa Melayu. Separate from the interface language switch.
 export default function ContentLanguageBadge({
   tone = 'light',
   showLabel = true,
   className = '',
 }) {
   const dark = tone === 'dark'
+  const { t } = useT()
 
   return (
     <span
       data-testid="content-language-badge"
-      title="Notes, practice questions and flashcards are in Bahasa Melayu"
+      title={t('contentInMalay')}
       className={`inline-flex items-center gap-1.5 border px-2 py-1 text-[12.5px] font-print ${
         dark
           ? 'border-rule text-graphite-muted dark:border-white/20 dark:text-white/65'
@@ -26,9 +28,9 @@ export default function ContentLanguageBadge({
       >
         BM
       </span>
-      {showLabel ? <span>content</span> : null}
+      {showLabel ? <span>{t('contentWord')}</span> : null}
       <span className="sr-only">
-        Notes, practice questions and flashcards are in Bahasa Melayu
+        {t('contentInMalay')}
       </span>
     </span>
   )

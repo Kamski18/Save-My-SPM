@@ -35,8 +35,18 @@ exactly as before and those four pages say they are not configured. Schema and o
 live in `supabase/schema.sql`; the client lives in `src/lib/account.js`, with scoring in
 `src/lib/scoring.js`.
 
-The interface is **English-only**. Content language is a property of each *subject*
-(`language: "bm"` shows a `BM` badge); it is not an interface switch.
+The interface comes in **English and Bahasa Melayu**, switched from the EN/BM pill in the
+header (saved in `localStorage sms-lang`; first visit follows the browser language). Strings
+live in `src/locales/<code>.js` (English `en.js` is the source of truth; anything missing in
+another language falls back to English) and are read with `const { t, lang } = useT()` from
+`src/lib/i18n.js`, e.g. `t('chapterCount', { n: 3 })`. To add a language: copy `en.js` to
+`<code>.js`, translate the values, import it in `i18n.js` and add a row to `LANGUAGES`; the
+switcher turns into a dropdown past three languages. `i18n.test.js` checks every language
+has the English keys and the same `{placeholders}`. The interface code for Malay is `ms`;
+subject data stores Malay under `bm`, so use `localized(subject.name, lang)` for those fields.
+
+Content language is still a property of each *subject* (`language: "bm"` shows a `BM` badge).
+In Malay, chapters that have Malay note files open on them by default.
 
 ### If you only remember five things
 

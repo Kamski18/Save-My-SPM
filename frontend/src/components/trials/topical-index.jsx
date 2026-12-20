@@ -5,12 +5,14 @@ import {
   getCombinedTopicSubjects,
   topicQuestionCount,
 } from '../../content/trials/topics'
+import { useT } from '../../lib/i18n'
 
-function questionLabel(count) {
-  return `${count} ${count === 1 ? 'question' : 'questions'}`
+function questionLabel(t, count) {
+  return t(count === 1 ? 'questionCountOne' : 'trials_questionsCount', { n: count })
 }
 
 function TopicRow({ topic }) {
+  const { t } = useT()
   const count = topicQuestionCount(topic)
 
   return (
@@ -33,12 +35,12 @@ function TopicRow({ topic }) {
           {topic.title}
         </span>
         <span className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
-          {topic.paper1.length > 0 && <span>{topic.paper1.length} MCQs</span>}
+          {topic.paper1.length > 0 && <span>{t('index_mcqs', { n: topic.paper1.length })}</span>}
           {topic.paper2.length > 0 && (
             <span>
-              {topic.paper2.length} written
+              {t('index_written', { n: topic.paper2.length })}
               {topic.paper1.length > 0 ? ' · ' : ''}
-              {questionLabel(count)}
+              {questionLabel(t, count)}
             </span>
           )}
         </span>
@@ -55,6 +57,7 @@ function TopicRow({ topic }) {
 // One form's chapters. Topics are merged across every trial of the subject, so
 // the paper counts show what all its trials cover together.
 function FormGroup({ form, topics }) {
+  const { t } = useT()
   const total = topics.reduce((sum, topic) => sum + topicQuestionCount(topic), 0)
   const id = `topical-${form.replace(/\s+/g, '-').toLowerCase()}`
 
@@ -69,11 +72,11 @@ function FormGroup({ form, topics }) {
             {form}
           </h4>
           <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
-            {topics.length} topics
+            {t('topicsCount', { n: topics.length })}
           </span>
         </div>
         <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
-          {questionLabel(total)}
+          {questionLabel(t, total)}
         </span>
       </div>
 
@@ -89,6 +92,7 @@ function FormGroup({ form, topics }) {
 // Subjects fold away like the archive's state folders, so the topical section
 // stays short until a student picks the subject they want.
 function SubjectFolder({ subject, forms }) {
+  const { t } = useT()
   const [open, setOpen] = useState(false)
   const topics = forms.flatMap((group) => group.topics)
   const total = topics.reduce((sum, topic) => sum + topicQuestionCount(topic), 0)
@@ -112,7 +116,7 @@ function SubjectFolder({ subject, forms }) {
           <span id={id}>{subject}</span>
         </span>
         <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
-          {topics.length} topics · {questionLabel(total)}
+          {t('topicsCount', { n: topics.length })} · {questionLabel(t, total)}
         </span>
       </button>
 
