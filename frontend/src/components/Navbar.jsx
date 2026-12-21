@@ -5,25 +5,22 @@ import {
   Moon,
   Menu,
   X,
-  ArrowUpRight,
   UserRound,
 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTheme, useContentSearch, preloadSearch } from '../lib/hooks'
 import { useT } from '../lib/i18n'
+import { subjectId } from '../lib/subject-name'
 import BrandMark from './BrandMark'
 import LanguageSwitcher from './LanguageSwitcher'
+import BookCover from './ui/subject-art'
 
-// The header is the notebook cover: a yellow pencil tile, the wordmark in the
-// marker hand and the primary action as a pink pill. Links are written in the
-// neat handwriting voice rather than a UI sans, which is what makes the bar
-// read as part of the page instead of chrome bolted on top of it.
+// The plan comes first: the dashboard is where every other page leads back to.
 const NAV_ITEMS = [
+  { to: '/dashboard', label: 'navDashboard' },
   { to: '/home', label: 'navSubjects' },
-  { to: '/tools', label: 'navTools' },
   { to: '/analysis', label: 'navAnalytics' },
   { to: '/trials', label: 'navPastPapers' },
-  { to: '/bookmarks', label: 'navSaved' },
   { to: '/community', label: 'navCommunity' },
 ]
 
@@ -35,7 +32,7 @@ const navLinkClass = ({ isActive }) =>
   }`
 
 const MOBILE_LINK_CLASS =
-  'tap inline-flex h-11 items-center justify-center rounded-xl border-2 border-graphite/80 bg-paper font-print text-[16.5px] text-graphite dark:border-paper/25 dark:bg-surface-dark dark:text-paper'
+  'tap btn btn-quiet'
 
 export default function Navbar() {
   const { theme, toggle } = useTheme()
@@ -169,20 +166,20 @@ export default function Navbar() {
                   preloadSearch()
                 }}
                 placeholder={t('searchPlaceholder')}
-                className="h-10 w-full min-w-0 rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[16.5px] text-graphite outline-none transition-colors placeholder:text-graphite/45 hover:border-graphite/30 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40 dark:focus:border-school-light"
+                className="field !h-10 !pl-10"
               />
             </div>
             {open && q && (
               <div
                 data-testid="search-results-panel"
-                className="panel-in absolute left-0 right-0 mt-2 overflow-hidden rounded-xl border-2 border-graphite/20 bg-paper p-1.5 shadow-card dark:border-rule-dark dark:bg-surface-dark"
+                className="panel-in sheet absolute right-0 mt-2 w-full min-w-80 overflow-hidden p-1.5 shadow-lift"
               >
                 {searching ? (
-                  <div className="px-3 py-5 text-sm text-graphite-muted dark:text-paper/50">
+                  <div className="px-3 py-4 small-print">
                     {t('searching')}
                   </div>
                 ) : results.length === 0 ? (
-                  <div className="px-3 py-5 text-sm text-graphite-muted dark:text-paper/50">
+                  <div className="px-3 py-4 small-print">
                     {t('noResults')}
                   </div>
                 ) : (
@@ -193,18 +190,15 @@ export default function Navbar() {
                       onClick={() => goToResult(r)}
                       className="tap-row flex w-full items-center gap-3 rounded-lg px-3 py-2.5 text-left transition-colors hover:bg-highlight-yellow/50 dark:hover:bg-white/5"
                     >
-                      <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-graphite/15 bg-highlight-blue/40 font-hand text-[16.5px] text-graphite dark:border-paper/15 dark:text-paper">
-                        {String(r.chapter.id).padStart(2, '0')}
-                      </span>
+                      <BookCover mini name={subjectId(r.subjectTitle)} className="w-8" />
                       <span className="min-w-0 flex-1">
                         <span className="block truncate font-print text-[16.5px] text-graphite dark:text-paper">
                           {r.chapter.title}
                         </span>
-                        <span className="mt-0.5 block truncate text-[13.5px] text-graphite-muted dark:text-paper/50">
+                        <span className="block truncate small-print">
                           {r.subjectTitle}
                         </span>
                       </span>
-                      <ArrowUpRight className="h-4 w-4 shrink-0 text-graphite/40 dark:text-paper/40" />
                     </button>
                   ))
                 )}
@@ -230,16 +224,6 @@ export default function Navbar() {
             className="tap grid h-10 w-10 place-items-center rounded-xl text-graphite/60 transition-colors hover:bg-highlight-yellow/50 hover:text-graphite dark:text-paper/55 dark:hover:bg-white/10 dark:hover:text-paper"
           >
             <UserRound className="h-[18px] w-[18px]" aria-hidden="true" />
-          </Link>
-
-          {/* Between lg and xl the six nav links and the language pill fill the
-              bar; Subjects already leads to the same page, so the pill steps out. */}
-          <Link
-            to="/home"
-            data-testid="nav-start"
-            className="tap ml-1 inline-flex h-11 items-center whitespace-nowrap rounded-full lg:hidden xl:inline-flex border-2 border-graphite bg-highlight-pink px-5 font-print text-[18px] leading-none text-graphite shadow-note transition-transform hover:-translate-y-0.5"
-          >
-            {t('startStudying')}
           </Link>
         </div>
 
@@ -274,17 +258,17 @@ export default function Navbar() {
                 onChange={(e) => setQ(e.target.value)}
                 onFocus={preloadSearch}
                 placeholder={t('searchPlaceholder')}
-                className="h-11 w-full rounded-full border-2 border-graphite/15 bg-paper pl-10 pr-4 font-print text-[16.5px] text-graphite outline-none placeholder:text-graphite/45 focus:border-doodle-blue focus-visible:outline-none dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:placeholder:text-paper/40"
+                className="field !pl-10"
               />
             </div>
 
             {q && searching && (
-              <div className="text-sm text-graphite-muted dark:text-paper/45">
+              <div className="small-print">
                 {t('searching')}
               </div>
             )}
             {q && !searching && results.length === 0 && (
-              <div className="text-sm text-graphite-muted dark:text-paper/45">
+              <div className="small-print">
                 {t('noResults')}
               </div>
             )}
@@ -293,10 +277,10 @@ export default function Navbar() {
                 <button
                   key={r.chapter.slug}
                   onClick={() => goToResult(r)}
-                  className="tap-row w-full rounded-lg border border-graphite/15 px-3 py-2.5 text-left font-print text-[16.5px] text-graphite transition-colors hover:bg-highlight-yellow/40 dark:border-rule-dark dark:text-paper/80 dark:hover:bg-white/5"
+                  className="tap-row sheet-quiet sheet-link w-full px-3 py-2.5 text-left font-print text-[17px] text-graphite dark:text-paper"
                 >
                   {r.chapter.title}
-                  <span className="mt-0.5 block text-[13.5px] text-graphite-muted dark:text-paper/40">
+                  <span className="block small-print">
                     {r.subjectTitle}
                   </span>
                 </button>
@@ -313,24 +297,17 @@ export default function Navbar() {
                   {t(label)}
                 </Link>
               ))}
-              <Link
-                to="/home"
-                onClick={() => setMobileOpen(false)}
-                className="tap col-span-2 inline-flex h-11 items-center justify-center rounded-full border-2 border-graphite bg-highlight-pink font-print text-[17px] text-graphite"
-              >
-                {t('startStudying')}
-              </Link>
             </div>
 
             <div className="flex items-center justify-between border-t-2 border-graphite/10 pt-4 dark:border-rule-dark">
-              <span className="font-print text-[16.5px] text-graphite/60 dark:text-paper/40">
+              <span className="small-print">
                 {t('language')}
               </span>
               <LanguageSwitcher />
             </div>
 
             <div className="flex items-center justify-between border-t-2 border-graphite/10 pt-4 dark:border-rule-dark">
-              <span className="font-print text-[16.5px] text-graphite/60 dark:text-paper/40">
+              <span className="small-print">
                 {t('appearance')}
               </span>
               <button

@@ -1,156 +1,51 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { ArrowUpRight } from 'lucide-react'
-import SectionLabel from '../components/ui/section-label'
-import { PageDoodles } from '../components/ui/doodles'
-import FormTabs from '../components/FormTabs'
-import SubjectCard from '../components/SubjectCard'
-import Reveal from '../components/ui/reveal'
-import { SUBJECTS, FORMS, formLabel } from '../content/subjects'
-import { useT, localized } from '../lib/i18n'
-import { TRIALS } from '../content/trials'
 import { CATALOG } from 'virtual:content-catalog'
+import FormTabs from '../components/FormTabs'
+import SubjectShelf from '../components/SubjectCard'
+import PageHeader from '../components/ui/page-header'
+import { SUBJECTS, FORMS } from '../content/subjects'
+import { useT, localized } from '../lib/i18n'
+import { subjectNoteProgress, useNoteProgress } from '../lib/note-progress'
 
-
+// Every subject as its book. A subject the student has started keeps its
+// progress under the cover, so this page is also the index of what is left.
 export default function Home() {
   const { t, lang } = useT()
-  const [form, setForm] = useState(
-    () => [...FORMS].reverse().find((item) => item.active)?.id || 'form-5',
-  )
+  const progress = useNoteProgress()
+  const [form, setForm] = useState(() => {
+    const last = Object.entries(progress).sort(([, a], [, b]) => b.at - a.at)[0]?.[0].split('/')[0]
+    return SUBJECTS.find((subject) => subject.slug === last)?.form || [...FORMS].reverse().find((item) => item.active)?.id
+  })
 
-  const formSubjects = SUBJECTS.filter(
-    (subject) => subject.form === form && CATALOG[subject.slug],
-  )
-  const comingSoon = SUBJECTS.filter(
-    (subject) => subject.form === form && !CATALOG[subject.slug],
-  )
-  const chapterCount = formSubjects.reduce(
-    (total, subject) => total + (CATALOG[subject.slug]?.chapterCount || 0),
-    0,
-  )
-  const subjectWord = formSubjects.length === 1 ? t('home_subject') : t('home_subjects')
-  const chapterWord = chapterCount === 1 ? t('home_chapter') : t('home_chapters')
-  const comingSoonNames = comingSoon
-    .map((subject) => localized(subject.name, lang))
-    .join(', ')
-  const trialPaperCount = TRIALS.reduce((total, trial) => total + trial.papers.length, 0)
+  const all = SUBJECTS.filter((subject) => subject.form === form)
+  const subjects = all.filter((subject) => CATALOG[subject.slug])
+  const comingSoon = all.filter((subject) => !CATALOG[subject.slug])
 
   return (
     <div className="page-in">
-      <section
-        aria-labelledby="subjects-heading"
-        className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark"
-      >
-        <div className="page-container page-pad-hero relative">
-          {/* The red squiggle lands under the form tabs on this hero, where it
-              reads as a second, red scroll bar beside the blue tab underline. */}
-          <PageDoodles squiggle={false} />
-          <SectionLabel>{t('home_overline')}</SectionLabel>
-          <div className="mt-4 grid gap-5 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end lg:gap-12">
-            <h1
-              id="subjects-heading"
-              className="max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl lg:text-[3.8rem]"
-            >
-              {t('home_title')}
-            </h1>
-            <p className="max-w-xl text-sm leading-7 text-graphite-soft dark:text-paper/60 lg:pb-1">
-              {t('home_lead')}
-            </p>
-          </div>
+      <PageHeader title={t('navSubjects')} id="subjects-heading" aside={<FormTabs active={form} onSelect={setForm} />} />
 
-          <div className="mt-8 flex flex-col gap-5 border-t border-rule pt-5 dark:border-rule-dark sm:flex-row sm:items-end sm:justify-between">
-            <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2 text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
-              <span>
-                {formSubjects.length} {subjectWord}
-              </span>
-              <span aria-hidden className="h-3 w-px bg-rule dark:bg-rule-dark" />
-              <span>
-                {chapterCount} {chapterWord}
-              </span>
-              <span aria-hidden className="h-3 w-px bg-rule dark:bg-rule-dark" />
-              <span className="text-school dark:text-school-light">
-                {formLabel(form, lang)}
-              </span>
-            </div>
-
-            <div className="flex shrink-0 flex-col gap-2">
-              <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/60">
-                {t('home_chooseForm')}
-              </span>
-              <FormTabs active={form} onSelect={setForm} />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="page-container page-pad">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <SectionLabel>{t('home_available')}</SectionLabel>
-            <h2 className="mt-2 font-serif text-3xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
-              {formLabel(form, lang)}
-            </h2>
-          </div>
-          <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/60">
-            {formSubjects.length} {subjectWord}
-          </span>
-        </div>
-
-        {formSubjects.length ? (
-          <div className="mt-5 grid gap-x-10 border-b border-rule dark:border-rule-dark sm:grid-cols-2">
-            {formSubjects.map((subject, index) => (
-              <Reveal key={subject.slug} className="h-full" delay={index * 45}>
-                <SubjectCard
-                  subject={subject}
-                  index={index}
-                  chapterCount={CATALOG[subject.slug]?.chapterCount || 0}
-                  language={CATALOG[subject.slug]?.language}
-                />
-              </Reveal>
-            ))}
-          </div>
-        ) : (
-          <div className="mt-5 border-t border-rule py-8 text-sm text-graphite-muted dark:border-rule-dark dark:text-paper/50">
-            {t('home_empty')}
-          </div>
-        )}
+      <section aria-labelledby="subjects-heading" className="page-container pb-14 pt-6 sm:pt-8">
+        <SubjectShelf
+          subjects={subjects.map((subject) => {
+            const { chapters, chapterCount } = CATALOG[subject.slug]
+            const { done, total, chaptersDone } = subjectNoteProgress(progress, subject.slug, chapters)
+            return {
+              to: `/subject/${subject.slug}`,
+              testId: `subject-card-${subject.slug}`,
+              name: subject.name.en,
+              done,
+              total,
+              line: t('chaptersOf', { done: chaptersDone, total: chapterCount }),
+            }
+          })}
+        />
 
         {comingSoon.length > 0 && (
-          <div className="mt-8 border-t border-rule pt-4 dark:border-rule-dark">
-            <div className="text-[13.5px] font-print text-graphite-muted dark:text-paper/60">
-              {t('home_comingSoon')}
-            </div>
-            <div className="mt-2 flex flex-wrap gap-x-5 gap-y-1.5 text-[13.5px] font-medium text-graphite-muted dark:text-paper/60">
-              {comingSoonNames}
-            </div>
-          </div>
+          <p className="mt-10 small-print">
+            {t('home_comingSoon')}: {comingSoon.map((subject) => localized(subject.name, lang)).join(', ')}
+          </p>
         )}
-      </section>
-
-      <section className="page-container page-pad-tail">
-        <Link
-          to="/trials"
-          className="tap-card group grid gap-5 border border-rule bg-surface-light p-5 shadow-soft transition-[border-color,box-shadow] hover:border-graphite/35 hover:shadow-lift dark:border-rule-dark dark:bg-surface-dark dark:hover:border-paper/25 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end sm:p-6"
-        >
-          <div className="min-w-0">
-            <SectionLabel>{t('trialPapers')}</SectionLabel>
-            <h2 className="mt-2 font-serif text-2xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper sm:text-3xl">
-              {t('home_trialTitle')}
-            </h2>
-            <p className="mt-2 max-w-xl text-[14.5px] leading-6 text-graphite-soft dark:text-paper/55">
-              {t('home_trialLead')}
-            </p>
-          </div>
-          <div className="flex items-center justify-between gap-4 border-t border-rule pt-3 dark:border-rule-dark sm:flex-col sm:items-end sm:border-t-0 sm:pt-0">
-            <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/60">
-              {t('home_trialCount', { sets: TRIALS.length, papers: trialPaperCount })}
-            </span>
-            <span className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-graphite transition-colors group-hover:text-school dark:text-paper/75 dark:group-hover:text-school-light">
-              {t('home_openTrials')}
-              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </span>
-          </div>
-        </Link>
       </section>
     </div>
   )

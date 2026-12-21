@@ -4,6 +4,7 @@ import AdaptiveCursor from './components/AdaptiveCursor'
 import 'lenis/dist/lenis.css'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
+import StreakCelebration from './components/streak/celebration'
 import { useIsAdmin } from './lib/admin'
 
 // Each page is its own chunk. The landing route preloads its chunk in the
@@ -20,7 +21,7 @@ const TrialPaper = lazy(() => import('./pages/TrialPaper'))
 const TopicalTopic = lazy(() => import('./pages/TopicalTopic'))
 const Account = lazy(() => import('./pages/Account'))
 const Analysis = lazy(() => import('./pages/Analysis'))
-const Tools = lazy(() => import('./pages/Tools'))
+const Dashboard = lazy(() => import('./pages/Dashboard'))
 const Challenges = lazy(() => import('./pages/Challenges'))
 const Community = lazy(() => import('./pages/Community'))
 const NotFound = lazy(() => import('./pages/NotFound'))
@@ -46,18 +47,14 @@ function AdminRoute() {
   return isAdmin ? <Admin /> : <NotFound />
 }
 
+// The shape of most pages: a title, then a row of tiles.
 function RouteLoading() {
   return (
-    <div className="page-container page-pad" aria-busy="true">
-      <div className="h-2 w-24 rounded-full bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
-      <div className="mt-6 h-12 w-2/3 bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
-      <div className="mt-4 h-4 w-1/2 rounded-full bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
-      <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    <div className="page-container pt-6 sm:pt-9" aria-busy="true">
+      <div className="h-14 w-56 rounded-2xl bg-graphite/10 motion-safe:animate-pulse dark:bg-paper/10" />
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {[0, 1, 2].map((item) => (
-          <div
-            key={item}
-            className="h-28 border border-rule bg-surface-light/60 motion-safe:animate-pulse dark:border-rule-dark dark:bg-white/[0.03]"
-          />
+          <div key={item} className="sheet-quiet h-32 motion-safe:animate-pulse" />
         ))}
       </div>
     </div>
@@ -164,7 +161,9 @@ export default function App() {
             <Route path="/trials/topical/:topicId" element={<TopicalTopic />} />
             <Route path="/trials/:trialId/paper/:paperId" element={<TrialPaper />} />
             <Route path="/account" element={<Account />} />
-            <Route path="/tools" element={<Tools />} />
+            <Route path="/dashboard" element={<Dashboard />} />
+            {/* The page was called Tools; old links and bookmarks still work. */}
+            <Route path="/tools" element={<Navigate to="/dashboard" replace />} />
             <Route path="/analysis" element={<Analysis />} />
             <Route path="/challenges" element={<Challenges />} />
             <Route path="/community" element={<Community />} />
@@ -184,6 +183,7 @@ export default function App() {
         </Suspense>
       </main>
       <Footer />
+      <StreakCelebration />
     </div>
   )
 }

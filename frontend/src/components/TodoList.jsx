@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Check, Plus, X } from 'lucide-react'
 import { useT } from '../lib/i18n'
+import { burst, squish } from '../lib/motion'
 
 // One list, two places: the landing page pins it to the notebook card and the
 // tools page opens the same tasks at the top. Storage is this browser, no
@@ -53,16 +54,18 @@ const TONES = {
     addInput: 'text-graphite placeholder:text-graphite/35',
   },
   page: {
-    row: 'min-h-10 gap-3 border-rule py-1.5 dark:border-rule-dark',
-    box: 'h-5 w-5 rounded-md border-graphite dark:border-paper/40',
+    // On the tools page the box and the cross get a thumb-sized touch area.
+    row: 'min-h-11 gap-3 border-rule py-1.5 dark:border-rule-dark sm:min-h-10',
+    box: "relative h-5 w-5 rounded-md border-graphite before:absolute before:-inset-2.5 before:content-[''] dark:border-paper/40",
     idleBox: 'bg-paper hover:bg-highlight-green/40 dark:bg-transparent',
     text: 'font-print text-[16.5px] leading-6',
     idleText: 'text-graphite dark:text-paper',
     doneText: 'text-graphite/45 line-through dark:text-paper/35',
-    remove: 'text-graphite-muted hover:text-doodle-red focus-visible:text-doodle-red dark:text-paper/40',
+    remove:
+      "relative text-graphite-muted before:absolute before:-inset-2.5 before:content-[''] hover:text-doodle-red focus-visible:text-doodle-red dark:text-paper/40",
     addBox: 'border-graphite/40 text-graphite/40 dark:border-paper/25 dark:text-paper/35',
     addButton:
-      'border-graphite text-graphite disabled:border-graphite/20 disabled:text-graphite/25 dark:border-paper/30 dark:text-paper dark:enabled:hover:text-graphite dark:disabled:border-paper/15 dark:disabled:text-paper/25',
+      'max-sm:px-3 max-sm:py-2 border-graphite text-graphite disabled:border-graphite/20 disabled:text-graphite/25 dark:border-paper/30 dark:text-paper dark:enabled:hover:text-graphite dark:disabled:border-paper/15 dark:disabled:text-paper/25',
     addInput: 'text-graphite placeholder:text-graphite/35 dark:text-paper dark:placeholder:text-paper/30',
   },
 }
@@ -105,7 +108,11 @@ export default function TodoList({ tone = 'notebook', className = '' }) {
         <li key={item.id} className={`flex items-center border-b ${style.row}`}>
           <button
             type="button"
-            onClick={() => toggle(item.id)}
+            onClick={(event) => {
+              if (!item.done) burst(event.currentTarget, { count: 9, spread: 32 })
+              squish(event.currentTarget, 0.22)
+              toggle(item.id)
+            }}
             aria-pressed={item.done}
             aria-label={t(item.done ? 'todoMarkNotDone' : 'todoMarkDone', { task: item.label })}
             className={[

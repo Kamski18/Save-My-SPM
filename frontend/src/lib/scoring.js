@@ -76,6 +76,8 @@ export function summariseAttempts(rows = []) {
         // carries the difficulty and is only a fallback for older rows.
         label: row.topic || row.set_label || key,
         subject: row.subject || '',
+        // Where the questions came from, so the page can lead back to them.
+        setKey: row.set_key || '',
         // Every row of one finished set is inserted together, so created_at
         // identifies the run. Only the newest run is scored: averaging in every
         // past run kept the topic near its old score forever, so a set answered

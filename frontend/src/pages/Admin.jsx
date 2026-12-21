@@ -378,7 +378,6 @@ export default function Admin() {
 
       <FinishDialog
         open={Boolean(confirming)}
-        overline={kind === 'notes' ? 'Delete note' : 'Delete paper'}
         title={kind === 'notes' ? 'Delete this note?' : 'Delete this paper?'}
         body={
           confirming
