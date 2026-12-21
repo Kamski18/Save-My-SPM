@@ -63,6 +63,9 @@ COMMUNITY.md
 # --- Local brand exploration and draft logo work ----------------------------
 brand/
 
+# --- Unrelated local projects kept outside the site build --------------------
+/launch-video/
+
 # --- Database schema (kept on disk, not published) ---------------------------
 supabase/
 
