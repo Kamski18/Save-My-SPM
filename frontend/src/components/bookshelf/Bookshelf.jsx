@@ -183,7 +183,7 @@ export default function Bookshelf() {
           {stack.length ? (
             <li className="shelf-stack">
               <ul>
-                {[...stack].reverse().map((book) => (
+                {stack.map((book) => (
                   <Book key={book.slug} book={book} />
                 ))}
               </ul>
