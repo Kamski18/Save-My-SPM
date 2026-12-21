@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { Swords, Timer, Target, ChevronDown, Check } from 'lucide-react'
+import { useSearchParams } from 'react-router-dom'
+import { Check, Swords, Target, Timer, X } from 'lucide-react'
 import { supabase } from '../lib/supabase'
 import { SUBJECTS, formLabel } from '../content/subjects'
 import { useT, localized } from '../lib/i18n'
@@ -9,6 +10,8 @@ import { hasChapter, loadChapter } from '../lib/content'
 import { createChallenge, useAccount } from '../lib/account'
 import { marksOf } from '../lib/scoring'
 import { shuffleQuestions } from '../lib/quiz-choices'
+import { subjectId } from '../lib/subject-name'
+import BookCover from './ui/subject-art'
 
 // A challenge no longer has to start from a result screen. Here the challenger
 // picks the questions first — a practice chapter, a trial Paper 1, or an
@@ -32,7 +35,7 @@ const PAPERS = TRIALS.flatMap((trial) =>
       value: `${trial.id}::${paper.id}`,
       trial,
       paper,
-      label: `${trialSubjectName(trial.subject)} · ${trial.state} ${trial.year} · ${paper.name} (${paper.count} questions)`,
+      label: `${trialSubjectName(trial.subject)} · ${trial.state} ${trial.year} · ${paper.name}`,
     })),
 )
 
@@ -42,35 +45,30 @@ const PAPERS = TRIALS.flatMap((trial) =>
 // shown too.
 const languageOf = (slug) => (CATALOG[slug]?.language === 'bm' ? 'bm' : 'en')
 
-// The DLP question banks are English only. The Malay version that exists for
-// those subjects is the notes (every chapter carries a BM title, most topics a
-// BM mirror of the body), so the picker says that instead of leaving a bare
-// "English" that looks like half a choice.
-const hasMalayNotes = (slug) =>
-  CATALOG[slug]?.language !== 'bm' &&
-  (CATALOG[slug]?.chapters || []).some((chapter) => chapter.titleBm)
-
 const subjectOption = (item, t, lang) =>
-  [
-    localized(item.name, lang),
-    formLabel(item.form, lang),
-    t(languageOf(item.slug) === 'bm' ? 'nc_questionsBm' : 'nc_questionsEn'),
-    hasMalayNotes(item.slug) ? t('nc_bmNotes') : '',
-  ]
-    .filter(Boolean)
-    .join(' · ')
+  `${localized(item.name, lang)}, ${formLabel(item.form, lang)} (${t(languageOf(item.slug) === 'bm' ? 'nc_questionsBm' : 'nc_questionsEn')})`
 
 const isMcq = (question) =>
   Array.isArray(question?.choices) && question.choices.length > 1 && question.answer != null
 
-const INPUT =
-  'mt-1 h-9 w-full border border-rule bg-surface-light px-2 text-[13.5px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
-const LABEL = 'text-[12.5px] font-print text-graphite-muted dark:text-paper/45'
+function Field({ label, icon: Icon = null, className = '', children }) {
+  return (
+    <label className={`block min-w-0 ${className}`}>
+      <span className="mb-1 flex items-center gap-1.5 small-print">
+        {Icon && <Icon className="h-4 w-4" aria-hidden="true" />}
+        {label}
+      </span>
+      {children}
+    </label>
+  )
+}
 
 export default function NewChallenge({ onSent }) {
   const { t, lang } = useT()
   const { user } = useAccount()
-  const [open, setOpen] = useState(false)
+  // A friend's Challenge button links here with ?with=username, form open.
+  const [params] = useSearchParams()
+  const [open, setOpen] = useState(() => params.has('with'))
   const [source, setSource] = useState('practice')
   const [subject, setSubject] = useState(ACTIVE[0]?.slug || '')
   const [chapter, setChapter] = useState('')
@@ -80,7 +78,7 @@ export default function NewChallenge({ onSent }) {
   const [questions, setQuestions] = useState(null)
   const [loadError, setLoadError] = useState('')
   const [attempt, setAttempt] = useState(0)
-  const [opponent, setOpponent] = useState('')
+  const [opponent, setOpponent] = useState(() => params.get('with') || '')
   const [minutes, setMinutes] = useState('')
   const [target, setTarget] = useState('')
   const [byTime, setByTime] = useState(false)
@@ -228,242 +226,193 @@ export default function NewChallenge({ onSent }) {
     }
   }
 
+  // The subject whose book leads the form, whichever kind of set is picked.
+  const cover =
+    source === 'trial'
+      ? subjectId(trialSubjectName(selectedPaper?.trial.subject))
+      : source === 'community'
+        ? SUBJECTS.find((item) => item.slug === selectedSet?.subject)?.name.en
+        : subjectName
+
+  if (!open) {
+    return (
+      <div className="flex flex-wrap items-center gap-4">
+        <button
+          type="button"
+          onClick={() => {
+            setOpen(true)
+            setError('')
+          }}
+          className="tap btn btn-primary"
+        >
+          <Swords className="h-4 w-4" aria-hidden="true" />
+          {t('nc_send')}
+        </button>
+        {status && (
+          <span role="status" className="inline-flex items-center gap-1.5 font-print text-[16.5px] good">
+            <Check className="h-4 w-4" strokeWidth={3} aria-hidden="true" />
+            {t('nc_sentTo', { name: status })}
+          </span>
+        )}
+      </div>
+    )
+  }
+
   return (
-    <section className="border border-rule bg-surface-light dark:border-rule-dark dark:bg-surface-dark">
-      <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3">
-        <div className="flex items-center gap-2">
-          <Swords className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-          <h2 className="text-[13.5px] font-print text-graphite dark:text-paper">
-            {t('nc_title')}
-          </h2>
+    <form onSubmit={send} aria-label={t('nc_send')} className="sheet max-w-3xl p-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="seg" role="group" aria-label={t('questionWord')}>
+          {SOURCES.map((option) => (
+            <button key={option.key} type="button" className="tap" onClick={() => setSource(option.key)} aria-pressed={source === option.key}>
+              {t(option.label)}
+            </button>
+          ))}
         </div>
-        <div className="flex items-center gap-3">
-          {status && !open && (
-            <span className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-emerald-700 dark:text-emerald-300">
-              <Check className="h-3 w-3" aria-hidden="true" />
-              {t('nc_sentTo', { name: status })}
-            </span>
-          )}
-          <button
-            type="button"
-            onClick={() => {
-              setOpen(!open)
-              setError('')
-            }}
-            aria-expanded={open}
-            className="tap inline-flex h-9 items-center gap-1.5 border border-graphite bg-graphite px-3 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-          >
-            <ChevronDown
-              className={`h-3 w-3 transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
-              aria-hidden="true"
-            />
-            {open ? t('close') : t('nc_send')}
-          </button>
-        </div>
+        <button type="button" onClick={() => setOpen(false)} aria-label={t('close')} title={t('close')} className="tap btn btn-sm btn-quiet">
+          <X className="h-4 w-4" aria-hidden="true" />
+        </button>
       </div>
 
-      {open && (
-        <form onSubmit={send} className="border-t border-rule px-4 py-3 dark:border-rule-dark">
-          <div className="flex flex-wrap gap-1.5">
-            {SOURCES.map((option) => (
-              <button
-                key={option.key}
-                type="button"
-                onClick={() => setSource(option.key)}
-                aria-pressed={source === option.key}
-                className={`tap rounded-full border px-3 py-1 text-[13.5px] font-print transition-colors ${
-                  source === option.key
-                    ? 'border-graphite bg-graphite text-paper dark:border-paper dark:bg-paper dark:text-graphite'
-                    : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
-                }`}
-              >
-                {t(option.label)}
-              </button>
-            ))}
-          </div>
-
-          <div className="mt-3">
-            {source === 'practice' ? (
-              <div className="grid gap-2 sm:grid-cols-2">
-                <label className="block">
-                  <span className={LABEL}>{t('community_subject')}</span>
-                  <select
-                    value={subject}
-                    onChange={(event) => {
-                      setSubject(event.target.value)
-                      setChapter('')
-                    }}
-                    className={INPUT}
-                  >
-                    {ACTIVE.map((item) => (
-                      <option key={item.slug} value={item.slug}>
-                        {subjectOption(item, t, lang)}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                <label className="block">
-                  <span className={LABEL}>{t('community_chapter')}</span>
-                  <select
-                    value={selectedChapter?.slug || ''}
-                    onChange={(event) => setChapter(event.target.value)}
-                    className={INPUT}
-                  >
-                    {chapters.map((item) => (
-                      <option key={item.slug} value={item.slug}>
-                        {item.title}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-              </div>
-            ) : source === 'trial' ? (
-              <label className="block">
-                <span className={LABEL}>{t('community_paper1')}</span>
-                <select value={selectedPaper?.value || ''} onChange={(event) => setPaper(event.target.value)} className={INPUT}>
-                  {PAPERS.map((item) => (
-                    <option key={item.value} value={item.value}>
-                      {item.label}
+      <div className="mt-5 flex gap-4">
+        <BookCover mini name={cover} className="hidden w-20 self-start sm:block" />
+        <div className="grid min-w-0 flex-1 gap-3 sm:grid-cols-2">
+          {source === 'practice' ? (
+            <>
+              <Field label={t('community_subject')}>
+                <select
+                  value={subject}
+                  onChange={(event) => {
+                    setSubject(event.target.value)
+                    setChapter('')
+                  }}
+                  className="field"
+                >
+                  {ACTIVE.map((item) => (
+                    <option key={item.slug} value={item.slug}>
+                      {subjectOption(item, t, lang)}
                     </option>
                   ))}
                 </select>
-              </label>
-            ) : (
-              <label className="block">
-                <span className={LABEL}>{t('nc_approvedPaper')}</span>
-                <select
-                  value={selectedSet?.id || ''}
-                  onChange={(event) => setCommunity(event.target.value)}
-                  className={INPUT}
-                  disabled={!approved.length}
-                >
-                  {approved.length ? (
-                    approved.map((item) => (
-                      <option key={item.id} value={item.id}>
-                        {item.title} · {(item.questions || []).filter(isMcq).length} questions
-                      </option>
-                    ))
-                  ) : (
-                    <option value="">{t('nc_noApproved')}</option>
-                  )}
+              </Field>
+              <Field label={t('community_chapter')}>
+                <select value={selectedChapter?.slug || ''} onChange={(event) => setChapter(event.target.value)} className="field">
+                  {chapters.map((item) => (
+                    <option key={item.slug} value={item.slug}>
+                      {item.title}
+                    </option>
+                  ))}
                 </select>
-              </label>
-            )}
-          </div>
-
-          <p className="mt-2 text-[12.5px] text-graphite-muted dark:text-paper/45">
+              </Field>
+            </>
+          ) : source === 'trial' ? (
+            <Field label={t('community_paper1')} className="sm:col-span-2">
+              <select value={selectedPaper?.value || ''} onChange={(event) => setPaper(event.target.value)} className="field">
+                {PAPERS.map((item) => (
+                  <option key={item.value} value={item.value}>
+                    {item.label}
+                  </option>
+                ))}
+              </select>
+            </Field>
+          ) : (
+            <Field label={t('nc_approvedPaper')} className="sm:col-span-2">
+              <select
+                value={selectedSet?.id || ''}
+                onChange={(event) => setCommunity(event.target.value)}
+                className="field"
+                disabled={!approved.length}
+              >
+                {approved.length ? (
+                  approved.map((item) => (
+                    <option key={item.id} value={item.id}>
+                      {item.title}
+                    </option>
+                  ))
+                ) : (
+                  <option value="">{t('nc_noApproved')}</option>
+                )}
+              </select>
+            </Field>
+          )}
+          <p role="status" className="small-print sm:col-span-2">
             {loadError ? (
-              <span className="text-red-600 dark:text-red-400">
-                {loadError === 'trial-load-failed' ? t('nc_trialLoadFailed') : loadError}{' '}
+              <span className="inline-flex flex-wrap items-center gap-2">
+                <span className="bad">{loadError === 'trial-load-failed' ? t('nc_trialLoadFailed') : loadError}</span>
                 <button
                   type="button"
                   onClick={() => {
                     setLoadError('')
                     setAttempt((count) => count + 1)
                   }}
-                  className="font-semibold underline underline-offset-4"
+                  className="tap btn btn-sm btn-quiet"
                 >
                   {t('tryAgain')}
                 </button>
               </span>
-            ) : source === 'practice' && !chapters.length ? (
-              t('nc_noPractice', { subject: subjectName })
-            ) : questions === null ? (
+            ) : source === 'community' && !approved.length ? null : questions === null && (source !== 'practice' || chapters.length) ? (
               t('nc_loading')
-            ) : source === 'community' && !approved.length ? (
-              t('nc_nothingApproved')
-            ) : questions.length ? (
-              <>
-                {t('nc_summary', { n: questions.length, total })}
-                {source === 'practice' ? (
-                  <>
-                    {' '}
-                    · {t(languageOf(subject) === 'bm' ? 'nc_questionsBm' : 'nc_questionsEn')}
-                    {hasMalayNotes(subject) ? ` · ${t('nc_notesAlsoBm')}` : ''}
-                  </>
-                ) : null}
-              </>
+            ) : questions?.length ? (
+              t('trials_questionsCount', { n: questions.length })
             ) : (
               t('nc_noMcq')
             )}
           </p>
+        </div>
+      </div>
 
-          <div className="mt-3 grid gap-2 sm:grid-cols-[minmax(0,1fr)_7rem_7rem]">
-            <label className="block">
-              <span className={LABEL}>{t('theirUsername')}</span>
-              <input
-                value={opponent}
-                onChange={(event) => setOpponent(event.target.value)}
-                autoCapitalize="none"
-                spellCheck={false}
-                required
-                className={INPUT}
-              />
-            </label>
-            <label className="block">
-              <span className={`${LABEL} inline-flex items-center gap-1`}>
-                <Timer className="h-2.5 w-2.5" aria-hidden="true" />
-                {t('limit')}
-              </span>
-              <span className="mt-1 flex h-9 items-center border border-rule bg-surface-light px-2 focus-within:border-school dark:border-rule-dark dark:bg-surface-dark">
-                <input
-                  type="number"
-                  min="1"
-                  max="120"
-                  inputMode="numeric"
-                  value={minutes}
-                  onChange={(event) => setMinutes(event.target.value)}
-                  placeholder="—"
-                  aria-label={t('timeLimitMinutes')}
-                  className="w-full min-w-0 bg-transparent text-[13.5px] text-graphite outline-none dark:text-paper"
-                />
-                <span className="pl-1 text-[12.5px] text-graphite-muted dark:text-paper/40">{t('minutesShort')}</span>
-              </span>
-            </label>
-            <label className="block">
-              <span className={`${LABEL} inline-flex items-center gap-1`}>
-                <Target className="h-2.5 w-2.5" aria-hidden="true" />
-                {t('targetMarks')}
-              </span>
-              <input
-                type="number"
-                min="1"
-                max={total || undefined}
-                inputMode="numeric"
-                value={target}
-                onChange={(event) => setTarget(event.target.value)}
-                placeholder={`/${total || '—'}`}
-                aria-label={t('nc_targetMarks')}
-                className={INPUT}
-              />
-            </label>
-          </div>
+      <div className="mt-4 grid gap-3 sm:grid-cols-[minmax(0,1fr)_8rem_8rem]">
+        <Field label={t('theirUsername')}>
+          <input
+            value={opponent}
+            onChange={(event) => setOpponent(event.target.value)}
+            autoCapitalize="none"
+            autoComplete="off"
+            spellCheck={false}
+            required
+            className="field"
+          />
+        </Field>
+        <Field label={`${t('limit')} (${t('minutesShort')})`} icon={Timer}>
+          <input
+            type="number"
+            min="1"
+            max="120"
+            inputMode="numeric"
+            value={minutes}
+            aria-label={t('timeLimitMinutes')}
+            onChange={(event) => setMinutes(event.target.value)}
+            className="field"
+          />
+        </Field>
+        <Field label={t('targetMarks')} icon={Target}>
+          <input
+            type="number"
+            min="1"
+            max={total || undefined}
+            inputMode="numeric"
+            value={target}
+            onChange={(event) => setTarget(event.target.value)}
+            placeholder={total ? `/${total}` : ''}
+            aria-label={t('nc_targetMarks')}
+            className="field"
+          />
+        </Field>
+      </div>
 
-          <label className="mt-2.5 flex cursor-pointer items-start gap-2 text-[12.5px] leading-5 text-graphite-soft dark:text-paper/60">
-            <input
-              type="checkbox"
-              checked={byTime}
-              onChange={(event) => setByTime(event.target.checked)}
-              className="mt-0.5 h-3.5 w-3.5 accent-school"
-            />
-            <span>{t('countTimeToo')}.</span>
-          </label>
+      <label className="mt-4 flex min-h-10 cursor-pointer items-center gap-2.5 font-print text-[16.5px] text-graphite dark:text-paper">
+        <input type="checkbox" checked={byTime} onChange={(event) => setByTime(event.target.checked)} className="h-5 w-5 accent-school" />
+        {t('countTimeToo')}
+      </label>
 
-          {error && (
-            <p role="alert" className="mt-2 text-[12.5px] leading-5 text-red-600 dark:text-red-400">
-              {error}
-            </p>
-          )}
-
-          <button
-            type="submit"
-            disabled={busy || !questions?.length}
-            className="tap mt-3 inline-flex h-9 items-center border border-graphite bg-graphite px-4 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-50 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-          >
-            {busy ? t('sending') : t('sendChallenge')}
-          </button>
-        </form>
+      {error && (
+        <p role="alert" className="mt-3 font-print text-[16px] bad">
+          {error}
+        </p>
       )}
-    </section>
+
+      <button type="submit" disabled={busy || !questions?.length} className="tap btn btn-primary mt-4">
+        {t(busy ? 'sending' : 'sendChallenge')}
+      </button>
+    </form>
   )
 }

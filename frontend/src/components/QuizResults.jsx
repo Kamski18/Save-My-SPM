@@ -1,22 +1,24 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Check, X, RotateCcw, ClipboardCheck, Target } from 'lucide-react'
+import { ArrowRight, CalendarCheck, CalendarPlus, CircleCheck, RotateCcw } from 'lucide-react'
 import { useLanguage } from '../lib/hooks'
-import { t } from '../lib/i18n'
+import { t, useT } from '../lib/i18n'
 import Markdown from './Markdown'
-import SectionLabel from './ui/section-label'
 import MarkDial from './ui/mark-dial'
+import ProgressRing from './ui/progress-ring'
+import { Choice, Explanation, markedState } from './ui/question'
 import ChallengeButton from './ChallengeButton'
 import ExplanationThread from './community/explanation-thread'
 import { loadTarget, recordSet, saveTarget, useAccount } from '../lib/account'
 import { explanationKey } from '../lib/explanations'
 import { marksOf, scoreSet } from '../lib/scoring'
+import { planIt } from '../lib/plan'
+import { SUBJECTS } from '../content/subjects'
+import { finishPractice, placeOfSet, revisePath, tomorrow } from '../lib/study-loop'
 
 // Shared end-of-quiz result screen, used by every subject's quiz tab so the
 // behaviour is identical everywhere: once the last question of the current set
 // is answered, "View result" opens a score card plus a review of each question.
-export const LETTERS = ['A', 'B', 'C', 'D']
-
 export function isMcqQuestion(question) {
   return Array.isArray(question?.choices) && question.choices.length > 0 && question.answer != null
 }
@@ -41,110 +43,51 @@ export function ResultCard({ q, index, chosen, explain = null }) {
   const explanation = explanationOf(q)
 
   return (
-    <div
-      data-testid={`result-item-${index}`}
-      className="border border-rule bg-surface-light card-inset shadow-soft dark:border-rule-dark dark:bg-surface-dark"
-    >
-      <div className="flex items-center justify-between gap-3">
-        <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-          {t(lang, 'questionProgress')} {String(index + 1).padStart(2, '0')}
-          {' · '}
-          {marksOf(q)} {t(lang, marksOf(q) > 1 ? 'marksLabel' : 'markLabel')}
-        </span>
+    <div data-testid={`result-item-${index}`} className="sheet card-inset-lg">
+      <div className="flex items-center gap-3">
+        <h3 className="flex items-center gap-3">
+          <span className="sr-only">{t(lang, 'questionProgress')} </span>
+          <span className="num num-lg">{index + 1}</span>
+        </h3>
         {hasChoices && (
-          <span
-            className={`inline-flex items-center gap-1.5 border px-2.5 py-1 text-[12.5px] font-semibold ${
-              unkeyed
-                ? 'border-rule bg-paper-warm text-graphite-muted dark:border-rule-dark dark:bg-white/5 dark:text-paper/55'
-                : ok
-                  ? 'border-emerald-500/25 bg-emerald-50 text-emerald-700 dark:border-emerald-400/25 dark:bg-emerald-400/10 dark:text-emerald-300'
-                  : 'border-red-500/25 bg-red-50 text-red-700 dark:border-red-400/25 dark:bg-red-400/10 dark:text-red-300'
-            }`}
-          >
-            {unkeyed ? (
-              t(lang, 'notMarked')
-            ) : (
-              <>
-                {ok ? <Check className="h-3 w-3" aria-hidden="true" /> : <X className="h-3 w-3" aria-hidden="true" />}
-                {ok ? t(lang, 'correct') : t(lang, 'wrong')}
-              </>
-            )}
+          <span className={`title-card ${unkeyed ? 'opacity-60' : ok ? 'good' : 'bad'}`}>
+            {t(lang, unkeyed ? 'notMarked' : ok ? 'correct' : 'wrong')}
+          </span>
+        )}
+        {marksOf(q) > 1 && (
+          <span className="ml-auto tag">
+            {marksOf(q)} {t(lang, 'marksLabel')}
           </span>
         )}
       </div>
 
-      <div className="mt-4 text-[16.5px] font-semibold leading-snug text-graphite dark:text-paper sm:text-base">
+      <div className="mt-4 text-[17px] leading-relaxed text-graphite dark:text-paper">
         <Markdown>{q.q}</Markdown>
       </div>
 
       {hasChoices ? (
-        <div className="mt-3 space-y-1.5">
-          {q.choices.map((choice, choiceIndex) => {
-            const isAnswer = mcq && choiceIndex === q.answer
-            const isPicked = choiceIndex === chosen
-            let choiceClass = 'border-rule/70 dark:border-rule-dark/70'
-            let badgeClass =
-              'border-rule bg-paper-warm text-graphite-muted dark:border-rule-dark dark:bg-white/5 dark:text-paper/55'
-            if (!unkeyed) {
-              if (isAnswer) {
-                choiceClass =
-                  'border-emerald-500/35 bg-emerald-50 dark:border-emerald-400/30 dark:bg-emerald-400/10'
-                badgeClass = 'border-emerald-600 bg-emerald-600 text-white'
-              } else if (isPicked) {
-                choiceClass =
-                  'border-red-500/35 bg-red-50 dark:border-red-400/30 dark:bg-red-400/10'
-                badgeClass = 'border-red-600 bg-red-600 text-white'
-              } else {
-                choiceClass += ' opacity-55'
-              }
-            }
-            return (
-              <div
-                key={choiceIndex}
-                className={`flex items-start gap-2.5 border px-3 py-2.5 ${choiceClass}`}
-              >
-                <span
-                  className={`inline-grid h-6 w-6 shrink-0 place-items-center border text-[12.5px] font-bold ${badgeClass}`}
-                >
-                  {String.fromCharCode(65 + choiceIndex)}
-                </span>
-                <div className="min-w-0 flex-1 text-[14.5px] leading-relaxed text-graphite-soft dark:text-paper/65">
-                  <Markdown className="!my-0">{choice}</Markdown>
-                </div>
-                {isPicked && (
-                  <span className="mt-1 shrink-0 bg-paper-warm px-2 py-0.5 text-[13px] font-print text-graphite-muted dark:bg-white/5 dark:text-paper/45">
-                    {t(lang, 'yourAnswer')}
-                  </span>
-                )}
-              </div>
-            )
-          })}
+        <div className="mt-4 space-y-2">
+          {q.choices.map((choice, position) => (
+            <Choice
+              key={position}
+              index={position}
+              done={!unkeyed}
+              state={unkeyed ? (position === chosen ? 'picked' : undefined) : markedState(position, chosen, mcq ? q.answer : null)}
+            >
+              {choice}
+            </Choice>
+          ))}
         </div>
       ) : (
-        <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[14.5px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
+        <div className="mt-4 rounded-2xl bg-graphite/5 p-4 text-[16px] leading-relaxed text-graphite-soft dark:bg-white/5 dark:text-paper/75">
           {typeof chosen === 'string' && chosen.trim() !== '' && (
-            <p className="mb-1.5 text-[13.5px] font-print text-graphite-muted dark:text-paper/50">
-              {t(lang, 'yourAnswerIs', { answer: chosen })}
-            </p>
+            <p className="mb-1.5 small-print">{t(lang, 'yourAnswerIs', { answer: chosen })}</p>
           )}
           <Markdown>{q.a}</Markdown>
         </div>
       )}
 
-      {unkeyed && (
-        <p className="mt-3 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-          {t(lang, 'noAnswerKey')}
-        </p>
-      )}
-
-      {mcq && explanation && (
-        <div className="mt-3 border border-rule bg-paper-warm callout-inset text-[14.5px] leading-relaxed text-graphite-soft dark:border-rule-dark dark:bg-white/5 dark:text-paper/65">
-          <div className="mb-1.5 text-[13.5px] font-print text-school dark:text-school-light">
-            {t(lang, 'explanation')}
-          </div>
-          <Markdown>{explanation}</Markdown>
-        </div>
-      )}
+      {mcq && explanation && <Explanation className="mt-4">{explanation}</Explanation>}
 
       {/* Trial papers and community papers get a thread; chapter practice reads
           its explanation from the notes instead. */}
@@ -163,23 +106,64 @@ export function ResultCard({ q, index, chosen, explain = null }) {
   )
 }
 
-// Copy for the score band. The verdict is the only element of the summary that
-// changes with the result, so the rest of the card stays calm and comparable
-// between attempts.
-function verdictFor(percentage, lang) {
-  if (percentage === 100) {
-    return { title: t(lang, 'resultFullTitle'), body: t(lang, 'resultFullBody') }
-  }
-  if (percentage >= 80) {
-    return { title: t(lang, 'resultStrongTitle'), body: t(lang, 'resultStrongBody') }
-  }
-  if (percentage >= 50) {
-    return { title: t(lang, 'resultHalfTitle'), body: t(lang, 'resultHalfBody') }
-  }
-  if (percentage > 0) {
-    return { title: t(lang, 'resultStartTitle'), body: t(lang, 'resultStartBody') }
-  }
-  return { title: t(lang, 'resultNoneTitle'), body: t(lang, 'resultNoneBody') }
+// One next step after a set: plan the weak topic for tomorrow, or go back to
+// today's plan. Says so when the set ticked a task off.
+function NextStep({ setKey, topic, subject, percentage, ticked }) {
+  const { t } = useT()
+  const [planned, setPlanned] = useState(false)
+  const place = placeOfSet(setKey)
+  const name = String(topic || '').replace(/^Topic\s+[\d.]+\s*·\s*/, '').replace(/\s*·\s*(easy|medium|hard|all)$/i, '')
+  const revise = place && percentage < 80 && name
+
+  return (
+    <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2.5 border-t-2 border-dashed border-graphite/15 pt-4 dark:border-paper/15" data-testid="next-step">
+      <span className="small-print">{t('loop_next')}</span>
+      {revise ? (
+        planned ? (
+          <span className="inline-flex items-center gap-1.5 font-print text-[16px] text-doodle-green">
+            <CalendarCheck className="h-4 w-4" aria-hidden="true" />
+            {t('loop_planned')}
+          </span>
+        ) : (
+          <button
+            type="button"
+            data-testid="revise-tomorrow"
+            onClick={() => {
+              planIt({
+                to: place.topic ? revisePath(place.subject, place.chapter, place.topic) : `/subject/${place.subject}/${place.chapter}`,
+                title: t('loop_revise', { topic: name }),
+                subject: SUBJECTS.find((item) => item.slug === place.subject)?.name.en || subject,
+                due: tomorrow(),
+              })
+              setPlanned(true)
+            }}
+            className="tap btn btn-sm btn-primary"
+          >
+            <CalendarPlus className="h-4 w-4" aria-hidden="true" />
+            {t('loop_reviseTomorrow', { topic: name })}
+          </button>
+        )
+      ) : null}
+      <Link to="/dashboard" className={`tap btn btn-sm ${revise ? 'btn-quiet' : 'btn-primary'}`}>
+        {t('loop_backToPlan')}
+        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+      </Link>
+      {ticked && (
+        <span className="inline-flex items-center gap-1.5 font-print text-[15px] text-graphite-soft dark:text-paper/70">
+          <CircleCheck className="h-4 w-4 text-doodle-green" aria-hidden="true" />
+          {t('loop_ticked')}
+        </span>
+      )}
+    </div>
+  )
+}
+
+// The one line that changes with the score.
+function verdictFor(percentage) {
+  if (percentage === 100) return 'resultFullTitle'
+  if (percentage >= 80) return 'resultStrongTitle'
+  if (percentage >= 50) return 'resultHalfTitle'
+  return percentage > 0 ? 'resultStartTitle' : 'resultNoneTitle'
 }
 
 // The reader's mark target for one set. Absent until they set one, so the row
@@ -209,8 +193,8 @@ function TargetRow({ setKey, setLabel, score, lang }) {
   // sign-in hint instead of an input that would forget their number.
   if (!user) {
     return (
-      <p className="mt-4 border-t border-rule pt-3 text-[13.5px] text-graphite-muted dark:border-rule-dark dark:text-paper/45">
-        <Link to="/account" className="font-semibold text-school underline-offset-4 hover:underline dark:text-school-light">
+      <p className="mt-5 small-print">
+        <Link to="/account" className="text-graphite underline underline-offset-4 dark:text-paper">
           {t(lang, 'signIn')}
         </Link>{' '}
         {t(lang, 'targetSignIn')}
@@ -229,7 +213,7 @@ function TargetRow({ setKey, setLabel, score, lang }) {
   }
 
   return (
-    <div className="mt-5 flex flex-col items-start gap-4 border-t border-rule pt-4 dark:border-rule-dark sm:flex-row sm:items-center sm:gap-6">
+    <div className="mt-6 flex flex-wrap items-center gap-5 border-t-2 border-graphite/10 pt-5 dark:border-paper/10">
       <MarkDial
         value={parsed || 0}
         max={score.total}
@@ -237,34 +221,16 @@ function TargetRow({ setKey, setLabel, score, lang }) {
         onChange={(next) => setValue(String(next))}
         onCommit={save}
       />
-
       <div className="min-w-0">
-        <span className="inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-          <Target className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-          {t(lang, 'targetMarks')}
-        </span>
-        <p className="mt-1.5 font-serif text-[1.15rem] leading-snug tracking-[-0.01em] text-graphite dark:text-paper">
-          {target != null ? `${target} / ${score.total}` : t(lang, 'noTargetYet')}
-        </p>
-        {target != null ? (
-          <p
-            className={`mt-1 text-[13.5px] font-semibold ${
-              gap >= 0 ? 'text-emerald-700 dark:text-emerald-300' : 'text-graphite-soft dark:text-paper/60'
-            }`}
-          >
-            {gap > 0
+        <h3 className="title-card">{t(lang, 'targetMarks')}</h3>
+        <p className={`mt-1 small-print ${target != null && gap >= 0 ? 'good' : ''}`}>
+          {target == null
+            ? t(lang, 'dialHelp')
+            : gap > 0
               ? `${t(lang, 'targetMet')} +${gap}`
               : gap === 0
                 ? t(lang, 'targetMet')
                 : `${Math.abs(gap)} ${t(lang, Math.abs(gap) === 1 ? 'targetShortOne' : 'targetShort')}`}
-          </p>
-        ) : (
-          <p className="mt-1 text-[13.5px] text-graphite-soft dark:text-paper/60">
-            {t(lang, 'dialHelp')}
-          </p>
-        )}
-        <p className="mt-1 text-[12.5px] text-graphite-muted dark:text-paper/40">
-          {t(lang, 'dialKeysHelp')}
         </p>
       </div>
     </div>
@@ -290,9 +256,7 @@ export default function QuizResults({
   const { ready } = useAccount()
   const graded = questions.some(isMcqQuestion)
   const score = scoreSet(questions, answers)
-  const correctCount = score.correct
   const percentage = score.percentage
-  const marksDiffer = score.total !== score.count
 
   // The set is recorded once, when this screen first appears and the account
   // store has settled: opening it again (a re-read of the review) must not
@@ -307,107 +271,61 @@ export default function QuizResults({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ready, record, setKey])
 
-  const verdict = verdictFor(percentage, lang)
-  const perfect = percentage === 100 && questions.length > 0
+  // Finishing a set ticks its task off the plan, signed in or not.
+  const [ticked, setTicked] = useState(false)
+  const finished = useRef(false)
+  useEffect(() => {
+    if (!record || finished.current) return
+    finished.current = true
+    const place = placeOfSet(setKey)
+    if (place) setTicked(finishPractice(place.subject, place.chapter, place.topic))
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+
   const explain = explanationKey(setKey, 0)
     ? { setKey, href: explainHref, label: setLabel, subject }
     : null
 
   return (
     <>
-      <div
-        data-testid={testId}
-        className="border border-rule bg-surface-light shadow-card dark:border-rule-dark dark:bg-surface-dark"
-      >
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-rule px-5 py-3 dark:border-rule-dark sm:px-6">
-          <div className="flex items-center gap-2">
-            <ClipboardCheck
-              className="h-3.5 w-3.5 text-school dark:text-school-light"
-              aria-hidden="true"
-            />
-            <h3 className="text-[14.5px] font-print text-graphite dark:text-paper">
-              {t(lang, 'results')}
-            </h3>
-          </div>
-
-          <button
-            type="button"
-            onClick={onRestart}
-            data-testid="quiz-try-again"
-            className="tap inline-flex h-9 items-center gap-1.5 bg-graphite px-3.5 text-[14px] font-semibold text-paper transition-colors hover:bg-school dark:bg-paper dark:text-graphite dark:hover:bg-school-light"
-          >
-            <RotateCcw className="h-3 w-3" aria-hidden="true" />
-            {t(lang, 'tryAgain')}
-          </button>
-        </div>
-
-        <div className="card-region py-5">
-          {graded ? (
-            <>
-              <div className="grid gap-5 sm:grid-cols-[auto_minmax(0,1fr)] sm:items-center sm:gap-7">
-                <div>
-                  <div className="flex items-baseline gap-1">
-                    <span className="font-serif text-[3.4rem] leading-[0.78] tracking-[-0.05em] text-graphite dark:text-paper">
-                      {percentage}
-                    </span>
-                    <span className="font-serif text-2xl leading-none text-graphite-muted dark:text-paper/45">
-                      %
-                    </span>
-                  </div>
-                  <p className="mt-3 text-[14px] font-print text-graphite-muted dark:text-paper/45">
-                    {correctCount} / {score.count} {t(lang, 'resultCorrect')}
-                  </p>
-                  {marksDiffer && (
-                    <p className="mt-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-                      {score.earned} / {score.total} {t(lang, 'marksLabel')}
-                    </p>
-                  )}
-                </div>
-
-                <div className="border-l-2 border-school/25 pl-4 dark:border-school-light/25 sm:pl-5">
-                  <p
-                    className={`font-serif text-[1.2rem] leading-snug tracking-[-0.01em] ${
-                      perfect
-                        ? 'text-emerald-700 dark:text-emerald-300'
-                        : 'text-graphite dark:text-paper'
-                    }`}
-                  >
-                    {verdict.title}
-                  </p>
-                  <p className="mt-1.5 max-w-md text-[14.5px] leading-6 text-graphite-soft dark:text-paper/60">
-                    {verdict.body}
-                  </p>
+      <div data-testid={testId} className="sheet card-inset-lg">
+        {graded ? (
+          <>
+            <div className="flex flex-wrap items-center gap-x-7 gap-y-5">
+              <ProgressRing size={128} stroke={13} percent={percentage} label={t(lang, 'results')}>
+                <span className="text-[2.4rem] text-graphite dark:text-paper">{percentage}%</span>
+              </ProgressRing>
+              <div className="min-w-0 flex-1 basis-56">
+                <h2 className="title-section">{t(lang, verdictFor(percentage))}</h2>
+                <p className="mt-2 font-print text-[18px] text-graphite-soft dark:text-paper/75">
+                  {score.correct}/{score.count} {t(lang, 'resultCorrect')}
+                  {score.total !== score.count && `, ${score.earned}/${score.total} ${t(lang, 'marksLabel')}`}
+                </p>
+                {/* One dot per question, in order: where the marks were lost. */}
+                <div
+                  className="mt-3.5 flex flex-wrap gap-1.5"
+                  role="img"
+                  aria-label={`${score.correct}/${questions.length} ${t(lang, 'resultCorrect')}`}
+                >
+                  {questions.map((question, index) => {
+                    const chosen = answers[index]
+                    const tone =
+                      chosen === undefined || !isMcqQuestion(question)
+                        ? 'border-graphite/25 dark:border-paper/25'
+                        : chosen === question.answer
+                          ? 'border-doodle-green bg-doodle-green'
+                          : 'border-doodle-red bg-doodle-red'
+                    return <span key={index} className={`h-3.5 w-3.5 rounded-full border-2 ${tone}`} />
+                  })}
                 </div>
               </div>
+            </div>
 
-              {/* One segment per question, in order: this is the at-a-glance map of
-                  where the marks were lost, which the old single bar could not
-                  show. The text above already states the score for screen readers. */}
-              <div
-                className="mt-5 flex h-1.5 gap-1"
-                role="img"
-                aria-label={`${correctCount} / ${questions.length} ${t(lang, 'resultCorrect')}`}
-              >
-                {questions.map((question, index) => {
-                  const chosen = answers[index]
-                  const mcq = isMcqQuestion(question)
-                  let segment = 'bg-rule/70 dark:bg-rule-dark'
-                  if (mcq && chosen !== undefined) {
-                    segment =
-                      chosen === question.answer
-                        ? 'bg-emerald-600 dark:bg-emerald-400'
-                        : 'bg-red-500 dark:bg-red-400'
-                  } else if (!mcq && chosen !== undefined) {
-                    segment = 'bg-graphite/25 dark:bg-paper/25'
-                  }
-                  return (
-                                            <span key={index} className={`h-full flex-1 ${segment}`} />
-                  )
-                })}
-              </div>
-
-              <TargetRow setKey={setKey} setLabel={setLabel} score={score} lang={lang} />
-
+            <div className="mt-6 flex flex-wrap items-start gap-2.5">
+              <button type="button" onClick={onRestart} data-testid="quiz-try-again" className="tap btn btn-primary">
+                <RotateCcw className="h-4 w-4" aria-hidden="true" />
+                {t(lang, 'tryAgain')}
+              </button>
               {allowChallenge && (
                 <ChallengeButton
                   setKey={setKey}
@@ -418,37 +336,25 @@ export default function QuizResults({
                   seconds={seconds}
                 />
               )}
-            </>
-          ) : (
-            <div>
-              <p className="font-serif text-[1.2rem] leading-snug tracking-[-0.01em] text-graphite dark:text-paper">
-                {t(lang, 'allReviewed', { n: questions.length })}
-              </p>
-              <p className="mt-1.5 max-w-md text-[14.5px] leading-6 text-graphite-soft dark:text-paper/60">
-                {t(lang, 'reviewOnlyBody')}
-              </p>
             </div>
-          )}
-        </div>
+            <TargetRow setKey={setKey} setLabel={setLabel} score={score} lang={lang} />
+            {record && <NextStep setKey={setKey} topic={topic} subject={subject} percentage={percentage} ticked={ticked} />}
+          </>
+        ) : (
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <h2 className="title-section">{t(lang, 'allReviewed', { n: questions.length })}</h2>
+            <button type="button" onClick={onRestart} data-testid="quiz-try-again" className="tap btn btn-primary">
+              <RotateCcw className="h-4 w-4" aria-hidden="true" />
+              {t(lang, 'tryAgain')}
+            </button>
+          </div>
+        )}
       </div>
 
-      <div className="mt-6 flex items-end justify-between gap-3 border-b border-rule pb-2 dark:border-rule-dark">
-        <SectionLabel>{t(lang, 'review')}</SectionLabel>
-        <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-          {questions.length} {t(lang, 'questions')}
-        </span>
-      </div>
-
-      <div className="mt-3 space-y-2.5">
+      <h2 className="mb-3 mt-8 title-section">{t(lang, 'review')}</h2>
+      <div className="space-y-3.5">
         {questions.map((question, index) => (
-          <ResultCard
-            key={index}
-            q={question}
-            index={index}
-            chosen={answers[index]}
-            lang={lang}
-            explain={explain}
-          />
+          <ResultCard key={index} q={question} index={index} chosen={answers[index]} explain={explain} />
         ))}
       </div>
     </>

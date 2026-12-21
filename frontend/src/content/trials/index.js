@@ -42,6 +42,7 @@ const MATEMATIK_2026 = [
 
 import { BACKLOG_TRIALS, BACKLOG_LOADERS } from './backlog.js'
 import { KIMIA_2026_TRIALS, KIMIA_2026_LOADERS } from './kimia-2026.js'
+import { BAHASA_MELAYU_TRIALS, BAHASA_MELAYU_LOADERS } from './bahasa-melayu.js'
 
 export const TRIALS = [
   ...MATEMATIK_2026.map(([slug, state]) => matematikTrial(slug, state)),
@@ -1496,6 +1497,7 @@ export const TRIALS = [
   },
   ...KIMIA_2026_TRIALS,
   ...BACKLOG_TRIALS,
+  ...BAHASA_MELAYU_TRIALS,
 ]
 
 // Display names for the subjects that appear in trial data. The raw subject
@@ -1893,6 +1895,7 @@ const LOADERS = {
   },
   ...KIMIA_2026_LOADERS,
   ...BACKLOG_LOADERS,
+  ...BAHASA_MELAYU_LOADERS,
 }
 
 export function loadTrialPaper(trialId, paperId) {

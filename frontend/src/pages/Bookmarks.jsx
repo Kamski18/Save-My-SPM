@@ -1,179 +1,132 @@
 import { Link } from 'react-router-dom'
-import { BookMarked, Bookmark, HelpCircle, MessageSquare, X } from 'lucide-react'
-import { useBookmarks } from '../lib/hooks'
-import { useSaved } from '../lib/saved'
-import MathText from '../components/MathText'
-import { positionIn, useAnnotations } from '../lib/annotations'
+import { X } from 'lucide-react'
 import { CATALOG } from 'virtual:content-catalog'
-import { SUBJECTS, formLabel } from '../content/subjects'
-import { useT } from '../lib/i18n'
 import ChapterCard from '../components/ChapterCard'
-import SectionLabel from '../components/ui/section-label'
-import { PageDoodles } from '../components/ui/doodles'
+import MathText from '../components/MathText'
+import PageHeader, { CoverFan, PageMessage } from '../components/ui/page-header'
+import { SUBJECTS } from '../content/subjects'
+import { positionIn, useAnnotations } from '../lib/annotations'
+import { useBookmarks } from '../lib/hooks'
+import { dateLocale, useT } from '../lib/i18n'
+import { chapterProgress, useNoteProgress } from '../lib/note-progress'
+import { useSaved } from '../lib/saved'
 
-
-// A saved question or explanation. Both are one line of study the reader wanted
-// back later, so they share a card; `kind` only changes the label line.
+// A question or an explanation the reader wanted back later.
 function SavedCard({ item, onRemove }) {
-  const { t } = useT()
-  const saved = new Date(item.at || Date.now()).toLocaleDateString()
-  const explanation = item.kind === 'explanation'
+  const { t, lang } = useT()
+  const saved = new Date(item.at || Date.now()).toLocaleDateString(dateLocale(lang), { day: 'numeric', month: 'short' })
 
   return (
-    <article className="border border-rule bg-surface-light p-3.5 dark:border-rule-dark dark:bg-surface-dark">
-      <div className="flex items-center gap-2 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-        {explanation ? (
-          <MessageSquare className="h-3 w-3 shrink-0" aria-hidden="true" />
-        ) : (
-          <HelpCircle className="h-3 w-3 shrink-0" aria-hidden="true" />
-        )}
-        <span className="min-w-0 truncate">
-          {item.label || (explanation ? t('explanation') : t('questionWord'))}
-        </span>
-        <span className="ml-auto shrink-0">{saved}</span>
+    <li className="sheet flex flex-col p-4">
+      <div className="flex items-start gap-3">
+        <p className="min-w-0 flex-1 small-print">
+          <span className="block truncate">{item.label || item.author}</span>
+          {item.label && item.author && <span className="block truncate">{item.author}</span>}
+        </p>
+        <span className="small-print">{saved}</span>
         <button
           type="button"
           onClick={() => onRemove(item.id)}
           aria-label={t('saved_remove')}
           title={t('saved_remove')}
-          className="tap -mr-1 ml-1 rounded-sm p-1 text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/40 dark:hover:text-red-400"
+          className="tap relative -mr-1 -mt-1 grid h-7 w-7 shrink-0 place-items-center rounded-lg text-graphite-muted before:absolute before:-inset-2 before:content-[''] hover:text-doodle-red dark:text-paper/50"
         >
-          <X className="h-3 w-3" aria-hidden="true" />
+          <X className="h-4 w-4" aria-hidden="true" />
         </button>
       </div>
 
-      {explanation && item.author && (
-        <p className="mt-2 text-[13.5px] font-semibold text-graphite dark:text-paper">{item.author}</p>
-      )}
-
-      <div className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/70">
+      <div className="mt-2 text-[16px] leading-7 text-graphite dark:text-paper/85">
         <MathText>{item.text}</MathText>
       </div>
 
-      {!explanation && item.answer && (
-        <p className="mt-2 border-t border-rule pt-2 text-[14.5px] leading-5 text-graphite-soft dark:border-rule-dark dark:text-paper/60">
-          <span className="font-print text-graphite-muted dark:text-paper/40">{t('saved_answer')}: </span>
+      {item.kind === 'question' && item.answer && (
+        <div className="mt-3 rounded-xl bg-highlight-green/40 px-3 py-2 text-[16px] leading-6 text-graphite dark:bg-highlight-green/10 dark:text-paper/85">
+          <span className="sr-only">{t('saved_answer')}: </span>
           <MathText>{item.answer}</MathText>
-        </p>
+        </div>
       )}
 
       {item.href && (
-        <Link
-          to={item.href}
-          className="mt-2 inline-flex text-[13.5px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
-        >
-          {t('saved_open')}
-        </Link>
+        <p className="mt-auto pt-3">
+          <Link to={item.href} className="tap btn btn-sm btn-quiet">
+            {t('saved_open')}
+          </Link>
+        </p>
       )}
-    </article>
+    </li>
   )
 }
 
 export default function Bookmarks() {
-  const { t, lang } = useT()
+  const { t } = useT()
   const { list } = useBookmarks()
   const { positions } = useAnnotations()
   const { list: saved, remove: removeSaved } = useSaved()
-  const savedQuestions = saved.filter((item) => item.kind === 'question')
-  const savedExplanations = saved.filter((item) => item.kind === 'explanation')
+  const noteProgress = useNoteProgress()
 
-  const items = list
+  const chapters = list
     .map((id) => {
       const [subjectSlug, chapterSlug] = id.split('/')
-      const data = CATALOG[subjectSlug]
-      const chapter = data?.chapters.find((item) => item.slug === chapterSlug)
+      const chapter = CATALOG[subjectSlug]?.chapters.find((item) => item.slug === chapterSlug)
       const meta = SUBJECTS.find((subject) => subject.slug === subjectSlug)
-      return chapter
+      return chapter && meta
         ? { subjectSlug, chapter, meta, position: positionIn(positions, subjectSlug, chapterSlug) }
         : null
     })
     .filter(Boolean)
+  const groups = [
+    { title: t('saved_questions'), items: saved.filter((item) => item.kind === 'question') },
+    { title: t('saved_explanations'), items: saved.filter((item) => item.kind === 'explanation') },
+  ].filter((group) => group.items.length > 0)
+
+  if (!chapters.length && !groups.length) {
+    return (
+      <PageMessage
+        art={<CoverFan names={['Biology', 'Physics', 'Chemistry']} />}
+        title={t('saved_emptyTitle')}
+        actions={
+          <Link to="/home" className="tap btn btn-primary">
+            {t('saved_browse')}
+          </Link>
+        }
+      >
+        {t('saved_emptyLead')}
+      </PageMessage>
+    )
+  }
 
   return (
     <div className="page-in">
-      <header className="border-b border-rule bg-paper dark:border-rule-dark dark:bg-paper-dark">
-        <div className="page-container page-pad-hero relative">
-          <PageDoodles />
-          <SectionLabel>{t('saved_overline')}</SectionLabel>
-          <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-            {t('saved_title')}
-          </h1>
-          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">
-            {t('saved_lead')}
-          </p>
-          <div className="mt-5 flex items-center gap-2 text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
-            <BookMarked className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-            {items.length} {items.length === 1 ? t('saved_countOne') : t('saved_count')}
-          </div>
-        </div>
-      </header>
+      <PageHeader title={t('navSaved')} />
 
-      <div className="page-container page-pad">
-        {items.length === 0 ? (
-          <div className="border-t border-rule pt-8 dark:border-rule-dark">
-            <span className="grid h-10 w-10 place-items-center border border-rule text-school dark:border-rule-dark dark:text-school-light">
-              <Bookmark className="h-4 w-4" aria-hidden="true" />
-            </span>
-            <h2 className="mt-4 font-serif text-3xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper">
-              {t('saved_emptyTitle')}
-            </h2>
-            <p className="mt-2 max-w-md text-base leading-7 text-graphite-soft dark:text-paper/55">
-              {t('saved_emptyLead')}
-            </p>
-            <Link
-              to="/home"
-              className="tap mt-5 inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[14.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-            >
-              {t('saved_browse')}
-            </Link>
-          </div>
-        ) : (
-          <div className="grid gap-x-10 border-b border-rule dark:border-rule-dark lg:grid-cols-2">
-            {items.map((item) => (
-              <ChapterCard
-                key={item.subjectSlug + item.chapter.slug}
-                subjectSlug={item.subjectSlug}
-                chapter={item.chapter}
-                eyebrow={`${item.meta?.code || ''} · ${formLabel(item.meta?.form, lang)}`}
-                resume={item.position ? `${t('saved_resume')} \u00b7 ${item.position.title}` : ''}
-              />
+      <div className="page-container space-y-10 pb-14 pt-6">
+        {chapters.length > 0 && (
+          <ul aria-label={t('chaptersHeading')} className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
+            {chapters.map(({ subjectSlug, chapter, meta, position }) => (
+              <li key={`${subjectSlug}/${chapter.slug}`}>
+                <ChapterCard
+                  cover
+                  subjectSlug={subjectSlug}
+                  subject={meta.name.en}
+                  chapter={chapter}
+                  resume={position?.title || ''}
+                  progress={chapterProgress(noteProgress, subjectSlug, chapter)}
+                />
+              </li>
             ))}
-          </div>
+          </ul>
         )}
 
-        {savedQuestions.length > 0 && (
-          <section className="mt-12">
-            <div className="flex items-baseline justify-between gap-3 border-b border-rule pb-2 dark:border-rule-dark">
-              <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">{t('saved_questions')}</h2>
-              <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-                {savedQuestions.length} · {t('saved_localNote')}
-              </span>
-            </div>
-            <div className="mt-3 grid gap-3 sm:grid-cols-2">
-              {savedQuestions.map((item) => (
+        {groups.map((group) => (
+          <section key={group.title}>
+            <h2 className="title-section">{group.title}</h2>
+            <ul className="mt-4 grid gap-3.5 md:grid-cols-2 lg:gap-4">
+              {group.items.map((item) => (
                 <SavedCard key={item.id} item={item} onRemove={removeSaved} />
               ))}
-            </div>
+            </ul>
           </section>
-        )}
-
-        {savedExplanations.length > 0 && (
-          <section className="mt-10">
-            <div className="flex items-baseline justify-between gap-3 border-b border-rule pb-2 dark:border-rule-dark">
-              <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
-                {t('saved_explanations')}
-              </h2>
-              <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-                {savedExplanations.length} · {t('saved_localNote')}
-              </span>
-            </div>
-            <div className="mt-3 grid gap-3 sm:grid-cols-2">
-              {savedExplanations.map((item) => (
-                <SavedCard key={item.id} item={item} onRemove={removeSaved} />
-              ))}
-            </div>
-          </section>
-        )}
+        ))}
       </div>
     </div>
   )

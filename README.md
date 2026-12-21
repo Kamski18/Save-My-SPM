@@ -2,7 +2,7 @@
 
 Save My SPM is a static KSSM revision site for SPM students. It provides chapter notes, practice questions, flashcards, trial papers, and topical trial study in one interface.
 
-The interface is in English. Subject content may be in Bahasa Melayu and is marked with a `BM` badge. Accounts and the community layer are optional and stay off until Supabase keys are set; without them, bookmarks, theme, and trial progress are stored in the browser.
+The interface comes in English and Bahasa Melayu, switched from the EN/BM pill in the header. Subject content has its own language and is marked with a `BM` badge. Accounts and the community layer are optional and stay off until Supabase keys are set; without them, bookmarks, theme, and trial progress are stored in the browser.
 
 **Stack:** React 18, Vite 5, Tailwind CSS, React Router, GSAP, Lenis, optional Supabase for accounts.
 
@@ -12,13 +12,15 @@ The interface is in English. Subject content may be in Bahasa Melayu and is mark
 
 | Item | Current content |
 | --- | --- |
-| Subjects | Sejarah, Mathematics, Additional Mathematics, Physics, Chemistry and Ekonomi across Forms 4 and 5 |
-| Chapters | 62 |
-| Chapter question bank | 1,492 questions (at least 10 per difficulty per chapter) |
-| Flashcards | 1,262 |
-| Topic quiz questions | 194 |
-| Trial papers | 2026 Johor Batu Pahat Sejarah, Paper 1 and Paper 2 |
-| Topical study sets | 20 topics covering all 49 trial question groups |
+| Subjects | 19 active across Forms 4 and 5: Sejarah, Mathematics, Additional Mathematics, Physics, Chemistry, Science, Biology, Ekonomi, Pendidikan Islam, Pendidikan Moral |
+| Chapters | 169 |
+| Topics | 535 |
+| Chapter question bank | 3,262 questions |
+| Flashcards | 1,956 |
+| Topic quiz questions | 310 |
+| Trial papers | 99 trials across 10 subjects (2021–2026) |
+| Topical study sets | 56 topics, 1,318 questions |
+| Note files | 536 English notes and 276 Malay mirrors |
 
 ---
 
@@ -57,7 +59,13 @@ The development and preview servers bind to `0.0.0.0` on port `3000`.
 | `/trials` | Trial archive and the Topical section |
 | `/trials/:trialId` | Trial overview and the Topical section |
 | `/trials/:trialId/paper/:paperId` | Paper 1 or Paper 2 runner |
-| `/trials/:trialId/topical/:topicId` | Answer-first practice set for one topic |
+| `/trials/topical/:topicId` | Answer-first practice set for one topic |
+| `/account` | Account and sign-in |
+| `/analysis` | Mark targets and progress analysis |
+| `/tools` | Pomodoro timer and exam countdown |
+| `/challenges` | Challenges between two readers |
+| `/community` | Community papers, explanation threads and leaderboard |
+| `/admin` | Admin page |
 
 `frontend/vercel.json` rewrites all paths to `index.html`, so direct links work on a static host.
 
@@ -70,16 +78,20 @@ Save-My-SPM/
   frontend/
     src/
       components/
+        bookshelf/           Landing bookshelf component
+        community/           Explanation thread and leaderboard
         trials/              Trial paper and topical study components
         ui/                  Shared small UI components
         ...                  Notes, quiz, flashcard, search, and chapter components
       content/
+        chapters/<subject>/  Generated per-chapter JSON slices (do not edit)
         notes/<subject>/     Topic notes as Markdown
         trials/              Trial registry, paper JSON, and topic map
         *.json               One subject content file per subject
         files.js             Subject slug to content file map
         subjects.js          Subject registry and form metadata
-      lib/                   Content loading, search, storage, theme, print, trials
+      lib/                   Content loading, search, storage, theme, print, trials, i18n
+      locales/               Interface strings (en.js, ms.js)
       pages/                 Route-level pages
     public/images/           Diagrams and other static images
     scripts/                 Image optimisation helpers
@@ -515,7 +527,11 @@ Bookmarks, answers, and trial progress are not sent to a server. The browser sto
 | --- | --- |
 | `sms-bookmarks` | Saved chapter identifiers |
 | `sms-theme` | Light or dark theme |
+| `sms-lang` | Interface language (EN or BM) |
 | `sms-trials-v1` | Trial drafts and best scores |
+| `sms-saves`, `sms-highlights` | Saved questions/explanations and highlighted text |
+| `sms-reading-position` | Continue-reading spot per chapter |
+| `sms-pomodoro`, `sms-exam-date` | Study timer and exam countdown on `/tools` |
 
 The site respects `prefers-reduced-motion`. The PDF export uses the browser print dialog so the printed page uses the real note layout and styles.
 

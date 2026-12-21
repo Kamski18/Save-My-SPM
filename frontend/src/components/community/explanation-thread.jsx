@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowBigDown, ArrowBigUp, Bookmark, ChevronDown, MessageSquare } from 'lucide-react'
+import { Bookmark, ChevronDown, MessageSquare, ThumbsDown, ThumbsUp } from 'lucide-react'
 import { supabase } from '../../lib/supabase'
 import { useAccount } from '../../lib/account'
 import {
@@ -13,7 +13,8 @@ import {
 import { useSaved } from '../../lib/saved'
 // Reader-written text, so formulas render in the browser.
 import MathText from '../MathText'
-import { useT } from '../../lib/i18n'
+import { dateLocale, useT } from '../../lib/i18n'
+import Avatar from '../ui/avatar'
 
 
 // The thread under one question: who explained it, how many readers found it
@@ -28,7 +29,7 @@ export default function ExplanationThread({
   href = '',
   subject = '',
 }) {
-  const { t } = useT()
+  const { t, lang } = useT()
   const key = explanationKey(setKey, index)
   // The saved row names the paper and the question, because a bare question text
   // is hard to place weeks later.
@@ -87,203 +88,162 @@ export default function ExplanationThread({
   }
 
   return (
-    <div className="mt-3 rounded-lg border border-rule dark:border-rule-dark">
-      <div className="flex items-center justify-between gap-2 px-3 py-1.5">
+    <div className="mt-4 sheet-quiet">
+      <div className="flex items-center justify-between gap-2 px-3 py-2">
         <button
           type="button"
           onClick={open ? () => setOpen(false) : openThread}
           aria-expanded={open}
-          className="inline-flex min-w-0 items-center gap-1.5 text-[14.5px] font-print text-school dark:text-school-light"
+          className="tap inline-flex min-h-9 min-w-0 items-center gap-2 font-print text-[16.5px] text-graphite dark:text-paper"
         >
-          <MessageSquare className="h-3 w-3 shrink-0" aria-hidden="true" />
+          <MessageSquare className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span className="truncate">{t('explain_title')}</span>
-          {items && items.length > 0 && (
-            <span className="shrink-0 tabular-nums text-graphite-muted dark:text-paper/45">
-              {items.length}
-            </span>
-          )}
+          {items?.length > 0 && <span className="shrink-0 tabular-nums opacity-60">{items.length}</span>}
           <ChevronDown
-            className={`h-3 w-3 shrink-0 transition-transform ${open ? 'rotate-180' : ''}`}
+            className={`h-4 w-4 shrink-0 transition-transform motion-reduce:transition-none ${open ? 'rotate-180' : ''}`}
             aria-hidden="true"
           />
         </button>
-
-        <button
-          type="button"
-          onClick={() =>
-            toggle({ id: key, kind: 'question', text: question, answer, label: savedLabel, href })
-          }
-          aria-pressed={savedQuestion}
-          aria-label={savedQuestion ? t('explain_savedQuestion') : t('explain_saveQuestion')}
-          title={savedQuestion ? t('explain_savedQuestion') : t('explain_saveQuestion')}
-          className={`tap shrink-0 rounded-sm border p-1 transition-colors ${
-            savedQuestion
-              ? 'border-school text-school dark:border-school-light dark:text-school-light'
-              : 'border-rule text-graphite-muted hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:text-paper'
-          }`}
-        >
-          <Bookmark
-            className={`h-3 w-3 ${savedQuestion ? 'fill-current' : ''}`}
-            aria-hidden="true"
-          />
-        </button>
+        <SaveMark
+          saved={savedQuestion}
+          label={t(savedQuestion ? 'explain_savedQuestion' : 'explain_saveQuestion')}
+          onClick={() => toggle({ id: key, kind: 'question', text: question, answer, label: savedLabel, href })}
+        />
       </div>
 
       {open && (
-        <div className="space-y-3 border-t border-rule px-3 py-3 dark:border-rule-dark">
+        <div className="grid gap-4 border-t-2 border-graphite/10 p-3 dark:border-paper/10">
           {items === null ? (
-            <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{t('explain_loading')}</p>
+            <p className="small-print">{t('explain_loading')}</p>
           ) : items.length === 0 ? (
-            <p className="text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">{t('explain_empty')}</p>
+            <p className="small-print">{t('explain_empty')}</p>
           ) : (
             // A thread can hold fifty explanations; the pane scrolls so one long
             // question does not push the next one off the page. Sorted by likes,
             // so the best answer is the first thing in view.
-            <div
-              data-lenis-prevent
-              className="max-h-80 space-y-3 overflow-y-auto overscroll-contain pr-1"
-            >
-            {items.length > 2 && (
-              <p className="text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
-                {t('explain_sorted')}
-              </p>
-            )}
-            {items.map((item) => {
-              const mine = votes[item.id]
-              const saved = has(item.id)
-              return (
-                <div
-                  key={item.id}
-                  className="border-l-2 border-school/30 pl-3 dark:border-school-light/30"
-                >
-                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-                    <span className="font-semibold text-graphite dark:text-paper">
-                      {item.author_name}
-                    </span>
-                    <span aria-hidden="true">·</span>
-                    <span>{new Date(item.created_at).toLocaleDateString()}</span>
-
-                    <span className="ml-auto flex shrink-0 items-center gap-1">
-                      <button
-                        type="button"
-                        onClick={() => vote(item, 1)}
-                        disabled={!user}
-                        aria-pressed={mine === 1}
-                        aria-label={`${t('explain_like')}: ${item.author_name}`}
-                        title={user ? t('explain_like') : `${t('explain_signIn')} to vote`}
-                        className={`tap inline-flex items-center gap-0.5 rounded-sm border px-1 py-0.5 tabular-nums transition-colors disabled:opacity-40 ${
-                          mine === 1
-                            ? 'border-emerald-500/50 text-emerald-700 dark:border-emerald-400/40 dark:text-emerald-300'
-                            : 'border-rule hover:text-graphite dark:border-rule-dark dark:hover:text-paper'
-                        }`}
-                      >
-                        <ArrowBigUp
-                          className={`h-3.5 w-3.5 ${mine === 1 ? 'fill-current' : ''}`}
-                          aria-hidden="true"
+            <ul data-lenis-prevent className="grid max-h-96 gap-5 overflow-y-auto overscroll-contain pr-1">
+              {items.map((item) => {
+                const mine = votes[item.id]
+                const saved = has(item.id)
+                return (
+                  <li key={item.id} className="flex items-start gap-3">
+                    <Avatar name={item.author_name} className="h-9 w-9 text-[18px]" />
+                    <div className="min-w-0 flex-1">
+                      <p className="flex items-baseline gap-2 font-print text-[16.5px] leading-6 text-graphite dark:text-paper">
+                        <span className="truncate">{item.author_name}</span>
+                        <span className="shrink-0 small-print">
+                          {new Date(item.created_at).toLocaleDateString(dateLocale(lang), { day: 'numeric', month: 'short' })}
+                        </span>
+                      </p>
+                      <div className="mt-0.5 text-[16px] leading-7 text-graphite-soft dark:text-paper/75">
+                        <MathText>{item.body}</MathText>
+                      </div>
+                      <div className="mt-2 flex items-center gap-1.5">
+                        <Vote
+                          icon={ThumbsUp}
+                          count={item.likes}
+                          on={mine === 1}
+                          tint="!bg-highlight-green !text-graphite"
+                          label={`${t('explain_like')}: ${item.author_name}`}
+                          disabled={!user}
+                          onClick={() => vote(item, 1)}
                         />
-                        {item.likes}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => vote(item, -1)}
-                        disabled={!user}
-                        aria-pressed={mine === -1}
-                        aria-label={`${t('explain_dislike')}: ${item.author_name}`}
-                        title={user ? t('explain_dislike') : `${t('explain_signIn')} to vote`}
-                        className={`tap inline-flex items-center gap-0.5 rounded-sm border px-1 py-0.5 tabular-nums transition-colors disabled:opacity-40 ${
-                          mine === -1
-                            ? 'border-red-500/50 text-red-700 dark:border-red-400/40 dark:text-red-300'
-                            : 'border-rule hover:text-graphite dark:border-rule-dark dark:hover:text-paper'
-                        }`}
-                      >
-                        <ArrowBigDown
-                          className={`h-3.5 w-3.5 ${mine === -1 ? 'fill-current' : ''}`}
-                          aria-hidden="true"
+                        <Vote
+                          icon={ThumbsDown}
+                          count={item.dislikes}
+                          on={mine === -1}
+                          tint="!bg-highlight-pink !text-graphite"
+                          label={`${t('explain_dislike')}: ${item.author_name}`}
+                          disabled={!user}
+                          onClick={() => vote(item, -1)}
                         />
-                        {item.dislikes}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          toggle({
-                            id: item.id,
-                            kind: 'explanation',
-                            text: item.body,
-                            author: item.author_name,
-                            label: savedLabel,
-                            href,
-                          })
-                        }
-                        aria-pressed={saved}
-                        aria-label={saved ? t('explain_savedExplanation') : t('explain_saveExplanation')}
-                        title={saved ? t('explain_savedExplanation') : t('explain_saveExplanation')}
-                        className={`tap rounded-sm border p-1 transition-colors ${
-                          saved
-                            ? 'border-school text-school dark:border-school-light dark:text-school-light'
-                            : 'border-rule hover:text-graphite dark:border-rule-dark dark:hover:text-paper'
-                        }`}
-                      >
-                        <Bookmark
-                          className={`h-3 w-3 ${saved ? 'fill-current' : ''}`}
-                          aria-hidden="true"
-                        />
-                      </button>
-                    </span>
-                  </div>
-
-                  <div className="mt-1 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/70">
-                    <MathText>{item.body}</MathText>
-                  </div>
-                </div>
-              )
-            })}
-            </div>
+                        <span className="ml-auto">
+                          <SaveMark
+                            saved={saved}
+                            label={t(saved ? 'explain_savedExplanation' : 'explain_saveExplanation')}
+                            onClick={() =>
+                              toggle({
+                                id: item.id,
+                                kind: 'explanation',
+                                text: item.body,
+                                author: item.author_name,
+                                label: savedLabel,
+                                href,
+                              })
+                            }
+                          />
+                        </span>
+                      </div>
+                    </div>
+                  </li>
+                )
+              })}
+            </ul>
           )}
 
           {user ? (
-            <form onSubmit={post}>
-              <label className="block">
-                <span className="sr-only">{t('explain_title')}</span>
-                <textarea
-                  value={body}
-                  onChange={(event) => setBody(event.target.value)}
-                  rows={3}
-                  maxLength={4000}
-                  placeholder={t('explain_placeholder')}
-                  className="w-full border border-rule bg-surface-light px-2 py-1.5 text-[15.5px] leading-6 text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
-                />
-              </label>
-              <div className="mt-1.5 flex items-center justify-between gap-2">
-                <span className="text-[13.5px] text-graphite-muted dark:text-paper/40">
-                  {t('explain_postedAs', { name: username })}
-                </span>
-                <button
-                  type="submit"
-                  disabled={busy}
-                  className="tap inline-flex h-8 items-center border border-graphite bg-graphite px-3 text-[13.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-                >
-                  {busy ? t('explain_posting') : t('explain_post')}
+            <form onSubmit={post} className="grid gap-2">
+              <textarea
+                value={body}
+                onChange={(event) => setBody(event.target.value)}
+                rows={3}
+                maxLength={4000}
+                aria-label={t('explain_title')}
+                placeholder={t('explain_placeholder')}
+                className="field"
+              />
+              <div className="flex items-center justify-between gap-3">
+                {error ? (
+                  <p role="alert" className="font-print text-[16px] bad">
+                    {error}
+                  </p>
+                ) : (
+                  <span className="truncate small-print">{username}</span>
+                )}
+                <button type="submit" disabled={busy} className="tap btn btn-sm btn-primary shrink-0">
+                  {t(busy ? 'explain_posting' : 'explain_post')}
                 </button>
               </div>
-              {error && (
-                <p role="alert" className="mt-1.5 text-[13.5px] leading-5 text-red-600 dark:text-red-400">
-                  {error}
-                </p>
-              )}
             </form>
           ) : (
-            <p className="text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">
-              <Link
-                to="/account"
-                className="font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
-              >
-                {t('explain_signIn')}
-              </Link>{' '}
-              {t('explain_signInTail')}
-            </p>
+            <Link to="/account" className="tap btn btn-sm btn-quiet justify-self-start">
+              {t('explain_signIn')}
+            </Link>
           )}
         </div>
       )}
     </div>
+  )
+}
+
+function SaveMark({ saved, label, onClick }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-pressed={saved}
+      aria-label={label}
+      title={label}
+      className="tap grid h-9 w-9 shrink-0 place-items-center rounded-lg text-graphite-muted hover:bg-highlight-yellow/50 hover:text-graphite dark:text-paper/60 dark:hover:bg-white/10 dark:hover:text-paper"
+    >
+      <Bookmark className={`h-4 w-4 ${saved ? 'fill-current text-doodle-blue' : ''}`} aria-hidden="true" />
+    </button>
+  )
+}
+
+function Vote({ icon: Icon, count, on, tint, label, disabled, onClick }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      disabled={disabled}
+      aria-pressed={on}
+      aria-label={label}
+      title={label}
+      className={`tap btn btn-sm btn-quiet tabular-nums ${on ? tint : ''}`}
+    >
+      <Icon className="h-4 w-4" aria-hidden="true" />
+      {count}
+    </button>
   )
 }

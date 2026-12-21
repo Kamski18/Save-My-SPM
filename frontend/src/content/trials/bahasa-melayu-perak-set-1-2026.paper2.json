@@ -1,0 +1,672 @@
+{
+  "id": "bahasa-melayu-perak-set-1-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan dialog di bawah dengan teliti. Kenal pasti dan senaraikan empat kata kerja tunggal. Kemudian, bina ayat anda sendiri daripada setiap kata kerja tunggal tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Empat kata kerja tunggal daripada petikan ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Maksudnya ialah {{5}}, {{6}}, {{7}}, dan {{8}}.",
+              "answers": [
+                "duduk",
+                "isi",
+                "ambil",
+                "mati",
+                "meletakkan badan di atas kerusi",
+                "memasukkan sesuatu kandungan",
+                "memindahkan objek",
+                "tidak lagi berfungsi"
+              ],
+              "bank": [
+                "duduk",
+                "isi",
+                "ambil",
+                "mati",
+                "meletakkan badan di atas kerusi",
+                "memasukkan sesuatu kandungan",
+                "memindahkan objek",
+                "tidak lagi berfungsi",
+                "asah",
+                "berjalan",
+                "makan",
+                "tidur",
+                "berlari",
+                "minum"
+              ],
+              "scheme": [
+                "(i) duduk: meletakkan badan di atas kerusi, lantai / tinggal, menetap.",
+                "(ii) isi: memasukkan sesuatu yang termuat dalam sesuatu benda.",
+                "(iii) ambil: perbuatan fizikal menggunakan tangan untuk memindahkan objek.",
+                "(iv) mati: menggambarkan sesuatu yang tidak lagi berfungsi, bergerak, atau bernyawa.",
+                "(v) asah: perbuatan mengesek atau menggosok senjata atau alat berbilah."
+              ],
+              "schemeNote": "Maksimum: 8 markah. 1 markah kata kerja, 1 markah ayat.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian, gabungkan ayat-ayat tunggal tersebut menjadi tiga ayat majmuk sahaja tanpa mengubah maksud asalnya.",
+              "marks": 6,
+              "text": "Nasi kerabu ialah satu hidangan tradisional {{1}} cukup sinonim dengan masyarakat Pantai Timur Semenanjung Malaysia. Warna biru pada nasi sangat unik {{2}} terhasil daripada kelopak bunga telang {{3}} nama saintifiknya ialah Clitoria Ternatea. Nasi ini {{4}} terkenal sebagai warisan gastronomi negara, {{5}} turut memberikan pelbagai khasiat kepada {{6}} manusia.",
+              "answers": [
+                "yang",
+                "kerana",
+                "atau",
+                "bukan sahaja",
+                "malahan",
+                "kesihatan"
+              ],
+              "bank": [
+                "yang",
+                "kerana",
+                "atau",
+                "bukan sahaja",
+                "malahan",
+                "kesihatan",
+                "tetapi",
+                "dan",
+                "serta",
+                "malah",
+                "bahkan",
+                "tubuh"
+              ],
+              "scheme": [
+                "1. Nasi kerabu ialah satu hidangan tradisional yang cukup sinonim dengan masyarakat Pantai Timur Semenanjung Malaysia, khususnya di Negeri Kelantan.",
+                "2. Warna biru pada nasi sangat unik kerana terhasil daripada kelopak bunga telang atau nama saintifiknya ialah Clitoria Ternatea.",
+                "3. Nasi ini bukan sahaja terkenal sebagai warisan gastronomi negara, malahan turut memberikan pelbagai khasiat kepada kesihatan manusia."
+              ],
+              "schemeNote": "Maksimum: 6 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Baca bahan-bahan di bawah dengan teliti. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 10,
+              "text": "Bahan 1: Penekanan {{1}} kemahiran praktikal, laluan {{2}}, kerajaan {{3}}, peningkatan {{4}}, pembaharuan {{5}}, keperluan {{6}}. Bahan 2: Saya ingin {{7}} tentang potensi, {{8}} manfaat-manfaat, {{9}} orang pelajar, berfikir secara {{10}}.",
+              "answers": [
+                "terhadap",
+                "alternatif",
+                "diumumkan oleh kerajaan",
+                "peruntukan",
+                "kurikulum",
+                "pasaran",
+                "bertanya",
+                "Apakah",
+                "semua",
+                "kritis"
+              ],
+              "bank": [
+                "terhadap",
+                "alternatif",
+                "diumumkan oleh kerajaan",
+                "peruntukan",
+                "kurikulum",
+                "pasaran",
+                "bertanya",
+                "Apakah",
+                "semua",
+                "kritis",
+                "tentang",
+                "altenatif",
+                "kerajaan umumkan",
+                "peruntukkan",
+                "kokurikulum",
+                "pemasaran",
+                "beranyakan",
+                "Bagaimanakah",
+                "semua orang",
+                "kritik"
+              ],
+              "scheme": [
+                "Bahan 1: (i) tentang -> terhadap, (ii) altenatif -> alternatif, (iii) kerajaan umumkan -> diumumkan oleh kerajaan, (iv) peruntukkan -> peruntukan, (v) kokurikulum -> kurikulum, (vi) pemasaran -> pasaran.",
+                "Bahan 2: (i) beranyakan -> bertanya, (ii) Bagaimanakah -> Apakah, (iii) semua orang pelajar -> semua pelajar, (iv) kritik -> kritis, (v) dibuka -> terbuka, (vi) dipekasakan -> diperkasakan."
+              ],
+              "schemeNote": "Maksimum: 10 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/3-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-perak-set-1-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian tulis semula petikan tersebut dalam bahasa Melayu standard.",
+              "marks": 5,
+              "text": "Setelah {{1}} tahun Sultan Muzaffar Syah memerintah, baginda {{2}}. Raja Abdullah {{3}} kerajaan ayahanda baginda, gelaran baginda {{4}} Sultan Mansur Syah, umur baginda {{5}} dua puluh tujuh tahun.",
+              "answers": [
+                "empat puluh dua",
+                "mangkat",
+                "menggantikan",
+                "sebagai",
+                "semasa naik takhta"
+              ],
+              "bank": [
+                "empat puluh dua",
+                "mangkat",
+                "menggantikan",
+                "sebagai",
+                "semasa naik takhta",
+                "dua puluh",
+                "memerintah",
+                "meninggal",
+                "tatkala",
+                "kerajaan"
+              ],
+              "scheme": [
+                "Setelah empat puluh dua tahun lamanya Sultan Muzaffar Syah di atas kerajaan, maka menggantikan kerajaan ayahanda baginda, gelar baginda di atas kerajaan, Sultan Mansur Syah, umur baginda tatkala naik raja itu dua puluh tujuh tahun."
+              ],
+              "schemeNote": "Maksimum: 5 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti, kemudian, nyatakan tiga peribahasa yang sesuai mengikut situasi.",
+              "marks": 6,
+              "text": "Amir sering mengelakkan kerja, ini peribahasa {{1}} atau {{2}}. Dia hanya bekerja sambil lewa, ini peribahasa {{3}}. Majikannya tertipu, ini peribahasa {{4}} atau {{5}}. Akibatnya syarikat rugi, ini peribahasa {{6}}.",
+              "answers": [
+                "curi tulang",
+                "gaji buta",
+                "seperti melepaskan batuk di tangga",
+                "harapkan pagar, pagar makan padi",
+                "anak emas",
+                "nila setitik rosak susu sebelanga"
+              ],
+              "bank": [
+                "curi tulang",
+                "gaji buta",
+                "seperti melepaskan batuk di tangga",
+                "harapkan pagar, pagar makan padi",
+                "anak emas",
+                "nila setitik rosak susu sebelanga",
+                "bagai aur dengan tebing",
+                "berat sama dipikul",
+                "kacang lupakan kulit",
+                "seperti enau dalam belukar"
+              ],
+              "scheme": [
+                "(i) Curi tulang / gaji buta",
+                "(ii) Seperti melepaskan batuk di tangga",
+                "(iii) Harapkan pagar, pagar makan padi / Anak emas / Nila setitik rosak susu sebelanga"
+              ],
+              "schemeNote": "Maksimum: 6 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud serasi berkawan.",
+              "marks": 2,
+              "text": "Maksud serasi berkawan ialah {{1}} atau {{2}}.",
+              "answers": [
+                "sepadan bersahabat",
+                "sesuai berkawan"
+              ],
+              "bank": [
+                "sepadan bersahabat",
+                "sesuai berkawan",
+                "bermusuhan",
+                "berpecah",
+                "berkelahi",
+                "berasingan"
+              ],
+              "scheme": [
+                "sepadan / sesuai bersahabat"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/6i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              }
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk Bahan 1 dan Bahan 2, nyatakan langkah-langkah memupuk perpaduan dalam kalangan masyarakat.",
+              "marks": 3,
+              "text": "Langkah-langkahnya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "menyuburkan nilai hormat-menghormati",
+                "memperkasakan Sekolah Wawasan",
+                "menyebarkan kandungan positif di media sosial"
+              ],
+              "bank": [
+                "menyuburkan nilai hormat-menghormati",
+                "memperkasakan Sekolah Wawasan",
+                "menyebarkan kandungan positif di media sosial",
+                "menghargai kepelbagaian budaya",
+                "menanam nilai kasih sayang",
+                "berpecah belah",
+                "manfaat"
+              ],
+              "scheme": [
+                "Bahan 1: menyuburkan nilai hormat-menghormati, memperkasakan Sekolah Wawasan.",
+                "Bahan 2: menyebarkan kandungan positif di media sosial, menghargai kepelbagaian budaya, menanam nilai kasih sayang."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/6i-2.webp",
+                "alt": "Bahan 2",
+                "caption": "Bahan 2"
+              }
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Pada pendapat anda, apakah kepentingan perpaduan kepada negara?",
+              "marks": 3,
+              "text": "Kepentingannya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "menjamin kestabilan politik",
+                "meningkatkan ekonomi negara",
+                "memelihara kedaulatan negara"
+              ],
+              "bank": [
+                "menjamin kestabilan politik",
+                "meningkatkan ekonomi negara",
+                "memelihara kedaulatan negara",
+                "meningkatkan imej negara",
+                "memupuk keharmonian",
+                "mengelakkan pembaziran",
+                "manfaat"
+              ],
+              "scheme": [
+                "Menjamin kestabilan politik, meningkatkan ekonomi, memelihara kedaulatan, meningkatkan imej negara."
+              ]
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Sebagai seorang rakyat yang bertanggungjawab, apakah tindakan yang akan anda lakukan terhadap mesej fitnah?",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "melaporkan kepada pihak berkuasa",
+                "tidak menyebarkan mesej",
+                "menyekat nombor penghantar",
+                "menasihati orang sekeliling"
+              ],
+              "bank": [
+                "melaporkan kepada pihak berkuasa",
+                "tidak menyebarkan mesej",
+                "menyekat nombor penghantar",
+                "menasihati orang sekeliling",
+                "membiarkan sahaja",
+                "menyebarkan fitnah",
+                "membalas mesej",
+                "berdiam diri"
+              ],
+              "scheme": [
+                "Melaporkan kepada pihak berkuasa, tidak menyebarkan mesej, menyekat nombor penghantar, menasihati orang sekeliling."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 2, apakah tekad 'saya'?",
+              "marks": 2,
+              "text": "Tekad saya ialah {{1}} dan {{2}}.",
+              "answers": [
+                "memenuhkan dada dengan ilmu",
+                "memahirkan lidah dengan bahasa ibunda"
+              ],
+              "bank": [
+                "memenuhkan dada dengan ilmu",
+                "memahirkan lidah dengan bahasa ibunda",
+                "meninggalkan kampung",
+                "mencari kekayaan",
+                "melupakan agama",
+                "mengabaikan bahasa"
+              ],
+              "scheme": [
+                "Memenuhkan dada dengan ilmu pengetahuan, memahirkan lidah dengan bahasa ibunda."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/7i-2.webp",
+                "alt": "Bahan 2",
+                "caption": "Bahan 2"
+              }
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan semua bahan, nyatakan sebab-sebab penggunaan bahasa Melayu perlu dipertahankan.",
+              "marks": 4,
+              "text": "Sebabnya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "warisan budaya",
+                "jiwa bangsa",
+                "benteng anasir hitam",
+                "bahasa kebangsaan"
+              ],
+              "bank": [
+                "warisan budaya",
+                "jiwa bangsa",
+                "benteng anasir hitam",
+                "bahasa kebangsaan",
+                "bahasa asing",
+                "kurang popular",
+                "sukar dipelajari",
+                "tidak penting"
+              ],
+              "scheme": [
+                "Warisan budaya, jiwa bangsa, benteng anasir hitam, bahasa kebangsaan."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/7i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-perak-set-1-2026/7i-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pada pandangan anda, apakah faktor-faktor murid kurang berminat bahan sastera?",
+              "marks": 3,
+              "text": "Faktornya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "bahasa sukar difahami",
+                "kurang galakan ibu bapa",
+                "persaingan media digital"
+              ],
+              "bank": [
+                "bahasa sukar difahami",
+                "kurang galakan ibu bapa",
+                "persaingan media digital",
+                "harga buku murah",
+                "banyak bahan sastera",
+                "program sastera aktif",
+                "manfaat"
+              ],
+              "scheme": [
+                "Bahasa sukar difahami, kurang galakan ibu bapa, persaingan media digital."
+              ]
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Sebagai guru perpustakaan, apakah perubahan untuk memupuk minat murid terhadap bahasa Melayu?",
+              "marks": 4,
+              "text": "Perubahannya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "memperbanyak bahan bacaan",
+                "mewujudkan sudut khas",
+                "mengadakan kuiz tatabahasa",
+                "memberikan penghargaan"
+              ],
+              "bank": [
+                "memperbanyak bahan bacaan",
+                "mewujudkan sudut khas",
+                "mengadakan kuiz tatabahasa",
+                "memberikan penghargaan",
+                "menutup perpustakaan",
+                "mengurangkan buku",
+                "mengharamkan sastera",
+                "menambah yuran"
+              ],
+              "scheme": [
+                "Memperbanyak bahan bacaan, mewujudkan sudut khas, mengadakan kuiz tatabahasa, memberikan penghargaan."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan reaksi-reaksi datuk ketika dia tidak tenteram.",
+              "marks": 4,
+              "text": "Reaksinya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "membaca dengan cepat",
+                "menutup kitab",
+                "mempejam mata",
+                "nafas bergetar kencang"
+              ],
+              "bank": [
+                "membaca dengan cepat",
+                "menutup kitab",
+                "mempejam mata",
+                "nafas bergetar kencang",
+                "bernyanyi",
+                "ketawa",
+                "berlari",
+                "menari"
+              ],
+              "scheme": [
+                "Dia menyudahkan bacaan dengan cepat, menutup kitab, mempejam mata, nafas bergetar kencang."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/8i-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua novel, kemukakan satu peristiwa cabaran dalam kehidupan yang boleh dijadikan teladan.",
+              "marks": 6,
+              "text": "Peristiwa cabaran ialah {{1}}, {{2}}, {{3}}, {{4}}, {{5}}, dan {{6}}.",
+              "answers": [
+                "Lili diculik",
+                "bersikap tenang",
+                "Dahlia menjaga ibu",
+                "bijak mengurus masa",
+                "Seman melakukan keganasan",
+                "prihatin nasib orang"
+              ],
+              "bank": [
+                "Lili diculik",
+                "bersikap tenang",
+                "Dahlia menjaga ibu",
+                "bijak mengurus masa",
+                "Seman melakukan keganasan",
+                "prihatin nasib orang",
+                "bermain bola",
+                "tidur siang",
+                "makan banyak",
+                "berjalan jauh"
+              ],
+              "scheme": [
+                "Jendela Menghadap Jalan: Lili diculik (bersikap tenang), Seman melakukan keganasan (prihatin nasib orang). Songket Berbenang Emas: Dahlia menjaga ibu (bijak mengurus masa)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan tentang integrasi Kecerdasan Buatan (AI) dalam pendidikan.",
+              "marks": 30,
+              "text": "Integrasi AI {{1}} kualiti pendidikan, {{2}} kecekapan pengurusan, {{3}} pembelajaran adaptif, dan {{4}} kemahiran berfikir. Namun, terdapat {{5}} infrastruktur, {{6}} jurang digital, {{7}} risiko data, dan {{8}} tenaga pakar. Kesimpulannya, AI {{9}} diperkasakan agar negara {{10}} maju dalam pendidikan. Semua pihak {{11}} bekerjasama {{12}} penggunaan AI {{13}} berkesan, {{14}} adil, {{15}} mampan, {{16}} kelestarian ilmu {{17}} era digital. Teknologi {{18}} masalah, {{19}} masa, {{20}} tugasan, {{21}} ilmu, {{22}} kos tinggi, {{23}} penyelenggaraan, {{24}} rangkaian, {{25}} neural, {{26}} analitik, {{27}} data, {{28}} maklumat, {{29}} pakar, {{30}} pendidikan.",
+              "answers": [
+                "meningkatkan",
+                "memperkasa",
+                "menyokong",
+                "merangsang",
+                "kekurangan",
+                "wujudnya",
+                "ancaman",
+                "ketiadaan",
+                "perlulah",
+                "berkembang",
+                "harus",
+                "memastikan",
+                "dilaksanakan",
+                "secara",
+                "serta",
+                "demi",
+                "mengharungi",
+                "menyelesaikan",
+                "menjimatkan",
+                "memudahkan",
+                "menuntut",
+                "melibatkan",
+                "perbelanjaan",
+                "sistem",
+                "rangkaian",
+                "pembelajaran",
+                "analitik",
+                "maklumat",
+                "tenaga",
+                "transformasi"
+              ],
+              "bank": [
+                "meningkatkan",
+                "memperkasa",
+                "menyokong",
+                "merangsang",
+                "kekurangan",
+                "wujudnya",
+                "ancaman",
+                "ketiadaan",
+                "perlulah",
+                "berkembang",
+                "harus",
+                "memastikan",
+                "dilaksanakan",
+                "secara",
+                "serta",
+                "demi",
+                "mengharungi",
+                "menyelesaikan",
+                "menjimatkan",
+                "memudahkan",
+                "menuntut",
+                "melibatkan",
+                "perbelanjaan",
+                "sistem",
+                "rangkaian",
+                "pembelajaran",
+                "analitik",
+                "maklumat",
+                "tenaga",
+                "transformasi",
+                "inovasi",
+                "global",
+                "kreativiti",
+                "teknologi"
+              ],
+              "scheme": [
+                "Fokus 1: Kebaikan AI (meningkatkan kualiti, kecekapan, pembelajaran adaptif, kemahiran berfikir).",
+                "Fokus 2: Cabaran AI (kekurangan infrastruktur, jurang digital, risiko data, kekurangan tenaga pakar, kos tinggi)."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-perak-set-1-2026/9-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-perak-set-1-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-perak-set-1-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

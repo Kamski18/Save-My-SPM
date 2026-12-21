@@ -1,0 +1,677 @@
+{
+  "id": "bahasa-melayu-melaka-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah ini dengan teliti. Kenal pasti dan senaraikan empat kata bantu. Kemudian, bina satu ayat anda sendiri daripada setiap kata bantu tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Petikan mengandungi kata bantu: (i) {{1}} bermaksud {{2}}. (ii) {{3}} bermaksud {{4}}. (iii) {{5}} bermaksud {{6}}. (iv) {{7}} bermaksud {{8}}.",
+              "answers": [
+                "pernah",
+                "sudah ada mengalami",
+                "telah",
+                "sudah berlaku",
+                "dapat",
+                "berupaya melakukan",
+                "akan",
+                "masa hadapan"
+              ],
+              "bank": [
+                "pernah",
+                "sudah ada mengalami",
+                "telah",
+                "sudah berlaku",
+                "dapat",
+                "berupaya melakukan",
+                "akan",
+                "masa hadapan",
+                "harus",
+                "mesti",
+                "sedang",
+                "masih",
+                "belum",
+                "boleh"
+              ],
+              "scheme": [
+                "(i) pernah: sudah ada mengalami / sudah berlaku",
+                "(ii) telah: menyatakan sesuatu perbuatan sudah berlaku",
+                "(iii) dapat: berupaya melakukan sesuatu",
+                "(iv) akan: menunjukkan sesuatu yang belum berlaku",
+                "(v) harus: mesti / patut"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian, cerakinkan ayat majmuk yang bergaris kepada ayat-ayat tunggal tanpa mengubah maksud asalnya.",
+              "marks": 6,
+              "text": "Cerakinkan ayat majmuk: (i) Batik merupakan {{1}} seni tekstil. (ii) Batik {{2}} bernilai bagi masyarakat Malaysia. (iii) Hasil seni kraf tangan ini {{3}} budaya sesuatu bangsa melalui rekaan motif. (iv) Hasil seni kraf tangan ini mempamerkan budaya sesuatu bangsa melalui {{4}}. (v) Busana batik ini bukan {{5}} pakaian. (vi) Busana batik ini juga menggambarkan Malaysia sebuah {{6}} bertradisi.",
+              "answers": [
+                "warisan",
+                "amat",
+                "mempamerkan",
+                "warnanya",
+                "sekadar",
+                "negara"
+              ],
+              "bank": [
+                "warisan",
+                "amat",
+                "mempamerkan",
+                "warnanya",
+                "sekadar",
+                "negara",
+                "tekstil",
+                "budaya",
+                "motif",
+                "busana",
+                "bangsa",
+                "tradisi"
+              ],
+              "scheme": [
+                "1. Batik merupakan warisan seni tekstil. Batik amat bernilai bagi masyarakat Malaysia.",
+                "2. Hasil seni kraf tangan ini mempamerkan budaya sesuatu bangsa melalui rekaan motif. Hasil seni kraf tangan ini mempamerkan budaya sesuatu bangsa melalui warnanya.",
+                "3. Busana batik ini bukan sekadar pakaian. Busana batik ini juga menggambarkan Malaysia sebuah negara bertradisi."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 11,
+              "text": "Bahan 1: (i) di ikuti -> {{1}}. (ii) menganggu -> {{2}}. (iii) kemarao -> {{3}}. (iv) bendungan -> {{4}}. (v) pelbagai-bagai -> {{5}}. (vi) setrok -> {{6}}. (vii) dari -> {{7}}. Bahan 2: (viii) hujan hutan tropika -> {{8}}. (ix) dua setengah tahun -> {{9}}. (x) cop -> {{10}}. (xi) pelari -> {{11}}.",
+              "answers": [
+                "diikuti",
+                "mengganggu",
+                "kemarau",
+                "empangan",
+                "pelbagai",
+                "strok",
+                "daripada",
+                "hutan hujan tropika",
+                "dua tahun setengah",
+                "cap",
+                "berlari"
+              ],
+              "bank": [
+                "diikuti",
+                "mengganggu",
+                "kemarau",
+                "empangan",
+                "pelbagai",
+                "strok",
+                "daripada",
+                "hutan hujan tropika",
+                "dua tahun setengah",
+                "cap",
+                "berlari",
+                "diikuti-oleh",
+                "gangguan",
+                "kemarau-panjang",
+                "empangan-air",
+                "berbagai",
+                "setrok-haba",
+                "dari-arah",
+                "hutan-tropika",
+                "dua-setengah-tahun",
+                "cop-jari",
+                "pelari-pantas"
+              ],
+              "scheme": [
+                "Bahan 1: 1. di ikuti -> diikuti, 2. menganggu -> mengganggu, 3. kemarao -> kemarau, 4. bendungan -> empangan, 5. pelbagai-bagai -> pelbagai, 6. setrok -> strok, 7. dari -> daripada.",
+                "Bahan 2: 1. hujan hutan tropika -> hutan hujan tropika, 2. dua setengah tahun -> dua tahun setengah, 3. cop -> cap, 4. pelari -> berlari, 5. dianggar -> dianggarkan, 6. dipotong -> dicukur."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2026/3-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Tulis semula petikan tersebut dalam bahasa Melayu Standard.",
+              "marks": 4,
+              "text": "Setelah hari malam maka Kertala Sari pun {{1}} ke dalam kota. Maka {{2}} dicurinya harta yang kemas-kemas lalu {{3}} kembali. Kertala Sari {{4}} jampi sambil berjalan.",
+              "answers": [
+                "masuk",
+                "didengarinya",
+                "dibawanya",
+                "membaca"
+              ],
+              "bank": [
+                "masuk",
+                "didengarinya",
+                "dibawanya",
+                "membaca",
+                "berjalan",
+                "mencuri",
+                "pulang",
+                "melihat"
+              ],
+              "scheme": [
+                "Apabila / setelah hari malam Kertala Sari masuk ke dalam kota. Didengarinya bunyi orang sedang berkawal dengan lembing dan perisai yang mengeluarkan bunyi yang kuat. Kertala Sari membaca jampi sambil dia berjalan di tengah-tengah orang ramai lalu masuk ke rumah Bendahara. Lalu dia mencuri harta yang berharga dan dibawa pulang."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Isikan tempat-tempat kosong dengan peribahasa yang sesuai.",
+              "marks": 6,
+              "text": "(i) {{1}} bermaksud {{2}}. (iii) {{3}} bermaksud {{4}}. (v) {{5}} bermaksud {{6}}.",
+              "answers": [
+                "berat sama dipikul, ringan sama dijinjing",
+                "kerjasama",
+                "gunting dalam lipatan",
+                "musuh dalam selimut",
+                "kalau tidak dipecahkan ruyung, manakan dapat sagunya",
+                "usaha gigih"
+              ],
+              "bank": [
+                "berat sama dipikul, ringan sama dijinjing",
+                "kerjasama",
+                "gunting dalam lipatan",
+                "musuh dalam selimut",
+                "kalau tidak dipecahkan ruyung, manakan dapat sagunya",
+                "usaha gigih",
+                "bagai aur dengan tebing",
+                "duri dalam daging",
+                "berenang-renang ke tepian",
+                "malas",
+                "khianat",
+                "sabar"
+              ],
+              "scheme": [
+                "(i) berat sama dipikul, ringan sama dijinjing / hati gajah sama dilapah, hati kuman sama dicecah.",
+                "(ii) api dalam sekam / gunting dalam lipatan / musuh dalam selimut / duri dalam daging.",
+                "(iii) kalau tidak dipecahkan ruyung, manakan dapat sagunya / berenang-renang ke tepian, bersakit-sakit dahulu bersenang-senang kemudian."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab soalan-soalan yang berikut dengan menggunakan ayat anda sendiri.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud mampu menggugat?",
+              "marks": 2,
+              "text": "Maksud mampu menggugat ialah {{1}} atau {{2}}.",
+              "answers": [
+                "boleh mengganggu",
+                "dapat menjejaskan"
+              ],
+              "bank": [
+                "boleh mengganggu",
+                "dapat menjejaskan",
+                "mampu merosakkan",
+                "berupaya memusnahkan",
+                "sangat kuat",
+                "sangat lemah",
+                "sangat bahaya",
+                "sangat baik"
+              ],
+              "scheme": [
+                "boleh/dapat mengganggu/menjejaskan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2026/6i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, apakah cabaran membentuk perpaduan dalam kalangan rakyat?",
+              "marks": 3,
+              "text": "Cabaran membentuk perpaduan ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "sentimen perkauman",
+                "berita palsu",
+                "jurang ekonomi"
+              ],
+              "bank": [
+                "sentimen perkauman",
+                "berita palsu",
+                "jurang ekonomi",
+                "sistem pendidikan",
+                "provokasi sosial",
+                "ketidakseimbangan sosioekonomi",
+                "keberasingan pendidikan",
+                "masalah politik"
+              ],
+              "scheme": [
+                "penularan sentimen perkauman, provokasi melampau, jurang ekonomi, pengasingan sistem pendidikan, penyebaran berita palsu, ketidakseimbangan sosioekonomi."
+              ]
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Pada pendapat anda, apakah punca-punca amalan perpaduan semakin kurang diamalkan?",
+              "marks": 3,
+              "text": "Puncanya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "sifat individualistik",
+                "kesibukan bekerja",
+                "perubahan gaya hidup"
+              ],
+              "bank": [
+                "sifat individualistik",
+                "kesibukan bekerja",
+                "perubahan gaya hidup",
+                "perbezaan pemikiran",
+                "perbezaan budaya",
+                "perbezaan taraf hidup",
+                "kurang kesedaran",
+                "masalah masa"
+              ],
+              "scheme": [
+                "sifat individualistik, kesibukan bekerja, perubahan gaya hidup, perbezaan pemikiran, perbezaan budaya, perbezaan taraf hidup."
+              ]
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Rakan anda sering memuat naik hantaran negatif di media sosial. Apakah tindakan anda?",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "menasihatinya",
+                "memaklumkan ibu bapa",
+                "meminta bantuan kaunselor",
+                "mengajak aktiviti berfaedah"
+              ],
+              "bank": [
+                "menasihatinya",
+                "memaklumkan ibu bapa",
+                "meminta bantuan kaunselor",
+                "mengajak aktiviti berfaedah",
+                "melaporkan polis",
+                "meminta bantuan orang disegani",
+                "mengajak melakukan hobi",
+                "membiarkannya"
+              ],
+              "scheme": [
+                "menasihatinya, memaklumkan kepada ibu bapanya, meminta bantuan kaunselor/guru, meminta bantuan orang yang disegani, mengajaknya melibatkan diri dalam aktiviti berfaedah."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, apakah soalan yang dikemukakan oleh Adnin sekiranya kilang tersebut adalah kilang makanan?",
+              "marks": 2,
+              "text": "Soalannya ialah {{1}} dan {{2}}.",
+              "answers": [
+                "tiada tanda pemprosesan",
+                "di manakah unit kawalan"
+              ],
+              "bank": [
+                "tiada tanda pemprosesan",
+                "di manakah unit kawalan",
+                "kenapa ada asap",
+                "siapa pemilik kilang",
+                "di mana sungai",
+                "mengapa malam",
+                "adakah lesen",
+                "siapa pekerja"
+              ],
+              "scheme": [
+                "kenapakah tiada tanda pemprosesan makanan?, di manakah unit kawalan kualiti, sistem rawatan air?"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2026/7i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan semua bahan, nyatakan tanda-tanda bahawa sungai tersebut telah tercemar.",
+              "marks": 3,
+              "text": "Tandanya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "air hitam keperangan",
+                "bau asid",
+                "ikan mati"
+              ],
+              "bank": [
+                "air hitam keperangan",
+                "bau asid",
+                "ikan mati",
+                "buih tebal",
+                "air keruh",
+                "bau kimia",
+                "warna berubah",
+                "sampah sarap"
+              ],
+              "scheme": [
+                "air hitam keperangan, bau logam, bau asid, warna air berubah, ikan mati, bau bahan kimia, buih tebal, air keruh."
+              ]
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Apakah faktor-faktor yang menyebabkan berlakunya masalah pencemaran sungai?",
+              "marks": 4,
+              "text": "Faktornya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "pembuangan sisa domestik",
+                "pelepasan sisa industri",
+                "kegiatan pembangunan",
+                "tahap kesedaran rendah"
+              ],
+              "bank": [
+                "pembuangan sisa domestik",
+                "pelepasan sisa industri",
+                "kegiatan pembangunan",
+                "tahap kesedaran rendah",
+                "penguatkuasaan lemah",
+                "sisa pertanian",
+                "pembalakan",
+                "tumpahan minyak"
+              ],
+              "scheme": [
+                "pembuangan sisa domestik, pelepasan sisa industri, pembuangan sisa pertanian, kegiatan pembangunan, tahap kesedaran rendah, penguatkuasaan undang-undang lemah."
+              ]
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Sebagai Pengerusi Jawatankuasa Kawasan Rukun Tetangga, nyatakan langkah-langkah mengatasi masalah sungai tercemar.",
+              "marks": 4,
+              "text": "Langkah-langkahnya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "gotong-royong",
+                "menyediakan tong sampah",
+                "melapor pihak berkuasa",
+                "kempen kesedaran"
+              ],
+              "bank": [
+                "gotong-royong",
+                "menyediakan tong sampah",
+                "melapor pihak berkuasa",
+                "kempen kesedaran",
+                "pasukan pemantau",
+                "kitar semula",
+                "hebahan",
+                "denda"
+              ],
+              "scheme": [
+                "mengadakan gotong-royong, menyediakan tong sampah, melaporkan kepada pihak berkuasa, menubuhkan pasukan pemantau, menggalakkan kitar semula, membuat kempen."
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan langkah-langkah kawalan yang perlu diambil sebelum sesuatu kegiatan jenayah berlaku.",
+              "marks": 4,
+              "text": "Langkah-langkahnya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "pasang gril",
+                "kunci rumah",
+                "elak jalan sunyi",
+                "elak keluar malam"
+              ],
+              "bank": [
+                "pasang gril",
+                "kunci rumah",
+                "elak jalan sunyi",
+                "elak keluar malam",
+                "pasang CCTV",
+                "upah pengawal",
+                "tutup pintu",
+                "pasang lampu"
+              ],
+              "scheme": [
+                "pasangkan gril, kunci rumah dengan baik, elakkan daripada melalui jalan-jalan sunyi, elakkan keluar malam."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2026/8i-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, jelaskan satu peristiwa yang bertujuan untuk mendidik pembaca.",
+              "marks": 6,
+              "text": "Peristiwa dalam novel {{1}} ialah {{2}} yang bertujuan mendidik pembaca supaya {{3}}. Peristiwa dalam novel {{4}} ialah {{5}} yang bertujuan mendidik pembaca supaya {{6}}.",
+              "answers": [
+                "Pantai Kasih",
+                "Doktor Raiha prihatin terhadap Unong Siron",
+                "memupuk nilai keprihatinan",
+                "Bimasakti Menari",
+                "Muhammad Taufik menunaikan solat",
+                "mentaati ajaran agama"
+              ],
+              "bank": [
+                "Pantai Kasih",
+                "Doktor Raiha prihatin terhadap Unong Siron",
+                "memupuk nilai keprihatinan",
+                "Bimasakti Menari",
+                "Muhammad Taufik menunaikan solat",
+                "mentaati ajaran agama",
+                "Silir Daksina",
+                "Tirani",
+                "Leftenan Adnan",
+                "Jendela Menghadap Jalan",
+                "Songket Berbenang Emas",
+                "Di Sebalik Dinara"
+              ],
+              "scheme": [
+                "Pantai Kasih: Doktor Raiha prihatin terhadap nasib Unong Siron (memupuk nilai keprihatinan). Bimasakti Menari: Muhammad Taufik dan Budiman taat akan perintah agama (mentaati ajaran agama)."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan. Kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan tentang kemahiran komunikasi.",
+              "marks": 30,
+              "text": "Rumusan ini membincangkan {{1}} kemahiran komunikasi dan {{2}} untuk memperkukuh kemahiran tersebut. Antara {{3}} kemahiran komunikasi ialah {{4}}, {{5}}, {{6}}, {{7}}, {{8}}, {{9}}, {{10}}, {{11}}, {{12}}, {{13}}, {{14}}, {{15}}, {{16}}, {{17}}, {{18}}, {{19}}, {{20}}, {{21}}, {{22}}, {{23}}, {{24}}, {{25}}, {{26}}, {{27}}, {{28}}, {{29}}, dan {{30}}.",
+              "answers": [
+                "kepentingan",
+                "usaha",
+                "kepentingan utama",
+                "menyokong jati diri",
+                "hubungan sosial positif",
+                "modal insan berkualiti",
+                "kejayaan peribadi",
+                "kejayaan profesional",
+                "membina hubungan kuat",
+                "mengelak salah faham",
+                "mengelak konflik",
+                "meningkatkan produktiviti",
+                "meningkatkan prestasi",
+                "langkah efektif",
+                "terlibat aktif perbincangan",
+                "himpun dalam kumpulan",
+                "proaktif memajukan diri",
+                "bentang hasil kajian",
+                "berani bertanya",
+                "aktiviti kokurikulum",
+                "galakan pensyarah",
+                "berkongsi pendapat",
+                "suasana kondusif",
+                "interaksi budaya",
+                "latih keyakinan",
+                "berani bercakap",
+                "forum",
+                "debat",
+                "interaksi sosial",
+                "pembangunan negara"
+              ],
+              "bank": [
+                "kepentingan",
+                "usaha",
+                "kepentingan utama",
+                "menyokong jati diri",
+                "hubungan sosial positif",
+                "modal insan berkualiti",
+                "kejayaan peribadi",
+                "kejayaan profesional",
+                "membina hubungan kuat",
+                "mengelak salah faham",
+                "mengelak konflik",
+                "meningkatkan produktiviti",
+                "meningkatkan prestasi",
+                "langkah efektif",
+                "terlibat aktif perbincangan",
+                "himpun dalam kumpulan",
+                "proaktif memajukan diri",
+                "bentang hasil kajian",
+                "berani bertanya",
+                "aktiviti kokurikulum",
+                "galakan pensyarah",
+                "berkongsi pendapat",
+                "suasana kondusif",
+                "interaksi budaya",
+                "latih keyakinan",
+                "berani bercakap",
+                "forum",
+                "debat",
+                "interaksi sosial",
+                "pembangunan negara",
+                "masalah",
+                "cabaran",
+                "kegagalan",
+                "kurang keyakinan",
+                "tidak berani",
+                "pasif",
+                "tidak peduli",
+                "lemah"
+              ],
+              "scheme": [
+                "Fokus 1: kepentingan kemahiran komunikasi (menyokong jati diri, hubungan sosial positif, modal insan berkualiti, kejayaan peribadi/profesional, membina hubungan kuat, mengelak salah faham, meningkatkan produktiviti). Fokus 2: usaha meningkatkan kemahiran (terlibat aktif perbincangan, himpun dalam kumpulan, proaktif memajukan diri, bentang hasil kajian, berani bertanya, aktiviti kokurikulum, galakan pensyarah)."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2026/9-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

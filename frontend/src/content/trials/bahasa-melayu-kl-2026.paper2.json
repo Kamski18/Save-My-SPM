@@ -1,0 +1,767 @@
+{
+  "id": "bahasa-melayu-kl-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan empat kata bantu. Kemudian bina satu ayat anda sendiri daripada setiap kata bantu tersebut untuk menunjukkan anda faham akan maksud dan penggunaanya. Anda tidak boleh menggunakan perkataan itu sebagai peribahasa atau nama khas.",
+              "marks": 8,
+              "text": "1. {{1}} bermaksud {{2}} perbuatan yang akan berlaku.\n2. {{3}} bermaksud {{4}} / dapat / tidak dilarang melakukan sesuatu.\n3. {{5}} bermaksud keharusan atau {{6}} yang tidak dapat dielakkan.\n4. {{7}} bermaksud ingin mempunyai, mendapat, atau {{8}} sesuatu.",
+              "answers": [
+                "akan",
+                "menunjukkan",
+                "boleh",
+                "tidak mustahil",
+                "perlu",
+                "kemestian",
+                "hendak",
+                "memperoleh"
+              ],
+              "bank": [
+                "akan",
+                "menunjukkan",
+                "boleh",
+                "tidak mustahil",
+                "perlu",
+                "kemestian",
+                "hendak",
+                "memperoleh",
+                "telah",
+                "sudah",
+                "sedang",
+                "masih",
+                "mesti",
+                "harus",
+                "pasti",
+                "ingin"
+              ],
+              "scheme": [
+                "(i) akan - menunjukkan perbuatan yang akan berlaku",
+                "(ii) boleh - tidak mustahil untuk melakukan sesuatu; dapat / tidak dilarang",
+                "(iii) perlu - keharusan yang tidak dapat dielakkan, kemestian",
+                "(iv) hendak - ingin mempunyai, mendapat atau memperoleh sesuatu",
+                "(v) telah - kata bantu yang menyatakan sesuatu perbuatan sudah berlaku"
+              ],
+              "schemeNote": "Maksimum: 8 markah (4 kata bantu x 1 markah, 4 ayat x 1 markah).",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kl-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Cerakinkan ayat majmuk dalam petikan di bawah kepada enam ayat tunggal. Anda tidak boleh mengubah struktur dan maksud asal petikan.",
+              "marks": 6,
+              "text": "Cerakinan ayat majmuk kepada enam ayat tunggal:\n(i) Cerun yang tidak diselenggarakan dengan baik {{1}}.\n(ii) Kejadian tanah runtuh {{2}} nyawa manusia.\n(iii) Saluran air yang tersumbat menyebabkan penahan cerun {{3}}.\n(iv) Saluran air yang tersumbat {{4}} dinding penahan cerun.\n(v) Penduduk di kawasan berhampiran dengan cerun {{5}} melakukan pemantauan secara berkala.\n(vi) Pemantauan secara berkala {{6}} saluran air tidak tersumbat.",
+              "answers": [
+                "menjadi punca kejadian tanah runtuh",
+                "boleh mengancam",
+                "retak",
+                "memecahkan",
+                "wajar",
+                "memastikan"
+              ],
+              "bank": [
+                "menjadi punca kejadian tanah runtuh",
+                "boleh mengancam",
+                "retak",
+                "memecahkan",
+                "wajar",
+                "memastikan",
+                "merosot",
+                "berlaku",
+                "membina",
+                "merosakkan",
+                "hendaklah",
+                "mengelakkan"
+              ],
+              "scheme": [
+                "(i) Cerun yang tidak diselenggarakan dengan baik menjadi punca kejadian tanah runtuh.",
+                "(ii) Kejadian tanah runtuh boleh mengancam nyawa manusia.",
+                "(iii) Saluran air yang tersumbat menyebabkan penahan cerun retak.",
+                "(iv) Saluran air yang tersumbat memecahkan dinding penahan cerun.",
+                "(v) Penduduk di kawasan berhampiran dengan cerun wajar melakukan pemantauan secara berkala.",
+                "(vi) Pemantauan secara berkala memastikan saluran air tidak tersumbat."
+              ],
+              "schemeNote": "[Maksimum : 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kl-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Dalam Bahan 1 di bawah, terdapat enam kesalahan bahasa manakala dalam Bahan 2 terdapat lima kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 11,
+              "text": "Bahan 1:\n1. pada masa kini -> {{1}} (masa)\n2. dari -> {{2}} (arah/sumber)\n3. perlukan -> {{3}} (kata kerja)\n4. tanggung jawab -> {{4}} (ejaan)\n5. memberi -> {{5}} (imbuhan)\n6. insentif -> {{6}} (istilah)\n7. demi untuk -> {{7}} (lewah)\n\nBahan 2:\n1. Kasihi -> {{8}}\n2. sampah-sarap -> {{9}}\n3. kuantiti -> {{10}}\n4. aquatik -> {{11}}",
+              "answers": [
+                "pada masa ini / kini",
+                "daripada",
+                "memerlukan",
+                "tanggungjawab",
+                "memberikan",
+                "inisiatif",
+                "demi / untuk",
+                "Cintai / Sayangi",
+                "sampah sarap",
+                "kualiti",
+                "akuatik"
+              ],
+              "bank": [
+                "pada masa ini / kini",
+                "daripada",
+                "memerlukan",
+                "tanggungjawab",
+                "memberikan",
+                "inisiatif",
+                "demi / untuk",
+                "Cintai / Sayangi",
+                "sampah sarap",
+                "kualiti",
+                "akuatik",
+                "pada waktu ini",
+                "kepada",
+                "perlu",
+                "tanggung jawab",
+                "memberi",
+                "insentif",
+                "demi untuk",
+                "Kasihi",
+                "sampah-sarap",
+                "kuantiti",
+                "aquatik"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "(i) pada masa kini -> pada masa ini / kini",
+                "(ii) dari -> daripada",
+                "(iii) perlukan -> memerlukan",
+                "(iv) tanggung jawab -> tanggungjawab",
+                "(v) memberi -> memberikan",
+                "(vi) insentif -> inisiatif",
+                "(vii) demi untuk -> demi / untuk",
+                "Bahan 2:",
+                "(i) Kasihi -> Cintai / Sayangi",
+                "(ii) sampah-sarap -> sampah sarap",
+                "(iii) kuantiti -> kualiti",
+                "(iv) dari -> daripada",
+                "(v) melebihi -> berlebihan",
+                "(vi) aquatie / aquatik -> akuatik"
+              ],
+              "schemeNote": "Bahan 1: Maksimum 6 markah. Bahan 2: Maksimum 5 markah. Jumlah maksimum 11 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kl-2026/3-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kl-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu Klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu Standard tanpa mengubah bentuk dan maksud asalnya.",
+              "marks": 4,
+              "text": "Patih Gajah Mada mengingat akan Petala Bumi lalu {{1}} orangnya untuk bertanya kepada isteri Petala Bumi {{2}} anaknya yang bernama Kertala Sari yang pergi mencuri ke Daha itu, sudah pulang dari Daha atau belum. Orang suruhan Patih Gajah Mada pun pergi {{3}} isteri Petala Bumi {{4}}.",
+              "answers": [
+                "menyuruh",
+                "sama ada",
+                "berjumpa dengan",
+                "tersebut"
+              ],
+              "bank": [
+                "menyuruh",
+                "sama ada",
+                "berjumpa dengan",
+                "tersebut",
+                "memanggil",
+                "adakah",
+                "mencari",
+                "dahulu",
+                "menasihati",
+                "mengikut",
+                "kerana",
+                "pulang"
+              ],
+              "scheme": [
+                "menyuruh orangnya bertanya kepada isteri Petala Bumi/ sama ada anaknya yang bernama Kertala Sari/ yang pergi mencuri ke Daha itu, sudah pulang dari Daha atau belum/tidak. Orang suruhan Patih Gajah Mada pergi berjumpa dengan isteri Petala Bumi."
+              ],
+              "schemeNote": "[Maksimum : 4 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kl-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Petikan di bawah mengandungi beberapa peribahasa. Senaraikan dua peribahasa, kemudian bina satu ayat menggunakan peribahasa tersebut.",
+              "marks": 6,
+              "text": "1. {{1}} bermaksud ilmu pengetahuan merupakan {{2}} yang menerangi jalan hidup, memberikan petunjuk, dan memandu seseorang ke arah kehidupan yang lebih bijak, bahagia, dan berakhlak mulia.\n2. {{3}} bermaksud membuat sesuatu pekerjaan itu biarlah sehingga {{4}} dan sempurna, tidak secara separuh jalan atau tanggung.\n3. Jika seseorang benar-benar mahukan sesuatu, mereka akan berusaha sedaya upaya untuk mencapainya, sebaliknya jika tidak mahu, {{5}} akan diberikan. Peribahasa yang sesuai ialah {{6}}.",
+              "answers": [
+                "ilmu pelita hidup",
+                "cahaya",
+                "alang-alang mandi biar basah",
+                "selesai",
+                "seribu alasan",
+                "hendak seribu daya, tak hendak seribu dalih"
+              ],
+              "bank": [
+                "ilmu pelita hidup",
+                "cahaya",
+                "alang-alang mandi biar basah",
+                "selesai",
+                "seribu alasan",
+                "hendak seribu daya, tak hendak seribu dalih",
+                "bagai aur dengan tebing",
+                "sedikit-sedikit lama-lama menjadi bukit",
+                "berat sama dipikul",
+                "cahaya ilmu",
+                "alasan kukuh",
+                "masalah"
+              ],
+              "scheme": [
+                "(i) ilmu pelita hidup - ilmu pengetahuan merupakan cahaya yang menerangi jalan hidup, memberikan petunjuk, dan memandu seseorang ke arah kehidupan yang lebih bijak.",
+                "(ii) alang-alang mandi biar basah - membuat sesuatu pekerjaan itu biarlah sehingga selesai dan sempurna, tidak secara separuh jalan.",
+                "(iii) hendak seribu daya, tak hendak seribu dalih - jika seseorang benar-benar mahukan sesuatu, mereka akan berusaha sedaya upaya; sebaliknya jika tidak mahu, seribu alasan diberikan."
+              ],
+              "schemeNote": "[Maksimum : 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kl-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud rangkai kata mengandungi sebatian.",
+              "marks": 2,
+              "text": "Rangkai kata mengandungi sebatian bermaksud {{1}} atau {{2}}.",
+              "answers": [
+                "mempunyai campuran",
+                "mempunyai sebatian"
+              ],
+              "bank": [
+                "mempunyai campuran",
+                "mempunyai sebatian",
+                "mengandungi ubat",
+                "memiliki akar",
+                "menghasilkan daun",
+                "mempunyai racun",
+                "mengandungi zat",
+                "mempunyai herba"
+              ],
+              "scheme": [
+                "- mempunyai campuran",
+                "- mempunyai sebatian",
+                "- mengandungi campuran"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kl-2026/6i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kl-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, nyatakan kebaikan yang diperoleh daripada tanaman herba.",
+              "marks": 3,
+              "text": "Antara kebaikan tanaman herba ialah meningkatkan daya tahan tubuh dan menyokong fungsi organ, membantu sistem {{1}} dan {{2}}, serta digunakan sebagai bahan {{3}} dalam masakan.",
+              "answers": [
+                "penghadaman",
+                "pernafasan",
+                "penyedap"
+              ],
+              "bank": [
+                "penghadaman",
+                "pernafasan",
+                "penyedap",
+                "perkembangan",
+                "pemakanan",
+                "penyembuhan",
+                "kecantikan",
+                "perhiasan",
+                "pertahanan"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "P1 - membantu untuk meningkatkan daya tahan tubuh dan menyokong fungsi organ",
+                "P2 - membantu sistem penghadaman dan pernafasan",
+                "P3 - membuka peluang ekonomi melalui produk makanan tambahan dan bahan kosmetik",
+                "Bahan 2:",
+                "P1 - boleh digunakan sebagai bahan penyedap dalam masakan",
+                "P2 - untuk tujuan perubatan, terutamanya dalam kaedah perubatan tradisional"
+              ]
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Penggunaan herba untuk tujuan perubatan sudah bermula sejak dahulu. Di seluruh dunia penggunaan tumbuhan herba sebagai ubat-ubatan menjadi subjek penting dalam bidang pengajian etnobotani. Pada pendapat anda, apakah langkah-langkah yang boleh diambil untuk mempopularkan perubatan tradisional dalam kalangan masyarakat?",
+              "marks": 3,
+              "text": "Antara langkah mempopularkan perubatan tradisional termasuklah mengumpulkan dan membukukan ilmu perubatan tradisional melalui {{1}}, mengadakan kempen penggunaan ubat-ubatan tradisional, dan memberikan {{2}} kepada generasi muda tentang {{3}} herba.",
+              "answers": [
+                "penyelidikan",
+                "pendedahan",
+                "khasiat"
+              ],
+              "bank": [
+                "penyelidikan",
+                "pendedahan",
+                "khasiat",
+                "paksaan",
+                "hukuman",
+                "larangan",
+                "abaikan",
+                "pembakaran",
+                "penyekatan"
+              ],
+              "scheme": [
+                "P1 - mengumpulkan dan membukukan ilmu perubatan tradisional/ penyelidikan",
+                "P2 - membenarkan ubat-ubatan tradisional dijual di klinik atau hospital awam dan swasta",
+                "P3 - mengadakan kempen penggunaan ubat-ubatan tradisional",
+                "P4 - mempromosikan produk herba yang berkualiti dan berdaftar",
+                "P5 - memberikan pendedahan kepada generasi muda/ anak-anak tentang khasiat herba"
+              ]
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Rakan anda kurang yakin untuk mengambil ubat-ubatan tradisional kerana khuatir akan mengalami keracunan atau kesan sampingan yang boleh memudaratkan kesihatan. Sebagai seorang rakan yang prihatin, apakah saranan yang boleh anda sampaikan kepada rakan anda tentang pengambilan ubat-ubatan tradisional?",
+              "marks": 4,
+              "text": "Saranan kepada rakan adalah memastikan produk ubat-ubatan tersebut berdaftar dengan {{1}} berkenaan seperti KKM, membeli ubat daripada {{2}} yang sah, merujuk kepada {{3}} perubatan yang berpengalaman, serta merujuk {{4}} pengguna lain.",
+              "answers": [
+                "pihak berkuasa",
+                "pengedar",
+                "pakar",
+                "testimoni"
+              ],
+              "bank": [
+                "pihak berkuasa",
+                "pengedar",
+                "pakar",
+                "testimoni",
+                "penjual haram",
+                "pasar malam",
+                "media sosial",
+                "rakan sebaya",
+                "orang asing",
+                "spekulasi"
+              ],
+              "scheme": [
+                "P1 - memastikan produk ubat-ubatan tersebut berdaftar dengan pihak berkuasa berkenaan seperti KKM",
+                "P2 - membeli ubat-ubatan tersebut daripada sumber/kedai yang sah",
+                "P3 - membuat laporan kepada pihak berkuasa jika menjumpai ubat tiruan",
+                "P4 - merujuk testimoni pengguna lain / mendapatkan nasihat pakar"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, apakah maksud rangkai kata generasi material?",
+              "marks": 2,
+              "text": "Rangkai kata generasi material bermaksud {{1}} atau {{2}}.",
+              "answers": [
+                "kumpulan kebendaan",
+                "angkatan material"
+              ],
+              "bank": [
+                "kumpulan kebendaan",
+                "angkatan material",
+                "generasi muda",
+                "masyarakat moden",
+                "golongan bangsawan",
+                "kumpulan patriotik",
+                "generasi lama",
+                "masyarakat desa"
+              ],
+              "scheme": [
+                "- kumpulan / angkatan kebendaan",
+                "- kumpulan / angkatan material",
+                "- generasi kebendaan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kl-2026/7i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kl-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, nyatakan dua harapan yang ingin diketengahkan oleh penulis.",
+              "marks": 3,
+              "text": "Antara harapan penulis ialah menjadi pejuang yang berani mempertahankan {{1}} bangsa sendiri, agar bangsa Melayu terus {{2}} sepanjang zaman, serta memastikan warisan nenek moyang terus {{3}}.",
+              "answers": [
+                "kepentingan",
+                "mekar",
+                "dijunjung"
+              ],
+              "bank": [
+                "kepentingan",
+                "mekar",
+                "dijunjung",
+                "musnah",
+                "terhakis",
+                "dilupakan",
+                "ditinggalkan",
+                "diabaikan",
+                "dicemari"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "P1 - Menjadi pejuang yang berani mempertahankan nilai dan kepentingan bangsa sendiri.",
+                "Bahan 2:",
+                "P1 - Tetap teguh sepanjang zaman",
+                "P2 - Warisan nenek moyang perlu diangkat/ dijunjung",
+                "P3 - Bangsa Melayu akan terus berkembang/ maju (terus mekar)"
+              ]
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Remaja sekarang semakin hilang nilai-nilai patriotik dalam diri. Pada pendapat anda, apakah punca-punca berlakunya isu tersebut?",
+              "marks": 4,
+              "text": "Antara punca remaja hilang nilai patriotik ialah terpengaruh oleh {{1}} barat, kurang penghayatan terhadap {{2}} negara, kurang peranan ibu bapa, serta sikap {{3}} atau materialistik dalam kalangan remaja dan kurang pendedahan kepada program {{4}}.",
+              "answers": [
+                "budaya",
+                "sejarah",
+                "individualistik",
+                "kenegaraan"
+              ],
+              "bank": [
+                "budaya",
+                "sejarah",
+                "individualistik",
+                "kenegaraan",
+                "sukan",
+                "sains",
+                "ekonomi",
+                "perniagaan",
+                "agama",
+                "teknologi"
+              ],
+              "scheme": [
+                "P1 - terpengaruh oleh budaya barat/ budaya kuning",
+                "P2 - kurang penghayatan terhadap sejarah negara",
+                "P3 - kurang peranan ibu bapa",
+                "P4 - sikap individualistik/materialistik",
+                "P5 - kurang pendedahan kepada program kenegaraan",
+                "P6 - kurangnya penghayatan nilai agama dan moral"
+              ]
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Anda merupakan salah seorang pengawas yang terlibat dalam program Sambutan Bulan Kemerdekaan. Anda mendapati beberapa orang murid memasang bendera secara terbalik. Sebagai pengawas yang bertanggungjawab, apakah tindakan yang akan anda ambil untuk menyelesaikan perkara tersebut?",
+              "marks": 4,
+              "text": "Sebagai pengawas, tindakan yang akan diambil ialah menegur dan {{1}} murid tersebut, melaporkan kepada {{2}}, membantu dan {{3}} murid tersebut memasang bendera dengan betul, serta menanyakan {{4}} berbuat demikian.",
+              "answers": [
+                "menasihati",
+                "guru",
+                "mengajar",
+                "sebab"
+              ],
+              "bank": [
+                "menasihati",
+                "guru",
+                "mengajar",
+                "sebab",
+                "memarahi",
+                "mendenda",
+                "menghukum",
+                "membiarkan",
+                "mengejek",
+                "merampas"
+              ],
+              "scheme": [
+                "P1 - menegur / menasihati murid tersebut.",
+                "P2 - melaporkan kepada guru",
+                "P3 - membantu/mengajar murid tersebut memasang bendera dengan betul",
+                "P4 - menanyakan sebab berbuat demikian"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Baca petikan novel di bawah dengan teliti, kemudian jawab soalan yang berikutnya dengan menggunakan ayat anda sendiri. Apakah yang berlaku kepada 'aku' apabila rindunya terhadap Aiman terlalu memuncak?",
+              "marks": 4,
+              "text": "Apabila rindu terhadap Aiman memuncak, air mata 'aku' mengalir menuruni cerun-cerun pipi tanpa kusedari, 'aku' mencuba untuk {{1}} wajahnya, mengambil {{2}} yang diletakkan di atas meja kecil di sebelah katil, lalu menatap berulang kali serta {{3}} ke dada dengan penuh {{4}}.",
+              "answers": [
+                "membayangkan",
+                "potretnya",
+                "kudakapkan",
+                "rindu"
+              ],
+              "bank": [
+                "membayangkan",
+                "potretnya",
+                "kudakapkan",
+                "rindu",
+                "membuang",
+                "membakar",
+                "merobek",
+                "menangis",
+                "marah",
+                "tidur"
+              ],
+              "scheme": [
+                "P1 - Menyebabkan air mataku mengalir menuruni cerun-cerun pipiku tanpa kusedari",
+                "P2 - Kucuba untuk membayangkan wajahnya.",
+                "P3 - Kuambil potretnya yang kuletakkan di atas sebuah meja kecil di sebelah katilku.",
+                "P4 - Kutatap berulang kali dan kudakapkan ke dada."
+              ],
+              "schemeNote": "Perlu disalin bulat-bulat daripada petikan atau diolah dengan betul.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kl-2026/8i-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang menjadi cabaran dalam masyarakat.",
+              "marks": 6,
+              "text": "Berdasarkan Novel Letenan Adnan Wira Bangsa, cabaran masyarakat ialah peristiwa Adnan ingin menjadi askar tetapi mendapat {{1}} daripada ibunya yang prihatin akan {{2}} anaknya. Manakala dalam Novel Tirani, cabaran watak Waheeda ialah membesarkan anaknya seorang diri tanpa {{3}} di sisi setelah diceraikan suaminya, Zahid, serta menghadapi tuduhan kejam suaminya yang meragui {{4}} anak yang dilahirkan serta diejek kawan kerana wajah tidak {{5}}, dan berani mengambil risiko memulihkan chalet yang telah {{6}}.",
+              "answers": [
+                "tentangan",
+                "keselamatan",
+                "suami",
+                "kesahihan",
+                "cantik",
+                "muflis"
+              ],
+              "bank": [
+                "tentangan",
+                "keselamatan",
+                "suami",
+                "kesahihan",
+                "cantik",
+                "muflis",
+                "sokongan",
+                "kejayaan",
+                "kegembiraan",
+                "kemewahan",
+                "restu",
+                "pujian"
+              ],
+              "scheme": [
+                "NOVEL LEFTENAN ADNAN WIRA BANGSA:",
+                "1. Peristiwa Adnan ingin menjadi askar tetapi hasratnya mendapat tentangan daripada ibunya.",
+                "2. Pak Saidi menghantar anaknya ke sekolah Inggeris namun ditentang dan dicemuh masyarakat.",
+                "NOVEL TIRANI:",
+                "1. Waheeda membesarkan anaknya, Izzati seorang diri tanpa suami setelah diceraikan Zahid.",
+                "2. Zahid menuduh Waheeda curang dan tidak mengaku anak perempuan mereka.",
+                "3. Waheeda sering diejek kawan kerana wajah tidak cantik, dan berani mengambil risiko membeli Chalet Iwana Iwani yang muflis."
+              ],
+              "schemeNote": "[Maksimum : 6 markah]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan teliti bahan grafik yang disertakan di bawah, kemudian buat satu rumusan tentang faktor-faktor mencetuskan perbuatan buli dan kesan-kesan perbuatan membuli. Panjangnya rumusan hendaklah tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan tentang faktor-faktor mencetuskan perbuatan buli dan kesan-kesan perbuatan membuli.",
+              "marks": 30,
+              "text": "Rumusan membincangkan faktor-faktor mencetuskan perbuatan buli dan kesan-kesan perbuatan membuli. Antara faktor perbuatan buli termasuklah kanak-kanak dan remaja banyak meluangkan masa di {{1}} media sosial, pembuli dipengaruhi oleh rakan sebaya yang menjadi {{2}} model tingkah laku agresif, ibu bapa tidak memberikan didikan {{3}} agama yang sempurna, institusi keluarga yang tidak {{4}} kukuh, bapa yang terlalu {{5}} garang, dan pembuli pernah menjadi {{6}} mangsa buli pada masa lalu. Antara kesan buruk perbuatan buli ialah mengganggu perkembangan {{7}} emosi dan memberi kesan serius terhadap kesihatan mental mangsa, menjejaskan perkembangan {{8}} sosial mangsa, mangsa buli mengalami simptom {{9}} psikosomatik seperti sakit kepala, serta mengakibatkan {{10}} trauma mangsa sepanjang hayat dan mangsa mengalami {{11}} kematian. Selain itu, buli menyebabkan mangsa mengalami {{12}} kebimbangan, harga diri {{13}} rendah, serta gangguan termasuk {{14}} fobia sosial dan serangan {{15}} panik. Mangsa juga mula berasa {{16}} takut dan hilang {{17}} kepercayaan terhadap rakan sebaya. Faktor lain termasuklah pembuli mahu mengekalkan {{18}} kedudukan sosial, terdorong oleh {{19}} norma kumpulan, dan kurangnya {{20}} kerjasama semua pihak. Kesimpulannya, perbuatan buli perlu {{21}} diatasi dan {{22}} dibendung agar dapat mewujudkan persekitaran {{23}} sekolah yang {{24}} selamat dan {{25}} aman. Pihak {{26}} sekolah, ibu bapa, dan {{27}} masyarakat haruslah memainkan {{28}} peranan penting dalam {{29}} menangani gejala {{30}} negatif ini.",
+              "answers": [
+                "media sosial",
+                "model",
+                "agama",
+                "kukuh",
+                "garang",
+                "mangsa",
+                "emosi",
+                "sosial",
+                "psikosomatik",
+                "trauma",
+                "kematian",
+                "kebimbangan",
+                "rendah",
+                "fobia",
+                "panik",
+                "takut",
+                "kepercayaan",
+                "kedudukan",
+                "norma",
+                "kerjasama",
+                "diatasi",
+                "dibendung",
+                "sekolah",
+                "selamat",
+                "aman",
+                "manfaat",
+                "masyarakat",
+                "peranan",
+                "menangani",
+                "negatif"
+              ],
+              "bank": [
+                "media sosial",
+                "model",
+                "agama",
+                "kukuh",
+                "garang",
+                "mangsa",
+                "emosi",
+                "sosial",
+                "psikosomatik",
+                "trauma",
+                "kematian",
+                "kebimbangan",
+                "rendah",
+                "fobia",
+                "panik",
+                "takut",
+                "kepercayaan",
+                "kedudukan",
+                "norma",
+                "kerjasama",
+                "diatasi",
+                "dibendung",
+                "sekolah",
+                "selamat",
+                "aman",
+                "masyarakat",
+                "peranan",
+                "menangani",
+                "negatif",
+                "guru",
+                "pelajar",
+                "internet",
+                "tekanan",
+                "fizikal",
+                "manfaat"
+              ],
+              "scheme": [
+                "Fokus 1 (Punca / Faktor Buli):",
+                "1. kanak-kanak dan remaja kini banyak meluangkan masa di media sosial",
+                "2. pembuli mungkin dipengaruhi oleh rakan sebaya yang menjadi model tingkah laku agresif",
+                "3. ibu bapa juga tidak memberikan didikan agama yang sempurna kepada anak-anak mereka",
+                "4. tidak ada yang mengambil peduli / institusi keluarga tidak kukuh",
+                "5. bapa dia garang sangat / hidup dalam tekanan keluarga",
+                "6. dia sendiri pernah jadi mangsa buli dulu dan ingin membalas balik rasa sakit",
+                "Fokus 2 (Kesan Buli):",
+                "1. mengganggu perkembangan emosi dan memberi kesan serius terhadap kesihatan mental mangsa",
+                "2. menjejaskan perkembangan sosial mangsa",
+                "3. mangsa buli sukar tidur sehingga mengalami simptom psikosomatik",
+                "4. trauma dihadap mangsa sepanjang hayat",
+                "5. hingga ada nyawa melayang / kematian",
+                "Kesimpulan: Perbuatan buli perlu diatasi dan dibendung agar dapat mewujudkan persekitaran sekolah yang selamat dan aman."
+              ],
+              "schemeNote": "Markah Isi: 20 markah (maksimum 8 isi lengkap daripada semua bahan dan fokus). Markah Bahasa: 10 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kl-2026/9-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kl-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-kl-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

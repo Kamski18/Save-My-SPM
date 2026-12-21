@@ -2,10 +2,10 @@
 
 Save My SPM is a static revision site for Malaysian SPM students. This document explains the
 system end to end: data flow, every module, the traps, and the current state of the content.
-Facts were read out of the source on 2026-11-09 at commit `886acff`.
+Facts were read out of the source on 2026-12-20 at commit `88a15f4`.
 
 Author-facing workflow (routes, Markdown syntax, trials, deploy) is in `README.md`. Its
-content counts are older than the table in section 2.
+headline counts match the table in section 2.
 
 ---
 
@@ -48,6 +48,11 @@ subject data stores Malay under `bm`, so use `localized(subject.name, lang)` for
 Content language is still a property of each *subject* (`language: "bm"` shows a `BM` badge).
 In Malay, chapters that have Malay note files open on them by default.
 
+The landing page shows the subjects as an animated **bookshelf** (`components/bookshelf/`):
+one book per subject name, linking to its newest form. Clicking a book plays a pull-out
+animation, then navigates; every book is a real link, so keyboard and middle-click still
+work. `/home` stays the form-tab browser.
+
 ### If you only remember five things
 
 1. **Two content layers.** `src/content/*.json` = structure + question/flashcard banks.
@@ -70,19 +75,18 @@ In Malay, chapters that have Malay note files open on them by default.
 
 | Metric                             | Value                                                 |
 | ---------------------------------- | ----------------------------------------------------- |
-| Subjects                           | 11 (Forms 4 and 5)                                    |
-| Chapters                           | 74                                                    |
-| Topics                             | 301                                                   |
-| Chapter question bank              | 1,882                                                 |
-| Topic-quiz questions               | 194                                                   |
-| Flashcards                         | 1,416                                                 |
-| Note files                         | 374 Markdown (+ this repo's vault `README.md`)        |
-| Malay mirror notes (`bm/` folders) | 72 files                                              |
-| Files in `public/images`           | 302 (297 at the root, 5 legacy figures in `physics/`) |
-| `dist/` after a build              | ≈ 56 MB (images dominate)                             |
-
-The counts in `README.md` (62 chapters / 1,492 questions / 1,262 flashcards) are out of date.
-Trust the table above, or recompute them from the JSON.
+| Subjects                           | 19 active (Forms 4 and 5)                             |
+| Chapters                           | 169                                                   |
+| Topics                             | 535                                                   |
+| Chapter question bank              | 3,262                                                 |
+| Topic-quiz questions               | 310                                                   |
+| Flashcards                         | 1,956                                                 |
+| Note files                         | 536 Markdown (+ the notes vault `README.md`)          |
+| Malay mirror notes (`bm/` folders) | 276 files                                             |
+| Trial papers                       | 99 trials across 10 subjects                          |
+| Topical study sets                 | 56 topics, 1,318 questions                            |
+| Files in `public/images`           | 718 (642 at the root, 30 in `physics/`, 46 in `science-t5/`) |
+| `dist/` after a build              | large (images dominate; ≈ 56 MB in November)          |
 
 | slug | file | form | lang | ch | topics | ch. Q | quiz Q | cards | BM wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -90,11 +94,19 @@ Trust the table above, or recompute them from the JSON.
 | `sejarah-t4` | `sejarah-t4.json` | 4 | bm | 10 | 53 | 102 | 0 | 284 | – |
 | `physics` | `physics.json` | 5 | en | 7 | 25 | 210 | 33 | 110 | **all 25** |
 | `physics-t4` | `physics-t4.json` | 4 | en | 6 | 30 | 180 | 0 | 62 | **all 30** |
-| `chemistry` | `chemistry-form-5.json` | 5 | en | 5 | 22 | 194 | 0 | 181 | **none wired** (9 files exist) |
-| `chemistry-t4` | `chemistry-form-4.json` | 4 | en | 8 | 44 | 223 | 0 | 297 | – |
+| `chemistry` | `chemistry-form-5.json` | 5 | en | 5 | 22 | 194 | 0 | 181 | **all 22** |
+| `chemistry-t4` | `chemistry-form-4.json` | 4 | en | 8 | 44 | 223 | 0 | 297 | **all 44** |
 | `mathematics` | `math_form5.json` | 5 | en | 8 | 24 | 240 | 72 | 54 | – |
 | `mathematics-t4` | `math_form4.json` | 4 | en | 10 | 29 | 302 | 56 | 59 | – |
+| `add-math` | `addmath_form5.json` | 5 | en | 8 | 29 | 120 | 116 | 48 | **all 29** |
 | `add-math-t4` | `addmath_form4.json` | 4 | en | 4 | 8 | 124 | 15 | 22 | **all 8** |
+| `sains-t4` | `sains-form-4.json` | 4 | en | 5 | 20 | 150 | 0 | 120 | **all 20** |
+| `biology-t4` | `biology-form-4.json` | 4 | en | 15 | 71 | 450 | 0 | 150 | **all 71** |
+| `biology` | `biology-form-5.json` | 5 | en | 13 | 42 | 390 | 0 | 130 | – |
+| `science` | `science-form-5.json` | 5 | en | 9 | 27 | 270 | 0 | 92 | **all 27** |
+| `pendidikan-islam` | `pendidikan_islam.json` | 5 | bm | 21 | 21 | 0 | 0 | 0 | – |
+| `pendidikan-moral` | `pendidikan-moral.json` | 5 | bm | 12 | 12 | 0 | 0 | 0 | – |
+| `pendidikan-moral-t4` | `pendidikan-moral-t4.json` | 4 | bm | 12 | 12 | 0 | 0 | 0 | – |
 | `ekonomi` | `ekonomi.json` | 5 | bm | 2 | 7 | 63 | 6 | 16 | – |
 | `ekonomi-t4` | `ekonomi-t4.json` | 4 | bm | 4 | 9 | 122 | 12 | 25 | – |
 
@@ -115,29 +127,34 @@ Save-My-SPM/
 ├── verify_chapter.py           ← content QA for one chapter
 └── frontend/
     ├── index.html              ← theme boot script, font preloads, route-preload marker
-    ├── vite.config.js           ← ALL the build magic (5 plugins, 379 lines)
+    ├── vite.config.js           ← ALL the build magic (6 plugins, 356 lines)
     ├── vercel.json             ← SPA rewrite + cache headers + build settings
     ├── package.json            ← scripts: dev/build/preview/test
     ├── scripts/                ← Python image pipeline
     │   ├── optimize-images.py  ← PNG→WebP, rewrites refs, writes image-dimensions.json
     │   └── responsive-images.py← adds the `-1000.webp` siblings for srcset
     ├── tools/
-    │   ├── gen-physics-svgs.mjs← font-outline SVG diagram generator (1248 lines)
+    │   ├── gen-physics-svgs.mjs ← font-outline SVG diagram generator
+    │   ├── gen-chemistry-svgs.mjs
+    │   ├── gen-biology-svgs.mjs
+    │   ├── gen-addmath-svgs.mjs
     │   ├── mhchem-notes.mjs    ← one-off: rewrite chemistry notes to \ce{…}
+    │   ├── mhchem-explanations.mjs
     │   ├── apply-mcq.mjs       ← one-off: convert old-style questions to MCQ
     │   ├── _mcq/               ← data for that conversion
     │   └── fonts/              ← Latin Modern OTFs used by the SVG generator
     ├── public/
-    │   ├── images/             ← 298 diagrams & photos, served at /images/*
+    │   ├── images/             ← 718 files (root + physics/ + science-t5/), served at /images/*
     │   ├── fonts/              ← Fraunces + Plus Jakarta Sans (self-hosted variable)
     │   ├── favicon.png
     │   └── apple-touch-icon.png
     └── src/
         ├── main.jsx            ← ReactDOM root + BrowserRouter + index.css
         ├── App.jsx             ← shell: Lenis, GSAP scroll sync, routes, redirects
-        ├── index.css           ← ~1.7k lines: tokens, prose, callouts, print, cursor
+        ├── index.css           ← ~2.2k lines: tokens, prose, callouts, print, cursor
         ├── pages/              ← one file per route (all lazy)
-        ├── components/         ← notes/quiz/UI; trials/ and ui/ subfolders
+        ├── locales/            ← en.js, ms.js interface strings
+        ├── components/         ← notes/quiz/UI; bookshelf/, community/, trials/ and ui/ subfolders
         ├── lib/                ← content loading, markdown pipeline, search, storage…
         ├── content/            ← see §4
         └── image-dimensions.json ← generated manifest (dimensions + srcset)
@@ -254,6 +271,12 @@ the wrong theme, and it preloads the two self-hosted variable fonts. A marker co
 | `/trials/:trialId` | `Trial` | cover + paper cards + topical index |
 | `/trials/:trialId/paper/:paperId` | `TrialPaper` | MCQ or cloze runner |
 | `/trials/topical/:topicId` | `TopicalTopic` | answer-first practice across trials |
+| `/account` | `Account` | sign-in, handle, avatar |
+| `/analysis` | `Analysis` | mark targets, gauge and dot plot per topic |
+| `/tools` | `Tools` | pomodoro timer and exam countdown (stored in this browser) |
+| `/challenges` | `Challenges` | challenges between two readers |
+| `/community` | `Community` | community papers, explanation threads, leaderboard |
+| `/admin` | `Admin` | `AdminRoute`, gated |
 
 Fallback while a chunk loads is `RouteLoading` (skeleton, `aria-busy`); unknown routes
 render `NotFound`.
@@ -279,8 +302,15 @@ flowchart TD
 
 ## 6. The build pipeline (`vite.config.js`)
 
-Five plugins, in order: `noteSource`, `contentModules`, `quizMath`, `react`,
+Six plugins, in order: `chapterSlices`, `noteSource`, `contentModules`, `quizMath`, `react`,
 `routePreload`. Everything expensive happens **once, at build time**.
+
+### 6.0 `chapterSlices` — one JSON per chapter
+
+Runs on `buildStart` (and on a JSON change in dev). It splits every subject JSON into
+one file per chapter under `src/content/chapters/<subject>/`, which is what the pages
+actually import. The subject JSON files stay the authored source; the slices are
+generated — do not hand-edit them.
 
 ### 6.1 `noteSource` — LaTeX → HTML for notes
 
@@ -480,20 +510,22 @@ Built at build time, shipped as its own lazy chunk:
 - Haystack strips HTML, punctuation and lowercases; it contains the chapter title, blurb,
   topic titles and the first 800 characters of each note (definitions live there).
 - `preloadSearch()` on focus; typing debounces 120 ms; the caller caps results (`6` in
-  both the navbar and the landing hero). Search is a plain `String.includes` scan — no
-  fuzzy matching, no ranking beyond index order.
+  both the navbar and the landing hero). `lib/search-rank.js` ranks results: a query word
+  in the chapter title or a topic title scores higher than one only in the notes, and a
+  multi-word query needs every word to appear. `search-rank.test.js` covers the order.
 
 ---
 
 ## 11. Trial papers & topical study
 
-- Registry `src/content/trials/index.js`: `TRIALS` (four entries today —
-  `sejarah-batu-pahat-2026`, `sejarah-johor-bahru-2026`, `sejarah-kota-tinggi-2026` and
-  `sejarah-muar-2026`, code `1249`, Johor, 2026, `language: 'bm'`),
-  metadata per paper (`kind: 'mcq' | 'cloze'`, duration, marks, count), `groupTrials()`
-  for the archive (subject → year → place), `getTrial`, `getTrialPaper`, and **`LOADERS`**
-  — `dynamic import()` of `<trial>.paper1.json` / `.paper2.json`, so a paper's JSON is
-  only downloaded when opened.
+- Registry `src/content/trials/index.js`: `TRIALS` (99 entries today across Sejarah,
+  Biologi, Prinsip Perakaunan, Fizik, Matematik, Perniagaan, Geografi, Sains, Kimia and
+  Bahasa Inggeris; years 2021–2026; the converted backlog lives in
+  `content/trials/backlog.js`, generated), metadata per paper (`kind: 'mcq' | 'cloze'`,
+  duration, marks, count), `groupTrials()` for the archive (subject → year → place),
+  `getTrial`, `getTrialPaper`, and **`LOADERS`** — `dynamic import()` of
+  `<trial>.paper1.json` / `.paper2.json`, so a paper's JSON is only downloaded when opened.
+  Paper runners now also have a timer, progress labels and written answers for Paper 2.
 - **Paper 1** (MCQ): `{ n, stem, choices[], answer, a }`, marked at the end.
 - **Paper 2** (cloze): sections → questions → parts `{ id, label, prompt, marks, text,
   answers[], bank[], scheme[], schemeNote }` where `text` contains `{{1}}`, `{{2}}` …
@@ -550,7 +582,9 @@ Built at build time, shipped as its own lazy chunk:
 | Tool | Purpose | How to run |
 | --- | --- | --- |
 | `tools/gen-physics-svgs.mjs` | Generates every physics diagram as SVG with **real Latin Modern glyph outlines** (opentype.js), so labels look like LaTeX with no font at render time. Style contract: magenta vectors with stealth heads, cyan dashed construction, block fills, upright labels, italic variables. Writes into `public/images/`. | `cd frontend && node tools/gen-physics-svgs.mjs` |
+| `tools/gen-chemistry-svgs.mjs`, `gen-biology-svgs.mjs`, `gen-addmath-svgs.mjs` | The same generator pattern for those subjects' diagrams. | `cd frontend && node tools/<name>.mjs` |
 | `tools/mhchem-notes.mjs` | One-off rewrite of chemistry notes to `\ce{…}` (formulas, ions, `->`, `<=>`), matching Form 5 conventions. | `node tools/mhchem-notes.mjs <notesDir>` |
+| `tools/mhchem-explanations.mjs` | Same rewrite for explanation text. | see file header |
 | `tools/apply-mcq.mjs` + `tools/_mcq/` | One-off conversion of old open-response questions into MCQ form. | see file header |
 | `scripts/optimize-images.py` | Finds `/images/…` references, converts PNG→WebP (≤1800 px, q86), rewrites refs, parks unreferenced rasters, writes `src/image-dimensions.json`. | `python scripts/optimize-images.py` |
 | `scripts/responsive-images.py` | Adds `-1000.webp` siblings and records them for `srcSet`. | `python scripts/responsive-images.py` |
@@ -571,10 +605,10 @@ npm run preview  # serve dist on 3000
 npm test         # node --test (src/lib/*.test.js)
 ```
 
-- Tests are `node --test`, no framework: `src/lib/quiz-choices.test.js` (balanced bag,
-  no repeated correct letter, deterministic seed) and `src/lib/tree-diagram.test.js`
-  (indent nesting, bullets). Two new untracked tests cover `content/trials/index.js` and
-  `content/trials/topics.js`.
+- Tests are `node --test`, no framework. `src/lib/*.test.js` has 16 files (quiz choices,
+  tree diagram, i18n, annotations, scoring, search rank, markdown processing, study,
+  challenge, friends, avatar, dial, explanations, katex text, password, username).
+  `src/content/trials/` has 3 more: `index.test.js`, `topics.test.js`, `data.test.js`.
 - Useful post-build checks: `grep -ro "katex-error" dist | wc -l` must be `0`; the
   `dist/images` count must match `public/images`.
 - Deploy is Vercel-static via `vercel.json`: SPA rewrite to `index.html`, `no-cache`
@@ -600,8 +634,11 @@ npm test         # node --test (src/lib/*.test.js)
 7. A subject must be in both `subjects.js` and `files.js`; otherwise it simply never
    appears (no error).
 8. Renaming/moving a note file breaks the JSON reference silently.
-9. BM mirrors do nothing until `notesFileBm` is added to the topic (chemistry F5 today).
-10. `README.md`'s headline counts are stale — recompute before quoting them.
+9. BM mirrors do nothing until `notesFileBm` is added to the topic. Wired today: Physics
+   F4/F5, Chemistry F4/F5, Add Maths F4/F5, Sains T4, Biology T4 and Science F5.
+   Biology F5 has no BM mirror files yet.
+10. Recompute project counts before quoting them; section 2 and the README table were
+    refreshed at `88a15f4`.
 
 **Build / CSS**
 
@@ -623,68 +660,49 @@ npm test         # node --test (src/lib/*.test.js)
 
 ---
 
-## 16. Current state (2026-11-10)
+## 16. Current state (2026-12-20)
 
-**HEAD:** `886acff fix: search bug` (the landing-search layering/focus fix).
-Recent history: physics diagrams, mhchem on Form 5 notes, flashcard colour fixes,
-callout animations, PDF-menu overlap, custom cursor.
+**HEAD:** `88a15f4 Merge pull request #11` (language switch, animated bookshelf).
+Recent history: EN/BM interface switch (`eb6a956`), bookshelf + phone homepage
+(`53c294b`), trial archive grouped by year and searchable (`f7496c0`, `852e305`), new
+trial papers and figures (`ead3130`), trial timer, progress labels and written answers
+(`fcd69bc`), compass logo and larger text (`e87fd88`).
 
-**Shipped 2026-11-10 (in the tree, uncommitted)**
+**Shipped since the last revision of this file**
 
-- Form 4 Physics is now a subject on the site: `physics-t4.json` (6 chapters, 30
-topics, 180 practice questions, 62 flashcards) wires the 30 English notes and their
-30 Malay mirrors already drafted in `notes/physics-t4/`. Registered in
-`content/files.js` and `content/subjects.js`; the form tab pairs it with Form 5
-Physics through the shared `name.bm` (`Fizik`).
-- Search: results are ranked, so a chapter whose title (or a topic title) contains
-  the query comes before a chapter that only mentions the word in its notes.
-  Multi-word queries match when every word appears ("composite functions",
-  "add math functions"), and the subject name is in the index. Fixes "functions"
-  burying Additional Mathematics chapter 1 below incidental Chemistry matches.
-- Practice-tier rule for every subject's question bank: **easy** = recall or one
-  substitution straight from the notes, **medium** = one unit conversion or two
-  steps, **hard** = several steps, a comparison, or a trap (Celsius vs kelvin,
-  distance vs displacement, mass vs weight). Physics Form 4 has ten of each per
-  chapter.
+- 19 active subjects and 99 trial papers (see §2). New subjects: Sains T4, Biology T4/F5,
+  Science F5, Add Maths F5, Pendidikan Islam, Pendidikan Moral F4/F5.
+- Generated chapter slices under `content/chapters/<subject>/` (§6.0) and a sixth Vite
+  plugin, `chapterSlices`.
+- Interface language switch EN/BM (`locales/en.js`, `locales/ms.js`, `lib/i18n.js`).
+- Landing bookshelf (`components/bookshelf/`); `/tools` has a pomodoro timer and exam
+  countdown; community components live in `components/community/`.
+- Ranked search (`lib/search-rank.js`).
+- BM mirrors wired for Physics F4/F5, Chemistry F4/F5, Add Maths F4/F5, Sains T4,
+  Biology T4 and Science F5 (276 topics).
 
-- Physics notes: every diagram that draws letter symbols now carries a
-  `\center{**Symbols:** …}` key under it (60 EN + 60 BM). Six drawings per language are
-  numbers/units only and correctly have none. Notes only — the SVG generator was not
-  touched.
-- Reader annotations: hold-to-highlight with three tints plus a fourth swatch that
-  opens the system colour picker (any colour, stored as #rrggbb). In dark mode a
-  highlight is a mid-tone block of the same hue under the light text — the three
-  presets have hand-picked dark values, a picked colour is converted by
-  `darkTint()` to the same brightness, so every colour stays distinct and above
-  4.5:1 for the text. Sentence bookmark, Continue reading in the
-  chapter header and on Saved-chapter cards, blue resume flash (§7.8).
+**Uncommitted work in the tree (as of 2026-12-20, local only)**
 
-**Uncommitted work in the tree (as of 2026-11-09)**
-
-- Modified (10): `frontend/src/App.jsx`, `pages/Trials.jsx`, `pages/Trial.jsx`,
-  `pages/TopicalTopic.jsx`, `components/trials/topical-index.jsx`,
-  `components/trials/topical-study.jsx`, `content/trials/index.js`,
-  `content/trials/topics.js`, `.gitignore`, `frontend/.gitignore`.
-- Untracked (4): `PROJECT.md` (this file), `frontend/src/content/notes/README.md` (notes-vault
-  home note), `content/trials/index.test.js`, `content/trials/topics.test.js`.
+- 50 physics note files modified (EN + `bm/`) adding textbook figure references and
+  captions, plus the new `phy5-fig-*.webp` images in `public/images/physics/`. Not part
+  of HEAD.
 
 **Known open items**
 
 1. **Five legacy physics figures still need replacing** — `public/images/physics/`
    holds `liquid-pressure.svg`, `hydraulic-press.svg`, `transformer.svg`,
-   `decay-penetration.svg`, `half-life.svg`; all five carry English captions and
-   axis words, unlike the 35 language-neutral `ph-*.svg` diagrams. Plan agreed:
-   replace with `ph-2-1-1`, `ph-2-4-1`, `ph-4-3-1`, `ph-6-1-1`, `ph-6-1-2` from the
-   generator, swap the four note references (2.1, 2.4, 4.3, 6.1 in EN and `bm/`), then
-   delete the old files. Symbol/number/unit labels only — no English or Malay words.
-2. **Chemistry Form 5 BM mirrors** exist (9 files) but no `notesFileBm` entries, so the
-   language switch never appears for chemistry.
+   `decay-penetration.svg`, `half-life.svg`. They are still referenced by notes 2.1, 2.4,
+   4.3 and 6.1 in EN and `bm/`. Unlike the generated diagrams, they carry English
+   captions. Plan: replace them from the generator and delete the old files.
+2. **Biology Form 5 BM mirrors** do not exist yet; Biology Form 4 has a full `bm/` set
+   (`biology-t4-bm/`).
 3. `tools/mhchem-notes.mjs` was one pass over Form 4 chemistry; spot-check remaining
    `$…$` formulas that could still be plain `\text{}` or unbraced subscripts.
-4. README counts (§2) should be refreshed, or replaced with a link to this file.
-5. The notes vault (`frontend/src/content/notes`, opened as its own Obsidian vault with
+4. The notes vault (`frontend/src/content/notes`, opened as its own Obsidian vault with
    an `images` junction) and this repo-root vault are two separate vaults. If that is
    annoying, pick one; the notes folder is the one wired to the site.
+5. README's subject list, routes table and content counts were refreshed on 2026-12-20;
+   keep them in step with §2 when content is added.
 
 ---
 

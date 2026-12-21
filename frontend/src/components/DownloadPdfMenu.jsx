@@ -7,15 +7,13 @@ const MENU_WIDTH = 224 // CHANGED: matches w-56
 
 // Split button: the main part exports the printable (light) PDF, the caret
 // opens the theme choice. Light stays the one-click default so nobody
-// accidentally prints a black page. `tone="dark"` means the control sits on
-// the page masthead, which is navy only in dark mode.
-export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
+// accidentally prints a black page.
+export default function DownloadPdfMenu({ onSelect }) {
   const { t } = useT()
   const [open, setOpen] = useState(false)
   const [pos, setPos] = useState({ top: 0, left: 0 }) // CHANGED
   const wrapRef = useRef(null)
   const menuRef = useRef(null) // CHANGED
-  const dark = tone === 'dark'
 
   // CHANGED: place the menu under the button, and keep it there on scroll/resize.
   // The menu lives in <body>, so it is positioned from the button's screen position.
@@ -70,31 +68,17 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
 
   return (
     <div ref={wrapRef} className="relative inline-flex print:hidden">
-      <div
-        className={`inline-flex h-10 items-center border transition-colors ${
-          dark
-            ? 'border-rule bg-surface-light hover:border-school/40 dark:border-white/15 dark:bg-transparent dark:hover:border-white/30'
-            : 'border-rule bg-surface-light hover:border-school/40 dark:border-rule-dark dark:bg-surface-dark dark:hover:border-school-light/30'
-        }`}
-      >
+      <div className="btn btn-quiet !gap-0 !p-0">
         <button
           type="button"
           onClick={() => pick('light')}
           data-testid="download-pdf"
           title={t('downloadPdfHint')}
-          className={`tap inline-flex h-full items-center gap-2 pl-3 pr-2.5 text-[12.5px] font-semibold transition-colors ${
-            dark
-              ? 'text-graphite-soft hover:text-graphite dark:text-white/65 dark:hover:text-white'
-              : 'text-graphite-soft hover:text-graphite dark:text-paper/65 dark:hover:text-paper'
-          }`}
+          className="tap inline-flex h-full items-center gap-2 pl-3.5 pr-2"
         >
-          <Download className="h-3.5 w-3.5" aria-hidden="true" />
-          {t('downloadPdf')}
+          <Download className="h-4 w-4" aria-hidden="true" />
+          PDF
         </button>
-        <span
-          className={`h-5 w-px ${dark ? 'bg-rule dark:bg-white/15' : 'bg-rule dark:bg-rule-dark'}`}
-          aria-hidden="true"
-        />
         <button
           type="button"
           onClick={() => setOpen((value) => !value)}
@@ -102,16 +86,9 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
           aria-haspopup="menu"
           aria-expanded={open}
           aria-label={t('downloadPdfMenu')}
-          className={`tap inline-flex h-full items-center pl-1.5 pr-2.5 transition-colors ${
-            dark
-              ? 'text-graphite-muted hover:text-school dark:text-white/45 dark:hover:text-white'
-              : 'text-graphite-muted hover:text-school dark:text-paper/55 dark:hover:text-school-light'
-          }`}
+          className="tap inline-flex h-full items-center pl-1 pr-3"
         >
-          <ChevronDown
-            className={`h-3.5 w-3.5 transition-transform ${open ? 'rotate-180' : ''}`}
-            aria-hidden="true"
-          />
+          <ChevronDown className={`h-4 w-4 transition-transform ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
         </button>
       </div>
 
@@ -124,7 +101,7 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
             role="menu"
             data-testid="download-pdf-options"
             style={{ position: 'fixed', top: pos.top, left: pos.left, width: MENU_WIDTH }}
-            className="panel-in print:hidden z-[9000] overflow-hidden border border-rule bg-surface-light py-1 shadow-menu dark:border-rule-dark dark:bg-surface-dark"
+            className="sheet panel-in print:hidden z-[9000] overflow-hidden p-1.5 shadow-lift"
           >
             {options.map((option) => {
               const OptionIcon = option.icon
@@ -135,9 +112,9 @@ export default function DownloadPdfMenu({ onSelect, tone = 'light' }) {
                   role="menuitem"
                   onClick={() => pick(option.mode)}
                   data-testid={option.testid}
-                  className="tap-row flex w-full items-center gap-2.5 px-3 py-2.5 text-left text-sm text-graphite-soft transition-colors hover:bg-paper-warm hover:text-graphite active:bg-paper-warm dark:text-paper/65 dark:hover:bg-white/5 dark:hover:text-paper dark:active:bg-white/5"
+                  className="tap-row flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 text-left font-print text-[17px] text-graphite hover:bg-highlight-yellow/40 dark:text-paper/85 dark:hover:bg-white/5"
                 >
-                  <OptionIcon className="h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
+                  <OptionIcon className="h-4 w-4 shrink-0" aria-hidden="true" />
                   {option.label}
                 </button>
               )

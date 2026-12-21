@@ -1,96 +1,83 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { Swords, Lock, ArrowLeft, Check, Timer, Trophy, X } from 'lucide-react'
-import { supabase } from '../lib/supabase'
-import { useAccount } from '../lib/account'
-import { scoreSet } from '../lib/scoring'
-import { challengeVerdict, formatSeconds } from '../lib/challenge'
+import { ArrowLeft, Target, Timer, Trophy } from 'lucide-react'
 import Markdown from '../components/Markdown'
 import MathText from '../components/MathText'
 import NewChallenge from '../components/NewChallenge'
-import SectionLabel from '../components/ui/section-label'
-import NotConfigured from '../components/ui/not-configured'
-import { PageDoodles } from '../components/ui/doodles'
-import { useT } from '../lib/i18n'
+import AccountGate from '../components/ui/account-gate'
+import Avatar from '../components/ui/avatar'
+import PageHeader, { BackLink } from '../components/ui/page-header'
+import { Choice } from '../components/ui/question'
+import { useAccount } from '../lib/account'
+import { challengeVerdict, formatSeconds } from '../lib/challenge'
+import { dateLocale, useT } from '../lib/i18n'
+import { scoreSet } from '../lib/scoring'
+import { supabase } from '../lib/supabase'
 
-
-function ScoreLine({ challenge, cancel = null }) {
+// One player's side of a challenge: who, and how many they got right.
+function Player({ name, correct, total, won, end = false }) {
   const { t } = useT()
-  const verdict = challengeVerdict(challenge)
-  const total = (challenge.questions || []).length
-  const winner =
-    verdict.state === 'challenger'
-      ? challenge.challenger_name
-      : verdict.state === 'opponent'
-        ? challenge.opponent_name
-        : ''
-
   return (
-    <div className="border border-rule bg-surface-light p-4 dark:border-rule-dark dark:bg-surface-dark">
-      <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <span className="min-w-0 truncate text-[14.5px] font-semibold text-graphite dark:text-paper">
-          {challenge.set_label}
-        </span>
-        <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-          {new Date(challenge.created_at).toLocaleDateString()}
-        </span>
-      </div>
-
-      <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[14.5px]">
-        <span className="font-semibold text-graphite dark:text-paper">{challenge.challenger_name}</span>
-        <span className="font-serif text-lg text-graphite dark:text-paper tabular-nums">
-          {challenge.challenger_correct ?? '—'}
-          <span className="text-[13.5px] text-graphite-muted dark:text-paper/40">/{total}</span>
-        </span>
-        <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">{t('challenges_vs')}</span>
-        <span className="font-serif text-lg text-graphite dark:text-paper tabular-nums">
-          {challenge.opponent_correct ?? '—'}
-          <span className="text-[13.5px] text-graphite-muted dark:text-paper/40">/{total}</span>
-        </span>
-        <span className="font-semibold text-graphite dark:text-paper">{challenge.opponent_name}</span>
-      </div>
-
-      <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-        <span className="inline-flex items-center gap-1">
-          <Timer className="h-2.5 w-2.5" aria-hidden="true" />
-          {challenge.seconds_limit ? `${t('challenges_limit')} ${formatSeconds(challenge.seconds_limit)}` : t('challenges_noLimit')}
-        </span>
-        {challenge.by_time && <span>{t('ch_timeBreaksTie')}</span>}
-        {challenge.target_marks ? (
-          <span>
-            {t('targetMarks')} {challenge.target_marks}/{total}
-          </span>
-        ) : null}
-        {challenge.challenger_seconds != null && challenge.opponent_seconds != null && (
-          <span className="tabular-nums">
-            {formatSeconds(challenge.challenger_seconds)} · {formatSeconds(challenge.opponent_seconds)}
+    <div className={`flex min-w-0 items-center gap-3 ${end ? 'flex-row-reverse text-right' : ''}`}>
+      <span className="relative">
+        <Avatar name={name} className="h-12 w-12 text-[26px]" />
+        {won && (
+          <span className="absolute -right-2 -top-2 grid h-6 w-6 place-items-center rounded-full border-2 border-graphite bg-highlight-yellow text-graphite">
+            <Trophy className="h-3.5 w-3.5" aria-hidden="true" />
+            <span className="sr-only">{t('challenges_winner')}</span>
           </span>
         )}
+      </span>
+      <span className="min-w-0">
+        <span className="block truncate font-print text-[16.5px] leading-5 text-graphite dark:text-paper">{name}</span>
+        <span className={`title-section tabular-nums ${won ? 'good' : ''}`}>
+          {correct ?? '?'}
+          <span className="text-[1.3rem] opacity-50">/{total}</span>
+        </span>
+      </span>
+    </div>
+  )
+}
+
+function ScoreLine({ challenge, children = null }) {
+  const { t, lang } = useT()
+  const verdict = challengeVerdict(challenge)
+  const total = (challenge.questions || []).length
+  const facts = [
+    challenge.seconds_limit && { icon: Timer, label: t('challenges_limit'), value: formatSeconds(challenge.seconds_limit) },
+    challenge.target_marks && { icon: Target, label: t('targetMarks'), value: `${challenge.target_marks}/${total}` },
+  ].filter(Boolean)
+
+  return (
+    <div className="sheet flex h-full flex-col gap-4 p-4">
+      <div className="flex items-baseline justify-between gap-3">
+        <span className="min-w-0 truncate font-print text-[16.5px] text-graphite dark:text-paper">{challenge.set_label}</span>
+        <span className="shrink-0 small-print">
+          {new Date(challenge.created_at).toLocaleDateString(dateLocale(lang), { day: 'numeric', month: 'short' })}
+        </span>
       </div>
 
-      {verdict.state === 'pending' && (
-        <p className="mt-2 text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
-          {t('ch_waitingFor', { name: challenge.challenger_correct == null ? challenge.challenger_name : challenge.opponent_name })}
-        </p>
-      )}
+      <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3">
+        <Player name={challenge.challenger_name} correct={challenge.challenger_correct} total={total} won={verdict.state === 'challenger'} />
+        <span className="title-card opacity-50">{t(verdict.state === 'draw' ? 'challenges_draw' : 'challenges_vs')}</span>
+        <Player end name={challenge.opponent_name} correct={challenge.opponent_correct} total={total} won={verdict.state === 'opponent'} />
+      </div>
 
-      {verdict.state === 'draw' ? (
-        <p className="mt-2 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-graphite-soft dark:text-paper/60">
-          <Check className="h-3 w-3" aria-hidden="true" />
-          {t('challenges_draw')}
-        </p>
-      ) : (
-        winner && (
-          <p className="mt-2 inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-emerald-700 dark:text-emerald-300">
-            <Trophy className="h-3 w-3" aria-hidden="true" />
-            {t('challenges_winner')}: {winner}
-            {verdict.reason === 'time' && ` · ${t('challenges_faster')}`}
-          </p>
-        )
-      )}
-
-      {cancel && (
-        <div className="mt-3 border-t border-rule pt-2 dark:border-rule-dark">{cancel}</div>
+      {(facts.length > 0 || verdict.reason === 'time' || children) && (
+        <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-2">
+          {facts.map(({ icon: Icon, label, value }) => (
+            <span key={label} title={label} className="inline-flex items-center gap-1.5 small-print tabular-nums">
+              <Icon className="h-4 w-4" aria-hidden="true" />
+              <span className="sr-only">{label}</span>
+              {value}
+            </span>
+          ))}
+          {verdict.reason === 'time' && challenge.challenger_seconds != null && (
+            <span className="small-print tabular-nums">
+              {formatSeconds(challenge.challenger_seconds)} {t('challenges_vs')} {formatSeconds(challenge.opponent_seconds)}
+            </span>
+          )}
+          {children}
+        </div>
       )}
     </div>
   )
@@ -124,43 +111,23 @@ function CancelButton({ challenge, onCancelled }) {
 
   return (
     <>
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
-        {confirming ? (
-          <>
-            <span className="text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-              {t('ch_cancelConfirm')}
-            </span>
-            <button
-              type="button"
-              onClick={remove}
-              disabled={busy}
-              className="tap inline-flex items-center gap-1 text-[13.5px] font-print text-red-600 transition-colors hover:text-red-700 disabled:opacity-60 dark:text-red-400 dark:hover:text-red-300"
-            >
-              <X className="h-3 w-3" aria-hidden="true" />
-              {busy ? t('ch_cancelling') : t('ch_yesCancel')}
-            </button>
-            <button
-              type="button"
-              onClick={() => setConfirming(false)}
-              disabled={busy}
-              className="tap text-[13.5px] font-print text-graphite-muted transition-colors hover:text-graphite disabled:opacity-60 dark:text-paper/40 dark:hover:text-paper"
-            >
-              {t('keepIt')}
-            </button>
-          </>
-        ) : (
-          <button
-            type="button"
-            onClick={() => setConfirming(true)}
-            className="tap inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/40 dark:hover:text-red-400"
-          >
-            <X className="h-3 w-3" aria-hidden="true" />
-            {t('ch_cancel')}
+      {confirming ? (
+        <>
+          <span className="small-print">{t('ch_cancelConfirm')}</span>
+          <button type="button" onClick={remove} disabled={busy} className="tap btn btn-sm btn-quiet btn-danger">
+            {t(busy ? 'ch_cancelling' : 'ch_yesCancel')}
           </button>
-        )}
-      </div>
+          <button type="button" onClick={() => setConfirming(false)} disabled={busy} className="tap btn btn-sm btn-quiet">
+            {t('keepIt')}
+          </button>
+        </>
+      ) : (
+        <button type="button" onClick={() => setConfirming(true)} className="tap btn btn-sm btn-quiet">
+          {t('ch_cancel')}
+        </button>
+      )}
       {error && (
-        <p role="alert" className="mt-1.5 text-[12.5px] text-red-600 dark:text-red-400">
+        <p role="alert" className="font-print text-[16px] bad">
           {error}
         </p>
       )}
@@ -240,79 +207,60 @@ function PlayChallenge({ challenge, onSubmitted }) {
   }, [left])
 
   return (
-    <div className="space-y-4">
-      <ScoreLine challenge={challenge} />
-
-      <div className="flex flex-wrap items-center justify-between gap-2 border border-rule bg-paper/60 px-3 py-2 dark:border-rule-dark dark:bg-white/[0.03]">
-        <span className="inline-flex items-center gap-1.5 text-[14.5px] font-print text-graphite-muted dark:text-paper/50">
-          <Timer className="h-3 w-3" aria-hidden="true" />
-          {limit ? t('ch_timeLeft', { time: formatSeconds(left) }) : formatSeconds(elapsed)}
-        </span>
-        <span className="text-[12.5px] text-graphite-muted dark:text-paper/45">
-          {answered} / {questions.length} {t('challenges_answered')}
-        </span>
+    <div className="mx-auto max-w-3xl space-y-4">
+      <div className="paper-bar -mx-4 px-4 sm:-mx-0 sm:rounded-b-2xl">
+        <div className="flex h-14 items-center gap-4">
+          <span className="title-card inline-flex items-center gap-2 tabular-nums">
+            <Timer className="h-5 w-5" aria-hidden="true" />
+            <span className="sr-only">{t(limit ? 'challenges_limit' : 'tools_timerTitle')} </span>
+            {formatSeconds(limit ? left : elapsed)}
+          </span>
+          <span className="h-2 flex-1 overflow-hidden rounded-full bg-graphite/10 dark:bg-paper/15" role="presentation">
+            <span
+              className={`block h-full rounded-full ${limit && left <= 30 ? 'bg-doodle-red' : 'bg-doodle-blue'}`}
+              style={{ width: `${(limit ? left / limit : answered / Math.max(1, questions.length)) * 100}%`, transition: 'width 500ms linear' }}
+            />
+          </span>
+          <span className="small-print tabular-nums">
+            {answered}/{questions.length} {t('challenges_answered')}
+          </span>
+        </div>
       </div>
 
-      {left != null && (
-        <div className="h-0.5 w-full overflow-hidden bg-rule dark:bg-rule-dark" role="presentation">
-          <div
-            className={`h-full ${left <= 30 ? 'bg-red-500 dark:bg-red-400' : 'bg-school dark:bg-school-light'}`}
-            style={{ width: `${limit ? (left / limit) * 100 : 0}%`, transition: 'width 500ms linear' }}
-          />
-        </div>
-      )}
-
       {questions.map((question, index) => (
-        <div key={index} className="border border-rule bg-surface-light p-4 dark:border-rule-dark dark:bg-surface-dark">
-          <div className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-            Question {index + 1} · {Number(question.marks) > 0 ? question.marks : 1} mark
-            {Number(question.marks) > 1 ? 's' : ''}
+        <div key={index} className="sheet card-inset-lg">
+          <div className="flex items-start gap-3">
+            <span className="num num-lg">
+              <span className="sr-only">{t('questionWord')} </span>
+              {index + 1}
+            </span>
+            <div className="min-w-0 flex-1 pt-1.5 text-[1.1rem] leading-relaxed text-graphite dark:text-paper">
+              {fromCommunity ? <MathText>{question.q}</MathText> : <Markdown>{question.q}</Markdown>}
+            </div>
           </div>
-          <div className="mt-2 font-serif text-[1.05rem] leading-snug text-graphite dark:text-paper">
-            {fromCommunity ? <MathText>{question.q}</MathText> : <Markdown>{question.q}</Markdown>}
-          </div>
-          <div className="mt-3 space-y-1.5">
-            {(question.choices || []).map((choice, choiceIndex) => {
-              const picked = answers[index] === choiceIndex
-              return (
-                <button
-                  key={choiceIndex}
-                  type="button"
-                  onClick={() => setAnswers((prev) => ({ ...prev, [index]: choiceIndex }))}
-                  className={`flex w-full items-start gap-2 border px-3 py-2 text-left text-[14.5px] transition-colors ${
-                    picked
-                      ? 'border-school bg-school text-white dark:border-school-light dark:bg-school-light dark:text-graphite'
-                      : 'border-rule bg-surface-light text-graphite-soft hover:border-school/40 hover:bg-school-50 dark:border-rule-dark dark:bg-surface-dark dark:text-paper/70 dark:hover:border-school-light/30 dark:hover:bg-school-light/10'
-                  }`}
-                >
-                  <span className="mt-px font-semibold">{String.fromCharCode(65 + choiceIndex)}</span>
-                  <span className="min-w-0 flex-1">
-                    {fromCommunity ? <MathText>{choice}</MathText> : <Markdown>{choice}</Markdown>}
-                  </span>
-                </button>
-              )
-            })}
+          <div className="mt-4 grid gap-2.5">
+            {(question.choices || []).map((choice, choiceIndex) => (
+              <Choice
+                key={choiceIndex}
+                index={choiceIndex}
+                state={answers[index] === choiceIndex ? 'picked' : undefined}
+                onPick={() => setAnswers((prev) => ({ ...prev, [index]: choiceIndex }))}
+              >
+                {fromCommunity ? <MathText>{choice}</MathText> : choice}
+              </Choice>
+            ))}
           </div>
         </div>
       ))}
 
-      {error && (
-        <p role="alert" className="text-[13.5px] text-red-600 dark:text-red-400">
-          {error}
+      {(error || expired) && (
+        <p role="alert" className="font-print text-[17px] bad">
+          {error || t('challenges_outOfTime')}
         </p>
       )}
 
-      {expired && (
-        <p className="text-[13.5px] font-semibold text-red-600 dark:text-red-400">{t('challenges_outOfTime')}</p>
-      )}
-
-      <button
-        type="button"
-        onClick={submit}
-        disabled={busy || done}
-        className="tap inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-      >
-        {busy ? 'Sending…' : t('challenges_submit')}
+      <button type="button" onClick={submit} disabled={busy || done} className="tap btn btn-primary">
+        {t(busy ? 'sending' : 'challenges_submit')}
       </button>
     </div>
   )
@@ -339,39 +287,15 @@ export default function Challenges() {
     load()
   }, [load])
 
-  if (!supabase) {
-    return (
-      <NotConfigured
-        overline={t('challenges_overline')}
-        title={t('account_notConfigured')}
-        lead={t('account_notConfiguredLead')}
-      />
-    )
-  }
-
-  if (ready && !user) {
-    return (
-      <div className="page-in">
-        <header className="border-b border-rule dark:border-rule-dark">
-          <div className="page-container page-pad-hero relative">
-            <PageDoodles />
-            <SectionLabel>{t('challenges_overline')}</SectionLabel>
-            <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-              {t('challenges_title')}
-            </h1>
-            <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{t('challenges_lead')}</p>
-            <Link
-              to="/account"
-              className="tap mt-5 inline-flex h-10 items-center gap-2 border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-            >
-              <Lock className="h-3.5 w-3.5" aria-hidden="true" />
-              {t('signIn')}
-            </Link>
-          </div>
-        </header>
-      </div>
-    )
-  }
+  const art = (
+    <span className="flex items-center gap-3" aria-hidden="true">
+      <Avatar name="A" className="h-20 w-20 -rotate-6 text-[44px]" />
+      <span className="title-section">{t('challenges_vs')}</span>
+      <Avatar name="M" className="h-20 w-20 rotate-6 text-[44px]" />
+    </span>
+  )
+  if (!supabase || (ready && !user)) return <AccountGate title={t('challenges_title')} art={art} />
+  if (!ready || rows === null) return <div className="min-h-[60vh]" aria-busy="true" />
 
   // Two ways a challenge waits for you: you are the named opponent and have not
   // played, or you sent it from the challenges page and have not sat it yet.
@@ -387,103 +311,77 @@ export default function Challenges() {
   const cancellable = (row) => row.challenger === user.id && row.opponent_correct == null
   const dropped = (id) => setRows((prev) => (prev || []).filter((row) => row.id !== id))
 
-  return (
-    <div className="page-in">
-      <header className="border-b border-rule dark:border-rule-dark">
-        <div className="page-container page-pad-hero relative">
-          <PageDoodles />
-          <SectionLabel>{t('challenges_overline')}</SectionLabel>
-          <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-            {t('challenges_title')}
-          </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">{t('challenges_lead')}</p>
-        </div>
-      </header>
+  const cancel = (row) => cancellable(row) && <CancelButton challenge={row} onCancelled={dropped} />
+  const groups = [
+    {
+      title: t('challenges_waiting'),
+      rows: waiting,
+      action: (row) => (
+        <button type="button" onClick={() => setPlaying(row)} className="tap btn btn-sm btn-primary ml-auto">
+          {t('challenges_play')}
+        </button>
+      ),
+    },
+    { title: t('challenges_mine'), rows: played, action: () => null },
+  ].filter((group) => group.rows.length > 0)
 
-      <div className="page-container page-pad">
-        {playing ? (
-          <>
+  if (playing) {
+    return (
+      <div className="page-in">
+        <PageHeader
+          title={playing.set_label}
+          back={
             <button
               type="button"
               onClick={() => setPlaying(null)}
-              className="mb-5 inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/45 dark:hover:text-paper"
+              className="tap-row mb-2 -ml-1 inline-flex min-h-10 items-center gap-1.5 rounded-lg px-1 font-print text-[16px] opacity-80 hover:underline hover:opacity-100"
             >
-              <ArrowLeft className="h-3 w-3" aria-hidden="true" />
-              {t('challenges_back')}
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+              {t('challenges_overline')}
             </button>
-            <PlayChallenge
-              challenge={playing}
-              onSubmitted={(next) => {
-                setPlaying(null)
-                setRows((prev) => (prev || []).map((row) => (row.id === next.id ? next : row)))
-              }}
-            />
-          </>
-        ) : (
-          <>
-            <NewChallenge onSent={load} />
+          }
+        />
+        <div className="page-container pb-14 pt-6">
+          <PlayChallenge
+            challenge={playing}
+            onSubmitted={(next) => {
+              setPlaying(null)
+              setRows((prev) => (prev || []).map((row) => (row.id === next.id ? next : row)))
+            }}
+          />
+        </div>
+      </div>
+    )
+  }
 
-            <section className="mt-8">
-              <div className="flex items-center gap-2 border-b border-rule pb-2 dark:border-rule-dark">
-                <Swords className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-                <h2 className="text-[13.5px] font-print text-graphite dark:text-paper">
-                  {t('challenges_waiting')}
-                </h2>
-              </div>
-              <div className="mt-3 space-y-2.5">
-                {waiting.length ? (
-                  waiting.map((row) => (
-                    <div key={row.id} className="flex flex-wrap items-center gap-3">
-                      <div className="min-w-0 flex-1">
-                        <ScoreLine
-                          challenge={row}
-                          cancel={
-                            cancellable(row) ? (
-                              <CancelButton challenge={row} onCancelled={dropped} />
-                            ) : null
-                          }
-                        />
-                      </div>
-                      <button
-                        type="button"
-                        onClick={() => setPlaying(row)}
-                        className="tap inline-flex h-10 items-center border border-graphite bg-graphite px-4 text-[14.5px] font-print text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-                      >
-                        {t('challenges_play')}
-                      </button>
-                    </div>
-                  ))
-                ) : (
-                  <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{t('challenges_noneWaiting')}</p>
-                )}
-              </div>
-            </section>
+  return (
+    <div className="page-in">
+      <PageHeader title={t('challenges_overline')} back={<BackLink to="/community">{t('navCommunity')}</BackLink>} />
 
-            <section className="mt-9">
-              <div className="border-b border-rule pb-2 dark:border-rule-dark">
-                <h2 className="text-[13.5px] font-print text-graphite dark:text-paper">
-                  {t('challenges_mine')}
-                </h2>
-              </div>
-              <div className="mt-3 space-y-2.5">
-                {played.length ? (
-                  played.map((row) => (
-                    <ScoreLine
-                      key={row.id}
-                      challenge={row}
-                      cancel={
-                        cancellable(row) ? (
-                          <CancelButton challenge={row} onCancelled={dropped} />
-                        ) : null
-                      }
-                    />
-                  ))
-                ) : (
-                  <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">{t('challenges_none')}</p>
-                )}
-              </div>
-            </section>
-          </>
+      <div className="page-container space-y-10 pb-14 pt-6">
+        <NewChallenge onSent={load} />
+
+        {groups.map((group) => (
+          <section key={group.title}>
+            <h2 className="title-section">{group.title}</h2>
+            <ul className="mt-4 grid gap-3.5 md:grid-cols-2 lg:gap-4">
+              {group.rows.map((row) => (
+                <li key={row.id}>
+                  <ScoreLine challenge={row}>
+                    {cancel(row)}
+                    {group.action(row)}
+                  </ScoreLine>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+
+        {!groups.length && (
+          <div className="grid justify-items-center gap-5 py-8 text-center">
+            {art}
+            <p className="title-card">{t('challenges_none')}</p>
+          </div>
         )}
       </div>
     </div>

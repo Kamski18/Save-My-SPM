@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react'
+import { finishPlanned } from './plan.js'
+import { markStudied } from './streak.js'
 
 // Trial progress lives beside bookmarks and the theme: small, device-local and
 // never sent anywhere. The best score is kept when a paper is retaken; the draft
@@ -23,6 +25,10 @@ function writeAll(value) {
   }
 }
 
+export function paperPath(trialId, paperId) {
+  return `/trials/${trialId}/paper/${paperId}`
+}
+
 export function getPaperRecord(trialId, paperId) {
   return readAll()?.[trialId]?.[paperId] || null
 }
@@ -43,19 +49,26 @@ export function useTrialRecords() {
   return records
 }
 
-export function saveDraft(trialId, paperId, draft) {
+// `progress` is { done, total }, so other pages can show how far a paper has
+// got without downloading it.
+export function saveDraft(trialId, paperId, draft, progress = null) {
   const all = readAll()
   const existing = all?.[trialId]?.[paperId] || {}
+  // Opening a paper saves a draft too; only a newly answered question counts.
+  if (progress && progress.done > (existing.progress?.done || 0)) markStudied()
   all[trialId] = all[trialId] || {}
   all[trialId][paperId] = {
     ...existing,
     draft,
+    ...(progress ? { progress } : {}),
     updatedAt: new Date().toISOString(),
   }
   writeAll(all)
+  if (draft?.finished) finishPlanned(paperPath(trialId, paperId))
 }
 
 export function finishAttempt(trialId, paperId, percentage, draft) {
+  markStudied()
   const all = readAll()
   const existing = all?.[trialId]?.[paperId] || {}
   const best = Math.max(existing.best ?? 0, percentage)
@@ -69,6 +82,7 @@ export function finishAttempt(trialId, paperId, percentage, draft) {
     updatedAt: new Date().toISOString(),
   }
   writeAll(all)
+  finishPlanned(paperPath(trialId, paperId))
   return best
 }
 
@@ -76,8 +90,20 @@ export function resetAttempt(trialId, paperId) {
   const all = readAll()
   const existing = all?.[trialId]?.[paperId]
   if (!existing) return
-  all[trialId][paperId] = { ...existing, draft: null, updatedAt: new Date().toISOString() }
+  all[trialId][paperId] = { ...existing, draft: null, progress: null, updatedAt: new Date().toISOString() }
   writeAll(all)
+}
+
+// How far one paper has got. A scored or handed-in paper stays finished through
+// a retake. Drafts saved before progress was stored fall back to counting their
+// answers against the paper's question count.
+export function paperProgress(record, paper) {
+  const draft = record?.draft
+  if (record?.best != null || draft?.finished) return { percent: 100, finished: true, started: true }
+  const total = record?.progress?.total || paper?.count || 0
+  const done = record?.progress?.done ?? Object.keys(draft?.answers || {}).length
+  const percent = total > 0 ? Math.min(100, Math.round((done / total) * 100)) : 0
+  return { percent, finished: false, started: done > 0 }
 }
 
 // A paper duration like "1 hour 15 minutes" in seconds. Zero when unknown.

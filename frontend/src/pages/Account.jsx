@@ -1,15 +1,6 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import {
-  LogIn,
-  LogOut,
-  ChartNoAxesColumn,
-  Swords,
-  Upload,
-  BookmarkCheck,
-  ShieldCheck,
-  ArrowRight,
-} from 'lucide-react'
+import { Camera, ChartNoAxesColumn, Heart, LogOut, MonitorSmartphone, ShieldCheck, Swords, Users } from 'lucide-react'
 import {
   avatarUrl,
   removeAvatar,
@@ -23,52 +14,37 @@ import {
   useAccount,
 } from '../lib/account'
 import { AVATAR_ACCEPT } from '../lib/avatar'
-import { addFriend, listFriends, removeFriend } from '../lib/friends'
 import { passwordStrength } from '../lib/password'
 import { hasSupabase } from '../lib/supabase'
-import SectionLabel from '../components/ui/section-label'
-import NotConfigured from '../components/ui/not-configured'
-import { PageDoodles } from '../components/ui/doodles'
+import FriendsCard from '../components/community/friends-card'
+import AccountGate from '../components/ui/account-gate'
+import Avatar from '../components/ui/avatar'
+import { CoverFan } from '../components/ui/page-header'
 import { useT } from '../lib/i18n'
 
 
-// label and body are locale keys.
+// label is a locale key.
 const LINKS = [
-  { to: '/analysis', label: 'analysis_overline', body: 'account_linkAnalysis', icon: ChartNoAxesColumn },
-  { to: '/challenges', label: 'challenges_overline', body: 'account_linkChallenges', icon: Swords },
-  { to: '/community', label: 'community_overline', body: 'account_linkCommunity', icon: Upload },
+  { to: '/analysis', label: 'navAnalytics', icon: ChartNoAxesColumn, tint: 'bg-highlight-green' },
+  { to: '/bookmarks', label: 'navSaved', icon: Heart, tint: 'bg-highlight-pink' },
+  { to: '/challenges', label: 'challenges_overline', icon: Swords, tint: 'bg-highlight-orange' },
+  { to: '/community', label: 'navCommunity', icon: Users, tint: 'bg-highlight-blue' },
 ]
 
 const BENEFITS = [
-  { icon: BookmarkCheck, label: 'account_benefit1', body: 'account_benefit1Body' },
-  { icon: ChartNoAxesColumn, label: 'account_benefit2', body: 'account_benefit2Body' },
-  { icon: Swords, label: 'account_benefit3', body: 'account_benefit3Body' },
+  { icon: MonitorSmartphone, label: 'account_benefit1', tint: 'bg-highlight-blue' },
+  { icon: ChartNoAxesColumn, label: 'account_benefit2', tint: 'bg-highlight-green' },
+  { icon: Swords, label: 'account_benefit3', tint: 'bg-highlight-orange' },
 ]
 
-const BUTTON_PRIMARY =
-  'tap inline-flex h-11 items-center justify-center gap-2 border border-graphite bg-graphite px-5 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light'
-const BUTTON_QUIET =
-  'tap inline-flex h-9 items-center justify-center border border-rule px-3 text-[13.5px] font-semibold text-graphite-soft transition-colors hover:border-graphite hover:text-graphite disabled:opacity-60 dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/40 dark:hover:text-paper'
-const MICRO = 'text-[12.5px] font-print text-graphite-muted dark:text-paper/45'
+const BUTTON_PRIMARY = 'tap btn btn-primary'
+const BUTTON_QUIET = 'tap btn btn-sm btn-quiet'
+const MICRO = 'small-print'
 // The meter's four segments, weak to strong. Zero means "too short" and stays
 // grey rather than red, so an empty field is not shouting at anyone.
-const STRENGTH_BAR = [
-  '',
-  'bg-red-500 dark:bg-red-400',
-  'bg-amber-500 dark:bg-amber-400',
-  'bg-school dark:bg-school-light',
-  'bg-emerald-600 dark:bg-emerald-400',
-]
-const STRENGTH_TEXT = [
-  'text-graphite-muted dark:text-paper/45',
-  'text-red-600 dark:text-red-400',
-  'text-amber-600 dark:text-amber-400',
-  'text-school dark:text-school-light',
-  'text-emerald-700 dark:text-emerald-300',
-]
+const STRENGTH_BAR = ['', 'bg-doodle-red', 'bg-doodle-orange', 'bg-doodle-blue', 'bg-doodle-green']
 
-const INPUT_CLASS =
-  'h-11 w-full border border-rule bg-surface-light px-3 text-sm text-graphite outline-none transition-colors focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper dark:focus:border-school-light'
+const INPUT_CLASS = 'field'
 
 function Field({ label, ...props }) {
   return (
@@ -82,10 +58,7 @@ function Field({ label, ...props }) {
 function ErrorNote({ children }) {
   if (!children) return null
   return (
-    <p
-      role="alert"
-      className="border border-red-500/30 bg-red-50 px-3 py-2 text-[13.5px] text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300"
-    >
+    <p role="alert" className="font-print text-[16px] bad">
       {children}
     </p>
   )
@@ -106,9 +79,11 @@ function GoogleIcon() {
 // value. Grid rather than flex so the actions line up down the card.
 function Row({ label, children, action }) {
   return (
-    <div className="grid gap-1.5 px-5 py-4 sm:grid-cols-[9.5rem_minmax(0,1fr)_auto] sm:items-center sm:gap-4">
-      <div className={MICRO}>{label}</div>
-      <div className="min-w-0 text-[14.5px] text-graphite dark:text-paper">{children}</div>
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-2 p-5">
+      <div className="min-w-0 flex-1">
+        <div className={MICRO}>{label}</div>
+        <div className="truncate font-print text-[18px] leading-7 text-graphite dark:text-paper">{children}</div>
+      </div>
       {action}
     </div>
   )
@@ -128,26 +103,6 @@ export default function Account() {
   const [newPassword, setNewPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
   const [passwordNotice, setPasswordNotice] = useState('')
-  const [friends, setFriends] = useState(null)
-  const [friendName, setFriendName] = useState('')
-  const [friendBusy, setFriendBusy] = useState(false)
-  const [friendError, setFriendError] = useState('')
-
-  const ownerId = user?.id
-  useEffect(() => {
-    if (!ownerId) return undefined
-    let live = true
-    listFriends(ownerId)
-      .then((list) => live && setFriends(list))
-      .catch((err) => {
-        if (!live) return
-        setFriends([])
-        setFriendError(err.message)
-      })
-    return () => {
-      live = false
-    }
-  }, [ownerId])
 
   async function google() {
     setBusy(true)
@@ -218,34 +173,6 @@ export default function Account() {
     }
   }
 
-  async function submitFriend(event) {
-    event.preventDefault()
-    setFriendBusy(true)
-    setFriendError('')
-    try {
-      const friend = await addFriend(ownerId, friendName)
-      setFriends((list) => [...(list || []), friend])
-      setFriendName('')
-    } catch (err) {
-      setFriendError(err.message)
-    } finally {
-      setFriendBusy(false)
-    }
-  }
-
-  async function dropFriend(friend) {
-    setFriendBusy(true)
-    setFriendError('')
-    try {
-      await removeFriend(ownerId, friend.id)
-      setFriends((list) => (list || []).filter((item) => item.id !== friend.id))
-    } catch (err) {
-      setFriendError(err.message)
-    } finally {
-      setFriendBusy(false)
-    }
-  }
-
   function openPassword() {
     setEditingPassword(true)
     setNewPassword('')
@@ -277,21 +204,11 @@ export default function Account() {
     }
   }
 
-  if (!hasSupabase) {
-    return <NotConfigured overline={t('account_overline')} title={t('account_notConfigured')} lead={t('account_notConfiguredLead')} />
-  }
-
-  if (!ready) {
-    return (
-      <div className="page-container page-pad" aria-busy="true">
-        <div className="h-10 w-48 animate-pulse rounded bg-rule dark:bg-rule-dark" />
-      </div>
-    )
-  }
+  if (!hasSupabase) return <AccountGate art={<CoverFan names={['English', 'Moral Education', 'Economics']} />} />
+  if (!ready) return <div className="min-h-[60vh]" aria-busy="true" />
 
   const provider = user?.app_metadata?.provider || 'email'
   const viaGoogle = provider === 'google'
-  const initial = (username || '?').slice(0, 1).toUpperCase()
   // Supabase adds an email identity when a Google account sets its first
   // password; the metadata flag covers the case where it only updates the hash.
   const hasPassword =
@@ -301,469 +218,271 @@ export default function Account() {
   const mismatch = confirmPassword !== '' && confirmPassword !== newPassword
   const readyToSave = newPassword.length >= 8 && confirmPassword === newPassword
 
+  if (!user) {
+    return (
+      <div className="page-in page-container grid items-center gap-10 py-8 sm:py-12 lg:grid-cols-[minmax(0,1fr)_24rem] lg:gap-16">
+        <div className="order-2 lg:order-1">
+          <h1 className="title-page">{t('account_title')}</h1>
+          <ul className="mt-8 grid gap-4">
+            {BENEFITS.map(({ icon: Icon, label, tint }) => (
+              <li key={label} className="flex items-center gap-4">
+                <span className={`grid h-14 w-14 shrink-0 place-items-center rounded-2xl border-2 border-graphite text-graphite ${tint}`}>
+                  <Icon className="h-7 w-7" aria-hidden="true" />
+                </span>
+                <span className="font-print text-[19px] leading-6 text-graphite dark:text-paper">{t(label)}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div className="sheet order-1 p-5 sm:p-6 lg:order-2">
+          <button type="button" onClick={google} disabled={busy} data-testid="google-auth" className="tap btn btn-quiet w-full">
+            <GoogleIcon />
+            {t('account_google')}
+          </button>
+
+          <div className="my-4 flex items-center gap-3" aria-hidden="true">
+            <span className="h-0.5 flex-1 bg-graphite/10 dark:bg-paper/10" />
+            <span className={MICRO}>{t('account_divider')}</span>
+            <span className="h-0.5 flex-1 bg-graphite/10 dark:bg-paper/10" />
+          </div>
+
+          <form onSubmit={submit} className="grid gap-4">
+            <Field
+              label={t(mode === 'signup' ? 'account_username' : 'account_usernameOrEmail')}
+              name="username"
+              autoComplete="username"
+              autoCapitalize="none"
+              spellCheck={false}
+              required
+              value={form.username}
+              onChange={(event) => setForm({ ...form, username: event.target.value })}
+            />
+            <Field
+              label={t('account_password')}
+              name="password"
+              type="password"
+              autoComplete={mode === 'signup' ? 'new-password' : 'current-password'}
+              required
+              value={form.password}
+              onChange={(event) => setForm({ ...form, password: event.target.value })}
+            />
+            {mode === 'signup' && <p className={MICRO}>{t('account_hint')}</p>}
+            <ErrorNote>{error}</ErrorNote>
+            <button type="submit" disabled={busy} data-testid="account-submit" className={`${BUTTON_PRIMARY} w-full`}>
+              {t(busy ? 'account_working' : mode === 'signup' ? 'account_create' : 'account_signIn')}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setMode(mode === 'signup' ? 'signin' : 'signup')
+                setError('')
+              }}
+              className="tap min-h-10 font-print text-[16.5px] text-graphite underline-offset-4 hover:underline dark:text-paper"
+            >
+              {t(mode === 'signup' ? 'account_switchToSignIn' : 'account_switchToCreate')}
+            </button>
+          </form>
+        </div>
+      </div>
+    )
+  }
+
+  const closePassword = () => {
+    setEditingPassword(false)
+    setNewPassword('')
+    setConfirmPassword('')
+    setError('')
+  }
+
   return (
     <div className="page-in">
-      <header className="border-b border-rule dark:border-rule-dark">
-        <div className="page-container page-pad-hero relative">
-          <PageDoodles />
-          <SectionLabel>{t('account_overline')}</SectionLabel>
-          <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-            {user ? username || t('account_overline') : t('account_title')}
-          </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">
-            {user ? t('account_signedInLead') : t('account_lead')}
-          </p>
+      <header className="page-container flex flex-wrap items-center gap-5 pt-6 sm:pt-9">
+        <Avatar name={username || ''} src={avatar ? avatarUrl(avatar) : ''} className="h-24 w-24 text-[56px]" />
+        <div className="min-w-0">
+          <h1 className="title-page break-words">{username || t('account')}</h1>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <input
+              ref={photoInput}
+              type="file"
+              accept={AVATAR_ACCEPT}
+              aria-label={t(avatar ? 'account_photoChange' : 'account_photoAdd')}
+              className="sr-only"
+              onChange={pickPhoto}
+              disabled={busy}
+            />
+            <button type="button" onClick={() => photoInput.current?.click()} disabled={busy} title={t('account_photoHint')} className={BUTTON_QUIET}>
+              <Camera className="h-4 w-4" aria-hidden="true" />
+              {t(avatar ? 'account_photoChange' : 'account_photoAdd')}
+            </button>
+            {avatar && (
+              <button type="button" onClick={removePhoto} disabled={busy} className={BUTTON_QUIET}>
+                {t('account_photoRemove')}
+              </button>
+            )}
+          </div>
         </div>
       </header>
 
-      <div className="page-container page-pad">
-        {user ? (
-          <>
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
-            <section>
-              <SectionLabel>{t('account_profile')}</SectionLabel>
-
-              <div className="mt-4 divide-y divide-rule border border-rule dark:divide-rule-dark dark:border-rule-dark">
-                <div className="flex flex-wrap items-center gap-4 px-5 py-4">
-                  <div className="h-12 w-12 shrink-0 overflow-hidden border border-rule bg-graphite dark:border-rule-dark dark:bg-paper">
-                    {avatar ? (
-                      <img
-                        src={avatarUrl(avatar)}
-                        alt=""
-                        width="48"
-                        height="48"
-                        className="h-12 w-12 object-cover"
-                      />
-                    ) : (
-                      <span
-                        aria-hidden="true"
-                        className="grid h-12 w-12 place-items-center font-serif text-xl leading-none text-paper dark:text-graphite"
-                      >
-                        {initial}
-                      </span>
-                    )}
-                  </div>
-                  {editing ? (
-                    <form onSubmit={rename} className="min-w-0 flex-1">
-                      <Field
-                        label={t('account_username')}
-                        name="new-username"
-                        autoCapitalize="none"
-                        spellCheck={false}
-                        autoFocus
-                        required
-                        value={draft}
-                        onChange={(event) => setDraft(event.target.value)}
-                      />
-                      <p className="mt-1.5 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">
-                        {t('account_hint')}
-                      </p>
-                      <div className="mt-2 flex gap-2">
-                        <button
-                          type="submit"
-                          disabled={busy}
-                          className="tap inline-flex h-9 items-center justify-center border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-                        >
-                          {busy ? t('account_working') : t('account_save')}
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setEditing(false)
-                            setError('')
-                          }}
-                          className={BUTTON_QUIET}
-                        >
-                          {t('account_cancel')}
-                        </button>
-                      </div>
-                    </form>
-                  ) : (
-                    <>
-                      <div className="min-w-0 flex-1">
-                        <div className={MICRO}>{t('account_username')}</div>
-                        <div className="truncate font-serif text-xl leading-tight text-graphite dark:text-paper">
-                          {username}
-                        </div>
-                        <p className="mt-1 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/40">
-                          {t('account_photoHint')}
-                        </p>
-                      </div>
-                      {/* Full-width row on a phone; the buttons sat beside the
-                          name on small screens and squeezed the photo hint down
-                          to three words a line. */}
-                      <div className="flex w-full flex-wrap items-center gap-2 sm:w-auto">
-                        <input
-                          ref={photoInput}
-                          type="file"
-                          accept={AVATAR_ACCEPT}
-                          aria-label={avatar ? t('account_photoChange') : t('account_photoAdd')}
-                          className="sr-only"
-                          onChange={pickPhoto}
-                          disabled={busy}
-                        />
-                        <button
-                          type="button"
-                          onClick={() => photoInput.current?.click()}
-                          disabled={busy}
-                          className={BUTTON_QUIET}
-                        >
-                          {avatar ? t('account_photoChange') : t('account_photoAdd')}
-                        </button>
-                        {avatar && (
-                          <button type="button" onClick={removePhoto} disabled={busy} className={BUTTON_QUIET}>
-                            {t('account_photoRemove')}
-                          </button>
-                        )}
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setDraft(username || '')
-                            setEditing(true)
-                            setError('')
-                          }}
-                          className={BUTTON_QUIET}
-                        >
-                          {t('account_changeUsername')}
-                        </button>
-                      </div>
-                    </>
-                  )}
-                </div>
-
-                <Row label={t('account_method')}>
-                  <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1">
-                    <span className="font-semibold">{viaGoogle ? t('account_methodGoogle') : t('account_methodPassword')}</span>
-                    {viaGoogle ? (
-                      <>
-                        {user.email && <span className="text-graphite-soft dark:text-paper/55">{user.email}</span>}
-                        {user.email_confirmed_at && (
-                          <span className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-school dark:text-school-light">
-                            <ShieldCheck className="h-3 w-3" aria-hidden="true" />
-                            {t('account_verified')}
-                          </span>
-                        )}
-                      </>
-                    ) : (
-                      <span className="text-[13.5px] text-graphite-soft dark:text-paper/55">
-                        {t('account_methodPasswordHint')}
-                      </span>
-                    )}
+      <div className="page-container grid gap-5 pb-14 pt-7 lg:grid-cols-2 lg:items-start">
+        <div className="grid gap-5">
+          <ul className="grid grid-cols-2 gap-3.5 sm:grid-cols-4">
+            {LINKS.map(({ to, label, icon: Icon, tint }) => (
+              <li key={to}>
+                <Link to={to} className="tap sheet sheet-link grid justify-items-center gap-2.5 p-4 text-center">
+                  <span className={`grid h-12 w-12 place-items-center rounded-2xl border-2 border-graphite text-graphite ${tint}`}>
+                    <Icon className="h-6 w-6" aria-hidden="true" />
                   </span>
-                </Row>
+                  <span className="font-print text-[16.5px] leading-5 text-graphite dark:text-paper">{t(label)}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <FriendsCard />
+        </div>
 
-                <div className="grid gap-3 px-5 py-4 sm:grid-cols-[9.5rem_minmax(0,1fr)] sm:gap-4">
-                  <div className={MICRO}>{t('account_password')}</div>
-
-                  {editingPassword ? (
-                    <form onSubmit={savePassword} className="min-w-0">
-                      <input
-                        aria-label={t('account_newPassword')}
-                        className={INPUT_CLASS}
-                        name="new-password"
-                        type="password"
-                        autoComplete="new-password"
-                        autoFocus
-                        required
-                        minLength={8}
-                        placeholder={t('account_newPassword')}
-                        value={newPassword}
-                        onChange={(event) => setNewPassword(event.target.value)}
-                      />
-
-                      <div className="mt-2 flex items-center gap-2">
-                        <span className="flex flex-1 gap-1" aria-hidden="true">
-                          {[0, 1, 2, 3].map((segment) => (
-                            <span
-                              key={segment}
-                              className={`h-1 flex-1 transition-colors duration-200 ${
-                                segment < strength.score ? STRENGTH_BAR[strength.score] : 'bg-rule/70 dark:bg-rule-dark'
-                              }`}
-                            />
-                          ))}
-                        </span>
-                        <span
-                          aria-live="polite"
-                          className={`w-20 shrink-0 whitespace-nowrap text-right text-[13.5px] font-print ${STRENGTH_TEXT[strength.score]}`}
-                        >
-                          {t(`passwordStrength${strength.score}`)}
-                        </span>
-                      </div>
-
-                      <input
-                        aria-label={t('account_confirmPassword')}
-                        aria-invalid={mismatch}
-                        className={`mt-3 ${INPUT_CLASS} ${mismatch ? 'border-red-500/60 dark:border-red-400/50' : ''}`}
-                        name="confirm-password"
-                        type="password"
-                        autoComplete="new-password"
-                        placeholder={t('account_confirmPassword')}
-                        required
-                        value={confirmPassword}
-                        onChange={(event) => setConfirmPassword(event.target.value)}
-                      />
-
-                      {mismatch && (
-                        <p className="mt-1 text-[12.5px] leading-4 text-red-600 dark:text-red-400">
-                          {t('account_passwordMismatch')}
-                        </p>
-                      )}
-
-                      <p className="mt-1.5 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">
-                        {t('account_passwordHint')}
-                      </p>
-
-                      <div className="mt-2 flex gap-2">
-                        <button
-                          type="submit"
-                          disabled={busy || !readyToSave}
-                          className="tap inline-flex h-9 items-center justify-center border border-graphite bg-graphite px-4 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-                        >
-                          {busy ? t('account_working') : t('account_save')}
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setEditingPassword(false)
-                            setNewPassword('')
-                            setConfirmPassword('')
-                            setError('')
-                          }}
-                          className={BUTTON_QUIET}
-                        >
-                          {t('account_cancel')}
-                        </button>
-                      </div>
-                    </form>
-                  ) : hasPassword ? (
-                    <div className="flex flex-wrap items-start justify-between gap-3">
-                      <div className="min-w-0 flex-1">
-                        <span className="inline-flex items-center gap-1.5 text-[14.5px] font-semibold text-school dark:text-school-light">
-                          <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
-                          {t('account_passwordSet')}
-                        </span>
-                        <p className="mt-1 text-[13.5px] leading-5 text-graphite-soft dark:text-paper/55">
-                          {viaGoogle ? t('account_passwordSetHint') : t('account_passwordSetHintUsername')}
-                        </p>
-                        {passwordNotice && (
-                          <p className="mt-1 text-[12.5px] font-semibold text-school dark:text-school-light">
-                            {passwordNotice}
-                          </p>
-                        )}
-                      </div>
-                      <button type="button" onClick={openPassword} className={BUTTON_QUIET}>
-                        {t('account_changePassword')}
-                      </button>
-                    </div>
-                  ) : (
-                    <div>
-                      <p className="max-w-xl text-[13.5px] leading-5 text-graphite-soft dark:text-paper/60">
-                        {t('account_passwordWhy')}
-                      </p>
-                      <button type="button" onClick={openPassword} className={`${BUTTON_QUIET} mt-2`}>
-                        {t('account_addPassword')}
-                      </button>
-                    </div>
-                  )}
-                </div>
-
-                <Row
-                  label={t('account_session')}
-                  action={
-                    <button
-                      type="button"
-                      onClick={() => signOut()}
-                      className="tap inline-flex h-9 items-center justify-center gap-2 border border-rule px-3 text-[13.5px] font-semibold text-graphite transition-colors hover:border-red-500/50 hover:text-red-600 dark:border-rule-dark dark:text-paper/75 dark:hover:border-red-400/40 dark:hover:text-red-400"
-                    >
-                      <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
-                      {t('account_signOut')}
-                    </button>
-                  }
-                >
-                  <span className="text-[13.5px] text-graphite-soft dark:text-paper/55">{t('account_sessionHint')}</span>
-                </Row>
-              </div>
-
-              {error && (
-                <div className="mt-3">
-                  <ErrorNote>{error}</ErrorNote>
-                </div>
-              )}
-            </section>
-
-            <section>
-              <SectionLabel>{t('account_study')}</SectionLabel>
-              <div className="mt-4 divide-y divide-rule border border-rule dark:divide-rule-dark dark:border-rule-dark">
-                {LINKS.map(({ to, label, body, icon: Icon }) => (
-                  <Link
-                    key={to}
-                    to={to}
-                    className="group flex items-start gap-3 p-4 transition-colors hover:bg-school-50 dark:hover:bg-white/[0.04]"
-                  >
-                    <Icon className="mt-0.5 h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
-                    <span className="min-w-0 flex-1">
-                      <span className="block text-[14.5px] font-semibold text-graphite dark:text-paper">{t(label)}</span>
-                      <span className="mt-0.5 block text-[12.5px] leading-5 text-graphite-soft dark:text-paper/55">
-                        {t(body)}
-                      </span>
-                    </span>
-                    <ArrowRight
-                      className="mt-1 h-3.5 w-3.5 shrink-0 text-graphite-muted transition-transform group-hover:translate-x-0.5 motion-reduce:transition-none dark:text-paper/35"
-                      aria-hidden="true"
-                    />
-                  </Link>
-                ))}
-              </div>
-            </section>
-          </div>
-
-          <section className="mt-10">
-            <SectionLabel>{t('account_friends')}</SectionLabel>
-
-            <form
-              onSubmit={submitFriend}
-              className="mt-4 flex flex-wrap items-end gap-2 border border-rule p-5 dark:border-rule-dark"
-            >
-              <label className="min-w-0 flex-1">
-                <span className={MICRO}>{t('account_friendAdd')}</span>
-                <input
-                  name="friend-username"
-                  autoCapitalize="none"
-                  autoComplete="off"
-                  spellCheck={false}
-                  maxLength={20}
-                  placeholder={t('account_friendPlaceholder')}
-                  value={friendName}
-                  onChange={(event) => setFriendName(event.target.value)}
-                  className={`mt-1.5 ${INPUT_CLASS}`}
-                  required
-                />
-              </label>
-              <button type="submit" disabled={friendBusy} className={BUTTON_PRIMARY}>
-                {friendBusy ? t('account_working') : t('account_friendSubmit')}
-              </button>
-            </form>
-
-            <p className="mt-2 text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">{t('account_friendHint')}</p>
-
-            {friendError && (
-              <div className="mt-3">
-                <ErrorNote>{friendError}</ErrorNote>
-              </div>
-            )}
-
-            {friends?.length ? (
-              <ul className="mt-3 divide-y divide-rule border border-rule dark:divide-rule-dark dark:border-rule-dark">
-                {friends.map((friend) => (
-                  <li key={friend.id} className="flex items-center justify-between gap-3 px-5 py-3">
-                    <span className="truncate text-[14.5px] font-semibold text-graphite dark:text-paper">
-                      {friend.username}
-                    </span>
-                    <button
-                      type="button"
-                      onClick={() => dropFriend(friend)}
-                      disabled={friendBusy}
-                      aria-label={`${t('account_friendRemove')} ${friend.username}`}
-                      className={BUTTON_QUIET}
-                    >
-                      {t('account_friendRemove')}
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            ) : (
-              <p className="mt-3 text-[13.5px] leading-6 text-graphite-soft dark:text-paper/55">
-                {friends === null ? t('account_friendLoading') : t('account_friendEmpty')}
-              </p>
-            )}
-          </section>
-          </>
-        ) : (
-          <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:gap-16">
-            <div className="order-2 lg:order-1">
-              <SectionLabel>{t('account_benefits')}</SectionLabel>
-              <ul className="mt-5 space-y-6">
-                {BENEFITS.map(({ icon: Icon, label, body }) => (
-                  <li key={label} className="flex gap-3.5 border-t border-rule pt-5 first:border-0 first:pt-0 dark:border-rule-dark">
-                    <span className="grid h-9 w-9 shrink-0 place-items-center border border-rule text-school dark:border-rule-dark dark:text-school-light">
-                      <Icon className="h-4 w-4" aria-hidden="true" />
-                    </span>
-                    <div>
-                      <div className="text-sm font-semibold text-graphite dark:text-paper">{t(label)}</div>
-                      <p className="mt-1 max-w-xl text-[13.5px] leading-5 text-graphite-soft dark:text-paper/55">{t(body)}</p>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="order-1 lg:order-2">
-              <div className="border border-rule bg-surface-light p-5 dark:border-rule-dark dark:bg-surface-dark">
+        <section aria-label={t('account_profile')} className="sheet divide-y-2 divide-graphite/10 dark:divide-paper/10">
+          {editing ? (
+            <form onSubmit={rename} className="grid gap-3 p-5">
+              <Field
+                label={t('account_username')}
+                name="new-username"
+                autoCapitalize="none"
+                spellCheck={false}
+                autoFocus
+                required
+                value={draft}
+                onChange={(event) => setDraft(event.target.value)}
+              />
+              <p className={MICRO}>{t('account_hint')}</p>
+              <div className="flex gap-2">
+                <button type="submit" disabled={busy} className="tap btn btn-sm btn-primary">
+                  {t(busy ? 'account_working' : 'account_save')}
+                </button>
                 <button
                   type="button"
-                  onClick={google}
-                  disabled={busy}
-                  data-testid="google-auth"
-                  className="tap inline-flex h-11 w-full items-center justify-center gap-2.5 border border-graphite bg-surface-light px-4 text-[13.5px] font-semibold text-graphite transition-colors hover:border-school hover:bg-school-50 disabled:opacity-60 dark:border-paper/25 dark:bg-surface-dark dark:text-paper dark:hover:border-school-light dark:hover:bg-white/[0.06]"
+                  onClick={() => {
+                    setEditing(false)
+                    setError('')
+                  }}
+                  className={BUTTON_QUIET}
                 >
-                  <GoogleIcon />
-                  {t('account_google')}
+                  {t('account_cancel')}
                 </button>
-
-                <div className="my-5 flex items-center gap-3" aria-hidden="true">
-                  <span className="h-px flex-1 bg-rule dark:bg-rule-dark" />
-                  <span className="text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
-                    {t('account_divider')}
-                  </span>
-                  <span className="h-px flex-1 bg-rule dark:bg-rule-dark" />
-                </div>
-
-                <form onSubmit={submit} className="space-y-4">
-                  <Field
-                    label={mode === 'signup' ? t('account_username') : t('account_usernameOrEmail')}
-                    name="username"
-                    autoComplete="username"
-                    autoCapitalize="none"
-                    spellCheck={false}
-                    required
-                    value={form.username}
-                    onChange={(event) => setForm({ ...form, username: event.target.value })}
-                  />
-                  <Field
-                    label={t('account_password')}
-                    name="password"
-                    type="password"
-                    autoComplete={mode === 'signup' ? 'new-password' : 'current-password'}
-                    required
-                    value={form.password}
-                    onChange={(event) => setForm({ ...form, password: event.target.value })}
-                  />
-                  <p className="text-[12.5px] leading-4 text-graphite-muted dark:text-paper/45">{t('account_hint')}</p>
-
-                  <ErrorNote>{error}</ErrorNote>
-
-                  <button type="submit" disabled={busy} data-testid="account-submit" className={`${BUTTON_PRIMARY} w-full`}>
-                    <LogIn className="h-3.5 w-3.5" aria-hidden="true" />
-                    {busy ? t('account_working') : mode === 'signup' ? t('account_create') : t('account_signIn')}
-                  </button>
-
-                  <p className="pt-1 text-center">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setMode(mode === 'signup' ? 'signin' : 'signup')
-                        setError('')
-                      }}
-                      className="text-[13.5px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
-                    >
-                      {mode === 'signup' ? t('account_switchToSignIn') : t('account_switchToCreate')}
-                    </button>
-                  </p>
-                </form>
               </div>
+            </form>
+          ) : (
+            <Row
+              label={t('account_username')}
+              action={
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDraft(username || '')
+                    setEditing(true)
+                    setError('')
+                  }}
+                  className={BUTTON_QUIET}
+                >
+                  {t('account_changeUsername')}
+                </button>
+              }
+            >
+              {username}
+            </Row>
+          )}
+
+          {viaGoogle && (
+            <Row label={t('account_methodGoogle')}>
+              <span className="inline-flex max-w-full items-center gap-2">
+                <span className="truncate">{user.email}</span>
+                {user.email_confirmed_at && <ShieldCheck className="good h-5 w-5 shrink-0" aria-label={t('account_verified')} />}
+              </span>
+            </Row>
+          )}
+
+          {editingPassword ? (
+            <form onSubmit={savePassword} className="grid gap-3 p-5">
+              <Field
+                label={t('account_newPassword')}
+                name="new-password"
+                type="password"
+                autoComplete="new-password"
+                autoFocus
+                required
+                minLength={8}
+                value={newPassword}
+                onChange={(event) => setNewPassword(event.target.value)}
+              />
+              <div className="flex items-center gap-3">
+                <span className="flex flex-1 gap-1.5" aria-hidden="true">
+                  {[0, 1, 2, 3].map((segment) => (
+                    <span
+                      key={segment}
+                      className={`h-2 flex-1 rounded-full transition-colors duration-200 ${
+                        segment < strength.score ? STRENGTH_BAR[strength.score] : 'bg-graphite/10 dark:bg-paper/15'
+                      }`}
+                    />
+                  ))}
+                </span>
+                <span aria-live="polite" className={MICRO}>
+                  {t(`passwordStrength${strength.score}`)}
+                </span>
+              </div>
+              <Field
+                label={t('account_confirmPassword')}
+                aria-invalid={mismatch}
+                name="confirm-password"
+                type="password"
+                autoComplete="new-password"
+                required
+                value={confirmPassword}
+                onChange={(event) => setConfirmPassword(event.target.value)}
+              />
+              {mismatch && <p className="font-print text-[16px] bad">{t('account_passwordMismatch')}</p>}
+              <div className="flex gap-2">
+                <button type="submit" disabled={busy || !readyToSave} className="tap btn btn-sm btn-primary">
+                  {t(busy ? 'account_working' : 'account_save')}
+                </button>
+                <button type="button" onClick={closePassword} className={BUTTON_QUIET}>
+                  {t('account_cancel')}
+                </button>
+              </div>
+            </form>
+          ) : (
+            <Row
+              label={t('account_password')}
+              action={
+                <button type="button" onClick={openPassword} className={BUTTON_QUIET}>
+                  {t(hasPassword ? 'account_changePassword' : 'account_addPassword')}
+                </button>
+              }
+            >
+              {passwordNotice ? (
+                <span role="status" className="good">
+                  {passwordNotice}
+                </span>
+              ) : hasPassword ? (
+                <span aria-label={t('account_passwordSet')}>••••••••</span>
+              ) : (
+                <span className="whitespace-normal">{t('account_passwordWhy')}</span>
+              )}
+            </Row>
+          )}
+
+          {error && (
+            <div className="p-5">
+              <ErrorNote>{error}</ErrorNote>
             </div>
+          )}
+
+          <div className="p-5">
+            <button type="button" onClick={() => signOut()} className="tap btn btn-sm btn-quiet btn-danger">
+              <LogOut className="h-4 w-4" aria-hidden="true" />
+              {t('account_signOut')}
+            </button>
           </div>
-        )}
+        </section>
       </div>
     </div>
   )

@@ -1,11 +1,9 @@
 import { lazy, memo, startTransition, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import {
-  ArrowLeft,
-  ArrowRight,
   BookOpen,
   Bookmark,
-  Clock3,
+  Check,
   HelpCircle,
   Layers,
   Menu,
@@ -13,15 +11,17 @@ import {
 } from 'lucide-react'
 import { hydrateChapterNotes, loadChapter, loadTopicNotes } from '../lib/content'
 import { CATALOG } from 'virtual:content-catalog'
-import { SUBJECTS } from '../content/subjects'
+import { SUBJECTS, formLabel } from '../content/subjects'
 import BookmarkButton from '../components/BookmarkButton'
 import DownloadPdfMenu from '../components/DownloadPdfMenu'
 import NoteActions from '../components/NoteActions'
-import SectionLabel from '../components/ui/section-label'
-import { Doodle } from '../components/ui/doodles'
-import StatChip from '../components/ui/stat-chip'
-import ContentLanguageBadge from '../components/ui/content-language-badge'
+import PlanButton from '../components/PlanButton'
+import PageHeader, { BackLink, PageMessage } from '../components/ui/page-header'
+import ProgressRing from '../components/ui/progress-ring'
 import { positionIn, scrollToPosition, useAnnotations } from '../lib/annotations'
+import { chapterProgress, secondsToRead, setTopicRead, useNoteProgress } from '../lib/note-progress'
+import { rememberChapter } from '../lib/study-loop'
+import { percentOf } from '../components/ui/progress-bar'
 import { printNotes } from '../lib/print'
 import useCalloutReveal from '../lib/useCalloutReveal'
 import { useT, localized } from '../lib/i18n'
@@ -60,12 +60,12 @@ function ChapterLoading({ error, onRetry }) {
   const { t } = useT()
   if (error) {
     return (
-      <div className="panel-in border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark">
+      <div className="sheet panel-in panel-inset">
         <p className="text-sm text-graphite-soft dark:text-paper/65">{t('chapter_loadError')}</p>
         <button
           type="button"
           onClick={onRetry}
-          className="tap mt-4 h-10 border border-graphite bg-graphite px-4 text-[12.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
+          className="tap mt-4 btn btn-primary"
         >
           {t('chapter_retry')}
         </button>
@@ -75,7 +75,7 @@ function ChapterLoading({ error, onRetry }) {
 
   return (
     <div
-      className="panel-in border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark"
+      className="sheet panel-in panel-inset"
       aria-busy="true"
     >
       <p className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
@@ -105,10 +105,90 @@ function NoteBodyLoading() {
 function TabLoading() {
   return (
     <div className="mt-6 space-y-3" aria-busy="true">
-      <div className="h-20 w-full rounded border border-rule bg-surface-light motion-safe:animate-pulse dark:border-rule-dark dark:bg-surface-dark" />
-      <div className="h-20 w-full rounded border border-rule bg-surface-light motion-safe:animate-pulse dark:border-rule-dark dark:bg-surface-dark" />
-      <div className="h-20 w-5/6 rounded border border-rule bg-surface-light motion-safe:animate-pulse dark:border-rule-dark dark:bg-surface-dark" />
+      <div className="sheet h-20 w-full motion-safe:animate-pulse" />
+      <div className="sheet h-20 w-full motion-safe:animate-pulse" />
+      <div className="sheet h-20 w-5/6 motion-safe:animate-pulse" />
     </div>
+  )
+}
+
+// A topic counts as read once the reader has spent some time in it and reached
+// its end. The button does the same by hand, and can undo it.
+function TopicRead({ articleRef, length, read, onChange }) {
+  const { t } = useT()
+  const endRef = useRef(null)
+  const settled = useRef(read)
+
+  useEffect(() => {
+    if (settled.current || !('IntersectionObserver' in window)) return undefined
+    let inView = false
+    let reachedEnd = false
+    let seconds = 0
+    const needed = secondsToRead(length)
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.target === endRef.current) reachedEnd = reachedEnd || entry.isIntersecting
+        else inView = entry.isIntersecting
+      }
+    })
+    observer.observe(articleRef.current)
+    observer.observe(endRef.current)
+    const timer = setInterval(() => {
+      if (settled.current || !inView || document.hidden) return
+      seconds += 1
+      if (!reachedEnd || seconds < needed) return
+      settled.current = true
+      onChange(true)
+    }, 1000)
+    return () => {
+      observer.disconnect()
+      clearInterval(timer)
+    }
+  }, [articleRef, length, onChange])
+
+  return (
+    <div ref={endRef} className="mt-6 flex justify-end print:hidden" data-no-anchor>
+      <button
+        type="button"
+        aria-pressed={read}
+        data-testid="topic-read"
+        onClick={() => {
+          // A topic the reader unticks stays unticked for this visit.
+          settled.current = true
+          onChange(!read)
+        }}
+        className={`tap btn btn-quiet ${read ? '!border-graphite !bg-highlight-green !text-graphite' : ''}`}
+      >
+        <Check className={`h-4 w-4 ${read ? '' : 'opacity-40'}`} strokeWidth={3} aria-hidden="true" />
+        {read ? t('progress_read') : t('progress_markRead')}
+      </button>
+    </div>
+  )
+}
+
+function ChapterRing({ progress, id }) {
+  return (
+    <ProgressRing size={48} percent={percentOf(progress.done, progress.total)}>
+      <span className="text-2xl text-graphite dark:text-paper">{id}</span>
+    </ProgressRing>
+  )
+}
+
+// A topic's number, ticked and green once it has been read.
+function TopicMark({ id, read, large = false }) {
+  const { t } = useT()
+  return (
+    <span
+      className={`grid shrink-0 place-items-center rounded-full border-2 font-hand font-bold leading-none tabular-nums ${
+        large ? 'h-11 w-11 text-2xl' : `h-8 w-8 ${String(id).length > 2 ? 'text-[15px]' : 'text-lg'}`
+      } ${
+        read
+          ? 'border-graphite bg-highlight-green text-graphite dark:border-paper/30'
+          : 'border-graphite/30 text-graphite dark:border-paper/30 dark:text-paper'
+      }`}
+    >
+      {read ? <Check className={large ? 'h-5 w-5' : 'h-4 w-4'} strokeWidth={3} aria-label={t('progress_read')} /> : id}
+    </span>
   )
 }
 
@@ -120,7 +200,13 @@ const TopicNotes = memo(function TopicNotes({
   lang = 'en',
   subjectSlug,
   chapterSlug,
+  read = false,
+  topicTotal = 0,
 }) {
+  const onRead = useCallback(
+    (value) => setTopicRead(subjectSlug, chapterSlug, topic.id, value, topicTotal),
+    [subjectSlug, chapterSlug, topic.id, topicTotal],
+  )
   const ref = useRef(null)
   const bodyRef = useRef(null)
   // Animates the \info{} / \definition{} boxes inside this topic when they scroll
@@ -215,11 +301,11 @@ const TopicNotes = memo(function TopicNotes({
       {/* On paper the label and the title must not be split: the label is an
           inline-flex box, which cannot carry its own break hint, so the pair
           is grouped here instead. */}
-      <div className="topic-head">
-        <SectionLabel>
-          {copy.topic} {String(topic.id).padStart(2, '0')}
-        </SectionLabel>
-        <h2 className="mt-2 max-w-3xl text-balance font-serif text-[2rem] leading-[1.1] tracking-[-0.01em] text-graphite dark:text-paper md:text-[2.25rem]">
+      <div className="topic-head flex items-start gap-3">
+        <span className="pt-0.5 print:hidden">
+          <TopicMark large id={topic.id} read={read} />
+        </span>
+        <h2 className="min-w-0 max-w-3xl text-balance font-serif text-[2rem] leading-[1.1] text-graphite dark:text-paper md:text-[2.25rem]">
           {titleIn(topic, lang)}
         </h2>
       </div>
@@ -243,6 +329,7 @@ const TopicNotes = memo(function TopicNotes({
               topic={topic}
               source={source}
             />
+            <TopicRead articleRef={ref} length={source.length} read={read} onChange={onRead} />
           </div>
         ) : notesError ? (
           <p className="mt-6 text-sm text-graphite-soft dark:text-paper/60">
@@ -282,6 +369,8 @@ const TopicNotes = memo(function TopicNotes({
 
 export default function Chapter() {
   const { subjectSlug, chapterSlug } = useParams()
+  const [searchParams] = useSearchParams()
+  const startTab = searchParams.get('tab') === 'quiz' ? 'quiz' : 'notes'
   const { t, lang } = useT()
   const catalog = CATALOG[subjectSlug]
   const catalogChapter = catalog?.chapters.find((item) => item.slug === chapterSlug)
@@ -318,6 +407,7 @@ export default function Chapter() {
   // Reading positions saved from the hold menu, and the highlights saved on
   // this chapter's notes. Both live in localStorage (see lib/annotations).
   const { positions } = useAnnotations()
+  const noteProgress = useNoteProgress()
   const position = positionIn(positions, subjectSlug, chapterSlug)
 
   const selectTab = useCallback((nextTab, { scroll = true } = {}) => {
@@ -342,14 +432,21 @@ export default function Chapter() {
     }
   }, [])
 
+  // The dashboard's "Practise" links open straight on the questions.
   useEffect(() => {
-    setTab('notes')
-    setMountedTabs({ notes: true })
+    setTab(startTab)
+    setMountedTabs({ notes: true, [startTab]: true })
     setRenderAll(false)
     setActiveTopicId(null)
     setDrawerOpen(false)
     window.scrollTo({ top: 0, behavior: 'instant' })
-  }, [subjectSlug, chapterSlug])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [subjectSlug, chapterSlug, startTab])
+
+  // So the dashboard can offer to pick up here next time.
+  useEffect(() => {
+    if (catalogChapter) rememberChapter({ subject: subjectSlug, chapter: chapterSlug, title: catalogChapter.title })
+  }, [subjectSlug, chapterSlug, catalogChapter])
 
   // The header renders from the tiny catalog immediately; only the note body
   // waits for the chapter chunk.
@@ -495,27 +592,22 @@ export default function Chapter() {
 
   if (!catalog || !catalogChapter || !meta) {
     return (
-      <div className="page-in flex min-h-[65vh] items-center bg-paper dark:bg-paper-dark">
-        <div className="page-container-narrow page-pad">
-          <SectionLabel>404</SectionLabel>
-          <h1 className="mt-3 font-serif text-5xl leading-tight tracking-[-0.03em] text-graphite dark:text-paper">
-            {t('chapterNotFound')}
-          </h1>
-          <Link
-            to="/home"
-            className="mt-7 inline-flex items-center gap-2 text-sm font-semibold text-school dark:text-school-light"
-          >
-            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            {t('backToNotes')}
+      <PageMessage
+        title={t('chapterNotFound')}
+        actions={
+          <Link to="/home" className="tap btn btn-primary">
+            {t('allSubjects')}
           </Link>
-        </div>
-      </div>
+        }
+      />
     )
   }
 
   const view = chapter || catalogChapter
   const topics = chapter?.topics || []
   const hasBmNotes = topics.some((topic) => Boolean(topic.notesFileBm))
+  const readTopics = new Set(noteProgress[`${subjectSlug}/${chapterSlug}`]?.topics || [])
+  const progress = chapterProgress(noteProgress, subjectSlug, catalogChapter)
   const topicCount = chapter?.topics?.length ?? view.topicCount ?? 0
   const questionCount =
     chapter?.questions?.length || catalogChapter.topicQuizCount || view.questionCount || 0
@@ -537,16 +629,14 @@ export default function Chapter() {
               href={`#topic-${topic.id}`}
               onClick={(event) => jumpToTopic(event, topic.id)}
               aria-current={active ? 'location' : undefined}
-              className={`tap-row grid grid-cols-[1.5rem_1fr] gap-2 border-l-2 px-2.5 py-2 text-[14.5px] leading-snug transition-colors ${
+              className={`tap-row flex items-center gap-2.5 rounded-xl px-2 py-1.5 font-print text-[16px] leading-5 transition-colors ${
                 active
-                  ? 'border-school bg-school-50 font-semibold text-school dark:border-school-light dark:bg-school-light/10 dark:text-school-light'
-                  : 'border-transparent text-graphite-soft hover:border-rule hover:bg-surface-light hover:text-graphite dark:text-paper/55 dark:hover:border-rule-dark dark:hover:bg-white/5 dark:hover:text-paper'
+                  ? 'bg-highlight-yellow/60 text-graphite dark:bg-highlight-yellow/15 dark:text-paper'
+                  : 'text-graphite-soft hover:bg-highlight-yellow/25 hover:text-graphite dark:text-paper/65 dark:hover:bg-white/5 dark:hover:text-paper'
               }`}
             >
-              <span className="pt-0.5 text-[12.5px] font-semibold tabular-nums opacity-60">
-                {String(topic.id).padStart(2, '0')}
-              </span>
-              <span>{titleIn(topic, noteLang)}</span>
+              <TopicMark id={topic.id} read={readTopics.has(String(topic.id))} />
+              <span className="min-w-0">{titleIn(topic, noteLang)}</span>
             </a>
           </li>
         )
@@ -556,104 +646,61 @@ export default function Chapter() {
 
   return (
     <div className="page-in">
-      <header className="relative overflow-hidden border-b border-rule bg-surface-light text-graphite dark:border-navy-line dark:bg-navy dark:text-paper print:hidden">
-        <div className="page-container relative page-pad-hero">
-          <Doodle
-            shape="star"
-            animation="twinkle"
-            className="right-[3%] top-4 hidden h-6 w-6 text-doodle-orange lg:block"
-          />
-          <Doodle
-            shape="squiggle"
-            animation="sway"
-            delay={0.7}
-            className="bottom-6 left-[46%] hidden h-4 w-20 text-doodle-red lg:block"
-          />
-          <nav
-            aria-label={t('breadcrumb')}
-            className="flex flex-wrap items-center gap-1.5 text-[13.5px] font-print text-graphite-muted dark:text-white/40"
-          >
-            <Link to="/home" className="transition-colors hover:text-graphite dark:hover:text-white">
-              {copy.allSubjects}
-            </Link>
-            <span aria-hidden>/</span>
-            <Link
-              to={`/subject/${subjectSlug}`}
-              className="transition-colors hover:text-graphite dark:hover:text-white"
-            >
-              {subjectName}
-            </Link>
-            <span aria-hidden>/</span>
-            <span className="text-graphite dark:text-white/65">
-              {copy.chapter} {String(view.id).padStart(2, '0')}
-            </span>
-          </nav>
-
-          <div className="mt-6 flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
-            <div className="max-w-3xl">
-              <div className="flex flex-wrap items-center gap-2">
-                <SectionLabel light>
-                  {copy.chapter} {String(view.id).padStart(2, '0')} · {meta.code}
-                </SectionLabel>
-                {catalog.language === 'bm' ? (
-                  <ContentLanguageBadge tone="dark" showLabel={false} />
-                ) : null}
-                <span className="text-[12.5px] font-print text-graphite-muted dark:text-white/35">
-                  KSSM
+      <div className="print:hidden">
+        <PageHeader
+          subject={meta.name.en}
+          title={titleIn(view, noteLang)}
+          back={
+            <BackLink to={`/subject/${subjectSlug}`} testId="back-subject">
+              {subjectName}, {formLabel(meta.form, lang)}
+            </BackLink>
+          }
+          aside={
+            <ProgressRing size={104} stroke={11} percent={percentOf(progress.done, progress.total)} label={t('progress_topics', progress)}>
+              <span className="grid justify-items-center">
+                <span className="text-[2rem]">
+                  {progress.done}/{progress.total}
                 </span>
-              </div>
-
-              <h1 className="mt-3 text-balance font-serif text-[2.4rem] leading-[1.02] tracking-[-0.035em] text-graphite dark:text-white sm:text-4xl lg:text-5xl">
-                {titleIn(view, noteLang)}
-              </h1>
-              <p className="mt-3 max-w-2xl text-[16.5px] leading-7 text-graphite-soft dark:text-white/60">
-                {view.blurb}
-              </p>
-
-              <div
-                className="mt-5 flex flex-wrap gap-x-6 gap-y-3 border-t border-rule pt-4 dark:border-white/10"
-                aria-label={copy.chapterSummary}
+                <span className="font-print text-[14px] font-normal">{copy.topics}</span>
+              </span>
+            </ProgressRing>
+          }
+        >
+          <div className="mt-4 flex flex-wrap items-center gap-2">
+            {position && (
+              <button
+                type="button"
+                onClick={() => {
+                  selectTab('notes', { scroll: false })
+                  scrollToPosition(position)
+                }}
+                data-testid="continue-reading"
+                title={positionTitle}
+                className="tap btn btn-primary"
               >
-                <StatChip tone="dark" icon={BookOpen} value={topicCount} label={copy.topics} />
-                <StatChip tone="dark" icon={HelpCircle} value={questionCount} label={copy.questions} />
-                <StatChip tone="dark" icon={Layers} value={flashcardCount} label={copy.flashcards} />
-                {readingMinutes > 0 && (
-                  <StatChip tone="dark" icon={Clock3} value={readingMinutes} label={copy.readTime} />
-                )}
-              </div>
-            </div>
-
-            <div className="flex shrink-0 flex-wrap items-center gap-2 print:hidden">
-              {position && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    selectTab('notes', { scroll: false })
-                    scrollToPosition(position)
-                  }}
-                  data-testid="continue-reading"
-                  className="tap inline-flex h-10 items-center gap-2 border border-school/40 bg-school-50 px-3 text-[12.5px] font-semibold text-school transition-colors hover:border-school hover:bg-school hover:text-white dark:border-school-light/45 dark:bg-school-light/10 dark:text-school-light dark:hover:bg-school-light dark:hover:text-graphite"
-                >
-                  <Bookmark className="h-4 w-4 shrink-0" aria-hidden="true" />
-                  <span className="max-w-[10rem] truncate">
-                    {copy.continue} · {positionTitle}
-                  </span>
-                </button>
-              )}
-              <DownloadPdfMenu tone="dark" onSelect={handleDownloadPdf} />
-              <BookmarkButton tone="dark" subjectSlug={subjectSlug} chapterSlug={catalogChapter.slug} />
-            </div>
+                <Bookmark className="h-4 w-4" aria-hidden="true" />
+                {copy.continue}
+              </button>
+            )}
+            <PlanButton to={`/subject/${subjectSlug}/${chapterSlug}`} title={titleIn(view, noteLang)} subject={meta.name.en} />
+            <BookmarkButton subjectSlug={subjectSlug} chapterSlug={catalogChapter.slug} />
+            <DownloadPdfMenu onSelect={handleDownloadPdf} />
+            {readingMinutes > 0 && (
+              <span className="small-print">
+                {readingMinutes} {copy.readTime}
+              </span>
+            )}
           </div>
-        </div>
-      </header>
+        </PageHeader>
+      </div>
 
       <div
         id="chapter-tabs"
-        className="sticky top-16 z-30 border-b border-rule bg-paper/95 backdrop-blur dark:border-rule-dark dark:bg-paper-dark/95 print:hidden"
+        className="sticky top-16 z-30 border-b-2 border-graphite/15 bg-paper/95 backdrop-blur dark:border-paper/15 dark:bg-paper-dark/95 print:hidden"
       >
-        <div className="page-container flex items-center gap-3">
+        <div className="page-container flex items-center justify-between gap-3 py-2">
           <div
-            className="grid w-full max-w-xl grid-cols-3 gap-1 py-1.5 sm:gap-2"
+            className="seg max-sm:flex-1 max-sm:[&>button]:flex-1 max-sm:[&>button]:px-1.5"
             role="tablist"
             aria-label={copy.chooseTab}
           >
@@ -688,23 +735,11 @@ export default function Chapter() {
                   onKeyDown={(event) =>
                     onTabKeyDown(event, TABS.findIndex((tabItem) => tabItem.id === item.id))
                   }
-                  className={`tap-row inline-flex h-9 items-center justify-center gap-1.5 border-b-2 px-1.5 text-[12.5px] font-semibold transition-colors sm:h-10 sm:gap-2 sm:px-3 sm:text-[13.5px] ${
-                    active
-                      ? 'border-school text-graphite dark:border-school-light dark:text-paper'
-                      : 'border-transparent text-graphite-muted hover:border-rule hover:text-graphite dark:text-paper/50 dark:hover:border-rule-dark dark:hover:text-paper'
-                  }`}
+                  className="tap"
                 >
-                  <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                  <Icon className="h-4 w-4 shrink-0 max-[400px]:hidden" aria-hidden="true" />
                   <span className="whitespace-nowrap">{t(item.label)}</span>
-                  {count > 0 && (
-                    <span
-                      className={`hidden text-[12.5px] font-semibold tabular-nums sm:inline ${
-                        active ? 'text-school dark:text-school-light' : 'text-graphite-muted/80 dark:text-paper/35'
-                      }`}
-                    >
-                      {count}
-                    </span>
-                  )}
+                  {count > 0 && <span className="hidden text-[14px] tabular-nums opacity-60 sm:inline">{count}</span>}
                 </button>
               )
             })}
@@ -714,7 +749,7 @@ export default function Chapter() {
             <div
               aria-label={copy.notesLanguage}
               role="group"
-              className="ml-auto flex shrink-0 items-center gap-0.5 border border-rule p-0.5 dark:border-rule-dark print:hidden"
+              className="seg shrink-0 print:hidden"
             >
               {[
                 { id: 'en', label: 'EN', title: copy.notesLanguageEn },
@@ -728,11 +763,7 @@ export default function Chapter() {
                     aria-pressed={active}
                     title={option.title}
                     onClick={() => setNoteLang(option.id)}
-                    className={`tap-row h-7 px-2 text-[13.5px] font-print transition-colors ${
-                      active
-                        ? 'bg-graphite text-paper dark:bg-paper dark:text-graphite'
-                        : 'text-graphite-soft hover:text-graphite dark:text-paper/55 dark:hover:text-paper'
-                    }`}
+                    className="tap"
                   >
                     {option.label}
                   </button>
@@ -747,32 +778,25 @@ export default function Chapter() {
         id="chapter-content"
         className="page-container page-pad print:px-0 print:pt-0"
       >
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[220px_minmax(0,1fr)] xl:grid-cols-[220px_minmax(0,1fr)_250px] print:block">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-[250px_minmax(0,1fr)] lg:gap-10 print:block">
           <aside className="hidden lg:block print:hidden">
-            <div className="sticky top-32 border-t border-rule pt-3 dark:border-rule-dark">
-              <div className="flex items-center justify-between gap-3 px-1">
-                <div className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-                  {copy.inThisChapter}
-                </div>
-                <span className="text-[12.5px] font-semibold tabular-nums text-graphite-muted dark:text-paper/35">
-                  {String(topics.length).padStart(2, '0')}
-                </span>
-              </div>
-              <div className="mt-2">{toc}</div>
+            <div className="sticky top-36 max-h-[calc(100vh-10rem)] overflow-y-auto" data-lenis-prevent>
+              <h2 className="sr-only">{copy.inThisChapter}</h2>
+              {toc}
             </div>
           </aside>
 
           <button
             type="button"
             onClick={() => setDrawerOpen(true)}
-            className="tap inline-flex h-10 items-center gap-2 self-start border border-rule bg-surface-light px-3 text-[12.5px] font-semibold text-graphite-soft dark:border-rule-dark dark:bg-surface-dark dark:text-paper/65 lg:hidden print:hidden"
+            className="tap self-start lg:hidden print:hidden btn btn-quiet"
             data-testid="open-toc"
           >
             <Menu className="h-4 w-4" aria-hidden="true" />
             {copy.inThisChapter}
           </button>
 
-          <main className="min-w-0 print:block">
+          <main className="min-w-0 max-w-4xl print:block">
             {!chapter ? (
               <ChapterLoading
                 error={loadError}
@@ -788,7 +812,7 @@ export default function Chapter() {
                     tabIndex={0}
                     hidden={tab !== 'notes'}
                     data-active={tab === 'notes'}
-                    className="chapter-panel border border-rule bg-surface-light panel-inset shadow-card dark:border-rule-dark dark:bg-surface-dark print:border-0 print:p-0 print:shadow-none"
+                    className="sheet chapter-panel panel-inset print:border-0 print:p-0 print:shadow-none"
                   >
                     <div className="print-only mb-6">
                       <div className="print-meta text-xs font-print text-graphite-muted">
@@ -815,6 +839,8 @@ export default function Chapter() {
                           subjectSlug={subjectSlug}
                           chapterSlug={chapterSlug}
                           lang={noteLang}
+                          read={readTopics.has(String(topic.id))}
+                          topicTotal={topics.length}
                           force={renderAll}
                           priority={
                             index === 0 ||
@@ -823,6 +849,22 @@ export default function Chapter() {
                           }
                         />
                       ))}
+                    </div>
+
+                    {/* The end of the notes leads on to the questions. */}
+                    <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-dashed border-graphite/30 p-4 dark:border-paper/25 print:hidden">
+                      <p className="font-hand text-[1.45rem] font-bold leading-7 text-graphite dark:text-paper">
+                        {t('loop_practiseLead')}
+                      </p>
+                      <button
+                        type="button"
+                        data-testid="practise-chapter"
+                        onClick={() => selectTab('quiz')}
+                        className="tap btn btn-primary"
+                      >
+                        <HelpCircle className="h-4 w-4" aria-hidden="true" />
+                        {t('loop_practiseChapter')}
+                      </button>
                     </div>
                   </div>
                 )}
@@ -837,17 +879,7 @@ export default function Chapter() {
                     data-active={tab === 'quiz'}
                     className="chapter-panel"
                   >
-                    <div className="mb-5 border-b border-rule pb-4 dark:border-rule-dark">
-                      <SectionLabel>{copy.practice}</SectionLabel>
-                      <h2 className="mt-2 font-serif text-2xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper sm:text-3xl">
-                        {copy.practiceTitle}
-                      </h2>
-                      <p className="mt-2 max-w-xl text-sm leading-7 text-graphite-soft dark:text-paper/55">
-                        {chapter.questions?.some((question) => question.choices?.length)
-                          ? copy.practiceHelp
-                          : copy.practiceHelpOpen}
-                      </p>
-                    </div>
+                    <h2 className="sr-only">{copy.practice}</h2>
                     <Suspense fallback={<TabLoading />}>
                       {chapter.questions?.length ? (
                         <ChapterQuestions
@@ -879,15 +911,7 @@ export default function Chapter() {
                     data-active={tab === 'flash'}
                     className="chapter-panel"
                   >
-                    <div className="mb-5 border-b border-rule pb-4 dark:border-rule-dark">
-                      <SectionLabel>{copy.flash}</SectionLabel>
-                      <h2 className="mt-2 font-serif text-2xl leading-tight tracking-[-0.02em] text-graphite dark:text-paper sm:text-3xl">
-                        {copy.flashTitle}
-                      </h2>
-                      <p className="mt-2 max-w-xl text-sm leading-7 text-graphite-soft dark:text-paper/55">
-                        {copy.flashHelp}
-                      </p>
-                    </div>
+                    <h2 className="sr-only">{copy.flash}</h2>
                     <Suspense fallback={<TabLoading />}>
                       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                         {(chapter.flashcards || []).map((flashcard, index) => (
@@ -913,108 +937,32 @@ export default function Chapter() {
               </>
             )}
 
-            <nav className="mt-10 grid border-t border-rule dark:border-rule-dark sm:grid-cols-2 print:hidden">
-              {prev ? (
-                <Link
-                  to={`/subject/${subjectSlug}/${prev.slug}`}
-                  data-testid="nav-prev-chapter"
-                  className="tap-row group flex items-center gap-3 py-4 pr-4 transition-colors hover:bg-surface-light/70 dark:hover:bg-white/[0.025]"
-                >
-                  <ArrowLeft
-                    className="h-4 w-4 shrink-0 text-school transition-transform group-hover:-translate-x-0.5 dark:text-school-light"
-                    aria-hidden="true"
-                  />
-                  <span className="min-w-0">
-                    <span className="block text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
-                      {copy.prev}
+            <nav className="mt-8 grid gap-3.5 sm:grid-cols-2 print:hidden">
+              {[
+                { chapter: prev, label: copy.prev, testId: 'nav-prev-chapter' },
+                { chapter: next, label: copy.next, testId: 'nav-next-chapter' },
+              ].map(({ chapter: near, label, testId }) =>
+                near ? (
+                  <Link
+                    key={testId}
+                    to={`/subject/${subjectSlug}/${near.slug}`}
+                    data-testid={testId}
+                    className="tap-row sheet sheet-link flex items-center gap-3.5 p-3.5"
+                  >
+                    <ChapterRing progress={chapterProgress(noteProgress, subjectSlug, near)} id={near.id} />
+                    <span className="min-w-0">
+                      <span className="block small-print">{label}</span>
+                      <span className="block truncate font-print text-[18px] leading-6 text-graphite dark:text-paper">
+                        {titleIn(near, noteLang)}
+                      </span>
                     </span>
-                    <span className="mt-0.5 block truncate text-[14.5px] font-semibold text-graphite dark:text-paper">
-                      {titleIn(prev, noteLang)}
-                    </span>
-                  </span>
-                </Link>
-              ) : (
-                <span />
-              )}
-
-              {next ? (
-                <Link
-                  to={`/subject/${subjectSlug}/${next.slug}`}
-                  data-testid="nav-next-chapter"
-                  className="tap-row group flex items-center justify-end gap-3 border-t border-rule py-4 text-right transition-colors hover:bg-surface-light/70 dark:border-rule-dark dark:hover:bg-white/[0.025] sm:border-l sm:border-t-0 sm:pl-6"
-                >
-                  <span className="min-w-0">
-                    <span className="block text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
-                      {copy.next}
-                    </span>
-                    <span className="mt-0.5 block truncate text-[14.5px] font-semibold text-graphite dark:text-paper">
-                      {titleIn(next, noteLang)}
-                    </span>
-                  </span>
-                  <ArrowRight
-                    className="h-4 w-4 shrink-0 text-school transition-transform group-hover:translate-x-0.5 dark:text-school-light"
-                    aria-hidden="true"
-                  />
-                </Link>
-              ) : (
-                <span />
+                  </Link>
+                ) : (
+                  <span key={testId} className="max-sm:hidden" />
+                ),
               )}
             </nav>
           </main>
-
-          <aside className="hidden xl:block print:hidden">
-            <div className="sticky top-32 space-y-6">
-              <div className="border-t border-rule pt-3 dark:border-rule-dark">
-                <div className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-                  {copy.studyTools}
-                </div>
-                <div className="mt-2">
-                  <button
-                    type="button"
-                    onClick={() => selectTab('quiz')}
-                    className="tap-row flex w-full items-center justify-between gap-2 border-b border-rule py-2.5 text-left text-[13.5px] font-semibold text-graphite transition-colors hover:text-school dark:border-rule-dark dark:text-paper dark:hover:text-school-light"
-                  >
-                    <span className="flex items-center gap-2">
-                      <HelpCircle className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-                      {copy.practiceCta}
-                    </span>
-                    <span className="text-[12.5px] tabular-nums text-graphite-muted dark:text-paper/40">
-                      {questionCount}
-                    </span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => selectTab('flash')}
-                    className="tap-row flex w-full items-center justify-between gap-2 border-b border-rule py-2.5 text-left text-[13.5px] font-semibold text-graphite transition-colors hover:text-school dark:border-rule-dark dark:text-paper dark:hover:text-school-light"
-                  >
-                    <span className="flex items-center gap-2">
-                      <Layers className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-                      {copy.flashCta}
-                    </span>
-                    <span className="text-[12.5px] tabular-nums text-graphite-muted dark:text-paper/40">
-                      {flashcardCount}
-                    </span>
-                  </button>
-                </div>
-              </div>
-
-              <div className="border-t border-rule pt-3 dark:border-rule-dark">
-                <div className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-                  {subjectName}
-                </div>
-                <p className="mt-2 text-[13.5px] leading-relaxed text-graphite-soft dark:text-paper/50">
-                  {localized(meta.blurb, lang)}
-                </p>
-                <Link
-                  to={`/subject/${subjectSlug}`}
-                  className="tap mt-3 inline-flex items-center gap-1.5 border-b border-graphite/30 pb-0.5 text-[12.5px] font-semibold text-graphite-soft transition-colors hover:border-school hover:text-school dark:border-paper/25 dark:text-paper/60 dark:hover:border-school-light dark:hover:text-school-light"
-                >
-                  {copy.allChapters}
-                  <ArrowRight className="h-3 w-3" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-          </aside>
         </div>
       </div>
 
@@ -1033,17 +981,17 @@ export default function Chapter() {
           />
           <aside
             data-lenis-prevent
-            className="drawer-panel absolute right-0 top-0 h-full w-80 max-w-[85%] overflow-auto border-l border-rule bg-paper p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] dark:border-rule-dark dark:bg-paper-dark"
+            className="drawer-panel absolute right-0 top-0 h-full w-80 max-w-[85%] overflow-auto border-l-2 border-graphite bg-paper p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] dark:border-paper/30 dark:bg-paper-dark"
           >
-            <div className="flex items-center justify-between border-b border-rule pb-4 dark:border-rule-dark">
-              <div className="font-serif text-lg text-graphite dark:text-paper">
+            <div className="flex items-center justify-between">
+              <div className="title-card">
                 {copy.inThisChapter}
               </div>
               <button
                 type="button"
                 onClick={() => setDrawerOpen(false)}
                 aria-label={copy.closeTopics}
-                className="tap grid h-8 w-8 place-items-center border border-rule text-graphite-soft dark:border-rule-dark dark:text-paper/65"
+                className="tap btn btn-sm btn-quiet w-10 !px-0"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
