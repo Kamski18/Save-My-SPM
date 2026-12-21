@@ -1,0 +1,699 @@
+{
+  "id": "bahasa-melayu-pahang-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan empat kata kerja tak transitif. Kemudian bina satu ayat anda sendiri daripada setiap kata kerja tak transitif tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Empat kata kerja tak transitif dalam petikan ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Ayat-ayatnya ialah: 1. Pelancong {{5}} ke sini untuk melihat mercu tanda. 2. Mereka {{6}} di sepanjang laluan itu. 3. Pengunjung {{7}} di bangku taman. 4. Semua orang {{8}} ke rumah masing-masing.",
+              "answers": [
+                "berdiri",
+                "datang",
+                "berjalan",
+                "berehat",
+                "datang",
+                "berjalan",
+                "berehat",
+                "pulang"
+              ],
+              "bank": [
+                "berdiri",
+                "datang",
+                "berjalan",
+                "berehat",
+                "pulang",
+                "merakamkan",
+                "menikmati",
+                "membaca",
+                "melupakan",
+                "berlari",
+                "duduk"
+              ],
+              "scheme": [
+                "berdiri",
+                "datang",
+                "berjalan",
+                "berehat",
+                "pulang"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-pahang-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Bina tiga ayat tanya dengan menggunakan kata tanya yang betul. Kata tanya yang diberikan hendaklah bersesuaian dengan frasa yang dicondongkan dalam petikan.",
+              "marks": 6,
+              "text": "Ayat tanya yang dibina ialah: (i) {{1}} yang {{2}} murid untuk mengekalkan serta mengukuhkan perpaduan dalam kalangan murid yang berbilang kaum? (ii) {{3}} yang perlu {{4}} aktiviti yang melibatkan pelibatan murid daripada pelbagai kaum? (iii) {{5}} murid berpeluang untuk {{6}} serta menyuarakan pendapat dengan yakin dan kreatif?",
+              "answers": [
+                "apakah",
+                "mendorong",
+                "siapakah",
+                "merangka",
+                "bagaimanakah",
+                "berkomunikasi"
+              ],
+              "bank": [
+                "apakah",
+                "siapakah",
+                "bagaimanakah",
+                "mengapakah",
+                "bilakah",
+                "di manakah",
+                "mendorong",
+                "merangka",
+                "berkomunikasi",
+                "mengekal",
+                "melibatkan",
+                "menyuarakan"
+              ],
+              "scheme": [
+                "Apakah yang mendorong murid untuk mengekalkan serta mengukuhkan perpaduan dalam kalangan murid yang berbilang kaum?",
+                "Siapakah yang perlu merangka aktiviti yang melibatkan pelibatan murid daripada pelbagai kaum?",
+                "Bagaimanakah murid berpeluang untuk berkomunikasi serta menyuarakan pendapat dengan yakin dan kreatif?"
+              ],
+              "schemeNote": "Maksimum : 6 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-pahang-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan-bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 11,
+              "text": "Bahan 1: (i) dari - {{1}} (ii) melahirkan - {{2}} (iii) beradap - {{3}} (iv) didikkan - {{4}} (v) ibu bapa pamerkan - {{5}} (vi) hidup - {{6}} (vii) dirai - {{7}}. Bahan 2: (i) berlansung - {{8}} (ii) pada - {{9}} (iii) pembeli - {{10}} (iv) mahu pun - {{11}}.",
+              "answers": [
+                "daripada",
+                "menzahirkan",
+                "beradab",
+                "didikan",
+                "dipamerkan oleh ibu bapa",
+                "kehidupan",
+                "diraikan",
+                "berlangsung",
+                "kepada",
+                "pembelian",
+                "mahupun"
+              ],
+              "bank": [
+                "daripada",
+                "menzahirkan",
+                "beradab",
+                "didikan",
+                "dipamerkan oleh ibu bapa",
+                "kehidupan",
+                "diraikan",
+                "berlangsung",
+                "kepada",
+                "pembelian",
+                "mahupun",
+                "dari",
+                "melahirkan",
+                "beradap",
+                "didikkan",
+                "ibu bapa pamerkan",
+                "hidup",
+                "dirai",
+                "berlansung",
+                "pada",
+                "pembeli",
+                "mahu pun"
+              ],
+              "scheme": [
+                "Bahan 1: dari -> daripada, melahirkan -> menzahirkan, beradap -> beradab, didikkan -> didikan, ibu bapa pamerkan -> dipamerkan oleh ibu bapa, hidup -> kehidupan, dirai -> diraikan",
+                "Bahan 2: berlansung -> berlangsung, pada -> kepada, pembeli -> pembelian, mahu pun -> mahupun"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-pahang-2026/3-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-pahang-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu Klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu Standard tanpa mengubah struktur dan maksud asalnya.",
+              "marks": 4,
+              "text": "Baginda berfikir untuk {{1}} bagi mendamaikan Seri Nara Diraja dengan Paduka Raja. Baginda memanggil Seri Nara Diraja lalu dia {{2}}. Sultan Muzaffar Syah bertitah, \"Mahukah Seri Nara Diraja {{3}}?\" Seri Nara Diraja menjawab, \"Jikalau ada kurnia Duli Yang Dipertuan, {{4}} tuanku.\"",
+              "answers": [
+                "berbincang",
+                "hadir",
+                "berkahwin",
+                "baiklah"
+              ],
+              "bank": [
+                "berbincang",
+                "hadir",
+                "berkahwin",
+                "baiklah",
+                "berbicara",
+                "datang",
+                "beristeri",
+                "kurnia",
+                "memuafakatkan",
+                "sembahnya"
+              ],
+              "scheme": [
+                "Baginda berfikir untuk berbincang bagi mendamaikan Seri Nara Diraja dengan Paduka Raja.",
+                "Baginda memanggil Seri Nara Diraja lalu dia hadir.",
+                "Sultan Muzaffar Syah bertitah, \"Mahukah Seri Nara Diraja berkahwin?\"",
+                "Seri Nara Diraja menjawab, \"Jikalau ada kurnia Duli Yang Dipertuan, baiklah tuanku.\""
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-pahang-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan peribahasa yang terdapat dalam petikan tersebut. Kemudian, berikan peribahasa lain yang sama maksud dengan peribahasa tersebut.",
+              "marks": 6,
+              "text": "Peribahasa dalam petikan ialah: 1. {{1}} yang bermaksud {{2}}. 2. {{3}} yang bermaksud {{4}}. 3. {{5}} yang bermaksud {{6}}.",
+              "answers": [
+                "indah khabar daripada rupa",
+                "rupa tidak seindah khabar",
+                "ke bukit sama didaki, ke lurah sama dituruni",
+                "berat sama dipikul, ringan sama dijinjing",
+                "batu penghalang",
+                "batu rintangan"
+              ],
+              "bank": [
+                "indah khabar daripada rupa",
+                "rupa tidak seindah khabar",
+                "ke bukit sama didaki, ke lurah sama dituruni",
+                "berat sama dipikul, ringan sama dijinjing",
+                "batu penghalang",
+                "batu rintangan",
+                "bagai aur dengan tebing",
+                "seikat bagai sirih",
+                "terendam sama basah",
+                "batu loncatan"
+              ],
+              "scheme": [
+                "indah khabar daripada rupa - rupa tidak seindah khabar",
+                "ke bukit sama didaki, ke lurah sama dituruni - berat sama dipikul, ringan sama dijinjing",
+                "batu penghalang - batu rintangan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-pahang-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 2, berikan maksud rangkai kata mengikut keutamaan.",
+              "marks": 2,
+              "text": "Maksud rangkai kata mengikut keutamaan ialah {{1}} dan {{2}}.",
+              "answers": [
+                "mengikut kepentingan",
+                "mengikut keistimewaan"
+              ],
+              "bank": [
+                "mengikut kepentingan",
+                "mengikut keistimewaan",
+                "mengikut harga",
+                "mengikut jumlah",
+                "mengikut masa",
+                "mengikut keperluan",
+                "mengikut urutan",
+                "mengikut pilihan"
+              ],
+              "scheme": [
+                "mengikut kepentingan",
+                "mengikut keistimewaan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-pahang-2026/6i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-pahang-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk Bahan 1 dan Bahan 2, nyatakan kepentingan-kepentingan mengamalkan perbelanjaan berhemat.",
+              "marks": 3,
+              "text": "Kepentingan berbelanja berhemat ialah dapat {{1}} disiplin peribadi, {{2}} perbelanjaan mengikut peruntukan, dan {{3}} risiko hutang.",
+              "answers": [
+                "mencerminkan",
+                "merangka",
+                "mengurangkan"
+              ],
+              "bank": [
+                "mencerminkan",
+                "merangka",
+                "mengurangkan",
+                "meningkatkan",
+                "membazir",
+                "menambah",
+                "memupuk",
+                "menghilangkan"
+              ],
+              "scheme": [
+                "mencerminkan disiplin peribadi",
+                "merangka perbelanjaan mengikut peruntukan",
+                "mengurangkan risiko hutang"
+              ]
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Pelajar kini tidak dapat membezakan antara keperluan dan kehendak dalam perbelanjaan harian. Hal ini boleh menimbulkan pelbagai kesan negatif kepada mereka. Pada pendapat anda, apakah kesan-kesan tersebut?",
+              "marks": 4,
+              "text": "Kesan negatifnya ialah pelajar akan {{1}} wang, {{2}} dengan hutang, {{3}} simpanan, dan {{4}} emosi.",
+              "answers": [
+                "membazir",
+                "terjebak",
+                "tiada",
+                "tertekan"
+              ],
+              "bank": [
+                "membazir",
+                "terjebak",
+                "tiada",
+                "tertekan",
+                "kaya",
+                "bijak",
+                "berjaya",
+                "menabung",
+                "berhutang"
+              ],
+              "scheme": [
+                "berlakunya pembaziran",
+                "terjebak dengan hutang",
+                "tiada simpanan",
+                "mengalami tekanan"
+              ]
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Anda mendapati rakan baik anda sering membeli barangan mengikut trend di media sosial tanpa merancang perbelanjaannya terlebih dahulu. Akibatnya dia terjebak dengan masalah kewangan yang serius. Sebagai seorang rakan yang prihatin, cadangkan tindakan-tindakan yang akan anda ambil untuk membantunya?",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}} nasihat, membantu {{2}} bajet bulanan, {{3}} dia berjumpa kaunselor, dan {{4}} contoh sikap berjimat.",
+              "answers": [
+                "memberikan",
+                "menyediakan",
+                "mengajak",
+                "menunjukkan"
+              ],
+              "bank": [
+                "memberikan",
+                "menyediakan",
+                "mengajak",
+                "menunjukkan",
+                "membiarkan",
+                "meminjamkan",
+                "menegur",
+                "melaporkan",
+                "meninggalkan"
+              ],
+              "scheme": [
+                "memberikan nasihat",
+                "membantu menyediakan bajet bulanan",
+                "mengajak berjumpa kaunselor kewangan",
+                "menunjukkan contoh sikap berjimat"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, apakah yang terjadi pada tanah ratusan ribu ekar?",
+              "marks": 2,
+              "text": "Tanah tersebut {{1}} dan {{2}}.",
+              "answers": [
+                "terbiar kosong",
+                "tidak produktif"
+              ],
+              "bank": [
+                "terbiar kosong",
+                "tidak produktif",
+                "dijual",
+                "dibangunkan",
+                "subur",
+                "luas",
+                "terbakar",
+                "tercemar"
+              ],
+              "scheme": [
+                "terbiar kosong",
+                "tidak produktif"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-pahang-2026/7i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-pahang-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan setiap bahan, terdapat beberapa bantuan kerajaan yang disediakan untuk memajukan bidang pertanian. Senaraikan bantuan-bantuan tersebut.",
+              "marks": 3,
+              "text": "Bantuan kerajaan termasuklah {{1}} pembiayaan, {{2}} benih dan baja, serta {{3}} pertanian.",
+              "answers": [
+                "skim",
+                "subsidi",
+                "latihan"
+              ],
+              "bank": [
+                "skim",
+                "subsidi",
+                "latihan",
+                "tanah",
+                "modal",
+                "peralatan",
+                "benih",
+                "baja"
+              ],
+              "scheme": [
+                "skim pembiayaan",
+                "subsidi benih dan baja",
+                "latihan pertanian"
+              ]
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Agropelancongan ialah aktiviti pelancongan yang berasaskan sektor pertanian. Pada pendapat anda, apakah kepentingan agropelancongan kepada ekonomi penduduk setempat?",
+              "marks": 3,
+              "text": "Kepentingannya ialah {{1}} sumber pendapatan, {{2}} peluang pekerjaan, dan {{3}} perniagaan kecil.",
+              "answers": [
+                "menambah",
+                "mewujudkan",
+                "menggalakkan"
+              ],
+              "bank": [
+                "menambah",
+                "mewujudkan",
+                "menggalakkan",
+                "mengurangkan",
+                "menghapuskan",
+                "menjejaskan",
+                "memajukan",
+                "meningkatkan"
+              ],
+              "scheme": [
+                "menambah sumber pendapatan",
+                "mewujudkan peluang pekerjaan",
+                "menggalakkan perniagaan kecil"
+              ]
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Ahmad merupakan graduan bidang kejuruteraan tetapi gagal mendapatkan pekerjaan yang bersesuaian. Dia bercadang untuk menceburi bidang pertanian sebagai petani moden. Sebagai rakan yang prihatin, berikan cadangan bagi merealisasikan impiannya.",
+              "marks": 4,
+              "text": "Cadangan saya ialah {{1}} khidmat nasihat pakar, {{2}} kursus pertanian, {{3}} bantuan kerajaan, dan {{4}} ladang pertanian.",
+              "answers": [
+                "mendapatkan",
+                "menyertai",
+                "memohon",
+                "melawat"
+              ],
+              "bank": [
+                "mendapatkan",
+                "menyertai",
+                "memohon",
+                "melawat",
+                "mencari",
+                "meninggalkan",
+                "membeli",
+                "menjual",
+                "mengabaikan"
+              ],
+              "scheme": [
+                "mendapatkan khidmat nasihat pakar",
+                "menyertai kursus pertanian",
+                "memohon bantuan kerajaan",
+                "melawat ladang pertanian"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan tindakan-tindakan Tan Sri Muhaimin setelah mendapat khabar tentang keadaan Muhammad Taufik.",
+              "marks": 4,
+              "text": "Tindakannya ialah {{1}} ke bilik wad, {{2}} dari luar, {{3}} melalui tingkap kaca, dan {{4}}.",
+              "answers": [
+                "pergi",
+                "merenung",
+                "melihat",
+                "berdoa"
+              ],
+              "bank": [
+                "pergi",
+                "merenung",
+                "melihat",
+                "berdoa",
+                "menangis",
+                "menjerit",
+                "pulang",
+                "tidur"
+              ],
+              "scheme": [
+                "pergi ke bilik wad",
+                "merenung dari luar",
+                "melihat melalui tingkap kaca",
+                "berdoa"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-pahang-2026/8i-1.webp",
+                "alt": "Petikan novel",
+                "caption": "Petikan novel"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, jelaskan satu peristiwa yang menunjukkan kesungguhan watak menyelesaikan masalah bagi setiap novel.",
+              "marks": 6,
+              "text": "Dalam novel Pantai Kasih, Dr Raiha {{1}} imbasan X-ray untuk {{2}} masalah kesihatan. Dalam novel Bimasakti Menari, Nurul Hafsa {{3}} projek untuk {{4}} kelip-kelip. Peristiwa ini {{5}} kesungguhan watak {{6}} masalah.",
+              "answers": [
+                "mempersoalkan",
+                "menyelesaikan",
+                "merancang",
+                "melestarikan",
+                "membuktikan",
+                "mengatasi"
+              ],
+              "bank": [
+                "mempersoalkan",
+                "menyelesaikan",
+                "merancang",
+                "melestarikan",
+                "membuktikan",
+                "mengatasi",
+                "mengabaikan",
+                "meninggalkan",
+                "menghancurkan",
+                "membiarkan"
+              ],
+              "scheme": [
+                "Pantai Kasih: Dr Raiha mempersoalkan imbasan X-ray untuk menyelesaikan masalah kesihatan Unong Siron.",
+                "Bimasakti Menari: Nurul Hafsa merancang projek untuk melestarikan kelip-kelip di Kampung Kuantan."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+              "marks": 30,
+              "text": "Rumusan ini {{1}} cabaran, {{2}}, dan {{3}} semangat kejiranan. Cabaran utama ialah {{4}} gaya hidup yang {{5}} dan {{6}} aktiviti komuniti. Selain itu, {{7}} jenayah juga {{8}} semangat kejiranan. Usaha untuk {{9}} semangat ini termasuklah {{10}} nilai murni, {{11}} budaya kunjung-mengunjung, dan {{12}} perjumpaan {{13}} oleh Rukun Tetangga. Seterusnya, {{14}} semangat kejiranan {{15}} keselamatan {{16}}, {{17}} ikatan silaturahim, dan {{18}} bantuan ketika {{19}}. Kesimpulannya, semangat kejiranan {{20}} dipupuk agar {{21}} masyarakat {{22}} dan {{23}}. Kita harus {{24}} sikap {{25}} dan {{26}} untuk {{27}} keharmonian {{28}} demi {{29}} negara yang {{30}}.",
+              "answers": [
+                "membincangkan",
+                "langkah",
+                "kepentingan",
+                "perubahan",
+                "sibuk",
+                "kurangnya",
+                "peningkatan",
+                "melunturkan",
+                "memupuk",
+                "mengamalkan",
+                "menyemarakkan",
+                "mengadakan",
+                "berkala",
+                "kepentingan",
+                "menjamin",
+                "kawasan",
+                "membentuk",
+                "menghulurkan",
+                "musibah",
+                "perlu",
+                "kehidupan",
+                "lebih",
+                "sejahtera",
+                "mengikis",
+                "buruk",
+                "iri",
+                "menjamin",
+                "sosial",
+                "kestabilan",
+                "harmoni"
+              ],
+              "bank": [
+                "membincangkan",
+                "langkah",
+                "kepentingan",
+                "perubahan",
+                "sibuk",
+                "kurangnya",
+                "peningkatan",
+                "melunturkan",
+                "memupuk",
+                "mengamalkan",
+                "menyemarakkan",
+                "mengadakan",
+                "berkala",
+                "menjamin",
+                "kawasan",
+                "membentuk",
+                "menghulurkan",
+                "musibah",
+                "perlu",
+                "kehidupan",
+                "lebih",
+                "sejahtera",
+                "mengikis",
+                "buruk",
+                "iri",
+                "sosial",
+                "kestabilan",
+                "harmoni",
+                "meningkatkan",
+                "mengabaikan",
+                "menghancurkan",
+                "membiarkan",
+                "menjaga",
+                "memelihara",
+                "aman",
+                "damai",
+                "bersatu",
+                "kerjasama",
+                "bantuan",
+                "masyarakat"
+              ],
+              "scheme": [
+                "Fokus 1: Cabaran (perubahan gaya hidup sibuk, kurang aktiviti komuniti, peningkatan jenayah)",
+                "Fokus 2: Langkah (amalkan nilai murni, semarakkan budaya kunjung-mengunjung, perjumpaan berkala KRT)",
+                "Fokus 3: Kepentingan (jamin keselamatan, bentuk silaturahim, hulur bantuan)"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-pahang-2026/9-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-pahang-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

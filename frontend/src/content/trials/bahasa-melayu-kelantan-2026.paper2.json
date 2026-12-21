@@ -1,0 +1,740 @@
+{
+  "id": "bahasa-melayu-kelantan-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Berdasarkan perkataan yang bergaris, kenal pasti kata dasar bagi perkataan tersebut. Kemudian, bina satu ayat anda sendiri daripada setiap kata dasar tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Kata dasar bagi perkataan yang diberikan ialah: (i) {{1}}, (ii) {{2}}, (iii) {{3}}, dan (iv) {{4}}. Ayat: (i) {{5}} sebuah rumah baharu. (ii) Masalah kesesakan jalan raya itu {{6}} sejak pagi tadi. (iii) Kita perlu menjaga {{7}} diri agar sentiasa cergas. (iv) Kerajaan memberikan fokus utama terhadap bidang {{8}} negara.",
+              "answers": [
+                "bina",
+                "panjang",
+                "sihat",
+                "didik",
+                "membina",
+                "berpanjangan",
+                "kesihatan",
+                "pendidikan"
+              ],
+              "bank": [
+                "bina",
+                "panjang",
+                "sihat",
+                "didik",
+                "membina",
+                "berpanjangan",
+                "kesihatan",
+                "pendidikan",
+                "binaan",
+                "panjangan",
+                "didikan"
+              ],
+              "scheme": [
+                "(i) bina (membina)",
+                "(ii) panjang (berpanjangan)",
+                "(iii) sihat (kesihatan)",
+                "(iv) didik (pendidikan)"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian, bina lima ayat tanya yang lengkap dengan menggunakan frasa yang digariskan.",
+              "marks": 5,
+              "text": "Ayat tanya yang dibina ialah: (1) {{1}} yang bertanggungjawab sepenuhnya untuk melaksanakan aktiviti selepas sesi persekolahan? (2) {{2}} aktiviti selepas sesi persekolahan diadakan? (3) {{3}} pelaksanaan aktiviti selepas sesi persekolahan memerlukan perancangan yang sistematik? (4) {{4}} murid yang terlibat dalam sesuatu aktiviti mengikut jenis program yang dijalankan? (5) {{5}} tempat yang paling sesuai jika aktiviti ini dijalankan secara berkumpulan?",
+              "answers": [
+                "siapakah",
+                "apakah tujuan",
+                "mengapakah",
+                "berapakah",
+                "di manakah"
+              ],
+              "bank": [
+                "siapakah",
+                "apakah tujuan",
+                "mengapakah",
+                "berapakah",
+                "di manakah",
+                "bagaimanakah",
+                "bilakah",
+                "yang manakah"
+              ],
+              "scheme": [
+                "1. Siapakah yang bertanggungjawab sepenuhnya untuk melaksanakan aktiviti selepas sesi persekolahan?",
+                "2. Apakah tujuan aktiviti selepas sesi persekolahan diadakan?",
+                "3. Mengapakah pelaksanaan aktiviti selepas sesi persekolahan memerlukan perancangan yang sistematik?",
+                "4. Berapakah murid yang terlibat dalam sesuatu aktiviti mengikut jenis program yang dijalankan?",
+                "5. Di manakah tempat yang paling sesuai jika aktiviti ini dijalankan secara berkumpulan?"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan-bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 12,
+              "text": "Bahan 1: (1) {{1}} (organic), (2) {{2}} (pendatang), (3) {{3}} (pengawal), (4) {{4}} (buah-buah), (5) {{5}} (mewarnai). Bahan 2: (6) {{6}} (tranformasi), (7) {{7}} (untuk), (8) {{8}} (akan), (9) {{9}} (dalam), (10) {{10}} (jimatkan), (11) {{11}} (dioptimakan), (12) {{12}} (demi).",
+              "answers": [
+                "organik",
+                "pengunjung",
+                "pegawai",
+                "buah-buahan",
+                "mewarna",
+                "transformasi",
+                "dengan",
+                "terhadap",
+                "di dalam",
+                "menjimatkan",
+                "dioptimumkan",
+                "demi untuk"
+              ],
+              "bank": [
+                "organik",
+                "pengunjung",
+                "pegawai",
+                "buah-buahan",
+                "mewarna",
+                "transformasi",
+                "dengan",
+                "terhadap",
+                "di dalam",
+                "menjimatkan",
+                "dioptimumkan",
+                "demi untuk",
+                "organic",
+                "pendatang",
+                "pengawal",
+                "buah-buah",
+                "mewarnai",
+                "tranformasi",
+                "untuk",
+                "akan",
+                "dalam",
+                "jimatkan",
+                "dioptimakan",
+                "demi"
+              ],
+              "scheme": [
+                "Bahan 1: organik, pengunjung, pegawai, buah-buahan, mewarna",
+                "Bahan 2: transformasi, dengan, terhadap, di dalam, menjimatkan, dioptimumkan, demi untuk"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2026/3-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu standard.",
+              "marks": 4,
+              "text": "Titah Seri Betara, \"Wahai Patih Gajah Mada, {{1}} menghantar Kertala Sari ke Melaka.\" Patih Gajah Mada {{2}} sebuah perahu. Setelah {{3}}, Kertala Sari pun belayar. Beberapa lama kemudian, Kertala Sari pun {{4}} di Melaka.",
+              "answers": [
+                "segeralah",
+                "menyediakan",
+                "siap",
+                "sampai"
+              ],
+              "bank": [
+                "segeralah",
+                "menyediakan",
+                "siap",
+                "sampai",
+                "segera",
+                "melengkapkan",
+                "lengkap",
+                "tiba"
+              ],
+              "scheme": [
+                "Titah Seri Betara, “Wahai Patih Gajah Mada, segera (lah) menghantar Kertala Sari ke Melaka.” Patih Gajah Mada menyediakan sebuah perahu. Setelah siap, Kertala Sari pun belayar. Beberapa lama kemudian, Kertala Sari pun sampai di Melaka."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan peribahasa yang sesuai dengan situasi yang diberikan.",
+              "marks": 6,
+              "text": "Situasi tersebut menggambarkan peribahasa: (i) {{1}} yang bermaksud {{2}}, (ii) {{3}} yang bermaksud {{4}}, dan (iii) {{5}} yang bermaksud {{6}}.",
+              "answers": [
+                "serampang dua mata",
+                "melakukan dua kerja serentak",
+                "malang tidak berbau",
+                "musibah berlaku tanpa diduga",
+                "sediakan payung sebelum hujan",
+                "membuat persediaan awal"
+              ],
+              "bank": [
+                "serampang dua mata",
+                "melakukan dua kerja serentak",
+                "malang tidak berbau",
+                "musibah berlaku tanpa diduga",
+                "sediakan payung sebelum hujan",
+                "membuat persediaan awal",
+                "bertangguh itu pencuri masa",
+                "sikap suka menangguhkan kerja",
+                "berat sama dipikul",
+                "semangat kerjasama",
+                "kais pagi makan pagi",
+                "kesusahan hidup"
+              ],
+              "scheme": [
+                "serampang dua mata",
+                "malang tidak berbau",
+                "sediakan payung sebelum hujan",
+                "bertangguh itu pencuri masa",
+                "berat sama dipikul",
+                "kais pagi makan pagi"
+              ],
+              "schemeNote": "peribahasa lain boleh diterima sekiranya sesuai",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 2, berikan maksud semakin popular.",
+              "marks": 2,
+              "text": "Maksud semakin popular ialah {{1}} atau {{2}}.",
+              "answers": [
+                "bertambah digemari",
+                "semakin terkenal"
+              ],
+              "bank": [
+                "bertambah digemari",
+                "semakin terkenal",
+                "semakin maju",
+                "lebih hebat",
+                "sangat popular",
+                "kurang diminati"
+              ],
+              "scheme": [
+                "bertambah/menjadi lebih digemari/disukai/terkenal"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2026/6i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2026/6i-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Merujuk semua bahan, nyatakan manfaat-manfaat e-sukan.",
+              "marks": 4,
+              "text": "Manfaat e-sukan termasuklah {{1}} pendapatan, {{2}} pemikiran kritis, {{3}} semangat kerjasama, dan {{4}} keyakinan diri.",
+              "answers": [
+                "menjana",
+                "membina",
+                "memupuk",
+                "meningkatkan"
+              ],
+              "bank": [
+                "menjana",
+                "membina",
+                "memupuk",
+                "meningkatkan",
+                "mengurangkan",
+                "meredakan",
+                "menghiburkan",
+                "mencapai"
+              ],
+              "scheme": [
+                "menjana pendapatan",
+                "membina pemikiran kritis",
+                "memupuk semangat kerjasama",
+                "meningkatkan keyakinan diri"
+              ]
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Pada pendapat anda, apakah faktor-faktor yang mendorong peningkatan tersebut?",
+              "marks": 3,
+              "text": "Faktor pendorongnya ialah {{1}} berterusan dalam media sosial, {{2}} yang lumayan, dan {{3}} rakan sebaya.",
+              "answers": [
+                "promosi",
+                "hadiah",
+                "dorongan"
+              ],
+              "bank": [
+                "promosi",
+                "hadiah",
+                "dorongan",
+                "iklan",
+                "wang",
+                "pengaruh",
+                "teknologi",
+                "galakan"
+              ],
+              "scheme": [
+                "promosi berterusan dalam media sosial",
+                "hadiah yang lumayan",
+                "dorongan rakan sebaya"
+              ]
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Sempena Karnival Kokurikulum, sekolah anda telah menganjurkan pertandingan e-sukan antara rumah sukan. Namun, minat murid-murid untuk menyertai pertandingan tersebut kurang.",
+              "marks": 4,
+              "text": "Usaha yang boleh dilakukan ialah {{1}} penerangan tentang kelebihan e-sukan, {{2}} poster pertandingan, {{3}} sesi latihan, dan {{4}} hadiah yang menarik.",
+              "answers": [
+                "memberikan",
+                "menampalkan",
+                "mengadakan",
+                "menawarkan"
+              ],
+              "bank": [
+                "memberikan",
+                "menampalkan",
+                "mengadakan",
+                "menawarkan",
+                "mempromosikan",
+                "menganjurkan",
+                "mencari",
+                "menyediakan"
+              ],
+              "scheme": [
+                "memberikan penerangan tentang kelebihan e-sukan",
+                "menampalkan poster pertandingan",
+                "mengadakan sesi latihan",
+                "menawarkan hadiah yang menarik"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud mencerminkan kegelisahan.",
+              "marks": 2,
+              "text": "Maksudnya ialah {{1}} atau {{2}}.",
+              "answers": [
+                "menggambarkan keresahan",
+                "menunjukkan kerisauan"
+              ],
+              "bank": [
+                "menggambarkan keresahan",
+                "menunjukkan kerisauan",
+                "membayangkan kegembiraan",
+                "menunjukkan ketenangan",
+                "mencerminkan kesedihan",
+                "menunjukkan kemarahan"
+              ],
+              "scheme": [
+                "membayangkan/menggambarkan/menunjukkan keresahan/kerisauan/kekhuatiran"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2026/7i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Merujuk semua bahan, nyatakan kelebihan-kelebihan ilmu.",
+              "marks": 3,
+              "text": "Ilmu dapat {{1}} jiwa, {{2}} hati yang berduka, dan menjadi {{3}} kesejahteraan hidup.",
+              "answers": [
+                "menerangi",
+                "menghiburkan",
+                "teras"
+              ],
+              "bank": [
+                "menerangi",
+                "menghiburkan",
+                "teras",
+                "menyuburkan",
+                "menenangkan",
+                "pelita",
+                "panduan",
+                "kekuatan"
+              ],
+              "scheme": [
+                "menerangi jiwa",
+                "menghiburkan hati",
+                "teras kesejahteraan hidup"
+              ]
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pada pendapat anda, apakah kesan-kesan negatif sekiranya seseorang kurang penguasaan pelbagai ilmu?",
+              "marks": 3,
+              "text": "Kesan negatifnya ialah {{1}} terpengaruh dengan perkara negatif, {{2}} membuat keputusan, dan {{3}} hidup terjejas.",
+              "answers": [
+                "mudah",
+                "sukar",
+                "kesejahteraan"
+              ],
+              "bank": [
+                "mudah",
+                "sukar",
+                "kesejahteraan",
+                "cepat",
+                "gagal",
+                "masa depan",
+                "keyakinan",
+                "adab"
+              ],
+              "scheme": [
+                "mudah terpengaruh dengan perkara negatif",
+                "sukar membuat keputusan",
+                "kesejahteraan hidup terjejas"
+              ]
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Sebagai rakan yang prihatin, nyatakan tindakan-tindakan yang akan anda lakukan untuk membantu rakan anda tersebut.",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}} sokongan moral, {{2}} kutipan dana, {{3}} biasiswa, dan {{4}} pekerjaan sambilan.",
+              "answers": [
+                "memberi",
+                "mengadakan",
+                "mencari",
+                "mencadangkan"
+              ],
+              "bank": [
+                "memberi",
+                "mengadakan",
+                "mencari",
+                "mencadangkan",
+                "meminta",
+                "menghulurkan",
+                "memohon"
+              ],
+              "scheme": [
+                "memberi sokongan moral",
+                "mengadakan kutipan dana",
+                "mencari biasiswa",
+                "mencadangkan pekerjaan sambilan"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Mengapakah Kampung Seri Purnama dikatakan tidak terlalu mundur?",
+              "marks": 4,
+              "text": "Kampung Seri Purnama tidak mundur kerana {{1}} dipasang, {{2}} sudah diturap, {{3}} dengan kemudahan awam, dan terdapat {{4}} pusat komoditi pertanian.",
+              "answers": [
+                "lampu kuning",
+                "jalannya",
+                "lengkap",
+                "bangunan"
+              ],
+              "bank": [
+                "lampu kuning",
+                "jalannya",
+                "lengkap",
+                "bangunan",
+                "elektrik",
+                "sekolah",
+                "klinik",
+                "papan tanda"
+              ],
+              "scheme": [
+                "lampu kuning juga dipasang",
+                "jalannya sudah diturap",
+                "lengkap dengan sekolah, balai raya dan klinik desa",
+                "bangunan yang dijadikan pusat komoditi pertanian"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2026/8i-1.webp",
+                "alt": "Petikan novel",
+                "caption": "Petikan novel"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan novel yang dikaji, huraikan satu peristiwa yang boleh menjadi ikutan.",
+              "marks": 6,
+              "text": "Dalam novel Pantai Kasih, peristiwa {{1}} tetap mengutamakan keselamatan pesakit walaupun sibuk. Peristiwa ini memberi {{2}} kepada pembaca agar {{3}} dalam pekerjaan. Dalam novel Bimasakti Menari, peristiwa {{4}} berusaha bersungguh-sungguh menyedarkan masyarakat tentang {{5}} pencemaran cahaya. Peristiwa ini memberi motivasi agar pembaca sentiasa {{6}}.",
+              "answers": [
+                "Dr. Raiha",
+                "motivasi",
+                "berdedikasi",
+                "Nurul Hafsa",
+                "kesan",
+                "cekal"
+              ],
+              "bank": [
+                "Dr. Raiha",
+                "motivasi",
+                "berdedikasi",
+                "Nurul Hafsa",
+                "kesan",
+                "cekal",
+                "pesakit",
+                "semangat",
+                "rajin",
+                "Muhammad Taufik",
+                "habitat",
+                "berani"
+              ],
+              "scheme": [
+                "Dr. Raiha tetap mengutamakan keselamatan pesakit",
+                "motivasi kepada pembaca",
+                "berdedikasi dalam menjalankan pekerjaan",
+                "Nurul Hafsa berusaha menyedarkan masyarakat",
+                "kesan pencemaran cahaya",
+                "sentiasa cekal"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal bahan.",
+              "marks": 30,
+              "text": "Rumusan membincangkan {{1}} bidang Pendidikan dan Latihan Teknikal dan Vokasional (TVET) serta {{2}} memperkasakan bidang tersebut dan {{3}} bidang ini. Antara cabaran yang dihadapi ialah ibu bapa {{4}} bidang kemahiran untuk murid {{5}}, pendidikan dianggap {{6}}, kemahiran dianggap {{7}} masa depan, dan tidak {{8}} gaji lumayan. Langkah untuk mengatasinya ialah kerajaan {{9}} kempen {{10}}, menyediakan {{11}} pengajian tinggi, mewujudkan {{12}} TVET, {{13}} perkongsian {{14}} dan teknologi, serta {{15}} insentif khas. Manfaat bidang ini pula ialah {{16}} latihan {{17}} dan {{18}} pekerjaan yang tinggi. Kesimpulannya, bidang TVET perlu {{19}} supaya dapat {{20}} masa depan {{21}} yang lebih {{22}}. Selain itu, {{23}} modal {{24}} berkemahiran tinggi dapat {{25}} ekonomi {{26}} serta {{27}} imej {{28}} di mata {{29}} dunia {{30}}.",
+              "answers": [
+                "cabaran",
+                "langkah",
+                "manfaat",
+                "menganggap",
+                "keciciran",
+                "kelas kedua",
+                "tiada",
+                "berpeluang",
+                "melancarkan",
+                "kesedaran",
+                "peluang",
+                "institusi",
+                "menggalakkan",
+                "kepakaran",
+                "memperluas",
+                "menyediakan",
+                "berfokus",
+                "peluang",
+                "dimajukan",
+                "menjamin",
+                "generasi",
+                "cemerlang",
+                "melahirkan",
+                "insan",
+                "memacu",
+                "negara",
+                "meningkatkan",
+                "bidang",
+                "peringkat",
+                "global"
+              ],
+              "bank": [
+                "cabaran",
+                "langkah",
+                "manfaat",
+                "menganggap",
+                "keciciran",
+                "kelas kedua",
+                "tiada",
+                "berpeluang",
+                "melancarkan",
+                "kesedaran",
+                "peluang",
+                "institusi",
+                "menggalakkan",
+                "kepakaran",
+                "memperluas",
+                "menyediakan",
+                "berfokus",
+                "dimajukan",
+                "menjamin",
+                "generasi",
+                "cemerlang",
+                "melahirkan",
+                "insan",
+                "memacu",
+                "negara",
+                "meningkatkan",
+                "bidang",
+                "peringkat",
+                "global",
+                "stigma",
+                "kerjaya",
+                "ekonomi",
+                "teknologi",
+                "kemahiran",
+                "modal",
+                "gemilang",
+                "pencapaian",
+                "usaha",
+                "strategi",
+                "kepentingan",
+                "industri",
+                "latihan",
+                "vokasional",
+                "teknikal",
+                "kerajaan",
+                "masyarakat",
+                "pendidikan",
+                "pelajar",
+                "masa",
+                "depan",
+                "kualiti",
+                "sistem",
+                "dasar",
+                "program",
+                "inovasi",
+                "transformasi",
+                "kemajuan",
+                "pembangunan",
+                "kesejahteraan",
+                "keterampilan"
+              ],
+              "scheme": [
+                "cabaran bidang TVET",
+                "langkah memperkasakan bidang TVET",
+                "manfaat bidang TVET",
+                "ibu bapa menganggap bidang kemahiran untuk murid keciciran",
+                "pendidikan kelas kedua",
+                "kemahiran dianggap tiada masa depan",
+                "tidak berpeluang gaji lumayan",
+                "kerajaan melancarkan kempen kesedaran",
+                "menyediakan peluang pengajian tinggi",
+                "mewujudkan institusi TVET",
+                "menggalakkan perkongsian kepakaran dan teknologi",
+                "memperluas insentif khas",
+                "menyediakan latihan berfokus",
+                "peluang pekerjaan yang tinggi",
+                "dimajukan",
+                "menjamin",
+                "generasi",
+                "cemerlang"
+              ],
+              "schemeNote": "Maksimum: 30 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2026/9-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

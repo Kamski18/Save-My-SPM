@@ -1,0 +1,723 @@
+{
+  "id": "bahasa-melayu-negeri-sembilan-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan empat kata kerja aktif tak transitif berpelengkap. Kemudian bina satu ayat anda sendiri daripada setiap kata kerja aktif tak transitif berpelengkap tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya. Anda tidak boleh menggunakan perkataan itu sebagai peribahasa atau nama khas.",
+              "marks": 8,
+              "text": "Empat kata kerja aktif tak transitif berpelengkap dalam petikan ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Ayatnya: 1. Sains dan teknologi {{5}} kepada ketamadunan manusia. 2. Kemajuan sains dan teknologi {{6}} kepada penghasilan idea yang segar. 3. Teknologi cetakan {{7}} seiring peredaran zaman. 4. Teknologi ini {{8}} kerana menghasilkan cetakan visual yang canggih.",
+              "answers": [
+                "menjadi",
+                "merupakan",
+                "berkembang",
+                "bernilai",
+                "menjadi ilmu pelengkap",
+                "merupakan faktor utama",
+                "berkembang maju",
+                "bernilai tinggi"
+              ],
+              "bank": [
+                "menjadi",
+                "merupakan",
+                "berkembang",
+                "bernilai",
+                "menjadi ilmu pelengkap",
+                "merupakan faktor utama",
+                "berkembang maju",
+                "bernilai tinggi",
+                "membuktikan",
+                "berlaku",
+                "merakamkan",
+                "menggambarkan",
+                "dijumpai",
+                "menghasilkan"
+              ],
+              "scheme": [
+                "menjadi",
+                "merupakan",
+                "berkembang",
+                "bernilai",
+                "menjadi ilmu pelengkap",
+                "merupakan faktor utama",
+                "berkembang maju",
+                "bernilai tinggi"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-negeri-sembilan-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti subjek dan predikat untuk ayat-ayat yang bergaris dalam petikan ini.",
+              "marks": 6,
+              "text": "(i) Subjek: {{1}}. Predikat: {{2}}. (ii) Subjek: {{3}}. Predikat: {{4}}. (iii) Subjek: {{5}}. Predikat: {{6}}.",
+              "answers": [
+                "pelbagai masakan tradisi melayu",
+                "menggunakan belimbing buluh sebagai bahan tambahan dan penyedap rasa",
+                "buah ini",
+                "sangat popular dalam perubatan tradisional melalui hasil penyelidikan",
+                "buah belimbing yang masak",
+                "digunakan untuk menghilangkan rasa dan bau hanyir ikan air tawar"
+              ],
+              "bank": [
+                "pelbagai masakan tradisi melayu",
+                "menggunakan belimbing buluh sebagai bahan tambahan dan penyedap rasa",
+                "buah ini",
+                "sangat popular dalam perubatan tradisional melalui hasil penyelidikan",
+                "buah belimbing yang masak",
+                "digunakan untuk menghilangkan rasa dan bau hanyir ikan air tawar",
+                "belimbing buluh",
+                "merupakan tumbuhan yang kaya",
+                "bunga belimbing buluh",
+                "boleh digunakan untuk meredakan batuk",
+                "masyarakat malaysia",
+                "hasil penyelidikan"
+              ],
+              "scheme": [
+                "Subjek: Pelbagai masakan tradisi Melayu, Predikat: menggunakan belimbing buluh sebagai bahan tambahan dan penyedap rasa",
+                "Subjek: Buah ini, Predikat: sangat popular dalam perubatan tradisional melalui hasil penyelidikan",
+                "Subjek: Buah belimbing yang masak, Predikat: digunakan untuk menghilangkan rasa dan bau hanyir ikan air tawar"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-negeri-sembilan-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan-bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 11,
+              "text": "Bahan 1: 1. {{1}} (demi) 2. {{2}} (antioksida) 3. {{3}} (ingatan) 4. {{4}} (mengurangkan) 5. {{5}} (glukos) 6. {{6}} (hingga ke). Bahan 2: 1. {{7}} (dibawa) 2. {{8}} (apabila) 3. {{9}} (daripada) 4. {{10}} (agen) 5. {{11}} (antara tindakan).",
+              "answers": [
+                "untuk",
+                "antioksida",
+                "ingatan",
+                "mengurangkan",
+                "glukos",
+                "hingga ke",
+                "dibawa",
+                "apabila",
+                "daripada",
+                "agen",
+                "antara tindakan"
+              ],
+              "bank": [
+                "untuk",
+                "antioksida",
+                "ingatan",
+                "mengurangkan",
+                "glukos",
+                "hingga ke",
+                "dibawa",
+                "apabila",
+                "daripada",
+                "agen",
+                "antara tindakan",
+                "demi",
+                "anti oksida",
+                "mengingat",
+                "menyusutkan",
+                "glukus",
+                "hingga",
+                "dibawakan",
+                "bila",
+                "dari",
+                "ajen",
+                "tindakan-tindakan"
+              ],
+              "scheme": [
+                "Bahan 1: untuk/demi, antioksida, ingatan, mengurangkan, glukos, hingga ke",
+                "Bahan 2: dibawa, apabila, daripada, agen, antara tindakan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-negeri-sembilan-2026/3-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-negeri-sembilan-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian tulis semula petikan tersebut dalam bahasa Melayu standard.",
+              "marks": 4,
+              "text": "Kertala Sari berdiri di atas kepala Laksamana dan berkata, \"{{1}} mayat pula aku ini!\" Sebelum Laksamana tidur, kerisnya telah {{2}}, lalu Laksamana bangun melompat dan menikam dada Kertala Sari sehingga {{3}} ke belakangnya. Laksamana pun berkata, \"{{4}}, matilah engkau olehku!\"",
+              "answers": [
+                "terpijak",
+                "sedia terhunus",
+                "tembus",
+                "cis"
+              ],
+              "bank": [
+                "terpijak",
+                "sedia terhunus",
+                "tembus",
+                "cis",
+                "teririk",
+                "terhunus",
+                "terus",
+                "ceh",
+                "terpijak bangkai",
+                "sudah terhunus",
+                "tembus ke belakang",
+                "mati"
+              ],
+              "scheme": [
+                "Kertala Sari berdiri di atas kepala Laksamana dan berkata, \"Terpijak mayat pula aku ini!\"",
+                "Sebelum Laksamana tidur, kerisnya telah sedia terhunus, lalu Laksamana bangun melompat dan menikam dada Kertala Sari sehingga tembus ke belakangnya.",
+                "Laksamana pun berkata, \"Cis, matilah engkau olehku!\""
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-negeri-sembilan-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti, kemudian nyatakan tiga peribahasa yang menggambarkan tiga situasi berbeza.",
+              "marks": 6,
+              "text": "Situasi 1: {{1}}. Situasi 2: {{2}}. Situasi 3: {{3}}. Situasi 4: {{4}}. Situasi 5: {{5}}. Situasi 6: {{6}}.",
+              "answers": [
+                "harapkan pagar, pagar makan padi",
+                "biar pecah di perut, jangan pecah di mulut",
+                "mulut tempayan",
+                "rambut sama hitam, hati lain-lain",
+                "lain dulang lain kakinya, lain orang lain hatinya",
+                "banyak udang banyak garam, banyak orang banyak ragam"
+              ],
+              "bank": [
+                "harapkan pagar, pagar makan padi",
+                "biar pecah di perut, jangan pecah di mulut",
+                "mulut tempayan",
+                "rambut sama hitam, hati lain-lain",
+                "lain dulang lain kakinya, lain orang lain hatinya",
+                "banyak udang banyak garam, banyak orang banyak ragam",
+                "nasi sudah menjadi bubur",
+                "sesal dahulu pendapatan",
+                "sediakan payung sebelum hujan"
+              ],
+              "scheme": [
+                "harapkan pagar, pagar makan padi",
+                "biar pecah di perut, jangan pecah di mulut",
+                "mulut tempayan",
+                "rambut sama hitam, hati lain-lain",
+                "lain dulang lain kakinya, lain orang lain hatinya",
+                "banyak udang banyak garam, banyak orang banyak ragam"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-negeri-sembilan-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud rangkai kata proses asimilasi.",
+              "marks": 2,
+              "text": "Maksud rangkai kata proses asimilasi ialah {{1}} atau {{2}}.",
+              "answers": [
+                "penyatuan",
+                "penyerapan"
+              ],
+              "bank": [
+                "penyatuan",
+                "penyerapan",
+                "integrasi",
+                "perpaduan",
+                "makanan",
+                "budaya",
+                "warisan",
+                "masyarakat"
+              ],
+              "scheme": [
+                "Kaedah/teknik/operasi penyatuan/penyerapan/integrasi"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-negeri-sembilan-2026/6i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-negeri-sembilan-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk semua bahan, berikan bukti yang menunjukkan bahawa makanan warisan Malaysia mempunyai keistimewaan yang tersendiri.",
+              "marks": 3,
+              "text": "Bukti keistimewaannya ialah {{1}}, resipi yang {{2}} daripada bahan semula jadi, serta hidangan yang memiliki {{3}} yang khas.",
+              "answers": [
+                "keunikan rasa",
+                "diadaptasi",
+                "teknik memasak"
+              ],
+              "bank": [
+                "keunikan rasa",
+                "diadaptasi",
+                "teknik memasak",
+                "aroma",
+                "sejarah",
+                "budaya",
+                "identiti",
+                "perayaan"
+              ],
+              "scheme": [
+                "Keunikan rasa yang dipersembahkan",
+                "Resipinya telah diadaptasi daripada bahan semula jadi",
+                "Setiap hidangan memiliki rasa, aroma, dan teknik memasak yang khas"
+              ]
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Pada pendapat anda, apakah cabaran-cabaran untuk memastikan makanan tersebut diwarisi oleh generasi akan datang?",
+              "marks": 4,
+              "text": "Antara cabarannya ialah makanan warisan dianggap {{1}}, memerlukan {{2}} yang teliti, bahan asli {{3}}, dan generasi kini {{4}}.",
+              "answers": [
+                "ketinggalan zaman",
+                "teknik",
+                "sukar diperoleh",
+                "tidak berminat"
+              ],
+              "bank": [
+                "ketinggalan zaman",
+                "teknik",
+                "sukar diperoleh",
+                "tidak berminat",
+                "mahal",
+                "masa",
+                "kepakaran",
+                "pendedahan"
+              ],
+              "scheme": [
+                "dianggap ketinggalan zaman",
+                "memerlukan teknik yang teliti",
+                "bahan asli sukar diperoleh",
+                "generasi kini tidak berminat mempelajarinya"
+              ]
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Sebagai rakan yang berpengalaman luas dalam bidang ini, apakah cadangan-cadangan anda untuk membantu rakan anda?",
+              "marks": 4,
+              "text": "Cadangan saya ialah mengadakan {{1}}, mengupah {{2}}, memastikan {{3}} yang menarik, dan mempromosikan makanan tersebut dalam {{4}}.",
+              "answers": [
+                "minggu promosi",
+                "pakar masak",
+                "persembahan",
+                "media sosial"
+              ],
+              "bank": [
+                "minggu promosi",
+                "pakar masak",
+                "persembahan",
+                "media sosial",
+                "demonstrasi",
+                "tempahan",
+                "menu",
+                "restoran"
+              ],
+              "scheme": [
+                "mengadakan minggu promosi makanan",
+                "mengupah pakar masak tradisional",
+                "persembahan hidangan yang menarik",
+                "mempromosikan makanan tradisional dalam media sosial"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 3, nyatakan kegunaan daun senduduk dalam bidang perubatan.",
+              "marks": 2,
+              "text": "Kegunaan daun senduduk ialah {{1}} dan {{2}}.",
+              "answers": [
+                "merawat luka",
+                "menghentikan darah"
+              ],
+              "bank": [
+                "merawat luka",
+                "menghentikan darah",
+                "menutup parut",
+                "penawar",
+                "cecair",
+                "hijau",
+                "sakti",
+                "rimbun"
+              ],
+              "scheme": [
+                "merawat luka",
+                "menghentikan darah yang mengalir",
+                "menutup parut"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-negeri-sembilan-2026/7i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-negeri-sembilan-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-negeri-sembilan-2026/7i-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Dengan merujuk Bahan 1 dan Bahan 2, nyatakan keadaan Jeneral Kassim dan Tutuh selepas menerima rawatan.",
+              "marks": 3,
+              "text": "Keadaan mereka ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "tubuh melenting",
+                "urat leher timbul",
+                "wajah memeritkan"
+              ],
+              "bank": [
+                "tubuh melenting",
+                "urat leher timbul",
+                "wajah memeritkan",
+                "menggelepar",
+                "longlai",
+                "sawan",
+                "luka",
+                "darah"
+              ],
+              "scheme": [
+                "tubuhnya melenting",
+                "urat lehernya timbul",
+                "menggelepar seperti orang diserang sawan",
+                "herotan wajahnya memeritkan",
+                "Tutuh longlai"
+              ]
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pada pendapat anda, mengapakah kaedah rawatan ini semakin mendapat perhatian masyarakat?",
+              "marks": 3,
+              "text": "Rawatan ini mendapat perhatian kerana {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "kos murah",
+                "kurang kesan sampingan",
+                "bahan semula jadi"
+              ],
+              "bank": [
+                "kos murah",
+                "kurang kesan sampingan",
+                "bahan semula jadi",
+                "menjimatkan masa",
+                "selamat",
+                "kepercayaan",
+                "pembedahan",
+                "kesihatan"
+              ],
+              "scheme": [
+                "kos murah",
+                "kurang kesan sampingan",
+                "menjimatkan masa",
+                "kaedah rawatan selamat",
+                "menggunakan bahan semula jadi"
+              ]
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Sebagai seorang anak yang prihatin, apakah tindakan yang boleh dilakukan untuk memastikan ibu anda mendapat rawatan yang betul dan selamat?",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "menasihati ibu",
+                "membawa berjumpa doktor",
+                "berkongsi masalah",
+                "menyemak status produk"
+              ],
+              "bank": [
+                "menasihati ibu",
+                "membawa berjumpa doktor",
+                "berkongsi masalah",
+                "menyemak status produk",
+                "membaca label",
+                "kesan sampingan",
+                "klinik",
+                "keselamatan"
+              ],
+              "scheme": [
+                "menasihati ibu tentang produk tidak berdaftar",
+                "membawa berjumpa doktor",
+                "berkongsi masalah dengan ahli keluarga",
+                "menyemak status produk dengan KKM",
+                "membaca label produk"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan kata-kata yang dituturkan oleh tentera Jepun untuk mempengaruhi Samad agar bekerjasama dengan mereka.",
+              "marks": 4,
+              "text": "Mereka berkata bahawa mereka datang untuk {{1}}, Singapura untuk {{2}}, Samad akan diberi {{3}}, dan akan dilantik menjadi {{4}}.",
+              "answers": [
+                "membebaskan Singapura",
+                "orang Singapura",
+                "hadiah lumayan",
+                "ketua orang Melayu"
+              ],
+              "bank": [
+                "membebaskan Singapura",
+                "orang Singapura",
+                "hadiah lumayan",
+                "ketua orang Melayu",
+                "gaji bulanan",
+                "kerajaan Jepun",
+                "askar British",
+                "kerjasama"
+              ],
+              "scheme": [
+                "membebaskan Singapura daripada penjajah British",
+                "Singapura untuk orang Singapura",
+                "diberi hadiah lumayan",
+                "dilantik menjadi ketua orang Melayu",
+                "dibayar gaji setiap bulan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-negeri-sembilan-2026/8i-1.webp",
+                "alt": "Petikan novel",
+                "caption": "Petikan novel"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang wajar dihindari oleh pembaca.",
+              "marks": 6,
+              "text": "Novel Leftenan Adnan Wira Bangsa: Peristiwa {{1}}. Huraian: Peristiwa ini wajar dihindari kerana {{2}}. Novel Tirani: Peristiwa {{3}}. Huraian: Peristiwa ini wajar dihindari kerana {{4}}. Kesimpulannya, kita harus {{5}} agar {{6}}.",
+              "answers": [
+                "Samad menjadi tali barut Jepun",
+                "pengkhianatan kepada negara",
+                "Waheeda melakukan pembedahan plastik",
+                "tidak bersyukur",
+                "menjauhi sifat negatif",
+                "masyarakat harmoni"
+              ],
+              "bank": [
+                "Samad menjadi tali barut Jepun",
+                "pengkhianatan kepada negara",
+                "Waheeda melakukan pembedahan plastik",
+                "tidak bersyukur",
+                "menjauhi sifat negatif",
+                "masyarakat harmoni",
+                "penduduk buruk sangka",
+                "cemburu buta",
+                "menuduh tanpa bukti",
+                "menghina rupa paras"
+              ],
+              "scheme": [
+                "Samad menjadi tali barut Jepun (pengkhianatan)",
+                "Waheeda melakukan pembedahan plastik (tidak bersyukur)",
+                "Zahid cemburu buta (menuduh tanpa bukti)"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan. Kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+              "marks": 30,
+              "text": "Rumusan ini membincangkan {{1}} sisa elektronik, {{2}} menguruskannya, serta {{3}} untuk mengatasinya. Kesan sisa elektronik termasuklah {{4}} saraf, {{5}} pernafasan, {{6}} kualiti hidup, dan {{7}} tapak pelupusan. Cabaran pengurusannya pula ialah {{8}} haram, {{9}} dari luar negara, {{10}} teknologi tinggi, {{11}} peranti, dan {{12}} masyarakat. Langkah mengatasinya ialah {{13}} kitar semula, {{14}} undang-undang, dan {{15}} kesedaran. Kesimpulannya, sisa elektronik harus {{16}} agar {{17}} alam {{18}} terpelihara. Kita perlu {{19}} semua pihak untuk {{20}} sisa ini demi {{21}} generasi {{22}}. Masalah ini {{23}} jika {{24}} diuruskan {{25}} dan {{26}}. Oleh itu, {{27}} harus {{28}} demi {{29}} masa depan {{30}}.",
+              "answers": [
+                "kesan",
+                "cabaran",
+                "langkah",
+                "kerosakan",
+                "masalah",
+                "menjejaskan",
+                "penuh",
+                "pemprosesan",
+                "kemasukan",
+                "kos",
+                "peningkatan",
+                "kesedaran",
+                "amalan",
+                "penguatkuasaan",
+                "kempen",
+                "diuruskan",
+                "kelestarian",
+                "kekal",
+                "melibatkan",
+                "menguruskan",
+                "kesejahteraan",
+                "seterusnya",
+                "berkurang",
+                "teknologi",
+                "bijak",
+                "beretika",
+                "masyarakat",
+                "bertindak",
+                "menjamin",
+                "negara"
+              ],
+              "bank": [
+                "kesan",
+                "cabaran",
+                "langkah",
+                "kerosakan",
+                "masalah",
+                "menjejaskan",
+                "penuh",
+                "pemprosesan",
+                "kemasukan",
+                "kos",
+                "peningkatan",
+                "kesedaran",
+                "amalan",
+                "penguatkuasaan",
+                "kempen",
+                "diuruskan",
+                "kelestarian",
+                "kekal",
+                "melibatkan",
+                "menguruskan",
+                "kesejahteraan",
+                "seterusnya",
+                "berkurang",
+                "teknologi",
+                "bijak",
+                "beretika",
+                "masyarakat",
+                "bertindak",
+                "menjamin",
+                "negara",
+                "impak",
+                "rintangan",
+                "usaha",
+                "saraf",
+                "pernafasan",
+                "hidup",
+                "sampah",
+                "haram",
+                "luar",
+                "tinggi",
+                "peranti",
+                "rendah"
+              ],
+              "scheme": [
+                "Pendahuluan: membincangkan kesan, cabaran, dan langkah menguruskan sisa elektronik",
+                "Isi: kerosakan saraf, masalah pernafasan, kualiti hidup terjejas, tapak pelupusan penuh, pemprosesan haram, kemasukan sisa luar, kos teknologi tinggi, peningkatan peranti, kesedaran rendah, amalan kitar semula, penguatkuasaan undang-undang, kempen kesedaran",
+                "Kesimpulan: sisa elektronik harus diuruskan agar kelestarian alam kekal terpelihara"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-negeri-sembilan-2026/9-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-negeri-sembilan-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-negeri-sembilan-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
