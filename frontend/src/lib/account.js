@@ -4,6 +4,7 @@ import { grade } from './scoring'
 import { randomUsername } from './username'
 import { setStudyUser, pullStudy } from './study'
 import { checkAvatarFile } from './avatar'
+import { markStudied } from './streak'
 
 // One auth store for the whole tab. Pages subscribe with useAccount() instead of
 // each holding its own session; the store is fed by Supabase's auth listener so
@@ -285,6 +286,7 @@ export function avatarUrl(path) {
 // are tracked, and a failure here must never break the result screen.
 export async function recordSet({ setKey, setLabel, subject, chapter, topic }, questions, answers) {
   const user = state.user
+  if (setKey && questions.length) markStudied()
   if (!supabase || !setKey) return { saved: false, reason: 'not-configured' }
   if (!user) return { saved: false, reason: 'signed-out' }
 

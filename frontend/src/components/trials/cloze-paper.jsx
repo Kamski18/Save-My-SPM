@@ -1,11 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowLeft, Check, Info, Trophy } from 'lucide-react'
-import TrialCover from './trial-cover'
+import { Check, Clock3, Keyboard } from 'lucide-react'
+import PaperHeader, { trialsPath } from './paper-header'
 import ClozePart from './cloze-part'
 import TrialSummary from './trial-summary'
 import FinishDialog from './finish-dialog'
-import { trialEyebrow, trialSubjectName } from '../../content/trials'
 import { useStopwatch } from '../../lib/hooks'
 import {
   finishAttempt,
@@ -65,13 +64,7 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
   const durationSeconds = parseDuration(paper.duration)
   const timeUp = durationSeconds > 0 && seconds >= durationSeconds
   const [best, setBest] = useState(() => initial?.best ?? null)
-  const [last, setLast] = useState(() => initial?.last ?? null)
   const [confirmOpen, setConfirmOpen] = useState(false)
-
-  useEffect(() => {
-    if (finished) return
-    saveDraft(trial.id, paper.id, { values, checked, selected, typed, finished: false })
-  }, [values, checked, selected, typed, finished, trial.id, paper.id])
 
   const selectedSet = useMemo(() => new Set(selected), [selected])
 
@@ -112,19 +105,34 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
     ...extraSections.flatMap((section) => section.questions.flatMap((q) => q.parts)),
   ]
   const openParts = countedParts.filter((part) => hasWordBank(part) && !checked[part.id]).length
+  // Progress is counted in marks, because section B is a choice of questions.
+  const checkedMarks = countedParts
+    .filter((part) => hasWordBank(part) && checked[part.id])
+    .reduce((total, part) => total + part.marks, 0)
+
+  useEffect(() => {
+    if (finished) return
+    saveDraft(
+      trial.id,
+      paper.id,
+      { values, checked, selected, typed, finished: false },
+      { done: checkedMarks, total: totalMax },
+    )
+  }, [values, checked, selected, typed, finished, trial.id, paper.id, checkedMarks, totalMax])
+
   const finishedSelected = scored ? selectedSet.size === choose : true
 
   const breakdown = [
     ...(sectionA?.questions.map((q) => ({
       key: `a-${q.n}`,
-      label: `Q${q.n}`,
+      label: q.n,
       marks: marksFor(q),
       max: questionMax(q),
       selected: true,
     })) || []),
     ...(sectionB?.questions.map((q) => ({
       key: `b-${q.n}`,
-      label: `Q${q.n}`,
+      label: q.n,
       marks: selectedSet.has(q.n) ? marksFor(q) : 0,
       max: questionMax(q),
       selected: selectedSet.has(q.n),
@@ -195,7 +203,6 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
       finished: true,
     })
     setBest(nextBest)
-    setLast(getPaperRecord(trial.id, paper.id)?.last ?? percentage)
     setFinished(true)
     setConfirmOpen(false)
     requestAnimationFrame(() => {
@@ -226,7 +233,6 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
     setConfirmOpen(false)
     const record = getPaperRecord(trial.id, paper.id)
     setBest(record?.best ?? null)
-    setLast(record?.last ?? null)
     window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
   }
 
@@ -238,191 +244,88 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
 
   return (
     <div className="page-in">
-      <TrialCover
-        trial={trial}
-        paper={paper}
-        backTo={`/trials/${trial.id}`}
-        backLabel={t('trialOverview')}
-        eyebrow={trialEyebrow(trial)}
-        title={
-          <>
-            {trialSubjectName(trial.subject)}{' '}
-            <span className="text-paper/45">{paper.name}</span>
-          </>
-        }
-        lead={paper.note}
-        meta={[
-          { label: t('community_marks'), value: String(paper.marks ?? totalMax) },
-          { label: t('trial_time'), value: paper.duration },
-          { label: t('trial_format'), value: paper.format || t('trial_formatCloze') },
-          ...(scored ? [{ label: t('summary_best'), value: best != null ? `${best}%` : t('mcq_notSet') }] : []),
-        ]}
-      />
+      <PaperHeader trial={trial} paper={paper} best={best} />
 
       {scored && (
-      <div
-        aria-label={t('mcq_paperProgress')}
-        className="sticky top-16 z-30 border-b border-rule bg-paper/95 backdrop-blur dark:border-rule-dark dark:bg-paper-dark/95"
-      >
-        <div className="page-container-trial flex h-16 items-center justify-between gap-4">
+      <div role="region" aria-label={t('mcq_paperProgress')} className="paper-bar">
+        <div className="page-container flex h-16 items-center justify-between gap-4">
           <div className="flex min-w-0 items-center gap-4 sm:gap-6">
-            <span className="hidden text-[15px] font-print text-graphite-muted dark:text-paper/40 sm:inline">
-              {paper.name}
-            </span>
-            <span className="whitespace-nowrap text-[15.5px] font-print text-graphite-muted dark:text-paper/45">
-              A <b className="ml-0.5 text-[15.5px] tabular-nums text-graphite dark:text-paper/85">{aMarks}</b>/{maxA}
-            </span>
-            <span className="whitespace-nowrap text-[15.5px] font-print text-graphite-muted dark:text-paper/45">
-              B <b className="ml-0.5 text-[15.5px] tabular-nums text-graphite dark:text-paper/85">{bMarks}</b>/{maxB}
-            </span>
-            {extraSections.map((section) => {
-              const marks = section.questions.reduce((total, q) => total + marksFor(q), 0)
-              const max = section.questions.some((q) => scoredMax(q) > 0)
-                ? section.marks ?? section.questions.reduce((total, q) => total + questionMax(q), 0)
-                : 0
-              return (
-                <span
-                  key={section.id}
-                  className="whitespace-nowrap text-[15.5px] font-print text-graphite-muted dark:text-paper/45"
-                >
-                  {section.id}{' '}
-                  <b className="ml-0.5 text-[15.5px] tabular-nums text-graphite dark:text-paper/85">{marks}</b>/{max}
-                </span>
-              )
-            })}
             <span
-              className="whitespace-nowrap text-[15.5px] font-print tabular-nums text-graphite-muted dark:text-paper/45"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap font-print text-[18px] tabular-nums text-graphite dark:text-paper"
               aria-label={t('mcq_elapsed', { time: formatElapsed(seconds) })}
             >
-              {t('trial_time')} {formatElapsed(seconds)}
+              <Clock3 className={`h-4 w-4 ${timeUp && !finished ? 'bad' : 'opacity-60'}`} aria-hidden="true" />
+              {formatElapsed(seconds)}
             </span>
-            {timeUp && !finished && (
-              <span className="whitespace-nowrap text-[15.5px] font-semibold text-amber-600 dark:text-amber-400">
-                {t('mcq_timeUp')}
-              </span>
-            )}
-            <span className="hidden items-center gap-1.5 text-[15px] font-print text-graphite-muted dark:text-paper/40 lg:inline-flex">
-              <span
-                className={`h-2 w-2 ${
-                  finished ? 'bg-emerald-500' : 'bg-school dark:bg-school-light'
-                }`}
-                aria-hidden="true"
-              />
-              {finished ? t('cloze_finished') : finishHint}
-            </span>
+            {timeUp && !finished && <span className="bad whitespace-nowrap font-print text-[16px]">{t('mcq_timeUp')}</span>}
+            <span className="truncate small-print max-sm:hidden">{finished ? t('cloze_finished') : finishHint}</span>
           </div>
 
           <div className="flex shrink-0 items-center gap-3">
-            <span className="font-serif text-2xl leading-none tabular-nums text-graphite dark:text-paper">
-              {totalScore}
-              <span className="ml-0.5 text-[14.5px] font-sans font-semibold text-graphite-muted dark:text-paper/60">
-                /{totalMax}
-              </span>
+            <span className="title-card tabular-nums">
+              {totalScore}/{totalMax}
             </span>
-            <button
-              type="button"
-              onClick={requestFinish}
-              disabled={finished || !finishedSelected}
-              title={finishHint}
-              className="tap inline-flex h-10 items-center bg-graphite px-4 text-[15px] font-semibold text-paper transition-colors hover:bg-school disabled:cursor-not-allowed disabled:bg-transparent disabled:text-graphite-muted disabled:opacity-50 dark:bg-paper dark:text-graphite dark:hover:bg-school-light dark:disabled:bg-transparent dark:disabled:text-paper/30"
-            >
-              {finished ? t('cloze_finished') : t('mcq_finish')}
-            </button>
+            {!finished && (
+              <button
+                type="button"
+                onClick={requestFinish}
+                disabled={!finishedSelected}
+                title={finishHint}
+                className="tap btn btn-primary"
+              >
+                {t('mcq_finish')}
+              </button>
+            )}
           </div>
         </div>
         <div className="h-1.5 w-full bg-graphite/10 dark:bg-paper/10" aria-hidden="true">
           <div
-            className="h-full bg-school transition-[width] duration-500 motion-reduce:transition-none dark:bg-school-light"
+            className="h-full bg-doodle-blue transition-[width] duration-500 motion-reduce:transition-none"
             style={{ width: `${totalMax ? Math.min(100, (totalScore / totalMax) * 100) : 0}%` }}
           />
         </div>
       </div>
       )}
 
-      <main id="paper-start" className="page-container-trial page-pad-compact">
+      <main id="paper-start" className="page-container page-pad-compact">
         {scored && finished && (
           <div className="mb-7">
             <TrialSummary
-              trial={trial}
-              paper={paper}
               score={totalScore}
               total={totalMax}
               sections={sections}
               breakdown={breakdown}
               best={best}
-              last={last}
               next={next}
               onRestart={restart}
             />
           </div>
         )}
 
-        <div className="flex items-start gap-3 border border-rule bg-paper-warm/70 px-4 py-4 dark:border-rule-dark dark:bg-white/[0.03]">
-          <Info className="mt-0.5 h-4 w-4 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
-          <div className="min-w-0 flex-1">
-            {scored ? (
-              <p className="font-serif text-[1.5rem] leading-tight text-graphite dark:text-paper">
-                {t('cloze_scoredTitle')}
-              </p>
-            ) : (
-              <p className="font-serif text-[1.5rem] leading-tight text-graphite dark:text-paper">
-                {t('cloze_writtenTitle')}
-              </p>
-            )}
-            {scored ? (
-              <p className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/65">
-                {t('cloze_scoredLead1')} {data.intro}{' '}
-                {choose > 0 ? t('cloze_scoredLead2') : t('cloze_scoredLeadAll')}
-              </p>
-            ) : (
-              <p className="mt-1.5 text-[15.5px] leading-6 text-graphite-soft dark:text-paper/65">
-                {t('cloze_writtenLead1')} {data.intro} {t('cloze_writtenLead2')}
-              </p>
-            )}
-            {scored && (
-            <div className="mt-3.5 flex flex-wrap items-center gap-x-5 gap-y-2">
-              <button
-                type="button"
-                role="switch"
-                aria-checked={typed}
-                onClick={() => setTyped((value) => !value)}
-                disabled={finished}
-                className={`tap inline-flex h-9 items-center gap-2 border px-3 text-[15px] font-print transition-colors disabled:cursor-default disabled:opacity-40 ${
-                  typed
-                    ? 'border-school bg-school text-white dark:border-school-light dark:bg-school-light dark:text-graphite'
-                    : 'border-graphite/25 text-graphite-soft hover:border-graphite/45 hover:text-graphite dark:border-paper/25 dark:text-paper/60 dark:hover:border-paper/40 dark:hover:text-paper'
-                }`}
-              >
-                <span
-                  aria-hidden="true"
-                  className={`grid h-4 w-4 place-items-center border ${
-                    typed
-                      ? 'border-white/70 dark:border-graphite/60'
-                      : 'border-graphite/30 dark:border-paper/25'
-                  }`}
-                >
-                  {typed && <Check className="h-3 w-3" />}
-                </span>
-                {t('cloze_hardMode')}
-              </button>
-              <span className="text-[15px] font-print text-graphite-muted dark:text-paper/40">
-                {t('cloze_savedNote')}
-              </span>
-            </div>
-            )}
-          </div>
-        </div>
+        {!scored && <p className="mb-6 max-w-2xl text-[16px] leading-7 text-graphite-soft dark:text-paper/65">{t('cloze_writtenLead1')}</p>}
 
-        <section aria-labelledby="section-a-title" className="mt-8">
-          <div className="flex flex-wrap items-end justify-between gap-3 border-b border-graphite/20 pb-3 dark:border-paper/15">
-            <h2
-              id="section-a-title"
-              className="font-serif text-[2rem] leading-none text-graphite dark:text-paper sm:text-[2.2rem]"
-            >
+        <section aria-labelledby="section-a-title">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 id="section-a-title" className="title-section">
               {sectionA?.title || 'Bahagian A'}
             </h2>
-            <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-              {scored ? t('cloze_sectionA', { n: maxA }) : t('marksCount', { n: sectionA?.marks ?? 0 })}
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="small-print">
+                {scored ? t('cloze_sectionA', { n: maxA }) : t('marksCount', { n: sectionA?.marks ?? 0 })}
+              </span>
+              {scored && (
+                <button
+                  type="button"
+                  role="switch"
+                  aria-checked={typed}
+                  onClick={() => setTyped((value) => !value)}
+                  disabled={finished}
+                  className={`tap btn btn-sm btn-quiet ${typed ? '!border-graphite !bg-highlight-yellow !text-graphite' : ''}`}
+                >
+                  <Keyboard className="h-4 w-4" aria-hidden="true" />
+                  {t('cloze_hardMode')}
+                </button>
+              )}
             </div>
           </div>
           {!scored && sectionA?.instruction && (
@@ -436,30 +339,22 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
               <article
                 key={question.n}
                 id={`question-${question.n}`}
-                className="scroll-mt-36 border border-rule bg-surface-light shadow-soft dark:border-rule-dark dark:bg-surface-dark"
+                className="sheet scroll-mt-36"
               >
-                <div className="flex flex-wrap items-start justify-between gap-3 border-b border-rule bg-paper-warm/45 card-region py-3.5 dark:border-rule-dark dark:bg-white/[0.025]">
-                  <div className="flex min-w-0 items-baseline gap-3">
-                    <span className="font-serif text-[1.7rem] leading-none tabular-nums text-graphite dark:text-paper">
-                      {String(question.n).padStart(2, '0')}
-                    </span>
-                    <div className="min-w-0">
-                      <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                        {t('questionWord')} {question.n}
-                      </div>
-                      {question.stimulus && (
-                        <p className="mt-1 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
-                          {question.stimulus}
-                        </p>
-                      )}
-                    </div>
-                  </div>
-                  <span className="mt-0.5 shrink-0 border border-graphite/20 px-2 py-1 text-[14px] font-print text-graphite-muted dark:border-paper/20 dark:text-paper/50">
-                    {questionMax(question)} marks
-                  </span>
+                <div className="flex items-start justify-between gap-3 card-region pt-5">
+                  <h3 className="flex min-w-0 items-start gap-3">
+                    <span className="sr-only">{t('questionWord')} </span>
+                    <span className="num num-lg">{question.n}</span>
+                    {question.stimulus && (
+                      <span className="min-w-0 max-w-2xl pt-2 font-sans text-[16px] font-normal leading-6 text-graphite-soft dark:text-paper/65">
+                        {question.stimulus}
+                      </span>
+                    )}
+                  </h3>
+                  <span className="tag">{t('marksCount', { n: questionMax(question) })}</span>
                 </div>
 
-                <div className="card-region divide-y divide-rule/70 dark:divide-rule-dark/70">
+                <div className="card-region divide-y-2 divide-graphite/10 pb-6 pt-5 dark:divide-paper/10">
                   {question.parts.map((part) => (
                     <ClozePart
                       key={part.id}
@@ -480,32 +375,21 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
         </section>
 
         <section aria-labelledby="section-b-title" className="mt-10">
-          <div className="flex flex-wrap items-end justify-between gap-3 border-b border-graphite/20 pb-3 dark:border-paper/15">
-            <h2
-              id="section-b-title"
-              className="font-serif text-[2rem] leading-none text-graphite dark:text-paper sm:text-[2.2rem]"
-            >
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 id="section-b-title" className="title-section">
               {sectionB?.title || 'Bahagian B'}
             </h2>
-            {scored ? (
-              <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                {t('cloze_chosen', { done: selected.length, n: choose, marks: bMarks, max: maxB })}
-              </div>
-            ) : (
-              <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                {t('marksCount', { n: sectionB?.marks ?? 0 })}
-              </div>
-            )}
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="small-print">
+                {scored
+                  ? t('cloze_chosen', { done: selected.length, n: choose, marks: bMarks, max: maxB })
+                  : t('marksCount', { n: sectionB?.marks ?? 0 })}
+              </span>
+            </div>
           </div>
-          {scored ? (
-            <p className="mt-2 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
-              {t('cloze_anyThreeLead')}
-            </p>
-          ) : sectionB?.instruction ? (
-            <p className="mt-2 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
-              {sectionB.instruction}
-            </p>
-          ) : null}
+          {!scored && sectionB?.instruction && (
+            <p className="mt-2 max-w-2xl text-[16px] leading-7 text-graphite-soft dark:text-paper/65">{sectionB.instruction}</p>
+          )}
 
           <div className="mt-4 space-y-5">
             {sectionB?.questions.map((question) => {
@@ -516,65 +400,38 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                 <article
                   key={question.n}
                   id={`question-${question.n}`}
-                  className={`scroll-mt-36 border bg-surface-light shadow-soft transition-colors dark:bg-surface-dark ${
-                    included
-                      ? 'border-rule dark:border-rule-dark'
-                      : 'border-dashed border-rule/80 bg-transparent shadow-none dark:border-rule-dark/80'
-                  }`}
+                  className={`scroll-mt-36 ${included ? 'sheet' : 'sheet-quiet border-dashed'}`}
                 >
-                  <div className="flex flex-wrap items-start justify-between gap-3 border-b border-rule card-region py-4 dark:border-rule-dark">
-                    <div className="flex min-w-0 items-baseline gap-3">
-                      <span className="font-serif text-[1.7rem] leading-none tabular-nums text-graphite dark:text-paper">
-                        {String(question.n).padStart(2, '0')}
-                      </span>
-                      <div className="min-w-0">
-                        <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                          {t('questionWord')} {question.n} · {t('marksCount', { n: questionMax(question) })}
-                        </div>
-                        {question.stimulus && (
-                          <p className="mt-1 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
-                            {question.stimulus}
-                          </p>
-                        )}
-                      </div>
-                    </div>
-
-                    {scored && choose > 0 && !finished && (
+                  <div className="flex flex-wrap items-start justify-between gap-3 card-region pt-5">
+                    <h3 className="flex min-w-0 flex-1 items-start gap-3">
+                      <span className="sr-only">{t('questionWord')} </span>
+                      <span className="num num-lg">{question.n}</span>
+                      {question.stimulus && (
+                        <span className="min-w-0 max-w-2xl pt-2 font-sans text-[16px] font-normal leading-6 text-graphite-soft dark:text-paper/65">
+                          {question.stimulus}
+                        </span>
+                      )}
+                    </h3>
+                    {scored && choose > 0 && !finished ? (
                       <button
                         type="button"
                         onClick={() => toggleQuestion(question.n)}
                         disabled={atLimit}
                         aria-pressed={included}
-                        title={
-                          atLimit
-                            ? t('cloze_atLimit')
-                            : included
-                              ? t('cloze_removeFromThree')
-                              : t('cloze_include')
-                        }
-                        className={`tap inline-flex h-9 shrink-0 items-center gap-1.5 border px-3 text-[15px] font-print transition-colors ${
-                          included
-                            ? 'border-school/40 bg-school-50 text-school dark:border-school-light/35 dark:bg-school-light/10 dark:text-school-light'
-                            : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/60 dark:hover:border-paper/30 dark:hover:text-paper'
-                        } disabled:cursor-not-allowed disabled:opacity-35`}
+                        aria-label={`${t('cloze_chooseQuestion', { n: question.n })}`}
+                        title={atLimit ? t('cloze_atLimit') : included ? t('cloze_removeFromThree') : undefined}
+                        className={`tap btn btn-sm btn-quiet ${included ? '!border-graphite !bg-highlight-green !text-graphite' : ''}`}
                       >
-                        <span
-                          aria-hidden="true"
-                          className={`grid h-3.5 w-3.5 place-items-center border ${
-                            included
-                              ? 'border-school bg-school text-white dark:border-school-light dark:bg-school-light dark:text-graphite'
-                              : 'border-graphite/30 dark:border-paper/25'
-                          }`}
-                        >
-                          {included && <Check className="h-2.5 w-2.5" />}
-                        </span>
+                        {included && <Check className="h-4 w-4" aria-hidden="true" />}
                         {included ? t('trial_included') : t('cloze_choose')}
                       </button>
+                    ) : (
+                      <span className="tag">{t('marksCount', { n: questionMax(question) })}</span>
                     )}
                   </div>
 
                   {included ? (
-                    <div className="card-region divide-y divide-rule/70 dark:divide-rule-dark/70">
+                    <div className="card-region divide-y-2 divide-graphite/10 pb-6 pt-5 dark:divide-paper/10">
                       {question.parts.map((part) => (
                         <ClozePart
                           key={part.id}
@@ -595,32 +452,20 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
                         {question.parts.map((part) => (
                           <li
                             key={part.id}
-                            className="flex items-baseline justify-between gap-4 border-b border-rule/60 pb-2 text-[15.5px] leading-5 text-graphite-soft last:border-0 last:pb-0 dark:border-rule-dark/60 dark:text-paper/55"
+                            className="flex items-baseline justify-between gap-4 text-[16px] leading-6 text-graphite-soft dark:text-paper/65"
                           >
                             <span className="min-w-0">
-                              <b className="mr-1.5 text-[14.5px] font-bold font-print text-school dark:text-school-light">
+                              <b className="mr-1.5 font-print font-normal text-graphite dark:text-paper">
                                 {part.label}
                               </b>
                               {part.prompt}
                             </span>
-                            <span className="shrink-0 text-[14.5px] font-semibold tabular-nums text-graphite-muted dark:text-paper/60">
-                              {part.marks}m
+                            <span className="shrink-0 small-print">
+                              {part.marks}
                             </span>
                           </li>
                         ))}
                       </ul>
-
-                      {scored && !finished && (
-                        <button
-                          type="button"
-                          onClick={() => toggleQuestion(question.n)}
-                          disabled={atLimit}
-                          className="tap mt-4 inline-flex h-9 items-center gap-1.5 border border-graphite/70 px-3 text-[15px] font-print text-graphite transition-colors hover:border-school hover:bg-school hover:text-paper disabled:cursor-not-allowed disabled:border-rule disabled:text-graphite-muted disabled:opacity-50 dark:border-paper/25 dark:text-paper/75 dark:hover:border-school-light dark:hover:bg-school-light dark:hover:text-graphite dark:disabled:border-rule-dark dark:disabled:text-paper/30"
-                        >
-                          <Check className="h-3 w-3" aria-hidden="true" />
-                          {t('cloze_chooseQuestion', { n: question.n })}
-                        </button>
-                      )}
                     </div>
                   )}
                 </article>
@@ -631,49 +476,31 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
 
         {extraSections.map((section) => (
           <section key={section.id} aria-labelledby={`section-${section.id}-title`} className="mt-10">
-            <div className="flex flex-wrap items-end justify-between gap-3 border-b border-graphite/20 pb-3 dark:border-paper/15">
-              <h2
-                id={`section-${section.id}-title`}
-                className="font-serif text-[2rem] leading-none text-graphite dark:text-paper sm:text-[2.2rem]"
-              >
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <h2 id={`section-${section.id}-title`} className="title-section">
                 {section.title || `Bahagian ${section.id}`}
               </h2>
-              {section.marks != null && (
-                <div className="text-right text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                  {t('marksCount', { n: section.marks })}
-                </div>
-              )}
+              {section.marks != null && <span className="small-print">{t('marksCount', { n: section.marks })}</span>}
             </div>
             {section.instruction && (
-              <p className="mt-2 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
-                {section.instruction}
-              </p>
+              <p className="mt-2 max-w-2xl text-[16px] leading-7 text-graphite-soft dark:text-paper/65">{section.instruction}</p>
             )}
             <div className="mt-4 space-y-5">
               {section.questions.map((question) => (
-                <article
-                  key={question.n}
-                  id={`question-${question.n}`}
-                  className="scroll-mt-36 border border-rule bg-surface-light shadow-soft dark:border-rule-dark dark:bg-surface-dark"
-                >
-                  <div className="flex flex-wrap items-start justify-between gap-3 border-b border-rule bg-paper-warm/45 card-region py-3.5 dark:border-rule-dark dark:bg-white/[0.025]">
-                    <div className="flex min-w-0 items-baseline gap-3">
-                      <span className="font-serif text-[1.7rem] leading-none tabular-nums text-graphite dark:text-paper">
-                        {String(question.n).padStart(2, '0')}
-                      </span>
-                      <div className="min-w-0">
-                        <div className="text-[15px] font-print text-graphite-muted dark:text-paper/45">
-                          {t('questionWord')} {question.n} · {t('marksCount', { n: questionMax(question) })}
-                        </div>
-                        {question.stimulus && (
-                          <p className="mt-1 max-w-2xl text-[15.5px] leading-6 text-graphite-soft dark:text-paper/60">
-                            {question.stimulus}
-                          </p>
-                        )}
-                      </div>
-                    </div>
+                <article key={question.n} id={`question-${question.n}`} className="sheet scroll-mt-36">
+                  <div className="flex flex-wrap items-start justify-between gap-3 card-region pt-5">
+                    <h3 className="flex min-w-0 flex-1 items-start gap-3">
+                      <span className="sr-only">{t('questionWord')} </span>
+                      <span className="num num-lg">{question.n}</span>
+                      {question.stimulus && (
+                        <span className="min-w-0 max-w-2xl pt-2 font-sans text-[16px] font-normal leading-6 text-graphite-soft dark:text-paper/65">
+                          {question.stimulus}
+                        </span>
+                      )}
+                    </h3>
+                    <span className="tag">{t('marksCount', { n: questionMax(question) })}</span>
                   </div>
-                  <div className="card-region divide-y divide-rule/70 dark:divide-rule-dark/70">
+                  <div className="card-region divide-y-2 divide-graphite/10 pb-6 pt-5 dark:divide-paper/10">
                     {question.parts.map((part) => (
                       <ClozePart
                         key={part.id}
@@ -694,20 +521,10 @@ export default function ClozePaper({ trial, paper, data, next = null }) {
           </section>
         ))}
 
-        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-rule pt-5 dark:border-rule-dark">
-          <Link
-            to={`/trials/${trial.id}`}
-            className="inline-flex items-center gap-1.5 text-[15px] font-print text-graphite-muted transition-colors hover:text-graphite dark:text-paper/50 dark:hover:text-paper"
-          >
-            <ArrowLeft className="h-3 w-3" aria-hidden="true" />
-            {t('trialOverview')}
+        <div className="mt-8">
+          <Link to={trialsPath(trial)} className="tap btn btn-quiet">
+            {t('navPastPapers')}
           </Link>
-          <span className="inline-flex items-center gap-1.5 text-[15px] font-print text-graphite-muted dark:text-paper/40">
-            <Trophy className="h-3 w-3" aria-hidden="true" />
-            {best != null
-              ? `${t('trials_best', { n: best })}${last != null ? ` · ${t('summary_last', { n: last })}` : ''}`
-              : t('cloze_noBest')}
-          </span>
         </div>
       </main>
 

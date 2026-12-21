@@ -142,7 +142,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
       // Keeps the browser from collapsing the selection before the click lands.
       onPointerDown={(event) => event.preventDefault()}
       style={coarse ? undefined : { top: menu.top, left: menu.left }}
-      className={`fixed z-40 flex items-center border border-rule bg-surface-light shadow-card dark:border-white/15 dark:bg-navy print:hidden ${
+      className={`sheet fixed z-40 flex items-center shadow-lift print:hidden ${
         coarse
           ? 'inset-x-2 bottom-[calc(0.5rem+env(safe-area-inset-bottom,0px))] justify-around gap-1 px-1 py-1.5'
           : '-translate-x-1/2 -translate-y-[calc(100%+10px)] gap-0.5 p-1'
@@ -184,15 +184,15 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
           className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
         />
       </label>
-      <span className="mx-0.5 h-5 w-px bg-rule dark:bg-white/15" aria-hidden="true" />
+      <span className="mx-0.5 h-5 w-0.5 bg-graphite/15 dark:bg-paper/15" aria-hidden="true" />
       <button
         type="button"
         onClick={bookmark}
-        className={`tap inline-flex items-center gap-1.5 px-2 text-[12.5px] font-semibold text-graphite-soft transition-colors hover:text-school dark:text-paper/70 dark:hover:text-school-light ${
+        className={`tap inline-flex items-center gap-1.5 rounded-lg px-2 font-print text-[16px] text-graphite hover:bg-highlight-yellow/60 dark:text-paper dark:hover:bg-white/10 ${
           coarse ? 'h-10' : 'h-8'
         }`}
       >
-        <Bookmark className="h-3.5 w-3.5" aria-hidden="true" />
+        <Bookmark className="h-4 w-4" aria-hidden="true" />
         {t('bookmarkAction')}
       </button>
       {menu.id ? (
@@ -202,11 +202,11 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
             removeHighlight(menu.id)
             close()
           }}
-          className={`tap inline-flex items-center gap-1.5 px-2 text-[12.5px] font-semibold text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/50 dark:hover:text-red-400 ${
+          className={`tap inline-flex items-center gap-1.5 rounded-lg px-2 font-print text-[16px] text-graphite hover:bg-highlight-pink/60 dark:text-paper dark:hover:bg-white/10 ${
             coarse ? 'h-10' : 'h-8'
           }`}
         >
-          <Eraser className="h-3.5 w-3.5" aria-hidden="true" />
+          <Eraser className="h-4 w-4" aria-hidden="true" />
           {t('remove')}
         </button>
       ) : null}

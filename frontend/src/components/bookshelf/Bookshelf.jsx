@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { SUBJECTS, formLabel } from '../../content/subjects'
 import { useT, localized } from '../../lib/i18n'
 import { pullBook } from './pull-book'
+import { subjectLook } from '../../lib/subject-looks'
 import { CATALOG } from 'virtual:content-catalog'
 import './bookshelf.css'
 
@@ -13,26 +14,23 @@ import './bookshelf.css'
 
 const loadSubjectPage = () => import('../../pages/Subject')
 
-const CREAM = '#FFF8E6'
-const INK = '#1F2A40'
-
 // Sizes are in shelf units (see --u in bookshelf.css). `lean` is in degrees:
 // a negative book rests on its left neighbour, a positive one on its right.
 // `flat` books lie on their side in the stack.
-const LOOKS = {
-  History: { color: '#B5533C', trim: '#8C3B28', text: CREAM, w: 104, h: 286, style: 'caps' },
-  Mathematics: { color: '#5A6E94', trim: '#34486E', text: CREAM, w: 84, h: 262, style: 'stripes' },
-  Physics: { color: '#35B3D1', trim: '#C9F0F5', text: INK, w: 70, h: 254, lean: -6, style: 'block' },
-  Chemistry: { color: '#7DB13C', trim: '#4C7A1E', text: INK, w: 76, h: 270, lean: 5, style: 'stripes' },
-  Biology: { color: '#3B7A44', trim: '#F2C14B', text: CREAM, w: 100, h: 296, style: 'block' },
-  'Additional Mathematics': { color: '#F08D4B', trim: '#B5533C', text: INK, w: 70, h: 316, flat: true, style: 'stripes' },
-  'Islamic Studies': { color: '#1F7A76', trim: '#F2C14B', text: CREAM, w: 62, h: 270, flat: true, style: 'block' },
-  'Moral Education': { color: '#7A5286', trim: '#D9B8E0', text: CREAM, w: 56, h: 244, flat: true, style: 'stripes' },
-  Science: { color: '#F7C02F', trim: '#B5533C', text: INK, w: 74, h: 276, style: 'stripes' },
-  Economics: { color: '#7A6350', trim: '#D8B877', text: CREAM, w: 82, h: 258, lean: -8, style: 'block' },
+const SHAPES = {
+  History: { w: 104, h: 286, style: 'caps' },
+  Mathematics: { w: 84, h: 262, style: 'stripes' },
+  Physics: { w: 70, h: 254, lean: -6, style: 'block' },
+  Chemistry: { w: 76, h: 270, lean: 5, style: 'stripes' },
+  Biology: { w: 100, h: 296, style: 'block' },
+  'Additional Mathematics': { w: 70, h: 316, flat: true, style: 'stripes' },
+  'Islamic Studies': { w: 62, h: 270, flat: true, style: 'block' },
+  'Moral Education': { w: 56, h: 244, flat: true, style: 'stripes' },
+  Science: { w: 74, h: 276, style: 'stripes' },
+  Economics: { w: 82, h: 258, lean: -8, style: 'block' },
 }
-const FALLBACK = { color: '#5A6E94', trim: '#34486E', text: CREAM, w: 80, h: 264, style: 'stripes' }
-const ORDER = Object.keys(LOOKS)
+const FALLBACK = { w: 80, h: 264, style: 'stripes' }
+const ORDER = Object.keys(SHAPES)
 const rank = (name) => (ORDER.includes(name) ? ORDER.indexOf(name) : ORDER.length)
 
 const books = (() => {
@@ -48,7 +46,7 @@ const books = (() => {
       const forms = [...rows].sort((a, b) => a.form.localeCompare(b.form))
       const newest = forms[forms.length - 1]
       const chapters = forms.reduce((sum, row) => sum + (CATALOG[row.slug].chapterCount || 0), 0)
-      const look = LOOKS[name] || FALLBACK
+      const look = { ...subjectLook(name), ...(SHAPES[name] || FALLBACK) }
       return {
         ...look,
         index,

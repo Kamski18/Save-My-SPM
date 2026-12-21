@@ -1,9 +1,23 @@
 import { useEffect, useState } from 'react'
-import { ArrowBigDown, ArrowBigUp, Trophy } from 'lucide-react'
-import { loadLeaderboard, mostLiked, rankLeaderboard } from '../../lib/explanations'
+import { HelpCircle, MessageSquare, ThumbsUp } from 'lucide-react'
+import { loadLeaderboard, rankLeaderboard } from '../../lib/explanations'
 import { useT } from '../../lib/i18n'
+import Avatar from '../ui/avatar'
 
-// One read of the aggregate view; ranking is client-side.
+const MEDALS = ['bg-highlight-yellow', 'bg-graphite/10 dark:bg-paper/20', 'bg-highlight-orange']
+
+function Count({ icon: Icon, value, label }) {
+  return (
+    <span className="inline-flex items-center gap-1 small-print tabular-nums" title={label}>
+      <Icon className="h-3.5 w-3.5" aria-hidden="true" />
+      {value || 0}
+      <span className="sr-only">{label}</span>
+    </span>
+  )
+}
+
+// One read of the aggregate view; ranking is client-side. The bar is each
+// reader's points against whoever is in first place.
 export default function Leaderboard() {
   const { t } = useT()
   const [rows, setRows] = useState(null)
@@ -18,101 +32,45 @@ export default function Leaderboard() {
     }
   }, [])
 
-  if (rows === null) return null
-
-  if (!rows.length) {
-    return (
-      <section>
-        <Heading />
-        <p className="mt-2 text-[14.5px] leading-6 text-graphite-muted dark:text-paper/45">{t('leaderboard_empty')}</p>
-      </section>
-    )
-  }
-
-  const ranked = rankLeaderboard(rows)
-  const top = mostLiked(rows)
+  const ranked = rankLeaderboard(rows || [])
+  const top = Math.max(1, ranked[0]?.points || 0)
 
   return (
-    <section>
-      <Heading />
-
-      {top && (
-        <div className="mt-3 flex items-center gap-2 border border-school/25 bg-school-50/60 px-3 py-2 dark:border-school-light/25 dark:bg-school-light/[0.07]">
-          <Trophy className="h-3.5 w-3.5 shrink-0 text-school dark:text-school-light" aria-hidden="true" />
-          <span className="min-w-0 truncate text-[14.5px] text-graphite dark:text-paper">
-            <span className="font-print text-graphite-muted dark:text-paper/50">{t('leaderboard_most')} · </span>
-            <b className="font-semibold">{top.username}</b> · {top.likes} {t('leaderboard_likes')}
-          </span>
-        </div>
-      )}
-
-      <table className="mt-3 w-full border-collapse text-left">
-        <thead>
-          <tr className="border-b border-rule text-[13.5px] uppercase tracking-wide text-graphite-muted dark:border-rule-dark dark:text-paper/40">
-            <th scope="col" className="w-6 pb-1 font-print font-normal">
-              #
-            </th>
-            <th scope="col" className="pb-1 font-print font-normal">
-              Reader
-            </th>
-            <th scope="col" className="pb-1 text-right font-print font-normal" title="Questions in approved community papers">
-              Q
-            </th>
-            <th scope="col" className="pb-1 text-right font-print font-normal" title="Explanations given">
-              Expl
-            </th>
-            <th scope="col" className="pb-1 text-right font-print font-normal" title="Likes and dislikes received">
-              Votes
-            </th>
-            <th scope="col" className="pb-1 text-right font-print font-normal">
-              {t('leaderboard_points')}
-            </th>
-          </tr>
-        </thead>
-        <tbody>
-          {ranked.map((row, position) => (
-            <tr
-              key={row.user_id || row.username}
-              className="border-b border-rule/60 text-[14.5px] text-graphite-soft dark:border-rule-dark/60 dark:text-paper/65"
-            >
-              <td className="py-1.5 tabular-nums text-graphite-muted dark:text-paper/35">{position + 1}</td>
-              <td className="max-w-[9rem] truncate py-1.5 font-print text-graphite dark:text-paper">
-                {row.username}
-              </td>
-              <td className="py-1.5 text-right tabular-nums">{row.questions || '–'}</td>
-              <td className="py-1.5 text-right tabular-nums">{row.explanations || '–'}</td>
-              <td className="whitespace-nowrap py-1.5 text-right tabular-nums">
-                <span className="inline-flex items-center justify-end gap-1 text-emerald-700 dark:text-emerald-300">
-                  <ArrowBigUp className="h-3 w-3" aria-hidden="true" />
-                  {row.likes}
+    <section aria-labelledby="leaderboard-title" className="sheet min-w-0 p-5">
+      <h2 id="leaderboard-title" className="title-section">
+        {t('leaderboard_title')}
+      </h2>
+      {rows && !ranked.length && <p className="mt-3 small-print">{t('leaderboard_empty')}</p>}
+      <ol className="mt-4 grid gap-3.5">
+        {ranked.map((row, position) => (
+          <li key={row.user_id || row.username} className="flex items-center gap-3">
+            <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-full font-hand text-[20px] font-bold leading-none ${MEDALS[position] || ''} ${position === 0 || position === 2 ? 'text-graphite' : 'text-graphite dark:text-paper'}`}>
+              {position + 1}
+            </span>
+            <Avatar name={row.username} />
+            <span className="min-w-0 flex-1">
+              <span className="flex items-baseline justify-between gap-3">
+                <span className="truncate font-print text-[17.5px] leading-6 text-graphite dark:text-paper">{row.username}</span>
+                <span className="title-card tabular-nums">
+                  {row.points}
+                  <span className="sr-only"> {t('leaderboard_points')}</span>
                 </span>
-                <span className="ml-1.5 inline-flex items-center gap-1 text-red-600 dark:text-red-400">
-                  <ArrowBigDown className="h-3 w-3" aria-hidden="true" />
-                  {row.dislikes}
-                </span>
-              </td>
-              <td className="py-1.5 text-right font-semibold tabular-nums text-graphite dark:text-paper">
-                {row.points}
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-
-      <p className="mt-2 text-[13.5px] leading-4 text-graphite-muted dark:text-paper/35">{t('leaderboard_note')}</p>
+              </span>
+              <span className="mt-1 block h-2 overflow-hidden rounded-full bg-graphite/10 dark:bg-paper/15">
+                <span
+                  className="block h-full rounded-full bg-doodle-blue"
+                  style={{ width: `${Math.max(0, (row.points / top) * 100)}%` }}
+                />
+              </span>
+              <span className="mt-1 flex gap-3.5">
+                <Count icon={HelpCircle} value={row.questions} label={t('leaderboard_questions')} />
+                <Count icon={MessageSquare} value={row.explanations} label={t('leaderboard_explanations')} />
+                <Count icon={ThumbsUp} value={row.likes} label={t('leaderboard_likes')} />
+              </span>
+            </span>
+          </li>
+        ))}
+      </ol>
     </section>
-  )
-}
-
-function Heading() {
-  const { t } = useT()
-  return (
-    <div className="flex items-center gap-2 border-b border-rule pb-2 dark:border-rule-dark">
-      <Trophy className="h-3 w-3 text-school dark:text-school-light" aria-hidden="true" />
-      <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">{t('leaderboard_title')}</h2>
-      <span className="ml-auto hidden text-[13.5px] text-graphite-muted dark:text-paper/35 sm:inline">
-        {t('leaderboard_lead')}
-      </span>
-    </div>
   )
 }

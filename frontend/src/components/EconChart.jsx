@@ -55,7 +55,7 @@ function EconChart({ name }) {
 
   return (
     <figure
-      className="not-prose my-6 border border-rule bg-surface-light px-3.5 py-3.5 dark:border-rule-dark dark:bg-surface-dark sm:px-5 sm:py-4"
+      className="sheet not-prose my-6 px-3.5 py-3.5 sm:px-5 sm:py-4"
       data-testid={`econ-chart-${name}`}
     >
       <figcaption className="font-serif text-[15px] font-semibold leading-snug text-graphite dark:text-paper">

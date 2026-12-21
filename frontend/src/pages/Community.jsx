@@ -1,25 +1,26 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Upload, Lock, Check, Clock, Plus, Trash2, Eye, EyeOff } from 'lucide-react'
-import { supabase } from '../lib/supabase'
-import { useAccount } from '../lib/account'
-import { SUBJECTS } from '../content/subjects'
+import { Check, ChevronDown, Eye, EyeOff, Plus, Swords, Trash2, Upload, X } from 'lucide-react'
 import { CATALOG } from 'virtual:content-catalog'
-import MathText from '../components/MathText'
 import ExplanationThread from '../components/community/explanation-thread'
+import Feed from '../components/community/feed'
+import FriendsCard from '../components/community/friends-card'
 import Leaderboard from '../components/community/leaderboard'
+import StreakCard from '../components/community/streak-card'
+import MathText from '../components/MathText'
 import FinishDialog from '../components/trials/finish-dialog'
-import SectionLabel from '../components/ui/section-label'
-import NotConfigured from '../components/ui/not-configured'
-import { PageDoodles } from '../components/ui/doodles'
-import { useT } from '../lib/i18n'
-
-// PostgREST answers a missing table with its own wording, which reads like a
-// client bug. Say what is actually wrong.
-const SETUP = 'The community tables are not in this Supabase project yet. Run the SQL at the end of supabase/schema.sql.'
-
+import PageHeader from '../components/ui/page-header'
+import { Choice, letterAt } from '../components/ui/question'
+import BookCover from '../components/ui/subject-art'
+import { SUBJECTS, formLabel } from '../content/subjects'
+import { useAccount } from '../lib/account'
+import { localized, useT } from '../lib/i18n'
+import { supabase } from '../lib/supabase'
 
 const ACTIVE = SUBJECTS.filter((subject) => subject.active)
+
+// Uploads store the subject's slug.
+const metaOf = (slug) => SUBJECTS.find((subject) => subject.slug === slug)
 
 function questionCount(t, count) {
   return t(count === 1 ? 'questionCountOne' : 'trials_questionsCount', { n: count })
@@ -42,36 +43,56 @@ function blankNote() {
   return { subject: ACTIVE[0]?.slug || '', chapter: '', title: '', body: '' }
 }
 
+function Field({ label, className = '', children }) {
+  return (
+    <label className={`block ${className}`}>
+      <span className="mb-1 block small-print">{label}</span>
+      {children}
+    </label>
+  )
+}
+
+function FormNote({ error, status }) {
+  if (error) return <p role="alert" className="font-print text-[16px] bad">{error}</p>
+  if (status) {
+    return (
+      <p role="status" className="flex items-center gap-1.5 font-print text-[16px] good">
+        <Check className="h-4 w-4" strokeWidth={3} aria-hidden="true" />
+        {status}
+      </p>
+    )
+  }
+  return null
+}
+
 // Subject, chapter and title are the same for a paper and a note, so both
 // forms share one set of controls.
-function MetaFields({ value, onChange, titleLabel, titleHint, placeholder }) {
-  const { t } = useT()
+function MetaFields({ value, onChange, placeholder }) {
+  const { t, lang } = useT()
   const chapters = CATALOG[value.subject]?.chapters || []
 
   return (
-    <>
-      <div className="grid grid-cols-2 gap-2">
-        <label className="block">
-          <span className={LABEL}>{t('community_subject')}</span>
+    <div className="flex gap-4">
+      <BookCover mini name={metaOf(value.subject)?.name.en} className="hidden w-20 self-start sm:block" />
+      <div className="grid min-w-0 flex-1 gap-3 sm:grid-cols-2">
+        <Field label={t('community_subject')}>
           <select
             value={value.subject}
             onChange={(event) => onChange({ ...value, subject: event.target.value, chapter: '' })}
-            className={`mt-1 ${INPUT}`}
+            className="field"
           >
             {ACTIVE.map((subject) => (
               <option key={subject.slug} value={subject.slug}>
-                {subject.name.en}
+                {localized(subject.name, lang)}, {formLabel(subject.form, lang)}
               </option>
             ))}
           </select>
-        </label>
-
-        <label className="block">
-          <span className={LABEL}>{t('community_chapter')}</span>
+        </Field>
+        <Field label={t('community_chapter')}>
           <select
             value={value.chapter}
             onChange={(event) => onChange({ ...value, chapter: event.target.value })}
-            className={`mt-1 ${INPUT}`}
+            className="field"
           >
             <option value="">{t('community_chapterAny')}</option>
             {chapters.map((chapter) => (
@@ -80,28 +101,19 @@ function MetaFields({ value, onChange, titleLabel, titleHint, placeholder }) {
               </option>
             ))}
           </select>
-        </label>
+        </Field>
+        <Field label={t('community_titleLabel')} className="sm:col-span-2">
+          <input
+            value={value.title}
+            onChange={(event) => onChange({ ...value, title: event.target.value })}
+            placeholder={placeholder}
+            className="field"
+          />
+        </Field>
       </div>
-
-      <label className="block">
-        <span className={LABEL}>{titleLabel}</span>
-        <input
-          value={value.title}
-          onChange={(event) => onChange({ ...value, title: event.target.value })}
-          placeholder={placeholder}
-          className={`mt-1 ${INPUT}`}
-        />
-        <span className="mt-1 block text-[13.5px] text-graphite-muted dark:text-paper/40">{titleHint}</span>
-      </label>
-    </>
+    </div>
   )
 }
-
-const INPUT =
-  'h-9 w-full border border-rule bg-surface-light px-2 text-[14.5px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
-const LABEL = 'text-[13.5px] font-print text-graphite-muted dark:text-paper/45'
-const AREA =
-  'w-full border border-rule bg-surface-light px-2 py-1.5 text-[14.5px] leading-5 text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper'
 
 // One question inside the paper being written. A question is either Paper 1
 // (choices, any number from 2 to 6, all authored here) or Paper 2 (no choices,
@@ -128,281 +140,206 @@ function QuestionEditor({ index, question, onChange, onRemove, canRemove }) {
   }
 
   return (
-    <div className="border border-rule bg-paper/50 p-3 dark:border-rule-dark dark:bg-white/[0.03]">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <span className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
-          {t('community_questionWord')} {index + 1}
-          <span className="inline-flex overflow-hidden rounded-full border border-rule dark:border-rule-dark">
-            {[
-              { key: 'mcq', label: t('community_mcq') },
-              { key: 'written', label: t('community_written') },
-            ].map((option) => (
-              <button
-                key={option.key}
-                type="button"
-                onClick={() => set({ type: option.key })}
-                aria-pressed={question.type === option.key}
-                className={`whitespace-nowrap px-2 py-0.5 text-[13.5px] font-print transition-colors ${
-                  question.type === option.key
-                    ? 'bg-graphite text-paper dark:bg-paper dark:text-graphite'
-                    : 'text-graphite-muted hover:text-graphite dark:text-paper/45 dark:hover:text-paper'
-                }`}
-              >
-                {option.label}
-              </button>
-            ))}
-          </span>
+    <li className="sheet-quiet grid gap-3 p-4">
+      <div className="flex flex-wrap items-center gap-3">
+        <span className="num num-lg">
+          <span className="sr-only">{t('community_question')} </span>
+          {index + 1}
         </span>
-
+        <div className="seg" role="group" aria-label={t('community_question')}>
+          {[
+            { key: 'mcq', label: t('community_mcq') },
+            { key: 'written', label: t('community_written') },
+          ].map((option) => (
+            <button key={option.key} type="button" className="tap" onClick={() => set({ type: option.key })} aria-pressed={question.type === option.key}>
+              {option.label}
+            </button>
+          ))}
+        </div>
+        <label className="ml-auto flex items-center gap-2 small-print">
+          {t('community_marks')}
+          <input
+            type="number"
+            min="1"
+            max="20"
+            value={question.marks}
+            onChange={(event) => set({ marks: event.target.value })}
+            className="field !w-16"
+          />
+        </label>
         {canRemove && (
-          <button
-            type="button"
-            onClick={onRemove}
-            className="inline-flex items-center gap-1 text-[14.5px] font-print text-graphite-muted transition-colors hover:text-red-600 dark:text-paper/45 dark:hover:text-red-400"
-          >
-            <Trash2 className="h-3 w-3" aria-hidden="true" />
-            {t('community_removeQuestion')}
+          <button type="button" onClick={onRemove} aria-label={t('community_removeQuestion')} title={t('community_removeQuestion')} className="tap btn btn-sm btn-quiet btn-danger">
+            <Trash2 className="h-4 w-4" aria-hidden="true" />
           </button>
         )}
       </div>
 
-      <label className="mt-2 block">
-        <span className={LABEL}>{t('community_question')}</span>
-        <textarea
-          value={question.q}
-          onChange={(event) => set({ q: event.target.value })}
-          rows={3}
-          className={`mt-1 ${AREA}`}
-        />
-        <span className="mt-1 block text-[13.5px] text-graphite-muted dark:text-paper/40">{t('community_promptHint')}</span>
-      </label>
+      <textarea
+        value={question.q}
+        onChange={(event) => set({ q: event.target.value })}
+        rows={3}
+        aria-label={t('community_question')}
+        placeholder={t('community_question')}
+        className="field"
+      />
 
       {mcq ? (
-        <fieldset className="mt-2">
-          <legend className={LABEL}>{t('community_choices')}</legend>
-          <div className="mt-1 space-y-1.5">
-            {question.choices.map((choice, choiceIndex) => (
+        <fieldset className="grid gap-2">
+          <legend className="mb-1 small-print">{t('community_choices')}</legend>
+          {question.choices.map((choice, choiceIndex) => {
+            const letter = letterAt(choiceIndex)
+            const correct = question.answer === choiceIndex
+            return (
               <div key={choiceIndex} className="flex items-center gap-2">
-                <input
-                  type="radio"
-                  name={`correct-${index}`}
-                  checked={question.answer === choiceIndex}
-                  onChange={() => set({ answer: choiceIndex })}
-                  aria-label={`${t('community_correct')} ${String.fromCharCode(65 + choiceIndex)}`}
-                  className="h-3.5 w-3.5 shrink-0 accent-school"
-                />
+                <label className="relative grid cursor-pointer place-items-center before:absolute before:-inset-2 before:content-['']">
+                  <input
+                    type="radio"
+                    name={`correct-${index}`}
+                    checked={correct}
+                    onChange={() => set({ answer: choiceIndex })}
+                    aria-label={`${t('community_correct')} ${letter}`}
+                    className="peer sr-only"
+                  />
+                  <span className={`num peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 ${correct ? '!border-graphite !bg-highlight-green !text-graphite' : ''}`}>
+                    {correct ? <Check className="h-4 w-4" strokeWidth={3} aria-hidden="true" /> : letter}
+                  </span>
+                </label>
                 <input
                   value={choice}
                   onChange={(event) => setChoice(choiceIndex, event.target.value)}
-                  placeholder={t('community_choicePlaceholder', { letter: String.fromCharCode(65 + choiceIndex) })}
-                  className="h-8 min-w-0 flex-1 border border-rule bg-surface-light px-2 text-[14.5px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+                  aria-label={t('community_choicePlaceholder', { letter })}
+                  placeholder={t('community_choicePlaceholder', { letter })}
+                  className="field min-w-0 flex-1"
                 />
                 <button
                   type="button"
                   onClick={() => removeChoice(choiceIndex)}
                   disabled={question.choices.length <= 2}
-                  aria-label={`${t('community_removeChoice')} choice ${String.fromCharCode(65 + choiceIndex)}`}
-                  className="grid h-7 w-7 shrink-0 place-items-center border border-rule text-graphite-muted transition-colors hover:border-red-500/50 hover:text-red-600 disabled:opacity-30 dark:border-rule-dark dark:text-paper/45 dark:hover:text-red-400"
+                  aria-label={`${t('community_removeChoice')} ${letter}`}
+                  className="tap grid h-10 w-8 shrink-0 place-items-center text-graphite-muted hover:text-doodle-red disabled:opacity-30 dark:text-paper/50"
                 >
-                  <Trash2 className="h-3 w-3" aria-hidden="true" />
+                  <X className="h-4 w-4" aria-hidden="true" />
                 </button>
               </div>
-            ))}
-          </div>
+            )
+          })}
           {question.choices.length < 6 && (
-            <button
-              type="button"
-              onClick={() => set({ choices: [...question.choices, ''] })}
-              className="mt-1.5 inline-flex items-center gap-1 text-[14.5px] font-print text-school transition-colors hover:underline dark:text-school-light"
-            >
-              <Plus className="h-3 w-3" aria-hidden="true" />
+            <button type="button" onClick={() => set({ choices: [...question.choices, ''] })} className="tap btn btn-sm btn-quiet justify-self-start">
+              <Plus className="h-4 w-4" aria-hidden="true" />
               {t('community_addChoice')}
             </button>
           )}
         </fieldset>
       ) : (
-        <label className="mt-2 block">
-          <span className={LABEL}>{t('community_model')}</span>
-          <textarea
-            value={question.model}
-            onChange={(event) => set({ model: event.target.value })}
-            rows={3}
-            className={`mt-1 ${AREA}`}
-          />
-          <span className="mt-1 block text-[13.5px] text-graphite-muted dark:text-paper/40">{t('community_modelHint')}</span>
-        </label>
-      )}
-
-      <label className="mt-2 flex items-center gap-2">
-        <span className={LABEL}>{t('community_marks')}</span>
-        <input
-          type="number"
-          min="1"
-          max="20"
-          value={question.marks}
-          onChange={(event) => set({ marks: event.target.value })}
-          className="h-8 w-14 border border-rule bg-surface-light px-2 text-[14.5px] text-graphite outline-none focus:border-school dark:border-rule-dark dark:bg-surface-dark dark:text-paper"
+        <textarea
+          value={question.model}
+          onChange={(event) => set({ model: event.target.value })}
+          rows={3}
+          aria-label={t('community_model')}
+          placeholder={t('community_model')}
+          className="field"
         />
-      </label>
-    </div>
-  )
-}
-
-function NoteCard({ item }) {
-  const { t } = useT()
-  const [open, setOpen] = useState(false)
-
-  return (
-    <article className="set-card border border-rule bg-surface-light dark:border-rule-dark dark:bg-surface-dark">
-      <header className="flex flex-wrap items-start justify-between gap-2 border-b border-rule px-4 py-3 dark:border-rule-dark">
-        <div className="min-w-0">
-          <h3 className="font-serif text-[1.2rem] leading-snug text-graphite dark:text-paper">{item.title}</h3>
-          <p className="mt-1 text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
-            {item.subject}
-            {item.chapter ? ` · ${item.chapter}` : ''} · {t('community_noteWord')}
-          </p>
-        </div>
-        <span className="shrink-0 text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
-          {item.author_name}
-        </span>
-      </header>
-
-      {open && (
-        <div className="border-b border-rule px-4 py-3 dark:border-rule-dark">
-          {/* Reader Markdown: MathText escapes it and renders its $...$ in the
-              browser, so a formula in an uploaded note shows as a formula. */}
-          <div className="prose-spm max-w-none text-[16.5px] leading-7 text-graphite-soft dark:text-paper">
-            <MathText>{item.body}</MathText>
-          </div>
-        </div>
       )}
-
-      <footer className="flex items-center justify-between gap-3 px-4 py-2.5">
-        <button
-          type="button"
-          onClick={() => setOpen(!open)}
-          aria-expanded={open}
-          className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
-        >
-          {open ? <EyeOff className="h-3 w-3" aria-hidden="true" /> : <Eye className="h-3 w-3" aria-hidden="true" />}
-          {open ? t('community_hideNote') : t('community_readNote')}
-        </button>
-        <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/35">
-          {new Date(item.created_at).toLocaleDateString()}
-        </span>
-      </footer>
-    </article>
+    </li>
   )
 }
 
-function SetCard({ item }) {
-  const { t } = useT()
+// An upload as a closed book: its subject's cover, its title and who wrote it.
+// Opening it shows what is inside.
+function UploadCard({ item, tag, children }) {
+  const { lang } = useT()
   const [open, setOpen] = useState(false)
-  const questions = item.questions || []
-  const total = questions.reduce((sum, question) => sum + (Number(question.marks) || 1), 0)
+  const meta = metaOf(item.subject)
+  const name = meta ? localized(meta.name, lang) : item.subject
 
   return (
-    <article className="set-card border border-rule bg-surface-light dark:border-rule-dark dark:bg-surface-dark">
-      <header className="flex flex-wrap items-start justify-between gap-2 border-b border-rule px-4 py-3 dark:border-rule-dark">
-        <div className="min-w-0">
-          <h3 className="font-serif text-[1.2rem] leading-snug text-graphite dark:text-paper">{item.title}</h3>
-          <p className="mt-1 text-[14.5px] font-print text-graphite-muted dark:text-paper/45">
-            {item.subject}
-            {item.chapter ? ` · ${item.chapter}` : ''} · {questionCount(t, questions.length)} · {total} {t('community_totalMarks')}
-          </p>
-        </div>
-        <div className="flex shrink-0 items-center gap-2">
-          <span className="border border-rule px-2 py-0.5 text-[13.5px] font-print text-graphite-muted dark:border-rule-dark dark:text-paper/45">
-            {t(`community_${item.paper}`)}
-          </span>
-          <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
-            {item.author_name}
-          </span>
-        </div>
-      </header>
+    <li className="sheet set-card min-w-0">
+      <button
+        type="button"
+        onClick={() => setOpen(!open)}
+        aria-expanded={open}
+        className="tap-row flex w-full items-center gap-4 rounded-[16px] p-4 text-left"
+      >
+        <BookCover mini name={meta?.name.en} className="w-14" />
+        <span className="min-w-0 flex-1">
+          <span className="block title-card">{item.title}</span>
+          <span className="mt-1.5 block truncate small-print">{item.chapter || name}</span>
+          <span className="mt-0.5 block truncate small-print">{item.author_name}</span>
+        </span>
+        <span className="tag shrink-0">{tag}</span>
+        <ChevronDown className={`h-5 w-5 shrink-0 transition-transform motion-reduce:transition-none ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
+      </button>
+      {open && <div className="border-t-2 border-graphite/10 p-4 dark:border-paper/10 sm:p-5">{children}</div>}
+    </li>
+  )
+}
 
-      <div className="divide-y divide-rule dark:divide-rule-dark">
-        {questions.map((question, index) => (
-          <div key={index} className="px-4 py-3">
-            <div className="flex items-baseline gap-2">
-              <span className="text-[13.5px] font-semibold tabular-nums text-graphite-muted dark:text-paper/40">
-                {index + 1}.
-              </span>
-              <div className="min-w-0 flex-1 font-serif text-[1.15rem] leading-snug text-graphite dark:text-paper">
-                <MathText>{question.q}</MathText>
-              </div>
-              <span className="shrink-0 text-[14.5px] font-print text-graphite-muted dark:text-paper/40">
-                {Number(question.marks) || 1}m
-              </span>
-            </div>
+function PaperQuestions({ item }) {
+  const { t } = useT()
+  const [shown, setShown] = useState(false)
+  const questions = item.questions || []
 
-            {Array.isArray(question.choices) && question.choices.length > 0 ? (
-              <div className="mt-2 space-y-1">
-                {question.choices.map((choice, choiceIndex) => {
-                  const isAnswer = choiceIndex === question.answer
-                  return (
-                    <div
-                      key={choiceIndex}
-                      className={`flex items-start gap-2 border px-3 py-1.5 text-[15.5px] transition-colors ${
-                        open && isAnswer
-                          ? 'border-emerald-500/40 bg-emerald-50 text-emerald-800 dark:border-emerald-400/30 dark:bg-emerald-400/10 dark:text-emerald-200'
-                          : 'border-rule/70 text-graphite-soft dark:border-rule-dark/70 dark:text-paper/65'
-                      }`}
-                    >
-                      <span className="font-semibold">{String.fromCharCode(65 + choiceIndex)}</span>
-                      <span className="min-w-0 flex-1">
-                        <MathText>{choice}</MathText>
-                      </span>
-                      {open && isAnswer && <Check className="mt-0.5 h-3 w-3 shrink-0" aria-hidden="true" />}
-                    </div>
-                  )
-                })}
+  return (
+    <>
+      <button type="button" onClick={() => setShown(!shown)} aria-pressed={shown} className="tap btn btn-sm btn-quiet">
+        {shown ? <EyeOff className="h-4 w-4" aria-hidden="true" /> : <Eye className="h-4 w-4" aria-hidden="true" />}
+        {t(shown ? 'community_hideAnswer' : 'community_showAnswer')}
+      </button>
+
+      <ol className="mt-5 space-y-8">
+        {questions.map((question, index) => {
+          const mcq = Array.isArray(question.choices) && question.choices.length > 0
+          return (
+            <li key={index}>
+              <div className="flex items-start gap-3">
+                <span className="num">{index + 1}</span>
+                <div className="min-w-0 flex-1 pt-0.5 text-[17px] leading-7 text-graphite dark:text-paper">
+                  <MathText>{question.q}</MathText>
+                </div>
+                <span className="shrink-0 pt-1 small-print">{t('marksCount', { n: Number(question.marks) || 1 })}</span>
               </div>
-                          ) : (
-                open &&
+
+              {mcq ? (
+                <div className="mt-3 grid gap-2">
+                  {question.choices.map((choice, choiceIndex) => (
+                    <Choice key={choiceIndex} index={choiceIndex} state={shown && choiceIndex === question.answer ? 'right' : undefined}>
+                      <MathText>{choice}</MathText>
+                    </Choice>
+                  ))}
+                </div>
+              ) : (
+                shown &&
                 question.model && (
-                  <div className="mt-2 border-l-2 border-emerald-500/40 bg-emerald-50/60 px-3 py-2 text-[15.5px] leading-6 text-graphite-soft dark:border-emerald-400/30 dark:bg-emerald-400/[0.07] dark:text-paper/70">
+                  <div className="mt-3 rounded-2xl bg-highlight-green/40 p-4 text-[16px] leading-7 text-graphite dark:bg-highlight-green/10 dark:text-paper/85">
                     <MathText>{question.model}</MathText>
                   </div>
                 )
               )}
 
               {/* Hidden with the answers: an explanation gives the answer away. */}
-              {open && (
+              {shown && (
                 <ExplanationThread
                   setKey={`community/${item.id}`}
                   index={index}
                   question={question.q}
-                  answer={
-                    Array.isArray(question.choices)
-                      ? question.choices[question.answer] || ''
-                      : question.model || ''
-                  }
+                  answer={mcq ? question.choices[question.answer] || '' : question.model || ''}
                   label={item.title}
                   href="/community"
                   subject={item.subject}
                 />
               )}
-            </div>
-          ))}
-      </div>
-
-      <footer className="flex items-center justify-between gap-3 px-4 py-2.5">
-        <button
-          type="button"
-          onClick={() => setOpen(!open)}
-          aria-expanded={open}
-          className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-school underline-offset-4 hover:underline dark:text-school-light"
-        >
-          {open ? <EyeOff className="h-3 w-3" aria-hidden="true" /> : <Eye className="h-3 w-3" aria-hidden="true" />}
-          {open ? t('community_hideAnswer') : t('community_showAnswer')}
-        </button>
-        <span className="text-[14.5px] font-print text-graphite-muted dark:text-paper/35">
-          {new Date(item.created_at).toLocaleDateString()}
-        </span>
-      </footer>
-    </article>
+            </li>
+          )
+        })}
+      </ol>
+    </>
   )
+}
+
+const STATUS = {
+  approved: { label: 'community_approvedState', className: '!bg-highlight-green !text-graphite' },
+  rejected: { label: 'community_rejected', className: '!bg-highlight-pink !text-graphite' },
+  pending: { label: 'community_pending', className: '' },
 }
 
 export default function Community() {
@@ -424,6 +361,8 @@ export default function Community() {
   const [noteStatus, setNoteStatus] = useState('')
   const [noteError, setNoteError] = useState('')
   const [noteBusy, setNoteBusy] = useState(false)
+  const [uploading, setUploading] = useState(false)
+  const [view, setView] = useState('papers')
 
   async function loadApproved() {
     const [setsResult, notesResult] = await Promise.all([
@@ -510,7 +449,7 @@ export default function Community() {
     setError('')
     const title = form.title.trim()
     if (title.length < 3) {
-      setError('Give the paper a title of at least 3 characters.')
+      setError(t('community_errTitle'))
       return
     }
 
@@ -518,25 +457,25 @@ export default function Community() {
     for (const [index, question] of form.questions.entries()) {
       const prompt = question.q.trim()
       if (prompt.length < 10) {
-        setError(`Question ${index + 1} needs at least 10 characters.`)
+        setError(t('community_errPrompt', { n: index + 1 }))
         return
       }
       const marks = Math.max(1, Number(question.marks) || 1)
       if (question.type === 'mcq') {
         const choices = question.choices.map((choice) => choice.trim()).filter(Boolean)
         if (choices.length < 2) {
-          setError(`Question ${index + 1} needs at least two choices.`)
+          setError(t('community_errChoices', { n: index + 1 }))
           return
         }
         if (!choices[question.answer]) {
-          setError(`Pick the correct choice for question ${index + 1}.`)
+          setError(t('community_errAnswer', { n: index + 1 }))
           return
         }
         cleaned.push({ q: prompt, choices, answer: question.answer, marks })
       } else {
         const model = question.model.trim()
         if (!model) {
-          setError(`Question ${index + 1} needs a model answer.`)
+          setError(t('community_errModel', { n: index + 1 }))
           return
         }
         cleaned.push({ q: prompt, model, marks })
@@ -560,7 +499,7 @@ export default function Community() {
       // the form does not already guarantee is the daily allowance.
       setError(
         insertError.code === 'PGRST205'
-          ? SETUP
+          ? t('community_unavailable')
           : insertError.code === '42501'
             ? t('community_dailyLimit')
             : insertError.message,
@@ -576,12 +515,12 @@ export default function Community() {
     setNoteError('')
     const title = noteForm.title.trim()
     if (title.length < 3) {
-      setNoteError('Give the note a title of at least 3 characters.')
+      setNoteError(t('community_errTitle'))
       return
     }
     const body = noteForm.body.trim()
     if (body.length < 40) {
-      setNoteError('Write at least 40 characters of note.')
+      setNoteError(t('community_errNote'))
       return
     }
 
@@ -599,7 +538,7 @@ export default function Community() {
     if (insertError) {
       setNoteError(
         insertError.code === 'PGRST205'
-          ? SETUP
+          ? t('community_unavailable')
           : insertError.code === '42501'
             ? t('community_dailyLimit')
             : insertError.message,
@@ -610,292 +549,190 @@ export default function Community() {
     setNoteStatus(t('community_noteSent'))
   }
 
+  const header = (aside) => <PageHeader title={t('navCommunity')} aside={aside} />
+
+  // Without keys the uploads cannot work, but the streak lives in this browser.
   if (!supabase) {
     return (
-      <NotConfigured
-        overline={t('community_overline')}
-        title={t('account_notConfigured')}
-        lead={t('account_notConfiguredLead')}
-      />
+      <div className="page-in">
+        {header(null)}
+        <div className="page-container grid gap-5 pb-14 pt-6 lg:grid-cols-2 lg:items-start">
+          <StreakCard />
+          <FriendsCard />
+        </div>
+      </div>
     )
   }
 
+  const views = [
+    { key: 'papers', label: t('community_papers'), count: approved.length },
+    { key: 'notes', label: t('community_kindNote'), count: approvedNotes.length },
+    ...(user && mine.length ? [{ key: 'mine', label: t('community_mine'), count: mine.length }] : []),
+  ]
+  const missing = view === 'papers' ? setupMissing : view === 'notes' && notesSetup
+  const empty = view === 'papers' ? !approved.length : view === 'notes' ? !approvedNotes.length : !mine.length
+
   return (
     <div className="page-in">
-      <header className="border-b border-rule dark:border-rule-dark">
-        <div className="page-container page-pad-hero relative">
-          <PageDoodles />
-          <SectionLabel>{t('community_overline')}</SectionLabel>
-          <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-            {t('community_title')}
-          </h1>
-          <p className="mt-3 max-w-2xl text-base leading-7 text-graphite-soft dark:text-paper/60">{t('community_lead')}</p>
+      {header(
+        <div className="flex flex-wrap gap-2.5">
+          <Link to="/challenges" className="tap btn btn-quiet">
+            <Swords className="h-4 w-4" aria-hidden="true" />
+            {t('challenges_overline')}
+          </Link>
+          {ready && !user ? (
+            <Link to="/account" className="tap btn btn-primary">
+              <Upload className="h-4 w-4" aria-hidden="true" />
+              {t('community_signInToUpload')}
+            </Link>
+          ) : (
+            <button type="button" onClick={() => setUploading(!uploading)} aria-expanded={uploading} className="tap btn btn-primary">
+              {uploading ? <X className="h-4 w-4" aria-hidden="true" /> : <Upload className="h-4 w-4" aria-hidden="true" />}
+              {t(uploading ? 'close' : 'community_upload')}
+            </button>
+          )}
+        </div>,
+      )}
+
+      <div className="page-container space-y-10 pb-14 pt-6">
+        {uploading && user && (
+          <section aria-label={t('community_upload')} className="sheet max-w-3xl p-5">
+            <div className="seg" role="group" aria-label={t('community_kind')}>
+              {[
+                { key: 'paper', label: t('community_kindPaper') },
+                { key: 'note', label: t('community_kindNote') },
+              ].map((option) => (
+                <button key={option.key} type="button" className="tap" aria-pressed={mode === option.key} onClick={() => setMode(option.key)}>
+                  {option.label}
+                </button>
+              ))}
+            </div>
+
+            {mode === 'paper' ? (
+              <form onSubmit={submit} className="mt-5 grid gap-5">
+                <MetaFields value={form} onChange={setForm} placeholder={t('community_titlePlaceholder')} />
+                <ol className="grid gap-3">
+                  {form.questions.map((question, index) => (
+                    <QuestionEditor
+                      key={index}
+                      index={index}
+                      question={question}
+                      onChange={(next) => setQuestion(index, next)}
+                      onRemove={() =>
+                        setForm({
+                          ...form,
+                          questions: form.questions.filter((_, position) => position !== index),
+                        })
+                      }
+                      canRemove={form.questions.length > 1}
+                    />
+                  ))}
+                </ol>
+                <FormNote error={error} status={status} />
+                <div className="flex flex-wrap justify-between gap-2.5">
+                  {form.questions.length < 40 && (
+                    <button type="button" onClick={() => setForm({ ...form, questions: [...form.questions, blankQuestion()] })} className="tap btn btn-quiet">
+                      <Plus className="h-4 w-4" aria-hidden="true" />
+                      {t('community_addQuestion')}
+                    </button>
+                  )}
+                  <button type="submit" disabled={busy} className="tap btn btn-primary">
+                    {t(busy ? 'community_sending' : 'community_submit')}
+                  </button>
+                </div>
+              </form>
+            ) : (
+              <form onSubmit={submitNote} className="mt-5 grid gap-5">
+                <MetaFields value={noteForm} onChange={setNoteForm} placeholder={t('community_notePlaceholder')} />
+                <Field label={t('community_noteBody')}>
+                  <textarea
+                    value={noteForm.body}
+                    onChange={(event) => setNoteForm({ ...noteForm, body: event.target.value })}
+                    rows={10}
+                    className="field"
+                  />
+                </Field>
+                <FormNote error={noteError} status={noteStatus} />
+                <button type="submit" disabled={noteBusy} className="tap btn btn-primary justify-self-end">
+                  {t(noteBusy ? 'community_sending' : 'community_submit')}
+                </button>
+              </form>
+            )}
+          </section>
+        )}
+
+        {/* The feed is the page; streak, friends and the leaderboard sit beside it. */}
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_24rem] lg:items-start">
+          <Feed />
+          <aside className="grid gap-5">
+            <StreakCard userId={user?.id} />
+            <FriendsCard />
+            <Leaderboard />
+          </aside>
         </div>
-      </header>
 
-      <div className="page-container page-pad grid gap-10 lg:grid-cols-[minmax(0,1fr)_26rem] lg:items-start">
-        <div>
-          <Leaderboard />
-
-          <div className="mt-9 border-b border-rule pb-2 dark:border-rule-dark">
-            <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
-              {t('community_approved')}
-            </h2>
-          </div>
-          <div className="mt-3 space-y-3">
-            {setupMissing ? (
-              <p className="border border-red-500/30 bg-red-50 px-3 py-2 text-[14.5px] leading-5 text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300">
-                {SETUP}
-              </p>
-            ) : approved.length ? (
-              approved.map((item) => <SetCard key={item.id} item={item} />)
-            ) : (
-              <p className="text-[15.5px] text-graphite-muted dark:text-paper/45">{t('community_empty')}</p>
-            )}
+        <section aria-label={t('community_shelf')}>
+          <div className="seg" role="group" aria-label={t('community_shelf')}>
+            {views.map((item) => (
+              <button key={item.key} type="button" className="tap" aria-pressed={view === item.key} onClick={() => setView(item.key)}>
+                {item.label}
+                <span className="tabular-nums opacity-60">{item.count}</span>
+              </button>
+            ))}
           </div>
 
-          <div className="mt-9 border-b border-rule pb-2 dark:border-rule-dark">
-            <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
-              {t('community_notesTitle')}
-            </h2>
-          </div>
-          <div className="mt-3 space-y-3">
-            {notesSetup ? (
-              <p className="border border-red-500/30 bg-red-50 px-3 py-2 text-[14.5px] leading-5 text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300">
-                {SETUP}
-              </p>
-            ) : approvedNotes.length ? (
-              approvedNotes.map((item) => <NoteCard key={item.id} item={item} />)
-            ) : (
-              <p className="text-[15.5px] text-graphite-muted dark:text-paper/45">{t('community_notesEmpty')}</p>
-            )}
-          </div>
-
-          {user && mine.length > 0 && (
-            <section className="mt-9">
-              <div className="border-b border-rule pb-2 dark:border-rule-dark">
-                <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
-                  {t('community_mine')}
-                </h2>
-              </div>
-              <div className="mt-3 space-y-2">
-                {mine.map((item) => (
-                  <div
-                    key={item.id}
-                    className="flex items-start justify-between gap-3 border border-rule bg-surface-light p-3 dark:border-rule-dark dark:bg-surface-dark"
-                  >
-                    <span className="min-w-0 flex-1 truncate text-[14.5px] text-graphite-soft dark:text-paper/60">
-                      {item.title} ·{' '}
-                      {item.kind === 'note' ? t('community_noteWord') : `${(item.questions || []).length} questions`}
-                    </span>
-                    <span className="flex shrink-0 items-center gap-2">
-                      <span
-                        className={`inline-flex items-center gap-1 border px-2 py-0.5 text-[13.5px] font-print ${
-                          item.status === 'approved'
-                            ? 'border-emerald-500/30 text-emerald-700 dark:border-emerald-400/30 dark:text-emerald-300'
-                            : 'border-rule text-graphite-muted dark:border-rule-dark dark:text-paper/45'
-                        }`}
-                      >
-                        {item.status === 'approved' ? (
-                          <Check className="h-2.5 w-2.5" aria-hidden="true" />
-                        ) : (
-                          <Clock className="h-2.5 w-2.5" aria-hidden="true" />
-                        )}
-                        {item.status === 'approved' ? t('community_approvedState') : item.status === 'rejected' ? t('community_rejected') : t('community_pending')}
-                      </span>
+          {missing || empty ? (
+            <p className="mt-6 title-card">{t(missing ? 'community_unavailable' : 'community_empty')}</p>
+          ) : (
+            <ul className="mt-5 grid gap-3.5 lg:grid-cols-2 lg:items-start lg:gap-4">
+              {view === 'papers' &&
+                approved.map((item) => (
+                  <UploadCard key={item.id} item={item} tag={questionCount(t, (item.questions || []).length)}>
+                    <PaperQuestions item={item} />
+                  </UploadCard>
+                ))}
+              {view === 'notes' &&
+                approvedNotes.map((item) => (
+                  <UploadCard key={item.id} item={item} tag={t('community_kindNote')}>
+                    {/* Reader Markdown: MathText escapes it and renders its $...$ in
+                        the browser, so a formula in an uploaded note shows as one. */}
+                    <div className="prose-spm max-w-none text-[16.5px] leading-7 text-graphite-soft dark:text-paper">
+                      <MathText>{item.body}</MathText>
+                    </div>
+                  </UploadCard>
+                ))}
+              {view === 'mine' &&
+                mine.map((item) => {
+                  const state = STATUS[item.status] || STATUS.pending
+                  return (
+                    <li key={item.id} className="sheet flex items-center gap-3 p-3">
+                      <BookCover mini name={metaOf(item.subject)?.name.en} className="w-9" />
+                      <span className="min-w-0 flex-1 truncate font-print text-[17.5px] text-graphite dark:text-paper">{item.title}</span>
+                      <span className={`tag shrink-0 ${state.className}`}>{t(state.label)}</span>
                       {item.status === 'rejected' && (
                         <button
                           type="button"
                           onClick={() => setConfirming(item)}
-                          className="tap inline-flex h-6 items-center gap-1 border border-rule px-1.5 text-[13.5px] font-print text-graphite-muted transition-colors hover:border-red-500/50 hover:text-red-600 dark:border-rule-dark dark:text-paper/45 dark:hover:text-red-400"
+                          aria-label={`${t('delete')} ${item.title}`}
+                          title={t('delete')}
+                          className="tap btn btn-sm btn-quiet btn-danger"
                         >
-                          <Trash2 className="h-2.5 w-2.5" aria-hidden="true" />
-                          {t('delete')}
+                          <Trash2 className="h-4 w-4" aria-hidden="true" />
                         </button>
                       )}
-                    </span>
-                  </div>
-                ))}
-                {mineError && (
-                  <p role="alert" className="text-[13.5px] leading-5 text-red-600 dark:text-red-400">
-                    {mineError}
-                  </p>
-                )}
-              </div>
-            </section>
+                    </li>
+                  )
+                })}
+            </ul>
           )}
-        </div>
-
-        <aside className="border border-rule bg-surface-light p-5 dark:border-rule-dark dark:bg-surface-dark">
-          <div className="flex items-center gap-2">
-            <Upload className="h-3.5 w-3.5 text-school dark:text-school-light" aria-hidden="true" />
-            <h2 className="text-[14.5px] font-print text-graphite dark:text-paper">
-              {mode === 'paper' ? t('community_formTitle') : t('community_noteFormTitle')}
-            </h2>
-          </div>
-
-          {ready && !user ? (
-            <div className="mt-4">
-              <p className="text-[14.5px] leading-6 text-graphite-soft dark:text-paper/60">{t('community_signInLead')}</p>
-              <Link
-                to="/account"
-                className="tap mt-3 inline-flex h-9 items-center gap-2 border border-graphite bg-graphite px-3 text-[13.5px] font-semibold text-paper transition-colors hover:border-school hover:bg-school dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-              >
-                <Lock className="h-3 w-3" aria-hidden="true" />
-                {t('signIn')}
-              </Link>
-            </div>
-          ) : (
-            <>
-              <div
-                role="group"
-                aria-label={t('community_kind')}
-                className="mt-4 grid grid-cols-2 gap-0.5 border border-rule p-0.5 dark:border-rule-dark"
-              >
-                {[
-                  { key: 'paper', label: t('community_kindPaper') },
-                  { key: 'note', label: t('community_kindNote') },
-                ].map((option) => (
-                  <button
-                    key={option.key}
-                    type="button"
-                    aria-pressed={mode === option.key}
-                    onClick={() => setMode(option.key)}
-                    className={`tap h-8 text-[14.5px] font-print transition-colors ${
-                      mode === option.key
-                        ? 'bg-graphite text-paper dark:bg-paper dark:text-graphite'
-                        : 'text-graphite-muted hover:text-graphite dark:text-paper/45 dark:hover:text-paper'
-                    }`}
-                  >
-                    {option.label}
-                  </button>
-                ))}
-              </div>
-
-              {mode === 'paper' ? (
-              <form onSubmit={submit} className="mt-3 space-y-3">
-                <MetaFields
-                  value={form}
-                  onChange={setForm}
-                  titleLabel={t('community_titleLabel')}
-                  titleHint={t('community_titleHint')}
-                  placeholder={t('community_titlePlaceholder')}
-                />
-
-              <div className="flex items-center justify-between gap-2 border-t border-rule pt-3 dark:border-rule-dark">
-                <span className="inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-                  {t(`community_${paper}`)} · {questionCount(t, form.questions.length)}
-                </span>
-              </div>
-
-              <div className="space-y-2">
-                {form.questions.map((question, index) => (
-                  <QuestionEditor
-                    key={index}
-                    index={index}
-                    question={question}
-                    onChange={(next) => setQuestion(index, next)}
-                    onRemove={() =>
-                      setForm({
-                        ...form,
-                        questions: form.questions.filter((_, position) => position !== index),
-                      })
-                    }
-                    canRemove={form.questions.length > 1}
-                  />
-                ))}
-              </div>
-
-              {form.questions.length < 40 && (
-                <button
-                  type="button"
-                  onClick={() => setForm({ ...form, questions: [...form.questions, blankQuestion()] })}
-                  className="tap inline-flex h-9 w-full items-center justify-center gap-1.5 border border-dashed border-rule text-[14.5px] font-print text-graphite-muted transition-colors hover:border-school hover:text-school dark:border-rule-dark dark:text-paper/45 dark:hover:border-school-light dark:hover:text-school-light"
-                >
-                  <Plus className="h-3 w-3" aria-hidden="true" />
-                  {t('community_addQuestion')}
-                </button>
-              )}
-
-              {error && (
-                <p role="alert" className="text-[13.5px] leading-5 text-red-600 dark:text-red-400">
-                  {error}
-                </p>
-              )}
-              {status && (
-                <p className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-emerald-700 dark:text-emerald-300">
-                  <Check className="h-3 w-3" aria-hidden="true" />
-                  {status}
-                </p>
-              )}
-
-              <button
-                type="submit"
-                disabled={busy}
-                className="tap inline-flex h-9 w-full items-center justify-center border border-graphite bg-graphite px-4 text-[15.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-              >
-                {busy ? t('community_sending') : t('community_submit')}
-              </button>
-              </form>
-              ) : (
-                <form onSubmit={submitNote} className="mt-3 space-y-3">
-                  <MetaFields
-                    value={noteForm}
-                    onChange={setNoteForm}
-                    titleLabel={t('community_noteTitleLabel')}
-                    titleHint={t('community_noteTitleHint')}
-                    placeholder={t('community_notePlaceholder')}
-                  />
-                  <p className="text-[13.5px] leading-5 text-graphite-soft dark:text-paper/55">{t('community_noteLead')}</p>
-                  <label className="block">
-                    <span className={LABEL}>{t('community_noteBody')}</span>
-                    <textarea
-                      value={noteForm.body}
-                      onChange={(event) => setNoteForm({ ...noteForm, body: event.target.value })}
-                      rows={10}
-                      className={`mt-1 ${AREA}`}
-                    />
-                    <span className="mt-1 block text-[13.5px] text-graphite-muted dark:text-paper/40">{t('community_noteBodyHint')}</span>
-                  </label>
-                  {noteError && (
-                    <p role="alert" className="text-[13.5px] leading-5 text-red-600 dark:text-red-400">
-                      {noteError}
-                    </p>
-                  )}
-                  {noteStatus && (
-                    <p className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-emerald-700 dark:text-emerald-300">
-                      <Check className="h-3 w-3" aria-hidden="true" />
-                      {noteStatus}
-                    </p>
-                  )}
-                  <button
-                    type="submit"
-                    disabled={noteBusy}
-                    className="tap inline-flex h-9 w-full items-center justify-center border border-graphite bg-graphite px-4 text-[15.5px] font-print text-paper transition-colors hover:border-school hover:bg-school disabled:opacity-60 dark:border-paper/25 dark:bg-paper dark:text-graphite dark:hover:border-school-light dark:hover:bg-school-light"
-                  >
-                    {noteBusy ? t('community_sending') : t('community_noteSubmit')}
-                  </button>
-                </form>
-              )}
-            </>
-          )}
-        </aside>
+          {mineError && <p role="alert" className="mt-3 font-print text-[16px] bad">{mineError}</p>}
+        </section>
       </div>
 
       <FinishDialog
         open={Boolean(confirming)}
-        overline={confirming?.kind === 'note' ? t('community_deleteNote') : t('community_deleteUpload')}
-        title={confirming?.kind === 'note' ? t('community_deleteNoteTitle') : t('community_deletePaperTitle')}
-        body={
-          confirming
-            ? confirming.kind === 'note'
-              ? t('community_deleteNoteBody', { title: confirming.title })
-              : t('community_deletePaperBody', {
-                  title: confirming.title,
-                  questions: questionCount(t, (confirming.questions || []).length),
-                })
-            : ''
-        }
+        title={t(confirming?.kind === 'note' ? 'community_deleteNoteTitle' : 'community_deletePaperTitle')}
+        body={confirming ? t('community_deleteBody', { title: confirming.title }) : ''}
         confirmLabel={t('delete')}
         cancelLabel={t('keepIt')}
         tone="danger"
