@@ -1,0 +1,506 @@
+{
+  "id": "perniagaan-melaka-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah kepentingan keuntungan kepada sesebuah perniagaan?",
+      "choices": [
+        "Meningkatkan imej perniagaan",
+        "Mengukuhkan kedudukan perniagaan",
+        "Menambahkan pendapatan perniagaan",
+        "Meningkatkan taraf hidup masyarakat"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Gambar di bawah menunjukkan suatu bentuk pemilikan perniagaan. Apakah bentuk pemilikan perniagaan tersebut?",
+      "choices": [
+        "Milikan Tunggal",
+        "Syarikat berhad",
+        "Perkongsian",
+        "Koperasi"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Maklumat berikut berkaitan dengan Perniagaan AD Trading.\n\nBerdasarkan penyataan di atas, apakah kelebihan saiz perniagaan tersebut?",
+      "choices": [
+        "Kos overhead tinggi",
+        "Kos upah yang tinggi",
+        "Perniagaan yang lebih fleksibel",
+        "Perniagaan yang mengamalkan pengkhususan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Pernyataan yang manakah berkaitan dengan sektor tertier?",
+      "choices": [
+        "Aiman menjalankan perniagaan ternakan ikan patin air tawar",
+        "DMZ Sdn. Bhd. terlibat dalam industri pembinaan jambatan",
+        "Pak Teh menghasilkan bahulu menggunakan resepi warisan keluarga",
+        "Azhad menjadikan ladang ternakan kambing boer-nya sebagai tempat kunjungan ramai"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Antara yang berikut, yang manakah kelebihan perniagaan francais kepada francaisi?\nI Menikmati ekonomi bidangan\nII Mengembangkan secara global\nIII Menanggung risiko kegagalan yang rendah\nIV Mendapat sokongan pihak pengurusan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, yang manakah kesan deflasi?\nI Membantutkan aktiviti perniagaan\nII Penduduk kehilangan pekerjaan\nIII Kos pengeluaran meningkat\nIV Pengawalan harga barang",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Apakah peranan pihak berkuasa Tempatan (PBT)?",
+      "choices": [
+        "Menyediakan kawasan industri",
+        "Memberi bantuan pembiayaan",
+        "Mewujudkan pusat perniagaan",
+        "Menjalankan aktiviti penyelidikan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Pasangan manakah yang betul.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/perniagaan-melaka-2026/q8-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Situasi berkaitan dengan peranan kerajaan dari aspek guna tenaga.\n\nRamai pekerja di pusat peranginan pulau kehilangan pekerjaan apabila tempoh tengkujuh menyebabkan pelancong berkurangan. Keadaan ini menyebabkan pendapatan mereka terjejas kerana hotel dan aktiviti pelancongan ditutup sementara.\n\nApakah pengangguran yang terlibat?",
+      "choices": [
+        "Teknologi",
+        "Kitaran",
+        "Struktur",
+        "Bermusim"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Rajah berikut berkaitan dengan grid gaya pengurusan.\n\nAntara berikut, manakah yang menunjukkan gaya pengurusan laissez-faire dan gaya pengurusan autokratik?",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Pernyataan manakah yang menerangkan tujuan visi dibentuk dalam sesebuah perniagaan?",
+      "choices": [
+        "Mendorong semua pihak memahami dan bekerjasama",
+        "Mengagihkan sumber kepada setiap bahagian dalam organisasi",
+        "Menjadi garis panduan menilai keperluan setiap unit",
+        "Menggambarkan satu sasaran yang ingin dicapai secara khusus"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Antara yang berikut, yang manakah kesan kepada perniagaan akibat kegagalan mencapai matlamat dan objektif?",
+      "choices": [
+        "Keuntungan akan berkurangan",
+        "Pengeluaran terpaksa dihentikan",
+        "Perniagaan terpaksa ditutup sementara",
+        "Menanggung kos akibat pentupan perniagaan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Maklumat berikut berkaitan dengan trend persekitaran perniagaan.\n\nEncik Ahmad telah membuka sebuah Restoran Makanan yang menyajikan masakan kampung seperti asam pedas, gulai lemak cili api dan sebagainya. Beliau mempunyai beberapa pekerja yang rajin, mahir dalam pengurusan, dan kreatif.\n\nApakah faktor dalaman dan luaran yang membawa perubahan persekitaran perniagaan bagi situasi tersebut?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/perniagaan-melaka-2026/q13-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Antara berikut, yang manakah bukti bahawa sesuatu perniagaan tu sedang mengalami pertumbuhan?",
+      "choices": [
+        "Pemilik mengubah lokasi perniagaan",
+        "Pemilik meningkatkan bilangan pekerja",
+        "Hasil meningkat dari semasa ke semasa",
+        "Pemilik membawa masuk modal tambahan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Pilih pernyataan yang berkaitan dengan unsur faktor dalam organisasi\nI Syarikat Jati Sdn Bhd. memperkenalkan teknologi baharu dalam operasi pengeluaran\nII Undang-undang baharu yang diluluskan akan meningkatkan kos operasi syarikat\nIII Para pekerja syarikat diberikan latihan untuk meningkatkan kemahiran\nIV Keadaan ekonomi meleset telah memberi kesan kepada jualan syarikat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Antara yang berikut, manakah unsur input dalam proses pengeluaran?\nI Buruh\nII Teknologi\nIII Usahawan\nIV Barang siap",
+      "choices": [
+        "I dan II",
+        "II dan III",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berikut berkaitan dengan suatu aplikasi teknologi maklumat dalam perniagaan.\n\nApakah X?",
+      "choices": [
+        "e-banking",
+        "e-dagang",
+        "e-pemasaran",
+        "e-government"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Apakah peranan katalog dalam sesuatu proses aliran barang dan perkhidmatan?",
+      "choices": [
+        "Membolehkan penjual menerima pesanan belian daripada pengguna",
+        "Membolehkan penjual memujuk pengguna membuat keputusan pembelian",
+        "Membolehkan pembekal bahan mentah menuntut bayaran daripada pengeluar",
+        "Membolehkan pengguna mengetahui maklumat barang yang ditawarkan penjual"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Berikut berkenaan Puan Shamim seorang pemilik restoran.\n\nPuan Shamim menerima bahan mentah perniagaannya daripada pemborong Berkat Restu setiap 3 hari. Beliau membuat bayaran dengan menggunakan cek.\n\nPuan Shamim terlibat dalam interaksi dengan",
+      "choices": [
+        "Bank",
+        "Pembekal",
+        "Pelanggan",
+        "Agensi kerajaan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Apakah kepentingan yang diperoleh oleh peniaga yang berinteraksi dengan organisasi luar?\nI Menambah sumber perniagaan\nII Mewujudkan jaringan perniagaan\nIII Mematuhi jadual pengeluaran yang ditetapkan\nIV Menggunakan dokumen perniagaan dengan cekap",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat berikut berkaitan dengan aspek pengelolaan sumber manusia.\n\nPegawai bomba sentiasa memakai baju keselamatan ketika bertugas memadamkan kebakaran.\n\nApakah aspek pengelolaan sumber manusia yang diamalkan?",
+      "choices": [
+        "Struktur organisasi",
+        "Penyelesaian masalah",
+        "Standard prosedur operasi tugas",
+        "Penempatan pekerja dan fasiliti"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut berkaitan dengan struktur organisasi dalam perniagaan.\n• Diwujudkan berdasarkan kawasan pasaran yang menjadi fokus syarikat.\n• Memerlukan sejumlah kakitangan yang besar di ibu pejabat.\n\nApakah struktur organisasi dalam perniagaan tersebut?",
+      "choices": [
+        "Struktur Organisasi Berdasarkan Fungsi",
+        "Struktur Organisasi Berdasarkan Geografi",
+        "Struktur Organisasi Berdasarkan Matriks",
+        "Struktur Organisasi Berdasarkan Pelanggan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Situasi berikut berkaitan dengan faedah sistem penggajian sebuah perniagaan. Apakah R dan S?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      },
+      "optionFigure": {
+        "src": "/trials/perniagaan-melaka-2026/q23-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat berikut berkaitan dengan sebuah perniagaan. Apakah tujuan utama perniagaan tersebut mengurus sumber fizikal berkenaan?",
+      "choices": [
+        "Melindungi nama baik perniagaan",
+        "Mengelakkan pembaziran tenaga pekerja",
+        "Menjamin hak cipta reka bentuk pakaian daripada ditiru",
+        "Memastikan kelancaran produktiviti dalam operasi perniagaan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, yang manakah merupakan prosedur menguruskan sumber fizikal sebuah perniagaan?\nI Insurans kebakaran dan kecurian\nII Pendaftaran paten dan hak cipta\nIII Penyelenggaraan berkala\nIV Kelayakan perisian",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Klinik Dr Arissa telah berjaya mencipta perisian sistem pendaftaran pesakit yang sangat efisien. Apakah langkah yang perlu diambil oleh pihak klinik untuk menguruskan sumber tekniologi tersebut mengikut prosedur yang betul?",
+      "choices": [
+        "Membeli insurans perlindungan liabiliti awam",
+        "Membuat penyelenggaraan fizikal pada komputer",
+        "Mendaftarkan hak cipta terpelihara bagi perisian tersebut",
+        "Menyimpan perisian di dalam bilik kebal yang berkunci"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat berikut berkaitan dengan sumber pembiayaan luaran.\n\nApakah Z?",
+      "choices": [
+        "Syer",
+        "Pajakan",
+        "Overdraf",
+        "Pemfaktoran"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut berkaitan jenis sumber pembiayaan.\n\nApakah jenis sumber pembiayaan tersebut?",
+      "choices": [
+        "Pemfaktoran",
+        "Overdraf",
+        "Pajakan",
+        "Syer"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Pernyataan yang manakah merupakan kelebihan pembiayaan sewa beli kepada usahawan?",
+      "choices": [
+        "Jentera berkos tinggi mampu digunakan",
+        "Kadar faedah tidak dicaj ke atas ansuran",
+        "Wang pendahuluan tidak diperlukan semasa membeli",
+        "Hak milik jentera diperoleh sebaik sahaja deposit dibayar"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Antara berikut, yang manakah merupakan contoh kos berubah dalam perniagaan?",
+      "choices": [
+        "Harga mesin",
+        "Sewa kilang",
+        "Premium insurans",
+        "Kos bahan mentah"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Apakah fungsi Penyata Aliran Tunai kepada usahawan?",
+      "choices": [
+        "Menunjukkan penerimaan dan pembayaran perniagaan",
+        "Membantu usahawan untuk menghadkan perbelanjaan semasa",
+        "Menunjukkan kedudukan anggaran tunai pada masa depan",
+        "Menjadi panduan kepada pihak bank untuk menuntut wang"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Maklumat berikut diambil daripada Penyata Aliran Tunai Encik Amsyar yang bercadang memulakan perniagaan ternakan ikan air tawar pada 1 Januari 2026.\n\nBerapakah jumlah penerimaan?",
+      "choices": [
+        "RM76 000",
+        "RM111 200",
+        "RM132 200",
+        "RM136 000"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Antara yang berikut, manakah merupakan ciri-ciri usahawan?\nI Fleksibel\nII Berani untuk gagal\nIII Mementingkan diri\nIV Kreatif dan inovatif",
+      "choices": [
+        "I, II dan III",
+        "I, II dan IV",
+        "I, III dan IV",
+        "II, III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Maklumat berikut berkaitan dengan kekuatan diri usahawan. Apakah kekuatan diri usahawan tersebut?",
+      "choices": [
+        "Fokus tenaga dan tumpuan",
+        "Kemahiran pembangunan karakter diri",
+        "Keupayaan membina jenama perniagaan",
+        "Menyelesaikan masalah kecil terlebih dahulu"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Maklumat yang berikut berkaitan dengan salah satu kekuatan diri yang harus ada pada seseorang usahawan. Kemahiran manakah yang dapat membantu seseorang usahawan untuk mencapai kekuatan berkenaan?",
+      "choices": [
+        "Kemahiran berkomunikasi",
+        "Kemahiran membuat keputusan",
+        "Kemahiran merancang perniagaan",
+        "Kemahiran bekerja dalam kumpulan"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Pernyataan mana yang merujuk kepada maksud pemasaran?",
+      "choices": [
+        "Aktiviti jual beli barang untuk mendapatkan keuntungan",
+        "Aktiviti memujuk pengguna membeli produk",
+        "Aktiviti pertukaran hak milik produk antara penjual dengan pembeli",
+        "Aktiviti menyalurkan barang dan perkhidmatan daripada pengeluar kepada pengguna"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Yang manakah di bawah adalah kos operasi perniagaan?\nI Sewa kedai\nII Gaji pekerja\nIII Bil elektrik kedai\nIV Perabot",
+      "choices": [
+        "I dan II",
+        "II dan III",
+        "I dan IV",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Borang yang digunakan untuk pendaftaran untuk perniagaan baharu ialah",
+      "choices": [
+        "Borang A",
+        "Borang C",
+        "Borang B",
+        "Borang D"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat yang berikut berkaitan dengan salah satu kepentingan menyediakan rancangan perniagaan. Bagaimanakah kepentingan tersebut dapat membantu perniagaan?",
+      "choices": [
+        "Meramal dan menangani risiko",
+        "Memperoleh sumber kewangan",
+        "Beroperasi dengan lebih sistematik",
+        "Menyediakan garis panduan hala tuju"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2026/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Mengapakah rancangan operasi penting dalam sesuatu rancangan perniagaan?",
+      "choices": [
+        "Memberikan gambaran aktiviti pengeluaran produk",
+        "Dapat menunjukkan pengagihan sumber tenaga kerja",
+        "Dapat menjamin bahan mentah digunakan secara optimum",
+        "Menunjukkan jumlah jualan yang bakal dicapai oleh perniagaan"
+      ],
+      "answer": 0
+    }
+  ]
+}

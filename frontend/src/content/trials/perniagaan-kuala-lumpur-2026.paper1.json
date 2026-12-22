@@ -1,0 +1,486 @@
+{
+  "id": "perniagaan-kuala-lumpur-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Pernyataan manakah yang menerangkan tujuan utama sebuah perniagaan?",
+      "choices": [
+        "Memenuhi keperluan dan kehendak pelanggan",
+        "Menawarkan barang dan perkhidmatan kepada pelanggan",
+        "Memberi keselesaan kepada pelanggan",
+        "Membina imej perniagaan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Manakah pernyataan yang benar tentang perniagaan milikan tunggal?",
+      "choices": [
+        "Mudah ditubuhkan",
+        "Tiada risiko perniagaan",
+        "Mempunyai liabiliti terhad",
+        "Mudah memperoleh keuntungan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Penyataan manakah yang menerangkan persamaan antara perniagaan bersaiz kecil dengan perniagaan bersaiz sederhana?",
+      "choices": [
+        "Pengkhususan kerja mudah dilakukan",
+        "Pekerja berpengalaman mudah diperoleh",
+        "Perniagaan menikmati ekonomi bidangan",
+        "Perubahan dalam strategi perniagaan mudah dilaksanakan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut berkaitan dengan Syarikat A&A Kurier Sdn. Bhd.\n\nMenyediakan perkhidmatan pos di seluruh semenanjung Malaysia termasuk Sabah dan Sarawak.\n\nApakah skala perniagaan tersebut?",
+      "choices": [
+        "Skala zon",
+        "Skala negeri",
+        "Skala tempatan",
+        "Skala kebangsaan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Maklumat berikut berkaitan dengan pelepasan cukai.\n\nSyarikat Harimau Malaysia Sdn Bhd dikecualikan pembayaran cukai selama lima tahun.\n\nApakah jenis pelepasan cukai yang diterima oleh Syarikat Harimau Malaysia Sdn Bhd?",
+      "choices": [
+        "Taraf perintis",
+        "Potongan cukai",
+        "Pengecualian cukai",
+        "Elaun cukai dan pelaburan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut yang manakah punca berlakunya inflasi?\nI Kenaikan kos pengeluaran barang\nII Peningkatan jumlah barangan di pasaran\nIII Permintaan terhadap barangan semakin berkurang\nIV Peningkatan permintaan barang berbanding dengan jumlah barang yang terhad.",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Antara berikut yang manakah merupakan kesan deflasi?\nI Aktiviti perniagaan terbantut\nII Penduduk kehilangan pekerjaan\nIII Peningkatan kuasa beli penduduk\nIV Penurunan penawaran barang di pasaran",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Maklumat berikut menunjukkan masalah yang dihadapi oleh Kedai Pakaian Fesyen Farisha.\n\nApakah faktor dalaman yang menyebabkan perubahan persekitaran perniagaan tersebut?",
+      "choices": [
+        "Kemerosotan ekonomi",
+        "Kelemahan pengurusan",
+        "Perubahan citarasa pelanggan",
+        "Ketidakstabilan ekonomi"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Pilih persekitaran dalaman yang boleh menjayakan sesebuah perniagaan.\nI Situasi politik yang stabil\nII Keadaan ekonomi yang baik\nIII Sumber manusia yang mencukupi\nIV Perkembangan sistem teknologi maklumat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat berikut menunjukkan pernyataan visi bagi sebuah organisasi sesebuah perniagaan.\n\nPilih pernyataan yang benar tentang visi tersebut.",
+      "choices": [
+        "Pengurus menjadikan visi tersebut sebagai panduan untuk membuat keputusan",
+        "Kerajaan memerlukan visi tersebut untuk tujuan pengutipan hasil cukai",
+        "Pekerja-pekerja memerlukan visi untuk menyokong usaha mereka",
+        "Pemilik perniagaan memerlukan visi tersebut untuk memastikan keuntungan dapat dimaksimumkan."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Maklumat berikut berkaitan dengan dua jenis organisasi.\n\nAntara berikut yang manakah berkaitan dengan organisasi tersebut?\nI Meningkatkan ekonomi ahli\nII Sediakan perkhidmatan yang cekap\nIII Sentiasa memberikan perkhidmatan yang berkualiti kepada semua ahli\nIV Melengkapkan semua ahli dengan pekerjaan yang sesuai",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Apakah maksud spesifik?",
+      "choices": [
+        "Objektif yang di capai perlu dinyatakan.",
+        "Objektif perlu dinyatakan dengan jelas dan bersistem.",
+        "Objektif baru mendatangkan manfaat kepada pemilik.",
+        "Objektif yang ditetapkan mestilah dicapai dalam masa yang diberikan."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Berikut merupakan objektif perniagaan sebuah restoran makanan laut.\n\nApakah ciri-ciri SMART yang terdapat dalam objektif Restoran Makanan Laut Pak Firdaus bagi mencapai keuntungan dalam masa setahun?",
+      "choices": [
+        "Spesifik",
+        "Munasabah",
+        "Boleh diukur",
+        "Boleh dicapai"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Syarikat Yaya Gemilang menanggung kos tetap sebanyak RM250 000 dalam pengeluaran basikal. Harga sebuah basikal dijual ialah RM200 manakala kos berubah bagi sebuah basikal ialah RM150.\n\nHitung titik pulang modal Syarikat Super.",
+      "choices": [
+        "625 buah basikal",
+        "800 buah basikal",
+        "2500 buah basikal",
+        "5000 buah basikal"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Apakah tujuan bahagian pengurusan kewangan ditubuhkan?\nI Mengagihkan sumber kewangan\nII Memantau aktiviti pengeluaran\nIII Menjamin produk sampai kepada pengguna\nIV Memastikan sumber kewangan perniagaan sentiasa mencukupi.",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Pernyataan manakah berkaitan dengan bahagian fungsian.",
+      "choices": [
+        "Bahagian yang mempunyai fungsi umum dalam seluruh organisasi perniagaan",
+        "Bahagian yang mempunyai tanggungjawab khusus dalam seluruh organisasi perniagaan",
+        "Sebahagian dalam organisasi perniagaan yang mempunyai tanggungjawab khusus dalam bahagian tersebut.",
+        "Sebahagian dalam organisasi perniagaan yang mempunyai fungsi umum dalam bahagian tersebut"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Apakah yang akan dijalankan semasa membuat analisis perniagaan?",
+      "choices": [
+        "Mereka bentuk produk daripada idea yang telah dijana",
+        "Menguji konsep baharu untuk pembangunan produk",
+        "Menghasilkan idea baharu dalam pembangunan produk",
+        "Melibatkan kajian semula jualan, kos dan unjuran keuntungan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Manakah yang tepat untuk menerangkan tentang pasaran baharu?",
+      "choices": [
+        "Pasaran berpotensi untuk diterokai",
+        "Pasaran sedia ada akan diberikan nafas baharu",
+        "Pasaran sedia ada menawarkan produk baharu",
+        "Pasaran sedia ada yang mempunyai pertambahan penduduk"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Bagaimanakah teknologi maklumat dikatakan dapat membantu bahagian fungsian pengeluaran dalam sesebuah perniagaan?",
+      "choices": [
+        "Memudahkan pemasaran",
+        "Pesanan belian dapat dilakukan dengan lebih cepat",
+        "Penghasilan produk mengikut standard yang telah ditetapkan.",
+        "Pengurusan data kewangan jabatan dapat diperolehi dengan cepat dan cekap."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Pilih pernyataan yang benar berkaitan dengan hubungan antara bahagian pemasaran dan bahagian pengeluaran.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q20-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat berikut berkaitan dengan kepentingan pengurusan sumber manusia.\n\nApakah yang dimaksudkan dengan pernyataan tersebut?",
+      "choices": [
+        "Sumber manusia memenuhi syarat untuk bekerja",
+        "Tenaga manusia sentiasa ada apabila diperlukan",
+        "Jumlah tenaga kerja melebihi keperluan organisasi",
+        "Bilangan pekerja mencukupi keperluan organisasi"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut berkaitan dengan pekerja di sebuah organisasi perniagaan.\n\nApakah peranan bahagian sumber manusia untuk mencapai hasrat tersebut?",
+      "choices": [
+        "Membangunkan pasukan untuk mencapai sasaran",
+        "Pemberian insentif yang munasabah",
+        "Pemantapan budaya profesional",
+        "Latihan peningkatan kemahiran"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Gambar 1 menunjukkan masalah yang berlaku di sebuah organisasi.\n\n\"Sekumpulan pekerja di Syarikat Pembuatan Teguh Berhad telah melancarkan aksi mogok lapar di hadapan pintu pagar kilang. Tindakan ini dilakukan sebagai protes terhadap kegagalan pihak pengurusan menyediakan kelengkapan perlindungan diri (PPE) yang mencukupi walaupun aduan telah dibuat berulang kali.\"\n\nNyatakan aspek pengelolaan sumber manusia yang perlu dibuat untuk menyelesaikan masalah di atas?",
+      "choices": [
+        "Struktur penggajian",
+        "Penyelesaian masalah",
+        "Fasiliti tempat kerja",
+        "Struktur organisasi"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat berikut menunjukkan kemahiran kebolehkerjaan Cik Mimi dan Puan Zehra.\n\nApakah kelebihan yang ada dalam diri Cik Mimi dan Puan Zehra sekiranya ingin memohon jawatan sebagai penyelia di sebuah kilang Adidas.",
+      "choices": [
+        "Berpengalaman",
+        "Kelayakan yang bersesuaian",
+        "Berpengalaman dalam industri tertentu",
+        "Berpengetahuan tentang produk dan perkhidmatan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Maklumat di bawah berkaitan dengan kemudahan yang terdapat di sesebuah organisasi perniagaan.\n\nApakah kemudahan tersebut?",
+      "choices": [
+        "Bonus",
+        "Faedah",
+        "Komisen",
+        "Gaji asas"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Pernyataan manakah yang berkaitan dengan sumber manusia?",
+      "choices": [
+        "Merupakan barang niaga perniagaan",
+        "Penggunaannya untuk jangka panjang",
+        "Aset yang dibeli untuk dijual kepada orang lain",
+        "Aset ini digunakan untuk menjalankan operasi perniagaan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Apakah jenis insurans yang paling sesuai untuk melindungi produk siap sesebuah perniagaan.\nI Insurans ilat\nII Insurans nyawa\nIII Insurans kecurian\nIV Insurans kebakaran",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Berikan maksud paten?",
+      "choices": [
+        "Hak eksklusif bagi mengeluarkan produk",
+        "Kebenaran untuk mengeluar dan memasarkan produk",
+        "Hak eksklusif yang diberikan untuk sesuatu reka cipta produk dan proses",
+        "Hak eksklusif bagi menghasilkan karya yang berkualiti"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Manakah antara berikut merupakan sumber fizikal berbentuk kemudahan bagi jenama kereta Perusahaan Otomobil Nasional (PROTON)?\nI Trek ujian\nII Bilik Pameran\nIII Reka bentuk kereta\nIV Pengalaman pekerja",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Antara yang berikut, manakah merupakan modal bagi menjalankan sesebuah perniagaan?\nI Inventori\nII Usahawan\nIII Tenaga kerja\nIV Wang tunai",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Manakah antara yang berikut merupakan modal bagi perniagaan Kedai Jahit Che Pah?\nI Mesin Jahit\nII Pakaian siap\nIII Ketuhar\nIV Mesin Pengadun",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Manakah antara yang berikut merupakan sumber pembiayaan dalaman?\nI Syer\nII Overdraf\nIII Simpanan tetap\nIV Modal daripada keuntungan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Nyatakan kelemahan sumber pembiayaan dalaman untuk sesebuah perniagaan.",
+      "choices": [
+        "Modal terhad",
+        "Memerlukan cagaran",
+        "Memerlukan penjamin",
+        "Dikenakan faedah yang tinggi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 34,
+      "stem": "Manakah antara berikut yang dipertimbangkan oleh pihak bank untuk meluluskan sesuatu pinjaman?\nI Cagaran aset\nII Karakter pinjaman\nIII Sumber manusia diletakkan mengikut jantina\nIV Memastikan sumber manusia dipilih mengikut kaum",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Antara yang berikut, manakah perlu dibincangkan oleh peniaga dengan Majlis Amanah Rakyat (MARA) apabila berminat untuk membuat permohonan pembiayaan kewangan?\nI Jenis pembiayaan\nII Modal perniagaan\nIII Syarat permohonan\nIV Tempoh pembiayaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Apakah maksud penyata kewangan?",
+      "choices": [
+        "Melakukan rekod urusniaga",
+        "Dokumen yang mencatatkan butiran aktiviti",
+        "Rekod formal kegiatan kewangan sesebuah perniagaan",
+        "Rekod tidak formal aktiviti yang dilakukan oleh sesebuah perniagaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Manakah antara berikut yang terkandung dalam penyata pendapatan?\nI Kos jualan\nII Modal awal\nIII Modal kerja\nIV Jualan bersih",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Pilih golongan yang memerlukan penyata kewangan sesebuah perniagaan?\nI Pemilik\nII Pelabur\nIII Pelanggan\nIV Orang tengah",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Pada harga jualan RM8 seunit, titik pulang modal produk adalah 350 unit.\n\nApakah langkah yang harus diambil oleh peniaga sekiranya dia ingin mengurangkan titik pulang modal?",
+      "choices": [
+        "Menggiatkan kegiatan ekonomi",
+        "Menjual produk pada harga kurang daripada RM8 seunit",
+        "Menjual produk pada harga yang lebih tinggi daripada RM8 seunit",
+        "Mengekalkan harga produk RM8 seunit serta memberi diskaun yang tinggi."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Berapakah peratusan untung tokokan Perniagaan Azietul?",
+      "choices": [
+        "13.16%",
+        "19.02%",
+        "30.38%",
+        "43.90%"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kuala-lumpur-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

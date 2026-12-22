@@ -1,0 +1,506 @@
+{
+  "id": "perniagaan-terengganu-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara berikut, manakah merupakan organisasi bermotifkan untung?",
+      "choices": [
+        "Perniagaan Afiq Enterprise",
+        "Koperasi Teguh Maju",
+        "Majlis Belia Perak",
+        "Rumah Anak Yatim Permata"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan perubahan bentuk pemilikan sebuah perniagaan.\n\nMengapakah Ali mengambil tindakan tersebut?\nI Berkongsi kepakaran\nII Mudah ditubuhkan\nIII Perniagaan berterusan\nIV Menanggung liabiliti terhad",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Maklumat berikut berkaitan dengan satu bentuk pemilikan perniagaan.\n• Liabiliti anggota adalah terhad\n• Modal perniagaan disumbangkan oleh anggota\n\nApakah bentuk pemilikan perniagaan tersebut?",
+      "choices": [
+        "Usaha sama",
+        "Francais",
+        "Koperasi",
+        "Perkongsian"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 berkaitan dengan sektor perniagaan.\n\nSituasi manakah yang menerangkan M?",
+      "choices": [
+        "Syarikat Perabot Maju Sdn Bhd menjalankan aktiviti eksport perabot jati ke negara Thailand",
+        "Pak Abu mengusaha tanaman jagung bagi memenuhi keperluan permintaan tempatan",
+        "Syarikat Travel Citra menawarkan pakej umrah dengan harga berpatutan",
+        "Puan Rozita menghasilkan kek lapis untuk dipasarkan ke luar negara."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Maklumat berikut berkaitan dengan klasifikasi perniagaan.\n\nPuan Anita merupakan pengusaha keropok ikan di daerah Kuala Terengganu. Beliau mempunyai pekerja tetap seramai 25 orang dan jumlah jualan tahunan sebanyak RM400 000.\n\nApakah saiz dan sektor perniagaan tersebut?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/perniagaan-terengganu-2026/q5-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Gambar 1 merupakan logo sebuah agensi kerajaan.\n\nAntara berikut, yang manakah peranan agensi tersebut kepada peniaga?\nI Memberi pelepasan cukai\nII Mewujudkan kawasan perindustrian\nIII Menyediakan kemudahan infrastruktur\nIV Menyediakan pusat perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Maklumat berikut berkaitan dengan pengangguran.\n\nPerubahan dalam industri secara keseluruhan menyebabkan kemahiran pekerja tidak diperlukan lagi.\n\nApakah jenis pengangguran tersebut?",
+      "choices": [
+        "Kitaran",
+        "Struktur",
+        "Teknologi",
+        "Bermusim"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Antara yang berikut, tindakan kerajaan yang manakah perlu dilaksanakan untuk mengatasi deflasi?\nI Melonggarkan syarat pinjaman\nII Menurunkan cukai pendapatan\nIII Mengurangkan perbelanjaan kerajaan\nIV Meningkatkan kadar faedah",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Maklumat berikut menunjukkan masalah yang dihadapi oleh sebuah perniagaan.\n\nSyarikat Damia Sdn Bhd gagal menyiapkan tempahan yang diminta oleh pelanggan.\n\nApakah faktor dalaman yang menyebabkan perubahan persekitaran tersebut?",
+      "choices": [
+        "Ketidakcekapan sumber manusia",
+        "Perubahan undang-undang",
+        "Ekonomi meleset",
+        "Politik yang tidak stabil"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Apakah ciri-ciri gaya pengurusan Autokratik?",
+      "choices": [
+        "Pengawasan minimum terhadap pekerja",
+        "Pekerja memberi maklum balas kepada ketua",
+        "Keputusan dan kawalan hanya berpusat pada ketua",
+        "Keputusan dibuat secara kolaboratif"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Situasi yang manakah berkaitan dengan ciri objektif bagi jangka masa?",
+      "choices": [
+        "Kedai Kek Bakar menetapkan 10 jenis perisa kek bagi perniagaannya",
+        "Butik Alya menyiapkan 200 helai baju kurung dalam masa 2 bulan",
+        "Warung Pak Mat menganggarkan jualan sebanyak 50 bungkus nasi lemak",
+        "Perodua Malaysia mensasarkan jualan sebanyak 20,000 unit dalam negara"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 3 menunjukkan situasi dalam titik pulang modal.\n\nApakah kesan kepada perniagaan jika pengeluaran tidak mencapai kuantiti W?",
+      "choices": [
+        "Kos berubah malar untuk pengeluaran",
+        "Jumlah hasil sama dengan jumlah kos",
+        "Jumlah kos melebihi jumlah hasil",
+        "Kos tetap pengeluaran berkurang"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 4 berkaitan maklumat jualan sebuah perniagaan.\n\nApakah kesan daripada pencapaian tersebut?",
+      "choices": [
+        "Kecekapan tenaga kerja menurun",
+        "Berlaku peningkatan dalam keuntungan",
+        "Kos tetap yang ditanggung semakin meningkat",
+        "Populariti perniagaan semakin merosot"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Antara berikut, manakah faktor kemampuan perniagaan bertahan dalam industri?\nI Jaringan\nII Sumber manusia\nIII Syer pasaran\nIV Aset tetap",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 15,
+      "stem": "Maklumat berikut merupakan pemacu dalam pencapaian sesebuah organisasi perniagaan.\n\nM ialah\n• Pernyataan ringkas untuk menjelaskan tujuan utama perniagaan\n• Memudahkan pengagihan sumber antara unit\n\nApakah M?",
+      "choices": [
+        "Visi",
+        "Misi",
+        "Objektif",
+        "Hala tuju"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Maklumat berikut berkaitan sebuah bahagian fungsian.\n\nApakah K?",
+      "choices": [
+        "Sumber manusia",
+        "Pentadbiran",
+        "Pengagihan",
+        "Penyelidikan dan pembangunan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 5 merupakan sebahagian tatacara pembelian.\n\nApakah Y?",
+      "choices": [
+        "Membuat pesanan pembelian",
+        "Invois diterima daripada pembekal",
+        "Menerima sebut harga daripada pembekal",
+        "Memilih harga barang paling murah"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat berikut berkaitan dengan langkah-langkah pembangunan produk baru.\n• Menerangkan sasaran pasaran dan posisi produk yang dirancang\n• Melibatkan strategi harga, produk, pengagihan dan promosi.\n\nApakah langkah pembangunan produk baru tersebut?",
+      "choices": [
+        "Penjanaan Idea",
+        "Ujian pemasaran",
+        "Pembangunan strategi pemasaran",
+        "Pembangunan produk dan pengujian konsep"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut berkaitan satu kaedah aplikasi teknologi maklumat dalam perniagaan.\n• Memasarkan produk dalam talian\n• Pelanggan dapat mengetahui maklumat\n\nApakah kaedah aplikasi tersebut?",
+      "choices": [
+        "E-pemasaran",
+        "E-dagang",
+        "E-banking",
+        "E-Government"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Pilih padanan yang betul berkaitan dengan proses aliran komunikasi.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/perniagaan-terengganu-2026/q20-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Situasi berikut berkaitan dengan faedah sistem penggajian sebuah perniagaan.\n\nApakah M dan N?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      },
+      "optionFigure": {
+        "src": "/trials/perniagaan-terengganu-2026/q21-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, manakah merupakah jenis faedah yang layak diterima oleh pekerja?",
+      "choices": [
+        "Kemudahan pengangkutan",
+        "Kemudahan pusat asuhan kanak-kanak",
+        "Mendapat skim latihan kemahiran berterusan",
+        "Menyertai program motivasi pekerja"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Antara berikut, yang manakah merupakan sumber fizikal dalam sebuah perniagaan?\nI Susu sejat\nII Mesin pengadun\nIII Perisian Canva\nIV Pelan kedai",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Pernyataan berikut merupakan prosedur pengurusan sumber perniagaan.\n• Perlindungan insurans dan keselamatan\n• Penyelenggaraan dan baik pulih secara terancang\n\nApakah prosedur pengurusan tersebut?",
+      "choices": [
+        "Teknologi",
+        "Manusia",
+        "Fizikal",
+        "Pembiayaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Maklumat berikut berkaitan sumber pembiayaan dalaman.\n\nApakah P?",
+      "choices": [
+        "Simpanan peribadi",
+        "Pembiayaan",
+        "Pajakan",
+        "Rizab"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Antara berikut, faktor manakah yang akan dipertimbangkan oleh pihak bank untuk meluluskan suatu pinjaman?\nI Tempoh bayaran balik pinjaman\nII Nilai aset yang dicagarkan\nIII Bilangan rakan kongsi\nIV Nama perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Apakah contoh kos tetap bagi perniagaan Roti Frozen Enterprise?",
+      "choices": [
+        "Bil utiliti",
+        "Tepung gandum",
+        "Susut nilai kenderaan",
+        "Upah buruh langsung"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut diambil dari penyata aliran tunai perniagaan XYZ bagi tahun 2025.\n\nBerapakah baki akhir penyata aliran tunai tersebut?",
+      "choices": [
+        "RM100 000",
+        "RM106 000",
+        "RM108 500",
+        "RM109 500"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut diambil dari penyata kewangan syarikat Mo bagi tahun 2025.\n\nHitung margin untung bersih.",
+      "choices": [
+        "23.11%",
+        "45.69%",
+        "46.77%",
+        "61.07%"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut berkaitan kelebihan menjadi usahawan.\n• Mengurangkan kadar jenayah\n• Membuka peluang pekerjaan\n• Memberikan pelbagai pilihan produk\n\nKelebihan di atas merujuk kepada?",
+      "choices": [
+        "Diri sendiri",
+        "Keluarga",
+        "Negara",
+        "Masyarakat"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, yang manakah ciri-ciri lokasi yang strategik?\nI Berhampiran dengan pembekal\nII Mempunyai taman rekreasi\nIII Berhampiran dengan peruncit\nIV Kawasan yang menjadi tumpuan masyarakat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Apakah yang dimaksudkan dengan stok bergerak perlahan?",
+      "choices": [
+        "Stok baharu yang lambat diterima daripada pembekal",
+        "Stok lama yang tidak terjual",
+        "Stok yang mengambil masa yang lama untuk dijual",
+        "Stok yang dijual tetapi bayarannya belum diterima daripada penghutang"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Antara berikut, apakah kekuatan yang perlu ada dalam diri seorang usahawan?\nI Keupayaan membina jenama\nII Kemahiran pembangunan karakter diri\nIII Keupayaan mencari peluang dalam perniagaan\nIV Kemampuan dalam menghadapi risiko",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 6 berikut menunjukkan prosedur pendaftaran sebuah entiti perniagaan. Apakah Q?",
+      "choices": [
+        "Menyenaraikan cadangan empat nama yang sesuai",
+        "Memaparkan papan tanda perniagaan",
+        "Melantik setiausaha dalam tempoh 30 hari",
+        "Mengemukakan dokumen-dokumen yang diperlukan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut, yang manakah dokumen yang merekodkan jualan secara tunai?",
+      "choices": [
+        "Keratan cek",
+        "Invois",
+        "Memo",
+        "Bil tunai"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Antara berikut, manakah sebab penamatan perniagaan boleh berlaku?",
+      "choices": [
+        "Perintah mahkamah",
+        "Perubahan jenis perniagaan",
+        "Perubahan maklumat rakan kongsi",
+        "Perubahan alamat perniagaan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Antara berikut, penyataan manakah yang menerangkan fungsi invois (salinan)?",
+      "choices": [
+        "Menyatakan jumlah bayaran utiliti",
+        "Sebagai bukti bayaran yang telah dibuat",
+        "Merekod pembelian secara kredit",
+        "Merekod jualan secara kredit"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Antara berikut, yang manakah merupakan maklumat latar belakang perniagaan dalam penyediaan rancangan perniagaan?\nI Status perkahwinan pemilik perniagaan\nII Pelan kedudukan perniagaan\nIII Modal memulakan perniagaan\nIV Nombor pendaftaran perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 39,
+      "stem": "Mengapakah rancangan operasi penting dalam sesuatu rancangan perniagaan?",
+      "choices": [
+        "Menunjukkan pengagihan sumber tenaga kerja",
+        "Memberi gambaran aktiviti pengeluaran produk",
+        "Menjamin sumber bahan mentah digunakan secara optimum",
+        "Meramalkan jualan yang bakal diperoleh sesebuah perniagaan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Apakah kepentingan rancangan perniagaan kepada peniaga?",
+      "choices": [
+        "Menjamin kelulusan pinjaman",
+        "Mengelakkan risiko yang timbul",
+        "Merancang keperluan sumber perniagaan",
+        "Membuat pelaburan untuk sesebuah perniagaan"
+      ],
+      "answer": 2
+    }
+  ]
+}
