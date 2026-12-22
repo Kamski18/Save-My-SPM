@@ -1,0 +1,521 @@
+{
+  "id": "sains-selangor-set-1-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah bahan sisa yang boleh dibuang ke dalam singki?\n\nWhat waste materials can be thrown down the sink?",
+      "choices": [
+        "Minyak masak\n\nCooking oil",
+        "Air garam\n\nSalt water",
+        "Medium kultur\n\nMedium culture",
+        "Hidrogen peroksida\n\nHydrogen peroxide"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Apakah warna label pemadam kebakaran jenis air?\n\nWhat is the colour of the water type fire extinguisher label?",
+      "choices": [
+        "Krim\n\nCream",
+        "Biru\n\nBlue",
+        "Merah\n\nRed",
+        "Hitam\n\nBlack"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Apakah keadaan individu yang memerlukan bantuan Resusitasi kardiopolmunari (CPR)?\n\nWhat are the individual conditions that require Cardiopulmonary Resuscitation Assistance (CPR)?",
+      "choices": [
+        "Tidak bernafas\n\nNot breathing",
+        "Tidak boleh bercakap\n\nCan't speak",
+        "Bibir kelihatan kebiruan\n\nLips look bluish",
+        "Memegang leher dengan kedua-dua tangan\n\nHolding the neck with both hands"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Jadual 1 menunjukkan kadar denyutan nadi bagi sepasang kembar ketika dalam keadaan rehat. Antara berikut, pernyataan manakah yang betul?\n\nTable 1 shows the pulse rates of a pair of twins while at rest. Which of the following statements is correct?",
+      "choices": [
+        "Kadar denyutan nadi dipengaruhi oleh faktor genetik\n\nPulse rate is influenced by genetic factors",
+        "Kembar seiras mempunyai kadar denyutan nadi yang berbeza\n\nIdentical twins have different pulse rates",
+        "Perempuan mempunyai kecekapan denyutan nadi lebih tinggi\n\nWomen have higher pulse efficiency",
+        "Lelaki mempunyai saiz jantung yang lebih besar\n\nMen have bigger heart in size"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Kaji perbualan di antara guru dan murid berikut. Apakah cara yang perlu dilakukan oleh murid tersebut?\n\nStudy the following conversation between the teacher and the students. What step should be taken by the student?",
+      "choices": [
+        "Membuat urutan di kawasan titik nadi\n\nMassage the pulse point area",
+        "Meletakkan dua jari di pergelangan tangan\n\nPlace two fingers on the wrist",
+        "Melilit kaf sfigmomanometer di bahagian lengan\n\nWrap the sphygmomanometer cuff around the arm",
+        "Menekap bahagian diafragma stetoskop di dada\n\nHold the diaphragm of the stethoscope against the chest"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, sektor Teknologi Hijau manakah yang terlibat dalam penghasilan panel solar yang dipasang pada bumbung rumah?\n\nWhich of the following Green Technology sectors is involved in the production of solar panels installed on house roofs?",
+      "choices": [
+        "Sektor tenaga\n\nEnergy sector",
+        "Sektor pertanian dan perhutanan\n\nAgriculture and forestry sector",
+        "Sektor pengurusan sisa dan air sisa\n\nWaste and waste water management sector",
+        "Sektor teknologi maklumat dan komunikasi (TMK)\n\nInformation and communication technology sector (ICT)"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 1 menunjukkan isu sosiosaintifik bagi sektor pertanian dan perhutanan. Antara berikut, aplikasi Teknologi Hijau manakah yang boleh diambil untuk menangani isu sosiosaintifik tersebut?\n\nDiagram 1 shows a socio-scientific issue in the agriculture and forestry sector. Which of the following Green Technology applications can be implemented to address the socio-scientific issue?",
+      "choices": [
+        "Menggalakkan aktiviti pembalakan\n\nEncouraging logging activities",
+        "Meningkatkan eksport kayu balak\n\nIncreasing timber exports",
+        "Menanam semula pokok\n\nReplanting trees",
+        "Menggunakan bahan api bio\n\nUsing biofuels"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 3 menunjukkan struktur X dalam satu fasa pembahagian sel. Apakah struktur X?\n\nDiagram 3 shows structure X in a phase of cell division. What is structure X?",
+      "choices": [
+        "Kromosom\n\nChromosome",
+        "Gentian gelendong\n\nSpindle fibre",
+        "Sentriol\n\nCentriole",
+        "Kromatid kembar\n\nSister chromatids"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 4 menunjukkan kariotip individu yang mengalami gangguan genetik. Apakah kesan gangguan genetik itu terhadap individu tersebut?\n\nDiagram 4 shows the karyotype of an individual with a genetic disorder. What is the impact of genetic disorders on the individual?",
+      "choices": [
+        "Sindrom Turner\n\nTurner syndrome",
+        "Buta warna\n\nColor blindness",
+        "Sindrom Down\n\nDown syndrome",
+        "Hemofilia\n\nHemophilia"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Enzim pemotong digunakan dalam salah satu aplikasi kejuruteraan genetik. Apakah kaedah kejuruteraan genetik yang menggunakan enzim tersebut?\n\nCutting enzymes are used in one of the applications of genetic engineering. What is the application of genetic engineering that use these enzymes?",
+      "choices": [
+        "Terapi gen\n\nGene therapy",
+        "Kultur tisu\n\nTissue culture",
+        "Organisma termodifikasi genetik\n\nGenetically modified organisms",
+        "Teknologi DNA Rekombinan\n\nRecombinant DNA Technology"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Seekor anak gajah yang baru lahir berkecenderungan untuk jatuh apabila berdiri. Apakah yang boleh dilakukan oleh anak gajah tersebut untuk memastikan ia dapat berdiri dengan stabil tanpa terjatuh?\n\nA newborn baby elephant has a tendency to fall when walking. What can the baby elephant do to ensure that it can stand stably without falling?",
+      "choices": [
+        "Merapatkan keempat-empat kakinya supaya bersentuhan antara satu sama lain\n\nBringing all four legs together so that they touch each other",
+        "Mengangkangkan kakinya dengan luas untuk menambah luas tapak\n\nStraddling his legs widely to increase the base area",
+        "Mengangkat kepalanya setinggi yang mungkin ke arah langit\n\nRaising his head as high as possible towards the sky",
+        "Berdiri dengan hanya menggunakan dua kaki belakangnya\n\nStanding using only his two back legs"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Apakah struktur yang bertindak sebagai kusyen dan pelindung kepada sendi?\n\nWhat structure acts as a cushion and protector for the joints?",
+      "choices": [
+        "Rawan\n\nCartilage",
+        "Tendon\n\nTendon",
+        "Ligamen\n\nLigament",
+        "Otot\n\nMuscle"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Antara yang berikut, apakah ciri-ciri individu yang mempunyai minda yang sihat?\n\nWhich of the following are the characteristics of individual who have a healthy mind?",
+      "choices": [
+        "Sentiasa senyum dan gembira\n\nAlways feeling sad and depressed",
+        "Mudah hilang sabar dan cepat marah\n\nEasily loses patience and quick to get angry",
+        "Berupaya menangani masalah dengan tenang\n\nAble to handle problems calmly",
+        "Selalu mengasingkan diri daripada orang lain\n\nAlways to isolate oneself from others"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan susunan zarah dalam bahan X. Apakah bahan X?\n\nDiagram 5 shows the arrangement of particles in substance X. What is substance X?",
+      "choices": [
+        "Air\n\nWater",
+        "Emas\n\nGold",
+        "Oksigen\n\nOxygen",
+        "Garam biasa\n\nCommon salt"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Apakah komponen utama yang membentuk seramik?\n\nWhat is the main component that form ceramic?",
+      "choices": [
+        "Boron oksida\n\nBoron oxide",
+        "Kalsium oksida\n\nCalcium oxide",
+        "Aluminium silikat\n\nAluminium silicate",
+        "Aluminium oksida\n\nAluminium oxide"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Jadual 2 menunjukkan hubungan antara gaya hidup masyarakat dengan penyakit kanser. Berdasarkan Jadual 2, pernyataan manakah yang betul?\n\nTable 2 shows the relationship between lifestyle and cancer. Based on Table 2, which statements is true?",
+      "choices": [
+        "Individu yang tidak merokok mempunyai risiko kanser yang sama dengan perokok\n\nNon-smokers have the same cancer risk as smokers",
+        "Individu yang merokok mudah mendapat kanser tanpa dipengaruhi oleh pencemaran udara\n\nIndividuals who smoke are more likely to get cancer without being affected by air pollution",
+        "Tabiat merokok dan pencemaran udara yang tinggi mengurangkan risiko kanser\n\nSmoking habits and high air pollution reduced the risk of cancer",
+        "Tabiat merokok dan pencemaran udara yang tinggi meningkatkan risiko kanser\n\nSmoking habits and high air pollution increase the risk of cancer"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 6 menunjukkan satu produk kesihatan yang terdapat dalam pasaran. Apakah tujuan pengambilan produk tersebut?\n\nDiagram 6 shows a health product available in market. What is the purpose of consuming the product?",
+      "choices": [
+        "Menggantikan diet harian sepenuhnya\n\nReplacing the daily diet completely",
+        "Menggantikan ubat-ubatan yang dipreskripsi oleh doktor\n\nReplacing medications prescribed by a doctor",
+        "Membantu memulihkan penyakit dan mengekalkan kesihatan\n\nHelps in recovery from illness and in maintaining good health",
+        "Mengurangkan kesakitan tanpa mendapatkan nasihat daripada doktor\n\nReducing pain without seeking advice from a doctor"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Apakah faktor yang mempengaruhi inersia?\n\nWhat is the factor that affects inertia?",
+      "choices": [
+        "Berat\n\nWeight",
+        "Masa\n\nTime",
+        "Panjang\n\nLength",
+        "Jisim\n\nMass"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 7 menunjukkan salah satu proses penghasilan tenaga nuklear melibatkan subatom X. Antara yang berikut pernyataan manakah yang benar tentang fungsi subatom X?\n\nDiagram 7 shows a process of nuclear energy production involving subatomic X. Which of the following statements is true about function subatomic X?",
+      "choices": [
+        "Dibedil oleh neutron yang lain\n\nBombarded by another neutron",
+        "Membedil nukleus uranium-235 yang lain\n\nBombards another uranium-235's nucleus",
+        "Berpecah menghasilkan nukleus yang lain\n\nSplits to produce others nucleus",
+        "Bergabung dengan nukleus radioaktif lain\n\nCombines with another radioactive nucleus"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Antara mikroorganisma berikut, yang manakah kumpulan protozoa?\n\nWhich of the following microorganism is the group of protozoa?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/sains-selangor-set-1-2026/q21-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, kumpulan mikroorganisma manakah dapat digunakan dalam penghasilan vaksin?\n\nWhich of the following groups of microorganisms can be used in the production of vaccines?",
+      "choices": [
+        "Alga\n\nAlgae",
+        "Fungi\n\nFungi",
+        "Bakteria\n\nBacteria",
+        "Protozoa\n\nProtozoa"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 8 menunjukkan masalah kesihatan yang dihidapi oleh seorang kanak-kanak. Berdasarkan Rajah 8 apakah punca yang menyebabkan masalah tersebut?\n\nDiagram 8 shows the health problems suffered by a child. Based on Diagram 8, what is the cause of the problem?",
+      "choices": [
+        "Kekurangan vitamin D\n\nLack in vitamin D",
+        "Kekurangan hormon progesteron\n\nLack in progesteron hormone",
+        "Kekurangan hormon tiroksina\n\nLack in thyroxine hormone",
+        "Kekurangan vitamin A\n\nLack in vitamin A"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Apakah proses yang mengembalikan gas nitrogen ke atmosfera?\n\nWhat process returns nitrogen gas to the atmosphere?",
+      "choices": [
+        "Melarut resap nitrat\n\nNitrate leaching",
+        "Penguraian\n\nDecomposition",
+        "Penitritan\n\nNitrification",
+        "Pendenitritan\n\nDenitrification"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 9 menunjukkan satu kaedah moden yang digunakan dalam pengeluaran makanan. Apakah fungsi utama kaedah tersebut?\n\nDiagram 9 shows a method used in food production. What is the main function of the shown method?",
+      "choices": [
+        "Meningkatkan kecekapan tanah\n\nImproves soil efficiency",
+        "Mengurangkan penggunaan tenaga manusia\n\nReduces the use of human labor",
+        "Mengurangkan penggunaan cahaya matahari\n\nReduces the use of sunlight",
+        "Mengawal pertumbuhan tumbuhan\n\nControls plant growth"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Seorang pengusaha makanan ingin memanjangkan jangka hayat susu segar tanpa menjejaskan nutriennya. Apakah teknologi pemprosesan makanan yang paling sesuai digunakan?\n\nA food entrepreneur wants to extend the shelf life of fresh milk without affecting its nutrients. Which food processing technology is most suitable to be used?",
+      "choices": [
+        "Pempasteuran\n\nPasteurisation",
+        "Pengetinan\n\nCanning",
+        "Penyejukan\n\nRefrigeration",
+        "Pengeringan\n\nDrying"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Antara berikut, yang manakah merupakan singki karbon?\n\nWhich of the following is a carbon sink?",
+      "choices": [
+        "Gunung berapi\n\nVolcano",
+        "Hutan simpan\n\nForest reserve",
+        "Loji janakuasa\n\nPower plant",
+        "Lombong bijih timah\n\nTin mine"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Apakah kumpulan mikroorganisma yang digunakan dalam Teknologi Emisi Negatif?\n\nWhat is the group of microorganisms used in Negative Emission Technology?",
+      "choices": [
+        "Alga\n\nAlgae",
+        "Fungi\n\nFungi",
+        "Protozoa\n\nProtozoa",
+        "Bakteria\n\nBacteria"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 10 menunjukkan satu tindak balas kimia. Antara berikut, apakah contoh lain bagi tindak balas tersebut?\n\nDiagram 10 shows a chemical reaction. Which of the following is another example of the reaction?",
+      "choices": [
+        "Penapaian gula\n\nFermentation of sugar",
+        "Pereputan makanan\n\nDecomposition of food",
+        "Pembakaran kertas\n\nBurning of paper",
+        "Pembentukan karat pada besi\n\nRusting of iron"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Kaji maklumat berikut. Antara berikut, pernyataan manakah yang betul?\n\nStudy the information below. Which of the following statements is correct?",
+      "choices": [
+        "Apabila sifat kimia bahan tindak balas diubah, kadar tindak balas meningkat\n\nWhen the chemical properties of the reactants are changed, the reaction rate increases",
+        "Apabila isipadu larutan bahan tindak balas berkurang, kadar tindak balas meningkat\n\nWhen the volume of the reactant solution decreases, the reaction rate increases",
+        "Apabila bilangan molekul bahan tindak balas bertambah, tenaga kinetik zarah bertambah\n\nAs the number of reactant molecules increases, the kinetic energy of the particles increases",
+        "Apabila bilangan molekul bahan tindak balas bertambah, bilangan perlanggaran berkesan bertambah\n\nAs the number of reactant molecules increases, the number of effective collisions increases"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, yang manakah butana?\n\nWhich of the following is butane?",
+      "choices": [
+        "C₂H₄",
+        "C₄H₁₀",
+        "C₃H₆",
+        "C₂H₂"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Antara berikut, yang manakah contoh alkohol?\n\nWhich of the following is an example of alcohol?",
+      "choices": [
+        "Etanol\n\nEthanol",
+        "Etena\n\nEthene",
+        "Metana\n\nMethane",
+        "Asid etanoik\n\nEthanoic acid"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 12 menunjukkan keadaan dinding arteri seorang lelaki. Apakah punca keadaan tersebut?\n\nDiagram 12 shows the condition of a man's arterial wall. What is the cause of the condition?",
+      "choices": [
+        "Pengambilan minuman beralkohol\n\nConsumption of alcoholic beverages",
+        "Pengambilan minuman berkarbonat\n\nConsumption of carbonated drinks",
+        "Pengambilan makanan berlemak tak tepu secara berlebihan\n\nExcessive intake of unsaturated fatty foods",
+        "Pengambilan makanan berlemak tepu secara berlebihan\n\nExcessive intake of saturated fat foods"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Jadual 3 menunjukkan peratus komposisi beberapa jenis minyak. Berdasarkan Jadual 3, apakah kesimpulan yang boleh dibuat tentang jenis minyak dengan peratus lemak tepu dan lemak tak tepu?\n\nTable 3 shows the percentage composition of several types of oil. Based on Table 3, what conclusion can be drawn about the type of oil and the percentage of saturated and unsaturated fats?",
+      "choices": [
+        "Semua jenis minyak mengandungi peratus lemak tak tepu yang lebih tinggi berbanding lemak tepu\n\nAll types of oils contain a higher percentage of unsaturated fats compared to saturated fats",
+        "Minyak sawit mempunyai komposisi peratus lemak tepu dan lemak tak tepu yang hampir seimbang\n\nPalm oil has an almost balanced percentage composition of saturated and unsaturated fats",
+        "Minyak kelapa mempunyai nisbah lemak tak tepu kepada lemak tepu yang paling tinggi\n\nCoconut oil has the highest ratio of unsaturated fats to saturated fats",
+        "Minyak jagung mengandungi peratus lemak tepu yang lebih tinggi berbanding lemak tak tepu\n\nCorn oil contains a higher percentage of saturated fats compared to unsaturated fats"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Antara logam, logam manakah yang boleh menjadi terminal negatif jika dipasangkan di dalam satu sel kimia?\n\nAmong the metals, which metal can be the negative terminal if placed in a chemical cell?",
+      "choices": [
+        "Besi\n\nIron",
+        "Zink\n\nZinc",
+        "Magnesium\n\nMagnesium",
+        "Kuprum\n\nCopper"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 13 menunjukkan sinar cahaya yang melalui kanta X. Antara berikut, apakah kanta X?\n\nDiagram 13 shows a ray of light passing through X lens. Which of the following is lens X?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      },
+      "optionFigure": {
+        "src": "/trials/sains-selangor-set-1-2026/q36-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 14 menunjukkan sebuah peralatan optik. Berdasarkan Rajah 14, apakah kuasa pembesaran kanta objek sekiranya kuasa pembesaran mikroskop adalah 900 kali?\n\nDiagram 14 shows an optical device. Based on Diagram 14, what is the magnifying power of the objective lens if the magnification power of the microscope is 900 times?",
+      "choices": [
+        "4 kali\n\n4 times",
+        "45 kali\n\n45 times",
+        "880 kali\n\n880 times",
+        "18,000 kali\n\n18,000 times"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 15 menunjukkan satu operasi bagi sistem hidraulik bagi mengangkat beban yang besar. Berdasarkan Rajah 15, berapakah daya output yang dihasilkan?\n\nDiagram 15 shows an operation of a hydraulic system to lift a large load. Based on Diagram 15, what is the output force produced?",
+      "choices": [
+        "1.2 N",
+        "12 N",
+        "7.5 N",
+        "750 N"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-set-1-2026/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      },
+      "figures": [
+        {
+          "src": "/trials/sains-selangor-set-1-2026/q38-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 38"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "stem": "Antara berikut, yang manakah merupakan jenis orbit satelit berbentuk bulatan sempurna atau elips?\n\nWhich of the following is a type of satellite orbit that is perfectly circular or elliptical?",
+      "choices": [
+        "GEO",
+        "MEO",
+        "HEO",
+        "LEO"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Apakah maklumat yang diberikan oleh sistem navigasi dalam semua keadaan cuaca?\n\nWhat information does the navigation system provide in all weather conditions?",
+      "choices": [
+        "Lokasi\n\nLocation",
+        "Suhu\n\nTemperature",
+        "Tekanan\n\nPressure",
+        "Kelembapan\n\nHumidity"
+      ],
+      "answer": 0
+    }
+  ]
+}

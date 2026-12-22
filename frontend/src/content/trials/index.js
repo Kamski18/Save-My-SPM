@@ -42,6 +42,7 @@ const MATEMATIK_2026 = [
 
 import { BACKLOG_TRIALS, BACKLOG_LOADERS } from './backlog.js'
 import { KIMIA_2026_TRIALS, KIMIA_2026_LOADERS } from './kimia-2026.js'
+import { SAINS_2026_TRIALS, SAINS_2026_LOADERS } from './sains-2026.js'
 import { BAHASA_MELAYU_TRIALS, BAHASA_MELAYU_LOADERS } from './bahasa-melayu.js'
 
 export const TRIALS = [
@@ -1496,6 +1497,7 @@ export const TRIALS = [
     ],
   },
   ...KIMIA_2026_TRIALS,
+  ...SAINS_2026_TRIALS,
   ...BACKLOG_TRIALS,
   ...BAHASA_MELAYU_TRIALS,
 ]
@@ -1894,6 +1896,7 @@ const LOADERS = {
     'paper-2': () => import('./sejarah-sarawak-serian-2024.paper2.json'),
   },
   ...KIMIA_2026_LOADERS,
+  ...SAINS_2026_LOADERS,
   ...BACKLOG_LOADERS,
   ...BAHASA_MELAYU_LOADERS,
 }

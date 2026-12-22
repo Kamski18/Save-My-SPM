@@ -1,0 +1,556 @@
+{
+  "id": "sains-melaka-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara yang berikut, yang manakah warna label bagi pemadam kebakaran jenis buih?\n\nWhich of the following is the color label for a foam type fire extinguisher?",
+      "choices": [
+        "Hitam\n\nBlack",
+        "Krim\n\nCream",
+        "Biru\n\nBlue",
+        "Merah\n\nRed"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan seorang lelaki melakukan satu kaedah bantuan kecemasan. Apakah tujuan kaedah ini?\n\nDiagram 1 shows a man performing an emergency aid procedure. What is the purpose of this procedure?",
+      "choices": [
+        "Mengurangkan tekanan di dalam peparu\n\nTo decrease air volume in the lungs",
+        "Meningkatkan isi padu udara di dalam peparu\n\nTo increase air volume in the lungs",
+        "Meningkatkan diameter saluran pernafasan\n\nTo increase the diameter of the respiratory tract",
+        "Menolak bendasing keluar dari salur pernafasan\n\nPushing foreign objects out of the respiratory tract"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 2 menunjukkan perbualan antara dua orang wanita. Apakah BMI Anita?\n\nDiagram 2 shows a conversation between two woman. What is the BMI for Anita?",
+      "choices": [
+        "23.7",
+        "37.7",
+        "60.0",
+        "95.4"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      },
+      "figures": [
+        {
+          "src": "/trials/sains-melaka-2026/q3-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 3"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 3 menunjukkan satu kaedah dalam aplikasi Teknologi Hijau untuk pengurusan sisa makanan bagi menghasilkan satu bahan pertanian. Antara yang berikut, yang manakah berkaitan dengan kaedah tersebut?\n\nDiagram 3 shows a Green Technology application method for managing food waste to produce an agricultural product. Which of the following is related to the method?",
+      "choices": [
+        "Pencegahan dan pengurangan\n\nPrevention and reduction",
+        "Pengasingan dan kitar semula sisa rumah\n\nSorting and recycling household waste",
+        "Rawatan dan pemprosesan (proses biologi)\n\nTreatment and processing (biological process)",
+        "Tolak, Kurangkan, Guna Semula, Kitar Semula dan Pemulihan (5R)\n\nRefuse, Reduce, Reuse, Recycle and Recovery (5R)"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Antara yang berikut, yang manakah merupakan gas rumah hijau?\n\nWhich of the following is a greenhouse gas?",
+      "choices": [
+        "Nitrogen oksida\n\nNitrogen oxide",
+        "Sulfur dioksida\n\nSulphur dioxide",
+        "Karbon monoksida\n\nCarbon monoxide",
+        "Sulfur trioksida\n\nSulphur trioxide"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Antara yang berikut, yang manakah merupakan genotip untuk individu dengan sindrom Turner?\n\nWhich of the following is the genotype for individual suffered from Turner syndrome?",
+      "choices": [
+        "44 + XX",
+        "44 + XO",
+        "44 + XY",
+        "44 + XXY"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Jadual 1 menunjukan genotip dua pasangan yang mempunyai warna rambut berbeza. Apakah nisbah kebarangkalian untuk rambut hitam kepada rambut perang muda bagi generasi filial ke-2 (F₂) apabila anak daripada pasangan P berkahwin dengan anak daripada pasangan Q?\n\nTable 1 shows the genotypes of two couples who have different hair colors. What is the probability ratio of black hair to blonde hair in the second filial generation (F₂) when the child of couple P marries the child of couple Q?",
+      "choices": [
+        "1:1",
+        "3:1",
+        "1:3",
+        "4:0"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Antara yang berikut, yang manakah contoh variasi tak selanjar?\n\nWhich of the following is an example of discontinuous variation?",
+      "choices": [
+        "Jenis kumpulan darah\n\nType of blood group",
+        "Ketinggian\n\nHeight",
+        "Berat badan\n\nBody weight",
+        "Saiz tapak kaki\n\nSize of sole"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 4 menunjukkan pergerakan otot untuk membengkokkan lengan. Antara yang berikut, yang manakah betul?\n\nDiagram 4 shows the movement of muscles to bend the arm. Which of the following is correct?",
+      "choices": [
+        "Otot N: Mengecut, Otot M: Mengecut\n\nMuscle N: Contract, Muscle M: Contract",
+        "Otot N: Mengecut, Otot M: Mengendur\n\nMuscle N: Contract, Muscle M: Relax",
+        "Otot N: Mengendur, Otot M: Mengendur\n\nMuscle N: Relax, Muscle M: Relax",
+        "Otot N: Mengendur, Otot M: Mengecut\n\nMuscle N: Relax, Muscle M: Contract"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 5 menunjukkan sokongan tambahan bagi sejenis tumbuhan. Antara yang berikut, yang manakah merupakan sokongan tambahan bagi tumbuhan tersebut?\n\nDiagram 5 shows the additional support for a plant. Which of the following is an additional support for the plant?",
+      "choices": [
+        "Akar cengkam\n\nClasping roots",
+        "Batang berongga\n\nHollow stems",
+        "Akar sokong\n\nProp roots",
+        "Sulur paut\n\nTendrils"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 6 menunjukkan satu situasi di sebuah taman permainan. Antara yang berikut yang manakah hormon yang terlibat dalam situasi tersebut?\n\nDiagram 6 shows a situation at a playground. Which of the following is the hormone involved in the situation?",
+      "choices": [
+        "Insulin\n\nInsulin",
+        "Tiroksina\n\nThyroxine",
+        "Hormon antidiuresis\n\nAntidiuretic hormone",
+        "Adrenalina\n\nAdrenaline"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Antara berikut yang manakah ciri individu yang mempunyai minda sihat?\n\nWhich of the following is the characteristic of an individual with a healthy mind?",
+      "choices": [
+        "Berfikiran terbuka\n\nOpen-minded",
+        "Berprasangka negatif\n\nNegative prejudice",
+        "Emosional\n\nEmotional",
+        "Tidak sanggup menerima cabaran\n\nUnwilling to accept challenge"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 7 menunjukkan susunan elektron bagi atom R. Antara yang berikut, yang manakah susunan elektron yang betul bagi ion R?\n\nDiagram 7 shows the electron arrangement of atom R. Which of the following is the correct electron arrangement for ion R?",
+      "choices": [
+        "2.8.1",
+        "2.8.2",
+        "2.8.7",
+        "2.8.8"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Seorang pekebun mendapati semua tanamannya mempunyai daun bersaiz kecil dan berwarna ungu walaupun baja telah digunakan mengikut amaun yang disyorkan. Seorang penyelidik pertanian ingin mengkaji kadar penyerapan nutrien oleh tanaman tersebut. Apakah tindakan yang paling sesuai dilakukan?\n\nA farmer found that all of his plants have small and purple leaves even though the fertilizer had been applied according to the recommended amount. An agricultural researcher wants to investigate the nutrient absorption rate of the plants. What is the most appropriate action?",
+      "choices": [
+        "Menyuntik fosforus-32 ke dalam akar tumbuhan.\n\nInject phosphorus-32 into the roots of the plants.",
+        "Menggunakan karbon-14 pada batang tumbuhan.\n\nUse carbon-14 on the stems of the plants.",
+        "Menyembur natrium-24 pada daun tumbuhan.\n\nSpray sodium-24 onto the leaves of the plants.",
+        "Menggunakan kobalt-60 untuk membunuh bakteria penyebab penyakit.\n\nUse cobalt-60 to kill disease-causing bacteria."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 15,
+      "stem": "Antara yang berikut, yang manakah merupakan aloi yang terbentuk daripada campuran kuprum dan zink?\n\nWhich of the following is an alloy formed from a mixture of copper and zinc?",
+      "choices": [
+        "Gangsa\n\nBronze",
+        "Keluli\n\nSteel",
+        "Loyang\n\nBrass",
+        "Duralumin\n\nDuralumin"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 8 menunjukkan satu kaedah memproses getah asli. Apakah kesan apabila atom P ditambahkan dalam proses tersebut?\n\nDiagram 8 shows a method of processing natural rubber. What is the effect of adding P atoms during this process?",
+      "choices": [
+        "Melembutkan getah asli supaya mudah dibentuk\n\nSoften the natural rubber so that it can be shaped more easily.",
+        "Menghasilkan getah yang lebih kenyal\n\nProduce more elastic rubber",
+        "Memutuskan ikatan antara molekul polimer getah apabila dipanaskan\n\nBreak the bonds between rubber polymer molecules when heated.",
+        "Mempercepatkan proses pencairan getah.\n\nSpeed up the melting process of the rubber."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Antara yang berikut, yang manakah sebab yang menjadikan radikal bebas tidak stabil dan reaktif?\n\nWhich of the following explain why free radicals are unstable and highly reactive?",
+      "choices": [
+        "Mempunyai bilangan proton yang terlalu banyak.\n\nHave too many protons.",
+        "Kekurangan satu elektron dalam struktur atomnya.\n\nLack of one electron in their atomic structure.",
+        "Terhasil daripada proses metabolisme badan.\n\nProduced from body metabolism processes.",
+        "Mengambil elektron daripada molekul yang membina DNA.\n\nRemove electrons from the molecules that make up DNA."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Seorang remaja ingin memudarkan parut jerawat di wajahnya. Antara yang berikut, bahan yang manakah paling sesuai digunakan?\n\nA teenager wants to fade the acne scars on her face. Which of the following substance is most suitable to be use?",
+      "choices": [
+        "Air gula\n\nSugar solution",
+        "Kicap\n\nSoy sauce",
+        "Minyak sawit\n\nPalm oil",
+        "Cuka\n\nVinegar"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 9 menunjukan satu graf halaju-masa bagi pergerakan sebuah motosikal. Apakah sesaran motosikal tersebut pada sela masa 2 hingga 14 saat?\n\nDiagram 9 shows a velocity-time graph for the motion of a motorcycle. What is the displacement of the motorcycle in the time interval between 2 and 14 seconds?",
+      "choices": [
+        "120 m",
+        "180 m",
+        "240 m",
+        "280 m"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 10 menunjukkan sejenis sukan yang memerlukan pemain berbadan besar. Antara yang berikut, yang manakah menyebabkan pemain K sukar dijatuhkan?\n\nDiagram 10 shows a type of sport that requires players to have a large body size. Which of the following explains why player K is difficult to knock down?",
+      "choices": [
+        "Pemain K mempunyai inersia yang lebih besar\n\nPlayer K has greater inertia",
+        "Halaju pemain L rendah\n\nPlayer L has a low velocity",
+        "Pemain L kurang stabil\n\nPlayer L is less stable",
+        "Pemain K mempunyai pusat gravity yang lebih tinggi\n\nPlayer K has higher centre of gravity"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 11 menunjukkan proses yang berlaku dalam reaktor nuklear. Antara yang berikut, bahan yang manakah digunakan untuk memperlahankan R?\n\nDiagram 11 shows the process that occurs in a nuclear reactor. Which of the following substances is used to slow down R?",
+      "choices": [
+        "Moderator grafit\n\nGraphite moderator",
+        "Rod pengawal boron\n\nBoron control rod",
+        "Perisai konkrit\n\nConcrete shield",
+        "Agen penyejuk\n\nCooling agent"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara yang berikut, mikroorganisma yang manakah digunakan dalam pembuatan barangan kulit?\n\nWhich of the following microorganisms is used in the production of leather goods?",
+      "choices": [
+        "Penicillium chrysogenum",
+        "Bifidobacteria sp.",
+        "Poliovirus",
+        "Rotavirus"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Antara yang berikut, yang manakah sebab cadar perlu direndam menggunakan disinfektan selepas dicuci dengan air dan detergen?\n\nWhich of the following is the reason why bed sheets need to be soaked in a disinfectant after being washed with water and detergent?",
+      "choices": [
+        "Menguraikan sisa sabun yang masih melekat pada cadar\n\nBreak down soap residue that remains on the bed sheets",
+        "Menyingkirkan kotoran yang tidak dapat dilihat dengan mata kasar.\n\nRemove dirt that cannot be seen with the naked eye",
+        "Membunuh mikroorganisma yang masih terdapat pada cadar\n\nKill microorganisms that remain on the bedsheets",
+        "Meningkatkan keupayaan proses penyejatan semasa pengeringan\n\nIncrease the efficiency of the evaporation process during drying"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 12 seorang wanita yang mengalami masalah kesihatan. Antara yang berikut, yang manakah kesan jangka panjang akibat masalah ini?\n\nDiagram 12 shows a woman who has health problems. Which of the following is a long-term effect of this problem?",
+      "choices": [
+        "Menyempitkan lumen arteri\n\nNarrowing of the artery lumen",
+        "Malnutrisi dan boleh membawa maut\n\nMalnutrition and can cause death",
+        "Meningkatkan risiko diabetes insipidus\n\nIncreases the risk of diabetes insipidus",
+        "Luka lambat sembuh dan menjejaskan penglihatan\n\nWounds heal slowly and affect vision"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Antara yang berikut, yang manakah merupakan cara pengurusan tanah yang cekap?\n\nWhich of the following is an efficient method of soil management?",
+      "choices": [
+        "Penggunaan racun serangga untuk melindungi tanaman\n\nThe use of pesticides to protect crops",
+        "Menanam tanaman secara berterusan\n\nPlanting crops continuously",
+        "Mengamalkan kaedah tanaman campuran\n\nPracticing mixed cropping methods",
+        "Membakar sisa tanaman di kawasan pertanian\n\nBurning crop residues on the soil"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Antara yang berikut kaedah teknologi pemprosesan makanan yang manakah digunakan untuk menghasilkan susu tepung?\n\nWhich of the following food processing technologies is used to produce powdered milk?",
+      "choices": [
+        "Pempasteuran\n\nPasteurisation",
+        "Penapaian\n\nFermentation",
+        "Pendehidratan\n\nDehydration",
+        "Penyinaran\n\nIrradiation"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 13 menunjukkan sejenis minuman yang memerlukan pengendalian dan penyimpanan yang sesuai untuk memastikan kualiti dan keselamatannya kepada pengguna. Antara yang berikut, yang manakah kesan sekiranya pengguna tidak mematuhi arahan penyimpanan yang ditunjukkan di atas?\n\nDiagram 13 shows a type of beverage that requires proper handling and storage to ensure its quality and safety for consumers. Which of the following is the effect if consumers do not comply with the storage instructions shown above?",
+      "choices": [
+        "Susu cepat rosak\n\nThe milk spoils quickly",
+        "Kandungan lemak dalam susu meningkat\n\nThe fat content of the milk increases",
+        "Mikroorganisma dalam susu mati dengan lebih cepat\n\nMicroorganisms in the milk die more quickly",
+        "Mengurangkan kandungan air dalam susu\n\nThe water content of the milk decreases"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Sebuah universiti tempatan menjalankan kajian tentang purata mikroplastik dalam ikan. Jadual 2 menunjukkan data yang diperoleh. Berdasarkan jadual di atas, kesimpulan yang manakah paling tepat?\n\nA local university conducted a study on the average amount of microplastics found in fish. Table 2 shows the data obtained. Based on the table above, which of the following conclusions is the most accurate?",
+      "choices": [
+        "Jumlah mikroplastik dalam air ditentukan oleh tahap pencemaran air\n\nThe amount of microplastics in water is determined by the level of water pollution",
+        "Purata mikroplastik dalam ikan meningkat pada kadar yang sama dengan peningkatan bilangan mikroplastik dalam air\n\nThe average number of microplastics in fish increases at the same rate as the increase in the number of microplastics in water",
+        "Purata mikroplastik dalam ikan tidak dipengaruhi oleh jumlah mikroplastik dalam air\n\nThe average number of microplastics in fish is not affected by the amount of microplastics in water",
+        "Peningkatan bilangan mikroplastik dalam air dan ikan meningkatkan tahap pencemaran air\n\nAn increase in the number of microplastics in both water and fish increases the level of water pollution"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 14 menunjukkan satu tindak balas kimia. Antara yang berikut, graf tindak balas manakah yang betul apabila eksperimen diulang dengan menggunakan larutan natrium tiosulfat berkepekatan 0.12 mol dm⁻³ dan 0.20 mol dm⁻³?\n\nDiagram 14 shows a chemical reaction. Which of the following reaction graphs is correct when the experiment is repeated using sodium thiosulfate solution with concentration of 0.12 mol dm⁻³ and 0.20 mol dm⁻³?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      },
+      "optionFigure": {
+        "src": "/trials/sains-melaka-2026/q29-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Antara yang berikut, yang manakah merupakan sebatian karbon organik?\n\nWhich of the following is an organic carbon compound?",
+      "choices": [
+        "Batu kapur\n\nLimestone",
+        "Karbon dioksida\n\nCarbon dioxide",
+        "Sutera\n\nSilk",
+        "Berlian\n\nDiamond"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Antara yang berikut, yang manakah sifat fizik bagi etanol?\n\nWhich of the following is a physical property of ethanol?",
+      "choices": [
+        "Tidak mudah meruap\n\nNot easily volatile",
+        "Cecair pada suhu bilik\n\nLiquid at room temperature",
+        "Mempunyai bau yang busuk\n\nHas a foul smell",
+        "Mempunyai takat didih 100°C\n\nHas a boiling point of 100°C"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Jadual 3 menunjukkan menu sarapan pagi yang disediakan oleh seorang murid untuk ayahnya yang menghidap penyakit arterioskerosis. Antara yang berikut, menu manakah yang paling sesuai untuk ayahnya?\n\nTable 3 show a menu prepared by a student for his father who suffers from atherosclerosis. Which of the following menu is the most suitable for his father?",
+      "choices": [
+        "R dan U\n\nR and U",
+        "S dan U\n\nS and U",
+        "S dan T\n\nS and T",
+        "R dan T\n\nR and T"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Antara A, B, C atau D, yang manakah menghasilkan minyak isirung sawit?\n\nWhich of the following A, B, C and D produce palm kernel oil?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 15 menunjukkan satu sel elektrolitik. Apakah faktor yang mempengaruhi hasil elektrolisis tersebut?\n\nDiagram 15 shows an electrolytic cell. What is the factor that affects the products of electrolysis?",
+      "choices": [
+        "Kedudukan ion dalam siri elektrokimia\n\nPosition of ions in the electrochemical series",
+        "Kepekatan elektrolit\n\nConcentration of the electrolyte",
+        "Kehadiran mangkin\n\nPresence of catalyst",
+        "Jenis elektrod\n\nType of electrode"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 16 menunjukkan satu sel kimia ringkas. Antara yang berikut, yang manakah elektrod M?\n\nDiagram 16 shows a simple chemical cell. Which of the following is electrode M?",
+      "choices": [
+        "Aluminium\n\nAluminium",
+        "Timah\n\nTin",
+        "Plumbum\n\nLead",
+        "Kuprum\n\nCopper"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 17 menunjukkan gambar yang diambil dari jarak 5 meter daripada lokasi. Antara yang berikut yang manakah betul?\n\nDiagram 17 shows photographs taken from a distance of 5 metres from the location. Which of the following is true?",
+      "choices": [
+        "Panjang fokus kanta P lebih pendek daripada Q\n\nThe focal length of lens P is shorter than Q",
+        "Luas medan penglihatan P lebih kecil daripada Q\n\nThe field of vision of P is smaller than that of Q",
+        "Titik fokus P lebih panjang daripada Q\n\nThe focal point of P is longer than that of Q",
+        "Jarak objek P lebih jauh dari Q\n\nThe object distance of P is farther than that of Q"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 18 menunjukkan gambar rajah sinar bagi penghasilan imej oleh kanta cembung. Apakah ciri imej yang terbentuk apabila sinar cahaya melalui kanta cembung tersebut?\n\nDiagram 18 shows a ray diagram for a formation an image by a convex lens. What is the characteristic of the image when the light rays passing through the convex lens?",
+      "choices": [
+        "Nyata\n\nReal",
+        "Tegak\n\nUpright",
+        "Infiniti\n\nInfinity",
+        "Dikecilkan\n\nDiminished"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 19 menunjukkan sebuah jek hidraulik. Apakah daya yang dikenakan oleh omboh P?\n\nDiagram 19 shows a hydraulic jack. What is the force exerted by piston P?",
+      "choices": [
+        "50 N",
+        "80 N",
+        "500 N",
+        "800 N"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 20 menunjukkan kedudukan orbit satelit yang mengelilingi Bumi. Antara A, B, C atau D, yang manakah merupakan orbit geopegun?\n\nDiagram 20 shows the positions of satellite orbits around the Earth. Which of the following A, B, C and D is a geostationary orbit?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 21 menunjukkan koordinat GPS bagi satu kawasan. Apakah latitud dan longitud kawasan tersebut?\n\nDiagram 21 shows the GPS coordinate of an area. What is the latitude and longitude of the area?",
+      "choices": [
+        "Selatan, Barat\n\nSouth, West",
+        "Utara, Timur\n\nNorth, East",
+        "Utara, Barat\n\nNorth, West",
+        "Selatan, Timur\n\nSouth, East"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-melaka-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}
