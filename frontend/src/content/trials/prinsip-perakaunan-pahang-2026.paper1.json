@@ -1,0 +1,572 @@
+{
+  "id": "prinsip-perakaunan-pahang-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah proses yang menunjukkan turutan tatacara perakaunan yang berlaku dalam satu tempoh perakaunan?",
+      "choices": [
+        "Konsep perakaunan",
+        "Kitaran perakaunan",
+        "Proses perakaunan",
+        "Sistem perakaunan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Luca Pacioli diberikan gelaran 'Bapa Perakaunan' kerana beliau telah",
+      "choices": [
+        "Mencipta kaedah Venice",
+        "Memulakan Sistem Catatan Inventori",
+        "Menerbitkan pelbagai karya perakaunan",
+        "Memperkenalkan Sistem Catatan Bergu bertulis"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Urus niaga berikut berkaitan dengan Perniagaan Ilham Jaya. Apakah andaian atau prinsip perakaunan yang digunakan?",
+      "choices": [
+        "Ketekalan",
+        "Prinsip kos",
+        "Tempoh perakaunan",
+        "Pengiktirafan hasil dan belanja"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Antara yang berikut, yang manakah ciri tepat bagi Syarikat Permai Berhad?",
+      "choices": [
+        "Liabiliti tidak terhad",
+        "Untung rugi dikongsi antara pemilik",
+        "Diuruskan oleh Ahli Lembaga Pengarah",
+        "Modal disumbangkan oleh pemilik perniagaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Item yang manakah merupakan belanja bukan operasi bagi sebuah kedai jahit?",
+      "choices": [
+        "Insurans",
+        "Sewa kedai",
+        "Belian alatan jahitan",
+        "Rugi pelupusan mesin jahit"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Pada 15 April 2026, Encik Fairuz telah mengeluarkan tunai di bank RM7 000 untuk kegunaan perniagaan. Apakah kesan urus niaga ke atas persamaan perakaunan?",
+      "choices": [
+        "Bank bertambah, Tunai berkurang",
+        "Tunai bertambah, Bank berkurang",
+        "Modal bertambah, Bank berkurang",
+        "Tunai bertambah, Modal berkurang"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Kedai Sukan Harmoni mempunyai carta akaun seperti berikut: Apakah kod item yang sesuai bagi akaun derma?",
+      "choices": [
+        "1404",
+        "2404",
+        "3404",
+        "4404"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Urus niaga berikut diambil daripada Butik Chanteq. Apakah dokumen tersebut?",
+      "choices": [
+        "Resit",
+        "Invois",
+        "Nota Debit",
+        "Baucar Pembayaran"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Urus niaga manakah yang akan direkodkan dalam Jurnal Khas?",
+      "choices": [
+        "Ambilan barang niaga untuk promosi",
+        "Jualan aset bukan semasa secara kredit",
+        "Pulangan barang niaga kepada pembekal",
+        "Membawa perabot untuk kegunaan perniagaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Jurnal Am berikut diperoleh daripada Cafe Tasneem. Apakah jenis urus niaga yang direkodkan dalam Jurnal Am di atas?",
+      "choices": [
+        "Catatan pelarasan",
+        "Catatan penutupan",
+        "Catatan pembukaan",
+        "Catatan modal tambahan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Pilih urus niaga yang direkod di sebelah debit Buku Tunai.\nI Menjelaskan hutang kepada Akaun Belum Bayar\nII Menerima bayaran daripada Akaun Belum Terima\nIII Membawa masuk wang peribadi ke dalam perniagaan\nIV Mengambil wang perniagaan untuk kegunaan peribadi",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat berikut diperoleh daripada Buku Tunai Runcit Kedai Perabot Amna pada 31 Ogos 2025. Berapakah nilai panjar runcit yang diperuntukkan pada setiap awal bulan?",
+      "choices": [
+        "RM65",
+        "RM90",
+        "RM185",
+        "RM250"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Maklumat berikut berkaitan dengan pembahagian lejar. Apakah X dan Y?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q13-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Urus niaga berikut berlaku kepada Kedai Kasut Wardhiah pada 10 Mei 2025.\n\nPemilik menggunakan wang peribadi untuk membayar sewa kedainya.\n\nCatatan bergu manakah yang betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q14-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Maklumat berikut dipetik daripada Buku Perniagaan Anis pada 30 Jun 2025. Apakah P?",
+      "choices": [
+        "Faedah",
+        "Diskaun diberi",
+        "Pulangan keluar",
+        "Angkutan masuk"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Akaun manakah yang disenaraikan dalam ruangan kredit Imbangan Duga?",
+      "choices": [
+        "Faedah simpanan tetap",
+        "Faedah pinjaman",
+        "Angkutan keluar",
+        "Simpanan tetap"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Faqih Enterprise mempunyai 4 jenis barang niaga yang belum dijual pada 30 April 2025. Maklumat nilai kos dan harga pasaran bagi setiap jenis barang niaga adalah seperti berikut: Berapakah nilai inventori akhir?",
+      "choices": [
+        "RM1 159",
+        "RM1 782",
+        "RM2 538",
+        "RM3 161"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat berikut diperoleh daripada Farmasi Adam pada 30 Jun 2025. Berapakah jumlah kos belian?",
+      "choices": [
+        "RM27 930",
+        "RM28 070",
+        "RM29 230",
+        "RM32 070"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Butir manakah yang akan diambil kira semasa menghitung modal kerja?",
+      "choices": [
+        "Perabot",
+        "Hutang lapuk",
+        "Komisen diterima",
+        "Akaun Belum Bayar"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Pilih tatacara penutupan akaun yang betul.\nI Belian dipindahkan ke Akaun Perdagangan\nII Komisen dipindahkan ke Akaun Untung Rugi\nIII Inventori dipindahkan ke Akaun Untung Rugi\nIV Hutang lapuk dipindahkan ke Akaun Perdagangan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Najmin yang tidak mengamalkan rekod yang lengkap. Berapakah sewa yang diiktiraf dalam tahun kewangan tersebut?",
+      "choices": [
+        "RM2 700",
+        "RM3 600",
+        "RM4 500",
+        "RM5 400"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Berikut ialah petikan Imbangan Duga bagi Perniagaan Ameer Maju: Perabot disusutnilaikan pada kadar 20% setahun mengikut kaedah baki berkurangan. Pada 31 Disember 2025, perabot tersebut telah dijual dengan harga RM3 000. Berapakah untung atau rugi pelupusan perabot tersebut?",
+      "choices": [
+        "Untung pelupusan perabot RM584",
+        "Untung pelupusan perabot RM1 480",
+        "Rugi pelupusan perabot RM584",
+        "Rugi pelupusan perabot RM1 480"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Berikut ialah petikan Imbangan Duga Marissa Berhad pada 30 September 2025. Syarikat telah mengamalkan polisi peruntukan hutang ragu yang diselaraskan pada kadar 2% atas baki Akaun Belum Terima bersih. Akaun Peruntukan Hutang Ragu manakah yang direkod dengan betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q23-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Kesilapan berikut telah berlaku di Kedai Afiq. Apakah jenis kesilapan tersebut?",
+      "choices": [
+        "Kesilapan prinsip",
+        "Kesilapan komisen",
+        "Kesilapan songsang",
+        "Kesilapan ketinggalan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Antara yang berikut, manakah yang merupakan Nisbah Keberuntungan?",
+      "choices": [
+        "Nisbah semasa",
+        "Nisbah ujian asid",
+        "Margin untung kasar",
+        "Kadar pusing ganti inventori"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Hitung untung bersih perniagaan sekiranya pemilik membuat ambilan peribadi sebanyak RM400 sebulan.",
+      "choices": [
+        "RM8 500",
+        "RM12 900",
+        "RM13 700",
+        "RM18 100"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat berikut diambil daripada buku Syarikat Delima Merah. Hitung jualan kredit.",
+      "choices": [
+        "RM750",
+        "RM1 350",
+        "RM2 650",
+        "RM3 250"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Berikut adalah kaedah kawalan tunai. Apakah M dan N?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q28-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Berikut adalah Penyata Penyesuaian Bank Syarikat Cumi Sdn. Bhd. Apakah P dan Q?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q29-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut diperoleh daripada Syarikat Kilauan Emas. Berapakah jumlah penerimaan tunai pada bulan Februari?",
+      "choices": [
+        "RM12 000",
+        "RM20 800",
+        "RM21 200",
+        "RM22 000"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Suhana dan Maria pemilik Perkongsian Suria tidak menandatangani Ikatan Perkongsian. Antara berikut, manakah yang benar?",
+      "choices": [
+        "Gaji dibayar kepada pekongsi",
+        "Faedah 10% dibayar atas modal pekongsi",
+        "Faedah 8% dibayar atas pinjaman pekongsi",
+        "Untung atau rugi dibahagi mengikut nisbah modal"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Maklumat berikut diperoleh daripada buku Perkongsian Abi & Umi pada 31 Disember 2025.\n\nIkatan Perkongsian menetapkan gaji Umi RM8 000 setahun. Sepanjang tahun kewangan Umi telah menerima gaji sebanyak RM5 000.\n\nManakah catatan yang betul dalam Akaun Semasa Umi?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q32-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Maklumat berikut diperoleh daripada Perkongsian Fira. Semasa pembubaran, semua aset direalis sebanyak RM51 500. Berapakah jumlah rugi realisasi?",
+      "choices": [
+        "RM4 180",
+        "RM6 020",
+        "RM7 180",
+        "RM7 620"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Maklumat berikut berkaitan dengan ekuiti pemilik Qyra Berhad pada 30 Jun 2026. Apakah P?",
+      "choices": [
+        "Syer biasa",
+        "Terbitan hak",
+        "Syer keutamaan",
+        "Terbitan bonus syer"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rembo Berhad memiliki syer seperti berikut: Pada tahun 2025, syarikat telah membuat agihan dividen seperti berikut: Berapakah kadar dividen syer biasa yang diperuntukkan?",
+      "choices": [
+        "10%",
+        "15%",
+        "20%",
+        "30%"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      },
+      "figures": [
+        {
+          "src": "/trials/prinsip-perakaunan-pahang-2026/q35-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 35"
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "stem": "Apakah penyata kewangan yang disediakan oleh sesebuah kelab dan persatuan?",
+      "choices": [
+        "Akaun Realisasi",
+        "Akaun Untung Rugi",
+        "Akaun Pengasingan Untung Rugi",
+        "Akaun Pendapatan dan Perbelanjaan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Manakah perbelanjaan modal bagi sesebuah kelab dan persatuan?",
+      "choices": [
+        "Derma",
+        "Kos ubahsuai premis kelab",
+        "Surat khabar dan majalah kelab",
+        "Elaun kehormat bendahari kelab"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Kilang IT Elektronics membayar gaji penyelia kilang sebanyak RM3 800 sebulan. Apakah komponen perbelanjaan tersebut dalam kos pengeluaran?",
+      "choices": [
+        "Kos prima",
+        "Kos overhed",
+        "Kos berubah",
+        "Kos buruh langsung"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut diperoleh daripada Kilang Biskut Yummy Apakah M dan N?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q39-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut merujuk kepada pengeluaran \"Kerepek Bayam Crispy\" oleh Perusahaan Kerepek Nekma. Berapakah bilangan \"Kerepek Bayam Crispy\" yang perlu dikeluarkan jika sasaran keuntungan ialah RM2 000?",
+      "choices": [
+        "600 unit",
+        "750 unit",
+        "1 000 unit",
+        "1 250 unit"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pahang-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

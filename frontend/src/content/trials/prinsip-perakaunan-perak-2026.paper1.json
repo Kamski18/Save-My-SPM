@@ -1,0 +1,518 @@
+{
+  "id": "prinsip-perakaunan-perak-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Pernyataan berikut berkaitan subbidang perakaunan.\n\nSkop kerja: Menyediakan maklumat perakaunan kepada pengguna dalaman bagi memudahkan sesuatu perancangan dan keputusan dibuat dalam perniagaan.\n\nApakah subbidang tersebut?",
+      "choices": [
+        "Percukaian",
+        "Pengauditan",
+        "Perakaunan Kewangan",
+        "Perakaunan Pengurusan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Manakah yang bukan Kod Etika Akauntan Profesional?",
+      "choices": [
+        "Kredibiliti",
+        "Objektiviti",
+        "Kerahsiaan",
+        "Sifat Profesional"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Pemilik perniagaan telah merekodkan ambilan barang niaga dalam buku perniagaannya. Nyatakan andaian perakaunan yang diamalkannya?",
+      "choices": [
+        "Ketekalan",
+        "Prinsip Kos",
+        "Entiti Berasingan",
+        "Wang Sebagai Ukuran"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Kedai Bunga Cik Mar menyediakan penyata kewangan bagi setiap 6 bulan. Manakah yang benar tentang tempoh perakaunan Kedai Bunga Cik Mar?",
+      "choices": [
+        "1 Mac 2025 hingga 1 Ogos 2025",
+        "1 Mac 2025 hingga 31 Ogos 2025",
+        "1 Mac 2025 hingga 1 September 2025",
+        "1 Mac 2025 hingga 30 September 2025"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Kedai Cetak Azam membeli sebuah mesin cetak pada harga RM1 200. Pada akhir tempoh perakaunan, harga pasaran mesin tersebut ialah RM800. Walau bagaimanapun, mesin itu masih direkodkan pada harga belian dalam rekod perakaunan perniagaan. Apakah prinsip perakaunan yang dipatuhi oleh perniagaan tersebut?",
+      "choices": [
+        "Ketekalan",
+        "Prinsip kos",
+        "Entiti berasingan",
+        "Pengiktirafan hasil dan belanja"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Maklumat berikut merupakan ciri-ciri suatu entiti perniagaan.\n• Liabiliti terhad\n• Modal besar\n• Sebarang keputusan perniagaan dibuat dalam mesyuarat agung tahunan (AGM)\n\nAntara berikut, entiti perniagaan manakah yang menepati ciri-ciri di atas?\nI Koperasi Teguh\nII Lina Co Bhd\nIII Shilea Trading\nIV R&R Peguambela dan Peguamcara",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Pemilik perniagaan telah mengambil wang tunai sebanyak RM300 daripada pejabat untuk membayar yuran sekolah anaknya. Manakah menunjukkan kesan urus niaga dalam persamaan perakaunan?",
+      "choices": [
+        "Aset berkurang, Ekuiti Pemilik berkurang.",
+        "Aset berkurang, Ekuiti Pemilik bertambah.",
+        "Aset bertambah, Ekuiti Pemilik bertambah.",
+        "Aset bertambah, Ekuiti Pemilik berkurang."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Sebuah perniagaan mempunyai Aset bernilai RM12 000 dan Liabiliti RM5 000. Pemilik membawa masuk tunai RM2 000 sebagai modal tambahan.\n\nApakah kesan urus niaga terhadap persamaan perakaunan?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q8-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Apakah tujuan utama penyediaan Carta Akaun dalam sesebuah perniagaan, terutamanya bagi sistem perkomputeran?",
+      "choices": [
+        "Memudahkan imbangan duga disediakan dengan seimbang.",
+        "Memastikan baki akaun modal sentiasa melebihi baki akaun ambilan.",
+        "Untung kasar dan untung bersih perniagaan dapat dikira secara automatik.",
+        "Semua akaun dapat disusun secara sistematik bagi memudahkan perekodan."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "AZ Food Enterprise membeli barang secara kredit daripada Pemborong Frozen Food. Aliran dokumen perniagaan manakah yang berlaku bagi urus niaga tersebut?",
+      "choices": [
+        "Pesanan Belian → Cek → Invois → Nota Kredit → Resit",
+        "Pesanan Belian → Invois → Nota Kredit → Cek → Resit",
+        "Pesanan Belian → Nota Kredit → Invois → Cek → Resit",
+        "Pesanan Belian → Nota Kredit → Cek → Invois → Resit"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Pada 15 Jun 2026, Encik Neo membeli barang berharga RM1 800 secara kredit dengan syarat pembayaran 10% 5 hari, 5% 10 hari. Berapakah jumlah hutang yang perlu dibayar pada 20 Jun 2026?",
+      "choices": [
+        "RM1 530",
+        "RM1 620",
+        "RM1 710",
+        "RM1 800"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Berikut merupakan pernyataan urus niaga yang berlaku di Kedai Runcit Qaseh pada bulan Mei. Urus niaga manakah yang akan direkodkan dalam Jurnal Am?",
+      "choices": [
+        "Mengambil wang tunai RM500 untuk membayar yuran anak.",
+        "Membawa masuk kenderaan sebagai modal tambahan.",
+        "Menjual barang niaga RM600 kepada pelanggan.",
+        "Membeli komputer RM5 000 dengan cek."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Berikut adalah dokumen yang dihantar oleh ZS Enterprise kepada Kedai Sukan Chiew. Apakah buku catatan pertama yang perlu direkod dalam buku perniagaan ZS Enterprise?",
+      "choices": [
+        "Jurnal Jualan",
+        "Jurnal Belian",
+        "Jurnal Pulangan Jualan",
+        "Jurnal Pulangan Belian"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Maklumat berikut berkaitan dengan Kedai Alat Tulis Td.\n\nPada 20 Jun 2026, Kedai Alat Tulis Td menerima cek RM6 000 daripada Store Haziq yang menjelaskan hutangnya sebanyak RM6 300.\n\nCatatan dalam Buku Tunai yang manakah betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q14-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Maklumat berikut diperoleh daripada Buku Tunai Runcit Kedai Kasut Lee pada 31 Mei 2026. Berapakah nilai panjar runcit yang diperuntukkan pada setiap awal bulan?",
+      "choices": [
+        "RM45",
+        "RM55",
+        "RM100",
+        "RM145"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Jeff menghantar invois bernilai RM1 200 kepada En. Darrel. Apakah catatan bergu bagi urus niaga di atas?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q16-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Akaun Kawalan Belum Terima berikut diperoleh daripada buku perniagaan Kedai Runcit Saripdol. Apakah pernyataan yang menjelaskan urus niaga bank RM3 000 di sebelah debit?",
+      "choices": [
+        "Pelanggan menjelaskan hutang RM3 000 melalui cek.",
+        "Perniagaan membeli barang niaga dengan cek RM3 000.",
+        "Cek bernilai RM3 000 tidak berjaya dikreditkan ke akaun bank.",
+        "Perniagaan membayar hutang kepada pembekal RM3 000 melalui cek."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Baki akhir Akaun Kawalan Belum bayar pada 30 Jun 2026 ialah RM56 874. Apakah maksud baki tersebut?",
+      "choices": [
+        "Belian secara kredit",
+        "Hutang kepada pembekal",
+        "Bayaran kepada pembekal",
+        "Penerimaan daripada pembekal"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Apakah kesan ke atas kos jualan dan untung kasar sekiranya nilai inventori adalah tinggi?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q19-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Manakah yang tidak berkaitan dengan pelarasan pada tarikh imbangan?",
+      "choices": [
+        "Akaun kontra",
+        "Akaun nominal",
+        "Susut nilai terkumpul",
+        "Peruntukan hutang ragu"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Berikut merupakan petikan imbangan duga Kedai Deco Aztec milik Encik Tony.\n\nMaklumat tambahan: Kadar bayaran yang masih belum dibayar ialah sebanyak RM63.\n\nBerapakah jumlah kadar bayaran yang akan dicatat dalam Akaun Untung Rugi sekiranya Encik Tony mengamalkan perakaunan asas akruan?",
+      "choices": [
+        "RM63",
+        "RM358",
+        "RM421",
+        "RM484"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut diperoleh daripada Kedai Burger Cikyo bagi tahun berakhir 31 Disember 2025. Berapakah nilai sewa yang perlu direkod dalam Penyata Kedudukan Kewangan?",
+      "choices": [
+        "Sewa prabayar RM1 350",
+        "Sewa prabayar RM4 050",
+        "Sewa belum bayar RM1 350",
+        "Sewa belum bayar RM4 050"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Pilih pernyataan yang betul berkaitan dengan hutang lapuk.",
+      "choices": [
+        "Merupakan hasil bagi perniagaan.",
+        "Hutang yang dapat dikutip semula.",
+        "Didebitkan ke dalam Akaun Untung Rugi.",
+        "Menambahkan jumlah Akaun Belum Terima."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Urus niaga manakah menunjukkan pelupusan aset bukan semasa bagi Kedai Perabot Yan?",
+      "choices": [
+        "Belian set meja makan secara hutang.",
+        "Jualan kenderaan terpakai dan menerima cek.",
+        "Menjual almari kepada Encik Kamal secara tunai.",
+        "Ambilalih komputer lama untuk kegunaan peribadi."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, yang manakah merupakan kesilapan tidak ketara?\nI Kesilapan saling mengimbangi\nII Kesilapan ketinggaan satu urus niaga\nIII Kesilapan ketinggalan salah satu catatan\nIV Kesilapan perekodan amaun di bahagian yang sama",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Belian tunai RM450 telah direkodkan dengan betul di dalam Buku Tunai tetapi salah di dalam Akaun Belian sebagai RM540. Apakah kesan daripada kesilapan tersebut?",
+      "choices": [
+        "Akaun Belian terkurang catat RM90.",
+        "Akaun Tunai terkurang catat RM90.",
+        "Akaun Belian terlebih catat RM90.",
+        "Akaun Tunai terlebih catat RM90."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Berikut adalah urus niaga yang telah direkodkan oleh Kedai Buku Hasan yang menjual barang niaga RM6 460 secara kredit kepada SMK Tanjong Katong. Manakah catatan yang tepat setelah pembetulan kesilapan dilakukan dalam Jurnal Am?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q27-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rumus manakah yang betul?",
+      "choices": [
+        "Inventori Purata = (Inventori Awal − Inventori Akhir) ÷ 2",
+        "Nisbah Ujian Asid = (Liabiliti Semasa − Inventori Akhir) ÷ Aset Semasa",
+        "Nisbah Semasa = Aset Semasa ÷ Liabiliti Semasa",
+        "Kadar Pusing Ganti Inventori = Jualan ÷ Inventori Purata"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut diperoleh daripada buku Perniagaan Kedai Syakilla bagi tahun berakhir Disember 2025. Berapakah peratus untung kasar atas kos jualan?",
+      "choices": [
+        "42.92%",
+        "66.05%",
+        "75.18%",
+        "133.01%"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Berikut adalah dapatan analisis bagi dua buah perniagaan dalam industri yang sama. Pilih tafsiran dapatan analisis yang betul.\nI Wafi Trading mengutip hutang lebih baik berbanding Sarah Trading.\nII Sarah Trading mengutip hutang lebih baik berbanding Wafi Trading.\nIII Wafi Trading mengurus inventori lebih baik berbanding Sarah Trading.\nIV Sarah Trading mengurus inventori lebih baik berbanding Wafi Trading.",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Item manakah yang mengurangkan nilai ekuiti pemilik?",
+      "choices": [
+        "Hasil",
+        "Rugi bersih",
+        "Modal awal",
+        "Modal tambahan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Berikut merupakan maklumat yang diperoleh daripada Encik Fathi. Berapakah jumlah jualan kredit?",
+      "choices": [
+        "RM1 300",
+        "RM1 900",
+        "RM10 300",
+        "RM10 900"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Apakah transaksi dalam Penyata Bank yang menyebabkan baki Buku Tunai berbeza dengan baki Penyata Bank?",
+      "choices": [
+        "Pindahan debit",
+        "Cek yang dibatalkan",
+        "Cek belum dikemukakan",
+        "Deposit belum dikreditkan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 34,
+      "stem": "Manakah situasi yang menunjukkan prestasi perniagaan Restoran Nazmi adalah memuaskan?",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Petikan akaun realisasi di bawah diambil daripada Perkongsian Naurah Berkat. Manakah pernyataan urus niaga pada 30 April 2026?",
+      "choices": [
+        "Baki Akaun Belum Bayar belum dijelaskan.",
+        "Terima diskaun daripada Akaun Belum Bayar kerana menjelaskan hutang.",
+        "Jumlah bayaran kepada Akaun Belum Bayar selepas menolak diskaun tunai.",
+        "Jumlah bayaran kepada Akaun Belum Bayar sebelum menolak diskaun diterima."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Syarikat Luna Maya Berhad bercadang untuk mengagihkan keuntungan kepada pemegang syernya. Keuntungan yang diperoleh Syarikat pada akhir tempoh kewangan ialah RM46 800. Maklumat diperoleh menunjukkan Syarikat telah menerbitkan 150 000 unit 6% syer keutamaan pada harga RM2.00 sesyer dan 180 000 unit syer biasa pada harga RM1.00 sesyer. Berapakah kadar peratus dividen syer biasa?",
+      "choices": [
+        "16%",
+        "19%",
+        "21%",
+        "25%"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut diperoleh daripada Kelab Cemerlang pada 30 Jun 2026. Berapakah nilai yuran yang akan dipindahkan ke Akaun Pendapatan dan Perbelanjaan?",
+      "choices": [
+        "RM10 700",
+        "RM11 700",
+        "RM12 300",
+        "RM13 300"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Manakah pilihan yang benar tentang Dana terkumpul sesebuah kelab?\nI Pendapatan modal akan mengurangkan Dana terkumpul\nII Lebihan akan menambahkan nilai Dana terkumpul kelab\nIII Dana terkumpul dapat dikira dengan menjumlahkan aset dan liabiliti\nIV Dana terkumpul kelab adalah sama dengan Ekuiti pemilik milikan tunggal",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut diperoleh daripada sebuah kilang.\n\nKos Overhed kilang meningkat sebanyak RM8 000\n\nApakah kesan perubahan tersebut terhadap Akaun Pengeluaran?",
+      "choices": [
+        "Kos prima akan meningkat",
+        "Kos jualan akan meningkat",
+        "Kos pengeluaran akan meningkat",
+        "Kos bahan mentah akan meningkat"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut diperoleh daripada Kilang Seroja yang mengeluarkan suatu produk. Berapakah untung yang diperoleh jika kilang ini menjual 4 000 unit produknya.",
+      "choices": [
+        "RM5 000",
+        "RM8 000",
+        "RM11 000",
+        "RM21 000"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-perak-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}
