@@ -1,0 +1,534 @@
+{
+  "id": "prinsip-perakaunan-pulau-pinang-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara yang berikut, manakah pengguna luaran penyata kewangan?",
+      "choices": [
+        "Audit dalaman",
+        "Pihak bank",
+        "Pekerja",
+        "Pemilik"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Apakah tujuan Lembaga Piawaian Perakaunan Malaysia (MASB) ditubuhkan?",
+      "choices": [
+        "Mengendali latihan dan peperiksaan bagi profesion perakaunan",
+        "Menyediakan laporan kewangan untuk sesebuah perniagaan",
+        "Menentukan skop dan penggunaan piawaian perakaunan",
+        "Melatih akauntan dan juru audit bertauliah"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Butir yang manakah merupakan belanja bukan operasi bagi sebuah kedai jahit?",
+      "choices": [
+        "Insurans",
+        "Sewa kedai",
+        "Belian alatan jahitan",
+        "Rugi pelupusan mesin jahit"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Antara yang berikut, klasifikasi akaun manakah yang betul?",
+      "choices": [
+        "I dan III",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Urus niaga berikut diperoleh daripada Rasyiqah Enterprise.\nMenjelaskan hutang Perniagaan Fazeera dengan cek sebanyak RM2 700 dan menerima diskaun sebanyak RM150\n\nApakah kesan urus niaga tersebut terhadap persamaan perakaunan?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q5-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Dokumen apakah yang tidak dikeluarkan oleh penjual kepada pembeli?",
+      "choices": [
+        "Resit",
+        "Nota Kredit",
+        "Pesanan Belian",
+        "Penyata Akaun"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Antara berikut, manakah dokumen yang melibatkan perekodan urus niaga di sebelah kredit Buku Tunai?\nI Nota kredit\nII Keratan cek\nIII Makluman kredit\nIV Baucar pembayaran",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Jurnal Am berikut diperoleh daripada Kedai Shuhaimy.\n\nApakah keterangan yang sesuai dengan X?",
+      "choices": [
+        "Membeli rak pameran secara tunai",
+        "Menjual rak pameran secara kredit",
+        "Membeli rak pameran secara kredit",
+        "Pemilik membawa masuk rak pameran untuk kegunaan perniagaan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Berikut adalah petikan Buku Tunai Runcit Zareen Trading bagi bulan Jun 2025 dengan dana runcit sebanyak RM350.\n\nHitung jumlah bayaran balik yang dituntut pada 30 Jun 2025.",
+      "choices": [
+        "RM113",
+        "RM128",
+        "RM172",
+        "RM237"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Perabot Sinar.\nPerniagaan Perabot Sinar menjual 5 set sofa secara kredit kepada Kedai Harmoni sebanyak RM9 000\n\nBuku catatan pertama manakah yang digunakan untuk merekodkan urus niaga tersebut?",
+      "choices": [
+        "Jurnal Am",
+        "Jurnal Belian",
+        "Jurnal Jualan",
+        "Jurnal Penerimaan Tunai"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Antara yang berikut, pasangan manakah merupakan akaun nyata?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q11-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat di bawah diperoleh daripada buku perakaunan Butik Dian pada 30 April 2025:\n\nHitung jumlah jualan Butik Dian pada bulan April 2025.",
+      "choices": [
+        "RM3 400",
+        "RM5 400",
+        "RM5 700",
+        "RM6 000"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Catatan bergu manakah yang betul untuk merekod pulangan belian barang niaga?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q13-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Antara berikut, manakah catatan yang betul dalam Imbangan Duga?",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Maryam Enterprise yang menjalankan perniagaan barang runcit mempunyai 4 jenis barang niaga yang belum dijual pada 31 Mac 2025. Maklumat harga kos dan harga pasaran bagi setiap jenis barang niaga tersebut adalah seperti berikut:\n\nBerapakah nilai inventori akhir?",
+      "choices": [
+        "RM15 690",
+        "RM17 820",
+        "RM17 980",
+        "RM35 800"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Antara berikut, manakah item yang diambil kira dalam pengiraan modal kerja?",
+      "choices": [
+        "Lengkapan",
+        "Gadai janji",
+        "Inventori awal",
+        "Overdraf bank"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berikut diperoleh daripada Syarikat Surya Maju pada 31 Mei 2025.\n\nHitung kos jualan.",
+      "choices": [
+        "RM35 075",
+        "RM35 715",
+        "RM35 955",
+        "RM36 275"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Antara berikut, butir manakah yang menambahkan kos belian?",
+      "choices": [
+        "Jualan",
+        "Sewa kedai",
+        "Duti import",
+        "Angkutan keluar"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Petikan Imbangan Duga berikut diperoleh daripada buku Perniagaan Fayyad.\n\nMaklumat tambahan:\nNota kredit yang dihantar kepada seorang penghutang berjumlah RM690 belum direkodkan. Peruntukan hutang ragu diselaraskan kepada 3% atas Akaun belum terima bersih.\n\nPilih komponen dan amaun yang betul bagi Hutang Ragu dalam Akaun Untung Rugi.",
+      "choices": [
+        "Belanja RM101",
+        "Belanja RM456",
+        "Hasil RM101",
+        "Hasil RM456"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Antara berikut, manakah bukan sebab suatu aset bukan semasa dilupuskan?",
+      "choices": [
+        "Keusangan",
+        "Peredaran masa",
+        "Mempunyai nilai ekonomi",
+        "Berteknologi konvensional"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Pada 1 Januari 2024, Wawasan Indah Enterprise mempunyai baki alat tulis sebanyak RM120 dan membeli alat tulis bernilai RM470 pada tahun 2024. Pada 31 Disember 2024, sebanyak RM250 alat tulis masih belum digunakan.\n\nPilih catatan yang betul dalam penyata kewangan bagi tempoh perakaunan berakhir 31 Disember 2024.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q21-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, kesilapan manakah yang tidak akan memberi kesan terhadap keseimbangan dalam Imbangan Duga?",
+      "choices": [
+        "Kesilapan terbalik",
+        "Kesilapan menghitung",
+        "Kesilapan merekod pada satu akaun sahaja",
+        "Kesilapan merekod amaun di bahagian yang sama"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat berikut telah dikesan dalam buku perniagaan Fresh Mart Enterprise.\nPulangan jualan RM675 telah didebitkan dalam Akaun Pulangan belian.\n\nCatatan dalam jurnal am manakah yang betul bagi membetulkan kesilapan tersebut?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q23-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Antara yang berikut, manakah merupakan nisbah keberuntungan?\nI Tokokan\nII Nisbah semasa\nIII Margin untung kasar\nIV Tempoh kutipan hutang",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Maklumat berikut diperoleh daripada buku Perniagaan Nisrina pada 31 Julai 2025.\n\nBerapakah nisbah semasa Perniagaan Nisrina?",
+      "choices": [
+        "8.88: 1",
+        "2.85: 1",
+        "2.67: 1",
+        "2.48: 1"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Zahir dan Perniagaan Jasmeen bagi tahun berakhir 30 Jun 2025.\n\nAntara berikut, penyataan manakah yang benar tentang pengurusan inventori kedua-dua perniagaan tersebut?\nI Perniagaan Jasmeen sentiasa menjual inventori baru berbanding Perniagaan Zahir.\nII Perniagaan Jasmeen kurang cekap menguruskan inventorinya berbanding Perniagaan Zahir.\nIII Perniagaan Jasmeen menukar inventorinya setiap 4 bulan sekali manakala Perniagaan Zahir menukar inventorinya 3 bulan sekali\nIV Perniagaan Jasmeen menukar inventorinya setiap 3 bulan sekali manakala Perniagaan Zahir menukar inventorinya 4 bulan sekali",
+      "choices": [
+        "I dan III",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Antara berikut, manakah yang menyebabkan rekod perakaunan tak lengkap?\nI Mengamalkan sistem catatan bergu\nII Catatan urus niaga yang tidak dibuat langsung\nIII Rekod-rekod perakaunan yang musnah atau hilang\nIV Dokumen sumber urus niaga disimpan secara sistematik",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut diperoleh daripada AZ Trading yang tidak mengamalkan sistem catatan bergu.\n\nApakah butir X dan Y?",
+      "choices": [
+        "Aset semasa dan Liabiliti semasa",
+        "Modal akhir dan Modal awal",
+        "Hasil dan Belanja",
+        "Aset dan Liabiliti"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Penyataan berikut adalah langkah-langkah penyediaan penyata penyesuaian bank.\nI Membuat perbandingan butiran sebelah kredit di Buku Tunai dengan butiran sebelah debit di Penyata Bank\nII Sediakan Penyata Penyesuaian Bank mengikut kaedah dengan mengemas kini Buku Tunai atau tanpa mengemas kini Buku Tunai\nIII Tentukan sama ada terdapat kesilapan catatan di Buku Tunai bagi transaksi yang sama.\nIV Membuat perbandingan butiran sebelah debit di Buku Tunai dengan butiran sebelah kredit di Penyata Bank\nV Membuat perbandingan baki akhir Buku Tunai dengan baki akhir Penyata Bank\nVI Lihat maklumat tambahan sekiranya terdapat cek tak laku.\n\nPilih susunan langkah-langkah penyediaan penyata penyesuaian bank mengikut turutan yang betul.",
+      "choices": [
+        "V, IV, I, VI, III dan II",
+        "V, IV, I, III, VI dan II",
+        "VI, V, IV, I, III dan II",
+        "III, IV, I, V, VI dan II"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 30,
+      "stem": "Antara berikut, yang manakah bukan kepentingan penyediaan Belanjawan Tunai?",
+      "choices": [
+        "Mengenalpasti kecairan tunai",
+        "Rujukan untuk pemohonan pinjaman",
+        "Mengenalpasti ketepatan catatan di Buku Tunai",
+        "Mencari sumber tambahan untuk menampung kekurangan tunai"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Apakah tafsiran bagi \"Pembayaran sebenar adalah memuaskan berbanding dengan pembayaran yang dibelanjawankan\"?",
+      "choices": [
+        "Pembayaran sebenar melebihi pembayaran dalam belanjawan",
+        "Pembayaran sebenar kurang daripada pembayaran dalam belanjawan",
+        "Pembayaran sebenar sama dengan pembayaran dalam belanjawan",
+        "Pembayaran dalam belanjawan kurang daripada pembayaran sebenar"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Maklumat berikut diperoleh daripada Sue dan Rina Home Decor pada 31 Mac 2025.\n\nBerapakah kongsi untung setiap pekongsi Sue dan Rina jika untung atau rugi dibahagi mengikut nisbah 3: 2?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q32-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Antara berikut, yang manakah sebab pembubaran perkongsian?\nI Pekongsi membawa masuk modal tambahan\nII Pertukaran entiti perniagaan kepada syarikat\nIII Berlaku muflis kepada salah seorang pekongsi\nIV Salah seorang pekongsi mendapat kerugian daripada perkongsian",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Apakah dokumen yang mengandungi maklumat berkaitan penubuhan dan pengurusan syarikat?",
+      "choices": [
+        "Perlembagaan Syarikat",
+        "Notis Pemerbadanan",
+        "Notis Penubuhan",
+        "Ikatan Perjanjian"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Syarikat Jaya Berhad menerbitkan 500 000 unit Syer Biasa pada nilai RM1.50 sesyer dan 250 000 unit 8% Syer Keutamaan pada nilai RM2.50 sesyer. Semua syer telah dilanggan dan dibayar penuh.\n\nHitung Modal Diterbitkan dan Berbayar Penuh bagi Syarikat Jaya Berhad.",
+      "choices": [
+        "RM625 000",
+        "RM750 000",
+        "RM1 375 000",
+        "RM1 625 000"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Berikut adalah maklumat Syarikat Gemilang Berhad pada 31 Disember 2024.\n\nLembaga pengarah telah mengisytiharkan 10% dividen syer biasa bagi tahun kewangan berakhir 31 Disember 2024.\n\nHitung jumlah dividen.",
+      "choices": [
+        "RM32 000",
+        "RM40 000",
+        "RM72 000",
+        "RM80 000"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Apakah sumber pendapatan utama bagi kelab dan persatuan?",
+      "choices": [
+        "Yuran masuk",
+        "Yuran keahlian",
+        "Yuran pendaftaran",
+        "Yuran pertandingan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Antara berikut, yang manakah istilah penyata kewangan bagi Kelab dan Persatuan dan organisasi perniagaan yang betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q38-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut diperoleh daripada buku Kilang Kain Prima, sebuah kilang yang mengeluarkan pakaian wanita di Seberang Prai, Pulau Pinang.\n\nBerapakah kos bahan langsung yang direkodkan dalam Akaun Pengeluaran?",
+      "choices": [
+        "RM543 320",
+        "RM548 280",
+        "RM587 760",
+        "RM921 140"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut diperoleh daripada Kilang Sos Bagus.\n\nHitung unit jualan untuk memperoleh sasaran keuntungan sebanyak RM15 000.",
+      "choices": [
+        "2 308 unit",
+        "3 983 unit",
+        "7 965 unit",
+        "12 250 unit"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-pulau-pinang-2025/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "id": "prinsip-perakaunan-smka-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Situasi berikut berkaitan dengan Perniagaan XYZ.\nMembayar sewa rumah kediaman berjumlah RM1 200 dan merekodkannya ke dalam buku akaun perniagaan\n\nApakah andaian perakaunan yang berkaitan dengan pernyataan di atas?",
+      "choices": [
+        "Usaha berterusan",
+        "Wang sebagai ukuran",
+        "Tempoh perakaunan",
+        "Entiti berasingan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Manakah ciri bagi perniagaan Kedai Runcit Ali?",
+      "choices": [
+        "Liabiliti tidak terhad",
+        "Diuruskan oleh pekongsi aktif",
+        "Modal diperoleh melalui penjualan saham",
+        "Pembahagian untung dalam bentuk dividen"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Maklumat berikut diperoleh daripada buku sebuah perniagaan.\nKedai Perabot Amanda menjual set sofa jati bernilai RM2 200 dengan harga RM3 400 secara kredit kepada pelanggan\n\nApakah kesan urus niaga tersebut terhadap persamaan perakaunan?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q3-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Syarikat Minami menggunakan sistem kod yang berikut bagi membina carta akaun dalam perakaunan berkomputer.\n\nApakah nombor kod bagi Akaun Hutang Lapuk?",
+      "choices": [
+        "1010",
+        "2020",
+        "3030",
+        "4040"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Pilih padanan yang betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q5-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Apakah ciri utama yang membezakan nota debit dan nota kredit?",
+      "choices": [
+        "Nota debit dikeluarkan pembekal, nota kredit dikeluarkan pelanggan.",
+        "Nota debit dikeluarkan untuk jualan tunai, nota kredit untuk jualan kredit.",
+        "Nota kredit menambahkan baki hutang, nota debit mengurangkan baki hutang.",
+        "Nota debit menambahkan baki hutang, nota kredit mengurangkan baki hutang."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Perabot Munawwir.\nMenjual sofa secara kredit bernilai RM5 000 kepada Perniagaan Anis & Co.\n\nApakah Buku Catatan Pertama bagi merekod urus niaga tersebut?",
+      "choices": [
+        "Jurnal Am",
+        "Jurnal Belian",
+        "Jurnal Jualan",
+        "Jurnal Pulangan Jualan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Perabot Munawwir.\n\nApakah catatan dalam Buku Tunai?",
+      "choices": [
+        "Debit lajur tunai RM230",
+        "Kredit lajur bank RM230",
+        "Kredit lajur tunai RM230",
+        "Debit lajur bank RM230"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Antara berikut manakah yang direkod dalam Buku Tunai Runcit?\nI Gaji kerani RM900\nII Ambilan tunai RM150\nIII Tambang bas RM75\nIV Minuman pelanggan RM20",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Pernyataan manakah tidak berkaitan dengan sistem catatan bergu?",
+      "choices": [
+        "Jumlah debit mesti sama dengan jumlah kredit",
+        "Setiap urus niaga direkod hanya satu bahagian sahaja",
+        "Setiap urus niaga melibatkan sekurang-kurangnya dua akaun",
+        "Urus niaga dicatat berdasarkan kesan kepada aset, liabiliti atau ekuiti"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Apakah tujuan penyediaan Akaun Kawalan?",
+      "choices": [
+        "Menunjukkan jumlah aset semasa",
+        "Dapat menyemak ketepatan rekod akaun nominal",
+        "Dapat mengetahui jumlah belian dan jumlah jualan",
+        "Memudahkan proses penyediaan Imbangan Duga"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Antara berikut manakah butiran yang dicatat di sebelah debit Imbangan Duga?\nI Pulangan Masuk\nII Diskaun Diterima\nIII Pulangan Keluar\nIV Faedah Pinjaman",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Apakah kelebihan Sistem Inventori Berterusan?",
+      "choices": [
+        "Inventori dikira secara manual",
+        "Nilai dihitung pada akhir tahun sahaja",
+        "Diamalkan oleh kedai runcit kecil-kecilan",
+        "Perubahan nilai inventori diketahui dari semasa ke semasa"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Antara berikut butiran manakah yang dicatat dalam Penyata Kedudukan Kewangan?\nI Insurans\nII Modal Kerja\nIII Susut Nilai Terkumpul Perabot\nIV Hutang Lapuk Terpulih",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Manakah catatan penutupan yang betul pada akhir tempoh perakaunan?",
+      "choices": [
+        "Akaun Promosi dikreditkan dalam Akaun Untung Rugi",
+        "Akaun Jualan dikreditkan dalam Akaun Perdagangan",
+        "Akaun Sewa Diterima didebitkan dalam Akaun Untung Rugi",
+        "Akaun Pulangan Belian didebitkan dalam Akaun Perdagangan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Antara berikut pernyataan manakah yang benar berkaitan perakaunan asas akruan?\nI Hasil belum terima tidak diiktiraf sebagai hasil\nII Hasil belum terperoleh tidak diiktiraf sebagai hasil\nIII Belanja prabayar tidak diiktiraf sebagai belanja\nIV Belanja belum bayar tidak diiktiraf sebagai belanja",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berikut diperoleh daripada Syarikat Izzat Sdn. Bhd.\n\nButiran manakah yang direkod dalam Akaun Untung Rugi?",
+      "choices": [
+        "Hutang lapuk terpulih",
+        "Peruntukan hutang ragu",
+        "Pengurangan peruntukan hutang ragu",
+        "Pertambahan peruntukan hutang ragu"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Naufal.\n\nMaklumat tambahan:\nSusut nilai lengkapan 10% menggunakan kaedah baki berkurangan.\n\nBerapakah susut nilai pada 31 Disember 2024?",
+      "choices": [
+        "RM4 275",
+        "RM4 500",
+        "RM4 725",
+        "RM6 750"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Hariz.\nPulangan belian RM420 kepada Pembekal Danish tersilap catat sebagai RM402 dalam kedua-dua akaun.\n\nBagaimanakah kesilapan ini diperbetulkan dalam Jurnal Am?",
+      "choices": [
+        "Debit Pulangan Belian RM18; Kredit Pembekal Danish RM18",
+        "Debit Pembekal Danish RM18; Kredit Pulangan Belian RM18",
+        "Debit Pulangan Belian RM420; Kredit Pembekal Danish RM420",
+        "Debit Pembekal Danish RM420; Kredit Pulangan Belian RM420"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Amira.\n• Belanja membaiki perabot RM490\n• Perabot RM5 660\n\nManakah catatan yang betul?",
+      "choices": [
+        "Akaun Untung Rugi bagi tahun berakhir 31 Disember 2024: Belanja membaiki perabot RM490 di sebelah kanan. Penyata Kedudukan Kewangan pada 31 Disember 2024: Aset Bukan Semasa, Perabot RM5 660 di sebelah kanan.",
+        "Akaun Untung Rugi bagi tahun berakhir 31 Disember 2024: Belanja membaiki perabot RM490 di sebelah kiri. Penyata Kedudukan Kewangan pada 31 Disember 2024: Aset Bukan Semasa, Perabot RM5 660 di sebelah kiri.",
+        "Akaun Untung Rugi bagi tahun berakhir 31 Disember 2024: Belanja membaiki perabot RM490 di sebelah kiri. Penyata Kedudukan Kewangan pada 31 Disember 2024: Aset Bukan Semasa, Perabot RM5 660 di sebelah kanan.",
+        "Akaun Untung Rugi bagi tahun berakhir 31 Disember 2024: Belanja membaiki perabot RM490 di sebelah kanan. Penyata Kedudukan Kewangan pada 31 Disember 2024: Aset Bukan Semasa, Perabot RM5 660 di sebelah kiri."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Pasangan manakah yang betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q21-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat yang berikut diberikan oleh Abqori Enterprise.\n\nBerapakah nisbah semasa?",
+      "choices": [
+        "0.24: 1",
+        "0.29: 1",
+        "3.43: 1",
+        "4.17: 1"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Antara berikut manakah yang menunjukkan amalan rekod tak lengkap?\nI Urus niaga dicatatkan dalam Buku Tunai sahaja\nII Dokumen perniagaan tidak disimpan secara sistematik\nIII Urus niaga dicatatkan menggunakan sistem catatan bergu\nIV Imbangan Duga dapat disediakan untuk menguji ketepatan perekodan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat yang berikut adalah baki yang diambil daripada buku perniagaan 'Asim Enterprise pada akhir suatu tempoh perakaunan.\nAset RM40 600\nLiabiliti RM28 900\n\nBerapakah modal awal 'Asim Enterprise jika perniagaan mengalami kerugian sebanyak RM4 800?",
+      "choices": [
+        "RM6 900",
+        "RM11 700",
+        "RM16 500",
+        "RM24 100"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Maklumat yang berikut diperoleh daripada buku Kedai Runcit 'Amru.\n\nBerapakah jumlah jualan bagi tahun kewangan berakhir 31 Disember 2024?",
+      "choices": [
+        "RM8 147",
+        "RM9 247",
+        "RM12 147",
+        "RM13 947"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Pernyataan manakah yang bukan aspek kawalan dalam pengendalian tunai?",
+      "choices": [
+        "Lebihan tunai mesti dibankkan pada hari yang sama",
+        "Tunai yang berlebihan dilaburkan untuk mendapatkan pulangan",
+        "Pekerja yang sama perlu mengendalikan dan merekodkan urus niaga tunai",
+        "Semua urus niaga penerimaan dan pembayaran tunai disokong dengan dokumen"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat berikut diperoleh daripada perniagaan Daniel Enterprise.\n\nMaklumat tambahan:\nCek bernombor 12564 telah tersalah rekod ke dalam Buku Tunai.\n\nApakah catatan pembetulan yang perlu direkodkan ke dalam Buku Tunai yang dikemaskini?",
+      "choices": [
+        "Debit RM630",
+        "Kredit RM630",
+        "Debit RM7 700",
+        "Kredit RM7 700"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut diperoleh daripada belanjawan tunai Thaqif Enterprise.\n\nBerapakah lebihan atau kurangan?",
+      "choices": [
+        "Lebihan RM3 850",
+        "Lebihan RM4 850",
+        "Kurangan RM3 850",
+        "Kurangan RM4 850"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Pernyataan manakah yang menunjukkan ciri sebuah perniagaan perkongsian?",
+      "choices": [
+        "Hayat perniagaan tamat apabila salah seorang pekongsi meninggal dunia",
+        "Bilangan ahli maksimum 20 orang bagi semua jenis perkongsian",
+        "Keuntungan diagihkan kepada pekongsi dalam bentuk dividen",
+        "Modal disumbangkan melalui terbitan syer"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut diperoleh daripada Perkongsian Dayana pada 31 Disember 2024. Untung atau rugi perkongsian antara Puan Diana dan Puan Hana mengikut nisbah 2:1.\n\nMaklumat tambahan:\nElaun yang telah dibayar kepada Puan Diana RM1 100.\n\nBerapakah kongsi untung Puan Diana?",
+      "choices": [
+        "RM4 600",
+        "RM9 200",
+        "RM7 960",
+        "RM8 600"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Maklumat berikut diperoleh daripada buku Perkongsian Hanani. Untung atau rugi mengikut Akta Perkongsian 1961.\nJumlah aset (tidak termasuk bank) RM55 000\nJumlah liabiliti RM12 400\n\nMaklumat tambahan:\nSemua aset telah dijual dengan harga RM48 500.\nBelanja realisasi RM500 dan liabiliti dijelaskan sepenuhnya.\n\nBerapakah untung atau rugi bagi setiap pekongsi?",
+      "choices": [
+        "Rugi RM2 700",
+        "Rugi RM3 500",
+        "Untung RM2 700",
+        "Untung RM3 500"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Manakah ciri syer biasa?",
+      "choices": [
+        "Kadar dividen tidak tetap",
+        "Dividen dibayar terlebih dahulu",
+        "Berhak menerima tunggakan dividen",
+        "Tiada hak mengundi dalam mesyuarat agung tahunan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Apakah catatan bergu untuk merekod lebihan langganan syer?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q33-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Maklumat berikut diperoleh daripada Balqis Enterprise pada 31 Disember 2024.\n• 600 000 unit syer biasa bernilai RM2 sesyer telah diterbitkan dan berbayar penuh pada 1 April 2024.\n• Lembaga Pengarah telah mengisytiharkan dividen syer biasa sebanyak 25 sen sesyer.\n\nBerapakah jumlah dividen syer biasa?",
+      "choices": [
+        "RM112 500",
+        "RM150 000",
+        "RM225 000",
+        "RM300 000"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Apakah sumber pendapatan utama bagi kelab dan persatuan?",
+      "choices": [
+        "Yuran masuk",
+        "Yuran keahlian",
+        "Yuran pendaftaran",
+        "Yuran pertandingan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat berikut diperoleh daripada Kelab Robotik SMAJAS sepanjang bulan Januari 2025.\n\nBerapakah jumlah penerimaan?",
+      "choices": [
+        "RM3 350",
+        "RM3 850",
+        "RM4 200",
+        "RM4 450"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut diperoleh daripada Kelab Cinta Alam bagi tahun berakhir 31 Disember 2024.\n\nApakah yang dimaksudkan dengan baki b/b RM200 dalam akaun di atas?",
+      "choices": [
+        "Yuran ahli yang belum dijelaskan untuk tahun 2025",
+        "Yuran ahli yang belum dijelaskan untuk tahun 2024",
+        "Yuran ahli yang telah dijelaskan untuk tahun 2024",
+        "Yuran ahli yang telah dijelaskan untuk tahun 2025"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Maklumat berikut diperoleh daripada Kilang Minuman IRF.\n\nBerapakah kos overhed?",
+      "choices": [
+        "RM139 000",
+        "RM115 000",
+        "RM68 000",
+        "RM42 000"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut diperoleh daripada Kilang Roti Walid.\n\nBerapakah kos pengeluaran?",
+      "choices": [
+        "RM41 000",
+        "RM33 000",
+        "RM32 000",
+        "RM25 000"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 1 menunjukkan Graf Titik Pulang Modal bagi Perniagaan Rahmat.\n\nApakah X dan Y?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-smka-2025/q40-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 40"
+      }
+    }
+  ]
+}

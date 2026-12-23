@@ -1,0 +1,510 @@
+{
+  "id": "prinsip-perakaunan-kelantan-yik-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Pernyataan di bawah berkaitan subbidang perakaunan.\nMenyediakan maklumat perakaunan untuk pengguna dalaman\n\nApakah subbidang tersebut?",
+      "choices": [
+        "Percukaian",
+        "Pengauditan",
+        "Perakaunan Kewangan",
+        "Perakaunan Pengurusan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Antara berikut, yang manakah merupakan pengguna luaran Penyata Kewangan?\nI Pembekal\nII Pihak bank\nIII Pihak pengurusan\nIV Pemilik perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Sebuah kenderaan yang dibeli dengan harga RM100 000 pada tahun 2022 masih lagi direkodkan sebagai RM100 000 dalam Penyata Kedudukan Kewangan pada 31 Disember 2024 walaupun harga pasaran kenderaan tersebut telah susut kepada RM80 000.\n\nSituasi di atas berkaitan dengan satu prinsip perakaunan iaitu",
+      "choices": [
+        "Entiti berasingan",
+        "Prinsip Kos",
+        "Ketekalan",
+        "Wang sebagai Ukuran"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Berikut merupakan ciri-ciri sebuah perniagaan milikan tunggal, kecuali",
+      "choices": [
+        "liabiliti tidak terhad",
+        "dimiliki oleh seorang pemilik",
+        "modal disumbangkan oleh pekongsi",
+        "diuruskan oleh pemilik"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut, yang manakah hasil bukan operasi sesuatu perniagaan?",
+      "choices": [
+        "gaji",
+        "dividen daripada pelaburan",
+        "pendapatan daripada jualan barang niaga",
+        "sewa"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Apakah tujuan nota debit dikeluarkan?\nI Pembeli memulangkan bekas kosong yang telah dicaj dalam invois\nII Jumlah dalam invois terkurang nyata\nIII Butiran tertinggal rekod dalam invois\nIV Komisen diberi kepada pembeli",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Pilih padanan yang betul bagi dokumen-dokumen berikut.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q7-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Pernyataan berikut dikaitkan dengan sejenis dokumen.\nSeorang pembeli telah membuat pembelian secara kredit.\n\nApakah dokumen tersebut?",
+      "choices": [
+        "Nota Kredit",
+        "Nota Debit",
+        "Invois",
+        "Memo"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Pilih padanan fungsi Jurnal yang betul.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q9-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Apakah kegunaan Buku Tunai Runcit?",
+      "choices": [
+        "Mengawal wang masuk dan keluar",
+        "Merekod perbelanjaan kecil",
+        "Mencatat semua penerimaan dan pembayaran tunai",
+        "Mencatat bayaran bil-bil utiliti"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Pilih padanan yang betul bagi baki akaun lejar berikut.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q11-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Encik Hakimi telah mengambil barang niaga bernilai RM500 untuk tujuan derma. Apakah akaun yang akan didebitkan?",
+      "choices": [
+        "Derma",
+        "Belian",
+        "Akaun Belum Bayar",
+        "Kadar bayaran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Apakah tujuan penyediaan Imbangan Duga?",
+      "choices": [
+        "Memudahkan penyediaan Penyata Kewangan",
+        "Menghitung untung bersih atau rugi bersih",
+        "Membuat anggaran perbelanjaan",
+        "Menghitung modal kerja"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Inventori bagi sebuah kedai perabot ialah",
+      "choices": [
+        "pemutar skru",
+        "kayu dan besi",
+        "tukul besi",
+        "kerusi dan meja makan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Maklumat berikut diambil daripada buku perakaunan Kedai Widad Irdina Maju pada 31 Jun 2025.\n\nMaklumat tambahan:\nSewa belum bayar berjumlah RM500\n\nHitung untung bersih Kedai Widad Irdina Maju.",
+      "choices": [
+        "RM48 770",
+        "RM51 270",
+        "RM49 270",
+        "RM48 270"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Berikut merupakan ciri-ciri Format Akaun Perdagangan berbentuk 'T' kecuali\nI Kos jualan direkodkan di bahagian debit\nII Belian direkodkan di bahagian kredit\nIII Untung kasar direkodkan di bahagian kredit\nIV Kos barang untuk dijual direkodkan di bahagian debit",
+      "choices": [
+        "I dan III",
+        "II dan III",
+        "II dan IV",
+        "I dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Antara berikut, butiran yang manakah akan memberikan kesan kepada modal kerja?",
+      "choices": [
+        "Faedah atas simpanan",
+        "Sewa diterima",
+        "Peruntukan hutang ragu",
+        "Upah atas belian"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat berikut diambil daripada buku Perniagaan Tuan Zulhamizan.\nAset bukan semasa: RM40 000\nAset semasa: RM10 980\nLiabiliti bukan semasa: RM20 000\nLiabiliti semasa: RM11 080\n\nBerapakah ekuiti pemilik Perniagaan Tuan Zulhamizan?",
+      "choices": [
+        "RM19 900",
+        "RM10 560",
+        "RM21 400",
+        "RM25 560"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut diambil daripada buku perniagaan Syarikat Ali Enterprise.\n\nHitung jumlah sewa yang perlu direkodkan dalam Akaun Untung Rugi bagi tahun berakhir 31 Disember 2024.",
+      "choices": [
+        "RM4 250",
+        "RM5 750",
+        "RM6 750",
+        "RM5 250"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Berikut merupakan ciri-ciri bagi satu Akaun Nominal.\n• Hasil yang sepatutnya diterima bagi tempoh perakaunan akan datang tetapi telah diterima dalam tempoh perakaunan semasa\n• Direkodkan sebagai Liabiliti Semasa dalam Penyata Kedudukan Kewangan\n\nApakah Akaun Nominal tersebut?",
+      "choices": [
+        "Belanja Belum Bayar",
+        "Belanja Prabayar",
+        "Hasil Belum Terperoleh",
+        "Hasil Belum Terima"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Berikut merupakan beberapa kesilapan yang ditemui dalam buku perniagaan Armani Trading.\nI Belanja membaiki van pejabat RM1 055 tersilap rekod dalam Akaun Kenderaan\nII Dividen RM500 direkodkan di sebelah kredit dalam Akaun Dividen dan Bank\nIII Bayaran bagi kadar bayaran RM1 500 telah direkodkan di sebelah debit Akaun Tunai dan kredit Akaun Kadar Bayaran\nIV Promosi RM605 direkodkan dengan betul dalam Akaun Bank tetapi direkodkan RM506 dalam Akaun Promosi\n\nKesilapan manakah yang tidak dapat dikesan di dalam Imbangan Duga?",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut berkaitan dengan kesilapan tidak ketara.\n\nApakah M?",
+      "choices": [
+        "Kesilapan komisen",
+        "Kesilapan songsang",
+        "Kesilapan amaun",
+        "Kesilapan prinsip"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Minyak Yii Yuu Cap Barli Enterprise.\n\nTafsirkan prestasi Syarikat bagi tahun 2024 berbanding 2023.",
+      "choices": [
+        "Meningkat terlalu tinggi",
+        "Meningkat ke tahap kecairan yang lebih baik",
+        "Menurun tetapi masih mampu membayar hutang",
+        "Menurun dan tidak mampu membayar hutang"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Petikan Akaun Perdagangan berikut diambil daripada Kedai Rind bagi tahun berakhir 30 Jun 2024.\n\nHitung peratus untung kasar atas kos jualan.",
+      "choices": [
+        "52.27%",
+        "42.88%",
+        "34.33%",
+        "25.09%"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Encik Aizam sedang mempertimbangkan sama ada mahu membuat pelaburan dalam Kentar Berhad atau Terbilang Berhad.\n\nAntara analisis Nisbah berikut, yang manakah dapat membantu beliau membuat keputusan untuk melabur?",
+      "choices": [
+        "Pulangan Atas Modal",
+        "Margin Untung Bersih",
+        "Nisbah Semasa",
+        "Nisbah Ujian Asid"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Dhuha yang mengamalkan rekod tak lengkap.\n\nBerapakah sewa yang diiktiraf dalam tahun kewangan tersebut?",
+      "choices": [
+        "RM3 600",
+        "RM4 900",
+        "RM5 600",
+        "RM6 900"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat berikut menunjukkan pembelian lengkapan oleh sebuah firma sepanjang tahun 2023.\n\nBerapakah susut nilai bagi tahun berakhir 31 Disember 2023?",
+      "choices": [
+        "RM900",
+        "RM1 020",
+        "RM1 900",
+        "RM1 920"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Berikut merupakan sebab-sebab rekod tak lengkap, kecuali",
+      "choices": [
+        "tidak mengamalkan sistem catatan beregu",
+        "rekod-rekod perniagaan musnah atau hilang",
+        "tidak membuat catatan urus niaga",
+        "melakukan kesilapan ketika mencatat urus niaga"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Pelangi Senja.\n\nApakah X dan Y?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q29-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Antara berikut, yang manakah fungsi penyata bank?\nI Mengetahui baki akhir Akaun Bank\nII Mengetahui jumlah yang dibayar dan diterima\nIII Menyemak dan membandingkan catatan di buku tunai dengan penyata bank\nIV Memastikan perniagaan mempunyai tunai mencukupi",
+      "choices": [
+        "I, II dan III",
+        "II, III dan IV",
+        "I, II dan IV",
+        "I, III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Maklumat berikut berkaitan Aset Bukan Semasa Syarikat Rahmat Megi.\n\nBerapakah rugi atas pelupusan aset berkenaan?",
+      "choices": [
+        "RM3 000",
+        "RM2 800",
+        "RM1 800",
+        "RM4 500"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 1 menunjukkan maklumat yang terdapat dalam Akaun Pengasingan Untung Rugi.\n\nApakah Y?",
+      "choices": [
+        "Ambilan",
+        "Untung Kasar",
+        "Kongsi Untung",
+        "Faedah atas Pinjaman Pekongsi"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Berikut merupakan kandungan kepada ikatan perkongsian, kecuali",
+      "choices": [
+        "Gaji pekongsi",
+        "Kongsi untung atau kongsi rugi",
+        "Faedah atas modal",
+        "Unjuran keuntungan perkongsian"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Butiran Ekuiti Pemilik yang manakah terdapat dalam Penyata Kedudukan Kewangan perkongsian?",
+      "choices": [
+        "Modal Kerja",
+        "Ambilan",
+        "Akaun Modal",
+        "Untung Bersih"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut, yang manakah ciri-ciri syer keutamaan?\nI Dividen yang diterima adalah pada kadar peratusan yang tetap setiap tahun\nII Mempunyai kuasa mengundi dalam Mesyuarat Agung Tahunan\nIII Berhak menerima dividen terlebih dahulu berbanding pemegang Syer Biasa\nIV Pemegang Syer Keutamaan yang bersifat kumulatif tidak berhak menerima tunggakan dividen",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Antara berikut yang manakah merupakan ciri-ciri Syarikat Awam?\nI Penyata kewangan perlu diedar kepada pemegang syer\nII Bilangan pemegang syer antara 1 hingga 50 orang\nIII Syer boleh dipindah milik secara bebas\nIV Bilangan minimum pengarah ialah 2 orang",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Kelab Ragbi Bandar Tasik Utata telah memberikan maklumat di bawah.\n\nApakah X?",
+      "choices": [
+        "Kurangan",
+        "Baki h/b",
+        "Lebihan",
+        "Untung Kelab"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Petikan Penyata Kedudukan Kewangan berikut diambil daripada Kelab Cinta Bumi.\n\nBerapakah nilai Y?",
+      "choices": [
+        "RM19 944",
+        "RM23 674",
+        "RM23 394",
+        "RM33 934"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-yik-2025/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Manakah antara yang berikut merupakan komponen Kos Overhed?\nI Sewa kilang\nII Susut nilai Mesin\nIII Royalti\nIV Kadar bayaran pejabat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 40,
+      "stem": "Butiran yang manakah tidak dicatat dalam Akaun Pengeluaran?",
+      "choices": [
+        "Kos Bahan Langsung",
+        "Kos Jualan",
+        "Kos Pengeluaran",
+        "Kos Buruh Langsung"
+      ],
+      "answer": 1
+    }
+  ]
+}
