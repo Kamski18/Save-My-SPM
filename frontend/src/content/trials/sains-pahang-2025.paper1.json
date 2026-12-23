@@ -1,0 +1,546 @@
+{
+  "id": "sains-pahang-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Seorang murid membuang sejenis bahan sisa ke dalam singki selepas menjalankan eksperimen. Antara bahan berikut, apakah bahan yang dibuang oleh murid tersebut?\n\nA student disposing a type of waste substance into the sink after conducting an experiment. Among the following substance, which substances was disposed by the student?",
+      "choices": [
+        "Cat minyak\n\nOil paint",
+        "Asid nitrik, pH 6\n\nNitric acid, pH 6",
+        "Asid hidroklorik, pH 1\n\nHydrochloric acid, pH 1",
+        "Natrium hidroksida, pH 12\n\nSodium hydroxide, pH 12"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Mengapakah alat pemadam kebakaran jenis serbuk kering dipilih untuk diletakkan di dalam kawasan sekolah?\n\nWhy is the dry powder fire extinguisher chosen to be placed in the school compound?",
+      "choices": [
+        "Paling murah\n\nThe cheapest",
+        "Mudah diangkat\n\nEasy to lift",
+        "Paling mudah untuk digunakan\n\nThe easiest to use",
+        "Memadamkan pelbagai jenis kebakaran\n\nCan extinguish various types of fires"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Heimlich Manoeuvre ialah bantuan kecemasan yang dilakukan untuk menyelamatkan seseorang individu. Apakah situasi mangsa yang memerlukan jenis bantuan kecemasan ini?\n\nThe Heimlich Manoeuvre is an emergency procedure that is carried out to save an individual. What is the victim's situation that requires this type of emergency aid?",
+      "choices": [
+        "Memegang leher dengan kedua-dua tangan\n\nHolding the neck with both hands",
+        "Cedera parah dalam kemalangan\n\nSeverely injured in an accident",
+        "Terkena panahan petir\n\nHit by lightning strike",
+        "Tiada degupan jantung\n\nHas no heartbeat"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Antara berikut, termometer manakah yang digunakan untuk menyukat suhu badan tanpa perlu menyentuh badan pesakit?\n\nWhich of the following thermometers is used to measure temperature without touching the patient's body?",
+      "choices": [
+        "Termometer rektal\n\nRectal thermometer",
+        "Termometer klinik\n\nClinical thermometer",
+        "Termometer makmal\n\nLaboratory thermometer",
+        "Termometer inframerah\n\nInfrared thermometer"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Seorang lelaki mempunyai Indeks Jisim Badan (BMI) 26.99 kg/m². Berapakah ketinggian lelaki tersebut jika jisim badannya ialah 78 kg?\n\nA man has a Body Mass Index (BMI) of 26.99 kg/m². What is the height of the man if his body weight is 78 kg?",
+      "choices": [
+        "1.07 m",
+        "1.70 m",
+        "2.08 m",
+        "2.89 m"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Pembakaran hutan dalam aktiviti pertanian menyebabkan peningkatan gas rumah hijau dan seterusnya mengakibatkan pemanasan global. Apakah contoh gas rumah hijau yang menyumbang kepada situasi tersebut?\n\nThe burning of forests for agricultural activities leads to an increase in greenhouse gases, which in turn causes global warming. What is the example of greenhouse gas that contribute to that situation?",
+      "choices": [
+        "Oksigen\n\nOxygen",
+        "Nitrogen\n\nNitrogen",
+        "Hidrogen\n\nHydrogen",
+        "Karbon dioksida\n\nCarbon dioxide"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Maklumat berikut menunjukkan isu sosiosaintifik dalam satu sektor Teknologi Hijau. Apakah sektor yang terlibat?\n\nThe following information shows socio-scientific issues in a Green Technology sector. What is the sector involved?",
+      "choices": [
+        "Sektor pengangkutan\n\nTransportation sector",
+        "Sektor pertanian dan perhutanan\n\nAgriculture and forestry sector",
+        "Sektor pengurusan sisa dan air sisa\n\nWaste and wastewater management sector",
+        "Sektor teknologi maklumat dan komunikasi (TMK)\n\nInformation and communication technology sector (ICT)"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 1 menunjukkan satu proses yang berlaku dalam satu jenis pembahagian sel. Apakah proses itu?\n\nDiagram 1 shows a process that occurs in a type of cell division. What is the process?",
+      "choices": [
+        "Mitosis\n\nMitosis",
+        "Sitokinesis\n\nCytokinesis",
+        "Pindah silang\n\nCrossing over",
+        "Replikasi kromosom\n\nChromosomal replication"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Maklumat menunjukkan ciri-ciri sejenis penyakit genetik. Apakah penyakit genetik tersebut?\n\nThe information shows the characteristics of a type of genetic disease. What is the genetic disease?",
+      "choices": [
+        "Albinisme\n\nAlbinism",
+        "Talasemia\n\nThalassemia",
+        "Hemofilia\n\nHaemophilia",
+        "Anemia sel sabit\n\nSickle cell anaemia"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 2 menunjukkan satu carta palang yang mewakili sejenis variasi. Apakah contoh variasi tersebut?\n\nDiagram 2 shows a bar chart representing a type of variation. What is the example of that variation?",
+      "choices": [
+        "Ketinggian\n\nHeight",
+        "Jenis cap jari\n\nType of fingerprint",
+        "Kumpulan darah\n\nBlood group",
+        "Jenis cuping telinga\n\nType of ear lobe"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 3 menunjukkan sistem otot manusia. Apakah yang akan berlaku sekiranya struktur T mengalami kecederaan?\n\nDiagram 3 shows the human muscular system. What will happen if structure T is injured?",
+      "choices": [
+        "Tulang cepat haus kerana rawan menipis\n\nThe bones wear out quickly because the cartilage has thinned",
+        "Otot tidak dapat mengendur dan mengecut dengan baik\n\nThe muscle cannot relax and contract properly",
+        "Tangan tidak dapat digerakkan kerana daya daripada otot tidak dapat dipindahkan\n\nThe hand cannot be moved because the force from the muscle cannot be transmitted",
+        "Jari tidak dapat digerakkan kerana ligamen antara dua tulang mengalami kecederaan\n\nThe finger cannot be moved because the ligament between two bones is injured"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 4 menunjukkan satu kelenjar endokrin. Apakah R?\n\nDiagram 4 shows an endocrine gland. What is R?",
+      "choices": [
+        "Kelenjar pituitari\n\nPituitary gland",
+        "Kelenjar adrenal\n\nAdrenal gland",
+        "Kelenjar tiroid\n\nThyroid gland",
+        "Pankreas\n\nPancreas"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 5 menunjukkan simbol bagi satu unsur dalam Jadual Berkala Unsur Moden. Antara yang berikut, padanan manakah yang betul supaya unsur tersebut dapat mencapai konfigurasi elektron yang stabil? (Pemindahan elektron, Ion)\n\nDiagram 5 shows the symbol for an element in the Modern Periodic Table of Elements. Which of the following pairs is correct so that the element can achieve a stable electron configuration? (Electrons transfer, Ion)",
+      "choices": [
+        "Menderma 7 elektron, Ion positif\n\nDonates 7 electrons, Positive ion",
+        "Menerima 7 elektron, Ion negatif\n\nReceives 7 electrons, Negative ion",
+        "Menderma 1 elektron, Ion positif\n\nDonates 1 electron, Positive ion",
+        "Menerima 1 elektron, Ion negatif\n\nReceives 1 electron, Negative ion"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Jadual 1 menunjukkan empat jenis unsur. Pasangan unsur manakah adalah isotop?\n\nTable 1 shows four types of elements. Which pair of elements are isotopes?",
+      "choices": [
+        "P dan Q\n\nP and Q",
+        "P dan R\n\nP and R",
+        "Q dan R\n\nQ and R",
+        "R dan S\n\nR and S"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 6 menunjukkan alat radas di makmal. Apakah jenis kaca yang digunakan untuk membuat alat radas tersebut?\n\nDiagram 6 shows the apparatus in a laboratory. What type of glass is used to make that apparatus?",
+      "choices": [
+        "Kaca silika terlakur\n\nFused silica glass",
+        "Kaca soda kapur\n\nSoda-lime glass",
+        "Kaca borosilikat\n\nBorosilicate glass",
+        "Kaca plumbum\n\nLead crystal glass"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 7 menunjukkan sepasang kasut getah yang dihasilkan oleh sebuah kilang. Apakah yang telah dilakukan untuk menghasilkan tapak kasut yang lebih keras dan tahan haba bagi meningkatkan tahap keselamatan pemakai?\n\nDiagram 7 shows a pair of rubber shoes produced by a factory. What has been done to produce a harder and heat resistant shoe sole to enhance the wearer's safety?",
+      "choices": [
+        "Menambah dawai besi\n\nAdd iron wire",
+        "Memanaskan lateks dengan sulfur\n\nHeating latex with sulphur",
+        "Menambah asid etanoik ke dalam lateks\n\nAdd ethanoic acid into latex",
+        "Mencampurkan lateks dengan larutan ammonia\n\nMix latex with ammonia solution"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 8 menunjukkan satu contoh sayur. Apakah bahan antioksidan yang terdapat dalam sayur tersebut?\n\nDiagram 8 shows an example of vegetables. What is the antioxidant substance found in the vegetables?",
+      "choices": [
+        "Lutein\n\nLutein",
+        "Likopena\n\nLycopene",
+        "Vitamin C\n\nVitamin C",
+        "Beta karotena\n\nBeta carotene"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Ahmad telah menamatkan acara larian 200 m dengan catatan masa 25 s. Berapakah laju purata lariannya?\n\nAhmad has finished the 200 m running event with a time record of 25 s. What is his average running speed?",
+      "choices": [
+        "0.125 m/s",
+        "8.00 m/s",
+        "225.00 m/s",
+        "500.00 m/s"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 9 menunjukkan satu aktiviti yang dijalankan oleh sekumpulan murid. Didapati tin yang berisi air mengambil masa yang lebih lama untuk berhenti. Apakah situasi dalam kehidupan harian yang mengaplikasikan konsep yang sama?\n\nDiagram 9 shows an activity carried out by a group of students. The can filled with water took a longer time to stop. What daily life situations apply the same concept?",
+      "choices": [
+        "Sebiji bola melantun selepas jatuh ke lantai\n\nA ball bounces after falling to the floor",
+        "Bola bergerak bersama dulang apabila dulang ditarik\n\nThe ball moves together with the tray when the tray is pulled",
+        "Muatan dalam lori membantu memudahkan lori berhenti\n\nThe load in the lorry helps to make it easier for the lorry to stop",
+        "Troli yang penuh barang sukar digerakkan berbanding troli kosong\n\nA fully loaded trolley is harder to move compared to an empty trolley"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Banyak negara menggunakan tenaga nuklear pada masa kini. Antara berikut, yang manakah merupakan kesan buruk tenaga nuklear?\n\nMany countries use nuclear energy nowadays. Which of the following is a negative effect of nuclear energy?",
+      "choices": [
+        "Sinaran mengion yang dihasilkan digunakan di dalam perubatan dan pertanian\n\nThe ionizing radiation produced is used in medicine and agriculture",
+        "Tenaga yang dihasilkan oleh tenaga nuklear adalah lebih besar\n\nThe energy produced by nuclear energy is greater",
+        "Satu tenaga yang dapat menggantikan penggunaan petroleum\n\nAn energy that can replace the use of petroleum",
+        "Sisa radioaktif boleh menjejaskan kesihatan manusia\n\nRadioactive waste can affect human health"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Antara pernyataan berikut, yang manakah paling tepat menerangkan tentang flora\n\nnormal? Which of the following statements best describes the normal flora?",
+      "choices": [
+        "Tidak menyebabkan penyakit\n\nDoes not cause disease",
+        "Meningkatkan populasi patogen\n\nIncreases pathogen population",
+        "Menyebabkan jangkitan lebih serius\n\nCauses more serious infections",
+        "Tidak merangsang pembentukan antibodi\n\nDoes not stimulate antibody production"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Kaji pernyataaan di bawah: Apakah kesimpulan yang boleh dibuat?\n\nStudy the following statement: What is the conclusion that can be made?",
+      "choices": [
+        "Ekoenzim lebih murah dan menghasilkan lebih banyak buih\n\nEco-enzyme is cheaper and produces more foam",
+        "Ekoenzim mengandungi bahan kimia industri yang kuat untuk menghapuskan semua bakteria\n\nEco-enzymes contain strong industrial chemicals that eliminate all bacteria",
+        "Ekoenzim mempercepatkan proses penguraian bahan organik tanpa meninggalkan sisa toksik\n\nEco-enzymes accelerate the decomposition of organic substances without leaving toxic residue",
+        "Ekoenzim bertindak balas dengan besi sinki dan menyebabkan tindak balas kimia dengan cepat\n\nEco-enzyme reacts with the sink's iron and causes a chemical reaction quickly"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Apakah tujuan utama penggunaan disinfektan?\n\nWhat is the main purpose of using disinfectants?",
+      "choices": [
+        "Menyuburkan tanaman\n\nFertilising plants",
+        "Membersihkan luka pada kulit\n\nCleaning wounds on the skin",
+        "Membantu pertumbuhan mikroorganisma\n\nHelping the growth of microorganisms",
+        "Membunuh mikroorganisma pada permukaan bukan hidup\n\nKilling microorganisms on non-living surface"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 24,
+      "stem": "Proses yang manakah melibatkan penyingkiran ion nitrat daripada tanah dalam kitar nitrogen?\n\nWhat is the process that involves the extract of nitrate ions from the soil in the nitrogen cycle?",
+      "choices": [
+        "Penitritan\n\nNitrification",
+        "Pendenitritan\n\nDenitrification",
+        "Tindakan kilat\n\nLightning action",
+        "Letusan gunung berapi\n\nVolcanic eruption"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 10 menunjukkan satu produk makanan yang telah dihasilkan oleh sebuah syarikat makanan. Selepas beberapa bulan di pasaran, syarikat tersebut menerima banyak aduan daripada pengguna yang melaporkan terdapat bau yang kurang menyenangkan selepas membuka tin walaupun makanan tersebut belum melebihi tarikh luput. Apakah kemungkinan punca utama masalah ini berlaku?\n\nDiagram \\0 shows a food product that has been produced by a food company. After several months on the market, the company received many complaints from consumers reporting an unpleasant smell upon opening the can, even though the food had not passed its expiry date. What is the most likely cause of this issue?",
+      "choices": [
+        "Makanan mengandungi terlalu banyak rempah\n\nThe food contains too many spices",
+        "Tin disimpan terlalu lama dalam peti sejuk\n\nThe can was stored too long in a refrigerator",
+        "Proses pensterilan dilakukan tidak lengkap\n\nThe sterilisation process was not carried out completely",
+        "Makanan dipanaskan melebihi 115°C\n\nThe food is heated beyond 115°C"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Apakah tindakan yang akan diambil terhadap pengeluar jika didapati sesuatu produk makanan melanggar Akta Makanan 1983?\n\nWhat action will be taken against producer if a food product is found to violate the Food Act 1983?",
+      "choices": [
+        "Menambah bilangan pekerja kilang\n\nIncrease the number of factory workers",
+        "Memberi subsidi kepada pengguna\n\nGive subsidies to the consumer",
+        "Menarik balik produk daripada pasaran\n\nRecall the product from the market",
+        "Menurunkan harga jualan makanan\n\nDecrease the selling price of the food"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 11 menunjukkan situasi yang berlaku di suatu kawasan. Apakah punca berlakunya situasi tersebut?\n\nDiagram 11 shows a situation that occurred in an area. What is the cause of the situation?",
+      "choices": [
+        "Tumpahan minyak\n\nOil spill",
+        "Pembebasan gas toksik\n\nRelease toxic gas",
+        "Pembuangan sisa domestik\n\nDomestic waste disposal",
+        "Penggunaan baja kimia berlebihan\n\nExcessive used of fertilisers"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Jadual 2 menunjukkan keputusan eksperimen bagi mengkaji kesan suhu terhadap kadar tindak balas yang telah dijalankan oleh sekumpulan murid. Berdasarkan pemerhatian, apakah inferens yang boleh dibuat?\n\nTable 2 shows the results of an experiment conducted by a group of students to investigate the effect of temperature on the rate of reaction. Based on the observation, what is the inference that can be made?",
+      "choices": [
+        "Suhu tinggi melambatkan pembentukan mendakan sulfur\n\nHigh temperature slows down the precipitation of sulphur",
+        "Suhu tinggi menukarkan gas kepada cecair dengan lebih cepat\n\nHigh temperature changes gas to liquid more quickly",
+        "Suhu tinggi mengurangkan jumlah tenaga pengaktifan yang diperlukan untuk bertindak balas\n\nHigh temperature reduces the amount of activation energy required for the reaction to occur",
+        "Suhu tinggi meningkatkan tenaga kinetik zarah untuk lebih banyak perlanggaran berkesan\n\nHigh temperature increases the kinetic energy of particles, resulting in more effective collisions"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Antara yang berikut, apakah mangkin yang digunakan dalam Proses Haber?\n\nWhich of the following is the catalyst used in the Haber Process?",
+      "choices": [
+        "Serbuk besi\n\nIron filings",
+        "Magnesium\n\nMagnesium",
+        "Kuprum(II) sulfat\n\nCopper(II) sulphate",
+        "Vanadium(V) oksida\n\nVanadium(V) oxide"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Antara berikut, yang manakah merupakan sebatian karbon organik?\n\nWhich of the following is an organic carbon compound?",
+      "choices": [
+        "Etanol\n\nEthanol",
+        "Marmar\n\nMarble",
+        "Karbon dioksida\n\nCarbon dioxide",
+        "Natrium bikarbonat\n\nSodium bicarbonate"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 12 menunjukkan satu sebatian karbon. Pernyataan yang manakah benar?\n\nDiagram 12 shows a carbon compound. Which of the following statements is true?",
+      "choices": [
+        "Siri homolog alkena\n\nAlkene homologous series",
+        "Sebatian hidrokarbon tepu\n\nSaturated hydrocarbon compound",
+        "Sebatian karbon bukan organik\n\nInorganic carbon compounds",
+        "Mempunyai formula am CₙH₂ₙ₊₂\n\nHas the general formula CₙH₂ₙ₊₂"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Maklumat berikut menunjukkan ciri-ciri bahan X. Pilih pernyataan yang betul tentang kegunaan bahan X.\n\nThe following information shows the characteristics of substance X. Choose the correct statement about the use of substance X.",
+      "choices": [
+        "Sebagai mangkin dalam Proses Sentuh\n\nAs a catalyst in the Contact Process",
+        "Pelarut pelbagai barangan kosmetik\n\nSolvent for various cosmetic products",
+        "Digunakan dalam penghasilan ammonia\n\nUsed in the production of ammonia",
+        "Membekalkan nutrien kepada tumbuhan\n\nProvides nutrients to plants"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 13 menunjukkan keratan rentas buah kelapa sawit. Struktur yang manakah sabut?\n\nDiagram 13 shows a cross-section of an oil palm fruit. Which structure is the pulp?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Antara yang berikut, yang manakah elektrolit?\n\nWhich of the following is an electrolyte?",
+      "choices": [
+        "Etanol\n\nEthanol",
+        "Minyak sawit\n\nPalm oil",
+        "Larutan natrium klorida\n\nSodium chloride solution",
+        "Pepejal plumbum(II) bromida\n\nSolid lead (II) bromide"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 14 menunjukkan sejenis sel elektrokimia. Apakah jenis sel tersebut?\n\nDiagram 14 shows a type of electrochemical cell. What is the type of cell?",
+      "choices": [
+        "Sel kimia\n\nChemical cell",
+        "Sel kering\n\nDry cell",
+        "Sel elektrolitik\n\nElectrolytic cell",
+        "Sel elektrolisis\n\nElectrolysis cell"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 15 menunjukkan gambar rajah sinar yang dilukis oleh sekumpulan murid untuk menentukan ciri-ciri imej kanta cembung. Berdasarkan Rajah 15, ke titik manakah objek perlu digerakkan untuk mendapatkan imej yang lebih besar, maya dan tegak?\n\nDiagram 15 shows a ray diagram drawn by a group of students to determine the characteristics of the image formed by a convex lens. Based on Diagram 15, to which point should the object be moved in order to obtain an image that is magnified, virtual, and upright?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Antara berikut, alat yang manakah menggunakan kanta cembung untuk membesarkan imej?\n\nWhich of the following devices uses a convex lens to magnify an image?",
+      "choices": [
+        "Cermin sisi kereta\n\nCar side mirror",
+        "Kanta pembesar\n\nMagnifying glass",
+        "Kamera digital\n\nDigital camera",
+        "Mesin fotostat\n\nPhotostat machine"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 16 menunjukkan aktiviti yang dijalankan bagi mengkaji suatu prinsip. Berdasarkan aktiviti yang dijalankan, apakah alat yang mengaplikasikan prinsip yang dikaji?\n\nDiagram 16 shows an activity carried out to study a principle. Based on the activity conducted, what device that applies the principle being studied?",
+      "choices": [
+        "Helikopter\n\nHelicopter",
+        "Pembuka tin\n\nCan opener",
+        "Penunu Bunsen\n\nBunsen burner",
+        "Kerusi rawatan gigi\n\nDental chair"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut menunjukkan ciri-ciri sejenis kenderaan pelancar ke dalam orbit. Apakah kenderaan pelancar tersebut?\n\nThe following information shows the characteristics of a type of launch vehicle used to enter orbit. What is the launch vehicle being referred to?",
+      "choices": [
+        "RLV",
+        "ELV",
+        "MEO",
+        "HELO"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-pahang-2025/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Apakah fungsi utama Sistem Penentu Sejagat (GPS) dalam kehidupan harian?\n\nWhat is the main function of the Global Positioning System (GPS) in daily life?",
+      "choices": [
+        "Mengukur kelembapan udara\n\nTo measure air humidity",
+        "Mengawal kelajuan kenderaan\n\nTo control vehicle speed",
+        "Menyimpan data peribadi pengguna\n\nTo store users' personal data",
+        "Menunjukkan lokasi dan arah dengan tepat\n\nTo accurately show location and direction"
+      ],
+      "answer": 3
+    }
+  ]
+}

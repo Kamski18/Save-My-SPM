@@ -1,0 +1,546 @@
+{
+  "id": "sains-johor-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara bahan berikut, yang manakah boleh dibuang ke dalam singki makmal?\n\nWhich of the following materials can be poured in a laboratory sink?",
+      "choices": [
+        "Minyak\n\nOil",
+        "Asid sulfurik pekat\n\nConcentrated sulphuric acid",
+        "Larutan serbuk penaik\n\nBaking soda solution",
+        "Sulfur\n\nSulphur"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Manakah kategori bahan sisa biologi bagi picagari dan jarum?\n\nWhich is the biological waste category for syringes and needles?",
+      "choices": [
+        "Kategori B\n\nCategory B",
+        "Kategori C\n\nCategory C",
+        "Kategori A\n\nCategory A",
+        "Kategori D\n\nCategory D"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Nora tiba-tiba rebah dan tidak sedarkan diri serta tidak memberi respons. Sebagai rakan yang berada bersama Nora, apakah tindakan pertama yang perlu diambil?\n\nNora suddenly collapse unconsciously and unresponsively. As a friend who is with Nora, what is the first actions to be taken?",
+      "choices": [
+        "Melakukan resusitasi kardiopulmonari (CPR)\n\nPerform cardiopulmonary resuscitation (CPR)",
+        "Melakukan tekanan dada sebanyak 120 kali\n\nPerform chest compressions 120 times",
+        "Memeriksa mangsa sama ada bernafas atau tidak\n\nCheck if the victim is breathing or not",
+        "Memeriksa respons mangsa sama ada OK atau tidak\n\nCheck the victims response whether OK or not"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan bacan tekanan darah bagi seorang pesakit. Apakah yang akan berlaku pada pesakit itu jika bacaan tersebut kekal berterusan?\n\nDiagram 1 shows a blood pressure reading of a patient. What will happen to the patient if the reading continues constantly?",
+      "choices": [
+        "Hipertensi\n\nHypertension",
+        "Obesiti\n\nObesity",
+        "Kekurangan oksigen dalam darah\n\nLack of oxygen in blood",
+        "Kegagalan dalam system pernafasan\n\nFailure in respiratory system"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 2 menunjukkan perbualan antara dua orang pelajar. Antara yang berikut, yang manakah kemungkinan Indeks Jisim Badan (BMI) Sari?\n\nDiagram 2 shows a conversation between two students. Which of the following is Sari's possible Body Mass Index (BMI)?",
+      "choices": [
+        "17 kg m⁻²",
+        "26 kg m⁻²",
+        "21 kg m⁻²",
+        "29 kg m⁻²"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Apakah kebaikan yang diperoleh dalam penggunaan kenderaan berkuasa solar?\n\nWhat are the benefits of using solar powered vehicles?",
+      "choices": [
+        "Menggurangkan kos penyelengaraan\n\nReduce the cost of maintanance",
+        "Meningkatkan kecekapan tenaga kerja\n\nIncrease the efficiency of manpower",
+        "Mengurangkan pembebasan gas rumah hijau\n\nReduce the release of greenhouse gases",
+        "Mengurangkan jumlah kenderaan di jalan raya\n\nReduce the number of vehicles on the road"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 3 menunjukkan suatu proses pembahagian sel. Di manakah proses tersebut berlaku di dalam badan manusia?\n\nDiagram 3 shows a process of cell division. Where does the process take place in the human body?",
+      "choices": [
+        "Sel pembiakan\n\nReproductive cell",
+        "Sel soma\n\nSomatic cells",
+        "Testis\n\nTestis",
+        "Ovari\n\nOvary"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 4 menunjukkan kariotip dua individu, P dan Q. Apakah jenis mutasi yang berlaku pada individu P dan Q?\n\nDiagram 4 shows the karyotype of two individuals, P and Q. What type of mutation has occured in individuals P and Q?",
+      "choices": [
+        "Mutasi DNA\n\nDNA mutation",
+        "Mutasi sel\n\nCell mutation",
+        "Mutasi kromosom\n\nChromosomal mutation",
+        "Mutasi gen\n\nGene mutation"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 5 menunjukkan satu kaedah untuk mengesan penyakit gangguan gen. Nyatakan kelebihan menggunakan kaedah tersebut?\n\nDiagram 5 shows a method to detect gene disorder. State the advantage of using the procedure?",
+      "choices": [
+        "Dapat mengenal pasti jantina bayi lebih awal\n\nAble to identify the gender of babies earlier",
+        "Dapat mengenal pasti jenis kecacatan pada bayi lebih awal\n\nAble to identify the type of abnormality in babies earlier",
+        "Dapat mengesan hubungan biologi antara individu\n\nAble to identify biological relationships between individuals",
+        "Dapat merawat atau mencegah penyakit\n\nAble to treat or prevent diseases"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 6 menunjukkan histogram bagi satu variasi. Antara yang berikut, yang manakah contoh variasi tersebut?\n\nDiagram 6 shows a histogram for a variation. Which of the following is an example of the variation?",
+      "choices": [
+        "Ketinggian\n\nHeight",
+        "Kumpulan darah\n\nBlood group",
+        "Jenis cap ibu jari\n\nType of thumbprint",
+        "Kebolehan mengulung lidah\n\nAbility to roll tongue"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Apakah kelebihan rangka dalam berbanding rangka luar?\n\nWhat is the advantage of an endoskeleton compared to an exoskeleton?",
+      "choices": [
+        "Menyediakan perlindungan fizikal yang lebih baik\n\nProvides better physical protection",
+        "Lebih ringan dan menjimatkan tenaga\n\nLighter and energy-saving",
+        "Kurang fleksibel untuk pergerakan kompleks\n\nLess flexible for complex movement",
+        "Membenarkan pertumbuhan tanpa perlu bersalin kulit\n\nAllows growth without moulting"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 7 menunjukkan lengan manusia. Apakah yang berlaku apabila otot bisep mengecut dan otot trisep mengendur?\n\nThe diagram 7 shows a human arm. What happens when the biceps muscle contracts and the triceps muscle relaxes?",
+      "choices": [
+        "Lengan menjadi tegang\n\nThe arm becomes stiff",
+        "Lengan melurus ke bawah\n\nThe arm straightens downward",
+        "Lengan membengkok ke atas\n\nThe arm bends upward",
+        "Peredaran darah meningkat\n\nBlood circulation increases"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 8 menunjukkan sejenis tumbuhan. Apakah jenis sokongan tumbuhan itu?\n\nThe diagram 8 shows a type of plant. What type of support for the plant?",
+      "choices": [
+        "Daya apungan air\n\nWater buoyancy force",
+        "Salur paut\n\nTendrils",
+        "Akar jangkang\n\nStilt roots",
+        "Akar banir\n\nButtress roots"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 9 menunjukkan seorang lelaki yang mengalami perubahan fisiologi selepas dikejutkan secara tiba-tiba. Hormon manakah yang terlibat?\n\nThe diagram 9 shows a man experiencing physiological changes after a sudden shock. Which hormone is involved?",
+      "choices": [
+        "Adrenalin\n\nAdrenaline",
+        "Insulin\n\nInsulin",
+        "Glukagon\n\nGlucagon",
+        "Tiroksina\n\nThyroxine"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Sklerosis berbilang berlaku apabila lapisan mielin pada neuron rosak. Apakah kesan utama keadaan ini terhadap sistem saraf?\n\nMultiple sclerosis occurs when the myelin sheath of neurons is damaged. What is the main effect of this condition on the nervous system?",
+      "choices": [
+        "Darah tidak mengalir ke otak dengan lancar\n\nBlood does not flow to the brain smoothly",
+        "Hormon tidak dirembeskan dengan mencukupi\n\nHormones are not secreted sufficiently",
+        "Impuls saraf tidak dapat dihantar dengan berkesan\n\nNerve impulses cannot be transmitted efficiently",
+        "Isyarat elektrik menjadi lebih kuat\n\nElectrical signals become stronger"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 10 di bawah menunjukkan struktur atom bagi unsur H. Antara yang berikut, yang manakah susunan elektron atom H?\n\nThe diagram 10 below shows the atomic structure of element H. Which of the following is the electron arrangement of atom H?",
+      "choices": [
+        "2.1",
+        "2.8",
+        "2.8.1",
+        "2.8.8.1"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Bahan radioaktif manakah yang dipadankan dengan kegunaannya dengan betul?\n\nWhich radioactive substance is matched with its use correctly?",
+      "choices": [
+        "Natrium-24: Membunuh sel-sel kanser\n\nSodium-24: Kill cancer cells",
+        "Karbon-14: Menentukan usia bahan-bahan purba\n\nCarbon-14: Determine the age of ancient materials",
+        "Kobalt-60: Mengkaji kadar penyerapan baja oleh tumbuhan\n\nCobalt-60: Study the absorption rate of fertilizers in plants",
+        "Fosforus-32: Untuk mengesan punca kebocoran paip di bawah tanah\n\nPhosphorus-32: To locate the source of leakage in underground pipes"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Aloi superkonduktur ialah bahan yang boleh mengalirkan elektrik pada kecekapan tinggi tanpa rintangan pada suhu yang agak rendah. Antara yang berikut, yang manakah contoh kegunaan aloi superkonduktur?\n\nA superconducter alloy is a material that can conduct electricity at high efficiency without resistance at relatively low temperatures. Which of the following is an example of a use of a superconducter alloy?",
+      "choices": [
+        "Mesin pengimejan resonans magnetik\n\nMagnetic Resonance Imaging",
+        "Endoskop\n\nEndoscope",
+        "Elektroskop\n\nElectroscope",
+        "Penjana\n\nGenerator"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut menerangkan sejenis bahan. Antara produk berikut, yang manakah diperbuat daripada bahan tersebut?\n\nThe following information describes about a substance. Which of the following products is made of the substance?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      },
+      "optionFigure": {
+        "src": "/trials/sains-johor-2025/q19-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Apakah kesan radikal bebas terhadap kesihatan manusia?\n\nWhat is the effect of free radicals on human health?",
+      "choices": [
+        "Menyebabkan keletihan\n\nCauses fatigue",
+        "Menyebabkan kerosakan otak\n\nCauses brain damage",
+        "Boleh meningkatkan kesuburan\n\nMay increase fertility",
+        "Menyebabkan kerosakan buah pinggang\n\nCause kidney damage"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Penuaan adalah proses semula jadi pertumbuhan manusia. Apakah yang menyebabkan berlaku penuaan lebih awal kepada manusia?\n\nAging is the natural process of human growth. What causes premature aging in human?",
+      "choices": [
+        "Kolagen\n\nCollagen",
+        "Antioksidan\n\nAntioxidents",
+        "Radikal bebas\n\nFree radicals",
+        "Bahan aktif dalam makanan tambahan\n\nActive ingredients in dietary supplements"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 11 menunjukkan graf sesaran-masa bagi pergerakan sebuah kereta mainan. Berapakah sesaran kereta mainan itu selepas 5 saat yang pertama?\n\nDiagram 11 shows the displacement-time graph of a toy car motion. What is the displacement of the toy car after the first 5 seconds?",
+      "choices": [
+        "10 m",
+        "8 m",
+        "6 m",
+        "4 m"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 12 menunjukkan sehelai bulu pelepah dan duit syiling yang dijatuhkan dari ketinggian yang sama mendarat pada masa yang sama dalam keadaan vakum. Ini menunjukkan bulu pelepah dan duit syiling mengalami jatuh bebas. Berdasarkan situasi ini, apakah jatuh bebas?\n\nDiagram 12 below shows a feather and a coin dropped from the same height landing at the same time in a vacuum. This shows that a feather and a coin experience free fall. Based on the situation, what is free fall?",
+      "choices": [
+        "Objek jatuh disebabkan tindakan graviti sahaja\n\nObject falls due to effects of gravitational force only",
+        "Objek jatuh disebabkan tindakan jisim sahaja\n\nObject falls due to effects of mass only",
+        "Objek jatuh disebabkan tindakan bentuk sahaja\n\nObject falls due to effects of shape only",
+        "Objek jatuh disebabkan tindakan udara sahaja\n\nObject falls due to effects of air only"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Antara unsur berikut, yang manakah digunakan sebagai sumber tenaga di dalam reaktor nuklear?\n\nWhich is the following elements is used as a sourse of energy in a nuclear reactor?",
+      "choices": [
+        "Uranium\n\nUranium",
+        "Karbon\n\nCarbon",
+        "Kobalt\n\nCobalt",
+        "Radium\n\nRadium"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 13 menunjukkan sebuah stesen jana kuasa tenaga nuklear. Apakah fungsi P?\n\nDiagram 13 shows a nuclear power station. What is the function of P?",
+      "choices": [
+        "Menyerap haba hasil tindak balas nuklear\n\nAbsorbs heat produced by the nuclear reaction",
+        "Mengawal kadar tindak balas pembelahan nukleus\n\nControls the rate of nuclear fission reactions",
+        "Mengelakkan kebocoran sinar radioaktif daripada reaktor\n\nAvoiding the leakage of radioactive rays from the reactor",
+        "Membebaskan tenaga haba melalui proses pembelahan nukleus\n\nRelease heat energy through the process of nuclear fission"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 14 menunjukkan sejenis mikroorganisma yang digunakan dalam industri pemprosesan makanan. Antara industri berikut, yang manakah menggunakan mikroorganisma ini?\n\nDiagram 14 shows a type of microorganism used in food processing industries. Which of the following industries uses this microorganism?",
+      "choices": [
+        "Pembuatan keju\n\nMaking cheese",
+        "Pembuatan biskut\n\nMaking biscuit",
+        "Pembuatan cuka\n\nMaking vinegar",
+        "Pembuatan roti\n\nMaking bread"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 15 menunjukkan tempoyak yang dihasilkan daripada penapaian isi durian yang masak ranum dengan sejenis mikroorganisma baik probiotik yang menyebabkan rasa isi durian tersebut menjadi masam. Apakah mikroorganisma itu?\n\nDiagram 15 shows tempoyak produced from fermenting ripe durian flesh with a type of good probiotic microorganism which causes the taste of the durian flesh to become sour. What is the microorganism?",
+      "choices": [
+        "Vibrio Cholera\n\nVibrio Cholera",
+        "Streptococcus sp\n\nStreptococcus sp",
+        "Lactobacillus sp.\n\nLactobacillus sp.",
+        "Staphylococcus sp\n\nStaphylococcus sp"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 16 menunjukkan satu ciri kekurangan nutrien pada tumbuhan. Apakah nutrien yang kurang pada tumbuhan tersebut?\n\nDiagram 16 shows one characteristic of nutrient deficiency in plants. What nutrient is lacking in the plant?",
+      "choices": [
+        "Nitrogen\n\nNitrogen",
+        "Karbon\n\nCarbon",
+        "Fosforus\n\nPhosphorus",
+        "Kalium\n\nPotassium"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Pernyataan-pernyataan berikut menerangkan kepentingan kitar nitrogen dalam mengekalkan keseimbangan alam semula jadi kecuali\n\nThe following statements explains the importance of the nitrogen cycle in maintaining the balance of nature except",
+      "choices": [
+        "Mengekalkan kesuburan tanah dan meningkatkan produktiviti hasil tanaman\n\nMaintaining fertility of soil and increasing productivity of crops",
+        "Mengekalkan kandungan gas oksigen dalam udara\n\nMaintaining oxygen gas content in the air",
+        "Membantu pembekalan berterusan protein tumbuhan dan protein haiwan\n\nMaintaining a continuous supply of plant proteins and animal proteins",
+        "Mengurangkan pencemaran alam sekitar\n\nReducing environmental pollution"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 30,
+      "stem": "Manakah antara berikut merupakan bahan penstabil makanan?\n\nWhich of the following is a food stabilizer?",
+      "choices": [
+        "Gula\n\nSugar",
+        "Garam\n\nSalt",
+        "Kanji\n\nStarch",
+        "Cuka\n\nVinegar"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 17 menunjukkan sejenis bahan yang digunakan bagi mengisi minuman bergas. Apakah kaedah yang boleh dilakukan untuk mengurangkan pencemaran yang disebabkan oleh bahan tersebut?\n\nDiagram 17 shows a type of material used to fill carbonated drinks. What is the method can be done to reduce the pollution caused by the material?",
+      "choices": [
+        "Menanam dalam tanah\n\nPlanting in the ground",
+        "Menghasilkan bahan upcycle\n\nProduce upcycle material",
+        "Membuang ke dalam tong sampah\n\nThrow it into the trash bin",
+        "Membiarkan mereput secara semula jadi\n\nLet it decay naturally"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 18 menunjukkan satu eksperimen yang telah dijalankan oleh Aminah. Antara berikut, yang manakah faktor yang mempengaruhi kadar tindak balas?\n\nDiagram 18 shows an experiment carried out by Aminah. Which of the following is the factor that affects the rate of reaction?",
+      "choices": [
+        "Suhu larutan\n\nTemperature of solution",
+        "Kepekatan larutan\n\nConcentration of solution",
+        "Saiz pepejal bahan tindak balas\n\nSize of solid reactants",
+        "Kehadiran mangkin\n\nThe presence of catalyst"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 19 menunjukkan proses penghasilan sejenis bahan kimia dalam industri. Bahan R dapat meningkatkan kadar tindak balas bagi proses penghasilan bahan kimia ini. Apakah bahan R?\n\nDiagram 19 shows the production process of a type of chemical in industry. Substance R can increase the rate of reaction for the production of this chemical substances. What is substance R?",
+      "choices": [
+        "Serbuk besi\n\nIron powder",
+        "Vanadium (V) oksida\n\nVanadium (V) oxide",
+        "Kepingan Zink\n\nZinc plate",
+        "Kuprum(II) sulfat\n\nCopper(II) sulphate"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Manakah antara berikut adalah ciri alkohol?\n\nWhich of the following is a characteristic of alcohol?",
+      "choices": [
+        "Tidak larut dalam air\n\nInsoluble in water",
+        "Tidak berbau\n\nOdourless",
+        "Mudah terbakar\n\nEasily flammable",
+        "Tidak bertindak balas dengan oksigen\n\nDoes not react with oxygen"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut, apakah unsur-unsur yang membentuk molekul lemak?\n\nAmong the following, what are the elements that make up fat molecules?",
+      "choices": [
+        "Karbon, nitrogen, oksigen\n\nCarbon, nitrogen, oxygen",
+        "Hidrogen, nitrogen, sulfur\n\nHydrogen, nitrogen, sulfur",
+        "Karbon, sulfur, oksigen\n\nCarbon, sulfur, oxygen",
+        "Karbon, hidrogen, oksigen\n\nCarbon, hydrogen, oxygen"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 20 di bawah menunjukkan keratan rentas buah kelapa sawit. Bahagian manakah dalam buah kelapa sawit dalam rajah 20 yang menghasilkan minyak sawit yang banyak?\n\nThe diagram 20 below shows a cross-section of the oil palm fruit. Which part of the oil palm fruit in diagram 20 produces a lot of palm oil?",
+      "choices": [
+        "Tangkai\n\nStem",
+        "Isirung\n\nKernel",
+        "Endokarpa\n\nEndocarp",
+        "Mesokarpa\n\nMesocarp"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 21 menunjukkan satu eksperimen elektrolisis dijalankan menggunakan larutan kuprum(II) sulfat dan elektrod karbon. Pemerhatian menunjukkan bahawa warna larutan menjadi semakin pudar. Apakah inferens yang paling sesuai berdasarkan pemerhatian ini?\n\nThe diagram 21 shows an electrolysis experiment conducted using copper(II) sulfate solution and carbon electrodes. Observations indicate that the color of the solution is becoming increasingly faded. What is the most appropriate inference based on this observation?",
+      "choices": [
+        "Elektrod karbon bertindak balas membentuk gas\n\nCarbon electrodes react to form gas.",
+        "Ion sulfat menjadi mendakan pepejal\n\nSulfate ion precipitates as a solid",
+        "Ion kuprum(II) bertambah dalam larutan\n\nCopper(II) ions increase in the solution",
+        "Ion kuprum(II) disingkirkan dari larutan\n\nCopper(II) ion is removed from the solution."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Seorang pelajar menggunakan kanta cembung untuk melihat objek kecil. Imej yang dilihat adalah maya, tegak dan dibesar. Apakah kedudukan objek berbanding kanta?\n\nA student uses a convex lens to view small objects. The image observed is virtual, upright, and enlarged. What is the position of the object relative to the lens?",
+      "choices": [
+        "Di luar pusat\n\nOutside the center",
+        "Di antara fokus dan pusat\n\nBetween focus and center",
+        "Dititik fokus\n\nAt the focal point",
+        "Lebih jauh daripada panjang fokus\n\nFar from the focal length"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 23 di bawah menunjukkan contoh sebuah sistem hidraulik. Dalam sistem brek hidraulik, daya 200 N dikenakan pada piston kecil berkeluasan 2 cm². Jika piston besar berkeluasan 6 cm², apakah daya yang dihasilkan pada piston besar?\n\nThe diagram 23 below shows an example of a hydraulic system. In a hydraulic brake system, a force of 200 N is applied to a small piston with an area of 2 cm². If the large piston has an area of 6 cm², what is the force produced on the large piston?",
+      "choices": [
+        "2400 N",
+        "1200 N",
+        "1800 N",
+        "600 N"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-johor-2025/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Satelit komunikasi berada dalam orbit geopegun. Apakah ciri utama orbit geopegun ini?\n\nCommunication satellites are in geostationary orbit. What are the main characteristics of this geostationary orbit?",
+      "choices": [
+        "Mengorbit Bumi dalam masa 90 minit\n\nOrbiting Earth in 90 minutes",
+        "Berada pada ketinggian rendah dan berubah-ubah\n\nBeing at a low and variable altitude",
+        "Sentiasa berada di atas titik yang sama di permukaan Bumi\n\nAlways stay above the same point on the surface of the Earth",
+        "Bergerak dari kutub ke kutub setiap 24 jam\n\nMoving from pole to pole every 24 hours"
+      ],
+      "answer": 2
+    }
+  ]
+}

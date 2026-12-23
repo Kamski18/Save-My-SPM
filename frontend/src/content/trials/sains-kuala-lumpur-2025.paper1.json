@@ -1,0 +1,509 @@
+{
+  "id": "sains-kuala-lumpur-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Seorang murid hendak menjalankan eksperimen yang melibatkan bahan kimia yang mudah meruap. Apakah peralatan perlindungan diri di dalam makmal yang paling sesuai digunakan?\n\nA student wants to conduct an experiment involving volatile chemicals. What is the most appropriate personal protective equipment to be used in the laboratory?",
+      "choices": [
+        "Kebuk wasap\n\nFume chamber",
+        "Pembilas mata\n\nEyewash station",
+        "Penyiram kecemasan\n\nSafety shower",
+        "Kabinet aliran laminar\n\nLaminar flow cabinet"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Apakah contoh bahan sisa yang boleh dibuang ke dalam singki?\n\nWhat is an example of waste material that can be thrown down the sink?",
+      "choices": [
+        "Alkali pH 10\n\nPH 10 alkali",
+        "Pelarut organik\n\nOrganic solvent",
+        "Cat minyak\n\nOil paint",
+        "Asid pH 6\n\nPH 6 acid"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Antara yang berikut, situasi mangsa manakah yang memerlukan bantuan kecemasan Heimlich Manoeuvre?\n\nWhich of the following is the situation that causes someone to need to be given the emergency Heimlich Maneuver aid?",
+      "choices": [
+        "Tidak bernafas\n\nNot breathing",
+        "Tidak boleh batuk\n\nCan't cough",
+        "Tiada denyutan nadi\n\nNo pulse",
+        "Tiada respons mangsa\n\nNo response from the victim"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan bacaan tekanan darah seorang lelaki dewasa semasa dalam keadaan rehat. Apakah kategori tekanan darah lelaki tersebut?\n\nDiagram I shows the blood pressure reading of an adult male while at rest. What is the man's blood pressure category?",
+      "choices": [
+        "Normal\n\nNormal",
+        "Optimum\n\nOptimal",
+        "Tekanan darah tinggi peringkat 1\n\nHigh blood pressure stage I",
+        "Tekanan darah tinggi peringkat 2\n\nHigh blood pressure stage 2"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Seorang lelaki mempunyai jisim badan 72 kg dan ketinggian 1.65 m. Apakah Indeks Jisim Badannya (BMI)?\n\nA man has a body mass of 72 kg and a height of 1.65 m. What is his Body Mass Index (BMI)?",
+      "choices": [
+        "0.02 kg/m²",
+        "0.04 kg/m²",
+        "26.45 kg/m²",
+        "43.64 kg/m²"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, yang manakah salah satu Konsep 5R?\n\nWhich of the following is one of the 5R Concepts?",
+      "choices": [
+        "Pemulangan\n\nReturn",
+        "Tolak\n\nRefuse",
+        "Sekatan\n\nRestriction",
+        "Rombakan\n\nReshuffle"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Pertambahan bilangan kenderaan di negara M mengakibatkan peningkatan suhu persekitaran secara mendadak. Antara yang berikut, apakah tindakan yang perlu diambil bagi mengatasi masalah tersebut?\n\nThe increase in the number of vehicles in country M has resulted in a sudden increase environmental temperature. Among the following, what action should be taken to overcome the problem?",
+      "choices": [
+        "Menggalakkan pemilikan kenderaan sendiri.\n\nEncourage vehicle ownership.",
+        "Mengurangkan penggunaan kenderaan gas asli\n\nReducing the use of natural gas vehicles",
+        "Memberikan rebat tinggi pembelian kenderaan elektrik\n\nProviding high rebates on the purchase of electric vehicles",
+        "Menambahkan kenderaan yang menggunakan metil ester asid lemak\n\nIncrease a vehicle that uses fatty acid methyl esters"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 2 menunjukkan satu mod pengangkutan hijau bagi menangani isu sosiosaintifik sektor pengangkutan. Berdasarkan Rajah 2, apakah kesan mod pengangkutan hijau tersebut terhadap alam sekitar?\n\nDiagram 2 shows a green transport mode to address socioscientific issues in the transport sector. Based on Diagram 2, what is the impact of the green transport mode on the environment?",
+      "choices": [
+        "Mengurangkan tapak tangan karbon\n\nReduce carbon handprint",
+        "Memaksimumkan jejak kaki karbon\n\nMaximize carbon footprint",
+        "Meningkatkan pembakaran bahan api fosil\n\nIncrease the burning of fossil fuels",
+        "Mengurangkan pembebasan gas rumah hijau\n\nReduce greenhouse gas emissions"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 3 menunjukkan kariotip bagi sejenis penyakit genetik. Apakah nama penyakit genetik tersebut?\n\nDiagram 3 shows the karyotype of a genetic disease. What is the name of the genetic disease?",
+      "choices": [
+        "Sindrom Down\n\nDown Syndrome",
+        "Sindrom Turner\n\nTurner Syndrome",
+        "Sindrom Klinefelter\n\nKlinefelter Syndrome",
+        "Sindrom cri du chat\n\nCri du chat Syndrome"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Antara berikut, pernyataan manakah yang benar tentang organisma termodifikasi genetik atau GMO?\n\nWhich of the following is true about genetically modified organisms or GMOs?",
+      "choices": [
+        "Mengekalkan ciri-ciri asal induk\n\nMaintains the original characteristics of the parent",
+        "Menggunakan proses persilangan tradisional\n\nUsing the traditional crossover process",
+        "Menggabungkan gen haiwan dengan gen kulat\n\nCombining animal genes with fungal genes",
+        "Menggabungkan gen tumbuhan dengan gen bakteria\n\nCombining plant genes with bacterial genes"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 4 menunjukkan seekor haiwan yang sedang bergerak. Bagaimanakah haiwan tersebut dapat memastikan badannya tidak tumbang semasa berdiri?\n\nDiagram 4 shows an animal in motion. How can the animal ensure that its body does not fall while standing?",
+      "choices": [
+        "Menegakkan badannya supaya seimbang\n\nStraighten the body to be balanced",
+        "Merendahkan badannya untuk lebih stabil\n\nLowering the body for more stability",
+        "Menongkat ekornya bagi menambah luas tapak\n\nStrutting the tail to increase the base area",
+        "Mengangkat ekornya bagi mengurangkan tekanan\n\nLifts the tail to reduce pressure"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Antara yang berikut, yang manakah memberi sokongan kepada tumbuhan berkayu di darat?\n\nWhich of the following provides support to non-woody plants on the ground?",
+      "choices": [
+        "Akar jangkang\n\nStilt roots",
+        "Kesegahan sel\n\nCell turgidity",
+        "Tisu aerenkima\n\nAerenchyma tissue",
+        "Batang berongga\n\nHollow stem"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Apakah jenis dadah yang menyebabkan seseorang mengantuk dan kurang cemas?\n\nWhat type of drug makes someone sleepy and less anxious?",
+      "choices": [
+        "Penenang\n\nDepressant",
+        "Perangsang\n\nStimulant",
+        "Inhalan\n\nInhalant",
+        "Halusinogen\n\nHallucinogen"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan kedudukan P dalam Jadual Berkala Unsur Moden yang tidak lengkap. Apakah nombor proton bagi unsur P?\n\nDiagram 5 shows the position of P in the incomplete Modern Periodic Table of Elements. What is the proton number of element P?",
+      "choices": [
+        "2",
+        "6",
+        "8",
+        "16"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Antara yang berikut, logam yang manakah digunakan untuk menghasilkan gangsa?\n\nWhich of the following metals is used to produce bronze?",
+      "choices": [
+        "Zink\n\nZinc",
+        "Kuprum\n\nCopper",
+        "Karbon\n\nCarbon",
+        "Besi\n\nIron"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 6 menunjukkan jenis rawatan yang diamalkan oleh penduduk di sebuah taman perumahan. Berdasarkan Rajah 6, apakah kesimpulan yang boleh dibuat daripada graf tersebut?\n\nDiagram 6 shows the type of treatment practiced by residents in a housing area. Based on Diagram 6, what conclusions can be drawn from the graph?",
+      "choices": [
+        "Perubatan moden menjadi pilihan utama pesakit.\n\nModern medicine is the main choice of patients.",
+        "Pesakit lebih suka bergantung kepada perubatan tradisional.\n\nPatients prefer to rely on traditional medicine.",
+        "Perubatan tradisional lebih banyak digunakan berbanding rawatan lain.\n\nTraditional medicine is used more than other treatments.",
+        "Perubatan komplementari digunakan dua kali ganda berbanding perubatan tradisional.\n\nComplementary medicine is used twice as much as traditional medicine."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 7 menunjukkan beberapa contoh makanan kesihatan. Apakah kesan pengambilan makanan tersebut terhadap kesihatan badan?\n\nDiagram 7 shows some examples of healthy foods. What is the effect of consuming these foods on the health of the body?",
+      "choices": [
+        "Mengurangkan kadar penghadaman supaya tubuh lebih sihat\n\nReduces digestion rate so the body is healthier",
+        "Membekalkan nutrien utama bagi pertumbuhan yang normal\n\nProvides the main nutrients for normal growth",
+        "Menghalang radikal bebas daripada merosakkan sel\n\nPrevents free radicals from damaging cells",
+        "Membekalkan radikal bebas untuk mempercepatkan metabolisme\n\nProvides free radicals to speed up metabolism"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Berapakah nilai pecutan graviti di permukaan bumi?\n\nWhat is the value of gravitational acceleration on the surface of the earth?",
+      "choices": [
+        "10 m",
+        "10 s",
+        "10 m s⁻¹",
+        "10 m s⁻²"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat di bawah menunjukkan satu pernyataan tentang kemalangan loji nuklear. Berdasarkan maklumat di atas, apakah risiko utama kemalangan loji tenaga nuklear terhadap genetik manusia?\n\nThe information below shows a statement about a nuclear plant accident. Based on the information above, what is the main risk of a nuclear power plant accident to human genetics?",
+      "choices": [
+        "Peningkatan kes leukemia\n\nIncreased cases of leukemia",
+        "Pertambahan pesakit katarak\n\nIncrease in cataract patients",
+        "Kelahiran bayi pramatang dan cacat fizikal\n\nPremature birth and physical disabilities",
+        "Mangsa mengalami keguguran rambut yang teruk\n\nThe victim suffered severe hair loss."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Apakah kumpulan mikroorganisma yang terlibat dalam sistem pencernaan haiwan?\n\nWhat group of microorganisms is involved in the digestive system of animals?",
+      "choices": [
+        "Virus\n\nVirus",
+        "Fungi\n\nFungi",
+        "Bakteria\n\nBacteria",
+        "Protozoa\n\nProtozoa"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, apakah rawatan bagi penyakit pneumonia? (Rawatan, Contoh)\n\nAmong the following, what is the treatment for pneumonia? (Treatment, Example)",
+      "choices": [
+        "Antiviral, Varicella\n\nAntiviral, Varicella",
+        "Antifungal, Acyclovir\n\nAntifungal, Acyclovir",
+        "Antiviral, Clotrimazole\n\nAntiviral, Clotrimazole",
+        "Antibiotik, Penisilin\n\nAntibiotic, Penicillin"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 8 menunjukkan menu sarapan seorang perempuan. Berdasarkan rajah 8, apakah fungsi bahagian berlabel X?\n\nDiagram 8 shows a woman's breakfast menu. Based on diagram 8, what is the function of the part labeled X?",
+      "choices": [
+        "Mengelakkan sembelit\n\nAvoid constipation",
+        "Membina sel baharu\n\nBuild a new cell",
+        "Membekalkan tenaga\n\nProvides energy",
+        "Mengekalkan suhu badan\n\nMaintaining body temperature"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Antara yang berikut, apakah proses yang menukarkan ion nitrat dalam tanah kepada gas nitrogen di udara?\n\nAmong the following, what is the process that converts nitrate ions in the soil into nitrogen gas in the air?",
+      "choices": [
+        "Kilat\n\nLightning",
+        "Penitritan\n\nNitrification",
+        "Pendenitritan\n\nDenitrification",
+        "Penguraian\n\nDecomposition"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 9 menunjukkan antara usaha yang dilakukan dalam sektor pertanian di Malaysia. Berdasarkan Rajah 9, apakah tujuan usaha tersebut dilakukan?\n\nDiagram 9 shows some of the efforts carried out in the agricultural sector in Malaysia. Based on Diagram 9, what is the purpose of the effort?",
+      "choices": [
+        "Memanfaatkan teknologi moden\n\nUtilizing modern technology",
+        "Menguruskan tanah dengan cekap\n\nEfficient land management",
+        "Meningkatkan kualiti baka yang digunakan\n\nImprove the quality of the breeds used",
+        "Mengoptimumkan penggunaan tanah dan kawasan perairan\n\nOptimal use of land and water resources"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rahim mengalami cirit birit dan muntah setelah makan makanan dalam tin yang dibeli dari sebuah kedai runcit. Antara berikut, apakah maklumat yang perlu diberi perhatian bagi mengelakkannya daripada mengalami situasi di atas?\n\nRahim experienced diarrhea and vomiting after eating canned food purchased from a grocery store. Among the following, what information needs to be paid attention to avoid experiencing the above situation?",
+      "choices": [
+        "Penandaan tarikh\n\nExpiry date",
+        "Akuan pemakanan\n\nNutritional quality",
+        "Arahan penyimpanan\n\nStoring instructions",
+        "Maklumat pengeluaran\n\nManufacturing information"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Antara berikut, apakah langkah tapak tangan karbon bagi pengurusan sisa yang cekap?\n\nAmong the following, what are the carbon handprint measures for efficient waste management?",
+      "choices": [
+        "Guna simen\n\nUse cement",
+        "Guna panel suria\n\nUse solar panels",
+        "Guna semula produk\n\nReuse the product",
+        "Guna bateri cas semula\n\nUsing rechargeable batteries"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Apakah contoh aktiviti manusia yang menyumbang kepada peningkatan kandungan gas karbon dioksida di udara?\n\nWhat are the example of human activities that contribute to the increase in carbon dioxide gas content in the air?",
+      "choices": [
+        "Menanam pokok\n\nPlant a tree",
+        "Membakar sampah sarap\n\nBurning garbage",
+        "Menaiki kenderaan awam\n\nRiding public transport",
+        "Menggunakan kereta elektrik\n\nUsing an electric car"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 10 menunjukkan satu contoh tindak balas yang berlaku semasa musim perayaan. Berdasarkan Rajah 10, apakah tindak balas yang terlibat?\n\nDiagram 10 shows an example of a reaction that occurs during the festive season. Based on Diagram 10, what is the reaction involved?",
+      "choices": [
+        "Penguraian\n\nDecomposition",
+        "Peneutralan\n\nNeutralization",
+        "Pembakaran\n\nCombustion",
+        "Pencahayaan\n\nLighting"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Sekumpulan murid menjalankan satu eksperimen mengkaji tindak balas antara logam magnesium dan asid hidroklorik. Antara yang berikut, graf manakah mewakili hasil eksperimen tersebut?\n\nA group of pupils conducted an experiment studying the reaction between magnesium metal and hydrochloric acid. Which of the following graphs represents the results of the experiment?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q30-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Antara yang berikut, manakah sumber tenaga yang boleh diperbaharui?\n\nWhich of the following is a renewable energy source?",
+      "choices": [
+        "Biojisim\n\nBiomass",
+        "Petroleum\n\nPetroleum",
+        "Gas asli\n\nNatural gas",
+        "Arang batu\n\nCoal"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Antara yang berikut, bahan manakah merupakan contoh lemak?\n\nWhich of the following ingredients is an example of fat?",
+      "choices": [
+        "Telur\n\nEggs",
+        "Kentang\n\nPotatoes",
+        "Kacang soya\n\nSoybeans",
+        "Kacang tanah\n\nPeanuts"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 11 menunjukkan satu langkah dalam tindakan molekul sabun ke atas kotoran bergris pada permukaan kain. Berdasarkan Rajah 11, apakah peranan bahagian berlabel X dan Y?\n\nDiagram 11 shows a step in the action of soap molecules on greasy dirt on fabric surface. Based on Diagram 11, what is the role of the parts labelled X and Y?",
+      "choices": [
+        "X: Larut dalam pelarut organik, Y: Larut dalam petrol\n\nX: Dissolve in organic solvent, Y: Dissolve in petrol",
+        "X: Larut dalam petrol, Y: Larut dalam pelarut organik\n\nX: Dissolve in petrol, Y: Dissolve in organic solvent",
+        "X: Larut dalam gris, Y: Larut dalam air\n\nX: Dissolve in grease, Y: Dissolve in water",
+        "X: Larut dalam air, Y: Larut dalam gris\n\nX: Dissolve in water, Y: Dissolve in grease"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 12.1 dan 12.2 menunjukkan satu eksperimen elektrolisis sejenis sebatian ion. Antara berikut, penyataan yang manakah betul?\n\nDiagrams 12.1 and 12.2 show an electrolysis experiment of a type of ionic compound. Which of the following statements is correct?",
+      "choices": [
+        "Pepejal argentum nitrat mempunyai ion yang bergerak bebas\n\nSolid silver nitrate has freely moving ions",
+        "Leburan argentum nitrat tidak mempunyai ion yang bergerak bebas\n\nMolten silver nitrate does not have freely moving ions",
+        "Pepejal argentum nitrat mengkonduksikan arus elektrik\n\nSolid silver nitrate conducts electric current",
+        "Leburan argentum nitrat mengkonduksikan arus elektrik\n\nMolten silver nitrate conducts electric current"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut yang manakah merupakan komponen untuk menghasilkan sel kimia ringkas?\n\nWhich of the following is a component of simple chemical cell?",
+      "choices": [
+        "Penggunaan sel kering\n\nUse of a dry cell",
+        "Elektrod logam yang sama\n\nSame metal electrodes",
+        "Larutan kuprum (II) sulfat\n\nCopper (II) sulfate solution",
+        "Pepejal kuprum (II) sulfat\n\nSolid copper (II) sulfate"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 13 menunjukkan sejenis kanta. Berdasarkan Rajah 13, apakah ciri imej bagi rajah sinar di atas?\n\nDiagram 13 shows a type of lens. Based on Diagram 13, what is the image characteristic of the ray diagram above?",
+      "choices": [
+        "Dikecilkan\n\nDiminished",
+        "Nyata\n\nReal",
+        "Tegak\n\nUpright",
+        "Infiniti\n\nInfinity"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Seorang murid menggunakan kamera DSLR untuk merakam pemandangan indah di sebuah pulau. Dia mendapati imej yang terhasil hanya sebahagian dari pemandangan yang dikehendaki. Apakah langkah yang perlu diambil untuk mengatasi masalah tersebut?\n\nA student uses a DSLR camera to capture the beautiful scenery on an island. He finds that the resulting image only shows part of the desired scenery. What step should be taken to overcome this problem?",
+      "choices": [
+        "Menambahkan panjang fokus kanta\n\nIncreasing the focal length of the lens",
+        "Mengurangkan panjang fokus kanta\n\nDecreasing the focal length of the lens",
+        "Mengurangkan jarak antara kamera dan pulau\n\nReducing the distance between the camera and the island",
+        "Menambahkan jarak antara kamera dan pulau\n\nIncreasing the distance between the camera and the island"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 14 menunjukkan satu sistem jek hidraulik. Berapakah daya yang dikenakan omboh P?\n\nDiagram 14 shows a hydraulic jack system. What is the force exerted by piston P?",
+      "choices": [
+        "10 N",
+        "100 N",
+        "125 N",
+        "200 N"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kuala-lumpur-2025/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      },
+      "figures": [
+        {
+          "src": "/trials/sains-kuala-lumpur-2025/q38-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 38"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "stem": "Apakah jenis orbit bagi satelit yang bergerak mengelilingi bumi pada satah khatulistiwa?\n\nWhat type of orbit for satellite that moves around the earth in the equatorial plane?",
+      "choices": [
+        "Orbit Geopegun\n\nGeostationary Orbit (GEO)",
+        "Orbit Tinggi Bumi\n\nHigh Earth Orbit (HEO)",
+        "Orbit Rendah Bumi\n\nLow Earth Orbit (LEO)",
+        "Orbit Sederhana Bumi\n\nMedium Earth Orbit (MEO)"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 40,
+      "stem": "Apakah maklumat yang diperolehi dari Sistem Penentu Sejagat (GPS)?\n\nWhat information can be obtained from the Global Positioning System (GPS)?",
+      "choices": [
+        "Lokasi\n\nLocation",
+        "Bunyi\n\nSound",
+        "Cuaca\n\nWeather",
+        "Objek\n\nObject"
+      ],
+      "answer": 0
+    }
+  ]
+}
