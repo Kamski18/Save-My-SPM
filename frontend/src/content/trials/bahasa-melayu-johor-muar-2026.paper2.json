@@ -1,0 +1,673 @@
+{
+  "id": "bahasa-melayu-johor-muar-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan empat kata majmuk. Kemudian, bina satu ayat anda sendiri daripada setiap kata majmuk tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Empat kata majmuk ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Ayatnya: 1. Mereka {{5}} untuk menjayakan program itu. 2. Pasangan itu membina {{6}} yang bahagia. 3. Setiap pekerja harus memikul {{7}} dengan amanah. 4. Rakyat perlu {{8}} demi keamanan negara.",
+              "answers": [
+                "kerjasama",
+                "rumah tangga",
+                "tanggungjawab",
+                "bersatu hati",
+                "bekerjasama",
+                "rumah tangga",
+                "tanggungjawab",
+                "bersatu hati"
+              ],
+              "bank": [
+                "kerjasama",
+                "rumah tangga",
+                "tanggungjawab",
+                "bersatu hati",
+                "berganding bahu",
+                "bekerjasama",
+                "bermuafakat",
+                "amanah",
+                "cemerlang",
+                "aspirasi",
+                "kedamaian"
+              ],
+              "scheme": [
+                "kerjasama",
+                "rumah tangga",
+                "tanggungjawab",
+                "bersatu hati",
+                "berganding bahu"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-johor-muar-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Tukarkan ayat susunan biasa yang bergaris kepada ayat bersusunan songsang tanpa mengubah maksud asalnya.",
+              "marks": 6,
+              "text": "(i) {{1}} dan perlu dipupuk {{2}} amalan membaca. (ii) {{3}} hasil daripada pembacaan yang berterusan {{4}} pengetahuan seseorang. (iii) {{5}} oleh orang ramai {{6}} masyarakat yang berilmu.",
+              "answers": [
+                "Sangat penting",
+                "dalam kalangan masyarakat",
+                "Menjadi semakin luas",
+                "pengetahuan seseorang",
+                "Amat dihormati",
+                "masyarakat yang berilmu"
+              ],
+              "bank": [
+                "Sangat penting",
+                "dalam kalangan masyarakat",
+                "Menjadi semakin luas",
+                "pengetahuan seseorang",
+                "Amat dihormati",
+                "masyarakat yang berilmu",
+                "Amalan membaca",
+                "Hasil pembacaan",
+                "Dunia mencabar"
+              ],
+              "scheme": [
+                "Sangat penting dan perlu dipupuk dalam kalangan masyarakat amalan membaca.",
+                "Menjadi semakin luas hasil daripada pembacaan yang berterusan pengetahuan seseorang.",
+                "Amat dihormati oleh orang ramai dalam dunia yang serba mencabar ini masyarakat yang berilmu."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-johor-muar-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan-bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 12,
+              "text": "Bahan 1: (i) untuk {{1}} (ii) sinaran matahari jana {{2}} (iii) kuantiti {{3}} (iv) diperbaharukan {{4}} (v) amat sungguh bersih {{5}} (vi) sebuah {{6}}. Bahan 2: (i) urusan {{7}} (ii) masyarakat tidak perlukan {{8}} (iii) computer {{9}} (iv) memperbanyakkan {{10}} (v) di {{11}} (vi) lalu {{12}}.",
+              "answers": [
+                "yang",
+                "dijana oleh sinaran matahari",
+                "kualiti",
+                "diperbaharu",
+                "amat bersih",
+                "sebatang",
+                "pengurusan",
+                "tidak diperlukan oleh masyarakat",
+                "komputer",
+                "memperbanyak",
+                "dalam kalangan",
+                "dan"
+              ],
+              "bank": [
+                "yang",
+                "dijana oleh sinaran matahari",
+                "kualiti",
+                "diperbaharu",
+                "amat bersih",
+                "sebatang",
+                "pengurusan",
+                "tidak diperlukan oleh masyarakat",
+                "komputer",
+                "memperbanyak",
+                "dan",
+                "untuk",
+                "jana",
+                "kuantiti",
+                "diperbaharukan",
+                "sungguh",
+                "buah",
+                "urusan",
+                "pembeli",
+                "memperbanyakkan",
+                "pada",
+                "lalu",
+                "dalam kalangan",
+                "di kalangan"
+              ],
+              "scheme": [
+                "Bahan 1: untuk->yang, sinaran matahari jana->dijana oleh sinaran matahari, kuantiti->kualiti, diperbaharukan->diperbaharu, amat sungguh bersih->amat bersih, sebuah->sebatang",
+                "Bahan 2: urusan->pengurusan, masyarakat tidak perlukan->tidak diperlukan oleh masyarakat, computer->komputer, memperbanyakkan->memperbanyak, di->dalam kalangan, lalu->dan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-johor-muar-2026/3-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-johor-muar-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu Klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu Standard tanpa mengubah struktur dan maksud asalnya.",
+              "marks": 5,
+              "text": "Baginda berfikir {{1}} untuk mendamaikan Seri Nara Diraja dengan Paduka Raja. Baginda menyuruh memanggil Seri Nara Diraja lalu {{2}}. Sultan Muzaffar Syah bertitah, \"Mahukah Seri Nara Diraja {{3}}?\" Seri Nara Diraja {{4}}, \"Jika Duli Yang Dipertuan memberi kurnia, baiklah tuanku.\" Baginda bertitah, \"Mahukah Seri Nara Diraja {{5}} Tun Bulan?\"",
+              "answers": [
+                "cara",
+                "dia hadir",
+                "berkahwin",
+                "bersembah",
+                "mengahwini"
+              ],
+              "bank": [
+                "cara",
+                "dia hadir",
+                "berkahwin",
+                "bersembah",
+                "mengahwini",
+                "berbicara",
+                "datang",
+                "beristeri",
+                "sembahnya"
+              ],
+              "scheme": [
+                "Baginda berfikir cara untuk mendamaikan Seri Nara Diraja dengan Paduka Raja.",
+                "Lalu baginda menyuruh untuk memanggil Seri Nara Diraja; dia pun hadir.",
+                "Kemudian Sultan Muzaffar Shah bertitah, \"Mahukah Seri Nara Diraja beristeri/berkahwin?\"",
+                "Seri Nara Diraja bersembah, \"Jika Duli Yang Dipertuan memberi kurnia, baiklah, tuanku.\"",
+                "Baginda bertitah, \"Mahukah Seri Nara Diraja mengahwini Tun Bulan?\""
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-johor-muar-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca dialog di bawah dengan teliti. Kenal pasti dan senaraikan peribahasa yang terdapat dalam petikan tersebut. Kemudian, berikan maksud peribahasa tersebut.",
+              "marks": 4,
+              "text": "Peribahasa 1 ialah {{1}} yang bermaksud {{2}}. Peribahasa 2 ialah {{3}} yang bermaksud {{4}}.",
+              "answers": [
+                "indah khabar dari rupa",
+                "berita dilebih-lebihkan",
+                "ukur baju di badan sendiri",
+                "berbelanja mengikut kemampuan"
+              ],
+              "bank": [
+                "indah khabar dari rupa",
+                "berita dilebih-lebihkan",
+                "ukur baju di badan sendiri",
+                "berbelanja mengikut kemampuan",
+                "alah membeli menang memakai",
+                "barang mahal berkualiti"
+              ],
+              "scheme": [
+                "indah khabar dari rupa: berita dilebih-lebihkan",
+                "alah membeli menang memakai: barang mahal berkualiti",
+                "ukur baju di badan sendiri: berbelanja mengikut kemampuan"
+              ],
+              "schemeNote": "Maksimum 4 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-johor-muar-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud rangkai kata kualiti produk.",
+              "marks": 2,
+              "text": "Maksudnya ialah {{1}} atau {{2}}.",
+              "answers": [
+                "mutu barang",
+                "taraf keluaran"
+              ],
+              "bank": [
+                "mutu barang",
+                "taraf keluaran",
+                "harga produk",
+                "jumlah jualan"
+              ],
+              "scheme": [
+                "mutu barang",
+                "taraf keluaran"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-johor-muar-2026/6i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-johor-muar-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk semua bahan, nyatakan ciri-ciri produk makanan sejuk beku kepada masyarakat.",
+              "marks": 3,
+              "text": "Ciri-cirinya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "berkualiti",
+                "tahan lama",
+                "mudah disediakan"
+              ],
+              "bank": [
+                "berkualiti",
+                "tahan lama",
+                "mudah disediakan",
+                "mahal",
+                "segar"
+              ],
+              "scheme": [
+                "produk berkualiti",
+                "tahan disimpan lama",
+                "cepat dan mudah disediakan"
+              ]
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Industri makanan merupakan salah satu sektor penting yang menyumbang kepada pertumbuhan ekonomi negara. Namun begitu, industri ini turut berdepan dengan pelbagai cabaran. Pada pendapat anda, apakah cabaran-cabaran tersebut?",
+              "marks": 3,
+              "text": "Cabaran ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "persaingan produk import",
+                "ketidakstabilan harga bahan",
+                "kekurangan tenaga mahir"
+              ],
+              "bank": [
+                "persaingan produk import",
+                "ketidakstabilan harga bahan",
+                "kekurangan tenaga mahir",
+                "kurang modal",
+                "tiada teknologi"
+              ],
+              "scheme": [
+                "persaingan produk import",
+                "ketidakstabilan harga bahan mentah",
+                "kekurangan tenaga kerja mahir"
+              ]
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Rakan anda bercita-cita ingin membuka sebuah restoran. Namun, dia tiada pengalaman dan tidak tahu tentang risiko yang terpaksa dihadapinya. Sebagai usahawan yang berjaya, nyatakan tindakan-tindakan anda untuk membantu rakan memulakan perniagaan tersebut.",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "memberi nasihat",
+                "mencadangkan menu",
+                "mengajak berkursus",
+                "mempromosikan perniagaan"
+              ],
+              "bank": [
+                "memberi nasihat",
+                "mencadangkan menu",
+                "mengajak berkursus",
+                "mempromosikan perniagaan",
+                "membiarkan",
+                "meminjamkan wang"
+              ],
+              "scheme": [
+                "memberi nasihat",
+                "mencadangkan menu",
+                "mengajak menghadiri kursus",
+                "mempromosikan perniagaan"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, apakah perasaan penulis ketika menyaksikan kerapuhan jiwa anak-anak muda sebangsanya?",
+              "marks": 2,
+              "text": "Perasaan penulis ialah {{1}} dan {{2}}.",
+              "answers": [
+                "jelik",
+                "aib"
+              ],
+              "bank": [
+                "jelik",
+                "aib",
+                "gembira",
+                "bangga"
+              ],
+              "scheme": [
+                "jelik",
+                "aib"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-johor-muar-2026/7i-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-johor-muar-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-johor-muar-2026/7i-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan semua bahan, nyatakan perkara-perkara yang menunjukkan Bahasa Melayu dipinggirkan.",
+              "marks": 4,
+              "text": "Perkaranya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "bercakap bahasa rojak",
+                "loghat direka",
+                "tulisan meminggirkan",
+                "Inggeris dijulang"
+              ],
+              "bank": [
+                "bercakap bahasa rojak",
+                "loghat direka",
+                "tulisan meminggirkan",
+                "Inggeris dijulang",
+                "sastera mekar"
+              ],
+              "scheme": [
+                "bercakap bahasa rojak",
+                "loghat direka",
+                "tulisan meminggirkan",
+                "Bahasa Inggeris diutamakan"
+              ]
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pelbagai aktiviti dijalankan oleh pihak sekolah dalam usaha untuk memartabatkan Bahasa Melayu dalam kalangan murid. Pada pendapat anda, apakah aktiviti-aktiviti tersebut?",
+              "marks": 3,
+              "text": "Aktivitinya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "pertandingan bahasa",
+                "bulan bahasa",
+                "bengkel sastera"
+              ],
+              "bank": [
+                "pertandingan bahasa",
+                "bulan bahasa",
+                "bengkel sastera",
+                "sukan",
+                "lawatan"
+              ],
+              "scheme": [
+                "pertandingan bahasa",
+                "program bulan bahasa",
+                "bengkel bahasa"
+              ]
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Rakan karib anda sering menggunakan bahasa yang kurang sopan di media sosial milik peribadinya. Sikap tersebut telah mempengaruhi sebilangan besar pengikutnya yang sekali gus mencetuskan kebimbangan. Sebagai seorang yang cinta akan bahasa ibunda, apakah tindakan yang boleh anda lakukan untuk menyedarkan rakan?",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "menegur berhemah",
+                "berkongsi artikel",
+                "menunjukkan contoh",
+                "mengajak program"
+              ],
+              "bank": [
+                "menegur berhemah",
+                "berkongsi artikel",
+                "menunjukkan contoh",
+                "mengajak program",
+                "membiarkan",
+                "memuji"
+              ],
+              "scheme": [
+                "menegur secara berhemah",
+                "berkongsi artikel bahasa",
+                "menunjukkan contoh penggunaan betul",
+                "mengajak menyertai program bahasa"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan tindakan Nordin semasa cuba menyerang Adnan.",
+              "marks": 4,
+              "text": "Tindakannya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "bingkas bangun",
+                "meminta bantuan",
+                "meluru",
+                "melepaskan tumbukan"
+              ],
+              "bank": [
+                "bingkas bangun",
+                "meminta bantuan",
+                "meluru",
+                "melepaskan tumbukan",
+                "berlari",
+                "menangis"
+              ],
+              "scheme": [
+                "bingkas bangun",
+                "memandang kawan meminta bantuan",
+                "meluru ke arah Adnan",
+                "melepaskan tumbukan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-johor-muar-2026/8i-1.webp",
+                "alt": "Petikan novel",
+                "caption": "Petikan novel"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang dianggap menarik oleh pembaca.",
+              "marks": 6,
+              "text": "Novel Di Sebalik Dinara, {{1}} memasang pengimbas retina untuk {{2}} keselamatan. Novel Silir Daksina, {{3}} menyerahkan duit simpanan {{4}} amanah. Peristiwa ini {{5}} sikap {{6}}.",
+              "answers": [
+                "Azraai",
+                "menjamin",
+                "Tauke Lim",
+                "menunaikan",
+                "menunjukkan",
+                "tanggungjawab"
+              ],
+              "bank": [
+                "Azraai",
+                "menjamin",
+                "Tauke Lim",
+                "menunaikan",
+                "menunjukkan",
+                "tanggungjawab",
+                "Farisha",
+                "Haiqal",
+                "berani",
+                "sabar"
+              ],
+              "scheme": [
+                "Di Sebalik Dinara: Azraai memasang pengimbas retina untuk menjamin keselamatan Farisha.",
+                "Silir Daksina: Tauke Lim menyerahkan duit simpanan untuk menunaikan amanah."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+              "marks": 30,
+              "text": "Rumusan ini {{1}} faktor {{2}} penyakit berjangkit. Faktor utama ialah {{3}} bakteria dalam {{4}} haiwan, {{5}} langsung dengan {{6}} pesakit, dan {{7}} objek tercemar. Selain itu, {{8}} pekerja asing yang {{9}} juga menjadi punca. Langkah untuk {{10}} penyakit ini termasuklah {{11}} makanan, {{12}} tangan anak-anak, dan {{13}} rawatan segera. Seterusnya, {{14}} penyakit berjangkit {{15}} kesejahteraan {{16}} dan {{17}} ekonomi negara. Kesimpulannya, penularan penyakit berjangkit {{18}} ditangani agar {{19}} kesihatan {{20}} terjamin. Kita harus {{21}} sikap {{22}} dan {{23}} untuk {{24}} kebersihan {{25}} demi {{26}} masyarakat yang {{27}} dan {{28}} daripada {{29}} penyakit {{30}}.",
+              "answers": [
+                "membincangkan",
+                "penularan",
+                "bakteria",
+                "kencing",
+                "sentuhan",
+                "cecair",
+                "menyentuh",
+                "kemasukan",
+                "tidak terkawal",
+                "mencegah",
+                "menutup",
+                "membersihkan",
+                "mendapatkan",
+                "penularan",
+                "menjejaskan",
+                "hidup",
+                "menjejaskan",
+                "perlu",
+                "tahap",
+                "kekal",
+                "mengamalkan",
+                "kebersihan",
+                "disiplin",
+                "menjaga",
+                "diri",
+                "kesejahteraan",
+                "sihat",
+                "bebas",
+                "ancaman",
+                "berjangkit"
+              ],
+              "bank": [
+                "membincangkan",
+                "penularan",
+                "bakteria",
+                "kencing",
+                "sentuhan",
+                "cecair",
+                "menyentuh",
+                "kemasukan",
+                "tidak terkawal",
+                "mencegah",
+                "menutup",
+                "membersihkan",
+                "mendapatkan",
+                "menjejaskan",
+                "hidup",
+                "perlu",
+                "tahap",
+                "kekal",
+                "mengamalkan",
+                "kebersihan",
+                "disiplin",
+                "menjaga",
+                "diri",
+                "kesejahteraan",
+                "sihat",
+                "bebas",
+                "ancaman",
+                "berjangkit",
+                "ekonomi",
+                "masyarakat",
+                "kesihatan",
+                "pencegahan",
+                "penyakit",
+                "haiwan",
+                "manusia",
+                "makanan",
+                "minuman",
+                "infeksi"
+              ],
+              "scheme": [
+                "Fokus 1: Faktor (bakteria air kencing, sentuhan cecair, sentuhan objek, pekerja asing)",
+                "Fokus 2: Langkah (tutup makanan, bersih tangan, rawatan segera)",
+                "Fokus 3: Kesan (jejas kesejahteraan, jejas ekonomi)"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-johor-muar-2026/9-1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-johor-muar-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-johor-muar-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

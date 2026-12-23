@@ -1,0 +1,662 @@
+{
+  "id": "bahasa-melayu-sabah-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Kenal pasti dan senaraikan empat kata kerja pasif daripada petikan. Kemudian, bina satu ayat anda sendiri daripada setiap kata kerja pasif tersebut.",
+              "marks": 8,
+              "text": "Empat kata kerja pasif ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Ayatnya: 1. Keputusan {{5}} oleh sistem. 2. Corak itu sukar {{6}} oleh manusia. 3. Kehidupan {{7}} oleh data. 4. Keadilan tidak {{8}} melalui angka.",
+              "answers": [
+                "diserahkan",
+                "terjangkau",
+                "ditentukan",
+                "diukur",
+                "diserahkan",
+                "terjangkau",
+                "ditentukan",
+                "diukur"
+              ],
+              "bank": [
+                "diserahkan",
+                "diproses",
+                "ditentukan",
+                "diukur",
+                "terjangkau",
+                "terjawab",
+                "dihasilkan",
+                "ditetapkan",
+                "dilihat",
+                "dijawab"
+              ],
+              "scheme": [
+                "diserahkan",
+                "terjangkau",
+                "ditentukan",
+                "diukur"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Tukarkan ayat susunan songsang yang bergaris kepada ayat susunan biasa tanpa mengubah maksud asalnya.",
+              "marks": 6,
+              "text": "(i) {{1}} ini {{2}} aspek secara lisan dan bukan lisan. (ii) Media komunikasi yang bersifat audio visual seperti televisyen {{3}} {{4}} daripada media yang paling efektif dalam proses penyampaian maklumat dan ilmu pada masa ini. (iii) Maklumat dan ilmu daripada siaran televisyen {{5}} {{6}} dengan lebih lama.",
+              "answers": [
+                "Elemen komunikasi",
+                "meliputi",
+                "merupakan",
+                "satu",
+                "mudah digunakan",
+                "dan diingati"
+              ],
+              "bank": [
+                "Elemen komunikasi",
+                "meliputi",
+                "merupakan",
+                "satu",
+                "mudah digunakan",
+                "dan diingati",
+                "televisyen",
+                "berfungsi",
+                "sangat",
+                "cepat"
+              ],
+              "scheme": [
+                "Elemen komunikasi ini meliputi aspek secara lisan dan bukan lisan.",
+                "Media komunikasi yang bersifat audio visual seperti televisyen merupakan satu daripada media yang paling efektif.",
+                "Maklumat dan ilmu daripada siaran televisyen mudah digunakan dan diingati dengan lebih lama."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Kenal pasti, senaraikan dan betulkan kesalahan bahasa dalam Bahan 1 dan Bahan 2.",
+              "marks": 12,
+              "text": "Bahan 1: (i) cepat - {{1}} (ii) hari - {{2}} (iii) warga negara - {{3}} (iv) berdisplin - {{4}} (v) meyunting - {{5}} (vi) emelkan - {{6}}. Bahan 2: (i) sosial media - {{7}} (ii) pendapat - {{8}} (iii) berbagai - {{9}} (iv) baru - {{10}} (v) kumpul - {{11}} (vi) pengiat - {{12}}.",
+              "answers": [
+                "segera",
+                "harian",
+                "warganegara",
+                "berdisiplin",
+                "menyunting",
+                "e-melkan",
+                "media sosial",
+                "pendapatan",
+                "pelbagai",
+                "baharu",
+                "mengumpulkan",
+                "penggiat"
+              ],
+              "bank": [
+                "segera",
+                "harian",
+                "warganegara",
+                "berdisiplin",
+                "menyunting",
+                "e-melkan",
+                "media sosial",
+                "pendapatan",
+                "pelbagai",
+                "baharu",
+                "mengumpulkan",
+                "penggiat",
+                "cepat",
+                "hari",
+                "warga negara",
+                "berdisplin",
+                "meyunting",
+                "emelkan",
+                "sosial media",
+                "pendapat",
+                "berbagai",
+                "baru",
+                "kumpul",
+                "pengiat"
+              ],
+              "scheme": [
+                "Bahan 1: cepat->segera, hari->harian, warga negara->warganegara, berdisplin->berdisiplin, meyunting->menyunting, emelkan->e-melkan",
+                "Bahan 2: sosial media->media sosial, pendapat->pendapatan, berbagai->pelbagai, baru->baharu, kumpul->mengumpulkan, pengiat->penggiat"
+              ],
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2026/3-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Tulis semula petikan bahasa Melayu Klasik dalam bahasa Melayu Standard.",
+              "marks": 5,
+              "text": "Baginda {{1}} sambil bertitah, \"Benar seperti kata-kata Tun Perak itu.\" Baginda {{2}} sirih daripada puan baginda dan {{3}} memberikannya kepada Tun Perak. Titah baginda kepada Tun Perak, \"Tun Perak {{4}} tinggal di Kelang lagi; lebih baik Tun Perak {{5}} di negeri ini.\"",
+              "answers": [
+                "tersenyum",
+                "mengambil",
+                "menyuruh",
+                "tidak patut",
+                "tinggal"
+              ],
+              "bank": [
+                "tersenyum",
+                "mengambil",
+                "menyuruh",
+                "tidak patut",
+                "tinggal",
+                "berfikir",
+                "memanggil",
+                "menjawab",
+                "hadir",
+                "berkahwin"
+              ],
+              "scheme": [
+                "Baginda tersenyum, sambil bertitah, \"Benar seperti kata-kata Tun Perak itu.\"",
+                "Baginda mengambil sirih daripada puan baginda dan menyuruh memberikannya kepada Tun Perak.",
+                "Titah baginda kepada Tun Perak, \"Tun Perak tidak patut tinggal di Kelang lagi; lebih baik Tun Perak tinggal di negeri ini.\""
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Senaraikan tiga peribahasa yang sesuai dengan situasi dalam petikan.",
+              "marks": 4,
+              "text": "Peribahasa yang sesuai ialah: 1. {{1}} yang bermaksud {{2}}. 2. {{3}} yang bermaksud {{4}}.",
+              "answers": [
+                "Genggam bara api biar sampai menjadi arang",
+                "berusaha bersungguh-sungguh",
+                "Di mana bumi dipijak di situ langit dijunjung",
+                "menghormati adat tempatan"
+              ],
+              "bank": [
+                "Genggam bara api biar sampai menjadi arang",
+                "berusaha bersungguh-sungguh",
+                "Di mana bumi dipijak di situ langit dijunjung",
+                "menghormati adat tempatan",
+                "Belut pulang ke lumpur",
+                "Alang-alang mandi biar basah"
+              ],
+              "scheme": [
+                "Genggam bara api biar sampai menjadi arang",
+                "Di mana bumi dipijak di situ langit dijunjung",
+                "Belut pulang ke lumpur"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, nyatakan spesies-spesies ikan air tawar yang diancam kepupusan?",
+              "marks": 2,
+              "text": "Spesies ikan tersebut ialah {{1}} dan {{2}}.",
+              "answers": [
+                "ikan pelian",
+                "ikan kelah merah"
+              ],
+              "bank": [
+                "ikan pelian",
+                "ikan kelah merah",
+                "ikan patin",
+                "ikan tilapia"
+              ],
+              "scheme": [
+                "ikan pelian",
+                "ikan kelah merah"
+              ],
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2026/6i-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk Bahan 1 dan Bahan 2, berikan kepentingan-kepentingan pelaksanaan sistem tagal di negeri Sabah.",
+              "marks": 3,
+              "text": "Kepentingannya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "mengelakkan pencemaran sungai",
+                "menjanakan pendapatan masyarakat",
+                "menjadi produk pelancongan"
+              ],
+              "bank": [
+                "mengelakkan pencemaran sungai",
+                "menjanakan pendapatan masyarakat",
+                "menjadi produk pelancongan",
+                "mengelak kepupusan",
+                "mengekalkan habitat"
+              ],
+              "scheme": [
+                "mengelakkan pencemaran sungai",
+                "menjanakan pendapatan masyarakat",
+                "menjadi produk pelancongan"
+              ]
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Bidang perikanan memberikan banyak kelebihan kepada golongan muda, namun dikatakan masih ramai dalam kalangan mereka tidak mahu menceburkan diri dalam bidang tersebut sehingga sanggup menganggur. Pada pendapat anda, apakah punca-punca golongan remaja tidak mahu menceburinya?",
+              "marks": 3,
+              "text": "Puncanya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "kurang ilmu pengetahuan",
+                "suasana kerja tidak kondusif",
+                "pendapatan tidak menentu"
+              ],
+              "bank": [
+                "kurang ilmu pengetahuan",
+                "suasana kerja tidak kondusif",
+                "pendapatan tidak menentu",
+                "risiko tinggi",
+                "malu"
+              ],
+              "scheme": [
+                "kurang ilmu pengetahuan",
+                "suasana kerja tidak kondusif",
+                "pendapatan tidak menentu"
+              ]
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Sebagai seorang rakan yang telah berjaya dalam bidang tersebut, apakah tindakan-tindakan anda untuk membantunya?",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "mempromosi di media sosial",
+                "memberi kursus pemasaran",
+                "memberi khidmat nasihat",
+                "memperkenalkan kepada rangkaian perniagaan"
+              ],
+              "bank": [
+                "mempromosi di media sosial",
+                "memberi kursus pemasaran",
+                "memberi khidmat nasihat",
+                "memperkenalkan kepada rangkaian perniagaan",
+                "memberi modal",
+                "menjual produk"
+              ],
+              "scheme": [
+                "mempromosi di media sosial",
+                "memberi kursus pemasaran",
+                "memberi khidmat nasihat",
+                "memperkenalkan kepada rangkaian perniagaan"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, apakah tanda-tanda Pak Tua amat kesal?",
+              "marks": 2,
+              "text": "Tandanya ialah {{1}} dan {{2}}.",
+              "answers": [
+                "matanya berkaca-kaca",
+                "air mengalir di sudut kelopak mata"
+              ],
+              "bank": [
+                "matanya berkaca-kaca",
+                "air mengalir di sudut kelopak mata",
+                "menangis",
+                "menjerit"
+              ],
+              "scheme": [
+                "matanya berkaca-kaca",
+                "air mengalir di sudut kelopak mata"
+              ],
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2026/7i-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Dengan merujuk semua bahan, nyatakan kesan-kesan kemusnahan alam akibat kerakusan manusia.",
+              "marks": 4,
+              "text": "Kesan-kesannya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "hutan ternoda",
+                "hutan telanjang polos",
+                "alam mengalami kemusnahan",
+                "kedamaian alam menjadi rosak"
+              ],
+              "bank": [
+                "hutan ternoda",
+                "hutan telanjang polos",
+                "alam mengalami kemusnahan",
+                "kedamaian alam menjadi rosak",
+                "banjir",
+                "pencemaran"
+              ],
+              "scheme": [
+                "hutan ternoda",
+                "hutan telanjang polos",
+                "alam mengalami kemusnahan",
+                "kedamaian alam menjadi rosak"
+              ]
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pada pendapat anda, apakah punca-punca utama manusia memandang enteng perihal tanggungjawab memelihara dan memulihara alam sekitar?",
+              "marks": 3,
+              "text": "Puncanya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "kurang kesedaran",
+                "mementingkan keuntungan",
+                "penguatkuasaan undang-undang lemah"
+              ],
+              "bank": [
+                "kurang kesedaran",
+                "mementingkan keuntungan",
+                "penguatkuasaan undang-undang lemah",
+                "sikap tamak",
+                "gaya hidup moden"
+              ],
+              "scheme": [
+                "kurang kesedaran",
+                "mementingkan keuntungan",
+                "penguatkuasaan undang-undang lemah"
+              ]
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Sebagai pegawai majlis perbandaran, apakah tindakan-tindakan yang akan anda ambil untuk mengatasi masalah tersebut?",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "menambah kawasan hijau",
+                "memperketat penguatkuasaan",
+                "menggalakkan pengangkutan awam",
+                "melaksanakan kempen kesedaran"
+              ],
+              "bank": [
+                "menambah kawasan hijau",
+                "memperketat penguatkuasaan",
+                "menggalakkan pengangkutan awam",
+                "melaksanakan kempen kesedaran",
+                "denda",
+                "menanam pokok"
+              ],
+              "scheme": [
+                "menambah kawasan hijau",
+                "memperketat penguatkuasaan",
+                "menggalakkan pengangkutan awam",
+                "melaksanakan kempen kesedaran"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan perkara yang menarik hati \"aku\" sehingga menyebabkan fikiranku tiba-tiba terfokus kepada anak kecil itu?",
+              "marks": 4,
+              "text": "Perkaranya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "menyusun kaki",
+                "melenggokkan badan",
+                "mengayun tangan",
+                "mengikut rentak tari"
+              ],
+              "bank": [
+                "menyusun kaki",
+                "melenggokkan badan",
+                "mengayun tangan",
+                "mengikut rentak tari",
+                "menari",
+                "berlari"
+              ],
+              "scheme": [
+                "menyusun kaki",
+                "melenggokkan badan",
+                "mengayun tangan",
+                "mengikut rentak tari"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2026/8i-1.webp",
+                "alt": "Petikan novel",
+                "caption": "Petikan novel"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang dapat menunjukkan kepentingan persahabatan bagi setiap novel.",
+              "marks": 6,
+              "text": "Dalam novel Di Sebalik Dinara, {{1}} membantu Farisha {{2}} pintu apartmen. Peristiwa ini {{3}} kepentingan persahabatan. Dalam novel Silir Daksina, {{4}} menjadi tempat Haiqal {{5}} masalah. Peristiwa ini {{6}} kepentingan persahabatan.",
+              "answers": [
+                "Shida",
+                "membuka",
+                "menunjukkan",
+                "Ratna",
+                "berkongsi",
+                "menunjukkan"
+              ],
+              "bank": [
+                "Shida",
+                "membuka",
+                "menunjukkan",
+                "Ratna",
+                "berkongsi",
+                "Farisha",
+                "Haiqal",
+                "membantu",
+                "mendengar"
+              ],
+              "scheme": [
+                "Di Sebalik Dinara: Shida membantu Farisha membuka pintu apartmen.",
+                "Silir Daksina: Ratna menjadi tempat Haiqal berkongsi masalah."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+              "marks": 30,
+              "text": "Rumusan ini {{1}} manfaat {{2}} teknologi digital dalam {{3}} pendidikan. Antara {{4}} ialah {{5}} kelancaran {{6}} pengajaran dan {{7}}, {{8}} budaya pembelajaran {{9}}, dan {{10}} pembelajaran {{11}}. Selain itu, teknologi {{12}} komunikasi {{13}} dunia dan {{14}} pertumbuhan {{15}}. Langkah {{16}} penggunaan {{17}} digital termasuklah {{18}} latihan {{19}} kepada {{20}}, memastikan {{21}} internet {{22}}, dan {{23}} murid {{24}} beretika. Selain itu, {{25}} perlu {{26}} aplikasi {{27}} dan {{28}} infrastruktur. Kesimpulannya, teknologi digital {{29}} diaplikasikan demi {{30}} kualiti hidup.",
+              "answers": [
+                "membincangkan",
+                "penggunaan",
+                "bidang",
+                "manfaatnya",
+                "meningkatkan",
+                "proses",
+                "pembelajaran",
+                "memupuk",
+                "aktif",
+                "kolaboratif",
+                "inklusif",
+                "melancarkan",
+                "ke seluruh",
+                "mendorong",
+                "ekonomi",
+                "menggalakkan",
+                "teknologi",
+                "memberi",
+                "komprehensif",
+                "guru",
+                "capaian",
+                "memadai",
+                "membimbing",
+                "secara",
+                "murid",
+                "memahami",
+                "terkini",
+                "menyediakan",
+                "perlulah",
+                "meningkatkan"
+              ],
+              "bank": [
+                "membincangkan",
+                "penggunaan",
+                "bidang",
+                "manfaatnya",
+                "meningkatkan",
+                "proses",
+                "pembelajaran",
+                "memupuk",
+                "aktif",
+                "kolaboratif",
+                "inklusif",
+                "melancarkan",
+                "ke seluruh",
+                "mendorong",
+                "ekonomi",
+                "menggalakkan",
+                "teknologi",
+                "memberi",
+                "komprehensif",
+                "guru",
+                "capaian",
+                "memadai",
+                "membimbing",
+                "secara",
+                "murid",
+                "memahami",
+                "terkini",
+                "menyediakan",
+                "perlulah",
+                "sistem",
+                "sekolah",
+                "internet",
+                "digital",
+                "pendidikan",
+                "kualiti",
+                "hidup"
+              ],
+              "scheme": [
+                "Fokus 1: Manfaat (tingkatkan kelancaran PdP, memupuk budaya aktif, pembelajaran kolaboratif, melancarkan komunikasi, mendorong ekonomi)",
+                "Fokus 2: Langkah (latihan guru, infrastruktur memadai, bimbing murid beretika, fahami aplikasi)"
+              ],
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2026/9-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

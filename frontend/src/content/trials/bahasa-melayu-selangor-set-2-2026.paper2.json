@@ -1,0 +1,698 @@
+{
+  "id": "bahasa-melayu-selangor-set-2-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca dialog di bawah dengan teliti. Kenal pasti dan senaraikan empat kata kerja tak transitif. Kemudian, bina satu ayat anda sendiri daripada setiap kata kerja tak transitif tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Empat kata kerja tak transitif ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Ayatnya: 1. Dia {{5}} guru di sekolah itu. 2. Kursus itu {{6}} kemahiran praktikal. 3. Kita harus {{7}} baik kepada semua orang. 4. Suara penyanyi itu {{8}} kerana sakit.",
+              "answers": [
+                "menjadi",
+                "berteraskan",
+                "berbuat",
+                "hilang",
+                "menjadi",
+                "berteraskan",
+                "hilang",
+                "berbuat"
+              ],
+              "bank": [
+                "menjadi",
+                "berteraskan",
+                "berbuat",
+                "hilang",
+                "terpancar",
+                "berlari",
+                "duduk",
+                "pulang",
+                "berjalan",
+                "bekerja"
+              ],
+              "scheme": [
+                "menjadi",
+                "berteraskan",
+                "berbuat",
+                "hilang"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-2-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Berdasarkan ayat yang bergaris, kenal pasti subjek dan predikat.",
+              "marks": 6,
+              "text": "Subjek (i) ialah {{1}} dan predikatnya ialah {{2}}. Subjek (ii) ialah {{3}} dan predikatnya ialah {{4}}. Subjek (iii) ialah {{5}} dan predikatnya ialah {{6}}.",
+              "answers": [
+                "bahawa ayah juga merupakan insan yang begitu bermakna dalam kehidupan kita",
+                "perlu kita sedari",
+                "ayah",
+                "turut memainkan peranan yang besar walaupun ada sebilangan orang menganggap peranan ibu lebih utama",
+                "Kedua-duanya",
+                "memainkan peranan yang besar untuk menentukan kehidupan anak-anak"
+              ],
+              "bank": [
+                "bahawa ayah juga merupakan insan yang begitu bermakna dalam kehidupan kita",
+                "perlu kita sedari",
+                "ayah",
+                "turut memainkan peranan yang besar walaupun ada sebilangan orang menganggap peranan ibu lebih utama",
+                "Kedua-duanya",
+                "memainkan peranan yang besar untuk menentukan kehidupan anak-anak",
+                "anak-anak",
+                "ibu bapa"
+              ],
+              "scheme": [
+                "Subjek: bahawa ayah juga merupakan insan yang begitu bermakna dalam kehidupan kita, Predikat: perlu kita sedari",
+                "Subjek: ayah, Predikat: turut memainkan peranan yang besar walaupun ada sebilangan orang menganggap peranan ibu lebih utama",
+                "Subjek: Kedua-duanya, Predikat: memainkan peranan yang besar untuk menentukan kehidupan anak-anak"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-2-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Rencana di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 12,
+              "text": "(i) kenaikan - {{1}} (ii) pada - {{2}} (iii) menggubah - {{3}} (iv) menekankan tentang - {{4}} (v) eko-sistem - {{5}} (vi) Selain daripada itu - {{6}} (vii) bermanfaat - {{7}} (viii) menggembeling - {{8}} (ix) diperkukuhkan - {{9}} (x) kemapanan - {{10}} (xi) dibudayakan oleh kita - {{11}} (xii) kerajan - {{12}}.",
+              "answers": [
+                "peningkatan",
+                "kepada",
+                "menggubal",
+                "menekankan",
+                "ekosistem",
+                "Selain itu",
+                "dimanfaatkan",
+                "menggembleng",
+                "diperkukuh",
+                "kemampanan",
+                "kita budayakan",
+                "kerajaan"
+              ],
+              "bank": [
+                "peningkatan",
+                "kepada",
+                "menggubal",
+                "menekankan",
+                "ekosistem",
+                "Selain itu",
+                "dimanfaatkan",
+                "menggembleng",
+                "diperkukuh",
+                "kemampanan",
+                "kita budayakan",
+                "kerajaan",
+                "kenaikan",
+                "pada",
+                "menggubah",
+                "menekankan tentang",
+                "eko-sistem",
+                "Selain daripada itu",
+                "bermanfaat",
+                "menggembeling",
+                "diperkukuhkan",
+                "kemapanan",
+                "dibudayakan oleh kita",
+                "kerajan"
+              ],
+              "scheme": [
+                "kenaikan -> peningkatan",
+                "pada -> kepada",
+                "menggubah -> menggubal",
+                "menekankan tentang -> menekankan",
+                "eko-sistem -> ekosistem",
+                "Selain daripada itu -> Selain itu",
+                "bermanfaat -> dimanfaatkan",
+                "menggembeling -> menggembleng",
+                "diperkukuhkan -> diperkukuh",
+                "kemapanan -> kemampanan",
+                "dibudayakan oleh kita -> kita budayakan",
+                "kerajan -> kerajaan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-2-2026/3-1.webp",
+                "alt": "Rencana",
+                "caption": "Rencana"
+              }
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah struktur dan maksud asalnya.",
+              "marks": 5,
+              "text": "Kertala Sari {{1}} jika tuanku mahu menitahkan patik, lebih baik jika patik {{2}} segera ke Melaka bersama-sama sebuah perahu supaya patik dapat {{3}} titah paduka Betara. Seri Betara {{4}} supaya Patih Gajah Mada {{5}} Kertala Sari dengan segera ke Melaka.",
+              "answers": [
+                "menyembah",
+                "dihantarkan",
+                "melaksanakan",
+                "bertitah",
+                "menghantar"
+              ],
+              "bank": [
+                "menyembah",
+                "dihantarkan",
+                "melaksanakan",
+                "bertitah",
+                "menghantar",
+                "berkata",
+                "pergi",
+                "menjalankan",
+                "memerintah",
+                "membawa"
+              ],
+              "scheme": [
+                "Sembah Kertala Sari, “Jika tuanku mahu menitahkan patik, lebih baik jika patik dihantarkan segera ke Melaka bersama-sama sebuah perahu supaya patik dapat melaksanakan titah paduka Betara.”",
+                "Seri Betara bertitah, “Wahai Patih Gajah Mada, hantarlah Kertala Sari dengan segera ke Melaka.”"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-2-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan peribahasa yang terdapat dalam petikan tersebut. Kemudian, berikan peribahasa lain yang sama maksud dengan peribahasa tersebut.",
+              "marks": 4,
+              "text": "Peribahasa dalam petikan ialah {{1}} dan {{2}}. Peribahasa lain yang sama maksud ialah {{3}} dan {{4}}.",
+              "answers": [
+                "cekur jerangau belum habis lagi",
+                "sebab nila setitik, rosak susu sebelanga",
+                "berumur setahun jagung",
+                "seekor kerbau membawa lumpur, semuanya terpalit"
+              ],
+              "bank": [
+                "cekur jerangau belum habis lagi",
+                "berumur setahun jagung",
+                "sebab nila setitik, rosak susu sebelanga",
+                "seekor kerbau membawa lumpur, semuanya terpalit",
+                "harapkan burung terbang tinggi",
+                "punai di tangan dilepaskan",
+                "bagai aur dengan tebing",
+                "berat sama dipikul"
+              ],
+              "scheme": [
+                "cekur jerangau belum habis lagi - berumur setahun jagung",
+                "sebab nila setitik, rosak susu sebelanga - seekor kerbau membawa lumpur, semuanya terpalit",
+                "harapkan burung terbang tinggi, punai di tangan dilepaskan - yang dikejar tak dapat, yang dikendong berciciran"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-2-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 2, berikan maksud rangkai kata pengawalan rapi.",
+              "marks": 2,
+              "text": "Maksudnya ialah {{1}} dan {{2}}.",
+              "answers": [
+                "penjagaan ketat",
+                "pengawasan teliti"
+              ],
+              "bank": [
+                "penjagaan ketat",
+                "pengawasan teliti",
+                "kawasan selamat",
+                "tindakan tegas",
+                "pemantauan rapi",
+                "kawalan polis"
+              ],
+              "scheme": [
+                "penjagaan ketat",
+                "pengawasan teliti"
+              ],
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-2-2026/6i-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-2-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk Bahan 1, Bahan 2 dan Bahan 3, nyatakan langkah-langkah untuk menangani jenayah dalam kalangan remaja.",
+              "marks": 3,
+              "text": "Langkah-langkahnya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "kempen kesedaran",
+                "pendidikan agama",
+                "mewujudkan kelab antijenayah"
+              ],
+              "bank": [
+                "kempen kesedaran",
+                "pendidikan agama",
+                "mewujudkan kelab antijenayah",
+                "memantau pergerakan",
+                "mendidik anak",
+                "bandar selamat"
+              ],
+              "scheme": [
+                "kempen kesedaran",
+                "pendidikan agama",
+                "mewujudkan kelab antijenayah",
+                "memantau pergerakan",
+                "mendidik anak",
+                "bandar selamat"
+              ],
+              "schemeNote": "Isi cukup: 3 isi"
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Pengaruh rakan sebaya sering dianggap sebagai punca utama jenayah dalam kalangan remaja. Pada pendapat anda, selain punca tersebut, apakah punca-punca lain berlakunya masalah ini?",
+              "marks": 3,
+              "text": "Punca lain ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "keluarga tidak harmoni",
+                "masalah ekonomi",
+                "kurang pendidikan moral"
+              ],
+              "bank": [
+                "keluarga tidak harmoni",
+                "masalah ekonomi",
+                "kurang pendidikan moral",
+                "media sosial",
+                "persekitaran tidak sihat",
+                "dadah"
+              ],
+              "scheme": [
+                "keluarga tidak harmoni",
+                "masalah ekonomi",
+                "kurang pendidikan moral",
+                "media sosial",
+                "persekitaran tidak sihat",
+                "dadah"
+              ],
+              "schemeNote": "Isi cukup: 2 isi"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Anda dalam perjalanan pulang ke rumah selepas menghadiri aktiviti kokurikulum di sekolah. Tiba-tiba, anda ternampak beberapa orang budak lelaki sedang memanjat dan masuk ke dalam pagar rumah jiran anda. Sebagai seorang jiran yang bertanggungjawab, apakah tindakan-tindakan yang perlu anda lakukan?",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "mengambil gambar",
+                "melaporkan pihak berkuasa",
+                "meminta bantuan jiran",
+                "menghubungi pemilik rumah"
+              ],
+              "bank": [
+                "mengambil gambar",
+                "melaporkan pihak berkuasa",
+                "meminta bantuan jiran",
+                "menghubungi pemilik rumah",
+                "membiarkan",
+                "menjerit",
+                "melarikan diri",
+                "menunggu"
+              ],
+              "scheme": [
+                "mengambil gambar",
+                "melaporkan pihak berkuasa",
+                "meminta bantuan jiran",
+                "menghubungi pemilik rumah"
+              ],
+              "schemeNote": "Isi cukup: 3 isi"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 2, apakah perkara yang tidak pernah disangka oleh Mak Timah tentang keadaan Pungut?",
+              "marks": 2,
+              "text": "Perkara yang tidak disangka ialah {{1}} dan {{2}}.",
+              "answers": [
+                "Pungut akan bisu dan pekak",
+                "Pungut akan cacat"
+              ],
+              "bank": [
+                "Pungut akan bisu dan pekak",
+                "Pungut akan cacat",
+                "Pungut akan besar-besar",
+                "Pungut kecil",
+                "Pungut lapar",
+                "Pungut besar"
+              ],
+              "scheme": [
+                "Pungut akan besar-besar seperti sekarang ini",
+                "Pungut akan bisu dan pekak",
+                "Pungut akan secacat ini",
+                "Pungut cacat segala-galanya"
+              ],
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-2-2026/7i-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-2-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Dengan merujuk semua bahan, nyatakan harapan yang diimpikan oleh penyajak dan Mak Timah.",
+              "marks": 4,
+              "text": "Harapannya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "memberi panduan",
+                "menitipkan doa",
+                "Pungut membesar",
+                "Pungut membantu"
+              ],
+              "bank": [
+                "memberi panduan",
+                "menitipkan doa",
+                "Pungut membesar",
+                "Pungut membantu",
+                "Pungut sihat",
+                "Pungut bekerja",
+                "Pungut dihargai",
+                "Pungut sekolah"
+              ],
+              "scheme": [
+                "memberi panduan",
+                "menitipkan doa",
+                "Pungut membesar",
+                "Pungut membantu"
+              ],
+              "schemeNote": "Isi cukup: 2 isi"
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pada pendapat anda, apakah bentuk-bentuk bantuan yang boleh diberikan oleh pihak sekolah kepada murid-murid tersebut?",
+              "marks": 3,
+              "text": "Bentuk bantuan ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "kemudahan fizikal",
+                "bahan pembelajaran",
+                "perkhidmatan kaunseling"
+              ],
+              "bank": [
+                "kemudahan fizikal",
+                "bahan pembelajaran",
+                "perkhidmatan kaunseling",
+                "sokongan emosi",
+                "persekitaran inklusif",
+                "alat bantu khas"
+              ],
+              "scheme": [
+                "kemudahan fizikal",
+                "bahan pembelajaran",
+                "perkhidmatan kaunseling",
+                "sokongan emosi",
+                "persekitaran inklusif",
+                "alat bantu khas"
+              ],
+              "schemeNote": "Isi cukup: 2 isi"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Adik anda menghadapi masalah pembelajaran. Sebagai abang/kakak, apakah cara anda membantunya?",
+              "marks": 4,
+              "text": "Cara saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "memberi bimbingan",
+                "menyediakan nota",
+                "memberi galakan",
+                "mengurus masa"
+              ],
+              "bank": [
+                "memberi bimbingan",
+                "menyediakan nota",
+                "memberi galakan",
+                "mengurus masa",
+                "memarahi",
+                "membiarkan",
+                "menghukum",
+                "mengabaikan"
+              ],
+              "scheme": [
+                "memberi bimbingan",
+                "menyediakan nota",
+                "memberi galakan",
+                "mengurus masa"
+              ],
+              "schemeNote": "Isi cukup: 3 isi"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan keanehan-keanehan tingkah laku Farisha.",
+              "marks": 4,
+              "text": "Keanehannya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "tidak bercerita",
+                "duduk diam",
+                "memakai kaca mata",
+                "bibir pucat"
+              ],
+              "bank": [
+                "tidak bercerita",
+                "duduk diam",
+                "memakai kaca mata",
+                "bibir pucat",
+                "menangis",
+                "ketawa",
+                "berlari",
+                "tidur"
+              ],
+              "scheme": [
+                "tidak bercerita",
+                "duduk diam",
+                "memakai kaca mata",
+                "bibir pucat"
+              ],
+              "schemeNote": "Isi cukup: 3 isi",
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-2-2026/8i-1.webp",
+                "alt": "Petikan novel",
+                "caption": "Petikan novel"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang membuktikan bahawa kebijaksanaan dalam tindakan dapat menyelesaikan pelbagai masalah bagi setiap novel.",
+              "marks": 6,
+              "text": "Dalam novel Leftenan Adnan, Adnan {{1}} untuk {{2}} masalah tuduhan. Dalam novel Tirani, Waheeda {{3}} untuk {{4}} masalah kewangan. Peristiwa ini {{5}} kebijaksanaan watak {{6}} masalah.",
+              "answers": [
+                "menunjukkan badannya yang tidak cedera",
+                "menyelesaikan",
+                "membuat pinjaman",
+                "mengatasi",
+                "membuktikan",
+                "menyelesaikan"
+              ],
+              "bank": [
+                "menunjukkan badannya yang tidak cedera",
+                "menyelesaikan",
+                "membuat pinjaman",
+                "mengatasi",
+                "membuktikan",
+                "berlari",
+                "menangis",
+                "berbohong",
+                "menipu"
+              ],
+              "scheme": [
+                "Leftenan Adnan: Adnan menunjukkan badannya yang tidak cedera kepada Pak Saidi untuk menyelesaikan masalah tuduhan",
+                "Tirani: Waheeda membuat pinjaman untuk mengatasi masalah kewangan"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+              "marks": 30,
+              "text": "Rumusan ini {{1}} kepentingan {{2}} {{3}} serta {{4}} memajukan {{5}} tersebut. Kepentingan {{6}} ialah {{7}} pendapatan {{8}}, {{9}} ekonomi {{10}}, {{11}} peluang {{12}}, {{13}} nama {{14}}, dan {{15}} gaya {{16}} sihat. Selain itu, {{17}} teknologi {{18}} dan {{19}} inovasi {{20}} perubatan {{21}} berlaku. Namun, {{22}} ialah {{23}} tenaga {{24}}, kemudahan {{25}} {{26}}, {{27}} sengit, dan {{28}} promosi {{29}}. Kesimpulannya, pelancongan kesihatan {{30}} dipertingkatkan.",
+              "answers": [
+                "membincangkan",
+                "pelancongan",
+                "kesihatan",
+                "cabaran",
+                "sektor",
+                "pelancongan",
+                "menjana",
+                "negara",
+                "merancakkan",
+                "setempat",
+                "membuka",
+                "pekerjaan",
+                "mempromosikan",
+                "Malaysia",
+                "menggalakkan",
+                "hidup",
+                "menaik",
+                "taraf",
+                "merangsang",
+                "bidang",
+                "dapat",
+                "cabaran",
+                "kekurangan",
+                "pakar",
+                "tidak",
+                "mencukupi",
+                "persaingan",
+                "kurangnya",
+                "konvensional",
+                "perlulah"
+              ],
+              "bank": [
+                "membincangkan",
+                "manfaat",
+                "kesihatan",
+                "cabaran",
+                "sektor",
+                "pelancongan",
+                "menjana",
+                "negara",
+                "merancakkan",
+                "setempat",
+                "membuka",
+                "pekerjaan",
+                "mempromosikan",
+                "Malaysia",
+                "menggalakkan",
+                "hidup",
+                "menaik",
+                "taraf",
+                "merangsang",
+                "bidang",
+                "dapat",
+                "kekurangan",
+                "pakar",
+                "kemudahan",
+                "tidak",
+                "persaingan",
+                "kurangnya",
+                "konvensional",
+                "perlulah",
+                "dipertingkatkan",
+                "ekonomi",
+                "perubatan",
+                "tenaga",
+                "sengit",
+                "promosi",
+                "mencukupi"
+              ],
+              "scheme": [
+                "Fokus 1: Kepentingan (jana pendapatan, rancak ekonomi, buka peluang pekerjaan, promosi negara, galak gaya hidup sihat, naik taraf teknologi, rangsang inovasi)",
+                "Fokus 2: Cabaran (kurang pakar, kemudahan tidak cukup, persaingan sengit, promosi konvensional, kos tinggi)"
+              ],
+              "schemeNote": "Isi cukup: 8 isi",
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-2-2026/9-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-2-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-2-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
