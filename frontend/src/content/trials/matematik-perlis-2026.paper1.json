@@ -1,0 +1,542 @@
+{
+  "id": "matematik-perlis-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Bundarkan $0.01255$ betul kepada tiga angka bererti.\nRound off $0.01255$ correct to three significant figures.",
+      "choices": [
+        "$0.012$",
+        "$0.013$",
+        "$0.0125$",
+        "$0.0126$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Hitung $0.215 - 0.0248 \\div 4.33$ dan berikan jawapan anda dalam bentuk piawai.\nCalculate $0.215 - 0.0248 \\div 4.33$ and give your answer in standard form.",
+      "choices": [
+        "$2.092 \\times 10^{-1}$",
+        "$2.093 \\times 10^{-1}$",
+        "$4.392 \\times 10^{-2}$",
+        "$4.393 \\times 10^{-2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Ringkaskan / Simplify:\n\n$$\\left(\\frac{8x^6}{y^3}\\right)^{\\frac{1}{3}} \\div x^3y^2$$",
+      "choices": [
+        "$\\dfrac{2}{xy^3}$",
+        "$\\dfrac{2}{xy^{-1}}$",
+        "$\\dfrac{2x}{y^3}$",
+        "$\\dfrac{2x^5}{y}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan satu pernyataan bagi suatu pola nombor.\nDiagram 1 shows a statement of a number pattern.\n\n> \"Mendarab 3 kepada nombor sebelumnya\"\n> *\"Multiply 3 to the previous number\"*\n\nAntara berikut yang manakah memuaskan pola tersebut?\nWhich of the sequences satisfy the pattern?",
+      "choices": [
+        "$1, 4, 7, 10, \\dots$",
+        "$2, 6, 9, 18, \\dots$",
+        "$3, 9, 27, 81, \\dots$",
+        "$4, 12, 36, 109, \\dots$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 2 menunjukkan sebuah silinder dengan isi padunya $72\\pi$ cm³.\nDiagram 2 shows a cylinder with a volume of $72\\pi$ cm³.\n\nHitung luas permukaan melengkung, dalam cm², silinder itu.\nCalculate the curved surface area, in cm², of the cylinder.",
+      "choices": [
+        "$24\\pi$",
+        "$48\\pi$",
+        "$66\\pi$",
+        "$96\\pi$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q5.webp",
+        "alt": "Diagram for Question 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 3 menunjukkan proses dalam pengurusan kewangan.\nDiagram 3 shows the process in the financial management.\n\n| | |\n| --- | --- |\n| $P$ | Melaksanakan pelan kewangan. / *Implement a financial plan.* |\n| $Q$ | Mewujudkan pelan kewangan. / *Creating a financial plan.* |\n| $R$ | Menilai kedudukan kewangan. / *Evaluate a financial position.* |\n| $S$ | Menetapkan matlamat kewangan. / *Set financial goals.* |\n| $T$ | Mengkaji semula dan menyemak kemajuan. / *Review the progress.* |\n\nTentukan susunan yang betul.\nDetermine the correct arrangement.",
+      "choices": [
+        "$Q, R, S, P, T$",
+        "$S, Q, R, P, T$",
+        "$R, Q, S, P, T$",
+        "$S, R, Q, P, T$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Adib mempunyai wang sebanyak RM40. Dia membeli sebungkus nasi lemak di sebuah gerai dengan harga RM2.50. Kemudian dia membeli secawan kopi di Eshass Cafe yang mengenakan cukai perkhidmatan sebanyak $6\\%$. Hitung harga asal secawan kopi, jika baki wangnya ialah RM21.60.\n\nAdib has RM40. He buys a packet of nasi lemak at a stall for RM2.50. Then he buys a cup of coffee at Eshass Cafe which charges a service tax of $6\\%$. Calculate the original price of a cup of coffee, if the balance of the money is RM21.60.",
+      "choices": [
+        "RM18.02",
+        "RM17.36",
+        "RM15.90",
+        "RM15.00"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Jadual 1 menunjukkan harga premium bagi insurans perjalanan yang ditawarkan oleh Syarikat Rehlah Takaful Berhad.\nTable 1 shows the premium prices for travel insurance offered by Syarikat Rehlah Takaful Berhad.\n\nAntara berikut manakah **BUKAN** faktor yang mempengaruhi perbezaan harga premium insurans perjalanan?\nWhich of the following is **NOT** a factor that affects the price difference of travel insurance premiums?",
+      "choices": [
+        "Bilangan orang yang diinsuranskan / Number of the insured person",
+        "Destinasi perjalanan / Destination of traveling",
+        "Tempoh perjalanan / Period of traveling",
+        "Jantina / Gender"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Najwa ingin membeli satu polisi insurans motor untuk keretanya. Rajah 4 menunjukkan maklumat tentang kereta Najwa.\nNajwa wants to buy a motor insurance policy for her car. Diagram 4 shows information about Najwa's car.\n\n| | |\n| --- | --- |\n| Jumlah yang ingin diinsuranskan / *The amount to be insured* | RM90 000 |\n| Umur kenderaan / *Vehicle age* | 6 tahun / *6 years* |\n| Kapasiti enjin / *Engine capacity* | 2100 cc |\n| NCD | 40% |\n\nRumus mengira premium asas polisi komprehensif:\nFormula to calculate the basic premium of the comprehensive policy:\n\n> Kadar bagi RM1 000 pertama + RM26 bagi setiap RM1 000 atau sebahagian daripada itu bagi nilai melebihi RM1 000.\n> *Rate for the first RM1 000 + RM26 for each RM1 000 or part thereof on value exceeding the first RM1 000.*\n\nKadar untuk RM1000 pertama bagi jumlah yang diinsuranskan bagi polisi komprehensif ialah RM339.10. Hitung premium kasar yang perlu dibayar oleh Najwa.\n\nThe rate for the first RM1000 of the sum insured for a comprehensive policy is RM339.10. Calculate the gross premium that Najwa has to pay.",
+      "choices": [
+        "RM925.60",
+        "RM1 061.24",
+        "RM1 388.40",
+        "RM1 591.86"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Diberi bahawa perimeter sebuah segi empat sama ialah $(8x + 24)$ cm dan panjang satu sisinya ialah $32$ cm. Tentukan nilai $x$.\nGiven that the perimeter of a square is $(8x + 24)$ cm and the length of one side is $32$ cm. Determine the value of $x$.",
+      "choices": [
+        "$1$",
+        "$5$",
+        "$13$",
+        "$19$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Permudahkan / Simplify\n\n$$\\frac{m - 4}{2m} - \\frac{m - 2n}{mn}$$",
+      "choices": [
+        "$\\dfrac{n - 2}{2n}$",
+        "$\\dfrac{n + 2}{2n}$",
+        "$\\dfrac{mn + 8n + 2m}{2mn}$",
+        "$\\dfrac{mn - 8n - 2m}{2mn}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 5 menunjukkan garis lurus $PQ$ pada suatu satah Cartes.\nDiagram 5 shows straight line $PQ$ on a Cartesian plane.\n\nDiberi $PQ = 13$ unit, cari pintasan-$x$ bagi garis lurus $PQ$.\nGiven $PQ = 13$ units, find the $x$-intercept of the straight line $PQ$.",
+      "choices": [
+        "$12$",
+        "$8$",
+        "$7$",
+        "$5$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 6 menunjukkan graf fungsi kuadratik $f(x) = ax^2 + 8x + c$ dengan keadaan $a$ dan $c$ ialah pemalar dengan titik minimum $m$.\nDiagram 6 shows a quadratic function graph $f(x) = ax^2 + 8x + c$ such that $a$ and $c$ are constants with minimum point, $m$.\n\nTentukan nilai-nilai bagi $a$, $c$ dan koordinat bagi $m$.\nDetermine the values of $a$, $c$ and the coordinates of $m$.",
+      "choices": [
+        "$a = 1,\\ c = 6,\\ m = (-2, -1)$",
+        "$a = 1,\\ c = 8,\\ m = (-2, -2)$",
+        "$a = 2,\\ c = 6,\\ m = (-2, -2)$",
+        "$a = 2,\\ c = 8,\\ m = (-2, -2)$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Pak Din menanam dua jenis sayur-sayuran iaitu kubis dan cili. Bilangan pokok kubis, $x$, yang ditanam sekurang-kurangnya tiga kali bilangan pokok cili, $y$. Antara ketaksamaan berikut yang manakah mewakili situasi tersebut?\n\nPak Din plants two types of vegetables, that are cabbage and chilli. The number of cabbage plants, $x$, planted is at least three times the number of chilli plants, $y$. Which of the following inequalities represents the situation?",
+      "choices": [
+        "$x < 3y$",
+        "$x > 3y$",
+        "$x \\leq 3y$",
+        "$x \\geq 3y$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 7 menunjukkan graf jarak-masa sebuah basikal untuk tempoh $20$ saat.\nDiagram 7 shows the distance-time graph of a bicycle for a period of $20$ seconds.\n\nHitung laju purata, dalam m s⁻¹, basikal itu.\nCalculate the average speed, in m s⁻¹, of the bicycle.",
+      "choices": [
+        "$0.60$",
+        "$0.63$",
+        "$0.75$",
+        "$1.50$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 8 menunjukkan graf laju-masa bagi pergerakan sebuah kereta.\nDiagram 8 shows the speed-time graph for the movement of a car.\n\nNyatakan tempoh masa, dalam saat, kereta itu bergerak dalam laju seragam.\nState the period of time, in seconds, that the car travels at a uniform speed.",
+      "choices": [
+        "$9$",
+        "$31$",
+        "$40$",
+        "$50$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Diberi bahawa $x$ berubah secara langsung dengan kuasa dua $y$. Jika $x = 192$ apabila $y = 8$, ungkapkan $x$ dalam sebutan $y$.\nGiven that $x$ varies directly as the square of $y$. If $x = 192$ when $y = 8$, express $x$ in terms of $y$.",
+      "choices": [
+        "$x = 3y^2$",
+        "$x = \\dfrac{y^2}{3}$",
+        "$x = 12y^2$",
+        "$x = 24y^2$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Nilai rintangan, $R$, bagi sejenis dawai berubah secara songsang dengan kuasa dua jejarinya, $j$. Diberi bahawa rintangan dawai ialah $0.6$ apabila jejarinya ialah $0.05$. Cari jejarinya apabila rintangan dawai ialah $0.15$.\n\nThe resistance, $R$, of a wire varies inversely as the square of its radius, $j$. Given that the resistance of a wire is $0.6$ when the radius is $0.05$. Find the radius when the resistance of a wire is $0.15$.",
+      "choices": [
+        "$0.025$",
+        "$0.100$",
+        "$0.200$",
+        "$0.500$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Jadual 2 menunjukkan nilai-nilai pemboleh ubah $r$, $u$ dan $t$.\nTable 2 shows the values of the variables $r$, $u$ and $t$.\n\n| $r$ | $8$ | $20$ |\n| --- | --- | --- |\n| $u$ | $20$ | $x$ |\n| $t$ | $25$ | $64$ |\n\nDiberi $r$ berubah secara langsung dengan $u$ dan secara songsang dengan punca kuasa dua $t$. Hitung nilai $x$.\nGiven that $r$ varies directly as $u$ and inversely as the square root of $t$. Calculate the value of $x$.",
+      "choices": [
+        "$40$",
+        "$60$",
+        "$80$",
+        "$160$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Diberi / Given\n\n$$\\begin{bmatrix} 3 \\\\ -2 \\\\ 4 \\end{bmatrix} - G + \\begin{bmatrix} 6 \\\\ -5 \\\\ 6 \\end{bmatrix} = \\begin{bmatrix} 5 \\\\ -14 \\\\ 12 \\end{bmatrix}$$\n\nCari matriks $G$.\nFind matrix $G$.",
+      "choices": [
+        "$\\begin{bmatrix} -4 \\\\ 9 \\\\ -2 \\end{bmatrix}$",
+        "$\\begin{bmatrix} -4 \\\\ 9 \\\\ 2 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 4 \\\\ 7 \\\\ -2 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 4 \\\\ 7 \\\\ 2 \\end{bmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 9 menunjukkan carta pai bagi bilangan pesakit di sebuah hospital pada suatu masa tertentu. Bilangan pesakit kanak-kanak ketika itu ialah $6$ orang.\nDiagram 9 shows the pie chart of the number of patients in a hospital at a certain time. The number of pediatric patients who visit at that time is $6$.\n\nHitung jumlah pesakit dewasa dan remaja.\nCalculate the total number of adult and teenagers' patients.",
+      "choices": [
+        "$100$",
+        "$120$",
+        "$300$",
+        "$310$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 10 menunjukkan sebuah pentagon sekata $PQRST$ dan sebuah segi tiga $SVW$. $SQV$ dan $SRW$ ialah garis lurus.\nDiagram 10 shows a regular pentagon $PQRST$ and a triangle $SVW$. $SQV$ and $SRW$ are straight lines.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$20$",
+        "$36$",
+        "$44$",
+        "$50$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 11 menunjukkan sebuah segi empat sama $PQRS$ yang dilukis pada grid segi empat sama bersisi satu unit. $M$ ialah satu titik yang bergerak dalam rajah itu supaya jaraknya sentiasa sama dari garis $PS$ dan $SR$.\nDiagram 11 shows a square $PQRS$ drawn on a square grid of side one unit. $M$ is a point that moves within the diagram such that it is always equidistant from line $PS$ and $SR$.\n\nAntara A, B, C dan D yang manakah berada pada lokus $M$?\nWhich of A, B, C and D lies on the locus of $M$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 12 menunjukkan segi tiga $A'B'C'$ ialah imej bagi segi tiga $ABC$ di bawah satu gabungan transformasi $PQ$. Diberi $Q$ ialah pantulan pada garis $y = -2$.\nDiagram 12 shows a triangle $A'B'C'$ is an image of triangle $ABC$ under a combined transformations $PQ$. Given $Q$ is a reflection in the line $y = -2$.\n\nTentukan pusat pembesaran bagi $P$.\nDetermine the enlargement point of $P$.",
+      "choices": [
+        "$(-5, 4)$",
+        "$(-4, 4)$",
+        "$(4, -4)$",
+        "$(4, -5)$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 13 menunjukkan sebuah trapezium $PQRS$.\nDiagram 13 shows a trapezium $PQRS$.\n\nDiberi perimeter seluruh rajah ialah $36$ cm. Panjang $PT = TQ$ dan $QU = UR$. Cari luas, dalam cm², kawasan yang berlorek.\nGiven that the perimeter of the whole diagram is $36$ cm. Length of $PT = TQ$ and $QU = UR$. Calculate area, in cm², of the shaded region.",
+      "choices": [
+        "$18$",
+        "$36$",
+        "$48$",
+        "$60$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Diberi $L = \\dfrac{\\sqrt{5M + 2}}{3}$, ungkapkan $M$ dalam sebutan $L$.\nGiven $L = \\dfrac{\\sqrt{5M + 2}}{3}$, express $M$ in terms of $L$.",
+      "choices": [
+        "$M = \\dfrac{9L^2 - 2}{5}$",
+        "$M = \\dfrac{9L^2 + 2}{5}$",
+        "$M = \\dfrac{3L^2 - 2}{5}$",
+        "$M = \\dfrac{3L^2 + 2}{5}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 14 menunjukkan satu bulatan unit.\nDiagram 14 shows a unit circle.\n\nCari nilai $\\theta$.\nFind the value of $\\theta$.",
+      "choices": [
+        "$238^\\circ 42'$",
+        "$238^\\circ 24'$",
+        "$211^\\circ 18'$",
+        "$211^\\circ 14'$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 15 menunjukkan graf $y = 2\\cos x + 1$.\nDiagram 15 shows the graph of $y = 2\\cos x + 1$.\n\nCari koordinat $P$.\nFind the coordinate of $P$.",
+      "choices": [
+        "$(45^\\circ, -1)$",
+        "$(90^\\circ, -1)$",
+        "$(135^\\circ, -1)$",
+        "$(180^\\circ, -1)$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Pernyataan di bawah adalah songsangan bagi suatu implikasi.\nThe statement below is the inverse of an implication.\n\n> Jika $m + 4 \\neq 12$ maka $m \\neq 8$\n> *If $m + 4 \\neq 12$ then $m \\neq 8$*\n\nAntara berikut, yang manakah adalah akas bagi implikasi tersebut?\nWhich of the following is the converse of the implication?",
+      "choices": [
+        "Jika $m + 4 \\neq 12$ maka $m \\neq 8$ / If $m + 4 \\neq 12$ then $m \\neq 8$",
+        "Jika $m + 4 = 12$ maka $m = 8$ / If $m + 4 = 12$ then $m = 8$",
+        "Jika $m \\neq 8$ maka $m + 4 \\neq 12$ / If $m \\neq 8$ then $m + 4 \\neq 12$",
+        "Jika $m = 8$ maka $m + 4 = 12$ / If $m = 8$ then $m + 4 = 12$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Dalam Rajah 16, $XYZ$ ialah tangen kepada bulatan berpusat di $O$.\nIn Diagram 16, $XYZ$ is a tangent to the circle with centre $O$.\n\nCari $\\angle VWY$.\nFind $\\angle VWY$.",
+      "choices": [
+        "$43^\\circ$",
+        "$56^\\circ$",
+        "$63^\\circ$",
+        "$70^\\circ$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Gambar rajah Venn menunjukkan set $P$, set $Q$ dan set $R$ dengan keadaan set semesta, $\\xi = P \\cup Q \\cup R$. Antara berikut, yang manakah mewakili $[(Q \\cap R) \\cup P]'$?\n\nThe Venn diagram shows set $P$, set $Q$ and set $R$ such that the universal set, $\\xi = P \\cup Q \\cup R$. Which of the following represents $[(Q \\cap R) \\cup P]'$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 17 ialah gambar rajah Venn yang menunjukkan bilangan pembeli motosikal di dalam set $P$, set $Q$ dan set $R$. Diberi set $P$ = {Pembeli skuter}, set $Q$ = {Pembeli kapcai}, dan set $R$ = {Pembeli superbike}.\n\nDiagram 17 is a Venn diagram that shows the number of motorcycle buyers in set $P$, set $Q$ and set $R$. Given set $P$ = {Buyers of scooter}, set $Q$ = {Buyers of kapcai}, and set $R$ = {Buyers of superbike}.\n\nDiberi jumlah pembeli motosikal pada hari tersebut adalah seramai $65$ orang. Cari nilai $x$.\nGiven that the number of motorcycle buyers that day is $65$ people. Find the value of $x$.",
+      "choices": [
+        "$24$",
+        "$20$",
+        "$10$",
+        "$6$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 18 menunjukkan graf berpemberat perjalanan Ben dari Kedai $P$ ke Kedai $Q$, melalui beberapa kedai iaitu Kedai $R$, Kedai $S$ dan Kedai $T$.\nDiagram 18 shows weighted graph Encik Ben's journey from Shop $P$, Shop $Q$, Shop $R$ and Shop $T$.\n\nTentukan jarak terpanjang yang dilalui oleh Ben dari Kedai $P$ ke Kedai $Q$.\nDetermine the longest distance traveled by Ben from Shop $P$ to Shop $Q$.",
+      "choices": [
+        "$25.7$",
+        "$46.8$",
+        "$48.5$",
+        "$56.8$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Markah yang diperolehi oleh sekumpulan murid dalam satu kuiz Matematik adalah $20, 25, 22, 28$, dan $22$. Setelah dibuat semakan semula, markah setiap murid telah ditambah sebanyak $3$. Apakah nilai min yang baru bagi markah tersebut?\n\nThe scores obtained by a group of pupils in a Mathematics quiz were $20, 25, 22, 28$, and $22$. After rechecking, each pupil's score was increased by $3$. What is the new mean value for these scores?",
+      "choices": [
+        "$23.0$",
+        "$23.4$",
+        "$24.0$",
+        "$26.4$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 19 menunjukkan sebuah pepejal berbentuk prisma dengan tapak $JKLM$ dan keratan rentas berbentuk trapezium $JKRQP$.\nDiagram 19 shows a solid prism-shaped with base $JKLM$ and a trapezium cross sectional area shape $JKRQP$.\n\nAntara berikut yang manakah menunjukkan dongakan sisi pepejal itu sebagaimana dilihat dari $Y$?\nWhich of the following shows the elevation of the solid as viewed from $Y$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q35.webp",
+        "alt": "Diagram for Question 35"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-perlis-2026/q35-2.webp",
+          "alt": "Diagram for Question 35"
+        },
+        {
+          "src": "/trials/matematik-perlis-2026/q35-3.webp",
+          "alt": "Diagram for Question 35"
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "stem": "Jadual 3 menunjukkan penggunaan komputer riba dan telefon bimbit mengikut jantina di sebuah kolej.\nTable 3 shows the usage of laptops and handphones according to gender at a college.\n\n| Jantina / *Gender* | Komputer riba / *Laptop* | Telefon bimbit / *Handphone* |\n| --- | --- | --- |\n| Lelaki / *Male* | 19 | 71 |\n| Perempuan / *Female* | 84 | 4 |\n\nHitung kebarangkalian seorang pelajar yang dipilih ialah pengguna komputer riba?\nCalculate the probability that a student chosen is a laptop user?",
+      "choices": [
+        "$\\dfrac{19}{103}$",
+        "$\\dfrac{75}{178}$",
+        "$\\dfrac{103}{178}$",
+        "$\\dfrac{84}{103}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 20 menunjukkan plot titik yang mewakili jisim, dalam kg, 12 orang murid.\nDiagram 20 shows a dot plot that represents the mass, in kg, of 12 pupils.\n\nTentukan mod.\nDetermine the mode.",
+      "choices": [
+        "$40$",
+        "$50$",
+        "$60$",
+        "$70$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Jadual 4 menunjukkan nilai $\\sum x$ dan nilai $\\sum x^2$ bagi 9 orang murid dalam satu kuiz.\nTable 4 shows the value of $\\sum x$ and $\\sum x^2$ for 9 students in a quiz.\n\n| $\\sum x$ | $\\sum x^2$ |\n| --- | --- |\n| $1\\,485$ | $245\\,645$ |\n\nHitung varians bagi data tersebut.\nCalculate the variance of the data.",
+      "choices": [
+        "$68.89$",
+        "$68.88$",
+        "$8.30$",
+        "$8.29$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Daud menerima wang persaraan sebanyak RM420 000 dan menggunakan semua wang itu untuk membeli sebuah rumah. Selepas 10 tahun, Daud menjual rumahnya dengan nilai $40\\%$ lebih daripada harga beli. Sepanjang tempoh itu, Daud telah menyewakan rumahnya sebanyak RM800 sebulan. Jadual 5 menunjukkan senarai perbelanjaan yang terlibat dalam urusan pembelian sebuah rumah.\n\nDaud received a retirement pension of RM420 000 and used all of the money to buy a house. After 10 years, Daud sold his house for $40\\%$ more than the purchase price. During that period, Daud has rented the house for RM800 per month. Table 5 shows a list of expenses involved in purchasing a house.\n\n| | |\n| --- | --- |\n| Duti setem / *Stamp duty* | RM3 000 |\n| Komisen ejen / *Agent's commission* | RM4 900 |\n| Kos guaman / *Legal fees* | RM7 500 |\n\nHitung nilai pulangan pelaburan Daud.\nCalculate Daud's return on investment.",
+      "choices": [
+        "$38.24\\%$",
+        "$38.62\\%$",
+        "$57.10\\%$",
+        "$59.19\\%$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 21 menunjukkan ogif bagi jisim belimbing, dalam g, bagi 60 biji buah belimbing dalam bulan Mei.\nDiagram 21 shows an ogive of masses of starfruit, in g, of 60 starfruits in May.\n\nAntara plot kotak berikut, yang manakah mewakili ogif tersebut?\nWhich of the following box plots represents the ogive?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2026/q40.webp",
+        "alt": "Diagram for Question 40"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-perlis-2026/q40-2.webp",
+          "alt": "Diagram for Question 40"
+        }
+      ]
+    }
+  ]
+}

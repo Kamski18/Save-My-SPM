@@ -1,0 +1,472 @@
+{
+  "id": "matematik-selangor-set-1-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Diberi fungsi kuadratik $f(x) = 2x^2 + 3x + c$ melalui titik $(1, 3)$. Nyatakan nilai $c$.\nGiven quadratic function $f(x) = 2x^2 + 3x + c$ passes through point $(1, 3)$. State the value of $c$.",
+      "choices": [
+        "$8$",
+        "$2$",
+        "$-2$",
+        "$-8$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Permudahkan:\nSimplify:\n\n$$\\frac{m^{-3} \\times m \\times n^3 \\times n}{\\sqrt{m^4 \\times n^2}}$$",
+      "choices": [
+        "$n^2$",
+        "$n^3$",
+        "$m^{-1}n^4$",
+        "$m^{-4}n^3$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Adam merupakan seorang atlet di SMK Dato' Abdul Rahmat, Tampoi. Semasa Kejohanan Olahraga kali ke-30 di sekolahnya, Adam memenangi acara lompat tinggi. Rajah 1 menunjukkan pergerakan lompatannya yang menghasilkan parabola. Lintasan lompatannya boleh diungkapkan oleh fungsi $f(x) = -0.5x^2 + 2x$.\nAdam is an athlete at SMK Dato' Abdul Rahmat, Tampoi. During the school's 30th Track and Field Championship, Adam won the high jump event. Diagram 1 shows the movement of his jump which forms a parabola. The path of the jump can be expressed by the function $f(x) = -0.5x^2 + 2x$.\n\nNyatakan ketinggian maksimum yang dicapai oleh Adam semasa lompatannya.\nState the maximum height reached by Adam during his jump.",
+      "choices": [
+        "$1$",
+        "$2$",
+        "$4$",
+        "$8$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q3.webp",
+        "alt": "Diagram for Question 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 menunjukkan suatu garis lurus $PQ$.\nDiagram 2 shows a straight line $PQ$.\n\nAntara yang berikut, yang manakah nilai yang mungkin bagi $p$?\nWhich of the following is the possible value of $p$?",
+      "choices": [
+        "$0$",
+        "$\\dfrac{1}{2}$",
+        "$1$",
+        "$-1$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q4.webp",
+        "alt": "Diagram for Question 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut, yang manakah nombor terbesar dalam asas 7?\nWhich of the following is the largest number in base 7?",
+      "choices": [
+        "$777$",
+        "$667$",
+        "$666$",
+        "$665$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Diberi\nGiven\n\n$$1045_6 = 1 \\times 6^p + q \\times 6 + 5 \\times 6^0$$\n\nNyatakan nilai $p$ dan nilai $q$.\nState the value of $p$ and of $q$.",
+      "choices": [
+        "$p = 2$, $q = 4$",
+        "$p = 3$, $q = 4$",
+        "$p = 4$, $q = 4$",
+        "$p = 4$, $q = 5$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Antara berikut, yang manakah adalah betul?\nWhich of the following is correct?",
+      "choices": [
+        "Suhu air, $T$, melebihi 40°C / *The water temperature, $T$, is more than 40°C*: $T < 40$",
+        "Isi padu air, $V$, di dalam baldi melebihi 2 liter / *The volume of water, $V$, in a pail is more than 2 litres*: $V \\geq 2$",
+        "Harga, $P$, seekor ikan kerapu sekurang-kurangnya RM45 / *The price, $P$, of a grouper fish is at least RM45*: $P > 45$",
+        "Had laju, $v$, di jalan raya tidak boleh melebihi 90 km/j / *The speed limit, $v$, on the road must not exceed 90 km/h*: $v \\leq 90$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Encik Shazwan ingin membeli insurans kebakaran untuk rumahnya dengan nilai boleh insurans RM365 000. Polisi insurans kebakaran yang ingin dibelinya itu mempunyai peruntukan ko-insurans untuk menginsuranskan 85% daripada nilai boleh insurans hartanya dan deduktibel sebanyak RM2 500. Rumah Encik Shazwan telah mengalami kebakaran dan jumlah kerugiannya adalah sebanyak RM29 000. Hitung bayaran pampasan yang akan diterima Encik Shazwan jika dia menginsuranskan rumahnya dengan jumlah RM250 000.\nEncik Shazwan wants to purchase fire insurance for his house with an insurable value of RM365 000. The fire insurance policy he wants to buy has a co-insurance provision to insure 85% of its insurable value and a deductible of RM2 500. His house caught on fire and the amount of loss is RM29 000. Calculate the amount of compensation he will receive if he insures the house for a sum of RM250 000.",
+      "choices": [
+        "RM17 363.01",
+        "RM20 868.25",
+        "RM23 368.25",
+        "RM26 500.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 3 menunjukkan sebuah prisma tegak dengan tapak mengufuk $PQRS$.\nDiagram 3 shows a right prism with a horizontal base $PQRS$.\n\nDiberi $PQU$ dan $SRT$ adalah satah menegak. Antara berikut, yang manakah adalah normal bagi satah $PQRS$?\nGiven $PQU$ and $SRT$ are vertical planes. Which of the following is the normal to the plane $PQRS$?",
+      "choices": [
+        "$TS$ dan / and $UQ$",
+        "$PQ$ dan / and $UV$",
+        "$TU$ dan / and $VW$",
+        "$UV$ dan / and $TW$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Puan Shanti bekerja sebagai seorang pensyarah dengan gaji bersih bulanan RM8 700. Anggaran perbelanjaan bulanan adalah seperti yang ditunjukkan dalam Jadual 1.\nPuan Shanti works as a lecturer with a monthly net salary of RM8 700. Her estimated monthly expenses are as shown in Table 1.\n\n| Perbelanjaan bulanan / *Monthly expenses* | RM |\n| --- | --- |\n| Ansuran pinjaman perumahan / *Housing loan instalment* | 2 300 |\n| Ansuran kereta / *Car instalment* | 1 100 |\n| Barangan dapur / *Groceries* | 700 |\n| Bil utiliti / *Utility bills* | 440 |\n| Petrol dan tol / *Petrol and toll* | 600 |\n| Melancong / *Travel* | 500 |\n| Insurans / *Insurance* | 380 |\n\nHitung jumlah perbelanjaan tetap Puan Shanti.\nCalculate Puan Shanti's total fixed expenses.",
+      "choices": [
+        "RM2 240",
+        "RM2 620",
+        "RM3 400",
+        "RM3 780"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Rumus $C = 4x + 60$ mewakili jumlah kos, dalam RM, bagi membeli $x$ buah buku. Jika jumlah kos tidak melebihi RM220, berapakah bilangan maksimum buku yang boleh dibeli?\nThe formula $C = 4x + 60$ represents the total cost, in RM, of buying $x$ books. If the total cost does not exceed RM220, what is the maximum number of books that can be bought?",
+      "choices": [
+        "$39$",
+        "$40$",
+        "$41$",
+        "$50$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 4 menunjukkan poligon sekata yang tidak lengkap.\nDiagram 4 shows incomplete regular polygon.\n\nDiberi $\\angle SQR = 18°$, nyatakan bilangan sisi bagi poligon sekata tersebut.\nGiven $\\angle SQR = 18°$, state the number of sides of the regular polygon.",
+      "choices": [
+        "$10$",
+        "$11$",
+        "$12$",
+        "$13$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Encik Deva memenangi hadiah utama berupa wang tunai RM30 000 dalam satu pertandingan. Dia menyimpan 80% daripada wang tersebut di sebuah bank dengan kadar faedah 4% setahun dan faedah dikompaunkan setiap 3 bulan. Hitung jumlah faedah yang diterima pada akhir tahun ketiga simpanannya.\nEncik Deva won a cash grand prize of RM30 000 in a competition. He deposits 80% of this money in a bank with an annual interest rate of 4% and the interest is compounded every 3 months. Calculate the total interest received at the end of the third year of his savings.",
+      "choices": [
+        "RM3 038.48",
+        "RM3 043.80",
+        "RM3 798.09",
+        "RM3 804.75"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Puan Aiza memiliki sebuah rumah kediaman di Setia Perdana. Dia menerima bil cukai pintu daripada Majlis Bandaraya Petaling Jaya. Diberi bahawa kadar cukai pintu ialah 5% dan Puan Aiza membayar cukai pintu RM180 untuk setiap setengah tahun. Hitung anggaran sewa bulanan rumah tersebut.\nPuan Aiza owns a residential house in Setia Perdana. She received a property assessment tax bill from Petaling Jaya City Council. Given that the property tax rate is 5% and Puan Aiza pays RM180 in property assessment tax for each half-year. Calculate the estimated monthly rental of the house.",
+      "choices": [
+        "RM1 080",
+        "RM900",
+        "RM600",
+        "RM300"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Encik Kay mempunyai jumlah pendapatan tahunan sebanyak RM52 280 pada tahun 2025. Jumlah pelepasan cukai yang hendak dituntut ialah RM18 000. Pada Disember 2025, dia membuat pengiraan anggaran cukai pendapatan bagi tahun tersebut. Jika dia berhasrat untuk meminimumkan bayaran cukainya, kombinasi derma dan zakat manakah yang paling sesuai dilakukan sebelum tahun 2026?\nEncik Kay has a total annual income of RM52 280 in the year 2025. The total tax relief he intends to claim is RM18 000. In December 2025, he calculates the estimated income tax for that year. If he intends to minimize his tax payment, which combination of donation and zakat is the most suitable to be made before the year 2026?",
+      "choices": [
+        "Derma / *Donation* RM50, Zakat RM250",
+        "Derma / *Donation* RM150, Zakat RM150",
+        "Derma / *Donation* RM200, Zakat RM100",
+        "Derma / *Donation* RM250, Zakat RM50"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 5 menunjukkan lukisan berskala bagi sebuah permaidani berbentuk bulat berpusat $O$, dilukis dengan skala $1 : 6$.\nDiagram 5 shows a scale drawing of a round shape carpet with centre $O$, is drawn with the scale of $1 : 6$.\n\nSegi tiga $PQR$ ialah satu corak pada permaidani. Panjang $PQ$ dan $QR$ masing-masing ialah 15 cm dan 20 cm. Hitungkan jejari sebenar, dalam cm, bagi permaidani tersebut.\nTriangle $PQR$ is a pattern on the carpet. The length of $PQ$ and $QR$ are 15 cm and 20 cm respectively. Calculate the actual radius, in cm, of the carpet.",
+      "choices": [
+        "$75$",
+        "$78$",
+        "$150$",
+        "$156$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Diberi bahawa $p$ berubah secara songsang dengan kuasa tiga $q$. Ungkapkan $p$ dalam sebutan $q$ dengan menggunakan $k$ sebagai pemalar.\nGiven that $p$ varies inversely as the cube of $q$. Express $p$ in terms of $q$ by using $k$ as the constant.",
+      "choices": [
+        "$p = \\dfrac{k}{q}$",
+        "$p = \\left(\\dfrac{k}{q}\\right)^3$",
+        "$p = \\dfrac{k}{q^3}$",
+        "$p = \\dfrac{k}{\\sqrt[3]{q}}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Diberi bahawa isipadu, $V$ cm³, bagi sebuah silinder berubah secara langsung dengan kuasa dua jejarinya, $r$ cm di mana $V = 83\\ 160$ cm³ apabila $r = 21$ cm. Hitung isipadu, dalam cm³, silinder itu jika jejarinya berkurang sebanyak 50%.\nGiven that the volume, $V$ cm³, of a cylinder varies directly with the square of its radius, $r$ cm where $V = 83\\ 160$ cm³ when $r = 21$ cm. Calculate the volume, in cm³, of the cylinder if its radius is reduced by 50%.",
+      "choices": [
+        "$1\\ 980$",
+        "$3\\ 960$",
+        "$20\\ 790$",
+        "$27\\ 090$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Diberi bahawa matriks $D = \\begin{bmatrix} 1 & 3 & 2 \\\\ 0 & -1 & 4 \\\\ 5 & 2 & 7 \\end{bmatrix}$, tentukan $D_{21}$.\nIt is given that matrix $D = \\begin{bmatrix} 1 & 3 & 2 \\\\ 0 & -1 & 4 \\\\ 5 & 2 & 7 \\end{bmatrix}$, determine $D_{21}$.",
+      "choices": [
+        "$-1$",
+        "$0$",
+        "$2$",
+        "$4$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Diberi bahawa penentu kepada matriks $\\begin{bmatrix} a & 10 \\\\ 11 & 10 \\end{bmatrix}$ ialah 30. Cari nilai $a$.\nGiven that the determinant of matrix $\\begin{bmatrix} a & 10 \\\\ 11 & 10 \\end{bmatrix}$ is 30. Find the value of $a$.",
+      "choices": [
+        "$-8$",
+        "$8$",
+        "$13$",
+        "$14$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 6 menunjukkan graf jarak-masa bagi gerakan suatu zarah dalam tempoh 11 saat.\nDiagram 6 shows the distance-time graph for the motion of a particle for a period of 11 seconds.\n\nDiberi laju zarah dalam tempoh 2 saat yang pertama ialah 450 m/min, hitung nilai $d$.\nGiven the speed of the particle in the first 2 seconds is 450 m/min, calculate the value of $d$.",
+      "choices": [
+        "$15$",
+        "$22.5$",
+        "$25$",
+        "$30$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 7 menunjukkan graf laju-masa bagi pergerakan zarah $E$ dalam tempoh 10 saat.\nDiagram 7 shows the speed-time graph for the movement of particle $E$ for a period of 10 seconds.\n\nDiberi bahawa jarak yang dilalui oleh zarah $E$ dalam tempoh 8 saat terakhir ialah 100 m. Hitung nilai $t$.\nGiven that the distance travelled by particle $E$ in the last 8 seconds is 100 m. Calculate the value of $t$.",
+      "choices": [
+        "$6$",
+        "$7$",
+        "$8$",
+        "$9$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 8 menunjukkan kedudukan meja guru dan meja murid di dalam kelas 4A. Diberi bahawa koordinat meja Danny ialah $(8, 1)$ pada awal tahun.\nDiagram 8 shows the positions of the teacher's table and students' tables in class 4A. Given the coordinates of Danny's table are $(8, 1)$ at the beginning of the year.\n\nSeminggu kemudian, disebabkan masalah penglihatan Danny, guru kelas 4A, Cikgu Hadi, menukarkan kedudukan Danny di bawah translasi $\\begin{pmatrix} -3 \\\\ 4 \\end{pmatrix}$. Tentukan koordinat bagi kedudukan baharu Danny.\nA $(4, 4)$",
+      "choices": [
+        "week later, due to Danny's poor eyesight, his class teacher of 4A, Cikgu Hadi, changed his seat under a translation of $\\begin{pmatrix} -3 \\\\ 4 \\end{pmatrix}$. Determine the coordinates of Danny's new position.",
+        "$(5, 5)$",
+        "$(11, 5)$",
+        "$(12, 4)$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Transformasi $\\mathbf{P}$ dan $\\mathbf{Q}$ ditakrifkan seperti berikut:\nThe transformation $\\mathbf{P}$ and $\\mathbf{Q}$ are defined as follows:\n\n- $\\mathbf{P}$ ialah satu pantulan pada paksi-$y$. / *$\\mathbf{P}$ is a reflection in the $y$-axis.*\n- $\\mathbf{Q}$ ialah satu pantulan pada garis $y = -1$. / *$\\mathbf{Q}$ is a reflection in the line $y = -1$.*\n\nCari satu transformasi tunggal yang setara dengan gabungan transformasi $\\mathbf{PQ}$.\nFind a single transformation which is equivalent to the combined transformation $\\mathbf{PQ}$.",
+      "choices": [
+        "Pantulan pada garis lurus $y = x$ / *Reflection in the straight line $y = x$*",
+        "Pantulan pada garis lurus $y = x + 1$ / *Reflection in the straight line $y = x + 1$*",
+        "Putaran $180°$ pada pusat $(-1, 0)$ / *Rotation of $180°$ at the centre $(-1, 0)$*",
+        "Putaran $180°$ pada pusat $(0, -1)$ / *Rotation of $180°$ at the centre $(0, -1)$*"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 9 menunjukkan segi tiga $PQR$ dan $JKL$ yang dilukis pada satah Cartes.\nDiagram 9 shows triangles $PQR$ and $JKL$ drawn on a Cartesian plane.\n\nSegi tiga $PQR$ ialah objek bagi segi tiga $JKL$ di bawah suatu pembesaran. Perbezaan luas antara segi tiga $PQR$ dan $JKL$ ialah 25 unit². Cari luas, dalam unit², bagi segi tiga $JKL$.\nTriangle $PQR$ is the object of triangle $JKL$ under an enlargement. The difference in area between triangles $PQR$ and $JKL$ is 25 unit². Find the area, in unit², of triangle $JKL$.",
+      "choices": [
+        "$20$",
+        "$45$",
+        "$50$",
+        "$75$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Antara berikut, yang manakah merupakan satu pernyataan?\nWhich of the following is a statement?",
+      "choices": [
+        "Tolong ambil buku ini / *Please take that book*",
+        "$2x + 8 = 10$",
+        "$2y - 3 - 6y$",
+        "1 m bersamaan dengan 100 cm / *1 m is equal to 100 cm*"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 10 menunjukkan songsangan bagi suatu implikasi.\nDiagram 10 shows an inverse of implication.\n\n> Jika 7 bukan nombor perdana, maka 7 tidak mempunyai dua faktor.\n> *If 7 is not a prime number, then 7 does not have two factors.*\n\nAntara berikut, yang manakah adalah akas bagi implikasi tersebut?\nWhich of the following is a converse of the implication?",
+      "choices": [
+        "Jika 7 mempunyai dua faktor, maka 7 ialah nombor perdana. / *If 7 has two factors, then 7 is a prime number.*",
+        "Jika 7 ialah nombor perdana, maka 7 mempunyai dua faktor. / *If 7 is a prime number, then 7 has two factors.*",
+        "Jika 7 tidak mempunyai dua faktor, maka 7 bukan nombor perdana. / *If 7 does not have two factors, then 7 is not a prime number.*",
+        "Jika 7 bukan nombor perdana, maka 7 mempunyai dua faktor. / *If 7 is not a prime number, then 7 has two factors.*"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Diberi bahawa set semesta, $\\xi = \\{x : 20 \\leq x \\leq 30\\}$, set $A = \\{x : x$ nombor gandaan $4\\}$, set $B = \\{x : x$ nombor genap$\\}$ dan set $C = \\{x : x$ nombor gandaan $5\\}$. Senaraikan semua unsur bagi $(B \\cap C) \\cup A$.\nGiven that the universal set, $\\xi = \\{x : 20 \\leq x \\leq 30\\}$, set $A = \\{x : x$ is a multiple of $4\\}$, set $B = \\{x : x$ is an even number$\\}$ and set $C = \\{x : x$ is a multiple of $5\\}$. List all the elements of $(B \\cap C) \\cup A$.",
+      "choices": [
+        "$\\{20, 24, 25, 30\\}$",
+        "$\\{20, 24, 28, 30\\}$",
+        "$\\{20, 22, 24, 26, 28, 30\\}$",
+        "$\\{21, 22, 23, 24, 25, 26, 27, 28, 29\\}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Seramai 80 orang peserta telah menghadiri sebuah bengkel teknik menjawab. Daripada jumlah peserta, 55 orang lulus mata pelajaran Sejarah manakala 57 orang lulus mata pelajaran Geografi. Terdapat 10 orang peserta gagal kedua-dua mata pelajaran tersebut. Hitung bilangan peserta yang lulus dalam satu mata pelajaran sahaja.\nA $13$",
+      "choices": [
+        "total of 80 participants attended an answering technique workshop. From the total participants, 55 participants passed History subject while 57 participants passed Geography subject. There are 10 participants who fail both subjects. Calculate the number of participants who passed only one subject.",
+        "$15$",
+        "$28$",
+        "$42$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 11 menunjukkan rantau berlorek yang memuaskan sistem ketaksamaan linear.\nDiagram 11 shows a shaded region that satisfies the system of linear inequalities.\n\nTentukan semua ketaksamaan linear yang memuaskan rantau berlorek yang diberikan.\nDetermine all the linear inequalities that satisfy the shaded region given.",
+      "choices": [
+        "$y + x \\geq 5$, $y < 2x$ dan / and $y \\geq 1$",
+        "$y + x < 5$, $y \\geq 2x$ dan / and $y \\geq 1$",
+        "$y + x \\leq 5$, $y < 2x$ dan / and $y \\geq 1$",
+        "$y + x < 5$, $y \\leq 2x$ dan / and $y \\geq 1$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, bilangan darjah yang manakah boleh digunakan untuk melukis suatu graf mudah?\nWhich of the following degrees of vertices can be used to draw a simple graph?",
+      "choices": [
+        "$3, 2, 1, 4, 2, 1$",
+        "$2, 3, 4, 3, 1$",
+        "$1, 2, 3, 3, 1$",
+        "$1, 3, 2, 3$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Jika min bagi 6 nombor ialah 10, berapakah hasil tambah semua nombor tersebut?\nIf the mean of 6 numbers is 10, what is the sum of all the numbers?",
+      "choices": [
+        "$16$",
+        "$60$",
+        "$70$",
+        "$80$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Cari julat antara kuartil bagi data berikut:\nFind the interquartile range of the following data:\n\n> $12, 6, 8, 4, 10, 2$",
+      "choices": [
+        "$4$",
+        "$6$",
+        "$8$",
+        "$10$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Sebuah syarikat menghasilkan dua jenis sos tomato, iaitu produk $X$ dan produk $Y$. Jadual 2 menunjukkan varians bagi produk $X$ dan produk $Y$.\n\n| Produk / *Product* | $X$ | $Y$ |\n| --- | --- | --- |\n| Varians / *Variance* | 1.21 | 1.69 |\n\nProduk yang lebih berkualiti ialah\nA better-quality product is\nA produk $X$ kerana mempunyai sisihan piawai yang lebih kecil. / *product $X$ because it has a smaller standard deviation.*",
+      "choices": [
+        "company produces two types of tomato sauce, namely product $X$ and product $Y$. Table 2 shows the variance for product $X$ and product $Y$.",
+        "produk $X$ kerana mempunyai sisihan piawai yang lebih besar. / *product $X$ because it has a larger standard deviation.*",
+        "produk $Y$ kerana mempunyai sisihan piawai yang lebih kecil. / *product $Y$ because it has a smaller standard deviation.*",
+        "produk $Y$ kerana mempunyai sisihan piawai yang lebih besar. / *product $Y$ because it has a larger standard deviation.*"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Plot kotak di bawah menunjukkan jualan bilangan kotak susu jenama A, B, C dan D. Merujuk kepada median dan julat antara kuartil, plot kotak yang manakah mewakili prestasi jualan yang terbaik?\nThe box plot below shows the sales of boxes of milk brand A, B, C and D. Based on median and interquartile range, which of the following box plot represent the best sales performance?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Seorang pengawas perpustakaan dipilih secara rawak daripada 15 orang murid perempuan dan 25 orang murid lelaki. Hitung kebarangkalian bahawa seorang murid perempuan dipilih.\nA $\\dfrac{1}{4}$",
+      "choices": [
+        "librarian is chosen at random from 15 female pupils and 25 male pupils. Calculate the probability that a female pupil is selected.",
+        "$\\dfrac{3}{8}$",
+        "$\\dfrac{3}{5}$",
+        "$\\dfrac{5}{8}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Zafran dan Nazmi telah menghadiri pemilihan pemain bola sepak sekolah. Kebarangkalian Zafran terpilih adalah $\\dfrac{3}{5}$ manakala kebarangkalian Nazmi terpilih pula adalah $\\dfrac{3}{7}$. Hitung kebarangkalian bahawa hanya seorang daripada mereka yang terpilih sebagai pemain bola sepak sekolah.\nZafran and Nazmi attended the school football player selection. The probability that Zafran is selected is $\\dfrac{3}{5}$ while the probability that Nazmi is selected is $\\dfrac{3}{7}$. Calculate the probability that only one of them is selected as the school football player.",
+      "choices": [
+        "$\\dfrac{6}{35}$",
+        "$\\dfrac{9}{35}$",
+        "$\\dfrac{12}{35}$",
+        "$\\dfrac{18}{35}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 12 menunjukkan graf fungsi trigonometri $y = a \\cos bx + c$.\nDiagram 12 shows the graph of the trigonometric function $y = a \\cos bx + c$.\n\nApakah persamaan yang mewakili graf fungsi trigonometri tersebut?\nWhat is the equation that represents the graph of the trigonometric function?",
+      "choices": [
+        "$y = 3 \\cos 8x + 2$",
+        "$y = 3 \\cos 2x + 2$",
+        "$y = 5 \\cos 2x + 1$",
+        "$y = 2 \\cos 8x + 5$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2026/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

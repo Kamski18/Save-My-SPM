@@ -1,0 +1,505 @@
+{
+  "id": "matematik-terengganu-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Suatu nombor $X$, apabila dibundarkan kepada tiga angka bererti akan menjadi $12\\ 000$. Nilai yang mungkin bagi $X$ ialah\nA $11\\ 847$",
+      "choices": [
+        "number $X$, when rounded to three significant figures is $12\\ 000$. The possible value of $X$ is",
+        "$11\\ 954$",
+        "$12\\ 050$",
+        "$12\\ 100$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "$11001_2 - N > 15_8$. Hitung nilai $N$.\n$11001_2 - N > 15_8$. Calculate the value of $N$.",
+      "choices": [
+        "$1011_2$",
+        "$1100_2$",
+        "$1101_2$",
+        "$1110_2$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Ungkapkan $5(5^2 + 4 \\times 5 + 2)$ sebagai satu nombor dalam asas lima.\nExpress $5(5^2 + 4 \\times 5 + 2)$ as a number in base five.",
+      "choices": [
+        "$142_5$",
+        "$241_5$",
+        "$1042_5$",
+        "$1420_5$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Encik Razali menyimpan RM5 000 di sebuah bank dengan kadar faedah mudah 3% setahun. Hitung jumlah faedah yang diperolehnya selepas 2 tahun.\nEncik Razali deposited RM5 000 in a bank with a simple interest rate of 3% per annum. Calculate the total interest that he earned after 2 years.",
+      "choices": [
+        "RM150",
+        "RM300",
+        "RM3 000",
+        "RM5 300"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Encik Kamal merupakan seorang jurutera. Gaji tahunannya pada tahun 2025 ialah RM81 600. Antara berikut yang manakah merupakan pengecualian cukai bagi Encik Kamal?\nEncik Kamal is an engineer. His annual salary in 2025 is RM81 600. Which of the following is a tax exemption for Encik Kamal?",
+      "choices": [
+        "Membeli komputer riba / *Buying a laptop*",
+        "Membayar kos rawatan perubatan ibu bapa / *Pay for the medical expenses of parents*",
+        "Membeli polisi insuran pendidikan untuk anak / *Buy education insurance policy for children*",
+        "Menderma kepada pertubuhan kebajikan / *Donate to charity organizations*"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Permudahkan\nSimplify\n\n$$\\frac{(5p^3q^2)^2}{10p^2q^3}$$",
+      "choices": [
+        "$p^4q$",
+        "$\\dfrac{1}{2}p^7q$",
+        "$\\dfrac{5}{2}p^4q$",
+        "$\\dfrac{5}{2}p^7q$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Jumlah pendapatan individu kurang daripada jumlah perbelanjaannya. Pernyataan ini merujuk kepada\nIndividual's total income is less than the total expenses. This statement refers to",
+      "choices": [
+        "Lebihan pelaburan / *Investment surplus*",
+        "Aliran tunai negatif / *Negative cash flow*",
+        "Bajet seimbang / *Balanced budget*",
+        "Aliran tunai positif / *Positive cash flow*"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 1 menunjukkan satu jujukan nombor.\nDiagram 1 shows a number sequence.\n\n> $1, 4, 9, 16, \\dots$\n\nAntara berikut, yang manakah mewakili ungkapan algebra bagi jujukan nombor itu?\nWhich of the following represents the algebraic expression for the number sequence?",
+      "choices": [
+        "$n^2$ ; $n = 1, 2, 3, \\dots$",
+        "$2n$ ; $n = 1, 2, 3, \\dots$",
+        "$n^2 + 1$ ; $n = 1, 2, 3, \\dots$",
+        "$n(n + 1)$ ; $n = 1, 2, 3, \\dots$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Farah mempunyai polisi insurans perubatan dengan fasal penyertaan peratusan ko-insurans 75/25 dalam polisinya. Hitung kos yang ditanggung oleh Farah jika kos perubatan yang ialah RM4 200.\nFarah has a medical insurance policy with a 75/25 co-insurance percentage participation clause in her policy. Calculate the cost borne by her if the medical cost is RM4 200.",
+      "choices": [
+        "RM630",
+        "RM1 050",
+        "RM2 100",
+        "RM3 150"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "$M$ berubah secara songsang dengan $N$ dan $N = 2P + 1$. Diberi $M = 0.05$ apabila $P = 2$. Ungkapkan $M$ dalam sebutan $N$.\n$M$ varies inversely as $N$ and $N = 2P + 1$. Given $M = 0.05$ when $P = 2$. Express $M$ in terms of $N$.",
+      "choices": [
+        "$M = \\dfrac{0.25}{N}$",
+        "$M = \\dfrac{0.10}{N}$",
+        "$N = \\dfrac{0.25}{M}$",
+        "$N = \\dfrac{0.10}{M}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Selesaikan ketaksamaan yang berikut:\nSolve the inequalities:\n\n$$-\\frac{x}{3} < 9$$",
+      "choices": [
+        "$x < -3$",
+        "$x > -3$",
+        "$x < -27$",
+        "$x > -27$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 2 menunjukkan sebuah tangki air berbentuk silinder.\nDiagram 2 shows a cylindrical water tank.\n\nDiberi jejari silinder ialah $(3x - 2)$ cm. Ungkapkan isipadu, dalam cm³, silinder itu.\nGiven that the radius of a cylinder is $(3x - 2)$ cm. Express the volume in cm³, of the cylinder.",
+      "choices": [
+        "$(480x^2 + 320)\\pi$",
+        "$(480x^2 + 960x + 320)\\pi$",
+        "$(720x^2 - 960x + 320)\\pi$",
+        "$(720x^2 + 960x - 320)\\pi$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut graf manakah yang mewakili $f(x) = 12 - x^3$?\nWhich of the following graphs represents the $f(x) = 12 - x^3$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Cari punca-punca bagi persamaan kuadratik, $x(x - 7) = 3\\left(\\dfrac{2}{3} - \\dfrac{7x}{2}\\right)$.\nFind the roots of the quadratic equation, $x(x - 7) = 3\\left(\\dfrac{2}{3} - \\dfrac{7x}{2}\\right)$.",
+      "choices": [
+        "$x = -4$, $x = -\\dfrac{1}{2}$",
+        "$x = -4$, $x = \\dfrac{1}{2}$",
+        "$x = 4$, $x = -\\dfrac{1}{2}$",
+        "$x = 4$, $x = \\dfrac{1}{2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Diberi matriks $P = \\begin{bmatrix} -3 & 6 \\\\ 0 & 4 \\\\ 1 & 8 \\end{bmatrix}$. Tentukan unsur $p_{32}$.\nGiven that matrix $P = \\begin{bmatrix} -3 & 6 \\\\ 0 & 4 \\\\ 1 & 8 \\end{bmatrix}$. Determine the element $p_{32}$.",
+      "choices": [
+        "$8$",
+        "$6$",
+        "$1$",
+        "$-3$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "$$\\frac{1}{2}\\begin{bmatrix} -2 & -6 \\\\ 4 & -4 \\end{bmatrix} + 3\\begin{bmatrix} -1 & 4 \\\\ 3 & -1 \\end{bmatrix} - \\begin{bmatrix} 3 & -4 \\\\ 2 & -1 \\end{bmatrix} =$$",
+      "choices": [
+        "$\\begin{bmatrix} -7 & 5 \\\\ 13 & 12 \\end{bmatrix}$",
+        "$\\begin{bmatrix} -7 & 13 \\\\ 9 & -4 \\end{bmatrix}$",
+        "$\\begin{bmatrix} -7 & 13 \\\\ 7 & -4 \\end{bmatrix}$",
+        "$\\begin{bmatrix} -7 & -4 \\\\ 13 & -10 \\end{bmatrix}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Jadual 2 menunjukkan beberapa nilai bagi pembolehubah $x$ dan $y$, dengan keadaan $y$ berubah secara songsang dengan punca kuasa tiga $x$.\nTable 2 shows several values for the variables $x$ and $y$, such that $y$ varies inversely with the cube root of $x$.\n\n| $x$ | 1 | $m$ |\n| --- | --- | --- |\n| $y$ | 2 | 4 |\n\nHitung nilai $m$.\nCalculate the value of $m$.",
+      "choices": [
+        "$\\dfrac{1}{64}$",
+        "$\\dfrac{1}{8}$",
+        "$8$",
+        "$64$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 3 menunjukkan graf laju-masa bagi pergerakan sebuah zarah dalam tempoh 15 saat.\nDiagram 3 shows the speed-time graph for the movement of a particle for a period of 15 seconds.\n\nHitung nyah pecutan, dalam m s⁻², zarah itu dalam 5 saat terakhir.\nCalculate the deceleration in m s⁻² of the particle for the last 5 seconds.",
+      "choices": [
+        "$0.25$",
+        "$1.33$",
+        "$4.00$",
+        "$5.00$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Senaraikan semua integer $x$ yang memuaskan kedua-dua ketaksamaan linear serentak $\\frac{1}{2}(x - 4) \\leq x - 1$ dan $4x - 2 < 10$.\nList all the integers of $x$ that satisfy the linear inequalities $\\frac{1}{2}(x - 4) \\leq x - 1$ and $4x - 2 < 10$.",
+      "choices": [
+        "$-2, -1, 0, 1, 2, 3$",
+        "$-2, -1, 0, 1, 2$",
+        "$-1, 0, 1, 2, 3$",
+        "$-1, 0, 1, 2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "$$\\begin{bmatrix} 5 & -2 \\\\ 2 & 1 \\end{bmatrix}\\begin{bmatrix} 4 \\\\ -3 \\end{bmatrix} =$$",
+      "choices": [
+        "$\\begin{bmatrix} 20 & -8 \\\\ -6 & -3 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 20 & 6 \\\\ 8 & -3 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 14 \\\\ 5 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 26 \\\\ 5 \\end{bmatrix}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "$S(4, 9)$ ialah imej bagi $T(-2, 3)$ di bawah satu translasi $\\begin{bmatrix} x \\\\ y \\end{bmatrix}$. Nyatakan translasi $\\begin{bmatrix} x \\\\ y \\end{bmatrix}$.\n$S(4, 9)$ is an image of $T(-2, 3)$ under a translation $\\begin{bmatrix} x \\\\ y \\end{bmatrix}$. State the translation of $\\begin{bmatrix} x \\\\ y \\end{bmatrix}$.",
+      "choices": [
+        "$\\begin{bmatrix} 2 \\\\ -6 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 2 \\\\ 6 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 6 \\\\ 6 \\end{bmatrix}$",
+        "$\\begin{bmatrix} -6 \\\\ 6 \\end{bmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 5 menunjukkan dua segi tiga bersudut tegak. $T$ ialah titik tengah $SQ$ dan $ST = 8$ cm.\nDiagram 5 shows two right-angled triangles. $T$ is the midpoint of $SQ$ and $ST = 8$ cm.\n\nTentukan nilai bagi $x + y$.\nDetermine the value of $x + y$.",
+      "choices": [
+        "$14°28'$",
+        "$38°39'$",
+        "$53°7'$",
+        "$91°47'$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 6 menunjukkan satu bulatan unit.\nDiagram 6 shows a unit circle.\n\nCari koordinat titik $P$.\nFind the coordinate of point $P$.",
+      "choices": [
+        "$(-0.87, 0.50)$",
+        "$(0.87, 0.50)$",
+        "$(0.50, -0.87)$",
+        "$(-0.50, 0.87)$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 7 menunjukkan dua sisi empat $P$ dan $Q$.\nDiagram 7 shows two quadrilaterals, $P$ and $Q$.\n\nSisi empat $Q$ ialah imej bagi sisi empat $P$ di bawah satu pembesaran. Faktor skala bagi pembesaran itu ialah $\\frac{1}{2}$. Antara berikut, pernyataan manakah yang benar tentang saiz imej dan saiz objek?\nQuadrilateral $Q$ is the image of quadrilateral $P$ under an enlargement. The scale factor for the enlargement is $\\frac{1}{2}$. Which of the following statements is true about the size of the image and the size of the object?",
+      "choices": [
+        "Saiz imej lebih besar daripada saiz objek / *The size of the image is larger than the size of the object*",
+        "Saiz imej sama dengan saiz objek / *The size of the image is equal to the size of the object*",
+        "Saiz imej lebih kecil daripada saiz objek / *The size of the image is smaller than the size of the object*",
+        "Kedudukan imej bertentangan dengan objek / *The position of the image is opposite to the object*"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 8 menunjukkan pentagon tak sekata $PQRST$ dilukis pada satu satah Cartes.\nDiagram 8 shows an irregular pentagon $PQRST$ drawn on a Cartesian plane.\n\nAntara titik-titik $A$, $B$, $C$ dan $D$, yang manakah imej bagi bucu $S$ di bawah putaran $90°$ ikut arah jam pada pusat $(3, 4)$?\nWhich of the points $A$, $B$, $C$ and $D$ is the image of vertex $S$ under a rotation of $90°$ clockwise at centre $(3, 4)$?",
+      "choices": [
+        "$A$",
+        "$B$",
+        "$C$",
+        "$D$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 9 menunjukkan dua buah sisi empat yang dilukis pada grid segi empat sama. $P'$ ialah imej bagi $P$ di bawah suatu putaran.\nDiagram 9 shows two quadrilaterals drawn on a grid of equal squares. $P'$ is the image of $P$ under a rotation.\n\nPerihalkan putaran itu.\nDescribe the rotation.",
+      "choices": [
+        "Pusat / *Centre* $(0, 1)$, ikut arah jam / *clockwise*, $90°$",
+        "Pusat / *Centre* $(1, 0)$, ikut arah jam / *clockwise*, $90°$",
+        "Pusat / *Centre* $(1, 0)$, lawan arah jam / *anticlockwise*, $90°$",
+        "Pusat / *Centre* $(1, 1)$, lawan arah jam / *anticlockwise*, $90°$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 10 menunjukkan sebuah bulatan $PQRST$. Diberi bahawa panjang lengkok $PQ = 2ST$ dan $\\angle TPS = 25°$.\nDiagram 10 shows a circle $PQRST$. Given that the length of arc $PQ = 2ST$ and $\\angle TPS = 25°$.\n\nHitung nilai $x + y$.\nFind the value of $x + y$.",
+      "choices": [
+        "$125$",
+        "$115$",
+        "$105$",
+        "$95$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 11 menunjukkan gambar rajah Venn dengan set semesta $\\xi = V \\cup W$.\nDiagram 11 shows a Venn diagram with the universe set $\\xi = V \\cup W$.\n\nSenaraikan semua subset bagi set $V$.\nList all the subsets of set $V$.",
+      "choices": [
+        "$\\{\\ \\}, \\{6\\}, \\{7\\}, \\{8\\}$",
+        "$\\{\\ \\}, \\{6\\}, \\{7\\}, \\{6, 7\\}$",
+        "$\\{\\ \\}, \\{6\\}, \\{7\\}, \\{8\\}, \\{6, 7\\}, \\{6, 8\\}, \\{6, 7, 8\\}$",
+        "$\\{\\ \\}, \\{6\\}, \\{7\\}, \\{8\\}, \\{6, 7\\}, \\{6, 8\\}, \\{7, 8\\}, \\{6, 7, 8\\}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 12 menunjukkan gambar rajah Venn dengan set semesta $\\xi$, set $P$ dan set $Q$.\nDiagram 12 shows a Venn diagram with the universal set $\\xi$, set $P$ and set $Q$.\n\nDiberi set $R$ ialah satu set dengan keadaan $R \\cap P = \\phi$ dan $R \\subset Q$. Antara gambar rajah Venn berikut, yang manakah menunjukkan hubungan antara set $P$, set $Q$ dan set $R$?\nGiven a set $R$ is a set with the conditions $R \\cap P = \\phi$ and $R \\subset Q$. Which of the following Venn diagrams shows the relationship between set $P$, set $Q$ and set $R$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q30.webp",
+        "alt": "Diagram for Question 30"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-terengganu-2026/q30-2.webp",
+          "alt": "Diagram for Question 30"
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "stem": "Diberi maklumat darjah bagi satu graf terarah dengan empat bucu, $V = \\{P, Q, R, S\\}$ adalah seperti berikut:\nGiven the degree information for a directed graph with four vertices, $V = \\{P, Q, R, S\\}$ is as follows:\n\n$$d_{in}(P) = 1,\\ d_{out}(P) = 1 \\qquad d_{in}(Q) = 2,\\ d_{out}(Q) = 2$$\n$$d_{in}(R) = 3,\\ d_{out}(R) = 2 \\qquad d_{in}(S) = 1,\\ d_{out}(S) = 2$$\n\nAntara rajah berikut, manakah yang mewakili graf tersebut?\nWhich of the following diagrams represents the graph?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 32 menunjukkan satu graf mudah.\nDiagram 32 shows a simple graph.\n\nAntara berikut, yang manakah merupakan senarai bucu bagi graf yang diberikan?\nWhich of the following is the list of vertices for the given graph?",
+      "choices": [
+        "$\\{P, Q, R, S\\}$",
+        "$\\{P, Q, R, S, T\\}$",
+        "$\\{P, Q, S, T, U\\}$",
+        "$\\{P, Q, R, S, T, U\\}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 13 menunjukkan satu hujah deduktif.\nDiagram 13 shows a deductive argument.\n\n> Premis 1 / *Premise 1* : Jika $m + 1 = 5$, maka $m$ adalah nombor positif / *If $m + 1 = 5$, then $m$ is a positive number.*\n>\n> Premis 2 / *Premise 2* : ............\n>\n> Kesimpulan / *Conclusion* : $m + 1 \\neq 5$\n\nAntara premis 2 berikut, yang manakah menjadikan hujah di atas sah dan munasabah?\nWhich of the following 2 premises makes the above argument valid and sound?",
+      "choices": [
+        "$m$ adalah nombor negatif / *$m$ is a negative number*",
+        "$m$ bukan nombor positif / *$m$ is not a positive number*",
+        "5 adalah nombor positif / *5 is a positive number*",
+        "5 bukan nombor positif / *5 is not a positive number*"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Min bagi lapan nombor ialah 55. Jika satu nombor, $q$, ditambah ke dalam set data tersebut, min baharu ialah 53. Apakah nilai $q$?\nThe mean of eight numbers is 55. If a number, $q$, is added into the set of data, the new mean is 53. What is the value of $q$?",
+      "choices": [
+        "$25$",
+        "$32$",
+        "$37$",
+        "$43$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 13 menunjukkan plot titik bagi suatu data.\nDiagram 13 shows a dot plot of a set of data.\n\nAntara berikut, manakah menunjukkan data yang betul bagi plot titik itu?\nWhich of the following show the correct data for the dot plot?",
+      "choices": [
+        "Min / *Mean* $5.83$, median $6$, julat antara kuartil / *interquartile range* $4.5$",
+        "Min / *Mean* $5.83$, median $5$, julat antara kuartil / *interquartile range* $4.5$",
+        "Min / *Mean* $6$, median $5$, julat antara kuartil / *interquartile range* $9$",
+        "Min / *Mean* $6$, median $6$, julat antara kuartil / *interquartile range* $9$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Satu set data mengandungi lima nombor. Median dan mod bagi set data ini ialah masing-masing 10 dan 12. Antara set berikut, yang manakah mewakili data tersebut?\nA $\\{8, 9, 10, 11, 12\\}$",
+      "choices": [
+        "set of data contains five numbers. The median and the mode of the set of data is 10 and 12 respectively. Which of the following sets represent the data?",
+        "$\\{7, 10, 10, 12, 12\\}$",
+        "$\\{5, 8, 10, 12, 12\\}$",
+        "$\\{10, 12, 12, 14, 15\\}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Kelas tambahan hujung minggu dihadiri 40 orang murid. Terdapat 18 orang murid perempuan dan beberapa orang murid lelaki. Hitung kebarangkalian murid lelaki dalam kelas itu.\nA $\\dfrac{2}{11}$",
+      "choices": [
+        "weekend extra class has 40 students. There are 18 girls and some boys. Calculate the probability to choose a boy in that class.",
+        "$\\dfrac{9}{20}$",
+        "$\\dfrac{11}{20}$",
+        "$\\dfrac{9}{11}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 14 menunjukkan sebuah papan sasar yang digunakan oleh Aiman dalam latihan memanah.\nDiagram 14 shows a target board used by Aiman during archery practice.\n\nKebarangkalian Aiman membidik panah dengan tepat ke sasaran ialah 0.85. Jika Aiman melepaskan 60 bidikan, hitung bilangan bidikan yang dijangka tidak tepat.\nThe probability that Aiman will hit the target accurately is 0.85. If Aiman shoots 60 arrows, calculate the expected number of inaccurate shots.",
+      "choices": [
+        "$9$",
+        "$15$",
+        "$45$",
+        "$51$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Seorang pengurus sumber manusia merekodkan umur, dalam tahun bagi 8 orang pekerja di sebuah syarikat ialah 25, 27, 27, $x$, 32, 33, 50 dan 52. Diberi bahawa min umur pekerja tersebut ialah 34.5. Hitung sisihan piawai bagi data tersebut.\nA $7.86$",
+      "choices": [
+        "human resources manager records the ages, in years, of 8 employees in a company as 25, 27, 27, $x$, 32, 33, 50 and 52. Given that the mean age of the employees is 34.5. Calculate the standard deviation of the data.",
+        "$8.86$",
+        "$9.86$",
+        "$10.86$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 15 ialah sebuah ogif yang menunjukkan maklumat kandungan garam dalam mg yang terdapat dalam 60 jenis makanan.\nDiagram 15 is an ogive shows information on the sodium content in mg found in 60 types of food.\n\nBerdasarkan ogif hitung julat antara kuartil.\nBased on the ogive, calculate the interquartile range.",
+      "choices": [
+        "84 mg",
+        "85 mg",
+        "86 mg",
+        "87 mg"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2026/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}
