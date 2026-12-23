@@ -1,0 +1,470 @@
+{
+  "id": "perniagaan-terengganu-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Pasangan manakah berkaitan ciri perniagaan francais? (Francaisor → Francaisi)",
+      "choices": [
+        "Memberikan kebenaran menggunakan cap dagangan → Menentukan tempoh perjanjian kontrak",
+        "Merancang aktiviti promosi perniagaan → Membuat pembayaran fi",
+        "Mengikut sistem yang telah ditetapkan → Menjalankan penyelidikan pemasaran",
+        "Menyediakan sumber manusia → Mempunyai reka bentuk yang seragam"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Maklumat berikut berkaitan sebuah bentuk pemilikan perniagaan.\n• Tidak berunsurkan politik\n• Anggota menerima dividen\n\nApakah contoh bentuk pemilikan tersebut?",
+      "choices": [
+        "Global Vanture Sdn. Bhd",
+        "Klinik Kanak-Kanak Mohan dan Omar",
+        "Koperasi Penduduk Taman Mulia",
+        "Kedai Runcit Gayah"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Apakah kelebihan menjadi rakan kongsi lelap?",
+      "choices": [
+        "Bayaran gaji secara bulanan",
+        "Bebas menguruskan perniagaan",
+        "Hanya menyumbang modal perniagaan",
+        "Kerugian tidak melibatkan aset peribadi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Antara berikut, pernyataan manakah berkaitan syarikat awam berhad?\nI Menikmati ekonomi bidangan\nII Laporan tahunan diterbitkan kepada umum\nIII Pembelian saham dikalangan ahli keluarga\nIV Menanggung liabiliti tidak terhad",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Maklumat berkaitan sebuah perniagaan Agensi Pelancongan Mulia Sdn. Bhd.\n• 25 orang pekerja tetap\n• Jualan tahunan sebanyak RM 895 000\n\nApakah klasifikasi perniagaan tersebut? (Sektor, Saiz)",
+      "choices": [
+        "Kedua, Kecil",
+        "Ketiga, Besar",
+        "Kedua, Besar",
+        "Ketiga, Kecil"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Situasi manakah yang berkaitan dengan sektor primer.",
+      "choices": [
+        "Encik Alias merupakan petani dalam bidang hidroponik",
+        "Puan Yati menjual kopi yang dibrew segar",
+        "Puan Susanti membuka pusat tuisyen",
+        "Encik Lim pengusaha kilang tayar"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Antara berikut, manakah faktor peralihan sektor dari selepas merdeka kepada era 1990-an?\nI Pengurangan kebergantungan kepada barang import\nII Menggalakkan aktiviti pengeluarkan sumber semula jadi\nIII Meningkatkan aktiviti perkhidmatan selepas jualan\nIV Penyumbang utama eksport malaysia",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Apakah akta yang menghalang syarikat daripada menyembunyikan maklumat berkaitan produk yang dijual?",
+      "choices": [
+        "Akta Sewa Beli 1967",
+        "Akta Kawalan Harga 1946",
+        "Akta Perhubungan Industri 1967",
+        "Akta Perihal Dagangan 1972"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Gambar 1 berkaitan peranan sebuah agensi kerajaan.\n\nApakah peranan agensi tersebut?",
+      "choices": [
+        "Menjalankan aktiviti promosi perniagaan",
+        "Menawarkan pembiayaan kewangan",
+        "Menawarkan latihan dan pembangunan",
+        "Menjalankan aktiviti penyelidikan dan pembangunan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2025/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat berikut menunjukkan masalah yang dihadapi sebuah syarikat. Syarikat Lee Enterprise gagal menyiapkan tempahan yang diminta oleh pelanggan.\n\nApakah faktor dalaman yang menyebabkan perubahan persekitaran tersebut?",
+      "choices": [
+        "Ketidakcekapan sumber manusia",
+        "Perubahan undang-undang",
+        "Ekonomi meleset",
+        "Politik yang tidak stabil"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Pernyataan berikut berkaitan gaya pengurusan.\nTindakan pengurus dapat menimbulkan ketidakpuasan hati dalam kalangan pekerja\n\nApakah X?",
+      "choices": [
+        "Autokratik",
+        "Demokratik",
+        "Sederhana",
+        "Laissez-faire"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat berikut diperoleh dari Kedai Nasi Arab Al-Qawwiyul Amin.\nKos tetap: RM 2000\nKos berubah seunit: RM 5.00\nHarga seunit: X\nTitik pulang modal: 1000 unit\n\nHitung X.",
+      "choices": [
+        "RM 10.00",
+        "RM 7.00",
+        "RM 3.00",
+        "RM 2.50"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Berikut merupakan sebuah Carta Gantt\n\nApakah tujuan carta ini dibina?\nI Membantu merancang tempoh masa bagi setiap projek\nII Menerangkan jenis aktiviti yang dirancang\nIII Menjadi panduan dalam penilaian pekerja\nIV Membantu merangka misi perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2025/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Berikut merupakan objektif yang ingin dicapai oleh sebuah syarikat.\nEncik Omar merupakan penjual lemang berjaya di Kijal\n\nApakah ciri tersebut?",
+      "choices": [
+        "Boleh dicapai",
+        "Boleh diukur",
+        "Realistik",
+        "Spesifik"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Maklumat berikut berkaitan faktor mempengaruhi perubahan objektif perniagaan.\nCita rasa dan taraf hidup yang berbeza mempengaruhi perbelanjaan pengguna untuk membeli barangan teknologi seperti telefon bimbit.\n\nApakah faktor tersebut?",
+      "choices": [
+        "Ekonomi",
+        "Teknologi",
+        "Sosiobudaya",
+        "Undang-undang"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Antara berikut, manakah faktor kemampuan perniagaan bertahan dalam industri?\nI Syer pasaran\nII Sumber manusia\nIII Jaringan\nIV Jualan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berkaitan sebuah fungsian Y.\n• Membangunkan polisi pembangunan kerjaya\n• Membantu menyelesaikan sebarang pertikaian\n\nApakah Y?",
+      "choices": [
+        "Sumber manusia",
+        "Pentadbiran",
+        "Pengagihan",
+        "Kewangan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Apakah langkah pertama dalam pembelian bahan mentah?",
+      "choices": [
+        "Membuat pesanan pembelian",
+        "Memeriksa sebut harga daripada pembekal",
+        "Menerima tempahan belian daripada pengurus jualan",
+        "Menerima barangan daripada pembekal"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut berkaitan pembangunan produk baharu.\nR → Melibatkan proses pembuatan keputusan berkaitan:\n• Di mana (Where)\n• Bila (When)\n\nApakah R?",
+      "choices": [
+        "Pengujian konsep",
+        "Pembangunan strategi pemasaran",
+        "Pembangunan produk",
+        "Komersialisasi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 1 menunjukkan proses aliran barang dalam perniagaan.\n\nApakah proses di R?",
+      "choices": [
+        "Penetapan jadual aktiviti pengeluaran",
+        "Penentuan pembelian bahan yang diperlukan",
+        "Merekod tempahan yang telah dibuat oleh pelanggan",
+        "Memproses bahan mentah mengikut spesifikasi yang ditetapkan"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2025/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat berikut berkaitan dengan kemahiran kebolehkerjaan.\nJAWATAN KOSONG: PEGAWAI PENYELIDIKAN GRED 41, INSTITUT PENYELIDIKAN SAINS MALAYSIA\nKeperluan bidang: (i) Bioteknologi (ii) Alam Sekitar\n\nApakah kemahiran kebolehkerjaan tersebut?",
+      "choices": [
+        "Kelayakan yang sesuai",
+        "Keberkesanan mencapai sasaran individu",
+        "Berpengetahuan tentang perkhidmatan",
+        "Berpengalaman dalam industri tertentu"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berkaitan sistem penggajian.\nPn Alya: Dibayar 15% hasil daripada jualan produk penapis air\nEn Din: Dibayar RM100 sehari setiap kali datang kerja\nPn Ani: Dibayar amaun tetap sebanyak RM 2500 sebulan\n\nApakah sistem penggajian tersebut? (Pn Alya, En Din, Pn Ani)",
+      "choices": [
+        "Komisen, Upah, Gaji",
+        "Upah, Komisen, Elaun",
+        "Gaji, Elaun, Upah",
+        "Elaun, Gaji, Komisen"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Pernyataan manakah berkaitan Kumpulan Wang Simpanan Pekerja (KWSP)?",
+      "choices": [
+        "Pengeluaran simpanan apabila mencapai umur 55 tahun",
+        "Melindungi majikan daripada tuntutan pekerja",
+        "Diberikan komisen berdasarkan pelaburan",
+        "Terdiri daripada akaun satu"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat berikut berkaitan struktur organisasi sebuah syarikat.\nEn Razali telah menghantar memo kepada semua pengurus cawangan Pantai Barat dan Timur untuk menghadiri mesyuarat bulanan di ibu pejabat.\n\nApakah struktur organisasi tersebut?",
+      "choices": [
+        "Matrik",
+        "Wilayah",
+        "Produk",
+        "Pelanggan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Pasangan manakah betul? (Jenis sumber fizikal → Keterangan)",
+      "choices": [
+        "Kilang → Tempat untuk menjalankan operasi perniagaan",
+        "Bangunan → Tempat memproses bahan mentah kepada produk siap",
+        "Produk siap → Digunakan dalam penghasilan output",
+        "Stok → Simpanan barang di dalam gudang"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Antara berikut, yang manakah contoh paten?\nI Rekabentuk masjid\nII Resipi masakan\nIII Rakaman bunyi\nIV Rakaman filem",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat berikut berkaitan dengan agensi kerajaan.\n• Memantau pembangunan harta intelek di Malaysia\n• Perlindungan undang-undang kepada pemilik harta intelek\n\nApakah agensi kerajaan tersebut?",
+      "choices": [
+        "MARA",
+        "TEKUN",
+        "MyIPO",
+        "MOSTI"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Jenis pembiayaan manakah yang ditawarkan oleh agensi kerajaan?",
+      "choices": [
+        "Modal permulaan",
+        "Jaminan kredit",
+        "Rizab tunal",
+        "Sewa beli"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Antara berikut, yang manakah butiran dalam kunci kira-kira?\nI Jualan bersih\nII Untung kasar\nIII Liabiliti semasa\nIV Ekuiti pemilik",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut berkaitan penyata aliran tunai bagi sebuah syarikat.\n\nBerapakah nilai R?",
+      "choices": [
+        "RM 20 870",
+        "RM 32 562",
+        "RM 36 270",
+        "RM 44 250"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2025/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Pilih formula yang benar.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/perniagaan-terengganu-2025/q31-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Antara berikut, yang manakah berkaitan ciri usahawan bersifat fleksibel?\nI Menukar strategi perniagaan mengikut perubahan semasa\nII Mencipta produk baharu\nIII Mengubah suai sesuatu produk menjadi lebih berkualiti\nIV Menyesuaikan pendekatan perniagaan dengan situasi tertentu",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Maklumat berikut berkaitan kekuatan diri usahawan.\n• Kebolehan bekerja dalam kumpulan\n• Kemahiran membuat keputusan\n\nApakah kekuatan yang dimiliki usahawan tersebut?",
+      "choices": [
+        "Keupayaan membina jenama",
+        "Fokus tenaga dan tumpuan",
+        "Pembangunan karakter diri",
+        "Perhubungan baik dengan pasangan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Maklumat berikut berkaitan ciri bentuk pemilikan perniagaan.\n• Ahli antara 2 – 20 orang\n• Liabiliti tidak terhad\n\nAkta manakah yang sesuai dengan bentuk milikan tersebut?",
+      "choices": [
+        "Pendaftaran Perniagaan 1956",
+        "Syarikat 1965",
+        "Francais 1998",
+        "Perkongsian Liabiliti Terhad 2012"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Apakah tanggungjawab usahawan selepas pendaftaran perniagan?",
+      "choices": [
+        "Nama perniagaan ditulis pada dokumen rasmi",
+        "Menggantung papan tanda perniagaan mengikut spesifikasi kerajaan pusat",
+        "Daftar perubahan maklumat selepas 30 hari daripada tarikh perubahan",
+        "Menghantar dokumen sokongan ke SSM"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat berikut berkaitan kaedah promosi\n• Promosi melalui media cetak atau media elektronik\n• Pemasaran di instagram dan tiktok\n\nApakah kaedah promosi tersebut?",
+      "choices": [
+        "Publisiti",
+        "Pengiklanan",
+        "Jualan langsung",
+        "Promosi jualan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Pasangan manakah betul? (Stok bergerak pantas → Stok bergerak perlahan)",
+      "choices": [
+        "Tidak tahan lama → Tahan lama",
+        "Berisiko tinggi → Berisiko rendah",
+        "Kereta mewah → Tepung",
+        "Perlu ambil masa untuk dijual → Ambil masa yang singkat untuk dijual"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Dokumen manakah berkaitan pembelian barang niaga secara kredit?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/perniagaan-terengganu-2025/q38-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Apakah kepentingan rancangan perniagaan kepada peniaga?",
+      "choices": [
+        "Mencari pekerja yang berkemahiran",
+        "Rujukan sebelum membuat pelaburan",
+        "Menjangka risiko yang akan berlaku",
+        "Panduan untuk memberi pinjaman"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut berkaitan rancangan perniagaan.\nMelakarkan carta alir proses pengeluaran\n\nApakah bahagian dalam rancangan perniagaan yang terlibat?",
+      "choices": [
+        "Ringkasan eksekutif",
+        "Pengeluaran",
+        "Pentadbiran",
+        "Operasi"
+      ],
+      "answer": 3
+    }
+  ]
+}

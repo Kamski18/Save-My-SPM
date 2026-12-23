@@ -1,0 +1,478 @@
+{
+  "id": "perniagaan-sabah-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Berdasarkan Gambar 1, apakah tujuan penubuhan organisasi di atas?",
+      "choices": [
+        "Membantu golongan berkemampuan mendapatkan perkhidmatan percuma",
+        "Meningkatkan penglibatan semua pihak dalam aktiviti kemasyarakatan",
+        "Menyediakan premis perniagaan kepada usahawan",
+        "Menawarkan produk berkualiti tinggi"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-sabah-2025/q1.webp",
+        "alt": "Rajah bagi Soalan 1"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Pernyataan manakah yang menunjukkan persamaan di antara Suria Berhad dengan Koperasi Permodalan Felda (M) Berhad?",
+      "choices": [
+        "Mementingkan keuntungan",
+        "Modal diperoleh daripada yuran ahli",
+        "Setiap ahli menanggung liabiliti terhad",
+        "Bilangan ahli maksimum adalah 50 orang"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Maklumat berikut berkaitan dengan kilang Plastik WSP.\n• Mempunyai bilangan pekerja tetap seramai 70 orang\n• Jumlah jualan tahunan sebanyak RM5 juta.\n\nApakah kelebihan Kilang Plastik WSP?",
+      "choices": [
+        "Kos overhead rendah",
+        "Wujud pengkhususan",
+        "Dapat menguasai pasaran",
+        "Menikmati ekonomi bidangan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut berkaitan dengan klasifikasi perniagaan perkilangan berdasarkan saiz. Berjaya Holding Berhad?\nI: Jualan tahunan RM300 000 hingga kurang daripada RM15 juta.\nII: Bilangan pekerja tetap 75 orang hingga kurang daripada 200 orang\n\nKlasifikasikan saiz manakah yang tepat?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/perniagaan-sabah-2025/q4-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan perkembangan sektor perniagaan.\n\nApakah aktiviti perniagaan berkaitan Y?",
+      "choices": [
+        "Penggunaan teknologi maklumat",
+        "Penumpuan kepada penanaman getah",
+        "Penumpuan kepada sektor perkhidmatan",
+        "Menggalakkan rakyat menceburi sektor kedua"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-sabah-2025/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Bagaimanakah kerajaan mengatasi masalah pengangguran kitaran?",
+      "choices": [
+        "Mengehadkan penggunaan mesin moden untuk proses tertentu",
+        "Memberi insentif kepada peniaga untuk membenarkan pekerja terus bekerja",
+        "Membuat perancangan ekonomi sesuai dengan trend perubahan ekonomi semasa",
+        "Melaksanakan dasar fiskal dasar kewangan untuk mengekang kemelesetan ekonomi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Persekitaran luaran manakah boleh menjayakan sesebuah perniagaan?",
+      "choices": [
+        "Kemudahan kredit jangka masa pendek yang disediakan oleh pembekal bahan mentah",
+        "Struktur organisasi yang mantap dalam menyelaraskan aktiviti antara jabatan",
+        "Sumber kewangan syarikat mencukupi untuk membiayai kos pembangunan",
+        "Peluang kenaikan pangkat yang disediakan untuk memotivasikan pekerja"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Apakah kesan kejatuhan harga barang secara berterusan?",
+      "choices": [
+        "Kerajaan akan meningkatkan kadar cukai",
+        "Kuasa beli pengguna bertambah",
+        "Penduduk kehilangan pekerjaan",
+        "Kadar faedah dinaikkan."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Apakah peranan Majlis Daerah Tuaran?",
+      "choices": [
+        "Memungut cukai eksport",
+        "Menggubal undang-undang",
+        "Menyediakan kemudahan infrastruktur",
+        "Memantau dan mengawal keadaan ekonomi."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Pernyataan manakah yang menunjukkan gaya pengurusan sokongan?",
+      "choices": [
+        "Majikan bertindak tegas dengan pekerja",
+        "Majikan memberikan kebebasan kepada pekerja",
+        "Majikan menjaga hubungan baik antara pekerja",
+        "Majikan mengamalkan toleransi dengan pekerja"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Antara berikut, faktor yang manakah dipertimbangkan untuk menghasilkan visi, misi dan objektif perniagaan?\nI Belian\nII Daya saing\nIII Syer pasaran\nIV Kos overhead",
+      "choices": [
+        "I dan III",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Graf di bawah berkaitan dengan titik pulang modal.\n\nApakah yang akan terjadi jika kuantiti keluaran berada pada Y?",
+      "choices": [
+        "Imej perniagaan terjejas",
+        "Saiz perniagaan menjadi kecil",
+        "Cawangan perniagaan bertambah",
+        "Perniagaan mencapai keuntungan minimum"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-sabah-2025/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Syarikat Blue Print Sdn Bhd. mempunyai modal berjumlah RM200,000. Syarikat ini mengeluarkan beg sekolah yang dijual dengan harga RM35 setiap satu. Syarikat menanggung kos tetap berjumlah RM200 000, dan kos berubah seunit yang ditanggung RM15.\n\nBerapakah titik pulang modal Syarikat Blue Print Sdn. Bhd.?",
+      "choices": [
+        "4 000 unit",
+        "5 714 unit",
+        "10 000 unit",
+        "13 333 unit"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Maklumat berikut berkaitan dengan pernyataan objektif bagi sebuah organisasi perniagaan.\n\"Meningkatkan keuntungan sebanyak 15% daripada hasil jualan dalam jangka masa tiga bulan yang akan datang\".\n\nAntara berikut, yang manakah terdapat dalam pernyataan objektif di atas?\nI Jangka masa\nII Fleksibel\nIII Mudah difahami\nIV Boleh diukur",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Pernyataan yang manakah berkaitan dengan daya saing?",
+      "choices": [
+        "Kemampuan sesebuah perniagaan untuk mengekalkan operasi perniagaannya dalam industri",
+        "Hasil yang meningkat dari semasa ke semasa untuk mencapai matlamat perniagaan",
+        "Peratus penguasaan jumlah pengguna yang membeli barang dan perkhidmatan",
+        "Kemampuan perniagaan memaksimumkan hasil dengan meminimumkan kos"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Bagaimanakah interaksi dengan pihak bank membantu perniagaan mengatasi masalah operasi pengeluaran?",
+      "choices": [
+        "Mengatasi masalah kekurangan modal kerja",
+        "Memudahkan urusan pembayaran perniagaan",
+        "Memudahkan perniagaan membayar bil dan gaji pekerja",
+        "Memudahkan perniagaan menyimpan wang dengan selamat"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Pilih pasangan yang betul.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/perniagaan-sabah-2025/q17-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat yang berikut berkaitan dengan unsur dalam proses komunikasi.\n• Penting untuk mengukur tahap keberkesanan proses komunikasi\n• Boleh terdiri daripada tulisan, kata atau isyarat badan\n\nApakah unsur tersebut?",
+      "choices": [
+        "Enkod",
+        "Dekod",
+        "Saluran",
+        "Maklum balas"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Pernyataan berikut berkaitan dengan bahagian fungsian pengagihan.\nEncik Abu mendapatkan stok baju daripada A & Z Enterprise dan menjualnya di pasar malam.\n\nApakah saluran agihan yang digunakan?",
+      "choices": [
+        "Pengeluar → Pengguna",
+        "Pengeluar → Peruncit → Pengguna",
+        "Pengeluar → Ejen → Peruncit → Pengguna",
+        "Pengeluar → Pemborong → Peruncit → Pengguna"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Mengapakah program pembangunan produk penting kepada perniagaan?",
+      "choices": [
+        "Mengurangkan kos operasi",
+        "Mengekalkan penguasaan pasaran",
+        "Menentukan hala tuju tidak tersasar",
+        "Memastikan tidak berlakunya kekurangan barangan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Puan Anita memerlukan tiga buah ketuhar yang tahan lasak dan alatan membakar yang lain bagi memastikan sasaran pengeluaran kek setiap hari tercapai.\n\nApakah aspek pengelolaan sumber manusia yang terlibat?",
+      "choices": [
+        "Penempatan pekerja dan fasiliti",
+        "Standard prosedur dan operasi",
+        "Penyelesaian masalah",
+        "Sistem penggajian"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 4 menunjukkan struktur organisasi Perniagaan Mantap Supermarket.\n\nApakah jenis struktur organisasi bagi Perniagaan Mantap Supermarket?",
+      "choices": [
+        "Struktur organisasi berdasarkan fungsi",
+        "Struktur organisasi berdasarkan matriks",
+        "Struktur organisasi berdasarkan geografi",
+        "Struktur organisasi berdasarkan pelanggan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-sabah-2025/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Antara yang berikut, yang manakah merupakan insentif yang boleh ditawarkan oleh majikan kepada pekerja?\nI Upah\nII Gaji asas\nIII Bonus tunai\nIV Insurans berkelompok",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 24,
+      "stem": "Antara yang berikut, yang manakah sumber fizikal yang terdapat pada sebuah restoran?\nI Pekerja mahir\nII Meja dan kerusi\nIII Mesin daftar tunai\nIV Insurans kebakaran",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Gambar 5 berikut berkaitan dengan prosedur mengurus sumber fizikal.\n\nAntara yang berikut, yang manakah tujuan perniagaan mencarum insurans?\nI Melindungi hasil ciptaan\nII Mengelakkan berlaku kerugian\nIII Melindungi perniagaan daripada risiko\nIV Memastikan aset memenuhi piawaian keselamatan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-sabah-2025/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Gambar 6 menunjukkan sejenis perniagaan.\n\nApakah jenis sumber fizikal yang berkaitan dengan perniagaan di atas?",
+      "choices": [
+        "Stok",
+        "Bahan mentah",
+        "Kilang dan mesin",
+        "Bangunan dan kemudahan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-sabah-2025/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Pernyataan manakah yang benar mengenai rizab?",
+      "choices": [
+        "Pinjaman peribadi peniaga kepada perniagaan",
+        "Keuntungan yang diperoleh daripada hasil pelaburan",
+        "Modal yang diperoleh daripada bank atau institusi kewangan",
+        "Kemudahan kredit jangka pendek yang disediakan oleh bank."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Apakah kekuatan sumber pembiayaan dari bank dan institusi kewangan kepada seorang pemilik perusahaan kecil dan sederhana (PKS)?\nI Jumlah pinjaman boleh disesuaikan dengan keperluan semasa\nII Perniagaan yang berdaya maju dikecualikan pembayaran faedah\nIII Amaun pinjaman yang sedikit tidak tertakluk kepada terma dan syarat\nIV Ansuran pembayaran balik pinjaman mengikut kemampuan peminjam",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Antara yang berikut, yang manakah merupakan kelebihan sumber pembiayaan luaran?\nI Cepat dan ringkas\nII Tidak melibatkan kos seperti faedah atas pinjaman\nIII Jumlah pinjaman boleh disesuaikan dengan keperluan semasa\nIV Tempoh bayaran balik pinjaman dan ansuran bulanan mengikut kemampuan peminjam",
+      "choices": [
+        "I dan II",
+        "II dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Antara yang berikut, yang manakah merupakan aset bukan semasa?\nI Kenderaan rasmi syarikat\nII Komputer dan pencetak\nIII Wang tunai di tangan\nIV Overdraf bank",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Maklumat berikut diperoleh daripada Perniagaan Leo.\nSewa diterima: RM1 000\nSusut nilai mesin: RM600\nStok akhir: RM600\nUntung kasar: RM10 000\nFaedah dibayar: RM200\nKomisen diterima: RM800\n\nBerapakah untung bersih perniagaan tersebut?",
+      "choices": [
+        "RM9 700",
+        "RM10 200",
+        "RM11 300",
+        "RM11 000"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Apakah kegunaan penyata kewangan kepada pembiaya dan institusi kewangan?",
+      "choices": [
+        "Mengetahui kemampuan perniagaan membayar hutang dan kredit",
+        "Mengetahui keberuntungan perniagaan dan bakal pulangan yang akan diperoleh",
+        "Menilai prestasi perniagaan, membuat pertimbangan untuk pemberian ganjaran",
+        "Menilai keupayaan dan kecekapan dalam pengurusan hutang sebelum memberi kemudahan kredit."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Pernyataan yang manakah menerangkan ciri-ciri kreatif?",
+      "choices": [
+        "Aminah mengeluarkan kuih bulan halal",
+        "Amirah mencari pasaran baharu di London",
+        "Lionna mencipta perisian permainan yang baharu",
+        "Hamizah telah mengubah suai basikal menggunakan tenaga solar"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Apakah kelebihan menjadi usahawan kepada masyarakat?",
+      "choices": [
+        "Mewujudkan sikap berdikari",
+        "Membuka peluang pekerjaan",
+        "Mewujudkan kerjasama serantau",
+        "Mewujudkan pengaliran masuk modal asing"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Berikut menunjukkan agensi yang memberi bantuan professional kepada usahawan.\n• Perbadanan Pembangunan Bandar (UDA)\n• Kementerian Pembangunan Usahawan dan Koperasi Malaysia (MECD)\n\nApakah bantuan professional yang disediakan oleh agensi tersebut?",
+      "choices": [
+        "Kewangan",
+        "Pengurusan",
+        "Pelaburan",
+        "Khidmat nasihat dan rundingan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat berikut menunjukkan sebuah pemilikan perniagaan.\n• Bilangan pemegang syer sekurang-kurangnya seorang dan tiada had maksimum.\n• Menggunakan perkataan berhad pada hujung nama syarikat\n\nApakah akta yang berkaitan dengan penubuhan perniagaan tersebut?",
+      "choices": [
+        "Akta Syarikat 2016",
+        "Akta Koperasi 1993",
+        "Akta Pendaftaran Perniagaan 1956",
+        "Akta Perkongsian Liabiliti Terhad 2016"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut berkaitan dengan kaedah promosi dalam sesebuah perniagaan.\nKedai Kain Luna telah mengadakan acara cabutan bertuah bagi menghargai sokongan kepada pelanggan-pelanggannya.\n\nApakah kaedah tersebut?",
+      "choices": [
+        "Publisiti",
+        "Pengiklanan",
+        "Promosi jualan",
+        "Jualan langsung"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 38,
+      "stem": "Maklumat berikut berkaitan dengan suatu urus niaga.\nPuan Amanda membuat belian barang niaga sebanyak RM12 000 secara kredit daripada pembekal Arlina.\n\nApakah dokumen urus niaga yang terlibat?",
+      "choices": [
+        "Invois",
+        "Memo",
+        "Bil Tunai",
+        "Baucar pembayaran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut berkaitan dengan rancangan perniagaan.\nMenyediakan spesifikasi tugas mengikut jawatan.\n\nApakah bahagian dalam rancangan perniagaan yang melibatkan perkara di atas?",
+      "choices": [
+        "Ringkasan eksekutif",
+        "Rancangan pentadbiran",
+        "Rancangan kewangan",
+        "Rancangan pemasaran"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Mengapakah rancangan perniagaan yang disediakan dapat meyakinkan pihak bank?",
+      "choices": [
+        "Menjadikan operasi perniagaan lebih sistematik",
+        "Mengurangkan kesilapan dalam menguruskan perniagaan",
+        "Memudahkan usahawan memperoleh dana perniagaan",
+        "Membolehkan pelaksanaan tanggungjawab sosial"
+      ],
+      "answer": 2
+    }
+  ]
+}

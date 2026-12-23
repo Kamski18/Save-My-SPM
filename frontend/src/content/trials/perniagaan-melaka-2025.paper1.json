@@ -1,0 +1,466 @@
+{
+  "id": "perniagaan-melaka-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Maklumat berikut berkaitan dengan ciri-ciri bentuk pemilikan perniagaan.\n• Hal ehwal syarikat dirahsiakan\n• Tidak bebas pindah milik syer\n• Liabiliti terhad\n\nApakah bentuk milikan perniagaan tersebut?",
+      "choices": [
+        "Syarikat Sendirian Berhad",
+        "Syarikat Awam Berhad",
+        "Milikan tunggal",
+        "Koperasi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Aktiviti manakah yang terlibat dalam sektor primer?",
+      "choices": [
+        "Kimi menjual udang",
+        "Hairi menternak kerang dalam kolam",
+        "Amin memproses ikan dijadikan keropok",
+        "Pak Jamil menghantar sayur-sayuran ke pasar"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Maklumat berikut berkaitan dengan klasifikasi perniagaan.\nPuan Kamariah merupakan pengusaha gula melaka asli di Durian Tunggal, Melaka. Beliau mempunyai pekerja tetap seramai 30 orang dan jumlah jualan tahunan sebanyak RM500 000.\n\nApakah saiz dan sektor perniagaan tersebut?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/perniagaan-melaka-2025/q3-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Gambar 1 di bawah menunjukkan satu bentuk pemilikan perniagaan.\n\nApakah matlamat penubuhan organisasi di atas?\nI Untuk meningkatkan penglibatan sektor awam dalam kegiatan kemasyarakatan\nII Untuk menguruskan beberapa pusat kajian alam sekitar\nIII Untuk meningkatkan keuntungan jangka panjang\nIV Untuk mengukur hala tuju sesebuah perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2025/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Apakah peranan kerajaan pusat dalam aspek perundangan untuk menangani isu-isu sesebuah negara?",
+      "choices": [
+        "Menyediakan pembiayaan",
+        "Perlindungan pengguna",
+        "Menjalankan penyelidikan dan pembangunan",
+        "Menjalankan aktiviti perkembangan perniagaan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Pernyataan manakah yang berkaitan dengan peranan Bank Negara Malaysia (BNM)?\nI Memberikan pinjaman jangka panjang pada perniagaan\nII Meningkatkan kestabilan kewangan bagi pertumbuhan ekonomi dan perniagaan\nIII Memantau dan mengawal keadaan ekonomi negara\nIV Mengawal selia infrastruktur sistem pembayaran perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Berikan huraian yang tepat tentang jenis pelepasan cukai elaun pelaburan semula.",
+      "choices": [
+        "Diberikan kepada syarikat yang terlibat dalam perniagaan pengeluaran makanan, pembinaan jalan dan pembukaan tanah untuk pembelian asset modal.",
+        "Diberikan kepada syarikat status Koridor Raya Multimedia (MSC) dan terlibat dalam industri teknologi tinggi",
+        "Potongan cukai diberikan kepada pengeksport yang menjual barangan tempatan dengan kadar potongan bergantung pada jenis perbelanjaan yang terlibat",
+        "Diberikan kepada syarikat yang menyertai promosi oleh kerajaan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Apakah kesan deflasi?",
+      "choices": [
+        "Permintaan terhadap barang atau perkhidmatan meningkat secara berterusan",
+        "Wujud lambakan barang atau perkhidmatan dalam pasaran",
+        "Kuasa beli pengguna meningkat",
+        "Berlaku guna tenaga penuh"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Antara berikut yang manakah berkaitan dengan pembentukan misi sesebuah organisasi?\nI Pernyataan ringkas menerangkan tujuan perniagaan\nII Garis panduan dalam pengurusan organisasi\nIII Rancangan jangka masa pendek\nIV Ketetapan dalam melakukan aktiviti perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat berikut berkaitan dengan objektif perniagaan yang ingin dicapai oleh Puan Amirah.\nMenyiapkan tempahan 200 pasang baju kurung pada bulan Mei, 300 pasang baju kebaya pada pertengahan bulan Jun dan dapat menghantar semua tempahan kepada pelanggan pada awal bulan Julai.\n\nApakah ciri objektif yang terlibat?",
+      "choices": [
+        "Munasabah",
+        "Jangka masa",
+        "Boleh dicapai",
+        "Boleh diukur"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Faktor manakah yang menunjukkan kemampuan sesebuah perniagaan untuk mengekalkan operasi dalam industri?",
+      "choices": [
+        "Penyediaan perkhidmatan",
+        "Titik pulang modal",
+        "Syer pasaran",
+        "Daya saing"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat di bawah berkaitan dengan kos bagi pengeluaran 50 000 unit produk X.\nKos tetap: RM100 000\nBahan langsung: RM200 000\nBuruh langsung: RM150 000\n\nApakah titik pulang modal (unit) bagi pengeluaran produk X sekiranya harga jualan produk itu ialah RM15 seunit?",
+      "choices": [
+        "12 000 unit",
+        "12 500 unit",
+        "13 000 unit",
+        "13 500 unit"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Rajah di bawah berkaitan dengan bahagian fungsian pembelian dalam perniagaan.\nMencari pembekal → X → Menilai pembekal\n\nApakah X?",
+      "choices": [
+        "Membuat pesanan pembelian",
+        "Menerima barang tempahan",
+        "Menerima tempahan belian",
+        "Menerima sebut harga"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Perniagaan Puan Salbiah menghadapi penurunan jumlah jualan akibat lambakan produk baharu yang lebih berkualiti dan menarik di pasaran. Apakah bahagian fungsian yang dapat membantu menyelesaikan masalah Puan Salbiah?",
+      "choices": [
+        "Pemasaran",
+        "Pengagihan",
+        "Pengurusan sumber manusia",
+        "Penyelidikan dan Pembangunan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Antara yang berikut, manakah merupakan aspek penting dalam carta organisasi dalam perniagaan?\nI Pembahagian tugas\nII Peringkat pengurusan\nIII Pengagihan sumber perniagaan\nIV Peraturan dalam organisasi",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Pasangan yang manakah betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/perniagaan-melaka-2025/q16-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berikut berkaitan dengan sumber manusia.\n• Memantau prestasi pekerja\n• Memastikan motivasi pekerja sentiasa pada tahap tinggi.\n\nApakah yang boleh dikaitkan dengan maklumat di atas?",
+      "choices": [
+        "Sistem penggajian sumber manusia",
+        "Kebolehkerjaan sumber manusia",
+        "Pengurusan sumber manusia",
+        "Struktur organisasi sumber manusia"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat berikut berkaitan dengan peranan pengurusan sumber manusia.\n• Wujudkan semangat berpasukan dalam perniagaan\n• Wujudkan kerjasama untuk mencapai sasaran pasukan\n\nApakah peranan tersebut?",
+      "choices": [
+        "Prestasi Pasukan",
+        "Keperluan merekrut pekerja",
+        "Latihan peningkatan kemahiran",
+        "Membangunkan pasukan mencapai sasaran"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Antara berikut manakah merupakan faktor penentu kemahiran kebolehkerjaan?",
+      "choices": [
+        "Standard prosedur operasi tugas yang dipatuhi",
+        "Sistem penggajian yang kompetitif",
+        "Kelayakan yang tertinggi",
+        "Berpengalaman"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Antara berikut manakah merupakan bukan faktor penentu sistem penggajian?",
+      "choices": [
+        "Permintaan dan penawaran bahan mentah",
+        "Undang-undang dan peraturan organisasi",
+        "Bentuk dan jenis tugas yang ditetapkan",
+        "Ganjaran yang dibayar oleh organisasi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Mengapakah mesin perlu diselenggara secara berkala?\nI Meningkatkan keuntungan syarikat\nII Memastikan operasi perniagaan berjalan lancar\nIII Menjimatkan masa pemprosesan output\nIV Mengurangkan tenaga sumber manusia",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Apakah tujuan utama perniagaan mengurus stok?",
+      "choices": [
+        "Supaya stok sentiasa diperaga",
+        "Supaya stok sentiasa mencukupi",
+        "Menjimatkan ruang penyimpanan stok.",
+        "Supaya stok sentiasa berada dalam keadaan selamat"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Pilih pernyataan yang tepat tentang sumber fizikal perniagaan.",
+      "choices": [
+        "Aset nyata sesebuah perniagaan",
+        "Bangunan dan kemudahan perniagaan",
+        "Aset ketara sesebuah perniagaan",
+        "Peralatan teknologi maklumat dan komunikasi perniagaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Sumber pembiayaan manakah yang merupakan sumber dalaman bagi perniagaan kilang kereta?",
+      "choices": [
+        "Rizab",
+        "Overdraf",
+        "Jaminan kredit",
+        "Modal permulaan dari bank"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Antara yang berikut, manakah jenis modal perniagaan bagi seorang penggerai sate?\nI Bangunan\nII Wang tunai\nIII Pekerja mahir\nIV Peralatan memasak",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Pada pendapat anda, apakah kelemahan sumber pembiayaan dalaman kepada sebuah syarikat yang ingin mengembangkan operasi pengeluarannya?",
+      "choices": [
+        "Tertakluk kepada terma dan syarat",
+        "Memerlukan penjamin dan cagaran",
+        "Menghadapi kos seperti kaedah pinjaman",
+        "Sukar menambah modal dalam masa yang singkat"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Mengapakah analisis titik pulang modal (TPM) sangat penting kepada sesebuah perniagaan?",
+      "choices": [
+        "Menjamin keberuntungan perniagaan",
+        "Memastikan produk yang dijual disukai ramai",
+        "Memastikan sesebuah perniagaan itu berdaya saing",
+        "Membolehkan peniaga merancang pengeluaran untuk memperoleh keuntungan sasaran"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Pernyataan manakah berkaitan dengan Penyata Aliran Tunai?",
+      "choices": [
+        "Menunjukkan keupayaan perniagaan untuk menjelaskan liabiliti semasa",
+        "Menunjukkan harta dan hutang perniagaan",
+        "Menunjukkan kedudukan nilai aset,liabiliti dan ekuiti sesebuah perniagaan",
+        "Menunjukkan butiran tentang aset bukan semasa dan aset semasa"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Berikut adalah maklumat kewangan bagi Café Marina bagi tahun 2024.\n\nHitungkan Margin Untung Bersih bagi Café Marina.",
+      "choices": [
+        "125.74%",
+        "55.70%",
+        "22.36%",
+        "50.50%"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2025/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Bagaimanakah Puan Munirah pemilik Kedai Bunga Matahari dapat memperbaiki nisbah semasa perniagaannya?",
+      "choices": [
+        "Memohon pinjaman dari agensi Kerajaan",
+        "Menambahkan bilangan aset perniagaan",
+        "Mengurangkan perbelanjaan operasi",
+        "Membeli bahan mentah secara kredit"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Maklumat berikut berkaitan dengan ciri-ciri keperibadian usahawan.\nFarah merupakan usahawan muda yang sanggup menghadiri kelas pemasaran pada waktu malam walaupun telah bekerja seharian.\n\nBerdasarkan pernyataan di atas, apakah ciri-ciri keperibadian tersebut?",
+      "choices": [
+        "Berani untuk gagal",
+        "Komitmen yang tinggi",
+        "Berani mengambil risiko",
+        "Pandai mengambil peluang"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Situasi manakah yang menunjukkan ciri-ciri keperibadian usahawan yang pandai mengambil peluang?",
+      "choices": [
+        "Amir menolak tawaran menyertai ekspo perniagaan kerana takut gagal",
+        "Siti membuka kedai dobi 24 jam setelah melihat permintaan tinggi dalam kawasannya.",
+        "Hakim hanya meniru produk yang dijual pesaing tanpa sebarang penambahbaikan.",
+        "Aishah enggan menyertai kursus latihan keusahawanan walaupun ditaja sepenuhnya"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Dialog berikut berkaitan dengan kekuatan diri usahawan.\nAiman: Nora, terima kasih sebab sentiasa sokong idea-idea saya.\nNora: Sama-sama Aiman. Kita kena saling menyokong kerana perniagaan ini kita mulakan bersama.\nAiman: Saya hargai apabila awak tolong uruskan pelanggan dan sentiasa beri pandangan jujur.\nNora: Saya pun rasa lebih yakin kerana kita berbincang dulu sebelum buat apa-apa keputusan.\n\nApakah kekuatan diri usahawan tersebut?",
+      "choices": [
+        "Fokus tenaga dan tumpuan",
+        "Keupayaan membina jenama",
+        "Perhubungan baik dengan pasangan",
+        "Menyelesaikan masalah kecil terlebih dahulu"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Antara berikut merupakan faktor-faktor penyumbang memulakan perniagaan kecuali",
+      "choices": [
+        "Stok",
+        "Latihan",
+        "Pemasaran",
+        "Undang-undang"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut, dokumen manakah yang berkaitan dengan jualan barang niaga?\nI Invois\nII Bil tunai\nIII Bil insurans\nIV Penyata bank",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat berikut berkaitan promosi.\nMenarik pelanggan dengan memberi sampel percuma",
+      "choices": [
+        "Publisiti",
+        "Pengiklanan",
+        "Promosi jualan",
+        "Jualan langsung"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut berkaitan dengan penerimaan dan pembayaran.\n\nBerapakah lebihan atau kurangan Perniagaan Ahmad Albab?",
+      "choices": [
+        "Kurangan RM5 100",
+        "Kurangan RM17 300",
+        "Lebihan RM21 300",
+        "Lebihan RM23 700"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2025/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Apakah rancangan perniagaan?",
+      "choices": [
+        "Dokumen bertulis mengenai maklumat perniagaan dengan terperinci",
+        "Gambaran ringkas yang spesifik berkenaan keseluruhan perniagaan",
+        "Maklumat mengenai tenaga kerja yang terlibat dalam perniagaan",
+        "Membentangkan maklumat asas perniagaan yang dicadangkan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Mengapakah rancangan perniagaan perlu disediakan?",
+      "choices": [
+        "Merancang keperluan sumber perniagaan",
+        "Mengetahui kedudukan tapak projek",
+        "Menyenaraikan keperluan pejabat",
+        "Menjaga kebajikan pekerja"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 40,
+      "stem": "Antara yang berikut, manakah format rancangan perniagaan?\nI Latar belakang perniagaan\nII Rancangan pemasaran\nIII Rancangan pembiayaan\nIV Bentuk perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    }
+  ]
+}

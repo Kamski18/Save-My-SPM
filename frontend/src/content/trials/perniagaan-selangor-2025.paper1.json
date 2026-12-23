@@ -1,0 +1,478 @@
+{
+  "id": "perniagaan-selangor-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah ciri bagi perniagaan perkongsian?",
+      "choices": [
+        "Pemilikan boleh dipindah milik dengan mudah",
+        "Dikendalikan sepenuhnya oleh seorang individu",
+        "Liabiliti yang ditanggung tidak terhad",
+        "Modal diperoleh melalui penjualan saham kepada orang ramai"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Perniagaan manakah yang tergolong dalam kategori perniagaan bersaiz sederhana?",
+      "choices": [
+        "Rangkaian kedai runcit dengan 50 orang pekerja",
+        "Kilang antarabangsa dengan jumlah jualan tahunan RM55 juta",
+        "Pengeluar bahan pembinaan yang mempunyai 50 orang pekerja",
+        "Syarikat telekomunikasi dengan jumlah jualan tahunan RM25 juta"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Dialog berikut berkaitan dengan sebuah perniagaan.\nAdam: Saya bercadang untuk bekerja di ABC Enterprise selepas tamat belajar.\nNajmi: Oh, syarikat itu dalam sektor pembuatan. Saya dengar mereka mempunyai 60 pekerja.\nAdam: Betul! Mereka juga mencatatkan jualan tahunan RM10 juta.\n\nApakah saiz perniagaan tersebut?",
+      "choices": [
+        "Mikro",
+        "Kecil",
+        "Sederhana",
+        "Besar"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut berkaitan klasifikasi perniagaan. Syarikat Ahza Sdn. Bhd. menjalankan perkhidmatan bengkel kereta di pekan Kapar. Selepas 10 tahun, syarikat ini telah berkembang dan mempunyai beberapa cawangan di seluruh negeri Selangor serta merancang untuk meluaskan operasi ke seluruh negara.\n\nApakah skala perniagaan tersebut?",
+      "choices": [
+        "Tempatan",
+        "Zon",
+        "Kebangsaan",
+        "Antarabangsa"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Gambar 1 merupakan logo agensi kerajaan.\n\nApakah jenis perkhidmatan yang disediakan oleh agensi tersebut?",
+      "choices": [
+        "Promosi",
+        "Penyelidikan",
+        "Undang-undang",
+        "Tanah dan galian"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-selangor-2025/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Antara yang berikut, yang manakah merupakan trend persekitaran pertumbuhan ekonomi?\nI Kemerosotan\nII Perkembangan\nIII Pembangunan\nIV Kecemerlangan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Gambar 2 berkaitan dengan faktor perubahan persekitaran perniagaan.\n\nApakah faktor perubahan persekitaran tersebut?",
+      "choices": [
+        "Ekologi",
+        "Ekonomi",
+        "Teknologi",
+        "Undang-undang"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-selangor-2025/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Antara yang berikut, yang manakah faktor dalaman yang boleh mempengaruhi perubahan objektif perniagaan?\nI Kewangan\nII Ekonomi\nIII Sosiobudaya\nIV Sumber manusia",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 1 berkaitan dengan kesan perubahan persekitaran terhadap perniagaan dari aspek pasaran.\n\nApakah X?",
+      "choices": [
+        "Pengangguran akan meningkat",
+        "Perlindungan kepada pengguna",
+        "Pembangunan dalam teknologi",
+        "Pendapatan pengguna meningkat"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-selangor-2025/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Apakah maksud misi perniagaan?",
+      "choices": [
+        "Panduan membuat keputusan",
+        "Pembentukan maklumat lebih khusus",
+        "Penetapan perancangan jangka masa panjang",
+        "Pernyataan ringkas menjelaskan tujuan utama perniagaan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Maklumat berikut berkaitan dengan ciri-ciri objektif perniagaan.\nP: Aktiviti membina sebuah bangunan kedai bermula pada bulan Januari 2024 dan siap pada bulan Mei pada tahun yang sama.\nQ: Aktiviti jualan buah tembikai meningkat sebanyak 10 000 biji pada bulan puasa berbanding bulan yang sebelumnya.\n\nApakah ciri-ciri objektif bagi P dan Q?",
+      "choices": [
+        "P: Spesifik; Q: Jangka masa",
+        "P: Jangka masa; Q: Boleh diukur",
+        "P: Boleh diukur; Q: Munasabah",
+        "P: Munasabah; Q: Spesifik"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Antara yang berikut, yang manakah tujuan penetapan visi sebuah perniagaan?\nI Mengagihkan sumber secara tepat\nII Menjadi asas kepada pencapaian matlamat\nIII Melibatkan jangka masa melebihi lima tahun\nIV Mendorong semua pihak memahami matlamat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Maklumat berikut berkaitan faktor yang mempengaruhi keperluan mengubah visi, misi dan objektif perniagaan.\nPETALING JAYA: Kerajaan dijangka memperkenal lima cukai baharu untuk mempromosi gaya hidup sihat. Ia adalah Cukai Makanan Tidak Sihat, Cukai Penetapan Harga Karbon, Cukai Warisan, Cukai Barang Bernilai Tinggi (HVGT) dan Kecerdasan Buatan (AI).\nSumber: https://www.utusan.com.my/nasional, Jumaat 11 April 2025\n\nApakah faktor tersebut?",
+      "choices": [
+        "Ekonomi",
+        "Teknologi",
+        "Sosiobudaya",
+        "Undang–undang"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Aktiviti manakah yang melibatkan bahagian fungsian pengagihan?",
+      "choices": [
+        "Menghasilkan barang",
+        "Menguruskan latihan pekerja",
+        "Mengedarkan produk kepada pengguna",
+        "Menyimpan rekod kewangan perniagaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Maklumat berikut berkaitan aplikasi penggunaan teknologi maklumat dalam bahagian fungsian.\nRestoran Nasi Lemak Izaham menggunakan QR Code untuk mengambil pesanan pelanggan.\n\nApakah fungsi penggunaan aplikasi teknologi maklumat tersebut?",
+      "choices": [
+        "Penghasilan produk yang berkualiti",
+        "Penawaran perkhidmatan yang pantas",
+        "Pengiklanan produk tanpa sebarang kos",
+        "Penyimpanan data jualan secara bertulis"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 2 berkaitan interaksi dan perkaitan bahagian fungsian dalam dua perniagaan yang berlainan.\n\nApakah interaksi bahagian fungsian dalam dua perniagaan tersebut?",
+      "choices": [
+        "Bahagian fungsian kewangan kedai kek mengeluarkan invois kepada bahagian fungsian jualan Pasaraya Kembangan",
+        "Bahagian fungsian kewangan Pasaraya Kembangan mengeluarkan invois kepada bahagian fungsian jualan kedai kek",
+        "Bahagian fungsian agihan kedai kek menerima produk daripada bahagian fungsian pemasaran Pasaraya Kembangan",
+        "Bahagian fungsian agihan Pasaraya Kembangan menerima produk daripada bahagian fungsian pemasaran kedai kek"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-selangor-2025/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Apakah maksud pembangunan produk baharu dalam konteks perniagaan?",
+      "choices": [
+        "Membeli produk daripada pesaing",
+        "Membaiki kedudukan kewangan syarikat",
+        "Menghasilkan produk sedia ada dengan jenama baharu",
+        "Menghasilkan produk yang belum pernah ditawarkan oleh syarikat"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Bagaimanakah pengelolaan sumber manusia yang berkesan membolehkan Syarikat Ombak Jaya mengekalkan pembangunan perniagaan yang mampan?",
+      "choices": [
+        "Mengurangkan latihan kakitangan untuk menjimatkan kos operasi",
+        "Menawarkan gaji tetap tanpa mengambil kira prestasi pekerja",
+        "Melaksanakan program latihan berterusan kepada pekerja",
+        "Menggantikan pekerja lama dengan pekerja baharu secara kerap"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Apakah kemahiran kebolehkerjaan yang dimiliki oleh seorang doktor pakar?",
+      "choices": [
+        "Berpengalaman selama lebih 10 tahun",
+        "Bekerja lama dalam bidang farmaseutikal",
+        "Berpengetahuan tentang ubat-ubatan herba",
+        "Berkelayakan sarjana dalam bidang perubatan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Bagaimanakah kemahiran kebolehkerjaan yang dimiliki oleh pegawai perhubungan pelanggan boleh menyumbang kepada kejayaan sesebuah perniagaan?",
+      "choices": [
+        "Mengurangkan masa untuk bekerja",
+        "Menyampaikan maklumat dengan lancar",
+        "Mengelakkan pekerja lain memberikan pendapat",
+        "Menyiapkan kerja secara bersendirian sahaja"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Apakah maksud elaun?",
+      "choices": [
+        "Bayaran berdasarkan tempoh masa",
+        "Bayaran tambahan bergantung kepada jenis jawatan",
+        "Bayaran tambahan berdasarkan tempoh jam bekerja",
+        "Bayaran mengikut perjanjian pekerjaan antara kedua pihak"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Gambar 3 berkaitan dengan aktiviti penyelenggaraan sumber fizikal.\n\nApakah kepentingan aktiviti tersebut?",
+      "choices": [
+        "Memastikan alat pendingin hawa tahan lama",
+        "Mengelakkan penyalahgunaan jenama",
+        "Menguruskan ganti rugi secara terancang",
+        "Menentukan alat pendingin hawa yang perlu dibaiki"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-selangor-2025/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Apakah tujuan mengurus sumber teknologi dalam mengurus sebuah perniagaan?",
+      "choices": [
+        "Melindungi perniagaan daripada kerosakan akibat kecurian",
+        "Memenuhi piawaian keselamatan yang ditetapkan",
+        "Mengelakkan diri daripada dikenakan saman",
+        "Membaiki peralatan yang bermasalah"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Pasangan yang manakah betul menunjukkan rumusan perkaitan antara pengurusan sumber fizikal dan teknologi sebuah kilang Oden Ria? (Pengurusan sumber fizikal → Pengurusan sumber teknologi)",
+      "choices": [
+        "Menggunakan mesin berteknologi tinggi → Resepi ditiru",
+        "Peralatan tahan lama → Produk berkualiti",
+        "Bahan mentah digunakan secara optimum → Logo perniagaan dipatenkan",
+        "Produk dihasilkan tidak berkualiti → Jenama digunakan tanpa kebenaran"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Mengapakah sumber pembiayaan dalaman menjadi pilihan ramai peniaga kecil?",
+      "choices": [
+        "Faedah pinjaman tidak dikenakan",
+        "Boleh meminjam dari ibu bapa",
+        "Cagaran tidak diperlukan",
+        "Jumlah pinjaman yang lebih fleksibel"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Maklumat berikut berkaitan sumber pembiayaan luaran.\nSewa beli: Aktiviti menyewa aset untuk membeli aset tersebut\nPajakan: Menggunakan mesin dengan menyewanya dari syarikat pajakan\n\nPernyataan yang manakah yang betul?",
+      "choices": [
+        "Sewa beli aset melibatkan kepunyaan peniaga berbanding pajakan yang melibatkan aset kepunyaan syarikat pajakan",
+        "Sewa beli aset memerlukan bayaran deposit berbanding pajakan yang tidak memerlukan deposit",
+        "Kos penyelenggaraan aset yang disewa beli adalah ditanggung pihak bank berbanding pajakan yang ditanggung oleh peniaga",
+        "Sewa beli dan pajakan membolehkan peniaga memiliki aset yang bernilai tinggi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 3 menunjukkan prosedur mendapatkan sumber pembiayaan untuk sesebuah perniagaan.\n\nApakah Y?",
+      "choices": [
+        "Menyediakan dokumen yang diperlukan",
+        "Menandatangani kontrak pinjaman",
+        "Membuat permohonan",
+        "Mencari penjamin"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-selangor-2025/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut berkaitan sejenis pembiayaan.\nMuhammad merupakan seorang graduan lepasan universiti yang baharu menamatkan pengajian dalam jurusan Keselamatan Siber. Beliau dan beberapa orang rakannya mengambil keputusan untuk memulakan perniagaan sendiri dengan menawarkan perkhidmatan perisian komputer yang melibatkan keselamatan data dan perisian. Seorang rakannya mencadangkan agar mereka memohon geran dari Malaysia Digital Economy Corporation (MDEC) untuk mendapatkan dana.\n\nMengapakah rakannya mencadangkan jenis pembiayaan tersebut?",
+      "choices": [
+        "Perniagaan melibatkan penyelidikan dan pembangunan",
+        "Perniagaan melibatkan keselamatan siber",
+        "Perniagaan berteraskan sains dan teknologi",
+        "Pemilik perniagaan adalah graduan yang baharu menamatkan pengajian"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Antara yang berikut, yang manakah pihak yang berkepentingan kepada Penyata Aliran Tunai?\nI Pengurusan\nII Pelabur\nIII Pesaing\nIV Pekerja",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut diperoleh daripada Kunci Kira-kira Abdullah Trading.\n\nBerapakah nilai nisbah semasa?",
+      "choices": [
+        "1:1",
+        "2:1",
+        "5:1",
+        "10: 1"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-selangor-2025/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Maklumat berikut berkaitan dengan kecekapan pusing ganti stok dua buah perniagaan.\n\nPernyataan yang manakah betul?",
+      "choices": [
+        "Jualan Nabilah Beauty lebih laris",
+        "Pengurusan stok Nadirah Kosmetik lebih efisien",
+        "Kos penyimpanan Nabilah Beauty lebih tinggi",
+        "Kadar pulangan keuntungan Nadirah Kosmetik lebih cepat"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-selangor-2025/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Antara yang berikut, manakah contoh stok bergerak perlahan?\nI Tepung gandum\nII Minyak masak\nIII Kereta\nIV Perabot",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Antara yang berikut, manakah berkaitan keberuntungan perniagaan kepada usahawan?\nI Mempelbagaikan produk\nII Meneroka pelbagai sumber perniagaan\nIII Melaksanakan tanggungjawab sosial\nIV Memantapkan imej perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Pernyataan manakah tertakluk di bawah Akta Pendaftaran Perniagaan 1956?",
+      "choices": [
+        "Membayar fi RM30 untuk nama tred",
+        "Memperolehi Borang D perniagaan",
+        "Menerima Notis Pemerbadanan Perniagaan",
+        "Memohon kelulusan perniagaan bagi nama sendiri"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Pilih pernyataan yang betul tentang kesan memulakan perniagaan mengikut akta?",
+      "choices": [
+        "Entiti perniagaan sah apabila memperolehi lesen perniagaan dari Suruhanjaya Syarikat Malaysia",
+        "Perusahaan boleh mendapat pampasan atas risiko perniagaan yang diinsuranskan",
+        "Perniagaan dapat dijalankan di premis apabila mempamerkan sijil perakuan pendaftaran dari Pihak Berkuasa Tempatan",
+        "Organisasi akan mudah menerima pembiayaan rizab keuntungan dari pihak pelabur luar"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat berikut berkaitan tanggungjawab yang perlu dipatuhi oleh usahawan setelah mendaftarkan perniagaan.\nPuan Anisah baru mendapat kelulusan untuk membuka perniagaan Spa Herbal Aroma. Beliau bercadang untuk menyewa ruang kedai yang terletak berhampiran dengan kawasan perumahannya di Shah Alam.\n\nApakah tanggungjawab yang perlu dilakukan oleh Puan Anisah?",
+      "choices": [
+        "Memasang papan tanda perniagaan mengikut spesifikasi Suruhanjaya Syarikat Malaysia",
+        "Mendaftarkan perubahan maklumat dalam tempoh 30 hari dari tarikh perubahan",
+        "Menyediakan dokumen rasmi perniagaan kepada Pihak Berkuasa Tempatan",
+        "Mempamerkan borang A di tempat yang boleh dilihat dengan jelas"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Dokumen yang manakah berkaitan dengan pembelian barang secara kredit?",
+      "choices": [
+        "Bil tunai",
+        "Memo",
+        "Resit",
+        "Invois"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Maklumat berikut berkaitan dengan kaedah promosi.\nCik Nurul pemilik Cafe Rasaku telah ditemuramah oleh stesen televisyen untuk memperkenalkan kafenya kepada orang ramai.\n\nApakah kaedah tersebut?",
+      "choices": [
+        "Jualan langsung",
+        "Promosi jualan",
+        "Pengiklanan",
+        "Publisiti"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 39,
+      "stem": "Mengapakah promosi yang berkesan perlu dilakukan oleh peniaga?",
+      "choices": [
+        "Memenuhi keperluan dan kehendak",
+        "Mengekalkan kesetiaan pembeli",
+        "Mengurangkan lambakan barang",
+        "Membekalkan stok secara berterusan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Antara yang berikut, manakah kepentingan Rancangan Perniagaan kepada peniaga?\nI Menilai projek yang dirancang\nII Menjangka risiko yang berlaku\nIII Mengenal pasti pekerjaan baharu\nIV Mengetahui kelayakan mendapatkan pinjaman",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    }
+  ]
+}
