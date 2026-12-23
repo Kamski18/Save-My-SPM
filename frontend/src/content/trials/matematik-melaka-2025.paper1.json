@@ -1,0 +1,518 @@
+{
+  "id": "matematik-melaka-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Seorang murid Sains Komputer sedang menyelamatkan data lama yang disimpan dalam kod asas 3. Salah satu nombor ialah $2101_3$. Dia perlu menukarkan nombor itu kepada asas 5 untuk digunakan dalam sistem baharu. Apakah nombor tersebut dalam asas 5?\nA $221_5$",
+      "choices": [
+        "Computer Science student is in the process of recovering old data stored in base 3 code. One of the numbers is $2101_3$. He needs to convert this number into base 5 to be used in a new system. What is the number in base 5?",
+        "$224_5$",
+        "$231_5$",
+        "$242_5$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Hitung $34 - 9$. Nyatakan jawapan dalam asas 8.\nCalculate $34 - 9$. Express the answer in base 8.",
+      "choices": [
+        "$15_8$",
+        "$21_8$",
+        "$25_8$",
+        "$31_8$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "> 2 ialah nombor perdana atau 4 ialah nombor ganjil.\n> *2 is a prime number or 4 is an odd number.*\n\nApakah nilai kebenaran pernyataan tersebut?\nWhat is the truth value of the statement?",
+      "choices": [
+        "Benar / True",
+        "Salah / Wrong",
+        "Palsu / False",
+        "Betul / Correct"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Berikut ialah sebahagian daripada satu jujukan nombor.\nThe following is part of a number sequence.\n\n$$1.5,\\ x,\\ y,\\ 40.5,\\ 121.5$$\n\nNyatakan nilai $x$ dan nilai $y$.\nState the value of $x$ and of $y$.",
+      "choices": [
+        "$x = 2.5,\\ y = 6.5$",
+        "$x = 3.0,\\ y = 6.0$",
+        "$x = 4.5,\\ y = 9.0$",
+        "$x = 4.5,\\ y = 13.5$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan seekor kucing telah terperangkap di atas sebuah tembok yang berketinggian 3 meter. Ali ingin menyelamatkan kucing tersebut dengan menggunakan tangga yang panjangnya 5 meter seperti dalam rajah. Cari $\\tan\\theta$.\nDiagram 1 shows a cat trapped on a wall that is 3 metres high. Ali wants to rescue the cat using a ladder that is 5 metres long as shown in the diagram. Find $\\tan\\theta$.",
+      "choices": [
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{4}{3}$",
+        "$\\dfrac{3}{5}$",
+        "$\\dfrac{5}{3}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q5.webp",
+        "alt": "Diagram for Question 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Permudahkan / Simplify: $8x^8 \\times 3x^5 \\div 6x^4$",
+      "choices": [
+        "$5x^{10}$",
+        "$5x^9$",
+        "$4x^{10}$",
+        "$4x^9$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Bundarkan 3.2055 kepada 3 angka bererti.\nRound off 3.2055 to 3 significant figures.",
+      "choices": [
+        "$3.20$",
+        "$3.21$",
+        "$3.205$",
+        "$3.206$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Pada Rajah 2, $ABCD$ ialah trapezium dan $ACD$ ialah segi tiga sama kaki.\nOn Diagram 2, $ABCD$ is a trapezium and $ACD$ is an isosceles triangle.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$20^\\circ$",
+        "$45^\\circ$",
+        "$55^\\circ$",
+        "$70^\\circ$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Antara berikut, yang manakah ungkapan kuadratik dalam satu pemboleh ubah?\nWhich of the following is a quadratic expression in one variable?",
+      "choices": [
+        "$x^2 - 5$",
+        "$2x^2 - y^{-2}$",
+        "$3y^2 - 3x + 1$",
+        "$x^3 - x$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Bilangan darjah yang manakah boleh digunakan untuk melukis satu graf mudah?\nWhat number of degrees can be used to draw a simple graph?",
+      "choices": [
+        "$3, 2, 2, 1, 3$",
+        "$2, 4, 4, 5, 2$",
+        "$2, 1, 1, 3, 3, 2$",
+        "$3, 2, 1, 4, 2, 1$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "$K$, $M$ dan $N$ ialah tiga titik pada sebatang tiang tegak. $P$ ialah titik yang terletak pada tanah mengufuk. Sudut tunduk $P$ dari $K$ ialah $f^\\circ$ dan sudut tunduk $P$ dari $M$ ialah $g^\\circ$. Rajah manakah yang mewakili situasi tersebut?\n$K$, $M$ and $N$ are three points on a vertical pole. $P$ is a point on the horizontal ground. The angle of depression of $P$ from $K$ is $f^\\circ$ and the angle of depression of $P$ from $M$ is $g^\\circ$. Which diagram represents the situation?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "$\\begin{pmatrix} 5 & -2 & 4 \\end{pmatrix} - \\begin{pmatrix} -1 & 0 & 3 \\end{pmatrix} + \\begin{pmatrix} -2 & 4 & 6 \\end{pmatrix} =$",
+      "choices": [
+        "$\\begin{pmatrix} 4 & 2 & 7 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 2 & -2 & 7 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 6 & 4 & 13 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 4 & -2 & 13 \\end{pmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "$\\begin{pmatrix} 2 & -1 \\end{pmatrix}\\begin{pmatrix} 1 & 0 & 3 \\\\ 4 & -1 & -2 \\end{pmatrix} =$",
+      "choices": [
+        "$\\begin{pmatrix} -6 & 1 & 8 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -6 \\\\ 1 \\\\ 8 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -2 & 1 & 8 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -2 \\\\ 1 \\\\ 8 \\end{pmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 3 menunjukkan sebuah bulatan $PQS$ dengan $RST$ ialah tangen kepada bulatan pada titik $S$.\nDiagram 3 shows a circle $PQS$ with $RST$ is a tangent to the circle at point $S$.\n\nPanjang lengkok $PS$ adalah sama panjang dengan panjang lengkok $PQ$. Cari nilai $x$.\nThe arc length of $PS$ is equal to the arc length of $PQ$. Find the value of $x$.",
+      "choices": [
+        "$27^\\circ$",
+        "$36^\\circ$",
+        "$54^\\circ$",
+        "$60^\\circ$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 4 menunjukkan sebuah bulatan berpusat $O$.\nDiagram 4 shows a circle with centre $O$.\n\nNyatakan nilai $y$.\nState the value of $y$.",
+      "choices": [
+        "$62^\\circ$",
+        "$90^\\circ$",
+        "$118^\\circ$",
+        "$152^\\circ$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Berdasarkan maklumat dalam Jadual 1, yang manakah mewakili bentuk matriks yang betul?\nBased on the information in Table 1, which of the following represents the matrix form correctly?",
+      "choices": [
+        "$\\begin{pmatrix} 4 & 8 & 11 & 15 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 8 & 11 & 15 \\\\ 3 & 17 & 20 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 5 & 3 & 17 & 20 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 4 & 8 & 11 & 15 \\\\ 5 & 3 & 17 & 20 \\end{pmatrix}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Permudahkan ungkapan berikut.\nSimplify the following expression.\n\n$$\\frac{3}{p} - \\frac{4}{p - 3}$$",
+      "choices": [
+        "$\\dfrac{p - 9}{p^2 - 3p}$",
+        "$\\dfrac{-p - 9}{p^2 - 3p}$",
+        "$\\dfrac{-p + 9}{p^2 + 3p}$",
+        "$\\dfrac{9 - p}{p^2 - 3p}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Diberi $p = 4q - 3r - 2$. Hitung nilai $r$ apabila $p = 16$ dan $q = 3$.\nGiven $p = 4q - 3r - 2$. Calculate the value of $r$ when $p = 16$ and $q = 3$.",
+      "choices": [
+        "$3$",
+        "$9$",
+        "$-2$",
+        "$-18$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Kecerunan garis lurus yang melalui titik $M$ dan $N(0, 12)$ ialah $-\\dfrac{6}{5}$. Jika titik $M$ berada di paksi-$x$, tentukan koordinat titik $M$.\nThe gradient of straight line passing through point $M$ and $N(0, 12)$ is $-\\dfrac{6}{5}$. If point $M$ is located at $x$-axis, determine the coordinate of point $M$.",
+      "choices": [
+        "$(10, 0)$",
+        "$(0, 10)$",
+        "$(10, 12)$",
+        "$(12, 10)$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Tentukan persamaan garis lurus yang selari dengan garis lurus $\\dfrac{x}{3} + \\dfrac{y}{2} = 1$ dan melalui titik $P(-9, 2)$.\nDetermine the equation of a straight line that is parallel to the straight line $\\dfrac{x}{3} + \\dfrac{y}{2} = 1$ and passes through point $P(-9, 2)$.",
+      "choices": [
+        "$y = \\dfrac{2}{3}x - 4$",
+        "$y = \\dfrac{2}{3}x + 4$",
+        "$y = -\\dfrac{2}{3}x - 4$",
+        "$y = -\\dfrac{2}{3}x + 4$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Nazri sedang mencuci akuariumnya. Air di dalam akuarium dikeluarkan menggunakan paip getah. Paras air, $h$, di dalam akuarium berubah secara songsang dengan masa, $t$. Selepas 20 minit, paras air di dalam akuarium ialah 60 cm. Hitung paras air, $h$, dalam cm, selepas $\\dfrac{2}{3}$ jam.\nNazri is washing his aquarium. Water from the aquarium is removed using a rubber pipe. The water level, $h$, in the aquarium varies inversely with time, $t$. After 20 minutes, the water level in the aquarium is 60 cm. Calculate the water level, $h$, in cm, after $\\dfrac{2}{3}$ hours.",
+      "choices": [
+        "$20$",
+        "$25$",
+        "$30$",
+        "$35$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Jadual 2 menunjukkan nilai-nilai bagi pemboleh ubah $p$, $q$ dan $r$.\nTable 2 shows the values of variables $p$, $q$ and $r$.\n\nDiberi bahawa $p$ berubah secara langsung dengan punca kuasa dua $q$ dan secara songsang dengan kuasa dua $r$. Ungkapkan $p$ dalam sebutan $q$ dan $r$.\nGiven that $p$ varies directly as the square root of $q$ and inversely as the square of $r$. Express $p$ in terms of $q$ and $r$.",
+      "choices": [
+        "$p = \\dfrac{\\sqrt{q}}{6r^2}$",
+        "$p = \\dfrac{6\\sqrt{q}}{6r}$",
+        "$p = \\dfrac{\\sqrt{q}}{36r^2}$",
+        "$p = \\dfrac{36\\sqrt{q}}{r^2}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "$$104,\\ 107,\\ 101,\\ 124,\\ 119,\\ 106,\\ 113$$\n\nHitung julatnya.\nCalculate the range.",
+      "choices": [
+        "$23$",
+        "$20$",
+        "$9$",
+        "$8$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Jadual 3 menunjukkan nilai gred yang diperoleh 45 orang murid dalam suatu ujian. Keputusan ujian itu ditunjukkan dalam carta pai seperti Rajah 5.\nTable 3 shows the grade values obtained by 45 students in a test. The test result is shown in the pie chart in Diagram 5.\n\nAntara yang berikut, nilai gred manakah yang mempunyai sudut sektor yang telah dilabelkan dengan salah?\nWhich of the following grade values has an angle of the sector that is wrongly labelled?",
+      "choices": [
+        "Cemerlang / Distinction",
+        "Kepujian / Credit",
+        "Lulus / Pass",
+        "Gagal / Fail"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Diberi $\\xi = \\{x : x$ ialah integer dan $4 \\le x \\le 14\\}$, $P = \\{$nombor dua digit$\\}$ dan $Q = \\{$nombor gandaan 2$\\}$. Nyatakan $n(P \\cap Q)'$.\nGiven that, $\\xi = \\{x : x$ is an integer and $4 \\le x \\le 14\\}$, $P = \\{$two digits numbers$\\}$ and $Q = \\{$multiple of 2$\\}$. State $n(P \\cap Q)'$.",
+      "choices": [
+        "$2$",
+        "$3$",
+        "$7$",
+        "$8$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 6 menunjukkan gambar rajah Venn bagi sekumpulan 60 orang murid. Diberi bahawa set semesta, $\\xi = M \\cup S \\cup P$, $M = \\{$ahli Kelab Doktor Muda$\\}$, $S = \\{$ahli Persatuan STEM$\\}$ dan $P = \\{$ahli Pasukan Bulan Sabit Merah$\\}$.\nDiagram 6 shows a Venn diagram for a group of 60 students. It is given that the universal set, $\\xi = M \\cup S \\cup P$, $M = \\{$member of the Young Doctors Club$\\}$, $S = \\{$member of the STEM Society$\\}$ and $P = \\{$member of the Red Crescent Team$\\}$.\n\n30 orang murid menyertai dua unit sahaja. Hitung jumlah murid yang hanya menyertai satu aktiviti sahaja.\n30 students joined two units only. Calculate the number of students who participated in only one activity.",
+      "choices": [
+        "$11$",
+        "$16$",
+        "$24$",
+        "$30$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Asmah memiliki sebuah rumah kediaman di Merlimau yang nilai tahunannya RM6 420 dan mempunyai kadar cukai pintu sebanyak 5%. Hitung cukai pintu yang perlu dibayar oleh Asmah setiap tahun.\nAsmah owns a house in Merlimau with an annual value of RM6 420 and a property assessment tax rate of 5%. Calculate the property assessment tax that Asmah must pay each year.",
+      "choices": [
+        "RM160.50",
+        "RM321.00",
+        "RM1 605.00",
+        "RM3 210.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Basri mempunyai jumlah pendapatan tahunan sebanyak RM64 450 pada tahun 2024. Beliau telah mendermakan sebanyak RM1 000 kepada rumah anak yatim yang telah diiktiraf oleh kerajaan. Jadual 4 menunjukkan pelepasan cukai yang dituntutnya.\nBasri has a total annual income of RM64 450 in 2024. He donated RM1 000 to an orphanage that has been recognized by the government. Table 4 shows the tax relief he claimed.\n\nHitung pendapatan bercukai Basri.\nCalculate Basri's income chargeable income.",
+      "choices": [
+        "RM45 450",
+        "RM45 550",
+        "RM45 850",
+        "RM45 950"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Jika $R$ ialah satu titik yang bergerak pada satah Cartes dengan keadaan jarak antara $R$ dan titik $(-3, 4)$ ialah 6 unit, maka lokus $R$ ialah suatu\nIf $R$ is a moving point in Cartesian plane such that the distance between $R$ and the point $(-3, 4)$ is equal to 6 units, then the locus of $R$ is a/an",
+      "choices": [
+        "Segi tiga sama sisi / Equilateral triangle",
+        "Garis lurus mencancang / Straight vertical line",
+        "Garis lurus selari dengan paksi-$x$ / Straight line parallel to the $x$-axis",
+        "Bulatan / Circle"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Jadual 5 menunjukkan jualan kentang goreng dan cendawan goreng di dua buah gerai.\nTable 5 shows the sales of french fries and fried mushrooms at two stalls.\n\nJika dua cawan yang dijual dipilih secara rawak dari Gerai $Q$, cari kebarangkalian kedua-dua yang dipilih ialah cendawan goreng.\nIf two cups sold are chosen randomly from Stall $Q$, find the probability that both chosen are fried mushrooms.",
+      "choices": [
+        "$\\dfrac{117}{610}$",
+        "$\\dfrac{729}{3721}$",
+        "$\\dfrac{351}{711}$",
+        "$\\dfrac{918}{3721}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Jadual 6 menunjukkan harga seunit saham yang dibeli oleh Steven.\nTable 6 shows the prices per unit of shares purchased by Steven.\n\nJika Steven melabur RM1 000 dalam amanah saham untuk setiap bulan tersebut, hitung kos purata seunit saham yang dibeli olehnya.\nIf Steven invests RM1 000 in a unit trust for each month, calculate the average cost per unit of shares purchased by him.",
+      "choices": [
+        "RM2.35",
+        "RM2.36",
+        "RM2.37",
+        "RM2.38"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Jadual 7 menunjukkan pendapatan Faiz.\nTable 7 shows Faiz's income.\n\nHitung pendapatan aktif Faiz.\nCalculate the active income of Faiz.",
+      "choices": [
+        "RM4 500",
+        "RM5 050",
+        "RM5 220",
+        "RM5 300"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Dalam satu pertandingan sukan, seorang peserta perlu berlari sekurang-kurangnya 3 km dan berbasikal tidak lebih daripada 15 km. Jika $x$ mewakili jarak larian dan $y$ mewakili jarak berbasikal, apakah sistem ketaksamaan linear bagi situasi ini?\nIn a sports competition, a participant must run at least 3 km and cycle not more than 15 km. If $x$ represents the running distance and $y$ represents the cycling distance, what system of linear inequalities represents this situation?",
+      "choices": [
+        "$x \\ge 3,\\ y < 15$",
+        "$x \\le 3,\\ y > 15$",
+        "$x \\le 3,\\ y \\le 15$",
+        "$x \\ge 3,\\ y \\le 15$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Antara berikut, yang manakah **bukan** suatu teselasi?\nWhich of the following is **not** a tessellation?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 7 menunjukkan graf laju-masa bagi sebuah kereta.\nDiagram 7 shows the speed-time graph of a car.\n\nHitung jumlah jarak, dalam km, yang dilalui kereta tersebut dalam tempoh 7 jam.\nCalculate the total distance, in km, the car travels in 7 hours.",
+      "choices": [
+        "$280$",
+        "$420$",
+        "$440$",
+        "$560$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Manakah yang **tidak** berkaitan dengan kadar dan premium insurans?\nWhich of the following is **not** related to rates and insurance premium?",
+      "choices": [
+        "Nilai muka polisi ialah jumlah wang yang dipilih oleh syarikat insurans untuk mendapatkan perlindungan insurans. / The face value of a policy is the amount of money chosen by the insurance company to provide insurance coverage.",
+        "Pengiraan premium insurans merujuk kepada jadual kadar premium bagi setiap RM$x$ nilai muka. / The calculation of insurance premiums refers to the premium rate table for every RM$x$ of face value.",
+        "Nilai premium insurans yang dibayar adalah bergantung kepada nilai muka yang dipilih, umur, jantina dan sama ada merokok atau tidak. / The amount of insurance premium paid depends on the chosen face value, age, gender, and whether the person smokes or not.",
+        "Jadual kadar premium memberikan amaun kasar premium yang dikenakan kepada pemegang polisi. / The premium rate table provides the gross amount of premium charged to the policyholder."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 8 menunjukkan titik $Q$ yang ditanda pada suatu satah Cartes.\nDiagram 8 shows point $Q$ plotted on a Cartesian plane.\n\nHitung nilai $\\theta$.\nCalculate the value of $\\theta$.",
+      "choices": [
+        "$123^\\circ$",
+        "$147^\\circ$",
+        "$213^\\circ$",
+        "$215^\\circ$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 9 menunjukkan sebuah bekas berbentuk silinder yang dipenuhi air.\nDiagram 9 shows a cylindrical container fully filled with water.\n\nDiberi tinggi silinder itu adalah dua kali jejari silinder. Hitung luas permukaan silinder tersebut. [Guna $\\pi = \\frac{22}{7}$]\nGiven the height of the cylinder is twice the radius of the cylinder. Calculate the surface area of the cylinder. [Use $\\pi = \\frac{22}{7}$]",
+      "choices": [
+        "$308$",
+        "$616$",
+        "$770$",
+        "$924$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 10 menunjukkan satu kitaran pernafasan yang lengkap. Kitaran ini terdiri daripada proses menarik nafas dan menghembus nafas. Halaju aliran udara adalah positif apabila nafas ditarik dan negatif apabila nafas dihembus. Halaju ini diukur dalam liter per saat.\nDiagram 10 shows a complete respiratory cycle. This cycle consists of the processes of inhale and exhale. The airflow velocity is positive when inhaled and negative when exhaled. This velocity is measured in liters per second.\n\nNyatakan fungsi dalam bentuk $y = a\\sin bx + c$ yang memodelkan aliran udara dalam kitaran pernafasan normal yang ditunjukkan.\nState a function in the form $y = a\\sin bx + c$ that models airflow in a normal respiratory cycle shown.",
+      "choices": [
+        "$y = 0.8\\sin 36x$",
+        "$y = 0.8\\sin 72x$",
+        "$y = 8\\sin 36x$",
+        "$y = 8\\sin 72x$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-melaka-2025/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Sehelai baju diambil secara rawak dari sebuah beg yang mengandungi 2 helai baju berwarna hijau, 5 helai baju berwarna merah dan 6 helai baju berwarna kuning. Cari kebarangkalian baju berwarna kuning diambil.\nA $\\dfrac{2}{13}$",
+      "choices": [
+        "shirt is picked at random from a bag that contains 2 green shirts, 5 red shirts and 6 yellow shirts. Find the probability of getting a yellow shirt.",
+        "$\\dfrac{5}{13}$",
+        "$\\dfrac{6}{13}$",
+        "$\\dfrac{11}{13}$"
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "id": "matematik-johor-set-2-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Bundarkan 45 782 betul kepada dua angka bererti.\nRound off 45 782 correct to two significant figures.",
+      "choices": [
+        "$45\\,780$",
+        "$46\\,000$",
+        "$45\\,700$",
+        "$40\\,000$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "$\\sqrt[3]{\\dfrac{64}{125}} =$",
+      "choices": [
+        "$\\dfrac{8}{11}$",
+        "$\\dfrac{5}{4}$",
+        "$\\dfrac{4}{5}$",
+        "$\\dfrac{8}{5}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 1 menunjukkan satu jujukan nombor.\nDiagram 1 shows a number sequence.\n\n$$\\dfrac{3}{5},\\ \\dfrac{3}{10},\\ \\dfrac{3}{20},\\ \\dfrac{3}{40},\\ \\dfrac{3}{80}$$\n\nNyatakan pola bagi jujukan itu.\nState the pattern of the sequence.",
+      "choices": [
+        "Mendarab $\\dfrac{1}{2}$ / Multiply $\\dfrac{1}{2}$",
+        "Menambah $\\dfrac{3}{5}$ / Add $\\dfrac{3}{5}$",
+        "Menambah $\\dfrac{1}{3}$ / Add $\\dfrac{1}{3}$",
+        "Mendarab $\\dfrac{1}{10}$ / Multiply $\\dfrac{1}{10}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Irfan membeli 5 kotak jus anggur dengan harga RM15.80. Berapakah harga bagi 24 kotak jus anggur yang sama?\nIrfan bought 5 boxes of grape juice for RM15.80. What is the price of 24 boxes of the same grape juice?",
+      "choices": [
+        "RM78.50",
+        "RM72.00",
+        "RM75.80",
+        "RM75.84"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Dalam sebutan $-4xy^2z$, nyatakan pekali bagi $4x$.\nIn the expression $-4xy^2z$, state the coefficient of $4x$.",
+      "choices": [
+        "$-y^2z$",
+        "$-xyz$",
+        "$y^2z$",
+        "$xy$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan hubungan bagi suatu fungsi.\nDiagram 2 shows the relationship for a function.\n\nNyatakan jenis hubungan bagi fungsi tersebut.\nState the type of relationship for the function.",
+      "choices": [
+        "Banyak kepada banyak / Many to many",
+        "Satu kepada banyak / One to many",
+        "Banyak kepada satu / Many to one",
+        "Satu kepada satu / One to one"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Diberi bahawa $2x + 4y = 20$. Ungkapkan $y$ dalam sebutan $x$.\nGiven that $2x + 4y = 20$. Express $y$ in terms of $x$.",
+      "choices": [
+        "$-2x + 20$",
+        "$5x + 10$",
+        "$-\\dfrac{1}{2}x + 5$",
+        "$-\\dfrac{1}{2}x + 10$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Antara berikut yang manakah merupakan kecerunan dan pintasan-$y$ bagi persamaan $2y = -4x + 10$?\nWhich of the following is the gradient and $y$-intercept of the equation $2y = -4x + 10$?",
+      "choices": [
+        "$m = -2,\\ c = 5$",
+        "$m = 2,\\ c = 5$",
+        "$m = \\dfrac{1}{2},\\ c = 5$",
+        "$m = -\\dfrac{1}{2},\\ c = 5$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 3 menunjukkan $PQRS$ adalah garis lurus.\nDiagram 3 shows that $PQRS$ is a straight line.\n\nHitung nilai bagi $x + y$.\nFind the value of $x + y$.",
+      "choices": [
+        "$48$",
+        "$106$",
+        "$124$",
+        "$164$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Titik $B$ ialah titik tengah bagi garis lurus $AC$. Diberi koordinat $A$ ialah $(18, 8)$ dan koordinat $B$ ialah $(12, 6)$. Hitung koordinat $C$.\nPoint $B$ is the midpoint of the straight line $AC$. Given the coordinates of $A$ are $(18, 8)$ and the coordinates of $B$ are $(12, 6)$. Calculate the coordinates of $C$.",
+      "choices": [
+        "$(2, 3)$",
+        "$(3, 5)$",
+        "$(6, 4)$",
+        "$(5, 6)$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 4 menunjukkan $ABCD$ ialah sebuah trapezium dan $BED$ ialah sebuah segi tiga bersudut tegak.\nDiagram 4 shows $ABCD$ is a trapezium and $BED$ is a right-angled triangle.\n\nDiberi luas $BED$ ialah $10\\ \\text{cm}^2$, hitung perimeter trapezium $ABCD$.\nGiven that the area of $BED$ is $10\\ \\text{cm}^2$, calculate the perimeter of trapezium $ABCD$.",
+      "choices": [
+        "$15.4$ cm",
+        "$35.4$ cm",
+        "$38$ cm",
+        "$60$ cm"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 5 menunjukkan model sebuah bangsal. Antara berikut yang manakah menunjukkan pelan bangsal itu?\nDiagram 5 shows a model of a shed. Which of the following shows the plan view of the shed?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q12.webp",
+        "alt": "Diagram for Question 12"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-johor-set-2-2025/q12-2.webp",
+          "alt": "Diagram for Question 12"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "stem": "Terdapat 8 biji guli kuning dan beberapa biji guli hijau di dalam sebuah kotak. Sebiji guli dipilih secara rawak daripada kotak itu. Kebarangkalian memilih sebiji guli kuning ialah $\\dfrac{2}{5}$. Hitung bilangan guli hijau di dalam kotak itu.\nThere are 8 yellow marbles and some green marbles in a box. One marble is randomly chosen from the box. The probability of selecting a yellow marble is $\\dfrac{2}{5}$. Calculate the number of green marbles in the box.",
+      "choices": [
+        "$12$",
+        "$15$",
+        "$17$",
+        "$20$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Min markah bagi 25 orang murid dalam satu ujian ialah 75. Dua orang murid meninggalkan kelas itu. Min markah bagi murid yang tinggal tidak berubah. Nyatakan jumlah markah dua orang murid yang meninggalkan kelas itu.\nThe mean mark of 25 pupils in a test is 75. Two of the pupils left the class. The mean mark of the remaining pupils remains unchanged. State the total marks of the two pupils who left the class.",
+      "choices": [
+        "$145$",
+        "$150$",
+        "$155$",
+        "$160$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Ungkapkan 378.4 dalam bentuk piawai.\nExpress 378.4 in standard form.",
+      "choices": [
+        "$3.784 \\times 10^{-1}$",
+        "$3.784 \\times 10^{-2}$",
+        "$3.784 \\times 10^{1}$",
+        "$3.784 \\times 10^{2}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Ringkaskan:\nSimplify:\n\n$$\\dfrac{64^{\\frac{1}{2}} \\times (x^6 y^{-3})^{\\frac{1}{3}}}{64^{\\frac{1}{3}} \\times (x^{\\frac{1}{3}})^{-6} y^{-4}}$$",
+      "choices": [
+        "$2x^4y^3$",
+        "$2x^1y^{-5}$",
+        "$\\dfrac{1}{2}x^5y^3$",
+        "$\\dfrac{1}{2}x^1y^{-5}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "$34^{-\\frac{1}{2}} =$",
+      "choices": [
+        "$\\dfrac{1}{34^2}$",
+        "$-\\dfrac{1}{34^2}$",
+        "$\\dfrac{1}{34^{\\frac{1}{2}}}$",
+        "$-\\dfrac{1}{34^{\\frac{1}{2}}}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Diberi $354_7 + m = 1062_7$, cari nilai $m$ dalam asas tujuh.\nGiven $354_7 + m = 1062_7$, find the value of $m$ in base seven.",
+      "choices": [
+        "$403_7$",
+        "$405_7$",
+        "$413_7$",
+        "$415_7$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Yana bercadang untuk membeli sebuah kereta dengan harga jualan RM135 000 dalam masa 2 tahun akan datang. Wang pendahuluan sebanyak 10% perlu dibayar sekiranya dia membeli kereta itu. Jumlah pendapatan bulanan Yana ialah RM4 800. Jumlah perbelanjaan tetap dan tidak tetap bulanan Yana ialah RM2 450. Jika dia menyimpan wang pendahuluan itu secara bulanan, berapakah baki pendapatan bulanan Yana?\nYana plans to buy a car with a selling price of RM135 000 in the next 2 years. A down payment of 10% is required if she buys the car. Yana's total monthly income is RM4 800. Yana's total monthly fixed and variable expenses are RM2 450. If she saves the down payment monthly, how much will Yana's remaining monthly income be?",
+      "choices": [
+        "RM562.50",
+        "RM1 125",
+        "RM1 787.50",
+        "RM2 350"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Jadual 1 di bawah menunjukkan kadar premium tahunan bagi setiap RM1 000 nilai muka insurans hayat boleh baharu yang ditawarkan oleh sebuah syarikat insurans.\nTable 1 below shows the annual premium rate for every RM1 000 face value of renewable life insurance offered by an insurance company.\n\nFaiz ialah seorang perokok. Dia telah membeli polisi insurans hayat boleh baharu bernilai RM250 000 dengan jumlah premium tahunan RM680. Berapakah umur Faiz?\nFaiz is a smoker. He has purchased a renewable life insurance policy worth RM250 000 with an annual premium of RM680. How old is Faiz?",
+      "choices": [
+        "$34$",
+        "$35$",
+        "$36$",
+        "$37$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Encik Ravi menyewa tiga bilik di sebuah hotel dengan harga RM240 setiap bilik satu malam. Keluarga Encik Ravi menginap di hotel itu selama empat malam. Hitung cukai perkhidmatan yang perlu dibayar oleh Encik Ravi jika hotel itu mengenakan cukai perkhidmatan sebanyak 6%.\nMr. Ravi rents three rooms in a hotel at RM240 per room per night. Mr. Ravi's family stays at the hotel for four nights. Calculate the service tax payable by Mr. Ravi if the hotel charges a service tax of 6%.",
+      "choices": [
+        "RM230.40",
+        "RM172.80",
+        "RM57.60",
+        "RM43.20"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 6 di bawah menunjukkan segi tiga $M$ yang dilukis pada satah Cartes.\nDiagram 6 below shows a triangle $M$ drawn on the Cartesian plane.\n\nDiberi bahawa transformasi $S$ ialah satu pantulan pada paksi-$y$ dan transformasi $T$ ialah satu pantulan pada garis $y = 2$. Segi tiga $M$ menjalani gabungan transformasi $ST$. Nyatakan transformasi tunggal yang setara dengan gabungan transformasi $ST$.\nGiven that the transformation $S$ is a reflection on the $y$-axis and the transformation $T$ is a reflection on the line $y = 2$. Triangle $M$ undergoes the combination of transformations $ST$. State the single transformation that is equivalent to the combination of transformations $ST$.",
+      "choices": [
+        "Translasi $\\begin{pmatrix} 2 \\\\ 2 \\end{pmatrix}$ / Translation $\\begin{pmatrix} 2 \\\\ 2 \\end{pmatrix}$",
+        "Pantulan pada garis $y = 2x$ / Reflection in the line $y = 2x$",
+        "Putaran $90^\\circ$ ikut arah jam pada pusat $(2, 2)$ / Rotation $90^\\circ$ clockwise at the centre $(2, 2)$",
+        "Putaran $180^\\circ$ pada pusat $(0, 2)$ / Rotation $180^\\circ$ at the centre $(0, 2)$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Dalam Rajah 7 di bawah, $NPQ$ ialah garis lurus.\nIn Diagram 7, $NPQ$ is a straight line.\n\nDiberi $\\sin x^\\circ = \\dfrac{9}{15}$, cari nilai $\\cos y^\\circ$.\nGiven $\\sin x^\\circ = \\dfrac{9}{15}$, find the value of $\\cos y^\\circ$.",
+      "choices": [
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{4}{5}$",
+        "$-\\dfrac{4}{5}$",
+        "$-\\dfrac{3}{4}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Sebuah blok logam berbentuk kon dengan jejari 14 cm dan tingginya 9 cm dileburkan untuk menghasilkan beberapa biji logam berbentuk piramid yang mempunyai tapak segi empat sama bersisi 5 cm dan tingginya 6 cm. Berapakah jumlah blok kon yang diperlukan untuk menghasilkan 435 biji logam berbentuk piramid?\nA $11$",
+      "choices": [
+        "cone-shaped metal block with a radius of 14 cm and a height of 9 cm is melted to produce several pyramid-shaped metal pieces with a square base of side 5 cm and a height of 6 cm. How many cone blocks are needed to produce 435 pyramid-shaped metal pieces?",
+        "$12$",
+        "$13$",
+        "$14$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Antara yang berikut, yang manakah bukan perwakilan data?\nWhich of the following is not a data representation?",
+      "choices": [
+        "Carta lukis / Draw chart",
+        "Plot titik / Dot plot",
+        "Carta pai / Pie chart",
+        "Plot batang-dan-daun / Stem-and-leaf plot"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Satu huruf dipilih secara rawak daripada set kad berlabel \"BRILLIANT\". Hitung kebarangkalian memilih satu huruf vokal.\nA $\\dfrac{2}{3}$",
+      "choices": [
+        "letter is chosen at random from a set of cards labelled \"BRILLIANT\". Calculate the probability of choosing a vowel.",
+        "$\\dfrac{2}{9}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{9}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Jadual 2 di bawah menunjukkan maklumat berdasarkan jadual kekerapan bagi satu data terkumpul.\nTable 2 below shows information based on a frequency table for a set of grouped data.\n\nHitung min dan varians bagi data tersebut.\nCalculate the mean and variance of the data.",
+      "choices": [
+        "Min / Mean = 8.5, Varians / Variance = 3",
+        "Min / Mean = 9.5, Varians / Variance = 9",
+        "Min / Mean = 9.5, Varians / Variance = 3",
+        "Min / Mean = 8.5, Varians / Variance = 9"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Tentukan yang manakah bilangan darjah berikut yang tidak boleh dilukis graf?\nDetermine which of the following lists of degrees cannot be drawn as a graph.",
+      "choices": [
+        "3, 2, 4, 5, 2",
+        "2, 3, 2, 4, 3",
+        "2, 3, 2, 4, 2",
+        "4, 3, 1, 2, 2"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 8 menunjukkan satu graf dengan keadaan pemberat ialah jarak, dalam km.\nDiagram 8 shows a graph such that the weight is distance, in km.\n\nCari laluan terpendek dari $P$ ke $T$.\nFind the shortest path from $P$ to $T$.",
+      "choices": [
+        "$P \\to R \\to Q \\to S \\to T$",
+        "$P \\to Q \\to S \\to T$",
+        "$P \\to R \\to S \\to T$",
+        "$P \\to R \\to T$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Antara berikut, yang manakah adalah penafian bagi pernyataan di bawah?\nWhich of the following is the negation of the statement below?\n\n> 6 ialah faktor bagi 72.\n> *6 is a factor of 72.*",
+      "choices": [
+        "6 ialah gandaan bagi 72. / 6 is a multiple of 72.",
+        "72 bukan gandaan bagi 6. / 72 is not a multiple of 6.",
+        "72 ialah faktor bagi 6. / 72 is a factor of 6.",
+        "6 bukan faktor bagi 72. / 6 is not a factor of 72."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 9 ialah suatu implikasi.\nDiagram 9 is an implication.\n\n> Jika $x = 5$, maka $x^3 = 125$.\n> *If $x = 5$, then $x^3 = 125$.*\n\nApakah antejadian bagi implikasi itu?\nWhat is the antecedent of the implication?",
+      "choices": [
+        "$x = 5$",
+        "$x \\ne 5$",
+        "$x^3 = 125$",
+        "$x^3 \\ne 125$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Diberi set $\\xi = \\{x : x$ ialah integer, $40 \\le x < 50\\}$, set $R = \\{x : x$ ialah nombor genap$\\}$, set $S = \\{x : x$ ialah nombor di mana hasil tambah dua digitnya lebih daripada 10$\\}$ dan set $T = \\{x : x$ ialah nombor gandaan 4$\\}$. Senaraikan unsur bagi $(R \\cup T) \\cap S'$.\nGiven set $\\xi = \\{x : x$ is an integer, $40 \\le x < 50\\}$, set $R = \\{x : x$ is an even number$\\}$, set $S = \\{x : x$ is a number where the sum of its two digits is more than 10$\\}$ and set $T = \\{x : x$ is a multiple of 4$\\}$. List the elements of $(R \\cup T) \\cap S'$.",
+      "choices": [
+        "$\\{40, 44, 48\\}$",
+        "$\\{40, 42, 44, 48\\}$",
+        "$\\{42, 44, 48\\}$",
+        "$\\{48\\}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Gambar rajah Venn dalam Rajah 10 menunjukkan set $P$, set $Q$, set $R$ dan set semesta, $\\xi$. Diberi $n(R) = n(P \\cup R)'$.\nThe Venn diagram in Diagram 10 shows set $P$, set $Q$, set $R$ and the universal set, $\\xi$. Given $n(R) = n(P \\cup R)'$.\n\nApakah nilai bagi $x$?\nWhat is the value of $x$?",
+      "choices": [
+        "$5$",
+        "$6$",
+        "$7$",
+        "$8$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Arissa menjual nasi lemak dan mi kari untuk sumbangan sekolahnya. Harga bagi sebungkus nasi lemak dan sebungkus mi kari masing-masing ialah RM2 dan RM3. Dia perlu menjana sekurang-kurangnya RM600. Arissa tahu bahawa dia akan menjual lebih banyak daripada 50 bungkus nasi lemak. Antara kawasan berlorek berikut, yang manakah mewakili penyelesaian yang memuaskan situasi Arissa itu?\nArissa sells nasi lemak and curry noodles for her school donations. The prices of a packet of nasi lemak and a packet of curry noodles are RM2 and RM3 respectively. She needs to make at least RM600. Arissa knows that she will sell more than 50 packets of nasi lemak. Which of the following shaded regions represents the solution that satisfies Arissa's situation?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Graf laju-masa dalam Rajah 11 menunjukkan gerakan sebuah motosikal untuk tempoh $E$ saat.\nThe speed-time graph in Diagram 11 shows the motion of a motorcycle for a period of $E$ seconds.\n\nDiberi jumlah jarak yang dilalui oleh motosikal itu ialah 192 m. Hitung nilai $E$.\nGiven the total distance travelled by the motorcycle is 192 m. Calculate the value of $E$.",
+      "choices": [
+        "$3$",
+        "$7$",
+        "$8$",
+        "$9$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 12 menunjukkan graf bagi dua fungsi kuadratik.\nDiagram 12 shows the graphs of two quadratic functions.\n\nApakah nilai $a$ dan $c$ yang mungkin?\nWhat are the possible values of $a$ and $c$?",
+      "choices": [
+        "$a = 4,\\ c = -3$",
+        "$a = 4,\\ c = -6$",
+        "$a = 7,\\ c = -3$",
+        "$a = 7,\\ c = -6$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-set-2-2025/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Diberi bahawa $D \\propto \\dfrac{L^m}{A^n}$ dan $D$ berubah secara langsung dengan punca kuasa tiga $L$ dan secara songsang dengan kuasa dua $A$. Nyatakan nilai $m$ dan nilai $n$.\nIt is given that $D \\propto \\dfrac{L^m}{A^n}$ and $D$ varies directly as the cube root of $L$ and inversely as the square of $A$. State the value of $m$ and of $n$.",
+      "choices": [
+        "$m = \\dfrac{1}{3},\\ n = 2$",
+        "$m = \\dfrac{1}{3},\\ n = -2$",
+        "$m = 3,\\ n = 2$",
+        "$m = 3,\\ n = -2$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Sebuah pam vakum dapat mengosongkan sebuah tangki air dalam masa 2 jam 30 minit dengan kadar 1 600 liter per minit. Masa, $t$, yang diperlukan untuk mengosongkan sebuah tangki air berubah secara songsang dengan kadar pengepaman, $p$. Berapakah masa diambil untuk mengosongkan tangki air itu dengan kadar 2 500 liter per minit?\nA 1 jam 30 minit / 1 hour 30 minutes",
+      "choices": [
+        "vacuum pump can empty a water tank in 2 hours 30 minutes at a rate of 1 600 litres per minute. The time, $t$, required to empty a water tank varies inversely as the rate of pumping, $p$. How long will it take to empty the tank at the rate of 2 500 litres per minute?",
+        "1 jam 36 minit / 1 hour 36 minutes",
+        "1 jam 45 minit / 1 hour 45 minutes",
+        "2 jam 6 minit / 2 hours 6 minutes"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "$\\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix} + \\begin{pmatrix} 1 \\\\ -5 \\end{pmatrix} - \\dfrac{1}{2}\\begin{pmatrix} 2 \\\\ 4 \\end{pmatrix} =$",
+      "choices": [
+        "$\\begin{pmatrix} 1 \\\\ 0 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 2 \\\\ 0 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 2 \\\\ -4 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 2 \\\\ 2 \\end{pmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Cari nilai $t$ dalam persamaan matriks berikut:\nFind the value of $t$ in the following matrix equation:\n\n$$\\begin{pmatrix} t - 1 \\\\ 2 \\end{pmatrix}\\begin{pmatrix} 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 0 & 8 \\\\ 0 & 2 \\end{pmatrix}$$",
+      "choices": [
+        "$3$",
+        "$4$",
+        "$7$",
+        "$9$"
+      ],
+      "answer": 3
+    }
+  ]
+}

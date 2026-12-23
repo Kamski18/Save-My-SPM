@@ -1,0 +1,500 @@
+{
+  "id": "matematik-johor-set-1-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Bundarkan 0.3768 betul kepada dua angka bererti.\nRound off 0.3768 correct to two significant figures.",
+      "choices": [
+        "$0.30$",
+        "$0.38$",
+        "$0.37$",
+        "$0.40$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "$\\sqrt{16} \\times \\sqrt{16} \\times \\sqrt{16} =$",
+      "choices": [
+        "$\\sqrt{16}$",
+        "$16$",
+        "$64$",
+        "$8$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 1 menunjukkan satu jujukan nombor.\nDiagram 1 shows a number sequence.\n\n$$369,\\ 347,\\ x,\\ 303,\\ 281$$\n\nHitung nilai bagi $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "$325$",
+        "$345$",
+        "$335$",
+        "$349$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Hani membeli 5 kg durian dengan harga RM120. Berapakah kg durian yang boleh dibeli dengan harga RM240?\nHani bought 5 kg of durian for RM120. How many kg of durian can be bought for RM240?",
+      "choices": [
+        "$2$",
+        "$3$",
+        "$6$",
+        "$10$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut, yang manakah persamaan linear dalam satu pemboleh ubah?\nWhich of the following is a linear equation in one variable?",
+      "choices": [
+        "$x + 2 = 10$",
+        "$x - y = 12$",
+        "$2x = 5 + y$",
+        "$x = 2y$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan graf bagi fungsi $y = ax^n$.\nDiagram 2 shows the graph of a function $y = ax^n$.",
+      "choices": [
+        "$a = 1,\\ n = 2$",
+        "$a = 1,\\ n = -1$",
+        "$a = -1,\\ n = 1$",
+        "$a = 1,\\ n = -2$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Diberi bahawa $x = \\dfrac{2 - y}{1 + 3y}$. Ungkapkan $y$ dalam sebutan $x$.\nGiven that $x = \\dfrac{2 - y}{1 + 3y}$. Express $y$ in terms of $x$.",
+      "choices": [
+        "$\\dfrac{2 + x}{1 + 3x}$",
+        "$\\dfrac{x - 2}{3x + 1}$",
+        "$\\dfrac{2 - x}{3x + 1}$",
+        "$\\dfrac{3x + 1}{2 - x}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 3 menunjukkan garis lurus $RS$ yang memintas paksi-$y$ pada titik $(0, 8)$. $O$ ialah asalan.\nDiagram 3 shows the straight line $RS$ which intersects the $y$-axis at the point $(0, 8)$. $O$ is the origin.\n\nAntara berikut, yang manakah kecerunan bagi garis lurus $RS$?\nWhich of the following is the gradient of the straight line $RS$?",
+      "choices": [
+        "$-\\dfrac{3}{2}$",
+        "$\\dfrac{3}{2}$",
+        "$2$",
+        "$-2$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 4 menunjukkan $PQ$, $RS$ dan $TU$ ialah garis lurus.\nDiagram 4 shows that $PQ$, $RS$ and $TU$ are straight lines.\n\nCari nilai $x - y$.\nFind the value of $x - y$.",
+      "choices": [
+        "$260^\\circ$",
+        "$80^\\circ$",
+        "$20^\\circ$",
+        "$40^\\circ$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Diberi titik $A(2, 9)$ dan titik $B(0, 7)$. Cari jarak di antara titik $A$ dan $B$.\nGiven point $A(2, 9)$ and $B(0, 7)$. Find the distance between point $A$ and point $B$.",
+      "choices": [
+        "1.85 unit / 1.85 units",
+        "2.81 unit / 2.81 units",
+        "2.83 unit / 2.83 units",
+        "2.85 unit / 2.85 units"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 5 menunjukkan $PQRS$ ialah sebuah segi empat tepat.\nDiagram 5 shows $PQRS$ is a rectangle.\n\nHitung luas bagi kawasan berlorek.\nCalculate the area of the shaded region.",
+      "choices": [
+        "$22.5\\ \\text{m}^2$",
+        "$37.5\\ \\text{m}^2$",
+        "$60\\ \\text{m}^2$",
+        "$82.5\\ \\text{m}^2$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Antara berikut, yang manakah menunjukkan unjuran ortogon yang betul bagi kon di bawah pada satah mencancang?\nWhich of the following is the correct orthogonal projection of the cone below onto the vertical plane?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q12.webp",
+        "alt": "Diagram for Question 12"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-johor-set-1-2025/q12-2.webp",
+          "alt": "Diagram for Question 12"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "stem": "Terdapat 15 biji guli di dalam sebuah bekas. 10 biji daripadanya ialah guli berwarna biru. Sebiji guli diambil secara rawak daripada bekas itu. Hitung kebarangkalian bukan guli biru dipilih.\nThere are 15 marbles in a container. 10 of them are blue marbles. One marble is randomly taken from the container. Calculate the probability that a non-blue marble is chosen.",
+      "choices": [
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{2}{3}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{1}{5}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Markah min bagi satu kumpulan murid seramai 10 orang dalam satu ujian ialah 45. Seorang dari mereka yang markahnya 90 markah telah dikeluarkan dari kumpulan tersebut. Apakah min markah baharu?\nThe mean score for a group of 10 students in a test is 45. One of them, who scored 90 marks, was removed from the group. What is the new mean score?",
+      "choices": [
+        "$36$",
+        "$40$",
+        "$46$",
+        "$50$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Ungkapkan $7.827 \\times 10^{-5}$ sebagai satu nombor tunggal.\nExpress $7.827 \\times 10^{-5}$ as a single number.",
+      "choices": [
+        "$78\\,270$",
+        "$782\\,700$",
+        "$0.0007827$",
+        "$0.00007827$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Ringkaskan:\nSimplify:\n\n$$\\dfrac{125^{\\frac{2}{3}} \\times (p^4 q^{-4})^{\\frac{1}{2}}}{625^{\\frac{1}{4}} \\times (p^{\\frac{1}{4}})^{-8} q^{-6}}$$",
+      "choices": [
+        "$5p^4q^4$",
+        "$5p^4q^{-8}$",
+        "$\\dfrac{1}{5}p^4q^4$",
+        "$\\dfrac{1}{5}p^4q^{-8}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Diberi bahawa $s \\times s \\times s \\times s \\times s \\times s \\times s \\times s = 6^t$, cari nilai $s$ dan nilai $t$.\nIt is given that $s \\times s \\times s \\times s \\times s \\times s \\times s \\times s = 6^t$, find the value of $s$ and of $t$.",
+      "choices": [
+        "$s = 8,\\ t = 8$",
+        "$s = 8,\\ t = 6$",
+        "$s = 6,\\ t = 8$",
+        "$s = 6,\\ t = 6$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Kelas Sahsiah mempunyai 1235 orang murid. Kelas Takwa mempunyai 145 orang murid kurang daripada kelas Sahsiah. Hitung bilangan murid kelas Takwa.\nClass Sahsiah has 1235 pupils. Class Takwa has 145 pupils less than class Sahsiah. Calculate the number of class Takwa's pupils.",
+      "choices": [
+        "$1005$",
+        "$1045$",
+        "$1245$",
+        "$1255$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Encik Kamal bercadang untuk membeli sebuah rumah dengan harga jualan RM306 000 dalam masa 3 tahun akan datang. Wang pendahuluan sebanyak 10% perlu dibayar sekiranya dia membeli rumah itu. Jumlah pendapatan bulanan Encik Kamal ialah RM5 800. Jumlah perbelanjaan tetap dan tidak tetap bulanan Encik Kamal ialah RM3 400. Jika dia menyimpan wang pendahuluan itu secara bulanan, berapakah baki pendapatan bulanan Encik Kamal?\nMr. Kamal plans to buy a house with a selling price of RM306 000 in the next 3 years. A down payment of 10% is required if he buys the house. Mr. Kamal's total monthly income is RM5 800. Mr. Kamal's total monthly fixed and variable expenses are RM3 400. If he saves the down payment monthly, how much will Mr. Kamal's remaining monthly income be?",
+      "choices": [
+        "RM150",
+        "RM1 125",
+        "RM1 550",
+        "RM2 400"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Jadual 1 di bawah menunjukkan sebahagian maklumat polisi insurans perubatan yang dibeli oleh Maznah. Fasal penyertaan peratusan ko-insurans dalam polisi perubatan Maznah tidak ditunjukkan.\nTable 1 below shows some information about the medical insurance policy purchased by Maznah. The co-insurance percentage participation clause in Maznah's medical policy is not shown.\n\n> • Deduktibel / Deductible: RM1 000\n> • Peratusan ko-insurans / Co-insurance percentage: $x$\n> • Had tahunan / Annual limit: RM500 000\n\nMaznah telah menjalani suatu pembedahan dengan jumlah kos RM247 000. Bayaran kos yang ditanggung oleh Maznah ialah RM25 600. Hitung nilai $x$.\nMaznah underwent a surgery with a total cost of RM247 000. The cost paid by Maznah is RM25 600. Calculate the value of $x$.",
+      "choices": [
+        "90/10",
+        "85/15",
+        "80/20",
+        "75/25"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Siva memiliki sebuah rumah kediaman di Bandar A yang mempunyai nilai tahunan RM7 800. Diberi bahawa kadar cukai pintu yang dikenakan oleh Majlis Perbandaran ialah 5%. Berapakah cukai pintu yang perlu dibayar oleh Siva untuk setiap enam bulan?\nSiva owns a residential house in Bandar A which has an annual value of RM7 800. Given that the rate of assessment tax imposed by the Municipal Council is 5%. How much assessment tax does Siva have to pay for every six months?",
+      "choices": [
+        "RM390",
+        "RM195",
+        "RM130",
+        "RM39"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 6 di bawah menunjukkan segi tiga $M$ yang dilukis pada satah Cartes.\nDiagram 6 below shows a triangle $M$ drawn on a Cartesian plane.\n\nDiberi bahawa transformasi $P$ ialah satu pantulan pada garis $x = -1$ dan transformasi $Q$ ialah satu pantulan pada garis $y = 3$. Segi tiga $M$ menjalani gabungan transformasi $PQ$. Nyatakan transformasi tunggal yang setara dengan gabungan transformasi $PQ$.\nGiven that transformation $P$ is a reflection on the line $x = -1$ and transformation $Q$ is a reflection on the line $y = 3$. Triangle $M$ undergoes the combination of transformations $PQ$. State the single transformation that is equivalent to the combination of transformations $PQ$.",
+      "choices": [
+        "Translasi $\\begin{pmatrix} 3 \\\\ -1 \\end{pmatrix}$ / Translation $\\begin{pmatrix} 3 \\\\ -1 \\end{pmatrix}$",
+        "Pantulan pada garis $y = x$ / Reflection in the line $y = x$",
+        "Putaran $90^\\circ$ ikut arah jam pada pusat $(-1, 3)$ / Rotation $90^\\circ$ clockwise at the centre $(-1, 3)$",
+        "Putaran $180^\\circ$ pada pusat $(-1, 3)$ / Rotation $180^\\circ$ at the centre $(-1, 3)$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Dalam Rajah 7 di bawah, $MNQ$ dan $RQP$ ialah garis lurus.\nIn Diagram 7, $MNQ$ and $RQP$ are straight lines.\n\nDiberi $\\tan x^\\circ = \\dfrac{1}{2}$ dan $\\cos y^\\circ = -\\dfrac{4}{5}$, hitung panjang, dalam cm, bagi $RP$.\nGiven $\\tan x^\\circ = \\dfrac{1}{2}$ and $\\cos y^\\circ = -\\dfrac{4}{5}$, calculate the length, in cm, of $RP$.",
+      "choices": [
+        "$12$",
+        "$16$",
+        "$20$",
+        "$24$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Sebuah blok logam berbentuk sfera dengan jejari 14 cm dileburkan untuk menghasilkan beberapa biji logam berbentuk kubus yang bersisi 5 cm. Berapakah jumlah blok kubus sempurna yang akan terhasil daripada cairan logam berbentuk sfera tersebut?\nA $91$",
+      "choices": [
+        "spherical metal block with a radius of 14 cm is melted to produce several 5 cm cube-shaped metal pieces. How many perfect cube blocks will be produced from the melted spherical metal?",
+        "$92$",
+        "$459$",
+        "$460$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Antara yang berikut, yang manakah bukan kaedah pengumpulan data?\nWhich of the following is not a method of data collection?",
+      "choices": [
+        "Temu bual / Interview",
+        "Tinjauan / Survey",
+        "Eksperimen / Experiment",
+        "Melukis / Drawing"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Satu nombor dipilih secara rawak daripada set kad berlabel \"1, 2, 3, 4, 5, 6, 7, 8, 9\". Hitung kebarangkalian memilih satu nombor genap atau nombor perdana.\nA $\\dfrac{4}{9}$",
+      "choices": [
+        "number is chosen at random from a set of cards labelled \"1, 2, 3, 4, 5, 6, 7, 8, 9\". Calculate the probability of choosing an even number or a prime number.",
+        "$\\dfrac{5}{9}$",
+        "$\\dfrac{7}{9}$",
+        "$\\dfrac{8}{9}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Jadual kekerapan di bawah menunjukkan umur pekerja di sebuah kilang.\nThe frequency table below shows the ages of the workers in a factory.\n\nHitung varians bagi data tersebut.\nCalculate the variance of the data.",
+      "choices": [
+        "$1449.75$",
+        "$105.56$",
+        "$38.08$",
+        "$10.27$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 8 menunjukkan sebuah graf.\nDiagram 8 shows a graph.\n\nTentukan nilai $\\sum d(v)$.\nDetermine the value of $\\sum d(v)$.",
+      "choices": [
+        "$9$",
+        "$14$",
+        "$16$",
+        "$18$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 9 menunjukkan satu graf tak berarah dan berpemberat.\nDiagram 9 shows an undirected and weighted graph.\n\nBerdasarkan graf di atas, satu subgraf dengan 7 bucu dan 6 tepi boleh dilukis. Tentukan jumlah pemberat yang minimum bagi subgraf itu.\nBased on the above graph, a subgraph with 7 vertices and 6 edges can be drawn. Determine the minimum total weight of the subgraph.",
+      "choices": [
+        "$12$",
+        "$15$",
+        "$18$",
+        "$22$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Antara berikut, yang manakah satu pernyataan?\nWhich of the following is a statement?",
+      "choices": [
+        "Sila berdiri. / Please stand up.",
+        "Berapakah jumlah bagi 5 dan 6? / What is the total of 5 and 6?",
+        "$2x + 3 = 15$",
+        "$5^0 = 1$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Diberi implikasi 'Jika $x$ ialah faktor bagi 3, maka $x$ ialah faktor bagi 9'. Kontrapositif bagi implikasi ini ialah\nGiven implication 'If $x$ is a factor of 3, then $x$ is a factor of 9'. The contrapositive for this implication is",
+      "choices": [
+        "Jika $x$ bukan faktor bagi 9, maka $x$ bukan faktor bagi 3. / If $x$ is not a factor of 9, then $x$ is not a factor of 3.",
+        "Jika $x$ ialah faktor bagi 9, maka $x$ ialah faktor bagi 3. / If $x$ is a factor of 9, then $x$ is a factor of 3.",
+        "Jika $x$ ialah faktor bagi 3, maka $x$ bukan faktor bagi 9. / If $x$ is a factor of 3, then $x$ is not a factor of 9.",
+        "Jika $x$ bukan faktor bagi 3, maka $x$ bukan faktor bagi 9. / If $x$ is not a factor of 3, then $x$ is not a factor of 9."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Diberi set semesta, $\\xi = \\{x : 1 \\le x \\le 15\\}$, set $P = \\{2, 5, 8, 13, 15\\}$ dan set $Q = \\{$nombor perdana$\\}$. Cari bilangan subset bagi $P \\cap Q$.\nIt is given the universal set, $\\xi = \\{x : 1 \\le x \\le 15\\}$, set $P = \\{2, 5, 8, 13, 15\\}$ and set $Q = \\{$prime numbers$\\}$. Find the number of subsets of $P \\cap Q$.",
+      "choices": [
+        "$2$",
+        "$4$",
+        "$8$",
+        "$16$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Diberi set $R$ dan set $S$ adalah dengan keadaan $R \\cap S = \\{3, 7\\}$, $(R \\cap S)' = \\{2, 4, 6, 9\\}$ dan $(R \\cup S)' = \\{9\\}$. Nyatakan semua unsur bagi $R \\cup S$.\nIt is given that set $R$ and set $S$ are such that $R \\cap S = \\{3, 7\\}$, $(R \\cap S)' = \\{2, 4, 6, 9\\}$ and $(R \\cup S)' = \\{9\\}$. State all the elements of $R \\cup S$.",
+      "choices": [
+        "$\\{2, 3, 7\\}$",
+        "$\\{2, 4, 6, 7\\}$",
+        "$\\{2, 3, 4, 6, 7\\}$",
+        "$\\{2, 3, 4, 6, 7, 9\\}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Diberi dua ketaksamaan linear serentak $2x + 3 < 8$ dan $8 \\le y < 17$ dengan keadaan $x$ dan $y$ ialah integer positif. Cari nilai terbesar bagi $\\dfrac{y}{x}$.\nGiven two simultaneous linear inequalities $2x + 3 < 8$ and $8 \\le y < 17$, where $x$ and $y$ are positive integers. Find the largest value of $\\dfrac{y}{x}$.",
+      "choices": [
+        "$4$",
+        "$8$",
+        "$12$",
+        "$16$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 10 menunjukkan satu graf laju-masa bagi satu objek dalam 16 saat.\nDiagram 10 shows a speed-time graph of an object in 16 seconds.\n\nDiberi kadar perubahan laju dalam 6 saat yang pertama ialah $2.5\\ \\text{ms}^{-2}$. Hitung nilai $u$.\nGiven the rate of change of speed in the first 6 seconds is $2.5\\ \\text{ms}^{-2}$, calculate the value of $u$.",
+      "choices": [
+        "$5$",
+        "$6$",
+        "$8$",
+        "$10$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 11 menunjukkan sebuah graf $y = x^2 + k$ pada suatu satah Cartes.\nDiagram 11 shows a graph of $y = x^2 + k$ on a Cartesian plane.\n\nTentukan nilai $h$ dan nilai $k$.\nDetermine the value of $h$ and of $k$.",
+      "choices": [
+        "$h = -5,\\ k = -15$",
+        "$h = -5,\\ k = -25$",
+        "$h = -5,\\ k = -30$",
+        "$h = -25,\\ k = -5$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-set-1-2025/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "$D$ berubah secara langsung dengan $L$ dan secara songsang dengan punca kuasa dua $A$, dan $k$ ialah pemalar. Tentukan hubungan dalam bentuk persamaan antara $D$, $L$ dan $A$.\n$D$ varies directly as $L$ and inversely as the square root of $A$, and $k$ is the constant. Determine the relationship in the form of an equation between $D$, $L$ and $A$.",
+      "choices": [
+        "$D = \\dfrac{kL}{\\sqrt{A}}$",
+        "$D = \\dfrac{kL}{A^2}$",
+        "$D = \\dfrac{k\\sqrt{A}}{L}$",
+        "$D = \\dfrac{kA}{\\sqrt{L}}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Diberi $m$ berubah secara songsang dengan $n^3$, dan $m = 2$ apabila $n = \\dfrac{1}{4}$. Hitung nilai $n$ apabila $m = \\dfrac{1}{8}$.\nIt is given $m$ varies inversely as $n^3$ and $m = 2$ when $n = \\dfrac{1}{4}$. Calculate the value of $n$ when $m = \\dfrac{1}{8}$.",
+      "choices": [
+        "$\\dfrac{1}{8}$",
+        "$\\sqrt[3]{\\dfrac{1}{4}}$",
+        "$\\sqrt[3]{4}$",
+        "$8$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Antara berikut yang manakah tidak mempunyai matriks songsang?\nWhich of the following matrices does not have the inverse matrix?",
+      "choices": [
+        "$\\begin{pmatrix} 1 & 2 \\\\ -4 & 8 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -3 & 2 \\\\ 3 & 2 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -4 & 2 \\\\ -6 & 3 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -5 & 3 \\\\ 4 & -2 \\end{pmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Diberi $\\begin{pmatrix} 5h & 7 \\end{pmatrix}\\begin{pmatrix} -7 & -9 \\\\ 5h & -5 \\end{pmatrix} = \\begin{pmatrix} 0 & 145 \\end{pmatrix}$, cari nilai $h$.\nGiven $\\begin{pmatrix} 5h & 7 \\end{pmatrix}\\begin{pmatrix} -7 & -9 \\\\ 5h & -5 \\end{pmatrix} = \\begin{pmatrix} 0 & 145 \\end{pmatrix}$, find the value of $h$.",
+      "choices": [
+        "$4$",
+        "$\\dfrac{9}{4}$",
+        "$-\\dfrac{9}{4}$",
+        "$-4$"
+      ],
+      "answer": 3
+    }
+  ]
+}

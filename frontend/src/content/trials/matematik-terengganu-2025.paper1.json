@@ -1,0 +1,524 @@
+{
+  "id": "matematik-terengganu-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Hitung beza antara $111011_2$ dan $100101_2$.\nCalculate the difference between $111011_2$ and $100101_2$.",
+      "choices": [
+        "$10010_2$",
+        "$10110_2$",
+        "$11010_2$",
+        "$11100_2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Antara pasangan berikut, yang manakah mempunyai nilai yang sama?\nWhich of the following pairs has the same value?",
+      "choices": [
+        "$34_5 = 10011_2$",
+        "$213_4 = 23_{10}$",
+        "$1021_3 = 53_6$",
+        "$1101_2 = 51_8$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "$m^{\\frac{2}{3}} \\times \\sqrt[3]{m^2} =$",
+      "choices": [
+        "$m^{\\frac{2}{9}}$",
+        "$m$",
+        "$m^{\\frac{4}{3}}$",
+        "$m^2$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan sebuah Segi Tiga Pascal. Nyatakan nilai $p$.\nDiagram 1 shows a Pascal's Triangle. State the value of $p$.",
+      "choices": [
+        "$1$",
+        "$4$",
+        "$5$",
+        "$10$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q4.webp",
+        "alt": "Diagram for Question 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 2 menunjukkan sektor $OPQ$ berpusat di $O$ dan sebuah segi empat selari $OABC$.\nDiagram 2 shows a sector $OPQ$ with centre $O$ and a parallelogram $OABC$.\n\nDiberi $OA = 13$ cm, $\\angle OCB = 67.38^\\circ$ dan $OA : OP = 1 : 2$. Menggunakan $\\pi = 3.142$, hitung luas kawasan berlorek dalam cm².\nGiven $OA = 13$ cm, $\\angle OCB = 67.38^\\circ$ and $OA : OP = 1 : 2$. Using $\\pi = 3.142$, calculate the area of shaded region in cm².",
+      "choices": [
+        "$664.46$",
+        "$424.46$",
+        "$404.46$",
+        "$157.54$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q5.webp",
+        "alt": "Diagram for Question 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Pada suatu bulan tertentu, Adif menerima gaji sebanyak RM1 800 dan komisen sebagai agen jualan langsung sebanyak RM697.60. Perbelanjaan tetap dan tidak tetap Adif pada bulan itu masing-masing ialah RM1 650 dan RM870.90. Hitung aliran tunai Adif pada bulan itu.\nIn a given month, Adif received a salary of RM1 800 and a commission as a direct sales agent of RM697.60. Adif's fixed and non-fixed expenses for the month were RM1 650 and RM870.90 respectively. Calculate the cash flow of Adif for that month.",
+      "choices": [
+        "Aliran tunai negatif RM233.30 / Negative cash flow RM233.30",
+        "Aliran tunai negatif RM23.30 / Negative cash flow RM23.30",
+        "Aliran tunai positif RM23.30 / Positive cash flow RM23.30",
+        "Aliran tunai positif RM233.30 / Positive cash flow RM233.30"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Encik Azahari mempunyai sebidang tanah berkeluasan 10 m × 30 m. Kadar cukai tanah di kawasan itu ialah RM0.60 setiap meter persegi. Hitung jumlah cukai tanah yang perlu dibayar oleh Encik Azahari setiap tahun.\nMr. Azahari has a piece of land measuring 10 m × 30 m. The quit rent rate levied in that area is RM0.60 per square meter. Calculate the quit rent payable by Encik Azahari each year.",
+      "choices": [
+        "RM108",
+        "RM180",
+        "RM1 800",
+        "RM18 000"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Antara pampasan berikut, yang manakah dapat dituntut daripada insurans motor?\nWhich of the following compensation can be claimed from motor insurance?",
+      "choices": [
+        "Penyakit kronik / Chronic illness",
+        "Kecurian berlaku di kediaman / Theft occured at home",
+        "Lampu depan lori rosak / The headlight of a lorry is broken",
+        "Kehilangan kereta akibat daripada kecurian / Loss of car due to theft"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Ko-insurans dalam kontrak insurans kesihatan ditetapkan dalam fasal penyertaan peratusan. Penyertaan peratusan ko-insurans 80/20 bagi pemegang polisi bermaksud\nCo-insurance in health insurance contracts is set out in the percentage participation clause. The 80/20 co-insurance percentage participation for the policyholder means",
+      "choices": [
+        "Pemegang polisi menerima 80% daripada kos perubatan yang dilindungi kontrak. / The policyholder receives 80% of the medical costs covered by the contract.",
+        "Pemegang polisi menerima 20% daripada kos perubatan yang dilindungi kontrak. / The policyholder receives 20% of the medical costs covered by the contract.",
+        "Pemegang polisi menanggung 80% daripada kos perubatan yang dilindungi kontrak. / The policyholder bears 80% of the medical costs covered by the contract.",
+        "Pemegang polisi menanggung 20% daripada kos perubatan yang dilindungi kontrak. / The policyholder bears 20% of the medical costs covered by the contract."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 3 terdiri daripada sebuah poligon sekata dan sebuah segi empat tepat.\nDiagram 3 consists of a regular polygon and a rectangle.\n\nDiberi perimeter rajah itu ialah $p$ cm. Antara rumus berikut, yang manakah menunjukkan hubungan antara $a$ dan $b$ yang betul.\nGiven the perimeter of the diagram is $p$ cm. Which of the formula that shows the relationship between $a$ and $b$ correctly.",
+      "choices": [
+        "$b = \\dfrac{p + 6a}{2}$",
+        "$b = \\dfrac{6a - p}{2}$",
+        "$a = \\dfrac{p + 2b}{6}$",
+        "$a = \\dfrac{p - 2b}{6}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Ungkapkan $\\dfrac{5x - 2}{8} - \\dfrac{6 - x}{8}$ sebagai satu pecahan tunggal dalam bentuk termudah.\nExpress $\\dfrac{5x - 2}{8} - \\dfrac{6 - x}{8}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\dfrac{x - 8}{2}$",
+        "$\\dfrac{4x - 8}{2}$",
+        "$\\dfrac{3x - 4}{4}$",
+        "$\\dfrac{3x - 8}{4}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 4 menunjukkan garis lurus $PQ$ pada suatu satah Cartes.\nDiagram 4 shows a straight line $PQ$ on a Cartesian plane.\n\nDiberi persamaan garis lurus $PQ$ ialah $3y = -2x + 18$. Cari pintasan-$x$.\nGiven the equation of straight line $PQ$ is $3y = -2x + 18$. Find the $x$-intercept.",
+      "choices": [
+        "$6$",
+        "$9$",
+        "$12$",
+        "$18$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 5 menunjukkan graf bagi suatu fungsi kuadratik $f(x) = -(x^2 - 4x - 12)$.\nDiagram 5 shows the graph of a quadratic function $f(x) = -(x^2 - 4x - 12)$.\n\nHitung nilai $m$, $n$ dan $p$.\nCalculate the value of $m$, $n$ and $p$.",
+      "choices": [
+        "$m = -4,\\ n = 6,\\ p = 16$",
+        "$m = -1,\\ n = 5,\\ p = 12$",
+        "$m = -2,\\ n = 5,\\ p = 16$",
+        "$m = -2,\\ n = 6,\\ p = 12$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 6 menunjukkan graf yang mewakili suatu sistem ketaksamaan linear.\nDiagram 6 shows a graph representing a system of linear inequalities.\n\nAntara ketaksamaan linear berikut, yang manakah tidak mewakili rantau berlorek?\nWhich of the following linear inequalities is not represented by the shaded region?",
+      "choices": [
+        "$x > -2$",
+        "$x + y \\le 6$",
+        "$x \\ge y - 2$",
+        "$x \\le y - 2$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 7 menunjukkan graf jarak-masa bagi pergerakan sebuah kereta.\nDiagram 7 shows the distance-time graph for the movement of a car.\n\nDiberi laju purata kereta itu bagi keseluruhan perjalanan ialah 32 km/j. Hitung nilai $s$.\nGiven the average speed of the car is 32 km/h. Calculate the value of $s$.",
+      "choices": [
+        "$30$",
+        "$60$",
+        "$120$",
+        "$180$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 8 menunjukkan graf laju-masa bagi suatu zarah bagi tempoh $T$ saat.\nDiagram 8 shows the speed-time graph for a particle for a period of $T$ seconds.\n\nJika jarak yang dilalui oleh zarah itu ialah 78 m, cari nilai $T$.\nIf the distance travelled by the particle is 78 m, find the value of $T$.",
+      "choices": [
+        "$14$",
+        "$13$",
+        "$12$",
+        "$11$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "$M$ berubah secara langsung dengan kuasa dua $h$. Carikan hubungan antara $M$ dan $h$.\n$M$ varies directly with the square of $h$. Find the relation between $M$ and $h$.",
+      "choices": [
+        "$M \\propto h^{\\frac{1}{2}}$",
+        "$M \\propto \\dfrac{1}{h^{\\frac{1}{2}}}$",
+        "$M \\propto h^2$",
+        "$M \\propto \\dfrac{1}{h^2}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Masa yang diambil untuk menyiapkan 100 helai tudung, $t$ jam adalah berubah secara songsang dengan bilangan pekerja, $w$. Jika 4 orang pekerja mengambil masa 10 jam, ungkapkan $t$ dalam sebutan $w$.\nThe time taken to prepare 100 headscarves, $t$ hours, varies inversely with the number of workers, $w$. If 4 workers take 10 hours, express $t$ in terms of $w$.",
+      "choices": [
+        "$t = 40w$",
+        "$t = \\dfrac{40}{w}$",
+        "$t = \\dfrac{10}{w}$",
+        "$t = \\dfrac{w}{40}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Diberi $P$ berubah secara langsung dengan $Q$ dan secara songsang dengan kuasa dua $R$. Diberi $P = 3$ apabila $Q = 12$ dan $R = 6$. Cari nilai $R$ apabila $P = \\dfrac{3}{2}$ dan $Q = 6$.\nGiven $P$ varies directly as $Q$ and inversely as the square of $R$. Given $P = 3$ when $Q = 12$ and $R = 6$. Find the value of $R$ when $P = \\dfrac{3}{2}$ and $Q = 6$.",
+      "choices": [
+        "$24$",
+        "$18$",
+        "$12$",
+        "$6$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "$$\\begin{pmatrix} 4 & 6 \\\\ 3 & 1 \\end{pmatrix} + 2\\begin{pmatrix} 5 & 2 \\\\ -2 & 3 \\end{pmatrix} - \\begin{pmatrix} -1 & -5 \\\\ 8 & 4 \\end{pmatrix} =$$",
+      "choices": [
+        "$\\begin{pmatrix} 10 & 3 \\\\ -7 & 0 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 10 & 13 \\\\ -7 & 0 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 15 & 15 \\\\ -9 & 3 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 15 & 5 \\\\ -9 & 3 \\end{pmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Diberi bahawa matriks $P = \\begin{bmatrix} -x + 3 & 0 & 3 \\\\ 9 & -6 & 12 \\end{bmatrix}$ dan matriks $Q = \\begin{bmatrix} -4 & 0 & 3 \\\\ 9 & -6 & 12 \\end{bmatrix}$. Tentukan nilai $x$ jika $P = Q$.\nGiven that matrix $P = \\begin{bmatrix} -x + 3 & 0 & 3 \\\\ 9 & -6 & 12 \\end{bmatrix}$ and matrix $Q = \\begin{bmatrix} -4 & 0 & 3 \\\\ 9 & -6 & 12 \\end{bmatrix}$. Determine the value of $x$ if $P = Q$.",
+      "choices": [
+        "$-7$",
+        "$-1$",
+        "$1$",
+        "$7$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 9 menunjukkan sebuah pentagon sekata $PQRST$ dan satu garis lurus $SUT$.\nDiagram 9 shows a regular pentagon $PQRST$ and a straight line $SUT$.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$36$",
+        "$58$",
+        "$68$",
+        "$72$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 10 menunjukkan segi empat sama $PQRS$ yang dilukis pada grid segi empat sama bersisi 1 unit. $X$ ialah suatu titik yang bergerak di dalam segi empat sama dengan keadaan jaraknya adalah sentiasa sama dari titik $J$ dan titik $L$. Dengan menggunakan huruf dalam rajah, nyatakan lokus bagi titik $X$.\nDiagram 10 shows a square $PQRS$ drawn on a square grid with sides of 1 unit. $X$ is a point that moves within the square which is equidistant from point $J$ and point $L$. Using the letters in the diagram, state the locus of point $X$.",
+      "choices": [
+        "$MNK$",
+        "$JNL$",
+        "$PNR$",
+        "$SNQ$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Luas sebuah trapezium ialah 324 cm². Di bawah suatu pembesaran, luas imejnya menjadi 36 cm². Cari faktor skala.\nThe area of a trapezium is 324 cm². Under an enlargement, the area of the image becomes 36 cm². Find the scale factor.",
+      "choices": [
+        "$\\dfrac{1}{9}$",
+        "$\\dfrac{1}{3}$",
+        "$3$",
+        "$9$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 11 menunjukkan sebuah segi empat tepat, $EFGH$. Cari perimeter, dalam cm, bagi kawasan berlorek.\nDiagram 11 shows a rectangle, $EFGH$. Find the perimeter, in cm, of the shaded region.",
+      "choices": [
+        "$44$",
+        "$48$",
+        "$55$",
+        "$60$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 12 menunjukkan enam titik $P$, $Q$, $R$, $S$, $T$ dan $U$ yang dilukis pada suatu satah Cartes.\nDiagram 12 shows six points $P$, $Q$, $R$, $S$, $T$ and $U$ drawn on the Cartesian plane.\n\nAntara pasangan objek dan imej berikut, yang manakah menunjukkan transformasi yang terlibat.\nWhich of the following pairs of object and image shows the transformation involved.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q26.webp",
+        "alt": "Diagram for Question 26"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-terengganu-2025/q26-2.webp",
+          "alt": "Diagram for Question 26"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 13 menunjukkan dua segi tiga bersudut tegak $PQT$ dan $QRS$. $PQR$ dan $QST$ ialah garis lurus.\nDiagram 13 shows two right-angled triangles $PQT$ and $QRS$. $PQR$ and $QST$ are straight lines.\n\nDiberi $\\sin x = \\dfrac{24}{25}$ dan $QS = ST$. Hitung panjang, dalam cm, $PQR$.\nGiven $\\sin x = \\dfrac{24}{25}$ and $QS = ST$. Calculate the length, in cm, of $PQR$.",
+      "choices": [
+        "$19.77$",
+        "$39.97$",
+        "$42.09$",
+        "$44.97$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 14 menunjukkan garis lurus $JKM$.\nDiagram 14 shows the straight line $JKM$.\n\nDiberi $\\cos x = \\dfrac{4}{5}$, nilai $\\tan y$ ialah\nGiven $\\cos x = \\dfrac{4}{5}$, the value of $\\tan y$ is",
+      "choices": [
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{3}{5}$",
+        "$-\\dfrac{3}{5}$",
+        "$-\\dfrac{3}{4}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Nyatakan antejadian bagi implikasi berikut.\nState the antecedent of the following implication.\n\n> Jika $q^2 = 169$, maka $q = 13$\n> If $q^2 = 169$, then $q = 13$",
+      "choices": [
+        "$q^2 = 169$",
+        "$q = 13$",
+        "$q^2 \\ne 169$",
+        "$q \\ne 13$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Diberi suatu jujukan $15, 6, -3, x, -21, y, \\dots$. Hitung nilai $x - y$.\nGiven a number sequence $15, 6, -3, x, -21, y, \\dots$. Calculate the value of $x - y$.",
+      "choices": [
+        "$42$",
+        "$18$",
+        "$-18$",
+        "$-42$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Diberi set semesta, $\\xi = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$. Jika $A \\cup B = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6\\}$ dan $B' = \\{2, 3, 5, 7\\}$. Tentukan unsur set $B$.\nGiven universal set, $\\xi = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$. If $A \\cup B = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6\\}$ and $B' = \\{2, 3, 5, 7\\}$. Determine the elements of set $B$.",
+      "choices": [
+        "$\\{1, 4, 6\\}$",
+        "$\\{1, 4, 8\\}$",
+        "$\\{1, 4, 6, 8\\}$",
+        "$\\{1, 2, 3, 5, 7\\}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 15 ialah gambar rajah Venn yang menunjukkan bilangan unsur dalam set $P$, set $Q$ dan set $R$.\nDiagram 15 is a Venn diagram that shows the number of elements of set $P$, set $Q$ and set $R$.\n\nDiberi bahawa set semesta, $\\xi = P \\cup Q \\cup R$ dan $n(R') = n(P \\cap R)$. Cari nilai bagi $x$.\nGiven that the universal set, $\\xi = P \\cup Q \\cup R$ and $n(R') = n(P \\cap R)$. Find the value of $x$.",
+      "choices": [
+        "$4$",
+        "$8$",
+        "$9$",
+        "$11$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 16 menunjukkan suatu graf terarah.\nDiagram 16 shows a directed graph.\n\nAntara berikut, yang manakah **tidak benar** bagi graf itu?\nWhich of the following is **incorrect** of the graph?",
+      "choices": [
+        "$d_{in}Q = 1,\\ d_{out}Q = 2$",
+        "$d_{in}P = 3,\\ d_{out}P = 0$",
+        "$d_{in}R = 3,\\ d_{out}R = 0$",
+        "$d_{in}S = 1,\\ d_{out}S = 1$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Jadual 1 menunjukkan skor permainan video bagi sekumpulan pemain.\nTable 1 shows the video game scores for a group of players.\n\n> • Skor / Score: $10, 20, 30, 40$\n> • Kekerapan / Frequency: $4, 5, 3, 5$\n\nJika tiga pemain baharu memperoleh skor 30 dan mod berubah menjadi 30, hitung min skor baharu.\nIf three new players score 30 and the mode changes to 30, calculate the mean of the new scores.",
+      "choices": [
+        "$24.72$",
+        "$25.29$",
+        "$26.00$",
+        "$27.29$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 17 menunjukkan satu set enam nombor, dengan $x$ dan $y$ ialah integer.\nDiagram 17 shows a set of six numbers, where $x$ and $y$ are integers.\n\n$$4,\\ 6,\\ x,\\ 9,\\ y,\\ 11$$\n\nMin dan mod bagi set nombor itu masing-masing ialah 8 dan 11. Cari nilai $x$ dan nilai $y$.\nThe mean and mode for the set of numbers are 8 and 11 respectively. Find the value of $x$ and value of $y$.",
+      "choices": [
+        "$x = 11,\\ y = 7$",
+        "$x = 11,\\ y = 11$",
+        "$x = 11,\\ y = 18$",
+        "$x = 10,\\ y = 11$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Ahmad, Braham dan Chin membuat satu tembakan pada setiap sasaran. Kebarangkalian bahawa tembakan Ahmad, Braham dan Chin terkena sasaran masing-masing ialah $\\dfrac{2}{5}$, $\\dfrac{3}{4}$ dan $\\dfrac{2}{3}$. Hitung kebarangkalian bahawa hanya tembakan Braham terkena sasaran.\nAhmad, Braham and Chin fire one shot each at a target. The probability that Ahmad, Braham and Chin will hit the target are $\\dfrac{2}{5}$, $\\dfrac{3}{4}$ and $\\dfrac{2}{3}$ respectively. Calculate the probability that only Braham hit the target.",
+      "choices": [
+        "$\\dfrac{3}{20}$",
+        "$\\dfrac{1}{5}$",
+        "$\\dfrac{8}{9}$",
+        "$\\dfrac{19}{20}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 18 menunjukkan plot titik bagi saiz kasut yang dipakai oleh 20 orang murid di dalam sebuah kelas.\nDiagram 18 shows a dot plot of the shoe size for 20 students in a class.\n\nAntara berikut yang manakah pernyataan benar?\nWhich of the following statements is true?",
+      "choices": [
+        "Julat saiz kasut yang dipakai adalah 4. / The shoe size range is 4.",
+        "Mod bagi saiz kasut yang dipakai adalah 3. / The mode for the shoe size worn is 3.",
+        "Median bagi saiz kasut yang dipakai adalah 5. / The median for the shoe size worn is 5.",
+        "Seramai 50% murid memakai kasut yang bersaiz 6 dan ke atas. / 50% of students wear shoes that are size 6 and above."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Hitung varians bagi data yang diberikan.\nCalculate the variance for the data given.\n\n$$n = 10,\\quad \\sum x = 586,\\quad \\sum x^2 = 43\\,294$$",
+      "choices": [
+        "$895.44$",
+        "$738.81$",
+        "$58.60$",
+        "$29.92$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Alissa mempunyai lima batang pen merah, tiga batang pen hitam dan tujuh batang pen biru. Jika dia memilih sebatang pen secara rawak, hitung kebarangkalian dia memilih pen merah atau pen biru.\nAlissa has five red pens, three black pens and seven blue pens. If she chooses a pen at random, calculate the probability that she chooses a red pen or a blue pen.",
+      "choices": [
+        "$\\dfrac{7}{45}$",
+        "$\\dfrac{7}{15}$",
+        "$\\dfrac{29}{45}$",
+        "$\\dfrac{4}{5}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 19 menunjukkan ogif bagi wang yang dibelanjakan oleh 100 orang pelanggan di sebuah restoran.\nDiagram 19 shows an ogive of the money spent by 100 customers at a restaurant.\n\nHitung julat antara kuartil.\nCalculate the value of interquartile range.",
+      "choices": [
+        "$11$",
+        "$13$",
+        "$25$",
+        "$50$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-terengganu-2025/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

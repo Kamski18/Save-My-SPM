@@ -1,0 +1,498 @@
+{
+  "id": "matematik-sabk-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Siti membahagikan sekeping kek kepada 8 bahagian yang sama. Dia makan 3 bahagian. Apakah nombor nisbah yang mewakili kek yang dimakan.\nSiti divides a cake into 8 equal parts. She eats 3 parts. What rational number represents the part of cake she ate.",
+      "choices": [
+        "$\\dfrac{3}{8}$",
+        "$\\dfrac{5}{8}$",
+        "$\\dfrac{3}{5}$",
+        "$\\dfrac{8}{3}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Sebuah kilang menghasilkan $1.2 \\times 10^6$ skru dalam sebulan. Setiap skru dijual pada harga RM0.05. Berapakah jumlah pendapatan dalam bentuk piawai.\nA $5.0 \\times 10^4$",
+      "choices": [
+        "factory produces $1.2 \\times 10^6$ screws per month. Each screw is sold at RM0.05. What is the total income in standard form.",
+        "$6.0 \\times 10^5$",
+        "$7.0 \\times 10^6$",
+        "$8.0 \\times 10^7$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Sebuah paip mengambil masa $\\dfrac{x + 2}{x}$ jam untuk mengisi sebuah tangki. Jika air mula mengalir pukul 9:00 pagi, pada pukul berapa tangki akan penuh jika $x = 2$.\nA 10:00 pagi / a.m.",
+      "choices": [
+        "pipe takes $\\dfrac{x + 2}{x}$ hours to fill a tank. If water starts flowing at 9:00 a.m., what time will the tank be full when $x = 2$.",
+        "10:30 pagi / a.m.",
+        "11:00 pagi / a.m.",
+        "11:30 pagi / a.m."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Jika $\\sqrt[3]{x} = 4$, maka $x =$\nIf $\\sqrt[3]{x} = 4$, then $x =$",
+      "choices": [
+        "$8$",
+        "$12$",
+        "$36$",
+        "$64$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Ungkapkan $\\dfrac{1}{3q} - \\dfrac{2(q - 1)}{9q^2}$ sebagai satu pecahan tunggal dalam bentuk termudah.\nExpress $\\dfrac{1}{3q} - \\dfrac{2(q - 1)}{9q^2}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\dfrac{q - 1}{9q^2}$",
+        "$\\dfrac{q + 1}{9q^2}$",
+        "$\\dfrac{q - 2}{9q^2}$",
+        "$\\dfrac{q + 2}{9q^2}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 1 menunjukkan sebuah segi tiga bersudut tegak.\nDiagram 1 shows a right-angle triangle.\n\nJika luas segi tiga itu ialah 65 cm², ungkapkan $x$ dalam sebutan $y$.\nIf the area of the triangle is 65 cm², express $x$ in terms of $y$.",
+      "choices": [
+        "$x = \\dfrac{130}{y + 8}$",
+        "$x = \\dfrac{65}{y + 8}$",
+        "$x = \\dfrac{y + 8}{130}$",
+        "$x = \\dfrac{y + 8}{65}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Jadual 1 di bawah menunjukkan kedudukan sebutan $n$, dan nilai ke-$n$ bagi suatu jujukan.\nTable 1 below shows the position of the term $n$, and the $n$-th value of the sequence.\n\n> • Kedudukan sebutan / The position of the term: $1, 2, 3, 4, 5$\n> • Sebutan ke-$n$ / The $n$-th value: $4, 7, 12, y, 28$\n\nCari nilai bagi $y$.\nFind the value of $y$.",
+      "choices": [
+        "$15$",
+        "$17$",
+        "$19$",
+        "$28$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 2 menunjukkan $ABCDEF$ ialah sebuah heksagon sekata. $AFG$ adalah garis lurus.\nDiagram 2 shows $ABCDEF$ is a regular hexagon. $AFG$ is a straight line.\n\nCari nilai $x + y$.\nFind the value of $x + y$.",
+      "choices": [
+        "$10$",
+        "$30$",
+        "$60$",
+        "$90$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Dalam Rajah 3, $ABC$ ialah tangen kepada sebuah bulatan dengan $BHE$ ialah diameternya. $DHG$ ialah garis lurus.\nIn Diagram 3, $ABC$ is the tangent to a circle with $BHE$ as its diameter. $DHG$ is a straight line.\n\nCari nilai $x + y$.\nFind the value of $x + y$.",
+      "choices": [
+        "$30$",
+        "$40$",
+        "$70$",
+        "$90$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Dalam Rajah 4, $JKL$ ialah garis lurus.\nIn Diagram 4, $JKL$ is a straight line.\n\nHitung nilai $p$.\nFind the value of $p$.",
+      "choices": [
+        "$30^\\circ$",
+        "$85^\\circ$",
+        "$120^\\circ$",
+        "$180^\\circ$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Tanpa menggunakan kalkulator, ringkaskan:\nWithout using calculator, simplify:\n\n$$\\frac{2^5 \\times 3^7}{36^{\\frac{3}{2}}}$$",
+      "choices": [
+        "$2^2 \\times 3^4$",
+        "$2^3 \\times 3^3$",
+        "$2^5 \\times 3^7$",
+        "$2^8 \\times 3^{10}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Dalam Rajah 5, $FH$ ialah pembahagi dua sama serenjang bagi garis lurus $EFG$. Hitung koordinat $E$.\nIn Diagram 5, $FH$ is the perpendicular bisector of the straight line $EFG$. Calculate the coordinates of $E$.",
+      "choices": [
+        "$(2, 5)$",
+        "$(2, 7)$",
+        "$(-2, 7)$",
+        "$(-2, 5)$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "$724_8 + 65_8 = X_8$. Hitung nilai $X$.\n$724_8 + 65_8 = X_8$. Calculate the value of $X$.",
+      "choices": [
+        "$521$",
+        "$637$",
+        "$789$",
+        "$1011$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Dalam pasukan koir sekolah, terdapat 48 murid perempuan dan 64 murid lelaki. Guru koir bercadang untuk menyusun murid dalam barisan yang sama. Hanya perempuan atau lelaki akan berada dalam setiap baris. Berapakah bilangan murid terbanyak yang boleh ada dalam setiap baris?\nIn the school choir team, there are 48 female pupils and 64 male pupils. The choir teacher plans to arrange the pupils in the same line. Only girls or boys will be in each row. What is the maximum number of pupils that can be in each row?",
+      "choices": [
+        "$4$",
+        "$8$",
+        "$12$",
+        "$16$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Diberi bahawa $R$ berubah secara langsung dengan kuasa tiga $S$ dan secara songsang dengan punca kuasa dua $T$. Cari hubungan antara $R$, $S$ dan $T$.\nIt is given that $R$ varies directly as the cube of $S$ and inversely as the square root of $T$. Find the relation between $R$, $S$ and $T$.",
+      "choices": [
+        "$R \\propto \\dfrac{\\sqrt{S}}{T^3}$",
+        "$R \\propto \\dfrac{S^3}{T^2}$",
+        "$R \\propto \\dfrac{\\sqrt{T}}{S^3}$",
+        "$R \\propto \\dfrac{S^3}{\\sqrt{T}}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 6 menunjukkan suatu hujah yang tidak lengkap.\nDiagram 6 shows an incomplete argument.\n\n> Premis 1: Jika $m$ boleh dibahagi dengan 2 maka $m$ ialah nombor genap. / Premise 1: If $m$ is divisible by 2 then $m$ is an even number.\n> Premis 2: ……… / Premise 2: ………\n> Kesimpulan: 25 tidak boleh dibahagi dengan 2. / Conclusion: 25 is not divisible by 2.\n\nAntara premis 2 berikut, yang manakah menjadikan hujah tersebut hujah deduktif yang sah.\nWhich of following premise 2 makes the arguments as a valid deductive argument?",
+      "choices": [
+        "$m$ bukan nombor genap. / $m$ is not an even number.",
+        "$m$ ialah nombor genap. / $m$ is an even number.",
+        "25 bukan nombor genap. / 25 is not an even number.",
+        "25 ialah nombor genap. / 25 is an even number."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Diberi $5x - 7 > 8$, dengan keadaan $x$ ialah suatu integer. Cari nilai minimum bagi $x$.\nGiven that $5x - 7 > 8$, where $x$ is an integer. Find the minimum value of $x$.",
+      "choices": [
+        "$2$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 7 menunjukkan satu graf mudah.\nDiagram 7 shows a simple graph.\n\nNyatakan set bucu, $V$, bagi graf tersebut.\nState the set of vertices, $V$, of the graph.",
+      "choices": [
+        "$V = \\{O, P, N, Q\\}$",
+        "$V = \\{M, N, O, P, Q, R\\}$",
+        "$V = \\{(M, N), (O, N), (N, P), (N, Q), (O, P), (P, R)\\}$",
+        "$V = \\{(M, N), (O, N), (N, P), (N, Q), (O, P), (P, Q), (P, R)\\}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 8 menunjukkan Alif sedang memerhatikan sebatang pokok kelapa. Diberi bahawa sudut dongak puncak pokok kelapa dari penglihatan Alif ialah $57^\\circ$ dan jarak di antara mata Alif dengan puncak pokok kelapa ialah 161 m.\nDiagram 8 shows Alif is looking at a coconut tree. Given that the angle of elevation at the top of the coconut tree from Alif's eyes is $57^\\circ$ and the distance between Alif's eyes and the top of the coconut tree is 161 m.\n\nHitung jarak mengufuk, dari Alif ke pokok kelapa.\nCalculate the horizontal distance, from Alif to the coconut tree.",
+      "choices": [
+        "28.3 m",
+        "33.8 m",
+        "87.7 m",
+        "295.6 m"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 9 menunjukkan empat segi tiga yang dilukis di atas grid segi empat sama.\nDiagram 9 shows four triangles drawn on a square grid.\n\nSemua segi tiga itu adalah kongruen kecuali\nAll the triangles are congruent except",
+      "choices": [
+        "$P$",
+        "$Q$",
+        "$R$",
+        "$S$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Bank R menawarkan kadar faedah 7% setahun untuk simpanan dalam akaun simpanan tetap. Jika Mira menyimpan RM10 840 pada awal tahun, berapakah jumlah wang dalam akaun simpanan tetap beliau pada akhir tahun jika faedah dikompaunkan 4 bulan sekali?\nBank R offers a 7% interest per annum for savings in a fixed deposit account. If Mira saves RM10 840 at the beginning of the year, how much money is in his fixed deposit account at the end of the year if the interest is compounded once every 4 months?",
+      "choices": [
+        "RM11 616.64",
+        "RM13 279.51",
+        "RM11 095.24",
+        "RM13 348.80"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Encik Iqbal mempunyai polisi insurans perubatan dengan peruntukan deduktibel sebanyak RM2 000 dan penyertaan peratusan ko-insurans 80/20 dalam polisinya. Beliau menjalani pembedahan hati dan bil perubatannya ialah RM145 000. Berapakah kos bayaran yang ditanggung oleh syarikat insurans?\nEncik Iqbal has a medical insurance policy with a deductible allocation of RM2 000 and a 80/20 co-insurance percentage participation in her policy. She underwent a liver surgery and her medical bill was RM145 000. What is the cost of payment borne by the insurance company?",
+      "choices": [
+        "RM29 000",
+        "RM28 996",
+        "RM101 150",
+        "RM114 400"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Hairi memiliki sebuah rumah kediaman di Klang. Dia menerima bil cukai pintu daripada Majlis Perbandaran Klang. Diberi nilai tahunan ialah RM6 950 dan kadar cukai pintu ialah 5%. Hitung cukai pintu yang perlu dibayar oleh Hairi setiap tahun.\nHairi owns a residential house in Klang. He receives property assessment tax bill from Majlis Perbandaran Klang. It is given that the annual value is RM6 950 and the property assessment tax rate is 5%. Calculate the property assessment tax payable by Hairi for each year.",
+      "choices": [
+        "RM147.50",
+        "RM247.50",
+        "RM347.50",
+        "RM447.50"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Di dalam sebuah kotak pensil, terdapat beberapa batang pen merah, pen hitam dan pen biru. Aqilah memilih sebatang pen secara rawak dari kotak pensil itu. Kebarangkalian memilih sebatang pen hitam ialah $\\dfrac{1}{10}$ dan kebarangkalian memilih sebatang pen biru ialah $\\dfrac{2}{5}$. Aqilah mempunyai 5 batang pen merah. Hitung jumlah pen di dalam kotak pensil itu.\nIn a pencil case, there are some red, black and blue pens. Aqilah picks a pen at random from the pencil box. The probability of picking a black pen is $\\dfrac{1}{10}$ and the probability of picking a blue pen is $\\dfrac{2}{5}$. Aqilah has 5 red pens. Calculate the total number of the pens in the pencil case.",
+      "choices": [
+        "$8$",
+        "$10$",
+        "$12$",
+        "$14$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Sebuah kotak mengandungi lima pemadam yang terdiri daripada tiga pemadam biru dan dua pemadam merah. Dua pemadam dipilih secara rawak daripada kotak itu. Hitung kebarangkalian kedua-dua pemadam yang dipilih adalah daripada warna yang berbeza.\nA $\\dfrac{1}{5}$",
+      "choices": [
+        "box contains five erasers consisting three blue erasers and two red erasers. Two erasers are chosen at random from the box. Calculate the probability that the two chosen erasers are from different colors.",
+        "$\\dfrac{2}{5}$",
+        "$\\dfrac{3}{5}$",
+        "$\\dfrac{4}{5}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Antara rajah berikut, yang manakah menunjukkan lokus bagi titik yang berjarak 5 cm dari satu titik tetap?\nWhich of the following diagram shows the locus of points that are 5 cm from a fixed point?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Diberi bahawa set semesta $\\xi = \\{x : x$ ialah integer dan $20 \\le x \\le 30\\}$, set $J = \\{23, 25, 27, 29\\}$, set $K = \\{22, 24, 25, 28, 29\\}$ dan set $L = \\{21, 28\\}$. Tentukan semua unsur bagi set $(J \\cup K \\cup L)'$.\nGiven that the universal set $\\xi = \\{x : x$ is an integer and $20 \\le x \\le 30\\}$, set $J = \\{23, 25, 27, 29\\}$, set $K = \\{22, 24, 25, 28, 29\\}$ and set $L = \\{21, 28\\}$. Determine all the elements of set $(J \\cup K \\cup L)'$.",
+      "choices": [
+        "$\\{20, 30\\}$",
+        "$\\{20, 26, 30\\}$",
+        "$\\{20, 25, 26, 28, 29\\}$",
+        "$\\{21, 22, 23, 24, 25, 27, 28, 29\\}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 10 menunjukkan garis lurus $PQ$ pada suatu satah Cartes.\nDiagram 10 shows a straight line $PQ$ on a Cartesian plane.\n\nCari kecerunan bagi garis lurus $PQ$.\nFind the gradient of straight line $PQ$.",
+      "choices": [
+        "$-2$",
+        "$-\\dfrac{1}{2}$",
+        "$\\dfrac{1}{2}$",
+        "$2$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Dua garis lurus $2y = 3x - 4$ dan $\\dfrac{1}{2}y - 5x = 5p$ mempunyai pintasan-$y$ yang sama. Cari nilai $p$.\nTwo straight lines $2y = 3x - 4$ and $\\dfrac{1}{2}y - 5x = 5p$ have the same $y$-intercept. Find the value of $p$.",
+      "choices": [
+        "$-\\dfrac{1}{5}$",
+        "$-\\dfrac{2}{5}$",
+        "$\\dfrac{1}{5}$",
+        "$\\dfrac{2}{5}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Carta bar dalam Rajah 11 menunjukkan bilangan majalah yang dibaca oleh sekumpulan pelajar dalam satu minggu.\nThe bar chart in Diagram 11 below shows the number of books read by a group of students in a particular week.\n\nCari nisbah bilangan pelajar bacaan majalah tertinggi kepada bilangan pelajar bacaan majalah terendah.\nFind the ratio of the number of students who read the highest magazine to the number of students who read the lowest magazine.",
+      "choices": [
+        "$10 : 2$",
+        "$4 : 3$",
+        "$1 : 5$",
+        "$5 : 1$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Tiga sudut dalam sebuah segi tiga adalah dalam nisbah $2 : 3 : 4$. Cari perbezaan antara sudut yang paling besar dan paling kecil.\nThe three angles in a triangle are in the ratio of $2 : 3 : 4$. Find the difference between the largest and the smallest angles.",
+      "choices": [
+        "$20^\\circ$",
+        "$30^\\circ$",
+        "$40^\\circ$",
+        "$50^\\circ$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 12 menunjukkan graf fungsi bagi $y = x^2 - 4$.\nDiagram 12 shows a graph function of $y = x^2 - 4$.\n\nCari nilai $p$.\nFind the value of $p$.",
+      "choices": [
+        "$4$",
+        "$2$",
+        "$-2$",
+        "$-4$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Min umur bagi 40 orang pekerja di sebuah kilang ialah 36 tahun. Jika min umur bagi 30 orang pekerja itu ialah 33 tahun, hitung min umur, dalam tahun, bagi pekerja yang lain.\nThe mean age of 40 workers in a factory is 36 years. If the mean age of 30 workers is 33 years, calculate the mean age, in years, of the other workers.",
+      "choices": [
+        "$41$",
+        "$43$",
+        "$45$",
+        "$47$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Graf jarak-masa di bawah menunjukkan perjalanan sebuah kereta.\nThe distance-time graph shows the journey by a car.\n\nHitung laju purata, dalam km/j, kereta itu bagi seluruh perjalanan.\nCalculate the average speed, in km/h, of the car for the whole journey.",
+      "choices": [
+        "$40$",
+        "$45$",
+        "$80$",
+        "$90$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sabk-2025/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Siti mempunyai insurans kebakaran untuk rumahnya dengan deduktibel RM7 000. Polisi kebakaran itu mempunyai ko-insurans 85% dan nilai boleh insurans rumah itu ialah RM1.5 juta. Rumah Siti mengalami kebakaran dan penilaian kerugian adalah sebanyak RM272 000. Hitung penalti ko-insurans jika dia telah menginsuranskan rumahnya dengan jumlah RM920 000.\nSiti has fire insurance for her house with a deductible of RM7 000. The fire policy has 85% co-insurance and the insurable value of the house is RM1.5 million. Siti house suffered a fire and the loss assessment was RM272 000. Calculate the co-insurance penalty if she has insured her house for RM920 000.",
+      "choices": [
+        "RM75 733.33",
+        "RM82 733.33",
+        "RM105 173.33",
+        "RM112 173.33"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "> Ali mula bekerja sebulan yang lalu. Dia bercadang membeli motosikal baru untuk memudahkannya ke tempat kerja.\n> Ali started working a month ago. He plans to buy a new motorcycle to ease him to go to work.\n\nBerdasarkan situasi di atas, apakah tindakan yang sesuai dilaksanakan?\nBased on the situation above, what is the appropriate action?",
+      "choices": [
+        "Menilai kedudukan kewangan. / Evaluate the financial position.",
+        "Menyemak kemajuan. / Check progress.",
+        "Menetapkan matlamat. / Setting goals.",
+        "Mengkaji semula. / Review."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Data berikut menunjukkan markah 6 orang pelajar dalam satu ujian:\nThe following data shows the scores of 6 students in a test:\n\n$$2,\\ 4,\\ 5,\\ 9,\\ 10,\\ 10$$\n\nPelajar manakah yang memperoleh nilai yang paling jauh daripada min?\nWhich student obtained the value furthest from the mean?",
+      "choices": [
+        "$2$",
+        "$4$",
+        "$9$",
+        "$10$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Jadual 2 menunjukkan taburan kekerapan jisim bagi 60 orang pekerja di sebuah syarikat.\nTable 2 shows the frequency distribution of the mass of 60 workers in a company.\n\n> • 40 – 44 kg: 2 pekerja / workers\n> • 45 – 49 kg: 7\n> • 50 – 54 kg: 16\n> • 55 – 59 kg: 19\n> • 60 – 64 kg: 9\n> • 65 – 69 kg: 4\n> • 70 – 74 kg: 3\n\nHitung min jisim bagi seorang pekerja.\nCalculate the mean of the mass of the worker.",
+      "choices": [
+        "$52.17$",
+        "$54.17$",
+        "$56.17$",
+        "$58.17$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Hitung nilai $r$ dan $s$ dalam persamaan matriks berikut.\nCalculate the value of $r$ and $s$ in the following matrix equation.\n\n$$\\begin{pmatrix} r \\\\ 7 \\end{pmatrix} - 3\\begin{pmatrix} 7 \\\\ s \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ 4 \\end{pmatrix}$$",
+      "choices": [
+        "$r = -29,\\ s = -1$",
+        "$r = -29,\\ s = 1$",
+        "$r = 29,\\ s = -1$",
+        "$r = 29,\\ s = 1$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Diberi bahawa matriks $M = \\begin{bmatrix} 6 & -3 \\\\ k & 2 \\end{bmatrix}$. Hitung nilai $k$ jika matriks $M$ tidak mempunyai matriks songsang.\nIt is given $M = \\begin{bmatrix} 6 & -3 \\\\ k & 2 \\end{bmatrix}$. Calculate the value of $k$ if the matrix $M$ does not have inverse matrix.",
+      "choices": [
+        "$-4$",
+        "$-3$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 0
+    }
+  ]
+}

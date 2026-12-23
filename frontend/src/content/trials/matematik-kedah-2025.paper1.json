@@ -1,0 +1,536 @@
+{
+  "id": "matematik-kedah-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Tentukan nilai digit yang bergaris bagi nombor di bawah.\nDetermine the value of the underlined digit of the number below.\n\n$$2\\underline{5}041_6$$",
+      "choices": [
+        "$1\\,008$",
+        "$1\\,080$",
+        "$5\\,000$",
+        "$6\\,480$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 2 menunjukkan harga, dalam asas dua, bagi sepinggan mi goreng dan secawan air minuman yang dijual di sebuah gerai.\nDiagram 2 shows the price, in base two, of a plate of fried noodles and a cup of drink sold at a stall.\n\nHitung jumlah harga makanan dan minuman tersebut, dalam asas dua.\nCalculate the total price of the food and drink, in base two.",
+      "choices": [
+        "$1001_2$",
+        "$1010_2$",
+        "$1100_2$",
+        "$1101_2$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q2.webp",
+        "alt": "Diagram for Question 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Berikut ialah suatu set nombor.\nThe following is a set of numbers.\n\n$$-10,\\ -4,\\ 2,\\ 8,\\ \\dots$$\n\nTentukan pola yang tepat bagi set nombor di atas.\nDetermine the correct pattern for the set of numbers above.",
+      "choices": [
+        "Mendarab nombor sebelumnya dengan 6. / Multiply the previous number by 6.",
+        "Membahagi nombor sebelumnya dengan 6. / Divide the previous number by 6.",
+        "Menolak 6 kepada nombor sebelumnya. / Subtract 6 to the previous number.",
+        "Menambah 6 kepada nombor sebelumnya. / Add 6 to the previous number."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Diberi panjang dan lebar sebuah kolam renang berbentuk segi empat tepat masing-masing ialah $3.025 \\times 10^3$ cm dan $1.25 \\times 10^3$ cm. Hitung luas kolam renang tersebut, dalam cm², betul kepada tiga angka bererti.\nGiven the length and width of a rectangular swimming pool are $3.025 \\times 10^3$ cm and $1.25 \\times 10^3$ cm respectively. Calculate the area of the swimming pool, in cm², correct to three significant figures.",
+      "choices": [
+        "$3.78 \\times 10^3$",
+        "$3.80 \\times 10^3$",
+        "$3.78 \\times 10^6$",
+        "$3.80 \\times 10^6$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut, yang manakah bersamaan dengan $\\sqrt[3]{9^2}$?\nWhich of the following is equivalent to $\\sqrt[3]{9^2}$?",
+      "choices": [
+        "$9^{\\frac{2}{3}}$",
+        "$9^{\\frac{3}{2}}$",
+        "$3^{\\frac{3}{4}}$",
+        "$3^{\\frac{3}{2}}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 6 menunjukkan garis $PQ$ dan $RQ$ adalah tangen kepada bulatan berpusat di $O$.\nDiagram 6 shows lines $PQ$ and $RQ$ are tangent to a circle centered at $O$.\n\nDiberi $PQ = 15$ cm dan $\\angle QOR = 61^\\circ 56'$, hitung panjang $OQ$.\nGiven $PQ = 15$ cm and $\\angle QOR = 61^\\circ 56'$, calculate the length of $OQ$.",
+      "choices": [
+        "$16.00$",
+        "$17.00$",
+        "$28.13$",
+        "$31.88$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Aniq adalah seorang pekerja di Syarikat Harmoni Jaya. Pendapatan tahunannya pada tahun 2024 ialah RM110 500. Pelepasan cukai yang dituntutnya ialah RM25 340. Dia juga memberi derma sebanyak RM400 kepada rumah anak yatim Mukmin yang diberi pengecualian cukai.\nAniq is an employee at Syarikat Harmoni Jaya. His annual income in 2024 is RM110 500. The tax relief he claims is RM25 340. He also donated RM400 to the Mukmin orphanage which is given a tax exemption.\n\nHitung pendapatan bercukai Aniq.\nCalculate Aniq's chargeable income.",
+      "choices": [
+        "RM84 560",
+        "RM84 760",
+        "RM85 160",
+        "RM85 560"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Hanie ingin membeli insurans kebakaran untuk rumahnya. Nilai boleh insurans rumah itu ialah RM550 000. Polisi insurans kebakaran yang ingin dibelinya itu mempunyai peruntukan ko-insurans untuk menginsuranskan 80% daripada nilai boleh insurans rumahnya.\nHanie wants to buy fire insurance for her house. The insurable value of the house is RM550 000. The fire insurance policy she wants to buy has a co-insurance provision to insure 80% of its insurable value.\n\nHitung jumlah insurans yang harus dibeli oleh Hanie bagi rumahnya itu.\nCalculate the amount of insurance Hanie had to buy for her house.",
+      "choices": [
+        "RM420 000",
+        "RM440 000",
+        "RM444 000",
+        "RM484 000"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Ash ingin membeli insurans hayat daripada Bamie Insurance. Jika kadar premium tahunan yang dikenakan ialah RM2.34 bagi setiap RM1 000 nilai muka dan jumlah premium tahunan yang perlu dibayarnya ialah RM514.80.\nAsh wants to buy life insurance from Bamie Insurance. If the annual premium rate charged is RM2.34 for every RM1 000 face value and the total annual premium he has to pay is RM514.80.\n\nNyatakan nilai muka polisi Ash.\nState the face value of the policy Ash.",
+      "choices": [
+        "RM171 600",
+        "RM198 000",
+        "RM214 500",
+        "RM220 000"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Diberi $\\dfrac{5}{9p + 6q} = 7$, ungkapkan $p$ dalam sebutan $q$.\nGiven $\\dfrac{5}{9p + 6q} = 7$, express $p$ in terms of $q$.",
+      "choices": [
+        "$\\dfrac{5 - 6q}{63}$",
+        "$\\dfrac{5 - 6q}{9}$",
+        "$\\dfrac{5 - 42q}{63}$",
+        "$\\dfrac{5 - 42q}{9}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Diberi bahawa $\\begin{pmatrix} 4 & 5 \\\\ 4 & 3 \\end{pmatrix}\\begin{pmatrix} -4 \\\\ -2 \\end{pmatrix} = k\\begin{pmatrix} 26 \\\\ 22 \\end{pmatrix}$, hitung nilai $k$.\nGiven that $\\begin{pmatrix} 4 & 5 \\\\ 4 & 3 \\end{pmatrix}\\begin{pmatrix} -4 \\\\ -2 \\end{pmatrix} = k\\begin{pmatrix} 26 \\\\ 22 \\end{pmatrix}$, calculate the value of $k$.",
+      "choices": [
+        "$-2$",
+        "$-1$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 12 menunjukkan peta laluan kayuhan Fea yang bermula dari Bandar $K$ ke Bandar $L$ kemudian ke Bandar $M$ seterusnya ke Bandar $N$ dan akhirnya kembali ke Bandar $K$.\nDiagram 12 shows the Fea cycling route map that starts from Town $K$ to Town $L$ then to Town $M$ then to Town $N$ and finally back to Town $K$.\n\nDiberi skala peta adalah 1 unit = 2 km dan $KL = 2KN$. Hitung jarak keseluruhan perjalanan Fea dalam km.\nGiven the scale of the map is 1 unit = 2 km and $KL = 2KN$. Calculate the total distance of Fea's journey in km.",
+      "choices": [
+        "$48$",
+        "$44$",
+        "$24$",
+        "$22$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 13 menunjukkan graf bagi suatu fungsi.\nDiagram 13 shows a graph of a function.\n\nCari nilai $h$.\nFind the value of $h$.",
+      "choices": [
+        "$-5$",
+        "$-3$",
+        "$3$",
+        "$5$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Antara koordinat berikut, manakah yang memuaskan $x < 6,\\ y \\le x,\\ 2x + 3y > 12$?\nWhich of the following coordinates satisfies $x < 6,\\ y \\le x,\\ 2x + 3y > 12$?",
+      "choices": [
+        "$(2, 3)$",
+        "$(3, 2)$",
+        "$(4, 3)$",
+        "$(7, 2)$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Diberi $\\sin x = -0.4226$ dan $90^\\circ < x < 360^\\circ$, hitung sudut-sudut bagi $x$.\nGiven $\\sin x = -0.4226$ and $90^\\circ < x < 360^\\circ$, calculate the angles of $x$.",
+      "choices": [
+        "$25^\\circ, 155^\\circ$",
+        "$25^\\circ, 205^\\circ$",
+        "$205^\\circ, 335^\\circ$",
+        "$245^\\circ, 295^\\circ$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 16 menunjukkan graf laju-masa bagi sebuah bas dalam tempoh 10 saat.\nDiagram 16 shows a speed-time graph of a bus in a period of 10 seconds.\n\nDiberi bahawa kadar perubahan laju dalam tempoh 6 saat yang terakhir ialah $-22$ ms⁻², cari nilai $v$.\nGiven the rate of change of speed for the last 6 seconds is $-22$ ms⁻², find the value of $v$.",
+      "choices": [
+        "$122$",
+        "$132$",
+        "$142$",
+        "$156$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 17 menunjukkan satu bentuk hujah deduktif.\nDiagram 17 shows a form of a deductive argument.\n\n> Premis 1 / Premise 1: Jika $p \\times 5 = 30$, maka $p = 6$ / If $p \\times 5 = 30$, then $p = 6$\n> Premis 2 / Premise 2: $p \\neq 6$\n> Kesimpulan / Conclusion: ……………\n\nAntara berikut, manakah merupakan kesimpulan yang tepat bagi hujah tersebut?\nWhich of the following is the correct conclusion for the argument?",
+      "choices": [
+        "$p = 6$",
+        "$p \\neq 6$",
+        "$p \\times 5 = 30$",
+        "$p \\times 5 \\neq 30$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Tinggi, $T$, bagi sebuah pepejal berubah secara langsung dengan isipadunya, $I$, dan secara songsang dengan panjang, $P$, dan lebarnya, $L$. Diberi bahawa tinggi pepejal itu ialah 4 cm apabila isipadunya ialah 126 cm³. Panjang dan lebarnya masing-masing ialah 9 cm dan 3.5 cm.\nThe height, $T$, of a solid varies directly with its volume, $I$, and inversely with its length, $P$, and its width, $L$. It is given that the height of the solid is 4 cm when its volume is 126 cm³. Its length and width are 9 cm and 3.5 cm respectively.\n\nHitung lebar, dalam cm, bagi pepejal yang mempunyai tinggi 12 cm, isipadu 1 701 cm³ dan panjang 27 cm.\nCalculate the width, in cm, of a solid that has a height of 12 cm, a volume of 1 701 cm³ and a length of 27 cm.",
+      "choices": [
+        "$5.20$",
+        "$5.25$",
+        "$10.40$",
+        "$10.50$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 19 menunjukkan objek $JKLM$ dan lukisan berskala $J'K'L'M'$ yang dilukis pada grid segi empat sama.\nDiagram 19 shows the object $JKLM$ and a scale drawing $J'K'L'M'$ drawn on a square grid.\n\nDiberi skala yang digunakan ialah $1 : n$. Tentukan nilai $n$.\nGiven that the scale used is $1 : n$. Determine the value of $n$.",
+      "choices": [
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{2}$",
+        "$1$",
+        "$2$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 20 menunjukkan keratan rentas sebatang pembetung air berbentuk bulatan dengan jejari 25 cm.\nDiagram 20 shows the cross-section of a circular sewer with a radius of 25 cm.\n\n$PQ$ merupakan paras air tertinggi dan $T$ merupakan tapak pembetung air itu. Diberi $PQ = 20$ cm, hitung tinggi paras air, $PQ$ dari tapak pembetung, $T$.\n$PQ$ is the highest water level and $T$ is the base of the circular sewer. Given $PQ = 20$ cm, calculate the height of the water level, $PQ$ from the base of the circular sewer, $T$.",
+      "choices": [
+        "$30$",
+        "$40$",
+        "$42.91$",
+        "$47.91$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Antara berikut, manakah **BUKAN** merupakan transformasi isometri?\nWhich of the following is **NOT** isometric transformation?",
+      "choices": [
+        "Putaran / Rotation",
+        "Pantulan / Reflection",
+        "Pembesaran / Enlargement",
+        "Translasi / Translation"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 22 menunjukkan suatu templat sampul raya yang dimiliki oleh Hariz.\nDiagram 22 shows a template of raya envelope owned by Hariz.\n\nHitung perimeter templat sampul raya itu.\nCalculate the perimeter of the template of raya envelope.",
+      "choices": [
+        "$68$",
+        "$71$",
+        "$118$",
+        "$120$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Hitung nilai $3\\cos 30^\\circ - 2\\sin 60^\\circ$.\nCalculate the value of $3\\cos 30^\\circ - 2\\sin 60^\\circ$.",
+      "choices": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{2}{\\sqrt{3}}$",
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$\\dfrac{1}{\\sqrt{3}}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 24 menunjukkan sebuah pepejal berbentuk prisma tegak dengan tapak segi empat tepat $JKQP$ terletak di atas satah mengufuk. Permukaan $KQRL$ ialah keratan rentas seragam prisma dan $MLRS$ ialah satah condong. Tepi $KL$ dan $QR$ adalah tegak.\nDiagram 24 shows a solid in the shape of a right prism with a rectangular base $JKQP$ lying on a horizontal plane. The surface $KQRL$ is the uniform cross-section of the prism and $MLRS$ is an inclined plane. The edges $KL$ and $QR$ are perpendicular.\n\nAntara berikut, yang manakah merupakan dongakan pepejal itu pada satah mencancang yang selari dengan $JK$ sebagaimana di lihat dari $X$?\nWhich of the following is the elevation of the solid on a vertical plane parallel to $JK$ as seen from $X$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q24.webp",
+        "alt": "Diagram for Question 24"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-kedah-2025/q24-2.webp",
+          "alt": "Diagram for Question 24"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "stem": "Satu set huruf yang dapat membentuk perkataan \"**KEBARANGKALIAN**\" diletakkan di dalam sebuah kotak. Satu huruf diambil daripada set tersebut secara rawak. Hitung kebarangkalian peristiwa pelengkap memilih huruf vokal.\nA $0.43$",
+      "choices": [
+        "set of letters that can form the word \"**KEBARANGKALIAN**\" is placed in a box. One letter is taken from the set at random. Calculate the probability of a complementary event choosing a vowel.",
+        "$0.57$",
+        "$0.60$",
+        "$0.80$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 26 menunjukkan dua trapezium yang kongruen dengan sepasang sisi yang sama panjang.\nDiagram 26 shows two congruent trapeziums with a pair of sides of equal length.\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "$72$",
+        "$108$",
+        "$144$",
+        "$216$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 27 menunjukkan segi tiga $K$ ialah imej bagi segi tiga $H$ di bawah satu transformasi. Diberi bahawa luas segi tiga $K$ ialah 10 unit².\nDiagram 27 shows the triangle $K$ is the image of the triangle $H$ under a transformation. Given that the area of the triangle $K$ is 10 unit².\n\nHitung luas, dalam unit², bagi segi tiga $H$.\nCalculate the area, in units², of the triangle $H$.",
+      "choices": [
+        "$2.5$",
+        "$5.5$",
+        "$25$",
+        "$40$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 28 menunjukkan sebuah heksagon sekata.\nDiagram 28 shows a regular hexagon.\n\nTentukan bilangan paksi simetri bagi heksagon itu.\nDetermine the number of axes of symmetry for the hexagon.",
+      "choices": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$6$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 29 menunjukkan maklumat berkaitan dengan simpanan.\nDiagram 29 shows information related to savings.\n\n> • Pemegang akaun boleh melakukan pembayaran kepada pihak lain melalui cek. / *The account holder may make payment to another party by cheque.*\n> • Simpanan dalam akaun tidak dibayar faedah sebaliknya dikenakan caj perkhidmatan. / *Savings in the account will not be paid interest and is subjected to service charges.*\n\nNyatakan jenis cara simpanan tersebut.\nState the type of savings method.",
+      "choices": [
+        "Akaun Semasa / Current Account",
+        "Akaun Simpanan / Saving Account",
+        "Akaun Simpanan Tetap / Fixed Deposit Account",
+        "Amanah Saham / Unit Trust"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Jadual 30 menunjukkan skor ujian Matematik bagi sekumpulan murid.\nTable 30 shows the Mathematics test scores for a group of pupils.\n\nCari julat bagi skor ujian Matematik tersebut.\nFind the range of the Mathematics test scores.",
+      "choices": [
+        "$21$",
+        "$22$",
+        "$23$",
+        "$24$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 31 menunjukkan plot batang-dan-daun bagi bilangan botol jus minuman yang dijual oleh Afnan selama seminggu.\nDiagram 31 shows a stem-and-leaf plot of the number of bottles of juice drinks sold by Afnan for a week.\n\nHitung sisihan piawai bagi jus minuman yang telah dijual.\nCalculate the standard deviation for the juice drinks sold.",
+      "choices": [
+        "$8.04$",
+        "$8.22$",
+        "$9.01$",
+        "$9.25$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 32 menunjukkan gambar rajah Venn bagi set $L$, set $M$ dan set $N$ dengan keadaan set semesta, $\\xi = L \\cup M \\cup N$.\nDiagram 32 shows a Venn diagram of set $L$, set $M$ and set $N$ such that the universal set, $\\xi = L \\cup M \\cup N$.\n\nCari bilangan unsur bagi set $L \\cup N$.\nFind the number of elements in the set of $L \\cup N$.",
+      "choices": [
+        "$5$",
+        "$6$",
+        "$8$",
+        "$10$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 33 menunjukkan gambar rajah Venn bagi set $P$, set $Q$ dan set $R$ dengan keadaan set semesta, $\\xi = P \\cup Q \\cup R$.\nDiagram 33 shows a Venn diagram of set $P$, set $Q$ and set $R$ such that the universal set, $\\xi = P \\cup Q \\cup R$.\n\nAntara rantau **A**, **B**, **C** dan **D**, yang manakah mewakili set $P \\cap Q' \\cap R'$?\nWhich of the region **A**, **B**, **C** and **D**, represents the set of $P \\cap Q' \\cap R'$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 34 menunjukkan dua batang tiang tegak, $MN$ dan $PR$.\nDiagram 34 shows two vertical poles, $MN$ and $PR$.\n\nDiberi $MN = QR$, nyatakan sudut dongak $P$ dari $M$.\nGiven that $MN = QR$, state the angle of elevation of $P$ from $M$.",
+      "choices": [
+        "$\\angle QMP$",
+        "$\\angle QNP$",
+        "$\\angle RMP$",
+        "$\\angle RNP$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Cheng Ooi menerima gaji bulanan sebanyak RM4 000. Beliau juga menerima RM1 500 daripada pekerjaan sampingannya. Cheng Ooi menyimpan sebanyak RM800 sebulan. Perbelanjaan tetap dan tidak tetapnya masing-masing ialah RM2 250 dan RM850.\nCheng Ooi receives a monthly salary of RM4 000. She also receives RM1 500 from her side job. Cheng Ooi saves RM800 per month. Her fixed and variable expenses are RM2 250 and RM850 respectively.\n\nHitung aliran tunai Cheng Ooi pada bulan ini jika perbelanjaan tidak tetap beliau meningkat sebanyak 50%.\nCalculate Cheng Ooi's cash flow this month if her variable expenses increase by 50%.",
+      "choices": [
+        "RM1 175",
+        "RM1 600",
+        "RM2 275",
+        "RM3 200"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Sebuah bekas mengandungi tujuh batang pen merah dan lima batang pen biru. Dua batang pen dipilih secara rawak, satu persatu daripada bekas itu, tanpa pengembalian.\n\nCari kebarangkalian bahawa sekurang-kurangnya satu pen yang dipilih ialah pen biru.\nFind the probability that at least one blue pen are chosen.\nA $\\dfrac{5}{22}$",
+      "choices": [
+        "container contains seven red pens and five blue pens. Two pens are chosen randomly one by one from the container, without replacement.",
+        "$\\dfrac{7}{22}$",
+        "$\\dfrac{15}{22}$",
+        "$\\dfrac{31}{22}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Jadual 37 menunjukkan jadual kekerapan longgokan bagi markah yang dikumpul oleh 30 orang murid dalam suatu kuiz.\nTable 37 shows a cumulative frequency table of the marks collected by 30 pupils in a quiz.\n\nCari mod bagi data itu.\nFind the mode of the data.",
+      "choices": [
+        "$16 - 20$",
+        "$21 - 25$",
+        "$26 - 30$",
+        "$31 - 35$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Jadual 38 menunjukkan taburan kekerapan bagi ketinggian pokok rambutan.\nTable 38 shows the frequency distribution of the height of rambutan trees.\n\nDiberi nilai min ketinggian pokok rambutan itu ialah 16.575 m. Hitung nilai $x$.\nGiven the mean height of the rambutan tree is 16.575 m. Calculate the value of $x$.",
+      "choices": [
+        "$38$",
+        "$45$",
+        "$47$",
+        "$51$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 39 menunjukkan suatu graf mudah.\nDiagram 39 shows a simple graph.\n\nBerdasarkan graf tersebut, berapakah bilangan tepi yang perlu digugurkan bagi menjadikan ianya suatu graf pokok?\nBased on the graph, how many edges need to be exempted to form a tree?",
+      "choices": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Jadual 40 menunjukkan senarai perbelanjaan bagi Puan Charlene pada bulan Mei.\nTable 40 shows a list of expenses for Puan Charlene in May.\n\nAntara berikut, manakah merupakan perbelanjaan tetap Puan Charlene?\nWhich of the following is Puan Charlene's fixed expense?",
+      "choices": [
+        "Bil utiliti / Utility bills",
+        "Barangan dapur / Groceries",
+        "Pemberian kepada ibu bapa / Allowances for parents",
+        "Ansuran kereta / Car instalment"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2025/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}
