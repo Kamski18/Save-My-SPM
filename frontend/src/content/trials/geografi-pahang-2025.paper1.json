@@ -1,0 +1,534 @@
+{
+  "id": "geografi-pahang-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Maklumat berikut berkaitan lapisan bumi.\n\nApakah lapisan bumi tersebut?",
+      "choices": [
+        "Kerak bumi",
+        "Mantel",
+        "Teras luar",
+        "Teras dalam"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q1.webp",
+        "alt": "Rajah bagi Soalan 1"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Apakah sumbangan letusan gunung berapi terhadap manusia?\nI Pelancongan\nII Pertanian\nIII Penternakan\nIV Perikanan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Foto 1 menunjukkan pandang darat fizikal di Malaysia.\n\nApakah jenis luluh hawa yang menghasilkan pandang darat fizikal dalam Foto 1?",
+      "choices": [
+        "Luluh hawa kimia",
+        "Luluh hawa biologi",
+        "Luluh hawa fizikal",
+        "Luluh hawa mekanika"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Batu kapur merupakan bahan mentah untuk menghasilkan",
+      "choices": [
+        "kabinet dapur",
+        "bitumen",
+        "simen",
+        "kaca"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan proses pembentukan batuan.\n\nApakah batuan Z seperti dalam Rajah 1?",
+      "choices": [
+        "Marmar",
+        "Kuarzit",
+        "Gneis",
+        "Syal"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Foto 2 menunjukkan kejadian gerakan jisim di Batang Kali, Selangor.\n\nApakah faktor fizikal yang mengakibatkan kejadian seperti dalam foto tersebut?\nI Pertanian di cerun\nII Aktiviti pembinaan\nIII Hujan lebat berterusan\nIV Struktur tanih longgar",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Bagaimanakah kejadian tanah runtuh di Lebuh raya Pantai Timur dapat dikurangkan?\nI Menyimen kawasan cerun\nII Memasang perangkap sampah\nIII Memperlebar jalan raya\nIV Menanam tanaman tutup bumi",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 2 menunjukkan pandang darat fizikal di Malaysia.\n\nKombinasi yang manakah benar tentang bentuk muka bumi di tiga peringkat aliran sungai dalam Rajah 2?\n(Peringkat I – Peringkat II – Peringkat III)",
+      "choices": [
+        "Air terjun – Likuan terpenggal – Lubang periuk",
+        "Jeram – Likuan sungai – Tasik ladam",
+        "Tetambak – Lurah bentuk U – Delta",
+        "Lurah bentuk V – Dataran banjir – Susuh bukit berpanca"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Foto 3 menunjukkan kawasan pelancongan di pinggir pantai.\n\nApakah kesan pembinaan kawasan pelancongan tersebut terhadap alam sekitar?\nI Gerakan jisim\nII Perubahan landskap\nIII Zon penampan musnah\nIV Kawasan tadahan air terjejas",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Foto 4 menunjukkan bentuk muka bumi hasil tindakan air sungai.\n\nApakah bentuk muka bumi yang akan terhasil sekiranya proses hakisan dan pemendapan berlaku secara berterusan terhadap kawasan bertanda X?",
+      "choices": [
+        "Tasik ladam",
+        "Jeram",
+        "Tetambak",
+        "Delta"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Jadual 1 menunjukkan suhu bulanan di Negara X.\nBerapakah julat suhu tahunan di Negara X?",
+      "choices": [
+        "1 °C",
+        "4 °C",
+        "27 °C",
+        "29 °C"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Mengapakah teknologi penderiaan jauh (remote sensing) digunakan untuk menghadapi bencana taufan?",
+      "choices": [
+        "Mengesan dan meramal bencana",
+        "Meningkatkan kesedaran alam sekitar",
+        "Latihan untuk menyelamatkan diri",
+        "Langkah pemulihan selepas bencana"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Foto 5 menunjukkan fenomena cuaca dan iklim di dunia.\n\nApakah punca terjadinya kejadian dalam Foto 5?",
+      "choices": [
+        "Pertanian pindah",
+        "Pemanasan global",
+        "Perbezaan tekanan udara",
+        "Pembangunan tanah pesat"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Pernyataan berikut berkaitan fenomena cuaca dan iklim.\n\nApakah jenis fenomena cuaca dan iklim tersebut?",
+      "choices": [
+        "Jerebu",
+        "Pulau haba",
+        "Hujan asid",
+        "Kesan rumah hijau"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Apakah persamaan ciri Hutan Hujan Tropika dan Hutan Konifer?",
+      "choices": [
+        "Daun lebar",
+        "Akar banir",
+        "Malar hijau",
+        "Dirian tulen"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Peta 1 menunjukkan kawasan iklim dunia.\n\nApakah jenis iklim di kawasan berlorek dalam peta?",
+      "choices": [
+        "Iklim Khatulistiwa",
+        "Iklim Monsun Tropika",
+        "Iklim Sejuk Sederhana Pantai Barat",
+        "Iklim Mediterranean"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Foto 6 menunjukan sejenis fauna.\n\nApakah peranan fauna tersebut dalam rantaian makanan sebuah ekosistem hutan?",
+      "choices": [
+        "Pengeluar",
+        "Pengguna primer",
+        "Pengguna tertier",
+        "Pengurai"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Apakah kepentingan Hutan Hujan Tropika dari segi ekonomi?\nI Meningkatkan pendapatan negara\nII Membekalkan kayu kayan\nIII Mengeluarkan oksigen\nIV Mewujudkan rantaian makanan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Apakah usaha pemeliharaan tumbuh-tumbuhan semula jadi dan hidupan liar yang dikaitkan dengan Peta 2?",
+      "choices": [
+        "Pusat rehabilitasi",
+        "Pusat konservasi",
+        "Ladang hutan",
+        "Taman negara"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Foto 7 menunjukkan keratan akhbar berkaitan hidupan liar di Malaysia.\n\nApakah kesan terhadap ekosistem sekiranya isu dalam Foto 7 tidak dibendung?",
+      "choices": [
+        "Spesies flora pupus",
+        "Habitat fauna terjejas",
+        "Kawasan tadahan musnah",
+        "Rantaian makanan terganggu"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat berikut berkaitan dengan taburan penduduk.\n\nApakah jenis taburan penduduk tersebut?",
+      "choices": [
+        "Penduduk padat",
+        "Penduduk optimum",
+        "Penduduk sederhana",
+        "Penduduk jarang"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Apakah faktor yang menpengaruhi kepadatan penduduk di Lembangan St. Lawrence, Kanada?",
+      "choices": [
+        "Saliran yang baik",
+        "Tanih jenis laterit",
+        "Iklim panas dan lembap",
+        "Tanah pamah yang beralun"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 3 di bawah menunjukkan piramid penduduk di negara M.\n\nApakah kesan struktur dan komposisi piramid penduduk tersebut terhadap pembangunan negara M pada masa akan datang?",
+      "choices": [
+        "Sumber alam terhad",
+        "Harga tanah melambung",
+        "Kes jenayah meningkat",
+        "Kekurangan tenaga buruh"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Apakah ciri kependudukan di negara kurang penduduk?",
+      "choices": [
+        "Kurang peluang pekerjaan",
+        "Kadar kelahiran tinggi",
+        "Taraf teknologi rendah",
+        "Taraf hidup tinggi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Peta 3 menunjukkan lokasi bandar di Malaysia.\n\nMengapakah migrasi dalaman berlaku dengan pesat di kawasan X?",
+      "choices": [
+        "Kadar jenayah rendah",
+        "Teknologi pertanian tinggi",
+        "Banyak institusi pendidikan",
+        "Kemudahan infrastruktur lengkap"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Bagaimanakah kesan kebanjiran pekerja asing ke Malaysia dapat diatasi oleh pihak kerajaan?",
+      "choices": [
+        "Meningkatkan kemahiran pekerja tempatan",
+        "Meningkatkan kemudahan infrastruktur",
+        "Meningkatkan cukai keuntungan majikan",
+        "Memodenkan sektor pertanian"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Apakah ciri-ciri pola petempatan berkelompok?\nI Rumah dibina secara terancang\nII Terdapat di kawasan FELDA\nIII Tanah milik persendirian\nIV Susun atur rumah padat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut berkaitan fungsi petempatan bandar.\n\nApakah jenis bandar tersebut?",
+      "choices": [
+        "Bandar diraja",
+        "Bandar pentadbiran",
+        "Bandar satelit",
+        "Bandar pertahanan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Jadual 2 menunjukkan keluasan Kuala Lumpur.\n\nBagaimanakah perubahan keluasan Kuala Lumpur seperti Jadual 1 boleh berlaku?\nI Kemajuan pertanian\nII Bebas bencana alam\nIII Perlombongan mineral\nIV Pertambahan penduduk",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Kombinasi manakah yang benar tentang masalah urbanisasi dan langkah mengatasinya?",
+      "choices": [
+        "Kesesakan lalu lintas: Memperbanyak lampu isyarat",
+        "Banjir kilat: Membina terowong SMART",
+        "Masalah setinggan: Membina bandar baharu",
+        "Hujan asid: Mewujudkan badan air"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Peta 4 menunjukkan lokasi sumber tenaga di dunia.\n\nApakah sumber tenaga boleh baharu yang terdapat di lokasi yang bertanda X dalam peta?",
+      "choices": [
+        "Solar",
+        "Biojisim",
+        "Ombak",
+        "Geoterma"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Mengapakah Perancis berpotensi untuk menjana tenaga ombak?",
+      "choices": [
+        "Banyak sisa pertanian",
+        "Negara menghadap laut",
+        "Tiupan angin yang kuat",
+        "Jumlah hujan tahunan tinggi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Bagaimanakah pembinaan empangan hidroelektrik memberi impak terhadap alam sekitar?\nI Pencemaran air berlaku\nII Suhu persekitaran meningkat\nIII Kemusnahan habitat hidupan liar\nIV Kejadian tanah runtuh",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Bagaimanakah langkah untuk mengurangkan kebergantungan kepada bahan api fosil?",
+      "choices": [
+        "Membuat kempen kesedaran alam sekitar",
+        "Menggunakan kenderaan elektrik (EV)",
+        "Meningkatkan pengeluaran petroleum",
+        "Mengurangkan penggunaan biodiesel"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Apakah langkah penjimatan sumber tenaga yang boleh dilakukan oleh penduduk di kediaman masing-masing?",
+      "choices": [
+        "Menggunakan peti sejuk berteknologi inverter",
+        "Menggunakan pengangkutan awam",
+        "Menggunakan mesin pengering pakaian",
+        "Menggunakan kenderaan hibrid"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 4 berkaitan jenis kegiatan ekonomi utama.\n\nApakah jenis pekerjaan bagi sektor bertanda Q dalam Rajah 4?",
+      "choices": [
+        "Pensyarah",
+        "Penoreh getah",
+        "Penyelia kilang",
+        "Penghantar barang"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Mengapakah kegiatan agropelancongan dapat dimajukan di Cameron Highlands, Pahang?",
+      "choices": [
+        "Tanah pamah yang luas",
+        "Bekalan buruh ramai",
+        "Hujan tahunan tinggi",
+        "Suhu yang sederhana"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Peta 5 menunjukkan lokasi aktiviti perlombongan di Malaysia.\n\nApakah kepentingan perlombongan sumber di kawasan berlorek dalam Peta 5?\nI Pembukaan bandar baharu\nII Perkembangan sektor pelancongan\nIII Pembinaan pelabuhan kontena\nIV Perkembangan industri petrokimia",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-pahang-2025/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Mengapakah Malaysia perlu menyertai kerjasama ekonomi antarabangsa?",
+      "choices": [
+        "Mengecilkan saiz pasaran domestik",
+        "Mengurangkan kemasukan pelabur asing",
+        "Meningkatkan pemindahan teknologi",
+        "Mengehadkan kemasukan buruh asing"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Apakah kepentingan aktiviti penghutanan semula?",
+      "choices": [
+        "Menjamin bekalan oksigen",
+        "Mengurangkan gerakan jisim",
+        "Mengekalkan bekalan kayu balak",
+        "Menjimatkan penggunaan sumber hutan"
+      ],
+      "answer": 2
+    }
+  ]
+}
