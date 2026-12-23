@@ -91,3 +91,40 @@ test('the two Selangor English sets show different names in the paper lists', ()
   assert.equal(trialPlace(getTrial('bahasa-inggeris-selangor-set-1-2026')), 'Selangor Set 1')
   assert.equal(trialPlace(getTrial('bahasa-inggeris-selangor-set-2-2026')), 'Selangor Set 2')
 })
+
+const SETS_2025 = {
+  johor: 40, kedah: 40, kelantan: 40, melaka: 40, 'negeri-sembilan': 40, pahang: 40,
+  perak: 40, perlis: 40, 'pulau-pinang': 40, putrajaya: 40, 'sabk-set-1': 40,
+  'sabk-set-2': 38, selangor: 40, terengganu: 40,
+}
+
+test('every 2025 English set is registered and its question count matches its paper', () => {
+  for (const [slug, count] of Object.entries(SETS_2025)) {
+    const id = `bahasa-inggeris-${slug}-2025`
+    assert.ok(getTrial(id), `${id} is not registered`)
+    assert.equal(getTrial(id).year, 2025, id)
+    assert.equal(getTrialPaper(id, 'paper-1')?.count, count, id)
+    const set = JSON.parse(readFileSync(new URL(`./${id}.paper1.json`, import.meta.url), 'utf8'))
+    assert.equal(set.questions.length, count, id)
+    assert.equal(set.questions.filter(isFillQuestion).length, 4, id)
+    const passages = new Set(set.passages.map((p) => p.id))
+    for (const q of set.questions) {
+      assert.ok(q.stem.trim(), `${id} question ${q.n} has no stem`)
+      if (q.passage) assert.ok(passages.has(q.passage), `${id} question ${q.n} points at a missing passage`)
+      if (isFillQuestion(q)) {
+        assert.ok(fillIsCorrect(q, q.answer), `${id} question ${q.n} rejects its own answer`)
+      } else {
+        assert.ok(q.answer >= 0 && q.answer < q.choices.length, `${id} question ${q.n} has no valid key`)
+      }
+    }
+  }
+})
+
+test('the SABK 2025 English set leaves out the two questions that do not match their texts', () => {
+  const set = JSON.parse(
+    readFileSync(new URL('./bahasa-inggeris-sabk-set-2-2025.paper1.json', import.meta.url), 'utf8'),
+  )
+  assert.deepEqual(set.questions.map((q) => q.n), Array.from({ length: 38 }, (_, i) => i + 3))
+  assert.equal(trialPlace(getTrial('bahasa-inggeris-sabk-set-1-2025')), 'SABK Set 1')
+  assert.equal(trialPlace(getTrial('bahasa-inggeris-sabk-set-2-2025')), 'SABK Set 2')
+})
