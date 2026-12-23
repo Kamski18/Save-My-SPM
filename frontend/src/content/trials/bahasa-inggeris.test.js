@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { getTrial, getTrialPaper } from './index.js'
+import { getTrial, getTrialPaper, trialPlace } from './index.js'
 import { fillIsCorrect, isFillQuestion, isQuestionAnswered } from '../../lib/trials.js'
 import { scoreSet } from '../../lib/scoring.js'
 
@@ -61,4 +61,33 @@ test('the result card scores the written summary answer too', () => {
   const score = scoreSet(questions, answers)
   assert.equal(score.correct, 2)
   assert.equal(score.total, 40)
+})
+
+const STATE_SETS = [
+  'kedah', 'kelantan', 'melaka', 'negeri-sembilan', 'pahang', 'perak', 'perlis',
+  'pulau-pinang', 'sbp', 'selangor-set-1', 'selangor-set-2', 'terengganu',
+]
+
+test('every 2026 English state set is registered with 40 valid questions', () => {
+  for (const slug of STATE_SETS) {
+    const id = `bahasa-inggeris-${slug}-2026`
+    assert.ok(getTrial(id), `${id} is not registered`)
+    const set = JSON.parse(readFileSync(new URL(`./${id}.paper1.json`, import.meta.url), 'utf8'))
+    assert.deepEqual(set.questions.map((q) => q.n), Array.from({ length: 40 }, (_, i) => i + 1), id)
+    const passages = new Set(set.passages.map((p) => p.id))
+    for (const q of set.questions) {
+      assert.ok(q.stem.trim(), `${id} question ${q.n} has no stem`)
+      if (q.passage) assert.ok(passages.has(q.passage), `${id} question ${q.n} points at a missing passage`)
+      if (isFillQuestion(q)) {
+        assert.ok(fillIsCorrect(q, q.answer), `${id} question ${q.n} rejects its own answer`)
+      } else {
+        assert.ok(q.answer >= 0 && q.answer < q.choices.length, `${id} question ${q.n} has no valid key`)
+      }
+    }
+  }
+})
+
+test('the two Selangor English sets show different names in the paper lists', () => {
+  assert.equal(trialPlace(getTrial('bahasa-inggeris-selangor-set-1-2026')), 'Selangor Set 1')
+  assert.equal(trialPlace(getTrial('bahasa-inggeris-selangor-set-2-2026')), 'Selangor Set 2')
 })
