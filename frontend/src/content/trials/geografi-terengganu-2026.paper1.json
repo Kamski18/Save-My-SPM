@@ -1,0 +1,542 @@
+{
+  "id": "geografi-terengganu-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah bentuk muka bumi yang terbentuk akibat pertembungan plat lautan dengan plat lautan?",
+      "choices": [
+        "Gunung Black Forest",
+        "Banjaran Himalaya",
+        "Jurang Peru-Chile",
+        "Banjaran Andes"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Apakah kesan positif letusan gunung berapi kepada manusia?",
+      "choices": [
+        "Tanih lava asid yang subur",
+        "Sumber tenaga alternatif",
+        "Harta benda musnah",
+        "Perubahan landskap"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Berdasarkan peta di bawah, di manakah lokasi utama batuan enapan di Malaysia?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Apakah proses luluh hawa kimia yang menghasilkan pandang darat karst di atas?",
+      "choices": [
+        "Larutan",
+        "Hidrolisis",
+        "Pengoksidaan",
+        "Pengkarbonan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Apakah faktor manusia yang mempengaruhi gerakan jisim di Malaysia?",
+      "choices": [
+        "Pengkuarian",
+        "Gempa bumi",
+        "Cerun curam",
+        "Pelancongan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Foto di bawah menunjukkan kaedah mengurangkan risiko gerakan jisim.\n\nApakah kaedah tersebut?",
+      "choices": [
+        "Gabion",
+        "Teres bukit",
+        "Sungkupan plastik",
+        "Penyimenan cerun"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Antara berikut, yang manakah bentuk muka bumi yang terhasil akibat pemendapan sungai?\nI Delta\nII Lubang periuk\nIII Likuan sungai\nIV Tetambak",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Maklumat berikut merujuk kepada bahan pencemar.\nSungai manakah yang tercemar akibat bahan pencemar tersebut?",
+      "choices": [
+        "Sungai Bertam, Cameron Highlands",
+        "Sungai Besut, Terengganu",
+        "Sungai Kim Kim, Johor",
+        "Sungai Tuang, Melaka"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Apakah bentuk muka bumi yang terlibat dengan proses hakisan ombak?",
+      "choices": [
+        "Teluk",
+        "Tombolo",
+        "Beting pasir",
+        "Anak tanjung"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Kombinasi manakah yang betul tentang usaha-usaha pemeliharaan dan pemuliharaan kawasan pinggir pantai?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Apakah kesan banjir terhadap alam sekitar?",
+      "choices": [
+        "Kemusnahan tanaman",
+        "Penyakit bawaan air",
+        "Mengancam nyawa",
+        "Pencemaran air"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Rajah di bawah menunjukkan alat kaji cuaca.\n\nApakah unsur cuaca yang dapat diukur dengan menggunakan alat tersebut?",
+      "choices": [
+        "Arah angin",
+        "Halaju angin",
+        "Tekanan udara",
+        "Kelembapan udara"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Kawasan bertanda manakah dalam peta di bawah dikaitkan dengan ciri iklim berikut?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Apakah kesan fenomena pulau haba terhadap penduduk?",
+      "choices": [
+        "Kemusnahan kawasan pertanian",
+        "Kemusnahan harta benda",
+        "Kenaikan aras air laut",
+        "Kos utiliti bertambah"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Apakah ciri utama tumbuh-tumbuhan semula jadi di kawasan gurun panas?",
+      "choices": [
+        "Xerofit",
+        "Malar hijau",
+        "Dirian tulen",
+        "Berakar pendek"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Bagaimanakah hidupan liar di atas beradaptasi dengan persekitarannya?\nI Berbulu tebal\nII Berdarah sejuk\nIII Berkaki panjang\nIV Berubah warna",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Antara berikut, yang manakah merupakan komponen abiotik dalam ekosistem?",
+      "choices": [
+        "Tanih",
+        "Pengurai",
+        "Pengeluar",
+        "Pengguna primer"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Bagaimanakah pembinaan empangan menyebabkan kepupusan hidupan liar?",
+      "choices": [
+        "Mendapan tanih",
+        "Sumber air tercemar",
+        "Hutan ditenggelami air",
+        "Limpahan air ketika banjir"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Foto di bawah menunjukkan spesies tumbuhan semula jadi di Malaysia.\n\nApakah usaha yang perlu dilakukan untuk memelihara tumbuh-tumbuhan semula jadi di atas?\nI Mewartakan taman negara\nII Menguatkuasakan undang-undang\nIII Melakukan penghutanan semula\nIV Mewujudkan ladang hutan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Kombinasi manakah benar tentang usaha pemuliharaan tumbuh-tumbuhan semula jadi dan hidupan liar di dunia?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Peta menunjukkan taburan penduduk dunia.\n\nKawasan manakah yang mempunyai kepadatan penduduk yang tinggi?",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Kombinasi manakah yang benar tentang taburan penduduk dunia?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Antara yang berikut, yang manakah merupakan kesan sosial taburan penduduk jarang?",
+      "choices": [
+        "Infrastruktur terhad",
+        "Masalah kemiskinan",
+        "Meluaskan saiz pasaran",
+        "Pencemaran sumber alam"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Rajah berikut menunjukkan piramid penduduk.\n\nAntara yang berikut, manakah yang benar tentang piramid penduduk tersebut?\nI Kadar kelahiran rendah\nII Pertumbuhan penduduk sifar\nIII Bilangan lelaki ramai\nIV Golongan tua rendah",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Jadual di bawah menunjukkan data penduduk negara Y pada tahun 2012.\nBerapakah kadar kematian kasar bagi negara Y pada tahun 2012?",
+      "choices": [
+        "2 bagi setiap 1 000 orang",
+        "5 bagi setiap 1 000 orang",
+        "10 bagi setiap 1 000 orang",
+        "20 bagi setiap 1 000 orang"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Antara berikut, manakah merupakan faktor tarikan yang mempengaruhi kemasukan migran ke Malaysia?\nI Melanjutkan pelajaran\nII Kadar upah rendah\nIII Politik tidak stabil\nIV Banyak peluang pekerjaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 27,
+      "stem": "Apakah fungsi bandar di atas?",
+      "choices": [
+        "Bandar sempadan",
+        "Bandar pertahanan",
+        "Bandar satelit",
+        "Bandar diraja"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Foto di bawah menunjukkan petempatan di Malaysia.\n\nMengapakah kawasan tersebut mempunyai corak petempatan sedemikian?",
+      "choices": [
+        "Gaya hidup moden",
+        "Banyak kawasan setinggan",
+        "Ruang tanah sempit",
+        "Harga tanah tinggi"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Apakah sumbangan kawasan petempatan bandar kepada petempatan luar bandar?\nI Membekalkan tenaga kerja\nII Membekalkan bahan mentah\nIII Menyediakan peluang pendidikan\nIV Menyediakan kemudahan perubatan moden",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Foto berikut menunjukkan jaringan pengangkutan di negara X.\n\nApakah tujuan pembinaannya?",
+      "choices": [
+        "Mengurangkan pencemaran udara",
+        "Mengurangkan kesesakan lalu lintas",
+        "Menambah bilangan kenderaan",
+        "Menjadi laluan kenderaan berat"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Apakah aktiviti yang boleh dikaitkan dengan pernyataan di bawah?",
+      "choices": [
+        "Pertanian",
+        "Perikanan",
+        "Pelancongan",
+        "Perlombongan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Sumber tenaga manakah tidak boleh baharu?",
+      "choices": [
+        "Suria",
+        "Ombak",
+        "Arang batu",
+        "Pasang surut"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Maklumat di atas merujuk kepada sumber tenaga",
+      "choices": [
+        "gas asli",
+        "biojisim",
+        "geoterma",
+        "arang batu"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Peta berikut menunjukkan taburan kegiatan ekonomi.\n\nApakah jenis kegiatan ekonomi utama tersebut?",
+      "choices": [
+        "Primer",
+        "Tertier",
+        "Hiliran",
+        "Sekunder"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Apakah kesan kegiatan dalam foto di atas kepada alam sekitar?\nI Kawasan hutan musnah\nII Habitat fauna terpelihara\nIII Pendapatan negara bertambah\nIV Hidupan liar pupus",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Kegiatan pelancongan yang dapat dikaitkan dalam maklumat di bawah ialah",
+      "choices": [
+        "Ekopelancongan",
+        "Pelancongan MICE",
+        "Pelancongan sukan dan rekreasi",
+        "Pelancongan budaya dan warisan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Mengapakah berlakunya kemiskinan tanih di kawasan pertanian?",
+      "choices": [
+        "Pertanian berteres",
+        "Penggunaan baja kimia",
+        "Penanaman secara bergilir",
+        "Penanaman tanaman tutup bumi"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Apakah usaha bagi mengurangkan pergantungan terhadap sumber gas asli?",
+      "choices": [
+        "Mempelbagaikan penggunaan",
+        "Mengurangkan eksport",
+        "Mencari sumber alternatif",
+        "Mengamalkan kitar semula"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Kombinasi yang manakah benar tentang agensi dan fungsinya?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Apakah kepentingan kerjasama ekonomi negara-negara yang menganggotai pertubuhan di atas?",
+      "choices": [
+        "Meningkatkan tarif",
+        "Meningkatkan perdagangan",
+        "Penggunaan mata wang tunggal",
+        "Kerjasama dalam sektor pendidikan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-terengganu-2026/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

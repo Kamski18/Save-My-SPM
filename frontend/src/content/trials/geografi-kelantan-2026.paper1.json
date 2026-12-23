@@ -1,0 +1,502 @@
+{
+  "id": "geografi-kelantan-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Peta 1 berkaitan sempadan plat tektonik dunia.\n\nApakah nama plat yang berlorek dalam peta 1?",
+      "choices": [
+        "Plat Amerika Utara",
+        "Plat Amerika Selatan",
+        "Plat Eurasia",
+        "Plat Indo-Australia"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q1.webp",
+        "alt": "Rajah bagi Soalan 1"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Maklumat berikut adalah proses pembentukan batuan akibat tekanan suhu yang tinggi.\nBatuan Y ialah",
+      "choices": [
+        "Batu marmar",
+        "Kuartzit",
+        "Gneis",
+        "Syis"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Bagaimanakah batuan enapan boleh berubah menjadi batuan metamorfosis?",
+      "choices": [
+        "Pemadatan dan penyimenan",
+        "Penyejukan dan pembekuan magma",
+        "Tekanan dan suhu tinggi",
+        "Pembekuan dan haba yang tinggi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Apakah faktor yang mempengaruhi luluh hawa?\nI Suhu\nII Ibun\nIII Batuan\nIV Masa",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Apakah kesan proses pengoksidaan di kawasan Tropika Lembap?",
+      "choices": [
+        "Pembentukan tanah laterit",
+        "Pembentukan gurun batu",
+        "Mendapan talus",
+        "Batu syal menjadi peroi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Apakah jenis pergerakan jisim yang disebabkan oleh pencairan salji?",
+      "choices": [
+        "Aliran lumpur",
+        "Gelangsaran tanah",
+        "Kesotan tanih",
+        "Gelongsoran tanih"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Apakah kesan aliran lumpur terhadap alam sekitar?",
+      "choices": [
+        "Mengorbankan nyawa",
+        "Kemusnahan tanaman",
+        "Perubahan landskap",
+        "Kesesakan lalu lintas"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Apakah tindakan air sungai yang menghasilkan Foto 1?",
+      "choices": [
+        "Hakisan menegak",
+        "Hakisan melebar",
+        "Tindakan hidraul",
+        "Hakisan mengundur"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Apakah usaha yang paling sesuai untuk mengatasi air sungai yang nilai pH airnya ialah 2?",
+      "choices": [
+        "Rawatan sumber air sungai",
+        "Penanaman pokok",
+        "Memasang perangkap sampah",
+        "Pendidikan alam sekitar"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Bagaimanakah bahan yang ringan dan halus diangkut oleh ombak?",
+      "choices": [
+        "Golekan",
+        "Apungan",
+        "Hanyutan pesisir",
+        "Seretan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Apakah kegiatan manusia yang menyebabkan kemusnahan zon penampan?",
+      "choices": [
+        "Perlombongan emas",
+        "Pembinaan tukun tiruan",
+        "Projek akualkultur",
+        "Perikanan laut dalam"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat berikut berkaitan dengan konsep taburan penduduk.\nTaburan penduduk tersebut dikategorikan sebagai",
+      "choices": [
+        "Penduduk jarang",
+        "Penduduk optimum",
+        "Penduduk sederhana",
+        "Penduduk padat"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Apakah faktor yang menyebabkan kawasan Tundra berpenduduk jarang?",
+      "choices": [
+        "Iklim",
+        "Bentuk muka bumi",
+        "Tanih",
+        "Saliran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Apakah faktor yang mempengaruhi kadar pertumbuhan penduduk yang tinggi di sesebuah negara?",
+      "choices": [
+        "Kadar emigrasi yang tinggi",
+        "Ramai wanita yang berkerjaya",
+        "Kadar kelahiran rendah",
+        "Kadar kelahiran tinggi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Faktor yang manakah mempengaruhi kadar kelahiran tinggi di sesebuah negara?",
+      "choices": [
+        "Taraf pendidikan rendah",
+        "Kadar migrasi tinggi",
+        "Jangka hayat penduduk tinggi",
+        "Golongan wanita mementingkan kerjaya"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Peta di bawah menunjukkan aliran migrasi dalaman.\n\nApakah faktor tolakan yang mempengaruhi migrasi ke kawasan X?",
+      "choices": [
+        "Taraf hidup lebih tinggi",
+        "Kekurangan kemudahan perkhidmatan",
+        "Peluang pekerjaan yang banyak",
+        "Kadar upah yang tinggi"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Apakah sumbangan kawasan petempatan X kepada petempatan Y?\nI Menyediakan pelbagai kemudahan asas\nII Membekalkan tenaga kerja\nIII Membekalkan bahan mentah\nIV Menyediakan peluang pendidikan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Peta berikut menunjukkan lokasi bandar di Malaysia.\n\nApakah faktor yang menggalakkan perkembangan bandar X dan Y?",
+      "choices": [
+        "Menjadi pusat pendidikan tinggi",
+        "Terdapat kegiatan berasaskan petrokimia.",
+        "Tumpuan perdagangan antarabangsa",
+        "Pertumbuhan bandar baharu."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Apakah fungsi bandar Port Dickson?",
+      "choices": [
+        "Bandar pertahanan",
+        "Bandar sempadan",
+        "Bandar satelit",
+        "Bandar diraja"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Apakah faktor yang mempengaruhi proses urbanisasi awal di Malaysia?",
+      "choices": [
+        "Jalan raya yang baik",
+        "Perkembangan sektor perlombongan",
+        "Pemodenan sektor pertanian",
+        "Kadar upah yang tinggi"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Apakah alat yang digunakan untuk mengukur halaju angin?",
+      "choices": [
+        "Higrometer",
+        "Barometer",
+        "Termometer",
+        "Anemometer"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut menunjukkan data suhu di bandar Y.\n\n• Suhu minimum dalam sehari: 27 °C\n• Suhu maksimum dalam sehari: 32 °C\n\nBerapakah julat suhu harian di bandar Y?",
+      "choices": [
+        "16.00 °C",
+        "13.50 °C",
+        "29.50 °C",
+        "5.00 °C"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat berikut berkaitan dengan fenomena cuaca sesuatu kawasan.\n\nApakah fenomena cuaca tersebut?",
+      "choices": [
+        "Jerebu",
+        "Hujan asid",
+        "Kesan rumah hijau",
+        "Ribut tropika"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Apakah punca kejadian pulau haba terbentuk di kawasan pusat bandar berbanding kawasan sekitarnya?\nI Kekurangan kawasan hijau\nII Pembakaran sampah terbuka\nIII Kekurangan oksigen\nIV Banyak bangunan konkrit",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Kawasan bertanda manakah dalam peta di bawah dikaitkan dengan ciri iklim berikut?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Antara berikut, iklim manakah yang termasuk dalam zon sejuk sederhana?\nI Tundra\nII Mediterranean\nIII British\nIV Laurentia",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Mengapakah aktiviti pembalakan giat dijalankan pada musim sejuk di British Columbia, Kanada?",
+      "choices": [
+        "Pokok yang subur",
+        "Getah pokok membeku",
+        "Tempoh pokok telah matang",
+        "Udara yang sejuk"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Bagaimanakah kerajaan Malaysia melaksanakan langkah pemeliharaan khazanah laut?",
+      "choices": [
+        "Membina tukun tiruan",
+        "Mewartakan taman laut",
+        "Membina benteng pemecah ombak",
+        "Menanam pokok bakau di pinggir laut"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Apakah usaha pemuliharaan yang perlu dilakukan untuk menjamin bekalan kayu balak?\nI Ladang hutan\nII Pehutanan semula\nIII Kempen alam sekitar\nIV Mewartakan taman negara",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Kegiatan memproses sumber mineral telah mempengaruhi proses pembandaran di",
+      "choices": [
+        "Rompin, Pahang",
+        "Kota Bharu, Kelantan",
+        "Kundasang, Sabah",
+        "Bintulu, Sarawak"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Apakah bahan yang digunakan untuk menghasilkan tenaga biojisim?\nI Najis haiwan\nII Air\nIII Arang batu\nIV Sekam padi",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Apakah kesan penerokaan sumber tenaga dalam foto berikut?",
+      "choices": [
+        "Kemusnahan habitat marin",
+        "Penipisan lapisan ozon",
+        "Kemusnahan flora",
+        "Pulau haba bandar"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Peta di bawah menunjukkan kawasan sumber tenaga dunia.\n\nKawasan bertanda manakah sumber tenaga boleh baharu tenaga geoterma?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Mengapakah kita perlu melaksanakan pengurusan sumber tenaga secara lestari?\nI Menjamin perkembangan sosio ekonomi negara\nII Mengekalkan sumber bahan bahan api fosil pada masa depan\nIII Menjamin keseimbangan ekosistem hidupan akuatik\nIV Memastikan pendapatan negara meningkat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Maklumat yang berikut adalah faktor yang mempengaruhi kegiatan pelancongan di Malaysia.\n\nApakah jenis pelancongan yang dikaitkan dengan maklumat di atas?",
+      "choices": [
+        "Pelancongan bertema",
+        "Agropelancongan",
+        "Ekopelancongan",
+        "Pelancongan budaya dan warisan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Mengapakah kerjasama ekonomi antarabangsa penting kepada negara?",
+      "choices": [
+        "Meningkatkan harga barangan import",
+        "Mengehadkan kemasukan tenaga buruh",
+        "Mengurangkan pelaburan modal asing",
+        "Meningkatkan pemindahan teknologi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Kombinasi manakah yang benar berkaitan ekonomi tertier?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Apakah kesan kegiatan ekonomi tersebut terhadap alam sekitar?\nI Pencemaran air\nII Hidupan akuatik terjejas\nIII Kejadian hujan asid\nIV Tanih menjadi tandus",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2026/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Apakah kesan terhadap alam sekitar akibat penerokaan hutan bagi tujuan pertanian ladang?",
+      "choices": [
+        "Peningkatan nutrien tanah",
+        "Pengurangan jumlah hujan",
+        "Kesuburan tanih meningkat",
+        "Kepelbagaian biodiversiti berkurang"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Apakah kepentingan amalan kitar semula dalam kalangan penduduk di Malaysia?",
+      "choices": [
+        "Meningkatkan pendapatan negara",
+        "Menjimatkan tenaga bahan api",
+        "Mengelakkan kepupusan sumber",
+        "Mengekalkan rantaian makanan"
+      ],
+      "answer": 2
+    }
+  ]
+}
