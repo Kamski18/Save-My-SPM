@@ -1,0 +1,504 @@
+{
+  "id": "matematik-perak-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara yang berikut, manakah merupakan faktor sepunya bagi $18$ dan $27$?\nWhich of the following is a common factor of $18$ and $27$?",
+      "choices": [
+        "$2$",
+        "$4$",
+        "$6$",
+        "$9$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Nisbah bilangan murid lelaki kepada murid perempuan di dalam sebuah kelas ialah $3 : 5$. Jika bilangan murid perempuan adalah $10$ orang lebih daripada murid lelaki, hitung jumlah keseluruhan murid di dalam kelas itu.\n\nThe ratio of the number of male students to female students in a class is $3 : 5$. If the number of female students is $10$ more than the number of male students, calculate the total number of students in the class.",
+      "choices": [
+        "$15$",
+        "$25$",
+        "$40$",
+        "$50$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Antara yang berikut, manakah **benar** tentang sebuah rombus?\nWhich of the following is **true** about a rhombus?",
+      "choices": [
+        "Semua sisinya tidak sama panjang. / All sides are not the same length.",
+        "Hanya sepasang sisi yang selari. / Only one pair of sides are parallel.",
+        "Pepenjuru membahagi dua sama serenjang antara satu sama lain. / Diagonals divide two equal sides perpendicular to each other.",
+        "Hasil tambah sudut pedalaman ialah $180^\\circ$. / The sum of the interior angles is $180^\\circ$."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan kedudukan sebuah kapal dari dua buah rumah api, $A$ dan $B$. Diberi jarak rumah api $A$ dan rumah api $B$ dari kapal itu masing-masing ialah $8$ km dan $15$ km.\n\nDiagram 1 below shows the position of a ship from two lighthouses, $A$ and $B$. Given that the distances of lighthouse $A$ and lighthouse $B$ from the ship are $8$ km and $15$ km respectively.\n\nHitung jarak terpendek, dalam km, di antara rumah api $A$ dan rumah api $B$.\nCalculate the shortest distance, in km, between lighthouse $A$ and lighthouse $B$.",
+      "choices": [
+        "$7$ km",
+        "$12$ km",
+        "$13$ km",
+        "$17$ km"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q4.webp",
+        "alt": "Diagram for Question 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Permudahkan / Simplify $\\dfrac{m^2 - 9}{2m + 6}$",
+      "choices": [
+        "$\\dfrac{m - 9}{6}$",
+        "$\\dfrac{m + 3}{2}$",
+        "$m - 3$",
+        "$\\dfrac{m - 3}{2}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan sebuah papan tanda berbentuk segi empat tepat. Diberi luas papan tanda itu ialah $(3x^2 + 5x - 2)$ cm², dan panjangnya ialah $(3x - 1)$ cm.\n\nDiagram 2 shows a rectangular signboard. The area of the signboard is $(3x^2 + 5x - 2)$ cm², and its length is $(3x - 1)$ cm.\n\nCari perimeter papan tanda itu, dalam cm.\nFind the perimeter of the sign, in cm.",
+      "choices": [
+        "$x + 2$",
+        "$4x + 1$",
+        "$8x + 2$",
+        "$8x - 2$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Diberi bahawa $m = \\sqrt{\\dfrac{h}{k - 1}}$. Ungkapkan $k$ dalam sebutan $m$ dan $h$.\nGiven that $m = \\sqrt{\\dfrac{h}{k - 1}}$. Express $k$ in terms of $m$ and $h$.",
+      "choices": [
+        "$\\dfrac{h}{m^2} + 1$",
+        "$\\dfrac{h}{m} + 1$",
+        "$\\dfrac{m^2}{h} - 1$",
+        "$\\dfrac{h + m^2}{m^2}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Diberi sudut peluaran bagi sebuah poligon sekata ialah $30^\\circ$. Hitung bilangan sisi poligon tersebut.\nGiven that the exterior angle of a regular polygon is $30^\\circ$, calculate the number of sides of the polygon.",
+      "choices": [
+        "$8$",
+        "$9$",
+        "$10$",
+        "$12$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 3 menunjukkan sektor bagi sebuah bulatan berpusat $O$.\nDiagram 3 shows a sector of a circle with centre $O$.\n\nHitung luas, dalam cm², sektor bulatan itu.\nCalculate the area, in cm², of the sector.\n\n$\\left[\\text{Guna / Use } \\pi = \\frac{22}{7}\\right]$",
+      "choices": [
+        "$45.5$",
+        "$46.2$",
+        "$47.8$",
+        "$48.4$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Antara berikut, yang manakah mungkin graf bagi $y = 2x^3$?\nWhich of the following is possibly the graph of $y = 2x^3$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Diberi min wang saku harian bagi lima orang murid ialah RM8.10. Hitung jumlah wang saku harian murid-murid itu.\nGiven the mean daily pocket money for five students is RM8.10. Calculate the total daily pocket money of the students.",
+      "choices": [
+        "RM35.00",
+        "RM37.50",
+        "RM39.50",
+        "RM40.50"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "$m^{\\frac{2}{5}}$ boleh juga ditulis sebagai\n$m^{\\frac{2}{5}}$ can also be written as",
+      "choices": [
+        "$\\sqrt[5]{m}$",
+        "$\\sqrt[5]{m^2}$",
+        "$\\sqrt[5]{m^{\\frac{1}{2}}}$",
+        "$\\sqrt{m^2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Encik Zairul menerima penyata kad kredit untuk bulan Ogos 2025 daripada sebuah bank. Penyata tersebut menunjukkan baki tertunggak sebanyak RM3 820. Jika kadar bayaran minimum ialah $5\\%$ daripada baki tertunggak, berapakah bayaran minimum yang perlu dijelaskan oleh Encik Zairul?\n\nMr. Zairul received a credit card statement for August 2025 from a bank. The statement shows an outstanding balance of RM3 820. If the minimum payment rate is $5\\%$ of the outstanding balance, how much minimum payment does Mr. Zairul need to make?",
+      "choices": [
+        "RM91",
+        "RM191",
+        "RM382",
+        "RM764"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Dalam Rajah 4, $O$ ialah pusat bulatan.\nIn Diagram 4, $O$ is the centre of the circle.\n\nHitung nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$30^\\circ$",
+        "$35^\\circ$",
+        "$40^\\circ$",
+        "$55^\\circ$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Fizi membuat lukisan berskala sebuah padang bola sepak. Skala yang digunakannya ialah $1 : 900$. Lebar sebenar padang itu ialah $54$ meter. Berapakah lebarnya, dalam cm, dalam lukisan berskala itu?\n\nFizi makes a scale drawing of a football field. The scale used is $1 : 900$. The actual width of the field is $54$ metres. What is the width, in cm, in the scale drawing?",
+      "choices": [
+        "$6$",
+        "$9$",
+        "$54$",
+        "$486$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Antara berikut, yang manakah ialah dongakan bagi objek dalam Rajah 5 sebagaimana dilihat dari arah yang diberikan?\nWhich of the following is the elevation of the object in Diagram 5 as viewed from the given direction?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q16.webp",
+        "alt": "Diagram for Question 16"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-perak-2026/q16-2.webp",
+          "alt": "Diagram for Question 16"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 6 menunjukkan graf jarak-masa bagi suatu zarah.\nDiagram 6 shows the distance-time graph of a particle.\n\nGraf menunjukkan bahawa\nThe graph indicates that",
+      "choices": [
+        "zarah bergerak dengan laju seragam. / the particle moves at a constant speed.",
+        "zarah berada dalam keadaan pegun. / the particle is stationary.",
+        "zarah bergerak dengan kelajuan semakin bertambah. / the particle moves with increasing speed.",
+        "zarah bergerak dengan kelajuan berkurang. / the particle moves with decreasing speed."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Berikut menunjukkan sebahagian daripada suatu hujah.\nThe following shows part of an argument.\n\n**Premis 1 / Premise 1:** Hasil tambah sudut pedalaman poligon $n$ sisi ialah $(n - 2) \\times 180^\\circ$. / The sum of interior angles of a $n$-sided polygon is $(n - 2) \\times 180^\\circ$.\n\n**Premis 2 / Premise 2:** $W$ ialah sebuah poligon 7 sisi. / $W$ is a 7-sided polygon.\n\nTentukan hasil tambah sudut pedalaman poligon $W$.\nDetermine the sum of interior angles of polygon $W$.",
+      "choices": [
+        "$360^\\circ$",
+        "$540^\\circ$",
+        "$720^\\circ$",
+        "$900^\\circ$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Tinggi Shimi, Aien dan Midah masing-masing ialah $10100001_2$ cm, $231_8$ cm dan $1123_5$ cm. Hitung purata ketinggian mereka, dalam cm.\n\nHeight of Shimi, Aien and Midah are $10100001_2$ cm, $231_8$ cm and $1123_5$ cm respectively. Calculate the average height of them, in cm.",
+      "choices": [
+        "$153$",
+        "$159$",
+        "$161$",
+        "$163$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Rangkaian adalah suatu graf yang dibentuk daripada suatu siri bintik yang disambung antara satu sama lain melalui garis.\n\nAntara berikut, yang manakah **bukan** satu rangkaian dalam situasi harian kita?\nWhich of the following is **not** a network in our daily situation?\nA Susunan kereta di tempat letak kereta. / Arrangement of cars in the parking lot.",
+      "choices": [
+        "network is a graph that is formed by a series of dots that connected to each other through line.",
+        "Jalan raya yang menyambungkan bandar-bandar. / Roads connecting cities.",
+        "Jaringan makanan. / Food chain.",
+        "Struktur organisasi sekolah. / School organizational structure."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Jika $k$ ialah suatu integer, maka nilai $k$ yang memuaskan kedua-dua ketaksamaan $k + 8 \\geq 3$ dan $k + 7 < 6$ ialah\nIf $k$ is an integer, then the values of $k$ that satisfy both the inequalities $k + 8 \\geq 3$ and $k + 7 < 6$ are",
+      "choices": [
+        "$-4, -3, -2$",
+        "$-5, -4, -3, -2, -1$",
+        "$-4, -3, -2, -1$",
+        "$-5, -4, -3, -2$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 7 menunjukkan dua garis lurus $MN$ dan $NP$ pada satah Cartes. $O$ ialah asalan. Jarak dan pintasan-$x$ bagi $MN$ ialah $13$ dan $-5$.\n\nDiagram 7 shows two straight lines $MN$ and $NP$ lie on Cartesian plane. $O$ is the origin. The distance and $x$-intercept of straight-line $MN$ are $13$ and $-5$.\n\nCari kecerunan $NP$.\nFind the gradient of $NP$.",
+      "choices": [
+        "$-\\dfrac{1}{2}$",
+        "$\\dfrac{1}{2}$",
+        "$-2$",
+        "$2$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Ahmad mempunyai sekeping kadbod berbentuk segi empat tepat. Diberi luas kadbod tersebut ialah $10$ cm². Panjang kadbod itu ialah $(2x + 1)$ cm manakala lebarnya ialah $\\dfrac{x + 2}{x}$ cm. Cari nilai-nilai yang mungkin bagi $x$.\n\nAhmad has a rectangular piece of cardboard. Given that the area of the cardboard is $10$ cm². The length of the cardboard is $(2x + 1)$ cm, while its width is $\\dfrac{x + 2}{x}$ cm. Find the possible values of $x$.",
+      "choices": [
+        "$x = 2,\\ x = 5$",
+        "$x = \\frac{1}{2},\\ x = 2$",
+        "$x = -\\frac{1}{2},\\ x = -2$",
+        "$x = -\\frac{5}{2},\\ x = 1$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 8 ialah gambar rajah Venn yang mewakili set semesta $\\xi$, set $P$, set $Q$ dan set $R$.\nDiagram 8 is a Venn diagram that represent the universal set $\\xi$, set $P$, set $Q$ and set $R$.\n\nAntara berikut yang manakah merupakan unsur bagi set $P'$?\nWhich of the following is an element of the set $P'$?",
+      "choices": [
+        "$6, 7, 8, 9, 10, 11, 12$",
+        "$13, 14, 15, 16, 17$",
+        "$6, 7, 8, 9, 10$",
+        "$2, 3, 4, 5$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Data berikut menunjukkan satu set data yang mempunyai $7$ nilai, di mana $k$ ialah satu integer.\nData below shows a set of $7$ values of data, where $k$ is an integer.\n\n$$4,\\ 7,\\ k,\\ 7,\\ k,\\ 3,\\ 7$$\n\nMod bagi set data itu ialah $7$ dan median ialah $5$. Satu integer baru, $8$ ditambah ke dalam set data itu. Hitungkan min baru bagi set data itu.\n\nThe mode of the set of data is $7$ and the median is $5$. An integer, $8$ is added to the original set of data. Calculate the new mean of the data.",
+      "choices": [
+        "$4.75$",
+        "$5.43$",
+        "$5.75$",
+        "$6.57$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 9 menunjukkan graf laju-masa bagi satu zarah dalam tempoh $8$ saat.\nDiagram 9 shows the speed-time graph of a particle for a period of $8$ seconds.\n\nCari laju purata zarah itu, dalam m s⁻¹, bagi seluruh perjalanan itu.\nFind the average speed, in m s⁻¹, of the particle for the whole journey.",
+      "choices": [
+        "$18$",
+        "$24.75$",
+        "$29.25$",
+        "$36$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Antara peristiwa bergabung berikut, yang manakah merupakan peristiwa bersandar?\nWhich of the following combined events is a dependent event?",
+      "choices": [
+        "Dua keping duit syiling adil dilambung secara serentak. Peristiwa untuk mendapatkan gambar dan nombor. / Two fair coins are tossed simultaneously. The event to get the image and number.",
+        "Sebuah roda putaran yang mempunyai sektor huruf dan sektor nombor. Peristiwa jarum putaran berhenti pada sektor huruf sebanyak dua kali berturut-turut. / A rotating wheel has sectors of alphabets and sector of numbers. The event to get the wheel needle stops at the same alphabet sectors twice consecutively.",
+        "Sebuah bakul yang mengandungi 20 biji epal dan 10 biji daripadanya adalah rosak. Peristiwa untuk mendapatkan dua biji epal yang elok yang dipilih satu persatu tanpa dikembalikan. / A basket contains 20 apples and 10 of them are rotten. The event to get two good apples, choose one by one without being returned.",
+        "Dua biji dadu adil dilambung secara serentak. Peristiwa untuk mendapatkan nombor ganjil daripada kedua-dua dadu tersebut. / Two fair dice are tossed simultaneously. The event to get an odd numbers form both dice."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Abu membeli sejumlah $75$ biji buah durian yang terdiri daripada jenis Monthong, Musang King, Udang Merah, D24, dan Duri Hitam. Sebiji buah durian dipilih secara rawak. Kebarangkalian mendapat durian dari D24 dan Udang Merah ialah $\\frac{3}{5}$. Jika jumlah durian jenis Monthong dan Musang King menyamai jumlah durian Duri Hitam, hitung kebarangkalian mendapat durian Duri Hitam.\n\nAbu bought a total of $75$ durians consisting of the Monthong, Musang King, Udang Merah, D24, and Black Thorn. A durian is chosen randomly. The probability of getting durian from D24 and Udang Merah is $\\frac{3}{5}$. If the number of Monthong and Musang King durians are equals the numbers of Black Thorn durians, calculate the probability of getting a Black Thorn durian.",
+      "choices": [
+        "$\\dfrac{2}{15}$",
+        "$\\dfrac{1}{5}$",
+        "$\\dfrac{4}{5}$",
+        "$\\dfrac{2}{5}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Jadual 1 menunjukkan perincian kewangan Encik Madek dalam bulan Mac 2026.\nTable 1 shows Encik Madek financial details in March 2026.\n\n| | |\n| --- | --- |\n| Gaji bersih / *Net income* | RM5 300 |\n| Pendapatan pasif / *Passive income* | RM600 |\n| Perbelanjaan tetap bulanan / *Monthly fixed expense* | RM1 200 |\n| Perbelanjaan tidak tetap bulanan / *Monthly variable expense* | RM4 100 |\n\nHitung aliran tunai bulanan Encik Madek.\nCalculate Encik Madek's monthly cash flow.",
+      "choices": [
+        "RM600",
+        "RM1 400",
+        "RM1 800",
+        "RM1 000"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Jadual 2 menunjukkan sebahagian daripada nilai-nilai bagi pemboleh ubah $x$ dan $y$ dengan keadaan $y$ berubah secara langsung dengan punca kuasa dua $x$.\nTable 2 shows some values of the variables $x$ and $y$ such that $y$ varies directly as the square root of $x$.\n\n| $x$ | $y$ |\n| --- | --- |\n| $4$ | $8$ |\n| $25$ | $20$ |\n\nCarikan hubungan antara $y$ dengan $x$.\nFind the relationship between $y$ and $x$.",
+      "choices": [
+        "$y = 4\\sqrt{x}$",
+        "$y = \\dfrac{16}{\\sqrt{x}}$",
+        "$y = \\dfrac{1}{2}x^2$",
+        "$y = \\dfrac{128}{x^2}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Diberi bahawa $\\begin{pmatrix} m & 3 \\end{pmatrix}\\begin{pmatrix} 2m & 1 \\\\ -4 & -5 \\end{pmatrix} = \\begin{pmatrix} 6 & -12 \\end{pmatrix}$, cari nilai $m$.\nGiven that $\\begin{pmatrix} m & 3 \\end{pmatrix}\\begin{pmatrix} 2m & 1 \\\\ -4 & -5 \\end{pmatrix} = \\begin{pmatrix} 6 & -12 \\end{pmatrix}$, find the value of $m$.",
+      "choices": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Syarikat Takaful Harmoni menawarkan dua pelan insurans hayat dengan kadar premium tahunan bagi setiap RM1 000 nilai muka seperti dalam Jadual 3. Kadar premium tersebut adalah untuk lelaki yang sihat dan tidak merokok.\n\nHarmoni Takaful Company offers two life insurance plans with annual premium rates per RM1 000 face value as shown in the Table 3. The premium rates are for healthy and non-smoking man.\n\n| Pelan / Umur · *Plan / Age* | 35 tahun / *35 years old* | 45 tahun / *45 years old* |\n| --- | --- | --- |\n| Tempoh 5 tahun / *5-year term* | RM5.24 | RM7.96 |\n| Boleh baharu tahunan / *Yearly renewable term* | RM4.03 | RM5.52 |\n\nMerqeen berumur 45 tahun, seorang lelaki yang sihat dan tidak merokok. Dia ingin membeli pelan boleh baharu tahunan bernilai RM150 000. Hitung premium bulanan yang perlu dibayarnya.\n\nMerqeen is 45 years old, a healthy and non-smoking man. He wants to buy a yearly renewable term plan of RM150 000. Calculate the monthly premium he must pay.",
+      "choices": [
+        "RM55.20",
+        "RM66.00",
+        "RM69.00",
+        "RM82.80"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Antara berikut, manakah merupakan contoh pelepasan cukai?\nWhich of the following is an example of a tax relief?",
+      "choices": [
+        "Gaji bulanan / Monthly salary",
+        "Elaun kerja lebih masa / Overtime allowance",
+        "Caruman KWSP / EPF contribution",
+        "Bonus tahunan / Annual bonus"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Antara berikut, yang manakah menunjukkan dua bentuk adalah kongruen?\nWhich of the following shows that two shapes are congruent?",
+      "choices": [
+        "Mempunyai bentuk yang sama tetapi saiz berbeza / Have the same shape but different sizes",
+        "Mempunyai bentuk dan saiz yang sama / Have the same shape and size",
+        "Mempunyai luas yang sama sahaja / Have the same area only",
+        "Mempunyai perimeter yang sama sahaja / Have the same perimeter only"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Nilai bagi $\\sin 30^\\circ$ ialah\nThe value of $\\sin 30^\\circ$ is",
+      "choices": [
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$\\dfrac{\\sqrt{2}}{2}$",
+        "$1$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Diberi fungsi $y = 2\\sin(x - 30^\\circ)$ bagi $0^\\circ \\leq x \\leq 360^\\circ$.\nGiven the function $y = 2\\sin(x - 30^\\circ)$ for $0^\\circ \\leq x \\leq 360^\\circ$.\n\nApakah nilai maksimum bagi fungsi tersebut dan nilai $x$ yang sepadan?\nWhat is the maximum value of the function and the corresponding value of $x$?",
+      "choices": [
+        "Maksimum / Maximum $= 2$, pada / at $x = 120^\\circ$",
+        "Maksimum / Maximum $= 1$, pada / at $x = 90^\\circ$",
+        "Maksimum / Maximum $= 2$, pada / at $x = 90^\\circ$",
+        "Maksimum / Maximum $= 1$, pada / at $x = 120^\\circ$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 10 menunjukkan sebuah oktagon sekata $PQRSTUVW$ dengan pusat $O$. Sisi empat $QRSO$ ialah imej kepada sisi empat $WVPO$ di bawah suatu transformasi $M$.\n\nDiagram 10 shows a regular octagon $PQRSTUVW$ with centre $O$. Quadrilateral $QRSO$ is the image of quadrilateral $WVPO$ under a transformation $M$.\n\nNyatakan transformasi $M$.\nState the transformation $M$.",
+      "choices": [
+        "Pantulan pada garis $QOU$ / Reflection on the line $QOU$",
+        "Pantulan pada garis $POT$ / Reflection on the line $POT$",
+        "Putaran $45^\\circ$ ikut arah jam pada pusat $O$ / A rotation of $45^\\circ$ clockwise about centre $O$",
+        "Putaran $135^\\circ$ ikut arah jam pada pusat $O$ / A rotation of $135^\\circ$ clockwise about centre $O$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 11 menunjukkan segi tiga $PQS$. Titik $R$ berada pada garis lurus $SQ$ dan $PR$ adalah berserenjang dengan $SQ$.\nDiagram 11 shows a triangle $PQS$. Point $R$ lies on the straight line $SQ$ and $PR$ is perpendicular to $SQ$.\n\nDiberi bahawa $\\sin x = \\dfrac{12}{13}$, $\\cos y = \\dfrac{3}{5}$ dan $PQ = 13$ cm.\nGiven that $\\sin x = \\dfrac{12}{13}$, $\\cos y = \\dfrac{3}{5}$ and $PQ = 13$ cm.\n\nHitung panjang, dalam cm, bagi $QS$.\nCalculate the length, in cm, of $QS$.",
+      "choices": [
+        "$5$",
+        "$12$",
+        "$17$",
+        "$21$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 12 menunjukkan sebatang tiang tegak $PR$. $PS$ ialah papan mengufuk. Seutas tali diikat tegang dari $S$ ke $Q$.\nDiagram 12 shows a vertical pole $PR$. $PS$ is a horizontal board. A string is tied tightly from $S$ to $Q$.\n\nDiberi bahawa $PR = 80$ cm, $PS = 60$ cm dan $PQ = QR$. Cari nilai $\\tan n^\\circ$.\nIt is given that $PR = 80$ cm, $PS = 60$ cm and $PQ = QR$. Find the value of $\\tan n^\\circ$.",
+      "choices": [
+        "$\\dfrac{2}{3}$",
+        "$\\dfrac{3}{5}$",
+        "$\\dfrac{4}{5}$",
+        "$\\dfrac{4}{3}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perak-2026/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Antara berikut, yang manakah langkah pertama dalam pemodelan matematik?\nWhich of the following is the first step in mathematical modelling?",
+      "choices": [
+        "Menyelesaikan model matematik / Solving the mathematical model",
+        "Mentafsir hasil penyelesaian / Interpreting the solution",
+        "Membina model matematik berdasarkan situasi / Formulating a mathematical model from the situation",
+        "Mengenal pasti masalah dan maklumat yang diberi / Identifying the problem and given information"
+      ],
+      "answer": 3
+    }
+  ]
+}
