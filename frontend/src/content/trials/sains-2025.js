@@ -49,6 +49,7 @@ export const SAINS_2025_TRIALS = [
   sainsTrial('pulau-pinang', 'Pulau Pinang', { source: '2025 Pulau Pinang Sains K1', gap: 'In Question 18 the source prints the letter D on two of the four pictures, so the choices are written out as words here.' }),
   sainsTrial('putrajaya', 'Putrajaya', { source: '2025 Putrajaya Sains K1' }),
   sainsTrial('selangor', 'Selangor', { source: '2025 Selangor Sains K1' }),
+  sainsTrial('smka', null, { place: 'SMKA', source: '2025 SMKA Sains K1', gap: 'In Question 32 the more concentrated acid with marble powder (R and T) reacts fastest, so this site marks A (the official scheme gives D). In Question 29 the option table heads its columns P then Q; they are shown here as Q then P, which matches the diagram and the scheme (C).' }),
   sainsTrial('terengganu', 'Terengganu', { label: 'MPP3', source: '2025 Terengganu Sains K1 (MPP3)', bilingual: false, gap: 'The official answer scheme gives A for Question 37, but tube Q sits over the narrow part of the pipe, so its water level is the lowest; this site marks B.' }),
 ]
 
@@ -64,6 +65,7 @@ export const SAINS_2025_LOADERS = {
   'sains-perak-2025': { 'paper-1': () => import('./sains-perak-2025.paper1.json') },
   'sains-pulau-pinang-2025': { 'paper-1': () => import('./sains-pulau-pinang-2025.paper1.json') },
   'sains-putrajaya-2025': { 'paper-1': () => import('./sains-putrajaya-2025.paper1.json') },
+  'sains-smka-2025': { 'paper-1': () => import('./sains-smka-2025.paper1.json') },
   'sains-selangor-2025': { 'paper-1': () => import('./sains-selangor-2025.paper1.json') },
   'sains-terengganu-2025': { 'paper-1': () => import('./sains-terengganu-2025.paper1.json') },
 }

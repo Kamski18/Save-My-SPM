@@ -15,6 +15,7 @@ const SETS_2025 = {
   perak: 40,
   'pulau-pinang': 40,
   putrajaya: 40,
+  smka: 40,
   selangor: 40,
   terengganu: 40,
 }
