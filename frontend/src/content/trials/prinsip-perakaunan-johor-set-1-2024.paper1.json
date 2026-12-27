@@ -1,0 +1,530 @@
+{
+  "id": "prinsip-perakaunan-johor-set-1-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah sejarah perakaunan yang berlaku pada abad ke-14?",
+      "choices": [
+        "Wujudnya perakaunan kos",
+        "Permulaan sistem catatan bergu",
+        "Penemuan rekod awal perakaunan",
+        "Wujud penggunaan piawaian asas perakaunan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Maklumat yang berikut merujuk kepada Perniagaan Haari.\nMemulakan perniagaan menjual pastry pada 1 Mac 2023.\nTempoh perakaunan berakhir setiap 6 bulan.\n\nManakah benar tentang tempoh perakaunan Perniagaan Haari.",
+      "choices": [
+        "1 Mac 2023 hingga 31 Julai 2023",
+        "1 Mac 2023 hingga 31 Ogos 2023",
+        "1 Mac 2023 hingga 30 September 2023",
+        "1 Mac 2023 hingga 31 Januari 2024"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Apakah entiti perniagaan X?",
+      "choices": [
+        "Perkongsian",
+        "Milikan tunggal",
+        "Syarikat awam berhad",
+        "Syarikat sendirian berhad"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah yang berikut menunjukkan klasifikasi aset. Apakah X?",
+      "choices": [
+        "Tunai, inventori dan tanah",
+        "Tunai, inventori dan overdraf bank",
+        "Tunai, inventori dan simpanan tetap",
+        "Tunai, inventori dan Akaun Belum Bayar"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Maklumat berikut merupakan urus niaga Jasmin Sdn. Bhd. pada Januari 2024.\n\nPuan Jasmin membeli perabot berharga RM5 000 daripada Kedai Perabot Jana yang menawarkan diskaun niaga RM500. Beliau membayar pendahuluan sebanyak RM1 500 secara cek dan bakinya dibayar kemudian.\n\nManakah catatan yang betul?",
+      "choices": [
+        "Perabot: RM4 500; Bank: (RM1 500); Akaun Belum Bayar: RM3 000",
+        "Perabot: RM4 500; Bank: (RM1 500); Akaun Belum Bayar: RM3 500",
+        "Perabot: RM5 000; Bank: (RM1 500); Akaun Belum Bayar: RM3 500",
+        "Perabot: RM5 000; Bank: (RM1 500); Akaun Belum Bayar: RM3 000"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Maklumat berikut ialah petikan sistem pengkodan bagi Syarikat Percetakan Teguh. Apakah akaun bagi nombor kod 4101?",
+      "choices": [
+        "Tunai",
+        "Kadar bayaran",
+        "Komisen diterima",
+        "Akaun Belum Bayar"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Berikut merupakan dokumen yang diambil daripada Perniagaan Kasturi. Berapakah diskaun tunai yang diperoleh sekiranya pembayaran dibuat pada 10 Julai 2024?",
+      "choices": [
+        "RM153",
+        "RM170",
+        "RM306",
+        "RM340"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Pilih padanan yang betul bagi dokumen bukan sumber berikut.",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Antara berikut, yang manakah menunjukkan fungsi Buku Catatan Pertama?",
+      "choices": [
+        "Menyemak ketepatan catatan bergu",
+        "Sebagai rujukan bagi urus niaga yang direkodkan",
+        "Merekodkan urus niaga sekurang-kurangnya dua akaun",
+        "Meminimumkan kesilapan dan ketinggalan catatan urus niaga"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat berikut diperoleh daripada Shahida Enterprise. Shahida Enterprise menerima nota kredit daripada Syarikat Dahlia kerana tersalah jenama bernilai RM350. Apakah jurnal yang digunakan untuk merekod urus niaga tersebut?",
+      "choices": [
+        "Jurnal Pulangan Belian",
+        "Jurnal Pulangan Jualan",
+        "Jurnal Jualan",
+        "Jurnal Belian"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Buku Tunai Runcit berikut diperoleh daripada Kedai Pakaian Ziana. Berapakah nilai rekupmen daripada Ketua Juruwang mengikut Sistem Panjar pada 1 September 2024?",
+      "choices": [
+        "RM75",
+        "RM125",
+        "RM130",
+        "RM200"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat berikut diperoleh daripada buku perakaunan Kedai Kasut Amira. Berapakah belanja sewa yang direkodkan ke dalam Akaun Perdagangan dan Untung Rugi?",
+      "choices": [
+        "RM80",
+        "RM200",
+        "RM280",
+        "RM480"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Catatan bergu manakah yang betul untuk merekod pulangan jualan daripada seorang pelanggan?",
+      "choices": [
+        "Debit: Akaun Jualan; Kredit: Akaun Pulangan Jualan",
+        "Debit: Akaun Pulangan Jualan; Kredit: Akaun Jualan",
+        "Debit: Akaun Belum Terima; Kredit: Akaun Pulangan Jualan",
+        "Debit: Akaun Pulangan Jualan; Kredit: Akaun Belum Terima"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Maklumat berikut diperoleh daripada Chau Trading. Berapakah jumlah belian kredit?",
+      "choices": [
+        "RM26 300",
+        "RM36 270",
+        "RM37 430",
+        "RM39 870"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Petikan Imbangan Duga berikut diperoleh daripada Kedai Radhika. Apakah butiran yang betul untuk P dan Q?",
+      "choices": [
+        "P: Diskaun diterima; Q: Diskaun diberi",
+        "P: Alat tulis; Q: Ambilan",
+        "P: Tunai runcit; Q: Pulangan keluar",
+        "P: Angkutan keluar; Q: Angkutan masuk"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Apakah kesan nilai inventori akhir yang rendah ke atas kos jualan dan untung kasar?",
+      "choices": [
+        "Kos jualan: Tinggi; Untung kasar: Rendah",
+        "Kos jualan: Tinggi; Untung kasar: Tinggi",
+        "Kos jualan: Rendah; Untung kasar: Rendah",
+        "Kos jualan: Rendah; Untung kasar: Tinggi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Tujuan penyediaan Akaun Perdagangan adalah untuk mengetahui",
+      "choices": [
+        "untung atau rugi kasar perniagaan",
+        "untung atau rugi bersih perniagaan",
+        "jumlah aset dan liabiliti perniagaan",
+        "jumlah hasil dan belanja perniagaan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Berikut adalah maklumat berkaitan dengan tatacara menutup akaun.\nI Komponen hasil direkodkan ke Akaun Untung Rugi\nII Komponen belanja direkodkan ke Akaun Perdagangan\nIII Komponen kos jualan direkodkan ke Akaun Untung Rugi\nIV Komponen jualan bersih direkodkan ke Akaun Perdagangan Manakah tatacara menutup akaun yang betul?",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Puan Salmah telah membayar insurans kenderaan pernigaan sebanyak RM2 760 dengan cek untuk tempoh setahun bermula 1 Januari 2024. Perkara ini belum direkodkan dalam mana- mana buku perniagaan beliau. Jurnal Am yang manakah merekodkan insurans dengan tepat?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q19-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat berikut menunjukkan pembelian mesin oleh sebuah firma sepanjang tahun 2023. Polisi firma memperuntukkan susut nilai pada kadar 20% setahun mengikut kaedah baki berkurangan. Berapakah susut nilai bagi tahun berakhir 31 Disember 2023?",
+      "choices": [
+        "RM600",
+        "RM840",
+        "RM900",
+        "RM920"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat berikut berkaitan dengan kenderaan yang dimiliki oleh Karim Trading. Tempoh perakaunan berakhir setiap 31 Disember setiap tahun. Berapakah harga pelupusan jika kenderaan itu dijual pada 31 Disember 2023?",
+      "choices": [
+        "RM91 600",
+        "RM90 000",
+        "RM86 800",
+        "RM88 000"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara kesilapan berikut, yang manakah tidak memberi kesan terhadap keseimbangan Imbangan Duga?",
+      "choices": [
+        "Kesilapan menghitung",
+        "Kesilapan merekod pada satu akaun sahaja",
+        "Kesilapan ketinggalan satu catatan urusniaga",
+        "Kesilapan merekod urus niaga dua kali di sebelah yang sama"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Selepas Akaun Perdagangan dan Untung Rugi disediakan dan untung bersih ditaksir sebanyak RM5 430, kesilapan berikut telah dikesan:\ni. Belanja am belum bayar bernilai RM45\nii. Komisen belum terima bernilai RM380 Berapakah nilai untung bersih selepas pelarasan tersebut?",
+      "choices": [
+        "RM5 855",
+        "RM5 765",
+        "RM5 095",
+        "RM5 005"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat berikut diambil daripada Umie Enterprise. Berapakah margin untung kasar firma?",
+      "choices": [
+        "23%",
+        "24%",
+        "25%",
+        "26%"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Berikut adalah rumus untuk menghitung untung bersih atau rugi bersih bagi peniaga yang mengamalkan rekod tak lengkap.\nUntung bersih = Modal akhir + Q – Modal tambahan – Modal awal\n\nApakah butir Q?",
+      "choices": [
+        "Hasil",
+        "Ambilan",
+        "Kos jualan",
+        "Inventori akhir"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Maklumat berikut diperoleh dari seorang peruncit yang tidak menyimpan rekod perakaunannya dengan lengkap bagi tempoh perakaunan berakhir 30 Jun 2024. Hitung untung atau rugi perniagaan tersebut.",
+      "choices": [
+        "Rugi bersih RM1 100",
+        "Untung bersih RM1 100",
+        "Rugi bersih RM11 100",
+        "Untung bersih RM11 100"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat berikut diperoleh daripada Hanny Trading pada 30 Jun 2024. Hitung jumlah jualan.",
+      "choices": [
+        "RM26 000",
+        "RM33 800",
+        "RM45 500",
+        "RM53 300"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Manakah antara berikut bukan tujuan sistem kawalan tunai?",
+      "choices": [
+        "Memperoleh keuntungan yang maksimum",
+        "Mengurangkan risiko penyelewengan dan kecurian tunai",
+        "Memastikan perniagaan mempunyai tunai yang mencukupi",
+        "Memastikan penggunaan tunai yang optimum untuk tujuan produktif"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut diperoleh daripada Penyata Penyesuaian Bank Rissa Enterprise pada 31 Julai 2024. Apakah Y?",
+      "choices": [
+        "Dividen",
+        "Cek tak laku",
+        "Pindahan kredit",
+        "Faedah atas simpanan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Bagaimanakah kurangan dalam Belanjawan Tunai diperoleh?",
+      "choices": [
+        "Penerimaan sebenar melebihi pembayaran sebenar",
+        "Pembayaran sebenar melebihi penerimaan sebenar",
+        "Penerimaan melebihi pembayaran",
+        "Pembayaran melebihi penerimaan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Butiran manakah yang terdapat dalam Akaun Semasa Pekongsi?\nI Modal\nII Gaji pekongsi\nIII Faedah atas modal\nIV Faedah atas pinjaman bank",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Petikan Jurnal Am berikut diperoleh semasa pembubaran Perkongsian Pan dan Nam. Apakah yang dimaksudkan dengan catatan Akaun Realisasi RM750?",
+      "choices": [
+        "Membayar belanja realisasi semasa pembubaran",
+        "Baki Akaun Belum Bayar yang belum dijelaskan semasa pembubaran",
+        "Keuntungan yang diperoleh selepas menjelaskan hutang kepada Akaun Belum Bayar",
+        "Menerima diskaun daripada Akaun Belum Bayar kerana menjelaskan hutang semasa pembubaran"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Modal yang ditunjukkan di bahagian ekuiti pemilik Penyata Kedudukan Kewangan bagi sesebuah syarikat merupakan modal diterbitkan dan berbayar penuh. Apakah butir yang terlibat?\nI Jenis syer\nII Bilangan pemegang syer\nIII Nilai sesyer\nIV Bilangan unit syer",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Apakah jenis dividen yang diagihkan sebelum tamat tempoh perakaunan dan sebelum keuntungan sebenar diketahui?",
+      "choices": [
+        "Dividen akhir",
+        "Dividen tunai",
+        "Dividen saham",
+        "Dividen interim"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Berikut ialah petikan akaun penerimaan dan pembayaran Kelab Sukan Mutiara pada 31 Disember 2023. Yuran belum terima pada 1 Januari 2023 berjumlah RM300. Yuran tahun lepas yang tidak berjaya dikutip akan dianggap sebagai yuran lapuk. Berapakah yuran yang akan dicatat dalam Akaun Pendapatan dan Perbelanjaan?",
+      "choices": [
+        "RM8 550",
+        "RM8 650",
+        "RM8 850",
+        "RM9 150"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat berikut diperoleh daripada buku Kelab Sahabat Pena.\n\nMaklumat tambahan:\n(i) Alat tulis RM50 belum digunakan.\n(ii) Utiliti belum bayar RM150. Berapakah jumlah lebihan Kelab Sahabat Pena jika Akaun Pendapatan dan Perbelanjaan disediakan semula?",
+      "choices": [
+        "RM5 145",
+        "RM5 245",
+        "RM5 345",
+        "RM5 395"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut diperoleh daripada sebahagian buku Kelab Kembara Bukit Senyum. Hitungkan dana terkumpul.",
+      "choices": [
+        "RM4 245",
+        "RM20 500",
+        "RM24 745",
+        "RM26 845"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Apakah rumus untuk menghitung Kos Prima?",
+      "choices": [
+        "Kos Buruh Langsung + Kos Overhed",
+        "Kos Bahan Langsung + Kos Buruh Langsung",
+        "Kos Buruh Langsung + Belanja Langsung + Kos Overhed",
+        "Kos Bahan Langsung + Kos Buruh Langsung + Belanja Langsung"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut diperoleh daripada buku Kilang Elektronik RHD, sebuah kilang yang mengeluarkan perkakasan elektronik. Berapakah kos bahan langsung digunakan?",
+      "choices": [
+        "RM43 220",
+        "RM44 560",
+        "RM45 460",
+        "RM48 360"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-johor-set-1-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut diperoleh daripada buku Kilang Minuman Jus Sedap pada 31 Ogos 2024.\nKos berubah pengeluaran jus minuman sebotol RM4.50.\nHarga jualan jus minuman sebotol RM8.50.\n15 000 botol jus minuman telah dipasarkan bagi mencapai sasaran keuntungan RM10 000. Hitung Kos Tetap.",
+      "choices": [
+        "RM50 000",
+        "RM60 000",
+        "RM65 000",
+        "RM110 000"
+      ],
+      "answer": 0
+    }
+  ]
+}
