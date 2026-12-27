@@ -1,0 +1,513 @@
+{
+  "id": "matematik-pulau-pinang-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Semua hubungan yang berikut merupakan suatu fungsi **kecuali**\nAll of the following relations are functions **except**",
+      "choices": [
+        "$\\{(6, 3), (9, 3), (21, 3)\\}$",
+        "$\\{(0, 0), (1, 4), (2, 8), (3, 12)\\}$",
+        "$\\{(25, 5), (25, -5), (9, 3), (9, -3)\\}$",
+        "$\\{(0, 1), (1, 2), (2, 3), (3, 4), (5, 6)\\}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Permudahkan / Simplify:\n\n$$\\frac{16 - 9h^2}{m} \\div \\frac{4 - 3h}{m^3}$$",
+      "choices": [
+        "$\\dfrac{1}{m^2(4 - 3h)}$",
+        "$\\dfrac{1}{m^2(4 + 3h)}$",
+        "$m^2(4 - 3h)$",
+        "$m^2(4 + 3h)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Bundarkan jawapan hasil tolak 0.0368 dan $12.1 \\times 10^{-3}$ betul kepada dua angka bererti.\nRound off the answer of the difference between 0.0368 and $12.1 \\times 10^{-3}$ correct to two significant figures.",
+      "choices": [
+        "$2.5 \\times 10^{-3}$",
+        "$2.5 \\times 10^{-2}$",
+        "$2.4 \\times 10^{-1}$",
+        "$2.4 \\times 10^{2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan sebuah pepejal di atas permukaan mengufuk. Garis $VW$ berada 7 cm tegak di atas tapak $ABCD$.\nDiagram 1 shows a solid lies on a horizontal plane. The line $VW$ lies 7 cm vertically above the base $ABCD$.\n\nAntara berikut, yang manakah menunjukkan unjuran ortogon pepejal itu pada satah mencancang yang selari dengan $BC$ sebagai mana dilihat dari $X$?\nWhich of the following is the orthogonal projection of the solid on the vertical plane parallel to $BC$ as viewed from $X$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q4.webp",
+        "alt": "Diagram for Question 4"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-pulau-pinang-2025/q4-2.webp",
+          "alt": "Diagram for Question 4"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "stem": "Permudahkan / Simplify:\n\n$$\\frac{9p^2q^6 \\times 3p^2}{27q^2}$$",
+      "choices": [
+        "$\\dfrac{1}{3}p^4q^4$",
+        "$\\dfrac{1}{3}p^5q^8$",
+        "$p^4q^4$",
+        "$p^5q^8$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan garis lurus $TR$ dan $RS$ pada suatu satah Cartes.\nDiagram 2 shows straight lines $TR$ and $RS$ on a Cartesian plane.\n\nDiberi $TR = \\dfrac{1}{2}RS$, cari koordinat titik $T$.\nGiven $TR = \\dfrac{1}{2}RS$, find the coordinates of point $T$.",
+      "choices": [
+        "$(-8, 5)$",
+        "$(-5, 8)$",
+        "$(5, 8)$",
+        "$(8, 5)$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Ungkapkan $\\dfrac{2}{m - 3n} - \\dfrac{m + 3n}{m^2 - 9n^2}$ sebagai satu pecahan tunggal dalam bentuk termudah.\nExpress $\\dfrac{2}{m - 3n} - \\dfrac{m + 3n}{m^2 - 9n^2}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\dfrac{1}{m - 3n}$",
+        "$\\dfrac{1}{m + 3n}$",
+        "$\\dfrac{m + 15n}{m^2 + 9n^2}$",
+        "$\\dfrac{m - 15n}{m^2 - 9n^2}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 3 menunjukkan heksagon $PRSTUV$ ialah imej bagi heksagon $PQABCW$ di bawah suatu pembesaran dengan bucu $P$ merupakan pusat pembesaran. Diberi bahawa $Q$ ialah titik tengah sisi $PR$ dan luas bagi pentagon $PQABCW$ ialah 17 cm².\nDiagram 3 shows hexagon $PRSTUV$ is the image of the hexagon $PQABCW$ under an enlargement with vertex $P$ as the center of enlargement. It is given that $Q$ is the midpoint of side $PR$ and the area of pentagon $PQABCW$ is 17 cm².\n\nHitung luas, dalam cm², kawasan berwarna.\nCalculate the area in cm², of the shaded region.",
+      "choices": [
+        "$15$",
+        "$51$",
+        "$68$",
+        "$78$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rodi mendapat upah lebih masa apabila dia bekerja sekurang-kurangnya 9 jam sehari. Jika $t$ ialah bilangan jam bekerja sehari, perihalkan ketaksamaan berdasarkan situasi diberi.\nRodi earns overtime when he works at least 9 hours a day. If $t$ is the number of hours worked per day, describe an inequality based on the given situation.",
+      "choices": [
+        "$t$ sama dengan 9 / $t$ is equal to 9",
+        "$t$ lebih besar atau sama dengan 9 / $t$ is greater or equal to 9",
+        "$t$ lebih besar daripada 9 / $t$ is greater than 9",
+        "9 lebih besar daripada $t$ / 9 is greater than $t$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Jadual 1 menunjukkan nilai-nilai bagi $L$, $M$ dan $N$.\nTable 1 shows values of $L$, $M$ and $N$.\n\nDiberi bahawa $L$ berubah secara langsung dengan $M$ dan berubah secara songsang dengan $N$. Cari nilai $w$.\nIt is given that $L$ varies directly as $M$ and varies inversely as $N$. Find the value of $w$.",
+      "choices": [
+        "$1$",
+        "$2$",
+        "$4$",
+        "$6$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 4 menunjukkan sebuah tangga $AB$, disandarkan pada dinding bangunan. Panjang tangga ialah 4.0 m dan jarak kaki tangga dari dinding ialah 1.2 m. Apabila bahagian atas tangga itu tergelincir ke bawah sebanyak $x$ m, jarak kaki tangga dari dinding meningkat menjadi 2.0 m.\nDiagram 4 shows a ladder $AB$, leaning against the wall of a building. The length of the ladder is 4.0 m and the distance of its base from the wall is 1.2 m. When the top of the ladder slides down by $x$ m, the base of the ladder moves outward to 2.0 m.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$0.36$",
+        "$3.46$",
+        "$3.82$",
+        "$4.00$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Diberi $S = \\dfrac{n}{2}(a + t)$, ungkapkan $t$ dalam sebutan $a$, $n$ dan $S$.\nGiven $S = \\dfrac{n}{2}(a + t)$, express $t$ in terms of $a$, $n$ and $S$.",
+      "choices": [
+        "$t = \\dfrac{2S}{n} + a$",
+        "$t = \\dfrac{2S}{n} - a$",
+        "$t = 2nS + a$",
+        "$t = 2nS - a$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 5 menunjukkan graf laju-masa pergerakan dua buah kenderaan.\nDiagram 5 shows a speed-time graph movement of two vehicles.\n\nGraf $OPQR$ menunjukkan pergerakan sebuah kereta dan graf $AB$ menunjukkan pergerakan sebuah van. Jika beza jarak kereta dan van untuk $\\dfrac{1}{4}$ jam terakhir ialah 12.5 km, hitung nilai $v$.\nGraph $OPQR$ shows the movement of a car and graph $AB$ shows the movement of a van. If the difference in distance of a car and a van for last $\\dfrac{1}{4}$ hour are 12.5 km, calculate the value of $v$.",
+      "choices": [
+        "$120$",
+        "$100$",
+        "$80$",
+        "$60$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 6 menunjukkan satu set plot titik bagi 20 orang murid di sebuah sekolah yang menyertai kuiz Sejarah.\nDiagram 6 shows a set of dot plot for 20 students in a school that participate a History quiz.\n\nHitung median.\nCalculate the median.",
+      "choices": [
+        "$45$",
+        "$50$",
+        "$55$",
+        "$60$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Kamal mempunyai 3 biji bola berwarna merah, 5 biji bola berwarna biru dan 8 biji bola berwarna kuning. Jika dia memilih sebiji bola secara rawak, apakah kebarangkalian dia **tidak** memilih bola berwarna biru atau kuning?\nKamal has 3 red balls, 5 blue balls and 8 yellow balls. If he chooses one ball at random, what is the probability that he does **not** choose a blue or yellow ball?",
+      "choices": [
+        "$\\dfrac{13}{16}$",
+        "$\\dfrac{5}{8}$",
+        "$\\dfrac{3}{16}$",
+        "$\\dfrac{5}{32}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Suraya seorang guru dengan jumlah pendapatan bulanan RM 3 500. Dia juga membuat kerja sampingan sebagai guru tusyen dengan bayaran RM 600 sebulan. Jika jumlah perbelanjaan tetapnya ialah RM 1 250, dia mendapati aliran tunainya sebanyak RM 100. Hitung jumlah perbelanjaan tidak tetapnya.\nSuraya is a teacher with monthly income RM 3 500. She also does a part time job as tuition teacher with monthly payment of RM 600. If the total fixed expenses are RM 1 250, she found that her cash flow worth RM 100. Calculate the variable expenses.",
+      "choices": [
+        "RM 2 750",
+        "RM 2 150",
+        "RM 1 550",
+        "RM 1 150"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berikut adalah tentang suatu situasi.\nThe following information is about a situation.\n\n> Rihana ingin membeli beg tangan. Harga beg tangan di kedai A adalah lebih mahal berbanding dengan harga di kedai B. Namun kedai B terletak lebih jauh daripada rumah Rihana berbanding dengan kedai A.\n> *Rihana wants to buy handbag. The price of handbag at shop A is more expensive than the price at shop B. However, shop B is located further away from Rihana's house than shop A.*\n\nAntara berikut, yang manakah merupakan masalah bagi situasi di atas?\nWhich of the following is a problem for the situation above?",
+      "choices": [
+        "Masa yang diambil untuk ke kedai / Time taken to get to the shop",
+        "Keinginan Rihana membeli beg tangan / Rihana's desire to buy handbag",
+        "Jenama dan harga beg tangan / Brand and price of handbag",
+        "Harga beg tangan dan jarak kedai / Price of handbag and distance to the shop"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Siti membeli sebuah mesin basuh berharga RM 2 400. Dia membayar deposit sebanyak 10% daripada harga tersebut dan membayar baki secara ansuran bulanan selama 18 bulan. Kadar faedah mudah yang dikenakan ialah 8% setahun. Berapakah ansuran bulanannya?\nSiti bought a washing machine costing RM 2 400. She paid a deposit of 10% of the price and paid the balance in monthly installments over 18 months. The simple interest rate charged is 8% per annum. What is the monthly installment?",
+      "choices": [
+        "RM 134.40",
+        "RM 149.30",
+        "RM 2 419.20",
+        "RM 2 688.00"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 8 menunjukkan garis lurus yang melalui titik $A(-2, 6)$ dan $B(3, -4)$.\nDiagram 8 shows a straight line that passes through points $A(-2, 6)$ and $B(3, -4)$.\n\nCari kecerunan bagi garis lurus itu.\nFind the gradient of the straight line.",
+      "choices": [
+        "$6$",
+        "$2$",
+        "$-2$",
+        "$-4$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Diberi $\\xi = \\{x : x$ adalah integer, $5 \\le x \\le 25\\}$, set $A = \\{x : x$ adalah faktor bagi 20$\\}$ dan set $B = \\{x : x$ adalah faktor bagi 25$\\}$. Pernyataan manakah yang benar?\nGiven $\\xi = \\{x : x$ is an integer, $5 \\le x \\le 25\\}$, set $A = \\{x : x$ is a factor of 20$\\}$ and set $B = \\{x : x$ is a factor of 25$\\}$. Which of the following statements is true?",
+      "choices": [
+        "$A \\subset B$",
+        "$B \\subset A$",
+        "$(A \\cap B) \\subset B$",
+        "$(A \\cap B) = B$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Dalam Rajah 9, $EFG$ ialah tangen kepada bulatan $FHJK$ di $F$.\nIn Diagram 9, $EFG$ is a tangent to the circle $FHJK$ at $F$.\n\nCari nilai $y$.\nFind the value of $y$.",
+      "choices": [
+        "$40$",
+        "$50$",
+        "$60$",
+        "$70$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Encik Arjun bercadang untuk membeli satu polisi insurans motor untuk keretanya. Maklumat kereta yang ingin diinsuranskan adalah seperti berikut:\nEncik Arjun plans to purchase a motor insurance policy for his car. The details of the car he wants to insure are as follows:\n\n> • Model kereta / Car model: Honda City\n> • Lokasi / Location: Kedah\n> • Jumlah yang ingin diinsuranskan / Sum insured: RM 50 000\n> • NCD: 25%\n> • Premium asas polisi komprehensif / Basic premium for comprehensive policy: RM 1 613.10\n\nHitung premium kasar bagi polisi pihak ketiga, kebakaran dan kecurian bagi kereta tersebut.\nCalculate the gross premium for the car under the third party, fire and theft policy.",
+      "choices": [
+        "RM 403.28",
+        "RM 907.37",
+        "RM 1 209.83",
+        "RM 1 274.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Penyelesaian bagi $2x - 5 < 7$ dan $6 - \\dfrac{1}{2}x \\le 4$ ialah $h \\le x < k$. Cari nilai $h$ dan $k$.\nThe solution for $2x - 5 < 7$ and $6 - \\dfrac{1}{2}x \\le 4$ is $h \\le x < k$. Find the value of $h$ and of $k$.",
+      "choices": [
+        "$h = -4,\\ k = 6$",
+        "$h = -1,\\ k = 6$",
+        "$h = 1,\\ k = 6$",
+        "$h = 4,\\ k = 6$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 24,
+      "stem": "Carta pai dalam Rajah 10 menunjukkan buah-buahan kegemaran bagi sekumpulan murid.\nThe pie chart in Diagram 10 shows the favourite fruits of a group of students.\n\nDiberi 12 orang murid menggemari pisang dan 10% daripada jumlah murid menggemari epal. Hitung jumlah murid yang menggemari buah epal dan anggur.\nGiven that 12 students like bananas and 10% of the total students like apples. Calculate the total number of students who like apples and grapes.",
+      "choices": [
+        "$4$",
+        "$10$",
+        "$12$",
+        "$14$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Empat sebutan pertama bagi suatu jujukan ialah $9, x, -5, -12, y, \\dots$ Cari nilai $x - y$.\nThe first four terms of a sequence are $9, x, -5, -12, y, \\dots$ Calculate the value of $x - y$.",
+      "choices": [
+        "$-21$",
+        "$-17$",
+        "$17$",
+        "$21$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Puan Alia ingin membeli sebuah komputer riba secara tunai dalam tempoh enam bulan. Jumlah pendapatannya ialah RM 5 100 sebulan dan jumlah perbelanjaan bulanannya ialah RM 4 300. Komputer riba itu berharga RM 4 999. Adakah Puan Alia dapat mencapai matlamat kewangannya?\nPuan Alia wants to buy a laptop with cash in six months' time. Her total monthly income is RM 5 100 and her total monthly expenses is RM 4 300. The laptop is priced at RM 4 999. Will she be able to achieve her financial goal?",
+      "choices": [
+        "Boleh, dengan wang simpanan bulanan minimum RM 270. / Yes, by saving a minimum of RM 270 a month.",
+        "Boleh, dengan wang simpanan bulanan minimum RM 410. / Yes, by saving a minimum of RM 410 a month.",
+        "Boleh, dengan wang simpanan bulanan minimum RM 850. / Yes, by saving a minimum of RM 850 a month.",
+        "Tidak boleh, dia mengalami defisit RM 400 setiap bulan. / No, she has a deficit of RM 400 every month."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 11 menunjukkan sebahagian daripada graf $y = \\cos x^\\circ$.\nDiagram 11 shows part of graph $y = \\cos x^\\circ$.\n\nCari koordinat titik $P$.\nFind the coordinates of the point $P$.",
+      "choices": [
+        "$(270^\\circ, -1)$",
+        "$(225^\\circ, -1)$",
+        "$(180^\\circ, -1)$",
+        "$(135^\\circ, -1)$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Dalam Rajah 12, $NPQRW$ ialah pentagon sekata dan $RSTUVW$ ialah heksagon sekata. $PNM$ dan $TUL$ ialah garis lurus.\nIn Diagram 12, $NPQRW$ is a regular pentagon and $RSTUVW$ is a regular hexagon. $PNM$ and $TUL$ are straight lines.\n\nCari nilai $x + y$.\nFind the value of $x + y$.",
+      "choices": [
+        "$180^\\circ$",
+        "$216^\\circ$",
+        "$228^\\circ$",
+        "$240^\\circ$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Diberi panjang tapak dan tinggi sebuah segi tiga masing-masing ialah 0.9 m dan 0.62 m. Cari luas, dalam mm², segi tiga itu.\nThe length of base and height of a triangle are given as 0.9 m and 0.62 m, respectively. Find the area of the triangle, in mm².",
+      "choices": [
+        "$5.58 \\times 10^{-4}$",
+        "$5.58 \\times 10^{-1}$",
+        "$2.79 \\times 10^{3}$",
+        "$2.79 \\times 10^{5}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 13 ialah carta pai yang menunjukkan jenis pengangkutan yang digunakan oleh sekumpulan pekerja ke tempat kerja mereka.\nDiagram 13 is a pie chart showing the types of transportation used by a group of workers to get to their workplace.\n\nBilangan pekerja yang memandu kereta adalah dua kali pekerja yang menaiki LRT. Cari nisbah bilangan pekerja yang menaiki kereta kepada bilangan pekerja yang menaiki bas.\nThe number of workers who drive cars is twice the number of workers who take the LRT. Find the ratio of the number of workers who take the car to the number of workers who take the bus.",
+      "choices": [
+        "$22 : 72$",
+        "$22 : 25$",
+        "$11 : 36$",
+        "$11 : 25$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Hubungan antara $H$, $g$ dan $j$ ialah $H$ berubah secara langsung dengan punca kuasa dua $g$ dan secara songsang dengan $j$. Diberi bahawa $H = 10$ apabila $g = 4$ dan $j = 2$. Hitung nilai $H$ apabila $g = 9$ dan $j = 6$.\nThe relation between $H$, $g$ and $j$ is $H$ varies directly as the square root of $g$ and varies inversely with $j$. It is given that $H = 10$ when $g = 4$ and $j = 2$. Calculate the value of $H$ when $g = 9$ and $j = 6$.",
+      "choices": [
+        "$3$",
+        "$5$",
+        "$10$",
+        "$24$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "$\\begin{pmatrix} -1 \\\\ 2 \\end{pmatrix}\\begin{pmatrix} 1 & 3 \\end{pmatrix} =$",
+      "choices": [
+        "$\\begin{pmatrix} -1 & -3 \\\\ 2 & 6 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -1 & 6 \\\\ 2 & -3 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -1 \\\\ 6 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 15 menunjukkan empat kad bernombor yang disusun dalam tertib menaik.\nDiagram 15 shows four numbered cards arranged in ascending order.\n\nAntara berikut, yang manakah mewakili nilai $M$?\nWhich of the following represents the value of $M$?",
+      "choices": [
+        "$252_8$",
+        "$264_8$",
+        "$10100000_2$",
+        "$11001001_2$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Aliani mempunyai hobi mengumpul setem. Dia mempunyai 75 keping setem negara Asia Tenggara yang terdiri dari Indonesia, Singapura, Thailand, Filipina dan Malaysia. Sekeping setem diambil secara rawak. Kebarangkalian mendapat setem dari Singapura dan Indonesia ialah $\\dfrac{3}{5}$. Jika jumlah setem dari Thailand dan Filipina menyamai jumlah setem dari Malaysia, hitung kebarangkalian mendapat setem dari Malaysia.\nAliani's hobby is collecting stamps. She has a collection of 75 pieces of stamps from Southeast Asia countries consisting of Indonesia, Singapore, Thailand, the Philippines and Malaysia. A stamp is selected at random. The probability of getting a stamp from Singapore and Indonesia is $\\dfrac{3}{5}$. If the number of stamps from Thailand and the Philippines equals the number of stamps from Malaysia, calculate the probability of selecting stamps from Malaysia.",
+      "choices": [
+        "$\\dfrac{1}{5}$",
+        "$\\dfrac{2}{5}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{4}{5}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Plot batang dan daun mewakili jarak larian sekumpulan peserta acara larian amal peringkat negeri Pulau Pinang.\nThe stem-and-leaf plot represent the distance running of a group of participants of the Penang state level charity run event.\n\nBerapa peratuskah peserta yang melalui jarak yang lebih atau sama dengan 32 km?\nWhat is the percentage of participants who ran a distance of 32 km or more?",
+      "choices": [
+        "$20\\%$",
+        "$40\\%$",
+        "$50\\%$",
+        "$60\\%$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Dalam Rajah 17, segi tiga bersudut tegak $N$ ialah imej bagi suatu objek di bawah gabungan transformasi.\nIn Diagram 17 on the right-angled triangle $N$ is the image of an object under a combined transformation.\n\nDiberi bahawa transformasi $P$ = Translasi $\\begin{pmatrix} 3 \\\\ 2 \\end{pmatrix}$ dan $Q$ = Pantulan pada garis $x + y = 6$.\nIt is given that transformation $P$ = Translation $\\begin{pmatrix} 3 \\\\ 2 \\end{pmatrix}$ and $Q$ = Reflection at line $x + y = 6$.\n\nAntara objek **A**, **B**, **C** dan **D** yang manakah merupakan objek bagi segi tiga $N$ di bawah gabungan transformasi $PQ$?\nAmong the objects **A**, **B**, **C** and **D** which are the object of triangle $N$ under the combined transformations $PQ$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Graf terarah dan berpemberat dalam Rajah 18 menunjukkan bayaran tiket dan masa perjalanan bagi pilihan penerbangan oleh suatu syarikat penerbangan swasta. Di beri bucu $S$ ialah destinasi yang dituju dari bucu $P$. Bucu $Q$ dan bucu $R$ ialah lapangan terbang transit. Masa transit di setiap lapangan terbang ialah 45 minit.\nThe directed weighted graph in Diagram 18 shows the prices of tickets and the travel times for some choices of flights of private airlines. Vertex $S$ is the destination of the flight from vertex $P$. Vertex $Q$ and vertex $R$ are the transit airports. The transit time at each of the airports is 45 minutes.\n\nJika anda perlu ke destinasi dengan kos yang paling optimum. Nyatakan laluan terbaik yang anda pilih.\nIf you need to go to a destination at optimum cost, state the best route that you will choose.",
+      "choices": [
+        "$P \\to S$",
+        "$P \\to Q \\to S$",
+        "$P \\to R \\to S$",
+        "$P \\to Q \\to R \\to S$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 19 menunjukkan satu set data.\nDiagram 19 shows a set of data.\n\nCari julat antara kuartil bagi set data itu.\nFind the interquartile range of the set of data.",
+      "choices": [
+        "$7$",
+        "$5$",
+        "$3$",
+        "$2$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2025/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Khairul memiliki sebuah rumah dengan keluasan 200 m². Diberi bahawa kadar cukai yang dikenakan ialah RM 0.45 setiap meter persegi. Cukai apakah yang perlu dibayar oleh Khairul setiap tahun?\nKhairul owns a house with an area of 200 m². Given that the tax rate is RM 0.45 per square meter. What type of tax does Khairul have to pay each year?",
+      "choices": [
+        "Cukai jalan / Road tax",
+        "Cukai perkhidmatan / Service tax",
+        "Cukai pintu / Assessment tax",
+        "Cukai tanah / Quit rent"
+      ],
+      "answer": 3
+    }
+  ]
+}

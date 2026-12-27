@@ -1,0 +1,516 @@
+{
+  "id": "matematik-kelantan-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Nombor yang manakah betul dibundarkan kepada tiga angka bererti?\nWhich number is rounded off correctly to three significant figures?",
+      "choices": [
+        "$6\\,732 = 670$",
+        "$0.01532 = 0.0153$",
+        "$43.751 = 43.7$",
+        "$87\\,652 = 87\\,600$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Garis lurus yang manakah antara berikut adalah selari dengan paksi-$x$?\nWhich of the following straight lines is parallel to the $x$-axis?",
+      "choices": [
+        "$x = 5$",
+        "$y - 3 = 0$",
+        "$2x + y = 7$",
+        "$x - y = 4$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Jika $y = x^2 - 6x + 9$, apakah koordinat titik minimum bagi graf fungsi ini?\nIf $y = x^2 - 6x + 9$, what are the coordinates of the minimum point for the graph of this function?",
+      "choices": [
+        "$(3, 0)$",
+        "$(3, -9)$",
+        "$(6, 9)$",
+        "$(0, 9)$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Ungkapkan nombor $27_9$ dalam asas tiga.\nExpress the number $27_9$ in base three.",
+      "choices": [
+        "$9_3$",
+        "$221_3$",
+        "$1000_3$",
+        "$10011_3$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Dalam Rajah 1, $PQRSTU$ dan $ABCDRQ$ ialah dua heksagon sekata. $PUVWX$ ialah sebuah pentagon sekata. Cari nilai bagi $x^\\circ + y^\\circ + z^\\circ$.\nIn Diagram 1, $PQRSTU$ and $ABCDRQ$ are two regular hexagons. $PUVWX$ is a regular pentagon. Find the value of $x^\\circ + y^\\circ + z^\\circ$.",
+      "choices": [
+        "$221$",
+        "$250$",
+        "$276$",
+        "$284$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q5.webp",
+        "alt": "Diagram for Question 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Diberi bahawa $\\dfrac{p}{6} = \\dfrac{7p - 1}{\\sqrt{q}}$, ungkapkan $q$ dalam sebutan $p$.\nGiven that $\\dfrac{p}{6} = \\dfrac{7p - 1}{\\sqrt{q}}$, express $q$ in terms of $p$.",
+      "choices": [
+        "$\\dfrac{36(7p - 1)^2}{p}$",
+        "$36\\left(\\dfrac{7p - 1}{p}\\right)$",
+        "$\\dfrac{6(7 - 1)^2}{p^2}$",
+        "$36\\left(\\dfrac{7p - 1}{p}\\right)^2$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 2 ialah gambar rajah Venn yang menunjukkan bilangan unsur dalam set $P$, set $Q$ dan set $R$.\nDiagram 2 is a Venn diagram showing the number of elements in set $P$, set $Q$ and set $R$.\n\nJika $n(\\xi) = 80$, $n(P) = 40$, $n(Q) = 35$, $n(R) = 30$ dan $n(P \\cap Q \\cap R) = 10$, hitungkan $n(P \\cap Q)'$.\nIf $n(\\xi) = 80$, $n(P) = 40$, $n(Q) = 35$, $n(R) = 30$ and $n(P \\cap Q \\cap R) = 10$, calculate $n(P \\cap Q)'$.",
+      "choices": [
+        "$55$",
+        "$65$",
+        "$68$",
+        "$70$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q7.webp",
+        "alt": "Diagram for Question 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 3 menunjukkan satu graf yang mempunyai gelung dan berbilang tepi.\nDiagram 3 shows a graph that has loops and multiple edges.\n\nTentukan bilangan tepi dan jumlah darjah bagi graf tersebut.\nDetermine the number of edges and the total degree of the graph.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q8.webp",
+        "alt": "Diagram for Question 8"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-kelantan-2025/q8-2.webp",
+          "alt": "Diagram for Question 8"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "stem": "Diberi data tak terkumpul: 5, 7, 9, 12, 15, 7, 10. Apakah julat bagi data tersebut?\nGiven ungrouped data: 5, 7, 9, 12, 15, 7, 10. What is the range of the data?",
+      "choices": [
+        "$7$",
+        "$10$",
+        "$12$",
+        "$15$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 4 menunjukkan graf jarak-masa bagi pergerakan sebuah kereta yang bertolak dari Kota Bharu ke Gua Musang. Kereta tersebut mula bertolak dari Kota Bharu pada jam 6.00 pagi dan berhenti selama satu jam selepas dua jam perjalanan. Kemudian kereta tersebut meneruskan perjalanan sejauh 25 km lagi sehingga tiba di Gua Musang pada jam 10 pagi.\nDiagram 4 shows the distance-time graph for the movement of a car that leaves from Kota Bharu to Gua Musang. The car started leaving Kota Bharu at 6.00 am and stopped for one hour after two hours of travel. Then the car continued its journey for another 25 km until arriving in Gua Musang at 10 am.\n\nHitung laju purata bagi keseluruhan perjalanan kereta tersebut.\nCalculate the average speed for the entire journey of the car.",
+      "choices": [
+        "15.72 km/j / 15.72 km/h",
+        "20.50 km/j / 20.50 km/h",
+        "51.25 km/j / 51.25 km/h",
+        "68.33 km/j / 68.33 km/h"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Diberi peristiwa $A$ dan $B$ ialah dua peristiwa yang saling eksklusif dan $P(A) = \\dfrac{1}{3}$. Jika $P(A \\cup B) = \\dfrac{7}{9}$, kenal pasti $P(B)$.\nGiven that events $A$ and $B$ are two mutually exclusive events and $P(A) = \\dfrac{1}{3}$. If $P(A \\cup B) = \\dfrac{7}{9}$, identify $P(B)$.",
+      "choices": [
+        "$\\dfrac{2}{3}$",
+        "$\\dfrac{2}{9}$",
+        "$\\dfrac{4}{9}$",
+        "$\\dfrac{1}{3}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Dalam satu acara larian 100 meter semasa Sukan Tahunan Sekolah, Azmi telah mendapat tempat pertama, Shahrul mendapat tempat kedua dan Gopal mendapat tempat ketiga dengan tempoh masa yang diambil masing-masing ialah 12.5 saat, 14.2 saat dan 15.5 saat. Apakah nisbah masa terpantas kepada masa paling perlahan?\nIn the 100-meter race during the school's Annual Sports, Azmi came in first place, Shahrul came in second place and Gopal came in third place with times of 12.5 seconds, 14.2 seconds and 15.5 seconds respectively. What is the ratio of the fastest time to the slowest time?",
+      "choices": [
+        "$7 : 5$",
+        "$15 : 21$",
+        "$21 : 15$",
+        "$25 : 31$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut, yang manakah merupakan persamaan linear dalam satu pemboleh ubah?\nWhich of the following is a linear equation in one variable?",
+      "choices": [
+        "$3(k - 5) = \\dfrac{k}{3}$",
+        "$7p - 3q = 16$",
+        "$2y^2 + 3y = 12$",
+        "$3x + 2y = 5$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 5 menunjukkan sebuah segi empat tepat. Diberi luas segi empat tepat tersebut ialah $12p^3q^2\\ \\text{cm}^2$. Ungkapkan panjang segi empat tepat tersebut dalam sebutan $pq$.\nDiagram 5 shows a rectangle. Given that the area of the rectangle is $12p^3q^2\\ \\text{cm}^2$. Express the length of the rectangle in terms of $pq$.",
+      "choices": [
+        "$3pq$ cm",
+        "$3p^2q$ cm",
+        "$4pq$ cm",
+        "$4p^2q$ cm"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Zainab ingin menderma 2% daripada pendapatan bulanannya, $P$ dalam RM, kepada satu pertubuhan amal tempatan. Bentukkan satu ketaksamaan linear jika dermanya lebih daripada RM250 sebulan.\nZainab wants to donate 2% of her monthly income, $P$ in RM, to a local charity. Form a linear inequality if her donation is more than RM250 per month.",
+      "choices": [
+        "$P > 250$",
+        "$P \\ge 250$",
+        "$\\dfrac{2}{100}P > 250$",
+        "$\\dfrac{2}{100}P \\ge 250$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Dalam Rajah 6, cari nilai $x - y$.\nIn Diagram 6, find the value of $x - y$.",
+      "choices": [
+        "$25^\\circ$",
+        "$30^\\circ$",
+        "$55^\\circ$",
+        "$85^\\circ$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Puan Milla menyimpan RM48 500 pada kadar faedah 2.5% setahun dan dikompaun setiap 3 bulan di Bank Muharam. Hitung nilai matang pada akhir tahun kedua.\nMrs Milla saves RM48 500 in Bank Muharam at an interest rate of 2.5% per annum and the interest is compounded every 3 months. Calculate the matured value at the end of the second year.",
+      "choices": [
+        "RM50 347.41",
+        "RM50 450.56",
+        "RM50 976.09",
+        "RM50 978.72"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Antara graf berikut, manakah yang mewakili $y = -\\dfrac{5}{x}$?\nWhich of the following graphs represents $y = -\\dfrac{5}{x}$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Plot batang-dan-daun di bawah menunjukkan masa yang diambil (dalam minit) untuk seorang pelajar menyiapkan kuiz Matematik. Nyatakan julat antara kuartil bagi data tersebut.\nThe stem-and-leaf plot below shows the time taken (in minutes) for a student to complete a Mathematics quiz. State the interquartile range for the data.",
+      "choices": [
+        "$13$",
+        "$19$",
+        "$27$",
+        "$37$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Berdasarkan Rajah 7 di bawah, nyatakan pasangan nombor yang sesuai dalam kedudukan $M$.\nBased on Diagram 7 below, state the appropriate pair of numbers in position $M$.",
+      "choices": [
+        "$4(3)$",
+        "$4(5)$",
+        "$5(3)$",
+        "$5(5)$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Sebuah kawasan lapang di sekolah berbentuk segi empat tepat dengan keluasan $27(x^2 - 10x + 25)$ meter persegi akan diturap untuk dijadikan kawasan parkir kereta. Jika luas seunit parkir kereta ialah $(x - 5)^2$ meter persegi, berapa bilangan kereta yang dapat diparkirkan di tempat tersebut?\nA $5$",
+      "choices": [
+        "rectangular open area at a school with an area of $27(x^2 - 10x + 25)$ square meters will be paved to become a car parking area. If the area of a car parking unit is $(x - 5)^2$ square meters, how many cars can be parked in that area?",
+        "$10$",
+        "$25$",
+        "$27$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Sebuah kantin sekolah menjual nasi lemak pada harga RM$x$ sebungkus dan air mineral pada harga RM$y$ sebotol. Pada satu hari, 40 bungkus nasi lemak dan 60 botol air mineral telah dijual. Jika jumlah kutipan jualan pada hari itu ialah RM$z$, tulis rumus jumlah kutipan jualan dalam sebutan $x$ dan $y$.\nA $z = 2400xy$",
+      "choices": [
+        "school canteen sells nasi lemak at RM$x$ per packet and mineral water at RM$y$ per bottle. On one day, 40 packs of nasi lemak and 60 bottles of mineral water were sold. If the total sales collection on that day is RM$z$, write the formula for the total sales collection in terms of $x$ and $y$.",
+        "$z = 100xy$",
+        "$z = 40x + 60y$",
+        "$z = 40x - 60y$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Min bagi lima nombor ialah 15. Jika dua nombor ditambah ke dalam set data nombor tersebut, iaitu $x$ dan $x + 3$, min baharunya ialah 18. Hitung nilai $x$.\nThe mean of five numbers is 15. If two numbers are added to the data set of those numbers, that is $x$ and $x + 3$, the new average is 18. Calculate the value of $x$.",
+      "choices": [
+        "$24$",
+        "$27$",
+        "$75$",
+        "$126$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Selesaikan $4^x - \\dfrac{1}{256} = 0$.\nSolve $4^x - \\dfrac{1}{256} = 0$.",
+      "choices": [
+        "$-4$",
+        "$-2$",
+        "$2$",
+        "$4$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Jadual 1 menunjukkan sekumpulan 60 orang yang lulus dan gagal dalam ujian memandu.\nTable 1 shows a group of 60 people who passed and failed in a driving test.\n\nJika seorang murid dipilih secara rawak daripada kumpulan perempuan, hitung kebarangkalian murid itu gagal.\nIf a student is picked at random from the female group, calculate the probability that the student failed the test.",
+      "choices": [
+        "$\\dfrac{1}{5}$",
+        "$\\dfrac{4}{15}$",
+        "$\\dfrac{17}{60}$",
+        "$\\dfrac{16}{33}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Dalam ketaksamaan $4x + 2y > 10$, apakah titik yang tidak berada dalam rantau penyelesaian?\nIn the inequality $4x + 2y > 10$, what point is not in the solution region?",
+      "choices": [
+        "$(3, 2)$",
+        "$(1, 2)$",
+        "$(2, 3)$",
+        "$(4, 1)$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 27,
+      "stem": "Sebuah kilang membungkus 257.5 kg biskut ke dalam 1050 bungkusan yang lebih kecil bagi menjayakan program Hari Kemerdekaan yang akan dilaksanakan pada bulan Ogos 2025. Hitung purata jisim biskut, dalam g, dalam setiap bungkusan.\nA $2.45 \\times 10^{-2}$",
+      "choices": [
+        "factory packed 257.5 kg of cookies into 1050 smaller packets in preparation for the Independence Day program to be held in August 2025. Calculate the average mass, in g, of cookies in each packet.",
+        "$2.45 \\times 10^{-1}$",
+        "$2.45 \\times 10^{1}$",
+        "$2.45 \\times 10^{2}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 8 menunjukkan $A'B'C'D'$ ialah suatu lukisan berskala bagi sebuah padang yang berbentuk segi empat tepat, dilukis dengan skala $1 : 5$. Luas padang itu ialah $7\\,200\\ \\text{m}^2$. Hitung perimeter, dalam m, padang tersebut.\nDiagram 8 shows $A'B'C'D'$ is a scaled drawing of a rectangular field, drawn at a scale of $1 : 5$. The area of the field is $7\\,200\\ \\text{m}^2$. Calculate the perimeter, in m, of the field.",
+      "choices": [
+        "$90$",
+        "$180$",
+        "$340$",
+        "$1440$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 9 menunjukkan segi tiga bersudut tegak $PQR$.\nDiagram 9 shows the right-angled triangle $PQR$.\n\nDiberi $RS = \\dfrac{1}{3}QR$ dan $\\sin m^\\circ = \\dfrac{5}{13}$, hitung panjang $QS$.\nGiven $RS = \\dfrac{1}{3}QR$ and $\\sin m^\\circ = \\dfrac{5}{13}$, calculate the length of $QS$.",
+      "choices": [
+        "$5$",
+        "$12$",
+        "$36$",
+        "$48$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Diberi $\\tan x^\\circ = -0.5317$ dan $0^\\circ \\le x \\le 360^\\circ$. Carikan nilai-nilai $x$ itu.\nGiven $\\tan x^\\circ = -0.5317$ and $0^\\circ \\le x \\le 360^\\circ$. Find the values of $x$.",
+      "choices": [
+        "28 dan 152 / 28 and 152",
+        "152 dan 208 / 152 and 208",
+        "152 dan 332 / 152 and 332",
+        "208 dan 332 / 208 and 332"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 10 menunjukkan $RST$ ialah tangen kepada bulatan berpusat $O$ di $S$. $PQR$ ialah garis lurus. Hitung nilai bagi $x$.\nDiagram 10 shows $RST$ is a tangent to the circle with centre $O$, at $S$. $PQR$ is a straight line. Calculate the value of $x$.",
+      "choices": [
+        "$25^\\circ$",
+        "$30^\\circ$",
+        "$45^\\circ$",
+        "$75^\\circ$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Diberi $\\begin{pmatrix} -2 \\\\ x \\end{pmatrix}\\begin{pmatrix} 4 & y \\end{pmatrix} = \\begin{pmatrix} -8 & 2 \\\\ 2 & xy \\end{pmatrix}$, carikan nilai $x$ dan nilai $y$.\nGiven $\\begin{pmatrix} -2 \\\\ x \\end{pmatrix}\\begin{pmatrix} 4 & y \\end{pmatrix} = \\begin{pmatrix} -8 & 2 \\\\ 2 & xy \\end{pmatrix}$, find the value of $x$ and of $y$.",
+      "choices": [
+        "$x = 2,\\ y = -1$",
+        "$x = 2,\\ y = 2$",
+        "$x = \\dfrac{1}{2},\\ y = 2$",
+        "$x = \\dfrac{1}{2},\\ y = -1$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Diberi $2A + \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 9 \\end{pmatrix}$, maka $A$ adalah\nGiven $2A + \\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 2 \\\\ 9 \\end{pmatrix}$, then $A$ is",
+      "choices": [
+        "$\\begin{pmatrix} 0 \\\\ 8 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 0 \\\\ 4 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 2 \\\\ 5 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 12 & 4 \\\\ 6 & 10 \\end{pmatrix}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Diberi bahawa $P \\propto \\dfrac{1}{G^2H}$ dan $P = 2$ apabila $G = 4$ dan $H = 3$. Hitungkan nilai $H$ apabila $P = 3$ dan $G = 8$.\nGiven that $P \\propto \\dfrac{1}{G^2H}$ and $P = 2$ when $G = 4$ and $H = 3$. Calculate the value of $H$ when $P = 3$ and $G = 8$.",
+      "choices": [
+        "$\\dfrac{1}{2}$",
+        "$2$",
+        "$4$",
+        "$4\\dfrac{1}{2}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 11 menunjukkan sebuah bulatan $DEFG$ yang berpusat $K$ dan berjejari 4 cm. $HD$ dan $HF$ ialah tangen kepada bulatan itu. Lokus $X$ bergerak dengan keadaan 4 cm dari $K$ dan lokus $Y$ bergerak dengan keadaan jaraknya sama dari $HD$ dan $HF$. Antara yang berikut, titik yang manakah yang menunjukkan persilangan di antara lokus $X$ dan $Y$?\nDiagram 11 shows a circle $DEFG$ with centre $K$ and radius 4 cm. $HD$ and $HF$ are tangents to the circle. Locus $X$ moves 4 cm from $K$ and locus $Y$ moves at the same distance from $HD$ and $HF$. Which of the following points shows the intersection of the two loci?",
+      "choices": [
+        "$E$ dan $G$ / $E$ and $G$",
+        "$G$ dan $J$ / $G$ and $J$",
+        "$G$ dan $K$ / $G$ and $K$",
+        "$K$ dan $H$ / $K$ and $H$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Dalam Rajah 12, $K$ ialah imej bagi $J$ di bawah satu translasi $\\begin{pmatrix} m \\\\ n \\end{pmatrix}$. Jarak $JK$ ialah 13 unit.\nIn Diagram 12, $K$ is the image of $J$ under a translation $\\begin{pmatrix} m \\\\ n \\end{pmatrix}$. $JK$ is 13 units.\n\nTranslasi $\\begin{pmatrix} m \\\\ n \\end{pmatrix}$ ialah\nThe translation $\\begin{pmatrix} m \\\\ n \\end{pmatrix}$ is",
+      "choices": [
+        "$\\begin{pmatrix} -5 \\\\ 12 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 5 \\\\ -12 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 12 \\\\ 5 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 5 \\\\ 12 \\end{pmatrix}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Jadual 2 ialah jadual kekerapan longgokan yang menunjukkan jisim 20 hadiah.\nTable 2 is a cumulative frequency table which shows the mass of 20 parcels.\n\nHitungkan min jisim, dalam kg, hadiah itu.\nCalculate the mean mass, in kg, of the parcels.",
+      "choices": [
+        "$4.38$",
+        "$4.69$",
+        "$14.25$",
+        "$15.25$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2025/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Yang manakah antara berikut terlibat dalam proses ketiga pengurusan kewangan?\nWhich of the following is involved in the third process of financial management?",
+      "choices": [
+        "Mewujudkan pelan kewangan / Creating a financial plan",
+        "Menilai kedudukan kewangan / Assessing financial position",
+        "Mengkaji semula dan menyemak kemajuan / Review and check progress",
+        "Melaksanakan pelan kewangan / Implementing a financial plan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Puan Amy memiliki sebuah rumah teres yang mempunyai nilai boleh insurans sebanyak RM350 000. Rumah tersebut diinsuranskan dengan insurans kebakaran yang memperuntukkan ko-insurans 75% daripada nilai boleh insurans dan deduktibel sebanyak RM3 000. Jika rumah Puan Amy mengalami kerugian menyeluruh, berapakah pampasan yang akan diterima oleh Puan Amy?\nPuan Amy owns a terrace house with an insurable value of RM350 000. The house is insured with fire insurance which provides 75% of insurable value and a deductible of RM3 000. If Puan Amy's house encounters a total loss, how much compensation will be accepted by Puan Amy?",
+      "choices": [
+        "RM262 500",
+        "RM259 500",
+        "RM350 000",
+        "RM347 000"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Wafi memiliki sebuah rumah kediaman di Ketereh, Kelantan. Dia menerima bil cukai pintu daripada Majlis Perbandaran Ketereh. Diberi bahawa nilai tahunan ialah RM9 000 dan kadar cukai pintu yang perlu dibayar ialah 5%. Hitung cukai pintu yang perlu dibayar oleh Wafi untuk setiap setengah tahun.\nWafi owns a residential house in Ketereh, Kelantan. He receives a property assessment tax bill from the Ketereh Municipal Council. It is given that the annual value is RM9 000 and the property assessment tax rate is 5%. Calculate the property assessment tax payable by Wafi for each half year.",
+      "choices": [
+        "RM225",
+        "RM259",
+        "RM350",
+        "RM450"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "id": "perniagaan-perlis-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah kaedah yang digunakan untuk melaksanakan dasar pemberian subsidi kerajaan?",
+      "choices": [
+        "Secara percuma",
+        "Jualan pada harga kos",
+        "Jualan pada harga di atas kos",
+        "Jualan pada harga di bawah kos"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Maklumat berikut berkaitan dengan sejenis bentuk pemilikan perniagaan\n• Liabiliti perniagaan terhad\n• Bilangan ahli yang dibenarkan 1 hingga 50 orang\n• Tertakluk kepada Akta Syarikat 2016\n\nApakah contoh pemilikan perniagaan tersebut?",
+      "choices": [
+        "Lean Vin Enterprise",
+        "HPA Industries Sdn. Bhd.",
+        "Perlis Plantations Berhad",
+        "Poliklinik Dr. Azhar dan Rakan-rakan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Maklumat berikut berkaitan dengan klasifikasi perniagaan.\nEncik Amran merupakan pengusaha belacan di Kuala Perlis, Perlis. Beliau mempunyai pekerja tetap seramai 25 orang dan jumlah jualan tahunan sebanyak RM400 000.\n\nApakah saiz dan sektor perniagaan tersebut? (Saiz, Sektor)",
+      "choices": [
+        "Kecil, Utama",
+        "Kecil, Kedua",
+        "Sederhana, Utama",
+        "Sederhana, Kedua"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Gambar 1 menunjukkan logo sebuah perniagaan.\n\nPernyataan manakah yang menerangkan tentang perniagaan di atas?\nI Berskala global\nII Perniagaan bersaiz besar\nIII Terlibat dalam sektor kedua\nIV Menyediakan perkhidmatan langsung",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2025/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Maklumat berikut menunjukkan keadaan yang berlaku di sebuah restoran.\nRestoran Nasi Kandar Yasmeen telah menggunakan robot sebagai pelayan untuk menghidangkan makanan kepada pelanggan.\n\nApakah jenis pengangguran yang mungkin wujud?",
+      "choices": [
+        "Pengangguran kitaran",
+        "Pengangguran struktur",
+        "Pengangguran teknologi",
+        "Pengangguran bermusim"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Apakah faktor dalaman dan faktor luaran yang mempengaruhi persekitaran perniagaan? (Faktor dalaman, Faktor luaran)",
+      "choices": [
+        "Ekonomi, Sumber manusia",
+        "Kewangan, Politik",
+        "Gaya Pengurusan, Pemasaran",
+        "Undang-undang, Teknologi maklumat"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Antara yang berikut, yang manakah merupakan faktor luaran yang boleh memberi ancaman kepada sesebuah perniagaan?\nI Perdana Menteri yang berubah-ubah dalam jangka masa singkat\nII Kemelesetan ekonomi berlaku setelah pelbagai penyakit berjangkit menular\nIII Majikan bersikap tidak adil sehingga membentuk persekitaran tidak produktif\nIV Kewangan syarikat yang merosot tidak dapat menampung kos operasi perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 1 menunjukkan trend persekitaran pertumbuhan ekonomi.\n\nApakah kesan jangka masa panjang keadaan X kepada ekonomi negara?",
+      "choices": [
+        "Pengangguran berkurangan",
+        "Kuasa beli pengguna meningkat",
+        "Wujud lambakan produk dalam negara",
+        "Permintaan terhadap barangan meningkat"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Maklumat berikut merupakan pemacu dalam pencapaian sesebuah organisasi perniagaan.\nX ialah\n• Ketetapan perancangan dan fokus jangka masa panjang.\n• Panduan untuk membuat keputusan untuk mencapai hala tuju.\n\nApakah X?",
+      "choices": [
+        "Visi",
+        "Misi",
+        "Strategi",
+        "Objektif"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Antara yang berikut, ciri yang manakah perlu diambil kira dalam penetapan objektif sesebuah perniagaan?\nI Dinyatakan secara khusus\nII Mengambil kira persekitaran perniagaan\nIII Penjelasan kemudahan perkhidmatan yang disediakan\nIV Mampu dicapai dengan keupayaan yang ada",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Maklumat berikut berkaitan dengan visi sebuah organisasi perniagaan.\nPemimpin yang mempunyai wawasan mampu menyampaikan visi organisasi perniagaan supaya dapat dihayati oleh semua golongan pekerja.\n\nMengapakah pekerja perlu menghayati visi organisasi perniagaan?",
+      "choices": [
+        "Membentuk kerjasama mencapai hala tuju",
+        "Mewujudkan satu pasukan yang mantap",
+        "Menjalan tugas dengan lebih tepat",
+        "Mengelakkan sebarang pembaziran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Antara yang berikut, yang manakah merupakan tujuan penetapan misi?\nI Menilai keperluan bagi setiap unit\nII Mencapai matlamat jangka masa panjang\nIII Menggambarkan sasaran yang ingin dicapai\nIV Mengagihkan sumber perniagaan secara optimum",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Apakah maksud bahagian fungsian?",
+      "choices": [
+        "Bahagian yang mempunyai fungsi umum untuk seluruh organisasi",
+        "Bahagian yang mempunyai fungsi umum untuk bahagian tersebut",
+        "Sebahagian dalam organisasi perniagaan yang mempunyai tanggungjawab khusus",
+        "Sebahagian unit yang mempunyai tanggungjawab khusus untuk seluruh organisasi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Maklumat berikut berkaitan dengan peranan satu bahagian fungsian.\nBahagian fungsian Y: Memastikan barang kepada pengguna memenuhi keperluan dan kehendak mereka.\n\nApakah Y?",
+      "choices": [
+        "Bahagian fungsian khidmat pelanggan",
+        "Bahagian fungsian pengeluaran",
+        "Bahagian fungsian pentadbiran",
+        "Bahagian fungsian pemasaran"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Antara yang berikut, yang manakah berkaitan dengan pembangunan produk baharu?\nI Mengeluarkan produk baharu\nII Mengubah suai produk sedia ada\nIII Meningkatkan produktiviti produk\nIV Mempercepat proses pengeluaran produk",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Pernyataan yang manakah benar tentang interaksi antara perniagaan kecil dengan perniagaan besar dalam bahagian fungsian kewangan?",
+      "choices": [
+        "Perniagaan besar menyediakan kemudahan kredit kepada perniagaan kecil",
+        "Perniagaan besar memastikan setiap bayaran dibuat oleh perniagaan kecil mengikut perjanjian",
+        "Perniagaan kecil menyediakan sumber kewangan yang mencukupi untuk menjelaskan hutang kepada perniagaan besar",
+        "Perniagaan kecil menjelaskan hutang kepada perniagaan besar mengikut tempoh masa yang ditetapkan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Pernyataan manakah yang menerangkan maksud pengurusan sumber manusia?",
+      "choices": [
+        "Usaha membina imej baik organisasi",
+        "Usaha untuk membangunkan tenaga kerja dalam organisasi",
+        "Usaha untuk mengurangkan risiko kerugian akibat kemerosotan",
+        "Usaha untuk meningkatkan kecekapan sistem pentadbiran dalam organisasi."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat di bawah berkaitan dengan Syarikat Bintang Bersatu.\nSyarikat Bintang Bersatu akan memberi pakej percutian kepada pekerja yang mencapai sasaran jualan pada bulan Januari 2025.\n\nApakah peranan pengurusan sumber manusia tersebut?",
+      "choices": [
+        "Prestasi pasukan",
+        "Latihan peningkatan kemahiran",
+        "Pemantapan budaya profesional",
+        "Pemberian insentif yang munasabah"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Gambar 2 menunjukkan Encik Ariff yang bekerja sebagai seorang juruteknik elektrik.\n\nApakah kategori kemahiran kebolehkerjaan yang dimiliki oleh Encik Ariff?\nI Kelayakan dalam bidang perniagaan\nII Pengalaman dalam industri pembuatan\nIII Pengalaman terdahulu sebagai juruteknik elektrik\nIV Berpengetahuan tentang sistem pendawaian elektrik",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2025/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat berikut menunjukkan faktor penentu sistem penggajian yang diamalkan oleh sebuah organisasi.\nEncik Amir telah bertugas sebagai pengurus pemasaran selama 5 tahun di Syarikat AME. Beliau telah dinaikkan pangkat menjadi pengurus cawangan di Kangar, Perlis dengan kenaikan gaji sebanyak 30%.\n\nApakah faktor penentu sistem penggajian yang diterima oleh Encik Amir?",
+      "choices": [
+        "Bentuk dan jenis tugas",
+        "Kemampuan organisasi",
+        "Ganjaran yang dibayar pesaing",
+        "Permintaan dan penawaran buruh"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Bagaimanakah sesebuah perniagaan menguruskan sumber teknologi?",
+      "choices": [
+        "Pengurusan hak cipta terpelihara",
+        "Pendaftaran logo dan nama syarikat",
+        "Perlindungan insurans dan keselamatan",
+        "Penyelenggaraan teknologi secara terancang"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Sumber pembiayaan manakah yang sesuai untuk perniagaan bersaiz kecil?\nI Pinjaman bank\nII Terbitan saham\nIII Simpanan sendiri\nIV Pinjaman daripada keluarga",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat di bawah ini berkaitan dengan Mira dan Sheila.\nPerniagaan perkongsian cenderahati antara Mira dan Sheila hendak diperbesarkan lagi. Mereka telah sebulat suara bersetuju untuk menggunakan sumber luaran untuk tujuan tersebut dengan kadar segera. Anggaran modal yang diperlukan untuk membeli bahan mentah dan peralatan ialah RM15,000.00.\n\nAntara berikut, yang manakah jenis sumber pembiayaan yang sesuai?\nI Sewa beli\nII Overdraf bank\nIII Bantuan modal\nIV Jaminan kredit",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Syarikat Maju Jaya Sdn Bhd ingin memperluaskan operasi ke pasaran luar negara. Oleh itu, mereka memerlukan tambahan modal bagi tujuan tersebut.\n\nApakah jenis keperluan pembiayaan yang paling sesuai?",
+      "choices": [
+        "Syer",
+        "Pajakan",
+        "Sewa beli",
+        "Pemfaktoran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Antara yang berikut, yang manakah merupakan kekuatan sumber pembiayaan dalaman?\nI Tiada faedah\nII Cepat dan ringkas\nIII Sukar menambah modal\nIV Tidak melibatkan kos tambahan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Siapakah yang menggunakan maklumat dalam penyata kewangan sebagai rujukan semasa mengawal dan merancang aktiviti perniagaan?",
+      "choices": [
+        "Pelabur",
+        "Pembiaya",
+        "Pembekal",
+        "Pihak pengurusan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Apakah kepentingan penyata kewangan terhadap operasi sesebuah perniagaan?",
+      "choices": [
+        "Menyediakan latihan induksi kepada pekerja baharu",
+        "Mengurus aduan pelanggan secara berkala dan berkesan",
+        "Menilai prestasi kewangan dan membuat keputusan perniagaan",
+        "Menentukan kadar cukai jualan yang dikenakan kepada pelanggan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut diperoleh daripada KRM Enterprise pada 31 Disember 2022.\n\nBerapakah nisbah semasa bagi firma tersebut?",
+      "choices": [
+        "1.16: 1",
+        "1.94: 1",
+        "2.18: 1",
+        "4.63: 1"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2025/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Siapakah yang memiliki ciri keperibadian seorang usahawan?",
+      "choices": [
+        "Encik Bala berpuas hati dengan perniagaan kedai runcit",
+        "Puan Zuraina hanya menjalankan aktiviti jual beli perniagaan",
+        "Encik Ahmad suka menjalankan perniagaan tanpa risiko kegagalan",
+        "Puan Maria membuka pusat asuhan kanak-kanak di kawasan perumahan baharu"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "Apakah faktor yang mempengaruhi pemilihan lokasi perniagaan yang sesuai?",
+      "choices": [
+        "Persaingan",
+        "Produk baharu",
+        "Pekerja setempat",
+        "Mudah dikunjungi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, yang manakah bukan merupakan kelebihan menceburi bidang perniagaan sebagai satu peluang kerjaya?",
+      "choices": [
+        "Jaminan pencen",
+        "Matlamat peribadi",
+        "Objektif perniagaan",
+        "Keberuntungan perniagaan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Berikut ialah dialog antara Encik Jojo dengan Encik Jijo.\nJojo: Saya bercadang hendak membuka sebuah kedai menjual telefon pintar, tapi saya kekurangan modal.\nJijo: Itu bukan masalah. Saya boleh berkongsi modal dengan awak.\nJojo: Elok juga tu, terima kasih.\n\nBerdasarkan perbualan di atas, manakah akta yang perlu dipatuhi oleh Encik Jojo jika mereka ingin membuka kedai tersebut?",
+      "choices": [
+        "Akta Syarikat 2016",
+        "Akta Jualan Barang 1957",
+        "Akta Pendaftaran Perniagaan 1956",
+        "Akta Perkongsian Liabiliti Terhad 2012"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Berapakah cadangan nama yang perlu diisi oleh pemohon dalam Borang Kelulusan Nama Perniagaan jika beliau ingin mendaftar sebuah milikan tunggal?",
+      "choices": [
+        "Satu",
+        "Dua",
+        "Tiga",
+        "Empat"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Apakah langkah pertama yang mesti diambil oleh seorang peniaga apabila pendaftarannya sudah diluluskan?",
+      "choices": [
+        "Menyediakan dokumen perniagaan",
+        "Mempamerkan papan tanda perniagaan",
+        "Mempamerkan sijil pendaftaran dan lesen",
+        "Mendaftarkan maklumat perubahan dalam perniagaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Gambar 3 menunjukkan sejenis dokumen perniagaan.\n\nDi manakah dokumen di atas perlu disimpan dan direkodkan?",
+      "choices": [
+        "Rekod jualan",
+        "Rekod kos operasi",
+        "Rekod transaksi bank",
+        "Rekod belian"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2025/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat di bawah berkaitan dengan Cik Pah Bedah.\nCik Pah Bedah telah mengeluarkan wang tunai sebanyak RM800 untuk kegunaan sendiri.\n\nApakah dokumen yang diwujudkan untuk urusniaga di atas?",
+      "choices": [
+        "Resit",
+        "Memo",
+        "Invois",
+        "Bil tunai"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Manakah maklumat di bawah yang ada dalam sebuah penyata aliran tunai?\nI Aset semasa\nII Liabiliti semasa\nIII Komisen diterima\nIV Pembelian aset",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Gambar 4 menunjukkan promosi yang dijalankan oleh sebuah perniagaan.\n\nApakah jenis promosi yang berkait dengan maklumat di atas?\nI Publisiti\nII Pengiklanan\nIII Promosi jualan\nIV Jualan langsung",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2025/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Apakah definisi rancangan perniagaan?",
+      "choices": [
+        "Dokumen yang menentukan risiko dan peluang perniagaan",
+        "Dokumen yang menerangkan tentang promosi sesebuah perniagaan",
+        "Dokumen yang menerangkan langkah-langkah untuk memajukan perniagaan",
+        "Dokumen bertulis yang menerangkan maklumat perniagaan atau projek yang hendak dijalankan secara menyeluruh dan terperinci."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut berkaitan dengan trend persekitaran perniagaan.\n• Kemunculan pesaing baharu\n• Perubahan dalam undang-undang\n• Trend terkini dalam citarasa pengguna\n\nApakah kepentingan sebuah rancangan perniagaan dengan maklumat di atas?",
+      "choices": [
+        "Meyakinkan pihak pelabur atau bank",
+        "Merancang keperluan sumber perniagaan",
+        "Memberi peluang kepada usahawan menilai projek yang dirancang dengan teliti",
+        "Menjangka risiko dan masalah yang timbul semasa melaksanakan projek perniagaan"
+      ],
+      "answer": 3
+    }
+  ]
+}

@@ -39,3 +39,48 @@ test('the two Selangor Maths sets show different names in the paper lists', () =
   assert.equal(trialPlace(getTrial('matematik-selangor-set-1-2026')), 'Selangor Set 1')
   assert.equal(trialPlace(getTrial('matematik-selangor-set-2-2026')), 'Selangor Set 2')
 })
+
+// The 2025 sets. Pulau Pinang drops Question 32, which its answer scheme cancels.
+const SETS_2025 = {
+  'johor-set-1': [],
+  'johor-set-2': [],
+  kedah: [],
+  kelantan: [],
+  'kuala-lumpur': [],
+  melaka: [],
+  'negeri-sembilan': [],
+  pahang: [],
+  perak: [],
+  perlis: [],
+  'pulau-pinang': [32],
+  sabk: [],
+  sbp: [],
+  selangor: [],
+  terengganu: [],
+}
+
+test('every 2025 Maths set is registered and its questions are complete', () => {
+  for (const [slug, missing] of Object.entries(SETS_2025)) {
+    const id = `matematik-${slug}-2025`
+    const trial = getTrial(id)
+    assert.ok(trial, `${id} is not registered`)
+    assert.equal(trial.year, 2025, `${id} year`)
+    const set = JSON.parse(readFileSync(new URL(`./${id}.paper1.json`, import.meta.url), 'utf8'))
+    const expected = Array.from({ length: 40 }, (_, i) => i + 1).filter((n) => !missing.includes(n))
+    assert.deepEqual(set.questions.map((q) => q.n), expected, id)
+    assert.equal(getTrialPaper(id, 'paper-1').count, expected.length, `${id} count`)
+    for (const q of set.questions) {
+      assert.ok(q.stem.trim(), `${id} question ${q.n} has no stem`)
+      assert.equal(q.choices.length, 4, `${id} question ${q.n} needs four choices`)
+      assert.ok(q.answer >= 0 && q.answer < 4, `${id} question ${q.n} has no valid key`)
+      for (const fig of [q.figure, ...(q.figures || [])].filter(Boolean)) {
+        assert.ok(existsSync(new URL(`../../../public${fig.src}`, import.meta.url)), `${id} question ${q.n} figure ${fig.src} is missing`)
+      }
+    }
+  }
+})
+
+test('the two Johor 2025 Maths sets show different names in the paper lists', () => {
+  assert.equal(trialPlace(getTrial('matematik-johor-set-1-2025')), 'Johor Set 1')
+  assert.equal(trialPlace(getTrial('matematik-johor-set-2-2025')), 'Johor Set 2')
+})

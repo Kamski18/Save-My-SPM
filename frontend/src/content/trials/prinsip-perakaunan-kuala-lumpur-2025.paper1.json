@@ -1,0 +1,514 @@
+{
+  "id": "prinsip-perakaunan-kuala-lumpur-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Pernyataan berikut berkaitan subbidang perakaunan.\nPemeriksaan dokumen perniagaan dan rekod kewangan dilakukan untuk mengesahkan rekod perakaunan adalah betul dan tepat.\n\nApakah subbidang perakaunan di atas?",
+      "choices": [
+        "Perakaunan Pengurusan",
+        "Perakaunan Kewangan",
+        "Pengauditan",
+        "Percukaian"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Khalida telah merekodkan bayaran sewa peribadi dengan menggunakan tunai perniagaan ke dalam Akaun Ambilan Kedai Khalida.\n\nNyatakan andaian perakaunan yang telah dipatuhi oleh Khalida.",
+      "choices": [
+        "Ketekalan",
+        "Prinsip kos",
+        "Entiti berasingan",
+        "Pengiktirafan hasil dan belanja"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Perniagaan Harif telah menyewakan sebahagian daripada premis perniagaannya kepada Kedai Aidil. Sewa yang diterima daripada Kedai Aidil itu dikategorikan sebagai …",
+      "choices": [
+        "belanja operasi",
+        "belanja bukan operasi",
+        "hasil operasi",
+        "hasil bukan operasi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Nilai manakah yang menepati persamaan perakaunan?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q4-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Maklumat berikut diambil daripada buku Perniagaan Amsyar yang menjual pelbagai jenis perabot.\nPada 6 Mac 2025, Amsyar membeli barang niaga dengan harga senarai RM8 000.\nSyarat diskaun niaga dan diskaun tunai adalah seperti berikut:\nDiskaun Niaga 20%\nDiskaun Tunai 10% 10 hari, 5% 15 hari\n\nHitung diskaun niaga yang diterima oleh Perniagaan Amsyar.",
+      "choices": [
+        "RM800",
+        "RM400",
+        "RM1 600",
+        "RM1 200"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Dokumen bukan sumber berfungsi sebagai dokumen sokongan yang menjadi rujukan bagi urus niaga yang telah berlaku. Antara berikut, yang manakah merupakan dokumen bukan sumber?",
+      "choices": [
+        "Penyata bank",
+        "Slip bank",
+        "Resit",
+        "Invois"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Urus niaga yang manakah direkod dalam Jurnal Am?\nI Membeli perabot secara kredit RM2 600 daripada Sinar Furniture\nII Menjual barang niaga secara kredit bernilai RM1 200\nIII Pemilik mengambil tunai bernilai RM400 untuk membayar sewa kediamannya\nIV Membawa masuk komputer bernilai RM5 000 untuk kegunaan perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Maklumat berikut diambil daripada Buku Tunai Runcit Berjaya Trading bagi bulan Jun 2025.\n\nBerapakah jumlah rekupmen pada 1 Julai 2025 mengikut Sistem Panjar?",
+      "choices": [
+        "RM25",
+        "RM275",
+        "RM300",
+        "RM575"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Manakah antara yang berikut merupakan cara yang betul untuk merekod lejar?",
+      "choices": [
+        "Kredit apabila hasil berkurang",
+        "Debit apabila liabiliti berkurang",
+        "Kredit apabila belanja bertambah",
+        "Debit apabila ekuiti pemilik bertambah"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Akaun Kawalan Belum Terima berikut diperoleh daripada buku perniagaan Zaira Enterprise pada 30 Jun 2025.\n\nHitung nilai Z, sekiranya terdapat sekeping cek bernilai RM270 yang diperoleh daripada Kedai Maju Trading dipulangkan oleh bank dengan tanda \"Rujuk Penyuruh Bayar\" dan RM30 diskaun dibatalkan.",
+      "choices": [
+        "RM3 970",
+        "RM3 670",
+        "RM3 640",
+        "RM3 400"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Pernyataan yang manakah menerangkan maksud Imbangan Duga?",
+      "choices": [
+        "Penyata yang menunjukkan kedudukan kewangan perniagaan",
+        "Senarai baki debit dan baki kredit yang diambil dari lejar",
+        "Akaun yang disediakan untuk menghitung untung atau rugi perniagaan",
+        "Akaun yang disediakan untuk mencari baki akhir pada satu tarikh tertentu"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat berikut merupakan analisis kad inventori Even Enterprise.\n\nBerapakah nilai inventori akhir?",
+      "choices": [
+        "RM1 100",
+        "RM1 450",
+        "RM3 250",
+        "RM4 250"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut, manakah catatan yang direkod dengan tepat dalam Akaun Perdagangan?\nI Jualan direkodkan di bahagian debit\nII Kos Jualan direkodkan di bahagian debit\nIII Untung kasar direkodkan di bahagian kredit\nIV Kos barang untuk dijual direkodkan di bahagian debit",
+      "choices": [
+        "I dan II",
+        "II dan IV",
+        "I dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Apakah butir yang digunakan untuk mengira kos barang untuk dijual?\nI Belian, Inventori awal, Duti import\nII Jualan, Inventori akhir, Upah atas belian\nIII Angkutan keluar, Inventori akhir, Pulangan masuk\nIV Inventori awal, Pulangan keluar, Insurans atas belian",
+      "choices": [
+        "I dan III",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Nyatakan kedudukan Komisen Belum Terperoleh dalam Penyata Kewangan.",
+      "choices": [
+        "Penyata Kedudukan Kewangan",
+        "Akaun Perdagangan",
+        "Akaun Untung Rugi",
+        "Akaun Perdagangan dan Untung Rugi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Berikut ialah petikan Imbangan Duga bagi Perniagaan Mutiara.\n\nMaklumat tambahan:\nAlatan pejabat disusutnilaikan pada kadar 15% setahun mengikut kaedah garis lurus. Pada 30 Jun 2025, Alatan pejabat tersebut telah dijual dengan harga RM6 500 dan dibayar dengan cek.\n\nBerapakah untung atau rugi atas pelupusan Alatan pejabat tersebut?",
+      "choices": [
+        "Untung pelupusan Alatan pejabat RM875",
+        "Untung pelupusan Alatan pejabat RM475",
+        "Rugi pelupusan Alatan pejabat RM875",
+        "Rugi pelupusan Alatan pejabat RM475"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Apakah rumus untuk mengira susut nilai menggunakan kaedah garis lurus?",
+      "choices": [
+        "(Kos asal – Usia guna) ÷ Nilai skrap",
+        "(Nilai skrap – Usia guna) ÷ Kos asal",
+        "(Nilai skrap – Kos asal) ÷ Usia guna",
+        "(Kos asal – Nilai skrap) ÷ Usia guna"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Petikan Imbangan Duga berikut diperoleh daripada Perniagaan Gemilang.\n\nSelepas penyediaan Imbangan Duga, seorang pelanggan didapati muflis dan hutangnya sebanyak RM2 000 dihapuskan sebagai hutang lapuk. Jika peruntukan hutang ragu diselaraskan kepada 2% atas Akaun Belum Terima bersih, apakah kesan terhadap belanja dan hasil perniagaan?",
+      "choices": [
+        "Hasil bertambah RM340",
+        "Hasil bertambah RM960",
+        "Belanja bertambah RM340",
+        "Belanja bertambah RM960"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat di bawah berkaitan dengan kesilapan tidak ketara.\n\nApakah P?",
+      "choices": [
+        "Kesilapan prinsip",
+        "Kesilapan amaun",
+        "Kesilapan komisen",
+        "Kesilapan songsang"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Kesilapan berikut dikesan daripada buku perniagaan Kedai Batik Abaya.\nAngkutan masuk dan pulangan keluar masing-masing terkurang catat RM250.\n\nBerapakah jumlah Imbangan Duga Terselaras sekiranya jumlah Imbangan Duga sebelum pembetulan ialah RM23 800?",
+      "choices": [
+        "RM24 750",
+        "RM24 050",
+        "RM23 350",
+        "RM22 850"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat berikut diperolehi daripada buku perniagaan pelbagai firma bagi tahun berakhir 31 Julai 2025.\n\nBerdasarkan analisis nisbah pulangan atas modal, firma terbaik untuk membuat pelaburan ialah",
+      "choices": [
+        "Firma Aman",
+        "Firma Bakti",
+        "Firma Ceria",
+        "Firma Damai"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut diambil daripada buku perniagaan Perniagaan Danny.\n\nBerapakah kadar pusing ganti inventori?",
+      "choices": [
+        "2 kali",
+        "3 kali",
+        "4 kali",
+        "6 kali"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Apakah yang menyebabkan rekod perniagaan tidak lengkap?",
+      "choices": [
+        "Tiada kawalan tunai dalam perniagaan",
+        "Buku-buku akaun perniagaan telah tercicir atau musnah",
+        "Merekod urus niaga perniagaan mengikut sistem catatan bergu",
+        "Peniaga tidak merancang perbelanjaan dengan baik"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat berikut diambil daripada buku perniagaan Encik Azri yang menyimpan rekod tidak lengkap.\n\nBerapakah untung atau rugi bersih perniagaan tersebut?",
+      "choices": [
+        "Untung Bersih RM16 700",
+        "Untung Bersih RM7 700",
+        "Rugi Bersih RM16 700",
+        "Rugi Bersih RM7 700"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Petikan Buku Tunai dan maklumat berikut diambil daripada sebuah perniagaan Puan Suzy.\n\nBerapakah jumlah jualan bagi perniagaan Puan Suzy?",
+      "choices": [
+        "RM3 000",
+        "RM11 100",
+        "RM11 450",
+        "RM14 100"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Apakah transaksi dalam Penyata Bank yang menyebabkan baki Buku Tunai berbeza dengan baki Penyata Bank?",
+      "choices": [
+        "Pindahan kredit",
+        "Cek yang dibatalkan",
+        "Cek belum dikemukakan",
+        "Deposit belum dikreditkan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Butiran manakah yang diambil kira dalam penyediaan belanjawan tunai?\nI Pinjaman bank\nII Kadar bayaran\nIII Peruntukan hutang ragu\nIV Susut nilai alatan pejabat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut diperoleh daripada sebuah perniagaan.\nAyden ingin menyediakan Belanjawan Tunai perniagaannya untuk tempoh tiga bulan berakhir 31 Disember 2025. Jualan dianggarkan berjumlah RM20 000 setiap bulan di mana 40% daripadanya diberi tempoh sebulan kredit.\n\nBerapakah anggaran jualan tunai pada bulan November?",
+      "choices": [
+        "RM28 000",
+        "RM20 000",
+        "RM12 000",
+        "RM8 000"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Pemilik Klinik Aida menukar bentuk perniagaan kepada Klinik Aida & Keluarga. Apakah kelebihan perubahan entiti perniagaan berkenaan?",
+      "choices": [
+        "Keuntungan dimiliki sepenuhnya",
+        "Bebas menguruskan perniagaan",
+        "Modal lebih besar",
+        "Mudah ditubuhkan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat di bawah diperoleh daripada buku perniagaan Perkongsian Omar & Hana pada 31 Julai 2025.\n\nPerjanjian perkongsian adalah seperti berikut:\n(i) Gaji pekongsi Hana RM2 000\n(ii) Kongsi untung atau rugi dibahagi sama rata\n\nHitung agihan untung setiap pekongsi.",
+      "choices": [
+        "RM8 000",
+        "RM7 000",
+        "RM5 000",
+        "RM4 000"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Manakah antara berikut merupakan sebab-sebab berlakunya pembubaran dalam perkongsian?\nI Seorang pekongsi jatuh sakit\nII Seorang pekongsi meninggal dunia\nIII Seorang pekongsi mengalami kerugian\nIV Perintah mahkamah untuk membubarkan perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "I dan IV",
+        "II dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Apakah bentuk keuntungan yang diterima oleh pemegang syer Syarikat Berhad?",
+      "choices": [
+        "Bonus",
+        "Faedah",
+        "Dividen",
+        "Komisen"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Qabil Berhad menjalankan perniagaan runcit. Pada 2 Jun 2025 syarikat menerbitkan 2 000 000 unit 10% Syer Keutamaan pada harga RM2 sesyer, dan 3 000 000 unit Syer Biasa pada harga RM0.50 sesyer. Pada 25 Jun 2025, semua syer telah dilanggan dan dibayar penuh.\n\nBerapakah modal diterbitkan dan berbayar penuh?",
+      "choices": [
+        "RM5 000 000",
+        "RM5 500 000",
+        "RM2 000 000",
+        "RM3 000 000"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Maklumat berikut diperoleh daripada Syarikat Suria Berhad. Pada 2 Januari 2024, Syarikat Suria Berhad telah menerbitkan 2 000 000 unit 8% Syer Keutamaan pada harga RM1.00 sesyer dan 4 000 000 unit Syer Biasa pada harga RM0.50 sesyer. Kesemua syer telah dilanggan dan dibayar penuh pada 13 Januari 2024.\n\nBagi tahun berakhir 31 Disember 2024, syarikat telah memperoleh untung bersih sebanyak RM480 000. Lembaga pengarah mengisytiharkan dividen atas Syer Biasa pada kadar RM0.05 sesyer.\n\nBerapakah jumlah dividen akhir?",
+      "choices": [
+        "RM100 000",
+        "RM160 000",
+        "RM200 000",
+        "RM360 000"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Maklumat berikut diperoleh daripada buku Kelab Renang Pantai Irama.\n\nMaklumat tambahan:\n(i) Kelab mempunyai seramai 62 orang ahli dengan yuran tahunan RM50 seorang.\n(ii) Dua orang ahli yang belum menjelaskan yuran dianggap sebagai yuran lapuk.\n\nBerapakah jumlah yuran yang diterima pada tahun 30 Jun 2025?",
+      "choices": [
+        "RM3 300",
+        "RM3 100",
+        "RM3 000",
+        "RM2 900"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Maklumat berikut diperoleh daripada buku Kelab Cenderakasih yang menjalankan aktiviti berbentuk pertandingan dan perkhidmatan restoran untuk ahlinya.\n\nApakah X?",
+      "choices": [
+        "Lebihan",
+        "Honorarium",
+        "Untung Restoran",
+        "Hadiah dan Piala"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Penyata Kedudukan Kewangan tersebut diperoleh daripada Kelab Melukis Amore.\n\nApakah X dan Y?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q37-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Kilang Pakaian Polo Sdn. Bhd. membayar gaji pengurus kilang sebanyak RM3 500 sebulan.\n\nApakah perbelanjaan tersebut?",
+      "choices": [
+        "Kos Prima",
+        "Kos Overhed",
+        "Belanja Langsung",
+        "Kos Buruh Langsung"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Apakah Kos Prima bagi Kilang Roti Sedap?\nI Ketuhar\nII Sewa kilang\nIII Upah pekerja\nIV Tepung gandum",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Kilang Rozita telah mengeluarkan kerepek keladi yang dijual di pasaran dengan harga RM4 sepeket. Kos yang terlibat dalam pengeluaran kerepek tersebut adalah seperti berikut:\n\nBerapakah untung sasaran yang diperoleh Kilang Rozita?",
+      "choices": [
+        "RM8 000",
+        "RM10 000",
+        "RM12 000",
+        "RM20 000"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kuala-lumpur-2025/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

@@ -1,0 +1,524 @@
+{
+  "id": "matematik-sbp-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah nilai digit 6 bagi nombor $2648_9$?\nWhat is the value of digit 6 in the number $2648_9$?",
+      "choices": [
+        "$54$",
+        "$486$",
+        "$540$",
+        "$4374$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "$1264_7 + 356_7 =$",
+      "choices": [
+        "$1543_7$",
+        "$1550_7$",
+        "$1620_7$",
+        "$1653_7$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Diberi bahawa $p = \\dfrac{r}{3 - r}$, ungkapkan $r$ dalam sebutan $p$.\nGiven that $p = \\dfrac{r}{3 - r}$, express $r$ in terms of $p$.",
+      "choices": [
+        "$r = \\dfrac{3p}{2}$",
+        "$r = \\dfrac{3 - p}{2}$",
+        "$r = \\dfrac{3p}{1 - p}$",
+        "$r = \\dfrac{3p}{1 + p}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan sebuah pentagon sekata $PQRST$ dan $QRU$ ialah garis lurus.\nDiagram 1 shows a regular pentagon $PQRST$ and $QRU$ is a straight line.\n\nHitung nilai bagi $x + y$.\nCalculate the value of $x + y$.",
+      "choices": [
+        "$36$",
+        "$72$",
+        "$108$",
+        "$144$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q4.webp",
+        "alt": "Diagram for Question 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Jadual 1 menunjukkan pengagihan gaji bulanan Fariz.\nTable 1 shows Fariz's monthly salary distribution.\n\n> • Simpanan / Savings: 10% daripada gaji / 10% of salary\n> • Pelaburan / Investment: 25% daripada gaji / 25% of salary\n> • Perbelanjaan / Expenses: Gaji selebihnya / The rest of salary\n\nTentukan nisbah pelaburan kepada perbelanjaan Fariz. Beri jawapan dalam bentuk termudah.\nDetermine the ratio of Fariz's investment to expenses. Give the answer in simplest form.",
+      "choices": [
+        "$1 : 3$",
+        "$5 : 13$",
+        "$7 : 13$",
+        "$25 : 65$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Sekeping kad dipilih secara rawak daripada sebuah kotak yang mengandungi kad nombor perdana kurang daripada 20. Hitung kebarangkalian memilih nombor ganjil.\nA $\\dfrac{8}{9}$",
+      "choices": [
+        "card is selected at random from a box containing cards with prime numbers less than 20. Calculate the probability of selecting an odd number.",
+        "$\\dfrac{7}{8}$",
+        "$\\dfrac{1}{8}$",
+        "$\\dfrac{1}{9}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 2 menunjukkan dua segi tiga $PQR$ dan $STU$.\nDiagram 2 shows two triangles, $PQR$ and $STU$.\n\nAntara berikut, yang manakah memenuhi ciri Sudut-Sudut-Sisi (AAS) apabila segi tiga $PQR$ dan $STU$ adalah kongruen?\nWhich of the following satisfies the Angle-Angle-Side (AAS) criteria when triangles $PQR$ and $STU$ are congruent?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q7.webp",
+        "alt": "Diagram for Question 7"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-sbp-2025/q7-2.webp",
+          "alt": "Diagram for Question 7"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 3 menunjukkan lima trapezium dilukis pada grid segi empat sama.\nDiagram 3 shows five trapeziums drawn on square grids.\n\nAntara trapezium A, B, C dan D, yang manakah imej yang betul bagi trapezium $K$ di bawah suatu pembesaran?\nWhich of the following trapezium A, B, C and D is the correct image of trapezium $K$ under an enlargement?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 4 menunjukkan dua graf fungsi kuadratik, $f(x) = -mx^2 + 5$ dan $g(x) = -4x^2 + 5$, yang dilukis pada paksi yang sama.\nDiagram 4 shows graphs of two quadratic functions, $f(x) = -mx^2 + 5$ and $g(x) = -4x^2 + 5$, drawn on the same axes.\n\nApakah julat nilai yang mungkin bagi $m$?\nWhat is the possible range of values for $m$?",
+      "choices": [
+        "$0 < m < 4$",
+        "$-4 < m < 0$",
+        "$m < 4$",
+        "$m > -4$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 5 ialah carta palang yang menunjukkan bilangan buku yang dijual di kedai buku Masyhur, Pustaka, Ilmu Ceria dan Telaga Ilmu dalam tempoh sehari.\nDiagram 5 shows a bar chart of the number of books sold at the bookstores Masyhur, Pustaka, Ilmu Ceria and Telaga Ilmu in a day.\n\nAntara berikut, yang manakah benar tentang carta palang tersebut?\nWhich of the following is true about the bar chart?",
+      "choices": [
+        "Perbezaan bilangan buku novel dan buku komik yang dijual di keempat-empat kedai ialah 10 buah. / The difference between the number of novels and comics sold at the four stores is 10 units.",
+        "Perbezaan bilangan buku yang dijual antara kedai Pustaka dan kedai Telaga Ilmu ialah 10 buah. / The difference between the number of books sold at stores Pustaka and Telaga Ilmu is 10 units.",
+        "Purata bilangan buku komik yang dijual di keempat-empat kedai ialah 20 buah. / The average number of comic books sold at the four stores is 20 units.",
+        "Purata bilangan buku yang dijual di keempat-empat kedai ialah 35 buah. / The average number of books sold at the four stores is 35 units."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 6 menunjukkan suatu hujah yang tidak lengkap.\nDiagram 6 shows an incomplete argument.\n\n> Premis 1: Jika garis lurus $JK$ adalah selari dengan garis lurus $MN$, maka $m_{JK} = m_{MN}$. / Premise 1: If the straight line $JK$ is parallel to the straight line $MN$, then $m_{JK} = m_{MN}$.\n> Premis 2: ……… / Premise 2: ………\n> Kesimpulan: Garis lurus $JK$ adalah tidak selari dengan garis lurus $MN$. / Conclusion: The straight line $JK$ is not parallel to the straight line $MN$.\n\nAntara berikut, manakah premis 2 yang betul bagi membentuk hujah deduktif yang sah?\nWhich of the following is the correct premise 2 to form a valid deductive argument?",
+      "choices": [
+        "$m_{JK} = m_{MN}$",
+        "$m_{JK} \\ne m_{MN}$",
+        "Garis lurus $JK$ adalah selari dengan garis lurus $MN$ jika dan hanya jika $m_{JK} = m_{MN}$. / The straight line $JK$ is parallel to the straight line $MN$ if and only if $m_{JK} = m_{MN}$.",
+        "Garis lurus $JK$ adalah selari dengan garis lurus $MN$. / The straight line $JK$ is parallel to the straight line $MN$."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 7 menunjukkan kontrapositif bagi suatu implikasi.\nDiagram 7 shows the contrapositive of an implication.\n\n> Jika $P(R \\cup S) \\ne P(R) + P(S)$, maka peristiwa $R$ dan $S$ ialah peristiwa tidak saling eksklusif.\n> If $P(R \\cup S) \\ne P(R) + P(S)$, then events $R$ and $S$ are non-mutually exclusive.\n\nAntara berikut, yang manakah adalah akas bagi implikasi tersebut?\nWhich of the following is the converse of the implication?",
+      "choices": [
+        "Jika $P(R \\cup S) \\ne P(R) + P(S)$, maka peristiwa $R$ dan $S$ ialah peristiwa saling eksklusif. / If $P(R \\cup S) \\ne P(R) + P(S)$, then events $R$ and $S$ are mutually exclusive.",
+        "Jika peristiwa $R$ dan $S$ ialah peristiwa tidak saling eksklusif, maka $P(R \\cup S) \\ne P(R) + P(S)$. / If events $R$ and $S$ are non-mutually exclusive, then $P(R \\cup S) \\ne P(R) + P(S)$.",
+        "Jika $P(R \\cup S) = P(R) + P(S)$, maka peristiwa $R$ dan $S$ ialah peristiwa saling eksklusif. / If $P(R \\cup S) = P(R) + P(S)$, then events $R$ and $S$ are mutually exclusive.",
+        "Jika peristiwa $R$ dan $S$ ialah peristiwa saling eksklusif, maka $P(R \\cup S) = P(R) + P(S)$. / If events $R$ and $S$ are mutually exclusive, then $P(R \\cup S) = P(R) + P(S)$."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 8 menunjukkan gambar rajah Venn dengan set semesta $\\xi = J \\cup K \\cup L$.\nDiagram 8 shows a Venn diagram with universal set $\\xi = J \\cup K \\cup L$.\n\nSenaraikan unsur bagi $K' \\cup L$.\nList the elements of $K' \\cup L$.",
+      "choices": [
+        "$\\{5, 6, 9, 10, 11\\}$",
+        "$\\{7, 8, 9, 10, 11\\}$",
+        "$\\{5, 6, 7, 9, 10, 11\\}$",
+        "$\\{5, 6, 7, 8, 9, 10, 11\\}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 9 ialah gambar rajah Venn yang menunjukkan makanan kegemaran murid Tingkatan 5 Suria. Diberi bahawa set semesta, $\\xi = L \\cup M \\cup S$, set $L = \\{$gemar makan nasi lemak$\\}$, set $M = \\{$gemar makan mi goreng$\\}$, set $S = \\{$gemar makan spageti$\\}$.\nDiagram 9 is a Venn diagram that shows the favourite food of 5 Suria pupils. Given that universal set, $\\xi = L \\cup M \\cup S$, set $L = \\{$like to eat nasi lemak$\\}$, set $M = \\{$like to eat fried noodles$\\}$, set $S = \\{$like to eat spaghetti$\\}$.\n\nDiberi $n(L) = n(M) = 20$, $n(L \\cap M \\cap S) = 4$, dan $n(L \\cap M') = 5$. Tentukan bilangan murid yang gemar makan mi goreng dan spageti.\nGiven $n(L) = n(M) = 20$, $n(L \\cap M \\cap S) = 4$, and $n(L \\cap M') = 5$. Determine the number of students who like to eat fried noodles and spaghetti.",
+      "choices": [
+        "$12$",
+        "$11$",
+        "$9$",
+        "$8$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 10 menunjukkan suatu garis lurus $JK$.\nDiagram 10 shows a straight line $JK$.\n\nDiberi kecerunan garis lurus $JK$ ialah $-4$. Cari nilai bagi $q$.\nGiven the gradient of the straight line $JK$ is $-4$. Find the value of $q$.",
+      "choices": [
+        "$-8$",
+        "$-7$",
+        "$7$",
+        "$8$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Puan Sofea membeli 23 kg gula-gula sempena majlis hari jadi anak perempuannya. Beliau memberi $7 \\times 10^{-1}$ kg kepada anaknya. Baki gula-gula tersebut dimasukkan ke dalam 180 paket kecil untuk diagihkan kepada tetamu yang hadir. Hitung purata jisim, dalam g, gula-gula itu dalam setiap paket.\nPuan Sofea packed 23 kg of sweets for her daughter's birthday party. She gives $7 \\times 10^{-1}$ kg to her child. The sweets were put into 180 small packs to be distributed to the guests. Calculate the average mass, in g, of the sweets in each pack.",
+      "choices": [
+        "$1.24 \\times 10^{-1}$",
+        "$1.28 \\times 10^{-1}$",
+        "$1.24 \\times 10^{2}$",
+        "$1.28 \\times 10^{2}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Antara berikut, yang manakah contoh bagi satu graf berpemberat?\nWhich of the following is the example of a weighted graph?",
+      "choices": [
+        "Nilai arus suatu litar elektrik. / The current value of an electric circuit.",
+        "Jadual pertandingan sukan. / Sports tournament schedule.",
+        "Maklumat dalam carta organisasi. / Information in the organisational chart.",
+        "Peta pokok. / Tree map."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 11 menunjukkan sebuah segi tiga bersudut tegak $KLM$. Diberi $KN = NL$.\nDiagram 11 shows a right-angled triangle $KLM$. Given that $KN = NL$.\n\nHitung panjang $MN$.\nCalculate the length of $MN$.",
+      "choices": [
+        "$14.83$",
+        "$17.09$",
+        "$19.08$",
+        "$22.51$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 12 menunjukkan rantau yang memuaskan dua ketaksamaan linear dalam dua pemboleh ubah.\nDiagram 12 shows the region that satisfies two linear inequalities in two variables.\n\nBerdasarkan rantau berlabel A, B, C dan D, tentukan rantau yang memuaskan ketaksamaan $x \\ge y - 2$ dan $y + x > 12$.\nBased on the region labelled A, B, C and D, determine the region that satisfies the inequalities $x \\ge y - 2$ and $y + x > 12$.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 13 menunjukkan dua sisi empat $P$ dan $Q$.\nDiagram 13 shows two quadrilateral $P$ and $Q$.\n\nDiberi $Q$ ialah imej bagi $P$ di bawah suatu putaran $90^\\circ$ ikut arah jam. Tentukan pusat putaran itu.\nGiven that $Q$ is image of $P$ under a clockwise rotation of $90^\\circ$. Determine the centre of rotation.",
+      "choices": [
+        "$(-1, -2)$",
+        "$(-2, -1)$",
+        "$(-2, 0)$",
+        "$(0, 3)$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Ungkapkan $\\dfrac{x^2 - 4}{x^2 - 2x}$ dalam bentuk termudah.\nExpress $\\dfrac{x^2 - 4}{x^2 - 2x}$ in its simplest form.",
+      "choices": [
+        "$\\dfrac{x - 2}{x}$",
+        "$\\dfrac{x + 2}{x}$",
+        "$\\dfrac{2}{x}$",
+        "$-\\dfrac{2}{x}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Sebuah kereta api bergerak dengan kelajuan $x$ km j⁻¹ untuk 3 jam pertama dan $x + 20$ km j⁻¹ untuk 2 jam seterusnya. Tentukan ungkapan jumlah jarak yang dilalui kereta api itu.\nA $5x + 40$",
+      "choices": [
+        "train moves at a speed of $x$ km h⁻¹ for the first 3 hours and $x + 20$ km h⁻¹ for the next 2 hours. Determine the expression for the total distance travelled by the train.",
+        "$2x + 25$",
+        "$6x^2 + 120x$",
+        "$6x^2 + 40$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 14 menunjukkan sebuah bulatan yang berpusat di $O$. $POR$ ialah diameter bulatan.\nDiagram 14 shows a circle at centre $O$. $POR$ is a diameter of the circle.\n\nCari nilai $k$.\nFind the value of $k$.",
+      "choices": [
+        "$30$",
+        "$40$",
+        "$55$",
+        "$85$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Diberi bahawa julat antara kuartil dan sisihan piawai bagi suatu set data masing-masing ialah 14.8 dan 8.6. Setiap nilai bagi data tersebut dibahagi dengan 4 kemudian ditolak dengan 2. Hitung julat antara kuartil dan sisihan piawai yang baharu.\nGiven that the interquartile range and standard deviation of a set of data are 14.8 and 8.6 respectively. Each value of the data is divided by 4 then subtracted by 2. Calculate the new interquartile range and the new standard deviation.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Jadual 2 menunjukkan rekod berat, dalam kg, bagi murid-murid kelas 5 Amanah.\nTable 2 shows a record of weight, in kg, pupils of class 5 Amanah.\n\n> • 40 – 44 kg: 4 murid / pupils\n> • 45 – 49 kg: 3\n> • 50 – 54 kg: $x$\n> • 55 – 59 kg: 8\n> • 60 – 64 kg: 5\n\nDiberi min anggaran berat seorang murid dalam kelas itu ialah 53.25 kg. Tentukan nilai $x$.\nGiven the estimated mean weight of a pupil in the class is 53.25 kg. Determine the value of $x$.",
+      "choices": [
+        "$8$",
+        "$9$",
+        "$11$",
+        "$12$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Diberi bahawa $P$ ialah matriks $2 \\times 2$ dan $P^{-1} = \\dfrac{1}{(1)(6) - (4)(-3)}\\begin{pmatrix} m & -4 \\\\ n & 1 \\end{pmatrix}$. Tentukan nilai $m$ dan $n$.\nGiven that $P$ is a $2 \\times 2$ matrix and $P^{-1} = \\dfrac{1}{(1)(6) - (4)(-3)}\\begin{pmatrix} m & -4 \\\\ n & 1 \\end{pmatrix}$. Determine the values of $m$ and of $n$.",
+      "choices": [
+        "$m = -6,\\ n = -3$",
+        "$m = -6,\\ n = 3$",
+        "$m = 6,\\ n = -3$",
+        "$m = 6,\\ n = 3$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Pei Hua mempunyai $x$ keping setem dan Maniam mempunyai $y$ keping setem. Jika Pei Hua memberi 15 keping setem kepada Maniam, maka mereka akan mempunyai bilangan setem yang sama banyak. Jika Maniam memberi 30 keping setem kepada Pei Hua, maka nisbah bilangan setem Pei Hua kepada bilangan setem Maniam akan menjadi $5 : 2$. Ungkapkan maklumat ini dalam bentuk persamaan matriks.\nPei Hua has $x$ stamps and Maniam has $y$ stamps. If Pei Hua gives 15 stamps to Maniam, then they will have the same number of stamps. If Maniam gives 30 stamps to Pei Hua, then the ratio of Pei Hua's stamps to Maniam's stamps will become $5 : 2$. Express the situation in the form of matrix.",
+      "choices": [
+        "$\\begin{pmatrix} 1 & -1 \\\\ -2 & 5 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 30 \\\\ 210 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & -1 \\\\ -2 & 5 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 15 \\\\ 150 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & -1 \\\\ -5 & 2 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 30 \\\\ 210 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & -1 \\\\ -5 & 2 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 15 \\\\ 60 \\end{pmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Sebuah beg mengandungi 25 biji bola biru dan kuning. Didapati bilangan bola kuning melebihi bilangan bola biru sebanyak tujuh biji. Seorang murid memilih sebiji bola secara rawak daripada beg itu. Hitung kebarangkalian memilih sebiji bola biru.\nA $\\dfrac{7}{25}$",
+      "choices": [
+        "bag contains 25 blue and yellow balls. It is found that the number of yellow balls exceeds the number of blue balls by seven. A pupil selects a ball at random from the bag. Calculate the probability of selecting a blue ball.",
+        "$\\dfrac{9}{25}$",
+        "$\\dfrac{11}{25}$",
+        "$\\dfrac{16}{25}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Shahril berhasrat untuk membeli sebuah kereta berharga RM63 000 dalam masa setahun. Beliau bercadang memohon pinjaman bank sebanyak RM50 000 dan selebihnya akan dibayar sebagai wang pendahuluan. Hitung jumlah minimum simpanan bulanan yang diperlukan jika wang simpanannya ketika ini ialah RM10 500.\nShahril wants to buy a car priced at RM63 000 within a year. He plans to apply a bank loan of RM50 000 and the balance to be paid as a down payment. Calculate the minimum monthly savings required if his current savings is RM10 500.",
+      "choices": [
+        "RM1 084",
+        "RM1 083",
+        "RM209",
+        "RM208"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Jadual 3 menunjukkan skor yang diperoleh dalam suatu pertandingan.\nTable 3 shows the scores obtained in a competition.\n\n> • Skor / Score: $0, 1, 2, 3, 4, 5$\n> • Kekerapan / Frequency: $3, 4, 7, 6, x, 2$\n\nDiberi median ialah 3. Antara berikut, yang manakah nilai yang mungkin bagi $x$?\nGiven the median is 3. Which of the following is the possible value of $x$?",
+      "choices": [
+        "$3$",
+        "$4$",
+        "$6$",
+        "$7$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Sebuah kedai kek mula membakar beberapa biji kek cawan pada jam 0700. Mereka telah membakar 24% daripada jumlah biji kek cawan yang diperlukan untuk hari itu pada jam 1000. Tentukan masa dalam sistem 24 jam kesemua kek tersebut siap dibakar.\nA 1930",
+      "choices": [
+        "bakery started baking cupcakes at 0700 hours. They had baked 24% of the total number of cupcakes needed for the day by 1000 hours. Determine the time, in 24-hour system, when all the cupcakes will be fully baked.",
+        "1950",
+        "2230",
+        "2250"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Isi padu air, $V$ liter, berubah secara langsung dengan kuasa dua masa, $t$ minit, dan secara songsang dengan tekanan air, $P$ N m⁻². Nilai pemalar, $k$, ialah 40. Air dipam ke sebuah kolam selama 4 minit dengan tekanan 10 N m⁻². Hitung isi padu air, dalam liter, yang telah mengalir.\nThe volume of water, $V$ litres, varies directly with the square of the time, $t$ minutes, and inversely with the water pressure, $P$ N m⁻². Given the constant, $k$, is 40. Water is pumped into the pool for 4 minutes with a pressure of 10 N m⁻². Calculate the volume of water, in litre, that flowed.",
+      "choices": [
+        "$8$",
+        "$16$",
+        "$25$",
+        "$64$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 15 menunjukkan graf jarak-masa perjalanan pergi dan balik Aishah dari rumahnya ke pejabat pos dengan menaiki basikal.\nDiagram 15 shows distance-time graph of Aishah's round trip from her house to the post office by bicycle.\n\nAntara berikut, yang manakah pernyataan yang betul?\nWhich of the following statement is correct?",
+      "choices": [
+        "Jumlah jarak keseluruhan perjalanan ialah 15 m. / Total distance for the whole journey is 15 m.",
+        "Aishah berada di pejabat pos selama 70 minit. / Aishah spent 70 minutes at the post office.",
+        "Laju basikal dari rumah Aishah ke pejabat pos ialah 10 m min⁻¹. / The speed of bicycle from Aishah's house to the post office is 10 m min⁻¹.",
+        "Nyahpecutan dari pejabat pos ke rumah Aishah ialah 7.5 m min⁻². / The deceleration from post office to Aishah's house is 7.5 m min⁻²."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 16 menunjukkan graf laju-masa Asmak berjoging dalam tempoh 22 minit.\nDiagram 16 shows a speed-time graph of Asmak's jog for a period of 22 minutes.\n\nHitung jarak, dalam km, Asmak berjoging bagi tempoh 12 minit terakhir.\nCalculate the distance, in km, Asmak's jog for the last 12 minutes.",
+      "choices": [
+        "$0.70$",
+        "$1.87$",
+        "$2.37$",
+        "$2.50$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Amina memiliki sebuah kedai dengan keluasan 110 m². Diberi kadar cukai tanah yang dikenakan adalah RM0.55 setiap meter persegi. Hitung jumlah cukai tanah tahunan yang perlu dibayar oleh Amina.\nAmina owns a shop with an area of 110 m². It is given that the quit rent levied is RM0.55 per meter square. Calculate the annual quit rent payable by Amina.",
+      "choices": [
+        "RM30.25",
+        "RM60.50",
+        "RM110.55",
+        "RM121.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 17 menunjukkan sebuah segi empat selari $PQRS$ dan segi tiga bersudut tegak $UTR$.\nDiagram 17 shows a parallelogram $PQRS$ and a right-angled triangle $UTR$.\n\nDiberi bahawa $TU : PQ = UR : QR = 1 : 2$. Hitung perimeter, dalam cm, kawasan berlorek.\nGiven that $TU : PQ = UR : QR = 1 : 2$. Calculate the perimeter, in cm, of the shaded region.",
+      "choices": [
+        "$56$",
+        "$64$",
+        "$68$",
+        "$96$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 18 menunjukkan pandangan hadapan sebuah khemah. Bumbung khemah tersebut membentuk segi tiga sama kaki $QRS$.\nDiagram 18 shows front elevation of a tent. The roof of the tent forms an isosceles triangle $QRS$.\n\nDiberi $PQ = QR = 2$ m dan $\\cos \\angle RST = -\\dfrac{3}{5}$, hitung tinggi, dalam m, puncak khemah dari permukaan tanah.\nGiven that $PQ = QR = 2$ m and $\\cos \\angle RST = -\\dfrac{3}{5}$, calculate the height, in m, top of the tent from the ground.",
+      "choices": [
+        "$3.2$",
+        "$3.6$",
+        "$4.6$",
+        "$5.3$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Jadual 4 menunjukkan maklumat berkaitan insurans hartanah Encik Ying.\nTable 4 shows the information on Encik Ying's property insurance.\n\n> • Nilai boleh insurans / Insurable value: RM500 000\n> • Insurans yang harus dibeli / Required insurance: 80% daripada nilai boleh insurans / 80% of the insurable value\n> • Deduktibel / Deductible: RM4 000\n\nEncik Ying telah menginsuranskan rumahnya sebanyak RM350 000. Rumahnya mengalami kebakaran dengan kerugian sebanyak RM40 000. Hitung jumlah pampasan yang diterima oleh Encik Ying.\nEncik Ying has insured his house at RM350 000. The house caught on fire and the amount of loss of RM40 000. Calculate the amount of compensation he will receive.",
+      "choices": [
+        "RM24 000",
+        "RM28 000",
+        "RM31 000",
+        "RM35 000"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 19 menunjukkan graf $y = 3\\sin x + 1$.\nDiagram 19 shows the graph of $y = 3\\sin x + 1$.\n\nTentukan nilai $p$.\nDetermine the value of $p$.",
+      "choices": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2025/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Faiz dimasukkan ke hospital akibat kemalangan. Kos perubatan yang dicaj oleh hospital adalah sebanyak RM12 400. Faiz dilindungi oleh polisi insurans perubatan dengan deduktibel sebanyak RM1 000 dan fasal penyertaan peratusan ko-insurans 75/25. Hitung jumlah kos yang perlu ditanggung oleh Faiz.\nFaiz was admitted to the hospital due to an accident. The medical cost charged by the hospital is RM12 400. Faiz is covered by a medical insurance policy with a deductible provision of RM1 000 and 75/25 co-insurance percentage in participation clause. Calculate the amount borne by Faiz.",
+      "choices": [
+        "RM3 850",
+        "RM3 100",
+        "RM2 850",
+        "RM2 100"
+      ],
+      "answer": 0
+    }
+  ]
+}

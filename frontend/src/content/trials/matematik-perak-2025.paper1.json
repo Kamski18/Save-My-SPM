@@ -1,0 +1,524 @@
+{
+  "id": "matematik-perak-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Permudahkan.\nSimplify.\n\n$$-12c^9 \\div 3c^2 \\div 2c^5$$",
+      "choices": [
+        "$7c^{16}$",
+        "$2c^2$",
+        "$-7c^{16}$",
+        "$-2c^2$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Tentukan koordinat titik tengah bagi pasangan titik $R(6, 10)$ dan $S(-12, 8)$.\nDetermine the coordinates of the midpoint of the pair of points $R(6, 10)$ and $S(-12, 8)$.",
+      "choices": [
+        "$(9, 1)$",
+        "$(3, -9)$",
+        "$(-9, 1)$",
+        "$(-3, 9)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 1 menunjukkan graf suatu fungsi kuadratik.\nDiagram 1 shows a graph of a quadratic function.\n\nTentukan persamaan paksi simetri bagi graf fungsi kuadratik itu.\nDetermine the equation of the axis of symmetry of the graph of the quadratic function.",
+      "choices": [
+        "$x = 5$",
+        "$x = 7$",
+        "$x = 10$",
+        "$x = 14$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q3.webp",
+        "alt": "Diagram for Question 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 menunjukkan empat keping kad nombor yang disusun dengan urutan menaik.\nDiagram 2 shows four number cards arranged in ascending order.\n\n$$2674,\\quad 5103,\\quad Q,\\quad 8010$$\n\nAntara berikut, yang manakah mewakili $Q$?\nWhich of the following represents $Q$?",
+      "choices": [
+        "$7.49 \\times 10^{-4}$",
+        "$7.49 \\times 10^{-3}$",
+        "$7.49 \\times 10^{3}$",
+        "$7.49 \\times 10^{4}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Diberi bahawa set $A = \\{2, 3, 5, 7\\}$ dan set $B = \\{1, 2, 4, 5, 8\\}$. Senaraikan semua unsur bagi set $A \\cap B$.\nIt is given that set $A = \\{2, 3, 5, 7\\}$ and set $B = \\{1, 2, 4, 5, 8\\}$. List all the elements of set $A \\cap B$.",
+      "choices": [
+        "$\\{2, 5\\}$",
+        "$\\{3, 8\\}$",
+        "$\\{2, 3, 5\\}$",
+        "$\\{1, 4, 7, 8\\}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Ungkapkan $5^5 + 4$ sebagai satu nombor dalam asas lima.\nExpress $5^5 + 4$ as a number in base five.",
+      "choices": [
+        "$14_5$",
+        "$41_5$",
+        "$100004_5$",
+        "$500004_5$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 3 menunjukkan sebuah segi tiga.\nDiagram 3 shows a triangle.\n\nUngkapkan $y$ dalam sebutan $x$.\nExpress $y$ in terms of $x$.",
+      "choices": [
+        "$y = \\sqrt{6x - 3}$",
+        "$y = \\sqrt{6x + 3}$",
+        "$y = \\sqrt{2x^2 + 6x - 3}$",
+        "$y = \\sqrt{2x^2 + 6x - 5}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q7.webp",
+        "alt": "Diagram for Question 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Faktorkan $6fg - 2fh - 3eg + eh$.\nFactorize $6fg - 2fh - 3eg + eh$.",
+      "choices": [
+        "$(2f + e)(3g - h)$",
+        "$(2f - e)(3g + h)$",
+        "$(2f + e)(3g + h)$",
+        "$(2f - e)(3g - h)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Antara rantau berikut, yang manakah memuaskan ketaksamaan linear $y \\ge 3x + 6$?\nWhich of the following regions satisfies the linear inequality $y \\ge 3x + 6$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 4 menunjukkan graf bagi suatu fungsi.\nDiagram 4 shows a graph of a function.\n\nTentukan nilai $x$ apabila $y = 25$.\nState the value of $x$ when $y = 25$.",
+      "choices": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 5 menunjukkan satu sisi empat $PQRS$ yang dilukis pada suatu satah Cartes.\nDiagram 5 shows a quadrilateral $PQRS$ drawn on a Cartesian plane.\n\nDiberi garis lurus $PQ$ adalah selari dengan garis lurus $RS$. Ungkapkan $n$ dalam sebutan $m$.\nGiven that the straight line $PQ$ is parallel with the straight line $RS$. Express $n$ in terms of $m$.",
+      "choices": [
+        "$n = 12m + 30$",
+        "$n = -12m + 30$",
+        "$n = 12m - 6$",
+        "$n = -12m - 6$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 6 menunjukkan sebuah segi empat tepat $ABCD$ dan sebuah trapezium $CEFG$.\nDiagram 6 shows a rectangle $ABCD$ and a trapezium $CEFG$.\n\nHitung luas, dalam cm², bagi kawasan berlorek.\nCalculate the area, in cm², of the shaded region.",
+      "choices": [
+        "$20\\ \\text{cm}^2$",
+        "$24\\ \\text{cm}^2$",
+        "$76\\ \\text{cm}^2$",
+        "$96\\ \\text{cm}^2$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Sebuah kotak mempunyai 24 batang pen. 0.25 daripadanya adalah berwarna merah. Sebatang pen diambil secara rawak dari kotak itu. Hitung kebarangkalian memilih pen bukan berwarna merah.\nA $\\dfrac{1}{4}$",
+      "choices": [
+        "box contains 24 pens. 0.25 of them are red. A pen is drawn at random from the box. Calculate the probability of choosing a non-red pen.",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{2}{5}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 7 menunjukkan sebuah segi tiga sama kaki.\nDiagram 7 shows an isosceles triangle.\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "$21^\\circ$",
+        "$42^\\circ$",
+        "$18^\\circ$",
+        "$126^\\circ$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Antara ketaksamaan berikut, yang manakah memuaskan ketaksamaan linear serentak $5 - 2y \\le 1$ dan $5y + 4 \\le 44$?\nWhich of the following inequalities satisfies the simultaneous linear inequalities $5 - 2y \\le 1$ and $5y + 4 \\le 44$?",
+      "choices": [
+        "$-2 \\le y \\le 8$",
+        "$-2 \\le y \\le 9.6$",
+        "$2 \\le y \\le 8$",
+        "$2 \\le y \\le 9.6$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Puan Aisyah berumur 32 tahun lebih tua daripada anak lelakinya, Arif. Selepas 2 tahun, umur anaknya menjadi satu perempat daripada umur Puan Aisyah sekarang. Berapakah umur Puan Aisyah sekarang?\nPuan Aisyah is 32 years older than her son, Arif. After 2 years, her son's age will be a quarter of Puan Aisyah's current age. How old is Puan Aisyah now?",
+      "choices": [
+        "$34$",
+        "$38$",
+        "$40$",
+        "$50$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Ungkapkan $\\dfrac{3 + 4n}{8} - \\dfrac{13 - 2n}{8}$ sebagai satu pecahan tunggal dalam bentuk termudah.\nExpress $\\dfrac{3 + 4n}{8} - \\dfrac{13 - 2n}{8}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\dfrac{6n - 10}{8}$",
+        "$\\dfrac{2n - 5}{8}$",
+        "$\\dfrac{3n - 5}{4}$",
+        "$\\dfrac{6n - 5}{4}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 8 menunjukkan sebuah sisi empat sama $PQRS$ dengan sisi 4 cm dan sebuah bulatan berjejari 2 cm berpusat di $O$. $SOQ$ dan $POR$ ialah garis lurus. Titik $X$ dan $Y$ bergerak dalam segi empat sama $PQRS$ tersebut. Titik $L$ dan $N$ merupakan titik persilangan bagi lokus $X$ dan lokus $Y$.\nDiagram 8 shows a square $PQRS$ with a side 4 cm and a circle of radius 2 cm centered at $O$. $SOQ$ and $POR$ are straight lines. Points $X$ and $Y$ move in the square $PQRS$. Points $L$ and $N$ are intersection points for the $X$ locus and the $Y$ locus.\n\nPilih pernyataan yang menerangkan lokus $X$ dan lokus $Y$ tersebut dengan betul.\nChoose the statement that correctly describes $X$ locus and $Y$ locus.",
+      "choices": [
+        "Lokus $X$: berjarak tetap 2 cm dari titik $O$; lokus $Y$: jaraknya sentiasa sama dari titik $S$ dan $Q$. / $X$ locus: a constant distance of 2 cm from point $O$; $Y$ locus: always equidistant from point $S$ and $Q$.",
+        "Lokus $X$: berjarak tetap 2 cm dari titik $O$; lokus $Y$: jaraknya sentiasa sama dari titik $P$ dan $R$. / $X$ locus: a constant distance of 2 cm from point $O$; $Y$ locus: always equidistant from point $P$ and $R$.",
+        "Lokus $X$: berjarak tetap 2 cm dari titik $O$; lokus $Y$: jaraknya sentiasa sama dari titik $S$ dan $R$. / $X$ locus: a constant distance of 2 cm from point $O$; $Y$ locus: always equidistant from point $S$ and $R$.",
+        "Lokus $X$: berjarak tetap 4 cm dari titik $O$; lokus $Y$: jaraknya sentiasa sama dari titik $P$ dan $R$. / $X$ locus: a constant distance of 4 cm from point $O$; $Y$ locus: always equidistant from point $P$ and $R$."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 9 menunjukkan satu gabungan pepejal daripada sebuah kon dan sebuah silinder.\nDiagram 9 shows a composite solid of a cone and a cylinder.\n\nApakah langkah pengiraan untuk menentukan isi padu gabungan pepejal tersebut?\nWhat is the calculation step to determine the volume of the composite solid?",
+      "choices": [
+        "$\\pi(12)^2(7)$",
+        "$\\pi(12)^2(10)$",
+        "$\\pi(12)^2(7) + \\dfrac{1}{3}(12)^2(10)$",
+        "$\\pi(6)^2(7) + \\dfrac{1}{3}\\pi(6)^2(8)$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 10 menunjukkan segi tiga $L$ ialah imej bagi segi tiga $K$ di bawah suatu transformasi.\nDiagram 10 shows triangle $L$ is the image of triangle $K$ under a transformation.\n\nAntara berikut, yang manakah transformasi yang betul?\nWhich of the following is the correct transformation?",
+      "choices": [
+        "Putaran $90^\\circ$ ikut arah jam pada titik $(3, 2)$ / A clockwise rotation of $90^\\circ$ at point $(3, 2)$",
+        "Putaran $90^\\circ$ ikut arah jam pada titik $(2, 3)$ / A clockwise rotation of $90^\\circ$ at point $(2, 3)$",
+        "Putaran $90^\\circ$ lawan arah jam pada titik $(3, 2)$ / An anticlockwise rotation of $90^\\circ$ at point $(3, 2)$",
+        "Putaran $90^\\circ$ lawan arah jam pada titik $(2, 3)$ / An anticlockwise rotation of $90^\\circ$ at point $(2, 3)$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Jadual 1 menunjukkan nilai-nilai bagi pemboleh ubah $P$ dan $Q$.\nTable 1 shows the values of variables $P$ and $Q$.\n\n> • $P$: $x$, $z$\n> • $Q$: $y$, $18$\n\nDiberi $Q$ berubah secara songsang dengan $P$ dan nilai $xy = 3$. Hitung nilai $z$.\nGiven that $Q$ varies inversely with $P$ and the value of $xy = 3$. Calculate the value of $z$.",
+      "choices": [
+        "$6$",
+        "$\\dfrac{1}{6}$",
+        "$-\\dfrac{1}{6}$",
+        "$-6$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 11 menunjukkan sebuah graf dalam bentuk $y = a\\sin bx + c$.\nDiagram 11 shows a graph in the form of $y = a\\sin bx + c$.\n\nApakah nilai $b$?\nWhat is the value of $b$?",
+      "choices": [
+        "$12$",
+        "$15$",
+        "$24$",
+        "$30$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Antara rajah berikut, yang manakah **bukan** teselasi?\nWhich of the following diagrams is **not** a tessellation?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Jadual 2 menunjukkan set tepi bagi empat graf dengan keadaan setiap graf mempunyai empat bucu.\nTable 2 shows the sets of edges of four graphs where each graph has four vertices.\n\n> • $P$: $\\{(1, 2), (1, 3), (2, 2), (2, 3), (2, 4)\\}$\n> • $Q$: $\\{(1, 2), (1, 3), (2, 3), (2, 3), (4, 4)\\}$\n> • $R$: $\\{(1, 3), (1, 3), (2, 3), (2, 4), (3, 4)\\}$\n> • $S$: $\\{(1, 3), (1, 4), (2, 3), (2, 4), (3, 4)\\}$\n\nGraf manakah ialah satu graf mudah?\nWhich graph is a simple graph?",
+      "choices": [
+        "$P$",
+        "$Q$",
+        "$R$",
+        "$S$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 12 menunjukkan garis lurus $FG$ pada suatu satah Cartes.\nDiagram 12 shows a straight line $FG$ on a Cartesian plane.\n\nCari kecerunan garis lurus $FG$.\nFind the gradient of the straight line $FG$.",
+      "choices": [
+        "$-\\dfrac{3}{8}$",
+        "$-\\dfrac{8}{3}$",
+        "$\\dfrac{3}{8}$",
+        "$\\dfrac{8}{3}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 13 menunjukkan empat nilai trigonometri.\nDiagram 13 shows four trigonometric values.\n\n$$\\sin 45^\\circ,\\ \\sin 60^\\circ,\\ \\tan 30^\\circ,\\ \\tan 45^\\circ$$\n\nSusunkan nilai-nilai tersebut dalam tertib menurun.\nArrange the values in descending order.",
+      "choices": [
+        "$\\tan 45^\\circ, \\sin 60^\\circ, \\sin 45^\\circ, \\tan 30^\\circ$",
+        "$\\tan 45^\\circ, \\tan 30^\\circ, \\sin 60^\\circ, \\sin 45^\\circ$",
+        "$\\sin 60^\\circ, \\sin 45^\\circ, \\tan 45^\\circ, \\tan 30^\\circ$",
+        "$\\sin 60^\\circ, \\tan 45^\\circ, \\tan 30^\\circ, \\sin 45^\\circ$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 14 menunjukkan sebuah bulatan berpusat $O$.\nDiagram 14 shows a circle with centre $O$.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$35^\\circ$",
+        "$70^\\circ$",
+        "$110^\\circ$",
+        "$290^\\circ$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Panjang sebatang sungai pada sebuah peta ialah 8 cm. Diberi panjang sebenar sungai itu ialah 24 km. Tentukan skala yang digunakan.\nThe length of a river on a map is 8 cm. Given the actual length of the river is 24 km. Determine the scale used.",
+      "choices": [
+        "$1 : 3$",
+        "$1 : 300$",
+        "$1 : 3\\,000$",
+        "$1 : 300\\,000$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Diberi $\\xi = \\{x : x$ ialah integer dan $1 < x < 20\\}$, $R = \\{$faktor bagi 16$\\}$ dan $S = \\{$nombor genap$\\}$. Antara berikut, yang manakah **benar**?\nGiven $\\xi = \\{x : x$ is an integer and $1 < x < 20\\}$, $R = \\{$factors of 16$\\}$ and $S = \\{$even numbers$\\}$. Which of the following is **true**?",
+      "choices": [
+        "$R = S$",
+        "$R \\subset S$",
+        "$n(R) = 5$",
+        "$n(R) = 10$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 30,
+      "stem": "Puan Chew membeli sebuah rumah bernilai RM250 000. Dia telah membayar wang deposit sebanyak 10% dan bakinya dibayar secara ansurans selama 20 tahun. Kadar faedah yang sama rata dikenakan oleh bank sebanyak $y$% setahun. Jika Puan Chew membayar ansurans bulanan sebanyak RM1 687.50, hitung nilai $y$.\nMadam Chew bought a house worth RM250 000. She paid 10% of the down payment and the balance is payable in instalment over 20 years. The flat interest rate imposed by the bank is $y$% per annum. If Madam Chew pays the monthly instalment of RM1 687.50, calculate the value of $y$.",
+      "choices": [
+        "$3.5$",
+        "$4$",
+        "$4.5$",
+        "$5$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Siti, Rasyidah dan Zawani berkongsi 576 keping setem dalam nisbah 5 : 8 : 3. Cari beza bilangan setem antara Siti dengan Zawani.\nSiti, Rasyidah and Zawani share 576 stamps in the ratio of 5 : 8 : 3. Find the difference in the number of stamps between Siti and Zawani.",
+      "choices": [
+        "$64$",
+        "$68$",
+        "$72$",
+        "$76$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 15 menunjukkan plot batang-dan-daun bagi umur pekerja di sebuah pasar raya.\nDiagram 15 shows the stem-and-leaf plot for the age of workers in a supermarket.\n\nCari min bagi umur pekerja pasar raya itu.\nFind the mean age of the supermarket workers.",
+      "choices": [
+        "$23$",
+        "$30$",
+        "$40$",
+        "$59$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 16 menunjukkan pelan dan dongakan depan bagi sebuah pepejal.\nDiagram 16 shows the plan and the front elevation of a solid.\n\nAntara rajah berikut, yang manakah dongakan sisi bagi pepejal itu?\nWhich of the following diagrams is the side elevation of the solid?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q33.webp",
+        "alt": "Diagram for Question 33"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-perak-2025/q33-2.webp",
+          "alt": "Diagram for Question 33"
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "stem": "Pernyataan manakah adalah **benar**?\nWhich of the statements is **true**?",
+      "choices": [
+        "Jika $7 + 3 \\times 4 = 40$, maka $3 \\times 4 = 12$. / If $7 + 3 \\times 4 = 40$, then $3 \\times 4 = 12$.",
+        "Semua faktor bagi 16 boleh dibahagi dengan 2. / All the factors of 16 can be divided by 2.",
+        "Jika $x < y$, maka $\\dfrac{2}{x} < \\dfrac{2}{y}$. / If $x < y$, then $\\dfrac{2}{x} < \\dfrac{2}{y}$.",
+        "$X^2 - Y^2 = (X - Y)(X - Y)$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Antara jujukan nombor berikut, yang manakah mempunyai pola yang sama dengan jujukan nombor di bawah?\nWhich of the following number sequences has the same pattern as the number sequence below?\n\n$$37,\\ 33,\\ 29,\\ 25,\\ 21,\\ \\dots$$",
+      "choices": [
+        "$4, 8, 12, 15, 17, \\dots$",
+        "$-2, -6, -10, -13, -16, \\dots$",
+        "$-8, -12, -16, -20, -24, \\dots$",
+        "$20, 16, 14, 11, 9, \\dots$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Terdapat 4 biji bola berwarna merah dan 3 biji bola berwarna biru di dalam sebuah bakul. Dua biji bola dipilih secara rawak dari bakul itu, satu demi satu dengan pengembalian. Cari kebarangkalian bahawa kedua-dua bola yang dipilih mempunyai warna yang sama.\nThere are 4 red balls and 3 blue balls in a basket. Two balls are selected at random from the basket, one at a time with replacement. Find the probability that the two balls selected are of the same colour.",
+      "choices": [
+        "$\\dfrac{3}{7}$",
+        "$\\dfrac{4}{7}$",
+        "$\\dfrac{18}{49}$",
+        "$\\dfrac{25}{49}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Diberi sisihan piawai bagi satu set data $Y_1, Y_2, Y_3, \\dots, Y_n$ ialah $\\beta$. Cari varians bagi set data $3(Y_1 - 2), 3(Y_2 - 2), 3(Y_3 - 2), \\dots, 3(Y_n - 2)$.\nGiven the standard deviation of a set of data $Y_1, Y_2, Y_3, \\dots, Y_n$ is $\\beta$. Find the variance of the set of data $3(Y_1 - 2), 3(Y_2 - 2), 3(Y_3 - 2), \\dots, 3(Y_n - 2)$.",
+      "choices": [
+        "$3\\beta$",
+        "$3\\beta^2$",
+        "$6\\beta$",
+        "$9\\beta^2$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 17 menunjukkan graf laju-masa bagi gerakan sebuah kereta.\nDiagram 17 shows a speed-time graph for the movement of a car.\n\nDiberi jarak yang dilalui dalam tempoh 10 saat terakhir ialah 280 m. Hitung nilai $v$.\nGiven the distance travelled in the last 10 seconds is 280 m. Calculate the value of $v$.",
+      "choices": [
+        "$19$",
+        "$20$",
+        "$22$",
+        "$25$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Encik Azri menerima pendapatan aktif sebanyak RM5 000 dan pendapatan pasif sebanyak RM1 000 dalam sebulan. Encik Azri memperuntukkan 10% daripada jumlah pendapatan sebagai simpanan tetap bulanan. Encik Azri mempunyai perbelanjaan tetap sebanyak RM2 600 dan perbelanjaan tidak tetap sebanyak RM1 900 sebulan. Berapakah aliran tunai bulanan Encik Azri?\nEncik Azri receives an active income of RM5 000 and a passive income of RM1 000 a month. Encik Azri allocates 10% of his total income as a monthly fixed deposit. Encik Azri has fixed expenses of RM2 600 and variable expenses of RM1 900 a month. What is Encik Azri's monthly cash flow?",
+      "choices": [
+        "RM900",
+        "RM1 000",
+        "RM1 500",
+        "RM2 100"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 40,
+      "stem": "Jadual 3 menunjukkan markah yang diperoleh sekumpulan murid dalam satu ujian Matematik.\nTable 3 shows the marks obtained by a group of students in a Mathematics test.\n\nApakah nilai $p + q$?\nWhat is the value of $p + q$?",
+      "choices": [
+        "$38$",
+        "$40$",
+        "$49$",
+        "$52$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perak-2025/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

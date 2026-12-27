@@ -1,0 +1,490 @@
+{
+  "id": "matematik-negeri-sembilan-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Rajah 1 menunjukkan susunan tiga papan iklan segi empat tepat yang pertama. Lebar setiap papan iklan adalah tetap 4 meter.\nDiagram 1 shows the arrangement of the first three rectangular billboards. The width of each billboard is 4 metre.\n\nKetinggian papan iklan pertama ialah 3 m. Setiap papan iklan selepas itu mempunyai ketinggian 1 m lebih tinggi daripada papan sebelumnya. Cari luas, dalam m², papan iklan yang ke-6.\nThe height of the first billboard is 3 m. Each subsequent billboard is 1 m taller than the previous one. Find the area, in m², of the 6th billboard.",
+      "choices": [
+        "$22$",
+        "$24$",
+        "$30$",
+        "$32$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q1.webp",
+        "alt": "Diagram for Question 1"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Di dalam sebuah bakul terdapat 150 biji buah epal dan beberapa biji buah oren. Kebarangkalian memilih secara rawak sebiji oren dari bakul itu ialah $\\dfrac{1}{6}$. Hitung jumlah bilangan buah oren di dalam bakul itu.\nA $22$",
+      "choices": [
+        "basket contains 150 apples and some oranges. The probability of randomly selecting an orange from the basket is $\\dfrac{1}{6}$. Calculate the number of oranges in the basket.",
+        "$25$",
+        "$30$",
+        "$36$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Jika $x : y = 4 : 5$ dan $y : z = 3 : 2$, cari nisbah $x : y : z$.\nIf $x : y = 4 : 5$ and $y : z = 3 : 2$, find the ratio of $x : y : z$.",
+      "choices": [
+        "$4 : 5 : 2$",
+        "$12 : 15 : 10$",
+        "$4 : 5 : 3$",
+        "$12 : 15 : 6$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Diberi koordinat titik $A(2, 5)$ dan koordinat titik tengah garis $AB$ ialah $(5, 1)$. Cari koordinat titik $B$.\nGiven the coordinate of point $A(2, 5)$ and the coordinate of midpoint of the straight line $AB$ is $(5, 1)$. Find the coordinate of point $B$.",
+      "choices": [
+        "$(5, 3)$",
+        "$(3, 2)$",
+        "$(7, -2)$",
+        "$(8, -3)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Permudahkan ungkapan\nSimplify the expression\n\n$$(a^2b^3)^3 \\div (a^3b)^2$$",
+      "choices": [
+        "$b^7$",
+        "$\\dfrac{b^4}{a}$",
+        "$a^3b^7$",
+        "$a^{12}b^{11}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Di sebuah kedai alat tulis sekolah, nisbah pen : pensel : pemadam yang dijual dalam sehari ialah 3 : 5 : 2. Setiap pen berharga RM2.40, setiap pensel berharga RM1.20, dan setiap pemadam berharga RM0.80. Jika jumlah 80 item telah dijual pada hari tersebut, berapakah jumlah hasil jualan yang diperolehi?\nIn a school stationery shop, the ratio of pens to pencils to erasers sold in a day is 3 : 5 : 2. Each pen costs RM2.40, each pencil RM1.20, and each eraser RM0.80. If a total of 80 items were sold, what was the total revenue collected?",
+      "choices": [
+        "RM112.30",
+        "RM116.00",
+        "RM118.40",
+        "RM120.00"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Dalam Rajah 2, nombor mewakili jarak, dalam m. Cari laluan terpendek dari $A$ ke $D$.\nIn Diagram 2, the numbers represent the distance, in m. Find the shortest path from $A$ to $D$.",
+      "choices": [
+        "$A \\to E \\to D$",
+        "$A \\to E \\to C \\to D$",
+        "$A \\to B \\to E \\to D$",
+        "$A \\to B \\to C \\to D$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q7.webp",
+        "alt": "Diagram for Question 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Sebuah objek bergerak dengan halaju $10\\ \\text{ms}^{-1}$ dan mengalami pecutan $2\\ \\text{ms}^{-2}$ selama 5 saat. Apakah halaju akhir objek tersebut?\nAn object moves with a speed of $10\\ \\text{ms}^{-1}$ and undergoes an acceleration of $2\\ \\text{ms}^{-2}$ for 5 seconds. What is the final velocity of the object?",
+      "choices": [
+        "$25\\ \\text{ms}^{-1}$",
+        "$20\\ \\text{ms}^{-1}$",
+        "$15\\ \\text{ms}^{-1}$",
+        "$10\\ \\text{ms}^{-1}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Permudahkan\nSimplify\n\n$$\\dfrac{4m^2 - 1}{m^2 - 1} \\times \\dfrac{mn + n}{4m - 2}$$",
+      "choices": [
+        "$\\dfrac{m(2n - 1)}{2(m + 2)}$",
+        "$\\dfrac{n(2m - 2)}{2(m + 1)}$",
+        "$\\dfrac{m(2n - 1)}{(m - 1)}$",
+        "$\\dfrac{n(2m + 1)}{2(m - 1)}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Sebuah peta mempunyai skala 1 : 5000. Jika jarak antara dua kedai pada peta adalah 8 cm, apakah jarak sebenar antara kedua-dua kedai tersebut?\nA 400 m",
+      "choices": [
+        "map has a scale of 1 : 5000. If the distance between two shops on the map is 8 cm, what is the actual distance between the shops?",
+        "4 000 m",
+        "400 km",
+        "40 km"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 3 menunjukkan sebuah segi empat selari $PQRS$. Diberi jarak di antara titik $P$ dan $Q$ adalah 4 unit.\nDiagram 3 shows a parallelogram $PQRS$. Given that the distance between points $P$ and $Q$ is 4 units.\n\nCari titik tengah garis lurus $PR$.\nFind the midpoint of the straight line $PR$.",
+      "choices": [
+        "$(4, 5)$",
+        "$(2, 6)$",
+        "$(6, 1.5)$",
+        "$(6, 5.5)$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Jadual 1 menunjukkan skor yang diperoleh oleh sekumpulan murid dalam suatu ujian Matematik.\nTable 1 shows the scores obtained by a group of students in a Mathematics test.\n\n> • Skor / Score: 5, 10, 15, 20\n> • Kekerapan / Frequency: 2, $x$, 6, 4\n\nJika min bagi data itu ialah 13, hitung beza antara min dan mod bagi data tersebut.\nIf the mean of the data is 13, calculate the difference between the mean and mode of the data.",
+      "choices": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Diberi bahawa $\\sqrt{r^3} = 6^{\\frac{s}{t}}$, cari nilai $r$, $s$ dan $t$.\nGiven that $\\sqrt{r^3} = 6^{\\frac{s}{t}}$, find the value of $r$, $s$ and $t$.",
+      "choices": [
+        "$r = 6,\\ s = 3,\\ t = 2$",
+        "$r = 6,\\ s = 2,\\ t = 3$",
+        "$r = 6,\\ s = 3,\\ t = 1$",
+        "$r = 6,\\ s = 1,\\ t = 3$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Ammar mempunyai jumlah pendapatan tahunan sebanyak RM63 450 pada tahun 2024. Jumlah pelepasan cukai yang dituntut oleh beliau ialah RM14 360. Beliau mendermakan RM1 200 kepada sebuah badan kebajikan yang diluluskan oleh kerajaan dan membayar zakat sebanyak RM300 setiap bulan melalui potongan gaji bulanan. Hitung pendapatan bercukai Ammar.\nAmmar had a total annual income of RM63 450 in the year 2024. The total tax relief claimed by him was RM14 360. He donated RM1 200 to a government-approved welfare organization and pays zakat of RM300 every month through monthly salary deductions. Calculate Ammar's chargeable income.",
+      "choices": [
+        "RM44 290",
+        "RM47 590",
+        "RM47 890",
+        "RM48 190"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Diberi bahawa $2 \\le r < 9$ dan $2 - s < 4$ dengan keadaan $r$ dan $s$ ialah integer. Cari nilai terbesar bagi $r - s$.\nIt is given that $2 \\le r < 9$ and $2 - s < 4$ where $r$ and $s$ are integers. Find the maximum value of $r - s$.",
+      "choices": [
+        "$6$",
+        "$7$",
+        "$8$",
+        "$9$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 4 menunjukkan sebuah segi tiga sama kaki $RST$ dilukis pada suatu satah Cartes. Diberi luas segi tiga $RST$ ialah 48 unit².\nDiagram 4 shows an isosceles triangle $RST$ drawn on a Cartesian plane. Given that the area of triangle $RST$ is 48 unit².\n\nCari perimeter, dalam cm, segi tiga sama kaki $RST$.\nFind the perimeter, in cm, of the isosceles triangle $RST$.",
+      "choices": [
+        "$30$",
+        "$32$",
+        "$34$",
+        "$36$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Ishaq telah membeli sebuah kereta yang bernilai RM130 000 secara kredit. Beliau juga telah membayar bayaran pendahuluan sebanyak 10% dan bakinya dibayar secara ansuran selama 7 tahun. Jika bayaran ansuran bulanan yang dibayar oleh Ishaq ialah RM1 831.61, berapakah kadar faedah yang dikenakan oleh pihak bank?\nIshaq bought a car worth RM130 000 on credit. He also paid a down payment of 10% and the balance was paid in installments over 7 years. If the monthly installment paid by Ishaq is RM1 831.61, what is the interest rate charged by the bank?",
+      "choices": [
+        "4.2%",
+        "4.5%",
+        "4.8%",
+        "5.0%"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Diberi bahawa matriks $\\begin{pmatrix} 2 & p - 1 \\\\ q & q + 1 \\end{pmatrix}$ tidak mempunyai songsang, ungkapkan $q$ dalam sebutan $p$.\nGiven matrix $\\begin{pmatrix} 2 & p - 1 \\\\ q & q + 1 \\end{pmatrix}$ has no inverse, express $q$ in terms of $p$.",
+      "choices": [
+        "$q = \\dfrac{2}{p - 1}$",
+        "$q = \\dfrac{2}{p - 3}$",
+        "$q = \\dfrac{1}{p - 2}$",
+        "$q = \\dfrac{1}{p - 3}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 5 menunjukkan dua buah poligon, $V$ dan $W$ yang dilukis pada suatu satah Cartes.\nDiagram 5 shows two polygons, $V$ and $W$ drawn on a Cartesian plane.\n\n$V$ ialah imej bagi $W$ di bawah suatu transformasi. Cari koordinat imej bagi titik $P$ di bawah transformasi yang sama.\n$V$ is the image of $W$ under a transformation. Find the image coordinates of the point $P$ under the same transformation.",
+      "choices": [
+        "$(10, 5)$",
+        "$(10, 15)$",
+        "$(15, 10)$",
+        "$(20, 10)$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "$0.0076$ ditulis sebagai $m \\times 10^n$ dalam bentuk piawai. Cari nilai $m$ dan $n$.\n$0.0076$ is written as $m \\times 10^n$ in the standard form. Find the value of $m$ and $n$.",
+      "choices": [
+        "$m = 7.6,\\ n = -3$",
+        "$m = 76,\\ n = -4$",
+        "$m = 7.6,\\ n = 3$",
+        "$m = 76,\\ n = 4$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Dalam Rajah 6, $PQ$ adalah garis lurus dengan kecerunan $-\\dfrac{14}{9}$.\nIn Diagram 6, $PQ$ is a straight line with a gradient of $-\\dfrac{14}{9}$.\n\nCari pintasan-$x$ bagi garis lurus $PQ$.\nFind the $x$-intercept of the straight line $PQ$.",
+      "choices": [
+        "$-\\dfrac{9}{14}$",
+        "$-\\dfrac{1}{6}$",
+        "$\\dfrac{27}{7}$",
+        "$\\dfrac{7}{27}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara yang berikut, yang manakah benar berkaitan dengan punca kuasa dua sempurna?\nWhich of the following is true regarding the perfect square root?",
+      "choices": [
+        "$\\sqrt{45} = \\sqrt{3 \\times 15}$",
+        "$\\sqrt{49} = \\sqrt{4.9 \\times 4.9}$",
+        "$\\sqrt{36} = \\sqrt{2 \\times 18}$",
+        "$\\sqrt{25} = \\sqrt{5 \\times 5}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Nilai boleh insurans rumah Puan Chong ialah RM212 000.00 pada tahun semasa. Dia membeli insurans kebakaran untuk rumahnya dengan peruntukan ko-insurans 75% daripada nilai boleh insurans rumahnya dan deduktibel sebanyak RM2 600. Rumah Puan Chong telah mengalami kerugian sebanyak RM15 000. Hitung nilai pampasan yang diterima oleh Puan Chong sekiranya dia menginsuranskan rumahnya sebanyak RM120 000.\nThe insurable value of Ms. Chong's house is RM212 000.00 in the current year. She purchased fire insurance for her house with a co-insurance provision of 75% of the insurable value of her house and a deductible of RM2 600. Ms. Chong's house suffered a loss of RM15 000. Calculate the compensation received by Ms. Chong if she insured her house for RM120 000.",
+      "choices": [
+        "RM11 508.95",
+        "RM8 908.95",
+        "RM8 720.75",
+        "RM6 758.49"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Antara yang berikut, yang manakah mempunyai nilai terbesar?\nWhich of the following has the largest value?",
+      "choices": [
+        "$56_8$",
+        "$105_7$",
+        "$1021_3$",
+        "$101110_2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Data di bawah menunjukkan taburan skor yang diperoleh 9 orang murid dalam satu ujian Sains.\nThe data below shows the distribution of scores obtained by 9 students in a Science test.\n\n$$62,\\ 54,\\ 53,\\ 72,\\ 66,\\ 70,\\ 63,\\ 78,\\ 68$$\n\nTentukan kuartil pertama.\nDetermine the first quartile.",
+      "choices": [
+        "$53$",
+        "$58$",
+        "$62$",
+        "$71$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Diberi $\\tan x = -1.732$ dan $0^\\circ \\le x \\le 360^\\circ$. Cari dua nilai yang mungkin bagi $x$.\nGiven $\\tan x = -1.732$ and $0^\\circ \\le x \\le 360^\\circ$. Find two possible values of $x$.",
+      "choices": [
+        "$60^\\circ$ dan / and $240^\\circ$",
+        "$60^\\circ$ dan / and $120^\\circ$",
+        "$120^\\circ$ dan / and $300^\\circ$",
+        "$240^\\circ$ dan / and $300^\\circ$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Antara pernyataan yang berikut, yang manakah adalah benar?\nWhich of the following statements is true?",
+      "choices": [
+        "$-5 \\times (-9) = -45$ atau / or $-5 - (-9) = -4$",
+        "$5x + 10x = 15x^2$ atau / or $(5 + 10)x = 15x^2$",
+        "$6 < -3$ atau / or $-6 > 3$",
+        "$6 \\times 4 = 30$ atau / or $6 + 4 = 10$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Diberi $r + 8 = 4 - \\dfrac{r}{3}$, maka nilai $r$ ialah\nGiven $r + 8 = 4 - \\dfrac{r}{3}$, then the value of $r$ is",
+      "choices": [
+        "$-3$",
+        "$-4$",
+        "$3$",
+        "$4$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Diberi bahawa songsangan bagi $\\begin{bmatrix} 5 & -3 \\\\ -2 & 3 \\end{bmatrix}$ ialah $\\dfrac{1}{k}\\begin{bmatrix} 3 & h \\\\ 2 & 5 \\end{bmatrix}$. Cari nilai $\\dfrac{k}{h}$.\nGiven that the inverse of $\\begin{bmatrix} 5 & -3 \\\\ -2 & 3 \\end{bmatrix}$ is $\\dfrac{1}{k}\\begin{bmatrix} 3 & h \\\\ 2 & 5 \\end{bmatrix}$. Find the value of $\\dfrac{k}{h}$.",
+      "choices": [
+        "$-3$",
+        "$-7$",
+        "$3$",
+        "$7$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Permudahkan:\nSimplify:\n\n$$\\dfrac{5x^2y - 5xy^2}{5x - 5y}$$",
+      "choices": [
+        "$xy$",
+        "$x^2y^2$",
+        "$x - y$",
+        "$x + y$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Jadual 2 menunjukkan beberapa nilai pemboleh ubah $v$ dan $w$.\nTable 2 shows some of the values of $v$ and $w$.\n\n> • $w$: 4, 16, 36, 64, 100\n> • $v$: 1, 2, 3, 4, 5",
+      "choices": [
+        "$w \\propto v^2$",
+        "$w \\propto 4v^2$",
+        "$w \\propto v^3$",
+        "$w \\propto 2v^3$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Dalam satu soal selidik mengenai kehadiran murid ke sekolah, didapati kebarangkalian murid tiba awal ke sekolah ialah 0.51 dan kebarangkalian murid tiba tepat pada masanya ialah 0.43. Untuk sekolah yang mempunyai bilangan murid seramai 450 orang, cari bilangan murid yang tidak tiba awal atau tidak tiba tepat pada masanya.\nIn a survey on student attendance at school, it was found that the probability of students arriving early to school was 0.51 and the probability of students arriving on time was 0.43. For a school with 450 students, find the number of students who did not arrive early or did not arrive on time.",
+      "choices": [
+        "$27$",
+        "$28$",
+        "$193$",
+        "$229$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Berdasarkan perbelanjaan di bawah, yang manakah akan diberi pelepasan cukai bagi tahun taksiran 2024?\nBased on the expenses below, which will be given tax relief for the year of assessment 2024?",
+      "choices": [
+        "Pembelian sebuah televisyen. / Purchase of a television.",
+        "Kos ubah suai kediaman. / Cost of home renovation.",
+        "Perbelanjaan majalah dan buku. / Magazine and book expenses.",
+        "Kos percutian keluarga. / Family vacation costs."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Encik Abu memiliki sebuah kilang membuat sarung tangan di Klang dengan sewa bulanan sebanyak RM4 200 dan kadar cukai taksiran yang dikenakan adalah sebanyak 6% setahun. Hitung cukai taksiran yang perlu dibayar oleh Encik Abu dalam tempoh 2.5 tahun.\nMr. Abu owns a glove factory in Klang with a monthly rent of RM4 200 and the assessment tax rate charged is 6% per annum. Calculate the assessment tax payable by Mr. Abu over a period of 2.5 years.",
+      "choices": [
+        "RM9 072.00",
+        "RM7 560.00",
+        "RM6 048.00",
+        "RM756.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 7 menunjukkan bilangan murid yang meminati mata pelajaran Matematik dan Sains bagi kelas 5 Sina. Jumlah murid dalam kelas ini adalah seramai 32 orang. Bilangan murid yang meminati kedua-dua mata pelajaran ini adalah seramai 5 orang.\nDiagram 7 shows the number of students who are interested in Mathematics and Science for class 5 Sina. The total number of students in this class is 32. The number of students who are interested in both these subjects is 5.\n\n$P = \\{$bilangan murid yang meminati mata pelajaran Matematik$\\}$\n$Q = \\{$bilangan murid yang meminati mata pelajaran Sains$\\}$\n$P = \\{$number of students who are interested in Mathematics$\\}$\n$Q = \\{$number of students who are interested in Science$\\}$\n\nBilangan murid yang meminati Matematik adalah dua kali ganda daripada bilangan murid yang meminati mata pelajaran Sains. Cari nilai $x - y$.\nThe number of students who are interested in Mathematics is twice the number of students who are interested in Science. Find the value of $x - y$.",
+      "choices": [
+        "$6$",
+        "$11$",
+        "$17$",
+        "$23$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Dalam Rajah 8, $ABCDEF$ ialah sebuah heksagon sekata.\nIn Diagram 8, $ABCDEF$ is a regular hexagon.\n\nNilai $y$ ialah\nThe value of $y$ is",
+      "choices": [
+        "$15$",
+        "$20$",
+        "$25$",
+        "$30$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Permudahkan\nSimplify\n\n$$\\dfrac{\\left(2^{15}\\right)^{\\frac{2}{5}} \\times 2^{-1}}{2^3 \\times 2^{-3}} =$$",
+      "choices": [
+        "$2^{-4}$",
+        "$2^5$",
+        "$2^6$",
+        "$2^{-5}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 9 ialah satu carta palang yang menunjukkan bilangan kemalangan jalan raya maut dalam tempoh lima bulan.\nDiagram 9 is a bar chart showing the number of fatal road accidents in five months.\n\nPerbezaan antara bilangan kemalangan maut di jalan raya tertinggi dan bilangan kemalangan maut di jalan raya terendah ialah 16. Cari bilangan kemalangan maut di jalan raya dalam bulan November.\nThe difference between the highest number of fatal road accidents and the lowest is 16. Find the number of fatal road accidents in the month of November.",
+      "choices": [
+        "$2$",
+        "$5$",
+        "$10$",
+        "$13$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Dalam Rajah 10, $BCD$ dan $DEF$ ialah tangen sepunya bagi dua bulatan dengan pusat $O$ dan pusat $A$.\nIn Diagram 10, $BCD$ and $DEF$ are the common tangents to the circles with centre $O$ and $A$.\n\nDiberi jejari bulatan dengan pusat $O$ ialah 9 cm dan jarak di antara titik $A$ dan titik $D$ ialah 11 cm. Cari jarak, dalam cm, di antara titik $O$ dan titik $A$.\nGiven that the radius of circle with centre $O$ is 9 cm and the distance between the point $A$ and the point $D$ is 11 cm. Find the distance, in cm, between point $O$ and point $A$.",
+      "choices": [
+        "$16.62$",
+        "$17.12$",
+        "$17.62$",
+        "$18.12$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 11 menunjukkan bentuk-bentuk yang dilukis pada petak-petak segi empat sama.\nDiagram 11 shows figures drawn on square grids.\n\nAntara bentuk-bentuk **A**, **B**, **C** dan **D**, yang manakah **bukan** imej bagi $P$ di bawah suatu pantulan?\nWhich of the figures **A**, **B**, **C** and **D** is **not** the image of $P$ under a certain reflection?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2025/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "id": "matematik-selangor-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara berikut, yang manakah benar?\nWhich of the following is true?",
+      "choices": [
+        "$\\sqrt[3]{216} < \\sqrt{81}$",
+        "$\\sqrt{144} < \\sqrt[3]{216}$",
+        "$\\sqrt{144} < \\sqrt[3]{343}$",
+        "$\\sqrt[3]{343} < \\sqrt{81}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Ali mempunyai satu kiub Rubik seperti dalam Rajah 1. Isi padu kiub Rubik tersebut ialah 512 cm³.\nAli has a Rubik's cube as shown in Diagram 1. Volume of the Rubik's cube is 512 cm³.\n\nHitung jumlah luas permukaan, dalam cm², kiub Rubik itu.\nCalculate the total surface area, in cm², of the Rubik's cube.",
+      "choices": [
+        "$96$",
+        "$192$",
+        "$320$",
+        "$384$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q2.webp",
+        "alt": "Diagram for Question 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Ungkapkan 0.0000197 dalam bentuk piawai.\nExpress 0.0000197 in standard form.",
+      "choices": [
+        "$1.97 \\times 10^{-5}$",
+        "$1.97 \\times 10^{-4}$",
+        "$1.97 \\times 10^{4}$",
+        "$1.97 \\times 10^{5}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Ungkapkan $5(5^3 + 2 + 5^2)$ dalam asas lima.\nExpress $5(5^3 + 2 + 5^2)$ in base five.",
+      "choices": [
+        "$11200_5$",
+        "$11020_5$",
+        "$10120_5$",
+        "$10102_5$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Seutas wayar dengan panjang $120_9$ cm dibentuk menjadi sebuah segi tiga $PQR$. Diberi panjang sisi $PQ = 34_9$ cm dan $QR = 52_9$ cm. Hitung panjang sisi $PR$ dalam asas sembilan.\nA $10_9$",
+      "choices": [
+        "wire with the length of $120_9$ cm is formed into a triangle $PQR$. Given the length of sides $PQ = 34_9$ cm and $QR = 52_9$ cm. Calculate the length of side $PR$ in base nine.",
+        "$11_9$",
+        "$23_9$",
+        "$33_9$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Permudahkan:\nSimplify:\n\n$$\\frac{4x^2}{y - 1} \\times \\frac{y^2 - 1}{24xy}$$",
+      "choices": [
+        "$\\dfrac{x(y + 1)}{6y}$",
+        "$\\dfrac{x(y - 1)}{6y}$",
+        "$\\dfrac{x^2(y + 1)}{12xy}$",
+        "$\\dfrac{x^2(y - 1)}{12xy}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Jadual 1 menunjukkan ringkasan pelan kewangan Puan Zaiton.\nTable 1 shows the summary of Puan Zaiton's financial plan.\n\n> • Pendapatan aktif / Active income: RM3 400\n> • Pendapatan pasif / Passive income: RM700\n> • Simpanan tetap bulanan / Fixed monthly saving: RM200\n> • Perbelanjaan tetap / Fixed expenses: ………\n> • Perbelanjaan tidak tetap / Variable expenses: RM1 000\n\nPuan Zaiton ingin membeli sofa baharu untuk rumahnya. Dia bercadang untuk menyimpan RM7 200 dalam masa setahun. Hitung jumlah maksimum perbelanjaan tetap Puan Zaiton jika dia ingin mencapai matlamat tersebut.\nPuan Zaiton wants to buy a new sofa for her home. She plans to save RM7 200 in one year. Calculate the maximum amount of fixed expenses for Puan Zaiton if she wants to achieve the goal.",
+      "choices": [
+        "RM600",
+        "RM800",
+        "RM2 300",
+        "RM2 900"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Jadual 2 menunjukkan jenis-jenis insurans dan perkara yang dilindungi.\nTable 2 shows the types of insurance and what they cover.\n\nAntara berikut, padanan manakah yang betul?\nWhich of the following is the correct match?",
+      "choices": [
+        "I dan II / I and II",
+        "II dan III / II and III",
+        "I, II dan III / I, II and III",
+        "I, II, III dan IV / I, II, III and IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 2 menunjukkan sebuah segi tiga bersudut tegak. Diberi panjang $PR$ ialah 15 cm.\nDiagram 2 shows a right-angled triangle. Given the length of $PR$ is 15 cm.\n\nAntara persamaan kuadratik berikut, yang manakah mewakili hubungan antara sisi-sisi segi tiga $PQR$?\nWhich of the following quadratic equations represent the relationship between the sides of triangle $PQR$?",
+      "choices": [
+        "$2x^2 - 10x + 8 = 0$",
+        "$2x^2 - 10x - 227 = 0$",
+        "$5x^2 - 34x + 65 = 0$",
+        "$5x^2 - 34x - 160 = 0$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Antara berikut, yang manakah nilainya 16?\nWhich of the following, the value is 16?",
+      "choices": [
+        "$2^0 \\times 2^8$",
+        "$2^0 \\times 2^4$",
+        "$2^5 \\div 2^2$",
+        "$2^3 \\div 2^1$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 3 menunjukkan dua pernyataan.\nDiagram 3 shows two statements.\n\n> $p$: 7 ialah faktor perdana bagi 42. / 7 is a prime factor of 42.\n> $q$: 7 ialah gandaan 42. / 7 is a multiple of 42.\n\nAntara berikut, yang manakah menunjukkan nilai kebenaran yang betul bagi pernyataan $p$, pernyataan $q$ dan pernyataan majmuk $p$ atau $q$?\nWhich of the following represents the correct truth values of statement $p$, statement $q$ and compound statement $p$ or $q$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 4 menunjukkan satu pernyataan.\nDiagram 4 shows a statement.\n\n$$x^3 > x,\\ x \\in \\mathbb{R}$$\n\nAntara berikut, yang manakah penyangkal bagi pernyataan dalam Rajah 4?\nWhich of the following is the counter-example of the statement in Diagram 4?",
+      "choices": [
+        "$x = 0.2$",
+        "$x = 2$",
+        "$x = 2.2$",
+        "$x = 3$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 5 menunjukkan set semesta $\\xi$, set $P$ dan set $Q$.\nDiagram 5 shows universal set $\\xi$, set $P$ and set $Q$.\n\nAntara rantau A, B, C dan D, yang manakah mewakili rantau $(P' \\cap Q)$?\nWhich of the regions A, B, C or D, represents $(P' \\cap Q)$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Gambar rajah Venn dalam Rajah 6 menunjukkan permainan kegemaran murid-murid kelas 6 Amanah.\nThe Venn diagram in Diagram 6 shows the favourite games of 6 Amanah pupils.\n\nJika bilangan murid yang suka ketiga-tiga permainan ialah 20 orang, hitung jumlah murid yang suka dua permainan sahaja.\nIf the number of pupils who like playing the three games is 20, calculate the total pupils who like only two games.",
+      "choices": [
+        "$38$",
+        "$31$",
+        "$12$",
+        "$11$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Diberi titik $G$ terletak pada paksi-$x$ dan 5 unit ke kiri pada paksi-$y$. Tentukan koordinat titik $H$ yang berada 4 unit ke atas dari titik $G$.\nGiven point $G$ is located on the $x$-axis and 5 units to the left of the $y$-axis. Determine the coordinates of $H$ which is 4 units upwards from point $G$.",
+      "choices": [
+        "$(-5, 4)$",
+        "$(5, -4)$",
+        "$(4, -5)$",
+        "$(-4, 5)$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Tentukan bilangan tepi suatu pokok yang mempunyai 15 bucu.\nDetermine the number of edges of a tree that has 15 vertices.",
+      "choices": [
+        "$15$",
+        "$14$",
+        "$13$",
+        "$12$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 7 menunjukkan suatu graf $E$.\nDiagram 7 shows a graph $E$.\n\nAntara berikut, yang manakah set tepi yang betul bagi graf $E$?\nWhich of the following is the correct set of edges for the graph $E$?",
+      "choices": [
+        "$E = \\{(X, X), (X, Y), (X, Z), (Y, Z)\\}$",
+        "$E = \\{(X, Y), (X, Z), (X, X), (X, X), (Y, Z)\\}$",
+        "$E = \\{(X, X), (X, Y), (X, Z), (Y, Z), (Y, Z)\\}$",
+        "$E = \\{(X, X), (X, Y), (X, Z), (X, Z), (Y, Z)\\}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Jadual 3 menunjukkan nisbah bagi $\\sin \\theta$ dan $\\cos \\theta$.\nTable 3 shows the ratio of $\\sin \\theta$ and $\\cos \\theta$.\n\n> • $\\sin \\theta = \\dfrac{1}{2}$\n> • $\\cos \\theta = \\dfrac{\\sqrt{3}}{2}$\n> • $\\tan \\theta = x$\n\nHitung nilai bagi $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "$1$",
+        "$\\dfrac{\\sqrt{3}}{2}$",
+        "$\\dfrac{1}{\\sqrt{3}}$",
+        "$\\sqrt{3}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Hitung $-\\dfrac{5}{6} \\times 1\\dfrac{5}{7} \\div \\left(-2\\dfrac{1}{4}\\right)$. Berikan jawapan anda betul kepada tiga tempat perpuluhan.\nCalculate $-\\dfrac{5}{6} \\times 1\\dfrac{5}{7} \\div \\left(-2\\dfrac{1}{4}\\right)$. Give your answer correct to three decimal places.",
+      "choices": [
+        "$0.634$",
+        "$0.635$",
+        "$0.643$",
+        "$0.653$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Antara titik-titik berikut, yang manakah memuaskan ketaksamaan $3x - 4y > 12$?\nWhich of the following points satisfy the inequality $3x - 4y > 12$?",
+      "choices": [
+        "$(-2, 5)$",
+        "$(0, 8)$",
+        "$(2, -1)$",
+        "$(6, -9)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Jadual 4 menunjukkan bilangan pekerja bagi Kilang M dan Kilang N yang menggunakan kereta sebagai pengangkutan ke tempat kerja.\nTable 4 shows the number of workers in Factory M and Factory N who use car as their mode of transportation to their working place.\n\n> • Kilang M / Factory M: Lelaki / Male $7$, Perempuan / Female $x$\n> • Kilang N / Factory N: Lelaki / Male $9$, Perempuan / Female $y$\n\nDiberi bahawa kebarangkalian pekerja lelaki yang menggunakan kereta ialah $\\dfrac{2}{5}$ dan bilangan pekerja perempuan di Kilang M yang menggunakan kereta ialah satu pertiga daripada bilangan pekerja perempuan di Kilang N yang menggunakan kereta. Cari bilangan pekerja perempuan di Kilang M.\nIt is given that probability of male workers who use car as their mode of transportation is $\\dfrac{2}{5}$ and number of female workers in Factory M who use car is one third the number of female workers who use car in Factory N. Find the number of female workers in Factory M.",
+      "choices": [
+        "$6$",
+        "$16$",
+        "$18$",
+        "$24$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Ungkapkan $\\dfrac{y^2}{y^2 - x^2} - \\dfrac{y}{y - x}$ sebagai satu pecahan tunggal dalam bentuk termudah.\nExpress $\\dfrac{y^2}{y^2 - x^2} - \\dfrac{y}{y - x}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\dfrac{xy}{y^2 - x^2}$",
+        "$\\dfrac{xy^2}{y^2 - x^2}$",
+        "$\\dfrac{x^2y}{x^2 - y^2}$",
+        "$\\dfrac{xy}{x^2 - y^2}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Encik Abdullah telah menjalani satu pembedahan dan jumlah kos perubatan yang dilindungi oleh polisi insuransnya ialah RM$x$. Polisi insurans yang dibeli oleh Encik Abdullah mempunyai peruntukan deduktibel sebanyak RM400 dan fasal penyertaan peratusan ko-insurans 80/20. Hitung nilai $x$ jika sekiranya kos perubatan yang ditanggung oleh Encik Abdullah ialah RM16 440.\nEncik Abdullah underwent a surgery and total medical cost which is protected by the insurance policy is RM$x$. The insurance policy bought by Encik Abdullah comes with deductible provision RM400 and 80/20 co-insurance percentage participation clause in his policy. Calculate the value of $x$ if medical cost borne by Encik Abdullah is RM16 440.",
+      "choices": [
+        "RM78 600",
+        "RM80 200",
+        "RM80 600",
+        "RM81 000"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Jadual 5 menunjukkan ringkasan pelan kewangan Encik Chan.\nTable 5 shows the summary of Encik Chan's financial plan.\n\n> • Gaji bersih / Net salary: RM4 800\n> • Pendapatan pasif / Passive income: RM$x$\n> • Jumlah perbelanjaan tetap bulanan / Total monthly fixed expenses: RM2 500\n> • Jumlah perbelanjaan tidak tetap bulanan / Total monthly variable expenses: 20% daripada jumlah pendapatan / 20% from the total income\n> • Pendapatan lebihan / Surplus of income: RM1 740\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "RM500",
+        "RM600",
+        "RM650",
+        "RM700"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Min bagi suatu set nombor $p$, $(p - 3)$, $(p + 4)$, $2p$, $(2p + 4)$ ialah 15. Hitung sisihan piawai bagi data tersebut.\nMean for a set of number $p$, $(p - 3)$, $(p + 4)$, $2p$, $(2p + 4)$ is 15. Calculate the standard deviation of the data.",
+      "choices": [
+        "$6.26$",
+        "$12.81$",
+        "$20.87$",
+        "$435.50$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Puan Lim memiliki sebuah rumah kediaman di Jeram. Dia menerima bil cukai pintu daripada Majlis Perbandaran Kuala Selangor. Diberi bahawa nilai tahunan ialah RM6 406 dan kadar cukai pintu ialah $x$%. Hitung nilai $x$ jika cukai pintu yang perlu dibayar oleh Puan Lim untuk setiap setengah tahun ialah RM160.15.\nPuan Lim owns a residential house in Jeram. She receives property assessment tax bill from Kuala Selangor Municipal Council. It is given that the annual value is RM6 406 and the property assessment tax rate is $x$%. Calculate the value of $x$ if the property assessment tax payable by Puan Lim for each half-year is RM160.15.",
+      "choices": [
+        "$2.5$",
+        "$3.0$",
+        "$5.0$",
+        "$6.5$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Jadual 6 menunjukkan kadar cukai pendapatan individu untuk Tahun Taksiran 2023.\nTable 6 shows the individual income tax rates for Assessment Year of 2023.\n\nPuan Noria memperoleh jumlah pendapatan tahunan sebanyak RM70 820 termasuk elaun pada tahun 2023. Diberi bahawa elaun-elaun berjumlah RM12 350 adalah dikecualikan cukai. Pelepasan cukai yang dituntutnya ialah RM15 720. Dia membayar zakat berjumlah RM350. Hitung cukai pendapatan yang perlu dibayar oleh Puan Noria bagi tahun tersebut.\nPuan Noria has a total annual income of RM70 820, including allowances in the year 2023. It is given that the allowances amounting to RM12 350 are tax exempted. The tax relief claimed by Puan Noria is RM15 720. She paid zakat amounting to RM350. Calculate the income tax payable by Puan Noria for that year.",
+      "choices": [
+        "RM792",
+        "RM870",
+        "RM1 192",
+        "RM1 220"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Suatu titik $Q$ bergerak di atas satah Cartes dengan keadaan jaraknya dari $R(-1, 4)$ dan $S(3, 4)$ adalah sama. Nyatakan lokus bagi $Q$.\nA Paksi-$y$ / $y$-axis",
+      "choices": [
+        "point $Q$ moves on a Cartesian plane such that it is equidistant from $R(-1, 4)$ and $S(3, 4)$. State the locus of $Q$.",
+        "Paksi-$x$ / $x$-axis",
+        "Garis lurus $RS$ / Straight line $RS$",
+        "Garis lurus $x = 1$ / Straight line $x = 1$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Diberi bahawa $P'$ ialah imej bagi $P$ di bawah gabungan transformasi $T^2$ di mana $T$ ialah translasi $\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}$. Koordinat bagi $P'$ ialah $(5, 1)$. Tentukan koordinat objek $P$.\nGiven that $P'$ is the image of $P$ under the combination of transformations $T^2$ where $T$ is the translation $\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}$. The coordinates of the $P'$ is $(5, 1)$. Determine the coordinates of object $P$.",
+      "choices": [
+        "$(-1, 5)$",
+        "$(-3, 11)$",
+        "$(5, -1)$",
+        "$(11, -3)$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 8 menunjukkan graf jarak-masa bagi gerakan sebuah kereta untuk tempoh 4 jam.\nDiagram 8 shows the distance-time graph of the motion of a car for a period of 4 hours.\n\nJika laju kereta itu dalam 2 jam pertama ialah 75 km j⁻¹, hitung laju purata keseluruhan, dalam km j⁻¹, kereta itu dalam tempoh 4 jam tersebut.\nIf the speed of the car in the first 2 hours is 75 km h⁻¹, calculate the average speed, in km h⁻¹, of the car in the duration of 4 hours.",
+      "choices": [
+        "$75.0$",
+        "$112.5$",
+        "$150.0$",
+        "$187.5$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, yang manakah menunjukkan $y$ berubah secara langsung dengan $x$?\nWhich of the following shows that $y$ varies directly as $x$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Diberi bahawa $f$ berubah secara songsang dengan punca kuasa dua $g$ dan $f = 2$ apabila $g = 16$. Ungkapkan $f$ dalam sebutan $g$.\nIt is given that $f$ varies inversely as the square root of $g$ and $f = 2$ when $g = 16$. Express $f$ in terms of $g$.",
+      "choices": [
+        "$f = \\dfrac{512}{g^2}$",
+        "$f = \\dfrac{8}{g^2}$",
+        "$f = \\dfrac{16}{\\sqrt{g}}$",
+        "$f = \\dfrac{8}{\\sqrt{g}}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Antara berikut, yang manakah merupakan sukatan serakan?\nWhich of the following is a measure of dispersion?",
+      "choices": [
+        "Min / Mean",
+        "Median / Median",
+        "Mod / Mode",
+        "Varians / Variance"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Diberi selang kelas bagi suatu data ialah $6.51 - 6.60$. Tentukan sempadan atas bagi selang kelas itu.\nGiven the class interval of a data is $6.51 - 6.60$. Determine the upper boundary of the class interval.",
+      "choices": [
+        "$6.500$",
+        "$6.505$",
+        "$6.605$",
+        "$6.650$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Diberi\nGiven\n\n$$\\begin{pmatrix} 2 & -1 \\\\ 4 & 3 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 22 \\\\ 36 \\end{pmatrix}$$\n\nAntara berikut, yang manakah persamaan linear serentak yang mewakili persamaan matriks di atas?\nWhich of the following simultaneous linear equations represent the equation of matrix above?",
+      "choices": [
+        "$2x = y + 22$ dan / and $4x + 3y = 36$",
+        "$2x - y = 22$ dan / and $4x = 3y + 36$",
+        "$2x + y = 22$ dan / and $4x + 3y = 36$",
+        "$2x + 4y = 22$ dan / and $-x + 3y = 36$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Diberi\nGiven\n\n$$\\begin{pmatrix} 4 & 6 \\\\ -7 & 5 \\end{pmatrix} + \\begin{pmatrix} 0 & 3w \\\\ 1 & 9 \\end{pmatrix} = \\begin{pmatrix} 4 & -15 \\\\ -6 & 14 \\end{pmatrix}$$\n\nHitung nilai $w$.\nCalculate the value of $w$.",
+      "choices": [
+        "$-8$",
+        "$-7$",
+        "$-6$",
+        "$-5$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 9 menunjukkan garis $PQ$ dan $RS$ yang dilukis pada satah Cartes. Garis lurus $PQ$ dan $RS$ adalah selari. Diberi persamaan garis lurus $RS$ ialah $y = -\\dfrac{10}{3}x - 2$.\nDiagram 9 shows the lines $PQ$ and $RS$ drawn on the Cartesian plane. The straight lines $PQ$ and $RS$ are parallel. Given the equation of the straight line $RS$ is $y = -\\dfrac{10}{3}x - 2$.\n\nCari nilai $m$.\nFind the value of $m$.",
+      "choices": [
+        "$1.1$",
+        "$3$",
+        "$6$",
+        "$14$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Diberi $\\cos \\theta = -0.454$ dan $180^\\circ \\le \\theta \\le 360^\\circ$, hitung nilai $\\theta$.\nGiven the $\\cos \\theta = -0.454$ and $180^\\circ \\le \\theta \\le 360^\\circ$, calculate the value of $\\theta$.",
+      "choices": [
+        "$297^\\circ$",
+        "$243^\\circ$",
+        "$207^\\circ$",
+        "$63^\\circ$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 10 menunjukkan sebahagian daripada graf $y = 3\\sin 2x$.\nDiagram 10 shows part of the graph of $y = 3\\sin 2x$.\n\nTentukan nilai $P$.\nDetermine the value of $P$.",
+      "choices": [
+        "$90^\\circ$",
+        "$180^\\circ$",
+        "$225^\\circ$",
+        "$270^\\circ$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 11 menunjukkan susunan jubin berbentuk segi tiga pada dinding yang menghasilkan suatu teselasi.\nDiagram 11 shows an arrangement of triangular tiles on a wall that produces a tessellation.\n\nApakah transformasi yang terlibat dalam menghasilkan bentuk $P$ dan $R$ daripada bentuk $Q$?\nWhat are the transformations involved to produce shapes $P$ and $R$ from the shape $Q$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-2025/q40.webp",
+        "alt": "Diagram for Question 40"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-selangor-2025/q40-2.webp",
+          "alt": "Diagram for Question 40"
+        }
+      ]
+    }
+  ]
+}
