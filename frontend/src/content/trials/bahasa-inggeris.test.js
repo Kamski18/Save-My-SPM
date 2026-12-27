@@ -128,3 +128,38 @@ test('the SABK 2025 English set leaves out the two questions that do not match t
   assert.equal(trialPlace(getTrial('bahasa-inggeris-sabk-set-1-2025')), 'SABK Set 1')
   assert.equal(trialPlace(getTrial('bahasa-inggeris-sabk-set-2-2025')), 'SABK Set 2')
 })
+
+const SETS_2024 = [
+  'johor-batu-pahat', 'johor-kluang-set-a', 'johor-kluang-set-b', 'johor-muar', 'johor-pontian',
+  'johor-segamat-set-1', 'johor-segamat-set-2', 'kedah', 'kelantan', 'melaka', 'negeri-sembilan',
+  'pahang', 'perak', 'perlis', 'pulau-pinang', 'sabah', 'sarawak', 'sbp', 'selangor-set-1',
+  'selangor-set-2', 'smka-sabk', 'terengganu',
+]
+
+test('every 2024 English set is registered with all 40 questions', () => {
+  for (const slug of SETS_2024) {
+    const id = `bahasa-inggeris-${slug}-2024`
+    assert.ok(getTrial(id), `${id} is not registered`)
+    assert.equal(getTrial(id).year, 2024, id)
+    assert.equal(getTrialPaper(id, 'paper-1')?.count, 40, id)
+    const set = JSON.parse(readFileSync(new URL(`./${id}.paper1.json`, import.meta.url), 'utf8'))
+    assert.deepEqual(set.questions.map((q) => q.n), Array.from({ length: 40 }, (_, i) => i + 1), id)
+    assert.equal(set.questions.filter(isFillQuestion).length, 4, id)
+    const passages = new Set(set.passages.map((p) => p.id))
+    for (const q of set.questions) {
+      assert.ok(q.stem.trim(), `${id} question ${q.n} has no stem`)
+      if (q.passage) assert.ok(passages.has(q.passage), `${id} question ${q.n} points at a missing passage`)
+      if (isFillQuestion(q)) {
+        assert.ok(fillIsCorrect(q, q.answer), `${id} question ${q.n} rejects its own answer`)
+      } else {
+        assert.ok(q.answer >= 0 && q.answer < q.choices.length, `${id} question ${q.n} has no valid key`)
+      }
+    }
+  }
+})
+
+test('the Johor 2024 English district sets show different names in the paper lists', () => {
+  assert.equal(trialPlace(getTrial('bahasa-inggeris-johor-kluang-set-a-2024')), 'Johor (Kluang) Set A')
+  assert.equal(trialPlace(getTrial('bahasa-inggeris-johor-segamat-set-2-2024')), 'Johor (Segamat) Set 2')
+  assert.equal(trialPlace(getTrial('bahasa-inggeris-smka-sabk-2024')), 'SMKA & SABK')
+})
