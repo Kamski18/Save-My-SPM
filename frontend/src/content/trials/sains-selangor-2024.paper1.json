@@ -1,0 +1,538 @@
+{
+  "id": "sains-selangor-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Seorang murid hendak menjalankan eksperimen untuk mengkaji tindak balas logam reaktif di dalam air. Apakah peralatan perlindungan diri yang paling sesuai digunakan?\n\nA student wants to conduct an experiment to study the reaction of reactive metals in water. What is the most suitable personal protective equipment should be used?",
+      "choices": [
+        "Gogal\n\nGoggles",
+        "Topeng muka\n\nFace mask",
+        "Sarung tangan\n\nGloves",
+        "Kasut keselamatan\n\nSafety shoes"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Apakah contoh bahan yang perlu dibungkus dan dimasukkan ke dalam beg plastik biobahaya sebelum dilupuskan?\n\nWhat is the example of material that should be packed and put in a biohazard plastic bag before disposal?",
+      "choices": [
+        "Darah\n\nBlood",
+        "Jarum\n\nNeedle",
+        "Bilah skalpel\n\nScalpel blade",
+        "Sarung tangan\n\nGloves"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Antara mangsa berikut, yang manakah sesuai diberikan bantuan kecemasan kaedah Heimlich Manoeuvre?\n\nWhich of the following victims should be given emergency aid using the Heimlich Manoeuvre method?",
+      "choices": [
+        "Mangsa pitam\n\nBlackout victim",
+        "Mangsa pengsan\n\nFainted victim",
+        "Mangsa tercekik\n\nChoked victim",
+        "Mangsa tersedak\n\nSpluttering victim"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 menunjukkan bacaan tekanan darah seorang lelaki dewasa semasa dalam keadaan rehat.\n\nDiagram 1 shows the blood pressure reading of an adult male while at rest.\n\nApakah kategori tekanan darah lelaki tersebut?\n\nWhat is the man's blood pressure category?",
+      "choices": [
+        "Normal\n\nNormal",
+        "Optimum\n\nOptimal",
+        "Tekanan darah tinggi peringkat 1\n\nHigh blood pressure stage 1",
+        "Tekanan darah tinggi peringkat 3\n\nHigh blood pressure stage 3"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Seorang wanita mempunyai jisim badan 57 kg dan ketinggian 1.52 m. Apakah Indeks Jisim Badannya (BMI)?\n\nA woman has a body mass of 57 kg and a height of 1.52 m. What is her Body Mass Index (BMI)?",
+      "choices": [
+        "0\n\n03 kg/m?",
+        "0\n\n38 kg / m?",
+        "24\n\n70 kg / m?",
+        "37\n\n50 kg / m?"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Apakah bahan yang menjadi penyumbang utama sisa pepejal dalam sektor pengurusan sisa dan air sisa?\n\nWhat material is the main contributor to solid waste in the waste and wastewater management sector?",
+      "choices": [
+        "Kertas\n\nPaper",
+        "Plastik\n\nPlastic",
+        "Kumbahan\n\nSewage",
+        "Sisa makanan\n\nFood waste"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Sektor pengangkutan merupakan penyumbang utama kepada fenomena peningkatan suhu Bumi secara mendadak. Rajah 2 menunjukkan satu aplikasi Teknologi Hijau yang digunakan bagi mengatasi masalah tersebut.\n\nThe transportation sector is a major contributor to the phenomenon of the Earth's temperature rising drastically. Diagram 2 shows an application of Green Technology used to overcome the problem.\n\nBerdasarkan Rajah 2, apakah kelebihan aplikasi Teknologi Hijau tersebut?\n\nBased on Diagram 2, what is an advantage of the Green Technology application?",
+      "choices": [
+        "Meningkatkan pembebasan gas oksigen\n\nIncreases the release of oxygen gas",
+        "Mengurangkan pembebasan gas sulfur dioksida\n\nReduces the release of sulphur dioxide gas",
+        "Meningkatkan pembebasan gas karbon dioksida\n\nIncreases the release of carbon dioxide gas",
+        "Mengurangkan pembebasan gas karbon dioksida\n\nReduces the release of carbon dioxide gas"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Berdasarkan Rajah 3, apakah kesan aktiviti tersebut terhadap alam sekitar?\n\nBased on Diagram 3, what is the effect of the activity to the environment?",
+      "choices": [
+        "Mengurangkan tapak tangan karbon\n\nReduce carbon handprint",
+        "Memaksimumkan jejak kaki karbon\n\nMaximise carbon footprint",
+        "Meningkatkan pembakaran bahan api fosil Mengurangkan pembebasan gas rumah hijau\n\nIncrease the burning of fossil fuels",
+        "Reduce greenhouse gas emissions"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Apakah jenis sperma yang mensenyawakan ovum jika anak yang dilahirkan adalah perempuan?\n\nWhat type of sperm fertilises the ovum if the child born is a girl?",
+      "choices": [
+        "22 + X",
+        "22 + Y",
+        "44 + XY",
+        "44 + XX"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat di bawah menunjukkan sejenis penyakit genetik.\n\nThe information below shows a type of genetic disease.\n\nApakah nama penyakit mutasi tersebut?\n\nWhat is the name of the mutation disease?",
+      "choices": [
+        "Talasemia\n\nThalassemia",
+        "Albinisme\n\nAlbinism",
+        "Hemofilia Haemophilia Anemia sel sabit",
+        "(// Sickle cell anaemia"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Teknologi DNA rekombinan menggabungkan dua ciri spesies yang berbeza untuk menghasilkan satu ciri genetik baharu. Apakah contoh kegunaan teknologi DNA rekombinan?\n\nRecombinant DNA technology combines the characteristics of two different species to produce a new genetic characteristic. What is an example of the use of recombinant DNA technology?",
+      "choices": [
+        "Penghasilan tanaman yang lebih banyak\n\nMore crop production",
+        "Penghasilan ternakan yang berkualiti\n\nQuality livestock production",
+        "Penghasilan insulin manusia melalui bakteria\n\nProduction of human insulin by bacteria",
+        "Penghasilan tembikai berbentuk segi empat\n\nThe production of square-shaped watermelons"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 4 menunjukkan sejenis organisma yang terdapat di pokok kelapa Berdasarkan Rajah 4, apakah yang menyebabkan organisma tersebut mengalami proses ekdisis semasa pertumbuhannya?\n\nDiagram 4 shows a type of organism found in oil palm trees. Based on the Diagram 4, what causes the organism to experience the process of ecdysis during its growth?",
+      "choices": [
+        "Mempunyai rangka dalam\n\nHas an endoskeleton",
+        "Mempunyai spirakel pada abdomen\n\nHas spiracles on the abdomen",
+        "Mempunyai rawan yang kenyal\n\nHas elastic cartilage",
+        "Mempunyai rangka luar yang berkitin\n\nHas a chitinous exoskeleton t:"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut, apakah struktur yang membolehkan pokok teratai terapung di permukaan tasik?\n\nAmong the following, what is the structure that allows the lotus plant to float on the surface of the lake?",
+      "choices": [
+        "Lignin\n\nLignin",
+        "Akar sokong\n\nProp root",
+        "Tisu parenkima\n\nParenchyma tissue",
+        "Tisu aerenkima\n\nAerenchyma tissue"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Antara berikut, jenis dadah yang manakah dapat mempercepatkan pergerakan impuls dalam koordinasi badan?\n\nAmong the following, which type of drug can accelerate the movement of impulses in body coordination?",
+      "choices": [
+        "Penenang\n\nDepressant",
+        "Perangsang\n\nStimulant",
+        "Inhalan\n\nInhalant",
+        "Halusinogen\n\nHallucinogen"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan simbol bagi satu unsur dalam Jadual Berkala Unsur Moden.\n\nDiagram 5 shows the symbol for an element in the Modern Periodic Table of Elements.\n\nApakah nombor proton bagi unsur dalam Rajah 5?\n\nWhat is the proton number of the element in the Diagram 5?",
+      "choices": [
+        "19",
+        "20",
+        "39",
+        "58"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Antara berikut, yang manakah merupakan aloi?\n\nWhich of the following is an alloy?",
+      "choices": [
+        "Besi\n\nIron",
+        "Kuprum\n\nCopper",
+        "Antimoni\n\nAntimony",
+        "Duralumin\n\nDuralumin"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Jadual 1 menunjukkan maklumat pengambilan dos sirap ubat batuk yang dibenarkan mengikut umur. Chee merupakan seorang pekerja di sebuah syarikat swasta. Dia mengalami batuk berterusan. Berdasarkan Jadual 1, apakah cara pengambilan sirap ubat batuk yang paling sesuai untuk merawatnya?\n\nTable 1 shows information on the dosage of cough syrup allowed by age. Chee is an employee at a private company. He had a constant cough. Based on Table 1, what is the most suitable way of taking cough syrup to treat it?",
+      "choices": [
+        "Mengambil dos sebanyak 15 mg setiap 6 jam\n\nTake a dose of 15 mg every 6 hours",
+        "Mengambil dos sebanyak 15 mg setiap 8 jam\n\nTake a dose of 15 mg every 8 hours",
+        "Mengambil dos sebanyak 30 mg setiap 7 jam\n\nTake a dose of 30 mg every 7 hours",
+        "Mengambil dos sebanyak 30 mg setiap 9 jam\n\nTake a dose of 30 mg every 9 hours ny: an antioksidan."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 6 menunjukkan satu contoh makanan yang mempunyai bahan antioksidan.\n\nDiagram 6 shows an example of food that have antioxidants.\n\nBerdasarkan Rajah 6, apakah contoh makanan lain yang mempunyai bahan antioksidan yang sama?\n\nBased on Diagram 6, what is another example of food that have the same antioxidant content?",
+      "choices": [
+        "Brokoli\n\nBroccoli",
+        "Kranberi\n\nCranberry",
+        "Lobak merah\n\nCarrot",
+        "Lada hijau\n\nGreen pepper"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Apakah faktor yang mempengaruhi jatuh bebas?\n\nWhat factor affect free fall?",
+      "choices": [
+        "Bentuk objek\n\nObject shape",
+        "Jisim bahan\n\nMass of material",
+        "Rintangan udara\n\nAir resistance",
+        "Daya tarikan graviti\n\nGravitational force"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat di bawah menunjukkan satu keratan mengenai Perjanjian Pengawalan Senjata Nuklear. Berdasarkan maklumat di atas, mengapakah perjanjian ini penting untuk dilaksanakan?\n\nThe information below shows a section about Nuclear Non-proliferation Treaty. Based on the information above, why is this agreement important to be implemented?",
+      "choices": [
+        "Mengelakkan risiko penyakit bronkitis\n\nAvoiding the risk of bronchitis",
+        "Mengelakkan risiko kelahiran bayi pramatang\n\nAvoiding the risk of premature birth",
+        "Mengelakkan risiko mengalami penyakit arteriosklerosis\n\nAvoiding the risk of developing arteriosclerosis",
+        "Mengelakkan risiko kelahiran bayi yang cacat fizikal\n\nAvoiding the risk of giving birth to a physically deformed baby"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Apakah kelas mikroorganisma yang terlibat dalam penghasilan antibiotik?\n\nWhat class of microorganism involved in the production of antibiotic?",
+      "choices": [
+        "Alga\n\nAlgae",
+        "Virus\n\nVirus",
+        "Fungi\n\nFungi",
+        "Protozoa\n\nProtozoa"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, apakah mikroorganisma penyebab penyakit kayap dan rawatannya?\n\nAmong the following, what is the microorganism that cause shingles and its treatment?",
+      "choices": [
+        "Mikroorganisma: Trichophyton rubrum; Rawatan: Antifungal\n\nMicroorganism: Trichophyton rubrum; Treatment: Antifungal",
+        "Mikroorganisma: Varicella-zoster; Rawatan: Antiviral\n\nMicroorganism: Varicella-zoster; Treatment: Antiviral",
+        "Mikroorganisma: Trichophyton rubrum; Rawatan: Antiviral\n\nMicroorganism: Trichophyton rubrum; Treatment: Antiviral",
+        "Mikroorganisma: Varicella-zoster; Rawatan: Antifungal\n\nMicroorganism: Varicella-zoster; Treatment: Antifungal"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 7 menunjukkan satu menu hidangan sarapan pagi. Apakah konsep amalan pengambilan makanan yang ditunjukkan di dalam Rajah 7?\n\nDiagram 7 shows a breakfast menu. What is the concept of food consumption practices shown in Diagram 7?",
+      "choices": [
+        "Pinggan Sihat Malaysia  Pinggan Sihat Malaysia",
+        "Makanan Sihat Malaysia\n\nMakanan Sihat Malaysia",
+        "Piramid Makanan Malaysia Malaysian Food Pyramid Keselamatan Makanan Malaysia",
+        "Malaysian Food Safety"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Antara berikut, yang manakah merupakan proses penambahan ion nitrat ke dalam tanah?\n\nWhich of the following is the process of adding nitrate ions to the soil?",
+      "choices": [
+        "Proses penitritan\n\nNitrification",
+        "Proses pendenitritan\n\nDenitrification",
+        "Proses melarut resap nitrat\n\nNitrate leaching",
+        "Proses penyerapan ion nitrat daripada tanah\n\nProcess of absorption of nitrate ions from the soil"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 8 menunjukkan kesan penggunaan teknologi moden dalam meningkatkan kualiti dan kuantiti pengeluaran makanan.\n\nDiagram 8 shows the effect of using modern technology in improving the quality and quantity of food production.\n\nAntara padanan berikut, yang manakah betul?\n\nWhich of the following pairs are correct?",
+      "choices": [
+        "Penggunaan dron: R, S; Pengklonan: P, Q\n\nUse of drones: R, S; Cloning: P, Q",
+        "Penggunaan dron: P, R; Pengklonan: Q, S\n\nUse of drones: P, R; Cloning: Q, S",
+        "Penggunaan dron: Q, R; Pengklonan: P, S\n\nUse of drones: Q, R; Cloning: P, S",
+        "Penggunaan dron: Q, S; Pengklonan: P, R\n\nUse of drones: Q, S; Cloning: P, R"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Sara ingin membeli sebungkus roti. Antara berikut, apakah maklumat dalam label makanan yang perlu diberi perhatian bagi mengelakkannya daripada mengalami keracunan?\n\nSara wants to buy a pack of bread. Among the following, what is the information on the food label that needs to be paid attention to in order to avoid poisoning?",
+      "choices": [
+        "Senarai ramuan\n\nList of ingredients",
+        "Penandaan tarikh\n\nExpiry date",
+        "Akuan pemakanan\n\nNutritional quality",
+        "Maklumat pengeluaran\n\nManufacturing information"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 27,
+      "stem": "Antara berikut, apakah langkah tapak tangan karbon bagi memanjangkan kitar hayat produk?\n\nAmong the following, what is the carbon handprint measures to extend the product life cycle?",
+      "choices": [
+        "Mengamalkan 5R\n\nPractice SR",
+        "Menggunakan panel suria\n\nUsing solar panel",
+        "Mewujudkan singki karbon\n\nCreates a carbon sink",
+        "Menggunakan simen dalam pembuatan bangunan\n\nUsing cement in building construction"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 9 menunjukkan graf perubahan suhu Bumi dari tahun 1951-2020. Berdasarkan Rajah 9, apakah punca fenomena di atas?\n\nDiagram 9 shows a graph of the Earth's temperature changes from year 1951-2020. Based on Diagram 9, what is the cause of the above phenomenon?",
+      "choices": [
+        "Aktiviti jejak karbon\n\nCarbon footprint activities",
+        "Aplikasi tapak tangan karbon\n\nCarbon handprint application",
+        "Memanjangkan kitar hayat produk\n\nExtend product life cycle",
+        "Memaksimumkan produk cekap tenaga\n\nMaximise energy efficient products"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 10 menunjukkan satu contoh tindak balas perlahan yang berlaku dalam tumbuhan.\n\nDiagram 10 shows an example of a slow reaction that occurs in a plant.\n\nBerdasarkan Rajah 10, apakah proses yang terlibat?\n\nBased on Diagram 10, what is the process involved?",
+      "choices": [
+        "Respirasi\n\nRespiration",
+        "Fotosintesis\n\nPhotosynthesis",
+        "Transpirasi\n\nTranspiration",
+        "Fototropisme\n\nPhototropism"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 11 menunjukkan sebuah peralatan memasak. Apakah kelebihan peralatan memasak tersebut?\n\nDiagram 11 shows a cooking appliance.  What is an advantage of the cooking appliance?",
+      "choices": [
+        "Makanan tahan lebih lama   Food lasts longer",
+        "Makanan lebih cepat dimasak\n\nFood is cooked faster",
+        "Tekstur makanan tidak berubah\n\nThe texture of the food does not change",
+        "Kandungan nutrisi bertambah\n\nNutritional content increases"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, yang manakah ahli kumpulan homolog alkana yang betul?\n\nWhich of the following is the correct members of the homologous group of alkanes?",
+      "choices": [
+        "Bilangan karbon: 2, Alkana: Propana\n\nNumber of carbons: 2, Alkane: Propane",
+        "Bilangan karbon: 3, Alkana: Metana\n\nNumber of carbons: 3, Alkane: Methane",
+        "Bilangan karbon: 4, Alkana: Heksana\n\nNumber of carbons: 4, Alkane: Hexane",
+        "Bilangan karbon: 5, Alkana: Pentana\n\nNumber of carbons: 5, Alkane: Pentane"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Apakah unsur-unsur yang terkandung di dalam lemak?\n\nWhat are the elements that contain in fat?",
+      "choices": [
+        "Karbon, hidrogen, oksigen\n\nCarbon, hydrogen, oxygen",
+        "Karbon, hidrogen, kalium\n\nCarbon, hydrogen, potassium",
+        "Karbon, nitrogen, oksigen\n\nCarbon, nitrogen, oxygen",
+        "Karbon, nitrogen, kalium\n\nCarbon, nitrogen, potassium"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 12 menunjukkan sebahagian proses pengekstrakan minyak sawit secara industri.\n\nDiagram 12 shows the partial industrial extraction process of palm oil.\n\nBerdasarkan Rajah 12, apakah tujuan proses di X?\n\nBased on Diagram 12, what is the purpose of the process at X?",
+      "choices": [
+        "Membunuh mikroorganisma\n\nKill microorganisms",
+        "Mengasingkan sabut daripada tempurung\n\nSeparate the pulp from the shell",
+        "Meleraikan buah sawit daripada tandan\n\nDetach the oil palm fruits from the bunches",
+        "Mengasingkan gentian sabut daripada minyak sawit\n\nSeparate the pulp fibres from palm oil"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 13.1 dan 13.2 menunjukkan satu eksperimen elektrolisis bagi sejenis sebatian ion. Jadual 2 menunjukkan keputusan eksperimen tersebut.\n\nDiagrams 13.1 and 13.2 show an electrolysis experiment of a type of ionic compound. Table 2 shows the results of the experiment.\n\nAntara berikut, pernyataan yang manakah betul?\n\nWhich of the following statements is correct?",
+      "choices": [
+        "Pepejal plumbum(II) bromida mengkonduksikan arus elektrik\n\nSolid lead(II) bromide conducts electricity",
+        "Leburan plumbum(II) bromida mengkonduksikan arus elektrik\n\nMolten lead(II) bromide conducts electricity",
+        "Pepejal dan leburan plumbum(II) bromida mengkonduksikan arus elektrik\n\nSolid and molten lead(II) bromide conducts electricity",
+        "Pepejal atau leburan plumbum(II) bromida mengkonduksikan arus elektrik\n\nSolid or molten lead(II) bromide conducts electricity"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      },
+      "figures": [
+        {
+          "src": "/trials/sains-selangor-2024/q34-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 34"
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut, yang manakah betul tentang sel kimia ringkas?\n\nWhich of the following is correct about simple chemical cell?",
+      "choices": [
+        "Perubahan tenaga elektrik kepada tenaga kimia\n\nChange of electrical energy to chemical energy",
+        "Terdiri daripada dua elektrod logam yang sama jenis\n\nConsists of two metal electrodes of the same type",
+        "Komponen tidak perlu disambung dalam satu litar lengkap\n\nComponents do not need to be connected in a complete circuit",
+        "Pergerakan elektron dari terminal negatif ke terminal positif\n\nThe movement of electrons from the negative terminal to the positive terminal"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 14 menunjukkan sejenis kanta.\n\nDiagram 14 shows a type of lens.\n\nBerdasarkan Rajah 14, apakah jenis kanta tersebut?\n\nBased on Diagram 14, what is the type of the lens?",
+      "choices": [
+        "Kanta cembung\n\nConvex lens",
+        "Kanta cekung\n\nConcave lens",
+        "Kanta silinder\n\nCylindrical lens",
+        "Kanta rata\n\nFlat lens"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 15 menunjukkan sejenis peralatan optik. Berdasarkan Rajah 15, berapakah kuasa pembesaran kanta mata sekiranya kuasa pembesaran mikroskop adalah 200 kali?\n\nDiagram 15 shows a type of optical instrument. Based on Diagram 15, what is the magnifying power of the eyepiece if the magnifying power of the microscope is 200 times?",
+      "choices": [
+        "5",
+        "10",
+        "160",
+        "240"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 16 menunjukkan satu sistem jek hidraulik.\n\nDiagram 16 shows a hydraulic jack system.\n\nBerapakah daya yang dikenakan oleh omboh M?\n\nWhat is the force exerted by piston M?",
+      "choices": [
+        "10 N",
+        "35 N",
+        "100 N",
+        "350 N"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-selangor-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      },
+      "figures": [
+        {
+          "src": "/trials/sains-selangor-2024/q38-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 38"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "stem": "Apakah jenis orbit satelit yang mempunyai ketinggian 35 780 km dengan kelajuan 11 100 km/j?\n\nWhat type of satellite orbit has an altitude of 35 780 km with a speed of 1} 100,",
+      "choices": [
+        "Orbit Geopegun (GEO)\n\nGeostationary Orbit (GEO)",
+        "Orbit Tinggi Bumi (HEO)\n\nHigh Earth Orbit (HEO)",
+        "Orbit Rendah Bumi (LEO)\n\nLow Earth Orbit (LEO)",
+        "Orbit Sederhana Bumi (MEO)\n\nMedium Earth Orbit (MEO)"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Apakah format penulisan lokasi yang digunakan oleh Sistem Penentu Sejagat (GPS)?\n\nWhat is the location writing format used by the Global Positioning System (GPS)?",
+      "choices": [
+        "Darjah sudut\n\nAngle degree",
+        "Darjah celsius\n\nCelsius degree",
+        "Darjah desimal\n\nDecimal degree",
+        "Darjah koordinat\n\nCoordinate degree"
+      ],
+      "answer": 2
+    }
+  ]
+}
