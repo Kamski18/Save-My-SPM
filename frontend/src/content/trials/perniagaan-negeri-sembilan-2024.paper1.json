@@ -1,0 +1,498 @@
+{
+  "id": "perniagaan-negeri-sembilan-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Pernyataan berikut berkaitan dengan kaedah perniagaan organisasi bukan bermotifkan untung.\n\nBarang bersubsidi disediakan oleh kerajaan bagi membantu meringankan beban rakyat.\n\nApakah kaedah perniagaan tersebut?",
+      "choices": [
+        "Secara percuma",
+        "Jualan pada harga kos",
+        "Jualan pada harga di atas kos",
+        "Jualan pada harga di bawah kos"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Gambar 1 menunjukkan dua bentuk pemilikan perniagaan.\n\nApakah persamaan pemilikan perniagaan tersebut?",
+      "choices": [
+        "Proses penubuhan rumit",
+        "Hayat perniagaan berterusan",
+        "Kerugian sekadar modal sahaja",
+        "Menanggung liabiliti tidak terhad"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Apakah kelebihan menjadi rakan kongsi nominal dalam perniagaan perkongsian?",
+      "choices": [
+        "Bayaran gaji secara bulanan",
+        "Bebas menguruskan perniagaan",
+        "Tidak perlu mengeluarkan modal",
+        "Kerugian tidak melibatkan aset peribadi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Logo 1 berkaitan dengan satu pemilikan perniagaan.\n\nManakah yang berkaitan dengan pemilikan perniagaan tersebut?",
+      "choices": [
+        "Laporan kewangan perlu diumumkan kepada orang ramai",
+        "Syarikat dan pemilik adalah entiti perniagaan yang sama",
+        "Saham tidak boleh diurus niaga di Bursa Malaysia",
+        "Bilangan ahli tidak melebihi 50 orang"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Pernyataan berikut berkaitan bentuk perniagaan lain.\n\nEncik Ahmad membeli hak kebenaran menggunakan jenama daripada Tino's Pizza untuk beroperasi di Seremban, Negeri Sembilan.\n\nApakah peranan Tino's Pizza bagi melancarkan aktiviti perniagaan tersebut?",
+      "choices": [
+        "Memperuntukkan bantuan modal kewangan",
+        "Menggunakan cap dagangan yang seragam",
+        "Mengaplikasikan sistem yang ditetapkan",
+        "Menyediakan latihan pembangunan staf"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Antara yang berikut, manakah kekurangan perniagaan bersaiz kecil berbanding perniagaan bersaiz besar?\nI Kos pengeluaran tinggi\nII Wujud birokrasi pengurusan\nIII Komunikasi kurang berkesan\nIV Sukar mendapat pekerja mahir",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Perniagaan yang manakah berkaitan dengan sektor sekunder?",
+      "choices": [
+        "Syarikat Air Melaka Berhad",
+        "Hafiz Perfumes Trading",
+        "KPJ Healthcare Berhad",
+        "Radin Agro Enterprise"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Antara yang berikut, pelepasan cukai manakah yang diberikan kepada perniagaan berstatus Koridor Raya Multimedia (MSC)?\nI Potongan cukai\nII Elaun pelaburan semula\nIII Elaun cukai pelaburan\nIV Pengecualian cukai",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Situasi berikut berkaitan aspek perkembangan aktiviti perniagaan.\n\nEncik Wan pemilik perusahaan makanan sejuk beku di Kuala Pilah ingin meningkatkan kemahiran dalam pengurusan dan kawalan kualiti.\n\nAgensi kerajaan manakah yang dapat memenuhi hasrat Encik Wan?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q9-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat berikut berkaitan peranan kerajaan dari aspek guna tenaga.\n\nApakah pengangguran yang berlaku akibat pelaksanaan peranan kerajaan tersebut?",
+      "choices": [
+        "Pengangguran teknologi",
+        "Pengangguran bermusim",
+        "Pengangguran struktur",
+        "Pengangguran kitaran"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Maklumat berikut berkaitan peranan kerajaan bagi mengatasi satu masalah ekonomi.\n\nAntara yang berikut, manakah kesan daripada pelaksanaan peranan tersebut?\nI Menurunkan kuasa beli masyarakat\nII Meningkatkan pendapatan boleh guna\nIII Menambahkan semula permintaan barang\nIV Mengurangkan perbelanjaan kerajaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 1 berkaitan dengan faktor persekitaran yang mempengaruhi perniagaan.\n\nApakah kelemahan kepada perniagaan yang memilih Z?",
+      "choices": [
+        "Prestasi pekerja sukar dijangka",
+        "Program induksi tidak diperlukan",
+        "Mempunyai pengetahuan stereotaip",
+        "Mengambil masa memahami budaya"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Ciri objektif manakah yang menjurus kepada peluang yang tidak mustahil untuk dicapai?",
+      "choices": [
+        "Spesifik",
+        "Munasabah",
+        "Boleh diukur",
+        "Jangka masa"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Butiran berikut berkaitan dengan pengeluaran 10 000 unit beg Kilang Johny Trading.\n\nGaji pekerja: RM280 000\nBahan mentah: RM200 000\nSewa kilang: RM20 000\nKos tetap lain: RM80 000\nKos berubah lain: RM100 000\n\nBerapakah kuantiti pengeluaran pada situasi titik pulang modal jika harga jualan seunit beg RM80?",
+      "choices": [
+        "8 500 unit",
+        "7 600 unit",
+        "7 500 unit",
+        "7 143 unit"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Situasi manakah yang berkaitan dengan faktor luaran yang mempengaruhi perubahan misi perniagaan?",
+      "choices": [
+        "Pekerja berkomunikasi menggunakan rangkaian intranet",
+        "Pengurus kilang menguruskan tempat tinggal pekerja asing",
+        "Pengusaha chalet membuat promosi jualan secara dalam talian",
+        "Peladang menggunakan sistem air bawah tanah akibat cuaca panas"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Antara yang berikut, manakah yang berkaitan dengan bahagian fungsian teknologi maklumat dan komunikasi?\nI Menyimpan maklumat perniagaan dengan cekap\nII Membuat kawalan pemeriksaan kualiti produk\nIII Menjawab pertanyaan berkaitan perkhidmatan\nIV Mewujudkan jaringan perniagaan yang lebih luas",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Bahagian fungsian manakah yang memerlukan pakar teknikal untuk memberi nasihat tentang penggunaan produk?",
+      "choices": [
+        "Bahagian fungsian pentadbiran",
+        "Bahagian fungsian khidmat pelanggan",
+        "Bahagian fungsian sumber manusia",
+        "Bahagian fungsian kewangan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Gambar 2 berkaitan dengan satu saluran agihan.\n\nApakah saluran agihan tersebut?",
+      "choices": [
+        "Pengeluar → ejen → peruncit → pengguna",
+        "Pengeluar → pemborong → peruncit → pengguna",
+        "Pengeluar → peruncit → pengguna",
+        "Pengeluar → pengguna"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 2 berkaitan langkah-langkah pembangunan produk baharu.\n\nApakah tujuan langkah T dilakukan?",
+      "choices": [
+        "Menguji konsep baharu produk",
+        "Melaksanakan kajian semula jualan",
+        "Melakukan ujian terhadap produk prototaip",
+        "Menggugurkan cadangan yang tidak berpotensi"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat berikut berkaitan dengan proses komunikasi.\n\nKeputusan mesyuarat mendapati bahawa lima daripada lapan orang ahli lembaga pengarah bersetuju dengan cadangan yang diberikan oleh pengurus pemasaran.\n\nApakah proses komunikasi tersebut?",
+      "choices": [
+        "Enkod",
+        "Dekod",
+        "Saluran",
+        "Maklum balas"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Antara yang berikut, manakah merujuk kepada peranan pengurusan sumber manusia?\nI Memantau prestasi pekerja secara berterusan\nII Memastikan sumber manusia sentiasa mencukupi\nIII Merekrut dan memilih pekerja yang berkelayakan\nIV Meningkatkan prestasi sumber manusia melalui kursus",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Pernyataan berikut berkaitan satu aspek pengelolaan sumber manusia.\n\nAnggota polis mempunyai insurans berkelompok kerana sentiasa melaksanakan tugas berisiko tinggi memerangi jenayah.\n\nApakah aspek pengelolaan yang berkaitan dengan pernyataan tersebut?",
+      "choices": [
+        "Sistem penggajian",
+        "Penyelesaian masalah",
+        "Standard prosedur operasi tugas",
+        "Penempatan pekerja dan fasiliti"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat berikut berkaitan dengan kemahiran kebolehkerjaan.\n\nApakah kemahiran kebolehkerjaan yang diperlukan?",
+      "choices": [
+        "Berkemampuan menyelesaikan masalah",
+        "Berpengetahuan tentang perkhidmatan",
+        "Berpengalaman dalam industri tertentu",
+        "Berkeupayaan mencapai sasaran pasukan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat berkaitan dengan sebuah organisasi perniagaan.\n\nCik Umairah sebagai pengurus besar Syarikat Global Berhad telah mengarahkan semua pengurus di cawangan utara dan selatan bagi menghadiri kursus kepimpinan pada bulan hadapan.\n\nApakah jenis struktur organisasi yang digunakan dalam Syarikat Global Berhad?",
+      "choices": [
+        "Struktur organisasi berdasarkan matriks",
+        "Struktur organisasi berdasarkan pelanggan",
+        "Struktur organisasi berdasarkan wilayah",
+        "Struktur organisasi berdasarkan produk"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Antara yang berikut, manakah faktor penentu sistem penggajian?\nI Kemampuan sesebuah organisasi\nII Penawaran dan permintaan buruh\nIII Keadaan sosiologi yang seimbang\nIV Perkembangan aktiviti pemasaran",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Manakah yang merujuk kepada sumber fizikal?",
+      "choices": [
+        "Logo perniagaan",
+        "Perisian akaun",
+        "Nota muzik",
+        "Kedai kopi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Gambar 3 berkaitan prosedur yang perlu dilakukan dalam mengurus sumber fizikal.\n\nApakah tujuan usahawan melakukan prosedur tersebut?",
+      "choices": [
+        "Memelihara perniagaan daripada disalah guna pihak lain",
+        "Mengelakkan kerosakan ketika menjalankan perniagaan",
+        "Memastikan sumber fizikal dapat bertahan lebih lama",
+        "Mendapatkan pampasan atas risiko yang berlaku"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Apakah tujuan perusahaan automotif memohon hak eksklusif bagi perniagaannya?",
+      "choices": [
+        "Mempercepatkan proses pendaftaran perniagaan",
+        "Memudahkan produk dipasarkan ke luar negara",
+        "Mendapatkan hak perlindungan undang-undang",
+        "Memperoleh pelepasan cukai tahunan kerajaan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut berkaitan sejenis sumber pembiayaan.\n\nUsahawan memohon institusi kewangan mengambil alih tugas mengutip hutang perniagaan melalui pembelian invois dengan harga diskaun.\n\nApakah tujuan usahawan berbuat demikian?",
+      "choices": [
+        "Menghindari hutang lapuk dalam perniagaan",
+        "Menjamin perniagaan membayar balik pinjaman",
+        "Menebus semula barang berharga yang dicagarkan",
+        "Memberi peluang usahawan memiliki barang mewah"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Apakah agensi yang memberi jaminan kredit bagi memudahkan permohonan pinjaman usahawan diterima oleh pihak bank?",
+      "choices": [
+        "TEKUN",
+        "MOSTI",
+        "MARA",
+        "CGC"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Manakah butiran aset semasa dalam Kunci Kira-kira?",
+      "choices": [
+        "Inventori akhir",
+        "Ambilan tunai",
+        "Untung bersih",
+        "Pinjaman modal"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Pasangan manakah yang betul berkaitan kos yang diperlukan dalam operasi sebuah restoran?",
+      "choices": [
+        "Kos tetap: Minyak van; Kos berubah: Peralatan memasak",
+        "Kos tetap: Peralatan memasak; Kos berubah: Insurans kebakaran",
+        "Kos tetap: Insurans kebakaran; Kos berubah: Upah pekerja",
+        "Kos tetap: Upah pekerja; Kos berubah: Minyak van"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Butiran berikut diambil daripada penyata kewangan Restoran Geliga Jaya Sdn. Bhd.\n\nBerapakah peratusan margin untung bersih perniagaan tersebut?",
+      "choices": [
+        "33.03 %",
+        "32.89 %",
+        "66.05 %",
+        "65.77 %"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Apakah tujuan pengiraan pusing ganti aset bagi sesebuah perniagaan?",
+      "choices": [
+        "Menghitung aset bagi mengetahui pulangan atas modal",
+        "Menilai kecekapan penggunaan aset dalam menjana jualan",
+        "Mengira keupayaan aset menjelaskan liabiliti semasa",
+        "Mengukur kecairan aset perniagaan yang sangat tinggi"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Gambar 4 berkaitan dengan sejenis stok perniagaan.\n\nMengapakah stok ini dikatakan stok yang berisiko tinggi?",
+      "choices": [
+        "Stok yang mudah rosak",
+        "Dapat dijual dengan pantas",
+        "Ketinggalan zaman jika disimpan lama",
+        "Perlu sediakan khidmat penyelenggaraan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Antara yang berikut, manakah dokumen perniagaan yang terlibat dalam rekod pembelian?\nI Memo\nII Invois\nIII Bil tunai\nIV Bil insurans",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Mengapakah usahawan perlu menyediakan penyata aliran tunai?",
+      "choices": [
+        "Menjangka prestasi perniagaan pada masa hadapan",
+        "Menentukan keupayaan menjelaskan hutang",
+        "Mengenal pasti tanggungan dengan pihak luar",
+        "Mengetahui baki hutang perniagaan dengan bank"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 3 berkaitan dengan aspek campuran pemasaran.\n\nApakah situasi di X?",
+      "choices": [
+        "Pasar Raya D7 memberi baucar RM10 bagi pembelian melebihi RM200",
+        "Kedai Elektrik Abon memberi jaminan pembelian barang selama setahun",
+        "Syarikat Perabot E & Y menyediakan perkhidmatan penghantaran barang",
+        "Pengusaha gerai menjual makanan dengan nilai berpatutan kepada pelancong"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-negeri-sembilan-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Elemen manakah yang terdapat dalam rancangan operasi?",
+      "choices": [
+        "Jadual gaji",
+        "Pelan lokasi",
+        "Syer pasaran",
+        "Carta organisasi"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Pernyataan I: Penduduk Malaysia lebih mengutamakan kegiatan sektor pertanian untuk meningkatkan ekonomi negara pada era 1990-an.\n\nPernyataan II: Sektor perkhidmatan swasta menjadi salah satu penggerak utama kemajuan dan kepesatan ekonomi Malaysia pada abad ke-21.\n\nPilih jawapan yang betul bagi kedua-dua pernyataan.",
+      "choices": [
+        "Pernyataan I: Betul; Pernyataan II: Salah",
+        "Pernyataan I: Salah; Pernyataan II: Betul",
+        "Pernyataan I: Betul; Pernyataan II: Betul",
+        "Pernyataan I: Salah; Pernyataan II: Salah"
+      ],
+      "answer": 1
+    }
+  ]
+}

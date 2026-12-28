@@ -1,0 +1,490 @@
+{
+  "id": "perniagaan-pahang-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara berikut, manakah organisasi bukan bermotifkan keuntungan?",
+      "choices": [
+        "Pusat Jagaan Amal Kasih",
+        "Kedai Buku Bakti Ilmu",
+        "Koperasi Peladang Berhad",
+        "Bank Simpanan Nasional Berhad"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan perubahan dalam milikan perniagaan.\n\nApakah perubahan bentuk milikan perniagaan tersebut?",
+      "choices": [
+        "Francais",
+        "Usaha sama",
+        "Perkongsian",
+        "Perkongsian Liabiliti Terhad"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Matlamat penubuhan adalah \"milik bersama\".\n\nApakah milikan perniagaan yang terlibat?",
+      "choices": [
+        "Syarikat Awam Berhad",
+        "Perkongsian",
+        "Usaha sama",
+        "Koperasi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut berkaitan dengan Zarif.\n\nZarif menjalankan perniagaan francais. Beliau perlu mematuhi sistem perniagaan yang telah ditetapkan.\n\nApakah peranan lain yang perlu dilakukan oleh Zarif?",
+      "choices": [
+        "Membayar fi berdasarkan perjanjian",
+        "Mengubah bentuk produk sedia ada",
+        "Melatih tenaga kerja secara berkala",
+        "Menjalankan aktiviti promosi berpusat"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut, yang manakah terlibat dengan sektor tertier?",
+      "choices": [
+        "Projek pembinaan jambatan",
+        "Pengeluaran bahan perpaipan",
+        "Perusahaan ladang kelapa sawit",
+        "Pelancongan ke Pulau Kapas"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan persamaan perniagaan bersaiz kecil dan sederhana.\n\nApakah X?",
+      "choices": [
+        "Kos overhead rendah",
+        "Wujud pengkhususan",
+        "Mudah ditubuhkan",
+        "Fleksibel"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Logo 1 menunjukkan sebuah agensi kerajaan.\n\nApakah peranan agensi tersebut?",
+      "choices": [
+        "Menyediakan skim pembiayaan",
+        "Menggubal undang-undang pengguna",
+        "Mengembangkan latihan keusahawanan",
+        "Meningkatkan penyelidikan dan pembangunan"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Apakah peranan Pihak Berkuasa Tempatan (PBT)?",
+      "choices": [
+        "Memajukan industri tempatan",
+        "Menyediakan tapak perniagaan",
+        "Mewujudkan peluang dalam pelaburan",
+        "Menyediakan skim galakan yang kompetitif"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Apakah cara untuk mengatasi masalah pengangguran bermusim?",
+      "choices": [
+        "Meningkatkan kemahiran kerja yang pelbagai",
+        "Mengehadkan penggunaan teknologi",
+        "Melaksanakan program subsidi upah",
+        "Meningkatkan kadar faedah"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Pihak kerajaan menggalakkan industri pengeluaran produk halal dalam memajukan ekonomi negara.\n\nApakah jenis pelepasan cukai yang terlibat?",
+      "choices": [
+        "Potongan cukai",
+        "Elaun pelaburan semula",
+        "Elaun cukai pelaburan",
+        "Taraf perintis"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Logo 2 merupakan salah satu aplikasi dalam teknologi AI.\n\nApakah kesan dari aspek pasaran?",
+      "choices": [
+        "Lambakan barang import",
+        "Pengangguran akan meningkat",
+        "Pembangunan dalam teknologi",
+        "Perlindungan kepada pengguna"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat berikut berkaitan faktor yang perlu dipertimbangkan untuk menghasilkan visi, misi dan objektif.\n\nPerniagaan mempunyai kemampuan untuk terus bertahan dalam industri.\n\nApakah faktor tersebut?",
+      "choices": [
+        "Kewangan",
+        "Daya saing",
+        "Pertumbuhan",
+        "Teknologi"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut, yang manakah kesan jika organisasi gagal mencapai objektif perniagaan?\nI Kehilangan pelanggan\nII Keuntungan berkurang\nIII Gagal dalam persaingan\nIV Jualan merosot",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Gambar 1 menunjukkan majalah Dewan Siswa.\n\nSaluran agihan manakah yang sesuai dengan produk tersebut?",
+      "choices": [
+        "Pengeluar → pengguna",
+        "Pengeluar → peruncit → pengguna",
+        "Pengeluar → ejen → peruncit → pengguna",
+        "Pengeluar → pemborong → peruncit → pengguna"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Susun tatacara pembelian dengan betul.\nI Membuat pesanan pembelian\nII Mencari pembekal yang sesuai\nIII Menerima barang daripada pembekal\nIV Menerima sebut harga daripada pembekal",
+      "choices": [
+        "I, II, III, IV",
+        "II, IV, I, III",
+        "II, III, I, IV",
+        "IV, III, II, I"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Pernyataan manakah yang berkaitan dengan fungsian penyelidikan dan pembangunan?",
+      "choices": [
+        "Menguruskan program perniagaan",
+        "Mengawal pembelian bahan mentah",
+        "Membantu melancarkan perniagaan",
+        "Menghasilkan produk yang berkualiti"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Gambar 2 menunjukkan platform jual beli produk dan perkhidmatan perniagaan dalam talian.\n\nApakah aplikasi teknologi maklumat tersebut?",
+      "choices": [
+        "e-dagang",
+        "e-pemasaran",
+        "e-government",
+        "e-banking"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat berikut menunjukkan peranan bahagian fungsian perniagaan.\n\nMenyediakan sebut harga.\nMelakukan rundingan dengan pengguna berkaitan dengan diskaun dan terma jual beli.\n\nApakah bahagian fungsian tersebut?",
+      "choices": [
+        "Bahagian fungsian kewangan",
+        "Bahagian fungsian pembelian",
+        "Bahagian fungsian pemasaran",
+        "Bahagian fungsian jualan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Pernyataan yang manakah menerangkan tentang pasaran baharu?",
+      "choices": [
+        "Pasaran baharu yang diwujudkan khusus untuk produk yang baharu",
+        "Pasaran baharu yang mempunyai pertambahan pengguna baharu",
+        "Pasaran baharu yang ditawarkan bagi produk yang sedia ada",
+        "Pasaran baharu yang berpotensi tetapi belum dipasarkan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat yang berikut mengenai Syarikat BS Sendirian Berhad.\n\nSyarikat BS Sendirian Berhad bercadang untuk membekalkan kelengkapan perabot sekolah di sekitar Kuantan Pahang. Beliau perlu berhubung dengan pihak tertentu untuk mendapatkan kelulusan tender.\n\nApakah hubungan interaksi tersebut?",
+      "choices": [
+        "Interaksi dengan pelanggan",
+        "Interaksi dengan pembekal",
+        "Interaksi dengan kerajaan",
+        "Interaksi dengan bank"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Antara berikut, apakah yang perlu diberikan oleh majikan kepada pekerja yang telah menamatkan perkhidmatan?\nI Elaun\nII Persaraan\nIII Bayaran gratuiti\nIV Komisen",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut berkaitan dengan amalan dalam sesebuah perniagaan.\n\nKaizen dan Zero Defect diamalkan untuk memberi perkhidmatan terbaik kepada para pelanggan.\n\nApakah peranan pengurusan sumber manusia yang terlibat?",
+      "choices": [
+        "Meningkatkan latihan dan kemahiran",
+        "Memantapkan budaya profesional",
+        "Memberikan insentif yang munasabah",
+        "Menggalakkan kreativiti dan inovasi"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat berikut berkaitan dengan sistem penggajian.\n\nApakah X?",
+      "choices": [
+        "Bonus tunai",
+        "Gaji asas",
+        "Komisen",
+        "Upah"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Apakah agensi yang berkaitan dengan pengurusan harta intelek?",
+      "choices": [
+        "MPC",
+        "MyIPO",
+        "MPOB",
+        "MARDI"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Antara yang berikut, manakah merupakan sumber pembiayaan dalaman?\nI Rizab\nII Pajakan\nIII Modal permulaan\nIV Simpanan peribadi",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Maklumat berikut berkaitan sejenis sumber pembiayaan luaran.\n\nMembeli akaun belum terima pada harga diskaun.\nMengatasi masalah aliran tunai perniagaan.\n\nApakah jenis sumber pembiayaan tersebut?",
+      "choices": [
+        "Pemfaktoran",
+        "Sewa beli",
+        "Overdraf",
+        "Pajakan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat berikut mengenai Puan Alia.\n\nPuan Alia memulakan perniagaan kedai bunga dengan menggunakan wang simpanannya sebanyak RM 30 000.\n\nApakah kelemahan sumber pembiayaan yang digunakan?",
+      "choices": [
+        "Jumlah modal terhad",
+        "Nilai cagaran tinggi",
+        "Memerlukan penjamin",
+        "Dikenakan bayaran tambahan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Antara berikut, manakah kos tetap?",
+      "choices": [
+        "Bil utiliti",
+        "Bahan mentah",
+        "Upah pekerja",
+        "Sewa premis"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Antara yang berikut, manakah yang merupakan hutang perniagaan jangka panjang?\nI Gadai janji\nII Pinjaman bank\nIII Overdraf bank\nIV Akaun belum bayar",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Berikut adalah sebahagian Penyata Aliran Tunai bagi sesebuah perniagaan.\n\nKira nilai Y.",
+      "choices": [
+        "RM 25,000",
+        "RM 49,500",
+        "RM 80,500",
+        "RM 30,000"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Butiran berikut dipetik daripada penyata kewangan dalam sesebuah perniagaan.\n\nHitung untung bersih perniagaan tersebut.",
+      "choices": [
+        "RM 29,000",
+        "RM 10,000",
+        "RM 20,000",
+        "RM 21,000"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Graf 1 merupakan titik pulang modal.\n\nManakah kos tetap?",
+      "choices": [
+        "r",
+        "s",
+        "t",
+        "u"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Apakah kelebihan menjadi usahawan kepada keluarga?",
+      "choices": [
+        "Mewujudkan sikap berdikari",
+        "Membuka peluang pekerjaan",
+        "Memupuk minat keusahawanan",
+        "Memenuhi keperluan dan kehendak"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Antara berikut, yang manakah tertakluk di bawah Akta Pendaftaran Perniagaan 1956?",
+      "choices": [
+        "Perniagaan Bintang PLT",
+        "Perniagaan Seri Andaman",
+        "Syarikat Seri Purnama Berhad",
+        "Syarikat Sejati Sejiwa Sdn. Bhd."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Maklumat berikut berkaitan En. Ezham.\n\nEn. Ezham merupakan seorang pengusaha aiskrim pelbagai perisa. Kini beliau cuba mencipta perisa baru iaitu perisa cendol dan pudina.\n\nApakah ciri usahawan yang ada pada En. Ezham?",
+      "choices": [
+        "Positif",
+        "Kreatif",
+        "Inovatif",
+        "Berinisiatif"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Apakah langkah pertama dalam prosedur pendaftaran perniagaan milikan tunggal?",
+      "choices": [
+        "Membuat bayaran",
+        "Menghantar permohonan",
+        "Melengkapkan borang A",
+        "Mengisi borang carian nama"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut adalah sebuah dokumen perniagaan.\n\nApakah dokumen tersebut?",
+      "choices": [
+        "Baucer pembayaran",
+        "Sijil Daftar Tunai",
+        "Memo",
+        "Resit"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-pahang-2024/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Pernyataan manakah yang tepat mengenai publisiti?",
+      "choices": [
+        "Pempengaruh memperkenalkan restoran baharu yang tular di media sosial",
+        "Syarikat Berlian mengiklankan produk mereka secara pemasaran digital",
+        "Pasar Raya Cemerlang membuat cabutan bertuah pada setiap bulan",
+        "En. Samad menjual produknya kepada pelanggan secara langsung"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Pilih butiran yang benar dalam Penyata Aliran Tunai.",
+      "choices": [
+        "Penerimaan: Pinjaman; Pembayaran: Gaji",
+        "Penerimaan: Insuran; Pembayaran: Pinjaman",
+        "Penerimaan: Jualan; Pembayaran: Modal awal",
+        "Penerimaan: Belian; Pembayaran: Komisen"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 40,
+      "stem": "Antara yang berikut, elemen manakah perlu ada dalam rancangan pentadbiran bagi sebuah rancangan perniagaan?\nI Kedudukan lokasi premis\nII Bentuk insentif pekerja\nIII Jadual imbuhan dan gaji\nIV Susun atur ruang kedai",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    }
+  ]
+}

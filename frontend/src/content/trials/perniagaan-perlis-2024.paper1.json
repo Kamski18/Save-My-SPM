@@ -1,0 +1,474 @@
+{
+  "id": "perniagaan-perlis-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah contoh aktiviti berasaskan perkhidmatan?",
+      "choices": [
+        "Pembuatan",
+        "Perkilangan",
+        "Penternakan",
+        "Pendidikan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Pernyataan di bawah berkaitan dengan ciri rakan kongsi.\n\nRakan kongsi yang menyumbangkan nama tetapi tidak aktif dalam aktiviti operasi perniagaan.\n\nApakah jenis rakan kongsi tersebut?",
+      "choices": [
+        "Rakan kongsi aktif",
+        "Rakan kongsi lelap",
+        "Rakan kongsi biasa",
+        "Rakan kongsi nominal"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Antara yang berikut, yang manakah menentukan saiz sesebuah perniagaan?\nI Bilangan pekerja tetap\nII Jumlah modal yang dilaburkan\nIII Bilangan cawangan perniagaan\nIV Jumlah jualan tahunan perniagaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Logo 1 menunjukkan sebuah agensi yang berperanan membantu pengeluar tempatan menembusi pasaran global\n\nBagaimanakah agensi tersebut berperanan?",
+      "choices": [
+        "Menyediakan bantuan prasarana",
+        "Menyediakan kemudahan pembiayaan",
+        "Memperkenalkan teknologi pengeluaran baharu",
+        "Mengekalkan hubungan antara pengimport dan pengeksport"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2024/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Encik Akif mempunyai sebuah syarikat yang menjual produk kraf tangan buatan Malaysia ke luar negara.\n\nBerdasarkan pernyataan tersebut, apakah jenis pelepasan cukai yang layak dinikmati oleh syarikat Encik Akif?",
+      "choices": [
+        "Elaun cukai",
+        "Taraf perintis",
+        "Potongan cukai",
+        "Pengecualian cukai"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Gambar 1 menunjukkan aktiviti pertanian Gambar 1\n\nApakah perkembangan sektor perniagaan di Malaysia yang bersesuaian bagi gambar di atas?",
+      "choices": [
+        "Era 1990-an",
+        "Selepas merdeka",
+        "Era Kemerdekaan",
+        "Menjelang Abad ke-21"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Encik Mahdi mengalami masalah kemerosotan jualan akibat pengedaran bahan publisiti yang tidak mengikut jadual yang telah ditetapkan\n\nBahagian fungsian manakah yang bertanggungjawab menangani masalah tersebut?",
+      "choices": [
+        "Pemasaran",
+        "Pengagihan",
+        "Pengeluaran",
+        "Khidmat pelanggan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Bagaimanakah kerajaan dapat mempengaruhi operasi sesebuah perniagaan?",
+      "choices": [
+        "Meletakkan wakil kerajaan di setiap premis perniagaan",
+        "Memberikan khidmat nasihat kepada golongan peniaga",
+        "Melalui penggubalan dasar dan penguatkuasaan undang-undang",
+        "Mengenakan denda kepada peniaga yang tidak mengikut peraturan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Apakah faktor yang perlu dipertimbangkan untuk menetapkan visi, misi dan objektif perniagaan?",
+      "choices": [
+        "Daya saing",
+        "Jangka masa",
+        "Boleh diukur",
+        "Boleh dicapai"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat berikut berkaitan dengan ciri-ciri SMART bagi sesuatu objektif perniagaan.\n\nObjektif syarikat adalah untuk meningkatkan penguasaan pasaran dari 5% (2020) kepada 8% (2021)\n\nApakah ciri-ciri SMART berikut?",
+      "choices": [
+        "Spesifik",
+        "Munasabah",
+        "Jangka masa",
+        "Boleh diukur"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Visi sesebuah perniagaan disasarkan untuk dicapai dalam jangka masa",
+      "choices": [
+        "1 tahun sahaja",
+        "kurang dari 5 tahun",
+        "melebihi 5 tahun",
+        "sekurang-kurangnya 10 tahun"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Tujuan penetapan misi perniagaan adalah untuk memudahkan pihak pengurusan",
+      "choices": [
+        "mengagihkan sumber",
+        "menjangka keuntungan",
+        "menentukan sistem penggajian",
+        "merancang jumlah pengeluaran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Apakah tujuan carta organisasi diwujudkan?\nI Pembahagian kerja\nII Hierarki pengurusan\nIII Asas pemberian bonus\nIV Petunjuk prestasi tahunan",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Tujuan utama bahagian fungsian pembelian ialah",
+      "choices": [
+        "membantu memasarkan produk",
+        "memastikan kos operasi dapat dibayar",
+        "mengawal pembelian kuantiti bahan mentah",
+        "membeli mesin yang bersesuaian dengan pengeluaran"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Apakah kepentingan pasaran baharu?\nI Mengelakkan persaingan\nII Menambah jumlah jualan\nIII Mengembangkan pasaran sedia ada\nIV Mengelakkan dari terlibat dalam pasaran tepu",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Pernyataan di bawah merujuk kepada contoh hubungan perniagaan dengan pihak luar.\n\nEncik Fahim memohon kelulusan untuk pendaftaran bengkel membaiki motorsikalnya dengan Suruhanjaya Syarikat Malaysia.\n\nApakah bentuk hubungan itu?",
+      "choices": [
+        "Interaksi dengan bank",
+        "Interaksi dengan pembekal",
+        "Interaksi dengan pelanggan",
+        "Interaksi dengan agensi kerajaan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Prestasi pekerja dipantau\nKebajikan pekerja sentiasa terjaga\n\nPeranan-peranan di atas dilakukan oleh",
+      "choices": [
+        "Pengurus kewangan",
+        "Pengurus pemasaran",
+        "Pengurus pengeluaran",
+        "Pengurus sumber manusia"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "\"Pengurusan Syarikat Pembinaan Cepat Siap menyediakan topi, jaket dan kasut keselamatan kepada pekerja-pekerja di tapak pembinaan kondominium terbaru mereka\"\n\nApakah aspek pengelolaan sumber manusia yang diamalkan di atas?",
+      "choices": [
+        "Sistem penggajian",
+        "Latihan peningkatan kemahiran",
+        "Standard prosedur operasi tugas",
+        "Membentuk persekitaran kerja yang harmoni dan positif"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat di bawah berkaitan dengan Puan Pah Bedah.\n\nPuan Pah Bedah yang berkelulusan Ijazah Sarjana Muda Pemasaran dari Universiti Utara Malaysia (UUM) baharu sahaja menjawat jawatan sebagai Pengurus Kanan Pemasaran di ASTRO. Beliau sebelum itu pernah bekerja sebagai pegawai pemasaran di TV3.\n\nApakah kemahiran kebolehkerjaan yang dimiliki oleh Puan Pah Bedah?\nI Berpengalaman\nII Kelayakan yang bersesuaian\nIII Penggunaan teknologi terkini\nIV Berpengalaman dalam industri tertentu",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Manakah BUKAN faktor yang perlu dipertimbangkan dalam sistem penggajian?",
+      "choices": [
+        "Lokasi",
+        "Kelayakan",
+        "Undang-undang",
+        "Permintaan dan penawaran buruh"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Perlindungan insurans terhadap sumber fizikal penting kepada usahawan kerana",
+      "choices": [
+        "boleh melindungi nyawa pekerja",
+        "boleh melindungi ahli keluarga pekerja",
+        "boleh melindungi perniagaan daripada risiko kecurian",
+        "boleh melindungi usahawan daripada penyakit berjangkit"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 1 merupakan prosedur mengurus sumber teknologi.\n\nAntara berikut, yang manakah merupakan prosedur yang betul bagi W?",
+      "choices": [
+        "Insurans",
+        "Keselamatan",
+        "Penyelenggaraan",
+        "Hak Cipta Terpelihara"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2024/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Manakah yang menunjukkan prosedur pengurusan sumber teknologi bagi sebuah syarikat elektronik?",
+      "choices": [
+        "Kilang dan mesin yang canggih",
+        "Jenis dan model telefon yang pelbagai",
+        "Mendaftar paten reka bentuk baharu telefon",
+        "Bangunan dan kemudahan yang serba lengkap"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Gambar 2 menunjukkan satu bentuk perniagaan.\n\nAntara berikut, apakah jenis modal perniagaan tersebut?\nI Stok\nII Pelanggan\nIII Penghutang\nIV Premis Kedai",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Sumber pembiayaan luaran manakah yang paling sesuai bagi pengusaha sebuah stesen minyak yang memerlukan tunai segera sebanyak RM20 000 untuk membayar pembekal?",
+      "choices": [
+        "Rizab",
+        "Pemfaktoran",
+        "Overdraf bank",
+        "Pinjaman jangka panjang"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Pada 1 Mac 2023, Puan Melia mempunyai baki sebanyak RM1,500 dalam akaun semasanya. Pada 5 Mac 2023, beliau telah memasukkan wang tunai sebanyak RM1,000 ke dalam akaun tersebut. Pada 10 Mac 2023 beliau telah mengeluarkan cek bernilai RM5 000 untuk membayar pembekal barang niaga.\n\nBerapakah amaun yang akan dikenakan faedah oleh bank?",
+      "choices": [
+        "RM1 000",
+        "RM1 500",
+        "RM2 500",
+        "RM5 000"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Apakah kelemahan sumber pembiayaan bank atau institusi kewangan?",
+      "choices": [
+        "Modal terhad",
+        "Cepat dan ringkas",
+        "Persaingan yang sengit",
+        "Dikenakan faedah yang tinggi"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 2 berkaitan dengan pihak berkepentingan kepada penyata kewangan sesebuah perniagaan.\n\nSiapakah X?",
+      "choices": [
+        "Pekerja",
+        "Pelanggan",
+        "Pengimport",
+        "Institusi kewangan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2024/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Bagaimanakah Kunci Kira-kira dapat membantu usahawan membuat analisis terhadap operasi perniagaan?",
+      "choices": [
+        "Mengetahui jumlah aset dan tanggungan perniagaan",
+        "Mengukur kadar pulangan yang diperoleh perniagaan",
+        "Mengenal pasti perolehan dan penggunaan tunai bagi tempoh tertentu",
+        "Mengetahui tahap minimum jualan yang perlu diperoleh supaya tidak mengalami kerugian"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat yang berikut diambil daripada buku perakaunan Perniagaan T.\n\nBerapakah peratusan margin untung kasar Perniagaan T?",
+      "choices": [
+        "19.00%",
+        "26.67%",
+        "40.42%",
+        "50.00%"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Apakah kekuatan diri yang diperlukan untuk usahawan berjaya dalam perniagaan?",
+      "choices": [
+        "Memiliki modal yang tinggi",
+        "Fokus tenaga dan tumpuan",
+        "Perhubungan baik dengan rakan perniagaan",
+        "Kemampuan mendapat pembiayaan kewangan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Apakah yang dimaksudkan tentang stok bergerak perlahan?",
+      "choices": [
+        "Stok lama yang tidak terjual",
+        "Stok baharu yang lambat diterima daripada pembekal",
+        "Stok yang mengambil masa yang lama untuk dijual",
+        "Stok yang dijual tetapi bayarannya belum diterima daripada penghutang"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Antara yang berikut, manakah yang merupakan keberuntungan perniagaan kepada seseorang usahawan?\nI Melaksanakan tanggungjawab sosial\nII Penggunaan peralatan dan teknologi terkini\nIII Memberi kebebasan untuk mengurus perniagaan\nIV Mendapatkan sumber manusia yang tidak ada pengalaman",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 34,
+      "stem": "Antara pernyataan berikut, manakah benar tentang Akta Syarikat 2016?",
+      "choices": [
+        "Rakan kongsi mempunyai bahagian dalam modal",
+        "Liabiliti terhad ke atas pengarah atau pemegang saham",
+        "Pemegang saham syarikat tidak mempunyai hak berkaitan syarikat",
+        "Permohonan pemerbadanan syarikat boleh memilih nama dengan bebas"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Apakah tujuan usahawan membuat permohonan carian nama syarikat?",
+      "choices": [
+        "Untuk mencari nama syarikat yang digemari pengguna",
+        "Untuk mencari nama syarikat yang telah muflis",
+        "Untuk mengelak daripada menggunakan nama syarikat yang sama",
+        "Untuk mengelak daripada menggunakan akta syarikat yang sama"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Antara berikut, yang manakah sebab penamatan perniagaan milikan tunggal?\nI Pertukaran premis\nII Berhijrah ke luar negara\nIII Perintah mahkamah\nIV Berhenti berniaga",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut berkaitan sejenis dokumen perniagaan.\n\nMengandungi maklumat ambilan oleh pemilik daripada perniagaannya untuk kegunaan pemilik sendiri.\n\nApakah dokumen berikut?",
+      "choices": [
+        "Memo",
+        "Invois",
+        "Nota kredit",
+        "Penyata tunai"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Gambar 3 menunjukkan satu kaedah promosi.\n\nApakah kaedah tersebut?",
+      "choices": [
+        "Jualan langsung",
+        "Promosi jualan",
+        "Pengiklanan",
+        "Publisiti"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-perlis-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Apakah yang dimaksudkan dengan rancangan perniagaan",
+      "choices": [
+        "Dokumen bertulis tentang maklumat perniagaan",
+        "Dokumen bertulis tentang kedudukan kewangan perniagaan",
+        "Dokumen bertulis tentang latar belakang pemilik perniagaan",
+        "Dokumen bertulis tentang maklumat perniagaan atau projek yang hendak dijalankan secara menyeluruh dan terperinci"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Encik Mahesh dan Encik Rahman bercadang memulakan perniagaan pasar raya. Mereka memerlukan modal permulaan sebanyak RM500,000. Mereka menyumbangkan modal permulaan sebanyak RM200,000 dan bakinya akan diperoleh dengan mencagarkan rumah kediaman masing-masing kepada bank. Mereka merancang mengambil seramai 50 orang pekerja pada awal operasi perniagaan. Mereka akan mendapatkan bekalan daripada pelbagai pemborong dan pengilang. Mereka mengambil keputusan untuk menyediakan satu rancangan perniagaan dengan memberikan tumpuan khas kepada aliran tunai untuk tempoh tiga bulan pertama perniagaan.\n\nApakah kepentingan rancangan perniagaan yang berkenaan kepada Encik Mahesh dan Encik Rahman?",
+      "choices": [
+        "Menyakinkan bakal pelabur",
+        "Merancang keperluan sumber perniagaan",
+        "Dapat membantu menilai projek perniagaan",
+        "Dapat menjangka masalah yang mungkin timbul"
+      ],
+      "answer": 1
+    }
+  ]
+}
