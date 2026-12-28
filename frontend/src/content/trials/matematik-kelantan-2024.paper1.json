@@ -1,0 +1,540 @@
+{
+  "id": "matematik-kelantan-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Empat sebutan pertama bagi suatu jujukan ialah $11, m, -3, -10, \\dots$ Hitung nilai $m$.\nThe first four terms of a sequence are $11, m, -3, -10, \\dots$ Calculate the value of $m$.",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Diberi bahawa $rs - s^2 = r - 5$. Ungkapkan $r$ dalam sebutan $s$.\nIt is given that $rs - s^2 = r - 5$. Express $r$ in terms of $s$.",
+      "choices": [
+        "$r = \\frac{s^2 - 5}{s + 1}$",
+        "$r = \\frac{s^2 - 5}{s - 1}$",
+        "$r = s + 5$",
+        "$r = s - 5$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Diberi bahawa $\\frac{1}{1 - y} = \\frac{7}{2y + 5}$. Cari nilai $y$.\nIt is given that $\\frac{1}{1 - y} = \\frac{7}{2y + 5}$. Find the value of $y$.",
+      "choices": [
+        "$\\frac{2}{5}$",
+        "$\\frac{2}{9}$",
+        "$\\frac{12}{5}$",
+        "$\\frac{12}{9}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Suhana membuat sebiji kek lapis yang berjisim tidak lebih daripada 1.5 kg. Jisim kek, $x$ kg, yang diterima oleh setiap jiran jika Suhana memotong kek itu kepada 10 keping secara sama rata untuk jirannya. Antara ketaksamaan linear berikut, yang manakah paling tepat mewakili situasi tersebut?\nSuhana bakes a layer cake that has a mass of not more than 1.5 kg. The mass of the cake, $x$ kg, is received by each neighbour, if Suhana cuts the cake into 10 equal slices for her neighbours. Which of the following linear inequalities is the most accurate to represent the situation?",
+      "choices": [
+        "$x < \\frac{3}{20}$",
+        "$x > \\frac{3}{20}$",
+        "$x \\le \\frac{3}{20}$",
+        "$x \\ge \\frac{3}{20}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Alias telah memotong sebatang kayu yang panjangnya $y$ cm kepada tiga bahagian. Panjang bahagian pertama dan kedua masing-masing ialah $x$ cm dan $3x$ cm. Jika $x = 7$ dan panjang bahagian kedua adalah tujuh kali panjang bahagian ketiga, hitung nilai $y$.\nAlias has cut a piece of wood $y$ cm long into three parts. The lengths of the first and second parts are $x$ cm and $3x$ cm respectively. If $x = 7$ and the length of the second part is seven times the length of the third part, calculate the value of $y$.",
+      "choices": [
+        "28",
+        "31",
+        "33",
+        "77"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Permudahkan:\nSimplify:\n\n$$\\frac{h^2 - k^2}{10h - 5k} \\div \\frac{(h - k)^2}{8h - 4k} =$$",
+      "choices": [
+        "$\\frac{4(h + k)}{5(h - k)}$",
+        "$\\frac{4(h - k)}{5(h + k)}$",
+        "$\\frac{5(h + k)}{4(h - k)}$",
+        "$\\frac{5(h - k)}{4(h + k)}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Amni, Tasnim dan Izzah berjoging di sebuah trek mengelilingi tasik yang mempunyai jarak satu kilometer untuk setiap satu pusingan. Jadual 1 menunjukkan masa yang diambil untuk satu pusingan.\nAmni, Tasnim and Izzah jog on a track around the lake that has a distance of one kilometre for each lap. Table 1 shows the time taken for one round.\n\nMereka mula berjogging dari tempat yang sama pada pukul 8.00 pagi. Pada pukul berapakah mereka bertiga akan bertemu semula untuk kali pertama?\nThey started jogging from the same place at 8.00 a.m. What time will the three of them meet again for the first time?",
+      "choices": [
+        "8.28 pagi / a.m.",
+        "8.30 pagi / a.m.",
+        "8.33 pagi / a.m.",
+        "8.50 pagi / a.m."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q7.webp",
+        "alt": "Diagram for Question 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Carta pai dalam Rajah 1 menunjukkan peratus penderma darah mengikut kumpulan darah yang didermakan oleh 50 orang penderma dalam masa tiga jam yang pertama. Peratus bagi darah AB tidak ditunjukkan.\nThe pie chart in Diagram 1 shows the percentage of donors by blood group donated by 50 donors in the first three hours. The percentage for blood AB is not shown.\n\nHitung bilangan penderma bagi darah AB.\nCalculate the number of donors for blood AB.",
+      "choices": [
+        "16",
+        "12",
+        "8",
+        "4"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Tukarkan $3322_5$ kepada nombor dalam asas 7.\nConvert $3322_5$ to a number in base 7.",
+      "choices": [
+        "462",
+        "552",
+        "1132",
+        "1230"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Dalam Rajah 2 di bawah, $POR$ dan $QOS$ ialah garis lurus.\nIn Diagram 2 below, $POR$ and $QOS$ are straight lines.\n\nHitung sudut konjugat bagi $x$.\nCalculate the conjugate angle of $x$.",
+      "choices": [
+        "38°",
+        "52°",
+        "128°",
+        "308°"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Kebarangkalian Zakry membidik panah dengan tepat ialah 75%. Dalam masa satu minit, Zakry mampu membuat 4 bidikan. Hitung bidikan tidak tepat yang dilakukan Zakry dalam masa satu jam.\nZakry's probability of aiming the arrow accurately is 75%. Within one minute, Zakry was able to make 4 shots. Calculate Zakry's inaccurate shots in an hour.",
+      "choices": [
+        "45",
+        "50",
+        "55",
+        "60"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Hitung nilai-nilai $x$ yang mungkin bagi persamaan $3^{x^2} \\times 3^{2x} = 3^{15}$.\nCalculate the possible values of $x$ for the equation $3^{x^2} \\times 3^{2x} = 3^{15}$.",
+      "choices": [
+        "$x = 3$, $x = 5$",
+        "$x = -3$, $x = 5$",
+        "$x = 3$, $x = -5$",
+        "$x = -3$, $x = -5$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Dalam Rajah 3, $KLM$ ialah tangen kepada bulatan $PLQ$ berpusat $O$ di $L$.\nIn Diagram 3, $KLM$ is a tangent to the circle $PLQ$ with centre $O$, at $L$.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "57°",
+        "66°",
+        "75°",
+        "114°"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Diberi 1 milimeter $= 10^{-3}$ meter dan 1 mikrometer $= 10^{-6}$ meter. Hitung nilai 1 milimeter dalam unit mikrometer dan nyatakan jawapan dalam bentuk piawai.\nGiven 1 millimetre $= 10^{-3}$ metres and 1 micrometre $= 10^{-6}$ metres. Calculate the value of 1 millimetre in units of micrometres and express the answer in standard form.",
+      "choices": [
+        "$1 \\times 10^3$",
+        "$1 \\times 10^{-3}$",
+        "$1 \\times 10^2$",
+        "$1 \\times 10^{-2}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 4 menunjukkan dua garis lurus $MN$ dan $NP$ pada satah Cartes. $O$ ialah asalan. Jarak dan pintasan-$x$ bagi $MN$ ialah 13 dan $-5$. Cari kecerunan $NP$.\nDiagram 4 shows two straight lines $MN$ and $NP$ on a Cartesian plane. $O$ is the origin. The distance and $x$-intercept of straight line $MN$ are 13 and $-5$. Find the gradient of $NP$.",
+      "choices": [
+        "$-\\frac{1}{2}$",
+        "$\\frac{1}{2}$",
+        "$-2$",
+        "2"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 5 menunjukkan piktograf jualan buah durian Musang King di kedai Pak Mad pada bulan Mei. Jualan pada bulan Jun dan Julai tidak ditunjukkan.\nDiagram 5 is a pictograph which shows the sales of Musang King durians in May at Pak Mad's stall. The sales in June and July are not shown.\n\nJualan durian Musang King pada bulan Mei, Jun dan Julai adalah dalam nisbah 4 : 5 : 3. Cari jumlah durian Musang King yang telah dijual dalam tiga bulan itu di kedai Pak Mad.\nThe sales of Musang King durians in May, June and July are in the ratio 4 : 5 : 3. Find the total number of Musang King durians sold in the three months.",
+      "choices": [
+        "320",
+        "400",
+        "480",
+        "960"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Hasnul membeli sebuah kereta yang bernilai RM120 000. Dia membayar wang pendahuluan 20% dan bakinya dibayar secara ansuran. Kadar faedah sama rata yang dikenakan ialah 3.8% setahun dan tempoh bayaran balik ialah 7 tahun. Hitung jumlah wang yang dibayar oleh Hasnul.\nHasnul bought a car worth RM120 000. He pays a 20% down payment and the balance is payable in instalments. The flat interest rate imposed is 3.8% per annum and the repayment period is 7 years. Calculate the total amount paid by Hasnul.",
+      "choices": [
+        "RM123 648",
+        "RM124 560",
+        "RM145 536",
+        "RM151 920"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 6 di bawah menunjukkan sebuah segi tiga bersudut tegak $PQR$. $PRS$ adalah garis lurus.\nDiagram 6 shows a right-angled triangle $PQR$. $PRS$ is a straight line.\n\nDiberi $\\tan \\theta = -\\frac{3}{4}$. Cari panjang, dalam cm, $PR$.\nGiven $\\tan \\theta = -\\frac{3}{4}$. Find the length, in cm, of $PR$.",
+      "choices": [
+        "4",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Dalam Rajah 7 di bawah, $PQR$ dan $PST$ ialah tangen kepada bulatan $QUS$.\nIn Diagram 7, $PQR$ and $PST$ are tangents to the circle $QUS$.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "52°",
+        "63°",
+        "65°",
+        "68°"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 8 menunjukkan set $Q$, $R$ dan $S$. Antara berikut, yang manakah mewakili kawasan berlorek?\nDiagram 8 shows the sets $Q$, $R$ and $S$. Which of the following represents the shaded area?",
+      "choices": [
+        "$(S \\cap R)' \\cup S$",
+        "$(Q \\cup R) \\cap S$",
+        "$S \\cup R' \\cup Q$",
+        "$Q \\cup R \\cap S'$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 9 menunjukkan satu garis lurus $ABC$ yang dilukis pada suatu satah Cartes. Cari koordinat $C$.\nDiagram 9 shows a straight line $ABC$ drawn on a Cartesian plane. Find the coordinates of $C$.",
+      "choices": [
+        "$(6, 12)$",
+        "$(12, 6)$",
+        "$(6, 24)$",
+        "$(6, 8)$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Jadual 2 menunjukkan saiz baju sekolah yang dipakai oleh murid-murid tingkatan 5 Amanah di sebuah sekolah menengah. Hitung median bagi saiz baju tersebut.\nTable 2 shows the size of the school shirt worn by the students of form 5 Amanah in a secondary school. Calculate the median of the shirt sizes.",
+      "choices": [
+        "23",
+        "41",
+        "40.5",
+        "40"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 10 menunjukkan pelan bagi gabungan sebuah prisma tegak dan sebuah silinder yang berada di atasnya. Antara berikut, lukisan dongakan sisi yang manakah paling sesuai bagi gabungan pepejal tersebut?\nDiagram 10 shows a plan for the combination of an upright prism and a cylinder on top of it. Which of the following side elevation drawings is most suitable for the combination of solids?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q23.webp",
+        "alt": "Diagram for Question 23"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-kelantan-2024/q23-2.webp",
+          "alt": "Diagram for Question 23"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 11 menunjukkan beberapa keping kad nombor. Dua keping kad dipilih secara rawak tanpa pengembalian semula. Nyatakan kebarangkalian bahawa kedua-dua kad yang dipilih itu bukan nombor perdana.\nDiagram 11 shows several number cards. Two cards are randomly selected without replacement. State the probability that both cards chosen are not prime numbers.",
+      "choices": [
+        "$\\frac{1}{5}$",
+        "$\\frac{1}{6}$",
+        "$\\frac{5}{6}$",
+        "$\\frac{5}{36}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Titik manakah yang memuaskan ketaksamaan $-3x + 3y < 12$?\nWhich point satisfies the inequality $-3x + 3y < 12$?",
+      "choices": [
+        "$(7, 18)$",
+        "$(-7, 18)$",
+        "$(-2, 2)$",
+        "$(-1, -2)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Antara berikut, yang manakah bukan ciri bagi graf mudah?\nWhich of the following is not a characteristic of a simple graph?",
+      "choices": [
+        "Bilangan tepi sama dengan dua kali bilangan darjah / The number of edges is equal to twice the number of degrees",
+        "Tiada gelung / No loops",
+        "Tidak berbilang tepi / No multiple edges",
+        "Graf berpemberat / Weighted graph"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Graf manakah yang mewakili $f(x) = -x^2 - 2x$?\nWhich graph represents $f(x) = -x^2 - 2x$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Antara berikut, manakah yang **TIDAK BENAR** bagi perbezaan matlamat kewangan jangka pendek dengan jangka panjang?\nWhich of the following is **NOT TRUE** for the difference between short-term and long-term financial goals?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Jadual 3 menunjukkan pemboleh ubah $P$, $Q$ dan $R$ yang memuaskan $P \\propto \\frac{Q}{R^2}$. Hitung nilai $x$.\nTable 3 shows the variables $P$, $Q$ and $R$ that satisfy $P \\propto \\frac{Q}{R^2}$. Calculate the value of $x$.",
+      "choices": [
+        "$\\frac{1}{6}$",
+        "$\\frac{9}{4}$",
+        "2",
+        "16"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Diberi $\\begin{pmatrix} 6 & -3 \\\\ -8 & y \\end{pmatrix}\\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix} = \\frac{1}{3x}\\begin{pmatrix} 18 \\\\ -24 \\end{pmatrix}$. Cari nilai $x$ dan $y$.\nGiven $\\begin{pmatrix} 6 & -3 \\\\ -8 & y \\end{pmatrix}\\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix} = \\frac{1}{3x}\\begin{pmatrix} 18 \\\\ -24 \\end{pmatrix}$. Find the value of $x$ and $y$.",
+      "choices": [
+        "$x = 2$, $y = -1$",
+        "$x = 2$, $y = 4$",
+        "$x = \\frac{1}{2}$, $y = 2$",
+        "$x = \\frac{1}{2}$, $y = -1$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Diberi $P = \\begin{pmatrix} 1 & -1 & 0 \\end{pmatrix}$, $Q = \\begin{pmatrix} 5 & 1 \\\\ -2 & 0 \\\\ 3 & 4 \\end{pmatrix}$, $R = \\begin{pmatrix} 2 & 4 \\end{pmatrix}$ dan $S = \\begin{pmatrix} 1 & -6 \\\\ -3 & 8 \\end{pmatrix}$. Hitung nilai bagi $PQ - RS$.\nGiven $P = \\begin{pmatrix} 1 & -1 & 0 \\end{pmatrix}$, $Q = \\begin{pmatrix} 5 & 1 \\\\ -2 & 0 \\\\ 3 & 4 \\end{pmatrix}$, $R = \\begin{pmatrix} 2 & 4 \\end{pmatrix}$ and $S = \\begin{pmatrix} 1 & -6 \\\\ -3 & 8 \\end{pmatrix}$. Calculate the value of $PQ - RS$.",
+      "choices": [
+        "$\\begin{pmatrix} 17 & 19 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 17 & -19 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -17 & 19 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -17 & -19 \\end{pmatrix}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Nilai boleh insurans rumah Puan Asma ialah RM480 000. Polisi insurans yang ingin dibelinya mempunyai peruntukan ko-insurans untuk menginsuranskan 75% daripada nilai boleh insurans dengan deduktibel sebanyak RM15 000. Beliau menginsuranskan rumahnya dengan jumlah RM300 000 sahaja namun rumahnya terbakar dengan kerugian menyeluruh. Hitung kerugian yang ditanggung oleh Puan Asma.\nPuan Asma's home insurable value is RM480 000. The insurance policy she wants to purchase has a co-insurance provision to insure 75% of the insurable value with a deductible of RM15 000. She insured her house with only RM300 000 but her house caught fire and suffered a total loss. Calculate the amount of loss incurred by Puan Asma.",
+      "choices": [
+        "RM300 000",
+        "RM285 000",
+        "RM195 000",
+        "RM180 000"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Dalam pengiraan cukai pendapatan, pembayar cukai boleh menuntut beberapa pelepasan dan pengecualian cukai seperti berikut kecuali:\nIn the calculation of income tax, taxpayers can claim some relief and exemptions as follows except:",
+      "choices": [
+        "Gaya hidup / Life style",
+        "Insurans hayat / Life insurance",
+        "Derma / Donation",
+        "Zakat / Zakat"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Antara berikut yang manakah bukan komponen dalam pemodelan matematik?\nWhich of the following is not a component in mathematical modelling?",
+      "choices": [
+        "Membuat analogi / Making analogies",
+        "Membuat andaian / Making assumptions",
+        "Mengenalpasti pemboleh ubah / Identify variables",
+        "Memurnikan model matematik / Refining mathematical models"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Dalam Rajah 12, $PQRTV$ ialah poligon tidak sekata. $PVTS$, $QVU$, $RTU$ dan $QRS$ ialah garis lurus.\nIn Diagram 12, $PQRTV$ is an irregular polygon. $PVTS$, $QVU$, $RTU$ and $QRS$ are straight lines.\n\nDiberi $\\angle UQR$ ialah dua kali $\\angle PQV$, cari nilai $x + y + z$.\nGiven $\\angle UQR$ is twice $\\angle PQV$, find the value of $x + y + z$.",
+      "choices": [
+        "152°",
+        "160°",
+        "162°",
+        "180°"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Jadual 4 menunjukkan skor yang diperoleh 60 orang murid dalam suatu pertandingan di sebuah sekolah.\nTable 4 shows the scores of 60 students in a school contest.\n\nHitung julat antara kuartil.\nCalculate the interquartile range.",
+      "choices": [
+        "10",
+        "20",
+        "30",
+        "40"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 13 menunjukkan dua segi tiga, $P$ dan $Q$, dilukis pada grid segi empat sama.\nDiagram 13 shows two triangles, $P$ and $Q$, drawn on square grids.\n\nDiberi $Q$ ialah imej bagi $P$ di bawah satu putaran. Antara titik A, B, C dan D, yang manakah imej bagi titik $M$ di bawah putaran yang sama?\nGiven $Q$ is the image of $P$ under a rotation. Which of the points A, B, C and D is the image of point $M$ under the same rotation?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Dalam Rajah 14, $W$ ialah imej bagi $X$ di bawah satu translasi $\\begin{pmatrix} m \\\\ n \\end{pmatrix}$. Jarak $WX$ ialah 17 unit.\nIn Diagram 14, $W$ is the image of $X$ under a translation $\\begin{pmatrix} m \\\\ n \\end{pmatrix}$. $WX$ is 17 units.\n\nTranslasi $\\begin{pmatrix} m \\\\ n \\end{pmatrix}$ ialah\nThe translation $\\begin{pmatrix} m \\\\ n \\end{pmatrix}$ is",
+      "choices": [
+        "$\\begin{pmatrix} 8 \\\\ 15 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -8 \\\\ -15 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -8 \\\\ 15 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 8 \\\\ -15 \\end{pmatrix}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 15 menunjukkan graf $y = \\sin x°$.\nDiagram 15 shows the graph of $y = \\sin x°$.\n\nCari nilai $P$.\nFind the value of $P$.",
+      "choices": [
+        "285°",
+        "290°",
+        "300°",
+        "320°"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Jadual 5 menunjukkan taburan kekerapan jisim, dalam kg, 38 orang pelajar dari tingkatan 4 Sains.\nTable 5 shows the frequency distribution of weight, in kg, of 38 students from form 4 Sains.\n\nHitung sisihan piawai bagi data di atas.\nCalculate the standard deviation for the data above.",
+      "choices": [
+        "1.34",
+        "3.91",
+        "4.89",
+        "4.98"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

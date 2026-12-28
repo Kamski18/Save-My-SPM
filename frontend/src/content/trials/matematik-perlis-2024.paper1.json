@@ -1,0 +1,540 @@
+{
+  "id": "matematik-perlis-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Rajah 1 menunjukkan suatu jujukan nombor.\nDiagram 1 shows a number sequence.\n\n$$1,\\ 5,\\ 6,\\ x,\\ 17,\\ 28,\\ y$$\n\nHitung nilai $x$ dan nilai $y$.\nFind the values of $x$ and of $y$.",
+      "choices": [
+        "$x = 11$, $y = 45$",
+        "$x = 11$, $y = 39$",
+        "$x = 12$, $y = 45$",
+        "$x = 12$, $y = 39$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Jadual 1 menunjukkan rekod jualan makanan di sebuah kedai pada suatu hari tertentu.\nTable 1 shows the sales record of food in a store on a certain day.\n\nCari nisbah bilangan pek nugget kepada pek piza.\nFind the ratio of the number of packs of nugget to the number of packs of pizza.",
+      "choices": [
+        "3 : 5",
+        "4 : 5",
+        "5 : 3",
+        "5 : 4"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q2.webp",
+        "alt": "Diagram for Question 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Dalam Rajah 2, $ABCD$ ialah sebuah segiempat tepat dan $RSTU$ ialah sebuah segiempat sama.\nIn the Diagram 2, $ABCD$ is a rectangle and $RSTU$ is a square.\n\nDiberi $BX = 15$ cm. Cari perimeter kawasan berlorek, dalam cm.\nGiven that $BX = 15$ cm. Find the perimeter of the shaded region, in cm.",
+      "choices": [
+        "54",
+        "62",
+        "66",
+        "74"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q3.webp",
+        "alt": "Diagram for Question 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Suhaimi membuat pinjaman kenderaan sebanyak RM90 000 daripada sebuah bank dengan kadar faedah sebanyak 2.7% setahun. Hitung jumlah bayaran balik pinjaman jika tempoh pinjaman ialah 9 tahun.\nSuhaimi made a car loan of RM90 000 from a bank with the interest rate of 2.7% per annum. Calculate the total instalment if the loan period is 9 years.",
+      "choices": [
+        "RM1 035.83",
+        "RM12 430.00",
+        "RM21 870.00",
+        "RM111 870.00"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Tukarkan $3421_7$ dalam asas lima.\nConvert $3421_7$ in base five.",
+      "choices": [
+        "$1240_5$",
+        "$1443_5$",
+        "$12400_5$",
+        "$14430_5$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Jadual 2 menunjukkan bilangan guli di dalam tiga bekas. Bilangan guli di dalam bekas $T$ tidak ditunjukkan.\nTable 2 shows the number of marbles in three containers. The number of marbles in container $T$ is not shown.\n\nBilangan guli di dalam bekas $T$ adalah yang paling banyak. Berapakah bilangan guli yang mungkin di dalam bekas $T$?\nThe number of marbles in container $T$ is the greatest. What is the possible number of marbles in container $T$?",
+      "choices": [
+        "$23_8$",
+        "$35_6$",
+        "$203_5$",
+        "$213_4$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Antara berikut yang manakah **tidak** benar?\nWhich of the following is **not** true?",
+      "choices": [
+        "Pihak berkuasa / Authority: Jabatan Kastam Diraja Malaysia / Royal Malaysian Customs Department; Cukai / Tax: Cukai Jualan dan Perkhidmatan / Sales and Service Tax",
+        "Pihak berkuasa / Authority: Majlis perbandaran atau majlis daerah / Municipal council or district council; Cukai / Tax: Cukai Tanah / Quit Rent",
+        "Pihak berkuasa / Authority: Lembaga Hasil Dalam Negeri / Inland Revenue Board; Cukai / Tax: Cukai Pendapatan / Income Tax",
+        "Pihak berkuasa / Authority: Jabatan Pengangkutan Jalan / Road Transport Department; Cukai / Tax: Cukai Jalan / Road Tax"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Areefa memiliki sebuah rumah kediaman di Kangar Jaya. Dia menerima bil cukai pintu daripada Majlis Perbandaran Kangar. Diberi bahawa nilai tahunan ialah RM6 440 dan kadar cukai pintu ialah 8%. Hitung cukai pintu yang perlu dibayar oleh Areefa untuk setiap setengah tahun.\nAreefa owns a residential house in Kangar Jaya. She receives property assessment tax bill from Kangar Municipal Council. It is given that the annual value is RM6 440 and the property assessment tax rate is 8%. Calculate the property assessment tax payable by Areefa for each half-year.",
+      "choices": [
+        "RM515.20",
+        "RM257.60",
+        "RM128.80",
+        "RM85.87"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 3 menunjukkan maklumat kenderaan Firdaus yang ingin diinsuranskan di Pulau Pinang. Jadual 3 menunjukkan kadar yang dikenakan bagi RM1 000 yang pertama daripada jumlah yang diinsuranskan bagi polisi komprehensif.\nDiagram 3 shows the information of Firdaus's car that needs to be insured in Pulau Pinang. Table 3 shows the rate charged for the first RM1 000 of the sum insured for comprehensive policy.\n\nHitung premium kasar bagi kereta Firdaus untuk polisi insuran komprehensif.\nCalculate the gross premium of Firdaus's car under the comprehensive policy.\n\nRumus mengira premium asas polisi komprehensif bagi Semenanjung Malaysia = Kadar bagi RM1 000 yang pertama + RM26 bagi setiap RM1 000 atau sebahagian daripada itu bagi nilai yang melebihi RM1 000 yang pertama.\nThe formulae to calculate the basic premium of the comprehensive policy for Peninsular Malaysia = Rate for the first RM1 000 + RM26 for each RM1 000 or part thereof on value exceeding the first RM1 000.",
+      "choices": [
+        "RM2 166.60",
+        "RM1 794.00",
+        "RM1 599.83",
+        "RM1 624.95"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q9.webp",
+        "alt": "Diagram for Question 9"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-perlis-2024/q9-2.webp",
+          "alt": "Diagram for Question 9"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 4 menunjukkan satu garis nombor yang mewakili penyelesaian bagi satu ketaksamaan.\nDiagram 4 shows a number line represents the solution of an inequality.\n\nTentukan ketaksamaan itu.\nDetermine the inequality.",
+      "choices": [
+        "$x + 18 \\ge 2x + 13$",
+        "$x - 18 \\ge 3x - 8$",
+        "$x \\le 3x + 10$",
+        "$x \\le 2x - 5$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Diberi bahawa $\\frac{5y - 6}{3} = y + 4$. Cari nilai $y$.\nIt is given that $\\frac{5y - 6}{3} = y + 4$. Find the value of $y$.",
+      "choices": [
+        "2",
+        "3",
+        "5",
+        "9"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Jarak antara Padang Besar dan Ipoh ialah $x$ km. Sebuah kereta bergerak dari Padang Besar ke Ipoh dengan laju purata 90 km/j. Laju purata bagi perjalanan pulang dari Ipoh ke Padang Besar ialah 105 km/j. Masa yang diambilnya berkurang sebanyak 30 minit. Hitung nilai $x$.\nThe distance between Padang Besar and Ipoh is $x$ km. A car travels from Padang Besar to Ipoh at an average speed of 90 km/h. The average speed for the way back from Ipoh to Padang Besar is 105 km/h. The time it takes is decrease by 30 minutes. Calculate the value of $x$.",
+      "choices": [
+        "315",
+        "310",
+        "300",
+        "290"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 5 menunjukkan lakaran bagi suatu graf fungsi kuadratik. Diberi titik minimum bagi graf tersebut ialah $(-2, -8)$.\nDiagram 5 shows a sketch of the graph of a quadratic function. Given that the minimum point of the graph of the function is $(-2, -8)$.\n\nTentukan fungsi kuadratik yang mewakili graf tersebut.\nDetermine the quadratic function represented by the graph.",
+      "choices": [
+        "$f(x) = x^2 - 8x + 4$",
+        "$f(x) = x^2 + 8x + 4$",
+        "$f(x) = x^2 - 8x + 12$",
+        "$f(x) = x^2 + 8x + 12$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Antara berikut yang manakah memuaskan ketaksamaan linear $2y \\le -x + 6$?\nWhich of the following region satisfies the linear inequalities $2y \\le -x + 6$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 6 menunjukkan suatu satah Cartes yang berlabel A, B, C dan D.\nDiagram 6 shows a Cartesian plane labelled A, B, C and D.\n\nKenalpasti kawasan yang manakah memuaskan ketaksamaan bagi $y \\le 3x$, $y \\ge 5$ dan $x < 8$?\nIdentify the region that satisfy the inequalities of $y \\le 3x$, $y \\ge 5$ and $x < 8$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 7 menunjukkan graf laju-masa bagi gerakan sebuah kereta.\nDiagram 7 shows the speed-time graph for the motion of a car.\n\nAntara pernyataan berikut, yang manakah benar tentang gerakan kereta itu?\nWhich of the following statements is true about the motion of the car?",
+      "choices": [
+        "Kereta mengalami pecutan dengan kadar 0.4 m s⁻² dalam tempoh 10 saat pertama. / The car accelerates at a rate 0.4 m s⁻² for the first 10 seconds.",
+        "Kereta bergerak dengan laju seragam 25 m s⁻¹ dari saat ke-10 hingga saat ke-20. / The car moves at a uniform speed of 25 m s⁻¹ from 10th seconds till 20th seconds.",
+        "Kadar perubahan laju terhadap masa bagi 5 saat terakhir ialah –5 m s⁻¹. / The rate of change of speed for the last 5 seconds is –5 m s⁻¹.",
+        "Jumlah jarak yang dilalui oleh kereta bagi 10 saat terakhir ialah 125 m. / Distance travelled by the car for the last 10 seconds is 125 m."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 8 menunjukkan graf jarak-masa bagi gerakan sebuah motosikal.\nDiagram 8 shows the distance-time graph for the motion of a motorcycle.\n\nDiberi laju motosikal itu bagi 20 minit terakhir ialah 60 km j⁻¹, cari nilai $x$.\nGiven the speed of the motorcycle for the last 20 minutes is 60 km h⁻¹, find the value of $x$.",
+      "choices": [
+        "50",
+        "40",
+        "30",
+        "20"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Antara pernyataan berikut, yang manakah menghuraikan persamaan $\\frac{7}{y} = 14\\sqrt[3]{x}$?\nWhich of the following statement, describe the equation $\\frac{7}{y} = 14\\sqrt[3]{x}$?",
+      "choices": [
+        "$y$ berubah secara langsung dengan $\\sqrt[3]{x}$. / $y$ varies directly to $\\sqrt[3]{x}$.",
+        "$y$ berubah secara songsang dengan $\\sqrt[3]{x}$. / $y$ varies inversely to $\\sqrt[3]{x}$.",
+        "$y$ berubah secara langsung dengan $x^3$. / $y$ varies directly to $x^3$.",
+        "$y$ berubah secara songsang dengan $x^3$. / $y$ varies inversely to $x^3$."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Encik Foo menempah dewan untuk meraikan hari jadi anaknya. Masa yang digunakan $t$, dalam jam, untuk menyusun kerusi berubah secara langsung dengan bilangan kerusi, $x$, dan secara songsang dengan bilangan pekerja, $y$. Dia mengupah 3 orang pekerja dalam masa 2 jam untuk menyusun 150 kerusi. Hitung bilangan pekerja yang diperlukan untuk menyusun 150 kerusi dalam masa 1 jam.\nEncik Foo booked a hall to celebrate his son's birthday. The time spent $t$, in hour to arrange the chair varies directly as the number of seats, $x$, and inversely as the number of employees, $y$. He hired 3 employees for 2 hours to arrange 150 seats. Calculate the numbers of employees needed to arrange 150 seats in 1 hour.",
+      "choices": [
+        "6",
+        "5",
+        "4",
+        "3"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Diberi matriks $B = \\begin{bmatrix} 1 & -16 \\\\ 20 & 4 \\end{bmatrix}$, hitung nilai $b_{12} + b_{21}$.\nGiven matrix $B = \\begin{bmatrix} 1 & -16 \\\\ 20 & 4 \\end{bmatrix}$, calculate the value of $b_{12} + b_{21}$.",
+      "choices": [
+        "36",
+        "20",
+        "$-36$",
+        "$-16$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "$$\\begin{pmatrix} 3 & 2 \\\\ 6 & 4 \\end{pmatrix} + \\begin{pmatrix} 5 & 7 \\\\ 4 & 1 \\end{pmatrix} - \\begin{pmatrix} -1 & 3 \\\\ 8 & 1 \\end{pmatrix} =$$",
+      "choices": [
+        "$\\begin{pmatrix} 7 & 6 \\\\ 2 & 2 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 9 & 6 \\\\ 2 & 6 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 9 & 6 \\\\ 2 & 4 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 7 & 9 \\\\ 2 & 6 \\end{pmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "$$56_7 + 134_7 =$$",
+      "choices": [
+        "$115_7$",
+        "$190_7$",
+        "$223_7$",
+        "$361_7$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 9 menunjukkan sebuah dewan makan yang berukuran 12 m panjang dan 8 m lebar yang dihamparkan dengan dua belas bidang permaidani berbentuk bulatan. Diameter satu permaidani itu berukuran 1.4 m.\nDiagram 9 shows a dining hall measuring 12 m long and 8 m wide. It is laid with twelve circular carpets. The diameter of each carpet 1.4 m.\n\nDengan menggunakan $\\pi = \\frac{22}{7}$, hitung luas, dalam m², kawasan lantai dewan yang tidak dilitupi permaidani.\nBy using $\\pi = \\frac{22}{7}$, calculate the area, in m², that is not covered by carpet.",
+      "choices": [
+        "22.08",
+        "59.04",
+        "77.52",
+        "94.96"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 10 menunjukkan logo sebuah hotel yang merupakan gabungan bentuk sebuah segiempat sama dan empat buah pentagon sekata.\nDiagram 10 shows a logo of a hotel which is a combination of a square and four regular pentagons.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "54",
+        "45",
+        "36",
+        "30"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Dalam Rajah 11, $MSN$ adalah tangen kepada bulatan $PQRS$ di titik $S$ dengan pusat $O$. $POS$ ialah diameter kepada bulatan tersebut.\nIn Diagram 11, $MSN$ is a tangent to the circle $PQRS$ at point $S$ with centre $O$. $POS$ is a diameter of the circle.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "23",
+        "25",
+        "59",
+        "71"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 12 menunjukkan dua segi empat sama $ABCD$ dan $PQRS$ dilukis pada grid segi empat sama. $PQRS$ ialah imej bagi $ABCD$ di bawah pembesaran dengan pusat $O$.\nDiagram 12 shows two squares, $ABCD$ and $PQRS$ drawn on square grids. $PQRS$ is the image of $ABCD$ under an enlargement with the centre $O$.\n\nCari faktor skala bagi pembesaran itu.\nFind the scale factor of the enlargement.",
+      "choices": [
+        "3",
+        "$\\frac{1}{3}$",
+        "$-3$",
+        "$-\\frac{1}{3}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 13 menunjukkan dua segi tiga $PQS$ dan $QRS$. $PSR$ ialah garis lurus.\nDiagram 13 shows two triangles $PQS$ and $QRS$. $PSR$ is a straight line.\n\nDiberi $\\angle PQS = 90°$, $SR = 8$ cm, $PQ = 16$ cm dan $5SR = 2PS$. Cari $\\cos x° + \\tan y°$.\nGiven $\\angle PQS = 90°$, $SR = 8$ cm, $PQ = 16$ cm and $5SR = 2PS$. Find $\\cos x° + \\tan y°$.",
+      "choices": [
+        "$-\\frac{32}{15}$",
+        "$-\\frac{8}{15}$",
+        "$\\frac{8}{15}$",
+        "$\\frac{32}{15}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 14 menunjukkan graf $y = \\cos 2x°$.\nDiagram 14 shows the graph of $y = \\cos 2x°$.\n\nCari nilai $p$.\nFind the value of $p$.",
+      "choices": [
+        "90",
+        "180",
+        "270",
+        "360"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Antara pernyataan majmuk berikut, yang manakah benar?\nWhich of the following compound statements is true?",
+      "choices": [
+        "2 dan 21 ialah nombor perdana. / 2 and 21 are prime numbers.",
+        "Pentagon mempunyai 5 sisi dan heptagon mempunyai 8 sisi. / Pentagon has 5 sides and heptagon has 8 sides.",
+        "81 ialah nombor perdana atau kuasa dua sempurna. / 81 is prime number or perfect square.",
+        "$\\{r, s\\}$ mempunyai 3 subset atau 3 unsur. / $\\{r, s\\}$ have 3 subsets or 3 elements."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Tentukan kontrapositif bagi implikasi yang diberikan:\nDetermine the contrapositive for the given implication:\n\nJika $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ maka $A \\cap B \\ne \\{\\ \\}$\nIf $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$ then $A \\cap B \\ne \\{\\ \\}$",
+      "choices": [
+        "Jika / If $A \\cap B \\ne \\{\\ \\}$ maka / then $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$",
+        "Jika / If $A \\cap B \\ne \\{\\ \\}$ maka / then $n(A \\cup B) \\ne n(A) + n(B) - n(A \\cap B)$",
+        "Jika / If $A \\cap B = \\{\\ \\}$ maka / then $n(A \\cup B) \\ne n(A) + n(B) - n(A \\cap B)$",
+        "Jika / If $n(A \\cup B) \\ne n(A) + n(B) - n(A \\cap B)$ maka / then $A \\cap B = \\{\\ \\}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 15 ialah gambar rajah Venn yang menunjukkan bilangan unsur dalam set $P$, set $Q$ dan set $R$ dengan keadaan set semesta, $\\xi = P \\cup Q \\cup R$.\nDiagram 15 is a Venn diagram that shows the number of elements in set $P$, set $Q$ and set $R$ such that the universal set, $\\xi = P \\cup Q \\cup R$.\n\nTentukan bilangan unsur bagi set $(Q \\cap R) \\cup P'$.\nDetermine the number of elements for set $(Q \\cap R) \\cup P'$.",
+      "choices": [
+        "7",
+        "10",
+        "12",
+        "17"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Gambar rajah Venn di bawah menunjukkan set semesta $\\xi = \\{$Murid-murid tingkatan lima$\\}$, set $A = \\{$Murid yang suka makan laksa$\\}$ dan set $B = \\{$Murid yang suka makan bihun sup$\\}$.\nVenn diagram below shows the universal set, $\\xi = \\{$Form five students$\\}$, Set $A = \\{$Student who like to eat laksa$\\}$ and set $B = \\{$Student who like to eat bihun sup$\\}$.\n\nDiberi $n(\\xi) = 100$, $n(A) = 60$, $n(B) = 45$ dan $n(A \\cap B) = 15$. Cari bilangan murid yang tidak suka makan kedua-dua makanan tersebut.\nGiven $n(\\xi) = 100$, $n(A) = 60$, $n(B) = 45$ and $n(A \\cap B) = 15$. Find the number of students who are dislike in both of the food.",
+      "choices": [
+        "10",
+        "15",
+        "85",
+        "90"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 17 menunjukkan satu graf yang mempunyai gelung dan berbilang tepi.\nDiagram 17 shows a graph that has loops and multiple edges.\n\nTentukan bilangan tepi dan darjah bagi graf di atas.\nDetermine the number of edge and degree for the graph above.",
+      "choices": [
+        "Tepi / Edges: 7; Darjah / Degrees: 14",
+        "Tepi / Edges: 8; Darjah / Degrees: 16",
+        "Tepi / Edges: 9; Darjah / Degrees: 18",
+        "Tepi / Edges: 10; Darjah / Degrees: 20"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 18 menunjukkan carta palang yang mewakili keuntungan Syarikat Fawwaz Maju dari tahun 2016 hingga tahun 2021.\nDiagram 18 shows a bar chart which represents the profit of Syarikat Fawwaz Maju from 2016 to 2021.\n\nHitung jumlah keuntungan sepanjang 6 tahun itu.\nCalculate the total profit for the 6 years.",
+      "choices": [
+        "RM16 juta / RM16 millions",
+        "RM8 juta / RM8 millions",
+        "RM5 juta / RM5 millions",
+        "RM0.83 juta / RM0.83 millions"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 19 menunjukkan satu set data.\nDiagram 19 shows a set of data.\n\nCari median bagi data tersebut.\nFind the median for the data.",
+      "choices": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Permudahkan.\nSimplify.\n\n$$(3a^{-1}b)^2 \\times \\frac{ac^4}{c^3}$$",
+      "choices": [
+        "$\\frac{3b^2c}{a}$",
+        "$\\frac{3ab^2}{c}$",
+        "$\\frac{3ab^2}{c^7}$",
+        "$\\frac{3b^2c^7}{a}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Sebuah beg mengandungi 18 keping kad berwarna hijau dan kuning. Bilangan kad hijau adalah dua kali ganda bilangan kad kuning. Dua keping kad dipilih secara rawak daripada beg tanpa penggantian. Hitung kebarangkalian mendapat kad yang sama warna.\nA $\\frac{9}{17}$",
+      "choices": [
+        "bag contains 18 green and yellow cards. The number of green cards is twice of yellow cards. Two cards are selected at random from the bag without replacement. Calculate the probability both cards with the same colour are chosen.",
+        "$\\frac{1}{2}$",
+        "$\\frac{5}{9}$",
+        "$\\frac{7}{9}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Dalam satu tinjauan terhadap 30 orang murid Lima Bitara menunjukkan bahawa 17 orang murid minat Matematik, 8 orang murid minat Matematik dan Sains, dan 15 orang murid minat Sains. Jika seorang murid dipilih secara rawak, cari kebarangkalian bahawa murid itu suka Matematik atau Sains.\nIn a survey of 30 pupils of Five Bitara shows that 17 pupils like Mathematics, 8 pupils like Mathematics and Science, and 15 pupils like Science. If a pupil chosen at random, find the probability that the pupil likes Mathematics or Science.",
+      "choices": [
+        "$\\frac{4}{5}$",
+        "$\\frac{8}{15}$",
+        "$\\frac{11}{15}$",
+        "$\\frac{17}{60}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Jadual 4 menunjukkan maklumat bagi nilai $\\sum x$ dan $\\sum x^2$ bagi suatu set data.\nTable 4 shows an information for the values of $\\sum x$ and $\\sum x^2$ for a set of data.\n\n$N = 6$, $\\sum x = 45$, $\\sum x^2 = 373$\n\nHitung varians.\nCalculate the variance.",
+      "choices": [
+        "2.43",
+        "5.92",
+        "7.26",
+        "7.39"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 20 menunjukkan data bagi kaji selidik bilangan pokok dalam bentuk plot kotak.\nDiagram 20 shows the data for a survey of the number of trees in the form of box plot.\n\nCari nilai julat antara kuartil bagi data di atas.\nFind the interquartile range for the above data.",
+      "choices": [
+        "4",
+        "8",
+        "12",
+        "14"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

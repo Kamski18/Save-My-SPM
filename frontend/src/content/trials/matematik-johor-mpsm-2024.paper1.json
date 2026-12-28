@@ -1,0 +1,520 @@
+{
+  "id": "matematik-johor-mpsm-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Cari nilai berikut:\nFind the value of:\n\n$$5(-3 + 10) + \\frac{3}{4} \\div 0.2$$",
+      "choices": [
+        "35.55",
+        "38.75",
+        "65.55",
+        "68.75"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan satu jujukan nombor. Apakah pola bagi jujukan nombor itu?\nDiagram 1 shows a sequence of numbers. What is the pattern of the sequence of numbers?\n\n$$-6.8,\\ -3.3,\\ 0.2,\\ 3.7,\\ 7.2,\\ \\dots$$",
+      "choices": [
+        "Tambah 2.5 kepada nombor sebelumnya / Add 2.5 to the previous number",
+        "Tolak nombor sebelumnya dengan 2.5 / Subtract the previous number by 2.5",
+        "Tambah 3.5 kepada nombor sebelumnya / Add 3.5 to the previous number",
+        "Tolak nombor sebelumnya dengan 3.5 / Subtract the previous number by 3.5"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Jika $y^6 \\times y^{-a} = y^7$, maka $a =$\nIf $y^6 \\times y^{-a} = y^7$, then $a =$",
+      "choices": [
+        "$-1$",
+        "0",
+        "1",
+        "2"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 berikut menunjukkan sebuah trapezium.\nDiagram 2 shows a trapezium.\n\nHitung luas, dalam m², trapezium itu dalam bentuk piawai.\nCalculate the area, in m², of the trapezium in standard form.",
+      "choices": [
+        "$1.38 \\times 10^{-2}$",
+        "$1.38 \\times 10^{2}$",
+        "$2.76 \\times 10^{-2}$",
+        "$2.76 \\times 10^{2}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q4.webp",
+        "alt": "Diagram for Question 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "$14506_9 =$",
+      "choices": [
+        "$(1 \\times 9^3) + (4 \\times 9^2) + (5 \\times 9^1) + (6 \\times 9^0)$",
+        "$(1 \\times 9^4) + (4 \\times 9^3) + (5 \\times 9^1) + (6 \\times 9^0)$",
+        "$(1 \\times 9^4) + (4 \\times 9^3) + (5 \\times 9^2) + (6 \\times 9^1)$",
+        "$(1 \\times 9^4) + (4 \\times 9^3) + (5 \\times 9^2) + (6 \\times 9^0)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Dalam suatu kuiz, Faiz memperoleh $340_7$ mata, $351_7$ mata, $336_7$ mata dan $342_7$ mata. Berapakah hasil tambah dua skor yang paling rendah?\nIn a quiz, Faiz obtained $340_7$ points, $351_7$ points, $336_7$ points and $342_7$ points. What is the sum of the two lowest scores?",
+      "choices": [
+        "$1002_7$",
+        "$1006_7$",
+        "$1012_7$",
+        "$1023_7$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Jadual 1 menunjukkan simpanan Salmi dalam satu akaun simpanan tetap.\nTable 1 shows Salmi's savings in a fixed deposit account.\n\nHitung perbezaan dalam faedah jika Salmi ditawarkan faedah kompaun yang dikompaunkan setiap 6 bulan berbanding dengan faedah mudah.\nCalculate the difference in interest earned if Salmi is offered compound interest compounded once every 6 months as compared to simple interest.",
+      "choices": [
+        "RM108.85",
+        "RM115.25",
+        "RM130.95",
+        "RM138.85"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q7.webp",
+        "alt": "Diagram for Question 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Jadual 2 di bawah menunjukkan harga makanan dan kuantiti yang dipesan oleh Subra.\nTable 2 shows the food prices and quantities ordered by Subra.\n\nCukai perkhidmatan 6% adalah termasuk dalam bil Subra. Hitung bil Subra.\n6% service tax is included in the bill. Calculate Subra's bill.",
+      "choices": [
+        "RM17.50",
+        "RM18.55",
+        "RM23.32",
+        "RM24.50"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Lily telah menerima pampasan daripada syarikat insurans keretanya sebanyak RM1 490. Jika polisi insuransnya itu mempunyai deduktibel sebanyak RM500, hitung jumlah sebenar kerugian yang dialami oleh Lily.\nLily had received a compensation of RM1 490 from her car's insurance company. If her insurance policy has a deductible of RM500, calculate the actual loss suffered by Lily.",
+      "choices": [
+        "RM990",
+        "RM1 090",
+        "RM1 440",
+        "RM1 990"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Faktorkan $9x^2 - 36$\nFactorise $9x^2 - 36$",
+      "choices": [
+        "$3x - 6$",
+        "$3x^2 - 6$",
+        "$(3x - 6)(3x + 6)$",
+        "$(3x - 6)(3x - 6)$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Diberi bahawa $4 - \\frac{1}{r} = 2s$. Ungkapkan $r$ dalam sebutan $s$.\nGiven $4 - \\frac{1}{r} = 2s$. Express $r$ in terms of $s$.",
+      "choices": [
+        "$r = \\frac{4}{2s}$",
+        "$r = \\frac{1}{4 - 2s}$",
+        "$r = \\frac{1}{4 + 2s}$",
+        "$r = \\frac{4}{2s}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 3 menunjukkan garis lurus $KL$ pada suatu satah Cartes.\nDiagram 3 shows a straight line $KL$ on a Cartesian plane.\n\nDiberi bahawa $OL = 2\\,OK$. Cari kecerunan garis lurus $KL$.\nIt is given $OL = 2\\,OK$. Find the gradient of straight line $KL$.",
+      "choices": [
+        "$\\frac{1}{2}$",
+        "$-\\frac{1}{2}$",
+        "$-2$",
+        "2"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 4 menunjukkan graf fungsi kuadratik bagi $f(x) = x^2 + 2x$. Antara berikut, manakah menunjukkan titik minimum bagi graf fungsi kuadratik tersebut?\nDiagram 4 shows the quadratic function graph $f(x) = x^2 + 2x$. Which of the following shows the minimum point of the quadratic function graph?",
+      "choices": [
+        "$(-1, -1)$",
+        "$(1, 1)$",
+        "$(1, -1)$",
+        "$(-1, 1)$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Antara ketaksamaan berikut, yang manakah mempunyai titik $(1, 4)$ sebagai suatu penyelesaian?\nWhich of the following inequality has a point $(1, 4)$ as a solution?",
+      "choices": [
+        "$4x + 3y < 16$",
+        "$4x + 3y < 5$",
+        "$4x + 3y \\le 16$",
+        "$4x + 3y \\le -5$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan suatu rantau berlorek yang ditakrifkan oleh suatu sistem ketaksamaan linear.\nDiagram 5 shows a shaded region defined by a system of linear inequalities.\n\nAntara berikut, manakah ketaksamaan yang mewakili rantau berlorek, selain daripada $x \\ge 0$ dan $y \\ge 0$?\nWhich of the following inequalities represent the shaded region other than $x \\ge 0$ and $y \\ge 0$?",
+      "choices": [
+        "$2y \\le x + 12$, $y < 2x + 12$",
+        "$2y < -x + 12$, $y \\le -2x + 12$",
+        "$2y > -x + 12$, $y \\ge 2x + 12$",
+        "$2y \\ge x + 12$, $y > 2x + 12$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 6 menunjukkan graf jarak-masa bagi sebuah kereta dalam tempoh 12 saat.\nDiagram 6 shows a distance-time graph of a car in a period of 12 seconds.\n\nDiberi bahawa kadar perubahan jarak dalam tempoh 9 saat terakhir ialah 12 ms⁻¹, cari nilai $U$.\nGiven the rate of change of distance for the last 9 seconds is 12 ms⁻¹, find the value of $U$.",
+      "choices": [
+        "108",
+        "180",
+        "60",
+        "66"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Diberi $P$ berubah secara songsang dengan punca kuasa tiga $Q$. Jika $P = 2$ apabila $Q = 27$, hitung nilai $Q$ jika $P = 12$.\nIt is given that $P$ varies inversely with the cube root of $Q$. If $P = 2$ when $Q = 27$, calculate the value of $Q$ if $P = 12$.",
+      "choices": [
+        "$\\frac{1}{2}$",
+        "2",
+        "$\\frac{1}{8}$",
+        "8"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Diberi bahawa $GH^3 = k$, dengan keadaan $k$ ialah suatu pemalar. Antara pernyataan berikut, yang manakah benar?\nGiven $GH^3 = k$, such that $k$ is a constant. Which of the following statements is true?",
+      "choices": [
+        "$G$ berubah secara langsung dengan kuasa tiga $H$. / $G$ varies directly as cube of $H$.",
+        "$G$ berubah secara langsung dengan punca kuasa tiga $H$. / $G$ varies directly as cube root of $H$.",
+        "$G$ berubah secara songsang dengan kuasa tiga $H$. / $G$ varies inversely as cube of $H$.",
+        "$G$ berubah secara songsang dengan punca kuasa tiga $H$. / $G$ varies inversely as cube root of $H$."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Syarikat Toy N Us mendapati bahawa jumlah mainan yang dijual, $P$, berubah secara langsung dengan kos iklan mereka, $M$, dan berubah secara songsang dengan harga setiap mainan, $L$. Jika RM30 000 dibelanjakan untuk iklan dan harga mainan berharga RM75, maka 1 500 unit mainan telah dijual. Hitung jumlah mainan yang dijual sekiranya jumlah kos iklan dan harga mainan dinaikkan masing-masing menjadi RM50 000 dan RM100.\nToy N Us company found that the number of toys sold, $P$, varies directly as their advertising cost, $M$, and inversely as the price of each toy, $L$. If RM30 000 was spent on advertising and the price of the toys was RM75, then 1 500 units of toys have been sold. Calculate the number of toys sold if the total cost of advertising and the price of toys are increased to RM50 000 and RM100 respectively.",
+      "choices": [
+        "2 875",
+        "2 000",
+        "1 800",
+        "1 875"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Diberi bahawa $2Y - \\begin{pmatrix} 2 & 6 \\\\ -4 & 3 \\end{pmatrix} = \\begin{pmatrix} 4 & 6 \\\\ 8 & 11 \\end{pmatrix}$. Cari matriks $Y$.\nIt is given that $2Y - \\begin{pmatrix} 2 & 6 \\\\ -4 & 3 \\end{pmatrix} = \\begin{pmatrix} 4 & 6 \\\\ 8 & 11 \\end{pmatrix}$. Find matrix $Y$.",
+      "choices": [
+        "$\\begin{pmatrix} 3 & 6 \\\\ 6 & 7 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & 6 \\\\ 2 & 4 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 6 & 0 \\\\ 12 & 13 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 3 & 6 \\\\ 2 & 7 \\end{pmatrix}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Cari nilai $x$ dan $y$ bagi persamaan matriks berikut.\nFind the value of $x$ and $y$ of the following matrix equation.\n\n$$\\begin{pmatrix} 2x & y + 2 \\\\ -1 & 1 \\end{pmatrix}\\begin{pmatrix} 1 & 0 \\\\ x & 3 \\end{pmatrix} = \\begin{pmatrix} 70 & 15 \\\\ 9 & 3 \\end{pmatrix}$$",
+      "choices": [
+        "$x = 10$, $y = 3$",
+        "$x = 3$, $y = 10$",
+        "$x = -10$, $y = -3$",
+        "$x = -3$, $y = -10$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 7 menunjukkan Abu memandang ke arah puncak pokok, $P$ dan kemudian memandang ke arah kaki pokok, $Q$.\nDiagram 7 shows Abu looking towards the top of the tree, $P$ and then looking at the foot of the tree, $Q$.\n\nAbu berdiri 10 m dari pokok itu. Sudut dongak $P$ dari arah mata Abu ialah 44°. Sudut tunduk $Q$ dari arah mata Abu ialah 7°. Cari ketinggian pokok itu.\nAbu is standing 10 m from the tree. The angle of elevation of $P$ from Abu's eyes is 44°. The angle of depression of $Q$ from Abu's eyes is 7°. Find the height of the tree.",
+      "choices": [
+        "1.22 m",
+        "8.44 m",
+        "9.66 m",
+        "10.88 m"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Isipadu sebuah tangki berbentuk silinder ialah $V = 700$ m³. Luas tapak tangki tersebut ialah $(4p - 5)$ m² dan tingginya ialah $2p$ m. Hitung nilai sebenar tinggi tangki tersebut, dalam m.\nThe volume of a cylindrical tank is $V = 700$ m³. The base area of the tank is $(4p - 5)$ m² and the height is $2p$ m. Calculate the actual value of the height of the tank, in m.",
+      "choices": [
+        "20",
+        "87.5",
+        "116.67",
+        "175"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 8 menunjukkan $PQR$ ialah tangen kepada bulatan berpusat $O$, di titik $Q$. $PQR$ ialah garis lurus.\nDiagram 8 shows $PQR$ is a tangent to the circle with centre $O$, at point $Q$. $PQR$ is a straight line.\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "36",
+        "44",
+        "50",
+        "54"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Teselasi ialah pola bagi bentuk ________ yang memenuhi suatu satah tanpa ruang kosong atau pertindihan.\nTessellation is a pattern of ________ shape that fills a plane without leaving empty spaces or overlapping.",
+      "choices": [
+        "Berulang / recurring",
+        "Oktagon / octagon",
+        "Poligon / polygon",
+        "Berubah / shift"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 9 menunjukkan pentagon $JKLMN$ ialah imej kepada pentagon $PKQRS$ di bawah suatu pembesaran dengan faktor skala $k$.\nDiagram 9 shows pentagon $JKLMN$ is the image of pentagon $PKQRS$ under an enlargement with scale factor $k$.\n\nNyatakan nilai $k$.\nState the value of $k$.",
+      "choices": [
+        "$-\\frac{1}{2}$",
+        "$\\frac{1}{2}$",
+        "$-2$",
+        "2"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Jika $\\sin \\theta = \\frac{3}{5}$ dan $\\tan \\theta = \\frac{24}{25}$. Cari nilai $\\cos \\theta$.\nIf $\\sin \\theta = \\frac{3}{5}$ and $\\tan \\theta = \\frac{24}{25}$. Find the value of $\\cos \\theta$.",
+      "choices": [
+        "$\\frac{3}{8}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{6}{8}$",
+        "$\\frac{7}{8}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 10 menunjukkan suatu gabungan pepejal geometri. Antara berikut, yang manakah ialah pelan bagi gabungan pepejal tersebut?\nDiagram 10 shows a combined geometric solid. Which of the following is the plan?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q28.webp",
+        "alt": "Diagram for Question 28"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-johor-mpsm-2024/q28-2.webp",
+          "alt": "Diagram for Question 28"
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "stem": "Antara berikut yang manakah merupakan satu pernyataan?\nWhich of the following is a statement?",
+      "choices": [
+        "Apakah maksud pengiklanan? / What does advertising mean?",
+        "Faktor sepunya terbesar bagi 18 dan 27 ialah 9. / The greatest common factor of 18 and 27 is 9.",
+        "Pergi cuci tangan anda. / Go wash your hands.",
+        "$x + 3 = 5$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 30,
+      "stem": "Lengkapkan hujah deduktif berikut.\nComplete the following deductive argument.\n\nPremis 1 / Premise 1: ________\n\nPremis 2 / Premise 2: $\\theta \\ne 30°$\n\nKesimpulan / Conclusion: $\\tan \\theta \\ne \\frac{1}{\\sqrt{3}}$",
+      "choices": [
+        "Jika $\\theta = 30°$, maka $\\tan \\theta = \\frac{1}{\\sqrt{3}}$ / If $\\theta = 30°$, then $\\tan \\theta = \\frac{1}{\\sqrt{3}}$",
+        "Jika $\\theta \\ne 30°$, maka $\\tan \\theta \\ne \\frac{1}{\\sqrt{3}}$ / If $\\theta \\ne 30°$, then $\\tan \\theta \\ne \\frac{1}{\\sqrt{3}}$",
+        "Jika $\\tan \\theta = \\frac{1}{\\sqrt{3}}$, maka $\\theta = 30°$ / If $\\tan \\theta = \\frac{1}{\\sqrt{3}}$, then $\\theta = 30°$",
+        "Jika $\\tan \\theta \\ne \\frac{1}{\\sqrt{3}}$, maka $\\theta \\ne 30°$ / If $\\tan \\theta \\ne \\frac{1}{\\sqrt{3}}$, then $\\theta \\ne 30°$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Diberi set semesta, $\\xi = \\{x : x$ ialah integer, $10 \\le x \\le 20\\}$, set $M = \\{x : x$ ialah nombor ganjil$\\}$, set $N = \\{x : x$ ialah nombor perdana$\\}$ dan set $P = \\{11, 14, 17, 19\\}$. Senaraikan semua unsur bagi set $(M \\cup P) \\cap N$.\nGiven that universal set, $\\xi = \\{x : x$ is an integer, $10 \\le x \\le 20\\}$, set $M = \\{x : x$ is an odd number$\\}$, set $N = \\{x : x$ is a prime number$\\}$ and set $P = \\{11, 14, 17, 19\\}$. List all the elements of the set $(M \\cup P) \\cap N$.",
+      "choices": [
+        "$\\{11, 15, 17, 19\\}$",
+        "$\\{11, 14, 17, 19\\}$",
+        "$\\{11, 13, 17, 19\\}$",
+        "$\\{11, 12, 17, 19\\}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Gambar rajah Venn di bawah menunjukkan set $K$, set $L$ dan set $M$ dengan keadaan set semesta, $\\xi = \\{10, 11, 12, 13, 14, 15, 16, 17, 18, 19\\}$.\nThe Venn diagram below shows set $K$, set $L$ and set $M$ with the universal set, $\\xi = \\{10, 11, 12, 13, 14, 15, 16, 17, 18, 19\\}$.\n\nBerapakah bilangan unsur bagi persilangan set $K \\cap L \\cap M$?\nWhat is the number of elements of the intersection of the sets $K \\cap L \\cap M$?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Manakah graf terarah yang paling sesuai berdasarkan maklumat di bawah?\nWhich directed graph is most appropriate based on the information below?\n\n$V = \\{M, N, P, Q\\}$\n\n$E = \\{(M, N), (M, P), (N, P), (P, Q)\\}$",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 11 di bawah menunjukkan maklumat sukan kegemaran dalam sebuah sekolah.\nDiagram 11 below shows the favourite sports information in a school.\n\nHitung bilangan murid yang menggemari sukan skuasy dan hoki jika jumlah murid di sekolah tersebut adalah 580 orang murid.\nCalculate the number of students who like squash and hockey if the total number of students in the school is 580 students.",
+      "choices": [
+        "116",
+        "145",
+        "174",
+        "319"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Hitung varians bagi set data di bawah.\nCalculate the variance of the data set below.\n\n$$3,\\ 6,\\ 10,\\ 13,\\ 15,\\ 15,\\ 17$$",
+      "choices": [
+        "10.667",
+        "24.215",
+        "11.286",
+        "23.055"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Kebarangkalian Encik Ali membeli sebuah telefon bimbit baru adalah $\\frac{5}{7}$. Hitung kebarangkalian bahawa Encik Ali tidak membeli telefon bimbit tersebut.\nThe probability of Mr. Ali buying a new mobile phone is $\\frac{5}{7}$. Calculate the probability that Mr. Ali did not buy the mobile phone.",
+      "choices": [
+        "$\\frac{1}{7}$",
+        "$\\frac{2}{7}$",
+        "$\\frac{3}{7}$",
+        "$\\frac{4}{7}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Sebuah kelas terdiri daripada empat orang rumah sukan merah, lapan orang rumah sukan biru dan sembilan orang rumah sukan hijau. Dua orang murid dipilih secara rawak dari kelas tersebut. Hitung kebarangkalian murid yang dipilih adalah daripada rumah sukan yang berbeza.\nA $\\frac{1}{35}$",
+      "choices": [
+        "class consists of four students from the red sports house, eight from the blue sports house and nine from the green sports house. Two students are randomly selected from the class. Calculate the probability that the selected students are from different sports houses.",
+        "$\\frac{1}{3}$",
+        "$\\frac{2}{3}$",
+        "$\\frac{6}{35}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 38,
+      "stem": "Jadual 3 menunjukkan satu set data yang diperolehi dari suatu kajian bagi 100 orang responden berkaitan sukan yang digemari.\nTable 3 shows a set of data obtained from a study of 100 respondents related to favourite sports.\n\nHitungkan bilangan yang hanya suka satu sukan sahaja jika terdapat responden yang menggemari ketiga-tiga sukan.\nCalculate the number who like only one sport if there are respondents who like all three sports.",
+      "choices": [
+        "48",
+        "45",
+        "35",
+        "13"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 12 menunjukkan maklumat yang terdapat pada plot kotak.\nDiagram 12 shows the information available on the box plot.\n\nHitungkan julat antara kuartil bagi plot kotak tersebut.\nCalculate the interquartile range for the box plot.",
+      "choices": [
+        "8",
+        "10",
+        "16",
+        "22"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 13 menunjukkan ogif bagi kandungan gula yang diambil oleh 70 orang dewasa.\nDiagram 13 shows the ogive of sugar content taken by 70 adults.\n\nHitung hasil tolak antara persentil ke-20 dan persentil ke-70 bagi ogif tersebut.\nCalculate the difference between the 20th percentile and the 70th percentile for the ogive.",
+      "choices": [
+        "8",
+        "10",
+        "22",
+        "32"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-mpsm-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

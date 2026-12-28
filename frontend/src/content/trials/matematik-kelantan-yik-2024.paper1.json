@@ -1,0 +1,498 @@
+{
+  "id": "matematik-kelantan-yik-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Bundarkan 0.04547 kepada tiga angka bererti dan kemudian, tambah dengan 0.00732.\nRound off 0.04547 to three significant figures and then, add to 0.00732.",
+      "choices": [
+        "$5.229 \\times 10^{-2}$",
+        "$5.282 \\times 10^{-2}$",
+        "$5.292 \\times 10^{-2}$",
+        "$5.328 \\times 10^{-2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Permudahkan:\nSimplify:\n\n$$\\frac{6^{-1}m^2}{(36m)^{\\frac{3}{2}}} \\times \\left(6m^{\\frac{1}{2}}\\right)^3$$",
+      "choices": [
+        "$\\frac{1}{6}m^2$",
+        "$\\sqrt{6m}$",
+        "$\\sqrt{6m^2}$",
+        "$6m^{-2}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Diberi $110010_2 - x_2 = 101_2$, cari nilai $x$.\nGiven that $110010_2 - x_2 = 101_2$, find the value $x$.",
+      "choices": [
+        "$100101_2$",
+        "$101101_2$",
+        "$110001_2$",
+        "$110011_2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Apabila satu sisi segi empat sama digandakan dan sisi satu lagi dikurangkan sebanyak 2 unit, luas segi empat tepat yang terbentuk ialah 126 unit². Cari luas dalam unit², untuk segi empat sama tersebut.\nWhen one side of a square is doubled and the other side is reduced by 2 units, the area of the resulting rectangle is 126 unit². Find the area in unit², of the square.",
+      "choices": [
+        "36",
+        "49",
+        "64",
+        "81"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Suatu set 12 nombor positif mempunyai varians 46 dan jumlah kuasa dua nombor-nombor positif itu ialah 2280. Cari min bagi set nombor itu.\nA 8",
+      "choices": [
+        "set of 12 positive numbers has a variance of 46 and the sum of squares of the positive numbers is 2280. Find the mean of the set numbers.",
+        "10",
+        "11",
+        "12"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Segi tiga $JKL$ dan segi tiga $XYZ$ adalah kongruen dengan keadaan $JK = XY$, $JL = XZ$ dan $\\angle J = \\angle X$. Antara berikut, sifat yang manakah membuktikan kekongruenan kedua-dua segi tiga tersebut?\nTriangle $JKL$ and triangle $XYZ$ are congruent such that $JK = XY$, $JL = XZ$ and $\\angle J = \\angle X$. Which of the following properties proves the congruency of both triangle?",
+      "choices": [
+        "Sudut-Sisi-Sudut / Angle-Side-Angle",
+        "Sisi-Sisi-Sudut / Side-Side-Angle",
+        "Sisi-Sudut-Sisi / Side-Angle-Side",
+        "Sisi-Sisi-Sisi / Side-Side-Side"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Sebuah kotak mengandungi 5 biji rambutan dan 15 biji manggis. Raykal memasukkan lagi 3 biji rambutan dan 2 biji betik ke dalam kotak itu. Sebiji buah dikeluarkan secara rawak daripada kotak itu. Apakah kebarangkalian sebiji rambutan akan dikeluarkan?\nA $\\frac{1}{5}$",
+      "choices": [
+        "box contains 5 rambutans and 15 mangosteens. Raykal puts another 3 rambutans and 2 papayas into the box. A fruit is drawn randomly from the box. What is probability that a rambutan is drawn?",
+        "$\\frac{1}{4}$",
+        "$\\frac{2}{5}$",
+        "$\\frac{8}{25}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Cari tempoh masa yang diberi untuk pinjaman peribadi sebanyak RM 23000 pada kadar 5.5% setahun bagi faedah sama rata jika jumlah faedah dibayar ialah RM 17710.\nFind the duration given for a personal loan of RM 23000 at a rate of 5.5% per year for an equal interest if the total interest to be paid is RM 17710.",
+      "choices": [
+        "13 tahun / 13 years",
+        "14 tahun / 14 years",
+        "15 tahun / 15 years",
+        "16 tahun / 16 years"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 1 menunjukkan dua garis lurus, $PQ$ dan $RS$.\nThe Diagram 1 shows two straight lines, $PQ$ and $RS$.\n\nDiberi kecerunan garis $PQ$ ialah $-\\frac{5}{3}$. Cari koordinat $K$.\nGiven that the gradient of line $PQ$ is $-\\frac{5}{3}$. Find the coordinates of point $K$.",
+      "choices": [
+        "$\\left(\\frac{3}{4}, \\frac{15}{4}\\right)$",
+        "$\\left(\\frac{3}{4}, \\frac{13}{4}\\right)$",
+        "$\\left(\\frac{2}{4}, \\frac{13}{4}\\right)$",
+        "$\\left(\\frac{2}{4}, \\frac{15}{4}\\right)$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Antara berikut, yang manakah **bukan** kriteria dalam mewujudkan pelan kewangan?\nWhich of the following is **not** the criteria in creating a financial plan?",
+      "choices": [
+        "Menganalisis tabiat perbelanjaan / Analyse spending behaviour",
+        "Membuat anggaran awal / Make an initial budget",
+        "Menyediakan strategi pemasaran / Prepare a marketing strategy",
+        "Menetapkan strategi pendapatan / Determine income strategies"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 2 menunjukkan segi tiga $PRS$ ialah imej bagi segi tiga $PQT$ di bawah suatu pembesaran pada pusat pembesaran $P$. $Q$ dan $T$ masing-masing ialah titik tengah bagi $PR$ dan $PS$.\nDiagram 2 shows triangle $PRS$ is the image of triangle $PQT$ under an enlargement at the centre of enlargement $P$. $Q$ and $T$ are midpoints of $PR$ and $PS$ respectively.\n\nDiberi bahawa panjang tapak segi tiga ialah dua kali tinggi segi tiga dan luas kawasan berlorek ialah 27 cm², cari panjang dalam cm bagi $TS$.\nGiven that the base length of the triangle is twice the height of the triangle and the area of the shaded region is 27 cm², find the length in cm of $TS$.",
+      "choices": [
+        "3",
+        "6",
+        "12",
+        "18"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Dalam Rajah 3, $JK = \\frac{1}{3}JL$ dan $JM = \\frac{1}{3}JN$. Cari nilai $\\sin x°$ dan $\\sin y°$.\nIn the Diagram 3, $JK = \\frac{1}{3}JL$ and $JM = \\frac{1}{3}JN$. Find the values of $\\sin x°$ and $\\sin y°$.",
+      "choices": [
+        "$\\sin x° = -\\frac{9}{15}$, $\\sin y° = \\frac{12}{15}$",
+        "$\\sin x° = -\\frac{3}{5}$, $\\sin y° = \\frac{4}{5}$",
+        "$\\sin x° = \\frac{9}{15}$, $\\sin y° = -\\frac{12}{15}$",
+        "$\\sin x° = \\frac{3}{5}$, $\\sin y° = -\\frac{4}{5}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Diberi bahawa satu set 50 data mempunyai $\\sum fx^2 = 110\\,500$ dan min 25. Hitung sisihan piawai bagi data tersebut.\nGiven that a set of 50 data has $\\sum fx^2 = 110\\,500$ and the mean 25. Calculate standard deviation for the set of data.",
+      "choices": [
+        "22.01",
+        "39.81",
+        "46.74",
+        "54.96"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Dalam Rajah 4, $MNPQRSTU$ ialah sebuah oktagon sekata dan $TUVW$ ialah garis lurus.\nIn Diagram 4, $MNPQRSTU$ is a regular octagon and $TUVW$ is a straight line.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$90°$",
+        "$85°$",
+        "$75°$",
+        "$65°$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Jadual 1 menunjukkan wang perbelanjaan bagi sekumpulan pelajar dalam sehari.\nTable 1 shows the spending money of a group of students in a day.\n\nTentukan kekerapan longgokan pada selang kelas 11 – 15.\nDetermine the cumulative frequency at class interval 11 – 15.",
+      "choices": [
+        "12",
+        "20",
+        "30",
+        "36"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Diberi bahawa matriks $P = \\begin{bmatrix} 6 & -3 \\\\ k & 2 \\end{bmatrix}$. Hitung nilai $k$ jika matriks $P$ tidak mempunyai matriks songsang.\nIt is given matrix $P = \\begin{bmatrix} 6 & -3 \\\\ k & 2 \\end{bmatrix}$. Calculate the value of $k$ if matrix $P$ does not have inverse matrix.",
+      "choices": [
+        "$-4$",
+        "$-3$",
+        "3",
+        "4"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Encik Alex ingin membeli insurans kebakaran untuk rumahnya. Nilai boleh insurans bagi rumahnya ialah RM 420000. Polisi insurans kebakaran mempunyai satu peruntukan ko-insurans untuk menginsuranskan 80% daripada nilai boleh insurans rumah dan deduktibel sebanyak RM 2500. Rumahnya terbakar dan mengalami kerugian sebanyak RM 14000. Jika Encik Alex menginsuranskan rumahnya sebanyak RM 280000, hitung pampasan yang dibayar oleh syarikat insurans.\nMr Alex wants to buy a fire insurance for his house. The insurable value of the house is RM 420000. The fire insurance policy has a co-insurance provision to insure 80% of its insurable value and a deductible of RM 2500. His house caught fire and suffered a loss of RM 14000. If Mr Alex insures his house for RM 280000, calculate the compensation paid by the insurance company.",
+      "choices": [
+        "RM 9166.67",
+        "RM 9375.55",
+        "RM 10280.78",
+        "RM 11666.67"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 5 menunjukkan tangen $PM$ menyentuh bulatan berpusat $O$ di $N$. $KLM$ ialah satu garis lurus.\nDiagram 5 shows tangent $PM$ touches the circle with centre $O$ at $N$. $KLM$ is a straight line.\n\nHitung nilai $x + y$.\nCalculate the value of $x + y$.",
+      "choices": [
+        "$11°$",
+        "$22°$",
+        "$57°$",
+        "$68°$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Plot kotak dalam Rajah 6 mewakili satu set data.\nThe box plot in Diagram 6 represents a set of data.\n\nDiberi julat dan julat antara kuartil masing-masing ialah 150 dan 80. Cari nilai $p$.\nGiven the range and interquartile range are 150 and 80 respectively. Find the value of $p$.",
+      "choices": [
+        "40",
+        "50",
+        "60",
+        "70"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Antara berikut, yang manakah matlamat kewangan jangka pendek?\nWhich of the following is a short-term financial goal?",
+      "choices": [
+        "Membeli rumah / To buy a house",
+        "Membayar balik pinjaman kenderaan / To repay a vehicle's loan",
+        "Menyimpan wang untuk melancong / To save money for a vacation",
+        "Menyimpan untuk persaraan / To save for retirement"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Graf laju-masa dalam Rajah 7 menunjukkan gerakan sebuah objek dalam tempoh 15 saat.\nThe speed-time graph in Diagram 7 shows the motion of an object for a period of 15 seconds.\n\nAntara pernyataan berikut, yang manakah betul menerangkan objek itu dari saat ke-5 hingga saat ke-10?\nWhich of the following statements correctly describes the motion of the object from 5th second to the 10th second?",
+      "choices": [
+        "Objek itu bergerak untuk tempoh 5 saat. / The object is stationary for a period of 5 seconds.",
+        "Objek itu memecut pada kadar 5 ms⁻² untuk tempoh 5 saat. / The object is accelerating at the rate of 5 ms⁻² for a period of 5 seconds.",
+        "Objek itu bergerak dengan kelajuan seragam 25 ms⁻¹ untuk tempoh 5 saat. / The object moves at a uniform speed of 25 ms⁻¹ for a period of 5 seconds.",
+        "Objek itu mengalami nyahpecutan pada kadar 5 ms⁻² untuk tempoh 5 saat. / The object is decelerating at the rate of 5 ms⁻² for a period of 5 seconds."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 8 menunjukkan satu graf.\nDiagram 8 shows a graph.\n\nBucu yang manakah mempunyai darjah yang paling tinggi?\nWhich vertex has the highest number of degrees?",
+      "choices": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Tempoh bagi sebuah graf fungsi tangen ialah $60°$. Antara berikut, yang manakah persamaan yang mungkin bagi graf tersebut?\nThe period of a graph of tangent function is $60°$. Which of the following is the possible equation of the graph?",
+      "choices": [
+        "$y = 3\\tan \\theta$",
+        "$y = \\tan 3\\theta$",
+        "$y = \\tan \\theta + 3$",
+        "$y = \\tan \\theta - 3$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Tiga orang pekerja menenun 50 helai kain sutera. Masa yang diperlukan untuk menyiapkan tenunan itu ialah 3 jam 30 minit. Diberi masa, $t$, berubah secara songsang dengan bilangan pekerja, $y$. Hitung masa dalam minit, yang diperlukan jika tujuh orang pekerja yang menenun 50 helai kain sutera itu.\nThree workers have woven 50 pieces of silk cloth. The time required to complete the weaving is 3 hours 30 minutes. Given the time, $t$, varies inversely as the number of workers, $y$. Calculate the time, in minutes, required if seven workers weave 50 silk fabrics.",
+      "choices": [
+        "30",
+        "60",
+        "90",
+        "120"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Faroq ingin membeli $x$ buah buku tulis dan $y$ batang pen. Harga sebuah buku tulis ialah RM 3.40 dan sebatang pen ialah RM 1.20. Bapa Faroq memberi RM 30 untuk membeli barangan tersebut. Tentukan ketaksamaan linear yang memuaskan situasi tersebut.\nFaroq wants to buy $x$ notebook and $y$ pen. The price of a notebook is RM 3.40 and a pen is RM 1.20. Faroq's father gave him RM 30 to buy the items. Determine the linear inequality that satisfies the situation.",
+      "choices": [
+        "$3.40x + 1.20y \\ge 30$",
+        "$17x + 6y \\le 150$",
+        "$3.40x + 1.20y < 30$",
+        "$1.7x + 0.6y \\ge 15$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Antara pernyataan berikut, yang manakah palsu?\nWhich of the following statements is false?",
+      "choices": [
+        "28 boleh dibahagi tepat dengan 4 atau 8. / 28 is divisible by 4 or 8.",
+        "51 atau 97 merupakan nombor perdana. / 51 or 97 is a prime number.",
+        "13 ialah faktor sepunya bagi 182 dan 195. / 13 is a common factor of 182 and 195.",
+        "Hasil tambah digit-digit dalam nombor 735 dan $\\sqrt{64} \\times 2^2$ masing-masing ialah 16. / The sum of digits in the number 735 and $\\sqrt{64} \\times 2^2$ respectively is 16."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Permudahkan:\nSimplify:\n\n$$\\frac{m^2 n^{-3}}{(mn^3)^{-2}}$$",
+      "choices": [
+        "$\\frac{1}{n^3}$",
+        "$n^3$",
+        "$\\frac{m^4}{n^3}$",
+        "$m^4 n^3$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Sebuah peta negeri Kedah dilukis dengan skala 1 : 20 000. Hitung jarak sebenar Sungai Petani jika panjangnya 23 cm pada peta tersebut.\nA 4 600 m",
+      "choices": [
+        "map of Kedah state is drawn with a scale of 1 : 20 000. Calculate the actual distance of Sungai Petani if it is 23 cm long on the map.",
+        "460 000 m",
+        "4 600 000 cm",
+        "46 000 km"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Puan Marhanis menyimpan RM 19 000 pada kadar faedah 3% setahun dan faedah itu dikompaun setiap 2 bulan di Bank Jaya. Hitung nilai matang pada akhir tahun kedua.\nMrs Marhanis saves RM 19000 in Bank Jaya at an interest rate of 3% per annum and the interest is compounded every 2 months. Calculate the matured value at the end of the second year.",
+      "choices": [
+        "RM 20173.18",
+        "RM 20173.38",
+        "RM 20171.88",
+        "RM 20121.27"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Tinggi bagi 10 orang pelajar yang menyertai aktiviti mendaki bukit mempunyai min 161 cm dan sisihan piawai 3. Cari hasil tambah kuasa dua bagi tinggi kumpulan pelajar tersebut.\nThe height of 10 students who participated in a hill climbing activity has a mean of 161 cm and the standard deviation is 3. Find the sum of the squares of the height of the group of students.",
+      "choices": [
+        "5090",
+        "22700",
+        "24560",
+        "259300"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Diberi suatu graf mempunyai set tepi, $E = \\{(K,K), (K,L), (K,N), (L,N), (L,M), (M,N)\\}$. Tentukan bilangan darjah pada bucu $K$, $L$ dan $M$.\nGiven a graph has the set of edges $E = \\{(K,K), (K,L), (K,N), (L,N), (L,M), (M,N)\\}$. Determine the number of degrees for vertices $K$, $L$ and $M$.",
+      "choices": [
+        "$d(K) = 3$, $d(L) = 3$, $d(M) = 3$",
+        "$d(K) = 3$, $d(L) = 4$, $d(M) = 2$",
+        "$d(K) = 3$, $d(L) = 3$, $d(M) = 3$",
+        "$d(K) = 4$, $d(L) = 3$, $d(M) = 2$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Diberi bahawa $\\sin x = -\\sin 50°$ dengan keadaan $0° \\le x \\le 360°$. Tentukan nilai bagi $x$.\nGiven that $\\sin x = -\\sin 50°$ such that $0° \\le x \\le 360°$. Determine the value of $x$.",
+      "choices": [
+        "$130°$ dan / and $230°$",
+        "$130°$ dan / and $310°$",
+        "$220°$ dan / and $320°$",
+        "$230°$ dan / and $310°$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Antara pernyataan berikut, yang manakah mewakili satu titik yang sentiasa berjarak sama dengan satu titik lain?\nWhich of the following statements represents a point that is always equidistant from another point?",
+      "choices": [
+        "Ahmad sedang bermain gelongsor / Ahmad is sliding down a straight slide",
+        "Rahman berjoging selari dengan barisan rumah jirannya / Rahman jogged parallel to the row of his neighbours' houses",
+        "Pergerakan jarum jam / The movement of the hands on the clock",
+        "Air menitis daripada pili air / Water dripping from the taps"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 9 menunjukkan graf bagi fungsi kuadratik $f(x) = px^2 + qx + r$.\nDiagram 9 shows the graph of a quadratic function $f(x) = px^2 + qx + r$.\n\nCari julat bagi nilai $p$.\nFind the range of value of $p$.",
+      "choices": [
+        "$p \\le 0$",
+        "$p \\le -1$",
+        "$p < 0$",
+        "$p < -1$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 10 menunjukkan dua buah pentagon yang dilukis pada satah Cartes.\nDiagram 10 shows two pentagons drawn on a Cartesian plane.\n\nPentagon $M'$ ialah imej bagi pentagon $M$ di bawah satu putaran. Cari pusat putaran itu.\nPentagon $M'$ is the image of pentagon $M$ under a rotation. Find the centre of the rotation.",
+      "choices": [
+        "$(0, 0)$",
+        "$(0, 1)$",
+        "$(1, 0)$",
+        "$(2, 0)$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Cari titik persilangan bagi garis lurus $2x - 3y = 11$ dan $3x = 13 + y$.\nFind the intersection point of the straight line $2x - 3y = 11$ and $3x = 13 + y$.",
+      "choices": [
+        "$(1, 4)$",
+        "$(1, -4)$",
+        "$(4, 1)$",
+        "$(4, -1)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 11 berikut menunjukkan satu jujukan nombor.\nThe following Diagram 11 shows a number sequence.\n\n$$0.25,\\ 0.1111,\\ 0.0625,\\ \\dots$$\n\nBuat satu kesimpulan secara aruhan bagi jujukan nombor tersebut.\nMake a conclusion by induction for the number sequence.",
+      "choices": [
+        "$\\frac{1}{(n+1)}$, $n = 0, 1, 2, 3, \\dots$",
+        "$\\frac{1}{(n+1)^2}$, $n = 0, 1, 2, 3, \\dots$",
+        "$\\frac{1}{(n+1)^3}$, $n = 0, 1, 2, 3, \\dots$",
+        "$\\frac{1}{(n+1)^4}$, $n = 0, 1, 2, 3, \\dots$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Hazmeer membeli sebuah kereta bernilai RM 60000 secara kredit. Dia telah membuat bayaran wang pendahuluan sebanyak RM 6000 dan bayaran ansuran bulanan pinjamannya RM 630. Jika kadar faedah yang dikenakan oleh bank ialah 4% setahun, berapa tahunkah yang diperlukan oleh Hazmeer untuk membuat bayaran balik kepada bank?\nHazmeer bought a car worth RM 60000 on credit. He has paid RM 6000 as down payment and the monthly instalment for his loan is RM 630. If the interest rate charged by the bank is 4% per annum, how many years needed by Hazmeer to make the repayment to the bank?",
+      "choices": [
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 12 menunjukkan histogram bagi suatu set data.\nDiagram 12 shows the histogram of a set of data.\n\nApakah bentuk taburan data yang ditunjukkan oleh histogram itu?\nWhat is the distribution shape of data shown by the histogram?",
+      "choices": [
+        "Bimod / Bimodal",
+        "Bentuk loceng / Bell-shaped",
+        "Bentuk-U / U-shaped",
+        "Pencong ke kanan / Right-skewed"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 13 menunjukkan sebuah bekas air $X$ berbentuk prisma tegak. Keratan rentas seragamnya ialah sebuah trapezium. Karim mempunyai sebuah bekas $Y$ berbentuk piramid tegak yang diisi penuh dengan air. Ketinggian bekas $Y$ ialah 20 cm dan tapak piramid itu ialah segi empat sama dengan panjang sisi 15 cm.\nDiagram 13 shows a water container $X$ in the shape of a right prism. Its uniform cross section is a trapezium. Karim has a container $Y$ in the shape of a right pyramid filled up with water. The height of the container $Y$ is 20 cm and its base is a square with sides of 15 cm.\n\nKarim menuangkan semua air daripada bekas $Y$ ke dalam bekas $X$. Hitung ketinggian, dalam cm, paras air di dalam bekas $X$.\nKarim pours all the water from container $Y$ into container $X$. Calculate the height, in cm, of the water level in the container $X$.",
+      "choices": [
+        "5.31",
+        "6.25",
+        "7.53",
+        "8.27"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kelantan-yik-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

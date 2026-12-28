@@ -1,0 +1,498 @@
+{
+  "id": "matematik-negeri-sembilan-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Ungkapkan $2024_5$ dalam nombor asas lapan.\nExpress $2024_5$ as a number in base eight.",
+      "choices": [
+        "$26_8$",
+        "$40_8$",
+        "$264_8$",
+        "$410_8$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Dalam Rajah 1, $JKL$ adalah tangen kepada bulatan $MKN$ berpusat $O$. $JMON$ adalah satu garis lurus.\nIn Diagram 1, $JKL$ is a tangent to the circle $MKN$ with centre $O$. $JMON$ is a straight line.\n\nUngkapkan $x$ dalam sebutan $y$.\nExpress $x$ in terms of $y$.",
+      "choices": [
+        "$90° - 2y$",
+        "$180° - 2y$",
+        "$270° - 2y$",
+        "$360° - 2y$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q2.webp",
+        "alt": "Diagram for Question 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Diberi bahawa $4x^2 - y^2 = 3\\sqrt{w}$, hitung nilai bagi $x$ jika $y = -2$ dan $w = 16$.\nGiven that $4x^2 - y^2 = 3\\sqrt{w}$, calculate the value of $x$ when $y = -2$ and $w = 16$.",
+      "choices": [
+        "4",
+        "2",
+        "$\\sqrt{8}$",
+        "$\\sqrt{2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Shakir melabur sebanyak RM8 000 dalam Amanah Saham Premium dan menerima dividen sebanyak RM300 pada akhir tahun. Kemudian dia menjual kesemua saham itu dengan harga RM8 800. Hitung nilai pulangan pelaburan bagi Shakir.\nShakir invested RM8 000 in Premium Unit Trusts and received a dividend of RM300 at the end of the year. Then, he sold all the shares at a price of RM8 800. Calculate the return on investment (ROI) of Shakir.",
+      "choices": [
+        "10.00%",
+        "12.50%",
+        "13.75%",
+        "27.27%"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Jasseem memandu dengan kelajuan 110 km/j. Dia memperlahankan keretanya ke 80 km/j dalam 5 minit. Hitung nyahpecutan dalam km/j per saat.\nJasseem drove at a speed of 110 km/h. He decreased his speed to 80 km/h in 5 minutes. Calculate the deceleration in km/h per second.",
+      "choices": [
+        "$-6.0$",
+        "$-0.1$",
+        "0.1",
+        "6.0"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Nyatakan nilai minimum dan nilai maksimum bagi graf fungsi $y = 4\\sin 2x + 1$ bagi $0° \\le x \\le 360°$.\nState the minimum and maximum values of the graph of function $y = 4\\sin 2x + 1$ for $0° \\le x \\le 360°$.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "$P$ berubah secara langsung dengan punca kuasa tiga $Q$ dan secara songsang dengan kuasa dua $R$. Diberi $k = 2$ ialah pemalar, cari hubungan di antara $P$, $Q$ dan $R$.\n$P$ varies directly as the cube root of $Q$ and inversely as the square of $R$. Given that the constant $k = 2$, find the relation between $P$, $Q$ and $R$.",
+      "choices": [
+        "$P = \\frac{\\sqrt[3]{8Q}}{R^2}$",
+        "$P = \\frac{8\\sqrt[3]{Q}}{R^2}$",
+        "$P = \\frac{2Q^3}{\\sqrt{R}}$",
+        "$P = \\frac{8Q^3}{\\sqrt{R}}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Diberi $\\begin{pmatrix} 2x & 5 \\end{pmatrix}\\begin{pmatrix} 1 \\\\ -3 \\end{pmatrix} = \\begin{pmatrix} 7 \\end{pmatrix}$, cari nilai $x$.\nGiven $\\begin{pmatrix} 2x & 5 \\end{pmatrix}\\begin{pmatrix} 1 \\\\ -3 \\end{pmatrix} = \\begin{pmatrix} 7 \\end{pmatrix}$, find the value of $x$.",
+      "choices": [
+        "1",
+        "2",
+        "11",
+        "13"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Jadual 1 menunjukkan data markah kuiz Matematik bagi 40 orang murid.\nTable 1 shows the data of Mathematics quiz scores for 40 students.\n\nHitung varians bagi data tersebut.\nCalculate the variance of the data.",
+      "choices": [
+        "13.7",
+        "15.6",
+        "187.75",
+        "243.21"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Apakah yang dimaksudkan dengan dua matriks adalah sama?\nWhat does it mean for two matrices to be equal?",
+      "choices": [
+        "Mereka mempunyai peringkat yang sama dan unsur yang sepadan adalah sama. / They have the same orders and corresponding elements are equal.",
+        "Mereka mempunyai bilangan unsur yang sama. / They have the same number of elements.",
+        "Kedua-duanya ialah matriks pepenjuru. / They are both diagonal matrices.",
+        "Mereka adalah songsang antara satu sama lain. / They are inverses of each other."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Diberi $\\frac{3m - 2}{2\\sqrt{n}} = \\frac{5m}{2}$, maka $n =$\nGiven $\\frac{3m - 2}{2\\sqrt{n}} = \\frac{5m}{2}$, then $n =$",
+      "choices": [
+        "$\\frac{(3m - 2)^2}{25m^2}$",
+        "$\\frac{\\sqrt{3m - 2}}{\\sqrt{5m}}$",
+        "$-\\frac{(3m - 2)^2}{25m^2}$",
+        "$\\frac{(3m - 2)^2}{25m}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Kebarangkalian Lim menjawab soalan kuiz Sejarah dengan betul ialah $\\frac{4}{5}$. Jika kuiz itu mempunyai 50 soalan, hitungkan bilangan soalan yang **tidak dapat** dijawab oleh Lim dengan betul.\nThe probability that Lim answered a History quiz question correctly is $\\frac{4}{5}$. If the quiz has 50 questions, calculate the number of questions that Lim **did not** answer correctly.",
+      "choices": [
+        "40",
+        "30",
+        "20",
+        "10"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Dalam Rajah 2 di bawah, $PQR$ dan $QSU$ adalah garis lurus. Diberi $QS = ST = 12$ cm dan $\\tan y° = -\\frac{12}{5}$. Cari nilai bagi $\\cos x°$.\nIn Diagram 2 below, $PQR$ and $QSU$ are straight lines. Given $QS = ST = 12$ cm and $\\tan y° = -\\frac{12}{5}$. Find the value of $\\cos x°$.",
+      "choices": [
+        "$-\\frac{12}{17}$",
+        "$-\\frac{15}{17}$",
+        "$\\frac{15}{17}$",
+        "$\\frac{8}{17}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Lyssa memiliki sebidang tanah berkeluasan 7.9 m × 34.5 m dan berhasrat untuk membina sebuah rumah kediaman untuk ibunya. Rumah itu telah siap pada Januari 2024 dan kerajaan negeri telah menetapkan kadar cukai tanah di kawasan itu sebanyak RM0.60 setiap meter persegi. Hitungkan jumlah cukai tanah yang perlu dibayar Lyssa sehingga Disember 2028.\nLyssa owns a plot of land measuring 7.9 m × 34.5 m and intends to build a house for her mother. The house was completed in January 2024 and the state government has set a land tax rate in the area of RM0.60 per square metre. Calculate the amount of land tax that Lyssa has to pay until December 2028.",
+      "choices": [
+        "163.53",
+        "272.55",
+        "654.12",
+        "817.65"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 3 di bawah gambar rajah Venn yang menunjukkan bilangan unsur dalam set $P$, $Q$ dan $R$ dengan keadaan set semesta, $\\xi = P \\cup Q \\cup R$.\nDiagram 3 below is a Venn diagram showing the number of elements in sets $P$, $Q$ and $R$ with the universal set, $\\xi = P \\cup Q \\cup R$.\n\nCari $n(P \\cap Q)'$\nFind $n(P \\cap Q)'$",
+      "choices": [
+        "12",
+        "13",
+        "15",
+        "16"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rangkaian adalah suatu graf yang dibentuk daripada suatu siri bintik yang disambung antara satu sama lain melalui garis. Antara berikut, yang manakah bukan satu rangkaian dalam situasi harian kita?\nA Susunan kereta di tempat letak kereta. / Arrangement of cars in the parking lot.",
+      "choices": [
+        "network is a graph formed by a series of dots connected to each other through lines. Which of the following is not a network in our daily situation?",
+        "Jalan raya yang menyambungkan bandar-bandar. / Roads connecting cities.",
+        "Jaringan makanan. / Food chain.",
+        "Struktur organisasi sekolah. / School organisational structure."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 4 ialah satu piktograf yang menunjukkan bilangan burger yang dijual dalam tempoh tiga hari pada suatu minggu tertentu.\nDiagram 4 is a pictograph showing the number of burgers sold in three days of a particular week.\n\nHarga sebiji burger ialah RM3.00. Jumlah jualan bagi empat hari itu ialah RM660.00. Hitung bilangan burger yang telah dijual pada hari Jumaat.\nThe price of one burger is RM3.00. The total sale for the four days of the week is RM660.00. Calculate the number of burgers sold on Friday.",
+      "choices": [
+        "2",
+        "6",
+        "40",
+        "60"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Diberi bahawa $J = \\begin{bmatrix} 4 & 8 \\\\ 3 & x \\end{bmatrix}$, cari nilai bagi $\\frac{x}{2}$ jika matriks $J$ tiada matriks songsang.\nGiven that $J = \\begin{bmatrix} 4 & 8 \\\\ 3 & x \\end{bmatrix}$, find the value of $\\frac{x}{2}$ if matrix $J$ does not have an inverse matrix.",
+      "choices": [
+        "3",
+        "$-3$",
+        "6",
+        "$-6$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 5 ialah satu carta pai yang menunjukkan bilangan ahli dalam tiga buah kelab. Kelab badminton mempunyai 240 orang ahli.\nDiagram 5 is a pie chart showing the number of members in three clubs. The badminton club has 240 members.\n\nCari bilangan ahli dalam kelab bola sepak.\nFind the number of members in the football club.",
+      "choices": [
+        "480",
+        "240",
+        "160",
+        "80"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Jika $c = 243^{-\\frac{3}{5}} \\times 1024^{\\frac{4}{5}}$ maka nilai $c$ ialah\nIf $c = 243^{-\\frac{3}{5}} \\times 1024^{\\frac{4}{5}}$, then the value of $c$ is",
+      "choices": [
+        "$\\frac{256}{27}$",
+        "$\\frac{128}{27}$",
+        "$\\frac{27}{256}$",
+        "$\\frac{27}{128}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 6 menunjukkan bentuk-bentuk yang dilukis pada segi tiga sama sisi yang kongruen.\nDiagram 6 shows figures drawn on congruent equilateral triangles.\n\nAntara bentuk-bentuk A, B, C dan D, yang manakah imej bagi $R$ di bawah suatu putaran dengan pusat putaran $O$?\nWhich of the figures A, B, C and D is the image of $R$ under a certain rotation about the centre $O$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Jika $k$ ialah suatu integer, maka nilai $k$ yang memuaskan kedua-dua ketaksamaan $k + 8 \\ge 3$ dan $k + 7 < 6$ ialah\nIf $k$ is an integer, then the values of $k$ that satisfy both the inequalities $k + 8 \\ge 3$ and $k + 7 < 6$ are",
+      "choices": [
+        "$-4, -3, -2$",
+        "$-5, -4, -3, -2, -1$",
+        "$-4, -3, -2, -1$",
+        "$-5, -4, -3, -2$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Bundarkan 0.03232 betul kepada satu angka bererti.\nRound off 0.03232 correct to one significant figure.",
+      "choices": [
+        "0.03",
+        "0.04",
+        "0.030",
+        "0.003"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Permudahkan\nSimplify\n\n$$2n^2 - 3n(2 + 2n) =$$",
+      "choices": [
+        "$-4n^2 - 6n$",
+        "$-4n - 6n^2$",
+        "$-4n^2 + 6n$",
+        "$n - 6n^2$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Faktorkan $75 - 12m^2$ dengan lengkapnya.\nFactorise $75 - 12m^2$ completely.",
+      "choices": [
+        "$-3(5 - 2m)(5 - 2m)$",
+        "$-3(5 + 2m)(5 - 2m)$",
+        "$3(5 + 2m)(5 + 2m)$",
+        "$3(5 - 2m)(5 + 2m)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Dalam Rajah 7, $PR$ ialah rak melintang yang disokong oleh batang besi $QR$.\nIn Diagram 7, $PR$ is a horizontal shelf which is supported by an iron bar $QR$.\n\nCari kecerunan batang besi $QR$.\nFind the gradient of the iron rod $QR$.",
+      "choices": [
+        "$\\frac{13}{12}$",
+        "$\\frac{13}{5}$",
+        "$\\frac{5}{13}$",
+        "$\\frac{5}{12}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Antara pernyataan yang berikut, yang manakah adalah benar?\nWhich of the following statements is true?",
+      "choices": [
+        "$10^2 - 3^2 = 2(10 - 3)$ dan / and $(10 - 3)^2 = 7^2$",
+        "$1$ cm $= 0.001$ km dan / and $1$ km $= 10\\,000$ cm",
+        "$(-2)^2 = 4$ dan / and $-(2)^2 = 4$",
+        "$5x + 3x = 8x$ dan / and $(5 + 3)x = 8x$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Diberi sebutan ke-$n$ bagi suatu jujukan adalah $T_n = 3n^2 + 5$. Cari hasil tambah bagi sebutan ke-3 dan sebutan ke-5.\nGiven the $n$th term for the sequence is $T_n = 3n^2 + 5$. Find the sum of the 3rd term and 5th term.",
+      "choices": [
+        "78",
+        "112",
+        "16 548",
+        "48 165"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Permudahkan\nSimplify\n\n$$\\frac{p^4 q^{-2} \\times (9p^4 q^6)^{\\frac{1}{2}}}{(3p^4 q^3)^2}$$",
+      "choices": [
+        "$\\frac{1}{3p^2 q^5}$",
+        "$\\frac{pq^5}{3}$",
+        "$3p^2 q^5$",
+        "$\\frac{p}{3q^5}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Ungkapkan $\\frac{s - 2}{s + 1} \\div \\frac{s^2 + s - 6}{s^2 - 1}$ sebagai suatu pecahan tunggal dalam bentuk termudah.\nExpress $\\frac{s - 2}{s + 1} \\div \\frac{s^2 + s - 6}{s^2 - 1}$ as a single fraction in simplest form.",
+      "choices": [
+        "$\\frac{s^2 - 1}{s + 1}$",
+        "$\\frac{s + 3}{s + 1}$",
+        "$\\frac{s - 1}{s + 3}$",
+        "$\\frac{s^2 + 1}{s + 3}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Bernard meminjam RM$x$ daripada Bank ABC dengan kadar faedah 8.5% setahun. Tempoh bayaran balik ialah 5 tahun. Jika Bernard membayar ansuran bulanan sebanyak RM831.25 sebulan, berapakah jumlah wang yang dipinjam oleh Bernard?\nBernard borrowed RM$x$ from Bank ABC with an interest rate of 8.5% per annum. The repayment period is 5 years. If Bernard pays monthly instalments of RM831.25 per month, how much money does Bernard borrow?",
+      "choices": [
+        "RM30 000",
+        "RM32 000",
+        "RM35 000",
+        "RM40 000"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 8 menunjukkan dua keping kad bernombor.\nDiagram 8 shows two number cards.\n\n$$3\\underline{5}6_7 \\qquad \\underline{2}013_4$$\n\nCari beza nilai digit antara digit-digit yang bergaris.\nFind the difference in digit values between the underlined digits.",
+      "choices": [
+        "163",
+        "117",
+        "93",
+        "89"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Cari pintasan-$y$ bagi garis lurus berikut.\nFind the $y$-intercept for the following straight line.\n\n$$\\frac{x}{4} + \\frac{y}{7} = 3$$",
+      "choices": [
+        "7",
+        "21",
+        "12",
+        "28"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Dalam Rajah 9 di bawah, $L$ ialah titik tengah bagi $JK$.\nIn Diagram 9, $L$ is the midpoint of $JK$.\n\nCari nilai $x$ dan $y$.\nFind the value of $x$ and $y$.",
+      "choices": [
+        "$x = -6$, $y = 2$",
+        "$x = -6$, $y = 1$",
+        "$x = -5$, $y = 1$",
+        "$x = -5$, $y = 2$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Jarak antara $P(2, 3)$ dan $Q(10, t)$ ialah 10 unit. Nyatakan nilai $t$.\nThe distance between $P(2, 3)$ and $Q(10, t)$ is 10 units. State the value of $t$.",
+      "choices": [
+        "10",
+        "9",
+        "8",
+        "7"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Cukai pendapatan Elyana ialah RM4 775.00 setelah ditolak rebat zakat sebanyak RM350.00. Pendapatan bercukai Elyana pada tahun 2023 ialah RM$x$. Jadual 2 di bawah menunjukkan kadar cukai yang dikenakan kepada Elyana.\nElyana's income tax is RM4 775.00 after deducting the zakat rebate of RM350.00. Elyana's taxable income in 2023 is RM$x$. Table 2 below shows the tax rate imposed on Elyana.\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "71 800",
+        "72 000",
+        "72 500",
+        "73 200"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Ungkapkan $7.563 \\times 10^{-6}$ sebagai satu nombor tunggal.\nExpress $7.563 \\times 10^{-6}$ as a single number.",
+      "choices": [
+        "0.0000007563",
+        "0.000007563",
+        "75 630 000",
+        "7 563 000"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Dalam Rajah 10, $PQRSTU$ ialah sebuah heksagon sekata bersisi 6 cm.\nIn Diagram 10, $PQRSTU$ is a regular hexagon with sides 6 cm.\n\n$X$ ialah lokus suatu titik yang bergerak dengan keadaan jaraknya sentiasa sama dari titik $P$ dan titik $T$. $Y$ ialah lokus suatu titik yang bergerak dengan keadaan jaraknya sentiasa 6 cm dari titik $Q$. Antara yang berikut yang manakah persilangan lokus $X$ dan lokus $Y$?\n$X$ is the locus of a point which moves such that it is always equidistant from point $P$ and $T$. $Y$ is the locus of a point which moves such that its distance from point $Q$ is always 6 cm. Which of the following points is the intersection of locus $X$ and locus $Y$?",
+      "choices": [
+        "$T$",
+        "$P$",
+        "$R$",
+        "$S$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 11 menunjukkan graf laju-masa bagi suatu zarah.\nDiagram 11 shows the speed-time graph for a particle.\n\nJika jumlah jarak yang dilalui oleh zarah itu dalam ialah 824 m, cari nilai $t$.\nIf the total distance travelled by the particle is 824 m, find the value of $t$.",
+      "choices": [
+        "8",
+        "17",
+        "21",
+        "34"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-negeri-sembilan-2024/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Diberi nilai tahunan rumah Dewi ialah RM14 400 dan kadar cukai pintu ialah 4.8%. Hitung jumlah cukai pintu yang perlu dibayar oleh Dewi setiap setengah tahun.\nGiven that the annual value of Dewi's house is RM14 400 and the rate of assessment tax is 4.8%. Calculate the property assessment tax of Dewi's house for each half year.",
+      "choices": [
+        "RM691.20",
+        "RM345.60",
+        "RM172.80",
+        "RM1 382.40"
+      ],
+      "answer": 1
+    }
+  ]
+}

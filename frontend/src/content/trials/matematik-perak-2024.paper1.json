@@ -1,0 +1,528 @@
+{
+  "id": "matematik-perak-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Maria membeli sebuah buku yang berharga RM8.90 dan dua buah fail yang sama harganya. Apabila dia membayar RM15.00 kepada juruwang, dia diberitahu bayarannya tidak mencukupi. Maria kemudian membayar lagi RM10.00 dan menerima wang baki RM7.10. Hitung harga bagi sebuah fail yang dibelinya.\nMaria bought a book with a price of RM8.90 and two files that cost the same amount. When she paid RM15.00 to the cashier, she was told that the payment was not enough. Maria then paid another RM10.00 and received balance money of RM7.10. Calculate the price of a file she bought.",
+      "choices": [
+        "RM3.20",
+        "RM4.50",
+        "RM8.95",
+        "RM9.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan sebuah papan permainan. Diberi perimeter rantau berlorek ialah 26 cm. Hitung perimeter rantau tidak berlorek.\nDiagram 1 shows a game board. Given that the perimeter of the shaded region is 26 cm. Calculate the perimeter of the unshaded region.",
+      "choices": [
+        "42 cm",
+        "44 cm",
+        "46 cm",
+        "48 cm"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q2.webp",
+        "alt": "Diagram for Question 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Diberi set $K = \\{x : x$ ialah nombor perdana dan $x < 25\\}$. Antara berikut, yang manakah adalah unsur bagi set $K$?\nGiven set $K = \\{x : x$ is a prime number and $x < 25\\}$. Which of the following are the elements of set $K$?",
+      "choices": [
+        "$\\{2, 3, 5, 7, 11, 13, 17, 19, 23\\}$",
+        "$\\{1, 2, 3, 5, 7, 11, 13, 17, 19, 23\\}$",
+        "$\\{2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24\\}$",
+        "$\\{1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23\\}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 menunjukkan sebuah bulatan berpusat di $O$ dan berjejari 15 cm.\nDiagram 2 shows a circle with centre $O$ and radius of 15 cm.\n\nDengan menggunakan $\\pi = \\frac{22}{7}$, hitung panjang, dalam cm, lengkok major $RS$.\nBy using $\\pi = \\frac{22}{7}$, calculate the length, in cm, of major arc $RS$.",
+      "choices": [
+        "19.12",
+        "75.17",
+        "143.39",
+        "563.75"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q4.webp",
+        "alt": "Diagram for Question 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Sebuah lori sedang bergerak dengan kelajuan 70 km/j. Ketika melalui kawasan berbukit, pemandu lori memperlahankan kelajuan lori tersebut sebanyak 35% daripada kelajuan awalnya, dalam masa 40 saat. Hitung pecutan, dalam km/j per saat, lori tersebut.\nA 1.1375",
+      "choices": [
+        "lorry is moving at a speed of 70 km/h. While passing through hilly areas, the driver decreases the speed by 35% of its initial speed within 40 seconds. Calculate the acceleration, in km/h per second, of the lorry.",
+        "0.6125",
+        "$-1.1375$",
+        "$-0.6125$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Jadual 1 menunjukkan ukuran jarak, dalam meter bagi pertandingan Lontar Peluru di sebuah sekolah menengah Kategori L18.\nTable 1 shows the measurement of distance, in metres, for the Shot Put competition in a secondary school, Category L18.\n\nDaripada data di atas siapakah pemenang pingat emas, perak dan gangsa?\nFrom the data above, who are the winners of the gold, silver and bronze medals?",
+      "choices": [
+        "Ramu, Chong, Darwish",
+        "Chong, Darwish, Ramu",
+        "Darwish, Ramu, Chong",
+        "Chong, Ramu, Darwish"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 3 menunjukkan satu garis lurus $PR$ dilukis pada satah Cartes.\nDiagram 3 shows a straight line $PR$ drawn on a Cartesian plane.\n\nCari persamaan garis lurus $PR$.\nFind the equation of the straight line $PR$.",
+      "choices": [
+        "$y = 4x + 16$",
+        "$y = 4x - 16$",
+        "$y = -4x + 16$",
+        "$y = -4x - 16$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q7.webp",
+        "alt": "Diagram for Question 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 4 menunjukkan suatu bulatan $JMLN$. Diberi $JKL$ dan $MKN$ ialah garis lurus.\nDiagram 4 shows a circle $JMLN$. Given that $JKL$ and $MKN$ are straight lines.\n\nHitungkan nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "40°",
+        "43°",
+        "45°",
+        "54°"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Dalam Rajah 5, $P'Q'R'S'$ ialah lukisan berskala bagi $PQRS$.\nIn Diagram 5, $P'Q'R'S'$ is the scale drawing of $PQRS$.\n\nPilih jawapan yang betul bagi mewakili skala dan nilai $P'Q'$ di atas.\nChoose the correct answers that represent the scale and value of $P'Q'$ above.",
+      "choices": [
+        "Skala / Scale = 1 : 2 dan / and $P'Q' = 0.8$",
+        "Skala / Scale = 2 : 1 dan / and $P'Q' = 0.2$",
+        "Skala / Scale = 1 : 5 dan / and $P'Q' = 0.8$",
+        "Skala / Scale = 5 : 1 dan / and $P'Q' = 0.2$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Zizie memperolehi keuntungan RM7 000 hasil daripada jualan biskut raya. Dia bercadang menyimpan 85% daripada wang tersebut di dalam bank dengan kadar faedah tahunan sebanyak 4.5% untuk 3 tahun. Berapakah jumlah simpanannya pada akhir tahun ketiga?\nZizie earned a profit of RM7 000 from selling festive cookies. She plans to save 85% of that amount in a bank with an annual interest rate of 4.5% for 3 years. What is her saving at the end of the third year?",
+      "choices": [
+        "RM803.25",
+        "RM6 753.25",
+        "RM7 803.25",
+        "RM7 945.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Ringkaskan.\nSimplify.\n\n$$\\frac{6m^3 \\times (2n^{-2})^3}{\\sqrt[3]{27m^3 n^6}}$$",
+      "choices": [
+        "$\\frac{4m^4}{n^{-8}}$",
+        "$\\frac{4m^4}{n^4}$",
+        "$\\frac{16m^2}{n^8}$",
+        "$\\frac{16m^2}{n^{-4}}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Panjang bagi suatu segi empat tepat ialah $(x + 5)$ cm dan lebarnya ialah 6 cm kurang daripada panjangnya. Ungkapkan luas segi empat, $A$ cm², dalam sebutan $x$.\nThe length of a rectangle is $(x + 5)$ cm and its width is 6 cm less than its length. Express the area of the rectangle, $A$ cm², in terms of $x$.",
+      "choices": [
+        "$A = x^2 + 4x - 5$",
+        "$A = x^2 + 6x + 5$",
+        "$A = x^2 - 11x + 30$",
+        "$A = x^2 - x - 30$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Nyatakan nilai digit 2 dalam nombor $3256_7$.\nState the value of digit 2 in $3256_7$.",
+      "choices": [
+        "14",
+        "16",
+        "28",
+        "98"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 6 menunjukkan fungsi kuadratik $f(x) = -2x^2 + 3x + 6$.\nDiagram 6 shows a quadratic function $f(x) = -2x^2 + 3x + 6$.\n\nPilih graf fungsi kuadratik yang betul apabila nilai \"$a$\" berubah kepada $-6$.\nChoose the correct quadratic function graph when the value of \"$a$\" changes to $-6$.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q14.webp",
+        "alt": "Diagram for Question 14"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-perak-2024/q14-2.webp",
+          "alt": "Diagram for Question 14"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "stem": "Diberi urutan nombor $1, 5, 9, 13, \\dots$\nGiven the sequence of numbers $1, 5, 9, 13, \\dots$\n\n$$\\begin{aligned} 1 &= 4 \\times 1 - 3 \\\\ 5 &= 4 \\times 2 - 3 \\\\ 9 &= 4 \\times 3 - 3 \\\\ 13 &= 4 \\times 4 - 3 \\\\ &\\ \\ \\vdots \\end{aligned}$$\n\nCari sebutan ke-9 bagi urutan itu.\nFind the 9th term of the sequence.",
+      "choices": [
+        "30",
+        "33",
+        "36",
+        "39"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Diberi\nGiven\n\n$\\xi = \\{x : 10 < x < 70$, $x$ ialah integer$\\}$ / $\\xi = \\{x : 10 < x < 70$, $x$ is an integer$\\}$,\n\nset $K = \\{x : x$ ialah gandaan $4\\}$ dan set $L = \\{x : x$ ialah kuasa dua sempurna$\\}$. / set $K = \\{x : x$ is a multiple of $4\\}$ and set $L = \\{x : x$ is a perfect square$\\}$.\n\nCari $n(K \\cap L)$.\nFind $n(K \\cap L)$.",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Antara berikut, manakah merupakan pokok?\nWhich of the following is a tree?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Diberi $4322_5 + 214_5 = 12034_5 - R_8$. Cari nilai $R$.\nGiven $4322_5 + 214_5 = 12034_5 - R_8$. Find the value of $R$.",
+      "choices": [
+        "137",
+        "370",
+        "20462",
+        "22130"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 7 menunjukkan sebuah graf dengan satu gelung dan berbilang tepi.\nDiagram 7 shows a graph with a loop and multiple edges.\n\nNyatakan bilangan darjah.\nState the sum of degrees.",
+      "choices": [
+        "6",
+        "11",
+        "12",
+        "14"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Semua integer $x$ yang memuaskan ketaksamaan $2x + 5 < 15 \\le 3x + 9$ ialah\nAll the integers $x$ that satisfy the inequality $2x + 5 < 15 \\le 3x + 9$ are",
+      "choices": [
+        "2, 3",
+        "3, 4",
+        "2, 3, 4",
+        "3, 4, 5"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 8 menunjukkan beberapa kad bernombor secara rawak disusun di atas meja.\nDiagram 8 shows several randomly numbered cards arranged on a table.\n\nTentukan kuartil pertama.\nDetermine the first quartile.",
+      "choices": [
+        "21",
+        "25",
+        "23",
+        "35"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara graf berikut, yang manakah mewakili $4x + 3y \\le 12$?\nWhich of the following graphs represents $4x + 3y \\le 12$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 9 menunjukkan graf jarak-masa bagi sebuah kereta dan sebuah bas. Diberi bahawa $OJKL$ mewakili perjalanan kereta dan $OKM$ mewakili perjalanan bas.\nDiagram 9 shows a distance-time graph showing the journey of a car and a bus. Given that $OJKL$ represents the journey of the car and $OKM$ represents the journey of the bus.\n\nHitung laju purata, dalam km/j, bagi kereta sepanjang perjalanan itu.\nCalculate the average speed, in km/h, of the car throughout the whole journey.",
+      "choices": [
+        "20",
+        "40",
+        "60",
+        "120"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 9 menunjukkan graf jarak-masa bagi sebuah kereta dan sebuah bas. Diberi bahawa $OJKL$ mewakili perjalanan kereta dan $OKM$ mewakili perjalanan bas.\nDiagram 9 shows a distance-time graph showing the journey of a car and a bus. Given that $OJKL$ represents the journey of the car and $OKM$ represents the journey of the bus.\n\nTentukan masa yang diambil dalam perjalanan bas apabila ia bertemu dengan kereta itu.\nDetermine the time taken on the journey for the bus when it meets the car.",
+      "choices": [
+        "1.0 jam / hours",
+        "1.5 jam / hours",
+        "2.5 jam / hours",
+        "3.0 jam / hours"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Plot batang-dan-daun dalam Rajah 10 menunjukkan tinggi beberapa orang murid kelas 5 Zahab.\nThe stem-and-leaf plot in Diagram 10 shows the height of a few students in class 5 Zahab.\n\nTentukan julat bagi data tersebut.\nDetermine the range of the data.",
+      "choices": [
+        "18",
+        "37",
+        "143",
+        "180"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Dalam sebuah beg terdapat 5 biji bola merah, 3 biji bola putih dan beberapa biji bola hijau. Sebiji bola dipilih secara rawak daripada beg itu. Kebarangkalian memilih sebiji bola putih ialah $\\frac{1}{5}$. Hitung kebarangkalian memilih sebiji bola hijau.\nIn a bag there are 5 red balls, 3 white balls and several green balls. A ball is chosen at random from the bag. The probability of choosing a white ball is $\\frac{1}{5}$. Calculate the probability of choosing a green ball.",
+      "choices": [
+        "$\\frac{2}{15}$",
+        "$\\frac{3}{8}$",
+        "$\\frac{5}{8}$",
+        "$\\frac{7}{15}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Jadual 2 menunjukkan pendapatan bulanan Jason.\nTable 2 shows Jason's monthly income.\n\nHitung pendapatan aktif Jason.\nCalculate the active income of Jason.",
+      "choices": [
+        "RM3 000",
+        "RM3 250",
+        "RM3 350",
+        "RM3 600"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Diberi $M \\propto N$ dan $M = 14$ apabila $N = 4$. Cari nilai $M$ apabila $N = 6$.\nGiven $M \\propto N$ and $M = 14$ when $N = 4$. Find the value of $M$ when $N = 6$.",
+      "choices": [
+        "12",
+        "21",
+        "24",
+        "42"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "$\\begin{pmatrix} 3 & -4 \\\\ 2 & 5 \\end{pmatrix} + \\begin{pmatrix} -1 & 6 \\\\ 3 & 2 \\end{pmatrix} - 2\\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix} =$",
+      "choices": [
+        "$\\begin{pmatrix} -6 & -4 \\\\ 3 & 3 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -2 & -4 \\\\ 3 & 3 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -2 & -8 \\\\ 7 & 11 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 6 & 8 \\\\ 7 & 11 \\end{pmatrix}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 30,
+      "stem": "Jadual 3 menunjukkan sebahagian daripada nilai-nilai bagi pemboleh ubah $P$, $Q$ dan $R$ yang memuaskan hubungan $P \\propto \\frac{Q}{\\sqrt{R}}$.\nTable 3 shows some of the values for the variables $P$, $Q$ and $R$ that satisfy the relationship $P \\propto \\frac{Q}{\\sqrt{R}}$.\n\nHitung nilai $n$.\nCalculate the value of $n$.",
+      "choices": [
+        "16",
+        "81",
+        "100",
+        "144"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Manakah dua matriks yang berikut boleh didarab.\nWhich of the following two matrices can be multiplied?",
+      "choices": [
+        "$\\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix}\\begin{pmatrix} -1 & 2 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 \\\\ -2 \\end{pmatrix}\\begin{pmatrix} -2 \\\\ 1 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix}\\begin{pmatrix} 1 & -2 \\\\ -3 & 4 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & -2 \\\\ -3 & 4 \\end{pmatrix}\\begin{pmatrix} -2 & 4 \\end{pmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Pihak yang bertanggungjawab mengutip cukai jualan dan perkhidmatan ialah\nThe entities responsible for collecting sales and service tax are",
+      "choices": [
+        "Lembaga Hasil Dalam Negeri / Inland Revenue Board",
+        "Jabatan Kastam Diraja Malaysia / Royal Malaysian Customs Department",
+        "Majlis perbandaran / Municipal council",
+        "Pejabat Tanah dan Galian / State Land Office"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Jadual 4 menunjukkan sebahagian daripada kadar premium bagi polisi motor yang dikeluarkan di Semenanjung Malaysia, Sabah dan Sarawak.\nTable 4 shows a part of the premium rates for the motor policy that is used in Peninsular Malaysia, Sabah and Sarawak.\n\nRosman tinggal di Bintulu, Sarawak dan ingin membeli polisi insurans pihak ketiga bagi keretanya yang berkapasiti 2 550 cc. Diberi Nilai Tanpa Tuntutan (NCD) beliau ialah 25%. Hitung premium kasar yang perlu dibayar oleh Rosman.\nRosman lives in Bintulu, Sarawak and would like to purchase a third party insurance policy for his car with a capacity of 2 550 cc. Given that his No Claim Discount (NCD) value is 25%. Calculate the gross premium that Rosman has to pay.",
+      "choices": [
+        "RM21.30",
+        "RM23.40",
+        "RM63.90",
+        "RM70.20"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Lim membayar cukai jalan sebanyak RM272 untuk keretanya. Kadar asas bagi 1 600 cc yang pertama ialah RM200 dan kadar progresif ialah RM0.40 per cc. Hitung kapasiti enjin keretanya.\nLim pays a road tax of RM272 for his car. The base rate for the first 1 600 cc is RM200 and the progressive rate is RM0.40 per cc. Calculate the engine capacity of his car.",
+      "choices": [
+        "1 080 cc",
+        "1 180 cc",
+        "1 680 cc",
+        "1 780 cc"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Jadual 5 menunjukkan kerugian bagi tiga kemalangan yang dialami oleh Susie dalam tempoh insurans.\nTable 5 shows the losses for the three accidents suffered by Susie during the insurance period.\n\nSusie telah membeli insurans motor untuk keretanya yang mempunyai peruntukan deduktibel sebanyak RM200. Jumlah bayaran pampasan yang dituntut oleh Susie bagi tiga kemalangan ialah RM500. Cari nilai $p$.\nSusie has purchased motor insurance for her car which has a deductible provision of RM200. The total compensation demanded by Susie for the three accidents was RM500. Find the value of $p$.",
+      "choices": [
+        "150",
+        "250",
+        "350",
+        "450"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Diberi bahawa luas imej dan objek di bawah suatu pembesaran masing-masing ialah 180 cm² dan 5 cm². Tentukan faktor skala bagi pembesaran itu.\nGiven that the areas of image and object under an enlargement are 180 cm² and 5 cm² respectively. Determine the scale factor of the enlargement.",
+      "choices": [
+        "$\\frac{1}{36}$",
+        "$\\frac{1}{6}$",
+        "6",
+        "36"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Diberi $\\tan x = -\\frac{4}{3}$ dengan $270° < x < 360°$. Cari nilai $\\cos x$.\nGiven $\\tan x = -\\frac{4}{3}$ where $270° < x < 360°$. Find the value of $\\cos x$.",
+      "choices": [
+        "$-\\frac{3}{5}$",
+        "$\\frac{3}{5}$",
+        "$-\\frac{5}{3}$",
+        "$\\frac{5}{3}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Jadual 6 menunjukkan jadual kekerapan mata yang diperoleh sekumpulan peserta dalam suatu kuiz Matematik.\nTable 6 shows the frequency table of the points obtained by a group of participants in a Mathematics quiz.\n\nHitung $R + S$.\nCalculate $R + S$.",
+      "choices": [
+        "35",
+        "33",
+        "31",
+        "29"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perak-2024/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Bagi suatu taburan data terkumpul, median ialah 74 dan beza antara median dan kuartil pertama ialah 5. Hitung julat antara kuartil.\nFor a cumulative data distribution, the median is 74 and the difference between the median and the first quartile is 5. Calculate the interquartile range.",
+      "choices": [
+        "10",
+        "25",
+        "69",
+        "79"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 40,
+      "stem": "Antara berikut, yang manakah bukan pemboleh ubah dalam suatu model matematik?\nWhich of the following is not a variable in a mathematical model?",
+      "choices": [
+        "Suhu air / Water temperature",
+        "Laju kereta / Car speed",
+        "Perisa roti / Bread flavour",
+        "Harga beras / Rice price"
+      ],
+      "answer": 2
+    }
+  ]
+}
