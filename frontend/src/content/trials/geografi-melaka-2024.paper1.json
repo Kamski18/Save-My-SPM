@@ -1,0 +1,518 @@
+{
+  "id": "geografi-melaka-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah lapisan yang memisahkan mantel dengan teras bumi?",
+      "choices": [
+        "Litosfera",
+        "Astenosfera",
+        "Ketakselanjaran Gutenberg",
+        "Ketakselanjaran Mohorovicic"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Apakah proses pergerakan plat tektonik yang berkaitan dengan maklumat berikut?",
+      "choices": [
+        "Pencapan plat lautan dan plat lautan",
+        "Pencapahan plat benua dan plat benua",
+        "Pertembungan plat lautan dengan plat lautan",
+        "Pertembungan plat benua dengan plat benua"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Bagaimanakah batuan igneus boleh berubah menjadi batuan enapan?",
+      "choices": [
+        "Perekatan serpihan batuan",
+        "Pemadatan dan penyimenan",
+        "Proses tekanan haba yang tinggi",
+        "Penyejukan dan pembekuan magma"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Kombinasi manakah yang betul tentang jenis luluh hawa dan agen yang mempengaruhinya?",
+      "choices": [
+        "Fizikal: Suhu yang ekstrem",
+        "Mekanikal: Akar tumbuhan",
+        "Biologi: Hujan yang banyak",
+        "Kimia: Tindakan bakteria"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Foto 1 menunjukkan bentuk muka bumi yang terhasil daripada proses luluh hawa.\n\nApakah proses luluh hawa tersebut?",
+      "choices": [
+        "Luluh hawa Mekanikal",
+        "Luluh hawa Biologi",
+        "Luluh hawa Fizikal",
+        "Luluh hawa Kimia"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Apakah kesan luluh hawa kimia terhadap pandang darat di kawasan gurun panas?",
+      "choices": [
+        "Terbentuknya bornhard",
+        "Terhasilnya tanih laterit",
+        "Pandang Darat Kars",
+        "Kewujudan kaolin"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Antara berikut, manakah merupakan faktor fizikal yang menyebabkan berlakunya kejadian tanah runtuh?",
+      "choices": [
+        "Aktiviti pertanian pindah",
+        "Hujan lebat yang berterusan dan lama",
+        "Aktiviti pengkuarian yang tidak terkawal",
+        "Kawasan tanah landai terdedah dengan hujan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Maklumat berikut adalah proses hakisan sungai.\n\nApakah jenis hakisan tersebut ?",
+      "choices": [
+        "Lompatan",
+        "Menegak",
+        "Melebar",
+        "Lagaan"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 1 menunjukkan peringkat aliran sungai.\n\nApakah bentuk muka bumi yang boleh ditemui di peringkat Y dalam rajah 1?",
+      "choices": [
+        "Dataran banjir",
+        "Lubang periuk",
+        "Likuan sungai",
+        "Susuh bukit berpanca"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Antara berikut, yang manakah terbentuk akibat tindakan pemendapan ombak?",
+      "choices": [
+        "Gloup",
+        "Tetanjung",
+        "Batu tunggul",
+        "Gerbang laut"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Kombinasi manakah yang betul tentang usaha pemeliharaan dan pemuliharaan kawasan pinggir pantai?",
+      "choices": [
+        "Pemeliharaan: Menggunakan guni pasir; Pemuliharaan: Mengenakan saman",
+        "Pemeliharaan: Membina tembok konkrit; Pemuliharaan: Penampan pokok bakau",
+        "Pemeliharaan: Pendidikan alam sekitar; Pemuliharaan: Kempen kesedaran alam sekitar",
+        "Pemeliharaan: Penguatkuasaan undang-undang; Pemuliharaan: Benteng pemecah ombak"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Berdasarkan graf 1, maklumat yang manakah benar tentang ciri iklim di stesen X?\nI Hujan sepanjang tahun\nII Julat suhu tahunan besar\nIII Hujan lebat pada musim sejuk\nIV Suhu di bawah takat beku pada akhir tahun",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Apakah fenomena alam yang menyebabkan suhu dunia meningkat?",
+      "choices": [
+        "Hujan asid",
+        "Pulau haba",
+        "Siklon tropika",
+        "Kesan rumah hijau"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 2 menunjukkan Mawar Angin Mudah.\nBerapakah bilangan hari tenang?",
+      "choices": [
+        "2 hari",
+        "3 hari",
+        "4 hari",
+        "5 hari"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Antara berikut, iklim manakah yang termasuk dalam zon panas sederhana?",
+      "choices": [
+        "Iklim Steppe",
+        "Iklim Tundra",
+        "Iklim Savana",
+        "Iklim Laurentia"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Berdasarkan Peta 1, di manakah lokasi Hutan Monsun Tropika?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berikut adalah jenis tumbuh-tumbuhan semula jadi.\n\nApakah persamaan ciri tumbuh-tumbuhan tersebut?",
+      "choices": [
+        "Malar hijau",
+        "Kayu keras",
+        "Dirian tulen",
+        "Daun jejarum"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Mengapakah langkah mewartakan taman negara perlu dilaksanakan?\nI Mengawal keseimbangan suhu\nII Meningkatkan pengeluaran kayu balak\nIII Mengehadkan pemberian lesen pembalakan\nIV Menjamin kelangsungan sumber air bersih",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Apakah kegiatan manusia yang menyebabkan kesan terhadap alam sekitar?",
+      "choices": [
+        "Penanaman padi",
+        "Penternakan ikan",
+        "Pembinaan empangan",
+        "Penggunaan baja organik"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Peta 2 menunjukkan kawasan berpenduduk jarang.\n\nMengapakah kawasan berlorek berpenduduk jarang?",
+      "choices": [
+        "Saliran buruk",
+        "Suhu ekstrem",
+        "Tanah tinggi",
+        "Hutan tebal"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Apakah faktor yang mempengaruhi kadar pertumbuhan penduduk yang tinggi di sesebuah negara?",
+      "choices": [
+        "Jangka hayat penduduk tinggi",
+        "Tahap pendidikan yang tinggi",
+        "Wanita mementingkan kerjaya",
+        "Amalan perkahwinan di usia muda"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut berkaitan kepadatan penduduk kawasan Z.\nBerapakah kepadatan penduduk kawasan tersebut ?",
+      "choices": [
+        "0.1 orang per kilometer persegi",
+        "9.0 orang per kilometer persegi",
+        "10.0 orang per kilometer persegi",
+        "11.0 orang per kilometer persegi"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 3 menunjukkan piramid penduduk sebuah negara.\n\nApakah kesan struktur dan komposisi piramid penduduk tersebut terhadap negara tersebut?\nI Kadar buta huruf tinggi\nII Tenaga buruh berkurang\nIII Sumber alam dapat diterokai\nIV Infrastruktur kurang lengkap",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Apakah usaha yang boleh diambil untuk mengurangkan kemasukan pekerja asing di Malaysia?",
+      "choices": [
+        "Tingkatkan taraf hidup",
+        "Luaskan pasaran barangan",
+        "Memperbanyakan aktiviti perkilangan",
+        "Penggunaan meluas teknologi robotik"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Apakah faktor yang mempengaruhi migrasi ke kawasan yang ditunjukkan dalam peta 3?",
+      "choices": [
+        "Dasar kerajaan",
+        "Kadar upah rendah",
+        "Kos sara hidup tinggi",
+        "Peluang pekerjaan banyak"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Sejauh manakah pentingnya bandar satelit diwujudkan di Malaysia?",
+      "choices": [
+        "Mengatasi pengangguran",
+        "Mengelakkan fenomena banjir kilat",
+        "Menggurangkan kesesakan di bandar induk",
+        "Menggalakkan penggunaan pengangkutan awam"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Lokasi X dan Y dalam peta 4 adalah lokasi petempatan di Malaysia.\n\nMengapakah lokasi tersebut menjadi tumpuan penduduk?",
+      "choices": [
+        "Pusat pentadbiran negeri",
+        "Kawasan pertanian ladang",
+        "Bandar pelabuhan kontena",
+        "Lokasi industri petrokimia"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Foto 2 menunjukkan perubahan petempatan.\n\nBagaimanakah perkembangan petempatan dalam foto 2 berlaku ?",
+      "choices": [
+        "Kemudahan asasnya yang lengkap",
+        "Pelbagai kegiatan sektor ekonomi",
+        "Peningkatan kadar kelahiran",
+        "Kemajuan sektor pertanian"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Mengapakah pihak berkuasa tempatan banyak menanam pokok di kawasan bandar?\nI Mengindahkan bandar\nII Menyederhanakan suhu\nIII Mengekalkan kesuburan tanih\nIV Meningkatkan kejadian hujan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 4 menunjukkan perkembangan petempatan dari tahun 1990 hingga tahun 2023. (Gambar Rajah 4 tiada dalam kertas sumber.)\n\nApakah kesan perubahan petempatan tersebut?\nI Perubahan guna tanah\nII Peningkatan harga tanah\nIII Peningkatan kebersihan udara\nIV Perubahan saiz keluarga bertambah besar",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Apakah sumber tenaga tidak boleh baharu?",
+      "choices": [
+        "Suria",
+        "Gas asli",
+        "Biojisim",
+        "Geoterma"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Kombinasi manakah yang benar berkaitan ekonomi tertier?",
+      "choices": [
+        "Pelancongan bertema: Memaparkan keunikan kebudayaan masyarakat",
+        "Pelancongan pendidikan: Berasaskan pertanian dan menyelami kehidupan masyarakat",
+        "Pelancongan sukan dan rekreasi: Menaiki kapal mewah menyusuri sungai atau laut",
+        "Pelancongan ekonomi: Urusan jual beli saham"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Apakah faktor utama yang menggalakkan tanaman makanan di kawasan berlorek dalam Peta 6?",
+      "choices": [
+        "Tanah tinggi",
+        "Tanih aluvium",
+        "Suhu sederhana",
+        "Infrastruktur moden"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Apakah kaedah yang boleh dilaksanakan untuk mengurangkan pergantungan terhadap sumber petroleum?",
+      "choices": [
+        "Mengitar semula",
+        "Mencari sumber alternatif",
+        "Mempelbagaikan penggunaan",
+        "Mengurangkan pengeluaran kenderaan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Foto 3 menunjukkan satu sumber tenaga.\n\nApakah kesan pembangunan sumber tenaga Foto 3 terhadap alam sekitar ?",
+      "choices": [
+        "Keasidan tanah meningkat",
+        "Penipisan lapisan ozon",
+        "Kejadian pulau haba",
+        "Pelepasan gas radon"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Mengapakah pentingnya pengurusan sumber dilaksanakan?\nI Memperoleh sumber alternatif\nII Menambahkan sumber pandapatan\nIII Menjamin bekalan sumber berterusan\nIV Mengekalkan keseimbangan ekosistem",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Mengapakah kerjasama ekonomi antarabangsa penting terhadap negara?",
+      "choices": [
+        "Meningkatkan harga barangan import",
+        "Meningkatkan pemindahan teknologi",
+        "Mengurangkan pelaburan modal asing",
+        "Mengehadkan kemasukan tenaga buruh"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Apakah kepentingan kerjasama ekonomi negara-negara yang menganggotai pertubuhan dalam Foto 4 ?\nI Mengurangkan tarif\nII Meningkatkan perdagangan\nIII Penggunaan mata wang tunggal\nIV Kerjasama dalam sektor automotif",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Apakah usaha badan di bawah untuk mengurangkan kesan kegiatan ekonomi terhadap alam sekitar ?",
+      "choices": [
+        "Kitar semula",
+        "Pendidikan alam sekitar",
+        "Kempen kesedaran alam sekitar",
+        "Penguatkuasaan undang-undang alam sekitar"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-melaka-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Apakah usaha untuk menjimatkan penggunaan sumber seterusnya mengurangkan pencemaran alam sekitar ?",
+      "choices": [
+        "Penyelidikan dan pembangunan (R&D)",
+        "Penilaian Impak alam Sekitar (EIA)",
+        "Aplikasi teknologi hijau",
+        "Program Kitar Semula"
+      ],
+      "answer": 3
+    }
+  ]
+}
