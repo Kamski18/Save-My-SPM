@@ -1,0 +1,519 @@
+{
+  "id": "kimia-johor-batu-pahat-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Jadual 1 menunjukkan nombor proton bagi unsur P, Q, R dan S. Pasangan unsur yang manakah mempunyai bilangan elektron valens yang sama?\n\nTable 1 shows the proton number of elements P, Q, R and S. Which pair of elements has the same number of valence electrons?",
+      "choices": [
+        "P dan Q\n\nP and Q",
+        "P dan S\n\nP and S",
+        "Q dan R\n\nQ and R",
+        "Q dan S\n\nQ and S"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q1.webp",
+        "alt": "Rajah bagi Soalan 1"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Seorang pesakit telah disahkan menghidap kanser. Isotop manakah digunakan untuk merawat kanser?\n\nA patient has been diagnosed with cancer. Which isotope is used to treat cancer?",
+      "choices": [
+        "Karbon-14 / Carbon-14",
+        "Natrium-24 / Sodium-24",
+        "Fosforus-32 / Phosphorous-32",
+        "Kobalt-60 / Cobalt-60"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Antara gas yang berikut, yang manakah mengandungi 0.6 mol atom pada suhu dan tekanan bilik? [Isi padu molar gas = 24 dm³ mol⁻¹ pada keadaan bilik]\n\nWhich of the following gases contains 0.6 mol of atoms at room temperature and pressure? [Molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "4.8 dm³ neon\n\n4.8 dm³ of neon",
+        "4.8 dm³ nitrogen\n\n4.8 dm³ of nitrogen",
+        "4.8 dm³ sulfur trioksida\n\n4.8 dm³ of sulphur trioxide",
+        "4.8 dm³ karbon dioksida\n\n4.8 dm³ of carbon dioxide"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan formula kimia bagi kalium heksasianoferat(III) terhidrat. Apakah jisim relatif sebatian ini? [Jisim atom relatif: H = 1, C = 12, O = 16, K = 39, Fe = 56, N = 14]\n\nDiagram 1 shows the chemical formula of potassium hexacyanoferrate(III) trihydrate. What is the relative mass of this compound? [Relative atomic mass: H = 1, C = 12, O = 16, K = 39, Fe = 56, N = 14]",
+      "choices": [
+        "141",
+        "256",
+        "389",
+        "422"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan satu ilustrasi perbualan antara atom P dan atom Q. Apakah jenis ikatan kimia yang akan terbentuk antara atom P dan atom Q?\n\nDiagram 2 shows an illustration between atom P and atom Q. What is the type of chemical bond that will be formed between atom P and atom Q?",
+      "choices": [
+        "Ion / Ionic",
+        "Logam / Metallic",
+        "Datif / Dative",
+        "Kovalen / Covalent"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 3 menunjukkan susunan radas untuk menentukan formula empirik bagi suatu logam oksida. Antara yang berikut, logam manakah yang menggunakan kaedah yang sama untuk menentukan formula empiriknya?\n\nDiagram 3 shows the apparatus set-up to determine the empirical formula of a metal oxide. Which of the following metals uses the same method to determine its empirical formula?",
+      "choices": [
+        "Stanum / Tin",
+        "Ferum / Iron",
+        "Zink / Zinc",
+        "Kuprum / Copper"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Antara yang berikut, ilustrasi manakah yang menunjukkan pembentukan ikatan hidrogen antara molekul?\n\nWhich of the following illustrations shows the formation of hydrogen bond between molecules?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q8-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Antara yang berikut, zarah manakah yang terbentuk daripada ikatan datif?\nI H₃O⁺\nII NH₄⁺\nIII NO₃⁻\nIV CH₃COO⁻\n\nWhich of the following particles are formed from a dative bond?",
+      "choices": [
+        "I dan II / I and II",
+        "I dan IV / I and IV",
+        "II dan III / II and III",
+        "III dan IV / III and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 4 menunjukkan susunan elektron dalam sebatian JL. Unsur-unsur manakah yang diwakili oleh J dan L?\n\nDiagram 4 shows the electron arrangement in compound JL. Which elements are represented by J and L?",
+      "choices": [
+        "J: Litium, L: Sulfur\n\nJ: Lithium, L: Sulphur",
+        "J: Litium, L: Klorin\n\nJ: Lithium, L: Chlorine",
+        "J: Berilium, L: Oksigen\n\nJ: Beryllium, L: Oxygen",
+        "J: Magnesium, L: Oksigen\n\nJ: Magnesium, L: Oxygen"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Antara bahan berikut, yang manakah bersifat asid?\n\nWhich of the following substances is acidic?",
+      "choices": [
+        "Karbon dioksida\n\nCarbon dioxide",
+        "Kalium oksida\n\nPotassium oxide",
+        "Ammonia\n\nAmmonia",
+        "Natrium hidroksida\n\nSodium hydroxide"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Apakah ion yang terhasil apabila ion hidrogen berpadu dengan molekul air?\n\nWhat ion is produced when a hydrogen ion combines with water molecule?",
+      "choices": [
+        "Ion oksida\n\nOxide ion",
+        "Ion hidroksonium\n\nHydroxonium ion",
+        "Ion ammonium\n\nAmmonium ion",
+        "Ion hidroksida\n\nHydroxide ion"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut, terminologi manakah yang betul bagi bahan kimia yang mengion separa dalam air untuk menghasilkan kepekatan ion hidroksida yang rendah?\n\nWhich of the following terminology for chemical substances that ionizes partially in water to produce low concentration of hydroxide ions?",
+      "choices": [
+        "Alkali lemah / Weak alkali",
+        "Asid lemah / Weak acid",
+        "Alkali kuat / Strong alkali",
+        "Asid kuat / Strong acid"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Jadual 2 di bawah menunjukkan nilai pH bagi empat larutan alkali. Larutan manakah yang mempunyai kepekatan ion hidroksida yang paling tinggi?\n\nTable 2 below shows the pH values of four alkaline solutions. Which solution has the highest concentration of hydroxide ion?",
+      "choices": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Antara yang berikut, kaedah manakah yang betul untuk menghitungkan kadar tindak balas pada saat ketiga?\n\nWhich of the following is the correct method to calculate the rate of reaction at the third second?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q15-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Antara berikut yang manakah merupakan agen penurunan?\n\nWhich of the following is a reducing agent?",
+      "choices": [
+        "Hidrogen peroksida\n\nHydrogen peroxide",
+        "Kalium bromida\n\nPotassium bromide",
+        "Ferum (lll) klorida\n\nIron (lll) chloride",
+        "Air klorin\n\nChlorine water"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 5 berikut menunjukkan tindakbalas antara magnesium dengan asid hidroklorik. Antara berikut, perubahan manakah yang boleh diperhatikan dan diukur untuk menentukan kadar tindak balas?\n\nDiagram 5 below shows the reaction between magnesium and hydrochloric acid. Which of following changes can be observed and measured to determine the rate of reaction?",
+      "choices": [
+        "Warna larutan per unit masa\n\nColour of solution per unit time",
+        "Peningkatan jisim magnesium per unit masa\n\nIncreases in mass of magnesium per unit time",
+        "Peningkatan isipadu hidrogen gas per unit masa\n\nIncreases in volume of hydrogen gas per unit time",
+        "Pengurangan kepekatan asid hidroklorik per unit masa\n\nDecreases in the concentration of hydrochloric acid per unit time"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Persamaan ion berikut mewakili satu tindak balas kimia.\nX + Y²⁺ → X²⁺ + Y\nAntara yang berikut, yang manakah betul tentang bahan-bahan itu?\n\nThe following ionic equation represents a chemical reaction.\nX + Y²⁺ → X²⁺ + Y\nWhich of the following are correct about the substances?",
+      "choices": [
+        "Dioksidakan: Y²⁺; Diturunkan: X; Agen pengoksidaan: X; Agen penurunan: Y²⁺\n\nOxidised: Y²⁺; Reduced: X; Oxidising agent: X; Reducing agent: Y²⁺",
+        "Dioksidakan: X; Diturunkan: Y²⁺; Agen pengoksidaan: X; Agen penurunan: Y²⁺\n\nOxidised: X; Reduced: Y²⁺; Oxidising agent: X; Reducing agent: Y²⁺",
+        "Dioksidakan: X²⁺; Diturunkan: Y; Agen pengoksidaan: Y; Agen penurunan: X²⁺\n\nOxidised: X²⁺; Reduced: Y; Oxidising agent: Y; Reducing agent: X²⁺",
+        "Dioksidakan: X; Diturunkan: Y²⁺; Agen pengoksidaan: Y²⁺; Agen penurunan: X\n\nOxidised: X; Reduced: Y²⁺; Oxidising agent: Y²⁺; Reducing agent: X"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 6 di bawah menunjukkan dua bahan yang berbeza X dan Y. Apakah unsur utama dalam bahan X dan Y?\n\nDiagram 6 below shows the uses of the two different material X and Y. What is the main element in material X and Y?",
+      "choices": [
+        "Zink\n\nZinc",
+        "Ferum\n\nIron",
+        "Kuprum\n\nCopper",
+        "Stanum\n\nTin"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 7 di bawah menunjukkan penukaran sebatian X kepada sebatian Y. Sebatian X adalah cecair tanpa warna dan mudah meruap dan larut dalam air. Tindak balas antara sebatian X dan sebatian Y untuk menghasilkan sebatian Z. Apakah sebatian Z?\n\nDiagram 7 below shows the conversion of compound X to compound Y. Compound X is a colourless liquid, volatile and soluble in water. Reaction between compound X and compound Y to produce compound Z. What is compound Z?",
+      "choices": [
+        "Etanol\n\nEthanol",
+        "Asid etanoik\n\nEthanoic acid",
+        "Etil etanoat\n\nEthyl ethanoate",
+        "Metil propanoat\n\nMethyl propanoate"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 8 di bawah menunjukkan formula struktur alkana. Apakah nama sebatian ini mengikut IUPAC?\n\nDiagram 8 below shows the structural formula of an alkane. What is the IUPAC name of the compound?",
+      "choices": [
+        "Pentana\n\nPentane",
+        "2-metilbutana\n\n2-methylbutane",
+        "3-metilbutana\n\n3-methylbutane",
+        "1,1-dimetilpropana\n\n1,1-dimethylpropane"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Hidrokarbon adalah sebatian organik yang mengandungi atom karbon dan hidrogen sahaja. Berdasarkan kenyataan di atas, yang manakah sebatian organik berikut merupakan hidrokarbon?\n\nHydrocarbon is an organic compound containing only carbon and hydrogen atoms. Based on the statement above, which of the following organic compounds is a hydrocarbon?",
+      "choices": [
+        "Protein\n\nProtein",
+        "Kanji\n\nStarch",
+        "Petrol\n\nPetrol",
+        "Alkohol\n\nAlcohol"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Apakah siri homolog bagi propil propanoat?\n\nWhat is the homologous series of propyl propanoate?",
+      "choices": [
+        "Ester\n\nEster",
+        "Alkena\n\nAlkene",
+        "Alkohol\n\nAlcohol",
+        "Asid karboksilik\n\nCarboxylic acid"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Sebatian P mengalami pembakaran dalam oksigen berlebihan untuk menghasilkan karbon dioksida dan air.\nP + 3O₂ → 2CO₂ + 3H₂O\nApakah sebatian P?\n\nCompound P undergoes combustion in excess oxygen to produce carbon dioxide and water.\nP + 3O₂ → 2CO₂ + 3H₂O\nWhat is compound P?",
+      "choices": [
+        "C₂H₄",
+        "C₂H₆",
+        "C₂H₅OH",
+        "C₃H₇OH"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, yang manakah menyerap haba daripada persekitaran?\nI Fotosintesis\nII Ammonium nitrat dilarutkan di dalam air\nIII Respirasi\nIV Pembakaran\n\nWhich of the following absorb heat from the surroundings?\nI Photosynthesis\nII Ammonium nitrate dissolves in water\nIII Respiration\nIV Combustion",
+      "choices": [
+        "I dan II\n\nI and II",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV",
+        "I dan IV\n\nI and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 9 menunjukkan kejadian awan yang terbentuk apabila air tersejat dari laut. Apakah perubahan haba dan proses yang terlibat ketika air menyejat?\n\nDiagram 9 shows the formation of clouds when water vapour evaporates from the sea. What is the heat change and the type of process that occurs when water evaporates?",
+      "choices": [
+        "Tenaga haba dibebaskan, penyejatan\n\nHeat energy given out, evaporation",
+        "Tenaga haba dibebaskan, kondensasi\n\nHeat energy given out, condensation",
+        "Tenaga haba diserap, penyejatan\n\nHeat energy absorbed, evaporation",
+        "Tenaga haba diserap, kondensasi\n\nHeat energy absorbed, condensation"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 10 menunjukkan formula struktur monomer getah. Apakah nama sebatian tersebut berdasarkan sistem penamaan IUPAC?\n\nDiagram 10 shows the structural formula of the rubber monomer. What is the name of the compound based on the IUPAC nomenclature?",
+      "choices": [
+        "3-metilbutena\n\n3-methylbutene",
+        "2-metilpentena\n\n2-methylpentene",
+        "2-metilbut-1,3-diena\n\n2-methylbut-1,3-diene",
+        "3-metilbut-1,3-diena\n\n3-methylbut-1,3-diene"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Antara pernyataan berikut, yang manakah benar untuk menerangkan penggumpalan getah?\n\nWhich of the following is true to explain the coagulation of latex?",
+      "choices": [
+        "Zarah-zarah getah bergabung menyebabkan penggumpalan\n\nRubber particles combine which causes the coagulation of latex",
+        "Ion hidrogen daripada asid meneutralkan cas negatif pada membran protein\n\nHydrogen ions from the acid neutralise the negative charges on the protein membrane",
+        "Ion hidroksida daripada larutan ammonia meneutralkan ion hidrogen daripada asid laktik\n\nHydroxide ions from the ammonia solution neutralise the hydrogen ion from the lactic acid",
+        "Tolakan antara zarah bercas negatif menghalang zarah-zarah getah daripada mendekati satu sama lain\n\nRepulsion between the negatively-charge particles from coming to closer to each other"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Seorang wanita didiagnos mengalami masalah pada sistem sarafnya selepas menggunakan satu produk kosmetik selama beberapa ketika. Apakah kandungan bahan terlarang yang digunakan oleh syarikat kosmetik tersebut?\n\nA woman is diagnosed has a nervous system problem after using a cosmetic product for a while. What is the illegal ingredient used by the cosmetic company?",
+      "choices": [
+        "Merkuri\n\nMercury",
+        "Tretinoin\n\nTretinoin",
+        "Hidrokuinon\n\nHydroquinone",
+        "Betametasone valerate\n\nBetamethasone valerate"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Dialog dalam Rajah 11 menunjukkan perbincangan di antara pekerja-pekerja pengeluaran makanan. Antara bahan-bahan berikut yang mana paling sesuai digunakan dalam produk makanan baharu tersebut?\nI Aspartam\nII Asid askorbik\nIII Oktil glutamat\nIV Sebatian azo\n\nDialogue in Diagram 11 shows a discussion in a meeting among food manufacturing workers. Which of the following substances are the most suitable to be used in the new food product?\nI Aspartame\nII Ascorbic acid\nIII Octyl glutamate\nIV Azo compounds",
+      "choices": [
+        "I, II dan III\n\nI, II and III",
+        "II, III dan IV\n\nII, III and IV",
+        "I, III dan IV\n\nI, III and IV",
+        "I, II dan IV\n\nI, II and IV"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Faizal ingin menyediakan 250 cm³ larutan natrium hidroksida 0.3 mol dm⁻³. Berapakah jisim natrium hidroksida yang Faizal perlukan untuk menghasilkan larutan tersebut? [Jisim atom relatif: Na = 23, O = 16, H = 1]\n\nFaizal wants to prepare 250 cm³ of 0.3 mol dm⁻³ sodium hydroxide solution. What is the mass of sodium hydroxide Faizal needs to produce the solution? [Relative atomic mass: Na = 23, O = 16, H = 1]",
+      "choices": [
+        "0.075 g",
+        "1.000 g",
+        "2.075 g",
+        "3.000 g"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Susu magnesia dapat meredakan kesakitan gastrik dengan meneutralkan jus gastrik di dalam perut. Apakah nilai pH bagi jus gastrik?\n\nMilk of magnesia can relieve gastric pain. It neutralises gastric juice in the stomach. What is the pH value of gastric juice?",
+      "choices": [
+        "2.0",
+        "5.0",
+        "7.0",
+        "12.0"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 12 menunjukkan graf jumlah isipadu gas hidrogen melawan masa bagi tindak balas antara zink dengan asid hidroklorik bagi dua eksperimen. Antara yang berikut, yang manakah betul tentang kedua-dua eksperimen?\nI Mangkin digunakan dalam eksperimen R tetapi tidak digunakan dalam eksperimen S\nII Kepekatan asid yang digunakan dalam eksperimen R adalah lebih rendah daripada asid yang digunakan dalam eksperimen S\nIII Serbuk zink telah digunakan dalam eksperimen R manakala kepingan zink telah digunakan dalam eksperimen S\nIV Suhu asid adalah lebih tinggi dalam eksperimen R daripada eksperimen S\n\nDiagram 12 shows the graph of total volume of hydrogen gas against time for the reaction between zinc and hydrochloric acid for two experiments. Which of the following is correct about both experiments?\nI Catalyst is used in experiment R but not in experiment S\nII The concentration of acid used in experiment R is lower than in experiment S\nIII Zinc powder is used in experiment R while zinc granules are used in experiment S\nIV The temperature of acid is higher in experiment R than in experiment S",
+      "choices": [
+        "I, II dan III\n\nI, II and III",
+        "I, III dan IV\n\nI, III and IV",
+        "II, III dan IV\n\nII, III and IV",
+        "I, II, III dan IV\n\nI, II, III and IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 13 menunjukkan satu sel kimia. Diberi nilai keupayaan elektrod piawai, E° bagi dua sel setengah adalah seperti berikut:\nZn²⁺ + 2e⁻ ⇌ Zn, E° = −0.76 V\n2H⁺ + 2e⁻ ⇌ H₂, E° = 0.00 V\nCu²⁺ + 2e⁻ ⇌ Cu, E° = +0.34 V\nBerapakah nilai voltan bagi sel ini?\n\nDiagram 13 shows a voltaic cell. Given the values of standard electrode potential, E° of the half-cells as follows:\nZn²⁺ + 2e⁻ ⇌ Zn, E° = −0.76 V\n2H⁺ + 2e⁻ ⇌ H₂, E° = 0.00 V\nCu²⁺ + 2e⁻ ⇌ Cu, E° = +0.34 V\nWhat is the voltage for the cell?",
+      "choices": [
+        "+1.10 V",
+        "−0.42 V",
+        "−1.10 V",
+        "+0.42 V"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 14 menunjukkan formula struktur perisa makanan yang diperolehi dalam buah-buahan. Antara berikut yang manakah boleh digunakan untuk membuat perisa makanan itu?\n\nDiagram 14 shows the structural formula of a food flavouring found in fruits. Which of the following can be used to make the food flavouring?",
+      "choices": [
+        "Asid propanoik dan propanol\n\nPropanoic acid and propanol",
+        "Asid etanoik dan etanol\n\nEthanoic acid and ethanol",
+        "Asid butanoik dan etanol\n\nButanoic acid and ethanol",
+        "Asid propanoik dan etanol\n\nPropanoic acid and ethanol"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 15 di bawah menunjukkan perbandingan jisim antara atom kuprum dengan atom G. Apakah jisim atom relatif bagi atom G?\n\nDiagram 15 below shows a comparison of mass between copper atom with atom G. What is the relative atomic mass of G?",
+      "choices": [
+        "16",
+        "29",
+        "64",
+        "116"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Persamaan termokimia berikut mewakili tindak balas peneutralan di antara 25 cm³ asid nitrik dan 25 cm³ larutan kalium hidroksida yang sama kemolaran. Suhu campuran naik sebanyak 7.0 °C.\nHNO₃(ak) + KOH(ak) → KNO₃(ak) + H₂O(ce), ΔH = −57.3 kJ mol⁻¹\n[Muatan haba tentu larutan = 4.2 J g⁻¹ °C⁻¹, ketumpatan larutan = 1 g cm⁻³]\nApakah kemolaran kedua-dua larutan?\n\nThe following thermochemical equation represents the neutralisation reaction between 25 cm³ of nitric acid and 25 cm³ of potassium hydroxide solution of the same molarity. The temperature of the mixture increased by 7.0 °C.\nHNO₃(aq) + KOH(aq) → KNO₃(aq) + H₂O(l), ΔH = −57.3 kJ mol⁻¹\n[Specific heat capacity of the solution = 4.2 J g⁻¹ °C⁻¹, density of solution = 1 g cm⁻³]\nWhat is the molarity of both solutions?",
+      "choices": [
+        "0.528 mol dm⁻³",
+        "1.028 mol dm⁻³",
+        "2.108 mol dm⁻³",
+        "2.248 mol dm⁻³"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Persamaan kimia berikut mewakili tindak balas di antara gas klorin dengan wul besi panas untuk menghasilkan pepejal X yang berwarna perang.\n3Cl₂ + 2Fe → 2X\nBerapakah jisim X yang terbentuk apabila 120 cm³ gas klorin bertindak balas dengan wul besi panas pada suhu bilik? [Jisim atom relatif: Cl = 35.5, Fe = 56; isi padu molar gas pada suhu bilik = 24 dm³ mol⁻¹]\n\nThe following chemical equation represents a reaction between chlorine gas and hot iron wool to produce brown solid X.\n3Cl₂ + 2Fe → 2X\nWhat is the mass of X produced when 120 cm³ of chlorine gas reacts with hot iron wool at room temperature? [Relative atomic mass: Cl = 35.5, Fe = 56; molar volume of gas at room temperature = 24 dm³ mol⁻¹]",
+      "choices": [
+        "0.305 g",
+        "0.542 g",
+        "0.580 g",
+        "0.813 g"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Persamaan kimia berikut menunjukkan pembakaran lengkap butanol.\nC₄H₉OH + 6O₂ → 4CO₂ + 5H₂O\nBerapakah jisim butanol yang diperlukan untuk menghasilkan 360 cm³ gas karbon dioksida pada keadaan bilik? [Jisim molar butanol = 74 g mol⁻¹; isi padu molar gas = 24 dm³ mol⁻¹ pada keadaan bilik]\n\nThe following chemical equation shows the complete combustion of butanol.\nC₄H₉OH + 6O₂ → 4CO₂ + 5H₂O\nWhat is the mass of butanol required to produce 360 cm³ of carbon dioxide gas at room conditions? [Molar mass of butanol = 74 g mol⁻¹; molar volume of gas = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "0.09 g",
+        "0.028 g",
+        "0.59 g",
+        "0.278 g"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 16 menunjukkan tindak balas berbeza untuk plumbum(II) karbonat. Berapakah jisim pepejal Z yang terbentuk apabila jisim plumbum(II) karbonat yang sama digunakan? [Jisim atom relatif: N = 14, O = 16, Pb = 207]\n\nDiagram 16 shows two different reactions of lead(II) carbonate. What is the mass of solid Z formed when the same mass of lead(II) carbonate is used? [Relative atomic mass: N = 14, O = 16, Pb = 207]",
+      "choices": [
+        "14.34 g",
+        "13.38 g",
+        "11.95 g",
+        "11.15 g"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-batu-pahat-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

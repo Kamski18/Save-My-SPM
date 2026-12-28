@@ -1,0 +1,530 @@
+{
+  "id": "kimia-mrsm-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Rajah 1 menunjukkan satu model atom. Antara saintis berikut, yang manakah menemui model ini?\n\nDiagram 1 shows an atomic model. Which of the following scientists discovered this model?",
+      "choices": [
+        "John Dalton",
+        "Ernest Rutherford",
+        "Niels Bohr",
+        "James Chadwick"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q1.webp",
+        "alt": "Rajah bagi Soalan 1"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Apakah formula kimia bagi stanum(IV) oksida?\n\nWhat is the chemical formula of tin(IV) oxide?",
+      "choices": [
+        "SnO",
+        "Sn₂O",
+        "Sn₂O₂",
+        "SnO₂"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Antara pernyataan berikut, yang manakah ciri istimewa unsur peralihan?\n\nWhich of the following statements is a special characteristic for transition elements?",
+      "choices": [
+        "Ketumpatan yang tinggi\n\nHigh density",
+        "Boleh mengkonduksikan elektrik\n\nCan conduct electricity",
+        "Pepejal dengan permukaan yang berkilat\n\nSolid with shiny surface",
+        "Mempunyai lebih daripada satu nombor pengoksidaan\n\nHave more than one oxidation number"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 menunjukkan perwakilan piawai bagi kalium-39. Antara berikut, yang manakah betul bagi ion K⁺?\n\nDiagram 2 shows the standard representation of potassium-39. Which of the following is correct for the K⁺ ion?",
+      "choices": [
+        "Proton: 19; Neutron: 20; Elektron: 18\n\nProtons: 19; Neutrons: 20; Electrons: 18",
+        "Proton: 19; Neutron: 20; Elektron: 19\n\nProtons: 19; Neutrons: 20; Electrons: 19",
+        "Proton: 18; Neutron: 19; Elektron: 18\n\nProtons: 18; Neutrons: 19; Electrons: 18",
+        "Proton: 18; Neutron: 22; Elektron: 19\n\nProtons: 18; Neutrons: 22; Electrons: 19"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Jadual 1 menunjukkan kedudukan unsur L dan M dalam Jadual Berkala Unsur. Apakah formula kimia bagi sebatian yang terbentuk antara unsur L dan M?\n\nTable 1 shows the positions of elements L and M in the Periodic Table of Elements. What is the chemical formula of the compound formed between elements L and M?",
+      "choices": [
+        "LM",
+        "LM₂",
+        "L₂M₃",
+        "L₃M₂"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Apakah unit bagi isi padu molar gas?\n\nWhat is the unit for the molar volume of a gas?",
+      "choices": [
+        "g mol⁻¹",
+        "dm³ mol⁻¹",
+        "mol dm⁻³",
+        "g dm⁻³"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Unsur X berada dalam kumpulan yang sama dengan sesium dalam Jadual Berkala Unsur. Antara pernyataan berikut, yang manakah sifat kimia bagi unsur X?\nI Bertindak balas dengan air untuk menghasilkan larutan bersifat alkali dan gas hidrogen\nII Bertindak balas dengan oksigen untuk menghasilkan pepejal hitam\nIII Bertindak balas dengan gas klorin untuk menghasilkan pepejal putih\nIV Bertindak balas dengan larutan natrium hidroksida untuk menghasilkan garam tak terlarutkan\n\nElement X is located in the same group as caesium in the Periodic Table of Elements. Which of the following statements are chemical properties of element X?\nI Reacts with water to produce an alkaline solution and hydrogen gas\nII Reacts with oxygen to produce a black solid\nIII Reacts with chlorine gas to produce a white solid\nIV Reacts with sodium hydroxide solution to produce an insoluble salt",
+      "choices": [
+        "I dan III\n\nI and III",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "II dan IV\n\nII and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Jadual 2 menunjukkan susunan elektron bagi empat atom. Berdasarkan maklumat dalam Jadual 2, manakah pasangan unsur yang berikut boleh membentuk sebatian yang mempunyai zarah neutral?\n\nTable 2 shows the electron arrangement of four atoms. Based on the information in Table 2, which pair of elements forms a compound that consists of neutral particles?",
+      "choices": [
+        "W dan X\n\nW and X",
+        "W dan Y\n\nW and Y",
+        "X dan Z\n\nX and Z",
+        "Y dan Z\n\nY and Z"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Antara berikut, garam manakah tidak larut dalam air tetapi larut apabila dipanaskan untuk menghasilkan larutan tidak berwarna?\n\nWhich of the following salts does not dissolve in water but dissolves when heated to produce a colourless solution?",
+      "choices": [
+        "Plumbum(II) karbonat\n\nLead(II) carbonate",
+        "Plumbum(II) sulfat\n\nLead(II) sulphate",
+        "Plumbum(II) iodida\n\nLead(II) iodide",
+        "Plumbum(II) nitrat\n\nLead(II) nitrate"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 3 menunjukkan ikatan X antara molekul air. Apakah ikatan X?\n\nDiagram 3 shows bond X between water molecules. What is bond X?",
+      "choices": [
+        "Ikatan hidrogen\n\nHydrogen bond",
+        "Ikatan datif\n\nDative bond",
+        "Ikatan kovalen\n\nCovalent bond",
+        "Ikatan ion\n\nIonic bond"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Antara pernyataan berikut, yang manakah paling tepat menerangkan keadaan yang diperlukan untuk berlakunya suatu tindak balas?\n\nWhich of the following statements best describes the condition required for a reaction to occur?",
+      "choices": [
+        "Kekerapan perlanggaran dengan orientasi yang betul\n\nFrequency of collisions with correct orientation",
+        "Perlanggaran dengan orientasi yang betul dengan tenaga pengaktifan yang tinggi\n\nCollisions with correct orientations with higher activation energy",
+        "Perlanggaran dengan orientasi yang betul dan zarah mempunyai tenaga yang sama dengan tenaga pengaktifan\n\nCollisions with correct orientations and particles have energy equal to the activation energy",
+        "Jumlah kandungan tenaga bahan tindak balas lebih tinggi daripada jumlah kandungan tenaga hasil tindak balas\n\nTotal energy content of the reactants is higher than total energy content of the products"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Seorang pelajar mencampurkan larutan natrium klorida ke dalam sebuah bikar berisi suatu larutan garam nitrat dan mendakan putih terhasil. Apakah ion-ion bergerak bebas yang hadir apabila tindak balas itu lengkap?\nI Ion nitrat\nII Ion natrium\nIII Ion plumbum(II)\nIV Ion klorida\n\nA student adds sodium chloride solution into a beaker containing a nitrate salt solution and a white precipitate is formed. What are the free moving ions present when the reaction is complete?\nI Nitrate ion\nII Sodium ion\nIII Lead(II) ion\nIV Chloride ion",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut, yang manakah boleh digunakan untuk menghasilkan periuk kaca untuk memasak?\n\nWhich of the following can be used to make a glass pot for cooking?",
+      "choices": [
+        "Kaca soda kapur\n\nSoda-lime glass",
+        "Kaca borosilikat\n\nBorosilicate glass",
+        "Kaca plumbum\n\nLead crystal glass",
+        "Kaca silika terlakur\n\nFused silica glass"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Persamaan berikut menunjukkan tindak balas antara serbuk zink dengan 100 cm³ asid nitrik 1.0 mol dm⁻³.\nZn + 2HNO₃ → Zn(NO₃)₂ + H₂\nApakah yang boleh dilakukan untuk meningkatkan kadar penghasilan gas hidrogen?\n\nThe following equation shows the reaction between zinc powder and 100 cm³ of 1.0 mol dm⁻³ nitric acid.\nZn + 2HNO₃ → Zn(NO₃)₂ + H₂\nWhat can be done to increase the rate of production of hydrogen gas?",
+      "choices": [
+        "Menambahkan air suling\n\nAdd distilled water",
+        "Meningkatkan jisim serbuk zink\n\nIncrease the mass of zinc powder",
+        "Meningkatkan isi padu asid nitrik\n\nIncrease the volume of nitric acid",
+        "Menggantikan asid nitrik dengan asid sulfurik\n\nReplace nitric acid with sulphuric acid"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Seramik, kaca, aloi dan bahan komposit adalah bahan buatan dalam industri. Pernyataan manakah yang betul mengenai bahan ini?\n\nCeramics, glass, alloy and composite materials are manufactured substances in industry. Which statement is correct about these substances?",
+      "choices": [
+        "Seramik terdiri daripada bahan bukan organik dan bukan logam\n\nA ceramic is made up of inorganic and non-metallic substances",
+        "Aloi ialah satu campuran bagi dua atau lebih bahan bukan logam dalam komposisi yang tetap\n\nAn alloy is a mixture of two or more non-metals substances in a fixed composition",
+        "Bahan komposit ialah suatu bahan yang mempunyai takat lebur yang rendah\n\nA composite material is a substance which has low melting point",
+        "Komponen utama kaca adalah alumina\n\nThe main component of glass is alumina"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 4 menunjukkan susunan radas untuk menentukan kadar tindak balas melalui perubahan jisim. Apakah perubahan yang boleh diukur untuk menentukan kadar tindak balas selain daripada perubahan jisim?\n\nDiagram 4 shows the apparatus set-up to determine the rate of reaction through the changes in mass. What is the measurable change to determine the rate of reaction other than changes in mass?",
+      "choices": [
+        "Pengurangan isi padu asid hidroklorik\n\nDecrease in volume of hydrochloric acid",
+        "Pengurangan nilai pH larutan\n\nDecrease in pH value of the solution",
+        "Penurunan suhu larutan\n\nDecrease in temperature of the solution",
+        "Peningkatan isi padu gas hidrogen\n\nIncrease in volume of hydrogen gas"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Ozon, O₃ merupakan gas yang terdiri daripada tiga atom oksigen. Apakah nombor pengoksidaan bagi oksigen dalam molekul ozon?\n\nOzone, O₃ is a gas that consists of three oxygen atoms. What is the oxidation number of oxygen in an ozone molecule?",
+      "choices": [
+        "−6",
+        "−2",
+        "−1",
+        "0"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 5 menunjukkan proses rawatan sisa air. Apakah proses Q?\n\nDiagram 5 shows the wastewater treatment process. What is process Q?",
+      "choices": [
+        "Pemendakan\n\nPrecipitation",
+        "Elektro-penggumpalan\n\nElectro-coagulation",
+        "Penunuan\n\nIncineration",
+        "Pengkomposan\n\nComposting"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Persamaan kimia berikut mewakili satu tindak balas redoks.\nX₂ + 2KBr → 2KX + Br₂\nUnsur X terletak dalam Kumpulan 17 dalam Jadual Berkala Unsur. Apakah jangkaan pemerhatian apabila unsur X digantikan dengan iodin?\n\nThe following chemical equation represents a redox reaction.\nX₂ + 2KBr → 2KX + Br₂\nElement X is located in Group 17 of the Periodic Table of Elements. What is the expected observation when element X is replaced by iodine?",
+      "choices": [
+        "Gas perang terhasil\n\nBrown gas is produced",
+        "Warna perang larutan kekal\n\nBrown solution remains",
+        "Larutan tanpa warna kekal\n\nColourless solution remains",
+        "Warna perang larutan dinyahwarnakan\n\nBrown solution is decolourised"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Antara ciri-ciri berikut, yang manakah benar mengenai hidrogen sulfida?\n\nWhich of the following properties is true about hydrogen sulphide?",
+      "choices": [
+        "Takat didih: Rendah; Keterlarutan dalam metilbenzena: Larut; Kekonduksian elektrik dalam keadaan leburan: Tidak boleh\n\nBoiling point: Low; Solubility in methylbenzene: Soluble; Electrical conductivity in molten state: Cannot",
+        "Takat didih: Rendah; Keterlarutan dalam metilbenzena: Tidak larut; Kekonduksian elektrik dalam keadaan leburan: Boleh\n\nBoiling point: Low; Solubility in methylbenzene: Insoluble; Electrical conductivity in molten state: Can",
+        "Takat didih: Tinggi; Keterlarutan dalam metilbenzena: Larut; Kekonduksian elektrik dalam keadaan leburan: Tidak boleh\n\nBoiling point: High; Solubility in methylbenzene: Soluble; Electrical conductivity in molten state: Cannot",
+        "Takat didih: Tinggi; Keterlarutan dalam metilbenzena: Tidak larut; Kekonduksian elektrik dalam keadaan leburan: Boleh\n\nBoiling point: High; Solubility in methylbenzene: Insoluble; Electrical conductivity in molten state: Can"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Antara sebatian berikut, yang manakah hidrokarbon tepu?\n\nWhich of the following compounds is a saturated hydrocarbon?",
+      "choices": [
+        "C₂H₂",
+        "C₃H₄",
+        "C₃H₈",
+        "C₄H₈"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Cuka mengandungi campuran air dan asid etanoik, CH₃COOH. Apakah kemolaran cuka dengan kepekatan 40 g dm⁻³? [Jisim molar asid etanoik, CH₃COOH = 60 g mol⁻¹]\n\nVinegar contains a mixture of water and ethanoic acid, CH₃COOH. What is the molarity of vinegar with a concentration of 40 g dm⁻³? [Molar mass of ethanoic acid, CH₃COOH = 60 g mol⁻¹]",
+      "choices": [
+        "40/60 mol dm⁻³",
+        "60/40 mol dm⁻³",
+        "40/60 × 1000 mol dm⁻³",
+        "60/40 × 1000 mol dm⁻³"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 6 menunjukkan susunan radas bagi satu tindak balas kimia. Antara berikut, yang manakah hasil bagi tindak balas ini?\n\nDiagram 6 shows an apparatus set-up for a chemical reaction. What is the product of this reaction?",
+      "choices": [
+        "Butan-1-ol",
+        "Butan-2-ol",
+        "Butan-1,2-diol",
+        "Butan-2,3-diol"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 7 menunjukkan gambar rajah aras tenaga yang mewakili tindak balas antara Q dan R. Apakah nilai tenaga pengaktifan bagi tindak balas tersebut?\n\nDiagram 7 shows the energy level diagram that represents the reaction between Q and R. What is the value of the activation energy of the reaction?",
+      "choices": [
+        "E₁ kJ",
+        "(E₁ − E₂) kJ",
+        "(E₁ − E₃) kJ",
+        "(E₂ − E₃) kJ"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Perubahan haba apabila asid sulfurik bertindak balas dengan magnesium bagi menghasilkan satu mol magnesium sulfat adalah sebanyak 467 kJ. Antara gambar rajah aras tenaga berikut, yang manakah mewakili tindak balas tersebut?\n\nThe heat change when sulphuric acid reacts with magnesium to produce one mole of magnesium sulphate is 467 kJ. Which of the following energy level diagrams represents the reaction?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/kimia-mrsm-2024/q25-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 8 menunjukkan kegunaan produk W dalam kehidupan harian. Antara yang berikut, yang manakah komponen utama dalam produk W?\n\nDiagram 8 shows the uses of product W in daily life. Which of the following is the main component in product W?",
+      "choices": [
+        "Getah stirena-butadiena (SBR)\n\nStyrene-butadiene rubber (SBR)",
+        "Getah silikon\n\nSilicone rubber",
+        "Tiokol\n\nThiokol",
+        "Neoprena\n\nNeoprene"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Apakah fungsi natrium tripolifosfat dalam detergen?\n\nWhat is the function of sodium tripolyphosphate in detergents?",
+      "choices": [
+        "Menjadikan pakaian berbau segar dan bersih\n\nMake clothes smell fresh and clean",
+        "Menjadikan kain lebih putih dan cerah\n\nMake fabrics whiter and brighter",
+        "Menukarkan kotoran kepada bahan tanpa warna\n\nChange stains to colourless substance",
+        "Melembutkan air\n\nSoften the water"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 9 menunjukkan dua jenis getah P dan Q. Antara berikut, yang manakah benar tentang sifat bagi getah P dan getah Q?\n\nDiagram 9 shows two types of rubber, P and Q. Which of the following is true about the properties of rubber P and rubber Q?",
+      "choices": [
+        "Getah P: Lembut; Getah Q: Keras\n\nRubber P: Soft; Rubber Q: Hard",
+        "Getah P: Takat lebur rendah; Getah Q: Takat lebur tinggi\n\nRubber P: Low melting point; Rubber Q: High melting point",
+        "Getah P: Sukar teroksida; Getah Q: Mudah teroksida\n\nRubber P: Difficult to oxidise; Rubber Q: Easily oxidised",
+        "Getah P: Kurang kenyal; Getah Q: Lebih kenyal\n\nRubber P: Less elastic; Rubber Q: More elastic"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 10 menunjukkan formula struktur satu molekul trigliserida. Apakah formula molekul bagi asid lemak dalam molekul trigliserida ini?\n\nDiagram 10 shows the structural formula of a triglyceride molecule. What is the molecular formula of the fatty acid in this triglyceride molecule?",
+      "choices": [
+        "C₃H₈O₃",
+        "C₁₈H₃₄O₂",
+        "C₁₉H₃₅O₂",
+        "C₅₇H₁₀₄O₆"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Persamaan berikut menunjukkan pembakaran lengkap bagi 4.4 g gas propana.\nC₃H₈ + 5O₂ → 3CO₂ + 4H₂O\nBerapakah isi padu gas karbon dioksida yang terhasil pada keadaan bilik? [Jisim atom relatif: H = 1, C = 12; 1 mol gas menempati 24 dm³ pada keadaan bilik]\n\nThe following equation shows the complete combustion of 4.4 g of propane gas.\nC₃H₈ + 5O₂ → 3CO₂ + 4H₂O\nWhat is the volume of carbon dioxide gas produced at room conditions? [Relative atomic mass: H = 1, C = 12; 1 mol of gas occupies 24 dm³ at room conditions]",
+      "choices": [
+        "0.1 dm³",
+        "0.3 dm³",
+        "2.4 dm³",
+        "7.2 dm³"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Antara persamaan kimia berikut, yang manakah diseimbangkan dengan betul?\n\nWhich of the following chemical equations is balanced correctly?",
+      "choices": [
+        "Fe₂O₃ + 2Al → Al₂O₃ + Fe",
+        "2C₃H₆ + 3O₂ → 6CO₂ + 6H₂O",
+        "BaCl₂ + K₂SO₄ → BaSO₄ + 2KCl",
+        "(NH₄)₂SO₄ + NaOH → Na₂SO₄ + H₂O + 2NH₃"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Antara gas berikut, yang manakah mengandungi 1.2 mol atom pada keadaan bilik? [1 mol gas menempati 24 dm³ pada keadaan bilik]\n\nWhich of the following gases contains 1.2 mol of atoms at room conditions? [1 mol of gas occupies 24 dm³ at room conditions]",
+      "choices": [
+        "14.4 dm³ gas karbon dioksida\n\n14.4 dm³ of carbon dioxide gas",
+        "14.4 dm³ gas nitrogen\n\n14.4 dm³ of nitrogen gas",
+        "14.4 dm³ gas metana\n\n14.4 dm³ of methane gas",
+        "14.4 dm³ gas argon\n\n14.4 dm³ of argon gas"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 11 menunjukkan susunan radas bagi satu aktiviti makmal untuk menyediakan larutan natrium hidroksida melalui kaedah pencairan. Berapakah isi padu air suling yang diperlukan untuk menghasilkan larutan natrium hidroksida 0.6 mol dm⁻³?\n\nDiagram 11 shows an apparatus set-up for a laboratory activity to prepare sodium hydroxide solution by the dilution method. What is the volume of distilled water needed to prepare 0.6 mol dm⁻³ sodium hydroxide solution?",
+      "choices": [
+        "0.04 dm³",
+        "0.06 dm³",
+        "0.10 dm³",
+        "0.14 dm³"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 12 menunjukkan perwakilan piawai bagi atom X dan atom Y. Apakah jisim molekul relatif bagi sebatian yang terbentuk antara atom X dan atom Y?\n\nDiagram 12 shows the standard representations of atom X and atom Y. What is the relative molecular mass of the compound formed between atom X and atom Y?",
+      "choices": [
+        "17",
+        "15",
+        "10",
+        "8"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 13 menunjukkan graf bagi tindak balas antara asid sulfurik dan serbuk zink berlebihan dalam dua set eksperimen, Set I dan Set II. Antara perubahan berikut, yang manakah menerangkan perbezaan antara Set I dan Set II?\n\nDiagram 13 shows the graph for the reaction between sulphuric acid and excess zinc powder in two sets of experiment, Set I and Set II. Which of the following changes explains the difference between Set I and Set II?",
+      "choices": [
+        "Mangkin dimasukkan di dalam Set I\n\nCatalyst is added in Set I",
+        "Ketulan zink digunakan di dalam Set II\n\nZinc granules is used in Set II",
+        "Suhu asid sulfurik yang lebih tinggi digunakan di dalam Set II\n\nHigher temperature of sulphuric acid is used in Set II",
+        "Asid sulfurik yang lebih pekat digunakan di dalam Set II\n\nHigher concentration of sulphuric acid is used in Set II"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 14 menunjukkan susunan radas bagi satu eksperimen. Antara pernyataan berikut, yang manakah betul tentang tindak balas ini?\n\nDiagram 14 shows an apparatus set-up for an experiment. Which of the following statements is correct about the reaction?",
+      "choices": [
+        "Ion iodida diturunkan menjadi molekul iodin\n\nIodide ion is reduced to iodine molecule",
+        "Nombor pengoksidaan bagi oksigen berkurang daripada -1 ke -2\n\nOxidation number of oxygen decreases from -1 to -2",
+        "Hidrogen peroksida merupakan agen penurunan\n\nHydrogen peroxide is a reducing agent",
+        "Warna larutan berubah daripada perang kepada tanpa warna\n\nColour of solution changes from brown to colourless"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 15 menunjukkan susunan radas bagi satu sel kimia. Antara berikut, yang manakah menunjukkan persamaan ion keseluruhan dan nilai voltan sel bagi sel kimia ini?\n\nDiagram 15 shows the apparatus set-up for a chemical cell. Which of the following shows the overall ionic equation and the cell voltage of the chemical cell?",
+      "choices": [
+        "Mg + Ag⁺ → Mg²⁺ + Ag; E°sel = +3.18 V\n\nMg + Ag⁺ → Mg²⁺ + Ag; E°cell = +3.18 V",
+        "Mg²⁺ + 2Ag → Mg + 2Ag⁺; E°sel = −1.58 V\n\nMg²⁺ + 2Ag → Mg + 2Ag⁺; E°cell = −1.58 V",
+        "Mg + 2Ag⁺ → Mg²⁺ + 2Ag; E°sel = +3.18 V\n\nMg + 2Ag⁺ → Mg²⁺ + 2Ag; E°cell = +3.18 V",
+        "Mg + 2Ag⁺ → Mg²⁺ + 2Ag; E°sel = −1.58 V\n\nMg + 2Ag⁺ → Mg²⁺ + 2Ag; E°cell = −1.58 V"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 16 menunjukkan susunan radas bagi proses elektrolisis 25.0 cm³ larutan kuprum(II) sulfat dengan menggunakan elektrod karbon dengan jisim tertentu. Proses elektrolisis ini dihentikan apabila larutan biru kuprum(II) sulfat bertukar menjadi tanpa warna. Jisim akhir katod karbon adalah 5.6 g. Apakah kemolaran larutan kuprum(II) sulfat yang digunakan? [Jisim atom relatif: O = 16, S = 32, Cu = 64]\n\nDiagram 16 shows the apparatus set-up for the electrolysis of 25.0 cm³ of copper(II) sulphate solution using carbon electrodes of known mass. The electrolysis is stopped when the blue copper(II) sulphate solution turns colourless. The final mass of the carbon cathode is 5.6 g. What is the molarity of the copper(II) sulphate solution used? [Relative atomic mass: O = 16, S = 32, Cu = 64]",
+      "choices": [
+        "0.7 mol dm⁻³",
+        "1.0 mol dm⁻³",
+        "2.5 mol dm⁻³",
+        "3.5 mol dm⁻³"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 17 menunjukkan carta alir beberapa siri tindak balas ke atas garam V. Antara berikut, pernyataan manakah yang betul mengenai W, X dan Y?\n\nDiagram 17 shows a flow chart of a series of reactions on salt V. Which of the following is correct about W, X and Y?",
+      "choices": [
+        "W: Pepejal putih; X: Menghasilkan bunyi 'pop' dengan kayu uji bernyala; Y: CaSO₄\n\nW: White solid; X: Produces a 'pop' sound with a lighted wooden splinter; Y: CaSO₄",
+        "W: Pepejal putih; X: Menghasilkan bunyi 'pop' dengan kayu uji bernyala; Y: BaSO₄\n\nW: White solid; X: Produces a 'pop' sound with a lighted wooden splinter; Y: BaSO₄",
+        "W: Pepejal kuning semasa panas, putih semasa sejuk; X: Menyalakan kayu uji berbara; Y: ZnSO₄\n\nW: Yellow solid when hot, white when cold; X: Ignites a glowing wooden splinter; Y: ZnSO₄",
+        "W: Pepejal perang semasa panas, kuning semasa sejuk; X: Menyalakan kayu uji berbara; Y: PbSO₄\n\nW: Brown solid when hot, yellow when cold; X: Ignites a glowing wooden splinter; Y: PbSO₄"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 18.1 menunjukkan dua sel kimia menggunakan kuprum sebagai katod dan nilai voltan sel, E°sel bagi sel masing-masing. Rajah 18.2 menunjukkan dua set eksperimen, Set I dan Set II, untuk membandingkan haba penyesaran argentum daripada larutan argentum nitrat oleh logam X dan logam Y. Semasa tindak balas, kedua-dua bekas menjadi panas. Antara pernyataan berikut, yang manakah menerangkan dengan tepat mengenai eksperimen di Rajah 18.2?\n\nDiagram 18.1 shows two chemical cells with copper as the cathode and their cell voltages, E°cell. Diagram 18.2 shows two sets of experiments, Set I and Set II, to compare the heat of displacement of silver from silver nitrate solution by metal X and metal Y. During the reactions, both containers become hot. Which of the following statements best describes the experiments in Diagram 18.2?",
+      "choices": [
+        "Haba penyesaran bagi Set II adalah lebih rendah berbanding Set I\n\nHeat of displacement for Set II is lower than Set I",
+        "Kenaikan suhu bagi Set I adalah lebih rendah berbanding Set II\n\nTemperature rise for Set I is lower than Set II",
+        "Haba yang terbebas ke persekitaran bagi Set II lebih tinggi berbanding Set I\n\nHeat released to the surrounding for Set II is higher than Set I",
+        "Jumlah kandungan tenaga hasil tindak balas lebih tinggi daripada jumlah kandungan tenaga bahan tindak balas dalam kedua-dua set\n\nThe total energy content of the products is higher than the total energy content of the reactants in both sets"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-mrsm-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

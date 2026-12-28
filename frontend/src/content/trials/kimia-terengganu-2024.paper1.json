@@ -1,0 +1,522 @@
+{
+  "id": "kimia-terengganu-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Bahan manakah yang merupakan suatu atom?\n\nWhich substance is an atom?",
+      "choices": [
+        "Neon\n\nNeon",
+        "Hidrogen\n\nHydrogen",
+        "Oksigen\n\nOxygen",
+        "Nitrogen\n\nNitrogen"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Antara yang berikut, yang manakah menunjukkan proses pengenapan?\n\nWhich of the following shows the deposition process?",
+      "choices": [
+        "Bebola naftalena dalam almari menjadi lebih kecil\n\nA naphthalene ball in a cupboard becomes smaller",
+        "Wap bromin tersebar ke seluruh balang gas\n\nBromine vapour spreads throughout a gas jar",
+        "Larutan kuprum(II) sulfat tepu bertukar menjadi kristal\n\nSaturated copper(II) sulphate solution turns into crystals",
+        "Wap iodin berubah menjadi pepejal iodin apabila bersentuhan dengan kaca\n\nIodine vapour turns into solid iodine when it comes into contact with glass"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Antara pernyataan berikut, yang manakah benar berkaitan dengan Jadual Berkala Unsur moden?\n\nWhich of the following statements is true about the modern Periodic Table of Elements?",
+      "choices": [
+        "Terdapat 18 kala di dalam Jadual Berkala Unsur.\n\nThere are 18 periods in the Periodic Table of Elements.",
+        "Unsur-unsur disusun mengikut tertib menaik jisim atom.\n\nThe elements are arranged in ascending order of atomic mass.",
+        "Unsur yang mempunyai nombor proton 13 diletakkan dalam Kumpulan 13.\n\nThe element with proton number 13 is placed in Group 13.",
+        "Baris mengufuk dalam Jadual Berkala Unsur dinamakan kumpulan.\n\nThe horizontal rows in the Periodic Table of Elements are called groups."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 4 menunjukkan sumbangan seorang ahli sains.\n• Menyusun unsur mengikut pertambahan jisim atom\n• Mengemukakan Hukum Oktaf\nSiapakah ahli sains yang mengemukakan teori seperti dalam Rajah 4?\n\nDiagram 4 shows the contributions of a scientist.\n• Arranged the elements according to increasing atomic mass\n• Stated the Law of Octaves\nWho is the scientist who presented the theory in Diagram 4?",
+      "choices": [
+        "Dmitri Mendeleev",
+        "Henry Moseley",
+        "John Newlands",
+        "Lothar Meyer"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Apakah maksud ikatan kimia?\n\nWhat does chemical bond mean?",
+      "choices": [
+        "Ikatan yang terbentuk apabila berlakunya pembentukan sebatian baru.\n\nA bond formed when a new compound is formed.",
+        "Ikatan yang terbentuk apabila elektron dalam suatu atom dipindahkan ke atom unsur lain.\n\nA bond formed when an electron in an atom is transferred to an atom of another element.",
+        "Ikatan yang terbentuk apabila atom unsur logam bergabung dengan atom unsur bukan logam.\n\nA bond formed when an atom of a metal element combines with an atom of a non-metal element.",
+        "Ikatan yang terbentuk antara atom yang memindah atau berkongsi elektron untuk membentuk suatu sebatian.\n\nA bond formed between atoms that transfer or share electrons to form a compound."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Apakah sebatian ion yang digunakan dalam penghasilan baja?\n\nWhich ionic compounds are used in the production of fertilisers?",
+      "choices": [
+        "Ammonium nitrat dan kalium klorida\n\nAmmonium nitrate and potassium chloride",
+        "Magnesium karbonat dan kalsium klorida\n\nMagnesium carbonate and calcium chloride",
+        "Aluminium oksida dan kalsium fosfat\n\nAluminium oxide and calcium phosphate",
+        "Ferum(II) sulfat dan natrium oksida\n\nIron(II) sulphate and sodium oxide"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 7 menunjukkan suatu eksperimen untuk menghasilkan garam X. Apakah larutan garam yang boleh digunakan untuk menggantikan larutan Pb(NO₃)₂ untuk menghasilkan garam yang mempunyai keterlarutan yang sama seperti garam X?\n\nDiagram 7 shows an experiment to produce salt X. Which salt solution can be used to replace the Pb(NO₃)₂ solution to produce a salt with the same solubility as salt X?",
+      "choices": [
+        "Mg(NO₃)₂",
+        "Ca(NO₃)₂",
+        "Fe(NO₃)₂",
+        "Cu(NO₃)₂"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Farhan menambahkan 2 cm³ asid nitrik 0.1 mol dm⁻³ ke dalam sebuah tabung uji yang mengandungi 2 cm³ larutan kalium hidroksida 0.1 mol dm⁻³. Kenal pasti garam yang terhasil dan keterlarutannya dalam air.\n\nFarhan added 2 cm³ of 0.1 mol dm⁻³ nitric acid into a test tube containing 2 cm³ of 0.1 mol dm⁻³ potassium hydroxide solution. Identify the salt produced and its solubility in water.",
+      "choices": [
+        "KNO₂; Tak larut\n\nKNO₂; Insoluble",
+        "KNO₂; Larut\n\nKNO₂; Soluble",
+        "KNO₃; Tak larut\n\nKNO₃; Insoluble",
+        "KNO₃; Larut\n\nKNO₃; Soluble"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 9 menunjukkan keadaan belon dalam set A dan set B selepas beberapa minit tindak balas berlaku. Antara yang berikut, pernyataan manakah yang menerangkan pemerhatian itu?\n\nDiagram 9 shows the condition of the balloons in set A and set B a few minutes after a reaction occurred. Which of the following statements explains the observation?",
+      "choices": [
+        "Zarah bahan tindak balas dalam set A bergerak lebih cepat\n\nThe reacting particles in set A move faster",
+        "Lebih banyak zarah kalsium karbonat hadir dalam set B\n\nMore particles of calcium carbonate are present in set B",
+        "Jumlah luas permukaan kalsium karbonat dalam set B adalah lebih besar\n\nThe total surface area of calcium carbonate in set B is larger",
+        "Lebih banyak zarah bahan tindak balas mencapai tenaga pengaktifan yang rendah dalam set A\n\nMore reacting particles achieve the low activation energy in set A"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 10 menunjukkan susunan radas bagi suatu eksperimen yang telah dijalankan oleh Anas. Apakah perubahan yang paling sesuai yang boleh diukur oleh Anas untuk menentukan kadar tindak balas dalam eksperimen itu?\n\nDiagram 10 shows the apparatus set-up of an experiment carried out by Anas. What is the most suitable change that Anas can measure to determine the rate of reaction in the experiment?",
+      "choices": [
+        "Penambahan isi padu larutan natrium sulfat\n\nIncrease in the volume of sodium sulphate solution",
+        "Pembentukan barium sulfat\n\nFormation of barium sulphate",
+        "Perubahan warna pada campuran\n\nChange in colour of the mixture",
+        "Pengurangan kepekatan larutan natrium sulfat\n\nDecrease in the concentration of sodium sulphate solution"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Aloi X mempunyai komposisi seperti berikut:\n• 73% Ferum\n• 18% Kromium\n• 8% Nikel\n• 1% Karbon\nApakah aloi X?\n\nAlloy X has the following composition:\n• 73% Iron\n• 18% Chromium\n• 8% Nickel\n• 1% Carbon\nWhat is alloy X?",
+      "choices": [
+        "Piuter\n\nPewter",
+        "Loyang\n\nBrass",
+        "Duralumin\n\nDuralumin",
+        "Keluli nirkarat\n\nStainless steel"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 12 menunjukkan alatan memasak yang diperbuat daripada kaca. Kaca dihasilkan daripada silikon dioksida dan kalsium karbonat. Apakah bahan yang ditambah dan ciri baharu kaca tersebut?\n\nDiagram 12 shows cookware made from glass. The glass is made of silicon dioxide and calcium carbonate. What is the substance added and the new property of the glass?",
+      "choices": [
+        "Boron oksida dan aluminium oksida; Pekali pengembangan yang tinggi\n\nBoron oxide and aluminium oxide; High expansion coefficient",
+        "Boron oksida dan aluminium oksida; Pekali pengembangan yang rendah\n\nBoron oxide and aluminium oxide; Low expansion coefficient",
+        "Natrium karbonat dan plumbum(II) oksida; Pekali pengembangan yang tinggi\n\nSodium carbonate and lead(II) oxide; High expansion coefficient",
+        "Natrium karbonat dan plumbum(II) oksida; Pekali pengembangan yang rendah\n\nSodium carbonate and lead(II) oxide; Low expansion coefficient"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Satu tindak balas redoks boleh diwakili oleh persamaan berikut.\nX₂ + 2KBr → 2KX + Br₂\nUnsur X berada dalam Kumpulan 17 dalam Jadual Berkala Unsur. Apakah yang dapat diperhatikan jika unsur X digantikan dengan iodin?\n\nA redox reaction can be represented by the following equation.\nX₂ + 2KBr → 2KX + Br₂\nElement X is in Group 17 of the Periodic Table of Elements. What can be observed if element X is replaced with iodine?",
+      "choices": [
+        "Gas perang terhasil\n\nA brown gas is produced",
+        "Tiada perubahan dapat diperhatikan\n\nNo change is observed",
+        "Larutan tidak berwarna terhasil\n\nA colourless solution is produced",
+        "Warna perang larutan iodin dinyahwarnakan\n\nThe brown colour of the iodine is decolourised"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Larutan ion Fe³⁺ boleh ditukarkan kepada ion Fe²⁺ dengan mencampurkan serbuk zink. Antara berikut, yang manakah dapat menggantikan serbuk zink dalam tindak balas ini?\n\nFe³⁺ ions in solution can be converted to Fe²⁺ ions by adding zinc powder. Which of the following can replace the zinc powder in this reaction?",
+      "choices": [
+        "Air bromin\n\nBromine water",
+        "Larutan kalium iodida\n\nPotassium iodide solution",
+        "Larutan kalium heksasianoferat(II)\n\nPotassium hexacyanoferrate(II) solution",
+        "Larutan kalium manganat(VII) berasid\n\nAcidified potassium manganate(VII) solution"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 15 menunjukkan formula struktur suatu sebatian karbon. Apakah formula am bagi sebatian karbon tersebut?\n\nDiagram 15 shows the structural formula of a carbon compound. What is the general formula of the carbon compound?",
+      "choices": [
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₊₁OH",
+        "CₙH₂ₙ₊₁COOH",
+        "CₙH₂ₙ₊₁COOCₘH₂ₘ₊₁"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 16 menunjukkan persamaan kimia apabila sebatian karbon Q terbakar lengkap dalam oksigen berlebihan.\n2C₃H₇OH + XO₂ → YCO₂ + ZH₂O\nApakah nilai bagi X, Y dan Z?\n\nDiagram 16 shows the chemical equation when carbon compound Q burns completely in excess oxygen.\n2C₃H₇OH + XO₂ → YCO₂ + ZH₂O\nWhat are the values of X, Y and Z?",
+      "choices": [
+        "X: 9/2; Y: 6; Z: 8",
+        "X: 9; Y: 3; Z: 4",
+        "X: 9/2; Y: 6; Z: 4",
+        "X: 9; Y: 6; Z: 8"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Apakah jenis tindak balas yang berlaku apabila tangan berasa sejuk semasa cecair pembasmi kuman yang mengandungi alkohol meruap sewaktu mensanitasi tangan?\n\nWhat type of reaction occurs when the hands feel cold as a disinfectant liquid containing alcohol evaporates while sanitising the hands?",
+      "choices": [
+        "Endotermik\n\nEndothermic",
+        "Eksotermik\n\nExothermic",
+        "Peneutralan\n\nNeutralisation",
+        "Penyesaran\n\nDisplacement"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 18 menunjukkan gambar rajah aras tenaga bagi suatu tindak balas kimia. Antara pernyataan berikut, yang manakah benar menerangkan gambar rajah aras tenaga dalam Rajah 18?\n\nDiagram 18 shows an energy level diagram for a chemical reaction. Which of the following statements correctly describes the energy level diagram in Diagram 18?",
+      "choices": [
+        "Semasa tindak balas, suhu campuran menurun.\n\nDuring the reaction, the temperature of the mixture decreases.",
+        "ΔH bertanda negatif untuk tindak balas kimia yang menyerap haba daripada persekitaran.\n\nΔH has a negative sign for chemical reactions that absorb heat from the surroundings.",
+        "Apabila 1 mol Mg bertindak balas dengan 1 mol H₂SO₄ untuk membentuk 1 mol MgSO₄ dan 1 mol gas H₂, sebanyak 467 kJ tenaga haba diserap dari persekitaran.\n\nWhen 1 mole of Mg reacts with 1 mole of H₂SO₄ to form 1 mole of MgSO₄ and 1 mole of H₂ gas, 467 kJ of heat energy is absorbed from the surroundings.",
+        "Tindak balas antara magnesium, Mg dan asid sulfurik, H₂SO₄ membentuk magnesium sulfat, MgSO₄ dan gas hidrogen, H₂ ialah tindak balas eksotermik.\n\nThe reaction between magnesium, Mg and sulphuric acid, H₂SO₄ to form magnesium sulphate, MgSO₄ and hydrogen gas, H₂ is an exothermic reaction."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 19 menunjukkan formula struktur suatu monomer. Antara berikut, yang manakah persamaan antara monomer tersebut dengan polimernya?\n\nDiagram 19 shows the structural formula of a monomer. Which of the following is the similarity between the monomer and its polymer?",
+      "choices": [
+        "Formula molekul ialah C₂H₄\n\nThe molecular formula is C₂H₄",
+        "Mempunyai ikatan ganda dua antara atom-atom karbon\n\nHas a double bond between carbon atoms",
+        "Mempunyai atom karbon dan atom hidrogen\n\nContains carbon atoms and hydrogen atoms",
+        "Bilangan atom karbon dalam molekul\n\nThe number of carbon atoms in the molecule"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Bahan manakah yang mempercepatkan penggumpalan lateks?\n\nWhich substance speeds up the coagulation of latex?",
+      "choices": [
+        "Air\n\nWater",
+        "Etanol\n\nEthanol",
+        "Larutan ammonia\n\nAmmonia solution",
+        "Asid etanoik\n\nEthanoic acid"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Antara yang berikut, manakah pasangan kaca dan kegunaannya yang betul?\n\nWhich of the following is the correct pair of glass and its use?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/kimia-terengganu-2024/q21-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 22 menunjukkan cakera brek yang diperbuat daripada seramik termaju. Manakah antara sifat berikut yang paling sesuai dengan kegunaannya?\n\nDiagram 22 shows a brake disc made from advanced ceramic. Which of the following properties best suits its use?",
+      "choices": [
+        "Mudah pecah\n\nEasy to break",
+        "Penebat elektrik\n\nElectrical insulator",
+        "Lengai secara kimia\n\nChemically inert",
+        "Tahan kejutan terma\n\nResistant to thermal shock"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat berikut adalah tentang suatu atom Q.\n• Bilangan proton ialah 12\n• Nombor nukleon ialah 24\nAntara berikut, yang manakah menunjukkan rajah susunan elektron bagi ion Q?\n\nThe following information is about an atom Q.\n• The number of protons is 12\n• The nucleon number is 24\nWhich of the following shows the electron arrangement diagram of the ion of Q?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/kimia-terengganu-2024/q23-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Formula empirik bagi suatu hidrokarbon ialah CH₂. Apakah formula molekul bagi hidrokarbon itu?\n[Jisim atom relatif: C = 12, H = 1; Jisim molar hidrokarbon = 56 g mol⁻¹]\n\nThe empirical formula of a hydrocarbon is CH₂. What is the molecular formula of the hydrocarbon?\n[Relative atomic mass: C = 12, H = 1; Molar mass of the hydrocarbon = 56 g mol⁻¹]",
+      "choices": [
+        "C₄H₈",
+        "C₄H₁₀",
+        "C₂H₄",
+        "C₃H₆"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Seorang ahli sains telah menjalankan satu kajian lapangan di atas sebuah gunung. Semasa menjalankan kajian tersebut, beliau telah menjumpai satu batuan yang berwarna biru. Setelah mengkaji jenis sebatian yang wujud di dalam batuan tersebut, beliau telah menjumpai suatu unsur yang menyebabkan batuan tersebut berwarna. Sebagai seorang pelajar kimia, di manakah anda akan meletakkan unsur tersebut di dalam Jadual Berkala Unsur?\n\nA scientist carried out a field study on a mountain. During the study, the scientist found a blue rock. After studying the types of compounds in the rock, the scientist found an element that causes the rock to be coloured. As a chemistry student, where would you place the element in the Periodic Table of Elements?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 26 menunjukkan perwakilan piawai bagi atom Q dan atom R. Antara sebatian kimia berikut, manakah yang mempunyai formula kimia yang sama jenis dengan sebatian yang terbentuk daripada atom Q dan atom R?\n\nDiagram 26 shows the standard representation of atom Q and atom R. Which of the following chemical compounds has the same type of chemical formula as the compound formed from atom Q and atom R?",
+      "choices": [
+        "Aluminium klorida\n\nAluminium chloride",
+        "Magnesium oksida\n\nMagnesium oxide",
+        "Ferum(II) bromida\n\nIron(II) bromide",
+        "Kalsium klorida\n\nCalcium chloride"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Antara berikut, yang manakah mempunyai isi padu gas terbesar pada keadaan bilik?\n[Jisim atom relatif: H = 1, C = 12, N = 14, O = 16; Isi padu molar: 24 dm³ mol⁻¹ pada keadaan bilik]\n\nWhich of the following has the largest volume of gas at room conditions?\n[Relative atomic mass: H = 1, C = 12, N = 14, O = 16; Molar volume: 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "42 g karbon monoksida, CO\n\n42 g of carbon monoxide, CO",
+        "23 g nitrogen dioksida, NO₂\n\n23 g of nitrogen dioxide, NO₂",
+        "17 g ammonia, NH₃\n\n17 g of ammonia, NH₃",
+        "12 g wap air, H₂O\n\n12 g of steam, H₂O"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 28 menunjukkan suatu graf bagi tindak balas antara logam zink dan asid nitrik. Apakah kadar tindak balas purata bagi tindak balas di atas?\n\nDiagram 28 shows a graph for the reaction between zinc metal and nitric acid. What is the average rate of reaction for the reaction above?",
+      "choices": [
+        "0.1375 g s⁻¹",
+        "0.0688 g s⁻¹",
+        "0.0375 g s⁻¹",
+        "0.0188 g s⁻¹"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 29 menunjukkan susunan radas bagi tindak balas suatu sebatian karbon dengan suatu agen pengoksidaan Q. Namakan sebatian yang terhasil dan agen pengoksidaan Q yang digunakan.\n\nDiagram 29 shows the apparatus set-up for the reaction of a carbon compound with an oxidising agent Q. Name the compound produced and the oxidising agent Q used.",
+      "choices": [
+        "Hasil: Etena; Q: Kalium dikromat(VI) berasid\n\nProduct: Ethene; Q: Acidified potassium dichromate(VI)",
+        "Hasil: Etena; Q: Kalium heksasianoferat(II)\n\nProduct: Ethene; Q: Potassium hexacyanoferrate(II)",
+        "Hasil: Asid etanoik; Q: Kalium manganat(VII) berasid\n\nProduct: Ethanoic acid; Q: Acidified potassium manganate(VII)",
+        "Hasil: Asid etanoik; Q: Kalium tiosianat\n\nProduct: Ethanoic acid; Q: Potassium thiocyanate"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 30 menunjukkan setitis air di atas sebatang besi. Persamaan manakah yang berlaku pada anod?\n\nDiagram 30 shows a water droplet on an iron rod. Which equation occurs at the anode?",
+      "choices": [
+        "Fe → Fe²⁺ + 2e",
+        "O₂ + 2H₂O + 4e → 4OH⁻",
+        "Fe²⁺ + 2OH⁻ → Fe(OH)₂",
+        "4Fe + 3O₂ + 2xH₂O → 2Fe₂O₃.xH₂O"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 31 menunjukkan gambar rajah profil tenaga bagi suatu tindak balas kimia. Jadual 31 menunjukkan tenaga ikatan yang terlibat. Hitung nilai X dan Y.\n\nDiagram 31 shows the energy profile diagram for a chemical reaction. Table 31 shows the bond energies involved. Calculate the values of X and Y.",
+      "choices": [
+        "X: 679 kJ; Y: 864 kJ",
+        "X: 486 kJ; Y: 432 kJ",
+        "X: 185 kJ; Y: 864 kJ",
+        "X: 679 kJ; Y: 185 kJ"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Seorang pelajar telah menjalankan satu eksperimen untuk menentukan haba penyesaran bagi tindak balas antara kuprum, Cu dengan larutan argentum nitrat, AgNO₃. Dalam eksperimen ini, serbuk kuprum Cu berlebihan ditambah kepada 100 cm³ larutan argentum nitrat, AgNO₃ 0.5 mol dm⁻³. Haba penyesaran dalam eksperimen itu ialah −105 kJ mol⁻¹. Hitungkan perubahan suhu bagi tindak balas tersebut.\n[Muatan haba tentu = 4.2 J g⁻¹ °C⁻¹]\n\nA student carried out an experiment to determine the heat of displacement for the reaction between copper, Cu and silver nitrate solution, AgNO₃. In this experiment, excess copper powder was added to 100 cm³ of 0.5 mol dm⁻³ silver nitrate solution, AgNO₃. The heat of displacement in the experiment is −105 kJ mol⁻¹. Calculate the temperature change for the reaction.\n[Specific heat capacity = 4.2 J g⁻¹ °C⁻¹]",
+      "choices": [
+        "12.5 °C",
+        "10.5 °C",
+        "6.25 °C",
+        "5.25 °C"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Jadual 33 menunjukkan bilangan elektron dan bilangan neutron bagi ion W⁺, X⁻, Y²⁺ dan Z²⁻. Huruf-huruf ini bukanlah simbol sebenar bagi unsur itu.\nW⁺: 10 elektron, 12 neutron\nX⁻: 10 elektron, 10 neutron\nY²⁺: 10 elektron, 12 neutron\nZ²⁻: 10 elektron, 8 neutron\nAntara yang berikut, manakah menunjukkan nombor nukleon yang betul bagi ion itu?\n\nTable 33 shows the number of electrons and neutrons in ions W⁺, X⁻, Y²⁺ and Z²⁻. These letters are not the actual symbols of the elements.\nW⁺: 10 electrons, 12 neutrons\nX⁻: 10 electrons, 10 neutrons\nY²⁺: 10 electrons, 12 neutrons\nZ²⁻: 10 electrons, 8 neutrons\nWhich of the following shows the correct nucleon number of the ion?",
+      "choices": [
+        "W⁺: 21",
+        "X⁻: 19",
+        "Y²⁺: 18",
+        "Z²⁻: 20"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 34 menunjukkan langkah-langkah yang dijalankan untuk mengkaji sifat kimia unsur Kumpulan 1. Apakah isi padu gas oksigen yang diperlukan untuk bertindak balas lengkap dalam tindak balas ini?\n[Isi padu molar gas pada keadaan bilik = 24 dm³ mol⁻¹]\n\nDiagram 34 shows the steps carried out to investigate the chemical properties of a Group 1 element. What is the volume of oxygen gas needed to react completely in this reaction?\n[Molar volume of gas at room conditions = 24 dm³ mol⁻¹]",
+      "choices": [
+        "1.2 dm³",
+        "2.2 dm³",
+        "2.4 dm³",
+        "4.8 dm³"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Penguraian kalium klorat(V), KClO₃ oleh haba menghasilkan kalium klorida dan gas oksigen. Kaedah ini selalu digunakan untuk menghasilkan gas oksigen di dalam makmal. Andaikan anda ialah seorang pembantu makmal. Berapakah jisim kalium klorat(V), KClO₃ yang diperlukan untuk menghasilkan 48000 cm³ gas oksigen pada keadaan bilik?\n[Jisim atom relatif: O = 16, Cl = 35.5, K = 39; Isi padu molar = 24 dm³ mol⁻¹ pada keadaan bilik]\n\nThe decomposition of potassium chlorate(V), KClO₃ by heat produces potassium chloride and oxygen gas. This method is often used to produce oxygen gas in the laboratory. Assume you are a laboratory assistant. What mass of potassium chlorate(V), KClO₃ is needed to produce 48000 cm³ of oxygen gas at room conditions?\n[Relative atomic mass: O = 16, Cl = 35.5, K = 39; Molar volume = 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "2000.000 g",
+        "666.670 g",
+        "245.000 g",
+        "162.925 g"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Tindak balas antara asid sulfurik dengan 9.0 g serbuk kuprum(II) oksida menghasilkan kuprum(II) sulfat dan air. Berapakah jisim kuprum(II) oksida yang tidak bertindak balas jika 50 cm³ asid sulfurik 0.5 mol dm⁻³ digunakan?\n[Jisim atom relatif: O = 16, S = 32, Cu = 64]\n\nThe reaction between sulphuric acid and 9.0 g of copper(II) oxide powder produces copper(II) sulphate and water. What is the mass of copper(II) oxide that does not react if 50 cm³ of 0.5 mol dm⁻³ sulphuric acid is used?\n[Relative atomic mass: O = 16, S = 32, Cu = 64]",
+      "choices": [
+        "2.00 g",
+        "7.00 g",
+        "9.00 g",
+        "11.00 g"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Jadual 37 menunjukkan kepekatan dan nilai pH bagi asid hidroklorik dan asid etanoik.\nAsid hidroklorik: 0.1 mol dm⁻³, pH 1\nAsid etanoik: 0.1 mol dm⁻³, pH 4\nAntara pernyataan berikut, yang manakah benar tentang kedua-dua asid?\nI Asid hidroklorik adalah asid lemah manakala asid etanoik adalah asid kuat.\nII Kepekatan ion hidrogen dalam asid hidroklorik lebih tinggi berbanding dengan asid etanoik.\nIII Darjah penceraian asid hidroklorik dalam air lebih rendah berbanding asid etanoik.\nIV Kedua-dua asid dapat meneutralkan alkali untuk menghasilkan garam dan air.\n\nTable 37 shows the concentration and pH value of hydrochloric acid and ethanoic acid.\nHydrochloric acid: 0.1 mol dm⁻³, pH 1\nEthanoic acid: 0.1 mol dm⁻³, pH 4\nWhich of the following statements are true about both acids?\nI Hydrochloric acid is a weak acid while ethanoic acid is a strong acid.\nII The concentration of hydrogen ions is higher in hydrochloric acid than in ethanoic acid.\nIII The degree of dissociation of hydrochloric acid in water is lower than that of ethanoic acid.\nIV Both acids can neutralise an alkali to produce salt and water.",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 38 menunjukkan susunan radas bagi gabungan dua sel. Apakah tindak balas yang berlaku di elektrod kuprum X dan pemerhatian di elektrod kuprum Y dalam eksperimen itu?\n\nDiagram 38 shows the apparatus set-up for a combination of two cells. What is the reaction at copper electrode X and the observation at copper electrode Y in the experiment?",
+      "choices": [
+        "X: Pengoksidaan; Y: Menipis\n\nX: Oxidation; Y: Thinner",
+        "X: Pengoksidaan; Y: Menebal\n\nX: Oxidation; Y: Thicker",
+        "X: Penurunan; Y: Menipis\n\nX: Reduction; Y: Thinner",
+        "X: Penurunan; Y: Menebal\n\nX: Reduction; Y: Thicker"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 39 menunjukkan persamaan termokimia bagi pembakaran lengkap etanol.\nC₂H₅OH(ce) + 3O₂(g) → 2CO₂(g) + 3H₂O(ce) ΔH = −1376 kJ mol⁻¹\nHitungkan jisim etanol, C₂H₅OH yang diperlukan untuk terbakar dengan lengkap dalam oksigen berlebihan supaya dapat menaikkan suhu 200 cm³ air sebanyak 50.0 °C. (Andaikan tiada haba yang hilang ke persekitaran.)\n[Muatan haba tentu = 4.2 J g⁻¹ °C⁻¹; Ketumpatan air = 1 g cm⁻³; Jisim molar etanol = 46 g mol⁻¹]\n\nDiagram 39 shows the thermochemical equation for the complete combustion of ethanol.\nC₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l) ΔH = −1376 kJ mol⁻¹\nCalculate the mass of ethanol, C₂H₅OH needed to burn completely in excess oxygen to raise the temperature of 200 cm³ of water by 50.0 °C. (Assume that no heat is lost to the surroundings.)\n[Specific heat capacity = 4.2 J g⁻¹ °C⁻¹; Density of water = 1 g cm⁻³; Molar mass of ethanol = 46 g mol⁻¹]",
+      "choices": [
+        "0.03 g",
+        "1.38 g",
+        "32.76 g",
+        "46.00 g"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 40 menunjukkan susunan radas bagi eksperimen untuk menentukan kadar tindak balas antara natrium tiosulfat dengan asid sulfurik yang dijalankan oleh Nash. Antara kombinasi keadaan berikut, yang manakah mengambil masa paling singkat untuk tanda X hilang daripada penglihatan?\n\nDiagram 40 shows the apparatus set-up for an experiment carried out by Nash to determine the rate of reaction between sodium thiosulphate and sulphuric acid. Which of the following combinations of conditions takes the shortest time for the mark X to disappear from sight?",
+      "choices": [
+        "Asid sulfurik: 20 cm³, 0.5 mol dm⁻³; Natrium tiosulfat: 40 cm³, 0.5 mol dm⁻³; Suhu: 40 °C\n\nSulphuric acid: 20 cm³, 0.5 mol dm⁻³; Sodium thiosulphate: 40 cm³, 0.5 mol dm⁻³; Temperature: 40 °C",
+        "Asid sulfurik: 10 cm³, 0.5 mol dm⁻³; Natrium tiosulfat: 50 cm³, 0.5 mol dm⁻³; Suhu: 30 °C\n\nSulphuric acid: 10 cm³, 0.5 mol dm⁻³; Sodium thiosulphate: 50 cm³, 0.5 mol dm⁻³; Temperature: 30 °C",
+        "Asid sulfurik: 10 cm³, 1.0 mol dm⁻³; Natrium tiosulfat: 50 cm³, 0.5 mol dm⁻³; Suhu: 30 °C\n\nSulphuric acid: 10 cm³, 1.0 mol dm⁻³; Sodium thiosulphate: 50 cm³, 0.5 mol dm⁻³; Temperature: 30 °C",
+        "Asid sulfurik: 10 cm³, 1.0 mol dm⁻³; Natrium tiosulfat: 50 cm³, 0.5 mol dm⁻³; Suhu: 40 °C\n\nSulphuric acid: 10 cm³, 1.0 mol dm⁻³; Sodium thiosulphate: 50 cm³, 0.5 mol dm⁻³; Temperature: 40 °C"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-terengganu-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

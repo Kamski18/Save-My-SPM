@@ -1,0 +1,469 @@
+{
+  "id": "kimia-perak-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 2,
+      "stem": "Siapakah yang menjumpai proton?\n\nWho discovered the proton?",
+      "choices": [
+        "Neils Bohr\n\nNeils Bohr",
+        "John Dalton\n\nJohn Dalton",
+        "J. J. Thomson\n\nJ. J. Thomson",
+        "Ernest Rutherford\n\nErnest Rutherford"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Antara berikut, yang manakah formula kimia bagi kuprum(I) oksida?\n\nWhich of the following is the chemical formula of copper(I) oxide?",
+      "choices": [
+        "CuO",
+        "CuO₂",
+        "Cu₂O",
+        "Cu₂O₂"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Takat didih bromin lebih tinggi daripada klorin. Pernyataan manakah yang betul untuk menerangkan fenomena ini?\n\nThe boiling point of bromine is higher than that of chlorine. Which statement explains this phenomenon correctly?",
+      "choices": [
+        "Saiz atom bromin adalah lebih besar.\n\nThe atomic size of bromine is bigger.",
+        "Nombor proton bromin adalah lebih besar.\n\nThe proton number of bromine is bigger.",
+        "Ikatan kovalen dalam molekul bromin adalah lebih kuat.\n\nThe covalent bond in bromine molecules is stronger.",
+        "Daya tarikan Van der Waals antara molekul bromin adalah lebih kuat.\n\nThe Van der Waals attraction forces between bromine molecules are stronger."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Nikel adalah satu logam peralihan. Antara berikut, yang manakah ciri istimewa bagi nikel?\n\nNickel is a transition metal. Which of the following is a special characteristic of nickel?",
+      "choices": [
+        "Boleh meneutralkan asid\n\nCan neutralise acid",
+        "Boleh meneutralkan alkali\n\nCan neutralise alkali",
+        "Boleh menjadi mangkin\n\nCan be a catalyst",
+        "Boleh mengkonduksi elektrik\n\nCan conduct electricity"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 1 menunjukkan pembentukan ammonia boron trifluorida apabila ammonia, NH₃ bertindak balas dengan boron trifluorida, BF₃. Apakah jenis ikatan kimia yang terbentuk antara molekul ammonia dan molekul boron trifluorida?\n\nDiagram 1 shows the formation of ammonia boron trifluoride when ammonia, NH₃ reacts with boron trifluoride, BF₃. What is the chemical bond formed between the ammonia molecule and the boron trifluoride molecule?",
+      "choices": [
+        "Ikatan ion\n\nIonic bond",
+        "Ikatan datif\n\nDative bond",
+        "Ikatan logam\n\nMetallic bond",
+        "Ikatan kovalen\n\nCovalent bond"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Antara bahan-bahan berikut, yang manakah mengion dengan lengkap dalam air?\nI Ammonia\nII Asid hidroklorik\nIII Asid etanoik\nIV Natrium hidroksida\n\nWhich of the following substances ionise completely in water?\nI Ammonia\nII Hydrochloric acid\nIII Ethanoic acid\nIV Sodium hydroxide",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Proses manakah yang mempunyai kadar tindak balas yang paling tinggi?\n\nWhich process has the highest rate of reaction?",
+      "choices": [
+        "Fotosintesis\n\nPhotosynthesis",
+        "Pembakaran\n\nCombustion",
+        "Penapaian\n\nFermentation",
+        "Pengaratan\n\nRusting"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 2 menunjukkan sebuah periuk tekanan. Apakah bahan M?\n\nDiagram 2 shows a pressure cooker. What is substance M?",
+      "choices": [
+        "Kaca plumbum\n\nLead crystal glass",
+        "Kaca fotokromik\n\nPhotochromic glass",
+        "Kaca soda kapur\n\nSoda lime glass",
+        "Kaca borosilikat\n\nBorosilicate glass"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 3 menunjukkan susunan radas sebuah sel kimia. Antara berikut, pernyataan manakah benar tentang sel kimia itu?\n\nDiagram 3 shows the apparatus set-up of a voltaic cell. Which of the following is true about the voltaic cell?",
+      "choices": [
+        "Logam X mengalami proses pengoksidaan.\n\nMetal X undergoes oxidation.",
+        "Logam stanum mengalami proses penurunan.\n\nTin metal undergoes reduction.",
+        "E°sel ialah −0.27 V.\n\nE°cell is −0.27 V.",
+        "E°sel ialah +0.01 V.\n\nE°cell is +0.01 V."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Jadual 1 menunjukkan nilai keupayaan elektrod piawai bagi sel setengah dalam suatu sel Daniell.\nCu²⁺(ak) + 2e⁻ ⇌ Cu(p): E° = +0.34 V\nAg⁺(ak) + e⁻ ⇌ Ag(p): E° = +0.80 V\nAntara yang berikut, yang manakah agen pengoksidaan yang paling kuat?\n\nTable 1 shows the standard electrode potential values of half-cells in a Daniell cell.\nCu²⁺(aq) + 2e⁻ ⇌ Cu(s): E° = +0.34 V\nAg⁺(aq) + e⁻ ⇌ Ag(s): E° = +0.80 V\nWhich of the following is the strongest oxidising agent?",
+      "choices": [
+        "Cu²⁺",
+        "Ag⁺",
+        "Cu",
+        "Ag"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Antara tindak balas berikut, yang manakah menyerap haba dari persekitaran?\n\nWhich of the following reactions absorbs heat from the surroundings?",
+      "choices": [
+        "Pepejal natrium hidroksida dilarutkan dalam air suling.\n\nSolid sodium hydroxide is dissolved in distilled water.",
+        "Asid hidroklorik cair ditambahkan kepada larutan natrium hidroksida.\n\nDilute hydrochloric acid is added to sodium hydroxide solution.",
+        "Penguraian zink karbonat apabila dipanaskan.\n\nDecomposition of zinc carbonate when heated.",
+        "Pepejal kuprum(II) sulfat kontang dilarutkan dalam air suling.\n\nSolid anhydrous copper(II) sulphate is dissolved in distilled water."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Antara yang berikut, yang manakah aplikasi nanoteknologi dalam kehidupan harian?\n\nWhich of the following is an application of nanotechnology in daily life?",
+      "choices": [
+        "Sel solar yang lebih besar\n\nBigger solar cell",
+        "Fabrik pelindung sinar UV\n\nUV protective fabric",
+        "Pembungkus makanan\n\nFood packaging",
+        "Sistem pendawaian dengan konduktiviti yang rendah\n\nLow conductivity wiring system"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Persamaan berikut mewakili tindak balas antara fosforus dan oksigen.\nP₄ + 5O₂ → 2P₂O₅\nAntara pernyataan berikut, yang manakah betul?\n\nThe following equation represents the reaction between phosphorus and oxygen.\nP₄ + 5O₂ → 2P₂O₅\nWhich of the following statements is correct?",
+      "choices": [
+        "1 mol molekul fosforus bertindak balas dengan 5 mol atom oksigen.\n\n1 mole of phosphorus molecules reacts with 5 moles of oxygen atoms.",
+        "1 mol molekul fosforus bertindak balas dengan 5 mol molekul oksigen.\n\n1 mole of phosphorus molecules reacts with 5 moles of oxygen molecules.",
+        "1 mol molekul fosforus bertindak balas dengan 5 mol atom oksigen menghasilkan 2 mol unit fosforus pentoksida.\n\n1 mole of phosphorus molecules reacts with 5 moles of oxygen atoms producing 2 moles of phosphorus pentoxide units.",
+        "1 mol molekul fosforus bertindak balas dengan 5 mol molekul oksigen menghasilkan 2 mol molekul fosforus pentoksida.\n\n1 mole of phosphorus molecules reacts with 5 moles of oxygen molecules producing 2 moles of phosphorus pentoxide molecules."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Unsur P, Q dan R berada dalam Kala 3 dalam Jadual Berkala Unsur. Jadual 2 menunjukkan maklumat oksida bagi unsur P, Q dan R.\nP: oksida bersifat asid\nQ: oksida bersifat bes\nR: oksida bersifat amfoterik\nAntara berikut, yang manakah susunan yang betul berdasarkan pertambahan nombor proton?\n\nElements P, Q and R are in Period 3 of the Periodic Table of Elements. Table 2 shows information about the oxides of elements P, Q and R.\nP: acidic oxide\nQ: basic oxide\nR: amphoteric oxide\nWhich of the following is the correct sequence based on increasing proton number?",
+      "choices": [
+        "P, Q, R",
+        "P, R, Q",
+        "Q, P, R",
+        "Q, R, P"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Unsur X berada dalam kumpulan yang sama dengan kalium dalam Jadual Berkala Unsur. Antara pernyataan berikut, yang manakah sifat kimia bagi unsur X?\nI Bertindak balas dengan air untuk menghasilkan larutan bersifat alkali\nII Bertindak balas dengan oksigen untuk menghasilkan pepejal hitam\nIII Bertindak balas dengan gas klorin untuk menghasilkan pepejal putih\nIV Bertindak balas dengan larutan kalium hidroksida untuk menghasilkan larutan bersifat asid\n\nElement X is in the same group as potassium in the Periodic Table of Elements. Which of the following statements are chemical properties of element X?\nI Reacts with water to produce an alkaline solution\nII Reacts with oxygen to produce a black solid\nIII Reacts with chlorine gas to produce a white solid\nIV Reacts with potassium hydroxide solution to produce an acidic solution",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 5 menunjukkan struktur hablur natrium klorida. Antara berikut, pernyataan yang manakah benar tentang sifat sebatian itu?\n\nDiagram 5 shows the structure of a sodium chloride crystal. Which of the following is correct about the property of the compound?",
+      "choices": [
+        "Larut dalam air kerana air dapat mengatasi daya tarikan Van der Waals antara zarah-zarahnya.\n\nSoluble in water because water can overcome the Van der Waals forces between the particles.",
+        "Larut dalam pelarut organik kerana pelarut organik dapat mengatasi daya tarikan elektrostatik antara ion.\n\nSoluble in organic solvents because the organic solvent can overcome the electrostatic forces between the ions.",
+        "Tidak dapat mengkonduksikan elektrik dalam keadaan leburan kerana ion dipegang pada kekisinya.\n\nCannot conduct electricity in the molten state because the ions are held in a fixed lattice.",
+        "Takat lebur dan takat didih yang tinggi kerana banyak tenaga haba diperlukan untuk mengatasi daya tarikan elektrostatik yang kuat antara ion.\n\nHigh melting and boiling points because a lot of heat energy is needed to overcome the strong electrostatic forces between ions."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 6 menunjukkan keadaan rambut kerinting semasa kering dan basah. Antara pernyataan berikut, yang manakah menerangkan keadaan tersebut?\n\nDiagram 6 shows the state of curly hair when dry and when wet. Which of the following statements explains the situation?",
+      "choices": [
+        "Pemindahan elektron pada molekul protein rambut kepada molekul air.\n\nTransfer of electrons in hair protein molecules to water molecules.",
+        "Elektron pada molekul protein dinyahsetempatkan membentuk lautan elektron menyebabkan rambut kelihatan lurus semasa basah.\n\nElectrons in the protein molecules are delocalised to form a sea of electrons, causing the hair to appear straight when wet.",
+        "Molekul protein pada rambut menyerap air semasa basah, menyebabkan saiz molekulnya bertambah.\n\nProtein molecules in hair absorb water when wet, causing the molecular size to increase.",
+        "Molekul protein pada rambut membentuk ikatan hidrogen dengan molekul air semasa rambut basah.\n\nProtein molecules in hair form hydrogen bonds with water molecules when the hair is wet."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Antara berikut, asid yang manakah akan menghasilkan kepekatan ion hidrogen, H⁺ yang paling tinggi dalam air?\n\nWhich of the following acids produces the highest concentration of hydrogen ions, H⁺ in water?",
+      "choices": [
+        "CH₃COOH",
+        "HCl",
+        "H₂SO₄",
+        "H₃PO₄"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, kaedah yang manakah digunakan untuk menyediakan larutan piawai?\n\nWhich of the following methods is used to prepare a standard solution?",
+      "choices": [
+        "Pencairan\n\nDilution",
+        "Penurasan\n\nFiltration",
+        "Penyejatan\n\nEvaporation",
+        "Pemejalwapan\n\nSublimation"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Antara berikut, bahan yang manakah bertindak balas dengan magnesium karbonat, MgCO₃ untuk menghasilkan magnesium klorida, MgCl₂?\n\nWhich of the following substances reacts with magnesium carbonate, MgCO₃ to produce magnesium chloride, MgCl₂?",
+      "choices": [
+        "Ammonium klorida, NH₄Cl\n\nAmmonium chloride, NH₄Cl",
+        "Asid hidroklorik, HCl\n\nHydrochloric acid, HCl",
+        "Asid nitrik, HNO₃\n\nNitric acid, HNO₃",
+        "Natrium klorida, NaCl\n\nSodium chloride, NaCl"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Antara berikut, larutan yang manakah akan membentuk mendakan kuning dalam masa yang paling singkat apabila kepekatan larutan natrium tiosulfat yang sama ditambahkan?\n\nWhich of the following solutions will take the shortest time to form a yellow precipitate when sodium thiosulphate solution of the same concentration is added?",
+      "choices": [
+        "5 cm³ asid nitrik 1.0 mol dm⁻³\n\n5 cm³ of 1.0 mol dm⁻³ nitric acid",
+        "5 cm³ asid etanoik 2.0 mol dm⁻³\n\n5 cm³ of 2.0 mol dm⁻³ ethanoic acid",
+        "5 cm³ asid sulfurik 1.0 mol dm⁻³\n\n5 cm³ of 1.0 mol dm⁻³ sulphuric acid",
+        "10 cm³ asid hidroklorik 1.0 mol dm⁻³\n\n10 cm³ of 1.0 mol dm⁻³ hydrochloric acid"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, pasangan yang manakah betul bagi menerangkan aplikasi kadar tindak balas?\n\nWhich of the following explanations is paired correctly with the application of the rate of reaction?",
+      "choices": [
+        "Aplikasi: Api dapat dinyalakan dengan lebih mudah dengan menggunakan ketulan arang yang kecil. Penerangan: Jumlah luas permukaan terdedah kepada udara adalah lebih kecil.\n\nApplication: Fire can be lit more easily using smaller pieces of charcoal. Explanation: The total surface area exposed to air is smaller.",
+        "Aplikasi: Ikan dan daging disimpan dalam peti sejuk beku. Penerangan: Suhu yang rendah merendahkan kadar metabolisme bakteria.\n\nApplication: Fish and meat are kept in a freezer. Explanation: The low temperature slows down the rate of bacterial metabolism.",
+        "Aplikasi: Nikel digunakan dalam proses penghasilan marjerin. Penerangan: Untuk meningkatkan tenaga pengaktifan tindak balas.\n\nApplication: Nickel is used in the process of making margarine. Explanation: To increase the activation energy of the reaction.",
+        "Aplikasi: Makanan dimasak lebih cepat dalam periuk tekanan. Penerangan: Tekanan yang tinggi mengurangkan bilangan molekul air yang bersentuh dengan makanan.\n\nApplication: Food cooks faster in a pressure cooker. Explanation: The high pressure decreases the number of water molecules in contact with the food."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Seramik digunakan untuk membuat dinding reaktor nuklear. Antara berikut, yang manakah adalah ciri seramik untuk penggunaan itu?\n\nCeramic is used to make the walls of a nuclear reactor. Which of the following is the characteristic of ceramic for this use?",
+      "choices": [
+        "Keras dan kuat\n\nHard and strong",
+        "Penebat elektrik yang baik\n\nGood electrical insulator",
+        "Kekal stabil pada suhu tinggi\n\nRemains stable at high temperature",
+        "Lengai terhadap bahan kimia dan tidak terkakis\n\nChemically inert and non-corrosive"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 7 menunjukkan susunan radas bagi elektrolisis leburan plumbum(II) bromida, PbBr₂. Apakah hasil tindak balas pada elektrod karbon X dan Y?\n\nDiagram 7 shows the apparatus set-up for the electrolysis of molten lead(II) bromide, PbBr₂. What are the products at carbon electrodes X and Y?",
+      "choices": [
+        "X: Logam plumbum; Y: Gas bromin\n\nX: Lead metal; Y: Bromine gas",
+        "X: Gas hidrogen; Y: Gas oksigen\n\nX: Hydrogen gas; Y: Oxygen gas",
+        "X: Gas hidrogen; Y: Gas bromin\n\nX: Hydrogen gas; Y: Bromine gas",
+        "X: Gas bromin; Y: Logam plumbum\n\nX: Bromine gas; Y: Lead metal"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Butena bertindak balas dengan stim pada suhu 300 °C dengan menggunakan asid fosforik pekat sebagai mangkin untuk menghasilkan sebatian P. Apakah P?\n\nButene reacts with steam at 300 °C using concentrated phosphoric acid as a catalyst to produce compound P. What is P?",
+      "choices": [
+        "C₄H₈",
+        "C₄H₁₀",
+        "C₄H₉OH",
+        "C₃H₇COOH"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 8 menunjukkan formula struktur satu sebatian organik. Apakah nama sebatian organik itu?\n\nDiagram 8 shows the structural formula of an organic compound. What is the name of the organic compound?",
+      "choices": [
+        "Heksan-1-ol\n\nHexan-1-ol",
+        "1,1-dimetilbutan-1-ol\n\n1,1-dimethylbutan-1-ol",
+        "2,2-dimetilbutan-1-ol\n\n2,2-dimethylbutan-1-ol",
+        "2-metilpentan-2-ol\n\n2-methylpentan-2-ol"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Hampir 10 tahun, Puan Tan menggunakan kosmetik X untuk merawat jeragat pada wajahnya. Kesan daripada penggunaan kosmetik X selama 10 tahun, buah pinggang beliau mengalami kerosakan. Apakah bahan kimia dalam kosmetik X yang menyebabkan kesan tersebut?\n\nFor almost 10 years, Puan Tan used cosmetic X to treat pigmentation on her face. As a result of using cosmetic X for ten years, her kidneys were damaged. What is the chemical substance in cosmetic X that caused this effect?",
+      "choices": [
+        "Merkuri\n\nMercury",
+        "Tretinoin\n\nTretinoin",
+        "Hidrokuinon\n\nHydroquinone",
+        "Betametason valerat\n\nBetamethasone valerate"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 9 menunjukkan satu peralatan di rumah yang diperbuat daripada polimer Q. Antara berikut, yang manakah monomer polimer Q?\n\nDiagram 9 shows a household item made from polymer Q. Which of the following is the monomer of polymer Q?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      },
+      "optionFigure": {
+        "src": "/trials/kimia-perak-2024/q31-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Berapakah bilangan atom yang terdapat dalam 720 g glukosa, C₆H₁₂O₆? [Jisim atom relatif: H = 1, C = 12, O = 16; Pemalar Avogadro: 6.02 × 10²³ mol⁻¹]\n\nHow many atoms are there in 720 g of glucose, C₆H₁₂O₆? [Relative atomic mass: H = 1, C = 12, O = 16; Avogadro constant: 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "2.408 × 10²⁴ atom\n\n2.408 × 10²⁴ atoms",
+        "1.806 × 10²⁴ atom\n\n1.806 × 10²⁴ atoms",
+        "5.779 × 10²⁵ atom\n\n5.779 × 10²⁵ atoms",
+        "3.606 × 10²⁵ atom\n\n3.606 × 10²⁵ atoms"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 10 menunjukkan bacaan meter pH apabila probnya dicelup ke dalam satu larutan M(OH)₂. Apakah kemolaran larutan itu?\n\nDiagram 10 shows the reading of a pH meter when its probe is dipped into an M(OH)₂ solution. What is the molarity of the solution?",
+      "choices": [
+        "0.005 mol dm⁻³",
+        "0.010 mol dm⁻³",
+        "0.001 mol dm⁻³",
+        "0.020 mol dm⁻³"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Dalam satu eksperimen, Ahmad menambahkan zink oksida yang berlebihan ke dalam 50 cm³ asid nitrik 2.0 mol dm⁻³. Berapakah jisim maksimum zink nitrat yang terbentuk? [Jisim atom relatif: H = 1, N = 14, O = 16, Zn = 65]\n\nIn an experiment, Ahmad adds excess zinc oxide to 50 cm³ of 2.0 mol dm⁻³ nitric acid. What is the maximum mass of zinc nitrate formed? [Relative atomic mass: H = 1, N = 14, O = 16, Zn = 65]",
+      "choices": [
+        "9.45 g",
+        "6.35 g",
+        "1.89 g",
+        "1.27 g"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut, yang manakah siri homolog bagi monomer getah asli?\n\nWhich of the following is the homologous series of the monomer of natural rubber?",
+      "choices": [
+        "Alkena\n\nAlkene",
+        "Alkana\n\nAlkane",
+        "Ester\n\nEster",
+        "Asid karboksilik\n\nCarboxylic acid"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 11 menunjukkan pemerhatian kepada eksperimen untuk mengkaji kesan logam S dan logam T ke atas pengaratan besi. Antara pernyataan berikut, yang manakah adalah betul?\n\nDiagram 11 shows the observations of an experiment to study the effect of metal S and metal T on the rusting of iron. Which of the following statements is correct?",
+      "choices": [
+        "Tompokan biru menunjukkan kehadiran ion OH⁻.\n\nThe blue spot shows the presence of OH⁻ ions.",
+        "Ion Fe²⁺ hadir dalam Set I tetapi tiada dalam Set II.\n\nFe²⁺ ions are present in Set I but not in Set II.",
+        "Logam S ialah kuprum manakala logam T ialah magnesium.\n\nMetal S is copper while metal T is magnesium.",
+        "Paku besi tidak berkarat dalam Set I tetapi berkarat dalam Set II.\n\nThe iron nail does not rust in Set I but the iron nail in Set II rusts."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Antara berikut, yang manakah isomer bagi butanol?\nI Butan-2-diol\nII 2-metilpropan-3-ol\nIII 2-metilpropan-2-ol\nIV 2-metilpropan-1-ol\n\nWhich of the following are isomers of butanol?\nI Butan-2-diol\nII 2-methylpropan-3-ol\nIII 2-methylpropan-2-ol\nIV 2-methylpropan-1-ol",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 12 menunjukkan graf isi padu gas hidrogen melawan masa bagi tindak balas antara zink dan asid nitrik. Lengkung J diperoleh apabila 50 cm³ asid nitrik 1.0 mol dm⁻³ ditambahkan ke dalam ketulan zink berlebihan dalam sebuah kelalang kon. Antara berikut, yang manakah perlu dilakukan untuk menghasilkan lengkung K?\n\nDiagram 12 shows a graph of the volume of hydrogen gas against time for the reaction between zinc and nitric acid. Curve J is obtained when 50 cm³ of 1.0 mol dm⁻³ nitric acid is added to excess zinc granules in a conical flask. Which of the following should be done to obtain curve K?",
+      "choices": [
+        "Menggantikan ketulan zink dengan ketulan magnesium.\n\nReplace the zinc granules with magnesium granules.",
+        "Menambahkan beberapa titis larutan kuprum(II) sulfat.\n\nAdd a few drops of copper(II) sulphate solution.",
+        "Menggantikan 50 cm³ asid nitrik 1.0 mol dm⁻³ dengan 50 cm³ asid nitrik 0.5 mol dm⁻³.\n\nReplace 50 cm³ of 1.0 mol dm⁻³ nitric acid with 50 cm³ of 0.5 mol dm⁻³ nitric acid.",
+        "Menggantikan 50 cm³ asid nitrik 1.0 mol dm⁻³ dengan 25 cm³ asid sulfurik 0.5 mol dm⁻³.\n\nReplace 50 cm³ of 1.0 mol dm⁻³ nitric acid with 25 cm³ of 0.5 mol dm⁻³ sulphuric acid."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 13 menunjukkan satu siri ujian dijalankan ke atas garam X. Gas Y menukarkan kertas litmus merah lembap kepada biru. Apakah garam X dan gas Y?\n\nDiagram 13 shows a series of tests carried out on salt X. Gas Y turns moist red litmus paper blue. What are salt X and gas Y?",
+      "choices": [
+        "Garam X: Ammonium klorida; Gas Y: Ammonia\n\nSalt X: Ammonium chloride; Gas Y: Ammonia",
+        "Garam X: Ammonium sulfat; Gas Y: Ammonia\n\nSalt X: Ammonium sulphate; Gas Y: Ammonia",
+        "Garam X: Plumbum(II) klorida; Gas Y: Karbon dioksida\n\nSalt X: Lead(II) chloride; Gas Y: Carbon dioxide",
+        "Garam X: Plumbum(II) sulfat; Gas Y: Karbon dioksida\n\nSalt X: Lead(II) sulphate; Gas Y: Carbon dioxide"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 14 menunjukkan suatu gambar rajah aras tenaga yang diperoleh daripada dua set eksperimen. Antara berikut, yang manakah mewakili haba tindak balas bagi Set II?\n\nDiagram 14 shows an energy profile diagram obtained from two sets of experiments. Which of the following represents the heat of reaction for Set II?",
+      "choices": [
+        "(y − w) − (y − x)",
+        "(y − x) − (y − w)",
+        "(z − w) − (z − x)",
+        "(z − x) − (z − w)"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-perak-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}
