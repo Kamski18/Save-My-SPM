@@ -1,0 +1,466 @@
+{
+  "id": "perniagaan-melaka-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah tujuan perniagaan?",
+      "choices": [
+        "Meningkatkan taraf hidup masyarakat",
+        "Menawarkan barang dan perkhidmatan",
+        "Memenuhi keperluan dan kehendak pengguna",
+        "Memastikan perniagaan dapat beroperasi lebih lama"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Maklumat berikut berkaitan dengan bentuk pemilikan perniagaan.\n\nMudah ditubuhkan dan mudah diurus\nDikenakan cukai individu\nKeputusan sepenuhnya dibuat oleh pemilik\n\nApakah contoh pemilikan perniagaan tersebut?",
+      "choices": [
+        "Mercu Jaya Sdn Bhd",
+        "Sepakat Maju Enterprise",
+        "Tenaga Nasional Berhad",
+        "Kedai Dobi Diana dan Rakan-rakan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Rajah berikut berkaitan dengan sektor perniagaan\n\nApakah bidang pekerjaan yang boleh dikategorikan dalam sektor X?",
+      "choices": [
+        "Tukang Jahit",
+        "Buruh Binaan",
+        "Penternak ayam",
+        "Jurugambar"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2024/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut berkaitan dengan Puan Roshaniza.\n\nPuan Roshaniza merupakan pemilik Kilang Kerepek Ubi Rasa Manis yang terletak di Jasin, Melaka. Beliau mempunyai seramai 50 orang pekerja tetap dan 15 orang pekerja sambilan. Jumlah jualan tahunan perniagaannya adalah sebanyak RM100,000 setahun.\n\nApakah saiz perniagaan Kilang Kerepek Ubi Rasa Manis?",
+      "choices": [
+        "Kecil",
+        "Besar",
+        "Global",
+        "Sederhana"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Maklumat berikut menunjukkan peranan kerajaan di Malaysia.\n\nMenangani isu perniagaan dari aspek perundangan, kewangan dan perkembangan aktiviti perniagaan\n\nKerajaan manakah berkaitan dengan maklumat tersebut?",
+      "choices": [
+        "Pusat",
+        "Negeri",
+        "Tempatan",
+        "Pihak Berkuasa Tempatan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Apakah tindakan yang diambil oleh kerajaan untuk mengatasi masalah pengangguran kitaran?\nI Melaksanakan dasar fiskal\nII Melaksanakan dasar kewangan\nIII Melaksanakan pengecualian cukai\nIV Melaksanakan ekonomi terancang",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Maklumat berikut menunjukkan tindakan kerajaan untuk mengawal keadaan ekonomi.\n\nKerajaan mengubah perbelanjaan kerajaan\nBank Pusat mengawal penawaran barang\n\nTindakan kerajaan meningkatkan ekonomi negara melalui:\nI Dasar cukai\nII Dasar subsidi\nIII Dasar fiskal\nIV Dasar kewangan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Maklumat berikut menunjukkan masalah yang dihadapi oleh Busana Muslimah Saliza.\n\nBusana Muslimah Saliza terpaksa menamatkan perniagaannya kerana menanggung kerugian\n\nApakah faktor dalaman yang menyebabkan perubahan persekitaran perniagaan di atas?",
+      "choices": [
+        "Kemerosotan ekonomi",
+        "Kekuatan pihak pesaing",
+        "Ketidakcekapan pengurusan",
+        "Perubahan cita rasa pelanggan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Pilih pernyataan yang berkaitan dengan konsep visi.\nI Ditetapkan oleh pihak pengurusan atasan\nII Penetapan perancangan jangka masa panjang\nIII Merupakan pembentukan maklumat lebih khusus\nIV Dapat dicapai dalam masa kurang daripada lima tahun",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Antara yang berikut, yang manakah akan terjadi kepada Syarikat yang gagal mencapai matlamat dan objektif?\nI Tidak mampu membayar kos perniagaan\nII Mengembangkan perniagaan\nIII Jualan meningkat\nIV Jualan merosot",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Megah Holdings Sdn. Bhd. Menggunakan Carta Ganyy untuk merancang masa yang diperlukan bagi menyiapkan projek perumahan Taman Perdana di Alor Gajah. Carta Gantt ini membantu Megah Holdings Sdn. Bhd. membuat perbandingan masa dirancang dengan sebenar.\n\nApakah ciri-ciri objektif yang diaplikasikan oleh Megah Holdings Sdn. Bhd. dalam memastikan objektifnya tercapai?",
+      "choices": [
+        "Spesifik",
+        "Boleh diukur",
+        "Jangka masa",
+        "Boleh dicapai"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Maklumat berikut berkaitan dengan jenis-jenis kos.\n\nP: Kos yang tidak dipengaruhi oleh kuantiti dalam sesuatu pengeluaran\nQ: Kos yang ditanggung bergantung pada kuantiti produk yang dikeluarkan",
+      "choices": [
+        "P: Kos pengeluaran, Q: Kos berubah",
+        "P: Kos berubah, Q: Kos pengeluaran",
+        "P: Kos berubah, Q: Kos tetap",
+        "P: Kos tetap, Q: Kos berubah"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Pernyataan berikut berkaitan dengan peranan bahagian fungsian sesebuah perniagaan.\n\nEn Fairus menjalankan penyeliaan pasaran untuk mendapatkan maklum balas berkenaan dengan produk yang akan dipasarkan hujung tahun 2024.\n\nApakah peranan fungsian yang dijalankan oleh En Fairus?",
+      "choices": [
+        "Jualan",
+        "Pembelian",
+        "Pemasaran",
+        "Pengeluaran"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Antara yang berikut, manakah merupakan peranan bahagian fungsian pengeluaran?\nI Menjalan aktiviti yang mengurangkan kos dan memaksimumkan keuntungan\nII Memenuhi keperluan dan kehendak\nIII Menukarkan input kepada output\nIV Menjalankan aktiviti kawalan awalan, semasa dan selepas",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Gambar di bawah berkaitan dengan Syarikat Pasar Mini Yaya Saluran pengagihan manakah sesuai untuk produk tersebut?",
+      "choices": [
+        "Pengeluar Pemborong Peruncit Pengguna",
+        "Pengeluar Ejen Peruncit Pengguna",
+        "Pengeluar Peruncit Pengguna",
+        "Pengeluar Pengguna"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Bahagian fungsian manakah yang wujud di dalam perniagaan kecil?",
+      "choices": [
+        "Jualan",
+        "Khidmat Pelanggan",
+        "Pengurusan sumber manusia",
+        "Penyelidikan dan Pembangunan (R&D)"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Pernyataan manakah menerangkan maksud pengurusan sumber manusia?",
+      "choices": [
+        "Usaha untuk membina imej baik organisasi.",
+        "Usaha untuk membangunkan tenaga kerja dalam organisasi.",
+        "Usaha untuk mengurangkan risiko kerugian akibat kemerosotan perniagaan.",
+        "Usaha untuk meningkatkan kecekapan sistem pentadbiran dalam organisasi."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Pernyataan yang manakah berkaitan tujuan bahagian fungsian sumber manusia?",
+      "choices": [
+        "Menjawab pertanyaan pelanggan",
+        "Memastikan bahan mentah untuk pengeluaran mencukupi",
+        "Memastikan organisasi mempunyai pekerja yang berkemahiran",
+        "Menyediakan pakar untuk memberikan maklumat mengikut kehendak pelanggan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Mengapakah kemahiran kebolehkerjaan amat penting bagi seorang bakal graduan?",
+      "choices": [
+        "Majikan berminat menawarkan kerja",
+        "Dapat merancang dan mengurus diri",
+        "Dapat berkomunikasi dengan berkesan",
+        "Mampu untuk menyelesaikan masalah"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 20,
+      "stem": "Apakah faktor yang dipertimbangkan oleh seseorang majikan untuk menentukan pembayaran gaji kepada pekerjanya?\nI Bilangan pekerja tetap\nII Jumlah produk yang dikeluarkan\nIII Ganjaran yang dibayar oleh pesaing\nIV Peraturan dan undang-undang Kerajaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Antara berikut, yang manakah merupakan sumber fizikal?\nI Bahan Mentah\nII Lukisan\nIII Lesen Perisian\nIV Produk Siap",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Apakah kesan utama pengurusan sumber fizikal yang tidak berkesan?",
+      "choices": [
+        "Penurunan motivasi pekerja",
+        "Penurunan dalam kualiti produk",
+        "Penurunan dalam kos operasi",
+        "Peningkatan dalam keuntungan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat berikut merupakan berkaitan dengan prosedur mengurus sumber fizikal.\n\nInsurans kebakaran\nInsurans kecurian\nInsurans penghantaran barang tertangguh\nInsurans kehilangan atau kerosakan barang\n\nAntara yang berikut, yang manakah tujuan perniagaan mencarum insurans?\nI Melindungi hasil ciptaan\nII Mengelakkan berlaku kerugian\nIII Melindungi perniagaan daripada risiko\nIV Memastikan asset memenuhi piawaian keselamatan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Antara berikut, sumber yang manakah perlu diurus dengan mendaftar hak cipta terpelihara?\nI Filem Boboiboy The Movie\nII Reka bentuk kereta Proton X70\nIII Rekaan bentuk bangunan tinggi\nIV Lagu ciptaan penyanyi Hakim Rosli",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, yang manakah bukan sumber pembiayaan luaran?",
+      "choices": [
+        "Syer",
+        "Rizab",
+        "Geran R & D",
+        "Bantuan modal"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Zafaran menjual air pelbagai perisa di pasar malam.\n\nBagaimanakah dia mendapatkan modal?",
+      "choices": [
+        "Mencagarkan tanah milik ibunya",
+        "Menggunakan wang tabung miliknya",
+        "Membeli invois dari syarikat pemfaktoran",
+        "Mendapatkan pinjaman daripada Maybank"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 27,
+      "stem": "Dokumen berikut perlu dikemukakan Harraz bagi mendapatkan pembiayaan untuk membesarkan perniagaan miliknya.\nI Rekod jualan\nII Salinan bil utiliti\nIII Salinan kad pengenalan\nIV Gambar lokasi perniagaan",
+      "choices": [
+        "I, II dan III",
+        "I, II dan IV",
+        "II, III dan IV",
+        "Semua di atas"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Mengapakah penjamin diperlukan jika memohon pembiayaan?",
+      "choices": [
+        "Menyediakan dokumen bagi pihak bank",
+        "Menanggung liabiliti bagi pihak peminjam",
+        "Memberi khidmat nasihat kepada pihak bank",
+        "Membantu peminjam mendapatkan kelulusan pihak bank"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut berkaitan dengan Perniagaan Setia Sdn Bhd.\n\nHitung untung bersih yang diperoleh Perniagaan Setia Sdn Bhd.",
+      "choices": [
+        "RM8 700",
+        "RM8 600",
+        "RM8 500",
+        "RM8 400"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Antara yang berikut,komponen yang manakah merupakan aset semasa?\nI Mesin\nII Kenderaan\nIII Deposit semasa\nIV Akaun belum terima",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Berikut ialah maklumat nisbah semasa bagi Afrina Enterprise untuk tahun 2022 dan tahun 2023. Tafsirkan prestasi perniagaan bagi tahun 2022 berbanding dengan tahun 2023",
+      "choices": [
+        "Prestasi perniagaan merosot dan tidak mampu membayar hutang",
+        "Risiko perniagaan telah meningkat dan pelaburan kurang memberi pulangan",
+        "Kemampuan perniagaan membayar hutang dalam tempoh singkat telah meningkat",
+        "Prestasi perniagaan telah merosot dan hanya mampu membayarhutang untuk tempoh masa yang panjang"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2024/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Antara yang berikut, yang manakah adalah ciri-ciri keperibadian seorang yang digelar usahawan?\nI Berani menghadapi isu\nII Pandai berkomunikasi\nIII Komitmen yang tinggi\nIV Semangat berpasukan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Pemilihan lokasi perniagaan yang baik sangat penting kerana lokasi yang baik dapat meningkatkan jualan perniagaan.\n\nApakah ciri-ciri lokasi yang baik?\nI Tempat yang mempunyai kunjungan ramai\nII Lokasi berjauhan dengan pesaing\nIII Kos mendapatkan tapak perniagaan rendah\nIV Berhampiran dengan pelanggan dan pembekal",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Apakah faktor penyumbang untuk memulakan perniagaan?",
+      "choices": [
+        "Persaingan",
+        "Lokasi yang sesuai",
+        "Matlamat peribadi peniaga",
+        "Keupayaan membina jenama"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Apakah jenis perniagaan yang tertakluk di bawah Akta Pendaftaran Perniagaan 1956?",
+      "choices": [
+        "Klinik Aman & Rakan-rakan",
+        "Lazat Corner Bhd.",
+        "Bawal Cantique Sdn. Bhd",
+        "Suruhanjaya Koperasi Malaysia"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Penamatan perniagaan boleh didaftarkan atas sebab-sebab di bawah KECUALI:",
+      "choices": [
+        "Bankrap",
+        "Kematian",
+        "Perintah mahkamah",
+        "Perubahan jenis perniagaan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Antara yang berikut, yang manakah dokumen yang perlu disimpan dalam rekod kos operasi?\nI Bil Resit\nII Bil utiliti\nIII Bil pengangkutan\nIV Penyata bank",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 38,
+      "stem": "Apakah yang dimaksudkan dengan rancangan perniagaan?",
+      "choices": [
+        "Dokumen bertulis yang menerangkan tentang perniagaan yang akan dijalankan.",
+        "Dokumen bertulis yang menerangkan tentang perniagaan yang sedang dijalankan.",
+        "Dokumen bertulis yang menerangkan tentang perniagaan yang telah dijalankan.",
+        "Dokumen bertulis yang menerangkan maklumat perniagaan yang hendak dijalankan secara menyeluruh dan terperinci"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 1 menunjukkan sebahagian daripada butiran yang ada dalam rancangan perniagaan.\n\nApakah Q?",
+      "choices": [
+        "Lampiran",
+        "Rancangan pentadbiran",
+        "Rancangan pemasaran",
+        "Latar belakang perniagaan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-melaka-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Antara yang berikut, pihak manakah berkepentingan terhadap rancangan perniagaan?\nI Pemiutang\nII Pihak bank\nIII Pelabur\nIV Pesaing",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    }
+  ]
+}

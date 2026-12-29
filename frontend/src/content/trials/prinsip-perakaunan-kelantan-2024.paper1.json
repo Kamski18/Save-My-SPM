@@ -1,0 +1,522 @@
+{
+  "id": "prinsip-perakaunan-kelantan-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Di manakah bermulanya Sistem Catatan Bergu?",
+      "choices": [
+        "Itali",
+        "Mesir",
+        "England",
+        "Babylonia"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Maklumat berikut berkenaan dengan Kilang Ais Ahmad.\n\nPengurusan kilang telah membuat keputusan untuk membeli sebuah mesin memproses ais yang lebih canggih dan dijangka meningkatkan keuntungan kilang untuk beberapa tahun yang akan datang.\n\nApakah Prinsip, Andaian dan Batasan Perakaunan dalam perakaunan yang dipatuhi?",
+      "choices": [
+        "Tempoh Perakaunan",
+        "Entiti Berasingan",
+        "Kos Manfaat",
+        "Prinsip Kos"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Urus niaga berikut diambil daripada Perniagaan Amir.\n\nMenjual barang niaga kepada Iman Enterprise secara tunai RM1 700 bagi inventori berkos RM1 300.\n\nApakah kesan urus niaga tersebut ke atas persamaan perakaunan?",
+      "choices": [
+        "Aset: Berkurang; Ekuiti Pemilik: Bertambah",
+        "Aset: Bertambah; Ekuiti Pemilik: Berkurang",
+        "Aset: Berkurang; Ekuiti Pemilik: Berkurang",
+        "Aset: Bertambah; Ekuiti Pemilik: Bertambah"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut berkaitan dengan satu dokumen.\n\nPembekal Hassan mengeluarkan dokumen X kepada pelanggan sebagai peringatan baki hutang yang belum dijelaskan.\n\nApakah X?",
+      "choices": [
+        "Resit",
+        "Invois",
+        "Nota Kredit",
+        "Penyata Akaun"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Butiran yang manakah dicatat sebelah kredit Akaun Kawalan Belum Bayar?",
+      "choices": [
+        "Bank",
+        "Kontra",
+        "Diskaun diterima",
+        "Angkutan masuk"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Carta Akaun Syarikat Anas adalah seperti berikut. Kod yang manakah sesuai diberikan kepada Deposit Sewa Diterima?",
+      "choices": [
+        "1011",
+        "2011",
+        "3011",
+        "4011"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Manakah urus niaga yang direkodkan dalam Jurnal Khas?\nI Menjual barang niaga secara kredit\nII Membeli perabot secara kredit bagi kegunaan kedai\nIII Membawa masuk kenderaan peribadi ke dalam perniagaan\nIV Memulangkan semula barang niaga yang dibeli kerana tersilap jenama",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Manakah betul berkenaan dengan fungsi Imbangan Duga?",
+      "choices": [
+        "Memudahkan penyediaan Penyata Kewangan",
+        "Meminimumkan kesilapan dan ketinggalan catatan urus niaga",
+        "Mengetahui sebuah perniagaan memperolehi untung atau rugi kasar",
+        "Menyemak ketepatan catatan dalam Akaun Belum Terima dan Akaun Belum Bayar"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Urus niaga berikut diambil daripada Perniagaan Luqman.\n\nMenjual perabot lama kepada Perniagaan Aisyah dan menerima cek.\n\nApakah akaun yang akan dikreditkan?",
+      "choices": [
+        "Akaun Bank",
+        "Akaun Jualan",
+        "Akaun Perabot",
+        "Perniagaan Aisyah"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Urusniaga berikut diambil daripada Perniagaan Perabot Fatima.\n\n2024 Mei 3: Nota Debit dihantar kepada Syarikat May berkaitan sebuah almari yang berkos RM850 yang dijual dengan harga RM1 220. Urusniaga ini belum direkod dalam kad inventori.\n\nCatatan yang manakah betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q10-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Tujuan Akaun Perdagangan dan Untung Rugi disediakan ialah untuk mengetahui jumlah...",
+      "choices": [
+        "aset dan liabiliti sesebuah perniagaan.",
+        "modal dalam suatu tempoh perakaunan.",
+        "hasil dan belanja dalam suatu tempoh perakaunan.",
+        "keuntungan atau kerugian dalam suatu tempoh perakaunan."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Pilih catatan yang betul mengenai akaun modal.",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Sewa bulanan bagi sebuah kedai kek ialah RM600. Tapi sewa yang dijelaskan untuk tahun itu hanya RM5 000. Mengikut asas tunai berapakah sewa yang direkod untuk tahun itu?",
+      "choices": [
+        "RM2 200",
+        "RM5 000",
+        "RM5 600",
+        "RM7 200"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Berikut ialah petikan Imbangan Duga Syarikat Mutiara Sdn. Bhd. pada 31 Mei 2024.\n\nInsuran dibayar untuk tempoh setahun berakhir 31 Ogos 2024. Berapakah jumlah insuran yang direkod dalam Akaun Untung Rugi?",
+      "choices": [
+        "RM1 350",
+        "RM4 050",
+        "RM5 400",
+        "RM6 750"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Berikut ialah petikan Imbangan Duga Syarikat Mutiara Sdn. Bhd. pada 31 Mei 2024.\n\nPeruntukan hutang ragu diselaraskan kepada 2% atas Akaun Belum Terima. Berapakah peruntukkan hutang ragu yang ditunjukkan dalam Penyata Kedudukan Kewangan?",
+      "choices": [
+        "RM108",
+        "RM140",
+        "RM280",
+        "RM312"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Perniagaan Rahmat membeli sebuah kenderaan bernilai RM85 000. Penggunaan dijangka selama 10 tahun. Pada akhir 10 tahun nilai skrapnya dianggarkan sebanyak RM5 000. Berapakah susut nilai tahunan kenderaan tersebut?",
+      "choices": [
+        "RM8 000",
+        "RM8 500",
+        "RM80 000",
+        "RM85 000"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Berikut ialah petikan Imbangan Duga bagi Perniagaan Mashor. Lengkapan disusutnilaikan pada kadar 20% setahun mengikut kaedah baki berkurangan. Pada 31 Disember 2023, lengkapan telah dijual sebanyak RM8 700 dan dibayar dengan cek. Berapakah untung atau rugi atas pelupusan lengkapan tersebut.",
+      "choices": [
+        "Untung pelupusan lengkapan RM1 300",
+        "Untung pelupusan lengkapan RM700",
+        "Rugi pelupusan lengkapan RM1 300",
+        "Rugi pelupusan lengkapan RM700"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Pada akhir tempoh perakaunan, Peruntukan Hutang Ragu diwujudkan atas Akaun Belum Terima. Catatan yang betul dalam Imbangan Duga Terselaras ialah...",
+      "choices": [
+        "Debit: Peruntukan Hutang Ragu; Kredit: Hutang Ragu",
+        "Debit: Hutang Ragu; Kredit: Peruntukan Hutang Ragu",
+        "Debit: Hutang Ragu; Kredit: Akaun Belum Terima",
+        "Debit: Peruntukan Hutang Ragu; Kredit: Akaun Belum Terima"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Pada tahun 2023 Perniagaan Dinar telah menyewakan sudut kedainya bagi menjual aiskrim kegemaran masa kini sebanyak RM5 400 setahun. Sepanjang tahun 2023 Kedai Dinar telah menerima duit sewa sebanyak RM5 850. Catatan yang betul dalam Penyata Kedudukan Kewangan pada 31 Disember 2023 ialah...",
+      "choices": [
+        "Sewa Prabayar",
+        "Sewa Belum Bayar",
+        "Sewa Belum Terima",
+        "Sewa Belum Terperoleh"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Pemilik Kedai Elektrik Sani telah membeli satu set sofa menggunakan wang simpanannya yang bernilai RM5 400 untuk keselesaan pelanggannya semasa berurusniaga di kedai tetapi belum direkodkan dalam mana-mana buku. Bagaimanakah kesilapan ini direkod dalam Jurnal Am?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q20-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Komisen di terima telah didebitkan ke dalam akaun bank RM760 tersilap catat sebagai RM670. Bagaimanakah catatan pembetulan ini dilakukan dalam Jurnal Am?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q21-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Kedai Forest Camping menetapkan kadar tokokan sebanyak 60%. Yang manakah antara berikut menggambarkan tafsiran yang tepat.",
+      "choices": [
+        "Bagi setiap ringgit Jualan Bersih, Untung Kasar yang diperoleh ialah RM0.60.",
+        "Bagi setiap ringgit Kos Jualan, Untung Bersih yang diperoleh ialah RM0.60.",
+        "Harga Kos jualan bagi barang niaga akan ditokokkan dengan RM0.60.",
+        "Harga jualan bagi barang niaga akan ditokokkan dengan RM0.60."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Irfan pemilik Gerai Burger Crispy tidak menyimpan rekod dengan lengkap tetapi ingin mengetahui berapakah keuntungan yang diperoleh pada 31 Disember 2024. Maklumat berikut diperoleh daripada buku perniagaannya.\n\nHitungkan untung bersih Gerai Burger Crispy.",
+      "choices": [
+        "RM3 020",
+        "RM8 420",
+        "RM12 620",
+        "RM18 020"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat Sewa belum Terperoleh Encik Haris seperti berikut.\n\nBerapakah Sewa yang diterima sekiranya sepanjang tempoh itu Encik Haris telah menerima RM2 750?",
+      "choices": [
+        "2 750 − 340 − 520 = 1 890",
+        "2 750 + 340 − 520 = 2 570",
+        "2 750 − 340 + 520 = 2 930",
+        "2 750 + 340 + 520 = 3 610"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, manakah yang benar berkaitan dengan aspek kawalan dalam pengendalian tunai?",
+      "choices": [
+        "Pengasingan tugas: Kakitangan yang menerima dan merekod tunai ditukar ganti",
+        "Penetapan tugas: Hanya juruwang menerima tunai",
+        "Pusingan tugas: Individu berbeza yang menerima dan merekod tunai",
+        "Pendokumentasian: Simpan tunai di dalam bank"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Baki Penyata Bank yang diterima Perniagaan Sri Kiambang pada bulan Mac 2024 tidak sama dengan baki buku tunai dan didapati bahawa:\ni. Cek yang diterima hasil jualan RM1 200 belum direkodkan.\nii. Pihak bank telah membayar insurans RM370 bagi perintah sedia ada.\n\nApakah catatan yang betul dalam buku tunai dikemaskinikan?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q26-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat berikut petikan belanjawan tunai Kedai Bakery Enterprise. Manakah yang betul berkaitan X?",
+      "choices": [
+        "Lebihan RM10 480",
+        "Lebihan RM13 580",
+        "Kurangan RM10 480",
+        "Kurangan RM13 580"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Antara berikut yang manakah berkaitan dengan akta perkongsian seksyen 26?\nI Faedah tidak dibayar atas modal pekongsi.\nII Faedah atas modal dibayar mengikut nisbah modal yang disumbangkan.\nIII Untung atau rugi dibahagi mengikut pembahagian nisbah.\nIV Untung atau rugi dibahagi sama rata.",
+      "choices": [
+        "I dan III",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut diperoleh daripada buku perkongsian QasWa Trading. Antara berikut, manakah operasi yang betul dalam akaun pengasingan?",
+      "choices": [
+        "Untung Bersih + Faedah atas Modal – Ambilan – Faedah atas Ambilan",
+        "Untung Bersih + Faedah atas Modal – Faedah atas Ambilan",
+        "Untung Bersih + Ambilan + Faedah atas Ambilan – Faedah atas Modal",
+        "Untung Bersih + Faedah atas Ambilan – Faedah atas Modal"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Antara berikut, manakah penyataan yang betul debit dan kredit bagi akaun semasa?\nI Debit menunjukkan tuntutan perkongsian terhadap pekongsi.\nII Debit menunjukkan tuntutan pekongsi terhadap perkongsian.\nIII Kredit menunjukkan tuntutan pekongsi terhadap perkongsian.\nIV Kredit menunjukkan tuntutan perkongsian terhadap pekongsi.",
+      "choices": [
+        "I dan III",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Apakah catatan yang betul untuk merekod penerimaan wang hasil penjualan perabot semasa proses pembubaran?",
+      "choices": [
+        "Didebitkan: Bank; Dikreditkan: Perabot",
+        "Didebitkan: Perabot; Dikreditkan: Bank",
+        "Didebitkan: Bank; Dikreditkan: Realisasi",
+        "Didebitkan: Realisasi; Dikreditkan: Bank"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Syer yang di miliki oleh Pn. Elinna mempunyai ciri-ciri yang berikut:\nBerhak mengundi dalam Mesyuarat Agung Tahunan\nTidak menerima tunggakan dividen\nKadar dividen tidak tetap\n\nApakah jenis syer tersebut?",
+      "choices": [
+        "Syer Keutamaan",
+        "Syer Luar biasa",
+        "Syer Biasa",
+        "Syer Khas"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Berikut adalah Penyata Kedudukan Kewangan Jangok Berhad pada 31 Ogos 2024. Berapakah harga satu unit Syer Biasa?",
+      "choices": [
+        "RM0.75",
+        "RM0.80",
+        "RM1.25",
+        "RM2.50"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Syarikat Arash Berhad telah menerbitkan 50 000 unit 8% Syer Keutamaan bernilai RM2.00 sesyer dan 500 000 unit Syer Biasa bernilai RM1.00 sesyer. Semua Syer telah dilanggan dan dibayar penuh oleh orang ramai.\n\nJadual di bawah ini menunjukan keuntungan syarikat yang diperuntukkan untuk pembayaran dividen bagi tahun 2021 hingga 2023.\n\nBerapakah jumlah dividen yang diterima oleh pemegang Syer Keutamaan pada tahun 2023?",
+      "choices": [
+        "RM6 000",
+        "RM8 000",
+        "RM10 000",
+        "RM20 000"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut yang manakah merupakan perbelanjaan hasil bagi Kelab Rukun Tetangga Taman Maju Kota Bharu, Kelantan?\nI Alat tulis\nII Honorarium\nIII Lengkapan\nIV Derma untuk bina Surau",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Kilang Simen Ecotech Berhad membayar gaji penyelia kilang RM5 600 sebulan. Apakah kos tersebut?",
+      "choices": [
+        "Kos prima",
+        "Kos berubah",
+        "Kos overhed",
+        "Kos buruh langsung"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut menunjukkan penerimaan dan pembayaran Kelab Badminton Nusa Jaya sepanjang bulan Ogos 2024 Berapakah baki akaun penerimaan dan pembayaran pada 31 Ogos 2024?",
+      "choices": [
+        "RM1 030",
+        "RM1 330",
+        "RM1 770",
+        "RM2 070"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Penyata Kedudukan Kewangan berikut diperoleh daripada Kelab Rekreasi Sungai Long. Apakah butiran X?",
+      "choices": [
+        "Yuran ahli",
+        "Untung bersih",
+        "Modal tambahan",
+        "Derma bina kolam renang"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut didapati daripada buku-buku Kilang Pakaian Siti di Pengkalan Chepa Kelantan. Berapakah Kos Pengeluaran?",
+      "choices": [
+        "RM212 250",
+        "RM202 750",
+        "RM195 000",
+        "RM188 750"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut berkaitan dengan pengeluaran kerepek pisang yang dikeluarkan oleh Kilang Deen. Berdasarkan maklumat di atas, jika perniagaan ingin menjual 9 000 unit, berapakah untung yang akan diperolehi?",
+      "choices": [
+        "RM3 200",
+        "RM4 000",
+        "RM7 200",
+        "RM9 000"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

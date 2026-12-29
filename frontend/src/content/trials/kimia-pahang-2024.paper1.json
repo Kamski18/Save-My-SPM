@@ -1,0 +1,439 @@
+{
+  "id": "kimia-pahang-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Seorang pesakit didiagnosiskan mempunyai kanser tiroid. Isotop manakah yang digunakan untuk merawat pesakit itu?\n\nA patient is diagnosed as having thyroid cancer. Which isotope is used to treat the patient?",
+      "choices": [
+        "Karbon-14\n\nCarbon-14",
+        "Natrium-24\n\nSodium-24",
+        "Kobalt-60\n\nCobalt-60",
+        "Iodin-131\n\nIodine-131"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Maklumat berikut adalah mengenai atom T.\nBilangan proton ialah 3\nNombor nukleon ialah 7\nRajah yang manakah menunjukkan struktur bagi atom T?\n\nThe following information is about atom T.\nNumber of protons is 3\nNucleon number is 7\nWhich diagram shows the structure of atom T?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/kimia-pahang-2024/q2-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Suatu atom bagi unsur E mempunyai 20 neutron. Nombor nukleon bagi unsur E ialah 39. Atom E menderma elektron untuk membentuk ion E. Berapakah bilangan elektron dalam ion E?\n\nAn atom of element E has 20 neutrons. The nucleon number of element E is 39. Atom E donates electrons to form ion E. How many electrons are in ion E?",
+      "choices": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Persamaan berikut mewakili satu tindak balas kimia.\nNa₂CO₃(ak) + CaCl₂(ak) → CaCO₃(p) + 2NaCl(ak)\nPernyataan manakah yang betul?\n\nThe following equation represents a chemical reaction.\nNa₂CO₃(aq) + CaCl₂(aq) → CaCO₃(s) + 2NaCl(aq)\nWhich statement is correct?",
+      "choices": [
+        "Dua mol natrium karbonat bertindak balas dengan satu mol kalsium klorida\n\nTwo moles of sodium carbonate react with one mole of calcium chloride",
+        "Hasil tindak balas ialah pepejal kalsium karbonat dan larutan natrium klorida\n\nThe products are solid calcium carbonate and sodium chloride solution",
+        "Bahan tindak balas ialah pepejal natrium karbonat dan larutan kalsium klorida\n\nThe reactants are solid sodium carbonate and calcium chloride solution",
+        "Dua mol kalsium karbonat dan satu mol natrium klorida terbentuk\n\nTwo moles of calcium carbonate and one mole of sodium chloride are formed"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Jadual 1 menunjukkan susunan elektron bagi unsur W, X, Y dan Z.\nW: 2.4\nX: 2.8\nY: 2.8.2\nZ: 2.8.7\nUnsur yang manakah merupakan suatu logam?\n\nTable 1 shows the electron arrangement of elements W, X, Y and Z.\nW: 2.4\nX: 2.8\nY: 2.8.2\nZ: 2.8.7\nWhich element is a metal?",
+      "choices": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 1 menunjukkan kedudukan unsur Y dalam Jadual Berkala Unsur. Antara yang berikut, yang manakah ciri-ciri bagi unsur Y?\nI Larut dalam air\nII Membentuk sebatian berwarna\nIII Mempunyai takat lebur yang rendah\nIV Mempunyai lebih daripada satu nombor pengoksidaan\n\nDiagram 1 shows the position of element Y in the Periodic Table of Elements. Which of the following are the characteristics of element Y?\nI Dissolves in water\nII Forms coloured compounds\nIII Has a low melting point\nIV Has more than one oxidation number",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-pahang-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Jadual 2 menunjukkan nombor proton bagi unsur-unsur W, X, Y dan Z.\nW: 3, X: 6, Y: 11, Z: 12\nSusunan manakah menunjukkan saiz atom unsur-unsur dalam tertib menurun?\n\nTable 2 shows the proton numbers of elements W, X, Y and Z.\nW: 3, X: 6, Y: 11, Z: 12\nWhich arrangement shows the atomic size of the elements in descending order?",
+      "choices": [
+        "Z, Y, X, W",
+        "W, X, Y, Z",
+        "X, W, Z, Y",
+        "Y, Z, W, X"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Sebatian manakah yang terbentuk melalui pemindahan elektron?\n\nWhich compound is formed by the transfer of electrons?",
+      "choices": [
+        "Oksigen, O₂\n\nOxygen, O₂",
+        "Natrium oksida, Na₂O\n\nSodium oxide, Na₂O",
+        "Karbon dioksida, CO₂\n\nCarbon dioxide, CO₂",
+        "Hidrogen peroksida, H₂O₂\n\nHydrogen peroxide, H₂O₂"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Jadual 3 menunjukkan susunan elektron bagi unsur Y dan unsur Z.\nUnsur Y: 2.4\nUnsur Z: 2.6\nApakah formula dan jenis ikatan bagi sebatian yang terbentuk daripada tindak balas antara Y dan Z?\n\nTable 3 shows the electron arrangement of element Y and element Z.\nElement Y: 2.4\nElement Z: 2.6\nWhat are the formula and the type of bond of the compound formed from the reaction between Y and Z?",
+      "choices": [
+        "Formula: YZ₂; Jenis ikatan: Kovalen\n\nFormula: YZ₂; Type of bond: Covalent",
+        "Formula: YZ₂; Jenis ikatan: Ionik\n\nFormula: YZ₂; Type of bond: Ionic",
+        "Formula: Y₂Z; Jenis ikatan: Kovalen\n\nFormula: Y₂Z; Type of bond: Covalent",
+        "Formula: Y₂Z; Jenis ikatan: Ionik\n\nFormula: Y₂Z; Type of bond: Ionic"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Pasangan asid yang manakah dikelaskan dengan betul?\n\nWhich pair of acids is classified correctly?",
+      "choices": [
+        "Asid monoprotik: Asid etanoik; Asid diprotik: Asid hidroklorik\n\nMonoprotic acid: Ethanoic acid; Diprotic acid: Hydrochloric acid",
+        "Asid monoprotik: Asid hidroklorik; Asid diprotik: Asid etanoik\n\nMonoprotic acid: Hydrochloric acid; Diprotic acid: Ethanoic acid",
+        "Asid monoprotik: Asid sulfurik; Asid diprotik: Asid nitrik\n\nMonoprotic acid: Sulphuric acid; Diprotic acid: Nitric acid",
+        "Asid monoprotik: Asid nitrik; Asid diprotik: Asid sulfurik\n\nMonoprotic acid: Nitric acid; Diprotic acid: Sulphuric acid"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 2 menunjukkan garam T ditambah ke dalam air. Apakah garam T?\n\nDiagram 2 shows salt T being added into water. What is salt T?",
+      "choices": [
+        "Ferum(II) sulfat\n\nIron(II) sulphate",
+        "Natrium klorida\n\nSodium chloride",
+        "Kuprum(II) nitrat\n\nCopper(II) nitrate",
+        "Kalsium karbonat\n\nCalcium carbonate"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-pahang-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 3 menunjukkan sifat dan kegunaan kaca Z.\nSifat: 1. Tahan haba 2. Tahan terhadap bahan kimia 3. Tidak mudah pecah\nKegunaan: Untuk membuat peralatan makmal dan peralatan memasak\nAntara berikut, yang manakah merupakan jenis kaca Z?\n\nDiagram 3 shows the properties and the uses of glass Z.\nProperties: 1. Heat resistant 2. Resistant to chemicals 3. Does not crack easily\nUses: To make laboratory apparatus and cooking utensils\nWhich of the following is the type of glass Z?",
+      "choices": [
+        "Kaca plumbum\n\nLead glass",
+        "Kaca borosilikat\n\nBorosilicate glass",
+        "Kaca soda kapur\n\nSoda lime glass",
+        "Kaca silika terlakur\n\nFused silica glass"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 13,
+      "stem": "Apakah maksud pengoksidaan?\n\nWhat is the meaning of oxidation?",
+      "choices": [
+        "Hilang elektron\n\nLoss of electrons",
+        "Hilang oksigen\n\nLoss of oxygen",
+        "Terima hidrogen\n\nGain of hydrogen",
+        "Pengurangan nombor pengoksidaan\n\nDecrease in oxidation number"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Manakah susunan radas yang betul untuk menulenkan logam kuprum?\n\nWhich apparatus set-up is correct to purify copper metal?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/kimia-pahang-2024/q14-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 4 menunjukkan susunan radas untuk mengkaji pemindahan elektron pada suatu jarak. Antara yang berikut, yang manakah berlaku di X dan Y?\n\nDiagram 4 shows the apparatus set-up to study the transfer of electrons at a distance. Which of the following occur at X and Y?",
+      "choices": [
+        "X: Jisim X bertambah; Y: Jisim Y berkurang\n\nX: Mass of X increases; Y: Mass of Y decreases",
+        "X: Ion iodida dioksidakan; Y: Bromin diturunkan\n\nX: Iodide ion is oxidised; Y: Bromine is reduced",
+        "X: Larutan perang menjadi tidak berwarna; Y: Tiada perubahan warna\n\nX: Brown solution turns colourless; Y: No change in colour",
+        "X: Nombor pengoksidaan iodin berubah dari 0 ke +2; Y: Nombor pengoksidaan bromin berubah dari −1 ke 0\n\nX: Oxidation number of iodine changes from 0 to +2; Y: Oxidation number of bromine changes from −1 to 0"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-pahang-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Persamaan berikut menunjukkan tindak balas antara ferum(III) oksida, Fe₂O₃ dengan karbon monoksida, CO.\nFe₂O₃ + 3CO → 2Fe + 3CO₂\nAntara berikut, yang manakah merupakan perubahan nombor pengoksidaan bagi ferum?\n\nThe following equation shows the reaction between iron(III) oxide, Fe₂O₃ and carbon monoxide, CO.\nFe₂O₃ + 3CO → 2Fe + 3CO₂\nWhich of the following is the change in the oxidation number of iron?",
+      "choices": [
+        "+3 → 0",
+        "+2 → +3",
+        "+3 → +2",
+        "+2 → 0"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Persamaan berikut mewakili satu tindak balas pengesteran. Apakah X?\n\nThe equation represents an esterification reaction. What is X?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-pahang-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      },
+      "optionFigure": {
+        "src": "/trials/kimia-pahang-2024/q17-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 17"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Suatu bahan mempunyai ciri-ciri berikut.\n• Menukar kertas litmus biru lembap ke merah\n• Rasa masam\n• Gelembung gas terbebas apabila bertindak balas dengan magnesium\nApakah formula molekul bagi bahan itu?\n\nA substance has the following characteristics.\n• Turns moist blue litmus paper red\n• Sour taste\n• Gas bubbles are released when it reacts with magnesium\nWhat is the molecular formula of the substance?",
+      "choices": [
+        "C₂H₆",
+        "C₂H₅OH",
+        "C₂H₅COOH",
+        "C₂H₅COOC₂H₅"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 5 menunjukkan formula struktur suatu sebatian organik. Apakah nama IUPAC bagi sebatian organik itu?\n\nDiagram 5 shows the structural formula of an organic compound. What is the IUPAC name of the organic compound?",
+      "choices": [
+        "2-etilbut-3-ena\n\n2-ethylbut-3-ene",
+        "2-metilbut-2-ena\n\n2-methylbut-2-ene",
+        "2-metilbut-1-ena\n\n2-methylbut-1-ene",
+        "3-metilbut-3-ena\n\n3-methylbut-3-ene"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-pahang-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 6 menunjukkan satu tindak balas kimia. Namakan tindak balas I dan II.\n\nDiagram 6 shows a chemical reaction. Name reactions I and II.",
+      "choices": [
+        "I: Pengoksidaan; II: Pendehidratan\n\nI: Oxidation; II: Dehydration",
+        "I: Pendehidratan; II: Penghidrogenan\n\nI: Dehydration; II: Hydrogenation",
+        "I: Pengoksidaan; II: Penukargantian\n\nI: Oxidation; II: Substitution",
+        "I: Penambahan; II: Pendehidratan\n\nI: Addition; II: Dehydration"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-pahang-2024/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 7 menunjukkan gambar rajah profil tenaga bagi satu tindak balas eksotermik. Antara yang berikut, yang manakah betul tentang rajah tersebut?\n\nDiagram 7 shows an energy profile diagram of an exothermic reaction. Which of the following is true about the diagram?",
+      "choices": [
+        "C + D ialah bahan tindak balas\n\nC + D are the reactants",
+        "A + B ialah hasil tindak balas\n\nA + B are the products",
+        "Eₐ ialah tenaga pengaktifan\n\nEₐ is the activation energy",
+        "ΔH ialah haba yang diserap\n\nΔH is the heat absorbed"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-pahang-2024/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Jadual 4 menunjukkan haba peneutralan bagi tindak balas antara larutan natrium hidroksida, NaOH dengan asid monoprotik X dan asid monoprotik Y. Apakah asid monoprotik X dan asid monoprotik Y?\n\nTable 4 shows the heat of neutralisation for the reactions between sodium hydroxide solution, NaOH and monoprotic acid X and monoprotic acid Y. What are monoprotic acid X and monoprotic acid Y?",
+      "choices": [
+        "X: Asid nitrik; Y: Asid fosforik\n\nX: Nitric acid; Y: Phosphoric acid",
+        "X: Asid etanoik; Y: Asid sulfurik\n\nX: Ethanoic acid; Y: Sulphuric acid",
+        "X: Asid nitrik; Y: Asid etanoik\n\nX: Nitric acid; Y: Ethanoic acid",
+        "X: Asid hidroklorik; Y: Asid nitrik\n\nX: Hydrochloric acid; Y: Nitric acid"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-pahang-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Antara berikut, yang manakah merupakan saiz bagi zarah nano?\n\nWhich of the following is the size of nanoparticles?",
+      "choices": [
+        "Kurang daripada 1 nm\n\nLess than 1 nm",
+        "1 nm hingga 100 nm\n\n1 nm to 100 nm",
+        "100 nm hingga 1000 nm\n\n100 nm to 1000 nm",
+        "Lebih daripada 1000 nm\n\nMore than 1000 nm"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 27,
+      "stem": "Antara yang berikut, yang manakah sifat yang betul bagi getah tervulkan dan getah tak tervulkan?\nI Getah tervulkan: Kurang elastik; Getah tak tervulkan: Lebih elastik\nII Getah tervulkan: Keras; Getah tak tervulkan: Lembut\nIII Getah tervulkan: Menjadi melekit apabila dipanaskan; Getah tak tervulkan: Tidak melekit apabila dipanaskan\nIV Getah tervulkan: Tidak mudah teroksida; Getah tak tervulkan: Mudah teroksida\n\nWhich of the following are the correct properties of vulcanised rubber and unvulcanised rubber?\nI Vulcanised rubber: Less elastic; Unvulcanised rubber: More elastic\nII Vulcanised rubber: Hard; Unvulcanised rubber: Soft\nIII Vulcanised rubber: Becomes sticky when heated; Unvulcanised rubber: Not sticky when heated\nIV Vulcanised rubber: Not easily oxidised; Unvulcanised rubber: Easily oxidised",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Krim anti penuaan dan anti kedut menggunakan kapsul nano liposom untuk menghantar protein dan nutrien kepada kulit. Antara yang berikut, yang manakah menerangkan tindakan ini?\n\nAnti-ageing and anti-wrinkle creams use nano liposome capsules to deliver proteins and nutrients to the skin. Which of the following explains how the action is carried out?",
+      "choices": [
+        "Zarah nano bergerak dengan mudah di antara zarah\n\nNanoparticles move easily between particles",
+        "Zarah nano mempunyai struktur sangkar\n\nNanoparticles have a cage structure",
+        "Zarah nano memecahkan membran kulit\n\nNanoparticles break the skin membrane",
+        "Zarah nano mengoksidakan sel kulit\n\nNanoparticles oxidise skin cells"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Parasetamol adalah satu analgesik untuk sakit kepala. Formula kimia bagi parasetamol ialah C₈H₉NO₂. Berapakah jisim molekul relatif bagi parasetamol?\n[Jisim atom relatif: H = 1; C = 12; N = 14; O = 16]\n\nParacetamol is an analgesic for headache. The chemical formula of paracetamol is C₈H₉NO₂. What is the relative molecular mass of paracetamol?\n[Relative atomic mass: H = 1; C = 12; N = 14; O = 16]",
+      "choices": [
+        "43",
+        "63",
+        "135",
+        "151"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Apabila 9.2 g etanol terbakar dengan lengkap di dalam oksigen berlebihan, gas karbon dioksida dan air dihasilkan. Hitung jisim wap air yang dihasilkan.\n[Jisim atom relatif: H = 1, C = 12, O = 16; Isi padu molar gas = 24 dm³ mol⁻¹ pada suhu bilik]\n\nWhen 9.2 g of ethanol burns completely in excess oxygen, carbon dioxide gas and water are produced. Calculate the mass of water vapour produced.\n[Relative atomic mass: H = 1, C = 12, O = 16; Molar volume of gas = 24 dm³ mol⁻¹ at room temperature]",
+      "choices": [
+        "3.6 g",
+        "4.8 g",
+        "7.2 g",
+        "10.8 g"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Jadual 5 menunjukkan komposisi bagi asid P dalam cuka epal.\nX: 40.00 g\nY: 6.67 g\nZ: 53.33 g\nApakah formula molekul bagi asid P?\n[Jisim atom relatif: X = 12, Y = 1, Z = 16; jisim molekul asid P = 60]\n\nTable 5 shows the composition of acid P in apple cider vinegar.\nX: 40.00 g\nY: 6.67 g\nZ: 53.33 g\nWhat is the molecular formula of acid P?\n[Relative atomic mass: X = 12, Y = 1, Z = 16; molecular mass of acid P = 60]",
+      "choices": [
+        "XYZ",
+        "XY₂Z",
+        "X₂YZ₂",
+        "X₂Y₄Z₂"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Pemerhatian berikut diperoleh apabila serbuk garam M dipanaskan:\n• Gas tidak berwarna terbebas mengeruhkan air kapur\n• Serbuk hijau menjadi hitam\nApakah garam M?\n\nThe following observations are obtained when salt M powder is heated:\n• A colourless gas is released which turns limewater chalky\n• The green powder turns black\nWhat is salt M?",
+      "choices": [
+        "Ferum(II) sulfat\n\nIron(II) sulphate",
+        "Kuprum(II) oksida\n\nCopper(II) oxide",
+        "Ferum(II) karbonat\n\nIron(II) carbonate",
+        "Kuprum(II) karbonat\n\nCopper(II) carbonate"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 34,
+      "stem": "Sifat oksida-oksida unsur merentasi Kala 3 dalam Jadual Berkala Unsur ditunjukkan dalam Jadual 6.\nP: Larut dalam larutan natrium hidroksida; Larut dalam asid hidroklorik\nQ: Tidak larut dalam larutan natrium hidroksida; Larut dalam asid hidroklorik\nR: Larut dalam larutan natrium hidroksida; Tidak larut dalam asid hidroklorik\nApakah nombor proton yang mungkin bagi unsur P, Q dan R?\n\nThe properties of the oxides of elements across Period 3 of the Periodic Table of Elements are shown in Table 6.\nP: Soluble in sodium hydroxide solution; Soluble in hydrochloric acid\nQ: Insoluble in sodium hydroxide solution; Soluble in hydrochloric acid\nR: Soluble in sodium hydroxide solution; Insoluble in hydrochloric acid\nWhat are the possible proton numbers of elements P, Q and R?",
+      "choices": [
+        "P: 13; Q: 15; R: 17",
+        "P: 13; Q: 11; R: 16",
+        "P: 12; Q: 15; R: 17",
+        "P: 18; Q: 15; R: 11"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 10 menunjukkan sel ringkas menggunakan logam X dan logam Y sebagai elektrod.\nKeupayaan elektrod piawai:\nX²⁺ + 2e ⇌ X, E° = −2.38 V\nY²⁺ + 2e ⇌ Y, E° = p V\nCu²⁺ + 2e ⇌ Cu, E° = +0.34 V\nApakah nilai keupayaan elektrod piawai untuk logam Y?\n\nDiagram 10 shows a simple voltaic cell using metal X and metal Y as electrodes.\nStandard electrode potential:\nX²⁺ + 2e ⇌ X, E° = −2.38 V\nY²⁺ + 2e ⇌ Y, E° = p V\nCu²⁺ + 2e ⇌ Cu, E° = +0.34 V\nWhat is the standard electrode potential value for metal Y?",
+      "choices": [
+        "−0.13 V",
+        "−4.63 V",
+        "+0.13 V",
+        "+4.63 V"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-pahang-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Serbuk zink berlebihan ditambahkan kepada 25.0 cm³ larutan argentum nitrat 0.8 mol dm⁻³. Suhu campuran meningkat sebanyak 7.2 °C. Hitungkan haba penyesaran dalam tindak balas ini.\n[Muatan haba tentu larutan = 4.2 J g⁻¹ °C⁻¹, ketumpatan larutan = 1 g cm⁻³]\n\nExcess zinc powder is added into 25.0 cm³ of 0.8 mol dm⁻³ silver nitrate solution. The temperature of the mixture increases by 7.2 °C. Calculate the heat of displacement in this reaction.\n[Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹, density of solution = 1 g cm⁻³]",
+      "choices": [
+        "−21 kJ mol⁻¹",
+        "−42 kJ mol⁻¹",
+        "−37.8 kJ mol⁻¹",
+        "−48.3 kJ mol⁻¹"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Atlet menggunakan pek yang mengandungi ammonium nitrat dan air untuk merawat kekejangan otot. Pernyataan manakah benar mengenai tindak balas di dalam pek itu?\n\nAthletes use a pack which contains ammonium nitrate and water to treat muscle cramps. Which statement is true about the reaction in the pack?",
+      "choices": [
+        "Air menyerap tenaga haba\n\nWater absorbs heat energy",
+        "Ion-ion bergerak lebih perlahan\n\nThe ions move slower",
+        "Tenaga haba dibebaskan ke persekitaran\n\nHeat energy is released to the surroundings",
+        "Tenaga haba diserap daripada persekitaran\n\nHeat energy is absorbed from the surroundings"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Nilai bahan api arang kayu ialah 34 kJ g⁻¹. Hitung jisim arang kayu yang diperlukan untuk mendidihkan 2.0 dm³ air.\n[Muatan haba tentu air = 4.2 J g⁻¹ °C⁻¹, ketumpatan air = 1 g cm⁻³, suhu air pada keadaan bilik = 27 °C]\n\nThe fuel value of charcoal is 34 kJ g⁻¹. Calculate the mass of charcoal needed to boil 2.0 dm³ of water.\n[Specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹, density of water = 1 g cm⁻³, temperature of water at room conditions = 27 °C]",
+      "choices": [
+        "0.007 g",
+        "0.018 g",
+        "6.667 g",
+        "18.000 g"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Satu siri ujian dijalankan untuk mengesahkan ion-ion yang hadir dalam satu larutan garam. Jadual 7 menunjukkan pemerhatian bagi setiap ujian.\n• Tambah larutan natrium hidroksida secara berlebihan ke dalam larutan garam: Mendakan putih terbentuk dan larut dalam larutan natrium hidroksida yang berlebihan\n• Tambah 2 cm³ asid nitrik diikuti dengan 2 cm³ argentum nitrat ke dalam larutan garam: Mendakan putih terbentuk\nAntara berikut, yang manakah larutan garam tersebut?\n\nA series of tests is conducted to verify the ions present in a salt solution. Table 7 shows the observation for each test.\n• Add excess sodium hydroxide solution into the salt solution: A white precipitate forms and dissolves in excess sodium hydroxide solution\n• Add 2 cm³ of nitric acid, followed by 2 cm³ of silver nitrate solution, into the salt solution: A white precipitate forms\nWhich of the following is the salt solution?",
+      "choices": [
+        "Zink sulfat\n\nZinc sulphate",
+        "Magnesium klorida\n\nMagnesium chloride",
+        "Plumbum(II) nitrat\n\nLead(II) nitrate",
+        "Aluminium klorida\n\nAluminium chloride"
+      ],
+      "answer": 3
+    }
+  ]
+}

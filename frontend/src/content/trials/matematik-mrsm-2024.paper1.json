@@ -1,0 +1,514 @@
+{
+  "id": "matematik-mrsm-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Faktorkan selengkapnya ungkapan $5x^2 - 5$.\nFactorise completely the expression $5x^2 - 5$.",
+      "choices": [
+        "$5(x^2 + 1)$",
+        "$5(x^2 - 1)$",
+        "$5(x + 1)(x - 1)$",
+        "$5(x - 1)(x - 1)$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Diberi bahawa $\\frac{3a + 4}{5} = a + 2b$, ungkapkan $a$ dalam sebutan $b$.\nGiven that $\\frac{3a + 4}{5} = a + 2b$, express $a$ in terms of $b$.",
+      "choices": [
+        "$a = \\frac{4 - b}{2}$",
+        "$a = \\frac{2b - 9}{2}$",
+        "$a = -2 + 5b$",
+        "$a = 2 - 5b$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Antara berikut yang manakah **tidak benar**?\nWhich of the following is **not true**?",
+      "choices": [
+        "$3x^0 y^0 = 3$",
+        "$\\left(\\frac{a}{b}\\right)^{-3} = \\left(\\frac{b}{a}\\right)^3$",
+        "$5m^{-2} = \\frac{1}{5m^2}$",
+        "$(3x^3)^2 = 9x^6$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Jika $p \\times p \\times p \\times p \\times p \\times p = (-2)^{\\frac{q}{2}}$, nyatakan nilai $p$ dan nilai $q$.\nIf $p \\times p \\times p \\times p \\times p \\times p = (-2)^{\\frac{q}{2}}$, state the value of $p$ and of $q$.",
+      "choices": [
+        "$p = 2$, $q = 12$",
+        "$p = 2$, $q = 5$",
+        "$p = -2$, $q = 3$",
+        "$p = -2$, $q = 12$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Bundarkan 396.4 betul kepada dua angka bererti.\nRound off 396.4 correct to two significant figures.",
+      "choices": [
+        "40",
+        "400",
+        "400.0",
+        "400.4"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 1 menunjukkan sebuah kebun durian, $PQRS$ berbentuk trapezium.\nDiagram 1 shows a durian orchard, $PQRS$, in the shape of a trapezium.\n\nDiberi luas kebun ialah 690 m². Hitung perimeter, dalam m, kebun durian itu.\nGiven the area of the orchard is 690 m². Calculate the perimeter, in m, of the orchard.",
+      "choices": [
+        "$1.18 \\times 10^2$",
+        "$1.18 \\times 10^3$",
+        "$1.27 \\times 10^2$",
+        "$1.27 \\times 10^3$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Antara berikut, yang manakah **bukan** suatu pelaburan?\nWhich of the following is **not** an investment?",
+      "choices": [
+        "Saham / Shares",
+        "Amanah Saham / Unit Trust",
+        "Harta Pusaka / Inheritance",
+        "Hartanah / Real Estate"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Zainal membuat pinjaman peribadi sebanyak RM30 000 dari Bank Cemerlang dengan kadar faedah 4.5% atas baki. Tempoh bayaran balik adalah selama 9 tahun manakala ansuran bulanan adalah sebanyak RM245. Berapakah jumlah faedah, dalam RM, yang perlu dibayar oleh Zainal bagi dua bulan pertama?\nZainal makes a personal loan of RM30 000 from Bank Cemerlang with an interest rate of 4.5% on the balance. The repayment period is 9 years while the monthly instalment is RM245. What is the total amount of interest, in RM, payable by Zainal for the first two months?",
+      "choices": [
+        "112.00",
+        "112.50",
+        "224.50",
+        "225.00"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 2 menunjukkan suatu jujukan dalam asas 7.\nDiagram 2 shows a sequence in base 7.\n\n$$3165,\\ 3166,\\ p,\\ \\dots$$\n\nTentukan nilai $p_7$.\nDetermine the value of $p_7$.",
+      "choices": [
+        "3210",
+        "3200",
+        "3170",
+        "3167"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Firdaus merupakan seorang penganalisis data yang mempunyai pendapatan bulanan RM7 000 dan berhasrat untuk mendirikan rumah tangga dalam masa tiga tahun. Anggaran perbelanjaan perkahwinan berjumlah RM50 000. Oleh itu, beliau ingin menyimpan sebanyak RM1 500 sebulan bagi jangka masa tiga tahun. Berdasarkan situasi di atas, yang manakah mematuhi komponen realistik dalam konsep SMART untuk mencapai matlamat kewangan Firdaus?\nFirdaus is a data analyst with a monthly income of RM7 000 and plans to get married in three years. The wedding expenses are estimated to be RM50 000. Therefore, he wants to save RM1 500 a month for a period of three years. Based on the situation above, which one fulfils the realistic component in the SMART concept to achieve his financial goals?",
+      "choices": [
+        "Perbelanjaan perkahwinan adalah RM50 000. / Wedding expenses is RM50 000.",
+        "Tempoh simpanan ialah tiga tahun. / Saving period is three years.",
+        "Membuat simpanan RM1 500 sebulan. / Save RM1 500 monthly.",
+        "Simpanan bulanan sebanyak RM1 500 daripada jumlah pendapatan RM7 000. / Monthly saving of RM1 500 from the total income of RM7 000."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "Jadual 1 menunjukkan matlamat kewangan bagi empat orang pekerja.\nTable 1 shows the financial goals of four employees.\n\nAntara berikut, siapakah yang mempunyai matlamat kewangan jangka pendek?\nWhich of the following has a short-term financial goal?",
+      "choices": [
+        "Aishah",
+        "Budin",
+        "Chen",
+        "Deepak"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Syazreel mempunyai polisi perubatan dengan deduktibel sebanyak RM1 000 dan peratusan ko-insurans 75/25 dalam polisinya. Hitung bayaran pampasan yang boleh dituntut oleh Syazreel bagi kos perubatan berjumlah RM60 000.\nSyazreel has a medical policy with a deductible of RM1 000 and a 75/25 co-insurance percentage in his policy. Calculate the amount of compensation that can be claimed by Syazreel for medical costs of RM60 000.",
+      "choices": [
+        "RM14 750.00",
+        "RM15 750.00",
+        "RM44 250.00",
+        "RM45 000.00"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Suhaila memiliki sebuah rumah teres di Kangar. Cukai pintu yang dikenakan ialah 3%. Diberi bahawa sewa rumah itu dianggarkan RM850 sebulan. Hitung cukai pintu yang perlu dibayar oleh Suhaila untuk setiap setengah tahun.\nSuhaila owns a terrace house in Kangar. The property assessment tax rate is 3%. It is estimated that the house rental is RM850 per month. Calculate the property assessment tax payable by Suhaila for each half-year.",
+      "choices": [
+        "RM25.50",
+        "RM51.00",
+        "RM127.50",
+        "RM153.00"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Diberi bahawa $5(2r - 3) = 7r + 3$. Hitung nilai $r$.\nIt is given that $5(2r - 3) = 7r + 3$. Calculate the value of $r$.",
+      "choices": [
+        "$-6$",
+        "$-4$",
+        "4",
+        "6"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 3 menunjukkan suatu pernyataan.\nDiagram 3 shows a statement.\n\nPerbelanjaan bulanan Maya, RM $x$, tidak kurang daripada RM1 000. / Maya's monthly expenditure, RM $x$, is not less than RM1 000.\n\nTentukan ketaksamaan linear yang mewakili pernyataan di atas.\nDetermine the linear inequality that represents the above statement.",
+      "choices": [
+        "$x > 1000$",
+        "$x \\ge 1000$",
+        "$x < 1000$",
+        "$x \\le 1000$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 4 menunjukkan garis lurus $PQR$, $PS$ dan $QS$ dilukis pada suatu satah Cartes.\nDiagram 4 shows straight lines $PQR$, $PS$ and $QS$ drawn on a Cartesian plane.\n\nDiberi kecerunan garis lurus $QS$ ialah $1\\frac{1}{3}$. Jika panjang $QS$ dan $PQR$ adalah sama, tentukan koordinat bagi titik $R$.\nGiven the gradient of straight line $QS$ is $1\\frac{1}{3}$. If the lengths of $QS$ and $PQR$ are equal, determine the coordinates of point $R$.",
+      "choices": [
+        "$(-6, -5)$",
+        "$(-6, -2)$",
+        "$(-3, -5)$",
+        "$(-2, -6)$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 5 menunjukkan sebuah graf dengan rantau berlorek.\nDiagram 5 shows a graph with shaded regions.\n\nTentukan rantau berlorek yang memuaskan sistem ketaksamaan $y \\le 3$, $2y \\ge x$ dan $y \\le 2x$.\nDetermine the shaded region which satisfies the system of inequalities $y \\le 3$, $2y \\ge x$ and $y \\le 2x$.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 6 menunjukkan graf jarak-masa bagi perjalanan dua buah kereta, $G$ dan $H$ antara Besut dan Kuala Berang. Graf $OLMN$ mewakili perjalanan kereta $G$ dari Besut ke Kuala Berang dan graf $PQR$ mewakili perjalanan kereta $H$ dari Kuala Berang ke Besut.\nDiagram 6 shows a distance-time graph of the journey of two cars, $G$ and $H$, between Besut and Kuala Berang. Graph $OLMN$ represents the journey of car $G$ from Besut to Kuala Berang and graph $PQR$ represents the journey of car $H$ from Kuala Berang to Besut.\n\nHitung jarak kereta $G$, dalam km, dari Besut apabila kedua-dua kereta bertemu.\nCalculate the distance of car $G$, in km, from Besut when the two cars meet.",
+      "choices": [
+        "69",
+        "75",
+        "84",
+        "90"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 7 menunjukkan graf laju-masa bagi sebuah bas dari bandar $S$ ke bandar $T$.\nDiagram 7 shows the speed-time graph of a bus from town $S$ to town $T$.\n\nDiberi jarak dari bandar $S$ ke bandar $T$ ialah $(4v - 35)$ km, hitung nilai $v$.\nGiven the distance between town $S$ and town $T$ is $(4v - 35)$ km, calculate the value of $v$.",
+      "choices": [
+        "105",
+        "133",
+        "140",
+        "147"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Diberi bahawa $y$ berubah secara langsung dengan kuasa dua $x$. Antara jadual berikut, yang manakah mewakili hubungan antara $y$ dan $x$?\nIt is given that $y$ varies directly with the square of $x$. Which of the following tables represents the relationship between $y$ and $x$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Syarikat Aman Jaya mendapati bahawa jumlah bola yang dijual, $J$, berubah secara langsung dengan kos iklan mereka, $H$, dan berubah secara songsang dengan harga sebiji bola, $P$. Jika RM18 000 dibelanjakan untuk iklan dan sebiji bola berharga RM30, maka 3200 biji bola telah terjual. Berapa biji bola yang dijual sekiranya jumlah kos iklan dan harga sebiji bola dinaikkan masing-masing menjadi RM48 000 dan RM40?\nSyarikat Aman Jaya found that the number of balls sold, $J$, varies directly as their advertising cost, $H$, and inversely as the price of a ball, $P$. If RM18 000 was spent on advertising and the price of a ball was RM30, then 3200 balls have been sold. Calculate the number of balls sold if the total cost of advertising and the price of a ball are increased to RM48 000 and RM40 respectively.",
+      "choices": [
+        "1200",
+        "1600",
+        "3200",
+        "6400"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "$2\\begin{bmatrix} 2 & -3 \\end{bmatrix} - \\frac{1}{3}\\begin{bmatrix} 6 & 9 \\end{bmatrix} + \\begin{bmatrix} -7 & -5 \\end{bmatrix} =$",
+      "choices": [
+        "$\\begin{bmatrix} -5 & -14 \\end{bmatrix}$",
+        "$\\begin{bmatrix} -5 & -4 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 9 & -14 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 9 & -4 \\end{bmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Diberi $\\frac{1}{q + 2}\\begin{pmatrix} 2 & 3 \\\\ -6 & 5 \\end{pmatrix}\\begin{pmatrix} 5 & -3 \\\\ 6 & 2 \\end{pmatrix} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$. Hitung nilai $q$.\nGiven $\\frac{1}{q + 2}\\begin{pmatrix} 2 & 3 \\\\ -6 & 5 \\end{pmatrix}\\begin{pmatrix} 5 & -3 \\\\ 6 & 2 \\end{pmatrix} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$. Calculate the value of $q$.",
+      "choices": [
+        "$-30$",
+        "$-10$",
+        "26",
+        "28"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Antara berikut, yang manakah susunan yang betul bagi proses penyelesaian masalah melalui pemodelan matematik?\nWhich of the following is the correct order of the problem solving process through mathematical modelling?\n\nI Menentusahkan dan mentafsir penyelesaian / Verify and interpret solutions\n\nII Membuat andaian dan mengenal pasti pemboleh ubah / Make assumptions and identify variables\n\nIII Mengenal pasti dan mendefinisikan masalah / Identify and define the problem\n\nIV Mengaplikasikan matematik untuk menyelesaikan masalah / Apply mathematics to solve the problem",
+      "choices": [
+        "II → III → IV → I",
+        "II → III → I → IV",
+        "III → II → I → IV",
+        "III → II → I → IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 8 menunjukkan suatu lukisan berskala bagi pelan lantai sebuah rumah yang berbentuk segi empat tepat dengan dimensi 33 m × 21 m.\nDiagram 8 shows a scaled drawing of a rectangular floor plan of a house with the dimensions 33 m × 21 m.\n\nAntara bilik yang berbentuk segi empat tepat A, B, C dan D, yang manakah mempunyai dimensi 9 m × 12 m?\nWhich of the rectangular rooms A, B, C and D has the dimensions 9 m × 12 m?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 9 menunjukkan segi tiga bersudut tegak $PQR$.\nDiagram 9 shows a right-angled triangle $PQR$.\n\nDiberi bahawa $\\cos \\theta = \\frac{4}{5}$, hitung nilai $\\tan \\theta$.\nIt is given that $\\cos \\theta = \\frac{4}{5}$, calculate the value of $\\tan \\theta$.",
+      "choices": [
+        "$\\frac{3}{4}$",
+        "$\\frac{4}{3}$",
+        "$\\frac{5}{4}$",
+        "$\\frac{3}{5}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 10 menunjukkan satu bulatan $PQRS$.\nDiagram 10 shows a circle $PQRS$.\n\nDiberi $\\angle QRS = 68°$ dan $RST$ ialah garis lurus. Hitung nilai $y - x$.\nGiven $\\angle QRS = 68°$ and $RST$ is a straight line. Calculate the value of $y - x$.",
+      "choices": [
+        "22°",
+        "32°",
+        "67°",
+        "72°"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 11 menunjukkan lima segi tiga yang dilukis pada sebuah grid segi empat sama.\nDiagram 11 shows five triangles drawn on square grids.\n\nAntara segi tiga A, B, C atau D, yang manakah kongruen dengan segi tiga $Q$?\nWhich of the triangles A, B, C or D is congruent to the triangle $Q$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Diberi bahawa $\\cos \\theta = -0.4289$ dan $0° \\le \\theta \\le 360°$. Nyatakan sudut rujukan sepadan bagi $\\theta$.\nIt is given that $\\cos \\theta = -0.4289$ and $0° \\le \\theta \\le 360°$. State the corresponding reference angle for $\\theta$.",
+      "choices": [
+        "25°24′",
+        "64°36′",
+        "115°24′",
+        "244°36′"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 30,
+      "stem": "Antara graf fungsi trigonometri berikut, yang manakah mewakili $y = 2\\sin 3x - 1$ bagi $0° \\le x \\le 180°$?\nWhich of the following graphs of trigonometric function represents $y = 2\\sin 3x - 1$ for $0° \\le x \\le 180°$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 12 ialah carta pai menunjukkan jenis buah yang digemari oleh 360 orang pelajar.\nDiagram 12 shows a pie chart of the type of favourite fruits of 360 students.\n\nDiberi bahawa 72 orang pelajar menggemari buah oren. Hitung beza bilangan pelajar, antara jenis buah yang paling digemari dengan yang paling kurang digemari.\nIt is given that 72 students favour oranges. Calculate the difference in the number of students between the most and the least favourite fruits.",
+      "choices": [
+        "25",
+        "54",
+        "55",
+        "90"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 13 menunjukkan satu piktograf yang tidak lengkap mewakili bilangan bungkusan yang diterima oleh Syarikat Selajunya.\nDiagram 13 shows an incomplete pictograph representing the number of parcels received by Syarikat Selajunya.\n\nDiberi jumlah bungkusan yang diterima oleh Syarikat Selajunya pada lima hari tersebut ialah 1750 unit. Bilangan bungkusan pada hari ketiga adalah dua kali ganda bilangan bungkusan pada hari kelima. Hitung bilangan bungkusan yang perlu dilukis pada hari keempat dalam piktograf.\nGiven the total parcels received by Syarikat Selajunya in those five days is 1750 units. The number of parcels on the third day is twice the number of parcels on the fifth day. Calculate the number of parcels that need to be drawn on the fourth day in the pictograph.",
+      "choices": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 14 menunjukkan plot batang-dan-daun bagi markah 25 orang murid dalam satu ujian.\nDiagram 14 shows the stem-and-leaf plot of marks for 25 students in a test.\n\nAntara berikut, yang manakah **benar**?\nWhich of the following is **true**?\n\nI Markah tertinggi ialah 78. / The highest mark is 78.\n\nII Markah terendah ialah 39. / The lowest mark is 39.\n\nIII Julat markah ialah 44. / The range of marks is 44.\n\nIV Mod markah ialah 69. / The mode mark is 69.",
+      "choices": [
+        "I dan / and II",
+        "I dan / and III",
+        "II dan / and IV",
+        "III dan / and IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Diberi kebarangkalian Henry lulus ujian fizikal dan kecergasan ialah masing-masing 0.3 dan 0.6. Hitung kebarangkalian Henry gagal bagi kedua-dua ujian tersebut.\nGiven the probability of Henry passing the physical and fitness tests are 0.3 and 0.6 respectively. Calculate the probability that Henry fails both his tests.",
+      "choices": [
+        "0.18",
+        "0.28",
+        "0.72",
+        "0.82"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Nabil mempunyai 7 helai baju kemeja dan 3 daripadanya berwarna biru. Manakala 50% daripada baju kemeja yang dimiliki oleh Irsyad berwarna biru. Masing-masing memilih sehelai baju kemeja untuk menghadiri satu jamuan makan malam secara rawak. Hitung kebarangkalian bahawa hanya salah seorang daripada mereka akan memakai baju kemeja berwarna biru.\nNabil has 7 shirts and 3 of them are blue. Meanwhile 50% of the shirts that Irsyad has are blue. Each of them chooses a shirt randomly to attend a dinner event. Calculate the probability that only one of them wears a blue shirt.",
+      "choices": [
+        "$\\frac{3}{14}$",
+        "$\\frac{2}{7}$",
+        "$\\frac{1}{2}$",
+        "$\\frac{13}{14}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Antara berikut, yang manakah merupakan satu pernyataan?\nWhich of the following is a statement?",
+      "choices": [
+        "$10_2 = 4_{10}$",
+        "$y + 5 \\ge 2$",
+        "Berapakah hasil tambah nombor genap yang lebih kecil dari 5? / What is the sum of even numbers less than 5?",
+        "Sila jawab soalan ini! / Please answer this question!"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 15 menunjukkan satu bentuk hujah deduktif.\nDiagram 15 shows a form of deductive argument.\n\nPremis 1 / Premise 1: Jika set $P = \\{x : x$ ialah integer, $3 \\le x \\le 10\\}$, maka 3 ialah unsur bagi set $P$. / If set $P = \\{x : x$ is an integer, $3 \\le x \\le 10\\}$, then 3 is an element of set $P$.\n\nPremis 2 / Premise 2: ________\n\nKesimpulan / Conclusion: 3 ialah unsur bagi set $P$. / 3 is an element of set $P$.\n\nNyatakan Premis 2 untuk membentuk hujah deduktif yang sah dan munasabah.\nState Premise 2 to form a valid and sound deductive argument.",
+      "choices": [
+        "Set $P = \\{x : x$ ialah integer, $3 \\le x \\le 10\\}$ / Set $P = \\{x : x$ is an integer, $3 \\le x \\le 10\\}$",
+        "Set $P \\ne \\{x : x$ ialah integer, $3 \\le x \\le 10\\}$ / Set $P \\ne \\{x : x$ is an integer, $3 \\le x \\le 10\\}$",
+        "$P = \\{3, 4, 5, 6, 7, 8, 9\\}$",
+        "$P \\ne \\{3, 4, 5, 6, 7, 8, 9\\}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Diberi set $R = \\{L, O, B, A, K\\}$ dan set $S = \\{K, A, B, I, N\\}$. Nyatakan bilangan unsur bagi $R \\cap S$.\nGiven set $R = \\{L, O, B, A, K\\}$ and set $S = \\{K, A, B, I, N\\}$. State the number of elements of $R \\cap S$.",
+      "choices": [
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 16 menunjukkan gambar rajah Venn dengan set semesta, $\\xi = E \\cup F \\cup G$.\nDiagram 16 shows a Venn diagram with the universal set, $\\xi = E \\cup F \\cup G$.\n\nAntara rantau I, II, III atau IV, yang manakah mewakili $(E \\cap G)' \\cup F$?\nWhich of the regions I, II, III or IV represents $(E \\cap G)' \\cup F$?",
+      "choices": [
+        "II dan / and III",
+        "II dan / and IV",
+        "I, II dan / and IV",
+        "I, III dan / and IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Manakah antara graf berikut adalah graf mudah?\nWhich of the following graphs is a simple graph?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-mrsm-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

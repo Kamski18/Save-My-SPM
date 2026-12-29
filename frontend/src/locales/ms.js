@@ -304,6 +304,7 @@ export default {
   mcq_elapsed: 'Masa berlalu {time}',
   mcq_timeUp: 'Masa tamat',
   mcq_marked: 'Ditanda',
+  mcq_checkTeacher: 'Skema jawapan rasmi bagi soalan ini kurang jelas atau berbeza dengan jawapan yang ditanda di sini. Semak semula dengan guru anda.',
   mcq_noKey: 'Tiada skema jawapan',
   mcq_ready: 'Sedia untuk dinilai',
   mcq_retake: 'Jawab semula',

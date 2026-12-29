@@ -1,0 +1,530 @@
+{
+  "id": "matematik-johor-muar-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah nilai yang sesuai diletakkan di dalam kotak di bawah?\nWhat is the appropriate value placed in the box below?\n\n$$5.05 + \\frac{2}{5} \\times (-3.5) = \\square \\times 2.4$$",
+      "choices": [
+        "$\\frac{43}{16}$",
+        "$\\frac{16}{43}$",
+        "$\\frac{48}{73}$",
+        "$\\frac{73}{48}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Antara yang berikut, yang manakah **benar** berkaitan dengan punca kuasa dua sempurna?\nWhich of the following is **true** regarding the perfect square root?",
+      "choices": [
+        "$\\sqrt{36} = \\sqrt{6 \\times 6}$",
+        "$\\sqrt{64} = \\sqrt{2 \\times 32}$",
+        "$\\sqrt{24} = \\sqrt{4.9 \\times 4.9}$",
+        "$\\sqrt{45} = \\sqrt{3 \\times 15}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Jadual 1 menunjukkan nisbah skor yang diperoleh Kumpulan $P$ dan Kumpulan $Q$ dalam suatu pertandingan kuiz.\nTable 1 shows the ratio of scores obtained by Group $P$ and Group $Q$ in a quiz competition.\n\nJumlah skor Kumpulan $P$ ialah 144 manakala jumlah skor Kumpulan $Q$ ialah 168. Cari hasil tambah skor Rahimi dan Nureen.\nThe total score of Group $P$ is 144 while the total score of Group $Q$ is 168. Find the sum of the scores of Rahimi and Nureen.",
+      "choices": [
+        "60",
+        "84",
+        "120",
+        "147"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q3.webp",
+        "alt": "Diagram for Question 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Bundarkan 0.060541 kepada tiga angka bererti.\nRound off 0.060541 correct to three significant figures.",
+      "choices": [
+        "0.061",
+        "0.0605",
+        "0.0606",
+        "0.0610"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Ungkapkan $3.18 \\times 10^{-2}$ sebagai nombor tunggal.\nExpress $3.18 \\times 10^{-2}$ as a single number.",
+      "choices": [
+        "0.318",
+        "0.0318",
+        "0.00318",
+        "0.000318"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 1 menunjukkan garis $PQ$ pada satu satah Cartes.\nDiagram 1 shows the line $PQ$ on a Cartesian plane.\n\nDiberi kecerunan garis lurus $PQ$ ialah $-\\frac{3}{2}$. Cari pintasan-$x$.\nGiven that the gradient of the straight line $PQ$ is $-\\frac{3}{2}$. Find the $x$-intercept.",
+      "choices": [
+        "8",
+        "6",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Jadual 2 di bawah menunjukkan nilai bagi fungsi $y = -x^2 + 6x - 5$.\nTable 2 below shows the values of function $y = -x^2 + 6x - 5$.\n\nHitung nilai $m$ dan $n$.\nCalculate the value of $m$ and $n$.",
+      "choices": [
+        "$m = 2.25$, $n = -3.75$",
+        "$m = 2.25$, $n = 3.75$",
+        "$m = -2.25$, $n = -3.75$",
+        "$m = -2.25$, $n = 3.75$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q7.webp",
+        "alt": "Diagram for Question 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Dalam Rajah 2, $PQRST$ ialah sebuah pentagon sekata. $RSU$ dan $RPV$ ialah garis lurus.\nIn Diagram 2, $PQRST$ is a regular pentagon. $RSU$ and $RPV$ are straight lines.\n\nCari nilai $r$.\nFind the value of $r$.",
+      "choices": [
+        "36",
+        "38",
+        "50",
+        "72"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 3 menunjukkan suatu set 15 nombor.\nDiagram 3 shows a set of 15 cards.\n\nSatu kad dipilih secara rawak. Cari kebarangkalian bahawa satu kad yang dipilih ialah kad yang berlabel nombor perdana.\nA $\\frac{2}{3}$",
+      "choices": [
+        "card is chosen at random. Find the probability that the number chosen is a prime number.",
+        "$\\frac{1}{3}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{7}{15}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Jadual 3 menunjukkan skor yang diperoleh dalam satu pertandingan.\nTable 3 shows the scores obtained in one competition.\n\nDiberi median ialah 3. Antara berikut yang manakah nilai yang mungkin bagi $x$?\nGiven that the median is 3. Which of the following is a possible value for $x$?",
+      "choices": [
+        "3",
+        "4",
+        "6",
+        "7"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 4 menunjukkan sebuah bulatan berpusat $O$.\nDiagram 4 shows a circle with centre $O$.\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "45",
+        "47",
+        "50",
+        "55"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 5 menunjukkan segi empat sama $PQRS$. $X$ dan $Y$ ialah dua titik yang bergerak dalam segi empat sama itu. Lokus $X$ ialah satu titik yang sentiasa bergerak di mana jaraknya adalah sama dari $PQ$ dan $SR$. Lokus $Y$ ialah satu titik yang sentiasa bergerak dan berjarak sama dari titik $S$.\nDiagram 5 shows the square $PQRS$. $X$ and $Y$ are two points that move in the square. Locus $X$ is a constantly moving point where the distance is equal from $PQ$ and $SR$. Locus $Y$ is a point that is constantly moving and is the same distance from the point $S$.\n\nAntara titik $A$, $B$, $C$ dan $D$, yang manakah titik persilangan bagi lokus $X$ dan $Y$?\nWhich of the points $A$, $B$, $C$ and $D$ is the point of intersection of locus $X$ and $Y$?",
+      "choices": [
+        "$A$",
+        "$B$",
+        "$C$",
+        "$D$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut, yang manakah mempunyai nilai terkecil?\nWhich of the following has the smallest value?",
+      "choices": [
+        "$56_8$",
+        "$105_7$",
+        "$1021_3$",
+        "$10111_2$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Rizman menyimpan sebanyak RM6500 di sebuah bank dengan kadar faedah mudah $x$% setahun. Jumlah simpanan Rizman pada akhir tahun keempat adalah sebanyak RM7410. Hitung nilai $x$.\nRizman deposits RM6500 in a bank which pays a simple interest rate of $x$% per annum. The total saving of Rizman at the end of the fourth year is RM7410. Calculate the value of $x$.",
+      "choices": [
+        "2.8",
+        "3.0",
+        "3.5",
+        "4.0"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Permudahkan\nSimplify\n\n$$(m^2 n)^4 \\div m^2 n$$",
+      "choices": [
+        "$m^6 n^3$",
+        "$m^4 n^3$",
+        "$m^7 n^4$",
+        "$m^8 n^4$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Kevin ingin membeli insurans hayat dengan nilai muka sebanyak RM150 000. Kadar premium tahunan bagi setiap RM1 000 nilai muka yang ditawarkan kepada Kevin ialah RM 2.12. Berapakah premium bulanan yang perlu dibayar oleh Kevin?\nKevin wants to buy life insurance with a face value of RM150 000. The annual premium rate for every RM1 000 face value offered to Kevin is RM 2.12. How much monthly premium does Kevin have to pay?",
+      "choices": [
+        "RM26.50",
+        "RM73.58",
+        "RM150.00",
+        "RM318.00"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Jadual 4 menunjukkan kadar cukai jalan bagi sebuah kereta.\nTable 4 shows the road tax rate for a car.\n\nJika Encik Othman mempunyai kereta dengan kapasiti enjin 1950 cc, hitung cukai jalan yang perlu dibayarnya.\nIf Encik Othman has a car with an engine capacity of 1950 cc, calculate the road tax he has to pay.",
+      "choices": [
+        "RM 75.00",
+        "RM 280.00",
+        "RM 355.00",
+        "RM 975.00"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Diberi bahawa $P$ berubah secara songsang dengan kuasa dua $Q$ dan secara langsung dengan punca kuasa dua $R$. Cari hubungan antara $P$, $Q$ dan $R$.\nGiven that $P$ varies inversely with the square of $Q$ and directly with the square root of $R$. Find the relationship between $P$, $Q$ and $R$.",
+      "choices": [
+        "$P \\propto \\frac{Q^2}{\\sqrt{R}}$",
+        "$P \\propto \\frac{R^2}{\\sqrt{Q}}$",
+        "$P \\propto \\frac{\\sqrt{Q}}{R^2}$",
+        "$P \\propto \\frac{\\sqrt{R}}{Q^2}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Jadual 5 menunjukkan masa yang diperlukan untuk menyiapkan satu lembaran kerja, $m$ dan bilangan murid $n$.\nTable 5 shows the time required to complete one worksheet, $m$ and the number of students $n$.\n\nDiberi bahawa $m$ berubah secara songsang dengan kuasa dua bilangan murid, $n$. Cari nilai $x$.\nGiven that $m$ varies inversely as the square of the number of students, $n$. Find the value of $x$.",
+      "choices": [
+        "8",
+        "12",
+        "18",
+        "40.5"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Selesaikan penambahan matriks berikut.\nComplete the addition of the following matrices.\n\n$$\\begin{pmatrix} 6 & 0 \\\\ 3 & 2 \\\\ -2 & -5 \\end{pmatrix} + \\begin{pmatrix} 4 & 0 \\\\ 3 & 2 \\\\ -2 & -5 \\end{pmatrix}$$",
+      "choices": [
+        "$\\begin{pmatrix} -10 & 0 \\\\ 6 & -4 \\\\ -4 & 10 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 10 & 0 \\\\ 6 & 4 \\\\ -4 & -10 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 0 & 10 \\\\ 4 & 6 \\\\ -10 & -4 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 10 & 10 \\\\ 0 & -4 \\\\ 1 & 5 \\end{pmatrix}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Jika $p\\begin{pmatrix} 8 \\\\ 3 \\end{pmatrix} - 2\\begin{pmatrix} 0 \\\\ 6 \\end{pmatrix} = 2\\begin{pmatrix} 4p \\\\ -3 \\end{pmatrix}$. Cari nilai $p$.\nIf $p\\begin{pmatrix} 8 \\\\ 3 \\end{pmatrix} - 2\\begin{pmatrix} 0 \\\\ 6 \\end{pmatrix} = 2\\begin{pmatrix} 4p \\\\ -3 \\end{pmatrix}$. Find the value of $p$.",
+      "choices": [
+        "0",
+        "2",
+        "$-6$",
+        "6"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 6 menunjukkan satu garis lurus $GH$ yang dilukis pada satah Cartes.\nDiagram 6 shows a straight line $GH$ drawn on a Cartesian plane.\n\nTentukan ketaksamaan yang mewakili kawasan berlorek.\nDetermine the inequality that represents the shaded region.",
+      "choices": [
+        "$y < -2x - 3$",
+        "$y < -x + 3$",
+        "$y \\le -2x + 3$",
+        "$y \\le -x - 3$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Diberi bahawa $16^{2x+3} = 64^{4x-6}$. Hitung nilai $x$.\nGiven that $16^{2x+3} = 64^{4x-6}$. Calculate the value of $x$.",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 7 menunjukkan suatu bentuk teselasi yang terdiri daripada pentagon yang dihasilkan dengan transformasi isometri.\nDiagram 7 shows a tessellation consisting of pentagons which are produced by isometric transformation.\n\nApakah transformasi yang terlibat dalam menghasilkan bentuk $Q$ daripada bentuk $P$?\nWhat is the transformation involved to produce shape $Q$ from shape $P$?",
+      "choices": [
+        "Pantulan / Reflection",
+        "Translasi / Translation",
+        "Putaran / Rotation",
+        "Pantulan dan Putaran / Reflection and rotation"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 8 menunjukkan sebahagian graf bagi fungsi $y = 3\\cos 2x$ untuk $x \\ge 0°$.\nDiagram 8 shows part of the graph of the function $y = 3\\cos 2x$ for $x \\ge 0°$.\n\nCari koordinat titik $P$.\nFind the coordinates of point $P$.",
+      "choices": [
+        "$(180, 2)$",
+        "$(180, 3)$",
+        "$(360, 2)$",
+        "$(360, 3)$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 9 menunjukkan dua buah segi tiga bersudut tegak $PQS$ dan $PRS$. $PQRT$ ialah garis lurus.\nDiagram 9 shows two right-angled triangles $PQS$ and $PRS$. $PQRT$ is a straight line.\n\nDiberi $QR = 7$ cm dan $\\cos y = \\frac{20}{29}$. Tentukan nilai $\\tan x$.\nGiven $QR = 7$ cm and $\\cos y = \\frac{20}{29}$. Determine the value of $\\tan x$.",
+      "choices": [
+        "$-\\frac{9}{7}$",
+        "$\\frac{7}{11}$",
+        "$-\\frac{7}{9}$",
+        "$\\frac{9}{7}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Diberi $2p - 6q = \\frac{4 + pq}{3}$. Ungkapkan $q$ dalam sebutan $p$.\nGiven that $2p - 6q = \\frac{4 + pq}{3}$. Express $q$ in terms of $p$.",
+      "choices": [
+        "$q = \\frac{6p - 4}{p + 18}$",
+        "$q = \\frac{6p + 4}{p - 18}$",
+        "$q = \\frac{4p - 6}{p - 18}$",
+        "$q = \\frac{6p - 4}{p - 18}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Sebuah kotak mempunyai 7 buah buku. Min bagi sebuah buku ialah 1.6 kg. Sebuah buku dengan jisim 1.92 kg ditambah ke dalam kotak tersebut. Hitung min jisim baru dalam kg sebuah buku.\nA 1.64",
+      "choices": [
+        "box has seven books. The mean mass of a book is 1.6 kg. A book with a mass of 1.92 kg is added into the box. Calculate the new mean mass in kg of a book.",
+        "1.76",
+        "1.87",
+        "1.88"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut menunjukkan satu set data.\nThe following information shows a set of data.\n\n$$3,\\ 3,\\ 6,\\ 4,\\ 5,\\ 9,\\ 7$$\n\nSetiap nilai dalam set data itu ditolak dengan 2. Antara yang berikut, yang manakah nilainya akan berubah?\nEach value in the set of data is reduced by 2. Which of the following will change its value?",
+      "choices": [
+        "Min / Mean",
+        "Varians / Variance",
+        "Sisihan piawai / Standard deviation",
+        "Julat antara kuartil / Interquartile range"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 10 menunjukkan kotak $P$ dan kotak $Q$ masing-masing mengandungi empat keping kad berlabel dengan nombor dan tiga keping kad yang berlabel dengan huruf.\nDiagram 10 shows box $P$ and box $Q$ containing four cards labelled with numbers and three cards labelled with letters respectively.\n\nSekeping kad dipilih secara rawak masing-masing dari kotak $P$ dan kotak $Q$. Hitung kebarangkalian mendapat faktor bagi 27 dan huruf vokal.\nA $\\frac{4}{49}$",
+      "choices": [
+        "card is randomly selected from boxes $P$ and $Q$ respectively. Calculate the probability of getting a factor of 27 and a vowel.",
+        "$\\frac{6}{49}$",
+        "$\\frac{1}{3}$",
+        "$\\frac{1}{2}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Permudahkan\nSimplify\n\n$$\\frac{m - 4}{2m} - \\frac{m - 2p}{mp}$$",
+      "choices": [
+        "$\\frac{mp - 8p - 2m}{2mp}$",
+        "$\\frac{mp + 8p + 2m}{2mp}$",
+        "$\\frac{p - 2}{2p}$",
+        "$\\frac{p + 2}{2p}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 11 menunjukkan suatu graf mudah.\nDiagram 11 below shows a simple graph.\n\nHitung darjah bagi graf mudah di atas.\nCalculate the degree of the simple graph above.",
+      "choices": [
+        "6",
+        "8",
+        "12",
+        "14"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 12 menunjukkan titik $J$, $K$, $L$, $M$ dan $N$ ialah lima stesen bagi suatu rangkaian lintasan komuter. Berat yang ditunjukkan pada tepi mewakili jarak, dalam km, antara dua stesen.\nDiagram 12 shows points $J$, $K$, $L$, $M$ and $N$ are five stations for a commuter crossing network. The weights shown on the edges represent the distance in km between two stations.\n\nCari panjang dalam km, lintasan terpanjang dari stesen $K$ ke $M$.\nFind the longest distance in km from station $K$ to station $M$.",
+      "choices": [
+        "55",
+        "40",
+        "31",
+        "22"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Antara ayat berikut, yang manakah merupakan satu pernyataan **benar**?\nWhich of the following sentences is a **true** statement?",
+      "choices": [
+        "9 ialah nombor perdana / 9 is a prime number",
+        "16 boleh dibahagi tepat dengan 10 / 16 is divisible by 10",
+        "81 ialah nombor kuasa dua sempurna / 81 is a perfect square number",
+        "$6^4 = 4^6$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Maklumat di bawah menunjukkan satu implikasi.\nThe information below shows an implication.\n\nJika $4x + 5 = 21$, maka $x = 4$ / If $4x + 5 = 21$, then $x = 4$\n\nAntara berikut, yang manakah merupakan antejadian bagi implikasi di atas?\nWhich of the following is the antecedent for the implication above?",
+      "choices": [
+        "$x \\ne 4$",
+        "$x = 4$",
+        "$4x + 5 = 21$",
+        "$4x + 5 \\ne 21$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 13 menunjukkan garis lurus $AB$ pada suatu satah Cartes.\nDiagram 13 shows a straight line $AB$ on a Cartesian plane.\n\nHitung jarak $AB$.\nCalculate the distance $AB$.",
+      "choices": [
+        "5 unit",
+        "10 unit",
+        "12 unit",
+        "13 unit"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Diberi set $P = \\{x : x$ ialah faktor bagi $14\\}$ dan set $Q = \\{x : x$ ialah nombor perdana kurang daripada $10\\}$. Senaraikan semua unsur bagi $P \\cap Q$.\nGiven set $P = \\{x : x$ is a factor of $14\\}$ and set $Q = \\{x : x$ is a prime number less than $10\\}$. List all the elements of $P \\cap Q$.",
+      "choices": [
+        "$\\{2, 7\\}$",
+        "$\\{1, 2, 7\\}$",
+        "$\\{2, 4, 7\\}$",
+        "$\\{2, 3, 6\\}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 14 menunjukkan gambar rajah Venn yang mewakili bilangan ahli bagi tiga kelab sukan. $A = \\{$Ahli-ahli Kelab Badminton$\\}$, $B = \\{$Ahli-ahli Kelab Bola Tampar$\\}$ dan $C = \\{$Ahli-ahli Kelab Tenis$\\}$.\nDiagram 14 shows a Venn diagram representing the number of members of the three sports clubs. $A = \\{$Badminton club members$\\}$, $B = \\{$Volleyball club members$\\}$ and $C = \\{$Tennis club members$\\}$.\n\nDiberi bahawa bilangan ahli kelab badminton adalah $\\frac{1}{3}$ daripada bilangan ahli kelab bola tampar. Hitung bilangan ahli kelab tenis sahaja.\nGiven that the number of badminton club members is $\\frac{1}{3}$ of the number of volleyball club members. Calculate the number of tennis club members only.",
+      "choices": [
+        "52",
+        "78",
+        "104",
+        "156"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 15 menunjukkan graf laju-masa bagi gerakan sebuah motosikal untuk tempoh 50 saat.\nDiagram 15 shows the speed-time graph of the motion of a motorcycle for a period of 50 seconds.\n\nHitung jarak dalam m, pada 20 saat yang pertama.\nCalculate the distance in m for the first 20 seconds.",
+      "choices": [
+        "150",
+        "400",
+        "550",
+        "600"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 16 menunjukkan graf bagi satu fungsi kuadratik.\nDiagram 16 shows a graph of a quadratic function.\n\nNyatakan persamaan paksi simetri bagi graf fungsi kuadratik tersebut.\nState the equation of the axis of symmetry of the graph of the quadratic function.",
+      "choices": [
+        "$x = 3$",
+        "$x = 4$",
+        "$y = 3$",
+        "$y = 4$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-johor-muar-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "id": "perniagaan-kedah-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah kaedah perniagaan bagi organisasi bukan bermotifkan untung?",
+      "choices": [
+        "Jualan pada harga di atas kos",
+        "Jualan pada harga di bawah kos",
+        "Jualan pada harga diskaun",
+        "Jualan pada harga rendah"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Maklumat berikut berkaitan dengan bentuk pemilikan perkongsian.\n\nTiada kuasa pengurusan.\nMenanggung liabiliti terhad.\n\nApakah jenis rakan kongsi tersebut?",
+      "choices": [
+        "Rakan kongsi berhad",
+        "Rakan kongsi aktif",
+        "Rakan kongsi biasa",
+        "Rakan kongsi nominal"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Apakah kelebihan usaha sama?",
+      "choices": [
+        "Memperluaskan jaringan perniagaan",
+        "Memiliki satu perniagaan yang sistematik",
+        "Mendapat sokongan dari pihak pengurusan",
+        "Meningkatkan dana kewangan dan tenaga kerja"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut berkaitan dengan skala perniagaan.\n\nKuala Lumpur: Malaysia menjadi negara paling menarik di rantau Asia Tenggara untuk pelaburan asing, didorong oleh kejayaan negara menarik lebih RM220 bilion pelaburan yang diluluskan pada 2021 untuk sektor pembuatan dan perkhidmatan, demikian menurut Indeks Peluang Global (GIO) Milken Institute 2022. (Sumber: Harian Metro, 13/4/2024)\n\nApakah skala tersebut?",
+      "choices": [
+        "Kebangsaan",
+        "Domestik",
+        "Zon",
+        "Global"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Apakah peranan Pihak Berkuasa Tempatan (PBT)?",
+      "choices": [
+        "Mewujudkan pusat-pusat perniagaan",
+        "Mewujudkan kawasan perindustrian",
+        "Menarik kemasukan pelabur tempatan",
+        "Menggalakkan penglibatan perusahaan kecil dan sederhana"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Gambar 1 merupakan logo sebuah agensi kerajaan.\n\nAntara berikut, yang manakah peranan agensi tersebut?\nI Menjalankan penyelidikan dalam pembangunan sumber tenaga\nII Menjalankan kajian pemasaran untuk meningkatkan produktiviti\nIII Menjalankan penyelidikan berkaitan pembangunan teknologi\nIV Menjalankan kajian bagi memastikan tiada penyelewengan kualiti",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Maklumat berikut berkaitan dengan gaya pengurusan dalam perniagaan.\n\nEncik Hadi merupakan seorang majikan di Syarikat Seroja Sdn Bhd. Beliau memberi kebebasan sepenuhnya kepada pekerja untuk membuat keputusan.\n\nApakah kesan gaya pengurusan tersebut kepada Syarikat Seroja Sdn Bhd?",
+      "choices": [
+        "Mewujudkan tingkah laku pekerja yang sukar dikawal",
+        "Mempengaruhi pekerja untuk terus berusaha",
+        "Menimbulkan ketidakpuasan hati pekerja",
+        "Memberi motivasi kepada pekerja"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Bagaimanakah kerajaan mengatasi masalah pengangguran kitaran?",
+      "choices": [
+        "Menyediakan insentif kepada peniaga yang membenarkan pekerja terus bekerja",
+        "Merancang ekonomi sesuai dengan trend perubahan ekonomi semasa",
+        "Melaksanakan dasar fiskal untuk mengekang kemelesetan ekonomi",
+        "Menghadkan penggunaan mesin moden untuk proses tertentu"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Apakah kesan perubahan persekitaran terhadap organisasi perniagaan dalam aspek undang-undang?",
+      "choices": [
+        "Membantu perubahan fesyen dan gaya hidup pengguna",
+        "Melindungi hak semua pihak di dalam perniagaan",
+        "Membantu pembangunan dalam teknologi",
+        "Melindungi lambakan barang import"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Gambar 2 menunjukkan sejenis organisasi.\n\nApakah tumpuan organisasi tersebut?",
+      "choices": [
+        "Memuaskan kehendak masyarakat",
+        "Mengeluarkan barang dan perkhidmatan",
+        "Memberi perkhidmatan kepada masyarakat",
+        "Mendapatkan pembiayaan melalui pinjaman"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Maklumat berikut berkaitan pengeluaran Syarikat Kenanga Sdn. Bhd.\n\nBerapakah titik pulang modal?",
+      "choices": [
+        "20 000 unit",
+        "10 000 unit",
+        "6 000 unit",
+        "1 000 unit"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 1 menunjukkan faktor yang mempengaruhi perubahan visi, misi dan objektif perniagaan.\n\nPernyataan manakah yang menerangkan kekuatan X?",
+      "choices": [
+        "Membantu perniagaan menambahkan jualan",
+        "Mempunyai jumlah wang yang banyak",
+        "Menyumbangkan tenaga dan kepakaran",
+        "Menjalankan tugas pengurusan dengan cekap"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 2 menunjukkan kesan kegagalan mencapai matlamat dan objektif perniagaan.\n\nApakah kesan kegagalan X?",
+      "choices": [
+        "Sukar membesarkan kapasiti operasi perniagaan",
+        "Tidak dapat menanggung belanja operasi perniagaan",
+        "Sukar mendapat kerjasama daripada pihak berkepentingan",
+        "Tidak mempunyai kewangan yang kukuh untuk membina strategi"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 3 menunjukkan carta organisasi Kilang Beras Mahsuri.\n\nApakah aspek penting yang digambarkan dalam carta tersebut?",
+      "choices": [
+        "Hubungan antara bahagian fungsian",
+        "Jumlah pekerja dalam organisasi",
+        "Pembahagian sumber",
+        "Hierarki pengurusan"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Maklumat berikut berkaitan dengan peranan fungsian dalam perniagaan.\n\nMengurus, menyimpan dan menerima rekod.\nMenyediakan dokumen.\nMengurus mesyuarat.\n\nApakah bahagian fungsian yang terlibat?",
+      "choices": [
+        "Khidmat pelanggan",
+        "Sumber manusia",
+        "Pembelian",
+        "Pentadbiran"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Apakah peranan fungsian kewangan dalam mengawal kewangan perniagaan?",
+      "choices": [
+        "Memantau setiap bahagian supaya masalah salah urus tidak berlaku",
+        "Menentukan objektif kewangan yang hendak dicapai oleh organisasi",
+        "Mengagihkan sumber kewangan mengikut masa dan jenis perbelanjaan",
+        "Menjelaskan objektif kewangan secara terperinci untuk dijadikan garis panduan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Gambar 3 menunjukkan satu bahagian fungsian dalam organisasi perniagaan.\n\nMengapakah bahagian fungsian tersebut penting kepada perniagaan?",
+      "choices": [
+        "Melancarkan proses pengeluaran produk",
+        "Merancang penambahbaikan produk sedia ada",
+        "Menjadikan operasi perniagaan lebih efektif",
+        "Meningkatkan keuntungan perniagaan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat berikut berkaitan dengan peranan bagi satu bahagian fungsian.\n\nBahagian fungsian: X\nPeranan: Menyediakan pakar untuk memberikan nasihat dan maklumat secara terperinci.\n\nApakah X?",
+      "choices": [
+        "Bahagian fungsian jualan",
+        "Bahagian fungsian pemasaran",
+        "Bahagian fungsian pentadbiran",
+        "Bahagian fungsian khidmat pelanggan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 4 menunjukkan langkah-langkah pembangunan produk baharu.\n\nApakah yang berlaku pada proses X?",
+      "choices": [
+        "Membuat produk prototaip",
+        "Menerangkan sasaran pasaran",
+        "Mengkaji kos dan unjuran keuntungan",
+        "Mengenalpasti penerimaan pengguna"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Mengapakah organisasi perlu menjalinkan hubungan baik dengan pembekal?",
+      "choices": [
+        "Untuk mendapatkan penghantaran yang cepat dan berkualiti",
+        "Untuk mendapatkan pembiayaan kewangan",
+        "Untuk menjual barang dan perkhidmatan",
+        "Untuk mendapatkan kelulusan tender"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Pernyataan manakah menerangkan maksud pengurusan sumber manusia?",
+      "choices": [
+        "Usaha untuk meningkatkan kecekapan sistem pentadbiran dalam organisasi",
+        "Usaha untuk mengurangkan risiko kerugian akibat kemerosotan perniagaan",
+        "Usaha untuk membangunkan tenaga kerja dalam organisasi",
+        "Usaha untuk mengagihkan sumber manusia secara berkesan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut berkaitan dengan satu peranan pengurusan sumber manusia dalam perniagaan.\n\nPekerja berusaha untuk mencapai Indeks Pencapaian Utama (KPI) pasukan sebagai petunjuk kepada prestasi pencapaian kerja.\n\nApakah peranan tersebut?",
+      "choices": [
+        "Prestasi pasukan",
+        "Latihan peningkatan kemahiran",
+        "Pemantapan budaya profesional",
+        "Membangunkan pasukan untuk mencapai sasaran"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Maklumat berikut berkaitan dengan struktur organisasi dalam perniagaan.\n\nDiamalkan dalam organisasi yang menawarkan perkhidmatan.\nDiwujudkan berdasarkan kepada keperluan dan kehendak pelanggan.\n\nApakah struktur organisasi tersebut?",
+      "choices": [
+        "Struktur organisasi berdasarkan fungsi",
+        "Struktur organisasi berdasarkan produk",
+        "Struktur organisasi berdasarkan pelanggan",
+        "Struktur organisasi berdasarkan matriks"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Apakah tujuan perniagaan mengurus sumber fizikal?",
+      "choices": [
+        "Memastikan aset berada dalam keadaan selamat",
+        "Meningkatkan kecekapan pengurusan",
+        "Melindungi nama baik perniagaan",
+        "Mengelakkan risiko kebakaran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Gambar 4 menunjukkan produk Malaysia yang baru dilancarkan.\n\nApakah cara untuk melindungi reka bentuk produk tersebut?",
+      "choices": [
+        "Mendaftar paten kereta dengan MyIPO",
+        "Mendaftar paten kereta di bawah Akta Syarikat 2016",
+        "Mendaftar model kereta di bawah Akta Hak Cipta 1987",
+        "Mendaftar reka bentuk dengan Suruhanjaya Syarikat Malaysia"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Maklumat berikut berkaitan dengan perniagaan Puan Siti.\n\nPuan Siti merupakan seorang pengusaha pakaian yang terkenal di Sungai Petani, Kedah. Beliau bercadang untuk mendapatkan pembiayaan daripada agensi kerajaan bagi membuka cawangan baharu di Kulim, Kedah.\n\nApakah kekuatan jenis pembiayaan tersebut?\nI Kadar faedah rendah\nII Pinjaman tidak memerlukan cagaran\nIII Tidak tertakluk kepada terma dan syarat\nIV Bayaran balik pinjaman mengikut kemampuan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Situasi berikut berkaitan dengan dua jenis pembiayaan.\n\nR: Syarikat Teguh Berhad memerlukan sebuah kren dan sebuah jentolak bagi kerja-kerja pembinaan dalam tempoh tiga bulan.\nS: Encik Kamarul ingin membeli sebuah lori tetapi kekurangan tunai.\n\nAntara yang berikut, pernyataan manakah yang betul?",
+      "choices": [
+        "R: Dapat memiliki aset; S: Dapat menggunakan aset",
+        "R: Tidak menanggung kos penyelenggaraan; S: Tidak memerlukan deposit",
+        "R: Tidak perlu menyimpan aset usang; S: Tidak memerlukan modal yang tinggi",
+        "R: Dikenakan faedah tahunan; S: Tidak dikenakan faedah tahunan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Apakah dokumen yang diperlukan untuk memohon pembiayaan daripada bank?\nI Rekod jualan dan pembelian\nII Salinan kad pengenalan\nIII Gambar lokasi kedai\nIV Salinan bil utiliti",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Apakah kegunaan penyata pendapatan kepada usahawan?",
+      "choices": [
+        "Menyediakan laporan kewangan bagi tujuan pembiayaan",
+        "Mengetahui tanggungan atau hutang kepada pihak luar",
+        "Menyediakan laporan kegiatan aliran tunai perniagaan",
+        "Mengetahui kedudukan kewangan aset perniagaan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut menunjukkan nisbah semasa bagi sebuah perniagaan.\n\nTafsirkan prestasi perniagaan bagi tahun 2023 berbanding tahun 2022.",
+      "choices": [
+        "Prestasi perniagaan semakin merosot dan tidak mampu membayar hutang",
+        "Perniagaan mampu membayar hutang dalam tempoh yang singkat",
+        "Keupayaan perniagaan untuk menjual barangan dalam tempoh tertentu",
+        "Keupayaan perniagaan untuk membuat pelaburan dalam menjana keuntungan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Butiran berikut diperoleh daripada penyata pendapatan Syarikat Klasik Sinar Sdn. Bhd.\n\nBerapakah peratusan margin untung kasar?",
+      "choices": [
+        "23.82%",
+        "46.32%",
+        "53.67%",
+        "76.17%"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Maklumat berikut berkaitan dengan kelebihan menjadi usahawan.\n\nMembuka peluang pekerjaan\nMemberikan pelbagai pilihan produk\nMengurangkan kadar jenayah\n\nKelebihan di atas merujuk kepada",
+      "choices": [
+        "diri",
+        "negara",
+        "keluarga",
+        "masyarakat"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Bagaimanakah pemasaran membantu seorang usahawan?\nI Meningkatkan jualan produk\nII Menentukan harga yang sesuai\nIII Menjamin keuntungan yang lumayan\nIV Memperkenalkan produk sedia ada di pasaran baharu",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Dialog berikut adalah perbualan di antara Encik Arif dan Encik Azri.\n\nEncik Arif: Wah! Makin maju perniagaan piza kamu Azri. Adakah perniagaan ini sudah didaftarkan?\nEncik Azri: Ya, perniagaan ini sudah saya daftarkan.\n\nAntara yang berikut, manakah kesan tindakan Encik Azri?\nI Mendapat entiti yang sah di sisi undang-undang\nII Dapat mengembangkan skala perniagaan\nIII Mendapat jaminan perlindungan insurans\nIV Layak mendapat pinjaman daripada agensi kerajaan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Maklumat berikut berkaitan dengan akta penubuhan sebuah perniagaan.\n\nAkta: R\nKeterangan Akta: Bilangan pemegang syer sekurang-kurangnya seorang dan tidak melebihi 50 orang. Bilangan pengarah sekurang-kurangnya seorang dan tiada had maksimum.\n\nApakah R?",
+      "choices": [
+        "Akta Perkongsian Liabiliti Terhad 2012",
+        "Akta Kontrak 1950",
+        "Akta Syarikat 2016",
+        "Akta Pendaftaran Perniagaan 1956"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 5 merupakan prosedur pemerbadanan sebuah entiti perniagaan.\n\nApakah maklumat yang perlu dilengkapkan pada prosedur X?",
+      "choices": [
+        "Peraturan syarikat",
+        "Pinjaman syarikat",
+        "Status syarikat",
+        "Rizab syarikat"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Perbezaan yang manakah betul tentang dua entiti perniagaan berikut?",
+      "choices": [
+        "Syarikat Sdn. Bhd.: Liabiliti tidak terhad; Perkongsian Liabiliti Terhad: Liabiliti terhad",
+        "Syarikat Sdn. Bhd.: Sumbangan modal oleh pemegang saham; Perkongsian Liabiliti Terhad: Sumbangan modal oleh pekongsi",
+        "Syarikat Sdn. Bhd.: Tertakluk kepada Akta Syarikat 2016; Perkongsian Liabiliti Terhad: Tertakluk kepada Akta Pendaftaran Perniagaan 1956",
+        "Syarikat Sdn. Bhd.: Bilangan pemilik 2 hingga 50 orang; Perkongsian Liabiliti Terhad: Bilangan pemilik 2 hingga 20 orang"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Apakah kegunaan dokumen X?",
+      "choices": [
+        "Menjadi bukti penerimaan dan pembayaran yang telah dibuat",
+        "Memaklumkan pembeli bahawa hutangnya telah bertambah",
+        "Menunjukkan ringkasan urusniaga antara Pembeli dengan penjual",
+        "Melibatkan urusniaga secara kredit antara penjual dengan pembeli"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut berkaitan dengan Penyata Aliran Tunai sebuah perniagaan.\n\nAntara yang berikut, manakah kemungkinan butiran X?\nI Komisen\nII Belian tunai\nIII Gaji pekerja\nIV Ambilan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kedah-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Apakah tujuan usahawan menyediakan rancangan perniagaan?",
+      "choices": [
+        "Memastikan projek yang dirancang berdaya maju",
+        "Menilai projek yang dirancang secara umum",
+        "Mengelak risiko dan masalah yang timbul",
+        "Merancang keperluan sumber perniagaan"
+      ],
+      "answer": 3
+    }
+  ]
+}

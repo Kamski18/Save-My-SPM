@@ -1,0 +1,554 @@
+{
+  "id": "kimia-johor-pontian-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara berikut, bahan yang manakah merupakan suatu unsur?\n\nWhich of the following substances is an element?",
+      "choices": [
+        "Air\n\nWater",
+        "Neon\n\nNeon",
+        "Etanol\n\nEthanol",
+        "Naftalena\n\nNaphthalene"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan susunan radas bagi menentukan formula empirik bagi oksida logam Q. Apakah logam Q?\n\nDiagram 1 shows the apparatus set-up to determine the empirical formula of the oxide of metal Q. What is metal Q?",
+      "choices": [
+        "Natrium\n\nSodium",
+        "Argentum\n\nSilver",
+        "Kuprum\n\nCopper",
+        "Magnesium\n\nMagnesium"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Nombor proton bagi atom X ialah 17. Apakah susunan elektron bagi atom X?\n\nThe proton number of atom X is 17. What is the electron arrangement of atom X?",
+      "choices": [
+        "2",
+        "2.8.1",
+        "2.8.7",
+        "2.8.8"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Sikloheksana, C₆H₁₂ adalah pelarut organik. Antara berikut, yang manakah benar tentang sikloheksana?\nI Boleh melarutkan naftalena\nII Boleh bercerai kepada ion dalam air\nIII Mempunyai takat lebur dan takat didih yang tinggi\nIV Tidak boleh mengkonduksikan elektrik dalam sebarang keadaan\n\nCyclohexane, C₆H₁₂ is an organic solvent. Which of the following are true about cyclohexane?\nI Can dissolve naphthalene\nII Can dissociate into ions in water\nIII Has high melting and boiling points\nIV Cannot conduct electricity in any state",
+      "choices": [
+        "I dan III\n\nI and III",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "II dan IV\n\nII and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 2 menunjukkan pengionan bagi suatu bahan dalam air. Antara pernyataan berikut, yang manakah betul tentang bahan itu?\n\nDiagram 2 shows the ionisation of a substance in water. Which of the following statements is correct about the substance?",
+      "choices": [
+        "Bahan itu mempunyai nilai pH lebih daripada 7.\n\nThe substance has a pH value of more than 7.",
+        "Bahan itu menukarkan warna kertas litmus biru lembap kepada merah.\n\nThe substance turns moist blue litmus paper red.",
+        "Kehadiran air membolehkan bahan itu untuk menghasilkan ion hidroksida.\n\nThe presence of water enables the substance to produce hydroxide ions.",
+        "Bahan itu bertindak balas dengan logam reaktif untuk menghasilkan karbon dioksida dan air.\n\nThe substance reacts with a reactive metal to produce carbon dioxide and water."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 3 menunjukkan gas ammonia kering dialirkan ke dalam metilbenzena. Tiada perubahan yang diperhatikan pada kertas litmus merah. Apakah yang perlu dilakukan untuk menjadikan kertas litmus merah itu bertukar warna?\n\nDiagram 3 shows dry ammonia gas being passed into methylbenzene. No change is observed on the red litmus paper. What should be done to make the red litmus paper change colour?",
+      "choices": [
+        "Ganti kertas litmus merah dengan kertas litmus biru.\n\nReplace the red litmus paper with blue litmus paper.",
+        "Goncang campuran di dalam tabung uji itu.\n\nShake the mixture in the test tube.",
+        "Ganti metilbenzena dengan air.\n\nReplace methylbenzene with water.",
+        "Tutup tabung uji dengan gabus.\n\nPut a stopper on the test tube."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 4 menunjukkan graf isi padu gas karbon dioksida yang terbebas melawan masa apabila ketulan marmar ditindak balaskan dengan asid hidroklorik. Titik manakah menunjukkan kadar tindak balas paling tinggi?\n\nDiagram 4 shows a graph of the volume of carbon dioxide gas released against time when marble chips react with hydrochloric acid. Which point shows the highest rate of reaction?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Aloi Z mempunyai komposisi seperti berikut:\n74% ferum, 18% kromium, 8% nikel\nApakah aloi Z?\n\nAlloy Z has the following composition:\n74% iron, 18% chromium, 8% nickel\nWhat is alloy Z?",
+      "choices": [
+        "Duralumin\n\nDuralumin",
+        "Loyang\n\nBrass",
+        "Piuter\n\nPewter",
+        "Keluli nirkarat\n\nStainless steel"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Antara pernyataan berikut, yang manakah benar bagi satu mol bahan?\n\nWhich of the following statements is correct for 1 mole of a substance?",
+      "choices": [
+        "1 mol litium mengandungi 6.02 × 10²³ molekul\n\n1 mole of lithium contains 6.02 × 10²³ molecules",
+        "1 mol gas hidrogen mengandungi 6.02 × 10²³ atom\n\n1 mole of hydrogen gas contains 6.02 × 10²³ atoms",
+        "1 mol air mengandungi bilangan mol atom yang sama seperti dalam 12 g karbon-12\n\n1 mole of water contains the same number of moles of atoms as in 12 g of carbon-12",
+        "1 mol nitrogen dioksida mengandungi bilangan molekul yang sama dengan bilangan atom dalam 12 g karbon-12\n\n1 mole of nitrogen dioxide contains the same number of molecules as the number of atoms in 12 g of carbon-12"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 5 menunjukkan Jadual Berkala Unsur. Unsur manakah merupakan bahan bukan logam yang wujud sebagai gas pada suhu bilik?\n\nDiagram 5 shows the Periodic Table of Elements. Which element is a non-metal that exists as a gas at room temperature?",
+      "choices": [
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 6 menunjukkan susunan elektron bagi ion Q. Di manakah terletaknya atom Q dalam Jadual Berkala Unsur?\n\nDiagram 6 shows the electron arrangement of the Q ion. Where is atom Q placed in the Periodic Table of Elements?",
+      "choices": [
+        "Kumpulan 18, Kala 2\n\nGroup 18, Period 2",
+        "Kumpulan 13, Kala 3\n\nGroup 13, Period 3",
+        "Kumpulan 13, Kala 2\n\nGroup 13, Period 2",
+        "Kumpulan 18, Kala 3\n\nGroup 18, Period 3"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 7 menunjukkan susunan elektron dalam sebatian yang terbentuk antara atom hidrogen dan atom Y. Apakah susunan elektron bagi atom Y?\n\nDiagram 7 shows the electron arrangement in the compound formed between hydrogen atoms and a Y atom. What is the electron arrangement of atom Y?",
+      "choices": [
+        "2.4",
+        "2.8",
+        "2.8.4",
+        "2.8.8"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 8 menunjukkan relau bagas yang digunakan untuk mengekstrak besi dari bijihnya. Pada bahagian manakah ferum(III) oksida diturunkan kepada ferum?\n\nDiagram 8 shows a blast furnace used to extract iron from its ore. At which part is iron(III) oxide reduced to iron?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 9 menunjukkan formula struktur bagi dua isomer A dan B. Antara nama berikut, yang manakah boleh digunakan untuk kedua-dua isomer?\n\nDiagram 9 shows the structural formulae of two isomers, A and B. Which of the following names can be used for both isomers?",
+      "choices": [
+        "Bromoetana\n\nBromoethane",
+        "Bromopropana\n\nBromopropane",
+        "Bromobutana\n\nBromobutane",
+        "Bromopentana\n\nBromopentane"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Apakah yang dimaksudkan dengan haba peneutralan?\n\nWhat is meant by the heat of neutralisation?",
+      "choices": [
+        "Perubahan haba apabila 1 mol air terbentuk daripada tindak balas asid dan alkali.\n\nThe heat change when 1 mole of water is formed from the reaction of an acid and an alkali.",
+        "Perubahan haba apabila 1 mol asid dan 1 mol alkali bertindak balas.\n\nThe heat change when 1 mole of acid and 1 mole of alkali react.",
+        "Perubahan haba apabila 1 mol air dan garam terbentuk daripada tindak balas asid dan alkali.\n\nThe heat change when 1 mole of water and salt is formed from the reaction of an acid and an alkali.",
+        "Perubahan haba apabila 1 mol asid dan 1 mol alkali bertindak balas menghasilkan 1 mol air dan garam.\n\nThe heat change when 1 mole of acid and 1 mole of alkali react to produce 1 mole of water and salt."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Bahan yang manakah merupakan polimer semula jadi?\n\nWhich substance is a natural polymer?",
+      "choices": [
+        "Poliisoprena\n\nPolyisoprene",
+        "Polipropena\n\nPolypropene",
+        "Polineoprena\n\nPolyneoprene",
+        "Polivinil klorida\n\nPolyvinyl chloride"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 10 menunjukkan potongan epal yang berubah warna menjadi perang selepas 20 minit. Antara berikut, yang manakah sebab epal dipotong itu bertukar menjadi perang dan jenis bahan tambah makanan yang sesuai digunakan untuk mengelakkannya?\n\nDiagram 10 shows a cut apple that turns brown after 20 minutes. Which of the following is the reason the cut apple turns brown and the type of food additive that can be used to prevent it?",
+      "choices": [
+        "Sebab: Pembiakan mikroorganisma; Bahan tambah: Pengawet\n\nReason: The growth of microorganisms; Additive: Preservative",
+        "Sebab: Pengoksidaan berlaku; Bahan tambah: Pengantioksida\n\nReason: Oxidation occurs; Additive: Antioxidant",
+        "Sebab: Kepekatan garam adalah tinggi; Bahan tambah: Perisa\n\nReason: The concentration of salt is high; Additive: Flavouring",
+        "Sebab: Sebatian azo wujud dalam ubi kentang; Bahan tambah: Pewarna\n\nReason: Azo compounds are present in the potato; Additive: Dyes"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Berikut adalah setengah persamaan bagi suatu tindak balas.\n2Br⁻ → Br₂ + 2e⁻\nApakah yang dimaksudkan dengan tindak balas pengoksidaan berdasarkan persamaan tersebut?\n\nThe following is a half-equation of a reaction.\n2Br⁻ → Br₂ + 2e⁻\nWhat is meant by oxidation based on the equation?",
+      "choices": [
+        "Elektron diterima oleh bromin\n\nElectrons are received by bromine",
+        "Elektron diderma oleh bromin\n\nElectrons are donated by bromine",
+        "Elektron diterima oleh ion bromida\n\nElectrons are received by bromide ions",
+        "Elektron diderma oleh ion bromida\n\nElectrons are donated by bromide ions"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 11 menunjukkan formula struktur bagi satu ester. Apakah nama alkohol dan asid karboksilik yang digunakan untuk menyediakan ester tersebut?\n\nDiagram 11 shows the structural formula of an ester. What are the names of the alcohol and carboxylic acid used to prepare the ester?",
+      "choices": [
+        "Propan-2-ol dan asid etanoik\n\nPropan-2-ol and ethanoic acid",
+        "Propan-1-ol dan asid propanoik\n\nPropan-1-ol and propanoic acid",
+        "Etanol dan asid etanoik\n\nEthanol and ethanoic acid",
+        "Etanol dan asid propanoik\n\nEthanol and propanoic acid"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Tindak balas antara kalsium, Ca dan asid sulfurik, H₂SO₄ membentuk kalsium sulfat, CaSO₄ dan gas hidrogen, H₂ telah membebaskan sebanyak 234 kJ tenaga haba ke persekitaran. Antara gambar rajah aras tenaga berikut, yang manakah mewakili tindak balas tersebut?\n\nThe reaction between calcium, Ca and sulphuric acid, H₂SO₄ to form calcium sulphate, CaSO₄ and hydrogen gas, H₂ releases 234 kJ of heat to the surroundings. Which of the following energy level diagrams represents the reaction?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/kimia-johor-pontian-2024/q20-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 12 menunjukkan perbualan dua rakan sekolah mengenai ubat yang diberi oleh doktor. Apakah nama ubat R dan ubat T?\n\nDiagram 12 shows a conversation between two schoolmates about the medicine given by the doctor. What are medicines R and T?",
+      "choices": [
+        "R: Parasetamol; T: Penisilin\n\nR: Paracetamol; T: Penicillin",
+        "R: Penisilin; T: Parasetamol\n\nR: Penicillin; T: Paracetamol",
+        "R: Parasetamol; T: Kodeina\n\nR: Paracetamol; T: Codeine",
+        "R: Kodeina; T: Parasetamol\n\nR: Codeine; T: Paracetamol"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 13 di bawah mewakili gambar rajah aras tenaga satu tindak balas endotermik. Antara A, B, C dan D, yang manakah mewakili perubahan tenaga?\n\nDiagram 13 represents the energy level diagram of an endothermic reaction. Which of A, B, C and D represents the energy change?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Antara berikut, yang manakah sifat polimer sintetik?\n\nWhich of the following is a property of synthetic polymers?",
+      "choices": [
+        "Mempunyai sifat elastik yang tinggi.\n\nHas high elasticity.",
+        "Bahan yang ringan, kuat dan keras.\n\nA lightweight, strong and hard substance.",
+        "Dapat diregangkan dan kembali ke bentuk asal selepas dilepaskan.\n\nCan be stretched and returns to its original shape after release.",
+        "Terurai atau hangus apabila dipanaskan dan tidak dapat dikitar semula.\n\nDisintegrates or burns when heated and cannot be recycled."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Antara berikut, yang manakah kegunaan sebatian kovalen dalam sektor perindustrian?\n\nWhich of the following is a use of covalent compounds in the industrial sector?",
+      "choices": [
+        "Sebagai bahan untuk membunuh serangga.\n\nAs a substance to kill insects.",
+        "Sebagai pigmen untuk warna dalam cat.\n\nAs a pigment for colour in paint.",
+        "Sebagai bahan untuk merawat demam.\n\nAs an ingredient to treat fever.",
+        "Sebagai bahan untuk melembapkan kulit.\n\nAs an ingredient to moisturise the skin."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 14 menunjukkan susunan zarah-zarah bagi suatu bahan yang mengalami perubahan keadaan fizikal melalui proses Y. Antara bahan berikut, yang manakah mengalami proses Y?\nI Bromin\nII Iodin\nIII Klorin\nIV Naftalena\n\nDiagram 14 shows the arrangement of particles of a substance that undergoes a change in physical state through process Y. Which of the following substances undergo process Y?\nI Bromine\nII Iodine\nIII Chlorine\nIV Naphthalene",
+      "choices": [
+        "I dan IV\n\nI and IV",
+        "I dan III\n\nI and III",
+        "II dan III\n\nII and III",
+        "II dan IV\n\nII and IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 15 menunjukkan membran protein zarah-zarah getah yang telah pecah. Apakah yang perlu dilakukan untuk mengelakkan membran protein zarah-zarah getah daripada pecah?\n\nDiagram 15 shows the protein membranes of rubber particles that have been broken. What should be done to prevent the protein membranes of rubber particles from breaking?",
+      "choices": [
+        "Tambahkan pelarut organik untuk menghalang zarah getah berlanggar.\n\nAdd an organic solvent to prevent the rubber particles from colliding.",
+        "Tambahkan air supaya molekul-molekul air memisahkan zarah getah.\n\nAdd water so that the water molecules separate the rubber particles.",
+        "Tambahkan ion-ion negatif supaya zarah getah menolak antara satu sama lain.\n\nAdd negative ions so that the rubber particles repel each other.",
+        "Tambahkan ion-ion positif supaya dapat mengikat zarah getah bersama.\n\nAdd positive ions to bind the rubber particles together."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Jadual 2 menunjukkan sifat fizik bagi beberapa unsur dalam Kumpulan 17.\nP: susunan elektron 2.7; ketumpatan 0.002 kg/m³\nQ: susunan elektron 2.8.7; ketumpatan 0.003 kg/m³\nR: susunan elektron 2.8.18.7; ketumpatan 3.119 kg/m³\nS: susunan elektron 2.8.18.18.7; ketumpatan 4.950 kg/m³\nBerdasarkan maklumat dalam Jadual 2, unsur manakah wujud sebagai cecair pada suhu bilik?\n\nTable 2 shows the physical properties of some elements in Group 17.\nP: electron arrangement 2.7; density 0.002 kg/m³\nQ: electron arrangement 2.8.7; density 0.003 kg/m³\nR: electron arrangement 2.8.18.7; density 3.119 kg/m³\nS: electron arrangement 2.8.18.18.7; density 4.950 kg/m³\nBased on the information in Table 2, which element exists as a liquid at room temperature?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Antara bahan berikut, yang manakah larut dalam air untuk menghasilkan suatu larutan dengan nilai pH kurang daripada 7?\n\nWhich of the following substances dissolves in water to produce a solution with a pH value of less than 7?",
+      "choices": [
+        "Kalium oksida\n\nPotassium oxide",
+        "Natrium sulfat\n\nSodium sulphate",
+        "Zink nitrat\n\nZinc nitrate",
+        "Hidrogen klorida\n\nHydrogen chloride"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 16 menunjukkan bacaan termometer apabila ammonium klorida ditambahkan ke dalam air. Apakah jenis tindak balas yang berlaku?\n\nDiagram 16 shows the thermometer readings when ammonium chloride is added to water. What type of reaction occurs?",
+      "choices": [
+        "Endotermik\n\nEndothermic",
+        "Eksotermik\n\nExothermic",
+        "Kondensasi\n\nCondensation",
+        "Peneutralan\n\nNeutralisation"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Yang manakah di antara zarah-zarah berikut mempunyai susunan elektron yang sama? [Nombor proton: F = 9, Na = 11, Mg = 12, Al = 13]\nI Na\nII Mg\nIII Al³⁺\nIV F⁻\n\nWhich of the following particles have the same electron arrangement? [Proton number: F = 9, Na = 11, Mg = 12, Al = 13]\nI Na\nII Mg\nIII Al³⁺\nIV F⁻",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Berapakah jumlah bilangan molekul yang terdapat dalam 6.0 g propanol, C₃H₇OH? [Jisim molar C₃H₇OH = 60 g mol⁻¹; Pemalar Avogadro = 6.02 × 10²³ mol⁻¹]\n\nWhat is the total number of molecules in 6.0 g of propanol, C₃H₇OH? [Molar mass of C₃H₇OH = 60 g mol⁻¹; Avogadro constant = 6.02 × 10²³ mol⁻¹]",
+      "choices": [
+        "6.02 × 10²²",
+        "6.02 × 10²³",
+        "3.612 × 10²²",
+        "3.612 × 10²³"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Jadual 3 menunjukkan kaedah penentuan formula empirik bagi asid askorbik. Apakah nisbah terkecil bagi atom C, H dan O dalam asid askorbik?\n\nTable 3 shows the method of determining the empirical formula of ascorbic acid. What is the simplest ratio of C, H and O atoms in ascorbic acid?",
+      "choices": [
+        "C: H: O = 1: 2: 1",
+        "C: H: O = 1: 3: 1",
+        "C: H: O = 3: 4: 3",
+        "C: H: O = 3: 5: 3"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Jadual 4 menunjukkan maklumat bagi dua sebatian iaitu hidrogen fluorida dan hidrogen klorida. Berdasarkan maklumat di Jadual 4, didapati saiz molekul HCl lebih besar tetapi takat didih HCl lebih rendah berbanding HF. Yang manakah antara berikut menerangkan situasi tersebut?\nI Daya tarikan antara molekul H-F adalah lebih tinggi.\nII Terdapat ikatan hidrogen antara atom hidrogen dalam molekul H-F dengan atom hidrogen dalam molekul HF yang lain.\nIII Tenaga haba yang tinggi diperlukan untuk memutuskan ikatan di antara atom H dengan atom fluorin.\nIV Tenaga haba yang tinggi diperlukan untuk memutuskan ikatan di antara atom hidrogen dan atom fluorin dalam molekul yang berbeza.\n\nTable 4 shows information about two compounds, hydrogen fluoride and hydrogen chloride. Based on the information in Table 4, the HCl molecule is bigger but the boiling point of HCl is lower than that of HF. Which of the following statements explain the situation?\nI The attraction force between H-F molecules is higher.\nII There is a hydrogen bond between the hydrogen atom in an H-F molecule and the hydrogen atom in another HF molecule.\nIII Higher heat energy is needed to break the bond between the H atom and the fluorine atom.\nIV Higher heat energy is needed to break the bond between hydrogen atoms and fluorine atoms in different molecules.",
+      "choices": [
+        "I dan III\n\nI and III",
+        "I dan IV\n\nI and IV",
+        "II dan III\n\nII and III",
+        "II dan IV\n\nII and IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 17 menunjukkan proses pendehidratan butanol untuk menghasilkan sebatian X. Antara yang berikut, yang manakah isomer bagi sebatian X?\n\nDiagram 17 shows the dehydration of butanol to produce compound X. Which of the following is an isomer of compound X?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      },
+      "optionFigure": {
+        "src": "/trials/kimia-johor-pontian-2024/q34-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Jadual 5 menunjukkan bacaan diameter lekuk bagi jenis bongkah X, Y dan Z apabila pemberat 1 kg dijatuhkan ke atas bebola keluli yang dilekatkan pada permukaan bongkah.\nX: 0.7 cm\nY: 0.2 cm\nZ: 0.5 cm\nAntara berikut, yang manakah susunan atom-atom dalam bongkah Y?\n\nTable 5 shows the diameter of the dent on block types X, Y and Z when a 1 kg weight is dropped on a steel ball attached to the surface of the block.\nX: 0.7 cm\nY: 0.2 cm\nZ: 0.5 cm\nWhich of the following is the arrangement of atoms in block Y?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/kimia-johor-pontian-2024/q35-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Seorang pembantu makmal ingin menyediakan larutan kalium klorida 0.2 mol dm⁻³. Berapakah isi padu air suling yang diperlukan untuk melarutkan 2.98 g kalium klorida? [Jisim molar kalium klorida = 74.5 g mol⁻¹]\n\nA laboratory assistant wants to prepare 0.2 mol dm⁻³ potassium chloride solution. What volume of distilled water is needed to dissolve 2.98 g of potassium chloride? [Molar mass of potassium chloride = 74.5 g mol⁻¹]",
+      "choices": [
+        "14.9 cm³",
+        "25.0 cm³",
+        "200.0 cm³",
+        "372.5 cm³"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 19 menunjukkan susunan radas untuk menentukan haba penyesaran kuprum. Persamaan termokimia di bawah mewakili tindak balas tersebut.\nZn + CuSO₄ → Cu + ZnSO₄, ΔH = −210 kJ mol⁻¹\nBerapakah suhu tertinggi yang boleh dicapai dalam tindak balas di atas? [Jisim atom relatif: Zn = 65; Muatan haba tentu larutan = 4.2 J g⁻¹ °C⁻¹; Ketumpatan larutan = 1.0 g cm⁻³]\n\nDiagram 19 shows the apparatus set-up to determine the heat of displacement of copper. The thermochemical equation below represents the reaction.\nZn + CuSO₄ → Cu + ZnSO₄, ΔH = −210 kJ mol⁻¹\nWhat is the highest temperature that can be reached in the reaction above? [Relative atomic mass: Zn = 65; Specific heat capacity of solution = 4.2 J g⁻¹ °C⁻¹; Density of solution = 1.0 g cm⁻³]",
+      "choices": [
+        "5.0 °C",
+        "30.0 °C",
+        "32.0 °C",
+        "57.0 °C"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Jadual berikut menunjukkan eksperimen untuk mengkaji kadar tindak balas antara marmar dengan asid sulfurik dan asid hidroklorik. Antara berikut, graf yang manakah menunjukkan eksperimen tersebut?\n\nThe table shows an experiment to study the rate of reaction between marble and sulphuric acid and hydrochloric acid. Which of the following graphs represents the experiment?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      },
+      "optionFigure": {
+        "src": "/trials/kimia-johor-pontian-2024/q38-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 20 menunjukkan carta alir tindak balas bagi larutan akueus Y. Apakah garam Y?\n\nDiagram 20 shows the flowchart of the reactions of aqueous solution Y. What is salt Y?",
+      "choices": [
+        "Ferum(II) klorida\n\nIron(II) chloride",
+        "Ferum(III) klorida\n\nIron(III) chloride",
+        "Ferum(II) sulfat\n\nIron(II) sulphate",
+        "Ferum(III) sulfat\n\nIron(III) sulphate"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 21 menunjukkan susunan radas bagi tindak balas yang melibatkan pemindahan elektron pada suatu jarak. Yang manakah antara pernyataan berikut adalah benar?\n\nDiagram 21 shows the apparatus set-up for a reaction involving the transfer of electrons at a distance. Which of the following statements is true?",
+      "choices": [
+        "Kalium dikromat(VI) berasid: Larutan jingga berubah kepada hijau, tindak balas penurunan berlaku. Ferum(II) sulfat: Larutan hijau berubah kepada perang, tindak balas pengoksidaan berlaku.\n\nAcidified potassium dichromate(VI): The orange solution turns green; reduction occurs. Iron(II) sulphate: The green solution turns brown; oxidation occurs.",
+        "Kalium dikromat(VI) berasid: Larutan jingga berubah kepada hijau, tindak balas pengoksidaan berlaku. Ferum(II) sulfat: Larutan hijau berubah kepada perang, tindak balas penurunan berlaku.\n\nAcidified potassium dichromate(VI): The orange solution turns green; oxidation occurs. Iron(II) sulphate: The green solution turns brown; reduction occurs.",
+        "Kalium dikromat(VI) berasid: Larutan hijau berubah kepada jingga, tindak balas pengoksidaan berlaku. Ferum(II) sulfat: Larutan perang berubah kepada hijau, tindak balas penurunan berlaku.\n\nAcidified potassium dichromate(VI): The green solution turns orange; oxidation occurs. Iron(II) sulphate: The brown solution turns green; reduction occurs.",
+        "Kalium dikromat(VI) berasid: Larutan hijau berubah kepada jingga, tindak balas penurunan berlaku. Ferum(II) sulfat: Larutan perang berubah kepada hijau, tindak balas pengoksidaan berlaku.\n\nAcidified potassium dichromate(VI): The green solution turns orange; reduction occurs. Iron(II) sulphate: The brown solution turns green; oxidation occurs."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-pontian-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

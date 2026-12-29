@@ -1,0 +1,510 @@
+{
+  "id": "geografi-kelantan-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah kesan pergerakan plat di Kawasan Lingkaran Api Pasifik?\nI Taufan\nII Tsunami\nIII Gempa bumi\nIV Pemanasan global",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Bagaimanakah batuan enapan boleh berubah menjadi batuan metamorfosis?",
+      "choices": [
+        "Penyejukan dan pembekuan lava",
+        "Pemadatan dan penyimenan",
+        "Tekanan dan suhu yang tinggi",
+        "Pemadatan dan pembekuan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Kombinasi manakah benar tentang kesan luluh hawa fizikal terhadap kawasan tropika lembap dan kawasan gurun panas?",
+      "choices": [
+        "Gurun panas: Pecahan batu di sepanjang pantai; Tropika lembap: Gurun batu dan gurun pasir",
+        "Gurun panas: Mendapan talus; Tropika lembap: Batu syal menjadi perol",
+        "Gurun panas: Pembentukan tors dan bornhard; Tropika lembap: Pandang darat karst",
+        "Gurun panas: Pembentukan tanah laterit; Tropika lembap: Pembentukan kaolin"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Apakah proses luluh hawa kimia yang menghasilkan tanah laterit?",
+      "choices": [
+        "Penghidratan",
+        "Pengkarbonan",
+        "Pengoksidaan",
+        "Hidrolisis"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Apakah batuan yang digunakan sebagai penebat haba dan bunyi dalam kapal terbang?",
+      "choices": [
+        "Basalt",
+        "Granit",
+        "Batu pasir",
+        "Batu kapur"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Maklumat berikut merujuk pergerakan jisim.\nProses pergerakan jisim di atas merujuk",
+      "choices": [
+        "Aliran lumpur",
+        "Kesotan tanih",
+        "Gelangsaran tanah",
+        "Gelongsoran tanah"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Apakah proses gerakan jisim yang boleh dikaitkan dengan maklumat di bawah?",
+      "choices": [
+        "Tanah runtuh",
+        "Aliran lumpur",
+        "Kesotan tanih",
+        "Gelangsar tanah"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Antara yang berikut yang manakah cara-cara pengangkutan sungai?\nI Lagaan\nII Geseran\nIII Seretan\nIV Apungan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Apakah bentuk muka bumi yang terhasil daripada tindakan air sungai di peringkat tengah?",
+      "choices": [
+        "Jeram",
+        "Air terjun",
+        "Tetambak",
+        "Susuh bukit berpanca"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Apakah kegiatan manusia yang boleh meningkatkan hakisan ombak?",
+      "choices": [
+        "Penebangan pokok bakau",
+        "Pembinaan tukun tiruan",
+        "Perikanan pinggir pantai",
+        "Pembinaan kelong"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Penyataan manakah yang merupakan usaha pemeliharaan kawasan pinggir pantai?\nI Penguatkuasaan undang-undang\nII Penanaman semula pokok\nIII Pembinaan benteng\nIV Kempen kesedaran alam sekitar",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Kawasan yang manakah mempunyai kepadatan penduduk paling tinggi?",
+      "choices": [
+        "Keluasan 124 450 km persegi, jumlah penduduk 2 420 009 orang",
+        "Keluasan 6 686 km persegi, jumlah penduduk 997 071 orang",
+        "Keluasan 1 500 km persegi, jumlah penduduk 40 000 orang",
+        "Keluasan 243 km persegi, jumlah penduduk 1 627 172 orang"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Peta menunjukkan kawasan berpenduduk padat di dunia.\n\nBerdasarkan peta di atas, negara yang bertanda manakah berpenduduk padat kerana aktiviti pertanian yang giat?",
+      "choices": [
+        "Negara I dan II",
+        "Negara I dan IV",
+        "Negara II dan III",
+        "Negara III dan IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Apakah faktor yang mengurangkan kadar kematian?",
+      "choices": [
+        "Dasar governan",
+        "Taraf pendidikan",
+        "Perkahwinan",
+        "Taraf kesihatan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Antara yang berikut, yang manakah kesan struktur dan komposisi penduduk terganggu?\nI Penduduk dewasa berkurang\nII Penduduk dewasa ramai\nIII Taraf hidup yang lebih tinggi\nIV Negara perlu mengimport tenaga kerja luar",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Apakah faktor tolakan migrasi antarabangsa?",
+      "choices": [
+        "Politik tidak stabil",
+        "Kekurangan peluang pendidikan",
+        "Kekurangan kemudahan perkhidmatan",
+        "Kadar upah yang tinggi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Apakah langkah yang diambil bagi mengurangkan migrasi antarabangsa di Malaysia?",
+      "choices": [
+        "Meningkatkan kemudahan asas di luar bandar",
+        "Memodenkan sektor pertanian",
+        "Mewujudkan Pendidikan Vokasional Menengah Atas (PVMA)",
+        "Penyelerakan dan penyebaran industri"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Rajah di bawah menunjukkan hierarki petempatan di Malaysia.\n\nManakah petempatan di bawah yang termasuk dalam X?",
+      "choices": [
+        "California (Amerika Syarikat)",
+        "Shanghai (China)",
+        "Beijing (China)",
+        "Cape Town (Afrika Selatan)"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Apakah faktor yang menggalakan proses urbanisasi di bandar berikut?",
+      "choices": [
+        "Peluang pekerjaan",
+        "Keindahan alam semula jadi",
+        "Kemudahan sistem pengangkutan",
+        "Kedudukan yang strategik"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Apakah langkah mengurangkan masalah urbanisasi di Wuhan ( China )?",
+      "choices": [
+        "Memodenkan sistem pertanian",
+        "Membina lebih banyak rumah pangsa",
+        "Menyediakan kemudahan insentif",
+        "Penyelerakan dan penyebaran industri"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat berikut berkaitan Konsep cuaca dan Iklim.\nMaklumat di atas merujuk kepada?",
+      "choices": [
+        "Iklim",
+        "Tekanan udara",
+        "Cuaca",
+        "Kelembapan udara"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Apakah agensi yang bertanggungjawab membuat penyelenggaraan saliran?",
+      "choices": [
+        "Jabatan Pengairan dan Saliran (JPS)",
+        "Pihak Berkuasa Tempatan (PBT)",
+        "Jabatan Alam Sekitar (JAS)",
+        "Agensi Pengurusan Bencana Negara (NADMA)"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Gambar di bawah menunjukkan aktiviti ekonomi .\nDi kawasan iklim manakah aktiviti dalam gambar di atas dijalankan?",
+      "choices": [
+        "Sejuk Sederhana Pantai Barat",
+        "Khatulistiwa",
+        "Panas Sederhana Kelautan Pantai Barat",
+        "Tundra atau Artik"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Maklumat di bawah berkenaan pengaruh manusia terhadap cuaca dan iklim.\n\nApakah fenomena cuaca tersebut?",
+      "choices": [
+        "Hujan asid",
+        "Kesan rumah hijau",
+        "Jerebu",
+        "Pulau haba"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Apakah fungsi bandar Yokohama (Jepun )?",
+      "choices": [
+        "Bandar pelabuhan",
+        "Bandar perindustrian",
+        "Bandar satelit",
+        "Bandar perlombongan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Maklumat berikut tentang ciri-ciri hidupan liar di dunia.\nDi zon iklim yang manakah hidupan liar tersebut didapati?",
+      "choices": [
+        "Hutan Hujan Tropika",
+        "Padang Rumput Savana",
+        "Gurun Panas",
+        "Hutan Monsun Tropika"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Kombinasi manakah yang betul tentang tumbuhan semula jadi di Hutan Hujan Tropika dan Hutan Monsun Tropika?",
+      "choices": [
+        "Hutan Hujan Tropika: Tiga lapisan; Hutan Monsun Tropika: Empat lapisan",
+        "Hutan Hujan Tropika: Lantai hutan padat; Hutan Monsun Tropika: Lantai hutan jarang",
+        "Hutan Hujan Tropika: Pokok jati, pyikado dan sal; Hutan Monsun Tropika: Pokok keruing, balau dan nyatoh",
+        "Hutan Hujan Tropika: Ketinggian pokok di antara 40 m hingga 50 m; Hutan Monsun Tropika: Ketinggian pokok di antara 20 m hingga 30 m"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Foto di bawah menunjukkan sejenis hidupan liar yang dilindungi secara in-situ.\n\nDi manakah pusat konservasi hidupan liar tersebut?",
+      "choices": [
+        "Bota Kanan, Perak",
+        "Kuala Gandah, Pahang",
+        "Sepilok, Sabah",
+        "Kuala Gula, Perak"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Penyataan berikut merujuk kepada usaha pemuliharaan tumbuh-tumbuhan semula jadi dan hidupan liar di Negara X.",
+      "choices": [
+        "Iceland",
+        "Kenya",
+        "China",
+        "Amerika Syarikat"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Antara berikut yang manakah industri yang berasaskan bahan mentah pancalogam?",
+      "choices": [
+        "Piuter",
+        "Baja",
+        "Tekstil",
+        "Bitumen"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Bitumen yang digunakan untuk menurap jalan raya berasa dari mineral?",
+      "choices": [
+        "Kaolin",
+        "Kuprum",
+        "Petroleum",
+        "Bauksit"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Foto menunjukkan aktiviti loji nuklear di negara Jepun.\n\nApakah kesan terhadap alam sekitar daripada aktiviti tersebut?",
+      "choices": [
+        "Meningkatkan aras air laut dunia",
+        "Membebaskan gas radon ke udara",
+        "Menyerap gas oksigen di permukaan udara",
+        "Mengancam hidupan akuatik"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Antara berikut,negara manakah yang pertama menggunakan tenaga ombak sebagai tenaga alternatif?",
+      "choices": [
+        "China",
+        "Sweden",
+        "Perancis",
+        "Indonesia"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Antara berikut apakah tujuan dasar kerajaan tersebut dirangka?",
+      "choices": [
+        "Mewujudkan Kumpulan Wang Tenaga",
+        "Menggalakkan penggunaan tenaga yang efisien",
+        "Meningkatkan penggunaan sumber tenaga semula jadi",
+        "Mem promosi penggunaan tenaga kepada masyarakat"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Apakah faktor governan yang mempengaruhi perkembangan sektor pembuatan di Malaysia?",
+      "choices": [
+        "Kuasa beli yang tinggi",
+        "Banyak bekalan bahan mentah",
+        "Kemasukan tenaga buruh asing",
+        "Mewartakan zon perdagangan bebas"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Apakah faktor fizikal yang menggalakkan kegiatan tanaman kelapa sawit di kawasan berikut?",
+      "choices": [
+        "Dasar pertanian negara",
+        "Kemudahan pinjaman modal",
+        "Jaringan pengangkutan yang baik",
+        "Kawasan beralun dan bersaliran baik"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Apakah kesan kerjasama ekonomi antara anggota IMT-GT kepada Malaysia?\nI Perluasan pasaran\nII Meningkatkan pengeluaran barangan eksport\nIII Peningkatan harga petroleum\nIV Perkongsian tenaga kerja",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Antara berikut lokasi manakah menjadi lokasi ekopelancongan di bawah ?",
+      "choices": [
+        "Taman Negara Kinabalu, Sabah",
+        "Taman Negara Gunung Mulu, Sarawak",
+        "Kilim Geopark Langkawi, Kedah",
+        "Taman Botani Negara, Shah Alam Selangor"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut adalah sumber semula jadi di Malaysia\n\nApakah persamaan kepentingan sumber tersebut?",
+      "choices": [
+        "Aktiviti pertanian",
+        "Kegiatan akuakultur",
+        "Menjana hidroelektrik",
+        "Menyederhanakan suhu"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-kelantan-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Apakah langkah yang dilakukan oleh pihak MARDI bagi memastikan aktiviti pertanian yang lestari?",
+      "choices": [
+        "Meningkatkan subsidi",
+        "Menghasilkan baja organik",
+        "Membuka lebih banyak pelaburan",
+        "Menggalakkan penggunaan mesin"
+      ],
+      "answer": 1
+    }
+  ]
+}

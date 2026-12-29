@@ -1,0 +1,504 @@
+{
+  "id": "kimia-johor-muar-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara penyataan berikut, yang manakah benar tentang kimia?\n\nWhich of the following statement is true about chemistry?",
+      "choices": [
+        "Kajian tentang mineral semulajadi dan sifatnya\n\nA study about natural minerals and their properties.",
+        "Kajian tentang komposisi, sifat dan perubahan jirim\n\nA study about composition, properties and changes in matter.",
+        "Kajian tentang hubungan antara organisma hidup dan bahan kimia.\n\nA study about the relationship between living organism and chemicals.",
+        "Kajian tentang pembuatan bahan-bahan kimia baharu.\n\nA study about making of new chemicals."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Bahan manakah merupakan suatu unsur?\n\nWhich substance is an element?",
+      "choices": [
+        "Udara / Air",
+        "Stim/ Steam",
+        "Karbon/ Carbon",
+        "Naftalena/ Naphthalene"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 3 menunjukkan susunan radas untuk menentukan formula empirik bagi suatu oksida logam. Antara yang berikut. logam manakah yang menggunakan kaedah yang sama untuk menentukan formula empiriknya?\n\nDiagram 3 shows the apparatus set-up to determine the empirical formula of metal oxide. Which of the following metal uses the same method to determine the empirical formula?",
+      "choices": [
+        "Zink\n\nzinc",
+        "Stanum\n\nTin",
+        "Plumbum\n\nLead",
+        "Kuprum\n\nCopper"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 4 menunjukkan susunan elektron bagi atom M. Antara berikut yang manakah kedudukan unsur M dalam Jadual Berkala Unsur?\n\nDiagram 4 shows the electron arrangement of an atom M. Which of the following is the position of element M in the Periodic Table of Elements?",
+      "choices": [
+        "Kumpulan 2, Kala 2\n\nGroup 2, Period 2",
+        "Kumpulan 2, Kala 3\n\nGroup 2, Period 3",
+        "Kumpulan 12, Kala 2\n\nGroup 12, Period 2",
+        "Kumpulan 12, Kala 3\n\nGroup 12, Period 3"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Penyataan manakah yang paling baik menerangkan ikatan kovalen?\n\nWhich statement best explains the formation of covalent bond?",
+      "choices": [
+        "Atom logam berkongsi elektron dengan atom bukan logam\n\nMetal atoms share electrons with non-metal atoms",
+        "Atom bukan logam berkongsi elektron dengan atom bukan logam\n\nNon-Metal atoms share electrons with non-metal atoms",
+        "Atom logam menderma elektron manakala atom bukan logam menerima elektron\n\nMetal atoms donate electrons while non-metal atom accept electron",
+        "Atom bukan logam menderma elektron manakala atom logam menerima elektron\n\nNon-Metal atoms donate electrons while metal atom accepts electron"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut bahan manakah bersifat asid?\n\nWhich of the following substances is acidic?",
+      "choices": [
+        "Natrium hidroksida\n\nSodium hydroxide",
+        "Ammonia\n\nAmmonia",
+        "Sulfur dioksida\n\nSulphur dioxide",
+        "Kalium oksida\n\nPotassium oxide"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Apakah maksud kadar tindak balas?\n\nWhat is the meaning of the rate of reaction?",
+      "choices": [
+        "Pertambahan kuantiti bahan tindak balas\n\nIncrease in quantity of reactant",
+        "Pengurangan kuantiti hasil tindak balas\n\nDecrease in quantity of product",
+        "Pengurangan kuantiti hasil tindak balas dengan masa\n\nDecrease in quantity of product against time",
+        "Pertambahan kuantiti hasil tindak balas dengan masa\n\nIncrease in quantity of product against time"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Berapakah nombor pengoksidaan kromium dalam K₂Cr₂O₇?\n\nWhat is the oxidation number of chromium in K₂Cr₂O₇?",
+      "choices": [
+        "+2",
+        "+4",
+        "+6",
+        "+8"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Antara yang berikut, yang manakah hidrokarbon tepu?\n\nWhich of the following is a saturated hydrocarbon",
+      "choices": [
+        "Alkana\n\nAlkane",
+        "Alkena\n\nAlkene",
+        "Alkohol\n\nAlcohol",
+        "Asid karboksilik\n\nCarboxylic acid"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Antara berikut yang manakah tindak balas cepat?\nI Pereputan buah\nII Pembakaran gas\nIII Nyalaan mancis\nIV Penapaian\n\nWhich of the following are fast reactions?\nI Fruit decay\nII Combustion of gases\nIII Ignition of matches\nIV Fermentation",
+      "choices": [
+        "I dan II\n\nI and II",
+        "II dan III\n\nII and III",
+        "I dan IV\n\nI and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 12 menunjukkan struktur bagi polimer. Antara berikut, yang manakah benar tentang polimer dalam Rajah 12\n\nDiagram 12 shows a structure of polymer. Which of the following is true about the polymer in Diagram 12.",
+      "choices": [
+        "Tidak dapat diacu semula selepas dipanaskan\n\nCannot be remoulded after heating",
+        "Contoh polimer ini ialah nilon\n\nThe example of this polymer is nylon",
+        "Boleh dibentuk semula selepas dipanaskan\n\nCan be remoulded upon heating",
+        "Mempunyai sifat elastik yang tinggi\n\nPossess high elasticity"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 13 menunjukkan sejenis tumbuhan yang boleh dijumpai di kawasan kediaman. Apakah fungsi tumbuhan itu sebagai ubat tradisional?\n\nDiagram 13 shows a type of plant that can be found around the housing area. What is the function of the plant as a traditional medicine?",
+      "choices": [
+        "Mencerahkan kulit.\n\nBrighten the skin",
+        "Merawat penyakit kulit.\n\nTreat skin disease",
+        "Menyingkirkan angin dalam badan.\n\nRemove wind from the body",
+        "Merendahkan tekanan darah dan paras kolestrol\n\nLower blood pressure and cholesterol level"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Antara yang berikut, bahan manakah yang wujud sebagai molekul pada suhu bilik?\n\nWhich of the following substances exist as molecule at room condition?",
+      "choices": [
+        "Iodin/ Iodine",
+        "Helium/ Helium",
+        "Karbon/ Carbon",
+        "Kalsium/ Calcium"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 15,
+      "stem": "Persamaan kimia manakah yang diseimbangkan dengan betul?\n\nWhich chemical equation is correctly balanced?",
+      "choices": [
+        "Ca(NO₃)₂ → CaO + 2 NO₂ + O₂",
+        "C₃H₇OH + 5O₂ → 3 CO₂ + 4 H₂O",
+        "C₂H₅OH + 3O₂ → 2 CO₂ + 3 H₂O",
+        "Na₂S₂O₃ + 2HCl → 2NaCl + H₂O + 2S + SO"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 16,
+      "stem": "Antara berikut yang manakah benar tentang unsur-unsur dalam Jadual Berkala?\n\nWhich of the following is true about elements in the Periodic Table?",
+      "choices": [
+        "Sifat kelogaman bertambah apabila merentasi Jadual Berkala dari kiri ke kanan\n\nThe metallic properties increases from left to right across a period",
+        "Unsur dalam kumpulan yang sama mempunyai sifat fizik yang sama\n\nElements of the same group have the same physical properties",
+        "Unsur kumpulan 18 mempunyai takat lebur dan takat didih yang rendah\n\nGroup 18 elements have low melting and boiling points",
+        "Unsur kumpulan 17 wujud semulajadi sebagai monoatom\n\nGroup 17 elements exist naturally as monoatoms"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Antara pasangan berikut, yang manakah merupakan tindak balas peneutralan?\nI HCl + KOH\nII Pb(NO₃)₂ + NaCl\nIII Zn + HNO₃\nIV Ca(OH)₂ + HNO₃\n\nWhich of the following pairs is a neutralisation reaction?\nI HCl + KOH\nII Pb(NO₃)₂ + NaCl\nIII Zn + HNO₃\nIV Ca(OH)₂ + HNO₃",
+      "choices": [
+        "I dan III\n\nI and III",
+        "I dan IV\n\nI and IV",
+        "I, III dan IV\n\nI, III and IV",
+        "I, II, III dan IV\n\nI, II, III and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Seramik termaju diperbuat daripada sebatian tak organik seperti oksida, karbida dan nitrida. Antara bahan berikut yang manakah diperbuat daripada seramik termaju?\n\nAdvanced ceramics are made from inorganic compounds such as oxides, carbides and nitrides. Which of the following is made from advanced ceramics?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "optionFigure": {
+        "src": "/trials/kimia-johor-muar-2024/q18-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 17 menunjukkan bagaimana suatu ikatan kimia terbentuk. Antara pernyataan berikut, yang manakah paling tepat mendefinisikan ikatan kimia yang ditunjukkan dalam Rajah 2.\n\nDiagram 17 shows how a chemical bond is formed. Which of the following statements most accurately defines the chemical bond shown in Diagram 2.",
+      "choices": [
+        "Ikatan yang terbentuk adalah ikatan kovalen yang mana pasangan elektron yang dikongsi berasal dari satu atom sahaja.\n\nThe bond formed is a covalent bond which the shared electron pair comes from only one atom.",
+        "Ikatan terbentuk melalui pemindahan elektron valens antara molekul dan ion yang bercas positif.\n\nBonds are formed through the transfer of valence electrons between positively charged molecules and ions.",
+        "Ikatan kimia yang terbentuk apabila atom hidrogen tertarik kepada atom yang lebih elektronegatif.\n\nThe chemical bond formed hydrogen atom attract to more electronegative atom.",
+        "Ikatan kimia yang terbentuk apabila ion hidrogen menderma elektron valens kepada satu molekul air.\n\nThe chemical bond formed when hydrogen ion donates valence electron to one molecule of water."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Antara berikut, pasangan manakah betul tentang kadar tindak balas?\n\nWhich of the following pairs is correct about the rate of reaction?",
+      "choices": [
+        "Kadar rendah: Peneutralan antara asid dan alkali; Kadar tinggi: Kakisan logam\n\nLow rate: Neutralisation between acid and alkali; High rate: Corrosion of metals",
+        "Kadar rendah: Penguraian ganda dua antara larutan plumbum(II) nitrat dan larutan natrium iodida; Kadar tinggi: Proses fotosintesis\n\nLow rate: Double decomposition between lead(II) nitrate solution and sodium iodide solution; High rate: Photosynthesis",
+        "Kadar rendah: Kakisan logam; Kadar tinggi: Penapaian larutan glukosa\n\nLow rate: Corrosion of metals; High rate: Fermentation of glucose solution",
+        "Kadar rendah: Penapaian larutan glukosa; Kadar tinggi: Penguraian ganda dua antara larutan plumbum(II) nitrat dan larutan natrium iodida\n\nLow rate: Fermentation of glucose solution; High rate: Double decomposition between lead(II) nitrate solution and sodium iodide solution"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 21 menunjukkan susunan radas untuk mengkaji tindak balas penyesaran logam. Apakah pemerhatian bagi tindak balas dalam Rajah 21?\n\nDiagram 21 shows the apparatus set up to study the displacement reaction of metal. What is the observation for the reaction in Diagram 21?",
+      "choices": [
+        "Gas tidak berwarna terbebas\n\nColourless gas is released",
+        "Pepejal perang terbentuk\n\nBrown solid is formed",
+        "Kuprum semakin menipis\n\nCopper become thinner",
+        "Keamatan warna biru larutan berkurang\n\nIntensity of blue colour solution decreases"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 22 menunjukkan penyulingan berperingkat bagi petroleum. Antara berikut yang manakah digunakan sebagai bahan api untuk kenderaan berat seperti bas dan lori?\n\nDiagram 22 shows the fractional distillation of petroleum. Which of the following is used as fuel for heavy vehicles such as buses and lorries?",
+      "choices": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 23 menunjukkan susunan radas untuk menentukan haba tindak balas. Antara pernyataan berikut manakah benar?\n\nDiagram 23 shows the setup of apparatus for the determination of heat of reaction. Which of the following statements is true?",
+      "choices": [
+        "Proses pemecahan ikatan berlaku.\n\nThe process of bond breaking occurs.",
+        "Suhu meningkat semasa tindak balas berlaku\n\nThe temperature increases during the reaction",
+        "Nilai ∆H dalam tindak balas ini adalah positif\n\nThe value of ∆H for the reaction is positive.",
+        "Kandungan tenaga hasil tindak balas lebih tinggi daripada kandungan tenaga bahan tindak balas.\n\nThe energy content of the product is higher than the energy content of the reactants."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 24 menunjukkan struktur bagi dua jenis getah Antara pernyataan berikut, yang manakah benar?\n\nDiagram 24 shows the structure of two types of rubbers. Which of the following statement is true?",
+      "choices": [
+        "Getah P lebih keras daripada getah Q\n\nRubber P is harder than rubber Q",
+        "Getah P lebih kenyal daripada getah Q\n\nRubber P is more elastic than rubber Q",
+        "Getah P lebih mudah teroksida daripada getah Q\n\nRubber P is oxidised more easily than rubber Q",
+        "Getah P tahan haba yang tinggi\n\nRubber P high heat resistance"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 25 di atas menunjukkan satu situasi yang berlaku di Johor pada tahun 2021. Sebagai ahli biokimia yang terlibat di dalam pengurusan sisa dan air sisa, apakah kaedah Teknologi Hijau yang paling sesuai digunakan untuk mengatasi kejadian yang sama berulang lagi?\n\nDiagram 25 above shows a situation that was happened in Johor in year 2021. As a biochemist that involved in waste and wastewater management, what is the most suitable Green Technology method to use to overcome the situation from happen again?",
+      "choices": [
+        "Penggunaan alatan dan teknologi cekap tenaga.\n\nUse of energy efficient tools and technology.",
+        "Menggunakan bahan api alternatif untuk operasi industri.\n\nUse alternative fuels in industrial operation.",
+        "Penggunaan bakteria untuk menguraikan bahan berbahaya.\n\nUses of bacteria to compose dangerous chemicals.",
+        "Memperketatkan tindakan undang-undang terhadap pesalah.\n\nRestricted of laws on offender."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 26 menunjukkan simbol perwakilan piawai bagi atom karbon. Apakah bilangan proton bagi atom karbon?\n\nDiagram 26 shows the standard representation symbol of a carbon atom. What is the number of protons in a carbon atom?",
+      "choices": [
+        "4",
+        "12",
+        "6",
+        "18"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Nombor proton bagi atom R ialah 13 dan jisim atom relatifnya ialah 27. Pernyataan yang manakah betul tentang R?\n\nThe proton number of atom R is 13 and its relative atomic mass is 27. Which statement is correct about R?",
+      "choices": [
+        "13 g R mengandungi 6.02 × 10²³ atom\n\n13 g of R contains 6.02 × 10²³ atom",
+        "Jisim bagi 1 atom R ialah 13 g mol⁻¹\n\nThe mass of 1 atom R is 13 g mol⁻¹",
+        "Atom R mempunyai 13 proton, 13 elektron dan 27 neutron.\n\nAtom R has 13 protons, 13 electrons dan 27 neutrons.",
+        "Jisim 1 mol R ialah 27 g\n\nThe mass of 1 mol R is 27 g"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Pernyataan berikut merujuk kepada sumbangan seorang ahli sains dalam membangunkan Jadual Berkala Unsur. Siapakah ahli sains tersebut?\n\nThe following statements refer to the contributions of a scientist in the development of the Periodic Table of Elements. Who was the scientist?",
+      "choices": [
+        "Lothar Meyer",
+        "John Newlands",
+        "Dmitri Mendeleev",
+        "Johann W. Dobereiner"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Sebatian Z mempunyai sifat-sifat berikut:\n• Takat lebur dan takat didih yang tinggi\n• Larut dalam air tetapi tak larut dalam pelarut organik\nApakah Z?\n\nCompound Z has the following properties:\n• High melting and boiling points\n• Soluble in water but insoluble in organic solvents\nWhat is Z?",
+      "choices": [
+        "Asetamida/ Acetamide",
+        "Naftalena/ Naphthalene",
+        "Natrium klorida/ Sodium Chloride",
+        "Karbon dioksida/ Carbon dioxide"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Jadual 30 menunjukkan pemerhatian apabila satu siri ujian dijalankan bagi mengesahkan anion dan kation dalam sebatian X. Apakah anion dan kation yang hadir dalam sebatian X?\n\nTable 30 shows the observations when a series of tests are conducted to verify the anion and cation in compound X. What are the anion and cation present in compound X?",
+      "choices": [
+        "Anion: ion klorida; Kation: ion zink\n\nAnion: chloride ion; Cation: zinc ion",
+        "Anion: ion klorida; Kation: ion magnesium\n\nAnion: chloride ion; Cation: magnesium ion",
+        "Anion: ion sulfat; Kation: ion magnesium\n\nAnion: sulphate ion; Cation: magnesium ion",
+        "Anion: ion sulfat; Kation: ion plumbum(II)\n\nAnion: sulphate ion; Cation: lead(II) ion"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Berikut adalah persamaan kimia bagi tindak balas antara zink dan asid hidroklorik.\nZn(p) + 2HCl(ak) → ZnCl₂(ak) + H₂(g)\nMasa yang diambil untuk tindak balas lengkap antara 500 cm³ asid hidroklorik 0.5 mol dm⁻³ dengan serbuk zink berlebihan adalah 4 minit 30 saat. Berapakah kadar tindak balas ini? [Jisim atom relatif: Zn = 65, 1 mol gas adalah 24 dm³ dalam keadaan bilik]\n\nThe following is the chemical equation for the reaction between zinc and hydrochloric acid.\nZn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g)\nThe time taken for the complete reaction between 500 cm³ of 0.5 mol dm⁻³ hydrochloric acid and excess zinc powder is 4 minutes 30 seconds. What is the rate of reaction? [Relative atomic mass: Zn = 65, 1 mol of gas is 24 dm³ at room conditions]",
+      "choices": [
+        "0.011 cm³ s⁻¹",
+        "0.022 cm³ s⁻¹",
+        "11.11 cm³ s⁻¹",
+        "22.22 cm³ s⁻¹"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Kaca soda kapur ditambahkan dengan bahan X dalam pembuatannya supaya menjadi kaca yang lebih tahan haba yang tinggi dan lengai secara kimia. Apakah bahan X?\n\nSoda-lime glass is added with substance X in its manufacture so that it becomes a glass that is more resistant to high heat and is chemically inert. What is substance X?",
+      "choices": [
+        "Kalsium karbonat\n\nCalcium carbonate",
+        "Natrium karbonat\n\nSodium carbonate",
+        "Boron oksida\n\nBoron oxide",
+        "Plumbum(II) oksida\n\nLead(II) oxide"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 33 menunjukkan satu sel kimia. Diberi nilai keupayaan elektrod piawai, E° bagi dua sel setengah adalah seperti berikut:\nZn²⁺ + 2e⁻ ⇌ Zn, E° = −0.76 V\nCu²⁺ + 2e⁻ ⇌ Cu, E° = +0.34 V\nBerapakah nilai voltan bagi sel ini?\n\nDiagram 33 shows a voltaic cell. Given the values of standard electrode potential, E° of two half-cells as follows:\nZn²⁺ + 2e⁻ ⇌ Zn, E° = −0.76 V\nCu²⁺ + 2e⁻ ⇌ Cu, E° = +0.34 V\nWhat is the voltage for the cell?",
+      "choices": [
+        "−0.42 V",
+        "+0.42 V",
+        "−1.10 V",
+        "+1.10 V"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Antara yang berikut, yang manakah menyerap haba daripada persekitaran?\n\nWhich of the following reactions absorbs heat from the surroundings?",
+      "choices": [
+        "Mg + CuSO₄ → MgSO₄ + Cu",
+        "HCl + NaOH → NaCl + H₂O",
+        "CaCO₃ → CaO + CO₂",
+        "CH₄ + 2O₂ → CO₂ + 2H₂O"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 36 menunjukkan formula struktur bagi satu polimer. Pilih formula struktur monomer bagi polimer dalam Rajah 36.\n\nDiagram 36 shows the structural formula of a polymer. Choose the structural formula of the monomer for the polymer in Diagram 36.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      },
+      "optionFigure": {
+        "src": "/trials/kimia-johor-muar-2024/q36-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rudi telah mencuci baju dengan menggunakan air telaga tetapi kesan kotoran masih ada. Antara yang berikut, penyataan manakah yang paling tepat menerangkan situasi itu?\n\nRudi has washed his clothes using water from the well but the dirt is still there. Which of the following statements is the most accurately describe the situation?",
+      "choices": [
+        "Terdapat ion Ca²⁺ dan ion Mg²⁺ dalam air telaga\n\nThere are Ca²⁺ ions and Mg²⁺ ions in the well water",
+        "Menggunakan kuantiti detergen yang sedikit\n\nUse a small quantity of detergent",
+        "Kewujudan garam tak terlarutkan\n\nThe presence of insoluble salts",
+        "Air telaga terlalu sejuk\n\nThe well water is too cold"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 38 menunjukkan susunan elektron bagi atom-atom S,T,U dan V. S,T,U dan V adalah bukan simbol sebenar bagi unsur-unsur tersebut. Pasangan unsur-unsur manakah yang membentuk suatu sebatian yang boleh menyalakan mentol dalam keadaan akueus?\n\nDiagram 38 shows the electrons arrangements of atoms S, T, U and V. S, T, U and V are not the actual symbols of the elements. Which pair of elements forms a compound that is bulb light up in molten states?",
+      "choices": [
+        "S dan T/ S and T",
+        "S dan U/ S and U",
+        "V dan S/ V and S",
+        "U dan V/ U and V"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 39 menunjukkan susunan radas bagi pentitratan larutan kalium hidroksida dan asid sulfurik. Didapati bahawa 10 cm³ asid sulfurik diperlukan untuk meneutralkan larutan kalium hidroksida yang mempunyai pH 13. Apakah kepekatan asid sulfurik?\n\nDiagram 39 shows a set-up of apparatus for the titration of potassium hydroxide solution and sulphuric acid. It was found that 10 cm³ of sulphuric acid is needed to neutralise potassium hydroxide solution that has pH 13. What is the concentration of the sulphuric acid?",
+      "choices": [
+        "0.05 mol dm⁻³",
+        "0.10 mol dm⁻³",
+        "0.15 mol dm⁻³",
+        "0.20 mol dm⁻³"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 40 menunjukkan lengkung yang diperoleh apabila kalsium karbonat bertindak balas dengan asid hidroklorik. Keadaan bahan tindak balas yang manakah menghasilkan lengkung I dan II?\n\nDiagram 40 shows the curves obtained when calcium carbonate reacts with hydrochloric acid. Which conditions of reactants produce curves I and II?",
+      "choices": [
+        "Lengkung I: Ketulan kalsium karbonat berlebihan + 50 cm³ asid hidroklorik 1.0 mol dm⁻³; Lengkung II: Ketulan kalsium karbonat berlebihan + 50 cm³ asid hidroklorik 2.0 mol dm⁻³\n\nCurve I: Excess calcium carbonate granules + 50 cm³ of 1.0 mol dm⁻³ hydrochloric acid; Curve II: Excess calcium carbonate granules + 50 cm³ of 2.0 mol dm⁻³ hydrochloric acid",
+        "Lengkung I: Ketulan kalsium karbonat berlebihan + 50 cm³ asid hidroklorik 1.0 mol dm⁻³; Lengkung II: Ketulan kalsium karbonat berlebihan + 100 cm³ asid hidroklorik 1.0 mol dm⁻³\n\nCurve I: Excess calcium carbonate granules + 50 cm³ of 1.0 mol dm⁻³ hydrochloric acid; Curve II: Excess calcium carbonate granules + 100 cm³ of 1.0 mol dm⁻³ hydrochloric acid",
+        "Lengkung I: Ketulan kalsium karbonat berlebihan + 50 cm³ asid hidroklorik 1.0 mol dm⁻³; Lengkung II: Serbuk kalsium karbonat berlebihan + 50 cm³ asid hidroklorik 2.0 mol dm⁻³\n\nCurve I: Excess calcium carbonate granules + 50 cm³ of 1.0 mol dm⁻³ hydrochloric acid; Curve II: Excess calcium carbonate powder + 50 cm³ of 2.0 mol dm⁻³ hydrochloric acid",
+        "Lengkung I: Ketulan kalsium karbonat berlebihan + 50 cm³ asid hidroklorik 2.0 mol dm⁻³; Lengkung II: Serbuk kalsium karbonat berlebihan + 50 cm³ asid hidroklorik 2.0 mol dm⁻³\n\nCurve I: Excess calcium carbonate granules + 50 cm³ of 2.0 mol dm⁻³ hydrochloric acid; Curve II: Excess calcium carbonate powder + 50 cm³ of 2.0 mol dm⁻³ hydrochloric acid"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-johor-muar-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}
