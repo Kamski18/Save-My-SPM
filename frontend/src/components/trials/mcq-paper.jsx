@@ -9,6 +9,7 @@ import Markdown from '../Markdown'
 import { letterAt } from '../ui/question'
 import QuizResults from '../QuizResults'
 import { trialPlace, trialSubjectName } from '../../content/trials'
+import { needsTeacherCheck } from '../../content/trials/scheme-checks'
 import { useStopwatch } from '../../lib/hooks'
 import {
   fillIsCorrect,
@@ -427,6 +428,12 @@ export default function McqPaper({ trial, paper, questions, passages = [], next 
                     )
                   })}
                 </div>
+
+                {needsTeacherCheck(trial.id, question.n) && (
+                  <p className="mt-5 small-print" data-testid="scheme-check">
+                    {t('mcq_checkTeacher')}
+                  </p>
+                )}
               </div>
 
               <div className="flex flex-wrap items-center justify-between gap-3 border-t-2 border-graphite/10 card-region py-4 dark:border-paper/10">

@@ -305,6 +305,7 @@ export default {
   mcq_elapsed: 'Elapsed time {time}',
   mcq_timeUp: 'Time up',
   mcq_marked: 'Marked',
+  mcq_checkTeacher: 'The official answer scheme for this question is unclear or disagrees with the answer marked here. Double-check it with your teacher.',
   mcq_noKey: 'No answer key',
   mcq_ready: 'Ready to score',
   mcq_retake: 'Retake',
