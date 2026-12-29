@@ -1,0 +1,715 @@
+{
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan telitinya. Kenal pasti dan senaraikan empat kata bantu. Kemudian bina satu ayat anda sendiri daripada setiap kata bantu tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya. Anda tidak boleh menggunakan perkataan itu sebagai peribahasa atau nama khas.",
+              "marks": 8,
+              "text": "Lengkapkan petikan dengan kata bantu yang sesuai:\n\n1. Terompah tempurung adalah antara permainan sukan rakyat yang {{1}} popular sehingga kini.\n2. Untuk menghasilkan terompah tempurung, kita hanya {{2}} tempurung kelapa, gunting, kayu kecil dan tali.\n3. Kemudian, ibu jari kaki menyepit tali dan tangan pula {{3}} mengawal tali ketika kaki digerakkan.\n4. Permainan ini bukan sahaja menyeronokkan, tetapi juga {{4}} mengisi waktu lapang.\n5. Permainan ini {{5}} dimainkan oleh semua peringkat usia.\n\nMana-mana empat kata bantu diterima. Bina satu ayat bagi setiap kata bantu yang dipilih.",
+              "answers": [
+                "masih",
+                "perlu",
+                "harus",
+                "dapat",
+                "boleh"
+              ],
+              "bank": [
+                "masih",
+                "perlu",
+                "harus",
+                "dapat",
+                "boleh",
+                "mesti",
+                "sudah",
+                "akan",
+                "pernah",
+                "sedang",
+                "hendak"
+              ],
+              "scheme": [
+                "1. masih",
+                "2. perlu",
+                "3. harus",
+                "4. dapat",
+                "5. boleh"
+              ],
+              "schemeNote": "Mana-mana 4 kata bantu x 1 markah. Bina ayat x 1 markah setiap satu.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q1-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Berdasarkan petikan di bawah, bina enam ayat tanya yang lengkap dengan menggunakan kata tanya yang betul. Kata tanya yang digunakan hendaklah bersesuaian dengan frasa yang bergaris.",
+              "marks": 6,
+              "text": "Lengkapkan ayat tanya yang berikut:\n\n(i) {{1}} tempat lahir Syaidatul Afifah?\n(ii) Syaidatul Afifah terkenal dalam sukan {{2}}?\n(iii) {{3}} minat Syaidatul Afifah dalam sukan boling berputik?\n(iv) {{4}} tahun Syaidatul Afifah menceburi bidang sukan boling?\n(v) {{5}} Afifah menghantar surat untuk menarik diri daripada skuad kebangsaan?\n(vi) {{6}} Afifah membuat keputusan untuk bersara daripada pasukan boling?",
+              "answers": [
+                "Di manakah",
+                "apa",
+                "Bagaimanakah",
+                "Berapakah",
+                "Bilakah",
+                "Mengapakah"
+              ],
+              "bank": [
+                "Di manakah",
+                "apa",
+                "Bagaimanakah",
+                "Berapakah",
+                "Bilakah",
+                "Mengapakah",
+                "Siapakah",
+                "bagaimana",
+                "berapa",
+                "bila"
+              ],
+              "scheme": [
+                "(i) Di manakah tempat lahir Syaidatul Afifah?",
+                "(ii) Syaidatul Afifah terkenal dalam sukan apa?",
+                "(iii) Bagaimanakah minat Syaidatul Afifah dalam sukan boling berputik?",
+                "(iv) Berapakah tahun Syaidatul Afifah menceburi bidang sukan boling?",
+                "(v) Bilakah Afifah menghantar surat untuk menarik diri daripada skuad kebangsaan?",
+                "(vi) Mengapakah Afifah membuat keputusan untuk bersara daripada pasukan boling?"
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q2-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan-bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut. Anda perlu menulis kesalahan-kesalahan yang dikenal pasti dan membuat pembetulannya. Anda tidak perlu menyalin bahan-bahan tersebut.",
+              "marks": 11,
+              "text": "Bahan 1:\n1. Apa {{1}}? Saya di sini baik-baik sahaja.\n2. Semasa berada di sana, saya {{2}} untuk melihat pertandingan bermain gasing pangkah.\n3. Pertandingan itu {{3}} enam pasukan serta suasana semasa pertandingan tersebut sungguh meriah.\n4. Banyak warga siber yang memberikan {{4}} terhadap perkongsian saya itu.\n5. Awak pernah bercerita kepada saya {{5}} awak selalu bermain permainan tradisional.\n6. Saya menantikan {{6}} daripada awak.\n\nBahan 2:\n7. Terima kasih atas e-mel yang awak kirimkan {{7}}.\n8. Sebenarnya {{8}} kebaikan bermain permainan tradisional.\n9. Oleh itu, masa kita tidak {{9}} begitu sahaja.\n10. Kita {{10}} peralatan yang mahal atau ruang yang luas untuk bermain permainan ini.\n11. Permainan tradisional memberikan keseronokan kepada kita tanpa perlu berbelanja {{11}}.",
+              "answers": [
+                "khabar",
+                "berpeluang",
+                "disertai oleh",
+                "tanda suka",
+                "bahawa",
+                "respons",
+                "tempoh hari",
+                "banyak benar",
+                "terbuang",
+                "memerlukan",
+                "banyak"
+              ],
+              "bank": [
+                "khabar",
+                "berpeluang",
+                "disertai oleh",
+                "tanda suka",
+                "bahawa",
+                "respons",
+                "tempoh hari",
+                "banyak benar",
+                "terbuang",
+                "memerlukan",
+                "banyak",
+                "kabar",
+                "bepeluang",
+                "sertai",
+                "tanda tanya",
+                "yang",
+                "respon",
+                "tempohari",
+                "banyak benar sekali",
+                "membuang",
+                "memerlu",
+                "besar"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "1. kabar – khabar",
+                "2. bepeluang – berpeluang",
+                "3. enam buah pasukan sertai – disertai oleh enam pasukan",
+                "4. tanda tanya – tanda suka",
+                "5. yang – bahawa",
+                "6. respon – respons",
+                "Bahan 2:",
+                "7. tempohari – tempoh hari",
+                "8. banyak benar sekali – banyak benar / banyak sekali",
+                "9. membuang – terbuang",
+                "10. memerlu – memerlukan",
+                "11. besar – banyak"
+              ],
+              "schemeNote": "[Maksimum: 11 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q3-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-yik-2025/q3-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan Bahasa Melayu Klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam Bahasa Melayu Standard tanpa mengubah bentuk dan maksud asalnya.",
+              "marks": 5,
+              "text": "Kertala Sari datang menyembah, \"{{1}} apakah tugas membunuh Ratu Melaka dan Laksamana itu? Pada pendapat patik, jika negerinya pun dapat patik {{2}} dengan seorang diri, semua anak isterinya juga dapat patik ambil. {{3}} patik belum {{4}} Ratu Melaka dan Laksamana, patik tidak mahu menjadi {{5}}.\"",
+              "answers": [
+                "Entah",
+                "kalahkan",
+                "Sekiranya",
+                "membunuh",
+                "penggawa"
+              ],
+              "bank": [
+                "Entah",
+                "kalahkan",
+                "Sekiranya",
+                "membunuh",
+                "penggawa",
+                "Endah",
+                "alahkan",
+                "Adapun",
+                "memerangi",
+                "pengawal"
+              ],
+              "scheme": [
+                "Kertala Sari datang menyembah, \"Entah apakah tugas membunuh Ratu Melaka dan Laksamana itu? Pada pendapat patik, jika negerinya pun dapat patik kalahkan dengan seorang diri, semua anak isterinya juga dapat patik ambil. Sekiranya patik belum membunuh Ratu Melaka dan Laksamana, patik tidak mahu menjadi penggawa.\""
+              ],
+              "schemeNote": "[Maksimum: 5 markah] Ayat disalin bulat-bulat: 0 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q4-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah ini dengan teliti. Kenal pasti dan senaraikan peribahasa yang terdapat dalam petikan. Kemudian beri maksud peribahasa tersebut.",
+              "marks": 6,
+              "text": "Peribahasa dalam petikan:\n\n1. {{1}} — kesusahan atau kecelakaan datang berturut-turut.\n2. {{2}} — kata-kata manis hanya lahir di mulut sahaja, sedangkan tiada niat di hati untuk melakukannya.\n3. {{3}} — kebaikan dibalas dengan kejahatan.\n4. {{4}} — berkorban untuk kepentingan orang lain.",
+              "answers": [
+                "sudah jatuh ditimpa tangga",
+                "menanam tebu di bibir mulut",
+                "air susu dibalas dengan air tuba",
+                "seperti lilin membakar diri"
+              ],
+              "bank": [
+                "sudah jatuh ditimpa tangga",
+                "menanam tebu di bibir mulut",
+                "air susu dibalas dengan air tuba",
+                "seperti lilin membakar diri",
+                "bagai aur dengan tebing",
+                "seperti kacang lupakan kulit",
+                "air dicincang tidak bercerai",
+                "kecil jangan disangka anak"
+              ],
+              "scheme": [
+                "(i) sudah jatuh ditimpa tangga – kesusahan / kecelakaan datang berturut-turut",
+                "(ii) menanam tebu di bibir mulut – kata-kata manis hanya lahir di mulut sahaja, sedangkan tiada niat di hati untuk melakukannya",
+                "(iii) air susu dibalas dengan air tuba – kebaikan dibalas dengan kejahatan",
+                "(iv) seperti lilin membakar diri – berkorban untuk kepentingan orang lain"
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q5-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 2, berikan maksud rangkai kata gagal mematuhi.",
+              "marks": 2,
+              "text": "Maksud rangkai kata 'gagal mematuhi' ialah {{1}} mengikuti atau {{2}} garis panduan yang ditetapkan.",
+              "answers": [
+                "tidak berjaya",
+                "mematuhi"
+              ],
+              "bank": [
+                "tidak berjaya",
+                "mematuhi",
+                "berjaya",
+                "melanggar",
+                "mencabuli",
+                "mengabaikan"
+              ],
+              "scheme": [
+                "- tidak berjaya mengikuti (2 markah)",
+                "- tidak berjaya mematuhi (1 markah)",
+                "- gagal mengikuti (1 markah)",
+                "[Maksimum: 2 markah]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q6-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-yik-2025/q6-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-yik-2025/q6-bahan3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Berdasarkan Bahan 1, Bahan 2, dan Bahan 3 nyatakan langkah-langkah yang diambil untuk memastikan keselamatan murid-murid di sekolah sentiasa terjamin.",
+              "marks": 4,
+              "text": "Antara langkah yang diambil ialah menyediakan perkhidmatan {{1}} di pintu masuk sekolah (Bahan 1), kementerian tidak membenarkan syarikat keselamatan mengambil {{2}} sebagai pengawal keselamatan (Bahan 2), serta {{3}} perlu mendaftarkan nama di dalam buku pelawat sebelum masuk ke kawasan sekolah (Bahan 3).",
+              "answers": [
+                "pengawal keselamatan",
+                "warga asing",
+                "Encik"
+              ],
+              "bank": [
+                "pengawal keselamatan",
+                "warga asing",
+                "Encik",
+                "guru",
+                "warga tempatan",
+                "pelajar",
+                "tetamu"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "P1 menyediakan perkhidmatan pengawal keselamatan di pintu masuk sekolah",
+                "P2 menggunakan khidmat polis atau RELA untuk mengawal lalu lintas di hadapan sekolah",
+                "Bahan 2:",
+                "P1 Kementerian Pendidikan tidak membenarkan syarikat keselamatan mengambil warga asing sebagai pengawal keselamatan di sekolah",
+                "P2 pihak pengurusan sekolah bersama PIBG diminta membuat laporan dengan segera dan telus jika perkhidmatan tidak memuaskan",
+                "Bahan 3:",
+                "P1 Encik perlu mendaftarkan nama di dalam buku pelawat sebelum masuk ke kawasan sekolah"
+              ],
+              "schemeNote": "Jawapan calon mestilah berdasarkan semua bahan. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Isu keselamatan murid-murid sama ada ketika mereka pergi ke sekolah atau ketika mereka pulang dari sekolah sering menjadi topik perbincangan dalam kalangan masyarakat melalui pelbagai saluran media massa.\n\nPada pendapat anda, apakah tindakan-tindakan yang perlu dilakukan oleh ibu bapa untuk menjamin keselamatan anak-anak ketika mereka pergi atau pulang dari sekolah?",
+              "marks": 3,
+              "text": "Ibu bapa perlu {{1}} anak di luar pagar sekolah ketika waktu pulang, meluangkan masa {{2}} dan mengambil anak di sekolah, serta menggunakan perkhidmatan {{3}} sekolah untuk menghantar dan mengambil anak.",
+              "answers": [
+                "menunggu",
+                "menghantar",
+                "bas"
+              ],
+              "bank": [
+                "menunggu",
+                "menghantar",
+                "bas",
+                "membiarkan",
+                "menjemput",
+                "teksi",
+                "kereta api"
+              ],
+              "scheme": [
+                "P1 menunggu anak di luar pagar sekolah ketika waktu pulang",
+                "P2 meluangkan masa menghantar dan mengambil anak di sekolah",
+                "P3 menggunakan perkhidmatan pengangkutan bas sekolah",
+                "P4 sentiasa menasihati anak agar tidak merayau selepas waktu persekolahan"
+              ],
+              "schemeNote": "Tindakan lain boleh diterima sekiranya sesuai. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Ketika anda sedang menunggu kedatangan ayah anda di perhentian bas selepas sesi persekolahan berakhir, seorang murid sekolah rendah sedang menangis di sebelah anda. Anda bertanya punca dia menangis. Murid itu memberitahu bahawa bapanya mungkin terlupa untuk mengambilnya di sekolah pada hari itu.\n\nSebagai seorang murid yang baik hati, cadangkan cara-cara yang boleh anda ambil untuk membantu murid itu agar tangisannya berhenti.",
+              "marks": 4,
+              "text": "Saya akan {{1}} murid itu agar berhenti menangis, {{2}} keluarganya, meminta bantuan {{3}} bertugas dan meminta bantuan pengawal keselamatan untuk membantu murid tersebut.",
+              "answers": [
+                "memujuk",
+                "menelefon",
+                "guru"
+              ],
+              "bank": [
+                "memujuk",
+                "menelefon",
+                "guru",
+                "memarahi",
+                "mengabaikan",
+                "penjaga kantin",
+                "pelayan"
+              ],
+              "scheme": [
+                "P1 mengajak murid tersebut untuk menumpang kenderaan ayah saya",
+                "P2 menelefon keluarga murid itu",
+                "P3 memujuk dan menenangkan murid itu agar berhenti menangis",
+                "P4 meminta atau memberitahu guru bertugas untuk membantu",
+                "P5 meminta bantuan pengawal keselamatan untuk membantu murid tersebut"
+              ],
+              "schemeNote": "Cara lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud nusa berdaulat?",
+              "marks": 2,
+              "text": "Rangkai kata 'nusa berdaulat' bermaksud {{1}} atau negara yang {{2}}.",
+              "answers": [
+                "tanah air",
+                "berkuasa"
+              ],
+              "bank": [
+                "tanah air",
+                "berkuasa",
+                "kampung",
+                "bebas",
+                "negeri",
+                "dijajah"
+              ],
+              "scheme": [
+                "- tanah air / negara / tanah tumpah darah berkuasa / bebas (2 markah)",
+                "- tanah air / negara / tanah tumpah darah berdaulat (1 markah)",
+                "- nusa berkuasa / bebas (1 markah)",
+                "[Maksimum: 2 markah]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q7-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-yik-2025/q7-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2 nyatakan cara-cara menunjukkan semangat cinta akan negara.",
+              "marks": 3,
+              "text": "Semangat cinta akan negara dapat ditunjukkan dengan {{1}} Malayan Union atau penjajah dan {{2}} padu (Bahan 1), serta menggadai {{3}} dan mengekalkan perpaduan (Bahan 2).",
+              "answers": [
+                "menghapuskan",
+                "bersatu",
+                "nyawa"
+              ],
+              "bank": [
+                "menghapuskan",
+                "bersatu",
+                "nyawa",
+                "menyokong",
+                "berpecah",
+                "harta",
+                "mengundi"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "P1 menghapuskan Malayan Union / penjajah",
+                "P2 bersatu padu",
+                "Bahan 2:",
+                "P3 menggadai nyawa",
+                "P4 menjadi rakyat yang bijaksana",
+                "P5 mengekalkan perpaduan",
+                "P6 mengekalkan keamanan"
+              ],
+              "schemeNote": "Jawapan calon mestilah berdasarkan dua bahan. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Perasaan cinta akan negara wajar dipupuk sejak bangku sekolah lagi melalui pelbagai aktiviti yang dianjurkan oleh pihak sekolah.\n\nPada pendapat anda, apakah aktiviti-aktiviti tersebut?",
+              "marks": 3,
+              "text": "Antara aktiviti untuk memupuk perasaan cinta akan negara di sekolah ialah pertandingan bertemakan {{1}}, lawatan sambil belajar ke tempat {{2}} dan sambutan Hari {{3}}.",
+              "answers": [
+                "patriotisme",
+                "bersejarah",
+                "Kebangsaan"
+              ],
+              "bank": [
+                "patriotisme",
+                "bersejarah",
+                "Kebangsaan",
+                "sains",
+                "peranginan",
+                "Kantin",
+                "perniagaan"
+              ],
+              "scheme": [
+                "P1 pertandingan bertemakan patriotisme",
+                "P2 persembahan pentas bertemakan patriotisme",
+                "P3 gotong royong menghias kelas tema patriotisme",
+                "P4 lawatan sambil belajar ke tempat bersejarah",
+                "P5 pameran Sejarah negara",
+                "P6 sambutan Hari Kebangsaan"
+              ],
+              "schemeNote": "Aktiviti lain boleh diterima sekiranya sesuai. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Rakan anda bercita-cita untuk menjadi tentera kerana ingin mempertahankan negara. Namun, rakan anda menyedari tidak ramai generasi muda yang ingin menceburi bidang ketenteraan walaupun mereka tahu bahawa bidang itu memainkan peranan penting dalam aspek pertahanan sesebuah negara.\n\nSebagai rakyat yang patriotik, cadangkan usaha-usaha yang boleh dilakukan pihak kerajaan untuk menarik minat remaja menceburi bidang ketenteraan.",
+              "marks": 4,
+              "text": "Pihak kerajaan boleh mengadakan {{1}} kerjaya dalam bidang ketenteraan, menawarkan {{2}} yang lumayan, mengadakan pameran ketenteraan ke {{3}} dan mewujudkan Program Latihan Asas Ketenteraan ({{4}}).",
+              "answers": [
+                "kempen",
+                "gaji",
+                "sekolah",
+                "PLKN"
+              ],
+              "bank": [
+                "kempen",
+                "gaji",
+                "sekolah",
+                "PLKN",
+                "larangan",
+                "denda",
+                "pejabat",
+                "BR1M"
+              ],
+              "scheme": [
+                "P1 kerajaan mengadakan kempen kerjaya dalam bidang ketenteraan",
+                "P2 kerajaan menawarkan gaji yang lumayan",
+                "P3 kerajaan menetapkan syarat minimum kelayakan",
+                "P4 menubuhkan Program Kadet Remaja Sekolah sebagai penyertaan wajib",
+                "P5 mengadakan kempen atau pameran ketenteraan ke sekolah atau IPT",
+                "P6 mewujudkan Program Latihan Asas Ketenteraan (PLKN)",
+                "P7 menggunakan media sosial untuk memperkenalkan kerjaya tentera"
+              ],
+              "schemeNote": "Cadangan lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Baca petikan novel di bawah dengan teliti, kemudian jawab soalan yang berikutnya dengan menggunakan ayat anda sendiri.\n\nApakah tindakan-tindakan yang dilakukan oleh penduduk kampung setelah selesai majlis tersebut?",
+              "marks": 4,
+              "text": "Penduduk kampung menyusun {{1}} yang digunakan tadi untuk disimpan di dalam stor balai raya, {{2}} pentas dan pasu-pasu bunga, serta sampah di persekitaran balai raya turut {{3}} dan dimasukkan ke dalam plastik {{4}}.",
+              "answers": [
+                "kerusi-kerusi",
+                "mengemas",
+                "dikutip",
+                "hitam"
+              ],
+              "bank": [
+                "kerusi-kerusi",
+                "mengemas",
+                "dikutip",
+                "hitam",
+                "meja",
+                "membakar",
+                "dibuang",
+                "merah"
+              ],
+              "scheme": [
+                "P1 menyusun kerusi-kerusi yang digunakan tadi untuk disimpan di dalam stor balai raya",
+                "P2 mengemas pentas",
+                "P3 mengemas pasu-pasu bunga",
+                "P4 sampah-sampah di persekitaran balai raya turut dikutip dan dimasukkan ke dalam plastik hitam"
+              ],
+              "schemeNote": "[Maksimum: 4 markah] [Isi cukup: 3 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q8-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda kaji, huraikan satu peristiwa yang menunjukkan pentingnya ilmu dalam kehidupan dan alasannya.",
+              "marks": 6,
+              "text": "Novel Pantai Kasih: Doktor Raiha meneliti filem {{1}} tulang sendi pinggul Unong Siron untuk mencari punca berlakunya infeksi. Huraian: Peristiwa ini menunjukkan kepentingan ilmu untuk melaksanakan {{2}} yang diamanahkan.\n\nNovel Bimasakti Menari: Nurul Hafsa membentangkan Projek Kawasan Simpan {{3}} Gelap di hadapan Menteri Besar dan berani mempertahankan hujahnya. Huraian: Peristiwa ini menunjukkan kepentingan ilmu kerana dengan ilmu dapat {{4}} atau yakin dan menepis segala kritikan.",
+              "answers": [
+                "Sinar-X",
+                "tanggungjawab",
+                "Langit",
+                "berhujah"
+              ],
+              "bank": [
+                "Sinar-X",
+                "tanggungjawab",
+                "Langit",
+                "berhujah",
+                "ultrasound",
+                "arahan",
+                "Bintang",
+                "bersyarah"
+              ],
+              "scheme": [
+                "Novel Pantai Kasih: Doktor Raiha meneliti filem Sinar-X tulang sendi pinggul Unong Siron untuk mencari punca berlakunya infeksi. Huraian: Menunjukkan kepentingan ilmu untuk melaksanakan tanggungjawab yang diamanahkan.",
+                "Novel Bimasakti Menari: Nurul Hafsa membentangkan Projek Kawasan Simpan Langit Gelap di hadapan Menteri Besar serta berani mempertahankan hujahnya. Huraian: Menunjukkan kepentingan ilmu kerana dapat berhujah atau yakin dan menepis segala kritikan."
+              ],
+              "schemeNote": "Markah isi maksimum 4 markah. Markah bahasa maksimum 2 markah secara impression.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q8-bahan2.webp",
+                "alt": "Senarai novel",
+                "caption": "Senarai novel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal petikan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal petikan.",
+              "marks": 30,
+              "text": "Ketagihan gajet dalam kalangan remaja semakin {{1}}. Antara {{2}} ketagihan gajet ialah mengundang pelbagai {{3}} sosial dan penyalahgunaan, pembaziran {{4}} yang kritikal, menyebabkan mata menjadi {{5}} dan kesakitan pada {{6}} belakang, serta meningkatkan risiko {{7}} pada usia muda (Bahan 1). Selain itu, sesetengah remaja akan terganggu {{8}} emosi mereka (Bahan 3).\n\nIbu bapa berperanan sebagai {{9}} litar tertutup dalam mengawasi pergerakan anak-anak dan harus {{10}} tegas terhadap anak-anak yang menggunakan aplikasi melebihi dua jam (Bahan 1). Ibu bapa juga perlu {{11}} masa dengan anak-anak, menyediakan {{12}} permainan dan menetapkan {{13}} untuk bermain gajet (Bahan 2). Selain itu, ibu bapa boleh {{14}} masa penggunaan gajet anak-anak ketika di rumah (Bahan 3).\n\nKesimpulannya, penggunaan gajet haruslah {{15}} agar melahirkan generasi yang {{16}}.",
+              "answers": [
+                "berleluasa",
+                "kesan",
+                "masalah",
+                "masa",
+                "rabun",
+                "tulang",
+                "bongkok",
+                "perkembangan",
+                "kamera",
+                "bertindak",
+                "meluangkan",
+                "alternatif",
+                "tempat",
+                "mengehadkan",
+                "dikawal",
+                "sejahtera"
+              ],
+              "bank": [
+                "berleluasa",
+                "kesan",
+                "masalah",
+                "masa",
+                "rabun",
+                "tulang",
+                "bongkok",
+                "perkembangan",
+                "kamera",
+                "bertindak",
+                "meluangkan",
+                "alternatif",
+                "tempat",
+                "mengehadkan",
+                "dikawal",
+                "sejahtera",
+                "berkurangan",
+                "kebaikan",
+                "kemudahan",
+                "wang",
+                "cergas",
+                "otot",
+                "lurus",
+                "pergaulan",
+                "pengawal",
+                "berdiam",
+                "menghabiskan",
+                "tradisional",
+                "makanan",
+                "menambah",
+                "dibiarkan",
+                "lemah"
+              ],
+              "scheme": [
+                "Pendahuluan: membincangkan kesan ketagihan gajet dan peranan ibu bapa mengawal penggunaan gajet (2 markah).",
+                "Fokus 1 (kesan ketagihan gajet): mengundang pelbagai masalah sosial dan penyalahgunaan dalam kalangan remaja; pembaziran masa yang kritikal; menyebabkan mata menjadi rabun; menyebabkan kesakitan pada tulang belakang; meningkatkan risiko bongkok pada usia muda (Bahan 1); sesetengah remaja yang mengalami ketagihan gajet berlebihan akan terganggu perkembangan emosi mereka (Bahan 3).",
+                "Fokus 2 (peranan ibu bapa mengawal penggunaan gajet): ibu bapa berperanan sebagai kamera litar tertutup dalam mengawasi pergerakan anak-anak; ibu bapa sewajarnya bertindak tegas terhadap anak-anak apabila menggunakan aplikasi melebihi dua jam (Bahan 1); luangkan masa dengan anak-anak; sediakan alternatif permainan; tetapkan tempat untuk bermain gajet (Bahan 2); ibu bapa boleh mencuba untuk mengehadkan masa penggunaan gajet anak-anak ketika di rumah (Bahan 3).",
+                "Penutup: Kesimpulannya, penggunaan gajet haruslah dikawal agar melahirkan generasi yang sejahtera."
+              ],
+              "schemeNote": "Markah Isi: 20 markah. Markah Bahasa: 10 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-yik-2025/q9-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-yik-2025/q9-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-yik-2025/q9-bahan3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "bahasa-melayu-yik-2025",
+  "paperId": "paper-2"
+}

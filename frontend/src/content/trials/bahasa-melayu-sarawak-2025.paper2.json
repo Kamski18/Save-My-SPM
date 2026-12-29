@@ -1,0 +1,668 @@
+{
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan tiga kata bantu. Kemudian bina satu ayat anda sendiri daripada setiap kata bantu tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya. Anda tidak boleh menggunakan perkataan itu sebagai peribahasa atau nama khas.",
+              "marks": 6,
+              "text": "Lengkapkan petikan dengan kata bantu yang sesuai:\n\n1. Teknologi hijau {{1}} membantu untuk memulihara dan meminimumkan kesan negatif kepada alam sekitar.\n2. Teknologi ini mempunyai potensi besar dalam pembangunan negara kerana {{2}} mengurangkan kos operasi serta meningkatkan nilai aset dan keuntungan.\n3. Penggunaan kereta hibrid {{3}} memberikan keselesaan dan mengurangkan masalah infrastruktur di bandar.\n\nBina satu ayat bagi setiap kata bantu yang dipilih.",
+              "answers": [
+                "dapat",
+                "boleh",
+                "akan"
+              ],
+              "bank": [
+                "dapat",
+                "boleh",
+                "akan",
+                "masih",
+                "perlu",
+                "harus",
+                "mesti",
+                "sudah"
+              ],
+              "scheme": [
+                "1. dapat – menunjukkan kemampuan atau kemungkinan melakukan sesuatu",
+                "2. boleh – menunjukkan izin atau kemungkinan",
+                "3. akan – digunakan untuk menunjukkan masa hadapan atau kehendak"
+              ],
+              "schemeNote": "Mana-mana 3 kata bantu x 1 markah. Bina ayat x 1 markah setiap satu.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q1-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Gabungkan ayat-ayat di bawah supaya menjadi ayat majmuk.",
+              "marks": 6,
+              "text": "Lengkapkan ayat majmuk yang berikut:\n\n(i) Mata pelajaran Kesusasteraan Melayu {{1}} telah lama diperkenalkan.\n(ii) Matlamat mata pelajaran Kesusasteraan Melayu diwujudkan adalah untuk membolehkan {{2}} menjiwai unsur dan nilai-nilai murni.\n(iii) Mata pelajaran Kesusasteraan Melayu mampu menanam {{3}} akan tanah air.",
+              "answers": [
+                "yang menekankan nilai murni",
+                "murid dan masyarakat Malaysia",
+                "rasa cinta dan bangga"
+              ],
+              "bank": [
+                "yang menekankan nilai murni",
+                "murid dan masyarakat Malaysia",
+                "rasa cinta dan bangga",
+                "yang",
+                "murid",
+                "rasa cinta",
+                "untuk",
+                "masyarakat"
+              ],
+              "scheme": [
+                "(i) Mata pelajaran Kesusasteraan Melayu yang menekankan nilai murni telah lama diperkenalkan.",
+                "(ii) Matlamat mata pelajaran Kesusasteraan Melayu diwujudkan adalah untuk membolehkan murid dan masyarakat Malaysia menjiwai unsur dan nilai-nilai murni.",
+                "(iii) Mata pelajaran Kesusasteraan Melayu mampu menanam rasa cinta dan bangga akan tanah air."
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q2-soalan.webp",
+                "alt": "Soalan 2",
+                "caption": "Soalan 2"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Dalam Bahan 1, terdapat enam kesalahan bahasa manakala Bahan 2 terdapat lima kesalahan bahasa. Senaraikan dan betulkan kesalahan-kesalahan itu. Bagi setiap bahan, anda tidak boleh menyenaraikan lebih daripada jumlah kesalahan yang dinyatakan dalam arahan soalan. Anda tidak perlu menyalin petikan-petikan tersebut.",
+              "marks": 11,
+              "text": "BAHAN 1:\n1. Saya {{1}} kecewa kerana aktiviti vandalisme berlaku secara {{2}}.\n2. {{3}} seperti telefon awam, meter letak kereta dan tandas awam telah dirosakkan dengan teruk.\n3. Sepatutnya kita perlu bersyukur kerana dengan kemudahan yang {{4}} melalui pihak berwajib, hidup kita bertambah selesa dan sejahtera.\n4. Perkara ini bukan sahaja merugikan kerajaan {{5}} perlu berbelanja besar untuk kerja-kerja {{6}}, bahkan merugikan diri sendiri dan masyarakat.\n\nBAHAN 2:\n7. Ibu bapa perlu memberikan pendedahan kepada anak dengan {{7}} jenayah seksual kanak-kanak supaya mereka tidak mudah menjadi mangsa.\n8. Ibu bapa juga perlu {{8}} anak-anak supaya berhati-hati {{9}} tubuh mereka disentuh oleh orang dewasa.\n9. Ibu bapa juga harus memberikan didikan agama dan moral {{10}} anak tentang perbuatan seksual terlarang termasuk sumbang mahram.\n10. Anak juga perlu diingatkan agar jangan {{11}} pelawaan orang yang baru dikenali.",
+              "answers": [
+                "berasa",
+                "berleluasa",
+                "Banyak kemudahan awam",
+                "disediakan oleh kerajaan",
+                "kerana",
+                "membaik pulih",
+                "menerangkan",
+                "menasihati",
+                "apabila",
+                "kepada",
+                "menerima"
+              ],
+              "bank": [
+                "berasa",
+                "berleluasa",
+                "Banyak kemudahan awam",
+                "disediakan oleh kerajaan",
+                "kerana",
+                "membaik pulih",
+                "menerangkan",
+                "menasihati",
+                "apabila",
+                "kepada",
+                "menerima",
+                "merasa",
+                "meleluasa",
+                "banyak kemudahan-kemudahan awam",
+                "kerajaan sediakan",
+                "sebab",
+                "pembaikpulihan",
+                "menerangkan tentang",
+                "menasihatkan",
+                "bila",
+                "pada",
+                "terima"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "merasa – berasa",
+                "meleluasa – berleluasa",
+                "banyak kemudahan-kemudahan awam – banyak kemudahan awam / kemudahan-kemudahan awam",
+                "kerajaan sediakan – disediakan oleh kerajaan",
+                "sebab – kerana",
+                "kerja-kerja pembaikpulihan – kerja-kerja membaik pulih",
+                "Bahan 2:",
+                "menerangkan tentang – menerangkan",
+                "menasihatkan – menasihati",
+                "bila – apabila",
+                "pada – kepada",
+                "menerima – terima"
+              ],
+              "schemeNote": "[Maksimum: 6 markah + 5 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q3-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sarawak-2025/q3-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu Klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah bentuk dan maksud asalnya.",
+              "marks": 6,
+              "text": "{{1}} Seri Bija Diraja itu sedia asal Melayu, Tun Hamzah namanya, asalnya daripada Muntah Lembu; ia {{2}} orang Datuk Bongkok. Apabila berjalan atau duduk, {{3}} ia. Oleh sebab sangat gagah dan berani ia menjadi {{4}} besar, {{5}} di atas {{6}} hulubalang.",
+              "answers": [
+                "Sebenarnya",
+                "digelar",
+                "bongkoklah",
+                "hulubalang",
+                "kedudukannya",
+                "semua"
+              ],
+              "bank": [
+                "Sebenarnya",
+                "digelar",
+                "bongkoklah",
+                "hulubalang",
+                "kedudukannya",
+                "semua",
+                "Adapun",
+                "keturunan",
+                "memanggil",
+                "bongkok",
+                "kedudukan",
+                "panglima"
+              ],
+              "scheme": [
+                "Sebenarnya/sesungguhnya Seri Bija Diraja itu asalnya/keturunannya Melayu, Tun Hamzah namanya berasal daripada Muntah Lembu; dia dipanggil/digelar (oleh) orang sebagai Datuk Bongkok. Apabila dia berjalan atau duduk, bongkoklah dia. Oleh sebab/Sebab dia sangat gagah dan berani dia menjadi hulubalang besar, kedudukannya di atas semua hulubalang."
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q4-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Petikan di bawah ini mengandungi beberapa peribahasa. Senaraikan tiga peribahasa sahaja, kemudian berikan peribahasa lain yang sama maksud atau hampir sama maksud dengan peribahasa tersebut.",
+              "marks": 6,
+              "text": "Lengkapkan jadual peribahasa yang berikut:\n\n1. Peribahasa dalam petikan: {{1}} (suka mengambil kesempatan ketika orang lain kesusahan).\n2. Peribahasa lain yang sama maksud: {{2}}.\n3. Peribahasa dalam petikan: {{3}} (nasihat yang tidak dipedulikan).\n4. Peribahasa lain yang sama maksud: {{4}} atau seperti hujan jatuh ke pasir.\n5. Peribahasa dalam petikan: {{5}} (dua orang yang sama sifat luaran tetapi berbeza hati).\n6. Peribahasa lain yang sama maksud: {{6}}.",
+              "answers": [
+                "menangguk di air keruh",
+                "menahan lukah di pergentingan",
+                "bagai mencurahkan air ke daun keladi",
+                "masuk telinga kanan, keluar telinga kiri",
+                "ibarat rambut sama hitam hati lain-lain",
+                "lain dulang lain kakinya, lain orang lain hatinya"
+              ],
+              "bank": [
+                "menangguk di air keruh",
+                "menahan lukah di pergentingan",
+                "bagai mencurahkan air ke daun keladi",
+                "masuk telinga kanan, keluar telinga kiri",
+                "ibarat rambut sama hitam hati lain-lain",
+                "lain dulang lain kakinya, lain orang lain hatinya",
+                "banyak udang banyak garam, banyak orang banyak ragam",
+                "seperti hujan jatuh ke pasir",
+                "seperti kacang lupakan kulit",
+                "bagai aur dengan tebing"
+              ],
+              "scheme": [
+                "menangguk di air keruh – menahan lukah di pergentingan",
+                "bagai mencurahkan air ke daun keladi – masuk telinga kanan, keluar telinga kiri / seperti hujan jatuh ke pasir",
+                "ibarat rambut sama hitam hati lain-lain – lain dulang lain kakinya, lain orang lain hatinya / banyak udang banyak garam, banyak orang banyak ragam"
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q5-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 2, berikan maksud semakin menurun.",
+              "marks": 2,
+              "text": "Maksud frasa 'semakin menurun' ialah {{1}} atau makin {{2}}.",
+              "answers": [
+                "kian berkurang",
+                "susut"
+              ],
+              "bank": [
+                "kian berkurang",
+                "susut",
+                "bertambah",
+                "meningkat",
+                "naik"
+              ],
+              "scheme": [
+                "- kian/makin berkurang/susut",
+                "[Maksimum: 2 markah]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q6-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sarawak-2025/q6-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Merujuk Bahan 1 dan Bahan 2, nyatakan persamaan dan perbezaan faktor ancaman bangau kerbau dan gajah.",
+              "marks": 3,
+              "text": "Persamaannya, kedua-duanya diancam oleh {{1}}. Perbezaannya, bangau kerbau menjadi mangsa burung gagak, ular senduk dan biawak air, manakala gajah diancam oleh {{2}} seperti pembinaan jalan raya.",
+              "answers": [
+                "pemburu haram",
+                "pembangunan infrastruktur"
+              ],
+              "bank": [
+                "pemburu haram",
+                "pembangunan infrastruktur",
+                "pencemaran air",
+                "penebangan hutan",
+                "perubahan iklim"
+              ],
+              "scheme": [
+                "Persamaan: pemburu haram / perdagangan hidupan liar secara haram",
+                "Perbezaan bangau kerbau: mangsa kepada burung gagak dan ular senduk serta biawak air",
+                "Perbezaan gajah: pembangunan infrastruktur"
+              ],
+              "schemeNote": "[Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Usaha perlindungan spesies fauna yang terancam amat penting kepada negara.\n\nPada pendapat anda, apakah kepentingan-kepentingan tersebut?",
+              "marks": 3,
+              "text": "Antara kepentingannya ialah mengelakkan {{1}}, menjadi tarikan {{2}}, menjadi sumber kajian serta menstabilkan {{3}}.",
+              "answers": [
+                "kepupusan",
+                "pelancong",
+                "ekosistem"
+              ],
+              "bank": [
+                "kepupusan",
+                "pelancong",
+                "ekosistem",
+                "pencemaran",
+                "pelabur",
+                "kewangan"
+              ],
+              "scheme": [
+                "mengelakkan kepupusan",
+                "menjadi tarikan pelancong",
+                "menjadi sumber kajian / ilmu / penyelidikan",
+                "menstabilkan ekosistem",
+                "membekalkan sumber makanan"
+              ],
+              "schemeNote": "[Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Anda tinggal di sebuah kawasan pedalaman yang mempunyai hutan yang amat luas. Tempat itu sering menjadi tumpuan masyarakat setempat untuk mencari hasil hutan mahupun berekreasi. Namun, sejak akhir-akhir ini, kehadiran sekumpulan pemburu haram telah mengubah suasana hutan. Mereka telah menangkap dan menembak spesies terancam seperti napuh, tapir dan tenggiling.\n\nSebagai rakyat yang prihatin, cadangkan langkah-langkah menyelamatkan spesies haiwan terancam.",
+              "marks": 4,
+              "text": "Antara langkahnya ialah rakyat perlu {{1}} penjualan haiwan terancam, pihak berkuasa harus {{2}} undang-undang, media massa hendaklah mengadakan {{3}} dan kerajaan wajarlah {{4}} hutan simpan dengan lebih banyak.",
+              "answers": [
+                "memboikot",
+                "menguatkuasakan",
+                "kempen",
+                "mewartakan"
+              ],
+              "bank": [
+                "memboikot",
+                "menguatkuasakan",
+                "kempen",
+                "mewartakan",
+                "membeli",
+                "melonggarkan",
+                "peraduan",
+                "memusnahkan"
+              ],
+              "scheme": [
+                "rakyat perlulah memboikot penjualan haiwan terancam",
+                "pihak berkuasa haruslah menguatkuasakan undang-undang haiwan terancam",
+                "media massa hendaklah mengadakan kempen menyelamatkan haiwan terancam",
+                "kerajaan wajarlah mewartakan hutan simpan dengan lebih banyak"
+              ],
+              "schemeNote": "[Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud pecahlah berita.",
+              "marks": 2,
+              "text": "Maksud frasa 'pecahlah berita' ialah khabar yang {{1}} atau {{2}}.",
+              "answers": [
+                "tersebar",
+                "tersiar"
+              ],
+              "bank": [
+                "tersebar",
+                "tersiar",
+                "tersembunyi",
+                "dilupakan"
+              ],
+              "scheme": [
+                "- tersebar khabar",
+                "[Maksimum: 2 markah]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q7-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sarawak-2025/q7-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Dengan merujuk Bahan 1 dan Bahan 2, apakah tanggungjawab rakyat sebelum dan selepas kemerdekaan?",
+              "marks": 3,
+              "text": "Sebelum kemerdekaan, rakyat bertanggungjawab mendesak Inggeris supaya {{1}} dan mengikis tabiat buruk. Selepas kemerdekaan, rakyat perlu {{2}} perpaduan dan mendaulatkan negara.",
+              "answers": [
+                "berundur",
+                "meneguhkan"
+              ],
+              "bank": [
+                "berundur",
+                "meneguhkan",
+                "datang",
+                "melonggarkan",
+                "meruntuhkan",
+                "melupakan"
+              ],
+              "scheme": [
+                "Sebelum kemerdekaan: mendesak Inggeris supaya berundur; mengikis tabiat buruk; berjuang untuk mengubah sikap dan pandangan sempit",
+                "Selepas kemerdekaan: meneguhkan perpaduan; mendaulatkan negara buat selama-lamanya"
+              ],
+              "schemeNote": "[Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pada pendapat anda, apakah yang akan terjadi sekiranya rakyat Malaysia tidak mempunyai semangat patriotik?",
+              "marks": 4,
+              "text": "Pembangunan negara akan {{1}} kerana rakyat tidak {{2}} padu, kedaulatan negara akan terjejas dan semangat perpaduan semakin {{3}} sehingga {{4}} hubungan antara kaum.",
+              "answers": [
+                "terbantut",
+                "bersatu",
+                "luntur",
+                "merenggangkan"
+              ],
+              "bank": [
+                "terbantut",
+                "bersatu",
+                "luntur",
+                "merenggangkan",
+                "maju",
+                "berpecah",
+                "kukuh",
+                "merapatkan"
+              ],
+              "scheme": [
+                "pembangunan negara akan terbantut kerana rakyat tidak bersatu padu",
+                "kedaulatan negara akan terjejas",
+                "semangat perpaduan semakin luntur sehingga merenggangkan hubungan antara kaum"
+              ],
+              "schemeNote": "[Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Rakan karib anda sering memburuk-burukkan negara Malaysia. Dia beranggapan bahawa negara Malaysia merupakan sebuah negara yang mundur dan tidak setanding dengan negara-negara maju yang lain. Dia juga bercadang untuk berhijrah ke negara lain apabila dewasa kelak.\n\nSebagai seorang yang patriotik, apakah yang wajar anda lakukan untuk menyedarkan rakan karib anda bahawa dia sebenarnya amat bertuah kerana dilahirkan sebagai rakyat Malaysia?",
+              "marks": 4,
+              "text": "Saya akan memberitahunya tentang {{1}} negara Malaysia dari segi politik, ekonomi dan sosial, mengajaknya menonton {{2}} tentang perjuangan menuntut kemerdekaan, mengajaknya menyertai aktiviti bertemakan semangat {{3}} dan {{4}} supaya dia mengambil iktibar daripada peristiwa bersejarah.",
+              "answers": [
+                "kelebihan",
+                "dokumentari",
+                "patriotik",
+                "menasihatinya"
+              ],
+              "bank": [
+                "kelebihan",
+                "dokumentari",
+                "patriotik",
+                "menasihatinya",
+                "kelemahan",
+                "berita",
+                "kebencian",
+                "membiarkannya"
+              ],
+              "scheme": [
+                "memberitahunya tentang segala kelebihan negara Malaysia dari segi politik, ekonomi dan sosial",
+                "mengajaknya menonton dokumentari tentang perjuangan menuntut kemerdekaan",
+                "mengajaknya menyertai aktiviti bertemakan semangat patriotik",
+                "menasihatinya pada setiap masa agar mengambil iktibar daripada peristiwa bersejarah"
+              ],
+              "schemeNote": "[Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Baca petikan novel di bawah dengan teliti, kemudian jawab soalan yang berikutnya dengan menggunakan ayat anda sendiri.\n\nNyatakan gelagat kanak-kanak yang diperhatikan oleh Dahlia.",
+              "marks": 4,
+              "text": "Kanak-kanak menjadikan arus sungai yang deras sebagai {{1}}, berlumba {{2}} arus untuk mencari pemenang, sesetengahnya berloncatan atau {{3}} selama berjam-jam dan ada yang melompat dari {{4}}.",
+              "answers": [
+                "pesta",
+                "meredah",
+                "berendam",
+                "jambatan"
+              ],
+              "bank": [
+                "pesta",
+                "meredah",
+                "berendam",
+                "jambatan",
+                "karnival",
+                "menyeberangi",
+                "berlari",
+                "tebing"
+              ],
+              "scheme": [
+                "arus sungai yang deras dijadikan pesta",
+                "berlumba meredah arus untuk mencari pemenang",
+                "sesetengahnya berloncatan atau berendam selama berjam-jam",
+                "melompat dari jambatan – mereka bebas dan bahagia"
+              ],
+              "schemeNote": "[Maksimum: 4 markah] [Isi cukup: 3 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q8-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Jawab soalan di bawah berdasarkan novel-novel yang berikut:\n\nBerdasarkan sebuah novel yang anda pelajari, huraikan dua kritikan bagi watak-watak sampingan yang terdapat dalam novel tersebut.",
+              "marks": 6,
+              "text": "Novel Leftenan Adnan Wira Bangsa: Watak sampingan {{1}} ialah seorang yang berpandangan jauh kerana menghantar Adnan bersekolah di sekolah Inggeris. Watak {{2}} pula tidak mempunyai semangat patriotik kerana sanggup menjadi {{3}} bagi tentera Jepun dan menjadi penunjuk jalan tentera Jepun ke Bukit {{4}}.",
+              "answers": [
+                "Pak Saidi",
+                "Samad",
+                "pengintip",
+                "Candu"
+              ],
+              "bank": [
+                "Pak Saidi",
+                "Samad",
+                "pengintip",
+                "Candu",
+                "Pak Semail",
+                "Osman",
+                "pemandu",
+                "Cempaka"
+              ],
+              "scheme": [
+                "Pak Saidi: bapa Adnan; seorang yang berpandangan jauh; menghantar Adnan bersekolah di sekolah Inggeris; seorang yang berani",
+                "Samad: seorang yang tidak mempunyai semangat patriotik; sanggup menjadi pengintip bagi tentera Jepun; menjadi penunjuk jalan tentera Jepun ke Bukit Candu"
+              ],
+              "schemeNote": "Markah isi maksimum 4 markah. Markah bahasa maksimum 2 markah secara kesan menyeluruh.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q8-bahan2.webp",
+                "alt": "Senarai novel",
+                "caption": "Senarai novel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan teliti grafik yang disertakan di bawah, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal petikan dan bahan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Baca petikan dan teliti grafik yang disertakan di bawah, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal petikan dan bahan.",
+              "marks": 30,
+              "text": "Kerja sambilan ialah kerja yang dilakukan secara {{1}} untuk menambahkan pendapatan atau membantu meringankan {{2}} kehidupan keluarga (Bahan 1). Antara kelebihan bekerja sambilan ialah pelajar mampu membentuk {{3}} yang menarik, lebih {{4}} dalam menguruskan diri, lebih bijak {{5}} masa dan dapat {{6}} semangat untuk menceburi bidang keusahawanan (Bahan 1). Selain itu, pelajar tidak perlu {{7}} kepada orang lain, hidup {{8}} dan tidak perlu menanggung beban {{9}} (Bahan 2).\n\nAntara punca pelajar bekerja sambilan ialah untuk menambahkan {{10}}, terdorong untuk hidup {{11}}, {{12}} hidup dan mengikut {{13}} hidup semasa (Bahan 1). Golongan muda merupakan {{14}} kemajuan negara pada masa hadapan.\n\nKesimpulannya, isu bekerja sambilan dalam kalangan pelajar perlu diambil {{15}} supaya mereka dapat membahagikan masa untuk {{16}}.",
+              "answers": [
+                "sementara",
+                "beban",
+                "personaliti",
+                "matang",
+                "membahagikan",
+                "membakar",
+                "bergantung",
+                "berdikari",
+                "hutang",
+                "pendapatan",
+                "mewah",
+                "desakan",
+                "gaya",
+                "tonggak",
+                "berat",
+                "pelajaran"
+              ],
+              "bank": [
+                "sementara",
+                "beban",
+                "personaliti",
+                "matang",
+                "membahagikan",
+                "membakar",
+                "bergantung",
+                "berdikari",
+                "hutang",
+                "pendapatan",
+                "mewah",
+                "desakan",
+                "gaya",
+                "tonggak",
+                "berat",
+                "pelajaran",
+                "tetap",
+                "tekanan",
+                "rupa",
+                "muda",
+                "mengabaikan",
+                "memadam",
+                "berpaut",
+                "perbelanjaan",
+                "sederhana",
+                "ajakan",
+                "cara",
+                "pemimpin",
+                "ringan",
+                "permainan"
+              ],
+              "scheme": [
+                "Pendahuluan: membincangkan kelebihan pelajar bekerja sambilan dan punca/faktor pelajar bekerja sambilan (2 markah).",
+                "Fokus 1 (kelebihan bekerja sambilan): dipercayai mampu membentuk personaliti yang menarik; lebih matang dalam menguruskan diri; lebih bijak membahagikan masa; dapat membakar semangat untuk menceburi bidang keusahawanan (Bahan 1); tidak perlu bergantung kepada orang lain; hidup berdikari; tidak perlu menanggung beban hutang (Bahan 2).",
+                "Fokus 2 (punca/faktor pelajar bekerja sambilan): menambahkan pendapatan atau membantu meringankan beban kehidupan keluarga; terdorong untuk hidup mewah; desakan hidup; mengikut gaya hidup semasa (Bahan 1).",
+                "Penutup: Kesimpulannya, isu bekerja sambilan dalam kalangan pelajar perlu diambil berat supaya mereka dapat membahagikan masa untuk pelajaran."
+              ],
+              "schemeNote": "Markah Isi: 20 markah. Markah Bahasa: 10 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sarawak-2025/q9-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sarawak-2025/q9-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "bahasa-melayu-sarawak-2025",
+  "paperId": "paper-2"
+}

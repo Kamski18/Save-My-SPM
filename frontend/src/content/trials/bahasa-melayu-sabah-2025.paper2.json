@@ -1,0 +1,690 @@
+{
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan telitinya. Kenal pasti dan senaraikan empat kata bantu. Kemudian anda dikehendaki membina satu ayat anda sendiri daripada setiap perkataan yang dipilih untuk menunjukkan anda faham akan maksud dan penggunaannya. Anda tidak boleh menambahkan imbuhan, menukarkan imbuhan atau menggunakan perkataan itu sebagai peribahasa atau nama khas.",
+              "marks": 8,
+              "text": "Lengkapkan petikan dengan kata bantu yang sesuai:\n\n1. Kerajaan {{1}} memberikan kebenaran kepada mereka untuk membuat persembahan.\n2. Tarian singa {{2}} dianggap sebagai pelengkap sambutan Tahun Baharu Cina.\n3. Masyarakat Tionghoa percaya tarian itu {{3}} membawa tuah kepada mereka yang mengadakan persembahan.\n4. Ramai pihak {{4}} mengadakan persembahan di kediaman atau premis perniagaan masing-masing.\n\nBina satu ayat bagi setiap kata bantu yang dipilih.",
+              "answers": [
+                "telah",
+                "boleh",
+                "akan",
+                "mahu"
+              ],
+              "bank": [
+                "telah",
+                "boleh",
+                "akan",
+                "mahu",
+                "masih",
+                "perlu",
+                "harus",
+                "dapat",
+                "sudah",
+                "sedang"
+              ],
+              "scheme": [
+                "(i) telah – kata bantu yang menyatakan sesuatu perbuatan sudah berlaku",
+                "(ii) boleh – tidak mustahil untuk melakukan sesuatu; diberi izin",
+                "(iii) akan – menyatakan sesuatu kemungkinan (hendak terjadi sesuatu)",
+                "(iv) mahu – hendak; keinginan, tujuan"
+              ],
+              "schemeNote": "Mana-mana 4 kata bantu x 1 markah. Bina ayat x 1 markah setiap satu.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q1-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian, gabungkan ayat-ayat tunggal dalam petikan tersebut menjadi tiga ayat majmuk tanpa mengubah maksud asalnya.",
+              "marks": 6,
+              "text": "Lengkapkan tiga ayat majmuk yang berikut:\n\n(i) Air paip mengandungi pelbagai jenis mineral yang {{1}} oleh tubuh badan.\n(ii) Pengguna mudah mendapatkan sumber air minuman {{2}} air paip {{3}} terus ke dalam rumah yang {{4}} oleh syarikat bekalan air.\n(iii) Air paip perlu dididihkan {{5}} diminum kerana air paip mungkin {{6}} logam berat dan bahan kimia.",
+              "answers": [
+                "diperlukan",
+                "kerana",
+                "disalurkan",
+                "dibekalkan",
+                "sebelum",
+                "dicemari"
+              ],
+              "bank": [
+                "diperlukan",
+                "kerana",
+                "disalurkan",
+                "dibekalkan",
+                "sebelum",
+                "dicemari",
+                "memerlukan",
+                "supaya",
+                "dialirkan",
+                "dibina",
+                "selepas",
+                "disimpan"
+              ],
+              "scheme": [
+                "(i) Air paip mengandungi pelbagai jenis mineral yang diperlukan oleh tubuh badan. (2 markah)",
+                "(ii) Pengguna mudah mendapatkan sumber air minuman kerana air paip disalurkan terus ke dalam rumah yang dibekalkan oleh syarikat bekalan air. (2 markah)",
+                "(iii) Air paip perlu dididihkan sebelum diminum kerana air paip mungkin dicemari logam berat dan bahan kimia. (2 markah)"
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q2-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Petikan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan itu. Anda perlu menulis kesalahan-kesalahan yang dikenal pasti dan membuat pembetulannya.",
+              "marks": 11,
+              "text": "BAHAN 1:\n1. Bahagian ini memaparkan {{1}} Penulis Sabah.\n2. Encik Juilis bin Mokujal berasal {{2}} Kampung Sinukab, Pitas, Sabah.\n3. Dalam {{3}} penulisan, beliau telah menghasilkan karya kreatif seperti sajak, cerpen dan kritikan sastera.\n4. Beliau menghasilkan Kumpulan Kripensi pada tahun 2025 yang mengetengahkan pelbagai tema seperti percintaan, kemiskinan, pendidikan, budaya dan {{4}}.\n5. Selain menulis karya kreatif, beliau juga banyak menulis buku {{5}}, modul Bahasa Melayu, kajian tindakan dan inovasi pengajaran dan pembelajaran yang digunakan oleh guru serta pelajar {{6}} negara.\n\nBAHAN 2:\n7. Malaysia {{7}} sebuah negara yang mempunyai kepelbagaian hasil kraf tempatan.\n8. Majlis Kraf Dunia Asia Pasifik telah mengiktiraf batik Malaysia sebagai satu daripada kraf tempatan yang terkenal pada peringkat {{8}}.\n9. Menurut laporan, batik {{9}} hasil hutan, {{10}}, dan aneka kraf.\n10. Kewujudan corak batik dalam pelbagai bentuk menjadikan batik {{11}} unik dan istimewa pada pandangan mata masyarakat.",
+              "answers": [
+                "Biodata",
+                "dari",
+                "bidang",
+                "agama",
+                "akademik",
+                "seluruh",
+                "ialah",
+                "global",
+                "merupakan",
+                "tekstil",
+                "paling"
+              ],
+              "bank": [
+                "Biodata",
+                "dari",
+                "bidang",
+                "agama",
+                "akademik",
+                "seluruh",
+                "ialah",
+                "global",
+                "merupakan",
+                "tekstil",
+                "paling",
+                "Bioduta",
+                "daripada",
+                "ilmu",
+                "ugama",
+                "akadimik",
+                "seluroh",
+                "adalah",
+                "gelobal",
+                "berupa",
+                "tekstail",
+                "terpaling"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "Bioduta – Biodata",
+                "daripada – dari",
+                "ilmu – bidang",
+                "ugama – agama",
+                "akadimik – akademik",
+                "seluroh – seluruh",
+                "Bahan 2:",
+                "adalah – ialah",
+                "gelobal – global",
+                "berupa – merupakan",
+                "tekstail – tekstil",
+                "terpaling – paling"
+              ],
+              "schemeNote": "[Maksimum: 11 markah] Jawapan tidak semestinya mengikut urutan.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q3-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2025/q3-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah struktur dan maksud asalnya.",
+              "marks": 4,
+              "text": "Maka Seri Nara Diraja {{1}}. Maka Tun Nina Madi {{2}} oleh Sultan Muzaffar Syah Tun Bijaya Maha Menteri. Setelah Paduka Raja dan Seri Nara Diraja dua orang itu menjadi {{3}}, maka anak Melayu pun berbelah, setengah pada Paduka Raja, setengah pada Seri Nara Diraja, kerana kedua-dua sama {{4}}.",
+              "answers": [
+                "tersenyum",
+                "diberi gelaran",
+                "pembesar",
+                "keturunan"
+              ],
+              "bank": [
+                "tersenyum",
+                "diberi gelaran",
+                "pembesar",
+                "keturunan",
+                "termenung",
+                "dilantik",
+                "menteri",
+                "warisan"
+              ],
+              "scheme": [
+                "Seri Nara Diraja pun tersenyum. Lalu Tun Nina Madi diberi gelaran oleh Sultan Muzaffar Syah sebagai Tun Bijaya Maha Menteri. Setelah Paduka Raja dan Seri Nara menjadi pembesar, anak Melayu berpecah, iaitu sebahagian berpihak kepada Paduka Raja, sebahagian lagi berpihak kepada Seri Nara Diraja, kerana kedua-duanya keturunan yang baik-baik."
+              ],
+              "schemeNote": "[Maksimum: 4 markah] Ayat disalin bulat-bulat: 0 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q4-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti, kemudian isi tempat kosong dengan peribahasa yang sesuai.",
+              "marks": 6,
+              "text": "1. Kantun yakin bahawa {{1}} setelah berusaha bersungguh-sungguh.\n2. Jika dia tidak bertanya kepada guru, sebagai akibatnya {{2}}.\n3. Untuk memastikan cita-cita dan impiannya menjadi kenyataan, Kantun perlulah {{3}} supaya tidak menyesal pada kemudian hari.",
+              "answers": [
+                "di mana ada kemahuan, di situ ada jalan",
+                "malu bertanya sesat jalan",
+                "sediakan payung sebelum hujan"
+              ],
+              "bank": [
+                "di mana ada kemahuan, di situ ada jalan",
+                "malu bertanya sesat jalan",
+                "sediakan payung sebelum hujan",
+                "usaha tangga kejayaan",
+                "malas mendayung perahu hanyut",
+                "bagai aur dengan tebing"
+              ],
+              "scheme": [
+                "(i) Di mana ada kemahuan, di situ ada jalan / Belakang parang kalau diasah lagikan tajam / usaha tangga kejayaan",
+                "(ii) Malu bertanya sesat jalan / malas mendayung perahu hanyut",
+                "(iii) Sediakan payung sebelum hujan"
+              ],
+              "schemeNote": "[Maksimum: 6 markah] Jawapan mesti mengikut situasi / urutan.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q5-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 3, nyatakan dasar yang telah dirangka oleh Kementerian Pendidikan Malaysia untuk memperkasakan teknologi pendidikan.",
+              "marks": 2,
+              "text": "Dua dasar tersebut ialah {{1}} dan Program Transformasi Sekolah 2025 ({{2}}).",
+              "answers": [
+                "Pelan Pembangunan Pendidikan Malaysia 2013-2025",
+                "TS25"
+              ],
+              "bank": [
+                "Pelan Pembangunan Pendidikan Malaysia 2013-2025",
+                "TS25",
+                "Dasar Pendidikan Kebangsaan",
+                "KSSM",
+                "KBAT",
+                "PPPM 2015"
+              ],
+              "scheme": [
+                "P1 Pelan Pembangunan Pendidikan Malaysia 2013-2025",
+                "P2 Program Transformasi Sekolah 2025 (TS25)",
+                "[Maksimum: 2 markah] [Isi cukup: 2 isi]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah] [Isi cukup: 2 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q6-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2025/q6-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2025/q6-bahan3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk Bahan 1, Bahan 2 dan Bahan 3, terdapat kelebihan penggunaan Teknologi Pendidikan di sekolah.\n\nNyatakan kelebihan-kelebihan tersebut.",
+              "marks": 4,
+              "text": "Antara kelebihannya ialah membolehkan murid dan guru belajar secara {{1}} sama ada bersemuka atau maya (Bahan 1), mencipta pengalaman belajar yang lebih {{2}} dan efektif (Bahan 2), pembelajaran {{3}} dan mudah alih di dalam kelas (Bahan 2), serta suasana pembelajaran yang lebih {{4}} (Bahan 3).",
+              "answers": [
+                "fleksibel",
+                "menarik",
+                "interaktif",
+                "kondusif"
+              ],
+              "bank": [
+                "fleksibel",
+                "menarik",
+                "interaktif",
+                "kondusif",
+                "kaku",
+                "membosankan",
+                "pasif",
+                "sesak"
+              ],
+              "scheme": [
+                "Bahan 1: P1 membolehkan murid dan guru belajar secara fleksibel sama ada bersemuka ataupun secara maya.",
+                "Bahan 2: P2 mencipta pengalaman belajar yang lebih menarik dan efektif; P3 pembelajaran interaktif dan mudah alih semasa di dalam kelas.",
+                "Bahan 3: suasana pembelajaran lebih kondusif; mengubah kaedah guru mengajar di dalam kelas."
+              ],
+              "schemeNote": "Jawapan calon mestilah berdasarkan semua bahan. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Teknologi Kecerdasan Buatan (AI) telah menjadi satu daripada inovasi teknologi yang ketara pada abad ke-21. Teknologi ini bukan sahaja mempengaruhi sektor industri malahan berpotensi besar dalam bidang pendidikan. Namun, teknologi AI ini masih perlahan perkembangannya di Malaysia.\n\nPada pendapat anda, apakah cabaran-cabaran yang perlu diatasi bagi memastikan teknologi AI dapat dimajukan di negara kita?",
+              "marks": 3,
+              "text": "Antara cabarannya ialah capaian rangkaian {{1}} yang masih tidak meluas, kos menyediakan kelengkapan AI yang terlalu {{2}}, kekurangan {{3}} mahir untuk membangunkan teknologi AI dan kesedaran masyarakat yang masih rendah.",
+              "answers": [
+                "Internet",
+                "tinggi",
+                "tenaga kerja"
+              ],
+              "bank": [
+                "Internet",
+                "tinggi",
+                "tenaga kerja",
+                "air",
+                "rendah",
+                "pelaburan",
+                "mesin"
+              ],
+              "scheme": [
+                "P1 capaian rangkaian Internet yang masih tidak meluas terutamanya di kawasan pedalaman",
+                "P2 kos untuk menyediakan kelengkapan perkembangan AI terlalu tinggi",
+                "P3 tenaga kerja mahir untuk membangunkan teknologi AI masih kurang",
+                "P4 kesedaran masyarakat berkaitan AI masih rendah"
+              ],
+              "schemeNote": "Cabaran lain boleh diterima sekiranya sesuai. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Anda dan rakan-rakan anda sedang menyiapkan tugasan mata pelajaran Bahasa Melayu di makmal komputer sekolah. Anda mendapati bahawa seorang rakan anda telah menyalahgunakan kemudahan tersebut dengan bermain permainan dalam talian. Selaku rakan yang bertanggungjawab, anda perlu mengambil tindakan untuk memastikan rakan anda itu fokus menyiapkan tugasan yang diberikan oleh guru Bahasa Melayu.\n\nNyatakan tindakan-tindakan tersebut.",
+              "marks": 4,
+              "text": "Saya akan memberikan {{1}} agar dia tidak mengulangi perbuatan tersebut, menerangkan {{2}} negatif jika tidak fokus menyiapkan tugasan, melaporkan sikapnya kepada {{3}} mata pelajaran dan memaklumkan kepada {{4}} rakan.",
+              "answers": [
+                "nasihat",
+                "kesan",
+                "guru",
+                "ibu bapa"
+              ],
+              "bank": [
+                "nasihat",
+                "kesan",
+                "guru",
+                "ibu bapa",
+                "pujian",
+                "faedah",
+                "polis",
+                "rakan sekelas"
+              ],
+              "scheme": [
+                "P1 memberikan nasihat agar tidak melakukan perkara tersebut pada masa akan datang",
+                "P2 menerangkan kesan negatif sekiranya rakan tidak fokus menyiapkan tugasan",
+                "P3 melaporkan sikap rakan tersebut kepada guru mata pelajaran Bahasa Melayu",
+                "P4 memaklumkan kepada ibu bapa rakan supaya mereka tahu tentang perangai anak mereka di sekolah"
+              ],
+              "schemeNote": "Tindakan lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, nyatakan sebab Umi memerlukan bantuan Syed Nasullah.",
+              "marks": 2,
+              "text": "Umi tiada {{1}} lagi yang boleh diharapkan dan {{2}} juga tiada siapa lagi yang boleh diharapkan.",
+              "answers": [
+                "sesiapa",
+                "adik"
+              ],
+              "bank": [
+                "sesiapa",
+                "adik",
+                "saudara",
+                "bapa",
+                "jiran",
+                "anak"
+              ],
+              "scheme": [
+                "P1 tiada sesiapa lagi yang boleh diharapkan",
+                "P2 adik kamu juga tiada siapa lagi yang boleh diharapkan",
+                "[Maksimum: 2 markah]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q7-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2025/q7-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, apakah nasib yang menimpa ibu?",
+              "marks": 3,
+              "text": "Umi ditinggalkan anak pilihan pertamanya dengan beban {{1}} dan risiko {{2}}, manakala dalam sajak, ibu digambarkan sebagai seorang tua yang {{3}} serta menderita menanggung sakit seorang diri.",
+              "answers": [
+                "hutang",
+                "muflis",
+                "kesunyian"
+              ],
+              "bank": [
+                "hutang",
+                "muflis",
+                "kesunyian",
+                "pinjaman",
+                "bankrap",
+                "keriangan"
+              ],
+              "scheme": [
+                "Bahan 1: P1 anak pilihan pertamanya meninggalkannya dengan beban hutang; P2 terpaksa menanggung risiko muflis.",
+                "Bahan 2: P3 seorang tua yang kesunyian; P4 menderita menanggung sakit seorang diri; P5 mengerang sakit."
+              ],
+              "schemeNote": "Jawapan calon mestilah berdasarkan semua bahan. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Ibu merupakan insan yang sangat berjasa dalam kehidupan anak-anak. Namun begitu, segelintir anak mengabaikan tanggungjawab mereka terhadap ibu.\n\nPada pendapat anda, mengapakah anak-anak bersikap sedemikian?",
+              "marks": 4,
+              "text": "Antara puncanya ialah anak-anak sibuk dengan {{1}} masing-masing, terpengaruh dengan {{2}} pasangan hidup atau rakan, kekurangan didikan {{3}} dan beranggapan ibu boleh hidup {{4}}.",
+              "answers": [
+                "urusan",
+                "hasutan",
+                "agama",
+                "berdikari"
+              ],
+              "bank": [
+                "urusan",
+                "hasutan",
+                "agama",
+                "berdikari",
+                "perniagaan",
+                "pujukan",
+                "moral",
+                "bergantung"
+              ],
+              "scheme": [
+                "P1 sibuk dengan urusan masing-masing",
+                "P2 terpengaruh dengan hasutan pasangan hidup atau rakan-rakan",
+                "P3 kekurangan didikan agama",
+                "P4 beranggapan ibu boleh hidup berdikari",
+                "P5 bertugas di tempat lain atau jauh daripada keluarga"
+              ],
+              "schemeNote": "Punca lain boleh diterima sekiranya sesuai. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Kedua-dua ibu bapa anda tinggal bersendirian di kampung. Anda mengajak mereka tinggal bersama-sama anda di bandar tetapi mereka enggan dengan alasan lebih selesa tinggal di kampung. Namun demikian, mereka sering mengeluh kerana anak-anak berjauhan dengan mereka.\n\nSebagai seorang anak yang bertanggungjawab, bagaimanakah anda memastikan kedua-dua ibu bapa anda tidak berasa sunyi di kampung?",
+              "marks": 3,
+              "text": "Saya akan {{1}} ibu bapa setiap hari, selalu {{2}} mereka dan membawa mereka {{3}}.",
+              "answers": [
+                "menghubungi",
+                "mengunjungi",
+                "melancong"
+              ],
+              "bank": [
+                "menghubungi",
+                "mengunjungi",
+                "melancong",
+                "melupakan",
+                "menjauhi",
+                "bekerja",
+                "memasak"
+              ],
+              "scheme": [
+                "P1 menghubungi ibu bapa setiap hari melalui telefon, panggilan video atau rakaman suara",
+                "P2 selalu mengunjungi ibu bapa",
+                "P3 membawa ibu bapa melancong",
+                "P4 meraikan hari istimewa ibu bapa",
+                "P5 menggajikan pembantu rumah"
+              ],
+              "schemeNote": "Cara lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Baca petikan novel di bawah ini dengan teliti, kemudian jawab soalan yang berikutnya dengan menggunakan ayat anda sendiri.\n\nNyatakan sebab-sebab Aqram mengambil masa begitu lama untuk menjejaki Farisha.",
+              "marks": 4,
+              "text": "Aqram mengambil masa begitu lama kerana Farisha sudah {{1}} rumah beberapa kali, {{2}} nombor telefon, alamat e-mel yang lama tidak {{3}} dan dia menghapuskan akaun Facebook serta {{4}} peribadi.",
+              "answers": [
+                "berpindah",
+                "menukar",
+                "aktif",
+                "blog"
+              ],
+              "bank": [
+                "berpindah",
+                "menukar",
+                "aktif",
+                "blog",
+                "membeli",
+                "mencatat",
+                "kekal",
+                "surat"
+              ],
+              "scheme": [
+                "P1 Farisha sudah berpindah rumah beberapa kali",
+                "P2 Farisha menukar nombor telefon",
+                "P3 alamat e-mel yang lama tidak aktif",
+                "P4 Farisha menghapuskan akaun Facebook dan blog peribadi"
+              ],
+              "schemeNote": "[Maksimum: 4 markah] [Isi cukup: 3 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q8-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Jawab soalan di bawah berdasarkan novel-novel yang berikut:\n\nPengarang mewujudkan peristiwa-peristiwa yang dapat dijadikan pengajaran dalam kehidupan.\n\nBerdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang dapat dijadikan pengajaran dalam kehidupan pembaca.",
+              "marks": 6,
+              "text": "Novel Di Sebalik Dinara: Dr Maxi, Aqram dan kakitangan Soft Lab bekerjasama untuk {{1}} Dinara daripada musnah. Pengajaran: Kita hendaklah {{2}} dalam menyelesaikan sesuatu masalah.\n\nNovel Silir Daksina: Abdullah bin Kayan meninggalkan rumah, tanah dan wang untuk anaknya dengan mengamanahkan {{3}} untuk menguruskan hartanya. Pengajaran: Kita hendaklah mengasihi dan sentiasa {{4}} anak-anak walaupun terpisah jauh.",
+              "answers": [
+                "menyelamatkan",
+                "bekerjasama",
+                "Tauke Ong",
+                "menghubungi"
+              ],
+              "bank": [
+                "menyelamatkan",
+                "bekerjasama",
+                "Tauke Ong",
+                "menghubungi",
+                "membiarkan",
+                "berbalah",
+                "Tauke Lim",
+                "melupakan"
+              ],
+              "scheme": [
+                "Di Sebalik Dinara: Dr Maxi, Aqram dan kakitangan Soft Lab bekerjasama untuk menyelamatkan Dinara daripada musnah. Pengajaran: kita hendaklah bekerjasama dalam menyelesaikan sesuatu masalah.",
+                "Silir Daksina: Abdullah bin Kayan meninggalkan rumah, tanah dan wang untuk anaknya dengan mengamanahkan Tauke Ong untuk menguruskan hartanya. Pengajaran: kita hendaklah mengasihi dan sentiasa menghubungi anak-anak walaupun terpisah jauh."
+              ],
+              "schemeNote": "Markah isi maksimum 4 markah. Markah bahasa maksimum 2 markah secara kesan menyeluruh.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q8-bahan2.webp",
+                "alt": "Senarai novel",
+                "caption": "Senarai novel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal petikan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal petikan.",
+              "marks": 30,
+              "text": "Pembudayaan inovasi dalam pendidikan amat {{1}}. Antara langkah pembudayaannya ialah Kementerian Pendidikan Malaysia perlu {{2}} mata pelajaran yang berteraskan inovasi, guru boleh {{3}} budaya inovasi ketika sesi pengajaran dan pembelajaran, murid perlu diberi {{4}} tentang kaedah saintifik, guru boleh mengadakan {{5}} inovasi pada peringkat sekolah dan penggunaan {{6}} di sekolah harus ditingkatkan (Bahan 1).\n\nBudaya inovasi membawa pelbagai kebaikan. Budaya ini dapat mendedahkan {{7}} asas sains kepada murid dan murid mendapat {{8}} baharu (Bahan 1). Selain itu, inovasi dapat {{9}} produktiviti, {{10}} kreativiti dan melahirkan guru yang {{11}}, sekali gus meningkatkan {{12}} pendidikan negara (Bahan 2). Di samping itu, inovasi dapat melengkapkan murid dengan kemahiran {{13}} baharu, melahirkan murid yang kreatif serta menyediakan {{14}} pembelajaran yang lebih kondusif (Bahan 3).\n\nKesimpulannya, pembudayaan inovasi perlulah {{15}} supaya pendidikan negara semakin {{16}}.",
+              "answers": [
+                "penting",
+                "memperluas",
+                "mencetuskan",
+                "pendedahan",
+                "pertandingan",
+                "Internet",
+                "kemahiran",
+                "idea",
+                "meningkatkan",
+                "menciptakan",
+                "inovatif",
+                "transformasi",
+                "alaf",
+                "persekitaran",
+                "diamalkan",
+                "maju"
+              ],
+              "bank": [
+                "penting",
+                "memperluas",
+                "mencetuskan",
+                "pendedahan",
+                "pertandingan",
+                "Internet",
+                "kemahiran",
+                "idea",
+                "meningkatkan",
+                "menciptakan",
+                "inovatif",
+                "transformasi",
+                "alaf",
+                "persekitaran",
+                "diamalkan",
+                "maju",
+                "lemah",
+                "mengehadkan",
+                "menghalang",
+                "larangan",
+                "hukuman",
+                "intranet",
+                "peralatan",
+                "wang",
+                "menurunkan",
+                "memusnahkan",
+                "tradisional",
+                "kemunduran",
+                "lama",
+                "kawasan",
+                "dibiarkan",
+                "mundur"
+              ],
+              "scheme": [
+                "Pendahuluan: membincangkan cara-cara pembudayaan inovasi dan kebaikan budaya inovasi (2 markah).",
+                "Fokus 1 (langkah pembudayaan inovasi, Bahan 1): Kementerian Pendidikan Malaysia perlu memperluas mata pelajaran yang berteraskan inovasi; guru boleh mencetuskan budaya inovasi ketika sesi pengajaran dan pembelajaran; murid perlu diberi pendedahan tentang kaedah saintifik; guru boleh mengadakan pertandingan inovasi pada peringkat sekolah untuk mencungkil bakat murid; penggunaan Internet di sekolah harus ditingkatkan.",
+                "Fokus 2 (kebaikan budaya inovasi): budaya inovasi mendedahkan kemahiran asas sains kepada murid; murid mendapat idea baharu (Bahan 1); meningkatkan produktiviti; menciptakan kreativiti; melahirkan guru inovatif; guru inovatif dapat meningkatkan transformasi pendidikan negara (Bahan 2); melengkapkan murid dengan kemahiran alaf baharu; inovasi melahirkan murid yang kreatif; guru yang berinovasi dan kreatif mampu menyediakan persekitaran pembelajaran lebih kondusif (Bahan 3).",
+                "Penutup: Kesimpulannya, pembudayaan inovasi perlulah diamalkan supaya pendidikan negara semakin maju."
+              ],
+              "schemeNote": "Markah Isi: 20 markah. Markah Bahasa: 10 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-sabah-2025/q9-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2025/q9-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-sabah-2025/q9-bahan3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "bahasa-melayu-sabah-2025",
+  "paperId": "paper-2"
+}
