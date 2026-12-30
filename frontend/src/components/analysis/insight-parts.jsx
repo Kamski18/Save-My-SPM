@@ -4,6 +4,7 @@ import { ChevronDown } from 'lucide-react'
 import { CATALOG } from 'virtual:content-catalog'
 import PlanButton from '../PlanButton'
 import BookCover from '../ui/subject-art'
+import { usePaperName } from '../trials/paper-tile'
 import { bandOf } from '../ui/analysis-charts'
 import { SUBJECTS } from '../../content/subjects'
 import { TRIALS, trialPlace, trialSubjectName } from '../../content/trials/index.js'
@@ -62,6 +63,7 @@ function chapterMeta(subject, slug, lang) {
   return {
     number: index + 1,
     title: (lang === 'ms' && chapter?.titleBm) || chapter?.title || slug,
+    topicTitle: (topic) => (lang === 'ms' && chapter?.quizTopicsBm?.[topic.key]) || topic.label,
   }
 }
 
@@ -101,7 +103,7 @@ export function StruggleMap({ subjects: bySlug }) {
                 <BookCover mini name={meta.cover} className="w-9" />
                 <span className="grid min-w-0 flex-1 gap-1.5">
                   <span className="flex min-w-0 items-baseline gap-2">
-                    <span className="truncate font-print text-[18px] leading-6 text-graphite dark:text-paper">{meta.name}</span>
+                    <span className="line-clamp-2 break-words pb-0.5 font-print text-[18px] leading-6 text-graphite dark:text-paper">{meta.name}</span>
                     {weak > 0 && (
                       <span className="shrink-0 max-sm:hidden rounded-full bg-doodle-red/15 px-2 font-print text-[13px] leading-5 text-[#B3362B] dark:text-[#F2A29A]">
                         {t(weak === 1 ? 'insight_weakChapter' : 'insight_weakChapters', { n: weak })}
@@ -158,7 +160,7 @@ function ChapterRow({ cover, chapter, showForm }) {
           </span>
           <span className="grid min-w-0 flex-1 gap-1">
             <span className="flex min-w-0 items-baseline gap-1.5">
-              <span className="truncate font-print text-[16.5px] leading-5 text-graphite dark:text-paper">{meta.title}</span>
+              <span className="line-clamp-2 break-words pb-0.5 font-print text-[16.5px] leading-5 text-graphite dark:text-paper">{meta.title}</span>
               {showForm && <span className="shrink-0 font-print text-[13px] text-graphite-muted dark:text-paper/55">{formOf(subject, lang)}</span>}
             </span>
             <ScoreBar percent={chapter.percentage} answered={chapter.answered} className="h-2" />
@@ -171,18 +173,18 @@ function ChapterRow({ cover, chapter, showForm }) {
       </div>
 
       {open && (
-        <ul className="mb-1 ml-[2.6rem] grid gap-1.5 border-l-2 border-dashed border-graphite/15 py-1 pl-3 dark:border-white/15">
+        <ul className="mb-1 ml-3 grid sm:ml-[2.6rem] gap-1.5 border-l-2 border-dashed border-graphite/15 py-1 pl-3 dark:border-white/15">
           {chapter.topics.map((topic) => (
             <li key={topic.key} className="flex items-center gap-2.5">
               <span className="w-8 shrink-0 font-print text-[14px] tabular-nums text-graphite-muted dark:text-paper/55">{topic.key}</span>
               <span className="grid min-w-0 flex-1 gap-1">
-                <span className="truncate font-print text-[15.5px] leading-5 text-graphite dark:text-paper">{topic.label}</span>
+                <span className="line-clamp-3 break-words pb-0.5 font-print text-[15.5px] leading-5 text-graphite dark:text-paper">{meta.topicTitle(topic)}</span>
                 <ScoreBar percent={topic.percentage} answered={topic.answered} className="h-1.5" />
               </span>
               <span className="shrink-0 font-print text-[14px] tabular-nums text-graphite-soft dark:text-paper/65">
                 {topic.earned}/{topic.total}
               </span>
-              <PlanButton compact to={to} title={`${topic.key} ${topic.label}`} subject={cover} />
+              <PlanButton compact iconOnPhone to={to} title={`${topic.key} ${meta.topicTitle(topic)}`} subject={cover} />
             </li>
           ))}
           <li>
@@ -280,7 +282,7 @@ function SubjectPapers({ subject, open, onToggle }) {
       >
         <BookCover mini name={subjectId(subject.key)} className="w-10" />
         <span className="grid min-w-0 flex-1 gap-1">
-          <span className="truncate font-print text-[17px] leading-5 text-graphite dark:text-paper">{subject.name}</span>
+          <span className="line-clamp-2 break-words pb-0.5 font-print text-[17px] leading-5 text-graphite dark:text-paper">{subject.name}</span>
           <span className="font-print text-[14px] leading-4 tabular-nums text-graphite-muted dark:text-paper/60">
             {t('insight_papersOf', { done: subject.done, total })}
           </span>
@@ -306,6 +308,7 @@ function SubjectPapers({ subject, open, onToggle }) {
 
 function PaperLine({ row }) {
   const { t, lang } = useT()
+  const paperName = usePaperName()
   const { trial, info, paper, progress } = row
   const finished = paper?.best != null
   const started = !finished && progress.started
@@ -331,10 +334,10 @@ function PaperLine({ row }) {
         {started && <span className="h-2 w-2 rounded-full bg-doodle-blue" />}
       </span>
       <Link to={paperPath(trial.id, info.id)} className="min-w-0 flex-1 hover:underline">
-        <span className="block truncate font-print text-[16px] leading-5 text-graphite dark:text-paper">
-          {trialPlace(trial)} {trial.year} · {info.name}
+        <span className="line-clamp-2 break-words pb-0.5 font-print text-[16px] leading-5 text-graphite dark:text-paper">
+          {trialPlace(trial)} {trial.year} · {paperName(info)}
         </span>
-        <span className="block truncate font-print text-[13.5px] leading-4 text-graphite-muted dark:text-paper/55">
+        <span className="line-clamp-2 break-words pb-0.5 font-print text-[13.5px] leading-4 text-graphite-muted dark:text-paper/55">
           {finished
             ? `${t(paper.tries === 1 ? 'insight_try' : 'insight_tries', { n: paper.tries })} · ${dayOf(paper.updated, lang)}`
             : started

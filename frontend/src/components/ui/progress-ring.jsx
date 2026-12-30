@@ -1,6 +1,6 @@
 // How far along something is, as a ring with whatever belongs in the middle.
 // The same green as the bars once it is complete.
-export default function ProgressRing({ percent = 0, label, size = 48, stroke = 5, children, className = '' }) {
+export default function ProgressRing({ percent = 0, label, size = 48, stroke = 5, children, className = '', morph }) {
   const value = Math.min(100, Math.max(0, Math.round(percent)))
   const radius = (size - stroke) / 2
   const length = 2 * Math.PI * radius
@@ -8,6 +8,7 @@ export default function ProgressRing({ percent = 0, label, size = 48, stroke = 5
     <span
       className={`relative inline-grid shrink-0 place-items-center ${className}`}
       style={{ width: size, height: size }}
+      data-morph={morph}
       {...(label
         ? { role: 'progressbar', 'aria-label': label, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': value }
         : { 'aria-hidden': true })}

@@ -68,7 +68,7 @@ export default {
         graphite: {
           DEFAULT: '#2B3A55',
           soft: '#4E5B78',
-          muted: '#6F7B98',
+          muted: '#5F6B88',
         },
         rule: {
           DEFAULT: '#CFE1EC',

@@ -7,6 +7,6 @@ export function searchAll(query) {
   return rankEntries(SEARCH_INDEX, query).map((entry) => ({
     subjectSlug: entry.s,
     subjectTitle: entry.st,
-    chapter: { id: entry.id, title: entry.t, slug: entry.sl },
+    chapter: { id: entry.id, title: entry.t, titleBm: entry.tb, slug: entry.sl },
   }))
 }

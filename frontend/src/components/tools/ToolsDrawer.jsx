@@ -4,7 +4,8 @@ import ToolCard, { CardContext } from './ToolCard'
 import { useT } from '../../lib/i18n'
 
 // The Tools tab: everything taken off the dashboard with its X, plus the tools
-// that only live here. Each opens inside this panel and can go back on the board.
+// that only live here. Each opens inside this panel and can go back on the board,
+// except on a phone, where the dashboard is not arranged (no `onRestore`).
 // Shows a dashboard tile that lives in the Tools tab. The tile itself stays
 // mounted by the board; its element is only lent to this panel while open.
 function Parked({ host }) {
@@ -31,7 +32,7 @@ export default function ToolsDrawer({ items, pick, onPick, onRestore, onClose, h
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             {t('tools_title')}
           </button>
-          {open.board && (
+          {open.board && onRestore && (
             <button type="button" data-testid={`restore-${open.id}`} onClick={() => onRestore(open.id)} className="btn btn-quiet btn-sm">
               <LayoutDashboard className="h-4 w-4" aria-hidden="true" />
               {t('tools_putBack')}
@@ -63,7 +64,7 @@ export default function ToolsDrawer({ items, pick, onPick, onRestore, onClose, h
               </span>
               <span className="font-print text-[17px] leading-5">{name}</span>
             </button>
-            {board && (
+            {board && onRestore && (
               <button
                 type="button"
                 onClick={() => onRestore(id)}
@@ -77,7 +78,7 @@ export default function ToolsDrawer({ items, pick, onPick, onRestore, onClose, h
           </li>
         ))}
       </ul>
-      <p className="small-print mt-4">{t('tools_hint')}</p>
+      {onRestore && <p className="small-print mt-4">{t('tools_hint')}</p>}
     </ToolCard>
   )
 }

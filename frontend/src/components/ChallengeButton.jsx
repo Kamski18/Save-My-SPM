@@ -1,14 +1,17 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Swords, Check, Timer } from 'lucide-react'
 import { createChallenge, useAccount } from '../lib/account'
+import { playable } from '../lib/challenge'
+import { errorText } from '../lib/said-error'
+import { scoreSet } from '../lib/scoring'
 import { hasSupabase } from '../lib/supabase'
 import { useT } from '../lib/i18n'
 
 // "Challenge a friend" sits on the result screen because that is the moment the
 // reader owns a score worth comparing. The questions and answers are copied into
 // the challenge row, so the other player gets this exact set.
-export default function ChallengeButton({ setKey, setLabel, questions = [], answers = {}, score, seconds = null }) {
+export default function ChallengeButton({ setKey, setLabel, questions = [], answers = {}, seconds = null }) {
   const { user } = useAccount()
   const { t } = useT()
   const [open, setOpen] = useState(false)
@@ -19,7 +22,10 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
 
-  if (!hasSupabase || !setKey || !score?.total) return null
+  const played = useMemo(() => playable(questions, answers), [questions, answers])
+  const score = useMemo(() => scoreSet(played.questions, played.answers), [played])
+
+  if (!hasSupabase || !setKey || !score.total) return null
 
   if (!user) {
     return (
@@ -41,8 +47,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
         opponent,
         setKey,
         setLabel,
-        questions,
-        answers,
+        ...played,
         score,
         seconds,
         minutes: Number(minutes) > 0 ? Number(minutes) : null,
@@ -54,7 +59,7 @@ export default function ChallengeButton({ setKey, setLabel, questions = [], answ
       setByTime(false)
       setOpen(false)
     } catch (err) {
-      setError(err.message)
+      setError(errorText(err, t))
     } finally {
       setBusy(false)
     }

@@ -2,11 +2,21 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { RotateCw } from 'lucide-react'
 import PaperHeader from '../components/trials/paper-header'
+import { loadFigureSizes } from '../components/trials/paper-figure'
 import { PageMessage } from '../components/ui/page-header'
 import McqPaper from '../components/trials/mcq-paper'
 import ClozePaper from '../components/trials/cloze-paper'
-import { getTrial, getTrialPaper, loadTrialPaper, nextPaperAfter } from '../content/trials'
+import { getTrial, getTrialPaper, loadTrialPaper } from '../content/trials'
+import { usePace } from '../components/trials/paper-clock'
+import { getPaperRecord } from '../lib/trials'
 import { useT } from '../lib/i18n'
+
+// Which chapter each question tests, for the results. A paper without it still
+// opens; it only says less at the end.
+const loadTopics = (trialId) =>
+  import('../content/trials/topics')
+    .then(({ TRIAL_TOPICS }) => TRIAL_TOPICS[trialId] || [])
+    .catch(() => [])
 
 export default function TrialPaper() {
   const { t } = useT()
@@ -15,8 +25,8 @@ export default function TrialPaper() {
   const paper = getTrialPaper(trialId, paperId)
   const trialKey = trial?.id
   const paperKey = paper?.id
-  const next = nextPaperAfter(trialId, paperId)
 
+  const pace = usePace()
   const [data, setData] = useState(null)
   const [error, setError] = useState(false)
   const [reloadKey, setReloadKey] = useState(0)
@@ -27,9 +37,9 @@ export default function TrialPaper() {
     setData(null)
     setError(false)
 
-    loadTrialPaper(trialKey, paperKey)
-      .then((payload) => {
-        if (alive) setData(payload)
+    Promise.all([loadTrialPaper(trialKey, paperKey), loadTopics(trialKey), loadFigureSizes()])
+      .then(([payload, topics]) => {
+        if (alive) setData({ ...payload, topics, of: `${trialKey}/${paperKey}` })
       })
       .catch(() => {
         if (alive) setError(true)
@@ -68,10 +78,13 @@ export default function TrialPaper() {
   }
 
   // The header needs nothing from the file, so it is there from the start.
-  if (!data) {
+  // Going on to the next paper keeps this page, so check whose questions these are.
+  const id = `${trialKey}/${paperKey}`
+  if (data?.of !== id) {
+    const record = getPaperRecord(trialKey, paperKey)
     return (
       <div className="page-in">
-        <PaperHeader trial={trial} paper={paper} />
+        <PaperHeader trial={trial} paper={paper} best={record?.best ?? null} pace={record?.draft?.finished ? null : pace} />
         <div className="page-container page-pad-compact">
           <div className="sheet-quiet h-72 animate-pulse motion-reduce:animate-none" />
           <p className="sr-only" role="status">
@@ -85,14 +98,16 @@ export default function TrialPaper() {
   if (paper.kind === 'mcq') {
     return (
       <McqPaper
+        key={id}
         trial={trial}
         paper={paper}
         questions={data.questions}
         passages={data.passages || []}
-        next={next}
+        topics={data.topics}
+        pace={pace}
       />
     )
   }
 
-  return <ClozePaper trial={trial} paper={paper} data={data} next={next} />
+  return <ClozePaper key={id} trial={trial} paper={paper} data={data} topics={data.topics} pace={pace} />
 }

@@ -1,7 +1,14 @@
-import { useEffect, useState } from 'react'
-import { Check, X, Trash2, ChevronDown, ShieldCheck } from 'lucide-react'
+import { useCallback, useEffect, useState } from 'react'
+import { Check, ChevronDown, Trash2, X } from 'lucide-react'
+import PeoplePanel from '../components/community/people-panel'
+import ReportQueue from '../components/community/report-queue'
+import PageHeader, { BackLink } from '../components/ui/page-header'
+import { letterAt } from '../components/ui/question'
+import { SUBJECTS } from '../content/subjects'
+import { feedError } from '../lib/feed'
+import { dateLocale, localized, useT } from '../lib/i18n'
+import { send } from '../lib/send'
 import { supabase } from '../lib/supabase'
-import SectionLabel from '../components/ui/section-label'
 import FinishDialog from '../components/trials/finish-dialog'
 import MathText from '../components/MathText'
 
@@ -9,223 +16,121 @@ import MathText from '../components/MathText'
 // and the route renders the ordinary 404 for anyone the database does not call
 // an admin. The writes below would be refused by row-level security even if
 // someone forced this page to render.
-const FILTERS = [
-  { key: 'pending', label: 'Pending' },
-  { key: 'approved', label: 'Approved' },
-  { key: 'rejected', label: 'Rejected' },
-]
+const CHIP =
+  'tap inline-flex h-11 shrink-0 items-center gap-1.5 rounded-full border-2 border-graphite/25 px-3.5 font-print text-[16px] text-graphite-soft aria-pressed:border-graphite aria-pressed:bg-highlight-yellow aria-pressed:text-graphite dark:border-paper/25 dark:text-paper/70 dark:aria-pressed:text-graphite sm:h-9'
 
-const SETUP = 'The community tables are not in this Supabase project yet. Run the SQL at the end of supabase/schema.sql.'
-
-const CHIP = {
-  pending: 'border-amber-500/40 text-amber-700 dark:border-amber-400/30 dark:text-amber-300',
-  approved: 'border-emerald-500/30 text-emerald-700 dark:border-emerald-400/30 dark:text-emerald-300',
-  rejected: 'border-red-500/30 text-red-600 dark:border-red-400/30 dark:text-red-400',
+const STATUS = {
+  pending: { label: 'community_pending', className: '' },
+  approved: { label: 'community_approvedState', className: '!bg-highlight-green !text-graphite' },
+  rejected: { label: 'community_rejected', className: '!bg-highlight-pink !text-graphite' },
 }
 
-function ReviewCard({ item, busy, onStatus, onDelete }) {
+const subjectOf = (slug, lang) => {
+  const subject = SUBJECTS.find((item) => item.slug === slug)
+  return subject ? localized(subject.name, lang) : slug
+}
+
+const BUTTON = 'tap btn btn-sm btn-quiet max-sm:!h-11'
+
+// One upload waiting for a decision: `size` says how long it is, and the
+// children are what a reader would see.
+function ReviewCard({ item, size, busy, onStatus, onDelete, children }) {
+  const { t, lang } = useT()
   const [open, setOpen] = useState(false)
-  const questions = item.questions || []
-  const total = questions.reduce((sum, question) => sum + (Number(question.marks) || 1), 0)
+  const status = STATUS[item.status] || STATUS.pending
 
   return (
-    <article className="set-card border border-rule bg-surface-light dark:border-rule-dark dark:bg-surface-dark">
-      <header className="flex flex-wrap items-start justify-between gap-2 border-b border-rule px-4 py-3 dark:border-rule-dark">
-        <div className="min-w-0">
-          <h3 className="font-serif text-[1.05rem] leading-snug text-graphite dark:text-paper">{item.title}</h3>
-          <p className="mt-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-            {item.subject}
-            {item.chapter ? ` · ${item.chapter}` : ''} · {questions.length} question
-            {questions.length === 1 ? '' : 's'} · {total} marks · {item.author_name} ·{' '}
-            {new Date(item.created_at).toLocaleDateString()}
+    <article className="sheet p-4">
+      <header className="flex flex-wrap items-start justify-between gap-2">
+        <div className="min-w-0 flex-1 basis-56">
+          <h3 className="break-words title-card">{item.title}</h3>
+          <p className="mt-1 break-words small-print">
+            {[subjectOf(item.subject, lang), item.chapter, size, item.author_name, new Date(item.created_at).toLocaleDateString(dateLocale(lang), { day: 'numeric', month: 'short', year: 'numeric' })]
+              .filter(Boolean)
+              .join(' · ')}
           </p>
         </div>
-        <span
-          className={`border px-2 py-0.5 text-[12.5px] font-print ${CHIP[item.status] || ''}`}
-        >
-          {item.status}
-        </span>
+        <span className={`tag ${status.className}`}>{t(status.label)}</span>
       </header>
 
-      <div className="flex flex-wrap items-center gap-2 px-4 py-2.5">
-        <button
-          type="button"
-          onClick={() => onStatus(item, 'approved')}
-          disabled={busy || item.status === 'approved'}
-          className="tap inline-flex h-8 items-center gap-1.5 border border-emerald-600/40 bg-emerald-600 px-3 text-[13.5px] font-print text-white transition-colors hover:bg-emerald-700 disabled:opacity-40"
-        >
-          <Check className="h-3 w-3" aria-hidden="true" />
-          Approve
+      <div className="mt-3 flex flex-wrap items-center gap-2">
+        <button type="button" onClick={() => onStatus(item, 'approved')} disabled={busy || item.status === 'approved'} className="tap btn btn-sm btn-primary max-sm:!h-11">
+          <Check className="h-4 w-4" aria-hidden="true" />
+          {t('ad_approve')}
         </button>
-        <button
-          type="button"
-          onClick={() => onStatus(item, 'rejected')}
-          disabled={busy || item.status === 'rejected'}
-          className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-3 text-[13.5px] font-print text-graphite-muted transition-colors hover:border-red-500/50 hover:text-red-600 disabled:opacity-40 dark:border-rule-dark dark:text-paper/45 dark:hover:text-red-400"
-        >
-          <X className="h-3 w-3" aria-hidden="true" />
-          Reject
+        <button type="button" onClick={() => onStatus(item, 'rejected')} disabled={busy || item.status === 'rejected'} className={BUTTON}>
+          <X className="h-4 w-4" aria-hidden="true" />
+          {t('ad_reject')}
         </button>
-        <button
-          type="button"
-          onClick={() => setOpen(!open)}
-          aria-expanded={open}
-          className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-3 text-[13.5px] font-print text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:text-paper"
-        >
-          <ChevronDown
-            className={`h-3 w-3 transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
-            aria-hidden="true"
-          />
-          {open ? 'Hide' : 'Review'}
+        <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} className={BUTTON}>
+          <ChevronDown className={`h-4 w-4 transition-transform motion-reduce:transition-none ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
+          {t(open ? 'ad_close' : 'ad_read')}
         </button>
-        <button
-          type="button"
-          onClick={() => onDelete(item)}
-          title="Delete for good"
-          disabled={busy}
-          className="tap ml-auto inline-flex h-8 items-center gap-1.5 px-2 text-[13.5px] font-print text-graphite-muted transition-colors hover:text-red-600 disabled:opacity-40 dark:text-paper/45 dark:hover:text-red-400"
-        >
-          <Trash2 className="h-3 w-3" aria-hidden="true" />
-          Delete
+        <button type="button" onClick={() => onDelete(item)} disabled={busy} className={`${BUTTON} btn-danger ml-auto`}>
+          <Trash2 className="h-4 w-4" aria-hidden="true" />
+          {t('delete')}
         </button>
       </div>
 
-      {open && (
-        <div className="divide-y divide-rule border-t border-rule dark:divide-rule-dark dark:border-rule-dark">
-          {questions.map((question, index) => (
-            <div key={index} className="px-4 py-3">
-              <div className="flex items-baseline gap-2">
-                <span className="text-[12.5px] font-semibold tabular-nums text-graphite-muted dark:text-paper/40">
-                  {index + 1}.
-                </span>
-                <div className="min-w-0 flex-1 font-serif text-[1rem] leading-snug text-graphite dark:text-paper">
-                  <MathText>{question.q}</MathText>
-                </div>
-                <span className="shrink-0 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-                  {Number(question.marks) || 1}m
-                </span>
-              </div>
-
-              {Array.isArray(question.choices) && question.choices.length > 0 ? (
-                <div className="mt-2 space-y-1">
-                  {question.choices.map((choice, choiceIndex) => {
-                    const isAnswer = choiceIndex === question.answer
-                    return (
-                      <div
-                        key={choiceIndex}
-                        className={`flex items-start gap-2 border px-3 py-1.5 text-[14.5px] ${
-                          isAnswer
-                            ? 'border-emerald-500/40 bg-emerald-50 text-emerald-800 dark:border-emerald-400/30 dark:bg-emerald-400/10 dark:text-emerald-200'
-                            : 'border-rule/70 text-graphite-soft dark:border-rule-dark/70 dark:text-paper/65'
-                        }`}
-                      >
-                        <span className="font-semibold">{String.fromCharCode(65 + choiceIndex)}</span>
-                        <span className="min-w-0 flex-1">
-                          <MathText>{choice}</MathText>
-                        </span>
-                        {isAnswer && <Check className="mt-0.5 h-3 w-3 shrink-0" aria-hidden="true" />}
-                      </div>
-                    )
-                  })}
-                </div>
-              ) : (
-                question.model && (
-                  <div className="mt-2 border-l-2 border-emerald-500/40 bg-emerald-50/60 px-3 py-2 text-[14.5px] leading-6 text-graphite-soft dark:border-emerald-400/30 dark:bg-emerald-400/[0.07] dark:text-paper/70">
-                    <MathText>{question.model}</MathText>
-                  </div>
-                )
-              )}
-            </div>
-          ))}
-        </div>
-      )}
+      {open && <div className="mt-4 border-t-2 border-rule pt-4 dark:border-rule-dark">{children}</div>}
     </article>
   )
 }
 
-function NoteReviewCard({ item, busy, onStatus, onDelete }) {
-  const [open, setOpen] = useState(false)
-
+function Questions({ questions }) {
+  const { t } = useT()
   return (
-    <article className="set-card border border-rule bg-surface-light dark:border-rule-dark dark:bg-surface-dark">
-      <header className="flex flex-wrap items-start justify-between gap-2 border-b border-rule px-4 py-3 dark:border-rule-dark">
-        <div className="min-w-0">
-          <h3 className="font-serif text-[1.05rem] leading-snug text-graphite dark:text-paper">{item.title}</h3>
-          <p className="mt-1 text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
-            {item.subject}
-            {item.chapter ? ` · ${item.chapter}` : ''} · {item.body.length} characters · {item.author_name} ·{' '}
-            {new Date(item.created_at).toLocaleDateString()}
-          </p>
-        </div>
-        <span
-          className={`border px-2 py-0.5 text-[12.5px] font-print ${CHIP[item.status] || ''}`}
-        >
-          {item.status}
-        </span>
-      </header>
-
-      <div className="flex flex-wrap items-center gap-2 px-4 py-2.5">
-        <button
-          type="button"
-          onClick={() => onStatus(item, 'approved')}
-          disabled={busy || item.status === 'approved'}
-          className="tap inline-flex h-8 items-center gap-1.5 border border-emerald-600/40 bg-emerald-600 px-3 text-[13.5px] font-print text-white transition-colors hover:bg-emerald-700 disabled:opacity-40"
-        >
-          <Check className="h-3 w-3" aria-hidden="true" />
-          Approve
-        </button>
-        <button
-          type="button"
-          onClick={() => onStatus(item, 'rejected')}
-          disabled={busy || item.status === 'rejected'}
-          className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-3 text-[13.5px] font-print text-graphite-muted transition-colors hover:border-red-500/50 hover:text-red-600 disabled:opacity-40 dark:border-rule-dark dark:text-paper/45 dark:hover:text-red-400"
-        >
-          <X className="h-3 w-3" aria-hidden="true" />
-          Reject
-        </button>
-        <button
-          type="button"
-          onClick={() => setOpen(!open)}
-          aria-expanded={open}
-          className="tap inline-flex h-8 items-center gap-1.5 border border-rule px-3 text-[13.5px] font-print text-graphite-muted transition-colors hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:text-paper"
-        >
-          <ChevronDown
-            className={`h-3 w-3 transition-transform duration-200 ${open ? 'rotate-180' : ''}`}
-            aria-hidden="true"
-          />
-          {open ? 'Hide' : 'Review'}
-        </button>
-        <button
-          type="button"
-          onClick={() => onDelete(item)}
-          title="Delete for good"
-          disabled={busy}
-          className="tap ml-auto inline-flex h-8 items-center gap-1.5 px-2 text-[13.5px] font-print text-graphite-muted transition-colors hover:text-red-600 disabled:opacity-40 dark:text-paper/45 dark:hover:text-red-400"
-        >
-          <Trash2 className="h-3 w-3" aria-hidden="true" />
-          Delete
-        </button>
-      </div>
-
-      {open && (
-        <div className="border-t border-rule px-4 py-3 dark:border-rule-dark">
-          <div className="prose-spm max-w-none text-[14.5px] leading-7 text-graphite-soft dark:text-paper/70">
-            <MathText>{item.body}</MathText>
+    <ol className="grid gap-5">
+      {questions.map((question, index) => (
+        <li key={index} className="text-[16.5px] leading-7 text-graphite dark:text-paper">
+          <div className="flex items-baseline gap-2">
+            <span className="tabular-nums small-print">{index + 1}.</span>
+            <div className="min-w-0 flex-1 break-words">
+              <MathText>{question.q}</MathText>
+            </div>
+            <span className="shrink-0 small-print">{t('marksCount', { n: Number(question.marks) || 1 })}</span>
           </div>
-        </div>
-      )}
-    </article>
+          {Array.isArray(question.choices) && question.choices.length > 0 ? (
+            <ul className="mt-2 grid gap-1">
+              {question.choices.map((choice, choiceIndex) => {
+                const isAnswer = choiceIndex === question.answer
+                return (
+                  <li key={choiceIndex} className={`flex items-start gap-2 rounded-lg px-3 py-1.5 ${isAnswer ? 'bg-highlight-green/60 dark:bg-highlight-green/15' : ''}`}>
+                    <span className="font-semibold">{letterAt(choiceIndex)}</span>
+                    <span className="min-w-0 flex-1 break-words">
+                      <MathText>{choice}</MathText>
+                    </span>
+                    {isAnswer && <Check className="mt-1.5 h-4 w-4 shrink-0" role="img" aria-label={t('community_correct')} />}
+                  </li>
+                )
+              })}
+            </ul>
+          ) : (
+            question.model && (
+              <div className="mt-2 break-words rounded-lg bg-highlight-green/40 px-3 py-2 dark:bg-highlight-green/10">
+                <MathText>{question.model}</MathText>
+              </div>
+            )
+          )}
+        </li>
+      ))}
+    </ol>
   )
 }
 
 export default function Admin() {
   const [sets, setSets] = useState(null)
   const [notes, setNotes] = useState(null)
-  const [kind, setKind] = useState('papers')
+  // Reported posts open first when any are waiting, unless a tab was picked.
+  const [picked, setKind] = useState('')
   const [filter, setFilter] = useState('pending')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   const [confirming, setConfirming] = useState(null)
+  const { t } = useT()
+  const [reports, setReports] = useState(null)
+  const kind = picked || (reports > 0 ? 'feed' : 'papers')
+  const countReports = useCallback((count) => setReports(count), [])
 
   useEffect(() => {
     let live = true
@@ -235,7 +140,7 @@ export default function Admin() {
     ]).then(([setsResult, notesResult]) => {
       if (!live) return
       const failure = setsResult.error || notesResult.error
-      setError(failure ? (failure.code === 'PGRST205' ? SETUP : failure.message) : '')
+      setError(failure ? (failure.code === 'PGRST205' ? 'ad_setup' : 'ad_loadFailed') : '')
       setSets(setsResult.data || [])
       setNotes(notesResult.data || [])
     })
@@ -251,10 +156,10 @@ export default function Admin() {
   async function setStatus(item, status) {
     setBusy(true)
     setError('')
-    const { error: updateError } = await supabase.from(table).update({ status }).eq('id', item.id)
+    const { error: updateError } = await send(() => supabase.from(table).update({ status }).eq('id', item.id))
     setBusy(false)
     if (updateError) {
-      setError(updateError.message)
+      setError(feedError(updateError, 'feed_failed'))
       return
     }
     apply((previous) => previous.map((row) => (row.id === item.id ? { ...row, status } : row)))
@@ -263,10 +168,10 @@ export default function Admin() {
   async function remove(item) {
     setBusy(true)
     setError('')
-    const { error: deleteError } = await supabase.from(table).delete().eq('id', item.id)
+    const { error: deleteError } = await send(() => supabase.from(table).delete().eq('id', item.id))
     setBusy(false)
     if (deleteError) {
-      setError(deleteError.message)
+      setError(feedError(deleteError, 'feed_failed'))
       return
     }
     apply((previous) => previous.filter((row) => row.id !== item.id))
@@ -276,116 +181,84 @@ export default function Admin() {
 
   return (
     <div className="page-in">
-      <header className="border-b border-rule dark:border-rule-dark">
-        <div className="page-container page-pad-hero">
-          <SectionLabel>Moderation</SectionLabel>
-          <h1 className="mt-3 max-w-3xl font-serif text-[2.8rem] leading-[0.96] tracking-[-0.035em] text-graphite dark:text-paper sm:text-5xl">
-            What readers sent in.
-          </h1>
-          <p className="mt-3 max-w-2xl text-sm leading-7 text-graphite-soft dark:text-paper/60">
-            Only approved papers and notes appear on the community page. Pending and rejected uploads stay invisible
-            to everyone else, and only this account can see this queue.
-          </p>
-          <p className="mt-3 inline-flex items-center gap-1.5 text-[13.5px] font-print text-graphite-muted dark:text-paper/40">
-            <ShieldCheck className="h-3 w-3" aria-hidden="true" />
-            Admin
-          </p>
-        </div>
-      </header>
+      <PageHeader title={t('st_moderation')} back={<BackLink to="/community">{t('navCommunity')}</BackLink>}>
+        <p className="mt-3 max-w-2xl text-[16px] leading-7 text-graphite-soft dark:text-paper/75">{t('ad_lead')}</p>
+      </PageHeader>
 
-      <div className="page-container page-pad">
-        <div className="flex flex-wrap gap-1.5">
+      <div className="page-container pb-14 pt-6">
+        <div className="flex flex-wrap gap-2" role="group" aria-label={t('st_moderation')}>
           {[
-            { key: 'papers', label: 'Papers' },
-            { key: 'notes', label: 'Notes' },
+            { key: 'papers', label: t('community_papers'), count: (sets || []).filter((item) => item.status === 'pending').length },
+            { key: 'notes', label: t('ad_notes'), count: (notes || []).filter((item) => item.status === 'pending').length },
+            { key: 'feed', label: t('cm_queue'), count: reports },
+            { key: 'people', label: t('st_people') },
           ].map((option) => (
-            <button
-              key={option.key}
-              type="button"
-              onClick={() => setKind(option.key)}
-              aria-pressed={kind === option.key}
-              className={`tap rounded-full border px-3 py-1.5 text-[13.5px] font-print transition-colors ${
-                kind === option.key
-                  ? 'border-school bg-school text-white'
-                  : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
-              }`}
-            >
+            <button key={option.key} type="button" onClick={() => setKind(option.key)} aria-pressed={kind === option.key} className={CHIP}>
               {option.label}
+              {option.count > 0 && <span className="tabular-nums opacity-90">{option.count}</span>}
             </button>
           ))}
         </div>
 
-        <div className="mt-2 flex flex-wrap gap-1.5">
-          {FILTERS.map((option) => {
-            const count = (rows || []).filter((item) => item.status === option.key).length
-            return (
-              <button
-                key={option.key}
-                type="button"
-                onClick={() => setFilter(option.key)}
-                aria-pressed={filter === option.key}
-                className={`tap rounded-full border px-3 py-1.5 text-[13.5px] font-print transition-colors ${
-                  filter === option.key
-                    ? 'border-graphite bg-graphite text-paper dark:border-paper dark:bg-paper dark:text-graphite'
-                    : 'border-rule text-graphite-muted hover:border-graphite/40 hover:text-graphite dark:border-rule-dark dark:text-paper/45 dark:hover:border-paper/30 dark:hover:text-paper'
-                }`}
-              >
-                {option.label} <span className="tabular-nums opacity-60">{count}</span>
-              </button>
-            )
-          })}
+        {/* Always mounted, so its count shows on the tab while papers are open. */}
+        <div hidden={kind !== 'feed'}>
+          <ReportQueue onCount={countReports} />
         </div>
 
-        {error && (
-          <p
-            role="alert"
-            className="mt-4 border border-red-500/30 bg-red-50 px-3 py-2 text-[13.5px] leading-5 text-red-700 dark:border-red-400/30 dark:bg-red-400/10 dark:text-red-300"
-          >
-            {error}
-          </p>
-        )}
+        {kind === 'people' && <PeoplePanel />}
 
-        <div className="mt-4 space-y-3">
-          {rows === null ? (
-            <div className="h-24 animate-pulse border border-rule bg-surface-light/60 dark:border-rule-dark dark:bg-white/[0.03]" />
-          ) : shown.length ? (
-            shown.map((item) =>
-              kind === 'notes' ? (
-                <NoteReviewCard
-                  key={item.id}
-                  item={item}
-                  busy={busy}
-                  onStatus={setStatus}
-                  onDelete={setConfirming}
-                />
-              ) : (
-                <ReviewCard
-                  key={item.id}
-                  item={item}
-                  busy={busy}
-                  onStatus={setStatus}
-                  onDelete={setConfirming}
-                />
-              ),
-            )
-          ) : (
-            <p className="text-[14.5px] text-graphite-muted dark:text-paper/45">
-              Nothing {filter} right now.
+        <div hidden={kind === 'feed' || kind === 'people'}>
+          <div className="seg mt-4" role="group" aria-label={t('ad_status')}>
+            {Object.keys(STATUS).map((key) => (
+              <button key={key} type="button" onClick={() => setFilter(key)} aria-pressed={filter === key} className="tap max-sm:!h-11">
+                {t(STATUS[key].label)}
+                <span className="tabular-nums opacity-90">{(rows || []).filter((item) => item.status === key).length}</span>
+              </button>
+            ))}
+          </div>
+
+          {error && (
+            <p role="alert" className="mt-4 font-print text-[16px] bad">
+              {t(error)}
             </p>
           )}
+
+          <div className="mt-4 grid gap-3.5">
+            {rows === null ? (
+              <div className="h-24 animate-pulse rounded-2xl bg-graphite/5 motion-reduce:animate-none dark:bg-white/[0.04]" />
+            ) : shown.length ? (
+              shown.map((item) => {
+                const questions = item.questions || []
+                const total = questions.reduce((sum, question) => sum + (Number(question.marks) || 1), 0)
+                const size =
+                  kind === 'notes'
+                    ? t('ad_letters', { n: String(item.body || '').length })
+                    : `${t(questions.length === 1 ? 'questionCountOne' : 'trials_questionsCount', { n: questions.length })} · ${t('marksCount', { n: total })}`
+                return (
+                  <ReviewCard key={item.id} item={item} size={size} busy={busy} onStatus={setStatus} onDelete={setConfirming}>
+                    {kind === 'notes' ? (
+                      <div className="prose-spm max-w-none text-[16.5px] leading-7 text-graphite-soft dark:text-paper">
+                        <MathText>{item.body}</MathText>
+                      </div>
+                    ) : (
+                      <Questions questions={questions} />
+                    )}
+                  </ReviewCard>
+                )
+              })
+            ) : (
+              !error && <p className="title-card">{t(`ad_none_${filter}`)}</p>
+            )}
+          </div>
         </div>
       </div>
 
       <FinishDialog
         open={Boolean(confirming)}
-        title={kind === 'notes' ? 'Delete this note?' : 'Delete this paper?'}
-        body={
-          confirming
-            ? `"${confirming.title}" by ${confirming.author_name} will be removed for good, for every reader. This cannot be undone.`
-            : ''
-        }
-        confirmLabel="Delete"
-        cancelLabel="Keep it"
+        title={t(kind === 'notes' ? 'ad_deleteNote' : 'ad_deletePaper')}
+        body={confirming ? t('ad_deleteBody', { title: confirming.title, name: confirming.author_name }) : ''}
+        confirmLabel={t('delete')}
+        cancelLabel={t('keepIt')}
         tone="danger"
         onCancel={() => setConfirming(null)}
         onConfirm={() => {

@@ -1,7 +1,7 @@
 // Scoring rules shared by the quiz result screens, the target-mark display and
 // the strength/weakness analysis. Pure functions only, so they are cheap to test.
 
-import { fillIsCorrect, hasAnswerKey } from './trials.js'
+import { fillIsCorrect, hasAnswerKey, isRightChoice } from './trials.js'
 
 // A question carries an optional `marks` value in the content JSON; every
 // question without one is worth a single mark.
@@ -27,7 +27,7 @@ export function grade(question, chosen) {
   // One-word answers use the same helper as the paper screens.
   const correct = isFill(question)
     ? fillIsCorrect(question, chosen)
-    : isGraded(question) && chosen === question.answer
+    : isGraded(question) && isRightChoice(question, chosen)
   return { correct, marks, earned: correct ? marks : 0 }
 }
 

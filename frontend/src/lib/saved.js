@@ -7,7 +7,8 @@ const EVENT = 'sms-saves-changed'
 
 function read() {
   try {
-    return JSON.parse(localStorage.getItem(SAVES_KEY) || '[]')
+    const value = JSON.parse(localStorage.getItem(SAVES_KEY) || '[]')
+    return Array.isArray(value) ? value.filter((item) => item?.id) : []
   } catch {
     return []
   }

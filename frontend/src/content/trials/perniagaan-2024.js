@@ -37,7 +37,7 @@ export const PERNIAGAAN_2024_TRIALS = [
   niagaTrial('johor', 'Johor'),
   niagaTrial('kedah', 'Kedah'),
   niagaTrial('kelantan', 'Kelantan'),
-  niagaTrial('kelantan-yik', 'Kelantan', { label: 'YIK' }),
+  niagaTrial('kelantan-yik', 'Kelantan', { district: 'YIK' }),
   niagaTrial('kuala-lumpur', 'Kuala Lumpur', { note: 'In Question 21 the paper prints option D as “III dan I”; it is shown as printed.' }),
   niagaTrial('melaka', 'Melaka', { note: 'In Question 7 the paper labels two options B and none C; the second B is shown here as C.' }),
   niagaTrial('negeri-sembilan', 'Negeri Sembilan'),

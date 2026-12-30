@@ -40,7 +40,9 @@ function movePlanner() {
   }
 }
 
-if (typeof localStorage !== 'undefined') movePlanner()
+// Even naming localStorage throws when the browser blocks it, so there is no
+// check out here: movePlanner catches that itself.
+movePlanner()
 
 function readPlan() {
   try {
@@ -58,6 +60,9 @@ function writePlan(list) {
   }
   if (typeof window !== 'undefined') window.dispatchEvent(new Event(EVENT))
 }
+
+// Always from what is stored now, so a change made in another tab is kept.
+export const updatePlan = (change) => writePlan(change(readPlan()))
 
 export function plannedItem(list, to) {
   return list.find((item) => item.to === to && !item.done) || null
@@ -80,7 +85,7 @@ export function withFinished(list, to, today) {
 
 // Puts a chapter, paper or topic on the plan from anywhere on the site.
 export function planIt(fields, now = Date.now()) {
-  writePlan(withPlanned(readPlan(), fields, now))
+  updatePlan((list) => withPlanned(list, fields, now))
 }
 
 // Called when a chapter or a paper is finished.
@@ -104,7 +109,7 @@ export function usePlan() {
   }, [])
   // Same shape as useState's setter, and every reader of the plan hears it.
   const update = useCallback((next) => {
-    writePlan(typeof next === 'function' ? next(readPlan()) : next)
+    updatePlan((list) => (typeof next === 'function' ? next(list) : next))
   }, [])
   return [list, update]
 }

@@ -2,6 +2,7 @@
 // (virtual:content-catalog) covers titles and counts for list pages, so the
 // full notes never sit in the landing bundle.
 import { SUBJECT_FILES } from '../content/files'
+import { loadPart } from './route-preload'
 
 // One file per chapter, generated at build time by build/chapters.js. Loading a
 // chapter used to pull its whole subject (up to ~300 KB gzipped once the quiz
@@ -42,7 +43,7 @@ function loadNoteFile(notesFile) {
     return Promise.resolve('')
   }
 
-  const promise = loader()
+  const promise = loadPart(loader)
   noteCache.set(notesFile, promise)
   promise.catch(() => {
     if (noteCache.get(notesFile) === promise) noteCache.delete(notesFile)

@@ -30,3 +30,17 @@ test('every Paper 1 answer key is zero-based and inside its choices', () => {
     }
   }
 })
+
+// Where a student answers some questions of a section, each is worth the same
+// and the chosen ones add up to the section.
+test('a Paper 2 section with a choice adds up to its marks', () => {
+  for (const name of readdirSync(dir).filter((file) => file.endsWith('.paper2.json'))) {
+    const { sections } = JSON.parse(readFileSync(path.join(dir, name), 'utf8'))
+    for (const section of sections.filter((item) => item.choose)) {
+      for (const question of section.questions) {
+        const marks = question.parts.reduce((sum, part) => sum + part.marks, 0)
+        assert.equal(marks * section.choose, section.marks, `${name} Q${question.n}`)
+      }
+    }
+  }
+})

@@ -40,7 +40,7 @@ export const SAINS_2025_TRIALS = [
   sainsTrial('johor', 'Johor', { source: '2025 Johor Sains K1' }),
   sainsTrial('kedah', 'Kedah', { source: '2025 Kedah Sains K1' }),
   sainsTrial('kelantan', 'Kelantan', { source: '2025 Kelantan Sains K1' }),
-  sainsTrial('kelantan-yik', 'Kelantan', { label: 'YIK', source: '2025 YIK Sains K1' }),
+  sainsTrial('kelantan-yik', 'Kelantan', { place: 'YIK', source: '2025 YIK Sains K1' }),
   sainsTrial('kuala-lumpur', 'Kuala Lumpur', { source: '2025 Kuala Lumpur Sains K1', count: 39, gap: 'The official answer scheme lists Question 9 as a bonus (none of its choices is a recessive trait), so it is left out.' }),
   sainsTrial('melaka', 'Melaka', { source: '2025 Melaka Sains K1' }),
   sainsTrial('negeri-sembilan', 'Negeri Sembilan', { source: '2025 Negeri Sembilan Sains K1' }),

@@ -1,21 +1,16 @@
 import { useEffect, useState } from 'react'
-import { KEYS, pushStudy } from './study.js'
+import { holdPlace } from './scroll-memory.js'
+import { KEYS, pushStudy, readStudy } from './study.js'
 
 const HL_KEY = KEYS.highlights
 const POS_KEY = KEYS.positions
 const EVENT = 'sms-annotations-changed'
+// Clear of the site header and the chapter tabs.
+const LINE_FROM_TOP = 170
 
 // Every id here needs a matching `.hl-<id>` rule in index.css. A highlight
 // colour may also be a #rrggbb the reader picked, which uses `.hl-custom`.
 export const HIGHLIGHT_COLORS = ['butter', 'sage', 'rose']
-
-function read(key, fallback) {
-  try {
-    return JSON.parse(localStorage.getItem(key)) ?? fallback
-  } catch {
-    return fallback
-  }
-}
 
 function write(key, value) {
   try {
@@ -213,12 +208,14 @@ export function selectionAnchor(root) {
 }
 
 export function highlightId(entry) {
-  return `${entry.topic}:${entry.occurrence}:${entry.text.slice(0, 32)}`
+  // Topic numbers repeat across subjects, so the chapter is part of the name.
+  return `${entry.subject}/${entry.chapter}:${entry.topic}:${entry.occurrence}:${entry.text.slice(0, 32)}`
 }
 
 export function addHighlight(entry) {
   const id = highlightId(entry)
-  const list = read(HL_KEY, []).filter((item) => item.id !== id)
+  // Compared by place, not by the saved id: older highlights carry a shorter one.
+  const list = readStudy(HL_KEY).filter((item) => highlightId(item) !== id)
   write(HL_KEY, [...list, { ...entry, id }])
   return id
 }
@@ -226,26 +223,26 @@ export function addHighlight(entry) {
 export function removeHighlight(id) {
   write(
     HL_KEY,
-    read(HL_KEY, []).filter((item) => item.id !== id),
+    readStudy(HL_KEY).filter((item) => item.id !== id),
   )
 }
 
 export function savePosition(position) {
   write(POS_KEY, {
-    ...read(POS_KEY, {}),
+    ...readStudy(POS_KEY),
     [`${position.subject}/${position.chapter}`]: { ...position, at: Date.now() },
   })
 }
 
 export function useAnnotations() {
   const [data, setData] = useState(() => ({
-    highlights: read(HL_KEY, []),
-    positions: read(POS_KEY, {}),
+    highlights: readStudy(HL_KEY),
+    positions: readStudy(POS_KEY),
   }))
 
   useEffect(() => {
     const sync = () =>
-      setData({ highlights: read(HL_KEY, []), positions: read(POS_KEY, {}) })
+      setData({ highlights: readStudy(HL_KEY), positions: readStudy(POS_KEY) })
     window.addEventListener(EVENT, sync)
     window.addEventListener('storage', sync)
     return () => {
@@ -303,24 +300,32 @@ function flashRange(range) {
 }
 
 // Jump back to a saved reading position. The target topic's body is parsed only
-// once it nears the viewport, so the exact sentence is looked for a moment
-// after the jump; the topic heading is a fine fallback.
+// once it nears the viewport, so the topic is held on screen while the notes
+// load, then the exact sentence; the topic heading is a fine fallback.
 export function scrollToPosition(position) {
   if (!position) return
-  const article = document.getElementById(`topic-${position.topic}`)
-  if (!article) return
-  article.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  const id = `topic-${position.topic}`
+  if (!document.getElementById(id)) return
+  holdPlace({ hash: id })
   let tries = 0
   const timer = setInterval(() => {
     tries += 1
-    const node = document.getElementById(`topic-${position.topic}`)
-    const range = node ? anchorRange(node, position.text, position.occurrence) : null
+    const node = document.getElementById(id)
+    const range = anchorRange(node?.querySelector('.note-body-in'), position.text, position.occurrence)
     if (range) {
-      clearInterval(timer)
+      stop()
+      const gap = node.getBoundingClientRect().top - range.getBoundingClientRect().top + LINE_FROM_TOP
+      holdPlace({ anchor: { id, gap } })
       flashRange(range)
-      window.scrollTo({ top: window.scrollY + range.getBoundingClientRect().top - 140, behavior: 'smooth' })
-    } else if (tries > 12) {
-      clearInterval(timer)
+    } else if (tries > 40) {
+      stop()
     }
   }, 200)
+  // The reader has gone somewhere else meanwhile.
+  const events = ['wheel', 'touchstart', 'pointerdown', 'keydown']
+  const stop = () => {
+    clearInterval(timer)
+    for (const name of events) window.removeEventListener(name, stop)
+  }
+  for (const name of events) window.addEventListener(name, stop, { passive: true })
 }

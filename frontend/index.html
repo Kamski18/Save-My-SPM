@@ -10,7 +10,16 @@
       content="KSSM revision notes for Form 4 and Form 5, chapter by chapter. Read the notes, answer practice questions and revise with flashcards."
     />
     <meta name="theme-color" content="#FFFEF7" />
-    <title>Save My SPM — KSSM notes, chapter by chapter</title>
+    <title>Save My SPM: free SPM notes, past papers and a study planner</title>
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Save My SPM" />
+    <meta property="og:title" content="Save My SPM" />
+    <meta property="og:description" content="Free KSSM notes, past papers, practice questions and a study planner for Form 4 and Form 5." />
+    <meta property="og:image" content="https://save-my-spm.vercel.app/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <script>
       ;(() => {
         try {
@@ -25,42 +34,13 @@
         }
       })()
     </script>
-    <!-- Self-hosted copies of the notebook faces (Caveat, Kalam, Patrick
-         Hand, Inter): preloading removes the third-party stylesheet round-trip
-         from the critical path. Latin subsets cover the interface and the
-         Malay/English note copy; missing glyphs fall back to the system
-         stack. -->
-    <link
-      rel="preload"
-      href="/fonts/caveat-latin-var.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="/fonts/patrick-hand-latin.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-      fetchpriority="low"
-    />
-    <link
-      rel="preload"
-      href="/fonts/inter-latin-var.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-      fetchpriority="low"
-    />
-    <link
-      rel="preload"
-      href="/fonts/kalam-latin-400.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-      fetchpriority="low"
-    />
+    <!-- Self-hosted copies of the notebook faces: preloading the two that every
+         page opens with removes a round trip. Pages with body copy in Inter
+         also get it from the route preload below. Latin subsets cover the
+         interface and the Malay/English note copy; missing glyphs fall back to
+         the system stack. -->
+    <link rel="preload" href="/fonts/caveat-latin-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/patrick-hand-latin.woff2" as="font" type="font/woff2" crossorigin />
     <!--route-chunk-preload-->
   </head>
   <body>

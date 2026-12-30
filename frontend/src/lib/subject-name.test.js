@@ -7,6 +7,7 @@ test('a subject is the same one in either language', () => {
   assert.equal(subjectId('Maths'), 'Mathematics')
   assert.equal(subjectName('Geography', 'ms'), 'Geografi')
   assert.equal(subjectName('Maths', 'ms'), 'Matematik')
+  assert.equal(subjectName('Malay', 'ms'), 'Bahasa Melayu')
 })
 
 test('anything that is not a subject is kept as written', () => {

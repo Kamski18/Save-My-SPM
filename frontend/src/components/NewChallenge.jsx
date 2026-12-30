@@ -8,9 +8,11 @@ import { CATALOG } from 'virtual:content-catalog'
 import { TRIALS, loadTrialPaper, trialSubjectName } from '../content/trials'
 import { hasChapter, loadChapter } from '../lib/content'
 import { createChallenge, useAccount } from '../lib/account'
+import { errorText } from '../lib/said-error'
 import { marksOf } from '../lib/scoring'
 import { shuffleQuestions } from '../lib/quiz-choices'
-import { subjectId } from '../lib/subject-name'
+import { setLabelIn, subjectId } from '../lib/subject-name'
+import { trialTitle } from './trials/paper-header'
 import BookCover from './ui/subject-art'
 
 // A challenge no longer has to start from a result screen. Here the challenger
@@ -35,7 +37,7 @@ const PAPERS = TRIALS.flatMap((trial) =>
       value: `${trial.id}::${paper.id}`,
       trial,
       paper,
-      label: `${trialSubjectName(trial.subject)} · ${trial.state} ${trial.year} · ${paper.name}`,
+      label: `${trialSubjectName(trial.subject)} · ${trialTitle(trial)} · ${paper.name}`,
     })),
 )
 
@@ -158,6 +160,10 @@ export default function NewChallenge({ onSent }) {
               choices: question.choices,
               answer: question.answer,
               marks: question.marks,
+              figure: question.figure,
+              figures: question.figures,
+              optionFigure: question.optionFigure,
+              passage: data.passages?.find((item) => item.id === question.passage),
             })),
           ),
         )
@@ -176,16 +182,16 @@ export default function NewChallenge({ onSent }) {
   function label() {
     if (source === 'trial' && selectedPaper) {
       return {
-        key: `trial/${selectedPaper.trial.id}/${selectedPaper.paper.id}`,
-        label: `${trialSubjectName(selectedPaper.trial.subject)} · ${selectedPaper.trial.state} ${selectedPaper.trial.year} · ${selectedPaper.paper.name}`,
+        setKey: `trial/${selectedPaper.trial.id}/${selectedPaper.paper.id}`,
+        setLabel: `${trialSubjectName(selectedPaper.trial.subject)} · ${trialTitle(selectedPaper.trial)} · ${selectedPaper.paper.name}`,
       }
     }
     if (source === 'community' && selectedSet) {
-      return { key: `community/${selectedSet.id}`, label: selectedSet.title }
+      return { setKey: `community/${selectedSet.id}`, setLabel: selectedSet.title }
     }
     return {
-      key: `practice/${subject}/${selectedChapter?.slug || ''}`,
-      label: `${subjectName} · ${selectedChapter?.title || 'Practice'}`,
+      setKey: `practice/${subject}/${selectedChapter?.slug || ''}`,
+      setLabel: `${subjectName} · ${selectedChapter?.title || 'Practice'}`,
     }
   }
 
@@ -207,7 +213,8 @@ export default function NewChallenge({ onSent }) {
         // often than chance (Chemistry and Economics almost always), so the
         // copied set is reordered here. The seed is fresh per send: both players
         // get the same arrangement, and a rematch is in a different order.
-        questions: shuffleQuestions(questions, `challenge-${meta.key}-${Date.now()}`),
+        // A trial paper keeps its printed order: its pictures are labelled A to D.
+        questions: source === 'trial' ? questions : shuffleQuestions(questions, `challenge-${meta.setKey}-${Date.now()}`),
         minutes: Number(minutes) > 0 ? Number(minutes) : null,
         byTime,
         targetMarks: Number(target) > 0 ? Number(target) : null,
@@ -220,7 +227,7 @@ export default function NewChallenge({ onSent }) {
       setOpen(false)
       onSent?.()
     } catch (sendError) {
-      setError(sendError.message)
+      setError(errorText(sendError, t))
     } finally {
       setBusy(false)
     }
@@ -298,7 +305,7 @@ export default function NewChallenge({ onSent }) {
                 <select value={selectedChapter?.slug || ''} onChange={(event) => setChapter(event.target.value)} className="field">
                   {chapters.map((item) => (
                     <option key={item.slug} value={item.slug}>
-                      {item.title}
+                      {(lang === 'ms' && item.titleBm) || item.title}
                     </option>
                   ))}
                 </select>
@@ -309,7 +316,7 @@ export default function NewChallenge({ onSent }) {
               <select value={selectedPaper?.value || ''} onChange={(event) => setPaper(event.target.value)} className="field">
                 {PAPERS.map((item) => (
                   <option key={item.value} value={item.value}>
-                    {item.label}
+                    {setLabelIn(item.label, lang, t('paperWord'))}
                   </option>
                 ))}
               </select>

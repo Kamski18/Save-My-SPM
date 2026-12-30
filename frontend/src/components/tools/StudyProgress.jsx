@@ -6,11 +6,13 @@ import ToolCard from './ToolCard'
 import { percentOf } from '../ui/progress-bar'
 import ProgressRing from '../ui/progress-ring'
 import BookCover from '../ui/subject-art'
+import { usePaperName } from '../trials/paper-tile'
 import { FORMS, SUBJECTS, formLabel } from '../../content/subjects'
 import { TRIALS, trialPlace, trialSubjectName } from '../../content/trials'
 import { chapterProgress, subjectNoteProgress, useNoteProgress } from '../../lib/note-progress'
 import { paperPath, paperProgress, useTrialRecords } from '../../lib/trials'
 import { subjectId, subjectName } from '../../lib/subject-name'
+import { useSetup } from '../../lib/setup'
 import { useT } from '../../lib/i18n'
 
 const NOTE_SUBJECTS = SUBJECTS.filter((subject) => subject.active && CATALOG[subject.slug])
@@ -26,7 +28,7 @@ function ContinueRow({ to, subject, title, note, percent }) {
       <Link to={to} className="tap-row sheet-quiet sheet-link flex items-center gap-3 p-2.5">
         <BookCover mini name={subject} className="w-9" />
         <span className="min-w-0 flex-1">
-          <span className="block truncate font-print text-[17.5px] leading-6 text-graphite dark:text-paper">{title}</span>
+          <span className="block break-words font-print text-[17.5px] leading-6 text-graphite dark:text-paper">{title}</span>
           <span className="block truncate small-print">{note}</span>
         </span>
         <ProgressRing percent={percent} label={title} size={46}>
@@ -40,17 +42,17 @@ function ContinueRow({ to, subject, title, note, percent }) {
 // Every subject as its book, with how much of it is done written under it.
 function Shelf({ rows }) {
   return (
-    <ul className="mt-4 grid grid-cols-5 gap-x-2.5 gap-y-3.5 [@container(min-width:460px)]:grid-cols-6">
+    <ul className="mt-4 grid grid-cols-4 gap-x-2.5 gap-y-3.5 [@container(min-width:400px)]:grid-cols-5 [@container(min-width:460px)]:grid-cols-6 [@container(min-width:640px)]:grid-cols-8 [@container(min-width:840px)]:grid-cols-10">
       {rows.map(({ to, subject, name, done, total }) => (
         <li key={to} className="min-w-0">
-          <Link to={to} title={name} className="tap group block rounded-lg">
+          <Link to={to} title={name} className="tap group flex h-full flex-col rounded-lg">
             <BookCover
               mini
               name={subject}
               className="w-full transition-transform group-hover:-translate-y-1 motion-reduce:transition-none"
             />
-            <span className="mt-1 block truncate font-print text-[13.5px] leading-5 text-graphite-soft dark:text-paper/70">{name}</span>
-            <span className="relative block h-1.5 overflow-hidden rounded-full bg-graphite/15 dark:bg-paper/15">
+            <span className="mb-0.5 mt-1 block flex-1 break-words font-print text-[13.5px] leading-4 text-graphite-soft dark:text-paper/70">{name}</span>
+            <span className="relative block h-1.5 shrink-0 overflow-hidden rounded-full bg-graphite/15 dark:bg-paper/15">
               <span
                 className={`block h-full rounded-full ${done === total ? 'bg-doodle-green' : 'bg-doodle-blue'}`}
                 style={{ width: `${percentOf(done, total)}%` }}
@@ -81,7 +83,10 @@ export function NotesProgress() {
   const unfinished = started.filter((item) => !item.complete).slice(0, CONTINUE)
   const finished = chapters.filter((item) => item.complete).length
 
-  const [form, setForm] = useState(() => started[0]?.subject.form || NOTE_FORMS[NOTE_FORMS.length - 1]?.id)
+  const [picked, setForm] = useState('')
+  const { form: mine } = useSetup()
+  const [first] = useState(() => started[0]?.subject.form)
+  const form = picked || first || mine || NOTE_FORMS[NOTE_FORMS.length - 1]?.id
   const rows = NOTE_SUBJECTS.filter((subject) => subject.form === form).map((subject) => ({
     to: `/subject/${subject.slug}`,
     subject: subject.name.en,
@@ -134,6 +139,7 @@ export function NotesProgress() {
 
 export function PapersProgress() {
   const { t, lang } = useT()
+  const paperName = usePaperName()
   const records = useTrialRecords()
 
   const papers = PAPERS.map(({ trial, paper }) => {
@@ -177,7 +183,7 @@ export function PapersProgress() {
               to={paperPath(trial.id, paper.id)}
               subject={subjectId(trialSubjectName(trial.subject))}
               title={`${trialPlace(trial)} ${trial.year}`}
-              note={`${subjectName(trialSubjectName(trial.subject), lang)}, ${paper.name}`}
+              note={`${subjectName(trialSubjectName(trial.subject), lang)}, ${paperName(paper)}`}
               percent={percent}
             />
           ))}

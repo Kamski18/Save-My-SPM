@@ -127,10 +127,10 @@
       "n": 12,
       "stem": "Urus niaga berikut diambil daripada Kedai Hamdan:\n2023 Julai 20 Terima cek daripada Akaun Belum Terima iaitu Mawar Enterprise berjumlah RM2 450 Apakah catatan yang betul dalam Buku Tunai?",
       "choices": [
-        "Dt. Buku Tunai (petikan) Tarikh Butir Tunai Bank 2023 RM RM Julai 20 Mawar Enterprise 2 450",
-        "Dt. Buku Tunai (petikan)\n\nTarikh Butir Tunai Bank 2023 RM RM Julai 20 Mawar Enterprise 2 450",
-        "Buku Tunai (petikan) Kt.\n\nTarikh Butir Tunai Bank 2023 RM RM Julai 20 Mawar Enterprise 2 450",
-        "Buku Tunai (petikan) Kt.\n\nTarikh Butir Tunai Bank 2023 RM RM Julai 20 Mawar Enterprise 2 450"
+        "Dt. Buku Tunai (petikan)\n\n| Tarikh | Butir | Tunai | Bank |\n| --- | --- | --- | --- |\n| 2023 | | RM | RM |\n| Julai 20 | Mawar Enterprise | 2 450 | |",
+        "Dt. Buku Tunai (petikan)\n\n| Tarikh | Butir | Tunai | Bank |\n| --- | --- | --- | --- |\n| 2023 | | RM | RM |\n| Julai 20 | Mawar Enterprise | | 2 450 |",
+        "Buku Tunai (petikan) Kt.\n\n| Tarikh | Butir | Tunai | Bank |\n| --- | --- | --- | --- |\n| 2023 | | RM | RM |\n| Julai 20 | Mawar Enterprise | 2 450 | |",
+        "Buku Tunai (petikan) Kt.\n\n| Tarikh | Butir | Tunai | Bank |\n| --- | --- | --- | --- |\n| 2023 | | RM | RM |\n| Julai 20 | Mawar Enterprise | | 2 450 |"
       ],
       "answer": 1
     },
@@ -231,7 +231,7 @@
         "Akaun Bank Akaun Hutang lapuk terpulih",
         "Akaun Belum Terima Akaun Hutang lapuk terpulih"
       ],
-      "answer": null
+      "answer": 2
     },
     {
       "n": 22,
@@ -242,7 +242,7 @@
         "RM 39 000",
         "RM 43 000"
       ],
-      "answer": null
+      "answer": 3
     },
     {
       "n": 23,
@@ -253,7 +253,7 @@
         "Apabila kos asal mesin kurang daripada harga pelupusan mesin.",
         "Apabila harga pelupusan mesin kurang daripada nilai buku mesin."
       ],
-      "answer": null
+      "answer": 1
     },
     {
       "n": 24,
@@ -264,7 +264,7 @@
         "Kesilapan songsang",
         "Kesilapan ketinggalan satu catatan"
       ],
-      "answer": null
+      "answer": 3
     },
     {
       "n": 25,
@@ -275,7 +275,7 @@
         "RM4 040",
         "RM4 200"
       ],
-      "answer": null
+      "answer": 2
     },
     {
       "n": 26,
@@ -286,7 +286,7 @@
         "Menurun tetapi masih mampu membayar hutang",
         "Meningkat terlalu tinggi dan kurang memberi pulangan"
       ],
-      "answer": null
+      "answer": 0
     },
     {
       "n": 27,
@@ -297,7 +297,7 @@
         "Rugi Bersih RM16 000",
         "Rugi Bersih RM18 000"
       ],
-      "answer": null
+      "answer": 0
     },
     {
       "n": 28,
@@ -308,7 +308,7 @@
         "RM7 014",
         "RM8 194"
       ],
-      "answer": null
+      "answer": 2
     },
     {
       "n": 29,
@@ -319,7 +319,7 @@
         "Baki debit di penyata bank RM6 370",
         "Baki debit di penyata bank RM7 770"
       ],
-      "answer": null
+      "answer": 0
     },
     {
       "n": 30,
@@ -330,7 +330,7 @@
         "II dan III",
         "III dan IV"
       ],
-      "answer": null
+      "answer": 1
     },
     {
       "n": 31,
@@ -352,7 +352,7 @@
         "Faedah atas modal",
         "Faedah atas ambilan"
       ],
-      "answer": 1
+      "answer": 0
     },
     {
       "n": 33,
@@ -363,7 +363,7 @@
         "II dan IV",
         "III dan IV"
       ],
-      "answer": 3
+      "answer": 1
     },
     {
       "n": 34,
@@ -374,7 +374,7 @@
         "II dan IV",
         "III dan IV"
       ],
-      "answer": 2
+      "answer": 0
     },
     {
       "n": 35,
@@ -385,7 +385,7 @@
         "RM3 500",
         "RM6 000"
       ],
-      "answer": 0
+      "answer": 3
     },
     {
       "n": 36,
@@ -407,7 +407,7 @@
         "RM1 800 RM 600",
         "RM2 760 RM 100"
       ],
-      "answer": 2
+      "answer": 1
     },
     {
       "n": 38,
@@ -418,7 +418,7 @@
         "II dan III",
         "III dan IV"
       ],
-      "answer": 0
+      "answer": 3
     },
     {
       "n": 39,
@@ -429,7 +429,7 @@
         "RM7 150",
         "RM9 550"
       ],
-      "answer": 1
+      "answer": 2
     },
     {
       "n": 40,
@@ -440,7 +440,7 @@
         "Kos pengeluaran",
         "Unit pengeluaran"
       ],
-      "answer": null
+      "answer": 3
     }
   ]
 }

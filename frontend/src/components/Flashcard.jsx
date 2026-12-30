@@ -15,7 +15,6 @@ const cardText = (value) =>
 export default function Flashcard({ front, back, index }) {
   const [flipped, setFlipped] = useState(false)
   const { t } = useT()
-  const flipLabel = t('flip')
 
   return (
     <button
@@ -24,17 +23,18 @@ export default function Flashcard({ front, back, index }) {
       data-testid={`flashcard-${index}`}
       className={`flip-card tap-card ${flipped ? 'flipped' : ''} block min-h-[14rem] w-full text-left sm:min-h-[15rem]`}
       aria-pressed={flipped}
-      aria-label={flipped ? flipLabel : `${flipLabel}: ${front}`}
     >
+      <span className="sr-only">{t('flip')}: </span>
       <div className="flip-card-inner h-full">
-        <div className="sheet flip-face relative grid place-items-center p-6 text-center text-graphite dark:text-paper">
+        {/* Only the side that is up is read out. */}
+        <div aria-hidden={flipped} className="sheet flip-face relative grid place-items-center p-6 text-center text-graphite dark:text-paper">
           <span className="num absolute left-4 top-4" aria-hidden="true">
             {index + 1}
           </span>
           <RotateCw className="absolute bottom-4 right-4 h-5 w-5 opacity-40" aria-hidden="true" />
           <div className="max-w-full text-lg font-medium leading-snug sm:text-xl" {...cardText(front)} />
         </div>
-        <div className="sheet flip-face flip-back relative grid place-items-center !bg-highlight-green p-6 text-center !text-graphite">
+        <div aria-hidden={!flipped} className="sheet flip-face flip-back relative grid place-items-center !bg-highlight-green p-6 text-center !text-graphite">
           <RotateCw className="absolute bottom-4 right-4 h-5 w-5 opacity-40" aria-hidden="true" />
           <div className="max-w-full text-[17px] font-medium leading-relaxed" {...cardText(back)} />
         </div>

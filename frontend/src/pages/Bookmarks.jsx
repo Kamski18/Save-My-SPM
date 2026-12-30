@@ -35,12 +35,12 @@ function SavedCard({ item, onRemove }) {
         </button>
       </div>
 
-      <div className="mt-2 text-[16px] leading-7 text-graphite dark:text-paper/85">
+      <div className="mt-2 text-[16px] leading-7 text-graphite [overflow-wrap:anywhere] dark:text-paper/85">
         <MathText>{item.text}</MathText>
       </div>
 
       {item.kind === 'question' && item.answer && (
-        <div className="mt-3 rounded-xl bg-highlight-green/40 px-3 py-2 text-[16px] leading-6 text-graphite dark:bg-highlight-green/10 dark:text-paper/85">
+        <div className="mt-3 rounded-xl bg-highlight-green/40 px-3 py-2 text-[16px] leading-6 text-graphite [overflow-wrap:anywhere] dark:bg-highlight-green/10 dark:text-paper/85">
           <span className="sr-only">{t('saved_answer')}: </span>
           <MathText>{item.answer}</MathText>
         </div>
@@ -58,7 +58,7 @@ function SavedCard({ item, onRemove }) {
 }
 
 export default function Bookmarks() {
-  const { t } = useT()
+  const { t, lang } = useT()
   const { list } = useBookmarks()
   const { positions } = useAnnotations()
   const { list: saved, remove: removeSaved } = useSaved()
@@ -101,7 +101,7 @@ export default function Bookmarks() {
 
       <div className="page-container space-y-10 pb-14 pt-6">
         {chapters.length > 0 && (
-          <ul aria-label={t('chaptersHeading')} className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
+          <ul aria-label={t('chaptersHeading')} className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-4">
             {chapters.map(({ subjectSlug, chapter, meta, position }) => (
               <li key={`${subjectSlug}/${chapter.slug}`}>
                 <ChapterCard
@@ -109,7 +109,7 @@ export default function Bookmarks() {
                   subjectSlug={subjectSlug}
                   subject={meta.name.en}
                   chapter={chapter}
-                  resume={position?.title || ''}
+                  resume={(lang === 'ms' && position?.titleBm) || position?.title || ''}
                   progress={chapterProgress(noteProgress, subjectSlug, chapter)}
                 />
               </li>
@@ -120,7 +120,7 @@ export default function Bookmarks() {
         {groups.map((group) => (
           <section key={group.title}>
             <h2 className="title-section">{group.title}</h2>
-            <ul className="mt-4 grid gap-3.5 md:grid-cols-2 lg:gap-4">
+            <ul className="mt-4 grid grid-cols-1 gap-3.5 md:grid-cols-2 lg:gap-4">
               {group.items.map((item) => (
                 <SavedCard key={item.id} item={item} onRemove={removeSaved} />
               ))}

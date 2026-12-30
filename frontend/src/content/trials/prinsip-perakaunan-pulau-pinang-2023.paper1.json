@@ -380,10 +380,10 @@
       "n": 35,
       "stem": "Kelab Renang Ikan Yu telah mengadakan pertandingan renang 100m dan 100m × 4 untuk mengutip derma bagi menambah tabung kelab. Pertandingan tersebut telah berjaya mengumpul wang sebanyak RM9 988 daripada orang ramai.\nPilih catatan yang tepat dalam petikan Penyata Kewangan.",
       "choices": [
-        "Akaun Untung Rugi RM Derma 9988",
-        "Akaun Untung Rugi RM Derma 9988",
-        "Akaun Pendapatan dan Perbelanjaan RM Derma 9988",
-        "Akaun Pendapatan dan Perbelanjaan RM Derma 9988"
+        "Akaun Untung Rugi\n\n| | | | RM |\n| --- | --- | --- | --- |\n| | | Derma | 9988 |",
+        "Akaun Untung Rugi\n\n| | RM | | |\n| --- | --- | --- | --- |\n| Derma | 9988 | | |",
+        "Akaun Pendapatan dan Perbelanjaan\n\n| | | | RM |\n| --- | --- | --- | --- |\n| | | Derma | 9988 |",
+        "Akaun Pendapatan dan Perbelanjaan\n\n| | RM | | |\n| --- | --- | --- | --- |\n| Derma | 9988 | | |"
       ],
       "answer": 2
     },

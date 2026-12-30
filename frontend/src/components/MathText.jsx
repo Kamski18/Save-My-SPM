@@ -22,5 +22,5 @@ export default function MathText({ children }) {
   }, [children])
 
   if (html == null) return <>{children}</>
-  return <Markdown>{html}</Markdown>
+  return <Markdown untrusted>{html}</Markdown>
 }

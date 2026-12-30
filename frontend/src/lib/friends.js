@@ -1,5 +1,6 @@
 import { supabase } from './supabase'
-import { checkFriendName, friendError } from './friend-name'
+import { checkFriendName, friendProblem } from './friend-name'
+import { saidError } from './said-error'
 
 // Each row belongs to the account that added it, so this is a personal list:
 // adding a name never writes to, or notifies, the other reader.
@@ -12,7 +13,7 @@ export async function listFriends(ownerId) {
     .select('friend_id')
     .eq('owner_id', ownerId)
     .order('created_at')
-  if (error) throw new Error(friendError(error))
+  if (error) throw friendProblem(error)
 
   const ids = (rows || []).map((row) => row.friend_id)
   if (!ids.length) return []
@@ -21,7 +22,7 @@ export async function listFriends(ownerId) {
     .from('profiles')
     .select('id, username')
     .in('id', ids)
-  if (profilesError) throw new Error(friendError(profilesError))
+  if (profilesError) throw friendProblem(profilesError)
 
   // Keep the order the names were added in; a profile deleted since is skipped.
   const byId = new Map((profiles || []).map((profile) => [profile.id, profile]))
@@ -37,12 +38,12 @@ export async function addFriend(ownerId, value) {
     .select('id, username')
     .eq('username', name)
     .maybeSingle()
-  if (findError) throw new Error(friendError(findError))
-  if (!target) throw new Error(`No account called "${name}".`)
-  if (target.id === ownerId) throw new Error('That is your own username.')
+  if (findError) throw friendProblem(findError)
+  if (!target) throw saidError(`No account called "${name}".`, 'err_noAccount', { name })
+  if (target.id === ownerId) throw saidError('That is your own username.', 'err_ownName')
 
   const { error } = await supabase.from('friends').insert({ owner_id: ownerId, friend_id: target.id })
-  if (error) throw new Error(friendError(error))
+  if (error) throw friendProblem(error)
   return target
 }
 
@@ -53,5 +54,5 @@ export async function removeFriend(ownerId, friendId) {
     .delete()
     .eq('owner_id', ownerId)
     .eq('friend_id', friendId)
-  if (error) throw new Error(friendError(error))
+  if (error) throw friendProblem(error)
 }

@@ -428,11 +428,11 @@
       "stem": "Rajah 16 menunjukkan perubahan pada lumen arteri. Apakah makanan yang menyebabkan risiko paling tinggi pemendapan bahan X pada lumen arteri?\n\nDiagram 16 shows changes in the lumen of an artery. What food causes the highest risk of deposition of substance X in the lumen of the artery?",
       "choices": [
         "Kek coklat\n\nChocolate cake",
-        "Goat milk\n\nSusu kambing",
+        "Susu kambing\n\nGoat milk",
         "Ayam panggang\n\nGrilled Chicken",
         "Nasi goreng\n\nFried rice"
       ],
-      "answer": 0,
+      "answer": 0,"alsoRight":[3],
       "figure": {
         "src": "/trials/sains-pulau-pinang-2026/q32.webp",
         "alt": "Rajah bagi Soalan 32"

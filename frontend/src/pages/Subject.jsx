@@ -63,12 +63,12 @@ export default function Subject() {
           </BackLink>
         }
         aside={
-          <ProgressRing size={112} stroke={12} percent={percentOf(read.done, read.total)} label={t('chaptersOf', { done: read.chaptersDone, total: chapterCount })}>
+          <ProgressRing className="max-sm:!h-[84px] max-sm:!w-[84px]" morph="ring" size={112} stroke={12} percent={percentOf(read.done, read.total)} label={t('chaptersOf', { done: read.chaptersDone, total: chapterCount })}>
             <span className="grid justify-items-center">
-              <span className="text-[2.1rem]">
+              <span className="text-[1.6rem] sm:text-[2.1rem]">
                 {read.chaptersDone}/{chapterCount}
               </span>
-              <span className="font-print text-[14px] font-normal">{t('wordChapters')}</span>
+              <span className="font-print text-[13px] font-normal sm:text-[15px]">{t('wordChapters')}</span>
             </span>
           </ProgressRing>
         }

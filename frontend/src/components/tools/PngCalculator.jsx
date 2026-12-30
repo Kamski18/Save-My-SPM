@@ -48,8 +48,8 @@ export default function PngCalculator() {
       tint="bg-highlight-orange"
       title={t('dash_png')}
     >
-      <p className="mt-4 flex items-end gap-3">
-        <span className="font-hand text-[4.5rem] font-bold leading-[0.8] tabular-nums text-graphite dark:text-paper">
+      <p className="mt-4 flex items-end gap-4">
+        <span className="shrink-0 pr-1 font-hand text-[3.8rem] font-bold leading-[0.8] tabular-nums text-graphite dark:text-paper sm:text-[4.5rem]">
           {png.toFixed(2)}
         </span>
         <span className="small-print">

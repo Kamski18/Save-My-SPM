@@ -39,7 +39,7 @@ function sainsTrial(slug, state, { district, place, label, source, count = 40, b
 export const SAINS_2024_TRIALS = [
   sainsTrial('kedah', 'Kedah', { source: '2024 Kedah Sains K1' }),
   sainsTrial('kelantan', 'Kelantan', { source: '2024 Kelantan Sains K1' }),
-  sainsTrial('kelantan-yik', 'Kelantan', { label: 'YIK', source: '2024 YIK Sains K1', gap: 'The official answer scheme gives B (8) for Question 17, but carbon-X has 6 protons and 6 neutrons, so its nucleon number is 12; this site marks D.' }),
+  sainsTrial('kelantan-yik', 'Kelantan', { place: 'YIK', source: '2024 YIK Sains K1', gap: 'The official answer scheme gives B (8) for Question 17, but carbon-X has 6 protons and 6 neutrons, so its nucleon number is 12; this site marks D.' }),
   sainsTrial('melaka', 'Melaka', { source: '2024 Melaka Sains K1', gap: 'Question 13 is the corrected question from the paper’s official erratum.' }),
   sainsTrial('negeri-sembilan', 'Negeri Sembilan', { source: '2024 Negeri Sembilan Sains K1' }),
   sainsTrial('pahang', 'Pahang', { source: '2024 Pahang Sains K1' }),

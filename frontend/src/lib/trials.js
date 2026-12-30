@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { finishPlanned } from './plan.js'
 import { markStudied } from './streak.js'
 
@@ -8,9 +8,13 @@ import { markStudied } from './streak.js'
 const KEY = 'sms-trials-v1'
 const EVENT = 'sms-trials-changed'
 
+const isObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value)
+
 function readAll() {
   try {
-    return JSON.parse(localStorage.getItem(KEY) || '{}') || {}
+    const value = JSON.parse(localStorage.getItem(KEY) || '{}')
+    // Anything damaged is left out, so one bad entry never stops a paper.
+    return isObject(value) ? Object.fromEntries(Object.entries(value).filter(([, papers]) => isObject(papers))) : {}
   } catch {
     return {}
   }
@@ -49,6 +53,43 @@ export function useTrialRecords() {
   return records
 }
 
+// The same paper open in another tab. `follow` is given the record each time that
+// tab changes it, so the tab left behind never saves its older answers over the
+// newer ones. Returns `note`, to be called after this tab's own saves: a save
+// that failed leaves an older record, which must not replace what is on screen.
+export function useOtherTab(trialId, paperId, follow) {
+  const known = useRef(undefined)
+  const latest = useRef(follow)
+  latest.current = follow
+  const stamp = () => getPaperRecord(trialId, paperId)?.updatedAt || null
+  const note = useRef(() => {
+    known.current = stamp()
+  })
+  if (known.current === undefined) note.current()
+
+  useEffect(() => {
+    const look = () => {
+      const record = getPaperRecord(trialId, paperId)
+      if ((record?.updatedAt || null) === known.current) return
+      known.current = record?.updatedAt || null
+      latest.current(record)
+    }
+    const shown = () => document.visibilityState === 'visible' && look()
+    window.addEventListener('storage', look)
+    // A phone puts a background tab to sleep, and it then misses the changes.
+    window.addEventListener('pageshow', shown)
+    document.addEventListener('visibilitychange', shown)
+    return () => {
+      window.removeEventListener('storage', look)
+      window.removeEventListener('pageshow', shown)
+      document.removeEventListener('visibilitychange', shown)
+    }
+  }, [trialId, paperId])
+  return note.current
+}
+
+export const sameDraft = (one, two) => JSON.stringify(one) === JSON.stringify(two)
+
 // `progress` is { done, total }, so other pages can show how far a paper has
 // got without downloading it.
 export function saveDraft(trialId, paperId, draft, progress = null) {
@@ -84,6 +125,15 @@ export function finishAttempt(trialId, paperId, percentage, draft) {
   writeAll(all)
   finishPlanned(paperPath(trialId, paperId))
   return best
+}
+
+// A small note on the draft already saved, without counting as new work.
+export function keepDraft(trialId, paperId, fields) {
+  const all = readAll()
+  const record = all?.[trialId]?.[paperId]
+  if (!record?.draft) return
+  record.draft = { ...record.draft, ...fields }
+  writeAll(all)
 }
 
 export function resetAttempt(trialId, paperId) {
@@ -180,20 +230,48 @@ export function hasAnswerKey(question) {
   return Number.isInteger(question?.answer)
 }
 
+// Whether a picked option earns the mark. A few papers print the same words
+// under two letters; whichever one the key names, both say the right thing. Not
+// so when the options are drawn: there the difference is in the picture.
+export function isRightChoice(question, index) {
+  if (index == null || !hasAnswerKey(question)) return false
+  if (index === question.answer) return true
+  // The official scheme accepts more than one letter for a few questions.
+  if (question.alsoRight?.includes(index)) return true
+  if (question.optionFigure) return false
+  const words = (position) => String(question.choices?.[position] ?? '').replace(/\s+/g, ' ').trim()
+  return words(index) !== '' && words(index) === words(question.answer)
+}
+
 // A written answer counts as answered once it has a word in it.
 export function isQuestionAnswered(question, value) {
   if (isFillQuestion(question)) return typeof value === 'string' && value.trim().length > 0
   return value != null
 }
 
+// Which chips of a word bank are used up. A model answer can need a word twice
+// while its bank prints it once, so the last chip of a word stays until every
+// blank that needs it could be filled.
+export function usedChips(part, bank, values) {
+  const count = (list, word) => list.filter((item) => item === word).length
+  const placed = blankValues(part, values)
+  return bank.map((word, index) => {
+    const nth = count(bank.slice(0, index), word) + 1
+    const last = nth === count(bank, word)
+    const uses = last ? Math.max(nth, count(part.answers, word)) : nth
+    return count(placed, word) >= uses
+  })
+}
+
 export function isPartFilled(part, values) {
   return blankValues(part, values).every((value) => typeof value === 'string' && value.length > 0)
 }
 
+// One mark a blank, except in the few parts worth more marks than they have
+// blanks: there the blanks share the marks, so all of them right is full marks.
 export function partScore(part, values) {
-  return part.answers.reduce((total, answer, index) => {
-    return total + (normalizeAnswer(values?.[index]) === normalizeAnswer(answer) ? 1 : 0)
-  }, 0)
+  const right = part.answers.filter((answer, index) => normalizeAnswer(values?.[index]) === normalizeAnswer(answer)).length
+  return Math.round((right * (part.marks ?? part.answers.length)) / part.answers.length)
 }
 
 export { shuffleWithSeed } from './shuffle.js'

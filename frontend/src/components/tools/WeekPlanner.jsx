@@ -2,6 +2,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { BookOpen, Check, ChevronLeft, ChevronRight, Clock, Trash2, X } from 'lucide-react'
 import { HIT } from './ToolCard'
+import { BusyBlocks } from './DayEditor'
+import { weekdayOf } from '../../lib/timetable'
 import { addDays, minutesOf, newAssignment, parseDay, timeOf, toggleDone } from '../../lib/assignments'
 import { subjectId } from '../../lib/subject-name'
 import { subjectLook } from '../../lib/subject-looks'
@@ -14,6 +16,7 @@ import { dateLocale, useT } from '../../lib/i18n'
 
 const HOUR = 52 // pixels per hour
 const SNAP = 15 // minutes
+const HOLD = 260 // how long a finger rests on a block before it can be dragged
 const FIRST_HOUR = 7 // where the grid opens scrolled to
 const DURATIONS = [15, 30, 45, 60, 90, 120, 180, 240]
 
@@ -70,7 +73,7 @@ function tint(subject) {
   return color
 }
 
-export default function WeekPlanner({ items, setItems, today, deadlines, selected, onSelect }) {
+export default function WeekPlanner({ items, setItems, today, deadlines, selected, onSelect, timetable }) {
   const { t, lang } = useT()
   const locale = dateLocale(lang)
   const count = useDayCount()
@@ -78,6 +81,7 @@ export default function WeekPlanner({ items, setItems, today, deadlines, selecte
   const scrollRef = useRef(null)
   const gridRef = useRef(null)
   const allDayRef = useRef(null)
+  const dragged = useRef(false)
   const [drag, setDrag] = useState(null)
   const [adding, setAdding] = useState(null) // { day, start }
   const [draft, setDraft] = useState('')
@@ -110,8 +114,10 @@ export default function WeekPlanner({ items, setItems, today, deadlines, selecte
     return { day: days[column], minute, overAllDay, insideGrid }
   }
 
+  // A finger that moves at once is scrolling the day; one that rests on a block
+  // first picks it up.
   function startDrag(event, item, mode) {
-    if (event.button !== 0) return
+    if (event.button !== 0 || !event.isPrimary) return
     event.preventDefault()
     event.stopPropagation()
     const grid = gridRef.current.getBoundingClientRect()
@@ -119,8 +125,25 @@ export default function WeekPlanner({ items, setItems, today, deadlines, selecte
     const origin = { x: event.clientX, y: event.clientY }
     let moved = false
     let target = null
+    let held = event.pointerType === 'mouse'
+    const hold = setTimeout(() => {
+      if (held) return
+      held = true
+      setDrag({ id: item.id, day: item.due, start: item.start, minutes: item.minutes })
+    }, HOLD)
+    const keepStill = (next) => held && next.preventDefault()
+    const stop = () => {
+      clearTimeout(hold)
+      window.removeEventListener('pointermove', onMove)
+      window.removeEventListener('pointerup', onUp)
+      window.removeEventListener('pointercancel', onCancel)
+      window.removeEventListener('touchmove', keepStill)
+      window.removeEventListener('contextmenu', keepStill)
+      setDrag(null)
+    }
 
     const onMove = (next) => {
+      if (!held || next.pointerId !== event.pointerId) return
       if (!moved && Math.hypot(next.clientX - origin.x, next.clientY - origin.y) < 5) return
       moved = true
       const point = pointAt(next.clientX, next.clientY)
@@ -135,30 +158,31 @@ export default function WeekPlanner({ items, setItems, today, deadlines, selecte
       }
       setDrag(target ? { id: item.id, ...target } : null)
     }
-    const onUp = () => {
-      window.removeEventListener('pointermove', onMove)
-      window.removeEventListener('pointerup', onUp)
-      window.removeEventListener('pointercancel', onCancel)
-      setDrag(null)
+    const onUp = (next) => {
+      if (next.pointerId !== event.pointerId) return
+      stop()
       if (!moved) {
         setEditId((current) => (current === item.id ? null : item.id))
         return
       }
+      // Letting go over the same day also counts as a click on it, which is not
+      // a wish to add something there.
+      dragged.current = true
+      setTimeout(() => {
+        dragged.current = false
+      })
       if (target) update(item.id, { due: target.day, start: target.start, minutes: target.minutes })
     }
-    const onCancel = () => {
-      window.removeEventListener('pointermove', onMove)
-      window.removeEventListener('pointerup', onUp)
-      window.removeEventListener('pointercancel', onCancel)
-      setDrag(null)
-    }
+    const onCancel = (next) => next.pointerId === event.pointerId && stop()
     window.addEventListener('pointermove', onMove)
     window.addEventListener('pointerup', onUp)
     window.addEventListener('pointercancel', onCancel)
+    window.addEventListener('touchmove', keepStill, { passive: false })
+    window.addEventListener('contextmenu', keepStill)
   }
 
   function startAdd(event, day) {
-    if (event.target !== event.currentTarget) return
+    if (dragged.current || event.target !== event.currentTarget) return
     const box = event.currentTarget.getBoundingClientRect()
     const start = Math.min(Math.floor((((event.clientY - box.top) / HOUR) * 60) / 30) * 30, 23 * 60)
     setAdding({ day, start: timeOf(start) })
@@ -216,7 +240,7 @@ export default function WeekPlanner({ items, setItems, today, deadlines, selecte
                 onClick={() => onSelect(day)}
                 className="tap grid justify-items-center gap-0.5 border-l border-graphite/10 py-2 dark:border-paper/10"
               >
-                <span className={`font-print text-[13px] uppercase tracking-wide ${isToday ? 'text-doodle-blue' : 'text-graphite-muted dark:text-paper/55'}`}>
+                <span className={`font-print text-[13px] uppercase tracking-wide ${isToday ? 'text-[#2C62B5] dark:text-[#8FB6EE]' : 'text-graphite-muted dark:text-paper/55'}`}>
                   {date.toLocaleDateString(locale, { weekday: 'short' })}
                 </span>
                 <span
@@ -258,7 +282,7 @@ export default function WeekPlanner({ items, setItems, today, deadlines, selecte
                     onPointerDown={(event) => startDrag(event, item, 'move')}
                     onKeyDown={(event) => event.key === 'Enter' && setEditId(item.id)}
                     title={t('week_dragHint')}
-                    className={`tap cursor-grab touch-none truncate rounded-md px-1.5 py-0.5 text-left font-print text-[13.5px] leading-5 text-paper active:cursor-grabbing ${
+                    className={`tap cursor-grab select-none truncate rounded-md px-1.5 py-0.5 text-left font-print text-[13.5px] leading-5 text-paper active:cursor-grabbing ${
                       item.done ? 'line-through opacity-50' : ''
                     } ${drag?.id === item.id ? 'opacity-40' : ''}`}
                     style={{ background: tint(item.subject) }}
@@ -295,6 +319,7 @@ export default function WeekPlanner({ items, setItems, today, deadlines, selecte
                     backgroundImage: `repeating-linear-gradient(to bottom, transparent 0 ${HOUR - 1}px, rgb(148 163 184 / 0.28) ${HOUR - 1}px ${HOUR}px)`,
                   }}
                 >
+                  {timetable && <BusyBlocks timetable={timetable} weekday={weekdayOf(day)} hour={HOUR} />}
                   {day === today && (
                     <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 z-10 h-0.5 bg-doodle-red" style={{ top: (nowMinute / 60) * HOUR }}>
                       <span className="absolute -left-1.5 -top-[5px] h-3 w-3 rounded-full bg-doodle-red" />
@@ -313,7 +338,7 @@ export default function WeekPlanner({ items, setItems, today, deadlines, selecte
                         onPointerDown={(event) => startDrag(event, item, 'move')}
                         onKeyDown={(event) => event.key === 'Enter' && setEditId(item.id)}
                         aria-label={`${item.title}, ${timeLabel(start)} – ${timeLabel(start + item.minutes)}`}
-                        className={`group absolute z-[5] cursor-grab touch-none overflow-hidden rounded-lg border-2 border-paper px-1.5 text-paper shadow-note active:cursor-grabbing dark:border-surface-dark ${
+                        className={`group absolute z-[5] cursor-grab select-none overflow-hidden rounded-lg border-2 border-paper px-1.5 text-paper shadow-note active:cursor-grabbing dark:border-surface-dark ${
                           item.done ? 'opacity-55' : ''
                         } ${drag?.id === item.id ? 'opacity-30' : ''} ${editId === item.id ? 'ring-2 ring-graphite dark:ring-paper' : ''}`}
                         style={{
@@ -416,8 +441,9 @@ function EditPanel({ item, onChange, onToggle, onDelete, onClose, timeLabel }) {
         onClose()
       }
     }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
+    // Before the board hears it, which would close the whole calendar.
+    window.addEventListener('keydown', onKey, true)
+    return () => window.removeEventListener('keydown', onKey, true)
   }, [onClose])
 
   return (
@@ -445,7 +471,9 @@ function EditPanel({ item, onChange, onToggle, onDelete, onClose, timeLabel }) {
             type="time"
             step={900}
             value={item.start}
-            onChange={(event) => onChange({ start: event.target.value ? timeOf(snap(minutesOf(event.target.value))) : '' })}
+            onChange={(event) => onChange({ start: event.target.value })}
+            // Snapped only once it is typed: doing it earlier turned the 4 of 2:45 into 2:00.
+            onBlur={() => item.start && onChange({ start: timeOf(snap(minutesOf(item.start))) })}
             className="mt-1 field"
           />
         </label>

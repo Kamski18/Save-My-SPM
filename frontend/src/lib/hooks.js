@@ -1,37 +1,18 @@
 import { useEffect, useState, useCallback } from 'react'
 import { flushSync } from 'react-dom'
-import { KEYS, pushStudy } from './study'
+import { KEYS, pushStudy, readStudy } from './study'
 import { useLanguage as useI18nLanguage } from './i18n'
 
 const KEY = KEYS.bookmarks
 
-function read() {
-  try {
-    return JSON.parse(localStorage.getItem(KEY) || '[]')
-  } catch {
-    return []
-  }
-}
-
-// Seconds since the quiz opened, frozen when `running` turns false. Challenges
-// compare times, so every runner measures the attempt the same way.
-// shortcut: a topic or difficulty switch mid-quiz keeps the clock running; that
-// is the time spent on the set, not per-question timing.
-export function useStopwatch(running = true) {
-  const [startedAt, setStartedAt] = useState(() => Date.now())
-  const [now, setNow] = useState(() => Date.now())
-  useEffect(() => {
-    if (!running) return undefined
-    setStartedAt(Date.now())
-    setNow(Date.now())
-    const id = setInterval(() => setNow(Date.now()), 500)
-    return () => clearInterval(id)
-  }, [running])
-  return Math.max(0, Math.round((now - startedAt) / 1000))
-}
+const read = () => readStudy(KEY)
 
 function write(list) {
-  localStorage.setItem(KEY, JSON.stringify(list))
+  try {
+    localStorage.setItem(KEY, JSON.stringify(list))
+  } catch {
+    // Private mode or a full quota: there is nowhere to keep it.
+  }
   window.dispatchEvent(new Event('sms-bookmarks-changed'))
   // No-op while signed out; mirrors the list to the account once signed in.
   pushStudy()
@@ -85,8 +66,12 @@ export function useTheme() {
     const commit = () => {
       if (t === 'dark') root.classList.add('dark')
       else root.classList.remove('dark')
-      localStorage.setItem('sms-theme', t)
       setTheme(t)
+      try {
+        localStorage.setItem('sms-theme', t)
+      } catch {
+        // Still switch for this visit.
+      }
     }
 
     // Cross-fade the page instead of snapping every colour at once. The class
@@ -117,13 +102,20 @@ export function useTheme() {
 let searchModulePromise
 
 export function preloadSearch() {
-  if (!searchModulePromise) searchModulePromise = import('./search')
+  if (!searchModulePromise) {
+    searchModulePromise = import('./search')
+    // Let the next try fetch it again.
+    searchModulePromise.catch(() => {
+      searchModulePromise = undefined
+    })
+  }
   return searchModulePromise
 }
 
 export function useContentSearch(query, limit = 6) {
   const [results, setResults] = useState([])
   const [searching, setSearching] = useState(false)
+  const [failed, setFailed] = useState(false)
 
   useEffect(() => {
     const q = query.trim()
@@ -140,9 +132,12 @@ export function useContentSearch(query, limit = 6) {
         .then((mod) => {
           if (!live) return
           setResults(mod.searchAll(q).slice(0, limit))
+          setFailed(false)
         })
         .catch(() => {
-          if (live) setResults([])
+          if (!live) return
+          setResults([])
+          setFailed(true)
         })
         .finally(() => {
           if (live) setSearching(false)
@@ -155,7 +150,7 @@ export function useContentSearch(query, limit = 6) {
     }
   }, [query, limit])
 
-  return { results, searching }
+  return { results, searching, failed }
 }
 
 // The interface is English-only. Content language is a property of each

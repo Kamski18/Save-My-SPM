@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { challengeVerdict, formatSeconds } from './challenge.js'
+import { challengeVerdict, formatSeconds, packQuestions, playable, readPassage } from './challenge.js'
 
 test('challengeVerdict is pending until the opponent plays', () => {
   assert.equal(challengeVerdict({ challenger_correct: 8, opponent_correct: null }).state, 'pending')
@@ -32,4 +32,19 @@ test('formatSeconds reads like a stopwatch', () => {
   assert.equal(formatSeconds(12), '12s')
   assert.equal(formatSeconds(95), '1:35')
   assert.equal(formatSeconds(600), '10:00')
+})
+
+test('a reading text travels once, and every question on it finds it', () => {
+  const passage = { id: 'p1', title: 'A letter', text: 'Dear Ali' }
+  const packed = packQuestions([{ q: 'a' }, { q: 'b', passage }, { q: 'c', passage }])
+  assert.equal(JSON.stringify(packed).match(/Dear Ali/g).length, 1)
+  assert.equal(readPassage(packed, 0), null)
+  assert.deepEqual(readPassage(packed, 1), { title: 'A letter', text: 'Dear Ali', first: true })
+  assert.deepEqual(readPassage(packed, 2), { title: 'A letter', text: 'Dear Ali', first: false })
+  assert.equal(readPassage([{ passage: 7 }, { passage: { text: 3 } }], 0), null)
+})
+
+test('only questions both players can tick go in, with the right answers', () => {
+  const set = [{ q: 'fill', choices: [], type: 'fill', answer: 'x' }, { q: 'mcq', choices: ['a', 'b'], answer: 1 }, { q: 'no key', choices: ['a', 'b'], needsKey: true }]
+  assert.deepEqual(playable(set, { 0: 'x', 1: 1 }), { questions: [set[1]], answers: { 0: 1 } })
 })
