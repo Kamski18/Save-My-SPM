@@ -504,11 +504,12 @@ export const BAHASA_MELAYU_TRIALS = [
     ]
   },  {
     "id": "bahasa-melayu-yik-2025",
+    "place": "YIK",
     "subject": "Bahasa Melayu",
     "subjectSlug": "bahasa-melayu",
     "code": "1103",
     "year": 2025,
-    "state": "YIK",
+    "state": "Kelantan",
     "language": "bm",
     "source": "2025 YIK Bahasa Melayu K2",
     "blurb": "The YIK Malay trial, Paper 2 (Pemahaman dan rumusan), rebuilt from the scheme as fill-in-the-blank puzzles.",

@@ -50,7 +50,7 @@ export const MATEMATIK_2024_TRIALS = [
     note: 'For Question 3 this site marks B (y = 2/9); the official answer scheme gives A. For Question 32 this site marks C (her loss of RM195 000); the scheme gives B, the compensation paid. In Question 31 the Malay and English texts print one entry of S differently; this site uses −6, the only value that gives an option.',
   }),
   matematikTrial('kelantan-yik', 'Kelantan', {
-    label: 'YIK',
+    place: 'YIK',
     note: 'In Question 37 the formula in every option fits the terms only from n = 1, not n = 0; this site follows the official answer scheme (B). In Question 31 options A and C are printed the same.',
   }),
   matematikTrial('melaka', 'Melaka'),
