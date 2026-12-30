@@ -3,6 +3,7 @@ import { flushSync } from 'react-dom'
 import { Routes, Route, Navigate, useLocation, useNavigationType } from 'react-router-dom'
 import AdaptiveCursor from './components/AdaptiveCursor'
 import 'lenis/dist/lenis.css'
+import BetaNotice from './components/BetaNotice'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import PageBoundary from './components/PageBoundary'
@@ -293,6 +294,7 @@ export default function App() {
     <div className="min-h-full flex flex-col">
       <AdaptiveCursor />
       <SmoothScroll />
+      <BetaNotice />
       <Navbar />
       <Stage />
       <Footer />

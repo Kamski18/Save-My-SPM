@@ -202,13 +202,16 @@ export default function Navbar() {
       <div className="page-container flex h-[72px] items-center gap-6">
         <Link
           to="/"
-          className="group flex min-h-11 shrink-0 items-center gap-3"
+          className="group relative flex min-h-11 shrink-0 items-center gap-3"
           data-testid="brand-link"
-          aria-label="Save My SPM"
+          aria-label={`Save My SPM, ${t('betaTag')}`}
         >
           <BrandMark className="h-9 w-9 transition-transform group-hover:-rotate-6" />
           <span className="font-hand text-[27px] font-bold leading-none text-graphite dark:text-paper">
             Save My SPM
+          </span>
+          <span className="-ml-1 -rotate-3 rounded-md border-2 border-graphite bg-highlight-yellow px-1.5 py-1 font-print text-[14px] leading-none text-graphite max-[359px]:absolute max-[359px]:-bottom-2 max-[359px]:-left-1 max-[359px]:ml-0 max-[359px]:py-0.5">
+            {t('betaTag')}
           </span>
         </Link>
 
