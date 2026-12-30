@@ -15,7 +15,7 @@ const WEEK = Array.from({ length: 7 }, (_, index) => new Date(2024, 0, index + 1
 
 // The plan as a month. Each thing due is a pip in its subject's colour, filled
 // until it is ticked off. Picking a day shows its list and adds to it.
-export default function DeskCalendar({ summary, items, setItems, today, deadlines = [], onToggle, selected, onSelect }) {
+export default function DeskCalendar({ summary, items, setItems, today, deadlines = [], onToggle, selected, onSelect, timetable }) {
   const { t, lang } = useT()
   const expanded = Boolean(useContext(CardContext)?.expanded)
   const [view, setView] = useState('week')
@@ -98,7 +98,7 @@ export default function DeskCalendar({ summary, items, setItems, today, deadline
   if (expanded && view === 'week') {
     return (
       <ToolCard id="calendar" icon={CalendarDays} tint="bg-highlight-green" title={t('dash_tabCalendar')} summary={summary} action={viewSwitch}>
-        <WeekPlanner items={items} setItems={setItems} today={today} deadlines={deadlines} selected={selected} onSelect={onSelect} />
+        <WeekPlanner timetable={timetable} items={items} setItems={setItems} today={today} deadlines={deadlines} selected={selected} onSelect={onSelect} />
       </ToolCard>
     )
   }

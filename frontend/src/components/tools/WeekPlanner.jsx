@@ -2,6 +2,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { BookOpen, Check, ChevronLeft, ChevronRight, Clock, Trash2, X } from 'lucide-react'
 import { HIT } from './ToolCard'
+import { BusyBlocks } from './DayEditor'
+import { weekdayOf } from '../../lib/timetable'
 import { addDays, minutesOf, newAssignment, parseDay, timeOf, toggleDone } from '../../lib/assignments'
 import { subjectId } from '../../lib/subject-name'
 import { subjectLook } from '../../lib/subject-looks'
@@ -71,7 +73,7 @@ function tint(subject) {
   return color
 }
 
-export default function WeekPlanner({ items, setItems, today, deadlines, selected, onSelect }) {
+export default function WeekPlanner({ items, setItems, today, deadlines, selected, onSelect, timetable }) {
   const { t, lang } = useT()
   const locale = dateLocale(lang)
   const count = useDayCount()
@@ -317,6 +319,7 @@ export default function WeekPlanner({ items, setItems, today, deadlines, selecte
                     backgroundImage: `repeating-linear-gradient(to bottom, transparent 0 ${HOUR - 1}px, rgb(148 163 184 / 0.28) ${HOUR - 1}px ${HOUR}px)`,
                   }}
                 >
+                  {timetable && <BusyBlocks timetable={timetable} weekday={weekdayOf(day)} hour={HOUR} />}
                   {day === today && (
                     <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 z-10 h-0.5 bg-doodle-red" style={{ top: (nowMinute / 60) * HOUR }}>
                       <span className="absolute -left-1.5 -top-[5px] h-3 w-3 rounded-full bg-doodle-red" />

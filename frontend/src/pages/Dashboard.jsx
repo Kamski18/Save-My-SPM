@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useGSAP } from '@gsap/react'
 import { gsap, reducedMotion } from '../lib/motion'
-import { BookOpen, Briefcase, CalendarClock, CalendarDays, ClipboardList, FileText, Flame, GraduationCap, Heart, LayoutGrid, Library, ListTodo, Share2, Timer } from 'lucide-react'
+import { BookOpen, Briefcase, CalendarClock, CalendarDays, CalendarRange, ClipboardList, FileText, Flame, GraduationCap, Heart, LayoutGrid, Library, ListTodo, Share2, Timer } from 'lucide-react'
 import StoryShare from '../components/streak/story-share'
 import TodayOrb from '../components/three/TodayOrb'
 import WeekDots from '../components/ui/week-dots'
@@ -19,13 +19,17 @@ import ToolsDrawer from '../components/tools/ToolsDrawer'
 import LayoutPicker from '../components/tools/LayoutPicker'
 import { SavedTile, TodayStrip, useSuggestions } from '../components/tools/StudyLoop'
 import NextUp from '../components/tools/NextUp'
-import SetupSheet, { SubjectPicker } from '../components/tools/SetupSheet'
-import { EXAM_KEY, readStored, useStoredState } from '../components/tools/storage'
+import SetupSheet, { SubjectPicker, clearSetupDraft } from '../components/tools/SetupSheet'
+import DayEditor, { useTimetable } from '../components/tools/DayEditor'
+import { EXAM_KEY, readStored, useStoredState, writeStored } from '../components/tools/storage'
 import { isJanuary, januaryName, januaryPaper, withJanuary } from '../lib/january'
 import { DEADLINES_KEY, EXAM_ID, cleanDeadlines, defaultExamDate, fromOldExamDate, deadlineName, nextDeadline, withExamDate } from '../lib/deadlines'
 import { dayKey, newAssignment, summarize, todayGoal, toggleDone } from '../lib/assignments'
 import { usePlan } from '../lib/plan'
-import { firstPlan, hasSavedStudy, saveSetup, useSetup } from '../lib/setup'
+import { hasSavedStudy, saveSetup, useSetup } from '../lib/setup'
+import { firstWeek } from '../lib/first-week'
+import { EXAM_MARKS_KEY, cleanMarks } from '../lib/exam-marks'
+import { TIMETABLE_KEY } from '../lib/timetable'
 import { chaptersOf, untouchedPapers } from '../lib/shelf'
 import { nextAction } from '../lib/study-loop'
 import { BLOCKS_EVENT, focusOnTask, useClock } from '../lib/clock'
@@ -245,6 +249,22 @@ function MySubjects() {
   )
 }
 
+// School, tuition and the rest of the week, to change later. It is drawn behind
+// the plan in the week calendar.
+function MyDay({ value, onChange, onSetup }) {
+  const { t } = useT()
+  return (
+    <ToolCard id="timetable" icon={CalendarRange} tint="bg-highlight-blue" title={t('day_mine')}>
+      <p className="mb-4 mt-3 small-print">{t('day_mineHint')}</p>
+      <DayEditor value={value} onChange={onChange} />
+      <button type="button" data-testid="plan-again" onClick={onSetup} className="tap btn btn-primary mt-5 max-sm:w-full">
+        <CalendarRange className="h-4 w-4" aria-hidden="true" />
+        {t('day_planWeek')}
+      </button>
+    </ToolCard>
+  )
+}
+
 // On a phone or tablet the dashboard shows one part at a time, picked from a
 // bar along the bottom of the screen where a thumb can reach it.
 function BottomTabs({ order, active, overdue, onPick }) {
@@ -320,6 +340,7 @@ export default function Dashboard() {
   const assignments = useShownPlan(plan)
   const setup = useSetup()
   const paperName = usePaperName()
+  const [timetable, setTimetable] = useTimetable()
   // Decided once per visit, so the questions do not vanish halfway through.
   const [maybeNew, setMaybeNew] = useState(() => !setup.done && !hasSavedStudy())
   // Or asked for, from an empty plan.
@@ -429,32 +450,50 @@ export default function Dashboard() {
     [setAssignments, today],
   )
 
+  function startSetup() {
+    setActive('assignments')
+    setAskSetup(true)
+    window.scrollTo({ top: 0, behavior: reducedMotion() ? 'auto' : 'smooth' })
+  }
+
   function closeSetup() {
+    clearSetupDraft()
     setMaybeNew(false)
     setAskSetup(false)
     // Keyboard and screen readers go on to what replaced the questions.
     requestAnimationFrame(() => document.querySelector('[data-testid="next-start"]')?.focus({ preventScroll: true }))
   }
 
-  function finishSetup({ subjects: chosen, form, date, january }) {
+  function finishSetup({ subjects: chosen, form, date, january, goal: aim, targets, timetable: week, assignments: work }) {
     // A paper in January comes before everything else in the first plan.
     const soon = january.map((id) => januaryPaper(id).subject).filter((name) => chosen.includes(name))
-    const subjects = [...soon, ...chosen.filter((name) => !soon.includes(name))]
+    const subjects = [...new Set([...soon, ...chosen])]
     const each = (list) => Object.fromEntries(subjects.map((name) => [name, list(name)]))
-    const tasks = firstPlan({
+    const now = new Date()
+    const tasks = firstWeek({
       subjects,
       today,
+      nowMinute: now.getHours() * 60 + now.getMinutes(),
+      timetable: week,
+      goal: aim,
+      assignments: work,
+      plan: assignments,
       chapters: each((name) => chaptersOf(name, { form, lang })),
       papers: each((name) => untouchedPapers(name, {}, paperName)),
       practiseTitle: (chapter) => t('flow_practise', { chapter }),
+      workTitle: (title) => t('setup_workOn', { title }),
     })
-    setAssignments((list) => [...list, ...tasks.map((task) => newAssignment({ ...task, kind: 'revision' }))])
+    setAssignments((list) => [...list, ...tasks.map((task) => newAssignment(task))])
+    setTimetable(week)
+    // The target grades are the ones in Analytics. One left empty is no target.
+    const marks = cleanMarks(readStored(EXAM_MARKS_KEY, null))
+    writeStored(EXAM_MARKS_KEY, cleanMarks({ ...marks, targets: { ...marks.targets, ...targets } }))
     setDeadlines((list) =>
       january.length
         ? withJanuary(list.filter((item) => item.id !== EXAM_ID), january, { t, lang })
         : withExamDate(list.filter((item) => !isJanuary(item)), date, t('deadline_spm')),
     )
-    saveSetup({ done: true, subjects: chosen, form })
+    saveSetup({ done: true, subjects: chosen, form, goal: aim })
     setWelcome(tasks.length)
     closeSetup()
   }
@@ -463,6 +502,8 @@ export default function Dashboard() {
   const shortDate = new Date().toLocaleDateString(dateLocale(lang), { weekday: 'short', day: 'numeric', month: 'short' }).replace(',', '')
   const dateLabel = new Date().toLocaleDateString(dateLocale(lang), { weekday: 'long', day: 'numeric', month: 'long' })
 
+  // Only a timetable the student has seen is drawn in the calendar.
+  const hasTimetable = readStored(TIMETABLE_KEY, null) != null
   const tiles = [
     { id: 'notes', node: <NotesProgress /> },
     { id: 'papers', node: <PapersProgress /> },
@@ -482,10 +523,7 @@ export default function Dashboard() {
           onSetup={
             settingUp
               ? null
-              : () => {
-                  setAskSetup(true)
-                  window.scrollTo({ top: 0, behavior: reducedMotion() ? 'auto' : 'smooth' })
-                }
+              : startSetup
           }
         />
       ),
@@ -504,6 +542,7 @@ export default function Dashboard() {
           items={assignments}
           setItems={setAssignments}
           today={today}
+          timetable={hasTimetable ? timetable : null}
           deadlines={shownDeadlines}
           selected={selectedDay}
           onSelect={setSelectedDay}
@@ -519,6 +558,11 @@ export default function Dashboard() {
       .filter((tile) => hidden.includes(tile.id))
       .map((tile) => ({ ...tile, icon: TILE_ICONS[tile.id], tint: TILE_TINTS[tile.id], board: true })),
     { id: 'subjects', icon: Library, tint: 'bg-highlight-yellow', name: t('flow_mySubjects'), node: <MySubjects /> },
+    { id: 'timetable', icon: CalendarRange, tint: 'bg-highlight-blue', name: t('day_mine'), node: <MyDay value={timetable} onChange={setTimetable} onSetup={() => {
+      setOpenTool(null)
+      setToolsPick(null)
+      startSetup()
+    }} /> },
     { id: 'png', icon: GraduationCap, tint: 'bg-highlight-orange', name: t('dash_png'), node: <PngCalculator /> },
   ]
 
@@ -662,7 +706,7 @@ export default function Dashboard() {
 
         {settingUp ? (
           <SetupSheet
-            initial={setup}
+            initial={{ ...setup, timetable, targets: cleanMarks(readStored(EXAM_MARKS_KEY, null)).targets }}
             today={today}
             onDone={finishSetup}
             onSkip={() => {
