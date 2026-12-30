@@ -1,0 +1,20 @@
+{
+  "name": "Save My SPM",
+  "short_name": "Save My SPM",
+  "start_url": "/dashboard",
+  "display": "browser",
+  "background_color": "#FFFEF7",
+  "theme_color": "#FFFEF7",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

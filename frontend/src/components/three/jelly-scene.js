@@ -44,6 +44,7 @@ const fragmentShader = /* glsl */ `
   uniform vec3 uInk;
   uniform vec3 uLiquid;
   uniform vec3 uEmpty;
+  uniform float uShine;
   varying vec3 vPos;
   varying vec3 vNormal;
 
@@ -76,9 +77,10 @@ const fragmentShader = /* glsl */ `
     }
 
     color *= band;
-    // A soft white shine, like a bubble.
-    float shine = smoothstep(0.86, 0.95, dot(n, normalize(vec3(-0.45, 0.6, 0.65))));
-    color = mix(color, vec3(1.0), shine * 0.9);
+    // A small soft shine near the edge, like a bubble. Fainter in the dark, where
+    // white would read as a hole in the ball.
+    float shine = smoothstep(0.955, 0.995, dot(n, normalize(vec3(-0.6, 0.62, 0.5))));
+    color = mix(color, vec3(1.0), shine * uShine);
     gl_FragColor = vec4(color, 1.0);
     #include <colorspace_fragment>
   }
@@ -92,6 +94,12 @@ const outlineShader = /* glsl */ `
   }
 `
 
+// The ball's own colours for each theme.
+const LOOKS = {
+  light: { ink: '#2B3A55', empty: '#FFFEF7', shine: 0.9 },
+  dark: { ink: '#E8ECF4', empty: '#1C2636', shine: 0.38 },
+}
+
 export function createJelly(canvas, { dark = false } = {}) {
   const renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'low-power' })
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
@@ -99,14 +107,16 @@ export function createJelly(canvas, { dark = false } = {}) {
   const camera = new PerspectiveCamera(32, 1, 0.1, 20)
   camera.position.set(0, 0, 4.4)
 
+  const look = dark ? LOOKS.dark : LOOKS.light
   const uniforms = {
     uTime: { value: 0 },
     uWobble: { value: 0 },
     uFill: { value: 0 },
     uSlosh: { value: 0 },
-    uInk: { value: new Color(dark ? '#E8ECF4' : '#2B3A55') },
+    uInk: { value: new Color(look.ink) },
     uLiquid: { value: new Color('#FFE45C') },
-    uEmpty: { value: new Color(dark ? '#1C2636' : '#FFFEF7') },
+    uEmpty: { value: new Color(look.empty) },
+    uShine: { value: look.shine },
   }
   const geometry = new IcosahedronGeometry(1, 24)
   const body = new Mesh(geometry, new ShaderMaterial({ uniforms, vertexShader, fragmentShader }))
@@ -144,6 +154,14 @@ export function createJelly(canvas, { dark = false } = {}) {
     // Ink turns green once the whole plan is done.
     setFill(value) {
       uniforms.uLiquid.value.copy(value >= 0.999 ? done : part)
+    },
+    // The theme can change while the ball is on screen.
+    setDark(on) {
+      const next = on ? LOOKS.dark : LOOKS.light
+      uniforms.uInk.value.set(next.ink)
+      uniforms.uEmpty.value.set(next.empty)
+      uniforms.uShine.value = next.shine
+      frame()
     },
     play(on) {
       renderer.setAnimationLoop(on ? frame : null)

@@ -10,7 +10,8 @@ const EVENT = 'sms-note-progress-changed'
 function readAll() {
   try {
     const value = JSON.parse(localStorage.getItem(KEY) || '{}')
-    return value && typeof value === 'object' && !Array.isArray(value) ? value : {}
+    if (!value || typeof value !== 'object' || Array.isArray(value)) return {}
+    return Object.fromEntries(Object.entries(value).filter(([, item]) => Array.isArray(item?.topics)))
   } catch {
     return {}
   }

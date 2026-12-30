@@ -8,6 +8,7 @@ import { dayKey, newAssignment, parseDay } from '../../lib/assignments'
 import { isSubject, subjectId } from '../../lib/subject-name'
 import { subjectLook } from '../../lib/subject-looks'
 import { dateLocale, useT } from '../../lib/i18n'
+import { oneTap } from '../../lib/one-tap'
 
 // 1 January 2024 was a Monday, so these seven days name the columns.
 const WEEK = Array.from({ length: 7 }, (_, index) => new Date(2024, 0, index + 1))
@@ -193,18 +194,21 @@ export default function DeskCalendar({ summary, items, setItems, today, deadline
         <div className="flex min-w-0 flex-col">
           <h3 className="title-card">{selectedLabel}</h3>
           {deadlinesOn(selected).map((item) => (
-            <p key={item.id} className="mt-1.5 w-fit rounded-md bg-highlight-green px-2 py-0.5 font-print text-[15px] text-graphite">
+            <p key={item.id} className="mt-1.5 w-fit max-w-full break-words rounded-md bg-highlight-green px-2 py-0.5 font-print text-[15px] text-graphite">
               {item.title}
             </p>
           ))}
 
           {dayItems.length > 0 && (
-            <ul className="mt-3 grid gap-2.5">
+            <ul className="mt-3 grid grid-cols-1 gap-2.5">
               {dayItems.map((item) => (
                 <li key={item.id} className="flex items-center gap-2.5">
                   <button
                     type="button"
-                    onClick={() => onToggle(item.id)}
+                    onClick={(event) => {
+                      oneTap(event)
+                      onToggle(item.id)
+                    }}
                     aria-pressed={item.done}
                     aria-label={t(item.done ? 'todoMarkNotDone' : 'todoMarkDone', { task: item.title })}
                     className={`tap ${HIT} grid h-6 w-6 shrink-0 place-items-center rounded-md border-2 transition-colors ${

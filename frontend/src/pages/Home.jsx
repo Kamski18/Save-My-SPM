@@ -1,10 +1,13 @@
 import { useState } from 'react'
+import { flushSync } from 'react-dom'
 import { CATALOG } from 'virtual:content-catalog'
 import FormTabs from '../components/FormTabs'
 import SubjectShelf from '../components/SubjectCard'
 import PageHeader from '../components/ui/page-header'
 import { SUBJECTS, FORMS } from '../content/subjects'
 import { useT, localized } from '../lib/i18n'
+import { crossFade } from '../lib/page-turn'
+import { readSetup } from '../lib/setup'
 import { subjectNoteProgress, useNoteProgress } from '../lib/note-progress'
 
 // Every subject as its book. A subject the student has started keeps its
@@ -14,7 +17,7 @@ export default function Home() {
   const progress = useNoteProgress()
   const [form, setForm] = useState(() => {
     const last = Object.entries(progress).sort(([, a], [, b]) => b.at - a.at)[0]?.[0].split('/')[0]
-    return SUBJECTS.find((subject) => subject.slug === last)?.form || [...FORMS].reverse().find((item) => item.active)?.id
+    return SUBJECTS.find((subject) => subject.slug === last)?.form || readSetup().form || [...FORMS].reverse().find((item) => item.active)?.id
   })
 
   const all = SUBJECTS.filter((subject) => subject.form === form)
@@ -23,7 +26,7 @@ export default function Home() {
 
   return (
     <div className="page-in">
-      <PageHeader title={t('navSubjects')} id="subjects-heading" aside={<FormTabs active={form} onSelect={setForm} />} />
+      <PageHeader title={t('navSubjects')} id="subjects-heading" aside={<FormTabs active={form} onSelect={(next) => crossFade(() => flushSync(() => setForm(next)))} />} />
 
       <section aria-labelledby="subjects-heading" className="page-container pb-14 pt-6 sm:pt-8">
         <SubjectShelf

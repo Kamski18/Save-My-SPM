@@ -59,6 +59,11 @@ function buildCatalog() {
         // quizzes; keep their count in the catalog so the header does not show
         // "0 questions" or shift when the chapter chunk arrives.
         topicQuizCount,
+        // The Malay names of the topics that can be practised, for the lists of
+        // weak spots. Results are saved under the English name.
+        quizTopicsBm: Object.fromEntries(
+          (chapter.topics || []).filter((topic) => topic.quiz && topic.titleBm).map((topic) => [topic.id, topic.titleBm]),
+        ),
         flashcardCount: chapter.flashcards?.length || 0,
         // Computed at build time so the chapter header does not change height
         // (or shift) when note bodies finish loading later.
@@ -96,6 +101,26 @@ function buildSearchIndex() {
       .replace(/\s+/g, ' ')
       .trim()
       .toLowerCase()
+  // The opening of a note, where the definitions are.
+  const opening = (file, inline = '') => {
+    let note = inline
+    try {
+      if (file) note = readFileSync(join(notesDir, file), 'utf8')
+    } catch {
+      // A note file that has not been written yet must not break the whole
+      // build; the chapter simply contributes no note text.
+    }
+    return plain(note).slice(0, 900)
+  }
+  // Notes are matched word by word, so each word is kept once, without formulas.
+  const words = (text, skip) => {
+    const seen = new Set(skip.split(' '))
+    return text
+      .split(' ')
+      .map((word) => word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ''))
+      .filter((word) => word.length > 1 && !/[\\{}$=|]/.test(word) && !seen.has(word) && seen.add(word))
+      .join(' ')
+  }
 
   for (const [slug, file] of Object.entries(SUBJECT_FILES)) {
     const data = readContent(file)
@@ -103,36 +128,31 @@ function buildSearchIndex() {
     const subjectTitle = meta
       ? `${meta.name.en || meta.name.bm} · ${formLabel(meta.form, 'en')}`
       : data.title
+    // Everything else a student may call it: "kimia tingkatan 4", "add maths".
+    const alias = meta
+      ? `${meta.name.bm} ${formLabel(meta.form, 'ms')} ${meta.name.en === 'Additional Mathematics' ? 'add maths addmaths' : ''}`
+      : ''
     for (const chapter of data.chapters || []) {
-      const topicTitles = (chapter.topics || []).map((topic) => topic.title).join(' ')
-      const topicText = (chapter.topics || [])
-        .map((topic) => {
-          let note = topic.notes || ''
-          if (topic.notesFile) {
-            try {
-              note = readFileSync(join(notesDir, topic.notesFile), 'utf8').replace(/<[^>]*>/g, ' ')
-            } catch {
-              // A note file that has not been written yet must not break the
-              // whole build; the chapter simply contributes no note text.
-              note = ''
-            }
-          }
-          // Index the opening of each note (where definitions live) instead of
-          // the entire chapter. Keeps the lazy search chunk small on phones.
-          return `${topic.title} ${note.slice(0, 800)}`
-        })
+      const topicTitles = (chapter.topics || [])
+        .map((topic) => `${topic.id} ${topic.title} ${topic.titleBm || ''}`)
         .join(' ')
+      // Both languages: "fotosintesis" and "photosynthesis" are the same chapter.
+      const topicText = (chapter.topics || [])
+        .map((topic) => `${opening(topic.notesFile, topic.notes)} ${topic.notesFileBm ? opening(topic.notesFileBm) : ''}`)
+        .join(' ')
+      const named = plain(`${subjectTitle} ${alias} bab ${chapter.id} chapter ${chapter.id} ${chapter.title} ${chapter.titleBm || ''} ${topicTitles}`)
       entries.push({
         s: slug,
         st: subjectTitle,
         id: chapter.id,
         t: chapter.title,
+        tb: chapter.titleBm || '',
         sl: chapter.slug,
         // k = the words a student would actually type (subject, chapter and
-        // topic titles). h adds the note text so ranking can prefer a title
-        // match over a chapter that only mentions the word in passing.
-        k: plain(`${subjectTitle} ${chapter.title} ${topicTitles}`),
-        h: plain(`${subjectTitle} ${chapter.title} ${chapter.blurb || ''} ${topicText}`),
+        // topic titles). h holds the words found only in the notes, so ranking
+        // can prefer a title over a chapter that mentions the word in passing.
+        k: named,
+        h: words(`${plain(chapter.blurb || '')} ${topicText}`, named),
       })
     }
   }
@@ -212,9 +232,11 @@ function quizMath() {
         if (Array.isArray(group.items)) fields.push(...group.items)
       }
       for (const card of cards) fields.push(card.front, card.back)
-      // `$` is also a currency symbol. A parsed LaTeX field still carries its
-      // backslash commands (`\rho`, `\times`, ...); "$250 ribu" does not.
-      if (!fields.some((value) => typeof value === 'string' && value.includes('\\'))) {
+      // `$` is also a currency symbol. LaTeX carries a backslash command
+      // (`\rho`, `\times`, ...) or a script (`$10^{-9}$`, `$X^{B}$`); "$250 ribu"
+      // has neither.
+      const hasMath = (value) => typeof value === 'string' && (value.includes('\\') || /\$[^$]*[\^_]\{[^$]*\$/.test(value))
+      if (!fields.some(hasMath)) {
         return null
       }
 
@@ -280,11 +302,26 @@ function contentModules() {
   }
 }
 
-// The chapter route is a dynamic import, so its JS chunk normally starts only
-// after the main bundle has parsed. That puts the chapter header (the LCP
-// element on notes pages) behind two serial downloads. Inject a tiny route
-// map into index.html so the browser can start the Chapter chunk, the subject
-// JSON and the first note file while the main bundle is still loading.
+// Every route is a dynamic import, so its JS chunk normally starts only after
+// the main bundle has parsed. That puts the page behind two serial downloads.
+// Inject a tiny route map into index.html so the browser can start the page's
+// own files while the main bundle is still loading.
+const ROUTE_PAGES = {
+  '': 'Landing',
+  home: 'Home',
+  subject: 'Subject',
+  chapter: 'Chapter',
+  dashboard: 'Dashboard',
+  tools: 'Dashboard',
+  analysis: 'Analysis',
+  trials: 'Trials',
+  paper: 'TrialPaper',
+  community: 'Community',
+  account: 'Account',
+}
+// Pages that open with body copy, which is set in Inter.
+const INTER_PAGES = ['Chapter', 'TrialPaper']
+
 function routePreload() {
   return {
     name: 'route-preload',
@@ -300,44 +337,28 @@ function routePreload() {
       if (!html.includes('<!--route-chunk-preload-->')) return
 
       const chunks = Object.values(bundle).filter((item) => item.type === 'chunk')
-      const facade = (chunk) => (chunk.facadeModuleId || '').replace(/\\/g, '/')
+      // The hrefs are long and shared between pages, so each is written once.
+      const files = []
+      const at = (file) => (files.includes(file) ? files.indexOf(file) : files.push(file) - 1)
+      const pages = {}
+      for (const name of new Set(Object.values(ROUTE_PAGES))) {
+        const page = chunks.find((chunk) => chunk.isDynamicEntry && chunk.facadeModuleId?.replace(/\\/g, '/').endsWith(`/src/pages/${name}.jsx`))
+        if (!page) continue
+        const found = new Set()
+        const visit = (chunk) => {
+          if (!chunk || chunk.type !== 'chunk' || chunk.isEntry || found.has(chunk.fileName)) return
+          found.add(chunk.fileName)
+          chunk.viteMetadata?.importedCss?.forEach((file) => found.add(file))
+          chunk.imports.forEach((file) => visit(bundle[file]))
+        }
+        visit(page)
+        pages[name] = [...found].map(at)
+      }
+      const data = JSON.stringify([ROUTE_PAGES, pages, files, INTER_PAGES])
 
-      const chapter = chunks.find((chunk) => chunk.name === 'Chapter' && chunk.isDynamicEntry)
-      if (!chapter) return
+      const script = `<script>(function(d){try{var s=location.pathname.replace(/\\/+$/,"").split("/").slice(1);var k=s[0]||"";if(k==="subject"&&s[2])k="chapter";if(k==="trials"&&s[1])k=s[2]==="paper"?"paper":"none";var n=d[0][k];function add(r,h,a,t){var l=document.createElement("link");l.rel=r;l.crossOrigin="anonymous";if(a)l.as=a;if(t)l.type=t;l.href=h;document.head.appendChild(l)}(d[1][n]||[]).forEach(function(i){var f="/"+d[2][i];/css$/.test(f)?add("preload",f,"style"):add("modulepreload",f)});if(d[3].indexOf(n)>=0)add("preload","/fonts/inter-latin-var.woff2","font","font/woff2")}catch(e){}})(${data});</script>`
 
-      const chapterFiles = [
-        chapter,
-        ...chapter.imports.map((file) => bundle[file]).filter(Boolean),
-      ]
-      const chapterHrefs = [
-        ...new Set(
-          chapterFiles
-            .filter((chunk) => chunk && !chunk.isEntry && !facade(chunk).includes('src/main.jsx'))
-            .map((chunk) => `/${chunk.fileName}`),
-        ),
-      ]
-
-      const landing = chunks.find((chunk) => chunk.name === 'Landing' && chunk.isDynamicEntry)
-      const landingHrefs = landing
-        ? [
-            ...new Set(
-              [landing, ...landing.imports.map((file) => bundle[file]).filter(Boolean)]
-                .filter(
-                  (chunk) => chunk && !chunk.isEntry && !facade(chunk).includes('src/main.jsx'),
-                )
-                .map((chunk) => `/${chunk.fileName}`),
-            ),
-          ]
-        : []
-
-      // Every chapter route preloads the same Chapter chunk, so store the
-      // hrefs once and identify the route shape at runtime instead of
-      // repeating the list for each chapter.
-      const routeData = { landing: landingHrefs, chapter: chapterHrefs }
-
-      const script = `<script>(function(){try{var p=location.pathname.replace(/\\/+$/,"");var s=p.split("/");var k=s[1]==="subject"&&s.length===4?"chapter":s.length===1?"landing":"";var f=${JSON.stringify(routeData)}[k];if(!f)return;for(var i=0;i<f.length;i++){var l=document.createElement("link");l.rel="modulepreload";l.crossOrigin="anonymous";l.href=f[i];document.head.appendChild(l)}}catch(e){}})();</script>`
-
-      writeFileSync(htmlPath, html.replace('<!--route-chunk-preload-->', script))
+      writeFileSync(htmlPath, html.replace('<!--route-chunk-preload-->', () => script))
     },
   }
 }
@@ -362,6 +383,15 @@ export default defineConfig({
         // Allow KaTeX fonts from global node_modules (outside project)
         globalKatexFontsPath,
       ],
+    },
+  },
+  build: {
+    rollupOptions: {
+      output: {
+        // Left alone, every icon two pages share becomes a request of its own:
+        // the dashboard asked for 25 files of 300 bytes each.
+        manualChunks: (id) => (id.includes('/lucide-react/dist/') ? 'icons' : undefined),
+      },
     },
   },
   preview: {

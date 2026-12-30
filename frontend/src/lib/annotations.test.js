@@ -51,4 +51,5 @@ test('highlightId is stable for the same range and changes with the occurrence',
   assert.equal(highlightId(base), highlightId({ ...base }))
   assert.notEqual(highlightId(base), highlightId({ ...base, occurrence: 2 }))
   assert.notEqual(highlightId(base), highlightId({ ...base, topic: 4 }))
+  assert.notEqual(highlightId({ ...base, subject: 'physics' }), highlightId({ ...base, subject: 'biology' }))
 })

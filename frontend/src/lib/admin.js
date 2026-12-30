@@ -9,11 +9,11 @@ import { useAccount } from './account'
 // visitor or an ordinary account all read as `false`.
 export function useIsAdmin() {
   const { ready, user } = useAccount()
-  const [isAdmin, setIsAdmin] = useState(false)
+  const [isAdmin, setIsAdmin] = useState(null)
 
   useEffect(() => {
     if (!supabase || !user) {
-      setIsAdmin(false)
+      setIsAdmin(null)
       return undefined
     }
     let live = true
@@ -30,7 +30,20 @@ export function useIsAdmin() {
     }
   }, [user])
 
-  // Wait for the auth store: an admin must never see the 404 while their session
-  // is still being restored.
-  return { ready, isAdmin: ready && isAdmin }
+  // Wait for the auth store and for the answer: an admin must never see the 404
+  // while their session is being restored or the connection is slow.
+  return { ready: ready && (!supabase || !user || isAdmin !== null), isAdmin: ready && isAdmin === true }
+}
+
+// Reported and hidden posts and replies. `missing` means the moderation SQL has
+// not been run on this project, which is a setup step and not an error.
+export async function loadReportQueue() {
+  const { data, error } = await supabase.rpc('moderation_queue')
+  const missing = error?.code === 'PGRST202' || error?.code === '42883'
+  return { rows: data || [], missing, error: missing ? null : error }
+}
+
+// action: keep, hide or delete. The database checks is_admin() again.
+export async function moderateItem(item, action) {
+  return supabase.rpc('moderate_item', { item_kind: item.kind, item_id: item.id, item_action: action })
 }

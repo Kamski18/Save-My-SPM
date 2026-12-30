@@ -1,12 +1,15 @@
 import { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { Check, ChevronDown, Eye, EyeOff, Plus, Swords, Trash2, Upload, X } from 'lucide-react'
+import { Link, useSearchParams } from 'react-router-dom'
+import { Check, ChevronDown, Eye, EyeOff, Plus, ShieldCheck, Swords, Trash2, Upload, X } from 'lucide-react'
 import { CATALOG } from 'virtual:content-catalog'
+import Explained from '../components/community/explained'
 import ExplanationThread from '../components/community/explanation-thread'
 import Feed from '../components/community/feed'
 import FriendsCard from '../components/community/friends-card'
 import Leaderboard from '../components/community/leaderboard'
+import ModerationNotice from '../components/community/moderation-notice'
 import StreakCard from '../components/community/streak-card'
+import { useModerator } from '../components/community/use-moderator'
 import MathText from '../components/MathText'
 import FinishDialog from '../components/trials/finish-dialog'
 import PageHeader from '../components/ui/page-header'
@@ -14,7 +17,11 @@ import { Choice, letterAt } from '../components/ui/question'
 import BookCover from '../components/ui/subject-art'
 import { SUBJECTS, formLabel } from '../content/subjects'
 import { useAccount } from '../lib/account'
+import { useDraft } from '../lib/draft'
+import { feedError } from '../lib/feed'
 import { localized, useT } from '../lib/i18n'
+import { send } from '../lib/send'
+import { useRole } from '../lib/staff'
 import { supabase } from '../lib/supabase'
 
 const ACTIVE = SUBJECTS.filter((subject) => subject.active)
@@ -42,6 +49,9 @@ function blankPaper() {
 function blankNote() {
   return { subject: ACTIVE[0]?.slug || '', chapter: '', title: '', body: '' }
 }
+
+const BLANK_PAPER = blankPaper()
+const BLANK_NOTE = blankNote()
 
 function Field({ label, className = '', children }) {
   return (
@@ -97,7 +107,7 @@ function MetaFields({ value, onChange, placeholder }) {
             <option value="">{t('community_chapterAny')}</option>
             {chapters.map((chapter) => (
               <option key={chapter.slug} value={chapter.title}>
-                {chapter.title}
+                {(lang === 'ms' && chapter.titleBm) || chapter.title}
               </option>
             ))}
           </select>
@@ -253,7 +263,7 @@ function UploadCard({ item, tag, children }) {
   const name = meta ? localized(meta.name, lang) : item.subject
 
   return (
-    <li className="sheet set-card min-w-0">
+    <li className="sheet set-card min-w-0 break-words">
       <button
         type="button"
         onClick={() => setOpen(!open)}
@@ -300,7 +310,7 @@ function PaperQuestions({ item }) {
               </div>
 
               {mcq ? (
-                <div className="mt-3 grid gap-2">
+                <div className="mt-3 grid grid-cols-1 gap-2">
                   {question.choices.map((choice, choiceIndex) => (
                     <Choice key={choiceIndex} index={choiceIndex} state={shown && choiceIndex === question.answer ? 'right' : undefined}>
                       <MathText>{choice}</MathText>
@@ -345,10 +355,14 @@ const STATUS = {
 export default function Community() {
   const { t } = useT()
   const { ready, user, username } = useAccount()
+  const role = useRole()
+  const [params, setParams] = useSearchParams()
+  // Someone who came to ask something needs the box to write in, not this.
+  const explained = params.get('show') === 'explanations' && !params.has('ask')
   const [approved, setApproved] = useState([])
   const [approvedNotes, setApprovedNotes] = useState([])
   const [mine, setMine] = useState([])
-  const [form, setForm] = useState(blankPaper)
+  const [form, setForm, forgetPaper] = useDraft('upload-paper', BLANK_PAPER)
   const [status, setStatus] = useState('')
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
@@ -356,13 +370,14 @@ export default function Community() {
   const [notesSetup, setNotesSetup] = useState(false)
   const [mineError, setMineError] = useState('')
   const [confirming, setConfirming] = useState(null)
-  const [mode, setMode] = useState('paper')
-  const [noteForm, setNoteForm] = useState(blankNote)
+  const [mode, setMode] = useDraft('upload-kind', 'paper')
+  const [noteForm, setNoteForm, forgetNote] = useDraft('upload-note', BLANK_NOTE)
   const [noteStatus, setNoteStatus] = useState('')
   const [noteError, setNoteError] = useState('')
   const [noteBusy, setNoteBusy] = useState(false)
-  const [uploading, setUploading] = useState(false)
+  const [uploading, setUploading] = useDraft('upload-open', false)
   const [view, setView] = useState('papers')
+  const moderator = useModerator(mode === 'note' ? forgetNote : forgetPaper)
 
   async function loadApproved() {
     const [setsResult, notesResult] = await Promise.all([
@@ -432,9 +447,9 @@ export default function Community() {
   async function removeMine(item) {
     setMineError('')
     const table = item.kind === 'note' ? 'community_notes' : 'community_sets'
-    const { error: deleteError } = await supabase.from(table).delete().eq('id', item.id)
+    const { error: deleteError } = await send(() => supabase.from(table).delete().eq('id', item.id))
     if (deleteError) {
-      setMineError(deleteError.message)
+      setMineError(t(feedError(deleteError)))
       return
     }
     setMine((previous) => previous.filter((row) => row.id !== item.id))
@@ -444,9 +459,14 @@ export default function Community() {
     setForm({ ...form, questions: form.questions.map((question, position) => (position === index ? next : question)) })
   }
 
-  async function submit(event) {
-    event.preventDefault()
+  // Whatever the notice was about, the words stay in the form.
+  const sendNotice = (send) => (
+    <ModerationNotice notice={moderator.notice} onEdit={moderator.clear} onAnyway={() => send(true)} anywayLabel={t('cm_modSendAnyway')} />
+  )
+
+  async function submit(sure = false) {
     setError('')
+    setStatus('')
     const title = form.title.trim()
     if (title.length < 3) {
       setError(t('community_errTitle'))
@@ -462,16 +482,17 @@ export default function Community() {
       }
       const marks = Math.max(1, Number(question.marks) || 1)
       if (question.type === 'mcq') {
-        const choices = question.choices.map((choice) => choice.trim()).filter(Boolean)
+        const written = question.choices.map((choice) => choice.trim())
+        const choices = written.filter(Boolean)
         if (choices.length < 2) {
           setError(t('community_errChoices', { n: index + 1 }))
           return
         }
-        if (!choices[question.answer]) {
+        if (!written[question.answer]) {
           setError(t('community_errAnswer', { n: index + 1 }))
           return
         }
-        cleaned.push({ q: prompt, choices, answer: question.answer, marks })
+        cleaned.push({ q: prompt, choices, answer: written.slice(0, question.answer).filter(Boolean).length, marks })
       } else {
         const model = question.model.trim()
         if (!model) {
@@ -483,7 +504,12 @@ export default function Community() {
     }
 
     setBusy(true)
-    const { error: insertError } = await supabase.from('community_sets').insert({
+    const words = cleaned.flatMap((question) => [question.q, ...(question.choices || []), question.model])
+    if (!(await moderator.allows([title, ...words], { sure }))) {
+      setBusy(false)
+      return
+    }
+    const { error: insertError } = await send(() => supabase.from('community_sets').insert({
       author: user.id,
       author_name: username,
       subject: form.subject,
@@ -491,18 +517,15 @@ export default function Community() {
       title,
       paper,
       questions: cleaned,
-    })
+    }))
     setBusy(false)
 
     if (insertError) {
+      if (moderator.refused(insertError)) return
       // 42501 is the row-level security refusal, and the only insert condition
       // the form does not already guarantee is the daily allowance.
       setError(
-        insertError.code === 'PGRST205'
-          ? t('community_unavailable')
-          : insertError.code === '42501'
-            ? t('community_dailyLimit')
-            : insertError.message,
+        t(insertError.code === 'PGRST205' ? 'community_unavailable' : feedError(insertError, 'community_dailyLimit')),
       )
       return
     }
@@ -510,9 +533,9 @@ export default function Community() {
     setStatus(t('community_sent'))
   }
 
-  async function submitNote(event) {
-    event.preventDefault()
+  async function submitNote(sure = false) {
     setNoteError('')
+    setNoteStatus('')
     const title = noteForm.title.trim()
     if (title.length < 3) {
       setNoteError(t('community_errTitle'))
@@ -525,23 +548,24 @@ export default function Community() {
     }
 
     setNoteBusy(true)
-    const { error: insertError } = await supabase.from('community_notes').insert({
+    if (!(await moderator.allows([title, body], { sure }))) {
+      setNoteBusy(false)
+      return
+    }
+    const { error: insertError } = await send(() => supabase.from('community_notes').insert({
       author: user.id,
       author_name: username,
       subject: noteForm.subject,
       chapter: noteForm.chapter || null,
       title,
       body,
-    })
+    }))
     setNoteBusy(false)
 
     if (insertError) {
+      if (moderator.refused(insertError)) return
       setNoteError(
-        insertError.code === 'PGRST205'
-          ? t('community_unavailable')
-          : insertError.code === '42501'
-            ? t('community_dailyLimit')
-            : insertError.message,
+        t(insertError.code === 'PGRST205' ? 'community_unavailable' : feedError(insertError, 'community_dailyLimit')),
       )
       return
     }
@@ -580,13 +604,19 @@ export default function Community() {
             <Swords className="h-4 w-4" aria-hidden="true" />
             {t('challenges_overline')}
           </Link>
+          {role && (
+            <Link to="/admin" data-testid="to-admin" className="tap btn btn-quiet">
+              <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+              {t('st_moderation')}
+            </Link>
+          )}
           {ready && !user ? (
-            <Link to="/account" className="tap btn btn-primary">
+            <Link to="/account" className="tap btn btn-quiet">
               <Upload className="h-4 w-4" aria-hidden="true" />
               {t('community_signInToUpload')}
             </Link>
           ) : (
-            <button type="button" onClick={() => setUploading(!uploading)} aria-expanded={uploading} className="tap btn btn-primary">
+            <button type="button" onClick={() => setUploading(!uploading)} aria-expanded={uploading} className="tap btn btn-quiet">
               {uploading ? <X className="h-4 w-4" aria-hidden="true" /> : <Upload className="h-4 w-4" aria-hidden="true" />}
               {t(uploading ? 'close' : 'community_upload')}
             </button>
@@ -602,14 +632,24 @@ export default function Community() {
                 { key: 'paper', label: t('community_kindPaper') },
                 { key: 'note', label: t('community_kindNote') },
               ].map((option) => (
-                <button key={option.key} type="button" className="tap" aria-pressed={mode === option.key} onClick={() => setMode(option.key)}>
+                <button key={option.key} type="button" className="tap" aria-pressed={mode === option.key}
+                  onClick={() => {
+                    setMode(option.key)
+                    moderator.clear()
+                  }}
+                >
                   {option.label}
                 </button>
               ))}
             </div>
 
             {mode === 'paper' ? (
-              <form onSubmit={submit} className="mt-5 grid gap-5">
+              <form
+                onSubmit={(event) => {
+                  event.preventDefault()
+                  submit()
+                }}
+                className="mt-5 grid gap-5">
                 <MetaFields value={form} onChange={setForm} placeholder={t('community_titlePlaceholder')} />
                 <ol className="grid gap-3">
                   {form.questions.map((question, index) => (
@@ -628,6 +668,7 @@ export default function Community() {
                     />
                   ))}
                 </ol>
+                {sendNotice(submit)}
                 <FormNote error={error} status={status} />
                 <div className="flex flex-wrap justify-between gap-2.5">
                   {form.questions.length < 40 && (
@@ -642,7 +683,12 @@ export default function Community() {
                 </div>
               </form>
             ) : (
-              <form onSubmit={submitNote} className="mt-5 grid gap-5">
+              <form
+                onSubmit={(event) => {
+                  event.preventDefault()
+                  submitNote()
+                }}
+                className="mt-5 grid gap-5">
                 <MetaFields value={noteForm} onChange={setNoteForm} placeholder={t('community_notePlaceholder')} />
                 <Field label={t('community_noteBody')}>
                   <textarea
@@ -652,6 +698,7 @@ export default function Community() {
                     className="field"
                   />
                 </Field>
+                {sendNotice(submitNote)}
                 <FormNote error={noteError} status={noteStatus} />
                 <button type="submit" disabled={noteBusy} className="tap btn btn-primary justify-self-end">
                   {t(noteBusy ? 'community_sending' : 'community_submit')}
@@ -661,10 +708,23 @@ export default function Community() {
           </section>
         )}
 
-        {/* The feed is the page; streak, friends and the leaderboard sit beside it. */}
+        {/* The feed is the page, with the explanations one tap away; streak, friends
+            and the leaderboard sit beside it. */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_24rem] lg:items-start">
-          <Feed />
-          <aside className="grid gap-5">
+          <div className="grid min-w-0 grid-cols-1 gap-5">
+            <div className="seg justify-self-start" role="group" aria-label={t('navCommunity')}>
+              {[
+                { on: false, label: t('exp_posts') },
+                { on: true, label: t('exp_title') },
+              ].map((item) => (
+                <button key={item.label} type="button" className="tap max-sm:!h-11" aria-pressed={explained === item.on} onClick={() => setParams(item.on ? { show: 'explanations' } : {}, { replace: true })}>
+                  {item.label}
+                </button>
+              ))}
+            </div>
+            {explained ? <Explained /> : <Feed />}
+          </div>
+          <aside className="grid min-w-0 grid-cols-1 gap-5">
             <StreakCard userId={user?.id} />
             <FriendsCard />
             <Leaderboard />

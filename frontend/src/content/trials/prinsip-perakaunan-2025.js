@@ -44,7 +44,7 @@ export const PERAKAUNAN_2025_TRIALS = [
   akaunTrial('kedah', 'Kedah', { source: '2025 Kedah Prinsip Perakaunan K1' }),
   akaunTrial('kelantan', 'Kelantan', { source: '2025 Kelantan Prinsip Perakaunan K1' }),
   akaunTrial('kelantan-yik', 'Kelantan', {
-    label: 'YIK',
+    place: 'YIK',
     source: '2025 YIK Prinsip Perakaunan K1',
     note: 'The official answer scheme gives D (III dan IV) for Question 36, although statement I also looks true; this site follows the scheme.',
   }),

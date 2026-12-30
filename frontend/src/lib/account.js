@@ -1,10 +1,14 @@
 import { useEffect, useState } from 'react'
-import { supabase, supabaseUrl, supabaseAnonKey, hasSupabase } from './supabase'
+import { SESSION_KEY, hasSupabase, loadSupabase, onSupabase, supabase, supabaseAnonKey, supabaseUrl } from './supabase'
+import { packQuestions } from './challenge'
+import { clearDrafts } from './draft'
 import { grade } from './scoring'
 import { randomUsername } from './username'
-import { setStudyUser, pullStudy } from './study'
+import { setStudyUser, pullStudy, leaveStudy } from './study'
 import { checkAvatarFile } from './avatar'
 import { markStudied } from './streak'
+import { saidError } from './said-error'
+import { send } from './send'
 
 // One auth store for the whole tab. Pages subscribe with useAccount() instead of
 // each holding its own session; the store is fed by Supabase's auth listener so
@@ -18,27 +22,62 @@ function set(next) {
   listeners.forEach((listener) => listener(state))
 }
 
-// A Google sign-in creates the auth user but no public username, and everything
-// social (challenges, uploads, author names) keys off one. A random handle keeps
-// the reader's address off the scoreboard; /account lets them change it.
-// Password sign-ups insert their chosen name before this can run, so their
-// synthetic address never reaches here.
+// Every account needs a public username: everything social (challenges, uploads,
+// author names) keys off one. A password account carries the name it was made
+// with in its address, so a name that was lost on the way (the connection
+// dropped after the account was made) is saved again here. A Google account gets
+// a random handle, which keeps the reader's address off the scoreboard; /account
+// lets them change it.
 async function createProfile(user) {
-  const email = user.email || ''
-  if (!email || email.endsWith(`@${SYNTHETIC_DOMAIN}`) || email.endsWith(`@${LEGACY_DOMAIN}`)) return null
+  const [local, domain] = (user.email || '').split('@')
+  if (!domain) return null
+  const chosen = domain === SYNTHETIC_DOMAIN || domain === LEGACY_DOMAIN ? local : null
 
-  for (let attempt = 0; attempt < 3; attempt += 1) {
-    const name = randomUsername()
+  for (let attempt = 0; attempt < 4; attempt += 1) {
+    const name = (attempt === 0 && chosen) || randomUsername()
     const { error } = await supabase.from('profiles').insert({ id: user.id, username: name })
     if (!error) return name
-    // 23505 is the unique violation: that name is taken, try the next one.
+    // 23505 is the unique violation: either this account has its row by now, or
+    // that name is taken and the next one is tried.
     if (error.code !== '23505') return null
+    const { data } = await supabase.from('profiles').select('username').eq('id', user.id).maybeSingle()
+    if (data) return data.username
   }
   return null
 }
 
-async function applySession(session) {
+// The sign-up form and the auth listener both ask at the same moment.
+let naming = null
+function nameAccount(user) {
+  naming ||= createProfile(user).finally(() => {
+    naming = null
+  })
+  return naming
+}
+
+// Offline, a session past its hour cannot be renewed and is reported as none,
+// but it stays in storage, unlike one that was signed out or refused. The
+// student is still signed in.
+function sessionWaiting() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(SESSION_KEY))
+    return stored?.user?.id ? stored : null
+  } catch {
+    return null
+  }
+}
+
+let leaving = false
+let latestCall = 0
+
+async function applySession(given) {
+  // The lists are being taken off this browser; a late event must not bring
+  // them back.
+  if (leaving && given) return
+  const session = given || (leaving ? null : sessionWaiting())
   const user = session?.user ?? null
+  latestCall += 1
+  const call = latestCall
   // Highlights, saved chapters and reading positions follow the account too.
   setStudyUser(user?.id)
   pullStudy()
@@ -47,8 +86,8 @@ async function applySession(session) {
     set({ ready: true, user: null, username: null, avatar: null })
     return
   }
-  // An empty cache entry means the profile row was not there yet (sign-up
-  // inserts it a moment later), so it must be re-read instead of trusted.
+  // An empty cache entry means the name could not be read or saved last time,
+  // so it is asked for again instead of trusted.
   if (profileCache?.id === user.id && profileCache.username) {
     set({ ready: true, user, username: profileCache.username, avatar: profileCache.avatar })
     return
@@ -56,19 +95,45 @@ async function applySession(session) {
   // `avatar_path` arrives with the profile-photo SQL. Before that runs the
   // select fails as a whole, so retry for the name alone rather than showing
   // an account with no username.
-  let { data } = await supabase.from('profiles').select('username, avatar_path').eq('id', user.id).maybeSingle()
-  if (!data) {
-    ;({ data } = await supabase.from('profiles').select('username').eq('id', user.id).maybeSingle())
+  let { data, error } = await supabase.from('profiles').select('username, avatar_path').eq('id', user.id).maybeSingle()
+  if (error) {
+    ;({ data, error } = await supabase.from('profiles').select('username').eq('id', user.id).maybeSingle())
   }
-  const username = data?.username ?? (await createProfile(user))
+  // Only a clear "no such row" makes a new name, never a failed read.
+  const username = data?.username ?? (error ? null : await nameAccount(user))
+  // Signed out, or someone else signed in, while the name was on its way.
+  if (call !== latestCall) return
   profileCache = { id: user.id, username, avatar: data?.avatar_path ?? null }
   set({ ready: true, user, username, avatar: profileCache.avatar })
 }
 
 if (supabase) {
-  supabase.auth.getSession().then(({ data }) => applySession(data.session))
-  supabase.auth.onAuthStateChange((_event, session) => {
-    applySession(session)
+  // This also reports the session found at the start.
+  onSupabase((client) => {
+    client.auth.onAuthStateChange((_event, session) => {
+      applySession(session)
+    })
+  })
+  // Back from Google the session is in the address.
+  if (sessionWaiting() || /[#&?](access_token|code|error)=/.test(window.location.hash + window.location.search)) {
+    loadSupabase().catch(() => {})
+  } else {
+    applySession(null)
+  }
+  // Signed in from another tab before this one had any use for the client.
+  window.addEventListener('storage', (event) => {
+    if (event.key === SESSION_KEY && event.newValue) loadSupabase().catch(() => {})
+  })
+  // On a dead line the client keeps retrying for half a minute, and every page
+  // that asks who is signed in would stay empty until it gives up.
+  setTimeout(() => {
+    if (state.ready) return
+    const user = sessionWaiting()?.user ?? null
+    if (user) setStudyUser(user.id)
+    set({ ready: true, user })
+  }, 2500)
+  window.addEventListener('online', () => {
+    if (state.user && !state.username) applySession({ user: state.user })
   })
 }
 
@@ -86,18 +151,42 @@ export function normaliseUsername(value) {
   return String(value || '').trim().toLowerCase()
 }
 
+// What Supabase says in English, as an error the page can show in either
+// language. Anything rare keeps its own words.
+function authError(error) {
+  const message = error?.message || 'Could not sign in.'
+  if (error?.code === 'invalid_credentials' || /invalid login credentials/i.test(message)) return saidError(message, 'err_badLogin')
+  if (error?.code === 'user_already_exists' || /already registered/i.test(message)) return saidError(message, 'err_nameTaken')
+  if (error?.code === 'over_request_rate_limit' || error?.status === 429) return saidError(message, 'err_tooMany')
+  if (error?.name === 'AuthRetryableFetchError' || /failed to fetch|load failed|networkerror/i.test(message)) return saidError(message, 'err_offline')
+  return new Error(message)
+}
+
 function checkUsername(username) {
   const name = normaliseUsername(username)
   if (!/^[a-z0-9_]{3,20}$/.test(name)) {
-    throw new Error('Username must be 3–20 letters, numbers or underscores.')
+    throw saidError('Username must be 3–20 letters, numbers or underscores.', 'err_username')
   }
   return name
+}
+
+// Names show on the feed, the leaderboard and challenges, so a new one goes
+// through the same word lists as a post. Existing names can still sign in.
+async function checkKind(name) {
+  let result = { action: 'allow' }
+  try {
+    const { moderate } = await import('./moderation.js')
+    result = moderate(name.replace(/_/g, ' '))
+  } catch {
+    // The lists did not load; a name can still be reported.
+  }
+  if (result.action !== 'allow') throw saidError('Please pick a different username.', 'err_nameKind')
 }
 
 function checkCredentials(username, password) {
   const name = checkUsername(username)
   if (String(password || '').length < 6) {
-    throw new Error('Password must be at least 6 characters.')
+    throw saidError('Password must be at least 6 characters.', 'err_shortPassword')
   }
   return name
 }
@@ -123,18 +212,22 @@ function emailFor(name) {
 export async function signUp(username, password) {
   if (!supabase) throw new Error('Accounts are not configured on this site yet.')
   const name = checkCredentials(username, password)
+  await checkKind(name)
 
+  const email = emailFor(name)
   const { data: taken } = await supabase.from('profiles').select('id').eq('username', name).maybeSingle()
-  if (taken) throw new Error('That username is already taken.')
-
-  const { data, error } = await supabase.auth.signUp({ email: emailFor(name), password })
-  if (error) throw new Error(error.message)
+  let { data, error } = taken ? { error: { code: 'user_already_exists' } } : await supabase.auth.signUp({ email, password })
+  if (error?.code === 'user_already_exists' || /already registered/i.test(error?.message || '')) {
+    // The first try may have made the account and lost the answer. Whoever knows
+    // its password is the student who made it.
+    const mine = await supabase.auth.signInWithPassword({ email, password })
+    if (mine.error) throw saidError('That username is already taken.', 'err_nameTaken')
+    data = mine.data
+    error = null
+  }
+  if (error) throw authError(error)
   if (!data.session) throw new Error('Sign-up needs "Confirm email" turned off in Supabase Auth settings.')
 
-  const { error: profileError } = await supabase.from('profiles').insert({ id: data.user.id, username: name })
-  if (profileError) throw new Error(profileError.message)
-
-  profileCache = null
   await applySession(data.session)
   return name
 }
@@ -142,7 +235,7 @@ export async function signUp(username, password) {
 export async function signIn(username, password) {
   if (!supabase) throw new Error('Accounts are not configured on this site yet.')
   if (String(password || '').length < 6) {
-    throw new Error('Password must be at least 6 characters.')
+    throw saidError('Password must be at least 6 characters.', 'err_shortPassword')
   }
 
   // A Google reader who has also set a password signs in with the address
@@ -150,7 +243,7 @@ export async function signIn(username, password) {
   const typed = normaliseUsername(username)
   if (typed.includes('@')) {
     const { error } = await supabase.auth.signInWithPassword({ email: typed, password })
-    if (error) throw new Error(error.message)
+    if (error) throw authError(error)
     return typed
   }
 
@@ -165,7 +258,7 @@ export async function signIn(username, password) {
     lastError = error
     if (error.status !== 400) break
   }
-  throw new Error(lastError?.message || 'Could not sign in.')
+  throw authError(lastError)
 }
 
 // Google readers get a second way in: a password on their own address. Losing
@@ -180,7 +273,7 @@ export async function setPassword(password) {
     // identity when one did not exist, so the identity list alone is not enough.
     data: { has_password: true },
   })
-  if (error) throw new Error(error.message)
+  if (error) throw authError(error)
 }
 
 // Google is the one-click path. The browser leaves this page for Google and
@@ -194,24 +287,47 @@ export async function signInWithGoogle() {
   const settings = await fetch(`${supabaseUrl}/auth/v1/settings`, {
     headers: { apikey: supabaseAnonKey },
   })
-    .then((response) => response.json())
+    .then((response) => (response.ok ? response.json() : null))
     .catch(() => null)
-  if (!settings?.external?.google) {
-    throw new Error('Google sign-in is not enabled on this project yet.')
+  if (!settings) throw saidError('Could not connect.', 'err_offline')
+  if (!settings.external?.google) {
+    throw saidError('Google sign-in is not enabled on this project yet.', 'err_google')
   }
 
   const { error } = await supabase.auth.signInWithOAuth({
     provider: 'google',
     options: { redirectTo: `${window.location.origin}/account` },
   })
-  if (error) throw new Error(error.message)
+  if (error) throw authError(error)
 }
 
+// Resolves to false when something saved here could not be sent to the account
+// and is kept on this browser for its owner instead.
 export async function signOut() {
-  if (supabase) await supabase.auth.signOut()
-  profileCache = null
-  set({ ready: true, user: null, username: null, avatar: null })
-  setStudyUser(null)
+  if (!supabase) return true
+  leaving = true
+  try {
+    const sent = await leaveStudy()
+    // `local`: this browser only, and it does not need the network. The default
+    // would sign the student out of their phone as well, and offline do nothing.
+    let timer
+    await Promise.race([
+      supabase.auth.signOut({ scope: 'local' }).catch(() => {}),
+      new Promise((resolve) => (timer = setTimeout(resolve, 2500))),
+    ])
+    clearTimeout(timer)
+    try {
+      // An expired session is first renewed, which can take long on a bad line.
+      localStorage.removeItem(SESSION_KEY)
+    } catch {
+      // Storage is blocked, so the session was never kept.
+    }
+    await applySession(null)
+    clearDrafts()
+    return sent
+  } finally {
+    leaving = false
+  }
 }
 
 // Renaming is offered on /account, mainly so a Google account can swap its
@@ -220,10 +336,13 @@ export async function updateUsername(value) {
   if (!supabase || !state.user) throw new Error('Sign in first.')
   const name = checkUsername(value)
   if (name === state.username) return name
+  await checkKind(name)
+  // An account whose name was never saved has no row to change yet.
+  if (!state.username && !(await nameAccount(state.user))) throw saidError('Could not connect.', 'err_offline')
 
   const { error } = await supabase.from('profiles').update({ username: name }).eq('id', state.user.id)
   // 23505 is the unique violation: profiles.username is unique.
-  if (error) throw new Error(error.code === '23505' ? 'That username is already taken.' : error.message)
+  if (error) throw error.code === '23505' ? saidError('That username is already taken.', 'err_nameTaken') : authError(error)
 
   profileCache = { ...profileCache, id: state.user.id, username: name }
   set({ username: name })
@@ -267,7 +386,7 @@ export async function removeAvatar() {
   if (!supabase || !state.user) throw new Error('Sign in first.')
   const previous = state.avatar
   const { error } = await supabase.from('profiles').update({ avatar_path: null }).eq('id', state.user.id)
-  if (error) throw new Error(error.message)
+  if (error) throw authError(error)
 
   profileCache = { ...profileCache, id: state.user.id, avatar: null }
   set({ avatar: null })
@@ -278,7 +397,7 @@ export async function removeAvatar() {
 // the profile row; nothing private is ever put in this bucket.
 export function avatarUrl(path) {
   if (!supabase || !path) return ''
-  return supabase.storage.from('avatars').getPublicUrl(path).data.publicUrl
+  return `${supabaseUrl}/storage/v1/object/public/avatars/${path}`
 }
 
 // Strength/weakness data. One row per graded question, written when a set is
@@ -358,20 +477,21 @@ export async function createChallenge({
 }) {
   if (!supabase || !state.user) throw new Error('Sign in first.')
   const name = normaliseUsername(opponent)
-  if (!name) throw new Error('Type the username to challenge.')
-  if (name === state.username) throw new Error('You cannot challenge yourself.')
+  if (!name) throw saidError('Type the username to challenge.', 'err_typeName')
+  if (name === state.username) throw saidError('You cannot challenge yourself.', 'err_selfChallenge')
   if (!questions?.length) throw new Error('Pick a set with at least one question.')
 
-  const { data: target } = await supabase.from('profiles').select('id').eq('username', name).maybeSingle()
-  if (!target) throw new Error(`No account called "${name}".`)
+  const { data: target, error: lookupError } = await supabase.from('profiles').select('id').eq('username', name).maybeSingle()
+  if (lookupError) throw new Error(lookupError.message)
+  if (!target) throw saidError(`No account called "${name}".`, 'err_noAccount', { name })
 
-  const { error } = await supabase.from('challenges').insert({
+  const row = {
     challenger: state.user.id,
     challenger_name: state.username,
     opponent_name: name,
     set_key: setKey,
     set_label: setLabel || setKey,
-    questions: questions.map(({ q, choices, answer, marks }) => ({ q, choices, answer, marks })),
+    questions: packQuestions(questions),
     // No score yet when the challenge is created from the challenges page: that
     // player has not sat it, so the row waits for both attempts.
     challenger_score: score?.earned ?? 0,
@@ -382,8 +502,10 @@ export async function createChallenge({
     seconds_limit: minutes ? Math.round(minutes * 60) : null,
     by_time: !!byTime,
     challenger_answers: answers,
-  })
+  }
+  const { error } = await send(() => supabase.from('challenges').insert(row))
   if (error) {
+    if (error.code === 'signed-out') throw saidError('Signed out.', 'err_signedOut')
     // 42703 / PGRST204: the 2026-11 columns have not been added yet.
     if (error.code === '42703' || error.code === 'PGRST204') {
       throw new Error('The challenges table is missing its new columns. Run the SQL at the end of supabase/schema.sql.')
@@ -391,7 +513,7 @@ export async function createChallenge({
     // 42501 is the row-level security refusal; the only insert condition this
     // call does not already meet is the daily allowance.
     if (error.code === '42501') {
-      throw new Error('That is today’s challenge limit. Try again tomorrow.')
+      throw saidError('That is today’s challenge limit. Try again tomorrow.', 'err_challengeLimit')
     }
     throw new Error(error.message)
   }

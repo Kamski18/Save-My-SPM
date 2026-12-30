@@ -4623,10 +4623,10 @@
         {
           "q": "Blood group O has the genotype",
           "choices": [
-            "I^A I^O",
-            "I^O I^O",
-            "I^A I^B",
-            "I^B I^O"
+            "$I^{A} I^{O}$",
+            "$I^{O} I^{O}$",
+            "$I^{A} I^{B}$",
+            "$I^{B} I^{O}$"
           ],
           "answer": 1,
           "a": "O requires two recessive O alleles.",
@@ -4760,7 +4760,7 @@
         },
         {
           "front": "Genotypes of blood groups A, B, AB and O.",
-          "back": "A: I^A I^A or I^A I^O. B: I^B I^B or I^B I^O. AB: I^A I^B. O: I^O I^O."
+          "back": "A: $I^{A} I^{A}$ or $I^{A} I^{O}$. B: $I^{B} I^{B}$ or $I^{B} I^{O}$. AB: $I^{A} I^{B}$. O: $I^{O} I^{O}$."
         },
         {
           "front": "Why are males affected more often by X-linked recessive disorders?",

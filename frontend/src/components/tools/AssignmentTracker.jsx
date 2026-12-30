@@ -18,16 +18,19 @@ import {
 import { isSubject, subjectId, subjectName } from '../../lib/subject-name'
 import { burst, squish } from '../../lib/motion'
 import { dateLocale, useT } from '../../lib/i18n'
+import { oneTap } from '../../lib/one-tap'
 
 const LABEL = 'block small-print'
 
 // Late is red and today is orange; everything else stays quiet.
 const BUCKET_TONE = {
-  overdue: '!border-doodle-red/60 !text-doodle-red',
+  overdue: '!border-doodle-red/60 !text-[#B3362B] dark:!text-[#F2A29A]',
   today: '!border-graphite/50 !bg-highlight-orange !text-graphite',
 }
 
 const EMPTY_FORM = { title: '', subject: '', kind: 'assignment', due: '', start: '', priority: 'normal', notes: '' }
+// A plan can hold a whole term of tasks. The tile shows the first ones.
+const FIRST = 12
 const SORTS = ['due', 'priority', 'subject', 'added']
 
 function AssignmentForm({ initial, subjects, today, onSubmit, onCancel, submitLabel }) {
@@ -51,7 +54,10 @@ function AssignmentForm({ initial, subjects, today, onSubmit, onCancel, submitLa
       titleRef.current?.focus()
       return
     }
-    onSubmit({ ...form, subject: subjectId(form.subject) })
+    // Only what the form shows, so a tick or a finished block made while it was
+    // open is kept.
+    const fields = Object.fromEntries(Object.keys(EMPTY_FORM).map((key) => [key, form[key]]))
+    onSubmit({ ...fields, subject: subjectId(form.subject) })
   }
 
   const quickDates = [
@@ -78,7 +84,7 @@ function AssignmentForm({ initial, subjects, today, onSubmit, onCancel, submitLa
         />
       </label>
 
-      <div className="grid gap-3 sm:grid-cols-2">
+      <div className="grid gap-3 [@container(min-width:560px)]:grid-cols-2">
         <label className={LABEL}>
           {t('community_subject')}
           <input
@@ -97,9 +103,9 @@ function AssignmentForm({ initial, subjects, today, onSubmit, onCancel, submitLa
         <div>
           <label className={LABEL}>
             {t('task_due')}
-            <span className="mt-1 flex gap-2">
-              <input type="date" value={form.due} onChange={set('due')} className="field min-w-0 flex-1" />
-              <input type="time" step={900} value={form.start} onChange={set('start')} aria-label={t('week_time')} className="field !w-[7.5rem]" />
+            <span className="mt-1 flex flex-wrap gap-2">
+              <input type="date" value={form.due} onChange={set('due')} className="field !w-auto min-w-0 flex-[1_1_9rem]" />
+              <input type="time" step={900} value={form.start} onChange={set('start')} aria-label={t('week_time')} className="field !w-auto flex-[1_1_7.5rem]" />
             </span>
           </label>
         </div>
@@ -180,6 +186,7 @@ function TickBox({ done, onClick, label, small = false }) {
     <button
       type="button"
       onClick={(event) => {
+        oneTap(event)
         const box = event.currentTarget
         if (!done) burst(box, { count: small ? 8 : 12, spread: small ? 30 : 46 })
         squish(box, 0.22)
@@ -214,7 +221,7 @@ function Steps({ item, onChange }) {
 
   return (
     <div>
-      <ul className="grid gap-2.5">
+      <ul className="grid grid-cols-1 gap-2.5">
         {item.steps.map((step) => (
           <li key={step.id} className="flex items-center gap-2.5">
             <TickBox
@@ -232,7 +239,10 @@ function Steps({ item, onChange }) {
             </span>
             <button
               type="button"
-              onClick={() => onChange(item.steps.filter((row) => row.id !== step.id))}
+              onClick={(event) => {
+                oneTap(event)
+                onChange(item.steps.filter((row) => row.id !== step.id))
+              }}
               aria-label={t('todoRemove', { task: step.label })}
               className={`tap ${HIT} grid h-6 w-6 shrink-0 place-items-center rounded text-graphite-muted hover:text-doodle-red dark:text-paper/50`}
             >
@@ -329,7 +339,7 @@ function AssignmentRow({ item, today, wide, focused, onToggle, onFocus, onEdit, 
             to={item.to}
             data-testid="plan-open"
             aria-label={t('task_openItem', { name: item.title })}
-            className={`tap btn btn-sm ${item.done ? 'btn-quiet' : 'btn-primary'}`}
+            className="tap btn btn-sm btn-quiet"
           >
             <BookOpen className="h-4 w-4" aria-hidden="true" />
             <span className="max-sm:hidden">{t('open')}</span>
@@ -340,7 +350,7 @@ function AssignmentRow({ item, today, wide, focused, onToggle, onFocus, onEdit, 
       </div>
 
       {open && (
-        <div className="grid gap-3 border-t-2 border-graphite/10 p-3 dark:border-paper/10">
+        <div className="grid grid-cols-1 gap-3 border-t-2 border-graphite/10 p-3 dark:border-paper/10">
           {item.notes && (
             <p className="whitespace-pre-wrap break-words text-[16px] leading-6 text-graphite-soft dark:text-paper/70">
               {item.notes}
@@ -353,7 +363,10 @@ function AssignmentRow({ item, today, wide, focused, onToggle, onFocus, onEdit, 
               <Pencil className="h-4 w-4" aria-hidden="true" />
               {t('task_edit')}
             </button>
-            <button type="button" onClick={onDelete} className="tap btn btn-sm btn-quiet btn-danger">
+            <button type="button" onClick={(event) => {
+              oneTap(event)
+              onDelete()
+            }} className="tap btn btn-sm btn-quiet btn-danger">
               <Trash2 className="h-4 w-4" aria-hidden="true" />
               {t('delete')}
             </button>
@@ -364,7 +377,7 @@ function AssignmentRow({ item, today, wide, focused, onToggle, onFocus, onEdit, 
   )
 }
 
-export default function AssignmentTracker({ items, setItems, today, subjects, summary, focusId, onFocus, addSignal }) {
+export default function AssignmentTracker({ items, setItems, today, subjects, summary, focusId, onFocus, onSetup }) {
   const { t, lang } = useT()
   const [adding, setAdding] = useState(false)
   const [editingId, setEditingId] = useState(null)
@@ -376,14 +389,8 @@ export default function AssignmentTracker({ items, setItems, today, subjects, su
   const expanded = Boolean(useContext(CardContext)?.expanded)
   const [sortBy, setSortBy] = useState('due')
   const by = expanded ? sortBy : 'due'
-
-  // The page's own "Add" button opens the form from outside the card.
-  useEffect(() => {
-    if (addSignal) {
-      setAdding(true)
-      setEditingId(null)
-    }
-  }, [addSignal])
+  const [all, setAll] = useState(false)
+  const [addedId, setAddedId] = useState(null)
 
   useEffect(() => {
     if (!removed) return undefined
@@ -398,11 +405,19 @@ export default function AssignmentTracker({ items, setItems, today, subjects, su
   const subjectChoices = useMemo(() => [...new Set([...usedSubjects, ...subjects])], [usedSubjects, subjects])
   const doneCount = items.filter((item) => item.done).length
   const filter = usedSubjects.includes(subject) ? subject : ''
-  const groups = groupBy(
+  const everyGroup = groupBy(
     items.filter((item) => item.done === showDone && (!filter || subjectId(item.subject) === filter)),
     showDone ? 'due' : by,
     today,
   )
+  const count = everyGroup.reduce((sum, group) => sum + group.items.length, 0)
+  const short = !expanded && !all && count > FIRST + 2
+  const first = new Set(everyGroup.flatMap((group) => group.items).slice(0, FIRST))
+  // Whatever is in use stays in view, however late it is due.
+  const kept = (item) => first.has(item) || [addedId, openId, editingId, focusId].includes(item.id)
+  const groups = short
+    ? everyGroup.map((group) => ({ ...group, total: group.items.length, items: group.items.filter(kept) })).filter((group) => group.items.length)
+    : everyGroup
   const groupTitle = (id) =>
     by === 'due' ? t(`bucket_${id}`) : by === 'priority' ? t(`priority_${id}`) : by === 'subject' ? (id ? subjectName(id, lang) : t('plan_noSubject')) : ''
 
@@ -434,7 +449,7 @@ export default function AssignmentTracker({ items, setItems, today, subjects, su
               setEditingId(null)
             }}
             data-testid="add-task"
-            className="tap btn btn-sm btn-primary"
+            className="tap btn btn-sm btn-quiet"
           >
             <Plus className="h-4 w-4" aria-hidden="true" />
             {t('add')}
@@ -452,6 +467,7 @@ export default function AssignmentTracker({ items, setItems, today, subjects, su
             const item = newAssignment(form)
             setItems((list) => [...list, item])
             setAdding(false)
+            setAddedId(item.id)
             setShowDone(false)
             setStatus(t('task_added', { name: item.title }))
           }}
@@ -521,27 +537,35 @@ export default function AssignmentTracker({ items, setItems, today, subjects, su
           <ListTodo className="h-14 w-14 text-graphite/25 dark:text-paper/25" strokeWidth={1.5} aria-hidden="true" />
           <p className="title-card">{t(showDone ? 'task_noneDone' : 'task_none')}</p>
           {!items.length && (
-            <Link to="/home" className="tap btn btn-quiet">
-              <BookOpen className="h-4 w-4" aria-hidden="true" />
-              {t('task_pickChapter')}
-            </Link>
+            <div className="flex flex-wrap justify-center gap-2">
+              {onSetup && (
+                <button type="button" onClick={onSetup} data-testid="open-setup" className="tap btn btn-quiet">
+                  <ListChecks className="h-4 w-4" aria-hidden="true" />
+                  {t('flow_setupOpen')}
+                </button>
+              )}
+              <Link to="/home" className="tap btn btn-quiet">
+                <BookOpen className="h-4 w-4" aria-hidden="true" />
+                {t('task_pickChapter')}
+              </Link>
+            </div>
           )}
         </div>
       ) : (
-        <div className={`mt-4 grid gap-5 ${expanded && groups.length > 1 ? 'lg:grid-cols-2 lg:items-start' : ''}`}>
+        <div className={`mt-4 grid grid-cols-1 gap-5 ${expanded && groups.length > 1 ? 'lg:grid-cols-2 lg:items-start' : ''}`}>
           {groups.map((group) => (
             <div key={group.id}>
               {!showDone && groupTitle(group.id) && (
                 <h3
                   className={`font-print text-[16px] ${
-                    group.id === 'overdue' ? 'text-doodle-red' : 'text-graphite-soft dark:text-paper/65'
+                    group.id === 'overdue' ? 'bad' : 'text-graphite-soft dark:text-paper/65'
                   }`}
                 >
                   {groupTitle(group.id)}
-                  <span className="ml-1.5 text-graphite-muted dark:text-paper/45">{group.items.length}</span>
+                  <span className="ml-1.5 text-graphite-muted dark:text-paper/45">{group.total ?? group.items.length}</span>
                 </h3>
               )}
-              <ul className={`grid gap-2 ${showDone ? '' : 'mt-1.5'}`}>
+              <ul className={`grid grid-cols-1 gap-2 ${showDone ? '' : 'mt-1.5'}`}>
                 {group.items.map((item) =>
                   editingId === item.id ? (
                     <li key={item.id}>
@@ -585,6 +609,11 @@ export default function AssignmentTracker({ items, setItems, today, subjects, su
               </ul>
             </div>
           ))}
+          {!expanded && count > FIRST + 2 && (
+            <button type="button" data-testid="plan-all" onClick={() => setAll(!all)} aria-expanded={all} className="tap btn btn-quiet justify-self-start">
+              {t(all ? 'plan_showLess' : 'plan_showAll', { n: count })}
+            </button>
+          )}
         </div>
       )}
     </ToolCard>

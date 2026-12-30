@@ -26,11 +26,23 @@ export default function AdaptiveCursor() {
     // Only for a real mouse, and only if the user hasn't asked for less motion
     const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches
     const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-    if (!fine || calm) return
-
     const el = ref.current
+    // Without popovers the drawn cursor cannot be put above a dialog
+    if (!fine || calm || !el.showPopover) return
+
     const root = document.documentElement
-    root.classList.add('has-custom-cursor')
+
+    // An open dialog is painted above every z-index, so the cursor goes into the
+    // same top layer, and again each time a dialog opens: the newest one is on top.
+    const raise = () => {
+      if (el.matches(':popover-open')) el.hidePopover()
+      el.showPopover()
+    }
+    raise()
+    const dialogs = new MutationObserver((changes) => {
+      if (changes.some(({ target }) => target.nodeName === 'DIALOG' && target.open)) raise()
+    })
+    dialogs.observe(document.body, { subtree: true, attributeFilter: ['open'] })
 
     let x = 0
     let y = 0
@@ -49,6 +61,8 @@ export default function AdaptiveCursor() {
     }
 
     const onMove = (e) => {
+      // The real cursor is only hidden once there is a position to draw ours at
+      root.classList.add('has-custom-cursor')
       x = e.clientX
       y = e.clientY
       if (!frame) frame = requestAnimationFrame(paint)
@@ -65,19 +79,25 @@ export default function AdaptiveCursor() {
     const onUp = () => el.classList.remove('is-down')
 
     window.addEventListener('pointermove', onMove, { passive: true })
+    // Also when the page changes under a mouse that is not moving, as when a dialog closes
+    window.addEventListener('pointerover', onMove, { passive: true })
     window.addEventListener('pointerdown', onDown)
     window.addEventListener('pointerup', onUp)
+    window.addEventListener('pointercancel', onUp)
     root.addEventListener('mouseleave', onLeave)
 
     return () => {
       cancelAnimationFrame(frame)
+      dialogs.disconnect()
       window.removeEventListener('pointermove', onMove)
+      window.removeEventListener('pointerover', onMove)
       window.removeEventListener('pointerdown', onDown)
       window.removeEventListener('pointerup', onUp)
+      window.removeEventListener('pointercancel', onUp)
       root.removeEventListener('mouseleave', onLeave)
       root.classList.remove('has-custom-cursor')
     }
   }, [])
 
-  return <div ref={ref} className="adaptive-cursor" data-mode="native" aria-hidden="true" />
+  return <div ref={ref} popover="manual" className="adaptive-cursor" data-mode="native" aria-hidden="true" />
 }

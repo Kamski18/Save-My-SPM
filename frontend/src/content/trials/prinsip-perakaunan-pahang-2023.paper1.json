@@ -274,10 +274,10 @@
       "n": 25,
       "stem": "Maklumat berikut diperoleh daripada Kedai Buku Azmi.\nBelian alat tulis secara tunai sebanyak RM75 tersalah rekod di sebelah kredit akaun alat tulis dan debit akaun tunai.\nManakah pembetulan kesilapan yang betul?",
       "choices": [
-        "Akaun Alat Tulis RM RM Tunai 75",
-        "Akaun Alat Tulis RM RM Tunai 75",
-        "Akaun Alat Tulis RM RM Tunai 150",
-        "Akaun Alat Tulis RM RM Tunai 150"
+        "Akaun Alat Tulis\n\n| | RM | | RM |\n| --- | --- | --- | --- |\n| Tunai | 75 | | |",
+        "Akaun Alat Tulis\n\n| | RM | | RM |\n| --- | --- | --- | --- |\n| | | Tunai | 75 |",
+        "Akaun Alat Tulis\n\n| | RM | | RM |\n| --- | --- | --- | --- |\n| Tunai | 150 | | |",
+        "Akaun Alat Tulis\n\n| | RM | | RM |\n| --- | --- | --- | --- |\n| | | Tunai | 150 |"
       ],
       "answer": 2
     },
@@ -428,10 +428,10 @@
       "n": 39,
       "stem": "Kelab Akademi Seni Warisan telah mengadakan jualan tiket untuk persembahan teater Mat Kilau bagi menambah dana kelab. Untung persembahan teater sebanyak RM10 500 telah direkodkan.\nPilih catatan yang betul dalam buku perakaunan kelab.",
       "choices": [
-        "Akaun Pendapatan dan Perbelanjaan (petikan) Untung persembahan 10 500 teater",
-        "Akaun Pendapatan dan Perbelanjaan (petikan) Untung persembahan 10 500 teater",
-        "Akaun Penerimaan dan Pembayaran (petikan) Untung persembahan 10 500 teater",
-        "Akaun Penerimaan dan Pembayaran (petikan) Untung persembahan 10 500 teater"
+        "Akaun Pendapatan dan Perbelanjaan (petikan)\n\n| | | | |\n| --- | --- | --- | --- |\n| Untung persembahan teater | 10 500 | | |",
+        "Akaun Pendapatan dan Perbelanjaan (petikan)\n\n| | | | |\n| --- | --- | --- | --- |\n| | | Untung persembahan teater | 10 500 |",
+        "Akaun Penerimaan dan Pembayaran (petikan)\n\n| | | | |\n| --- | --- | --- | --- |\n| Untung persembahan teater | 10 500 | | |",
+        "Akaun Penerimaan dan Pembayaran (petikan)\n\n| | | | |\n| --- | --- | --- | --- |\n| | | Untung persembahan teater | 10 500 |"
       ],
       "answer": 1
     },

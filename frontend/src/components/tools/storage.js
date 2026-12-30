@@ -3,7 +3,6 @@ import { useCallback, useEffect, useState } from 'react'
 // Every desk tool keeps its data in this browser under an `sms-` key. The keys
 // below are the ones the earlier Tools page wrote, so saved plans, the exam
 // date and today's focus blocks carry straight over.
-export const TIMER_KEY = 'sms-pomodoro'
 export const EXAM_KEY = 'sms-exam-date'
 export const PNG_KEY = 'sms-png-grades'
 

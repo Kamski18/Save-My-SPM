@@ -1,8 +1,12 @@
+import { COLS, settle } from './tile-grid.js'
+
 // How a student has arranged a board of tiles (the dashboard, the analysis
 // page): one running order, each tile's own size, and which are minimized.
-// On a computer the tiles sit on a grid six columns wide and pack into any gap
-// they fit, so resizing one tile never changes the size of another. A phone
-// shows the same order as one column. Saved in this browser.
+// A ready-made layout only gives an order and widths, in sixths of the board,
+// and the tiles pack into any gap they fit. Once a tile is moved or resized on a
+// computer, `spots` holds each tile's exact place on the board's grid (see
+// tile-grid.js). A phone ignores all of it and shows the default order. Saved in
+// this browser.
 export const LAYOUT_KEY = 'sms-dashboard-layout'
 
 export const GRID = 6
@@ -42,56 +46,58 @@ export const cleanLayoutFor = (defaults) => (value) => {
     if (Number.isFinite(size.h) && size.h >= HEIGHT_MIN) clean.h = Math.round(size.h)
     if (Object.keys(clean).length) sizes[id] = clean
   }
+  const spots = cleanSpots(value.spots, tiles)
   return {
     ...defaults,
     order: [...order, ...tiles.filter((id) => !order.includes(id))],
     closed: known(value.closed),
     hidden: Array.isArray(value.hidden) ? known(value.hidden) : defaults.hidden || [],
     sizes,
+    ...(Object.keys(spots).length ? { spots } : {}),
   }
+}
+
+const whole = (value, min, max) => (Number.isFinite(value) ? Math.min(max, Math.max(min, Math.round(value))) : null)
+
+function cleanSpots(value, tiles) {
+  const spots = {}
+  for (const [id, spot] of Object.entries(value && typeof value === 'object' ? value : {})) {
+    if (!tiles.includes(id) || !spot || typeof spot !== 'object') continue
+    const w = whole(spot.w, 6, COLS)
+    const x = whole(spot.x, 0, COLS - (w ?? COLS))
+    const y = whole(spot.y, 0, 2000)
+    if (w == null || x == null || y == null) continue
+    const h = whole(spot.h, 1, 400)
+    spots[id] = { x, y, w, ...(h == null ? {} : { h }), rest: spot.rest === true }
+  }
+  return spots
 }
 
 export function widthOf(layout, id) {
   return layout.sizes?.[id]?.w ?? layout.widths?.[id] ?? 3
 }
 
-export function heightOf(layout, id) {
-  return layout.sizes?.[id]?.h ?? null
+// Heights used to be saved in pixels, on rows about this tall.
+const OLD_ROW = 26
+
+// A tile's place and size on the grid. Without a place it has no x or y, and
+// without a height of its own (`h: null`) it is as tall as its content.
+export function spotOf(layout, id) {
+  const spot = layout.spots?.[id]
+  if (spot) return { id, ...spot, h: spot.h ?? null }
+  const old = layout.sizes?.[id]?.h
+  return { id, w: Math.round(((COLS + 1) * widthOf(layout, id)) / GRID) - 1, h: old ? Math.round(old / OLD_ROW) : null }
 }
 
-// A new size for one tile; `h: null` lets it fit its content again. On a lined
-// board (`line`, the ruling in pixels) the height snaps so the tile's bottom
-// edge lands on a line, one line short of a whole number of lines.
-export function setSize(layout, id, { w, h }, line = 0) {
-  const current = { ...layout.sizes?.[id] }
-  if (w !== undefined) current.w = clampWidth(w)
-  if (h === null) delete current.h
-  else if (h !== undefined) {
-    const snapped = line ? Math.round((h + line) / line) * line - line : Math.round(h / 10) * 10
-    current.h = Math.max(line ? Math.ceil((HEIGHT_MIN + line) / line) * line - line : HEIGHT_MIN, snapped)
-  }
-  return { ...layout, sizes: { ...layout.sizes, [id]: current } }
-}
-
-// Puts a tile in front of `before`, or at the end without one.
-export function moveTile(layout, id, before = null) {
-  if (before === id) return layout
-  const order = layout.order.filter((item) => item !== id)
-  order.splice(before && order.includes(before) ? order.indexOf(before) : order.length, 0, id)
-  return { ...layout, order }
-}
-
-// One place earlier or later, for the arrow keys and the move menu. Returns
-// null when there is nowhere to go.
-// Tiles kept in the Tools tab are skipped, so every step is one you can see.
-export function stepTile(layout, id, direction) {
-  const order = layout.order.filter((item) => item === id || !(layout.hidden || []).includes(item))
-  const index = order.indexOf(id)
-  const earlier = direction === 'up' || direction === 'left'
-  if (earlier) return index <= 0 ? null : moveTile(layout, id, order[index - 1])
-  if (index === -1 || index === order.length - 1) return null
-  // Straight after the next tile you can see.
-  return moveTile(layout, id, layout.order[layout.order.indexOf(order[index + 1]) + 1] ?? null)
+// Remembers where every tile on the board now sits. `placed` is the arranged
+// board; `heights` says which tiles have a height set by hand. The running
+// order follows.
+export function setSpots(layout, placed, heights) {
+  const settled = settle(placed)
+  const ids = settled.map((item) => item.id)
+  const spots = { ...layout.spots }
+  for (const { id, x, y, w, rest } of settled) spots[id] = { x, y, w, ...(heights[id] ? { h: heights[id] } : {}), rest }
+  return { ...layout, order: [...ids, ...layout.order.filter((id) => !ids.includes(id))], spots }
 }
 
 export function setClosed(layout, id, closed) {
@@ -110,6 +116,7 @@ export function isDefaultLayout(layout, defaults = DEFAULT_LAYOUT) {
     !layout.closed.length &&
     [...(layout.hidden || [])].sort().join() === [...(defaults.hidden || [])].sort().join() &&
     !Object.keys(layout.sizes || {}).length &&
+    !Object.keys(layout.spots || {}).length &&
     layout.order.join() === defaults.order.join()
   )
 }
@@ -158,6 +165,7 @@ export const TEMPLATES = [
 // Which template a layout is, if it is still one exactly.
 export function templateOf(layout) {
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b)
+  if (Object.keys(layout.spots || {}).length) return null
   return (
     TEMPLATES.find(
       ({ layout: template }) =>

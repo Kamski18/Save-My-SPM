@@ -15,6 +15,7 @@ export const SUBJECT_LOOKS = {
   'Moral Education': { color: '#7A5286', trim: '#D9B8E0', text: CREAM },
   Science: { color: '#F7C02F', trim: '#B5533C', text: INK },
   Economics: { color: '#7A6350', trim: '#D8B877', text: CREAM },
+  'Malay Language': { color: '#4F4A92', trim: '#BDB2FF', text: CREAM },
   English: { color: '#C4486B', trim: '#F6C6D3', text: CREAM },
   Geography: { color: '#2F6F9F', trim: '#A9D8B8', text: CREAM },
   Business: { color: '#3F5873', trim: '#F08D4B', text: CREAM },
@@ -22,7 +23,7 @@ export const SUBJECT_LOOKS = {
 }
 
 const FALLBACK = { color: '#5A6E94', trim: '#34486E', text: CREAM }
-const ALIASES = { Maths: 'Mathematics' }
+const ALIASES = { Maths: 'Mathematics', Malay: 'Malay Language' }
 
 export function subjectKey(name) {
   return ALIASES[name] || name

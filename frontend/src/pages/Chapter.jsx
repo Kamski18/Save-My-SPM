@@ -1,5 +1,6 @@
-import { lazy, memo, startTransition, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useParams, useSearchParams } from 'react-router-dom'
+import { memo, startTransition, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { flushSync } from 'react-dom'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import {
   BookOpen,
   Bookmark,
@@ -7,11 +8,13 @@ import {
   HelpCircle,
   Layers,
   Menu,
+  MessageCircleQuestion,
   X,
 } from 'lucide-react'
 import { hydrateChapterNotes, loadChapter, loadTopicNotes } from '../lib/content'
 import { CATALOG } from 'virtual:content-catalog'
 import { SUBJECTS, formLabel } from '../content/subjects'
+import { useDialog } from '../components/trials/use-dialog'
 import BookmarkButton from '../components/BookmarkButton'
 import DownloadPdfMenu from '../components/DownloadPdfMenu'
 import NoteActions from '../components/NoteActions'
@@ -20,27 +23,29 @@ import PageHeader, { BackLink, PageMessage } from '../components/ui/page-header'
 import ProgressRing from '../components/ui/progress-ring'
 import { positionIn, scrollToPosition, useAnnotations } from '../lib/annotations'
 import { chapterProgress, secondsToRead, setTopicRead, useNoteProgress } from '../lib/note-progress'
+import { crossFade } from '../lib/page-turn'
+import { DEALT } from '../lib/dealt'
+import { ChapterQuestions, Flashcard, Markdown, guessLoad, loadPart } from '../lib/route-preload'
+import { holdPlace } from '../lib/scroll-memory'
 import { rememberChapter } from '../lib/study-loop'
 import { percentOf } from '../components/ui/progress-bar'
 import { printNotes } from '../lib/print'
 import useCalloutReveal from '../lib/useCalloutReveal'
 import { useT, localized } from '../lib/i18n'
+import { subjectVars } from '../lib/subject-looks'
+import '../notes-notebook.css'
+
+// Chapters that wear the notebook look (notes-notebook.css) while the owner is
+// deciding on it. To give it to every chapter, make this return true.
+const notebookLook = (subject, chapter) => subject === 'physics' && chapter === 'chapter-2-pressure'
 
 // Practice, flashcards and the Markdown renderer are only needed once the
 // Notes tab has content. Keeping them out of the initial Chapter chunk lets the
 // header (the LCP element on notes pages) paint much sooner.
-const TopicQuiz = lazy(() => import('../components/TopicQuiz'))
-const ChapterQuestions = lazy(() => import('../components/ChapterQuestions'))
-const Flashcard = lazy(() => import('../components/Flashcard'))
-const Markdown = lazy(() => import('../components/Markdown'))
-
-
-const preloadQuiz = () =>
-  Promise.all([
-    import('../components/TopicQuiz'),
-    import('../components/ChapterQuestions'),
-  ]).catch(() => {})
-const preloadFlashcards = () => import('../components/Flashcard').catch(() => {})
+const PRELOAD = {
+  quiz: () => guessLoad(ChapterQuestions.preload),
+  flash: () => guessLoad(Flashcard.preload),
+}
 
 const TABS = [
   { id: 'notes', label: 'chapter_notes', icon: BookOpen },
@@ -53,8 +58,12 @@ const TABS = [
 const titleIn = (item, lang) =>
   lang === 'bm' && item?.titleBm ? item.titleBm : item?.title
 
+// The open tab is written on the history entry, so a reload in the middle of a
+// quiz comes back to the quiz. A link to the page starts a new entry without it.
+const keptTab = () => window.history.state?.chapterTab
+const keepTab = (tab) => window.history.replaceState({ ...window.history.state, chapterTab: tab }, '')
 
-
+const twoFrames = () => new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)))
 
 function ChapterLoading({ error, onRetry }) {
   const { t } = useT()
@@ -75,10 +84,10 @@ function ChapterLoading({ error, onRetry }) {
 
   return (
     <div
-      className="sheet panel-in panel-inset"
+      className="sheet panel-in panel-inset min-h-screen"
       aria-busy="true"
     >
-      <p className="text-[13.5px] font-print text-graphite-muted dark:text-paper/45">
+      <p className="small-print">
         {t('chapter_loading')}
       </p>
       <div className="mt-5 space-y-3" aria-hidden="true">
@@ -94,10 +103,50 @@ function ChapterLoading({ error, onRetry }) {
 
 function NoteBodyLoading() {
   return (
-    <div className="space-y-3" aria-busy="true">
+    <div className="min-h-screen space-y-3" aria-busy="true">
       <div className="h-3 w-full rounded bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
       <div className="h-3 w-11/12 rounded bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
       <div className="h-3 w-4/5 rounded bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
+    </div>
+  )
+}
+
+// Something on the page that did not arrive. It tries again by itself when the
+// connection comes back.
+function PartError({ onRetry }) {
+  const { t } = useT()
+  useEffect(() => {
+    window.addEventListener('online', onRetry)
+    return () => window.removeEventListener('online', onRetry)
+  }, [onRetry])
+  return (
+    <div className="flex flex-wrap items-center gap-4">
+      <p role="status" className="text-[16px] text-graphite-soft dark:text-paper/75">{t('chapter_partError')}</p>
+      <button type="button" onClick={onRetry} className="tap btn btn-quiet">
+        {t('chapter_retry')}
+      </button>
+    </div>
+  )
+}
+
+// The code of a tab may still be on its way, or have failed to come.
+function TabCode({ part, children }) {
+  const [state, setState] = useState(() => (part.isLoaded() ? 'ready' : 'loading'))
+  const load = useCallback(() => {
+    setState('loading')
+    loadPart(part.preload).then(
+      () => setState('ready'),
+      () => setState('failed'),
+    )
+  }, [part])
+  useEffect(() => {
+    if (!part.isLoaded()) load()
+  }, [part, load])
+  if (state === 'ready') return children
+  if (state === 'loading') return <TabLoading />
+  return (
+    <div className="sheet panel-inset">
+      <PartError onRetry={load} />
     </div>
   )
 }
@@ -180,7 +229,7 @@ function TopicMark({ id, read, large = false }) {
   return (
     <span
       className={`grid shrink-0 place-items-center rounded-full border-2 font-hand font-bold leading-none tabular-nums ${
-        large ? 'h-11 w-11 text-2xl' : `h-8 w-8 ${String(id).length > 2 ? 'text-[15px]' : 'text-lg'}`
+        large ? `h-11 w-11 ${String(id).length > 3 ? 'text-lg' : 'text-2xl'}` : `h-8 w-8 ${String(id).length > 2 ? 'text-[15px]' : 'text-lg'}`
       } ${
         read
           ? 'border-graphite bg-highlight-green text-graphite dark:border-paper/30'
@@ -217,6 +266,7 @@ const TopicNotes = memo(function TopicNotes({
   const [notes, setNotes] = useState(null)
   const [notesError, setNotesError] = useState(false)
   const show = ready || force
+  const retry = useCallback(() => setNotesError(false), [])
   // `topic.notes` (English) and `topic.notesBm` are filled by the loader (or by
   // PDF hydration), so reading the active language's field as a fallback avoids
   // a second state update when the chapter is re-rendered with hydrated topics.
@@ -273,7 +323,7 @@ const TopicNotes = memo(function TopicNotes({
   }, [topic, lang])
 
   useEffect(() => {
-    if (!show || source !== null) return undefined
+    if (!show || source !== null || notesError) return undefined
     let live = true
     loadTopicNotes(topic, lang)
       .then((text) => {
@@ -288,7 +338,7 @@ const TopicNotes = memo(function TopicNotes({
     return () => {
       live = false
     }
-  }, [show, source, topic, lang])
+  }, [show, source, notesError, topic, lang])
 
   return (
     <article
@@ -296,7 +346,7 @@ const TopicNotes = memo(function TopicNotes({
       id={`topic-${topic.id}`}
       data-topic-id={String(topic.id)}
       data-testid={`topic-${topic.id}`}
-      className="topic-card group scroll-mt-36 border-b border-rule py-8 first:pt-0 last:border-b-0 dark:border-rule-dark"
+      className="topic-card group scroll-mt-[4.5rem] border-b border-rule py-8 first:pt-0 last:border-b-0 dark:border-rule-dark"
     >
       {/* On paper the label and the title must not be split: the label is an
           inline-flex box, which cannot carry its own break hint, so the pair
@@ -332,15 +382,13 @@ const TopicNotes = memo(function TopicNotes({
             <TopicRead articleRef={ref} length={source.length} read={read} onChange={onRead} />
           </div>
         ) : notesError ? (
-          <p className="mt-6 text-sm text-graphite-soft dark:text-paper/60">
-            {copy.loadError}
-          </p>
+          <div className="mt-6">
+            <PartError onRetry={retry} />
+          </div>
         ) : (
           <div
-            className="mt-6 space-y-3"
-            style={{
-              minHeight: `${Math.min(2200, Math.max(180, Math.round((topic.notes?.length || 0) * 0.45)))}px`,
-            }}
+            // A screen tall, so nothing under it is seen jumping down when it opens.
+            className="mt-6 min-h-screen space-y-3"
             aria-busy="true"
           >
             <div className="h-3 w-full rounded bg-rule motion-safe:animate-pulse dark:bg-rule-dark" />
@@ -370,10 +418,11 @@ const TopicNotes = memo(function TopicNotes({
 export default function Chapter() {
   const { subjectSlug, chapterSlug } = useParams()
   const [searchParams] = useSearchParams()
+  const navigate = useNavigate()
   const startTab = searchParams.get('tab') === 'quiz' ? 'quiz' : 'notes'
   const { t, lang } = useT()
   const catalog = CATALOG[subjectSlug]
-  const catalogChapter = catalog?.chapters.find((item) => item.slug === chapterSlug)
+  const catalogChapter = catalog?.chapters?.find((item) => item.slug === chapterSlug)
   const meta = SUBJECTS.find((item) => item.slug === subjectSlug)
   // Page strings, read as copy.title etc.; each one comes from the locale file.
   const copy = useMemo(
@@ -410,36 +459,66 @@ export default function Chapter() {
   const noteProgress = useNoteProgress()
   const position = positionIn(positions, subjectSlug, chapterSlug)
 
-  const selectTab = useCallback((nextTab, { scroll = true } = {}) => {
+  // Where each tab was left, so coming back to the notes is coming back to the
+  // line being read.
+  const tabPlaces = useRef({})
+  const [slide, setSlide] = useState('')
+
+  const showTab = useCallback((nextTab) => {
+    keepTab(nextTab)
     setTab(nextTab)
-    setMountedTabs((current) =>
-      current[nextTab] ? current : { ...current, [nextTab]: true },
-    )
-    if (!scroll) return
-    // Switching tabs deep inside a long chapter would otherwise leave the
-    // reader at the same absolute offset — usually the bottom of the new panel.
-    // Measure the content shell, not the sticky bar: a stuck bar reports its
-    // viewport position, which makes the target follow the current scroll.
-    const content = document.getElementById('chapter-content')
-    const bar = document.getElementById('chapter-tabs')
-    if (content) {
-      const barHeight = bar?.offsetHeight || 0
-      const top = Math.max(
-        0,
-        content.getBoundingClientRect().top + window.scrollY - 64 - barHeight,
-      )
-      if (window.scrollY > top) window.scrollTo({ top, behavior: 'instant' })
-    }
+    setMountedTabs((current) => (current[nextTab] ? current : { ...current, [nextTab]: true }))
   }, [])
+
+  // `place` scrolls somewhere particular in the new tab.
+  const selectTab = useCallback(
+    async (nextTab, place = null) => {
+      if (nextTab === tab) return place?.()
+      tabPlaces.current[tab] = window.scrollY
+      // A tab opened for the first time has its code to fetch. A short wait here
+      // beats swapping to grey boxes and again to the questions.
+      await Promise.race([PRELOAD[nextTab]?.(), new Promise((resolve) => setTimeout(resolve, 300))])
+      const order = TABS.map((item) => item.id)
+      return crossFade(() => {
+        flushSync(() => {
+          setSlide(order.indexOf(nextTab) > order.indexOf(tab) ? 'next' : 'back')
+          showTab(nextTab)
+        })
+        if (place) return place()
+        // Measure the content shell, not the sticky bar: a stuck bar reports its
+        // viewport position, which makes the target follow the current scroll.
+        const content = document.getElementById('chapter-content')
+        const bar = document.getElementById('chapter-tabs')
+        const top = content.getBoundingClientRect().top + window.scrollY - bar.offsetHeight - 72
+        // Above the tabs nothing moves. Past them, the tab opens where it was
+        // left, or at its start.
+        if (tabPlaces.current[tab] > top) {
+          window.scrollTo({ top: Math.max(top, tabPlaces.current[nextTab] || 0), behavior: 'instant' })
+        }
+        return undefined
+      })
+    },
+    [tab, showTab],
+  )
+
+  // A chapter without questions or flashcards has no tab for them.
+  const questionCount = catalogChapter ? catalogChapter.questionCount || catalogChapter.topicQuizCount : 0
+  const flashcardCount = catalogChapter?.flashcardCount || 0
+  const tabs = useMemo(
+    () => TABS.filter((item) => item.id === 'notes' || (item.id === 'quiz' ? questionCount : flashcardCount) > 0),
+    [questionCount, flashcardCount],
+  )
 
   // The dashboard's "Practise" links open straight on the questions.
   useEffect(() => {
-    setTab(startTab)
-    setMountedTabs({ notes: true, [startTab]: true })
+    setSlide('')
+    tabPlaces.current = {}
+    const openTab = [keptTab(), startTab].find((id) => tabs.some((item) => item.id === id)) || 'notes'
+    setTab(openTab)
+    setMountedTabs({ notes: true, [openTab]: true })
     setRenderAll(false)
     setActiveTopicId(null)
     setDrawerOpen(false)
-    window.scrollTo({ top: 0, behavior: 'instant' })
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [subjectSlug, chapterSlug, startTab])
 
@@ -447,6 +526,14 @@ export default function Chapter() {
   useEffect(() => {
     if (catalogChapter) rememberChapter({ subject: subjectSlug, chapter: chapterSlug, title: catalogChapter.title })
   }, [subjectSlug, chapterSlug, catalogChapter])
+
+  // Fetched once the page is quiet, so the tabs open at once and still open after
+  // the connection drops.
+  useEffect(() => {
+    if (!chapter) return undefined
+    const timer = setTimeout(() => tabs.forEach((item) => PRELOAD[item.id]?.()), 2500)
+    return () => clearTimeout(timer)
+  }, [chapter, tabs])
 
   // The header renders from the tiny catalog immediately; only the note body
   // waits for the chapter chunk.
@@ -469,19 +556,14 @@ export default function Chapter() {
     }
   }, [subjectSlug, chapterSlug, catalogChapter, reloadKey])
 
-  // Mobile topic drawer: close on Escape and stop the page behind it from
-  // scrolling while the sheet is open.
+  // The page behind the mobile topic drawer must not scroll while it is open.
+  const drawerRef = useDialog(drawerOpen, () => setDrawerOpen(false))
   useEffect(() => {
     if (!drawerOpen) return undefined
-    const onKeyDown = (event) => {
-      if (event.key === 'Escape') setDrawerOpen(false)
-    }
     const previousOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
-    document.addEventListener('keydown', onKeyDown)
     return () => {
       document.body.style.overflow = previousOverflow
-      document.removeEventListener('keydown', onKeyDown)
     }
   }, [drawerOpen])
 
@@ -502,14 +584,18 @@ export default function Chapter() {
       .map((topic) => document.getElementById(`topic-${topic.id}`))
       .filter(Boolean)
     if (!elements.length) return
+    const inStrip = new Set()
     const observer = new IntersectionObserver(
       (entries) => {
-        const visible = entries.filter((entry) => entry.isIntersecting)
-        if (!visible.length) return
-        visible.sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)
-        setActiveTopicId(visible[0].target.getAttribute('data-topic-id'))
+        for (const entry of entries) {
+          if (entry.isIntersecting) inStrip.add(entry.target)
+          else inStrip.delete(entry.target)
+        }
+        const first = elements.find((element) => inStrip.has(element))
+        if (first) setActiveTopicId(first.getAttribute('data-topic-id'))
       },
-      { rootMargin: '0px 0px -70% 0px', threshold: 0 },
+      // A strip just below the sticky bars, where a linked topic starts.
+      { rootMargin: `-160px 0px -${Math.max(0, window.innerHeight - 260)}px 0px`, threshold: 0 },
     )
     elements.forEach((element) => observer.observe(element))
     return () => observer.disconnect()
@@ -542,52 +628,81 @@ export default function Chapter() {
         : current,
     )
     setRenderAll(true)
-    selectTab('notes', { scroll: false })
-    await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)))
+    showTab('notes')
+    await twoFrames()
+    // Notes with a chart fetch their own renderer first; until it is here they
+    // are grey bars, and that is what used to be printed.
+    const giveUp = performance.now() + 10000
+    while (document.querySelector('#panel-notes [aria-busy="true"]') && performance.now() < giveUp) await twoFrames()
     await printNotes(mode)
   }
+
+  // The browser's own Print, from Ctrl+P or its menu, wants every topic on the
+  // page too. From the keyboard there is time to fetch them first. The menu gives
+  // none, so on a computer the texts are fetched ahead, once the page is quiet.
+  const printRef = useRef(null)
+  printRef.current = handleDownloadPdf
+  useEffect(() => {
+    if (!chapter || tab !== 'notes') return undefined
+    const onKeyDown = (event) => {
+      if (!(event.ctrlKey || event.metaKey) || event.altKey || event.shiftKey || event.key.toLowerCase() !== 'p') return
+      event.preventDefault()
+      if (!event.repeat) printRef.current('light')
+    }
+    const onBeforePrint = () =>
+      flushSync(() => {
+        setChapter((current) => (current ? { ...current, topics: current.topics.map((topic) => ({ ...topic })) } : current))
+        setRenderAll(true)
+      })
+    const canPrint = window.matchMedia('(hover: hover)').matches && !navigator.connection?.saveData
+    const timer = canPrint ? setTimeout(() => guessLoad(() => hydrateChapterNotes(chapter, noteLang)), 4000) : 0
+    window.addEventListener('keydown', onKeyDown)
+    window.addEventListener('beforeprint', onBeforePrint)
+    return () => {
+      clearTimeout(timer)
+      window.removeEventListener('keydown', onKeyDown)
+      window.removeEventListener('beforeprint', onBeforePrint)
+    }
+  }, [chapter, tab, noteLang])
 
   const onTabKeyDown = useCallback(
     (event, index) => {
       let next = index
       if (event.key === 'ArrowRight' || event.key === 'ArrowDown') {
-        next = (index + 1) % TABS.length
+        next = (index + 1) % tabs.length
       } else if (event.key === 'ArrowLeft' || event.key === 'ArrowUp') {
-        next = (index - 1 + TABS.length) % TABS.length
+        next = (index - 1 + tabs.length) % tabs.length
       } else if (event.key === 'Home') {
         next = 0
       } else if (event.key === 'End') {
-        next = TABS.length - 1
+        next = tabs.length - 1
       } else {
         return
       }
       event.preventDefault()
-      const nextTab = TABS[next]
+      const nextTab = tabs[next]
       selectTab(nextTab.id)
       requestAnimationFrame(() => document.getElementById(`tab-${nextTab.id}`)?.focus())
     },
-    [selectTab],
+    [selectTab, tabs],
   )
 
-  // Topic links should work from any tab. Showing the Notes panel first keeps
-  // the anchor in the document before the browser tries to scroll to it.
+  // Topic links should work from any tab, so the Notes panel is shown first. The
+  // jump goes through the router, which holds the topic in place while the notes
+  // above it load; the browser's own jump ended up pages away from it.
   const jumpToTopic = useCallback(
     (event, topicId) => {
-      setDrawerOpen(false)
-      if (tab === 'notes') return
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return
       event.preventDefault()
-      selectTab('notes')
-      const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-        ? 'auto'
-        : 'smooth'
-      requestAnimationFrame(() => {
-        const node = document.getElementById(`topic-${topicId}`)
-        if (!node) return
-        node.scrollIntoView({ behavior, block: 'start' })
-        window.history.replaceState(null, '', `#topic-${topicId}`)
+      setDrawerOpen(false)
+      const hash = `#topic-${topicId}`
+      selectTab('notes', () => {
+        // Pressed again, it goes back to the topic without another step for Back.
+        if (window.location.hash === hash) return holdPlace({ hash: hash.slice(1) })
+        return navigate({ search: window.location.search, hash })
       })
     },
-    [selectTab, tab],
+    [selectTab, navigate],
   )
 
   if (!catalog || !catalogChapter || !meta) {
@@ -609,9 +724,6 @@ export default function Chapter() {
   const readTopics = new Set(noteProgress[`${subjectSlug}/${chapterSlug}`]?.topics || [])
   const progress = chapterProgress(noteProgress, subjectSlug, catalogChapter)
   const topicCount = chapter?.topics?.length ?? view.topicCount ?? 0
-  const questionCount =
-    chapter?.questions?.length || catalogChapter.topicQuizCount || view.questionCount || 0
-  const flashcardCount = chapter?.flashcards?.length ?? view.flashcardCount ?? 0
   const subjectName = localized(meta.name, lang)
   const positionTitle =
     titleIn(
@@ -656,12 +768,12 @@ export default function Chapter() {
             </BackLink>
           }
           aside={
-            <ProgressRing size={104} stroke={11} percent={percentOf(progress.done, progress.total)} label={t('progress_topics', progress)}>
+            <ProgressRing className="max-sm:!h-[84px] max-sm:!w-[84px]" morph="ring" size={104} stroke={11} percent={percentOf(progress.done, progress.total)} label={t('progress_topics', progress)}>
               <span className="grid justify-items-center">
-                <span className="text-[2rem]">
+                <span className="text-[1.6rem] sm:text-[2rem]">
                   {progress.done}/{progress.total}
                 </span>
-                <span className="font-print text-[14px] font-normal">{copy.topics}</span>
+                <span className="font-print text-[13px] font-normal sm:text-[15px]">{copy.topics}</span>
               </span>
             </ProgressRing>
           }
@@ -671,7 +783,7 @@ export default function Chapter() {
               <button
                 type="button"
                 onClick={() => {
-                  selectTab('notes', { scroll: false })
+                  showTab('notes')
                   scrollToPosition(position)
                 }}
                 data-testid="continue-reading"
@@ -694,85 +806,82 @@ export default function Chapter() {
         </PageHeader>
       </div>
 
-      <div
-        id="chapter-tabs"
-        className="sticky top-16 z-30 border-b-2 border-graphite/15 bg-paper/95 backdrop-blur dark:border-paper/15 dark:bg-paper-dark/95 print:hidden"
-      >
-        <div className="page-container flex items-center justify-between gap-3 py-2">
-          <div
-            className="seg max-sm:flex-1 max-sm:[&>button]:flex-1 max-sm:[&>button]:px-1.5"
-            role="tablist"
-            aria-label={copy.chooseTab}
-          >
-            {TABS.map((item) => {
-              const Icon = item.icon
-              const active = tab === item.id
-              const count =
-                item.id === 'notes'
-                  ? topicCount
-                  : item.id === 'quiz'
-                    ? questionCount
-                    : flashcardCount
-              const preloadTab =
-                item.id === 'quiz'
-                  ? preloadQuiz
-                  : item.id === 'flash'
-                    ? preloadFlashcards
-                    : undefined
-              return (
-                <button
-                  key={item.id}
-                  id={`tab-${item.id}`}
-                  type="button"
-                  role="tab"
-                  aria-selected={active}
-                  aria-controls={`panel-${item.id}`}
-                  tabIndex={active ? 0 : -1}
-                  data-testid={`tab-${item.id}`}
-                  onClick={() => selectTab(item.id)}
-                  onPointerEnter={preloadTab}
-                  onFocus={preloadTab}
-                  onKeyDown={(event) =>
-                    onTabKeyDown(event, TABS.findIndex((tabItem) => tabItem.id === item.id))
-                  }
-                  className="tap"
-                >
-                  <Icon className="h-4 w-4 shrink-0 max-[400px]:hidden" aria-hidden="true" />
-                  <span className="whitespace-nowrap">{t(item.label)}</span>
-                  {count > 0 && <span className="hidden text-[14px] tabular-nums opacity-60 sm:inline">{count}</span>}
-                </button>
-              )
-            })}
-          </div>
+      {(tabs.length > 1 || hasBmNotes) && (
+        <div
+          id="chapter-tabs"
+          className="sticky top-[72px] z-30 border-b-2 border-graphite/15 bg-paper dark:border-paper/15 dark:bg-paper-dark print:hidden"
+        >
+          <div className="page-container flex items-center justify-between gap-3 py-2">
+            {tabs.length > 1 && (
+              <div
+                className="seg max-sm:flex-1 max-sm:[&>button]:flex-1 max-sm:[&>button]:px-1.5"
+                role="tablist"
+                aria-label={copy.chooseTab}
+              >
+                {tabs.map((item, index) => {
+                  const Icon = item.icon
+                  const active = tab === item.id
+                  const count =
+                    item.id === 'notes'
+                      ? topicCount
+                      : item.id === 'quiz'
+                        ? questionCount
+                        : flashcardCount
+                  const preloadTab = PRELOAD[item.id]
+                  return (
+                    <button
+                      key={item.id}
+                      id={`tab-${item.id}`}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      aria-controls={`panel-${item.id}`}
+                      tabIndex={active ? 0 : -1}
+                      data-testid={`tab-${item.id}`}
+                      onClick={() => selectTab(item.id)}
+                      onPointerEnter={preloadTab}
+                      onFocus={preloadTab}
+                      onKeyDown={(event) => onTabKeyDown(event, index)}
+                      className="tap"
+                    >
+                      <Icon className="h-4 w-4 shrink-0 max-[400px]:hidden" aria-hidden="true" />
+                      <span className="whitespace-nowrap">{t(item.label)}</span>
+                      {count > 0 && <span className="hidden text-[15px] tabular-nums sm:inline">{count}</span>}
+                    </button>
+                  )
+                })}
+              </div>
+            )}
 
-          {hasBmNotes && (
-            <div
-              aria-label={copy.notesLanguage}
-              role="group"
-              className="seg shrink-0 print:hidden"
-            >
-              {[
-                { id: 'en', label: 'EN', title: copy.notesLanguageEn },
-                { id: 'bm', label: 'BM', title: copy.notesLanguageBm },
-              ].map((option) => {
-                const active = noteLang === option.id
-                return (
-                  <button
-                    key={option.id}
-                    type="button"
-                    aria-pressed={active}
-                    title={option.title}
-                    onClick={() => setNoteLang(option.id)}
-                    className="tap"
-                  >
-                    {option.label}
-                  </button>
-                )
-              })}
-            </div>
-          )}
+            {hasBmNotes && (
+              <div
+                aria-label={copy.notesLanguage}
+                role="group"
+                className="seg shrink-0 print:hidden"
+              >
+                {[
+                  { id: 'en', label: 'EN', title: copy.notesLanguageEn },
+                  { id: 'bm', label: 'BM', title: copy.notesLanguageBm },
+                ].map((option) => {
+                  const active = noteLang === option.id
+                  return (
+                    <button
+                      key={option.id}
+                      type="button"
+                      aria-pressed={active}
+                      title={option.title}
+                      onClick={() => setNoteLang(option.id)}
+                      className="tap"
+                    >
+                      {option.label}
+                    </button>
+                  )
+                })}
+              </div>
+            )}
+          </div>
         </div>
-      </div>
+      )}
 
       <div
         id="chapter-content"
@@ -789,14 +898,15 @@ export default function Chapter() {
           <button
             type="button"
             onClick={() => setDrawerOpen(true)}
-            className="tap self-start lg:hidden print:hidden btn btn-quiet"
+            // One topic has nothing to jump to.
+            className={`tap self-start lg:hidden print:hidden btn btn-quiet ${topicCount > 1 ? '' : 'hidden'}`}
             data-testid="open-toc"
           >
             <Menu className="h-4 w-4" aria-hidden="true" />
             {copy.inThisChapter}
           </button>
 
-          <main className="min-w-0 max-w-4xl print:block">
+          <div className="chapter-panels min-w-0 max-w-4xl print:block">
             {!chapter ? (
               <ChapterLoading
                 error={loadError}
@@ -807,12 +917,13 @@ export default function Chapter() {
                 {mountedTabs.notes && (
                   <div
                     id="panel-notes"
-                    role="tabpanel"
-                    aria-labelledby="tab-notes"
+                    role={tabs.length > 1 ? 'tabpanel' : undefined}
+                    aria-labelledby={tabs.length > 1 ? 'tab-notes' : undefined}
                     tabIndex={0}
                     hidden={tab !== 'notes'}
-                    data-active={tab === 'notes'}
-                    className="sheet chapter-panel panel-inset print:border-0 print:p-0 print:shadow-none"
+                    data-enter={(tab === 'notes' && slide) || undefined}
+                    style={subjectVars(meta.name.en)}
+                    className={`sheet chapter-panel panel-inset print:border-0 print:p-0 print:shadow-none ${notebookLook(subjectSlug, chapterSlug) ? 'notes-nb' : ''}`}
                   >
                     <div className="print-only mb-6">
                       <div className="print-meta text-xs font-print text-graphite-muted">
@@ -852,20 +963,36 @@ export default function Chapter() {
                     </div>
 
                     {/* The end of the notes leads on to the questions. */}
-                    <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-dashed border-graphite/30 p-4 dark:border-paper/25 print:hidden">
-                      <p className="font-hand text-[1.45rem] font-bold leading-7 text-graphite dark:text-paper">
-                        {t('loop_practiseLead')}
-                      </p>
-                      <button
-                        type="button"
-                        data-testid="practise-chapter"
-                        onClick={() => selectTab('quiz')}
-                        className="tap btn btn-primary"
-                      >
-                        <HelpCircle className="h-4 w-4" aria-hidden="true" />
-                        {t('loop_practiseChapter')}
-                      </button>
-                    </div>
+                    {questionCount > 0 ? (
+                      <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-dashed border-graphite/30 p-4 dark:border-paper/25 print:hidden">
+                        <p className="font-hand text-[1.45rem] font-bold leading-7 text-graphite dark:text-paper">
+                          {t('loop_practiseLead')}
+                        </p>
+                        <button
+                          type="button"
+                          data-testid="practise-chapter"
+                          onClick={() => selectTab('quiz')}
+                          className="tap btn btn-primary"
+                        >
+                          <HelpCircle className="h-4 w-4" aria-hidden="true" />
+                          {t('loop_practiseChapter')}
+                        </button>
+                      </div>
+                    ) : (
+                      <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-dashed border-graphite/30 p-4 dark:border-paper/25 print:hidden">
+                        <p className="font-hand text-[1.45rem] font-bold leading-7 text-graphite dark:text-paper">
+                          {copy.notClear}
+                        </p>
+                        <Link
+                          to={`/community?ask=${encodeURIComponent(titleIn(view, noteLang))}&subject=${encodeURIComponent(meta.name.en)}&ref=${encodeURIComponent(`/subject/${subjectSlug}/${chapterSlug}`)}`}
+                          data-testid="ask-chapter"
+                          className="tap btn btn-quiet"
+                        >
+                          <MessageCircleQuestion className="h-4 w-4" aria-hidden="true" />
+                          {t('flow_askCommunity')}
+                        </Link>
+                      </div>
+                    )}
                   </div>
                 )}
 
@@ -876,28 +1003,20 @@ export default function Chapter() {
                     aria-labelledby="tab-quiz"
                     tabIndex={0}
                     hidden={tab !== 'quiz'}
-                    data-active={tab === 'quiz'}
+                    data-enter={(tab === 'quiz' && slide) || undefined}
                     className="chapter-panel"
                   >
                     <h2 className="sr-only">{copy.practice}</h2>
-                    <Suspense fallback={<TabLoading />}>
-                      {chapter.questions?.length ? (
-                        <ChapterQuestions
-                          questions={chapter.questions}
-                          lang={noteLang}
-                          shuffleOrder={
-                            subjectSlug === 'chemistry' || subjectSlug === 'chemistry-t4'
-                          }
-                          setMeta={{ subject: subjectSlug, chapter: chapterSlug, title: chapter.title }}
-                        />
-                      ) : (
-                        <TopicQuiz
-                          topics={topics}
-                          activeTopicId={activeTopicId}
-                          setMeta={{ subject: subjectSlug, chapter: chapterSlug, title: chapter.title }}
-                        />
-                      )}
-                    </Suspense>
+                    <TabCode part={ChapterQuestions}>
+                      <ChapterQuestions
+                        key={chapter.slug}
+                        questions={chapter.questions}
+                        topics={topics}
+                        lang={noteLang}
+                        shuffleOrder={DEALT.includes(subjectSlug)}
+                        setMeta={{ subject: subjectSlug, chapter: chapterSlug, title: chapter.title }}
+                      />
+                    </TabCode>
                   </div>
                 )}
 
@@ -908,11 +1027,11 @@ export default function Chapter() {
                     aria-labelledby="tab-flash"
                     tabIndex={0}
                     hidden={tab !== 'flash'}
-                    data-active={tab === 'flash'}
+                    data-enter={(tab === 'flash' && slide) || undefined}
                     className="chapter-panel"
                   >
                     <h2 className="sr-only">{copy.flash}</h2>
-                    <Suspense fallback={<TabLoading />}>
+                    <TabCode part={Flashcard}>
                       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                         {(chapter.flashcards || []).map((flashcard, index) => (
                           <Flashcard
@@ -931,13 +1050,18 @@ export default function Chapter() {
                           />
                         ))}
                       </div>
-                    </Suspense>
+                    </TabCode>
                   </div>
                 )}
               </>
             )}
 
-            <nav className="mt-8 grid gap-3.5 sm:grid-cols-2 print:hidden">
+            <nav
+              // "Next question" shortens the card, so the second click of a double
+              // click on it lands here and used to leave the chapter mid-quiz.
+              onClickCapture={(event) => event.detail > 1 && event.preventDefault()}
+              className="mt-8 grid grid-cols-1 gap-3.5 sm:grid-cols-2 print:hidden"
+            >
               {[
                 { chapter: prev, label: copy.prev, testId: 'nav-prev-chapter' },
                 { chapter: next, label: copy.next, testId: 'nav-next-chapter' },
@@ -952,7 +1076,7 @@ export default function Chapter() {
                     <ChapterRing progress={chapterProgress(noteProgress, subjectSlug, near)} id={near.id} />
                     <span className="min-w-0">
                       <span className="block small-print">{label}</span>
-                      <span className="block truncate font-print text-[18px] leading-6 text-graphite dark:text-paper">
+                      <span className="line-clamp-2 break-words pb-0.5 font-print text-[18px] leading-6 text-graphite dark:text-paper">
                         {titleIn(near, noteLang)}
                       </span>
                     </span>
@@ -962,7 +1086,7 @@ export default function Chapter() {
                 ),
               )}
             </nav>
-          </main>
+          </div>
         </div>
       </div>
 
@@ -975,11 +1099,13 @@ export default function Chapter() {
         >
           <button
             type="button"
-            aria-label={copy.closeTopics}
+            tabIndex={-1}
+            aria-hidden="true"
             className="drawer-backdrop absolute inset-0 bg-graphite/45"
             onClick={() => setDrawerOpen(false)}
           />
           <aside
+            ref={drawerRef}
             data-lenis-prevent
             className="drawer-panel absolute right-0 top-0 h-full w-80 max-w-[85%] overflow-auto border-l-2 border-graphite bg-paper p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] dark:border-paper/30 dark:bg-paper-dark"
           >

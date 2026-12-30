@@ -1592,11 +1592,22 @@ export function trialPlace(trial) {
   return trial.place || trial.district || trial.state || 'Other'
 }
 
+// "Set 2" or "MPP3": what tells two sets of one place and year apart. Some sets
+// only carry it in their id.
+export function trialSet(trial) {
+  const [, number] = /\bset[\s-]?(\d+)/i.exec(trial.source) || /\bset-?(\d+)/i.exec(trial.id) || []
+  if (number) return `Set ${number}`
+  return /\bMPP\d+/i.exec(trial.source)?.[0] || ''
+}
+
 // State-level sets have no district, so the state appears once — a cover line
 // that reads "Kedah · Kedah · 2026" is a data shape leaking into the page.
 export function trialEyebrow(trial) {
   return [...new Set([trial.state, trialPlace(trial), trial.year].filter(Boolean))].join(' · ')
 }
+
+// "Perak Set 1 2026": one set, named in a line.
+export const trialTitle = (trial) => [trialPlace(trial), trialSet(trial), trial.year].filter(Boolean).join(' ')
 
 // Archive order: subject, then newest year, then place. Sets sharing a place
 // (Sabah Set 1 and Set 2) stay in TRIALS order, since Array.sort is stable.
@@ -1693,10 +1704,10 @@ export function trialMatches(trial, query) {
   let rest = String(query || '').trim().toLowerCase()
   if (!rest) return true
 
-  // "paper 2" or "paper2" asks for that paper, so a set name like "Set 2"
-  // must not count as a Paper 2 match.
+  // "paper 2", "kertas 2" or "k2" asks for that paper, so a set name like
+  // "Set 2" must not count as a Paper 2 match.
   const paperNumbers = []
-  rest = rest.replace(/\bpaper\s*(\d+)\b/g, (_, number) => {
+  rest = rest.replace(/\b(?:paper|kertas|k)\s*(\d+)\b/g, (_, number) => {
     paperNumbers.push(number)
     return ' '
   })

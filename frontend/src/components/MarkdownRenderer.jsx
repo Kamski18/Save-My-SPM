@@ -7,7 +7,20 @@ import TreeDiagram from './TreeDiagram'
 import EconChart from './EconChart'
 
 const REMARK_PLUGINS = [remarkGfm]
-const REHYPE_PLUGINS = [rehypeRaw]
+
+// A challenge carries its questions from another account, so raw HTML may hold
+// anything. React ignores inline handlers; these elements would still run code
+// or imitate the site.
+const UNSAFE = new Set(['script', 'iframe', 'object', 'embed', 'form', 'style', 'link', 'meta', 'base'])
+const dropUnsafe = () => (tree) => {
+  const clean = (node) => {
+    if (!node.children) return
+    node.children = node.children.filter((child) => !UNSAFE.has(child.tagName?.toLowerCase()))
+    node.children.forEach(clean)
+  }
+  clean(tree)
+}
+const REHYPE_PLUGINS = [rehypeRaw, dropUnsafe]
 
 // ```tree and ```chart fences are note diagrams, not code. Every other fence
 // keeps the browser's <pre> so existing notes do not change.

@@ -1,4 +1,5 @@
 // node --test needs the extension.
+import { send } from './send.js'
 import { supabase } from './supabase.js'
 
 // A thread follows the question: <setKey>/<index>. Chapter practice has none.
@@ -49,6 +50,27 @@ export async function loadExplanations(key) {
   return data || []
 }
 
+// Explanations from every question, for the Community page: the newest or the most
+// helpful, all of them or one writer's. Unlike a single thread, a failure is told apart
+// from "none yet", because here it would leave the whole section empty.
+export const EXPLAINED_ROWS = 200
+export async function loadExplained({ order = 'new', author = '', from = 0 } = {}) {
+  if (!supabase) return { rows: [], error: null }
+  let query = supabase.from('community_explanations_scored').select('*')
+  if (author) query = query.eq('author', author)
+  if (order === 'top') query = query.order('likes', { ascending: false })
+  const { data, error } = await query.order('created_at', { ascending: false }).range(from, from + EXPLAINED_ROWS - 1)
+  return { rows: data || [], error }
+}
+
+// Whole threads, for a few questions at once.
+export async function loadThreads(keys) {
+  if (!supabase || !keys.length) return []
+  const { data, error } = await supabase.from('community_explanations_scored').select('*').in('question_key', keys).limit(1000)
+  if (error) throw error
+  return data || []
+}
+
 // The reader's own votes, so a button can show which one is pressed. The policy
 // on the table only ever returns their rows.
 export async function loadMyVotes(ids) {
@@ -74,12 +96,8 @@ export async function castVote(explanationId, value, previous) {
 
 export async function postExplanation({ key, body, subject, username }) {
   if (!supabase) return { error: { message: 'Explanations need accounts on this build.' } }
-  const { error } = await supabase.from('community_explanations').insert({
-    question_key: key,
-    subject: subject || null,
-    body: body.trim(),
-    author_name: username,
-  })
+  const row = { question_key: key, subject: subject || null, body: body.trim(), author_name: username }
+  const { error } = await send(() => supabase.from('community_explanations').insert(row))
   return { error }
 }
 

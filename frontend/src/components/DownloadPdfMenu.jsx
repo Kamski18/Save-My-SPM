@@ -14,6 +14,7 @@ export default function DownloadPdfMenu({ onSelect }) {
   const [pos, setPos] = useState({ top: 0, left: 0 }) // CHANGED
   const wrapRef = useRef(null)
   const menuRef = useRef(null) // CHANGED
+  const caretRef = useRef(null)
 
   // CHANGED: place the menu under the button, and keep it there on scroll/resize.
   // The menu lives in <body>, so it is positioned from the button's screen position.
@@ -45,8 +46,19 @@ export default function DownloadPdfMenu({ onSelect }) {
         wrapRef.current?.contains(event.target) || menuRef.current?.contains(event.target)
       if (!inside) setOpen(false)
     }
+    // The menu is at the end of the page, so the keyboard is taken there and back.
+    const items = [...menuRef.current.querySelectorAll('[role=menuitem]')]
+    items[0].focus({ preventScroll: true })
     const onKey = (event) => {
-      if (event.key === 'Escape') setOpen(false)
+      const step = { ArrowDown: 1, ArrowUp: -1 }[event.key]
+      if (step) {
+        event.preventDefault()
+        items[(items.indexOf(document.activeElement) + step + items.length) % items.length].focus()
+      } else if (event.key === 'Escape' || event.key === 'Tab') {
+        event.preventDefault()
+        setOpen(false)
+        caretRef.current?.focus({ preventScroll: true })
+      }
     }
     document.addEventListener('mousedown', onPointerDown)
     document.addEventListener('keydown', onKey)
@@ -80,6 +92,7 @@ export default function DownloadPdfMenu({ onSelect }) {
           PDF
         </button>
         <button
+          ref={caretRef}
           type="button"
           onClick={() => setOpen((value) => !value)}
           data-testid="download-pdf-menu"
@@ -99,6 +112,7 @@ export default function DownloadPdfMenu({ onSelect }) {
           <div
             ref={menuRef}
             role="menu"
+            aria-label={t('downloadPdfMenu')}
             data-testid="download-pdf-options"
             style={{ position: 'fixed', top: pos.top, left: pos.left, width: MENU_WIDTH }}
             className="sheet panel-in print:hidden z-[9000] overflow-hidden p-1.5 shadow-lift"

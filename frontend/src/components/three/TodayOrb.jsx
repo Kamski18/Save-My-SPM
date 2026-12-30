@@ -10,14 +10,27 @@ export default function TodayOrb({ percent = 0, label, size = 92, children, clas
   const jellyRef = useRef(null)
   const [ready, setReady] = useState(false)
   const fill = Math.min(1, Math.max(0, percent / 100))
+  // In the dark the number is white, until the bright ink has risen behind it.
+  const onInk = ready && fill > 0.55
 
   useEffect(() => {
     let live = true
     let observer
+    let theme
     import('./jelly-scene')
       .then(({ createJelly }) => {
         if (!live || !canvasRef.current) return
-        const jelly = createJelly(canvasRef.current, { dark: document.documentElement.classList.contains('dark') })
+        const page = document.documentElement
+        const isDark = () => page.classList.contains('dark')
+        let dark = isDark()
+        const jelly = createJelly(canvasRef.current, { dark })
+        // The canvas cannot follow the page's colours by itself.
+        theme = new MutationObserver(() => {
+          if (isDark() === dark) return
+          dark = isDark()
+          jelly.setDark(dark)
+        })
+        theme.observe(page, { attributes: true, attributeFilter: ['class'] })
         jellyRef.current = jelly
         jelly.uniforms.uFill.value = fill
         jelly.setFill(fill)
@@ -32,6 +45,7 @@ export default function TodayOrb({ percent = 0, label, size = 92, children, clas
     return () => {
       live = false
       observer?.disconnect()
+      theme?.disconnect()
       jellyRef.current?.dispose()
       jellyRef.current = null
     }
@@ -70,9 +84,19 @@ export default function TodayOrb({ percent = 0, label, size = 92, children, clas
       aria-valuemax={100}
       aria-valuenow={Math.round(percent)}
     >
-      {!ready && <ProgressRing percent={percent} size={size} stroke={Math.round(size / 9)} className="absolute inset-0" />}
+      {/* Wrapped, because the ring sets its own position and would push the number down. */}
+      {!ready && (
+        <span className="absolute inset-0">
+          <ProgressRing percent={percent} size={size} stroke={Math.round(size / 9)} />
+        </span>
+      )}
       <canvas ref={canvasRef} aria-hidden="true" className={`absolute inset-0 h-full w-full ${ready ? '' : 'invisible'}`} />
-      <span className="relative font-hand font-bold leading-none tabular-nums [text-shadow:0_0_6px_#FFFEF7,0_0_2px_#FFFEF7] dark:[text-shadow:0_0_6px_#101722]">
+      {/* Nudged left: the slanted figures lean to the right of the ball's middle. */}
+      <span
+        className={`relative -left-[0.1em] font-hand font-bold leading-none tabular-nums text-graphite [text-shadow:0_0_6px_#FFFEF7,0_0_2px_#FFFEF7] ${
+          onInk ? 'dark:[text-shadow:0_0_5px_#FFFEF7]' : 'dark:text-paper dark:[text-shadow:0_0_2px_#101722,0_0_3px_#101722,0_0_6px_#101722]'
+        }`}
+      >
         {children}
       </span>
     </span>

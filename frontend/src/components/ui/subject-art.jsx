@@ -1,4 +1,5 @@
 import { subjectKey, subjectVars } from '../../lib/subject-looks'
+import { Cutout, hasCutout } from './cover-cutout'
 
 // One flat drawing per subject, in the subject's own two colours: `--trim` for
 // the shape and `--ink` for the detail on it.
@@ -108,11 +109,20 @@ export function SubjectArt({ name, className = '' }) {
 
 // A subject as a book. With a title it is a cover; `mini` is the same book small
 // enough to lead a row. `name` is the English name, `title` what is written on it.
-export default function BookCover({ name, title = name, mini = false, className = '' }) {
+// `morph` lets the cover grow into the band of the page it opens.
+export default function BookCover({ name, title = name, mini = false, plain = false, morph = false, className = '' }) {
   return (
-    <span className={`cover ${mini ? 'cover-mini' : ''} ${className}`} style={subjectVars(name)}>
-      {!mini && <span className="cover-title">{title}</span>}
-      <SubjectArt name={name} className="cover-art" />
+    <span
+      className={`cover ${mini ? 'cover-mini' : ''} ${className}`}
+      style={subjectVars(name)}
+      data-morph={morph ? 'band' : undefined}
+    >
+      {!mini && (
+        <span className="cover-title" data-morph={morph ? 'title' : undefined}>
+          {title}
+        </span>
+      )}
+      {hasCutout(name) && !plain ? <Cutout name={name} mini={mini} className="cover-cutout" /> : <SubjectArt name={name} className="cover-art" />}
     </span>
   )
 }

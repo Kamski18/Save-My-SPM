@@ -233,9 +233,9 @@
           "q": "State the standard conditions for E0.",
           "a": "1.0 mol/dm3 ions, 1 atm gas pressure, 25 C (298 K), Pt inert electrode where needed.",
           "choices": [
-            "1.0 mol dm^-3 ions, 1 atm gas pressure, 25 °C (298 K) and a platinum electrode where needed",
-            "0.1 mol dm^-3 ions, 1 atm gas pressure and 0 °C",
-            "1.0 mol dm^-3 ions, 2 atm gas pressure and 100 °C",
+            "1.0 mol dm⁻³ ions, 1 atm gas pressure, 25 °C (298 K) and a platinum electrode where needed",
+            "0.1 mol dm⁻³ ions, 1 atm gas pressure and 0 °C",
+            "1.0 mol dm⁻³ ions, 2 atm gas pressure and 100 °C",
             "Any concentration, any pressure and any temperature"
           ],
           "answer": 0
@@ -1537,7 +1537,7 @@
             "Q = mcθ",
             "Q = mc/θ",
             "Q = mθ/c",
-            "Q = mcθ^2"
+            "Q = mcθ²"
           ],
           "answer": 0
         },

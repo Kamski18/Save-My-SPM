@@ -27,7 +27,7 @@ export default function WeekDots({ week, className = '' }) {
                 {studied ? `, ${t('streak_studied')}` : ''}
               </span>
             </span>
-            <span aria-hidden="true" className={`font-print text-[14px] leading-4 ${today ? 'text-graphite dark:text-paper' : 'text-graphite-muted dark:text-paper/50'}`}>
+            <span aria-hidden="true" className={`font-print text-[15px] leading-4 ${today ? 'text-graphite dark:text-paper' : 'text-graphite-muted dark:text-paper/50'}`}>
               {date.toLocaleDateString(locale, { weekday: 'narrow' })}
             </span>
           </li>

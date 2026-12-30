@@ -2,8 +2,6 @@ import { Link } from 'react-router-dom'
 import { Bookmark, HelpCircle, Layers } from 'lucide-react'
 import BookmarkButton from './BookmarkButton'
 import PlanButton from './PlanButton'
-import { preloadChapter } from '../lib/content'
-import { preloadChapterPage } from '../lib/route-preload'
 import { useT } from '../lib/i18n'
 import { percentOf } from './ui/progress-bar'
 import ProgressRing from './ui/progress-ring'
@@ -20,10 +18,11 @@ export default function ChapterCard({ subjectSlug, subject, chapter, cover = fal
   const flashcardCount = chapter.flashcardCount ?? chapter.flashcards?.length ?? 0
 
   return (
-    <article className="sheet sheet-link relative flex h-full flex-col p-4">
+    <article data-morph-card className="sheet sheet-link relative flex h-full flex-col p-4">
       <div className="flex items-start gap-3.5">
-        {cover && <BookCover mini name={subject} className="w-10" />}
+        {cover && <BookCover mini morph name={subject} className="w-10" />}
         <ProgressRing
+          morph="ring"
           size={54}
           percent={progress ? percentOf(progress.done, progress.total) : 0}
           label={progress ? t('progress_topics', progress) : undefined}
@@ -31,19 +30,17 @@ export default function ChapterCard({ subjectSlug, subject, chapter, cover = fal
           <span className="text-[1.6rem] text-graphite dark:text-paper">{chapter.id}</span>
         </ProgressRing>
         <div className="min-w-0 flex-1 pt-1">
-          <h3 className="font-print text-[19px] leading-6 text-graphite dark:text-paper">
+          <h2 className="font-print text-[19px] leading-6 text-graphite dark:text-paper">
             <Link
               to={to}
               data-testid={`chapter-card-${chapter.slug}`}
-              onPointerDown={() => {
-                preloadChapterPage()
-                preloadChapter(subjectSlug, chapter.slug)
-              }}
               className="after:absolute after:inset-0 after:rounded-[16px] after:content-['']"
             >
-              {title}
+              <span data-morph="title" className="inline-block">
+                {title}
+              </span>
             </Link>
-          </h3>
+          </h2>
           {resume && (
             <p className="mt-1 flex min-w-0 items-center gap-1.5 small-print">
               <Bookmark className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
