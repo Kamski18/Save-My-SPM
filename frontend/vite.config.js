@@ -1,6 +1,7 @@
-import { defineConfig } from 'vite'
+import { defineConfig, loadEnv } from 'vite'
 import react from '@vitejs/plugin-react'
 import { readFileSync, writeFileSync } from 'fs'
+import { createHash } from 'crypto'
 import { fileURLToPath } from 'url'
 import { dirname, join } from 'path'
 import { renderNoteHtml, renderNoteMath } from './build/note-html.js'
@@ -363,17 +364,57 @@ function routePreload() {
   }
 }
 
+// Tells the browser which scripts are the site's own, so that one slipped into the
+// page by any other way does not run. The inline ones are named by their hash,
+// worked out here because they change with every build. Must run last.
+function contentPolicy(accounts) {
+  return {
+    name: 'content-policy',
+    enforce: 'post',
+    writeBundle(options) {
+      const htmlPath = join(options.dir, 'index.html')
+      let html = ''
+      try {
+        html = readFileSync(htmlPath, 'utf8')
+      } catch {
+        return
+      }
+      const inline = [...html.matchAll(/<script(?![^>]*\ssrc=)[^>]*>([\s\S]*?)<\/script>/g)].map(
+        ([, code]) => `'sha256-${createHash('sha256').update(code).digest('base64')}'`,
+      )
+      const api = accounts ? new URL(accounts).origin : ''
+      const policy = [
+        "default-src 'self'",
+        `script-src 'self' ${inline.join(' ')}`,
+        // KaTeX and React place things with style attributes.
+        "style-src 'self' 'unsafe-inline'",
+        `img-src 'self' data: blob: ${api}`,
+        "font-src 'self' data:",
+        `connect-src 'self' blob: data: ${api} ${api.replace(/^http/, 'ws')}`,
+        "worker-src 'self' blob:",
+        "object-src 'none'",
+        "frame-src 'none'",
+        "base-uri 'none'",
+        "form-action 'self'",
+      ]
+        .map((rule) => rule.trim().replace(/ +/g, ' '))
+        .join('; ')
+      writeFileSync(htmlPath, html.replace(/<meta charset="UTF-8" \/>/i, (tag) => `${tag}\n    <meta http-equiv="Content-Security-Policy" content="${policy}" />`))
+    },
+  }
+}
+
 const katexFontsPath = join(__dirname, 'node_modules', 'katex', 'dist', 'fonts')
 // Global user-level KaTeX fonts (outside the project folder)
 const globalKatexFontsPath = join('C:', 'Users', 'User', 'node_modules', 'katex', 'dist', 'fonts')
 
-export default defineConfig({
-  plugins: [chapterSlices(), noteSource(), contentModules(), quizMath(), react(), routePreload()],
+export default defineConfig(({ mode }) => ({
+  plugins: [chapterSlices(), noteSource(), contentModules(), quizMath(), react(), routePreload(), contentPolicy(loadEnv(mode, __dirname, 'VITE_').VITE_SUPABASE_URL)],
   server: {
-    host: '0.0.0.0',
+    // This computer only. `npm run dev:phone` opens it to the same Wi-Fi.
+    host: 'localhost',
     port: 3000,
     strictPort: true,
-    allowedHosts: true,
     fs: {
       allow: [
         // Allow Vite to serve files from the project root
@@ -395,7 +436,7 @@ export default defineConfig({
     },
   },
   preview: {
-    host: '0.0.0.0',
+    host: 'localhost',
     port: 3000,
   },
-})
+}))

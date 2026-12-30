@@ -359,7 +359,7 @@ a notes page is not waiting for main bundle → route chunk → JSON.
 
 ### 6.6 Dev server
 
-`host 0.0.0.0`, `port 3000`, **`strictPort: true`** (a second dev server fails instead of
+`host localhost` (`npm run dev:phone` opens it to the Wi-Fi), `port 3000`, **`strictPort: true`** (a second dev server fails instead of
 silently moving to 3001), `allowedHosts: true`, and `fs.allow` extended with the KaTeX
 font directories — including a hard-coded `C:/Users/User/node_modules/katex/dist/fonts`
 path, which is machine-specific and the first thing to check if fonts 403 on another box.

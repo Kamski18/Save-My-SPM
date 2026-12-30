@@ -33,3 +33,28 @@ export async function checkAvatarFile(file) {
   }
   return extension
 }
+
+const PHOTO_SIZE = 512
+
+// A phone writes where and when a picture was taken into the file, and profile
+// photos are public. Drawing it again keeps only the picture, and makes it small.
+export async function cleanPhoto(file) {
+  let picture
+  try {
+    picture = await createImageBitmap(file, { imageOrientation: 'from-image' })
+  } catch {
+    throw saidError('That file is not really a JPG, PNG or WebP image.', 'err_photoFake')
+  }
+  const scale = Math.min(1, PHOTO_SIZE / Math.min(picture.width, picture.height), 2048 / Math.max(picture.width, picture.height))
+  const canvas = document.createElement('canvas')
+  canvas.width = Math.max(1, Math.round(picture.width * scale))
+  canvas.height = Math.max(1, Math.round(picture.height * scale))
+  const brush = canvas.getContext('2d')
+  brush.fillStyle = '#fff'
+  brush.fillRect(0, 0, canvas.width, canvas.height)
+  brush.drawImage(picture, 0, 0, canvas.width, canvas.height)
+  picture.close()
+  const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/jpeg', 0.86))
+  if (!blob) throw saidError('That file is not really a JPG, PNG or WebP image.', 'err_photoFake')
+  return blob
+}

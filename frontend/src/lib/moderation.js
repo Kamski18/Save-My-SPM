@@ -14,7 +14,6 @@
 import {
   ABUSE,
   AIMED,
-  ALLOWED_SITES,
   ANIMALS,
   CRUDE,
   HARSH_ANIMALS,
@@ -25,6 +24,7 @@ import {
   SPELLINGS,
   SWEARS,
 } from './moderation-words.js'
+import { ALLOWED_SITES } from './allowed-sites.js'
 
 // Worst first: the first reason is the one the student is told about.
 export const REASONS = [
@@ -482,6 +482,8 @@ function badLink(text) {
     // user@host hides the real address, so read past the last @.
     if (!allowedSite(address.split('@').pop().replace(/:\d+$/, '').replace(/[.,;]+$/, ''))) return true
   }
+  // "//evil.com" is a full address too: the browser adds the https: itself.
+  for (const [, host] of text.matchAll(/(?<![\w:/])\/\/((?:[a-z0-9-]+\.)+[a-z]{2,})/g)) if (!allowedSite(host)) return true
   // Without https://, only endings nobody types by forgetting a space: "jawapan.My" is not a link.
   const bare = /(?<![\w@./-])((?:[a-z0-9-]+\.)+(?:com|org|xyz|gg|bet|vip|cc|ly|biz|club|online|shop|site|top|live|link|info|my|me|io|co|net|app)(?:\.my)?)(\/\S+)?(?![\w.-]*\w)/g
   for (const [, host, path] of text.matchAll(bare)) {

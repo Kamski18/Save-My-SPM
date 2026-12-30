@@ -272,6 +272,8 @@ export const BLOCK = [
   // Links and spam
   ['tengok sini https://bit.ly/abc', 'link'],
   ['https://youtube.com.evil.xyz/login', 'link'],
+  ['![x](//evil-site.com/a.png) tengok soalan ni', 'link'],
+  ['[log in here](//evil-site.com/login) for the answer', 'link'],
   ['https://youtube.com@evil.com/x', 'link'],
   ['www.freegift.com', 'link'],
   ['slot gacor hari ini maxwin', 'spam'],

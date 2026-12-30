@@ -159,7 +159,7 @@ function Passage({ passage }) {
     <details open={passage.first} className="mb-4 rounded-[14px] border-2 border-graphite/20 dark:border-paper/15">
       <summary className="min-h-11 cursor-pointer px-3.5 py-2.5 font-print text-[17px] text-graphite dark:text-paper">{withoutMarker(passage.title)}</summary>
       <div className={`border-t-2 border-graphite/10 px-3.5 py-3 text-[16.5px] leading-7 text-graphite dark:border-paper/10 dark:text-paper/85 ${KEEP_LINES}`}>
-        <Markdown>{withoutMarker(passage.text)}</Markdown>
+        <Markdown untrusted>{withoutMarker(passage.text)}</Markdown>
       </div>
     </details>
   )
@@ -281,7 +281,7 @@ function PlayChallenge({ challenge, onSubmitted }) {
               {index + 1}
             </span>
             <div className={`min-w-0 flex-1 pt-1.5 text-[1.1rem] leading-relaxed text-graphite dark:text-paper ${KEEP_LINES}`}>
-              {fromCommunity ? <MathText>{question.q}</MathText> : <Markdown>{question.q}</Markdown>}
+              {fromCommunity ? <MathText>{question.q}</MathText> : <Markdown untrusted>{question.q}</Markdown>}
             </div>
           </div>
           <QuestionFigures question={siteFigures(question, index)} />
@@ -293,7 +293,7 @@ function PlayChallenge({ challenge, onSubmitted }) {
                 state={answers[index] === choiceIndex ? 'picked' : undefined}
                 onPick={() => setSheet((now) => ({ ...now, answers: { ...now.answers, [index]: choiceIndex } }))}
               >
-                {fromCommunity ? <MathText>{choice}</MathText> : choice}
+                {fromCommunity ? <MathText>{choice}</MathText> : <Markdown untrusted className="!my-0">{choice}</Markdown>}
               </Choice>
             ))}
           </div>

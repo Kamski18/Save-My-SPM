@@ -11,14 +11,14 @@ import 'katex/dist/katex.min.css'
 // stays behind a lazy import: Chem/Physics never download react-markdown.
 const MarkdownRenderer = lazy(() => import('./MarkdownRenderer'))
 
-function ChartNote({ children, className = '' }) {
+function ChartNote({ children, className = '', untrusted }) {
   const ref = useRef(null)
   const content = useMemo(() => preprocessMarkdown(children), [children])
   useCutFade(ref, content)
   if (!content) return null
   return (
     <div ref={ref}>
-      <MarkdownRenderer className={className}>{content}</MarkdownRenderer>
+      <MarkdownRenderer className={className} untrusted={untrusted}>{content}</MarkdownRenderer>
     </div>
   )
 }
@@ -79,10 +79,11 @@ function NoteHtml({ html, className }) {
   )
 }
 
-function MarkdownBasic({ children, className = '' }) {
+function MarkdownBasic({ children, className = '', untrusted = false }) {
   if (typeof children !== 'string' || !children.trim()) return null
-  if (isNoteHtml(children)) return <NoteHtml html={children} className={className} />
-  return <ChartNote className={className}>{children}</ChartNote>
+  // Ready-made HTML only ever comes from the build.
+  if (isNoteHtml(children) && !untrusted) return <NoteHtml html={children} className={className} />
+  return <ChartNote className={className} untrusted={untrusted}>{children}</ChartNote>
 }
 
 export default memo(MarkdownBasic)

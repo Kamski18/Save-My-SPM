@@ -3,24 +3,15 @@ import remarkGfm from 'remark-gfm'
 import rehypeRaw from 'rehype-raw'
 import IMAGE_DIMENSIONS from '../image-dimensions.json'
 import { customBlockClasses, preprocessCustomCommands } from '../lib/markdown-processing'
+import { keepSafe } from '../lib/untrusted-html'
 import TreeDiagram from './TreeDiagram'
 import EconChart from './EconChart'
 
 const REMARK_PLUGINS = [remarkGfm]
 
-// A challenge carries its questions from another account, so raw HTML may hold
-// anything. React ignores inline handlers; these elements would still run code
-// or imitate the site.
-const UNSAFE = new Set(['script', 'iframe', 'object', 'embed', 'form', 'style', 'link', 'meta', 'base'])
-const dropUnsafe = () => (tree) => {
-  const clean = (node) => {
-    if (!node.children) return
-    node.children = node.children.filter((child) => !UNSAFE.has(child.tagName?.toLowerCase()))
-    node.children.forEach(clean)
-  }
-  clean(tree)
-}
-const REHYPE_PLUGINS = [rehypeRaw, dropUnsafe]
+const REHYPE_PLUGINS = [rehypeRaw]
+// For text from another account: see lib/untrusted-html.js.
+const UNTRUSTED_PLUGINS = [rehypeRaw, keepSafe]
 
 // ```tree and ```chart fences are note diagrams, not code. Every other fence
 // keeps the browser's <pre> so existing notes do not change.
@@ -97,8 +88,9 @@ export default function MarkdownRenderer({
   children,
   className = '',
   remarkPlugins = REMARK_PLUGINS,
-  rehypePlugins = REHYPE_PLUGINS,
+  untrusted = false,
 }) {
+  const rehypePlugins = untrusted ? UNTRUSTED_PLUGINS : REHYPE_PLUGINS
   if (!children) return null
 
   try {

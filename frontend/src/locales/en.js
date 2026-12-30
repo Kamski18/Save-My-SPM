@@ -476,6 +476,8 @@ export default {
   err_badLogin: 'Wrong username or password.',
   err_nameTaken: 'That username is already taken.',
   err_nameKind: 'Please pick a different username.',
+  err_newPassword: 'Use at least 8 characters.',
+  err_easyPassword: 'That password is too easy to guess. Try three words you will remember.',
   err_shortPassword: 'Password must be at least 6 characters.',
   err_tooMany: 'Too many tries. Wait a minute, then try again.',
   err_signedOut: 'Your sign-in ran out. Sign in and try again.',

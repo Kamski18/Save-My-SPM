@@ -3,10 +3,11 @@ import { SESSION_KEY, hasSupabase, loadSupabase, onSupabase, supabase, supabaseA
 import { packQuestions } from './challenge'
 import { clearDrafts } from './draft'
 import { grade } from './scoring'
-import { randomUsername } from './username'
+import { isReservedName, passwordProblem, randomUsername } from './username'
 import { setStudyUser, pullStudy, leaveStudy } from './study'
-import { checkAvatarFile } from './avatar'
+import { checkAvatarFile, cleanPhoto } from './avatar'
 import { markStudied } from './streak'
+import { SUPPORT_REASONS, refusalReason } from './feed'
 import { saidError } from './said-error'
 import { send } from './send'
 
@@ -173,6 +174,7 @@ function checkUsername(username) {
 // Names show on the feed, the leaderboard and challenges, so a new one goes
 // through the same word lists as a post. Existing names can still sign in.
 async function checkKind(name) {
+  if (isReservedName(name)) throw saidError('Please pick a different username.', 'err_nameKind')
   let result = { action: 'allow' }
   try {
     const { moderate } = await import('./moderation.js')
@@ -189,6 +191,13 @@ function checkCredentials(username, password) {
     throw saidError('Password must be at least 6 characters.', 'err_shortPassword')
   }
   return name
+}
+
+// Usernames are public, so a guessable password is all that guards an account.
+// Only new passwords are held to this: existing ones still sign in.
+function checkNewPassword(password, username) {
+  const problem = passwordProblem(password, username)
+  if (problem) throw saidError(problem === 'err_newPassword' ? 'Use at least 8 characters.' : 'That password is too easy to guess.', problem)
 }
 
 // shortcut: the username is turned into a fixed synthetic email because
@@ -209,13 +218,22 @@ function emailFor(name) {
   return `${name}@${SYNTHETIC_DOMAIN}`
 }
 
+// Asks the database about this one name, or the table where it has no such function.
+async function nameTaken(name) {
+  const { data, error } = await supabase.rpc('username_taken', { name })
+  if (!error) return data === true
+  const { data: row } = await supabase.from('profiles').select('id').eq('username', name).maybeSingle()
+  return Boolean(row)
+}
+
 export async function signUp(username, password) {
   if (!supabase) throw new Error('Accounts are not configured on this site yet.')
-  const name = checkCredentials(username, password)
+  const name = checkUsername(username)
+  checkNewPassword(password, name)
   await checkKind(name)
 
   const email = emailFor(name)
-  const { data: taken } = await supabase.from('profiles').select('id').eq('username', name).maybeSingle()
+  const taken = await nameTaken(name)
   let { data, error } = taken ? { error: { code: 'user_already_exists' } } : await supabase.auth.signUp({ email, password })
   if (error?.code === 'user_already_exists' || /already registered/i.test(error?.message || '')) {
     // The first try may have made the account and lost the answer. Whoever knows
@@ -266,7 +284,7 @@ export async function signIn(username, password) {
 // this project has no mail sender to recover an account with.
 export async function setPassword(password) {
   if (!supabase || !state.user) throw new Error('Sign in first.')
-  if (String(password || '').length < 8) throw new Error('Use at least 8 characters.')
+  checkNewPassword(password, state.username)
   const { error } = await supabase.auth.updateUser({
     password,
     // The flag is what the account page reads back. Supabase only adds an email
@@ -354,16 +372,16 @@ const AVATAR_SETUP =
 
 // The freshly uploaded file is named with a timestamp so every change gets a
 // new URL; a cached copy of the previous photo can then never be shown.
-// shortcut: old photos are deleted after the profile row points at the new one,
-// so a failed delete leaves an orphan file rather than a broken avatar.
+// Old photos are deleted after the profile row points at the new one, so a failed delete leaves an orphan file rather than a broken avatar.
 export async function setAvatar(file) {
   if (!supabase || !state.user) throw new Error('Sign in first.')
-  const extension = await checkAvatarFile(file)
-  const path = `${state.user.id}/avatar-${Date.now()}.${extension}`
+  await checkAvatarFile(file)
+  const photo = await cleanPhoto(file)
+  const path = `${state.user.id}/avatar-${Date.now()}.jpg`
 
   const { error } = await supabase
     .storage.from('avatars')
-    .upload(path, file, { contentType: file.type, cacheControl: '3600', upsert: false })
+    .upload(path, photo, { contentType: photo.type, cacheControl: '3600', upsert: false })
   if (error) throw new Error(/bucket/i.test(error.message) ? AVATAR_SETUP : error.message)
 
   const previous = state.avatar
@@ -376,10 +394,22 @@ export async function setAvatar(file) {
     throw new Error(profileError.code === 'PGRST204' ? AVATAR_SETUP : profileError.message)
   }
 
-  if (previous) await supabase.storage.from('avatars').remove([previous])
   profileCache = { ...profileCache, id: state.user.id, avatar: path }
   set({ avatar: path })
+  await clearPhotos(path, previous)
   return path
+}
+
+// Every photo but the one in use, because anyone with the address can open them.
+// Earlier ones may still be there, so the whole folder is gone through.
+async function clearPhotos(keep, previous) {
+  const folder = state.user.id
+  const { data } = await supabase.storage.from('avatars').list(folder, { limit: 100 })
+  const old = new Set([previous, ...(data || []).map((file) => `${folder}/${file.name}`)])
+  old.delete(keep)
+  old.delete(null)
+  old.delete(undefined)
+  if (old.size) await supabase.storage.from('avatars').remove([...old])
 }
 
 export async function removeAvatar() {
@@ -390,7 +420,7 @@ export async function removeAvatar() {
 
   profileCache = { ...profileCache, id: state.user.id, avatar: null }
   set({ avatar: null })
-  if (previous) await supabase.storage.from('avatars').remove([previous])
+  await clearPhotos(null, previous)
 }
 
 // Public bucket, so this is the plain object URL. Safe to cache and to store in
@@ -512,6 +542,9 @@ export async function createChallenge({
     }
     // 42501 is the row-level security refusal; the only insert condition this
     // call does not already meet is the daily allowance.
+    // The database checks the words of a challenge too.
+    const refused = refusalReason(error)
+    if (refused) throw saidError('Something in this set cannot be sent.', SUPPORT_REASONS.includes(refused) ? 'feed_failed' : `cm_mod_${refused}`)
     if (error.code === '42501') {
       throw saidError('That is today’s challenge limit. Try again tomorrow.', 'err_challengeLimit')
     }

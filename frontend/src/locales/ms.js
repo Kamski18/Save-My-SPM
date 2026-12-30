@@ -475,6 +475,8 @@ export default {
   err_badLogin: 'Nama pengguna atau kata laluan salah.',
   err_nameTaken: 'Nama pengguna itu sudah diambil.',
   err_nameKind: 'Sila pilih nama pengguna yang lain.',
+  err_newPassword: 'Guna sekurang-kurangnya 8 aksara.',
+  err_easyPassword: 'Kata laluan itu terlalu mudah diteka. Cuba tiga perkataan yang anda akan ingat.',
   err_shortPassword: 'Kata laluan mesti sekurang-kurangnya 6 aksara.',
   err_tooMany: 'Terlalu banyak percubaan. Tunggu seminit, kemudian cuba lagi.',
   err_signedOut: 'Log masuk anda sudah tamat. Log masuk dan cuba lagi.',

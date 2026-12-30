@@ -135,7 +135,7 @@ export default function ExplanationThread({
                   on={mine === 1}
                   tint="!bg-highlight-green !text-graphite"
                   label={`${t('explain_like')}: ${item.author_name}`}
-                  disabled={!user}
+                  disabled={!user || item.author_name === username}
                   onClick={() => vote(item, 1)}
                 />
                 <Vote
@@ -144,7 +144,7 @@ export default function ExplanationThread({
                   on={mine === -1}
                   tint="!bg-highlight-pink !text-graphite"
                   label={`${t('explain_dislike')}: ${item.author_name}`}
-                  disabled={!user}
+                  disabled={!user || item.author_name === username}
                   onClick={() => vote(item, -1)}
                 />
                 <span className="ml-auto flex">
