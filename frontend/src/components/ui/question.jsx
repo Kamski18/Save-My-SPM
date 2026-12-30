@@ -1,17 +1,19 @@
 import { Check, Eye, EyeOff, X } from 'lucide-react'
 import Markdown from '../Markdown'
 import { useT } from '../../lib/i18n'
+import { isRightChoice } from '../../lib/trials'
 
 export const letterAt = (index) => String.fromCharCode(65 + index)
 const LEVELS = ['easy', 'medium', 'hard']
 
 // The state an answer shows once its question has been marked.
-export function markedState(index, picked, answer) {
-  return index === answer ? 'right' : index === picked ? 'wrong' : undefined
+export function markedState(index, picked, question) {
+  return isRightChoice(question, index) ? 'right' : index === picked ? 'wrong' : undefined
 }
 
 // An answer. Without `onPick` it is only a record of one, as in a review. Text is
 // read as Markdown; anything else, such as a reader's own MathText, goes in as is.
+// The letter is read out too: a formula alone gives a button no name.
 export function Choice({ index, state, done = false, onPick, testId, children }) {
   const { t } = useT()
   const Tag = onPick ? 'button' : 'div'
@@ -20,9 +22,9 @@ export function Choice({ index, state, done = false, onPick, testId, children })
       {...(onPick ? { type: 'button', onClick: onPick, disabled: done } : {})}
       data-testid={testId}
       data-state={state}
-      className={`choice ${onPick ? 'tap' : ''} ${done && !state ? 'opacity-55' : ''}`}
+      className={`choice ${onPick ? 'tap' : ''} ${done && !state ? 'opacity-75' : ''}`}
     >
-      <span className="num" aria-hidden="true">
+      <span className="num">
         {letterAt(index)}
       </span>
       <span className="min-w-0 flex-1 pt-0.5">
@@ -104,15 +106,15 @@ export function QuizQuestion({ question, explanation = '', index, total, selecte
               key={position}
               index={position}
               done={answered}
-              state={answered ? markedState(position, selected, question.answer) : undefined}
+              state={answered ? markedState(position, selected, question) : undefined}
               onPick={() => onPick(position)}
               testId={`quiz-choice-${position}`}
             >
               {choice}
             </Choice>
           ))}
-          <p role="status" data-testid="quiz-feedback" className={answered ? `title-card !mt-4 ${selected === question.answer ? 'good' : 'bad'}` : 'sr-only'}>
-            {answered && t(selected === question.answer ? 'correct' : 'wrong')}
+          <p role="status" data-testid="quiz-feedback" className={answered ? `title-card !mt-4 ${isRightChoice(question, selected) ? 'good' : 'bad'}` : 'sr-only'}>
+            {answered && t(isRightChoice(question, selected) ? 'correct' : 'wrong')}
           </p>
         </div>
       ) : (

@@ -43,7 +43,7 @@ npm run build      # production build in frontend/dist
 npm run preview    # preview the production build on port 3000
 ```
 
-The development and preview servers bind to `0.0.0.0` on port `3000`.
+The development and preview servers open on this computer only, on port `3000`. To try the site on a phone on the same Wi-Fi, run `npm run dev:phone`.
 
 ---
 

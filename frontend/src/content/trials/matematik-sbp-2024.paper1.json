@@ -1,0 +1,534 @@
+{
+  "id": "matematik-sbp-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Hitung hasil darab bagi 0.1987 dan 0.3. Bundarkan jawapan betul kepada dua angka bererti.\nCalculate the product of 0.1987 and 0.3. Round off the answer correct to two significant figures.",
+      "choices": [
+        "0.05",
+        "0.059",
+        "0.06",
+        "0.060"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Diberi bahawa $100706_8 = p(8^5) + 7(8^q) + 6(8^r)$. Antara berikut, manakah nilai $p$, nilai $q$, dan nilai $r$ yang betul?\nGiven that $100706_8 = p(8^5) + 7(8^q) + 6(8^r)$. Which of the following is the correct values of $p$, of $q$ and of $r$?",
+      "choices": [
+        "$p = 1,\\ q = 2,\\ r = 0$",
+        "$p = 5,\\ q = 3,\\ r = 1$",
+        "$p = 1,\\ q = 3,\\ r = 1$",
+        "$p = 5,\\ q = 2,\\ r = 0$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "$$\\frac{0.0000086 - 2.4 \\times 10^{-7}}{0.03} =$$",
+      "choices": [
+        "$2.864 \\times 10^{-4}$",
+        "$2.787 \\times 10^{-4}$",
+        "$2.859 \\times 10^{-3}$",
+        "$2.866 \\times 10^{-3}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Diberi $R(-12, 0)$ dan $S$ berada di paksi-$y$ dengan jarak 16 unit ke bawah dari paksi-$x$. Nyatakan titik tengah bagi garis lurus $RS$.\nGiven that $R(-12, 0)$ and $S$ is located on the $y$-axis with 16 units downwards from the $x$-axis. State the midpoint of the straight line $RS$.",
+      "choices": [
+        "$(-6, 8)$",
+        "$(-6, -8)$",
+        "$(6, -8)$",
+        "$(6, 8)$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan dua buah bulatan masing-masing berpusat di $O$ dan $V$. $PQRS$ ialah tangen sepunya kepada kedua-dua bulatan. Hitung nilai $x + y$.\nDiagram 1 shows two circles with centres $O$ and $V$ respectively. $PQRS$ is a common tangent to both circles. Calculate the value of $x + y$.",
+      "choices": [
+        "139°",
+        "149°",
+        "152°",
+        "154°"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q5.webp",
+        "alt": "Diagram for Question 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan empat poligon, $J$, $K$, $L$ dan $M$ yang kongruen di bawah satu putaran pada pusat $O$.\nDiagram 2 shows four congruent polygons, $J$, $K$, $L$ and $M$ under a rotation about the centre $O$.\n\nAntara berikut, manakah pasangan putaran yang betul?\nWhich of the following is the correct rotation pair?",
+      "choices": [
+        "Objek / Object $J$, 90° lawan arah jam / anticlockwise, Imej / Image $K$",
+        "Objek / Object $M$, 90° lawan arah jam / anticlockwise, Imej / Image $J$",
+        "Objek / Object $L$, 270° ikut arah jam / clockwise, Imej / Image $M$",
+        "Objek / Object $K$, 270° ikut arah jam / clockwise, Imej / Image $J$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Diberi luas objek dan imej di bawah suatu pembesaran masing-masing ialah 63 cm² dan 7 cm². Hitung faktor skala bagi pembesaran itu.\nGiven that the area of object and the image under an enlargement are 63 cm² and 7 cm² respectively. Calculate the scale factor of the enlargement.",
+      "choices": [
+        "$\\frac{1}{9}$",
+        "$\\frac{1}{3}$",
+        "3",
+        "9"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 3 menunjukkan dua segi tiga $PQR$ dan $JKT$.\nDiagram 3 shows two triangles $PQR$ and $JKT$.\n\nAntara berikut, manakah menunjukkan sifat yang betul jika segitiga $PQR$ dan $JKT$ adalah kongruen?\nWhich of the following is correct if the triangle $PQR$ and $JKT$ are congruent?",
+      "choices": [
+        "$\\angle PQR = \\angle JTK$",
+        "$\\angle PQR = \\angle TJK$",
+        "$\\angle PRQ = \\angle JTK$",
+        "$\\angle PRQ = \\angle TJK$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Satu fungsi kuadratik, $f(x) = ax^2 + bx + c$, dengan keadaan $a < 0$ melalui titik $(4, 0)$ dan $(-6, 0)$. Tentukan persamaan fungsi kuadratik bagi $f(x)$.\nA $f(x) = -x^2 - 2x - 24$",
+      "choices": [
+        "quadratic function, $f(x) = ax^2 + bx + c$, where $a < 0$ passing through $(4, 0)$ and $(-6, 0)$. State the equation of the quadratic function of $f(x)$.",
+        "$f(x) = -x^2 + 2x + 24$",
+        "$f(x) = -x^2 - 2x + 24$",
+        "$f(x) = -x^2 + 2x - 24$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Diberi bahawa\nGiven that\n\n$$3^2 p^6 q^x \\times \\left(\\frac{p^{-5} q^4}{p^3}\\right) = \\frac{9}{p^y q^3}$$\n\nHitung nilai $x$ dan nilai $y$.\nCalculate the value of $x$ and of $y$.",
+      "choices": [
+        "$x = -7,\\ y = 4$",
+        "$x = -7,\\ y = 2$",
+        "$x = 1,\\ y = -4$",
+        "$x = 7,\\ y = -2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Antara pernyataan majmuk berikut, yang manakah adalah benar?\nWhich of the following compound statements is true?",
+      "choices": [
+        "21 dan 35 ialah faktor bagi 7. / 21 and 35 are factors of 7.",
+        "$5x + 7$ ialah ungkapan dan persamaan linear. / $5x + 7$ is a linear expression and equation.",
+        "Sisi empat mempunyai dua pepenjuru atau semua sisi sama panjang. / Quadrilaterals have two diagonals or all equal sides.",
+        "$4 \\in \\{1, 3, 7\\}$ atau / or $\\{2, 3\\} \\subset \\{2, 4, 8\\}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Sebuah peta dilukis dengan skala 1 : 250 000. Hitung jarak sebenar, dalam km, sebatang jalan raya yang panjangnya 10 cm pada peta tersebut.\nA 25",
+      "choices": [
+        "map is drawn to scale of 1 : 250 000. Calculate the actual length, in km, of a road that is 10 cm long on the map.",
+        "250",
+        "25 000",
+        "2 500 000"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 4 menunjukkan gambar rajah Venn dengan set semesta $\\xi = P \\cup Q \\cup R$.\nDiagram 4 shows a Venn diagram with universal set $\\xi = P \\cup Q \\cup R$.\n\nDiberi bahawa $n(P') = n(P \\cap Q)$. Tentukan nilai $x$.\nGiven that $n(P') = n(P \\cap Q)$. Determine the value of $x$.",
+      "choices": [
+        "24",
+        "15",
+        "13",
+        "10"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Diberi bahawa garis lurus $5x + 3y = 15$ adalah selari dengan garis lurus $2y = 4 - hx$. Hitung nilai $h$.\nGiven that the straight line $5x + 3y = 15$ is parallel to the straight line $2y = 4 - hx$. Calculate the value of $h$.",
+      "choices": [
+        "$-\\frac{10}{3}$",
+        "$-\\frac{6}{5}$",
+        "$\\frac{6}{5}$",
+        "$\\frac{10}{3}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan satu rim kertas yang mempunyai 750 helai kertas. Hitung ketebalan, dalam m, sehelai kertas.\nDiagram 5 shows a ream of 750 sheets of paper. Calculate the thickness, in m, of a sheet of paper.",
+      "choices": [
+        "$7.733 \\times 10^{-2}$",
+        "$1.293 \\times 10^{-2}$",
+        "$1.293 \\times 10^{-3}$",
+        "$7.733 \\times 10^{-5}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 6 menunjukkan satu graf terarah yang tidak lengkap.\nDiagram 6 shows an incomplete directed graph.\n\nDiberi bahawa $d_{in}(v_2) = d_{in}(v_4) = d_{out}(v_1) = 2$ dan $d_{in}(v_5) = d_{out}(v_5)$. Tentukan $d_{out}(v_3)$.\nGiven that $d_{in}(v_2) = d_{in}(v_4) = d_{out}(v_1) = 2$ and $d_{in}(v_5) = d_{out}(v_5)$. Determine $d_{out}(v_3)$.",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Negara Malaysia mengamalkan perbankan dwisistem iaitu sistem perbankan konvensional dan sistem perbankan Islam. Berdasarkan pernyataan yang berikut, yang manakah pernyataan yang tidak betul mengenai sistem perbankan Islam?\nThe country of Malaysia practices dual banking system which is the conventional banking system and the Islamic banking system. Based on the following statement, which is incorrect about the Islamic banking system?",
+      "choices": [
+        "Risiko diuruskan mengikut perjanjian. / Risk is managed according to the agreement.",
+        "Berdasarkan hukum Islam (syarak) / Based on Islamic law (syarak)",
+        "Mengikut prinsip keadilan, halal dan perkongsian keuntungan dan tanpa riba. / Based on the principle of justice, halal and profit-sharing and without usury.",
+        "Menentukan kadar pulangan pada peringkat awal penyimpanan sebelum tempoh matang. / Specify rate of return on early stage of saving before maturity period."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 7 menunjukkan kedudukan sebuah belon panas dan sebuah dewan orang ramai.\nDiagram 7 shows the position of a hot air balloon and a public hall.\n\nBelon panas naik tegak setinggi 30 m dari titik $O$. Diberi bahawa sudut tunduk dewan orang ramai, $K$ dari belon panas, $L$ ialah 53°. Hitung jarak mengufuk dewan orang ramai ke titik $O$.\nThe hot air balloon rises up to a height of 30 m from point $O$. Given that the angle of depression of the public hall, $K$ from the hot air balloon, $L$ is 53°. Calculate the horizontal distance of the public hall to point $O$.",
+      "choices": [
+        "39.81",
+        "37.56",
+        "23.96",
+        "22.61"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 8 menunjukkan graf jisim bagi kanak-kanak lelaki sehingga berumur 5 tahun. Kawasan berlorek mewakili perkembangan kanak-kanak yang sihat.\nDiagram 8 shows the graph of mass for boys until the age of 5 years old. The shaded region represents child's healthy development.\n\nAntara kanak-kanak lelaki berikut, siapakah yang mempunyai perkembangan yang sihat?\nWhich of the following boys has a healthy development?",
+      "choices": [
+        "$P$: umur / age 2 tahun / years, jisim / mass 5 kg",
+        "$Q$: umur / age 3 tahun / years, jisim / mass 6 kg",
+        "$R$: umur / age 4 tahun / years, jisim / mass 8 kg",
+        "$S$: umur / age 5 tahun / years, jisim / mass 9 kg"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Kecerunan garis lurus $RS$ ialah $-\\frac{2}{3}$ dan koordinat titik $R$ ialah $(-12, 0)$. Tentukan pintasan-$y$ bagi $RS$.\nThe gradient of the straight line $RS$ is $-\\frac{2}{3}$ and the coordinate of point $R$ is $(-12, 0)$. Determine the $y$-intercept of $RS$.",
+      "choices": [
+        "$-18$",
+        "$-8$",
+        "8",
+        "18"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 9 ialah carta palang yang menunjukkan keuntungan tahunan sebuah kedai pakaian seragam sekolah dari tahun 2018 hingga 2021.\nDiagram 9 shows the bar chart of yearly profits for a school uniform shop from 2018 to 2021.\n\nJika keuntungan pada tahun 2022 bertambah sebanyak RM480 ribu dari tahun sebelumnya. Hitung beza keuntungan pada tahun 2022 berbanding 2018.\nIf the profit gain in 2022 increased by RM480 thousand compared to the year before. Calculate the difference of profit gained in 2022 compared to 2018.",
+      "choices": [
+        "20 000",
+        "270 000",
+        "370 000",
+        "420 000"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Ungkapkan $\\frac{-10mn}{4m^2 - n^2} - \\frac{5m}{2m + n}$ sebagai satu pecahan tunggal dalam bentuk termudah.\nExpress $\\frac{-10mn}{4m^2 - n^2} - \\frac{5m}{2m + n}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\frac{-5m}{2m - n}$",
+        "$\\frac{-5mn}{2m - n}$",
+        "$\\frac{-5m(3n + 2m)}{(2m - n)(2m + n)}$",
+        "$\\frac{-10m(2n + m)}{(2m - n)(2m - n)}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Kedai Moong mempunyai stok 4 000 buah buku nota dan 8 000 batang pen. Kedai itu menawarkan set kombo yang terdiri daripada satu buku dan dua batang pen. Set kombo tersebut dijual pada harga RM$(2j + 5k)$. Ungkapkan hasil jualan set kombo tersebut dalam sebutan $j$ dan $k$, jika semua set kombo berjaya dijual.\nKedai Moong has a stock of 4 000 notebooks and 8 000 pens. The store offers a combo set consisting of one notebook and two pens. The combo set is sold at a price of RM$(2j + 5k)$. Express the total sales from the combo set in term of $j$ and $k$, if all the sets are successfully sold.",
+      "choices": [
+        "$8000j + 20000k$",
+        "$8000j + 40000k$",
+        "$4000j + 10000k$",
+        "$4000j + 20000k$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 10 menunjukkan segi empat tepat $P$, $Q$, $R$, dan $S$ yang mempunyai luas yang sama iaitu 24 unit².\nDiagram 10 below shows rectangles $P$, $Q$, $R$, and $S$ that have the same area of 24 unit².\n\nSusun perimeter bagi segi empat tepat di atas mengikut tertib menurun.\nArrange the perimeter of the rectangles above in descending order.",
+      "choices": [
+        "$Q, P, R, S$",
+        "$S, Q, P, R$",
+        "$S, R, P, Q$",
+        "$R, P, Q, S$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Jadual 1 menunjukkan masa larian yang diperoleh lapan orang peserta dalam satu pertandingan. Catatan masa disusun dalam tertib menaik.\nTable 1 below shows the running time obtained by eight participants in a competition. The time records are arranged in ascending order.\n\nDiberi bahawa julat antara kuartil dan min skor yang diperolehi masing-masing ialah 13 dan 18.75. Hitung nilai $x$ dan nilai $y$.\nGiven that the interquartile range and the mean score obtained are 13 and 18.75 respectively. Calculate the values of $x$ and of $y$.",
+      "choices": [
+        "$x = 9,\\ y = 25$",
+        "$x = 10,\\ y = 26$",
+        "$x = 11,\\ y = 27$",
+        "$x = 12,\\ y = 28$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Pemilik sebuah restoran perlu membayar cukai perkhidmatan kepada kerajaan kerana nilai perkhidmatan bercukai yang disediakan restorannya melebihi nilai ambang RM1 500 000 setahun. Pihak manakah yang bertanggungjawab mengutip cukai ini?\nThe owner of a restaurant is required to pay service tax to the government because the value of taxable services provided by his restaurant exceeds the threshold of RM1 500 000 per year. Which entity is responsible for collecting sales and service tax?",
+      "choices": [
+        "Majlis Perbandaran / Municipal Council",
+        "Lembaga Hasil Dalam Negeri (LHDN) / Inland Revenue Board (IRB)",
+        "Pejabat Tanah dan Galian / State Land Office",
+        "Jabatan Kastam Diraja Malaysia (JKDM) / Royal Malaysian Customs Department (RMCD)"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 11 menunjukkan plot titik bagi masa, dalam jam, yang diambil oleh sekumpulan murid untuk mengulangkaji pelajaran. Hitung min masa.\nDiagram 11 shows the dot plot of the time taken, in hour, for a group of pupils to revise their lesson. Calculate mean time.",
+      "choices": [
+        "8.8",
+        "7.33",
+        "3.14",
+        "2.33"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Antara situasi berikut yang manakah lokus dalam dua dimensi?\nWhich of the following situations are two-dimensional loci?\n\nI Pergerakan jarum jam. / Movement of the clock hands.\nII Bola ping pong yang digoncang di dalam bekas silinder. / Ping pong balls are shaken in a cylindrical container.\nIII Pergerakan hujung pengelap cermin kereta yang sedang bergerak. / The movement of the tip of windshield wiper of a moving car.\nIV Menyusun perabot di dalam bilik berdasarkan saiz perabot dan ruang yang tersedia. / Arranging furniture in a room based on the size of the furniture and available space.",
+      "choices": [
+        "I dan / and II",
+        "I dan / and III",
+        "II dan / and IV",
+        "III dan / and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 12 menunjukkan graf jarak-masa pergerakan Sarah dari rumahnya ke hospital.\nDiagram 12 shows distance-time graph of Sarah's movement from her house to the hospital.\n\nAntara berikut, yang manakah pernyataan yang betul?\nWhich of the following statement is correct?",
+      "choices": [
+        "Laju puratanya dalam tempoh 24 minit itu ialah 50 m min⁻¹. / Her average speed in the period of 24 minutes is 50 m min⁻¹.",
+        "Sarah berhenti selama 13 minit dalam perjalanannya. / Sarah stopped for 13 minutes during her journey.",
+        "Jarak di antara rumahnya dan hospital itu ialah 315 m. / The distance between her house and the hospital is 315 m.",
+        "Sarah bergerak dengan laju 35 m min⁻¹ dalam 9 minit pertama. / Sarah travelled with a speed of 35 m min⁻¹ in the first 9 minutes."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Luas, $L$, sebuah taman berbentuk segi empat tepat berubah secara langsung dengan panjang, $p$. Ukuran lebar taman itu adalah tetap. Apabila luas taman ialah 120 m², maka panjang ialah 15 m. Hitung luas taman, dalam m², apabila panjang ialah 20 m.\nArea, $L$, of a rectangular garden varies directly with the length, $p$. The width of the garden is constant. When the area of the garden is 120 m², the length is 15 m. Calculate the area of the garden, in m², when the length is 20 m.",
+      "choices": [
+        "200",
+        "180",
+        "160",
+        "150"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Jadual 2 menunjukkan perubahan tiga kuantiti, $M$, $p$ dan $q$. Diberi $M$ berubah secara langsung dengan punca kuasa dua $p$ dan secara songsang dengan kuasa tiga $q$.\nTable 2 shows the changes in three quantities, $M$, $p$ and $q$. It is given that $M$ varies directly as the square root of $p$ and varies inversely as the cube of $q$.\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "24",
+        "72",
+        "1 440",
+        "1 800"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 13 menunjukkan kotak $P$ dan kotak $Q$ yang berisi kad yang berlabel abjad.\nDiagram 13 shows box $P$ and box $Q$ contains cards labelled with letters.\n\nDua kad dipilih secara rawak satu persatu dari kotak $P$ dan kotak $Q$. Nyatakan bilangan ruang sampel bagi peristiwa tersebut.\nTwo cards are chosen one by one from box $P$ and box $Q$. State the number of sample space of the event.",
+      "choices": [
+        "12",
+        "10",
+        "7",
+        "3"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Mai, Jaz dan Rin menyertai satu rombongan percutian. Kebarangkalian Mai, Jaz dan Rin memakai blaus ke rombongan ini masing-masing ialah $\\frac{4}{9}$, $\\frac{3}{10}$ dan $\\frac{2}{5}$. Hitung kebarangkalian dua orang daripada mereka memakai blaus untuk ke rombongan percutian ini.\nMai, Jaz and Rin joined a vacation trip. The probability of Mai, Jaz and Rin wearing blouse to this holiday trip is $\\frac{4}{9}$, $\\frac{3}{10}$ and $\\frac{2}{5}$ respectively. Calculate the probability, that two of them wearing blouses to this holiday trip.",
+      "choices": [
+        "$\\frac{4}{75}$",
+        "$\\frac{23}{30}$",
+        "$\\frac{61}{225}$",
+        "$\\frac{97}{225}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "$\\begin{pmatrix} 7 & -2 & 5 \\end{pmatrix} - 2\\begin{pmatrix} -6 & 4 & -8 \\end{pmatrix} + 3\\begin{pmatrix} 9 & 5 & -1 \\end{pmatrix} =$",
+      "choices": [
+        "$\\begin{pmatrix} 46 & 5 & 18 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 43 & 9 & -4 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 32 & 5 & 12 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 22 & 9 & 0 \\end{pmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Diberi $\\begin{pmatrix} 2x & -7 \\end{pmatrix}\\begin{pmatrix} 3 & -5 \\\\ 0 & -4 \\end{pmatrix} = \\begin{pmatrix} 18 & y + 9 \\end{pmatrix}$. Hitung nilai $x$ dan nilai $y$.\nGiven $\\begin{pmatrix} 2x & -7 \\end{pmatrix}\\begin{pmatrix} 3 & -5 \\\\ 0 & -4 \\end{pmatrix} = \\begin{pmatrix} 18 & y + 9 \\end{pmatrix}$. Calculate the value of $x$ and of $y$.",
+      "choices": [
+        "$x = 3,\\ y = 11$",
+        "$x = 3,\\ y = -11$",
+        "$x = 9,\\ y = 9$",
+        "$x = 9,\\ y = -19$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 14 menunjukkan unjuran ortogon bagi suatu objek.\nDiagram 14 shows the orthogonal projection of an object.\n\nAntara berikut, yang manakah menunjukkan objek yang mungkin?\nWhich of the following shows the possible object?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q36.webp",
+        "alt": "Diagram for Question 36"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-sbp-2024/q36-2.webp",
+          "alt": "Diagram for Question 36"
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 15 menunjukkan sebuah silo penyimpanan simen yang terbentuk dari gabungan bentuk sebuah silinder dan sebuah kon.\nDiagram 15 shows a cement storage silo formed by combining the shape of a cylinder and a cone.\n\nDiberi bahawa tinggi kon adalah sama dengan diameter silinder manakala tinggi silinder adalah empat kali jejari kon. Tentukan jejari kon, dalam m, jika isi padu silo tersebut adalah 396 m³. $\\left[\\text{Guna / Use } \\pi = \\frac{22}{7}\\right]$\nGiven that the height of the cone is equal to the diameter of the cylinder while the height of the cylinder is four times the radius of the cone. Determine the radius of the cone, in m, if the volume of the silo is 396 m³. $\\left[\\text{Use } \\pi = \\frac{22}{7}\\right]$",
+      "choices": [
+        "3",
+        "6",
+        "12",
+        "27"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 16 menunjukkan kedalaman air dalam sebuah teluk. Diberi fungsi kedalaman air ialah $y = \\sin bx + 2$.\nDiagram 16 shows the depth of water in a bay. Given that the function of the water is $y = \\sin bx + 2$.\n\nTentukan nilai $b$.\nDetermine the value of $b$.",
+      "choices": [
+        "30",
+        "45",
+        "90",
+        "120"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Encik Maslan mempunyai polisi insurans perubatan dengan deduktibel sebanyak RM2 500. Encik Maslan telah dimasukkan ke hospital untuk rawatan kemalangan dan dikenakan kos rawatan sebanyak RM2 300. Pada tahun yang sama, Encik Maslan perlu menjalani pembedahan katarak mata dan dikenakan kos rawatan sebanyak RM6 000. Hitung jumlah yang dibayar oleh syarikat insurans untuk tahun tersebut.\nEncik Maslan has a medical insurance policy with a deductible of RM2 500. Encik Maslan was hospitalized for an accident and was charged a treatment cost of RM2 300. In the same year, Encik Maslan had to undergo cataract surgery and was charged a treatment cost of RM6 000. Calculate the amount paid by the insurance company for that year.",
+      "choices": [
+        "RM1 200",
+        "RM3 500",
+        "RM4 800",
+        "RM5 800"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 17 menunjukkan ogif bagi jisim, dalam kg, bagi 60 orang murid Tingkatan 5.\nDiagram 17 shows the ogive of mass, in kg, for 60 Form 5 students.\n\nAntara berikut, yang manakah menunjukkan plot kotak yang mungkin?\nWhich of the following is the possible box plot?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-sbp-2024/q40-2.webp",
+          "alt": "Diagram for Question 40"
+        }
+      ]
+    }
+  ]
+}

@@ -7,10 +7,23 @@
    marker hand), Kalam (doodle accents), Patrick Hand (labels, nav, eyebrows)
    and Inter (body copy). Latin subsets keep the payload small; the interface
    and the Malay note copy are covered by them. */
+/* Nearly every heading is bold, so the bold cut comes alone and first; the file
+   with every weight follows only where a lighter one is used. */
 @font-face {
   font-family: 'Caveat';
   font-style: normal;
-  font-weight: 400 700;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/caveat-latin-700.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193,
+    U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Caveat';
+  font-style: normal;
+  font-weight: 400 600;
   font-display: swap;
   src: url('/fonts/caveat-latin-var.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
@@ -154,6 +167,14 @@
     @apply rounded-[14px] border-2 border-graphite/20 bg-paper shadow-none dark:border-paper/15 dark:bg-surface-dark;
   }
 
+  /* A chart label stays readable where a line runs behind it. */
+  .chart-halo {
+    @apply stroke-paper dark:stroke-surface-dark;
+    paint-order: stroke;
+    stroke-width: 4px;
+    stroke-linejoin: round;
+  }
+
   .sheet-link {
     @apply transition-[transform,border-color,box-shadow,background-color] duration-150 hover:border-graphite hover:bg-highlight-yellow/20 dark:hover:border-paper/50 dark:hover:bg-white/5;
   }
@@ -191,16 +212,16 @@
   }
 
   .tag {
-    @apply inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border-2 border-graphite/20 px-2.5 font-print text-[14.5px] leading-6 text-graphite-soft dark:border-paper/20 dark:text-paper/65;
+    @apply inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full border-2 border-graphite/20 px-2.5 font-print text-[15px] leading-6 text-graphite-soft dark:border-paper/20 dark:text-paper/65;
   }
 
   .seg {
-    @apply inline-flex max-w-full gap-0.5 rounded-xl border-2 border-graphite/25 p-0.5 dark:border-paper/20;
+    @apply inline-flex max-w-full flex-wrap gap-0.5 rounded-xl border-2 border-graphite/25 p-0.5 dark:border-paper/20;
   }
 
   .seg > button,
   .seg > a {
-    @apply inline-flex h-9 items-center justify-center gap-1.5 whitespace-nowrap rounded-[9px] px-3 font-print text-[16px] leading-none text-graphite-soft transition-colors hover:text-graphite dark:text-paper/60 dark:hover:text-paper;
+    @apply inline-flex h-10 items-center justify-center gap-1.5 whitespace-nowrap rounded-[9px] px-3 font-print text-[16px] leading-none text-graphite-soft max-[400px]:px-2.5 sm:h-9 transition-colors hover:text-graphite dark:text-paper/60 dark:hover:text-paper;
   }
 
   .seg > [aria-pressed='true'],
@@ -210,7 +231,7 @@
 
   .seg-sm > button,
   .seg-sm > a {
-    @apply h-7 px-2 text-[14px];
+    @apply h-9 px-2.5 text-[15px] sm:h-8 sm:px-2;
   }
 
   /* An answer to pick. data-state is picked, right or wrong. */
@@ -293,6 +314,37 @@
     border-radius: 3px 7px 7px 3px;
   }
 
+  /* A figure cut out of the board, flush with the bottom right corner. */
+  .cover-cutout {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 80%;
+  }
+
+  .band .band-cutout {
+    @apply pointer-events-none absolute hidden;
+    right: 21rem;
+    bottom: 0;
+    height: min(92%, 13rem);
+    z-index: -1;
+  }
+
+  /* The figure is as light as the title, so the two must not meet. */
+  @media (min-width: 1200px) {
+    .band .band-cutout {
+      display: block;
+    }
+
+    .band:has(.band-cutout) .band-title {
+      padding-right: 34.5rem;
+    }
+  }
+
+  .cover-mini .cover-cutout {
+    width: 90%;
+  }
+
   .cover-mini .cover-art {
     inset: 18% 11% auto 19%;
     width: 70%;
@@ -309,8 +361,10 @@
     z-index: 1;
   }
 
-  .band .band-title,
-  .band .small-print {
+  /* The doubled class outranks the dark theme's own text colour: a subject's
+     band is the same colour in both themes, so its ink has to be too. */
+  .band.band .band-title,
+  .band.band .small-print {
     color: var(--ink);
   }
 
@@ -936,6 +990,11 @@ html.dark .prose-spm a {
   table-layout: auto;
 }
 
+/* Inside an answer the box around it is margin enough. */
+.choice .md-table-scroll {
+  margin: 0.375rem 0;
+}
+
 /* Long code lines scroll rather than stretching the page. The block itself is
    the surface: the inline `code` style would paint a separate pill on every
    line, which shreds the ASCII diagrams the chemistry notes draw in fences. */
@@ -1083,7 +1142,7 @@ html.dark .prose-spm strong {
 /* Fade the edge only while the formula really is cut off, so the scroll that
    hides the rest of the equation is visible as a scroll. */
 @media (max-width: 640px) {
-  .prose-spm .math-scroll.is-cut {
+  .prose-spm .is-cut:not(.is-end) {
     mask-image: linear-gradient(to right, #000 calc(100% - 20px), transparent);
     -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 20px), transparent);
   }
@@ -1659,18 +1718,6 @@ html.dark .prose-spm .md-center-text {
   }
 }
 
-@keyframes page-in {
-  from {
-    opacity: 0;
-    transform: translate3d(0, 6px, 0);
-  }
-
-  to {
-    opacity: 1;
-    transform: translate3d(0, 0, 0);
-  }
-}
-
 .enter-up {
   animation: enter-up 0.6s var(--ease-out) both;
 }
@@ -1685,51 +1732,6 @@ html.dark .prose-spm .md-center-text {
   animation: panel-in 0.2s var(--ease-out) both;
 }
 
-/* Hero preview tabs: the underline slides to the chosen label and the body
-   crossfades inside one grid cell, so the card keeps a steady height. */
-.preview-stack {
-  display: grid;
-}
-
-.preview-panel {
-  grid-area: 1 / 1;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(8px);
-  pointer-events: none;
-  transition:
-    opacity 0.2s var(--ease-out),
-    transform 0.2s var(--ease-out),
-    visibility 0s linear 0.2s;
-}
-
-.preview-panel[data-active='true'] {
-  opacity: 1;
-  visibility: visible;
-  transform: none;
-  pointer-events: auto;
-  transition:
-    opacity 0.2s var(--ease-out),
-    transform 0.2s var(--ease-out),
-    visibility 0s;
-}
-
-/* The flashcard is the shortest body; let it fill the shared row instead of
-   leaving a strip of paper under it. */
-.preview-stack .flip-card {
-  height: 100%;
-}
-
-.preview-tab-indicator {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  height: 2px;
-  transition:
-    transform 0.22s var(--ease-out),
-    width 0.22s var(--ease-out);
-}
-
 /* Chapter reading chrome -------------------------------------------------- */
 
 .chapter-tabs {
@@ -1741,8 +1743,24 @@ html.dark .prose-spm .md-center-text {
   display: none !important;
 }
 
-.chapter-panel[data-active='true'] {
-  animation: panel-in 0.26s var(--ease-out) backwards;
+/* The page fades from one tab to the next (crossFade in lib/page-turn.js) while
+   the new one slides the last little way, from the side its tab is on. */
+.chapter-panels {
+  min-height: calc(100svh - 14rem);
+}
+
+.chapter-panel[data-enter] {
+  animation: panel-slide 0.24s var(--ease-out);
+}
+
+.chapter-panel[data-enter='back'] {
+  --from: -20px;
+}
+
+@keyframes panel-slide {
+  from {
+    transform: translate3d(var(--from, 20px), 0, 0);
+  }
 }
 
 /* A chemistry chapter can hold hundreds of pre-rendered formulas, which makes
@@ -1775,118 +1793,290 @@ html.dark .prose-spm .md-center-text {
   animation: note-in 0.24s var(--ease-out) backwards;
 }
 
-.page-in {
-  animation: page-in 0.32s var(--ease-out) backwards;
+/* Page changes ------------------------------------------------------------
+   lib/page-turn.js sets data-nav on <html> while a cover or a chapter number
+   grows into the band of the next page (`morph`), or a tab changes (`fade`).
+   Any other page simply replaces the one before. The header and the cursor are
+   lifted out of the picture so they stay still and live throughout. */
+html[data-nav] .site-header {
+  view-transition-name: site-header;
 }
 
-.reveal {
-  opacity: 0;
-  transform: translate3d(0, 14px, 0);
-  transition:
-    opacity 0.55s var(--ease-out),
-    transform 0.55s var(--ease-out);
-  transition-delay: var(--reveal-delay, 0ms);
+html[data-nav] .adaptive-cursor {
+  view-transition-name: cursor;
 }
 
-.reveal-left {
-  transform: translate3d(-12px, 0, 0);
+/* Taps during a change reach the new page. */
+::view-transition {
+  pointer-events: none;
 }
 
-.reveal-right {
-  transform: translate3d(12px, 0, 0);
+html[data-nav]::view-transition {
+  background: #fffef7;
 }
 
-.reveal-scale {
-  transform: translate3d(0, 10px, 0) scale(0.985);
+html.dark[data-nav]::view-transition {
+  background: #101722;
 }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: translate3d(0, 0, 0);
+html[data-nav]::view-transition-old(*),
+html[data-nav]::view-transition-new(*) {
+  mix-blend-mode: normal;
 }
 
-/* Split headlines (components/ui/split-words.jsx): each word starts low, turned
-   and soft, then settles into the line.
-
-   This deliberately does not clip. A masked rise slices every letter that is
-   halfway across the mask edge, and with a per-word stagger that reads as
-   broken text mid-animation; a short rise plus a blur that resolves to zero
-   gives the same arrival without ever cutting a glyph. */
-.split-mask {
-  display: inline-block;
-  vertical-align: bottom;
-  line-height: inherit;
+html[data-nav]::view-transition-group(site-header),
+html[data-nav]::view-transition-group(cursor),
+html[data-nav]::view-transition-new(site-header),
+html[data-nav]::view-transition-new(cursor),
+html[data-nav]::view-transition-new(root) {
+  animation: none;
 }
 
-.split-word {
-  display: inline-block;
-  line-height: inherit;
-  opacity: 0;
-  transform: translate3d(0, 0.58em, 0) rotate(2.5deg);
-  filter: blur(4px);
+html[data-nav]::view-transition-old(site-header),
+html[data-nav]::view-transition-old(cursor) {
+  display: none;
 }
 
-/* The line goes live when it is observed (or immediately when it starts on
-   screen). Each word carries its own index, so the stagger needs no scripting.
-   The resting values are the ones outside the keyframes and the fill mode only
-   looks backwards, so a landed word drops its blur instead of keeping a
-   `blur(0)` filter on every word for the life of the page. */
-.split[data-live='true'] .split-word {
-  opacity: 1;
-  transform: none;
-  filter: none;
-  animation: split-in 0.9s var(--ease-out) backwards;
-  animation-delay: calc(var(--split-delay, 0s) + var(--i, 0) * var(--split-stagger, 55ms));
+html[data-nav='morph']::view-transition-old(root) {
+  animation: fade-out 0.16s ease-out both;
 }
 
-@keyframes split-in {
-  from {
+html[data-nav='morph']::view-transition-new(root) {
+  animation: rise-in 0.32s var(--ease-out) 0.06s both;
+}
+
+@keyframes fade-out {
+  to {
     opacity: 0;
-    transform: translate3d(0, 0.58em, 0) rotate(2.5deg);
-    filter: blur(4px);
   }
 }
 
-/* Marker swipe behind an accent phrase, drawn left to right after the words
-   land. Kept in the page's highlighter palette rather than a generic fade. */
-.split-word.is-inked {
-  --split-ink: #ffe98a;
-  background-image: linear-gradient(var(--split-ink) 0 0);
-  background-repeat: no-repeat;
-  background-position: 0 88%;
-  background-size: 0% 52%;
-}
-
-html.dark .split-word.is-inked {
-  --split-ink: rgba(255, 233, 138, 0.18); /* translucent: a solid olive block swallows purple/blue accent words */
-}
-
-/* The marker wipes across once the word has finished rising. */
-.split[data-live='true'] .split-word.is-inked {
-  background-size: 100% 52%;
-  animation:
-    split-in 0.9s var(--ease-out) backwards,
-    ink-sweep 0.5s cubic-bezier(0.4, 0, 0.2, 1) backwards;
-  animation-delay:
-    calc(var(--split-delay, 0s) + var(--i, 0) * var(--split-stagger, 55ms)),
-    calc(var(--split-delay, 0s) + var(--i, 0) * var(--split-stagger, 55ms) + 420ms);
-}
-
-@keyframes ink-sweep {
+@keyframes rise-in {
   from {
-    background-size: 0% 52%;
+    opacity: 0;
+    transform: translateY(18px);
+  }
+}
+
+/* A tab or a filter: the two pictures add up to one, so what did not change
+   stays solid while the rest fades across. */
+html[data-nav='fade']::view-transition-old(root),
+html[data-nav='fade']::view-transition-new(root) {
+  mix-blend-mode: plus-lighter;
+  animation: fade-in 0.2s linear both;
+}
+
+html[data-nav='fade']::view-transition-old(root) {
+  animation-direction: reverse;
+}
+
+html[data-nav]::view-transition-group(morph-band),
+html[data-nav]::view-transition-group(morph-title),
+html[data-nav]::view-transition-group(morph-ring) {
+  animation-duration: 0.36s;
+  animation-timing-function: var(--ease-out);
+}
+
+html[data-nav]::view-transition-image-pair(morph-band) {
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+html[data-nav]::view-transition-old(morph-band),
+html[data-nav]::view-transition-new(morph-band) {
+  height: 100%;
+  object-fit: cover;
+}
+
+html[data-nav]::view-transition-old(morph-title),
+html[data-nav]::view-transition-new(morph-title) {
+  height: 100%;
+  object-fit: contain;
+  object-position: 0 50%;
+}
+
+html[data-nav]::view-transition-old(morph-band) {
+  animation: none;
+}
+
+html[data-nav]::view-transition-new(morph-band) {
+  animation: fade-in 0.24s ease-out both;
+}
+
+html[data-nav]::view-transition-old(morph-title),
+html[data-nav]::view-transition-old(morph-ring) {
+  animation: fade-out 0.14s ease-out both;
+}
+
+html[data-nav]::view-transition-new(morph-title),
+html[data-nav]::view-transition-new(morph-ring) {
+  animation: fade-in 0.2s ease-out 0.04s both;
+}
+
+/* A piece with nothing to become leaves with the rest of its page. */
+html[data-nav]::view-transition-old(morph-band):only-child {
+  animation: fade-out 0.16s ease-out both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* A page that takes a while: a pencil line runs along the foot of the header.
+   The page being read stays where it is meanwhile. */
+.site-header::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 -2px;
+  height: 3px;
+  background: #3a7bd5;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+html[data-waiting] .site-header::after {
+  animation: pencil-line 6s cubic-bezier(0.1, 0.7, 0.2, 1) forwards;
+}
+
+@keyframes pencil-line {
+  from {
+    transform: scaleX(0.04);
   }
 
   to {
-    background-size: 100% 52%;
+    transform: scaleX(0.94);
+  }
+}
+
+/* A first visit draws its loading shapes only if the page is slow to come. */
+.late-in {
+  animation: fade-in 0.2s ease-out 0.3s backwards;
+}
+
+/* Blocks that rise the last little way as they are scrolled into view. The scroll
+   position itself drives it, so there is no observer to fail: a browser that
+   cannot do this, or a reader who asked for less motion, just sees the block. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal-rise linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0% entry min(220px, 60%);
+    }
+
+    .trail-draw {
+      stroke-dasharray: 100 100;
+      animation: trail-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 48%;
+    }
+  }
+}
+
+@keyframes reveal-rise {
+  from {
+    opacity: 0.25;
+    translate: 0 28px;
+  }
+}
+
+@keyframes trail-draw {
+  from {
+    stroke-dashoffset: 100;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* The home page's pencil trail sits in the gap between two parts, and is the
+   gap: nothing else spaces them. */
+.trail {
+  @apply flex py-5 sm:py-3;
+  pointer-events: none;
+}
+
+/* The desk: past papers in piles, on phones four to a row on their own ledge. */
+.desk-row {
+  @apply mt-8 grid grid-cols-4 gap-y-7;
+  --sheet: 2.6px;
+  min-height: 30rem;
+}
+
+.desk-spot {
+  @apply min-w-0;
+}
+
+.desk-pile {
+  @apply flex flex-col items-center border-b-[5px] border-[#7F4F3B] px-1.5 text-graphite dark:text-paper;
+}
+
+.desk-top {
+  @apply relative z-[1] mt-1 grid h-11 w-full max-w-[84px] place-items-center rounded-[4px] border-2 border-graphite dark:border-paper/40;
+  background: var(--cover);
+  color: var(--ink);
+}
+
+.desk-sheet {
+  @apply block w-full max-w-[84px] bg-paper dark:bg-[#d9d5c8];
+  height: var(--sheet);
+  border: solid #2b3a55;
+  border-width: 0 1.5px 1px;
+  translate: var(--x) 0;
+}
+
+.desk-name {
+  @apply block px-0.5 pt-1.5 text-center font-print text-[15px] leading-[1.15] text-graphite dark:text-paper/85;
+  min-height: 2.8em;
+  overflow-wrap: anywhere;
+}
+
+.desk-row[data-ready='true'] .desk-pile {
+  transform-origin: 50% 100%;
+  animation: pile-up 0.42s var(--ease-out) backwards;
+}
+
+@keyframes pile-up {
+  from {
+    opacity: 0;
+    transform: scaleY(0.4);
+  }
+}
+
+@media (min-width: 1024px) {
+  .desk {
+    position: relative;
+  }
+
+  /* The piles run from tall to short, and the words sit in the space above the
+     short ones. */
+  .desk-words {
+    position: absolute;
+    left: 34%;
+    top: 0;
+  }
+
+  .desk-row {
+    @apply mt-0 flex items-end;
+    --sheet: 4px;
+    min-height: 26rem;
+  }
+
+  .desk-spot {
+    flex: 1 1 0;
   }
 }
 
 /* The hero underline draws itself once the headline words have landed. */
+/* The hero underline draws itself as the page opens. */
 .hero-scratch {
   stroke-dasharray: 100;
   stroke-dashoffset: 100;
-  animation: scratch 0.5s var(--ease-out) 0.85s forwards;
+  animation: scratch 0.5s var(--ease-out) 0.35s forwards;
 }
 
 @keyframes scratch {
@@ -1895,113 +2085,7 @@ html.dark .split-word.is-inked {
   }
 }
 
-/* The landing is read as a sequence, so its blocks travel a little further as
-   they arrive than the same primitive does on the study pages. */
-.landing .reveal {
-  transform: translate3d(0, 22px, 0);
-}
-
-.landing .reveal-scale {
-  transform: translate3d(0, 16px, 0) scale(0.97);
-}
-
-.landing .reveal.is-visible {
-  transform: translate3d(0, 0, 0);
-}
-
 /* Each tour step swaps its screen into the sticky panel beside it. */
-@keyframes tour-swap {
-  from {
-    opacity: 0;
-    transform: translate3d(0, 14px, 0) scale(0.985);
-  }
-
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-.tour-swap {
-  animation: tour-swap 0.42s var(--ease-out) backwards;
-}
-
-/* The topic bars on the landing tour fill in once their card is revealed. */
-.score-bar {
-  transform: scaleX(0);
-  transform-origin: left center;
-  transition: transform 0.9s var(--ease-out);
-}
-
-.reveal.is-visible .score-bar {
-  transform: none;
-}
-
-/* The masked headline lines are positioned by GSAP on the landing hero. */
-.hero-line-mask {
-  display: block;
-  overflow: hidden;
-  padding-bottom: 0.12em;
-  margin-bottom: -0.12em;
-}
-
-/* The subject index is a reading surface, so the hover light is the same
-   cobalt as the rest of the editorial chrome. The React Bits SpotlightCard
-   reads this variable through color-mix(). */
-.subject-spotlight {
-  --subject-spotlight: #1d4ed8;
-}
-
-html.dark .subject-spotlight {
-  --subject-spotlight: #9db8ff;
-}
-
-/* Faint ruled-paper grid behind the hero. Masked so it fades out
-   before it can compete with the note preview. */
-.hero-grid {
-  background-image:
-    linear-gradient(to right, rgba(26, 68, 128, 0.075) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(26, 68, 128, 0.075) 1px, transparent 1px);
-  background-size: 56px 56px;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 82%);
-  mask-image: linear-gradient(to bottom, #000 0%, transparent 82%);
-}
-
-/* Landing textures. The hero wears the dotted paper and dissolves into plain
-   cream as it scrolls away; everything below it wears the box grid, which
-   fades out again before the page ends. Both are single absolutely placed
-   layers (see Landing.jsx), so nothing else has to know they exist. */
-.tex-dots {
-  background-image: radial-gradient(circle, #cbd8e6 1.9px, transparent 2px);
-  background-size: 44px 44px;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 42%, transparent 100%);
-}
-
-html.dark .tex-dots {
-  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.085) 1.9px, transparent 2px);
-}
-
-.tex-box {
-  background-image:
-    linear-gradient(to right, rgba(26, 68, 128, 0.07) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(26, 68, 128, 0.07) 1px, transparent 1px);
-  background-size: 32px 32px;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 100%);
-}
-
-html.dark .tex-box {
-  background-image:
-    linear-gradient(to right, rgba(155, 184, 217, 0.09) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(155, 184, 217, 0.09) 1px, transparent 1px);
-}
-
-html.dark .hero-grid {
-  background-image:
-    linear-gradient(to right, rgba(155, 184, 217, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(155, 184, 217, 0.08) 1px, transparent 1px);
-}
 
 /* ------------------------------------------------------------------
    Touch / tablet motion
@@ -2075,67 +2159,8 @@ html.dark .hero-grid {
   animation: dialog-in 220ms var(--ease-out) both;
 }
 
-/* The preview panel owns horizontal swipes; vertical scrolling still belongs
-   to the browser. Text isn't selected while a finger is dragging. */
-.swipe-panel {
-  touch-action: pan-y;
-}
-
-@media (pointer: coarse) {
-  .swipe-panel {
-    -webkit-user-select: none;
-    user-select: none;
-  }
-}
-
 /* Margin doodles. They only ever translate or scale, never rotate, because the
    caller's own rotation classes sit on the drawing itself. */
-@keyframes doodle-float {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-7px);
-  }
-}
-
-@keyframes doodle-sway {
-  0%,
-  100% {
-    transform: translateX(-4px) rotate(-3deg);
-  }
-
-  50% {
-    transform: translateX(4px) rotate(3deg);
-  }
-}
-
-@keyframes doodle-twinkle {
-  0%,
-  100% {
-    transform: scale(1);
-    opacity: 0.8;
-  }
-
-  50% {
-    transform: scale(1.16);
-    opacity: 1;
-  }
-}
-
-.doodle-float {
-  animation: doodle-float 6.5s ease-in-out infinite;
-}
-
-.doodle-sway {
-  animation: doodle-sway 7.5s ease-in-out infinite;
-}
-
-.doodle-twinkle {
-  animation: doodle-twinkle 4.2s ease-in-out infinite;
-}
 
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -2146,17 +2171,8 @@ html.dark .hero-grid {
     transition: none;
   }
 
-  .doodle-float,
-  .doodle-sway,
-  .doodle-twinkle {
-    animation: none !important;
-  }
-
   .panel-in,
-  .swap-in,
-  .tour-swap,
-  .page-in,
-  .chapter-panel[data-active='true'],
+  .chapter-panel[data-enter],
   .note-body-in,
   .mobile-menu-in,
   .drawer-backdrop,
@@ -2166,41 +2182,13 @@ html.dark .hero-grid {
     animation: none !important;
   }
 
-  .preview-panel,
-  .preview-panel[data-active='true'],
-  .preview-tab-indicator {
-    transition: none !important;
-  }
-
-  .reveal,
-  .landing .reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-
-  .split-word,
-  .split[data-live='true'] .split-word,
-  .split[data-live='true'] .split-word.is-inked {
-    opacity: 1;
-    transform: none;
-    filter: none;
+  .desk-row[data-ready='true'] .desk-pile {
     animation: none;
-  }
-
-  .split-word.is-inked,
-  .split[data-live='true'] .split-word.is-inked {
-    background-size: 100% 52%;
   }
 
   .hero-scratch {
     animation: none;
     stroke-dashoffset: 0;
-  }
-
-  .score-bar {
-    transform: none;
-    transition: none;
   }
 
   .tap:active,
@@ -2227,9 +2215,11 @@ html.has-custom-cursor [contenteditable="true"] {
   --h: 10px;
   --k: 1; /* press shrink factor */
   position: fixed;
-  top: 0;
-  left: 0;
+  inset: 0 auto auto 0;
   z-index: 9999;
+  margin: 0; /* this and padding undo the browser's own popover style */
+  padding: 0;
+  overflow: visible;
   box-sizing: border-box;
   width: calc(var(--w) * var(--k));
   height: calc(var(--h) * var(--k));
@@ -2430,21 +2420,6 @@ html.dark .resume-flash {
 
 /* Each dot arrives after the one before it, so the plot assembles left to
    right instead of blinking in as a block. The delay is set per dot inline. */
-/* `backwards`, not `both`: once a dot has faded in it must fall back to its own
-   opacity, because the chips dim it later. A forwards fill would pin every dot
-   at full strength. */
-.plot-dot {
-  animation: dot-in 380ms var(--ease-out) backwards;
-}
-
-@keyframes dot-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
 
 .challenge-open {
   animation: enter-up 0.26s var(--ease-out) both;
@@ -2455,14 +2430,12 @@ html.dark .resume-flash {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .bar-fill,
   .dial-knob {
     transition: none;
   }
 
   .challenge-open,
-  .set-card,
-  .plot-dot {
+  .set-card {
     animation: none;
   }
 }
@@ -2475,6 +2448,18 @@ html.dark .resume-flash {
   .prose-spm.prose-spm {
     font-size: 17px;
     line-height: 1.8;
+  }
+}
+
+/* Tables, captions, code and diagrams inside the notes were the smallest words on
+   the site. Screen only: the PDF keeps its own fit. */
+@media screen {
+  .prose-spm.prose-spm :is(table, pre, figcaption, .md-figcaption, .md-tree-label) {
+    font-size: 15px;
+  }
+
+  .prose-spm.prose-spm .md-tree > .md-tree-list > .md-tree-node > .md-tree-label {
+    font-size: 18px;
   }
 }
 
@@ -2501,7 +2486,7 @@ html.dark .resume-flash {
 }
 .streak-pop { animation: streak-pop 520ms cubic-bezier(0.2, 1.4, 0.4, 1) both; }
 @keyframes streak-pop {
-  from { transform: translateY(120%) scale(0.9); opacity: 0; }
+  from { transform: translateY(-30%) scale(0.9); opacity: 0; }
   to { transform: none; opacity: 1; }
 }
 .streak-flame { animation: streak-flame 900ms cubic-bezier(0.3, 1.6, 0.5, 1) 150ms both; }
@@ -2570,38 +2555,72 @@ html.dark .resume-flash {
   50% { transform: scale(1.045); }
 }
 
-/* The dashboard is a ruled notebook page: faint blue lines every --rule (the
-   board's row height, 28px), shifted by --rule-offset so the lines meet the
-   tiles' edges, and a red margin down the left on wide screens. */
-.ruled-page {
-  --rule: 28px;
-  --rule-color: rgba(58, 123, 213, 0.16);
+/* The dashboard is a page of squared paper. The squares are the board's own grid
+   (--cell, measured in Dashboard.jsx), so every tile sits on the lines. */
+.squared-page {
+  --line-color: rgba(58, 123, 213, 0.34);
   position: relative;
   min-height: 100vh;
   background-color: #fffef7;
-  background-image: repeating-linear-gradient(
-    to bottom,
-    transparent 0,
-    transparent calc(var(--rule) - 1.5px),
-    var(--rule-color) calc(var(--rule) - 1.5px),
-    var(--rule-color) var(--rule)
-  );
-  background-position: 0 calc(var(--rule-offset, 0px) + 0.75px);
 }
 
-.dark .ruled-page {
-  --rule-color: rgba(232, 236, 244, 0.07);
+.dark .squared-page {
+  --line-color: rgba(232, 236, 244, 0.17);
   background-color: #101722;
 }
 
-@media (min-width: 1024px) {
-  .ruled-page::before {
-    content: '';
-    position: absolute;
-    inset: 0 auto 0 max(12px, calc(50% - 50vw + 44px));
-    width: 6px;
-    border-left: 1.5px solid rgba(232, 85, 78, 0.35);
-    border-right: 1.5px solid rgba(232, 85, 78, 0.35);
-    pointer-events: none;
+.squared-page,
+.squared-page [data-board][data-held] > [data-grid] {
+  background-image: repeating-linear-gradient(to right, var(--line-color) 0 1px, transparent 1px var(--cell, 24px)),
+    repeating-linear-gradient(to bottom, var(--line-color) 0 1px, transparent 1px var(--cell, 24px));
+  background-position: var(--cell-x, 0) 0, 0 var(--cell-y, 0);
+}
+
+/* The squares under the board stand out while a tile is in hand. */
+.squared-page [data-board][data-held] > [data-grid] {
+  --cell: calc(100cqw / var(--cells));
+  --line-color: rgba(58, 123, 213, 0.3);
+  background-position: 0 0;
+}
+.dark .squared-page [data-board][data-held] > [data-grid] {
+  --line-color: rgba(232, 236, 244, 0.16);
+}
+[data-board] {
+  container-type: inline-size;
+}
+
+/* Where the tile in hand will land. */
+[data-tile-target] {
+  display: none;
+}
+[data-board][data-held] [data-tile-target] {
+  display: block;
+  position: absolute;
+  border-radius: 18px;
+  border: 2px dashed #3a7bd5;
+  background: rgba(58, 123, 213, 0.12);
+  transition: left 0.12s ease-out, top 0.12s ease-out, width 0.12s ease-out, height 0.12s ease-out;
+}
+[data-tile][data-held] {
+  z-index: 20;
+}
+/* A shrunk tile's move buttons hang out over the tile below it. */
+[data-tile]:has([data-tile-handle][aria-expanded='true']) {
+  z-index: 15;
+}
+[data-tile][data-held] > div > section {
+  box-shadow: 0 18px 40px -12px rgba(35, 48, 78, 0.45);
+}
+[data-tile][data-held='move'] > div > section {
+  opacity: 0.93;
+  cursor: grabbing;
+}
+/* A menu opened inside a tile shows above the tiles after it. */
+[data-tile]:focus-within {
+  z-index: 10;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-board][data-held] [data-tile-target] {
+    transition: none;
   }
 }

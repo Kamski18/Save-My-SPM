@@ -24,27 +24,28 @@ export default function ToolDock({ tools, openId, onOpen, label }) {
 
   return (
     <>
-      <div role="group" data-dock aria-label={label} className="flex items-start gap-1 sm:gap-2">
+      <div role="group" data-dock aria-label={label} className="flex shrink-0 items-start gap-2.5">
         {tools.map(({ id, icon: Icon, tint, name, badge }) => (
           <button
             key={id}
             type="button"
             data-testid={`dock-${id}`}
             aria-haspopup="dialog"
+            title={name}
             onClick={() => onOpen(id)}
-            className="tap group flex w-[76px] flex-col items-center gap-1 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-school"
+            className="tap group flex flex-col sm:w-[76px] items-center gap-1 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-school"
           >
             <span
               className={`wobble relative grid h-11 w-11 place-items-center rounded-xl border-2 border-graphite text-graphite shadow-note dark:border-paper/25 ${tint}`}
             >
               <Icon className="h-5 w-5" aria-hidden="true" />
               {badge != null && (
-                <span className="absolute -right-3 -top-2 rounded-full border-2 border-graphite bg-paper px-1.5 font-print text-[13px] leading-[18px] tabular-nums dark:border-paper/40 dark:bg-surface-dark dark:text-paper">
+                <span className="absolute -right-2 -top-2 rounded-full sm:-right-3 border-2 border-graphite bg-paper px-1.5 font-print text-[13px] leading-[18px] tabular-nums dark:border-paper/40 dark:bg-surface-dark dark:text-paper">
                   {badge}
                 </span>
               )}
             </span>
-            <span className="text-center font-print text-[14px] leading-4 text-graphite-soft dark:text-paper/60">
+            <span className="text-center font-print text-[14px] max-sm:sr-only leading-4 text-graphite-soft dark:text-paper/60">
               {name}
             </span>
           </button>

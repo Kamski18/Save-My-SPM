@@ -61,7 +61,7 @@ export default function MarkDial({ value = 0, max = 1, label, onChange, onCommit
         aria-valuemin={0}
         aria-valuemax={max}
         aria-valuenow={shown}
-        aria-valuetext={`${shown} of ${max}`}
+        aria-valuetext={`${shown}/${max}`}
         data-testid="target-marks"
         onPointerDown={(event) => {
           event.currentTarget.setPointerCapture(event.pointerId)
@@ -138,7 +138,7 @@ export default function MarkDial({ value = 0, max = 1, label, onChange, onCommit
       <div className="pointer-events-none absolute inset-0 grid place-items-center">
         <div className="text-center leading-none">
           <div className="font-serif text-2xl text-graphite tabular-nums dark:text-paper">{shown}</div>
-          <div className="mt-0.5 text-[12.5px] font-print text-graphite-muted dark:text-paper/40">
+          <div className="mt-0.5 small-print">
             / {max}
           </div>
         </div>

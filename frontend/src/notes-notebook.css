@@ -1,0 +1,301 @@
+/* The notebook look for chapter notes: highlighted key points, sticky notes for
+   definitions and formulas, and a clear start to every topic. Only inside
+   .notes-nb (see notebookLook in pages/Chapter.jsx), and only on screen, so the
+   PDF export is unchanged. --cover and --ink are the subject's own colours. */
+@media screen {
+  .notes-nb {
+    --nb-ink: #2b3a55;
+    --nb-line: rgba(43, 58, 85, 0.22);
+    --nb-tint: color-mix(in srgb, var(--cover) 13%, transparent);
+    --nb-stroke: color-mix(in srgb, var(--cover) 45%, transparent);
+  }
+
+  html.dark .notes-nb {
+    --nb-ink: #f3ebdd;
+    --nb-line: rgba(255, 254, 247, 0.2);
+    --nb-tint: color-mix(in srgb, var(--cover) 20%, transparent);
+    --nb-stroke: color-mix(in srgb, var(--cover) 65%, transparent);
+  }
+
+  .notes-nb .prose-spm {
+    color: var(--nb-ink);
+  }
+
+  /* ---- Topics ---- */
+  .notes-nb .topic-card {
+    border: 0;
+    padding-block: 2.75rem;
+  }
+
+  .notes-nb .topic-card:first-child {
+    padding-top: 0;
+  }
+
+  /* A torn-off line between one topic and the next. */
+  .notes-nb .topic-card + .topic-card {
+    border-top: 3px dashed var(--nb-line);
+  }
+
+  .notes-nb .topic-head [class*='border-graphite/30'] {
+    border-color: #2b3a55;
+    background: var(--cover);
+    color: var(--ink);
+  }
+
+  /* ---- Headings: one stroke of the subject's marker ---- */
+  .notes-nb .prose-spm h2 {
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+    padding-bottom: 0.4rem;
+    margin-bottom: 0.9rem;
+    font-size: 1.85rem;
+    color: var(--nb-ink);
+  }
+
+  .notes-nb .prose-spm h2::after {
+    content: '';
+    position: absolute;
+    left: -0.2rem;
+    right: -0.4rem;
+    bottom: 0;
+    height: 0.45rem;
+    border-radius: 0.5rem 0.2rem 0.6rem 0.15rem;
+    background: var(--nb-stroke);
+    transform: rotate(-0.4deg);
+  }
+
+  .notes-nb .prose-spm h3 {
+    color: var(--nb-ink);
+  }
+
+  .notes-nb .prose-spm li::marker {
+    color: var(--nb-stroke);
+  }
+
+  .notes-nb.notes-nb .prose-spm strong {
+    color: inherit;
+  }
+
+  /* ---- Working: the lines of one calculation stay together ---- */
+  .notes-nb .prose-spm .md-center-text {
+    color: var(--nb-ink);
+    margin-block: 1.1rem;
+  }
+
+  .notes-nb .prose-spm .md-center-text + .md-center-text {
+    margin-top: -0.6rem;
+  }
+
+  /* ---- \definition: a sticky note, held on with tape ---- */
+  .notes-nb .prose-spm .md-center-box {
+    position: relative;
+    width: fit-content;
+    max-width: min(34rem, 94%);
+    margin: 2.1rem auto 1.75rem;
+    padding: 1.35rem 1.4rem 1.1rem;
+    overflow: visible;
+    border: 0;
+    border-radius: 3px 3px 14px 3px;
+    background: #fff3b0;
+    box-shadow: 3px 4px 0 rgba(43, 58, 85, 0.16);
+    color: #2b3a55;
+    font-size: 1.06em;
+    text-wrap: balance;
+    rotate: -0.5deg;
+  }
+
+  .notes-nb .prose-spm .md-center-box:nth-of-type(even) {
+    rotate: 0.5deg;
+  }
+
+  /* The note no longer clips, so a formula wider than it scrolls here. */
+  .notes-nb .prose-spm .md-center-box > p {
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+  }
+
+  .notes-nb .prose-spm .md-center-box::before {
+    content: '';
+    position: absolute;
+    top: -0.65rem;
+    left: 50%;
+    width: 4.75rem;
+    height: 1.3rem;
+    margin-left: -2.4rem;
+    background: color-mix(in srgb, var(--cover) 48%, #fffef7);
+    opacity: 0.85;
+    rotate: -2deg;
+    transition: opacity 0.3s;
+  }
+
+  html.dark .notes-nb .prose-spm .md-center-box {
+    background: #f7e79a;
+    box-shadow: 3px 4px 0 rgba(0, 0, 0, 0.35);
+  }
+
+  /* ---- The other key points: a wash of marker and one drawn sign, no box ---- */
+  .notes-nb .prose-spm :is(.md-note, .md-important, .md-tip, .md-warning, .md-info) {
+    --sign: #bdb2ff;
+    position: relative;
+    margin: 1.5rem 0;
+    padding: 0.95rem 1.1rem 0.95rem 3.6rem;
+    border: 0;
+    border-radius: 18px 8px 20px 10px;
+    color: var(--nb-ink);
+  }
+
+  .notes-nb .prose-spm .md-note { background: #f0edff; }
+  .notes-nb .prose-spm .md-important { --sign: #ffb3c4; background: #ffedf1; }
+  .notes-nb .prose-spm .md-tip { --sign: #a8e89a; background: #edfbe8; }
+  .notes-nb .prose-spm .md-warning { --sign: #ffc878; background: #fff3e0; }
+  .notes-nb .prose-spm .md-info { --sign: #a9d8f0; background: #e9f6fc; }
+
+  html.dark .notes-nb .prose-spm .md-note { background: rgba(189, 178, 255, 0.13); }
+  html.dark .notes-nb .prose-spm .md-important { background: rgba(255, 179, 196, 0.13); }
+  html.dark .notes-nb .prose-spm .md-tip { background: rgba(168, 232, 154, 0.12); }
+  html.dark .notes-nb .prose-spm .md-warning { background: rgba(255, 200, 120, 0.13); }
+  html.dark .notes-nb .prose-spm .md-info { background: rgba(169, 216, 240, 0.13); }
+
+  .notes-nb .prose-spm :is(.md-note, .md-important, .md-tip, .md-warning, .md-info)::before {
+    content: '';
+    position: absolute;
+    left: 0.85rem;
+    top: 0.95rem;
+    width: 1.9rem;
+    height: 1.9rem;
+    border: 2px solid #2b3a55;
+    border-radius: 50% 46% 52% 48%;
+    background: var(--sign) var(--drawing) center / 1.15rem no-repeat;
+    rotate: -5deg;
+    transition: opacity 0.3s;
+  }
+
+  .notes-nb .prose-spm .md-note { --drawing: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b3a55' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 20l1-5L16 4l4 4L9 19z'/%3E%3C/svg%3E"); }
+  .notes-nb .prose-spm .md-important { --drawing: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b3a55' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M12.5 3L12 14M12 20.5v.1'/%3E%3C/svg%3E"); }
+  .notes-nb .prose-spm .md-tip { --drawing: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b3a55' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 17c0-3-3-4-3-8a6 6 0 0112 0c0 4-3 5-3 8zM10 21h4'/%3E%3C/svg%3E"); }
+  .notes-nb .prose-spm .md-warning { --drawing: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b3a55' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3L22 20H2zM12 10v4M12 17v.1'/%3E%3C/svg%3E"); }
+  .notes-nb .prose-spm .md-info { --drawing: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b3a55' stroke-width='3.6' stroke-linecap='round'%3E%3Cpath d='M12 10v10M12 4v.1'/%3E%3C/svg%3E"); }
+
+  /* The words that matter in a key point get the highlighter. Half height, so
+     they never look like a highlight the student made. */
+  .notes-nb .prose-spm .md-important strong {
+    background: linear-gradient(transparent 58%, rgba(255, 143, 168, 0.5) 58% 92%, transparent 92%);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  /* Before a box is drawn in (useCalloutReveal), its sign and tape wait too. */
+  .notes-nb .prose-spm .reveal-box {
+    box-shadow: none;
+  }
+
+  .notes-nb .prose-spm .reveal-box::before {
+    opacity: 0 !important;
+  }
+
+  /* ---- Tables, trees and pictures ---- */
+  .notes-nb .md-table-scroll {
+    border: 2px solid var(--nb-line);
+    border-radius: 14px;
+  }
+
+  .notes-nb .prose-spm .md-table-scroll > table {
+    margin: 0;
+  }
+
+  .notes-nb .prose-spm :is(th, td) {
+    border: 0;
+    border-top: 2px solid var(--nb-line);
+    padding: 0.65rem 0.95rem;
+  }
+
+  .notes-nb .prose-spm :is(th, td) + :is(th, td) {
+    border-left: 2px solid var(--nb-line);
+  }
+
+  .notes-nb.notes-nb .prose-spm th {
+    border-top: 0;
+    background: var(--nb-tint);
+    color: var(--nb-ink);
+  }
+
+  .notes-nb.notes-nb .prose-spm .md-tree {
+    border: 0;
+    border-radius: 18px 10px 20px 8px;
+    background: var(--nb-tint);
+  }
+
+  .notes-nb.notes-nb .prose-spm .md-tree > .md-tree-list > .md-tree-node > .md-tree-label {
+    border: 2px solid #2b3a55;
+    border-radius: 12px;
+    background: var(--cover);
+    color: var(--ink);
+  }
+
+  .notes-nb.notes-nb .prose-spm .md-tree .md-tree-node .md-tree-node .md-tree-label {
+    color: var(--nb-ink);
+  }
+
+  .notes-nb.notes-nb .prose-spm .md-tree-node .md-tree-node::before,
+  .notes-nb.notes-nb .prose-spm .md-tree-node .md-tree-node::after {
+    background: var(--nb-line);
+  }
+
+  .notes-nb .prose-spm img:not([src$='.svg']) {
+    border: 0;
+    border-radius: 12px;
+  }
+}
+
+/* On a computer the topic number sits in the margin, left of the red line. */
+@media screen and (min-width: 1100px) {
+  .notes-nb.chapter-panel {
+    padding-left: 1rem;
+    background-image: linear-gradient(rgba(230, 90, 90, 0.38), rgba(230, 90, 90, 0.38));
+    background-position: 4.6rem 0;
+    background-size: 2px 100%;
+    background-repeat: no-repeat;
+  }
+
+  .notes-nb .topic-card {
+    padding-left: 5.1rem;
+  }
+
+  .notes-nb .topic-head {
+    margin-left: -5.1rem;
+    gap: 2.35rem;
+  }
+}
+
+/* On a phone the page is the paper: no card inside the screen. */
+@media screen and (max-width: 640px) {
+  .notes-nb.chapter-panel {
+    margin-inline: -1rem;
+    padding: 1.5rem 1.1rem;
+    border-inline: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .notes-nb .prose-spm h2 {
+    margin-top: 1.9rem;
+    font-size: 1.7rem;
+  }
+
+  .notes-nb .prose-spm :is(.md-note, .md-important, .md-tip, .md-warning, .md-info) {
+    padding: 0.8rem 0.9rem 0.8rem 3.1rem;
+    line-height: 1.7;
+  }
+
+  .notes-nb .prose-spm :is(.md-note, .md-important, .md-tip, .md-warning, .md-info)::before {
+    left: 0.65rem;
+    top: 0.8rem;
+  }
+
+  .notes-nb .prose-spm .md-center-text,
+  .notes-nb .prose-spm :is(p, li) {
+    line-height: 1.7;
+  }
+}

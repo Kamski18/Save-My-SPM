@@ -1,16 +1,26 @@
 import { useEffect, useRef, useState } from 'react'
+import { useLocation } from 'react-router-dom'
 import { Check, Flame, Share2, X } from 'lucide-react'
 import StoryShare from './story-share'
 import { NEW_DAY_EVENT } from '../../lib/streak'
 import { parseDay } from '../../lib/assignments'
+import { getPaperRecord } from '../../lib/trials'
 import { dateLocale, useT } from '../../lib/i18n'
 
-// The first time each day that some studying counts, a card pops up from the
-// bottom with the flame, the new number and the week filling in, over a burst
-// of confetti. It offers the story picture and goes away on its own.
+// The first time each day that some studying counts, a card pops in under the
+// header, clear of the buttons at the foot of a paper, with the flame, the new
+// number and the week filling in, over a burst of confetti. It offers the story
+// picture and goes away on its own.
 
 const CONFETTI = ['#E8554E', '#3A7BD5', '#4CAF78', '#F59E42', '#9B6DFF', '#F7C02F']
-const STAY = 9000
+const STAY = 6000
+
+// In the middle of a paper is no time for a party: it waits for the results, or
+// for the student to leave the paper.
+function inPaper(path) {
+  const [, trialId, paperId] = /^\/trials\/([^/]+)\/paper\/([^/]+)/.exec(path) || []
+  return Boolean(trialId) && !getPaperRecord(trialId, paperId)?.draft?.finished
+}
 
 function cheerKey(n) {
   if (n === 1) return 'cheer_first'
@@ -29,14 +39,27 @@ export default function StreakCelebration() {
   const timer = useRef(0)
   const calm = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
+  const { pathname } = useLocation()
+  const waiting = useRef(null)
   useEffect(() => {
-    const onDay = (event) => {
-      setStreak(event.detail)
-      setShown(Math.max(event.detail.current - 1, 0))
+    const release = () => {
+      if (!waiting.current || inPaper(pathname)) return
+      setStreak(waiting.current)
+      setShown(Math.max(waiting.current.current - 1, 0))
+      waiting.current = null
     }
+    const onDay = (event) => {
+      waiting.current = event.detail
+      release()
+    }
+    release()
     window.addEventListener(NEW_DAY_EVENT, onDay)
-    return () => window.removeEventListener(NEW_DAY_EVENT, onDay)
-  }, [])
+    window.addEventListener('sms-trials-changed', release)
+    return () => {
+      window.removeEventListener(NEW_DAY_EVENT, onDay)
+      window.removeEventListener('sms-trials-changed', release)
+    }
+  }, [pathname])
 
   // The number ticks over to the new day after the flame lands.
   useEffect(() => {
@@ -77,7 +100,7 @@ export default function StreakCelebration() {
             role="status"
             onPointerEnter={hold}
             onFocus={hold}
-            className="streak-pop pointer-events-auto absolute inset-x-3 bottom-4 mx-auto max-w-sm rounded-[22px] border-2 border-graphite bg-paper p-5 text-graphite shadow-lift dark:border-paper/40 dark:bg-surface-dark dark:text-paper sm:bottom-8"
+            className="streak-pop pointer-events-auto absolute inset-x-3 top-20 mx-auto max-w-sm rounded-[22px] border-2 border-graphite bg-paper p-5 text-graphite shadow-lift dark:border-paper/40 dark:bg-surface-dark dark:text-paper"
           >
             <button type="button" onClick={close} aria-label={t('dash_close')} className="tap absolute right-2.5 top-2.5 grid h-9 w-9 place-items-center rounded-lg text-graphite-muted hover:bg-graphite/5 dark:text-paper/55 dark:hover:bg-white/10">
               <X className="h-5 w-5" aria-hidden="true" />
@@ -99,7 +122,7 @@ export default function StreakCelebration() {
               </div>
             </div>
 
-            <ol className="mt-4 grid grid-cols-7 gap-1.5" aria-hidden="true">
+            <ol className="mt-4 grid grid-cols-7 max-sm:hidden gap-1.5" aria-hidden="true">
               {streak.week.map(({ day, studied, today }, index) => (
                 <li key={day} className="grid justify-items-center gap-1">
                   <span

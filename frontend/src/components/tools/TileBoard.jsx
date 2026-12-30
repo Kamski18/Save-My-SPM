@@ -1,21 +1,24 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { CardContext } from './ToolCard'
-import { GRID, HEIGHT_MIN, WIDTH_MIN, heightOf, moveTile, setClosed, setSize, stepTile, widthOf } from '../../lib/dashboard-layout'
+import { setClosed, setSpots, spotOf } from '../../lib/dashboard-layout'
+import { COLS, arrange, arrangeMove, landing, stepOnGrid } from '../../lib/tile-grid'
 import { useT } from '../../lib/i18n'
 
 const WIDE = '(min-width: 1024px)'
 const DRAG_AFTER = 6
 const EDGE = 90
-const GAP = 20
-// Rows of the computer grid are this tall; a tile spans as many as its height
-// needs, so tiles of any height pack together without gaps.
-const ROW = 4
-// A lined board (the dashboard) uses the ruling of the paper instead: every
-// tile starts and ends on a line, with one empty line between tiles.
-export const LINE = 28
+// The room a tile's content is drawn for. In a narrower tile it is drawn at
+// this width and made smaller, the way a picture of a page would be.
+const FULL_WIDTH = 330
+// Content never gets smaller than this, so it can still be read; the tile stops
+// shrinking there instead of cutting anything off.
+const SMALLEST = 0.6
+const MIN_WIDTH = 232
+const EASE = 'cubic-bezier(0.22, 1, 0.36, 1)'
 
-function useWide() {
+// Tiles can be arranged only where there is room for more than one across.
+export function useWide() {
   const [wide, setWide] = useState(() => window.matchMedia(WIDE).matches)
   useEffect(() => {
     const query = window.matchMedia(WIDE)
@@ -32,27 +35,69 @@ export const BOARD_ANIMATE = 'sms-board-animate'
 
 const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
-// A board of tiles. On a computer they sit on a grid six columns wide; each
-// keeps its own width and height, and they pack into whatever gaps there are,
-// so making one tile bigger moves the others but never resizes them. On a phone
-// they stack, or show one at a time when the page has a tab bar.
+const partsOf = (host) => {
+  const section = host.querySelector('section')
+  return { section, inner: section?.querySelector(':scope > [data-tile-inner]') }
+}
+
+// Draws a tile's content to fit a box `width` by `height` pixels, smaller when
+// it has to be, and returns how tall the tile must be to show all of it.
+// Without a height the tile is as tall as its content.
+function fitContent(host, width, height = null) {
+  const { section, inner } = partsOf(host)
+  if (!inner) return height ?? 0
+  const style = getComputedStyle(section)
+  const sides = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight) + parseFloat(style.borderLeftWidth) + parseFloat(style.borderRightWidth)
+  const ends = parseFloat(style.paddingTop) + parseFloat(style.paddingBottom) + parseFloat(style.borderTopWidth) + parseFloat(style.borderBottomWidth)
+  const room = width - sides
+  const draw = (scale) => {
+    inner.style.width = `${room / scale}px`
+    inner.style.transform = scale < 1 ? `scale(${scale})` : ''
+    return Math.ceil(inner.offsetHeight * scale + ends)
+  }
+  const largest = Math.min(1, room / FULL_WIDTH)
+  let need = draw(largest)
+  if (height == null || need <= height) return need
+  let low = Math.min(SMALLEST, largest)
+  need = draw(low)
+  if (need >= height) return need
+  let high = largest
+  for (let step = 0; step < 5; step += 1) {
+    const middle = (low + high) / 2
+    if (draw(middle) <= height) low = middle
+    else high = middle
+  }
+  return draw(low)
+}
+
+function clearBox(host) {
+  Object.assign(host.style, { position: '', left: '', top: '', width: '', height: '', transition: '' })
+  const { inner } = partsOf(host)
+  if (inner) Object.assign(inner.style, { width: '', transform: '' })
+}
+
+// A board of tiles. On a computer they sit on squared paper: a tile can be
+// dragged anywhere and resized from any edge or corner, and lands on the
+// squares. The others make way but never change size. On a phone they stay in
+// one column in a fixed order, or show one at a time when the page has a tab bar.
 //
-// Each tile is rendered into an element of its own that is moved around the
-// grid. React never sees the move, so a running timer, an open form or a
-// half-typed task is still there after a tile changes place.
+// While a tile is dragged or resized nothing goes through React: its box is
+// moved directly, once per frame, and the layout is saved when it is let go.
+//
+// Each tile is rendered into an element of its own. React never sees it move,
+// so a running timer, an open form or a half-typed task is still there after a
+// tile changes place.
 // Tiles taken off the board (`layout.hidden`) stay mounted in their own host,
 // parked off the page, so a running timer keeps going and a half-typed task is
 // kept. `parked` receives the hosts so the Tools tab can show one; there the
 // tile acts as a pop-up panel, closed with `onParkedClose`.
-export default function TileBoard({ tiles, layout, setLayout, active, stacked = false, lined = false, onRemove = null, parked = null, onParkedClose }) {
+export default function TileBoard({ tiles, layout, setLayout, active, stacked = false, onRemove = null, parked = null, onParkedClose }) {
   const { t } = useT()
   const wide = useWide()
   const boardRef = useRef(null)
   const gridRef = useRef(null)
   const before = useRef(null)
   const dragged = useRef(false)
-  const [drag, setDrag] = useState(null)
-  const [resizing, setResizing] = useState(null)
   const [said, setSaid] = useState('')
   // The tile opened to full size, shown over the page. Its host element moves
   // into the overlay, so nothing inside it restarts.
@@ -78,118 +123,152 @@ export default function TileBoard({ tiles, layout, setLayout, active, stacked = 
   const nameOf = (id) => tiles.find((tile) => tile.id === id)?.name
   if (parked) parked.current = hosts
 
-  const fitAll = useRef(() => {})
-  // Each host spans the rows its content needs. Measured, not rendered, so a
-  // tile that grows (a new task, an opened chapter) takes its room at once.
-  useEffect(() => {
-    const row = lined ? LINE : ROW
-    const gap = lined ? LINE : GAP
-    const fit = (host) => {
-      const inner = host.firstElementChild
-      const section = inner?.querySelector('section')
-      if (!wide || !inner || host.parentElement !== gridRef.current) {
-        host.style.gridRowEnd = ''
-        host.style.paddingBottom = ''
-        if (section) section.style.minHeight = ''
-        return
-      }
-      // The height the content needs, read from its last piece rather than the
-      // box, so a box stretched down to the next line can still shrink again.
-      let height = inner.getBoundingClientRect().height
-      // A tile given a height is exactly that tall. Reading its box instead
-      // would include the stretch to the line below, so it could never shrink.
-      if (lined && section?.style.height) height = parseFloat(section.style.height)
-      else if (lined && section) {
-        const flow = [...section.children].filter((child) => !child.hidden && getComputedStyle(child).position !== 'absolute')
-        const last = flow[flow.length - 1]
-        const style = getComputedStyle(section)
-        if (last) {
-          height =
-            last.getBoundingClientRect().bottom -
-            section.getBoundingClientRect().top +
-            parseFloat(style.paddingBottom) +
-            parseFloat(style.borderBottomWidth)
+  const targetRef = useRef(null)
+  // The board as last arranged, in squares, and what is being dragged on it.
+  const placed = useRef([])
+  const gesture = useRef(null)
+  // How tall each tile came out, in squares, and what that was measured from.
+  const measured = useRef({})
+  const live = useRef(null)
+  live.current = { layout, onBoard, full }
+
+  const cellOf = () => gridRef.current.clientWidth / COLS
+
+  // The height in squares a tile needs for a width and, if set, a height.
+  const rowsFor = useCallback(
+    (id, w, h) => {
+      const cell = cellOf()
+      const key = `${w}/${h}/${cell}`
+      const known = measured.current[id]
+      if (known && (known.key === key || hosts[id].parentElement !== gridRef.current)) return known.rows
+      const need = fitContent(hosts[id], w * cell, h == null ? null : h * cell)
+      const rows = Math.max(h ?? 0, Math.ceil((need - 1) / cell))
+      const { inner } = partsOf(hosts[id])
+      measured.current[id] = { key, rows, tall: inner?.offsetHeight, wide: inner?.offsetWidth }
+      return rows
+    },
+    [hosts],
+  )
+
+  // Every tile on the board with its place and its height as it is now.
+  const itemsNow = useCallback(() => {
+    const { layout: now, onBoard: ids, full: opened } = live.current
+    return ids.map((id) => {
+      const spot = spotOf(now, id)
+      const closed = now.closed.includes(id) && opened !== id
+      return { ...spot, h: rowsFor(id, spot.w, closed ? null : spot.h) }
+    })
+  }, [rowsFor])
+
+  // Puts the tiles where `next` says. A tile that changes place slides there
+  // from wherever it is, mid-slide included.
+  const paint = useCallback(
+    (next, { slide = false, skip = null } = {}) => {
+      const cell = cellOf()
+      const old = Object.fromEntries(placed.current.map((item) => [item.id, item]))
+      const board = gridRef.current.getBoundingClientRect()
+      const seen = {}
+      if (slide && !reduced()) {
+        for (const { id, x, y } of next) {
+          if (id !== skip && old[id] && (old[id].x !== x || old[id].y !== y)) seen[id] = hosts[id].getBoundingClientRect()
         }
       }
-      const span = Math.ceil((height + gap) / row)
-      host.style.paddingBottom = `${gap}px`
-      host.style.gridRowEnd = `span ${span}`
-      if (lined && section) section.style.minHeight = `${span * row - gap}px`
-    }
-    const observer = new ResizeObserver((entries) => {
-      for (const entry of entries) {
-        const host = entry.target.closest('[data-tile]')
-        if (host) fit(host)
+      for (const { id, x, y, w, h } of next) {
+        if (id === skip || hosts[id].parentElement !== gridRef.current) continue
+        Object.assign(hosts[id].style, {
+          position: 'absolute',
+          left: `${x * cell}px`,
+          top: `${y * cell}px`,
+          width: `${w * cell}px`,
+          height: `${h * cell}px`,
+        })
+        if (!seen[id]) continue
+        hosts[id].getAnimations().forEach((animation) => animation.cancel())
+        const from = `translate(${seen[id].left - board.left - x * cell}px, ${seen[id].top - board.top - y * cell}px)`
+        hosts[id].animate([{ transform: from }, { transform: 'none' }], { duration: 260, easing: EASE })
       }
+      placed.current = next
+      const bottom = Math.max(0, ...next.map((item) => item.y + item.h)) * cell
+      // The page does not get shorter under a tile that is still being dragged.
+      const least = gesture.current ? parseFloat(gridRef.current.style.height) || 0 : 0
+      gridRef.current.style.height = `${Math.max(bottom, least)}px`
+    },
+    [hosts],
+  )
+
+  // The board follows its own width, and every tile its content: a new task or
+  // an opened chapter takes its room at once.
+  useEffect(() => {
+    if (!wide) return undefined
+    const observer = new ResizeObserver((entries) => {
+      let changed = false
+      for (const { target } of entries) {
+        if (target === gridRef.current) {
+          if (measured.current.width !== target.clientWidth) changed = true
+          measured.current.width = target.clientWidth
+          continue
+        }
+        const id = target.closest('[data-tile]')?.dataset.tile
+        const known = measured.current[id]
+        if (!known || id === gesture.current?.id || hosts[id].parentElement !== gridRef.current) continue
+        if (known.tall === target.offsetHeight && known.wide === target.offsetWidth) continue
+        delete measured.current[id]
+        changed = true
+      }
+      // With a tile in hand, whatever changed is measured again when it is let go.
+      if (changed && !gesture.current) paint(arrange(itemsNow()))
     })
-    fitAll.current = () => Object.values(hosts).forEach(fit)
-    for (const host of Object.values(hosts)) {
-      fit(host)
-      const inner = host.firstElementChild
-      if (!inner) continue
-      observer.observe(inner)
-      const section = inner.querySelector('section')
-      if (section) for (const child of section.children) observer.observe(child)
+    observer.observe(gridRef.current)
+    for (const id of onBoard) {
+      const { inner } = partsOf(hosts[id])
+      if (inner) observer.observe(inner)
     }
     return () => observer.disconnect()
-    // Re-run when tiles come back from the Tools tab, so they are measured and
-    // watched like the rest.
-  }, [hosts, wide, full, lined, onBoard])
-
-  // A height set by hand changes the box without changing what is inside it,
-  // which the observer above cannot see, so the tile is fitted again here.
-  // Without this a tile made taller kept its old floor and never shrank back.
-  useLayoutEffect(() => fitAll.current(), [layout.sizes])
+  }, [hosts, wide, onBoard, full, itemsNow, paint])
 
   useLayoutEffect(() => {
     const focused = document.activeElement
-    for (const id of Object.keys(hosts)) {
-      hosts[id].style.gridColumnEnd = wide ? `span ${widthOf(layout, id)}` : ''
-    }
     const wanted = shown.filter((id) => id !== full).map((id) => hosts[id])
-    const current = [...gridRef.current.children]
+    const current = [...gridRef.current.children].filter((child) => child !== targetRef.current)
+    for (const [id, host] of Object.entries(hosts)) {
+      if (!wide || !wanted.includes(host)) clearBox(host)
+      if (!wide) delete measured.current[id]
+    }
     if (wanted.length !== current.length || wanted.some((host, position) => host !== current[position])) {
-      gridRef.current.replaceChildren(...wanted)
+      gridRef.current.replaceChildren(targetRef.current, ...wanted)
     }
     if (full && hosts[full].parentElement !== overlayRef.current) overlayRef.current.append(hosts[full])
     if (focused && focused !== document.activeElement && boardRef.current.contains(focused)) {
       focused.focus({ preventScroll: true })
     }
 
-    // Tiles slide from where they were to where they are now.
     const old = before.current
     before.current = null
-    if (!wide && !stacked && !old && !reduced()) {
+    if (wide) {
+      // A minimized tile is only its title row, so it is measured again.
+      for (const id of old?.changed || []) delete measured.current[id]
+      if (!gesture.current) paint(arrange(itemsNow()), { slide: Boolean(old) })
+      return
+    }
+    gridRef.current.style.height = ''
+    placed.current = []
+
+    if (!stacked && !old && !reduced()) {
       hosts[shown[0]]?.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], {
         duration: 200,
         easing: 'ease-out',
       })
     }
-    if (!old || reduced()) return
-    for (const [id, host] of Object.entries(hosts)) {
-      if (id === old.skip) continue
-      host.getAnimations().forEach((animation) => animation.cancel())
-      const now = host.getBoundingClientRect()
-      // A tile coming back from the Tools tab was nowhere on the page, so it
-      // has nothing to slide from.
-      if (!old[id]?.width || !now.width) continue
-      const x = old[id].left - now.left
-      const y = old[id].top - now.top
-      if (Math.abs(x) + Math.abs(y) > 1) {
-        host.animate([{ transform: `translate(${x}px, ${y}px)` }, { transform: 'none' }], {
-          duration: 280,
-          easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
-        })
-      }
-    }
-  }, [shown, hosts, full, wide, stacked, layout])
+  }, [shown, hosts, full, wide, stacked, layout, itemsNow, paint])
 
   // While a tile is full size the page behind it stays still, and Escape or the
   // backdrop puts it back.
   useEffect(() => {
     if (!full) return undefined
     const scrollY = window.scrollY
+    const page = document.getElementById('root')
     document.documentElement.style.overflow = 'hidden'
+    page.inert = true
     const onKey = (event) => {
       if (event.key === 'Escape' && !event.defaultPrevented) setFull(null)
     }
@@ -197,52 +276,284 @@ export default function TileBoard({ tiles, layout, setLayout, active, stacked = 
     overlayRef.current?.querySelector('[data-tile-full]')?.focus()
     return () => {
       document.documentElement.style.overflow = ''
+      page.inert = false
       window.removeEventListener('keydown', onKey)
       window.scrollTo({ top: scrollY, behavior: 'instant' })
       requestAnimationFrame(() => hosts[full]?.querySelector('[data-tile-open]')?.focus({ preventScroll: true }))
     }
   }, [full, hosts])
 
-  // Every change of place animates: each tile is measured where it is now
-  // (mid-slide included) and slides from there to where it lands.
+  // Every change of place animates, from where each tile is now. `changed`
+  // names tiles whose content changed with the layout.
   const commit = useCallback(
-    (next, skip = null) => {
-      before.current = {
-        ...Object.fromEntries(Object.entries(hosts).map(([id, host]) => [id, host.getBoundingClientRect()])),
-        skip,
-      }
+    (next, changed = []) => {
+      before.current = { changed }
       setLayout(next)
     },
-    [hosts, setLayout],
+    [setLayout],
   )
 
   useEffect(() => {
     const onAnimate = () => {
-      before.current = Object.fromEntries(Object.entries(hosts).map(([id, host]) => [id, host.getBoundingClientRect()]))
+      before.current = { changed: [] }
     }
     window.addEventListener(BOARD_ANIMATE, onAnimate)
     return () => window.removeEventListener(BOARD_ANIMATE, onAnimate)
-  }, [hosts])
+  }, [])
+
+  // Saves where everything on the board is. `size` sets one tile's own height,
+  // or `null` to let it fit its content again.
+  function save(next, size = {}) {
+    const heights = Object.fromEntries(next.map(({ id }) => [id, id in size ? size[id] : spotOf(layout, id).h]))
+    commit((current) => setSpots(current, next, heights))
+  }
 
   function step(id, direction) {
-    const next = stepTile(layout, id, direction)
+    const next = stepOnGrid(placed.current, id, direction)
     if (!next) return
-    commit(next)
-    setSaid(t('dash_moved', { name: nameOf(id), n: next.order.indexOf(id) + 1, total: next.order.length }))
+    save(next)
+    const spot = next.find((item) => item.id === id)
+    setSaid(t('dash_movedGrid', { name: nameOf(id), x: spot.x + 1, y: spot.y + 1 }))
     requestAnimationFrame(() => hosts[id].scrollIntoView({ block: 'nearest' }))
   }
 
-  // Dragging reorders live: when the pointer goes over another tile, the
-  // dragged one takes its place and the rest slide out of the way.
-  function tileUnder(id, x, y) {
-    return shown.find((item) => {
-      if (item === id || item === full) return false
-      const rect = hosts[item].getBoundingClientRect()
-      return x >= rect.left && x <= rect.right && y >= rect.top && y <= rect.bottom - (wide ? GAP : 0)
+  // Shift and an arrow key: one square wider, narrower, taller or shorter.
+  function stepSize(id, direction) {
+    const from = placed.current.find((item) => item.id === id)
+    if (!from || layout.closed.includes(id)) return
+    const cell = cellOf()
+    const w = from.w + (direction === 'right') - (direction === 'left')
+    const h = from.h + (direction === 'down') - (direction === 'up')
+    if (w * cell < MIN_WIDTH || from.x + w > COLS || h < 2) return
+    const spot = { ...from, w, h: rowsFor(id, w, h) }
+    save(arrange(placed.current, spot), { [id]: spot.h })
+    setSaid(t('dash_sized', { name: nameOf(id), w: spot.w, h: spot.h }))
+  }
+
+  // Follows one pointer from press to release. `begin` runs once it has really
+  // moved, `frame` at most once per screen frame with the pointer's place, also
+  // while the page scrolls under it, and `end` with whether to keep the result.
+  // A clear sheet over the page holds the cursor meanwhile: setting it on the body
+  // would restyle the whole page and make the tile stutter as it is picked up.
+  function track(event, { threshold, cursor = 'grabbing', begin, frame, end }) {
+    const start = { x: event.clientX, y: event.clientY }
+    const point = { ...start }
+    let moving = false
+    let dirty = false
+    let request = 0
+    let scrolled = window.scrollY
+    const sheet = document.createElement('div')
+    const noSelect = (next) => next.preventDefault()
+    const noMenu = (next) => moving && next.preventDefault()
+    dragged.current = false
+    const tick = () => {
+      const speed =
+        point.y < 130 ? (point.y - 130) / 6 : point.y > window.innerHeight - EDGE ? (point.y - window.innerHeight + EDGE) / 6 : 0
+      if (speed && point.y !== start.y) window.scrollBy({ top: speed, behavior: 'instant' })
+      if (window.scrollY !== scrolled) dirty = true
+      scrolled = window.scrollY
+      if (dirty) frame(point)
+      dirty = false
+      request = requestAnimationFrame(tick)
+    }
+    const move = (next) => {
+      if (next.pointerId !== event.pointerId) return
+      // Let go outside the window, or while a menu was open: it lands where it is.
+      if (!(next.buttons & 1)) {
+        finish(true)
+        return
+      }
+      point.x = next.clientX
+      point.y = next.clientY
+      if (!moving) {
+        if (Math.hypot(point.x - start.x, point.y - start.y) < threshold) return
+        moving = true
+        dragged.current = true
+        sheet.style.cssText = `position:fixed;inset:0;z-index:60;cursor:${cursor}`
+        document.body.append(sheet)
+        window.getSelection()?.removeAllRanges()
+        begin()
+        request = requestAnimationFrame(tick)
+      }
+      next.preventDefault()
+      dirty = true
+    }
+    const finish = (keep) => {
+      window.removeEventListener('pointermove', move)
+      window.removeEventListener('pointerup', up)
+      window.removeEventListener('pointercancel', cancel)
+      window.removeEventListener('keydown', key, true)
+      stop.current = null
+      cancelAnimationFrame(request)
+      window.removeEventListener('selectstart', noSelect)
+      window.removeEventListener('contextmenu', noMenu, true)
+      sheet.remove()
+      setTimeout(() => {
+        dragged.current = false
+      })
+      if (!moving) return
+      if (keep && dirty) frame(point)
+      end(keep)
+    }
+    const up = (next) => next.pointerId === event.pointerId && finish(true)
+    const cancel = (next) => next.pointerId === event.pointerId && finish(false)
+    const key = (next) => {
+      if (next.key !== 'Escape') return
+      next.preventDefault()
+      finish(false)
+    }
+    window.addEventListener('pointermove', move, { passive: false })
+    window.addEventListener('pointerup', up)
+    window.addEventListener('pointercancel', cancel)
+    window.addEventListener('keydown', key, true)
+    window.addEventListener('selectstart', noSelect)
+    window.addEventListener('contextmenu', noMenu, true)
+    stop.current = () => finish(false)
+  }
+  // Leaving the page, or a window made phone sized, lets go of the tile.
+  const stop = useRef(null)
+  useEffect(() => () => stop.current?.(), [wide])
+
+  // Shows the squares and where the tile will land while it is in hand.
+  function hold(id, kind) {
+    const host = hosts[id]
+    host.getAnimations().forEach((animation) => animation.cancel())
+    host.style.transition = ''
+    host.dataset.held = kind
+    boardRef.current.dataset.held = kind
+    gesture.current = { id }
+  }
+
+  function showTarget({ x, y, w, h }) {
+    const cell = cellOf()
+    Object.assign(targetRef.current.style, { left: `${x * cell}px`, top: `${y * cell}px`, width: `${w * cell}px`, height: `${h * cell}px` })
+  }
+
+  // The tile glides the last few pixels onto the squares.
+  function release(id, next, size) {
+    const host = hosts[id]
+    gesture.current = null
+    delete host.dataset.held
+    delete boardRef.current.dataset.held
+    delete measured.current[id]
+    if (!reduced()) {
+      host.style.transition = ['left', 'top', 'width', 'height'].map((side) => `${side} 180ms ${EASE}`).join(', ')
+      setTimeout(() => {
+        if (gesture.current?.id !== id) host.style.transition = ''
+      }, 200)
+    }
+    if (next) save(next, size)
+    else paint(arrange(itemsNow()), { slide: true })
+  }
+
+  const samePlace = (a, b) => a && a.x === b.x && a.y === b.y && a.w === b.w && a.h === b.h
+
+  // Dragging on the grid: the tile stays under the pointer, the squares it will
+  // land on are marked, and the others make way as soon as that changes.
+  function startMove(event, id) {
+    const host = hosts[id]
+    const box = host.getBoundingClientRect()
+    const grab = { x: event.clientX - box.left, y: event.clientY - box.top }
+    let base = []
+    let from = null
+    let spot = null
+    let next = null
+    track(event, {
+      threshold: DRAG_AFTER,
+      begin: () => {
+        base = placed.current
+        from = base.find((item) => item.id === id)
+        hold(id, 'move')
+      },
+      frame: (point) => {
+        const cell = cellOf()
+        const board = gridRef.current.getBoundingClientRect()
+        const left = Math.min(board.width - from.w * cell, Math.max(0, point.x - grab.x - board.left))
+        const top = Math.max(0, point.y - grab.y - board.top)
+        host.style.left = `${left}px`
+        host.style.top = `${top}px`
+        const wanted = landing(
+          { ...from, x: Math.round(left / cell), y: Math.round(top / cell) },
+          from,
+          base.filter((item) => item.id !== id),
+        )
+        if (samePlace(spot, wanted)) return
+        spot = wanted
+        showTarget(spot)
+        next = arrangeMove(base, spot, from)
+        paint(next, { slide: true, skip: id })
+      },
+      end: (keep) => release(id, keep && next),
     })
   }
-  const latest = useRef(null)
-  latest.current = { tileUnder, commit, layout }
+
+  // Resizing works like a window: the edges being pulled follow the pointer and
+  // the opposite ones stay where they are. The content is redrawn to fit on
+  // every frame, and the tile stops where it could no longer be read.
+  function startResize(event, id, sides) {
+    if (event.button !== 0 || !event.isPrimary) return
+    event.preventDefault()
+    event.stopPropagation()
+    const host = hosts[id]
+    const start = { x: event.clientX, y: event.clientY - gridRef.current.getBoundingClientRect().top }
+    let base = []
+    let from = null
+    let box = null
+    let spot = null
+    let next = null
+    track(event, {
+      threshold: 2,
+      cursor: getComputedStyle(event.target).cursor,
+      begin: () => {
+        const cell = cellOf()
+        base = placed.current
+        from = base.find((item) => item.id === id)
+        box = { left: from.x * cell, top: from.y * cell, right: (from.x + from.w) * cell, bottom: (from.y + from.h) * cell }
+        hold(id, 'resize')
+      },
+      frame: (point) => {
+        const cell = cellOf()
+        const board = gridRef.current.getBoundingClientRect()
+        const dx = point.x - start.x
+        const dy = point.y - board.top - start.y
+        let { left, top, right, bottom } = box
+        if (sides.includes('w')) left = Math.max(0, Math.min(right - MIN_WIDTH, left + dx))
+        if (sides.includes('e')) right = Math.min(board.width, Math.max(left + MIN_WIDTH, right + dx))
+        if (sides.includes('n')) top = Math.max(0, Math.min(bottom - cell * 2, top + dy))
+        if (sides.includes('s')) bottom = Math.max(top + cell * 2, bottom + dy)
+        const need = fitContent(host, right - left, bottom - top)
+        if (need > bottom - top) {
+          if (sides.includes('n')) top = Math.max(0, bottom - need)
+          bottom = top + need
+        }
+        Object.assign(host.style, { left: `${left}px`, top: `${top}px`, width: `${right - left}px`, height: `${bottom - top}px` })
+
+        // Only the pulled edges look for a new line to sit on.
+        const least = Math.ceil(MIN_WIDTH / cell)
+        let x = from.x
+        let w = from.w
+        if (sides.includes('w')) {
+          x = Math.max(0, Math.min(from.x + from.w - least, Math.round(left / cell)))
+          w = from.x + from.w - x
+        } else if (sides.includes('e')) w = Math.min(COLS - x, Math.max(least, Math.round(right / cell) - x))
+        let y = Math.round(top / cell)
+        let h = Math.max(Math.round(bottom / cell) - y, need >= bottom - top ? Math.ceil((need - 1) / cell) : 1)
+        if (sides.includes('n') && bottom === box.bottom) {
+          y = Math.max(0, from.y + from.h - h)
+          h = from.y + from.h - y
+        }
+        const wanted = { ...from, x, y, w, h }
+        if (samePlace(spot, wanted)) return
+        spot = wanted
+        showTarget(spot)
+        next = arrange(base, spot)
+        paint(next, { slide: true, skip: id })
+      },
+      end: (keep) => {
+        release(id, keep && next, { [id]: spot?.h })
+      },
+    })
+  }
 
   function startDrag(event, id) {
     if (event.button !== 0 || !event.isPrimary) return
@@ -250,140 +561,7 @@ export default function TileBoard({ tiles, layout, setLayout, active, stacked = 
     const onHeader = event.target.closest('[data-tile-header]')
     // A finger on the title row scrolls the page, so touch drags by the grip.
     if (!onHandle && (!onHeader || event.pointerType !== 'mouse' || event.target.closest('button, a, input'))) return
-
-    const start = { x: event.clientX, y: event.clientY }
-    const point = { ...start }
-    const original = layout
-    let moving = false
-    let passed = null
-    let frame = 0
-    dragged.current = false
-
-    const show = () => {
-      setDrag({ id, x: point.x, y: point.y })
-      const { tileUnder: under, commit: save, layout: current } = latest.current
-      const over = under(id, point.x, point.y)
-      if (!over) {
-        passed = null
-        return
-      }
-      if (over === passed) return
-      passed = over
-      const order = current.order
-      const later = order.indexOf(id) < order.indexOf(over)
-      const rest = order.filter((item) => item !== id)
-      save(moveTile(current, id, later ? rest[rest.indexOf(over) + 1] ?? null : over))
-    }
-    const scroll = () => {
-      const top = 130
-      const speed =
-        point.y < top ? (point.y - top) / 6 : point.y > window.innerHeight - EDGE ? (point.y - window.innerHeight + EDGE) / 6 : 0
-      if (speed) {
-        window.scrollBy({ top: speed, behavior: 'instant' })
-        show()
-      }
-      frame = requestAnimationFrame(scroll)
-    }
-    const move = (next) => {
-      if (next.pointerId !== event.pointerId) return
-      point.x = next.clientX
-      point.y = next.clientY
-      if (!moving) {
-        if (Math.hypot(point.x - start.x, point.y - start.y) < DRAG_AFTER) return
-        moving = true
-        dragged.current = true
-        document.body.style.userSelect = 'none'
-        window.getSelection()?.removeAllRanges()
-        frame = requestAnimationFrame(scroll)
-      }
-      next.preventDefault()
-      show()
-    }
-    const finish = (keep) => {
-      window.removeEventListener('pointermove', move)
-      window.removeEventListener('pointerup', up)
-      window.removeEventListener('pointercancel', cancel)
-      window.removeEventListener('keydown', key)
-      cancelAnimationFrame(frame)
-      document.body.style.userSelect = ''
-      setDrag(null)
-      setTimeout(() => {
-        dragged.current = false
-      })
-      if (!keep && moving) latest.current.commit(original)
-    }
-    const up = (next) => next.pointerId === event.pointerId && finish(true)
-    const cancel = (next) => next.pointerId === event.pointerId && finish(false)
-    const key = (next) => next.key === 'Escape' && finish(false)
-    window.addEventListener('pointermove', move, { passive: false })
-    window.addEventListener('pointerup', up)
-    window.addEventListener('pointercancel', cancel)
-    window.addEventListener('keydown', key)
-  }
-
-  // The corner grip sets this tile's own width, in grid columns, and height.
-  // While dragging, the tile follows the pointer exactly; its place on the grid
-  // snaps underneath, the others slide to make room, and on release the tile
-  // settles into its place. Nothing else on the board changes size.
-  function startResize(event, id) {
-    if (event.button !== 0 || !event.isPrimary) return
-    event.preventDefault()
-    event.stopPropagation()
-    const host = hosts[id]
-    const section = host.querySelector('section')
-    const box = host.getBoundingClientRect()
-    const startHeight = section.getBoundingClientRect().height
-    const grid = gridRef.current.getBoundingClientRect()
-    const column = (grid.width - GAP * (GRID - 1)) / GRID
-    const start = { x: event.clientX, y: event.clientY }
-    let w = widthOf(layout, id)
-    document.body.style.userSelect = 'none'
-    document.body.style.cursor = 'nwse-resize'
-    dragged.current = true
-    host.style.zIndex = '5'
-    let frame = 0
-    const move = (moved) => {
-      if (moved.pointerId !== event.pointerId) return
-      const width = Math.min(grid.right - box.left, Math.max(column * 2 + GAP, moved.clientX - box.left + 12))
-      const h = Math.max(HEIGHT_MIN, startHeight + moved.clientY - start.y)
-      cancelAnimationFrame(frame)
-      frame = requestAnimationFrame(() => {
-        section.style.width = `${width}px`
-        const snapped = Math.min(GRID, Math.max(WIDTH_MIN, Math.round((width + GAP) / (column + GAP))))
-        if (snapped !== w) {
-          w = snapped
-          latest.current.commit(setSize(latest.current.layout, id, { w, h }, lined ? LINE : 0), id)
-        } else {
-          setLayout((current) => setSize(current, id, { h }, lined ? LINE : 0))
-        }
-        setResizing({ id, w })
-      })
-    }
-    const up = (moved) => {
-      if (moved.pointerId !== event.pointerId) return
-      window.removeEventListener('pointermove', move)
-      window.removeEventListener('pointerup', up)
-      window.removeEventListener('pointercancel', up)
-      cancelAnimationFrame(frame)
-      document.body.style.userSelect = ''
-      document.body.style.cursor = ''
-      setResizing(null)
-      // Settle into the snapped width, then let the grid own it again.
-      const target = host.getBoundingClientRect().width
-      section.style.transition = reduced() ? '' : 'width 220ms cubic-bezier(0.22, 1, 0.36, 1)'
-      section.style.width = `${target}px`
-      setTimeout(() => {
-        section.style.transition = ''
-        section.style.width = ''
-        host.style.zIndex = ''
-      }, reduced() ? 0 : 240)
-      setTimeout(() => {
-        dragged.current = false
-      })
-    }
-    window.addEventListener('pointermove', move)
-    window.addEventListener('pointerup', up)
-    window.addEventListener('pointercancel', up)
+    startMove(event, id)
   }
 
   // A click on a tile's own surface opens it full size; buttons, links, fields
@@ -398,15 +576,9 @@ export default function TileBoard({ tiles, layout, setLayout, active, stacked = 
 
   return (
     <div ref={boardRef} data-board className="relative mt-3 lg:mt-5">
-      <div
-        ref={gridRef}
-        className="grid gap-5"
-        style={
-          wide
-            ? { gridTemplateColumns: `repeat(${GRID}, minmax(0, 1fr))`, gridAutoRows: `${lined ? LINE : ROW}px`, gridAutoFlow: 'row dense', columnGap: GAP, rowGap: 0 }
-            : undefined
-        }
-      />
+      <div ref={gridRef} data-grid className={wide ? 'relative' : 'grid gap-5'} style={{ '--cells': COLS }}>
+        <div ref={targetRef} data-tile-target aria-hidden="true" />
+      </div>
 
       {tiles.map(({ id, name, node, fixed }) =>
         createPortal(
@@ -421,20 +593,19 @@ export default function TileBoard({ tiles, layout, setLayout, active, stacked = 
               onExpand: () => setFull((current) => (current === id ? null : id)),
               canOpen: !fixed,
               onRemove: onRemove && (() => onRemove(id)),
-              onToggle: () => commit((current) => setClosed(current, id, !current.closed.includes(id))),
+              onToggle: () => commit((current) => setClosed(current, id, !current.closed.includes(id)), [id]),
               onStep: (direction) => step(id, direction),
-              canStep: (direction) => Boolean(stepTile(layout, id, direction)),
+              onStepSize: (direction) => stepSize(id, direction),
+              canStep: (direction) => placed.current.length === 0 || Boolean(stepOnGrid(placed.current, id, direction)),
               wasDragged: () => dragged.current,
-              height: wide && full !== id ? heightOf(layout, id) : null,
-              resizing: resizing?.id === id ? resizing.w : null,
-              onResize: (event) => startResize(event, id),
-              onResetSize: () => commit((current) => setSize(current, id, { h: null })),
+              onResize: (event, sides) => startResize(event, id, sides),
+              onResetSize: () => save(placed.current, { [id]: null }),
             } : { kind: 'panel', onClose: onParkedClose }}
           >
             <div
-              onPointerDown={onBoard.includes(id) ? (event) => startDrag(event, id) : undefined}
+              onPointerDown={wide && onBoard.includes(id) ? (event) => startDrag(event, id) : undefined}
               onClick={onBoard.includes(id) ? (event) => openOnClick(event, id) : undefined}
-              className={`transition-opacity ${drag?.id === id ? 'opacity-40' : ''}`}
+              className="h-full"
             >
               {node}
             </div>
@@ -444,17 +615,6 @@ export default function TileBoard({ tiles, layout, setLayout, active, stacked = 
         ),
       )}
 
-      {drag &&
-        createPortal(
-          <div
-            aria-hidden="true"
-            className="pointer-events-none fixed left-0 top-0 z-50 rounded-xl border-2 border-graphite bg-highlight-yellow px-4 py-2 font-hand text-xl font-bold text-graphite shadow-lift"
-            style={{ transform: `translate(${drag.x + 12}px, ${drag.y - 20}px) rotate(-2deg)` }}
-          >
-            {nameOf(drag.id)}
-          </div>,
-          document.body,
-        )}
       {createPortal(
         <div
           hidden={!full}

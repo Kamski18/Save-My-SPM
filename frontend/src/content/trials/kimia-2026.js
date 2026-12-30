@@ -42,7 +42,7 @@ export const KIMIA_2026_TRIALS = [
   kimiaTrial('negeri-sembilan', 'Negeri Sembilan', { source: '2026 Negeri Sembilan Kimia K1', count: 39, gap: 'Question 36 is missing from the source scan, so it is left out.' }),
   kimiaTrial('pahang', 'Pahang', { source: '2026 Pahang Kimia K1' }),
   kimiaTrial('perak', 'Perak', { source: '2026 Perak Kimia K1 (Set 1)' }),
-  kimiaTrial('perlis', 'Perlis', { source: '2026 Perlis Kimia K1', gap: 'The official answer scheme accepts both A and C for Question 16; this site marks A as correct.' }),
+  kimiaTrial('perlis', 'Perlis', { source: '2026 Perlis Kimia K1', gap: 'The official answer scheme accepts both A and C for Question 16, and so does this site.' }),
   kimiaTrial('sarawak', 'Sarawak', { source: '2026 Sarawak Kimia K1' }),
   kimiaTrial('selangor-set-1', 'Selangor', { label: 'Set 1', source: '2026 Selangor Kimia K1 (Set 1)' }),
   kimiaTrial('selangor-set-2', 'Selangor', { label: 'Set 2', source: '2026 Selangor Kimia K1 (Set 2)', gap: 'Part of options C and D in Question 39 is blanked out in the source scan; their wording here is pieced together from the visible text.' }),

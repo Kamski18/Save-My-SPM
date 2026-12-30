@@ -1,0 +1,526 @@
+{
+  "id": "matematik-sabah-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Bundarkan 53 094 betul kepada empat angka bererti.\nRound off 53 094 correct to four significant figures.",
+      "choices": [
+        "53 000",
+        "53 090",
+        "53 094",
+        "53 100"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Puan Maria membungkus 25 kg manisan sempena perkahwinan anak perempuannya. Semua manisan tersebut dimasukkan ke dalam 200 bekas kecil dan diagihkan kepada tetamu. Hitung purata jisim, dalam g, manisan dalam setiap bekas.\nPuan Maria packed 25 kg of candy during her daughter's wedding. All of the candy were put into 200 small containers and distributed to the guests. Calculate the average mass, in g, of candy in each container.",
+      "choices": [
+        "$8 \\times 10^{-3}$",
+        "$1.25 \\times 10^{-2}$",
+        "$1.25 \\times 10^{2}$",
+        "$8 \\times 10^{3}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Permudahkan $(5m^{-2}n^3)^2 \\div 5m^{-5}n$.\nSimplify $(5m^{-2}n^3)^2 \\div 5m^{-5}n$.",
+      "choices": [
+        "$mn^5$",
+        "$m^3n^4$",
+        "$5mn^5$",
+        "$5m^{-9}n^7$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "$$1,\\ 4,\\ 5,\\ 9,\\ 14,\\ s$$\n\nCari nilai bagi $s$.\nFind the value of $s$.",
+      "choices": [
+        "6",
+        "17",
+        "23",
+        "28"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Ungkapkan $2(8^4) + 8$ sebagai nombor dalam asas lapan.\nExpress $2(8^4) + 8$ as a number in base eight.",
+      "choices": [
+        "$1010_8$",
+        "$2010_8$",
+        "$10010_8$",
+        "$20010_8$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Jika $1122_3 + m_8 = 116_7$, cari nilai $m$.\nIf $1122_3 + m_8 = 116_7$, find the value of $m$.",
+      "choices": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Encik Charles menerima pendapatan aktif sebanyak RM 7850 dan pendapatan pasif sebanyak RM 2500 dalam sebulan. Dia mempunyai perbelanjaan tetap sebanyak RM 3850 dan perbelanjaan tidak tetap sebanyak RM 1080 setiap bulan. Hitung aliran tunai bulanan Encik Charles.\nMr. Charles received an active income of RM 7850 and a passive income of RM 2500 in a month. He has the fixed expenses of RM 3850 and the variable expenses of RM 1080 every month. Calculate Mr Charles's monthly cash flow.",
+      "choices": [
+        "420",
+        "5420",
+        "7580",
+        "5240"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Amir merancang untuk membeli sebuah komputer riba baharu yang berharga RM5999, tetapi dia tidak mempunyai wang tunai yang mencukupi. Dia memohon pinjaman peribadi dengan tempoh bayaran balik 3 tahun pada kadar faedah 5% setahun. Berapakah bayaran ansuran bulanan?\nAmir plans to buy a new laptop which costs RM5999, but he does not have enough cash. He applies for a personal loan with a repayment period of 3 years at an interest of 5% per annum. What is his monthly instalment?",
+      "choices": [
+        "191.63",
+        "196.65",
+        "221.46",
+        "229.41"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Antara berikut, yang manakah perlindungan oleh insurans kemalangan diri?\nWhich of the following is covered by personal accident insurance?",
+      "choices": [
+        "Kerugian atau kerosakan kenderaan berenjin. / Any loss or damage related to motor vehicle.",
+        "Perbelanjaan perubatan seperti kos kemasukan ke hospital dan pembedahan. / Medical expenses such as hospitalization and surgery costs.",
+        "Kerugian dalam perjalanan seperti kematian dan kecatatan kekal, kehilangan bagasi, passport dan lain-lain. / Losses during travel such as death and permanent disability, loss of luggage, passport and others.",
+        "Kecederaan anggota badan, kecacatan, hilang upaya ataupun meninggal dunia secara langsung daripada kemalangan. / Bodily injury, disability or death resulting directly from accident."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "$$(2x - 3y)(y - 5x) =$$",
+      "choices": [
+        "$-3y^2 - 15xy - 10x^2$",
+        "$-3y^2 + 15xy - 10x^2$",
+        "$-3y^2 - 17xy - 10x^2$",
+        "$-3y^2 + 17xy - 10x^2$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 11,
+      "stem": "$m$ ialah satu nombor. Apabila $m$ didarab dengan 3 dan kemudian ditambah dengan 8, hasilnya ialah 45. Antara berikut, yang manakah merupakan persamaan linear bagi pernyataan yang diberikan?\n$m$ is a number. When $m$ is multiplied by 3 and then added by 8, the result is 45. Which of the following is the linear equation for the given statement?",
+      "choices": [
+        "$3m + 8 = 45$",
+        "$3m - 8 = 45$",
+        "$3(m + 8) = 45$",
+        "$m(3 + 8) = 45$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 12,
+      "stem": "Diberi bahawa persamaan suatu garis lurus ialah $y = mx + c$ dengan pintasan-$x$ bagi garis lurus itu ialah 9. Tentukan nilai yang betul bagi $m$ dan $c$ bagi garis lurus itu.\nIt is given that the equation of a straight line is $y = mx + c$ and the $x$-intercept of the straight line is 9. Define the correct values of $m$ and $c$ of the straight line.",
+      "choices": [
+        "$m = \\frac{2}{3}$, $c = 6$",
+        "$m = 3$, $c = 6$",
+        "$m = \\frac{4}{9}$, $c = -4$",
+        "$m = \\frac{4}{9}$, $c = 4$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 1 menunjukkan garis lurus $PQ$ yang memintas paksi-$y$ pada titik $(0, 6)$. $O$ ialah asalan.\nDiagram 1 shows a straight line $PQ$ intersecting the $y$-axis at point $(0, 6)$. $O$ is origin.\n\nAntara berikut, yang manakah persamaan bagi garis lurus $PQ$?\nWhich of the followings is the equation of the straight line $PQ$?",
+      "choices": [
+        "$3y = -x + 6$",
+        "$3y = -x + 18$",
+        "$3y - x = 6$",
+        "$3y - x = 18$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Jadual 1 menunjukkan beberapa nilai dua pemboleh ubah, $P$ dan $Q$.\nThe Table 1 shows some values of two variables, $P$ and $Q$.\n\nTentukan ubahan dalam bentuk persamaan yang melibatkan $P$ dan $Q$.\nDetermine the variation in the form of equation that involves $P$ and $Q$.",
+      "choices": [
+        "$Q = \\frac{12}{P}$",
+        "$Q = \\frac{24}{P}$",
+        "$Q = \\frac{8}{P}$",
+        "$Q = \\frac{6}{P}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Graf manakah yang mewakili fungsi berikut:\nWhich graph represents the following function:\n\n$$f(x) = 2(x - 2)(x + 4)$$",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 2 menunjukkan dua garis yang dilukis pada satah Cartes.\nDiagram 2 shows two lines are drawn on a Cartesian plane.\n\nAntara kawasan **A**, **B**, **C** dan **D**, yang manakah memuaskan ketaksamaan $y \\le 3$ dan $y + 2x \\ge 12$?\nWhich of the regions **A**, **B**, **C** and **D** satisfies the inequalities $y \\le 3$ and $y + 2x \\ge 12$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 3 menunjukkan kawasan berlorek pada satah Cartes.\nDiagram 3 shows a shaded region in a Cartesian plane.\n\nNyatakan ketaksamaan linear yang mentakrifkan rantau berlorek dalam rajah.\nState the linear inequalities that defines the shaded region in the diagram.",
+      "choices": [
+        "$x < 0$, $y < x$, $y - x \\le 4$",
+        "$x \\le 0$, $y \\le x$, $y + x < 4$",
+        "$x > 0$, $y > x$, $y - x \\le 4$",
+        "$x \\ge 0$, $y \\ge x$, $y + x < 4$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 4 menunjukkan graf jarak-masa bagi sebuah kereta mainan dalam tempoh 30 saat.\nDiagram 4 shows a distance-time graph of a toy car in a period of 30 seconds.\n\nDiberi bahawa laju purata keseluruhan perjalanan kereta mainan itu ialah $\\frac{1}{3}$ ms⁻¹, hitung nilai $d$.\nGiven the average speed for the whole journey of the toy car is $\\frac{1}{3}$ ms⁻¹, calculate the value of $d$.",
+      "choices": [
+        "0.5",
+        "1.0",
+        "1.5",
+        "2.0"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Diberi bahawa $x$ berubah secara langsung dengan $2y$ dan berubah secara songsang dengan $z^2$, dan $x = 40$ apabila $y = 180$ dan $z = 6$. Hitung nilai $z$ apabila $x = 8$ dan $y = 144$, diberi $z > 0$.\nIt is given that $x$ varies directly as $2y$ and varies inversely as $z^2$, and $x = 40$ when $y = 180$ and $z = 6$. Calculate the value of $z$ when $x = 8$ and $y = 144$, given $z > 0$.",
+      "choices": [
+        "12",
+        "24",
+        "144",
+        "576"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Masa, $t$ yang diambil untuk melukis pada sebuah tembok berubah secara langsung dengan luas tembok, $A$ secara songsang dengan bilangan pelukis, $N$. Diberi 5 orang pelukis memerlukan 4.5 jam untuk melukis pada sebuah tembok yang luasnya 20 000 m². Hitung bilangan pelukis, $N$, yang diperlukan untuk melukis pada sebuah tembok yang luasnya 30 000 m² dalam masa 2 jam 15 minit.\nThe time taken, $t$ to draw on a wall varies directly as the area of the wall, $A$, and inversely with as number of painters, $N$. Given that 5 painters take 4.5 hours to draw on a wall of area 20 000 m². Calculate the number of painters, $N$, needed to draw on a wall of area 30 000 m² in 2 hours 15 minutes.",
+      "choices": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Diberi matriks $A = \\begin{pmatrix} -2 & 5 & 3 \\\\ 3 & -10 & -6 \\\\ 5 & 9 & 4 \\end{pmatrix}$. Hitung nilai $a_{22} - a_{13} + 2(a_{31})$.\nGiven that matrix $A = \\begin{pmatrix} -2 & 5 & 3 \\\\ 3 & -10 & -6 \\\\ 5 & 9 & 4 \\end{pmatrix}$. Calculate the value of $a_{22} - a_{13} + 2(a_{31})$.",
+      "choices": [
+        "2",
+        "$-7$",
+        "$-3$",
+        "6"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Diberi $\\begin{pmatrix} 2 & 8 \\\\ b & 0 \\end{pmatrix} - 3\\begin{pmatrix} 1 & 3 \\\\ -2 & 0 \\end{pmatrix} = \\begin{pmatrix} -1 & c \\\\ -2 & 0 \\end{pmatrix}$, cari nilai $b$ dan $c$.\nGiven $\\begin{pmatrix} 2 & 8 \\\\ b & 0 \\end{pmatrix} - 3\\begin{pmatrix} 1 & 3 \\\\ -2 & 0 \\end{pmatrix} = \\begin{pmatrix} -1 & c \\\\ -2 & 0 \\end{pmatrix}$, find the values of $b$ and $c$.",
+      "choices": [
+        "$b = -8$, $c = -1$",
+        "$b = -8$, $c = 5$",
+        "$b = -4$, $c = 5$",
+        "$b = -2$, $c = -1$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Permudahkan $-3m - 7(m - 8)$.\nSimplify $-3m - 7(m - 8)$.",
+      "choices": [
+        "$-3m + 8$",
+        "$-5m + 16$",
+        "$10m + 56$",
+        "$-10m + 56$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 24,
+      "stem": "Diberi $\\frac{4x + y}{3} = 3y - 4$, ungkapkan $y$ dalam sebutan $x$.\nGiven $\\frac{4x + y}{3} = 3y - 4$, express $y$ in terms of $x$.",
+      "choices": [
+        "$y = \\frac{x - 3}{2}$",
+        "$y = \\frac{x + 3}{2}$",
+        "$y = \\frac{x - 3}{4}$",
+        "$y = \\frac{x + 3}{4}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Cari nilai $\\sin \\theta$ bagi segi tiga di atas.\nFind the value of $\\sin \\theta$ for the triangle above.",
+      "choices": [
+        "$\\frac{6}{8}$",
+        "$\\frac{6}{10}$",
+        "$\\frac{8}{10}$",
+        "$\\frac{8}{6}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Dalam Rajah 5, $PQR$ dan $SR$ ialah tangen kepada bulatan $QST$ masing-masing di titik $Q$ dan $S$. $PTS$ ialah garis lurus dan sudut $\\angle PQT$ ialah $48°$.\nIn Diagram 5, $PQR$ and $SR$ are tangent to the circle $QST$ at the points $Q$ and $S$ respectively. $PTS$ is a straight line and angle $\\angle PQT$ is $48°$.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "10",
+        "26",
+        "29",
+        "45"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 6 menunjukkan sebuah segi empat sama $PQRS$ dan dua buah sukuan bulatan, masing-masing berpusat di $P$ dan $R$.\nThe diagram 6 below shows a square $PQRS$ and two quadrants of circle, with centres $P$ and $R$ respectively.\n\nLokus $X$ ialah satu titik yang sentiasa bergerak 6 cm dari titik $R$. Lokus $Y$ ialah satu titik yang sentiasa bergerak di mana jaraknya sentiasa sama dari garis $PQ$ dan garis $SR$. Antara titik **A**, **B**, **C** dan **D**, yang manakah titik persilangan antara lokus $X$ dan lokus $Y$?\nLocus $X$ is a point that always moves 6 cm from point $R$. Locus $Y$ is a point that always moves such that it is equidistance from line $PQ$ and $SR$. Which point **A**, **B**, **C** and **D**, is the intersection of locus $X$ and locus $Y$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Dalam Rajah 7, $TUVS$ ialah sebuah segiempat selari dan $PQRST$ adalah pentagon sekata.\nIn Diagram 7, $TUVS$ is a parallelogram and $PQRST$ is a regular pentagon.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$122°$",
+        "$128°$",
+        "$130°$",
+        "$132°$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Dalam Rajah 8, $ABC$ ialah satu garis lurus.\nIn the Diagram 8, $ABC$ is straight line.\n\nCari nilai $y$.\nFind the value of $y$.",
+      "choices": [
+        "$100°$",
+        "$210°$",
+        "$260°$",
+        "$295°$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 9 menunjukkan sebuah trapezium $ABCD$.\nDiagram 9 shows a trapezium $ABCD$.\n\nDiberi $AE = \\frac{2}{3}BF$, cari panjang $ED$, dalam cm.\nGiven $AE = \\frac{2}{3}BF$, find the length of $ED$, in cm.",
+      "choices": [
+        "13.42",
+        "14.32",
+        "15.42",
+        "16.32"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 10 menunjukkan gabungan tranformasi isometri yang menghasilkan suatu teselasi yang terdiri daripada segi tiga dan segi empat.\nDiagram 10 shows the combined isometric transformations which produces a tessellation consisting of triangles and equilaterals.\n\nApakah transformasi yang terlibat dalam menghasilkan bentuk $R$ dan $S$ daripada bentuk $P$?\nWhat are the transformations involved to produce shapes $R$ and $S$ from shape $P$?",
+      "choices": [
+        "R – Pantulan / Reflection; S – Putaran / Rotation",
+        "R – Pantulan / Reflection; S – Translasi / Translation",
+        "R – Translasi / Translation; S – Putaran / Rotation",
+        "R – Putaran / Rotation; S – Pantulan / Reflection"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 11 di bawah menunjukkan satu garis lurus $PQ$ yang dilukis pada satah Cartes.\nDiagram 11 below shows a straight line $PQ$ drawn on a Cartesian plane.\n\nTentukan koordinat-$y$ bagi titik tengah $PQ$.\nDetermine the $y$-coordinate of the midpoint of $PQ$.",
+      "choices": [
+        "$\\frac{(x_1 + x_2)}{2}$",
+        "$\\frac{(x_1 - x_2)}{2}$",
+        "$\\frac{(y_1 + y_2)}{2}$",
+        "$\\frac{(y_1 - y_2)}{2}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 12 menunjukkan pelan rumah Annette.\nDiagram 12 shows the plan of Annette's house.\n\nHitung luas sebenar, dalam m², rumahnya jika pelan berkenaan tersebut dilukis pada skala 1 : 25.\nCalculate the actual area, in m², of her house if the is drawn to a scale of 1 : 25.",
+      "choices": [
+        "3.88",
+        "97",
+        "257.2",
+        "2425"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 13 menunjukkan dua tangen kepada sebuah bulatan dengan pusat $O$ pada $A$ dan $B$.\nDiagram 13 shows two tangents to a circle with centre $O$ at $A$ and $B$.\n\nDiberi $CA = CB$, cari nilai $x$ dan nilai $y$.\nGiven $CA = CB$, find the values of $x$ and $y$.",
+      "choices": [
+        "$x = 120°$, $y = 30°$",
+        "$x = 130°$, $y = 35°$",
+        "$x = 140°$, $y = 55°$",
+        "$x = 120°$, $y = 60°$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 14 menunjukkan sebuah pentagon sekata dan sebuah poligon sekata $P$ yang tidak lengkap bersentuhan pada titik $G$.\nDiagram 14 shows a regular pentagon and an incomplete regular polygon $P$ touch at point $G$.\n\nDiberi $\\theta$ adalah satu perempat daripada sudut pedalaman pentagon sekata, namakan poligon $P$.\nGiven $\\theta$ is one fourth of the interior angle of the regular pentagon, name polygon $P$.",
+      "choices": [
+        "Heksagon sekata / Regular hexagon",
+        "Heptagon sekata / Regular heptagon",
+        "Oktagon sekata / Regular octagon",
+        "Nonagon sekata / Regular nonagon"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "$\\mathbf{V}$ ialah satu translasi $\\begin{pmatrix} 5 \\\\ 2 \\end{pmatrix}$ dan $\\mathbf{W}$ ialah satu putaran $90°$ lawan arah jam pada $(2, 2)$. Nyatakan koordinat imej bagi titik $(5, 3)$ di bawah gabungan transformasi $\\mathbf{VW}$.\n$\\mathbf{V}$ is a translation $\\begin{pmatrix} 5 \\\\ 2 \\end{pmatrix}$ and $\\mathbf{W}$ is an anticlockwise rotation of $90°$ at $(2, 2)$. State the coordinates of the image of point $(5, 3)$ under the combined transformations $\\mathbf{VW}$.",
+      "choices": [
+        "$(7, 6)$",
+        "$(6, 7)$",
+        "$(10, 6)$",
+        "$(-1, 7)$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 15 ialah gambar rajah Venn yang menunjukkan bilangan murid dalam tiga buah kuiz.\nDiagram 15 below is a Venn diagram shows the number of students in three quizzes.\n\nDiberi bahawa set semesta, $\\xi = P \\cup Q \\cup R$, Set $P = \\{$murid dalam kuiz Sains$\\}$, Set $Q = \\{$murid dalam kuiz Matematik$\\}$ dan Set $R = \\{$murid dalam kuiz Sejarah$\\}$. Jumlah bilangan murid ialah 39 orang. Hitung jumlah murid yang mengambil kuiz Sains dan Sejarah sahaja.\nIt is given that the universal set $\\xi = P \\cup Q \\cup R$, Set $P = \\{$students in Science quiz$\\}$, Set $Q = \\{$students in Mathematics quiz$\\}$ and Set $R = \\{$students in History quiz$\\}$. The total number of students is 39. Calculate the total number of students take Science and History quiz only.",
+      "choices": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Antara peristiwa bergabung berikut, yang manakah peristiwa saling eksklusif?\nWhich of the following combined event is a mutually exclusive events?",
+      "choices": [
+        "Memilih murid lelaki atau perempuan untuk dilantik sebagai ketua kelas. / Chose a boy or a girl to be appointed as a class monitor.",
+        "Mendapat nombor 6 dan gandaan 2 pada sekali lambungan dadu adil. / Obtained number 6 and multiple of 2 on single fair dice roll.",
+        "Mendapat nombor genap dan nombor perdana dari kumpulan nombor $x : 1 \\le x \\le 10$. / Obtain an even number and prime number from the number group $x : 1 \\le x \\le 10$.",
+        "Memilih huruf vokal dan huruf O dari set $A = \\{S, E, K, O, L, A, H\\}$. / Chose a vocal and letter O from set $A = \\{S, E, K, O, L, A, H\\}$."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Plot kotak dalam rajah 16 mewakili satu set data.\nThe box plot in diagram 16 below represents a set of data.\n\nDiberi julat dan julat antara kuartil masing-masing ialah 160 dan 70. Cari nilai minimum.\nGiven the range and inter quartile range are 160 and 70. Find the minimum value.",
+      "choices": [
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Jadual 2 di bawah menunjukkan markah yang diperoleh oleh 15 orang murid dalam suatu kuiz.\nTable 2 below shows the marks that obtained by 15 students in a quiz.\n\nDiberi $b = 2a$ dan min bagi markah murid ialah 10. Hitung nilai $10a + 2b$.\nGiven $b = 2a$ and the mean of the student's marks is 10. Calculate the value of $10a + 2b$.",
+      "choices": [
+        "18",
+        "12",
+        "28",
+        "44"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sabah-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

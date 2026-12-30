@@ -1,0 +1,486 @@
+{
+  "id": "perniagaan-sarawak-betong-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Pernyataan yang manakah berkaitan dengan tujuan perniagaan kepada peniaga?",
+      "choices": [
+        "Mewujudkan faedah kepada pihak pengguna",
+        "Mengagihkan barang daripada pengeluar kepada pengguna",
+        "Menjual barang dan perkhidmatan untuk mendapatkan keuntungan",
+        "Melakukan pengeluaran barang dan perkhidmatan untuk memenuhi keperluan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Gambar 1 menunjukkan sebuah organisasi perniagaan.\n\nAntara pernyataan berikut, yang manakah merupakan matlamat penubuhan organisasi tersebut?\nI Memberi perlindungan dan rawatan\nII Memaksimumkan keuntungan perniagaan\nIII Membantu golongan yang berkeperluan\nIV Menyediakan barang dan perkhidmatan secara percuma",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 1 adalah merupakan kategori dalam sektor tertier.\n\nApakah jenis perkhidmatan yang boleh dikategorikan dalam perkhidmatan X?",
+      "choices": [
+        "Perkhidmatan pengangkutan",
+        "Perkhidmatan pendidikan",
+        "Perkhidmatan profesional",
+        "Perkhidmatan swasta"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 menunjukkan perkembangan sektor perniagaan.\n\nApakah aktiviti yang berkaitan dengan Y?",
+      "choices": [
+        "Penggunaan teknologi maklumat",
+        "Penumpuan terhadap penanaman getah",
+        "Penumpuan kepada sektor perkhidmatan",
+        "Menggalakkan rakyat menceburi sektor kedua"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Maklumat di bawah berkaitan dengan sejenis pelepasan cukai yang diberikan oleh kerajaan.\n• Syarikat Catheyne Sendirian Berhad terlibat dalam pengeluaran makanan.\n• Sebahagian besar pendapatan Syarikat digunakan untuk pembelian aset bagi meningkatkan lagi operasi perniagaan.\n\nApakah jenis pelepasan cukai yang layak diterima oleh Syarikat Catheyne Sendirian Berhad?",
+      "choices": [
+        "Taraf perintis",
+        "Potongan cukai",
+        "Pengecualian cukai",
+        "Elaun pelaburan semula"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Berikut merupakan peranan agensi kerajaan.\n• Memastikan produk di pasaran menepati piawaian yang ditetapkan dan bermutu tinggi.\n• Menjalankan kajian bagi memastikan tiada penyelewengan dari segi kualiti.\n\nApakah agensi kerajaan tersebut?",
+      "choices": [
+        "MPOB",
+        "SIRIM",
+        "MARDI",
+        "TNB RESEARCH"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Bagaimanakah kerajaan membantu peniaga memajukan perniagaan mereka?\nI Memupuk kesedaran perlindungan pengguna dalam kalangan peniaga\nII Menyedarkan peniaga tentang tanggungjawab terhadap masyarakat\nIII Mengadakan latihan dan kursus dalam pengurusan perniagaan\nIV Mempromosikan keluaran tempatan di pasaran antarabangsa",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Antara berikut, yang manakah merupakan langkah perniagaan untuk mengembangkan perniagaan dalam trend mendatar?\nI Meningkatkan daya saing\nII Mengeluarkan produk baharu\nIII Sumber manusia kurang produktif\nIV Meningkatkan kesedaran politik negara",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Apakah maksud trend mendatar dalam pasaran perniagaan?",
+      "choices": [
+        "Permintaan terhadap sesuatu produk semakin meningkat.",
+        "Penawaran sesuatu perkhidmatan menunjukkan penurunan drastik.",
+        "Keadaan pasaran tidak menunjukkan sebarang perubahan yang ketara.",
+        "Keuntungan perniagaan berada pada tahap paling maksimum."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Antara berikut, yang manakah merupakan ciri-ciri objektif perniagaan yang baik?",
+      "choices": [
+        "Bersifat umum dan menyeluruh",
+        "Boleh diukur pencapaiannya",
+        "Tidak mempunyai tempoh masa",
+        "Fokus kepada keuntungan jangka pendek sahaja"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Antara berikut, faktor manakah yang diklasifikasikan sebagai faktor dalaman dalam analisis SWOT?",
+      "choices": [
+        "Sosiobudaya",
+        "Undang-undang",
+        "Sumber manusia",
+        "Perkembangan teknologi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Rajah di bawah menunjukkan trend persekitaran perniagaan.\n\nApakah jenis trend tersebut?",
+      "choices": [
+        "Trend menaik",
+        "Trend menurun",
+        "Trend mendatar",
+        "Trend bermusim"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Seorang usahawan ingin memulakan perniagaan makanan sejuk beku.\n\nApakah langkah pertama dalam proses pembentukan visi perniagaan tersebut?",
+      "choices": [
+        "Menentukan kos operasi bulanan",
+        "Menetapkan matlamat jangka panjang",
+        "Mengenal pasti pesaing utama di pasaran",
+        "Merangka strategi pemasaran media sosial"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Pernyataan yang manakah yang menerangkan tentang aspek 'M' (Measurable) dalam konsep SMART bagi penetapan objektif perniagaan?",
+      "choices": [
+        "Objektif perniagaan mesti dinyatakan secara khusus.",
+        "Pencapaian objektif boleh diukur dalam bentuk kuantitatif.",
+        "Objektif yang ditetapkan mampu dicapai jika sumber mencukupi.",
+        "Tempoh masa yang jelas ditetapkan untuk mencapai sasaran."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Kerajaan telah menaikkan kadar cukai korporat bagi semua syarikat pembuatan.\n\nApakah Kesan langsung tindakan ini terhadap persekitaran perniagaan?",
+      "choices": [
+        "Kos pengeluaran syarikat akan berkurang.",
+        "Keuntungan bersih syarikat akan menurun.",
+        "Kuasa beli pengguna akan meningkat secara mendadak.",
+        "Persaingan antara firma tempatan akan menjadi semakin sengit."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Mengapakah sesebuah organisasi perniagaan perlu menukar visi dan misi mereka?",
+      "choices": [
+        "Berlaku pertukaran kakitangan bawahan secara besar-besaran.",
+        "Prestasi jualan bulanan tidak mencapai sasaran jangka pendek.",
+        "Perubahan persekitaran ekonomi makro yang menjejaskan operasi jangka panjang.",
+        "Pesaing baharu menurunkan harga barangan mereka di pasaran tempatan."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berikut menunjukkan suatu bahagian fungsian dalam organisasi.\n\nPekerja bahagian fungsian ini bertanggungjawab memastikan proses transformasi input kepada output berjalan dengan lancar serta memenuhi spesifikasi yang ditetapkan.\n\nApakah bahagian fungsian tersebut?",
+      "choices": [
+        "Pengeluaran",
+        "Pemasaran",
+        "Pengagihan",
+        "Pembelian"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Apakah aplikasi teknologi maklumat yang digunakan untuk urusan perniagaan yang melibatkan pihak kerajaan, seperti kementerian dan jabatan kerajaan, supaya urusan perniagaan menjadi lebih cepat, menjimatkan kos, dan lebih telus?",
+      "choices": [
+        "e-dagang",
+        "e-government",
+        "e-perbankan",
+        "e-pemasaran"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut berkaitan dengan peranan satu bahagian fungsian.\n\nApakah S?",
+      "choices": [
+        "Bahagian Fungsian Pentadbiran",
+        "Bahagian Fungsian Sumber Manusia",
+        "Bahagian Fungsian Penyelidikan dan Pembangunan",
+        "Bahagian Fungsian Teknologi Maklumat dan Komunikasi"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat di bawah berkaitan dengan sebuah syarikat pembuatan.\n\nSyarikat pembuatan Aaron menghadapi masalah produktiviti rendah kerana pekerja kurang mahir dan tidak mencapai standard kerja yang ditetapkan.\n\nBahagian fungsian manakah yang paling berperanan dalam menangani masalah tersebut?",
+      "choices": [
+        "Pengeluaran",
+        "Sumber manusia",
+        "Teknologi maklumat",
+        "Khidmat pelanggan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat di bawah berkaitan dengan elemen R dalam proses komunikasi.\n\nApakah R?",
+      "choices": [
+        "Enkod",
+        "Dekod",
+        "Tindak balas",
+        "Maklum balas"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara yang berikut, organisasi luar yang manakah mempunyai hubungan dan interaksi dengan sesebuah organisasi?\nI Peguam\nII Pelabur\nIII Kerajaan\nIV Pembekal",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Antara berikut, yang manakah menunjukkan kebajikan pekerja dijaga?",
+      "choices": [
+        "Meningkatkan harga produk",
+        "Mengurangkan waktu operasi",
+        "Menyediakan kemudahan perubatan",
+        "Merekrut lebih ramai pekerja tambahan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Apakah tujuan utama penghargaan dan hukuman dalam pengurusan sumber manusia?",
+      "choices": [
+        "Memastikan prestasi pekerja sentiasa dinilai dari semasa ke semasa",
+        "Memastikan pekerja sentiasa mengutamakan visi dan misi organisasi",
+        "Mengalakkan pekerja untuk memahami tanggungjawab terhadap tugas",
+        "Mengalakkan pekerja untuk meningkatkan prestasi kerja dan lebih berdisiplin"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, yang manakah merupakan sumber fizikal dalam sesebuah perniagaan?\nI Mesin\nII Bangunan\nIII Hak cipta\nIV Paten",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Sebuah kilang makanan melakukan pemeriksaan berkala terhadap mesin pemprosesan bagi memastikan operasi berjalan lancar.\n\nApakah prosedur pengurusan sumber fizikal yang dilakukan oleh kilang tersebut?",
+      "choices": [
+        "Perlindungan paten",
+        "Pendaftaran hak cipta",
+        "Penyelenggaraan",
+        "Penjenamaan produk"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Antara berikut, yang manakah merupakan sumber teknologi dalam sesebuah perniagaan?\nI Lesen perisian\nII Hak cipta\nIII Kenderaan penghantaran\nIV Mesin pengeluaran",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Sebuah pasar raya menggunakan sistem kod bar dan mesin pengimbas harga. Pada masa yang sama, pasar raya tersebut memastikan stok barang disusun dengan teratur dan diperiksa secara berkala.\n\nApakah kesan gabungan pengurusan sumber fizikal dan teknologi tersebut?",
+      "choices": [
+        "Kos perniagaan meningkat tanpa kawalan",
+        "Operasi perniagaan menjadi lebih cekap",
+        "Pekerja tidak perlu menjalankan tugas harian",
+        "Perniagaan tidak lagi memerlukan pelanggan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Antara berikut, yang manakah merupakan sumber pembiayaan dalaman perniagaan?\nI Simpanan pemilik\nII Untung tertahan\nIII Pinjaman bank\nIV Overdraf",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut berkaitan dengan keperluan pembiayaan sebuah perniagaan.\n\nPuan Salmah ingin membuka kedai kek. Beliau memerlukan wang untuk membeli ketuhar, peti sejuk dan bahan mentah.\n\nApakah keperluan pembiayaan yang paling tepat bagi situasi tersebut?",
+      "choices": [
+        "Membayar dividen kepada pemegang saham",
+        "Menutup semua cawangan perniagaan",
+        "Membeli aset dan modal pusingan",
+        "Mengurangkan jumlah pelanggan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, yang manakah merupakan kelebihan menggunakan pembiayaan dalaman?\nI Tidak perlu membayar faedah\nII Tidak perlu membuat pinjaman daripada pihak luar\nIII Jumlah pembiayaan sentiasa besar\nIV Mudah mendapat kelulusan bank",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Syarikat Rasa Manis Enterprise ingin membeli sebuah van penghantaran untuk mengembangkan perkhidmatan penghantaran kek. Syarikat tersebut tidak mampu membayar harga penuh secara tunai.\n\nApakah sumber pembiayaan paling sesuai untuk syarikat tersebut?",
+      "choices": [
+        "Jualan tunai harian",
+        "Simpanan peribadi",
+        "Untung tertahan",
+        "Sewa beli"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Maklumat berikut diambil daripada buku perniagaan Syarikat Budin Sdn. Bhd. bagi tahun berakhir 31 Disember 2019.\n\nBerapakah nilai untung bersih?",
+      "choices": [
+        "RM11,395",
+        "RM10,500",
+        "RM8,995",
+        "RM8,895"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Dokumen berikut merupakan format penyata aliran tunai.\n\nApakah contoh item bagi F dan G?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      },
+      "optionFigure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q34-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Pernyataan manakah yang menerangkan kos tetap?",
+      "choices": [
+        "Kos bahan mentah adalah kos tetap",
+        "Kos yang berkadaran dengan tingkat keluaran",
+        "Kos yang tidak berubah dalam jangka panjang",
+        "Kos yang malar walaupun tingkat pengeluaran sifar"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Antara yang berikut, yang manakah kepentingan penyata kewangan kepada pihak-pihak tertentu dalam perniagaan?",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-sarawak-betong-2026/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Pernyataan berikut berkaitan dengan seorang usahawan, Osman.\n\nOsman merupakan usahawan yang dapat mereka cipta suatu keluaran baharu.\n\nCiri yang manakah berkaitan dengan keperibadian Osman?",
+      "choices": [
+        "Tabah",
+        "Kreatif",
+        "Inovatif",
+        "Pandai mengambil peluang"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Apakah peranan usahawan kepada masyarakat?",
+      "choices": [
+        "Meningkatkan nilai sumber",
+        "Mewujudkan kerjasama serantau",
+        "Menyediakan pelbagai jenis barang",
+        "Mempercepatkan proses pembangunan ekonomi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Situasi yang manakah menggambarkan stok bergerak pantas?",
+      "choices": [
+        "Kedai Perabot Yap menerima tempahan 50 set meja makan",
+        "Datin Rafidah membeli barang kemas mengikut trend terkini",
+        "Pak Kulop menjual 30 ekor ayam di pasar tani setiap hari.",
+        "Encik Prabu menjual lima buah kereta dalam sebulan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Mengapakah sesuatu pemilihan lokasi yang sesuai amat penting kepada seorang usahawan?",
+      "choices": [
+        "Memudahkan promosi",
+        "Meminimumkan kos sewa",
+        "Dapat memperkenalkan produk",
+        "Dapat memaksimumkan jualan dan untung"
+      ],
+      "answer": 3
+    }
+  ]
+}

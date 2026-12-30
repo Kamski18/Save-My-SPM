@@ -1,16 +1,19 @@
 import { useEffect, useState } from 'react'
+import { useT } from './i18n'
+import { errorText } from './said-error'
 import { addFriend, listFriends, removeFriend } from './friends'
 
 // One account's friends list, shared by the account and community pages.
 // `friends` is null while it loads.
 export function useFriends(ownerId) {
+  const { t } = useT()
   const [friends, setFriends] = useState(null)
   const [busy, setBusy] = useState(false)
-  const [error, setError] = useState('')
+  const [error, setError] = useState(null)
 
   useEffect(() => {
     setFriends(null)
-    setError('')
+    setError(null)
     if (!ownerId) return undefined
     let live = true
     listFriends(ownerId)
@@ -18,7 +21,7 @@ export function useFriends(ownerId) {
       .catch((err) => {
         if (!live) return
         setFriends([])
-        setError(err.message)
+        setError(err)
       })
     return () => {
       live = false
@@ -27,12 +30,12 @@ export function useFriends(ownerId) {
 
   async function run(action) {
     setBusy(true)
-    setError('')
+    setError(null)
     try {
       await action()
       return true
     } catch (err) {
-      setError(err.message)
+      setError(err)
       return false
     } finally {
       setBusy(false)
@@ -42,7 +45,7 @@ export function useFriends(ownerId) {
   return {
     friends,
     busy,
-    error,
+    error: error ? errorText(error, t) : '',
     add: (name) =>
       run(async () => {
         const friend = await addFriend(ownerId, name)

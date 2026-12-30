@@ -1,0 +1,540 @@
+{
+  "id": "matematik-perlis-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Ungkapkan $111010_2$ sebagai suatu nombor dalam asas sembilan.\nExpress $111010_2$ as a number in base nine.",
+      "choices": [
+        "$54_9$",
+        "$58_9$",
+        "$60_9$",
+        "$64_9$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Dalam suatu ujian, Aida mendapat markah $112_8$ dan $1100_4$ bagi subjek Sains dan Matematik. Hitung purata markah yang diperoleh oleh Aida, dalam asas sepuluh.\nIn a test, Aida obtained $112_8$ and $1100_4$ marks in Science and Mathematics subjects. Calculate the mean mark obtained by Aida, in base ten.",
+      "choices": [
+        "$76$",
+        "$77$",
+        "$82$",
+        "$84$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Diberi $x^{-2} = 6$, tentukan nilai bagi $x^4$.\nGiven $x^{-2} = 6$, determine the value of $x^4$.",
+      "choices": [
+        "$\\dfrac{1}{6}$",
+        "$\\dfrac{1}{36}$",
+        "$6$",
+        "$36$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Diberi empat sebutan pertama bagi suatu jujukan nombor ialah $10, x, -6, -14, \\dots$. Tentukan nilai $x$.\nGiven the first four numbers in a number sequence is $10, x, -6, -14, \\dots$. Determine the value of $x$.",
+      "choices": [
+        "$-8$",
+        "$-2$",
+        "$2$",
+        "$8$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan sebuah bekas bertutup yang berbentuk kubus. Lokman mengisi air di dalam tangki ini sehingga penuh. Isipadu air yang dapat disimpan oleh Lokman di dalam tangki ini ialah 2744 cm³.\nDiagram 1 shows a closed cubical container. Lokman filled the tank with water until it was full. The volume of water that Lokman could store in the tank was 2744 cm³.\n\nHitung jumlah luas permukaan, dalam cm², tangki tersebut.\nCalculate the total surface area, in cm², of the water tank.",
+      "choices": [
+        "$504$",
+        "$784$",
+        "$980$",
+        "$1176$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q5.webp",
+        "alt": "Diagram for Question 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Jadual 1 menunjukkan pendapatan dan perbelanjaan bagi Mawar dalam Ogos.\nTable 1 shows the income and expenses for Mawar in August.\n\n> • Pendapatan Aktif / Active income: RM5 000\n> • Pendapatan Pasif / Passive income: RM1 500\n> • Perbelanjaan Tetap / Fixed expenses: RM2 500\n> • Perbelanjaan Tidak Tetap / Variable expenses: RM500\n\nPada bulan September, bayaran ansuran bulanan pinjaman bank sebanyak RM500 telah tamat. Namun perbelanjaan tidak tetap Mawar meningkat sebanyak 20%. Hitung aliran tunai Mawar bagi bulan September.\nIn September, her monthly bank installment payment of RM500 has ended. However, Mawar's variable expenses increased by 20%. Calculate Mawar's cash flow for September.",
+      "choices": [
+        "RM2 900",
+        "RM3 100",
+        "RM3 500",
+        "RM3 900"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Khalish memiliki sebuah pangsapuri di Pulau Pinang. Sewa pangsapuri itu dianggarkan pada RM1 500 sebulan dan dia membayar RM810 setahun untuk cukai pintu. Hitung kadar cukai pintu bagi pangsapuri itu.\nKhalish owns an apartment in Pulau Pinang. The rent for the apartment is estimated at RM1 500 per month and he pays RM810 per year for the property assessment tax. Calculate the property assessment tax rate for the apartment.",
+      "choices": [
+        "$4.0\\%$",
+        "$4.5\\%$",
+        "$4.8\\%$",
+        "$5.4\\%$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Faizul membeli polisi insurans motor pihak ketiga untuk keretanya. Antara situasi berikut, yang manakah dilindungi oleh polisi tersebut?\nFaizul bought a third-party motor insurance policy for his car. Which of the following situations is covered by the policy?",
+      "choices": [
+        "Kereta Faizul dicuri. / Faizul's car was stolen.",
+        "Kos baik pulih kereta yang dilanggar oleh Faizul. / The repair cost of the car hit by Faizul.",
+        "Kos baik pulih kereta Faizul akibat kemalangan. / The repair cost of Faizul's car due to accident.",
+        "Kos rawatan kecederaan yang dialami oleh Faizul. / The cost of treatment for the injuries suffered by Faizul."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 2 menunjukkan maklumat kenderaan Zaimi yang ingin diinsuranskan di Ipoh. Jadual 2 menunjukkan kadar yang dikenakan bagi RM1 000 yang pertama daripada jumlah yang diinsuranskan bagi polisi komprehensif.\nDiagram 2 shows the information of Zaimi's car that needs to be insured in Ipoh. Table 2 shows the rate charged for the first RM1 000 of the sum insured for comprehensive policy.\n\nHitung premium kasar bagi kereta Zaimi di bawah polisi insurans komprehensif.\nCalculate the gross premium of Zaimi's car under the comprehensive policy.\n\n> Rumus mengira premium asas polisi komprehensif bagi Semenanjung Malaysia = Kadar bagi RM1 000 yang pertama + RM26 bagi setiap RM1 000 atau sebahagian daripada itu bagi nilai yang melebihi RM1 000 yang pertama.\n> The formula to calculate the basic premium of the comprehensive policy for Peninsular Malaysia = Rate for the first RM1 000 + RM26 for each RM1 000 or part thereof on value exceeding the first RM1 000.",
+      "choices": [
+        "RM2 686.60",
+        "RM2 653.10",
+        "RM2 014.95",
+        "RM1 989.83"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Diberi $\\dfrac{x + 1}{2} - (1 - x) = 3$, hitung nilai $x$.\nGiven that $\\dfrac{x + 1}{2} - (1 - x) = 3$, calculate the value of $x$.",
+      "choices": [
+        "$\\dfrac{7}{3}$",
+        "$\\dfrac{5}{3}$",
+        "$-\\dfrac{5}{3}$",
+        "$-\\dfrac{7}{3}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Ungkapkan $\\dfrac{5k}{4} - \\dfrac{2k^2 - 1}{2k}$ sebagai satu pecahan tunggal dalam bentuk termudah.\nExpress $\\dfrac{5k}{4} - \\dfrac{2k^2 - 1}{2k}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\dfrac{k^2 - 2}{4k}$",
+        "$\\dfrac{k^2 + 2}{4k}$",
+        "$\\dfrac{k - 4}{4}$",
+        "$\\dfrac{k + 4}{4}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 3 menunjukkan sebuah trapezium $PQRS$ yang dilukis pada satah Cartes. $PQ$ adalah selari dengan $SR$ dan $O$ ialah asalan.\nDiagram 3 shows a trapezium $PQRS$ drawn on a Cartesian plane. $PQ$ is parallel to $SR$ and $O$ is the origin.\n\nCari pintasan-$x$ bagi garis lurus $PQ$.\nFind the $x$-intercept of the straight line $PQ$.",
+      "choices": [
+        "$12$",
+        "$-12$",
+        "$3$",
+        "$-3$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Tentukan koordinat titik minimum daripada graf fungsi kuadratik $f(x) = x^2 - 4x + 3$.\nDetermine the coordinates of the minimum point from the graph of the quadratic function $f(x) = x^2 - 4x + 3$.",
+      "choices": [
+        "$(2, -1)$",
+        "$(-2, 15)$",
+        "$(1, 0)$",
+        "$(3, 0)$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Antara rantau berlorek berikut, yang manakah memuaskan sistem ketaksamaan linear $x \\le 0$, $y \\le 0$ dan $x + y \\ge -2$?\nWhich of the following shaded regions satisfies the system of linear inequalities $x \\le 0$, $y \\le 0$ and $x + y \\ge -2$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 4 menunjukkan graf jarak-masa bagi perjalanan Azri dari rumahnya ke kedai runcit.\nDiagram 4 shows a distance-time graph for Azri's journey from his house to grocery store.\n\nHitung purata laju, dalam m min⁻¹, bagi keseluruhan perjalanan Azri.\nCalculate the average speed, in m min⁻¹, for the whole journey of Azri.",
+      "choices": [
+        "$90.91$",
+        "$66.67$",
+        "$55.56$",
+        "$33.33$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 5 menunjukkan graf laju-masa perjalanan pulang Hazen dalam latihan berbasikal bagi suatu hari tertentu.\nDiagram 5 shows the speed-time graph Hazen's return journey in cycling training for a certain day.\n\nHitung laju purata, dalam km j⁻¹, bagi keseluruhan perjalanan.\nCalculate the average speed, in km h⁻¹, for the whole journey.",
+      "choices": [
+        "$30$",
+        "$40$",
+        "$50$",
+        "$60$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Diberi bahawa $w$ berubah secara langsung dengan punca kuasa tiga $x$. Ungkapkan $w$ dalam sebutan $x$.\nGiven that $w$ varies directly as the cube roots of $x$. Express $w$ in terms of $x$.",
+      "choices": [
+        "$w = k\\sqrt{x}$",
+        "$w = kx^2$",
+        "$w = k\\sqrt[3]{x}$",
+        "$w = kx^3$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Diberi bahawa $D$ berubah secara songsang dengan $E$ dan $E = 4F - 3$. Ungkapkan $D$ dalam sebutan $F$.\nGiven that $D$ varies inversely as $E$ and $E = 4F - 3$. Express $D$ in term of $F$.",
+      "choices": [
+        "$D = k(4F - 3)$",
+        "$D = \\dfrac{k}{4F - 3}$",
+        "$D = \\dfrac{k}{E}$",
+        "$D = \\dfrac{1}{k(4F - 3)}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Jadual 3 menunjukkan perubahan tiga kuantiti, $R$, $S$ dan $T$. Diberi $R$ berubah secara songsang dengan punca kuasa dua $S$ dan kuasa tiga $T$.\nTable 3 shows the change of three quantities, $R$, $S$ and $T$. Given $R$ varies inversely with the square root of $S$ and cube of $T$.\n\n> • $R$: $5$, $x$, $6$\n> • $S$: $9$, $36$, $y$\n> • $T$: $2$, $1$, $1$\n\nHitung nilai $x$ dan nilai $y$.\nCalculate the value of $x$ and value of $y$.",
+      "choices": [
+        "$x = 15,\\ y = 15$",
+        "$x = 15,\\ y = 225$",
+        "$x = 20,\\ y = 20$",
+        "$x = 20,\\ y = 400$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Diberi\nGiven\n\n$$\\begin{pmatrix} x & 6 \\\\ 1 & -2 \\end{pmatrix} + \\begin{pmatrix} -6 & 7 \\\\ 3 & y - 1 \\end{pmatrix} = \\begin{pmatrix} 3 & 13 \\\\ 4 & 4 \\end{pmatrix}$$\n\nCari $x$ dan $y$.\nFind $x$ and $y$.",
+      "choices": [
+        "$x = 3,\\ y = 3$",
+        "$x = 3,\\ y = 7$",
+        "$x = 9,\\ y = 3$",
+        "$x = 9,\\ y = 7$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Diberi bahawa matriks $A = \\begin{pmatrix} 3 & 5 \\\\ x & 2 + y \\end{pmatrix}$ dan matriks $B = \\begin{pmatrix} 3 & 5 \\\\ 9 & -2 \\end{pmatrix}$. Tentukan nilai $x$ dan nilai $y$ jika $A = B$.\nGiven that matrix $A = \\begin{pmatrix} 3 & 5 \\\\ x & 2 + y \\end{pmatrix}$ and matrix $B = \\begin{pmatrix} 3 & 5 \\\\ 9 & -2 \\end{pmatrix}$. Determine the values of $x$ and of $y$ if $A = B$.",
+      "choices": [
+        "$x = -5,\\ y = 7$",
+        "$x = -2,\\ y = 7$",
+        "$x = 3,\\ y = 5$",
+        "$x = 9,\\ y = -4$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 6 ialah pentagon sekata $DEFGH$.\nDiagram 6 shows a regular pentagon $DEFGH$.\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "$32$",
+        "$36$",
+        "$72$",
+        "$108$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 7 menunjukkan sebuah bulatan berpusat $O$. Bulatan ini dibahagikan kepada lapan sektor yang sama saiz. $X$ ialah lokus bagi satu titik yang bergerak dengan keadaan sentiasa sama jarak dari titik $S$ dan titik $W$.\nDiagram 7 shows a circle with centre $O$. The circle is divided into eight equal sectors. $X$ is the locus of a point that moves at a constant distance from points $S$ and $W$.\n\nAntara berikut yang manakah mewakili lokus $X$?\nWhich of the following represent the locus of $X$?",
+      "choices": [
+        "Garis $PT$ / Line $PT$",
+        "Garis $QU$ / Line $QU$",
+        "Garis $VR$ / Line $VR$",
+        "Garis $WS$ / Line $WS$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 8 menunjukkan dua buah trapezium yang dilukis pada suatu satah Cartes. Trapezium $L'$ ialah imej bagi trapezium $L$ di bawah suatu pembesaran.\nDiagram 8 shows two trapeziums drawn on a Cartesian plane. Trapezium $L'$ is the image of the trapezium $L$ under an enlargement transformation.\n\nAntara titik A, B, C dan D, yang manakah pusat pembesaran ini?\nWhich of the points, A, B, C and D, is the centre of the enlargement?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 9 menunjukkan sebuah rombus $RSTV$ dan segi tiga bersudut tegak $TUV$. $RVU$ ialah garis lurus.\nDiagram 9 shows a rhombus $RSTV$ and a right-angled triangle $TUV$. $RVU$ is a straight line.\n\nHitung luas seluruh rajah, dalam cm².\nCalculate the area of the whole diagram, in cm².",
+      "choices": [
+        "$104$",
+        "$124$",
+        "$128$",
+        "$148$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Dalam Rajah 10, $PQR$ ialah imej bagi $STU$ di bawah gabungan transformasi $MN$.\nIn Diagram 10, $PQR$ is the image of $STU$ under the combined transformation $MN$.\n\nAntara berikut, yang manakah betul?\nWhich of the following is correct?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q26.webp",
+        "alt": "Diagram for Question 26"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-perlis-2025/q26-2.webp",
+          "alt": "Diagram for Question 26"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 11 menunjukkan satu bulatan unit berpusat $O$. Titik $P$ dan titik $Q$ terletak pada lengkok bulatan itu.\nDiagram 11 shows a unit circle with centre $O$. Point $P$ and point $Q$ lie on the arc of the circle.\n\nCari nilai $\\tan x + \\sin y$.\nFind the value of $\\tan x + \\sin y$.",
+      "choices": [
+        "$3.04$",
+        "$1.72$",
+        "$1.53$",
+        "$1.40$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 12 menunjukkan graf yang mewakili suatu fungsi trigonometri.\nDiagram 12 shows a graph that represents a trigonometric function.\n\nAntara berikut, yang manakah fungsi trigonometri yang mewakili graf itu?\nWhich of the following trigonometric function that represent the graph?",
+      "choices": [
+        "$y = \\sin x$",
+        "$y = \\sin 2x$",
+        "$y = 2\\sin x$",
+        "$y = 2\\sin 2x$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Antara berikut, yang manakah merupakan akas bagi implikasi \"Jika 16 ialah gandaan bagi 8, maka 16 ialah gandaan bagi 4\"?\nWhich of the following is a converse for implication \"If 16 is a multiple of 8, then 16 is a multiple of 4\"?",
+      "choices": [
+        "Jika 16 bukan gandaan bagi 4, maka 16 bukan gandaan bagi 8 / If 16 is not a multiple of 4, then 16 is not a multiple of 8",
+        "Jika 16 bukan gandaan bagi 8, maka 16 bukan gandaan bagi 4 / If 16 is not a multiple of 8, then 16 is not a multiple of 4",
+        "Jika 16 ialah gandaan bagi 4, maka 16 ialah gandaan bagi 8 / If 16 is a multiple of 4, then 16 is a multiple of 8",
+        "Jika 8 ialah gandaan bagi 16, maka 4 ialah gandaan bagi 16 / If 8 is a multiple of 16, then 4 is a multiple of 16"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 13 menunjukkan tiga susunan pertama kubus yang sama saiz. Diberi bahawa panjang sisi setiap kubus ialah 4 cm.\nDiagram 13 shows the first three arrangements of cubes of the same size. It is given that the length of each cube is 4 cm.\n\nTentukan susunan ke berapa yang mempunyai jumlah isipadu sebanyak 704 cm³.\nDetermine the number of arrangements that have a total volume of 704 cm³.",
+      "choices": [
+        "$3$",
+        "$6$",
+        "$9$",
+        "$11$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Diberi set semesta $\\xi = J \\cup K \\cup L$, set $J = \\{2, 3, 5, 7\\}$, set $K = \\{2, 3, 6, 10\\}$ dan set $L = \\{1, 3, 5, 7, 9\\}$. Senaraikan unsur bagi $(J \\cap L)'$.\nGiven the universal set $\\xi = J \\cup K \\cup L$, set $J = \\{2, 3, 5, 7\\}$, set $K = \\{2, 3, 6, 10\\}$ and set $L = \\{1, 3, 5, 7, 9\\}$. List the elements of $(J \\cap L)'$.",
+      "choices": [
+        "$\\{3, 5, 7\\}$",
+        "$\\{2, 3, 6, 10\\}$",
+        "$\\{2, 6, 9, 10\\}$",
+        "$\\{1, 2, 6, 9, 10\\}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 14 ialah gambar rajah Venn yang menunjukkan set semesta, $\\xi = \\{$murid Tingkatan 5$\\}$, set $G = \\{$murid yang bermain gitar$\\}$, set $H = \\{$murid yang bermain piano$\\}$.\nDiagram 14 is a Venn diagram showing the universal set, $\\xi = \\{$Form 5 students$\\}$, set $G = \\{$students who play guitar$\\}$, set $H = \\{$students who play piano$\\}$.\n\nDiberi $n(\\xi) = 38$, $n(G) = 18$, $n(H) = 10$ dan $n(G \\cap H) = 5$, cari bilangan murid yang tidak bermain kedua-dua alat muzik itu.\nGiven $n(\\xi) = 38$, $n(G) = 18$, $n(H) = 10$ and $n(G \\cap H) = 5$, find the number of students who do not play both musical instruments.",
+      "choices": [
+        "$19$",
+        "$17$",
+        "$15$",
+        "$13$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 15 menunjukkan sebuah graf tak terarah.\nDiagram 15 shows an undirected graph.\n\nAntara berikut yang manakah mewakili set tepi dan jumlah darjah yang betul?\nWhich of the following represents the correct set of edges and the sum of degrees?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q33.webp",
+        "alt": "Diagram for Question 33"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-perlis-2025/q33-2.webp",
+          "alt": "Diagram for Question 33"
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "stem": "Min wang saku bagi 6 orang murid ialah RM6.40. Adam dan Kamalia telah menyertai kumpulan ini. Wang saku Adam ialah RM7 dan wang saku Kamalia ialah RM5. Hitung min wang saku baharu, dalam RM, murid tersebut.\nThe mean pocket money of 6 students is RM6.40. Adam and Kamalia have joined this group. Adam's pocket money is RM7 and Kamalia's pocket money is RM5. Calculate the new mean of pocket money, in RM, of the students.",
+      "choices": [
+        "$4.36$",
+        "$6.13$",
+        "$6.30$",
+        "$8.40$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 16 ialah suatu set data yang menunjukkan jisim bagi enam orang murid.\nDiagram 16 is a set of data showing the masses of six students.\n\n$$48\\text{ kg},\\ 50\\text{ kg},\\ 45\\text{ kg},\\ 46\\text{ kg},\\ 50\\text{ kg},\\ 52\\text{ kg}$$\n\nTentukan median.\nDetermine the median.",
+      "choices": [
+        "45 kg",
+        "49 kg",
+        "50 kg",
+        "52 kg"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Sebuah kotak mengandungi 120 biji buah yang terdiri daripada 40 biji limau, 48 biji epal dan selebihnya ialah buah mangga. Selepas 3 hari, 10 biji limau didapati rosak dan dikeluarkan daripada kotak. Jika sebiji buah dipilih secara rawak daripada kotak itu, cari kebarangkalian bahawa buah itu bukan buah mangga.\nA $\\dfrac{39}{55}$",
+      "choices": [
+        "box contains 120 fruits consisting of 40 limes, 48 apples and the rest are mangoes. After 3 days, 10 limes are found to be spoiled and are removed from the box. If a fruit is selected at random from the box, find the probability that the fruit is not a mango.",
+        "$\\dfrac{13}{20}$",
+        "$\\dfrac{11}{15}$",
+        "$\\dfrac{4}{5}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 17 menunjukkan plot titik bagi skor kuiz STEM sekumpulan 20 orang murid.\nDiagram 17 shows a dot plot of STEM quiz scores of a group of 20 students.\n\nTentukan mod bagi data itu.\nDetermine the mode of the data.",
+      "choices": [
+        "$10$",
+        "$11$",
+        "$12$",
+        "$13$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Markah Matematik bagi lapan orang murid Kelas 3 Bestari telah dicatatkan sebagai $45, 59, 35, 80, 72, 54, 65$ dan $89$. Tentukan varians bagi data tersebut.\nThe Mathematics scores of eight students of 3 Bestari Class students were recorded as $45, 59, 35, 80, 72, 54, 65$ and $89$. Determine the variance for the data.",
+      "choices": [
+        "$16.78$",
+        "$62.38$",
+        "$281.48$",
+        "$282.11$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 18 ialah gambar rajah Venn yang menunjukkan hubungan antara set $E$, $F$, $G$ dan $H$. Diberi set semesta, $\\xi = E \\cup F \\cup G \\cup H$.\nDiagram 18 is a Venn diagram that shows the relationship between set $E$, $F$, $G$ and $H$. It is given the universal set, $\\xi = E \\cup F \\cup G \\cup H$.\n\nAntara berikut, yang manakah ialah peristiwa tidak saling eksklusif?\nWhich of the following is a non-mutually exclusive event?",
+      "choices": [
+        "$E$ dan $F$ / $E$ and $F$",
+        "$E$ dan $H$ / $E$ and $H$",
+        "$F$ dan $G$ / $F$ and $G$",
+        "$G$ dan $H$ / $G$ and $H$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 19 menunjukkan ogif bagi bilangan buku yang dibaca oleh 60 orang murid dalam bulan Jun.\nDiagram 19 shows an ogive of books read by 60 of students in June.\n\nAntara plot kotak berikut, yang manakah mewakili ogif tersebut?\nWhich of the following box plots represents the ogive?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-perlis-2025/q40.webp",
+        "alt": "Diagram for Question 40"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-perlis-2025/q40-2.webp",
+          "alt": "Diagram for Question 40"
+        }
+      ]
+    }
+  ]
+}

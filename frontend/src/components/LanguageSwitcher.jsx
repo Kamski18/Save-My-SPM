@@ -39,7 +39,7 @@ export default function LanguageSwitcher({ compact = false, className = '' }) {
       role="radiogroup"
       aria-label={t('language')}
       data-testid="language-switcher"
-      className={`inline-flex h-10 items-center rounded-full border-2 border-graphite/15 bg-paper p-0.5 dark:border-rule-dark dark:bg-surface-dark ${className}`}
+      className={`inline-flex h-11 items-center rounded-full md:h-10 border-2 border-graphite/15 bg-paper p-0.5 dark:border-rule-dark dark:bg-surface-dark ${className}`}
     >
       {LANGUAGES.map((language) => {
         const active = language.code === lang
@@ -56,7 +56,7 @@ export default function LanguageSwitcher({ compact = false, className = '' }) {
             className={`tap h-full rounded-full px-3 font-print text-[15px] leading-none transition-colors ${
               active
                 ? 'bg-highlight-yellow text-graphite dark:bg-highlight-yellow/25 dark:text-paper'
-                : 'text-graphite/60 hover:text-graphite dark:text-paper/50 dark:hover:text-paper'
+                : 'text-graphite-soft hover:text-graphite dark:text-paper/70 dark:hover:text-paper'
             }`}
           >
             {compact ? language.short : language.label}

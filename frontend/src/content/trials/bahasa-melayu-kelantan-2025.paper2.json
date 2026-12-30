@@ -1,0 +1,704 @@
+{
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan lima kata bilangan. Kemudian bina satu ayat anda sendiri daripada setiap kata bilangan tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya. Anda tidak boleh menggunakan perkataan itu sebagai peribahasa atau nama khas.",
+              "marks": 8,
+              "text": "Lengkapkan petikan dengan kata bilangan yang sesuai:\n\n1. AI menjadi {{1}} elemen penting dalam bidang sains.\n2. {{2}} cabang sains mendapat manfaat besar daripada AI.\n3. Integrasi AI membawa {{3}} perubahan kepada cara eksperimen dijalankan.\n4. {{4}} pelajar dapat menjalankan eksperimen kimia dalam persekitaran simulasi yang selamat.\n5. AI dapat memproses dan menganalisis {{5}} data dengan cepat dan tepat.\n\nBina satu ayat bagi setiap kata bilangan yang dipilih.",
+              "answers": [
+                "satu",
+                "Semua",
+                "Pelbagai",
+                "Setiap",
+                "beratus-ratus"
+              ],
+              "bank": [
+                "satu",
+                "Semua",
+                "Pelbagai",
+                "Setiap",
+                "beratus-ratus",
+                "dua",
+                "beberapa",
+                "seluruh",
+                "seorang"
+              ],
+              "scheme": [
+                "(i) satu – kata bilangan tentu",
+                "(ii) Semua – kata bilangan tak tentu",
+                "(iii) Pelbagai – kata bilangan tak tentu",
+                "(iv) Setiap – kata bilangan pisahan",
+                "(v) beratus-ratus – kata bilangan himpunan"
+              ],
+              "schemeNote": "Mana-mana 5 kata bilangan x 1 markah. Bina ayat x 1 markah setiap satu. [Maksimum: 8 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q1-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca dialog di bawah dengan teliti. Kemudian, nyatakan jenis ayat bagi setiap ayat yang berikut.",
+              "marks": 6,
+              "text": "Tentukan jenis ayat bagi setiap ayat yang berikut:\n\n1. {{1}} — \"Siapakah individu yang menjadi sumber inspirasi dalam kehidupan anda?\"\n2. {{2}} — \"Individu yang menjadi sumber inspirasi dalam kehidupan saya ialah ayah saya.\"\n3. {{3}} — \"Wah, beruntungnya saudara kerana mempunyai bapa yang hebat!\"\n4. {{4}} — \"Adakah anda juga bercita-cita untuk menjadi seorang doktor?\"\n5. {{5}} — \"Saya memang bercita-cita untuk menjadi seorang doktor.\"\n6. {{6}} — \"Belajarlah dengan bersungguh-sungguh untuk mencapai cita-cita tersebut.\"",
+              "answers": [
+                "Ayat tanya",
+                "Ayat penyata",
+                "Ayat seruan",
+                "Ayat tanya",
+                "Ayat penyata",
+                "Ayat perintah"
+              ],
+              "bank": [
+                "Ayat tanya",
+                "Ayat penyata",
+                "Ayat seruan",
+                "Ayat perintah",
+                "Ayat majmuk",
+                "Ayat pasif"
+              ],
+              "scheme": [
+                "(i) Ayat tanya",
+                "(ii) Ayat penyata",
+                "(iii) Ayat seruan",
+                "(iv) Ayat tanya",
+                "(v) Ayat penyata",
+                "(vi) Ayat perintah"
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q2-dialog.webp",
+                "alt": "Dialog",
+                "caption": "Dialog"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Petikan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan itu. Anda perlu menulis kesalahan-kesalahan yang dikenal pasti dan membuat pembetulannya.",
+              "marks": 10,
+              "text": "BAHAN 1:\n1. Iklan Jawatan Kosong Personel Misteri (MYSTEP) ini dikeluarkan pada {{1}} 2025.\n2. Permohonan dibuka kepada semua {{2}} Malaysia.\n3. Bantuan kewangan {{3}} oleh kerajaan kepada peserta yang terpilih.\n4. Peserta perlu mengemukakan {{4}} sebelum tarikh tutup.\n5. Program ini terbuka kepada belia lelaki {{5}} perempuan.\n6. Kelayakan akademik yang ditetapkan adalah {{6}} bidang teknikal dan kemahiran komunikasi (ICT).\n\nBAHAN 2:\n7. Kadar {{7}} dalam kalangan graduan universiti menjadi isu utama.\n8. Kerajaan bekerjasama dengan {{8}} kerjaya untuk menyelesaikan masalah ini.\n9. Kerajaan perlu {{9}} program latihan dan bengkel kemahiran.\n10. Program ini dapat meningkatkan {{10}} graduan dalam bidang teknikal.\n11. Kerajaan juga komited untuk membantu graduan {{11}} sektor pekerjaan.",
+              "answers": [
+                "oktober",
+                "warganegara",
+                "disediakan",
+                "permohonan",
+                "atau",
+                "dalam",
+                "pengangguran",
+                "agensi",
+                "melaksanakan",
+                "kemahiran",
+                "kepada"
+              ],
+              "bank": [
+                "oktober",
+                "warganegara",
+                "disediakan",
+                "permohonan",
+                "atau",
+                "dalam",
+                "pengangguran",
+                "agensi",
+                "melaksanakan",
+                "kemahiran",
+                "kepada",
+                "October",
+                "warga negara",
+                "tersedia",
+                "permintaan",
+                "dan",
+                "di dalam",
+                "penganguran",
+                "ajensi",
+                "dilaksanakan",
+                "kebolehan",
+                "pada"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "(i) October – oktober",
+                "(ii) warga negara – warganegara",
+                "(iii) di dalam – dalam",
+                "(iv) tersedia – disediakan",
+                "(v) permintaan – permohonan",
+                "(vi) dan – atau",
+                "Bahan 2:",
+                "(i) penganguran – pengangguran",
+                "(ii) ajensi – agensi",
+                "(iii) dilaksanakan – melaksanakan",
+                "(iv) kebolehan – kemahiran",
+                "(v) pada – kepada"
+              ],
+              "schemeNote": "[Maksimum: 10 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q3-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2025/q3-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu Klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah bentuk dan maksud asalnya.",
+              "marks": 5,
+              "text": "Raja bertitah, \"{{1}} tidak mahu laksamana berjauhan daripada beta. Jika Laksamana pergi berkawal, {{2}} yang akan menemani beta di istana ini? Beta hanya mengharapkan Laksamana.\" Laksamana {{3}} diri apabila mendengar titah raja sedemikian itu.\n\nBeberapa hari {{4}}, semua orang kaya dan saudagar telah habis kehilangan harta benda kerana {{5}}.",
+              "answers": [
+                "Beta",
+                "siapakah",
+                "mendiamkan",
+                "kemudian",
+                "kecurian"
+              ],
+              "bank": [
+                "Beta",
+                "siapakah",
+                "mendiamkan",
+                "kemudian",
+                "kecurian",
+                "Patik",
+                "apakah",
+                "berdiam",
+                "selepas",
+                "kebakaran"
+              ],
+              "scheme": [
+                "Raja bertitah, \"Beta tidak mahu laksamana berjauhan daripada beta. Jika Laksamana pergi berkawal, siapakah yang akan menemani beta di istana ini? Beta hanya mengharapkan Laksamana.\" Laksamana mendiamkan diri apabila mendengar titah raja sedemikian itu. Beberapa hari kemudian, semua orang kaya dan saudagar telah habis kehilangan harta benda kerana kecurian. Lalu mereka datang menghadap raja. Raja tidak mampu berkata apa-apa."
+              ],
+              "schemeNote": "[Maksimum: 5 markah] Ayat disalin bulat-bulat: 0 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q4-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Isi tempat kosong dengan peribahasa yang sesuai.",
+              "marks": 6,
+              "text": "Perpaduan kaum di negara ini amat penting untuk menjamin keamanan dan kestabilan negara. Tanpa perpaduan, negara akan berada dalam keadaan genting, seperti {{1}}. Oleh itu, rakyat hendaklah menjadi warga yang bertanggungjawab dan bersatu padu. Golongan muda, iaitu {{2}}, perlulah memainkan peranan yang amat penting dalam membina masa depan negara. Jika kita benar-benar mahu melibatkan tenaga mereka dalam apa jua bidang sekalipun, {{3}}.",
+              "answers": [
+                "telur di hujung tanduk",
+                "pemuda harapan bangsa, pemudi tiang negara",
+                "di mana ada kemahuan, di situ ada jalan"
+              ],
+              "bank": [
+                "telur di hujung tanduk",
+                "pemuda harapan bangsa, pemudi tiang negara",
+                "di mana ada kemahuan, di situ ada jalan",
+                "retak menanti belah",
+                "bergantung di hujung kuku",
+                "usaha tangga kejayaan",
+                "bagai aur dengan tebing",
+                "bersatu teguh bercerai roboh"
+              ],
+              "scheme": [
+                "(i) telur di hujung tanduk / retak menanti belah / bergantung di hujung kuku",
+                "(ii) pemuda harapan bangsa, pemudi tiang negara",
+                "(iii) di mana ada kemahuan, di situ ada jalan / usaha tangga kejayaan"
+              ],
+              "schemeNote": "[Maksimum: 6 markah] Peribahasa lain boleh diterima sekiranya sesuai.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q5-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 2, nyatakan jenis bungkusan pakai buang yang gemar digunakan oleh masyarakat.",
+              "marks": 2,
+              "text": "Dua jenis bungkusan pakai buang yang gemar digunakan oleh masyarakat ialah {{1}} dan {{2}}.",
+              "answers": [
+                "polisterina",
+                "beg plastik"
+              ],
+              "bank": [
+                "polisterina",
+                "beg plastik",
+                "tin",
+                "kaca",
+                "kertas"
+              ],
+              "scheme": [
+                "P1 polisterina",
+                "P2 beg plastik",
+                "[Maksimum: 2 markah]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q6-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2025/q6-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2025/q6-bahan3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk semua bahan, apakah faktor-faktor yang menyebabkan pencemaran alam sekitar?",
+              "marks": 4,
+              "text": "Antara faktornya ialah pelepasan {{1}} kilang yang tidak terkawal (Bahan 1), pembuangan {{2}} ke dalam sungai (Bahan 1), penggunaan {{3}} dalam sektor pertanian (Bahan 1), kegagalan orang ramai menguruskan {{4}} (Bahan 2), masyarakat kurang pendidikan tentang alam sekitar (Bahan 2), {{5}} terbuka (Bahan 3) dan penebangan hutan secara berleluasa (Bahan 3).",
+              "answers": [
+                "asap",
+                "sisa toksik",
+                "racun serangga",
+                "sampah",
+                "pembakaran"
+              ],
+              "bank": [
+                "asap",
+                "sisa toksik",
+                "racun serangga",
+                "sampah",
+                "pembakaran",
+                "bahan api",
+                "air bersih",
+                "baja organik",
+                "hasil hutan",
+                "penanaman"
+              ],
+              "scheme": [
+                "Bahan 1: P1 pelepasan asap kilang yang tidak terkawal; P2 pembuangan sisa toksik ke dalam sungai; P3 penggunaan racun serangga dalam sektor pertanian",
+                "Bahan 2: P4 kegagalan orang ramai menguruskan sampah; P5 masyarakat kurang pendidikan tentang alam sekitar",
+                "Bahan 3: P6 pembakaran terbuka; P7 penebangan hutan secara berleluasa"
+              ],
+              "schemeNote": "Jawapan calon mestilah berdasarkan semua bahan. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Kini amalan kitar semula kurang dibudayakan dalam kehidupan masyarakat. Situasi ini menyebabkan masalah pencemaran alam sekitar tidak pernah menampakkan kesan yang positif.\n\nPada pendapat anda, apakah kebaikan-kebaikan membudayakan amalan tersebut?",
+              "marks": 3,
+              "text": "Antara kebaikannya ialah melindungi {{1}}, menjimatkan sumber semula jadi, menjimatkan {{2}}, kurangkan sisa ke tapak pelupusan, mewujudkan peluang {{3}} dan kurangkan pemanasan global.",
+              "answers": [
+                "alam sekitar",
+                "tenaga",
+                "pekerjaan"
+              ],
+              "bank": [
+                "alam sekitar",
+                "tenaga",
+                "pekerjaan",
+                "hutan",
+                "wang",
+                "pelancongan"
+              ],
+              "scheme": [
+                "P1 melindungi alam sekitar",
+                "P2 menjimatkan sumber semula jadi",
+                "P3 menjimatkan tenaga",
+                "P4 kurangkan sisa ke tapak pelupusan",
+                "P5 mewujudkan peluang pekerjaan",
+                "P6 kurangkan pemanasan global"
+              ],
+              "schemeNote": "Kebaikan lain boleh diterima sekiranya sesuai. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Anda dan rakan-rakan sedang berkelah di tepi sungai. Anda melihat salah seorang rakan telah membuang plastik sampah ke dalam sungai ketika mengemas kawasan berkelah. Dia bertindak sedemikian kerana ingin mengambil jalan mudah untuk membersihkan kawasan tersebut.\n\nSebagai seorang rakan yang bertanggungjawab, apakah tindakan yang akan anda ambil?",
+              "marks": 4,
+              "text": "Saya akan {{1}} dengan cara yang berhemah, menerangkan {{2}} membuang sampah ke dalam sungai, menggalakkan rakan membuang sampah ke dalam {{3}}, melaporkan kepada {{4}} dan menunjukkan contoh yang baik.",
+              "answers": [
+                "menegur",
+                "keburukan",
+                "tong sampah",
+                "pihak berkuasa"
+              ],
+              "bank": [
+                "menegur",
+                "keburukan",
+                "tong sampah",
+                "pihak berkuasa",
+                "memarahi",
+                "kebaikan",
+                "beg plastik",
+                "rakan sekelas"
+              ],
+              "scheme": [
+                "P1 tegur dengan cara yang berhemah atau menasihatinya",
+                "P2 menerangkan keburukan membuang sampah ke dalam sungai",
+                "P3 menggalakkan rakan membuang sampah ke dalam tong sampah",
+                "P4 melaporkan kepada pihak berkuasa",
+                "P5 menunjukkan contoh atau teladan yang baik",
+                "P6 mengajaknya menyertai aktiviti kebersihan"
+              ],
+              "schemeNote": "Tindakan lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan maksud tetap mengasihi.",
+              "marks": 2,
+              "text": "Maksud frasa 'tetap mengasihi' ialah {{1}} menyayangi atau tidak berubah-ubah {{2}}.",
+              "answers": [
+                "terus",
+                "mengasihi"
+              ],
+              "bank": [
+                "terus",
+                "mengasihi",
+                "kadang-kadang",
+                "membenci",
+                "sekejap",
+                "melupakan"
+              ],
+              "scheme": [
+                "P1 tidak putus-putus / terus / selalu / kekal / tidak berubah-ubah menyayangi (2 markah)",
+                "P2 tidak putus-putus / terus / selalu / kekal / tidak berubah-ubah mengasihi (1 markah)",
+                "P3 tetap menyayangi (1 markah)",
+                "[Maksimum: 2 markah]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q7-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2025/q7-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Merujuk Bahan 1 dan Bahan 2, selain mengajar ilmu, nyatakan peranan guru dalam membantu aku.",
+              "marks": 3,
+              "text": "Guru berperanan {{1}} persekolahanku, menghadiahkan {{2}} buat aku (Bahan 1), memberi kata-kata {{3}} dan membimbing aku mengamalkan akhlak terpuji (Bahan 2).",
+              "answers": [
+                "menyara",
+                "kasih sayang",
+                "semangat"
+              ],
+              "bank": [
+                "menyara",
+                "kasih sayang",
+                "semangat",
+                "mengabaikan",
+                "kemewahan",
+                "hukuman"
+              ],
+              "scheme": [
+                "Bahan 1: P1 menyara persekolahan; P2 menghadiahkan kasih sayang buat aku",
+                "Bahan 2: P3 memberi kata-kata semangat; P4 membimbing aku mengamalkan akhlak terpuji"
+              ],
+              "schemeNote": "Jawapan calon mestilah berdasarkan kedua-dua bahan. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Guru umpama ibu bapa kita di sekolah. Jasa guru sangat besar dan kita perlu menghargainya. Namun, segelintir murid tidak menghargai jasa guru.\n\nPada pendapat anda, apakah punca-punca murid bersikap sedemikian?",
+              "marks": 3,
+              "text": "Antara puncanya ialah tiada {{1}} daripada ibu bapa, tidak mendapat didikan {{2}} yang sempurna, pengaruh media massa, pengaruh {{3}} sebaya dan masalah gangguan emosi.",
+              "answers": [
+                "bimbingan",
+                "agama",
+                "rakan"
+              ],
+              "bank": [
+                "bimbingan",
+                "agama",
+                "rakan",
+                "hukuman",
+                "formal",
+                "guru",
+                "asing"
+              ],
+              "scheme": [
+                "P1 tiada bimbingan daripada ibu bapa",
+                "P2 tidak mendapat didikan agama atau moral yang sempurna",
+                "P3 pengaruh media massa",
+                "P4 pengaruh rakan sebaya",
+                "P5 masalah gangguan emosi",
+                "P6 sikap guru yang tidak disenangi oleh murid"
+              ],
+              "schemeNote": "Punca lain boleh diterima sekiranya sesuai. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Sambutan hari guru di sekolah anda pada kali ini diuruskan oleh badan pengawas. Sebagai ketua pelajar, anda menjadi pengerusi sambutan hari guru tersebut. Beban tugas yang anda pikul semakin bertambah apabila pihak sekolah mahu memastikan majlis itu berjalan lancar dan meriah.\n\nSebagai pengerusi program, apakah tindakan-tindakan yang boleh anda lakukan untuk mencapai hasrat pihak sekolah?",
+              "marks": 4,
+              "text": "Sebagai pengerusi program, saya akan membuat {{1}} awal, membuat pembahagian {{2}}, membuat hebahan, membuat latihan dan persediaan serta {{3}} banyak pihak dan meminta pandangan daripada {{4}} berpengalaman.",
+              "answers": [
+                "perancangan",
+                "tugas",
+                "melibatkan",
+                "guru"
+              ],
+              "bank": [
+                "perancangan",
+                "tugas",
+                "melibatkan",
+                "guru",
+                "kesimpulan",
+                "wang",
+                "mengelak",
+                "ibu bapa"
+              ],
+              "scheme": [
+                "P1 membuat perancangan awal",
+                "P2 membuat pembahagian tugas",
+                "P3 membuat hebahan",
+                "P4 membuat latihan dan persediaan",
+                "P5 melibatkan banyak pihak untuk menjayakannya",
+                "P6 minta pandangan daripada guru atau orang berpengalaman",
+                "P7 merujuk media sosial"
+              ],
+              "schemeNote": "Tindakan lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Baca petikan di bawah dengan teliti, kemudian jawab soalan yang berikutnya dengan menggunakan ayat anda sendiri.\n\nNyatakan cadangan-cadangan yang diberikan Muhammad Taufik ketika pembentangannya di hadapan Dato' Haji Mustofa.",
+              "marks": 4,
+              "text": "Antara cadangannya ialah Majlis Daerah Kuala Selangor perlu melakukan {{1}} semula terhadap pelan pencahayaan bandar, Majlis perlu {{2}} semula setiap pelan pencahayaan bandar dan melaksanakannya dalam tahun kewangan yang akan datang. Selain itu, premis-premis komersial perlu {{3}} dari Balai Cerap Sultan Salahuddin dan tebing Sungai Selangor, serta meneliti cadangan untuk {{4}} Kuala Selangor sebagai Kawasan Simpan Langit Gelap.",
+              "answers": [
+                "penilaian",
+                "merancang",
+                "dialihkan",
+                "mewartakan"
+              ],
+              "bank": [
+                "penilaian",
+                "merancang",
+                "dialihkan",
+                "mewartakan",
+                "pembersihan",
+                "membatalkan",
+                "dibina",
+                "melawat"
+              ],
+              "scheme": [
+                "P1 Majlis Daerah Kuala Selangor perlu melakukan penilaian semula terhadap pelan pencahayaan bandar ini",
+                "P2 Majlis Daerah Kuala Selangor perlu merancang semula setiap pelan pencahayaan bandar",
+                "P3 melaksanakannya dalam tahun kewangan yang akan datang",
+                "P4 premis-premis komersial perlu dialihkan dari Balai Cerap Sultan Salahuddin dan tebing Sungai Selangor",
+                "P5 meneliti cadangan kami untuk mewartakan Kuala Selangor sebagai Kawasan Simpan Langit Gelap"
+              ],
+              "schemeNote": "[Maksimum: 4 markah] [Isi cukup: 3 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q8-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Jawab soalan di bawah berdasarkan novel-novel yang berikut:\n\nBerdasarkan dua buah novel yang anda kaji, huraikan satu peristiwa yang menimbulkan rasa sedih kepada pembaca dan kemukakan pendapat anda.",
+              "marks": 6,
+              "text": "Novel Pantai Kasih: Peristiwa kematian {{1}} Doktor Raiha dalam kebakaran kereta milik Doktor Sadiz. Pendapat: Anak yang tidak berdosa menjadi mangsa keadaan masalah rumah tangga kedua ibu bapanya.\n\nNovel Bimasakti Menari: Peristiwa kegagalan pelajar-pelajar dari {{2}} untuk melihat buruj Orion dengan mata kasar di Balai Cerap Sultan Salahuddin. Pendapat: Hasrat sekumpulan {{3}} untuk menikmati keindahan alam tidak tercapai kerana {{4}} yang pesat.",
+              "answers": [
+                "anak",
+                "Jepun",
+                "kanak-kanak",
+                "pembangunan"
+              ],
+              "bank": [
+                "anak",
+                "Jepun",
+                "kanak-kanak",
+                "pembangunan",
+                "isteri",
+                "Korea",
+                "remaja",
+                "pencemaran"
+              ],
+              "scheme": [
+                "Pantai Kasih: peristiwa kematian anak Doktor Raiha dalam kebakaran kereta milik Doktor Sadiz. Pendapat: anak yang tidak berdosa menjadi mangsa keadaan masalah rumah tangga kedua ibu bapanya.",
+                "Bimasakti Menari: peristiwa kegagalan pelajar-pelajar dari Jepun untuk melihat buruj Orion dengan mata kasar di Balai Cerap Sultan Salahuddin. Pendapat: hasrat sekumpulan kanak-kanak untuk menikmati keindahan alam tidak tercapai kerana pembangunan yang pesat."
+              ],
+              "schemeNote": "Markah isi maksimum 4 markah. Markah bahasa maksimum 2 markah secara gambaran menyeluruh.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q8-bahan2.webp",
+                "alt": "Senarai novel",
+                "caption": "Senarai novel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal setiap bahan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Baca dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal setiap bahan.",
+              "marks": 30,
+              "text": "Seni batik merupakan salah satu akar {{1}} yang menjadi identiti bangsa dan bidang kraf tangan yang unggul di Malaysia. Sejak dahulu lagi, fungsi batik tidak pernah berubah sebagai {{2}} golongan wanita. Antara langkah memajukan industri batik ialah pihak kerajaan telah membelanjakan {{3}} ringgit untuk mempromosikan industri ini, Perbadanan Kemajuan Kraftangan Malaysia telah berusaha meningkatkan {{4}} dan pembangunan, Program Pembangunan Usahawan telah melaksanakan latihan kemahiran {{5}} kerja dan teknologi baharu berkaitan penggunaan {{6}} dan komputer telah diperkenalkan (Bahan 1). Selain itu, kerajaan {{7}} pemakaian batik dalam kalangan rakyat dan pengusaha mempelbagaikan {{8}} yang terkini dan bersesuaian dengan usia semua kelompok masyarakat (Bahan 3).\n\nAntara punca industri batik semakin dilupakan ialah kurangnya {{9}} kepada generasi muda untuk mewarisi kemahiran ini, proses penghasilan blok dan corak batik yang {{10}} serta kos pembuatan sarang blok batik yang semakin {{11}} (Bahan 1). Dari segi cabaran, pengusaha menghadapi {{12}} dengan industri tekstil biasa, masalah {{13}} modal dan sukar mendapatkan {{14}} daripada bank (Bahan 2).\n\nKesimpulannya, industri batik perlu {{15}} agar industri pembuatan batik dapat {{16}}.",
+              "answers": [
+                "budaya",
+                "busana",
+                "berjuta-juta",
+                "penyelidikan",
+                "tenaga",
+                "mesin",
+                "menggiatkan",
+                "rekaan",
+                "pendedahan",
+                "sukar",
+                "meningkat",
+                "persaingan",
+                "kekurangan",
+                "pinjaman",
+                "dimajukan",
+                "dikembangkan"
+              ],
+              "bank": [
+                "budaya",
+                "busana",
+                "berjuta-juta",
+                "penyelidikan",
+                "tenaga",
+                "mesin",
+                "menggiatkan",
+                "rekaan",
+                "pendedahan",
+                "sukar",
+                "meningkat",
+                "persaingan",
+                "kekurangan",
+                "pinjaman",
+                "dimajukan",
+                "dikembangkan",
+                "sejarah",
+                "seragam",
+                "beratus-ratus",
+                "percetakan",
+                "modal",
+                "kayu",
+                "melarang",
+                "harga",
+                "promosi",
+                "mudah",
+                "menurun",
+                "kerjasama",
+                "lebihan",
+                "sumbangan",
+                "dilupakan",
+                "dimusnahkan"
+              ],
+              "scheme": [
+                "Pendahuluan: membincangkan langkah-langkah memajukan industri batik dan punca-punca industri batik semakin dilupakan serta cabaran-cabaran memajukan industri batik (2 markah).",
+                "Fokus 1 (langkah memajukan industri batik): pihak kerajaan telah membelanjakan berjuta-juta ringgit untuk mempromosikan industri ini; Perbadanan Kemajuan Kraftangan Malaysia meningkatkan penyelidikan dan pembangunan (R&D); Program Pembangunan Usahawan melaksanakan latihan kemahiran tenaga kerja; teknologi baharu berkaitan penggunaan mesin dan komputer diperkenalkan (Bahan 1); kerajaan menggiatkan pemakaian batik dalam kalangan rakyat; pengusaha mempelbagaikan rekaan yang terkini dan bersesuaian dengan usia semua kelompok masyarakat (Bahan 3).",
+                "Fokus 2 (punca industri batik semakin dilupakan): kurangnya pendedahan kepada generasi muda untuk mewarisi kemahiran ini; proses penghasilan blok dan corak batik yang sukar; kos pembuatan sarang blok batik yang semakin meningkat (Bahan 1).",
+                "Fokus 3 (cabaran memajukan industri batik): menghadapi persaingan dengan industri tekstil biasa; menghadapi masalah kekurangan modal (Bahan 2).",
+                "Penutup: Kesimpulannya, industri batik perlu dimajukan agar industri pembuatan batik dapat dikembangkan."
+              ],
+              "schemeNote": "Markah Isi: 20 markah. Markah Bahasa: 10 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kelantan-2025/q9-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2025/q9-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-kelantan-2025/q9-bahan3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "bahasa-melayu-kelantan-2025",
+  "paperId": "paper-2"
+}

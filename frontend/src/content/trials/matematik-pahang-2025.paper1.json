@@ -1,0 +1,524 @@
+{
+  "id": "matematik-pahang-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Hitung / Calculate:\n\n$$\\frac{5 + (-1) - (-8)}{7 - 10}$$",
+      "choices": [
+        "$-4$",
+        "$-1$",
+        "$3$",
+        "$8$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Ali mengisi minyak motosikalnya sebanyak $\\dfrac{3}{4}$ liter pada waktu pagi. Pada waktu petang, dia menggunakan $\\dfrac{5}{6}$ liter minyak untuk menghantar barang. Kemudian, dia mengisi semula $\\dfrac{1}{2}$ liter minyak ke dalam tangki. Hitung jumlah minyak terkini dalam tangki motosikal Ali.\nAli filled up his motorcycle with $\\dfrac{3}{4}$ litres of fuel in the morning. In the evening, he used $\\dfrac{5}{6}$ litres of fuel to deliver goods. Later, he refilled the tank with another $\\dfrac{1}{2}$ litres of fuel. Calculate the latest amount of fuel in the tank of Ali's motorcycle.",
+      "choices": [
+        "$\\dfrac{13}{12}$",
+        "$\\dfrac{10}{12}$",
+        "$\\dfrac{7}{12}$",
+        "$\\dfrac{5}{12}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 1 menunjukkan sebuah segi tiga $RST$.\nDiagram 1 shows a triangle $RST$.\n\nDiberi nisbah $RT : ST : RS = 1 : 2 : \\frac{1}{2}$. Hitung perimeter, dalam cm, segi tiga $RST$.\nGiven the ratio of $RT : ST : RS = 1 : 2 : \\frac{1}{2}$. Calculate the perimeter, in cm, of triangle $RST$.",
+      "choices": [
+        "$104$",
+        "$112$",
+        "$224$",
+        "$256$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q3.webp",
+        "alt": "Diagram for Question 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Tentukan Gandaan Sepunya Terkecil (GSTK) bagi 8 dan 12.\nDetermine the Lowest Common Multiple (LCM) of 8 and 12.",
+      "choices": [
+        "$12$",
+        "$24$",
+        "$36$",
+        "$48$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Terdapat 15 batang keluli berbentuk silinder dengan setiap keluli itu mempunyai diameter 14 cm dan panjangnya 1 m telah dileburkan untuk membentuk 70 biji bebola keluli yang sama saiz. Hitungkan isipadu, dalam cm³, bagi sebiji bebola keluli itu. [Guna $\\pi = \\frac{22}{7}$]\nThere are 15 cylindrical steel rods, each 14 cm in diameter and 1 m long, which have been melted to form 70 steel balls of the same size. Calculate the volume, in cm³, of each steel ball. [Use $\\pi = \\frac{22}{7}$]",
+      "choices": [
+        "$1.32 \\times 10^4$",
+        "$3.3 \\times 10^3$",
+        "$1.32 \\times 10^2$",
+        "$3.3 \\times 10^1$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Pendapatan aktif dan pendapatan pasif Encik Tajul masing-masing adalah sebanyak RM4 500 dan RM755. Anggaran jumlah perbelanjaannya adalah RM4 850. Hitung pendapatan lebihan Encik Tajul dalam asas 6.\nEncik Tajul's active income and passive income are RM4 500 and RM755 respectively. The estimated total expenditure is RM4 850. Calculate Encik Tajul's surplus income in base 6.",
+      "choices": [
+        "$1513_6$",
+        "$1512_6$",
+        "$1152_6$",
+        "$1151_6$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Diberi $x_9 = 9^3 + (3 \\times 9^2) + (2 \\times 9^0)$. Cari nilai $x$.\nGiven $x_9 = 9^3 + (3 \\times 9^2) + (2 \\times 9^0)$. Find the value of $x$.",
+      "choices": [
+        "$123$",
+        "$132$",
+        "$1032$",
+        "$1302$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Antara berikut, yang manakah **bukan** faktor sepunya bagi sebutan $4k$ dan $6kh$?\nWhich of the following is **not** a common factor for the terms of $4k$ and $6kh$?",
+      "choices": [
+        "$1$",
+        "$2$",
+        "$2k$",
+        "$4k$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 2 menunjukkan 3 biji bola yang sama saiz. Jumlah luas permukaan bagi 3 biji bola tersebut ialah 1039.5 cm².\nDiagram 2 shows 3 balls of the same size. The total surface area of the 3 balls is 1039.5 cm².\n\nHitung jejari, dalam cm, bagi sebiji bola tersebut. [Guna $\\pi = \\frac{22}{7}$]\nCalculate the radius, in cm, of a ball. [Use $\\pi = \\frac{22}{7}$]",
+      "choices": [
+        "$5.25$",
+        "$9.09$",
+        "$27.56$",
+        "$32.69$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 3 menunjukkan segi tiga bersudut tegak $PQR$ dan $SRT$. $PSR$ ialah suatu garis lurus.\nDiagram 3 shows a right angled triangles $PQR$ and $SRT$. $PSR$ is a straight line.\n\nDiberi bahawa $\\cos x = \\dfrac{3}{4}$ dan nisbah panjang $SR$ kepada $PQ$ ialah $1 : 2$. Hitung panjang $PS$.\nGiven that $\\cos x = \\dfrac{3}{4}$ and the ratio of the length of $SR$ to $PQ$ is $1 : 2$. Calculate the length of $PS$.",
+      "choices": [
+        "$12$",
+        "$20$",
+        "$28$",
+        "$32$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Graf yang manakah mewakili $y = -x^3 + 8$?\nWhich of the graph represents $y = -x^3 + 8$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 4 menunjukkan garis lurus $PQ$, $JK$, $KL$ dan $LM$.\nDiagram 4 shows straight lines $PQ$, $JK$, $KL$ and $LM$.\n\nCari nilai $x + y$.\nFind the value of $x + y$.",
+      "choices": [
+        "$117^\\circ$",
+        "$118^\\circ$",
+        "$172^\\circ$",
+        "$188^\\circ$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 5 menunjukkan lima sisi empat yang dilukis pada grid segi empat sama.\nDiagram 5 shows five quadrilaterals drawn on square grids.\n\nAntara sisi empat **A**, **B**, **C** dan **D**, yang manakah **bukan** imej yang kongruen dengan sisi empat $R$?\nWhich of the quadrilaterals **A**, **B**, **C** or **D** is **not** congruent to quadrilateral $R$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Sebuah beg mengandungi 8 batang pen biru, 3 batang pen merah dan 6 batang pen hitam. Zarief mengeluarkan sebatang pen secara rawak. Hitung kebarangkalian pen yang dikeluarkan tidak berwarna hitam.\nA $\\dfrac{6}{17}$",
+      "choices": [
+        "bag contains 8 blue pens, 3 red pens and 6 black pens. Zarief takes out one pen at random. Calculate the probability that the pen taken is not black.",
+        "$\\dfrac{9}{17}$",
+        "$\\dfrac{11}{17}$",
+        "$\\dfrac{14}{17}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 6 menunjukkan sebuah sisi empat kitaran $JKLM$ dengan $KN$ ialah diameter bulatan.\nDiagram 6 shows a cyclic quadrilateral $JKLM$ and $KN$ is the diameter of the circle.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$10^\\circ$",
+        "$20^\\circ$",
+        "$35^\\circ$",
+        "$45^\\circ$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 7 menunjukkan sebuah kereta yang sedang bergerak di atas jalan raya yang lurus dan rata. Titik $P$ berada pada pusat tayar.\nDiagram 7 shows a car is moving on a straight and flat road. Point $P$ is at the centre of the wheel.\n\nNyatakan lokus bagi titik $P$.\nState the locus of point $P$.",
+      "choices": [
+        "Titik / Point",
+        "Bulatan / Circle",
+        "Lengkok / Arc",
+        "Garis lurus / Straight line"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 8 menunjukkan suatu graf fungsi.\nDiagram 8 shows a graph function.\n\nApakah persamaan yang mungkin bagi graf fungsi tersebut?\nWhat is the possible equation for the graph function?",
+      "choices": [
+        "$f(x) = -x^2 + 4x - 3$",
+        "$f(x) = -x^2 + 4x + 3$",
+        "$f(x) = x^2 + 4x - 3$",
+        "$f(x) = x^2 + 4x + 3$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Umur Azura adalah 3 tahun lebih tua daripada adiknya, Aqif. Diberi umur Aqif ialah $m$ tahun. Hasil darab umur mereka pada 5 tahun lepas ialah 70. Hitung umur Azura.\nAzura is 3 years older than her younger brother, Aqif. Given that Aqif is $m$ years old. The product of their ages 5 years ago is 70. Calculate the age of Azura.",
+      "choices": [
+        "$7$",
+        "$10$",
+        "$12$",
+        "$15$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Jumlah kanak-kanak dan orang dewasa yang mengunjungi Petrosains pada bulan Februari ialah $460_8$. Diberi $\\dfrac{1}{4}$ daripadanya ialah kanak-kanak. Hitung bilangan pengunjung dewasa, dalam asas 2, pada bulan itu.\nThe total number of children and adults who are visited Petrosains in February is $460_8$. Given that $\\dfrac{1}{4}$ of them were children. Calculate the number of adult visitors, in base 2, during that month.",
+      "choices": [
+        "$1001100_2$",
+        "$1001101_2$",
+        "$11100100_2$",
+        "$11100111_2$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Antara implikasi berikut, yang manakah dapat membentuk implikasi \"$p$ jika dan hanya jika $q$\"?\nWhich of the following implications can form the implication \"$p$ if and only if $q$\"?",
+      "choices": [
+        "P: Jika $k = m^{-1}$, maka $m = \\frac{1}{k}$. Q: Jika $m = \\frac{1}{k}$, maka $k = m^{-1}$. / P: If $k = m^{-1}$, then $m = \\frac{1}{k}$. Q: If $m = \\frac{1}{k}$, then $k = m^{-1}$.",
+        "P: Jika $x$ ialah nombor genap, maka $x^2$ ialah nombor genap. Q: Jika $x^2$ ialah nombor ganjil, maka $x$ ialah nombor ganjil. / P: If $x$ is an even number, then $x^2$ is an even number. Q: If $x^2$ is an odd number, then $x$ is an odd number.",
+        "P: Jika $p^2 - q^2 > 0$, maka $(p + q)(p - q) > 0$. Q: Jika $(p + q)(p - q) < 0$, maka $p^2 - q^2 < 0$. / P: If $p^2 - q^2 > 0$, then $(p + q)(p - q) > 0$. Q: If $(p + q)(p - q) < 0$, then $p^2 - q^2 < 0$.",
+        "P: Jika $XYZ$ ialah poligon sekata, maka $XY = YZ = XZ$. Q: Jika $XY = YZ = XZ$, maka $XYZ$ ialah segi tiga sama sisi. / P: If $XYZ$ is a regular polygon, then $XY = YZ = XZ$. Q: If $XY = YZ = XZ$, then $XYZ$ is an equilateral triangle."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 9 menunjukkan susunan tin berbentuk silinder yang sama saiz dalam kotak mengikut pola nombor $1, 3, 5, 7, \\dots$\nDiagram 9 shows the arrangement of cylindrical cans of the same size in a box according to the pattern numbers $1, 3, 5, 7, \\dots$\n\nDiameter dan tinggi bagi setiap tin masing-masing ialah 7 cm dan 11 cm. Hitung jumlah isi padu tin, dalam cm³, bagi kotak ke-7. [Guna $\\pi = \\frac{22}{7}$]\nThe diameter and height of each can are 7 cm and 11 cm respectively. Calculate the total volume of the cans, in cm³, of the 7th box. [Use $\\pi = \\frac{22}{7}$]",
+      "choices": [
+        "$3\\,811.5$",
+        "$4\\,658.5$",
+        "$5\\,505.5$",
+        "$6\\,352.5$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Antara berikut, yang mana merupakan hujah deduktif?\nWhich of the following is a deductive argument?",
+      "choices": [
+        "Sisi empat mempunyai 4 bucu. Pentagon mempunyai 5 bucu. Maka, semua poligon dengan $n$ sisi mempunyai $n$ bucu. / A quadrilateral has 4 vertices. A pentagon has 5 vertices. Thus, all polygons with $n$ sides have $n$ vertices.",
+        "Set A dengan 2 unsur mempunyai 4 subset. Set B dengan 3 unsur mempunyai 8 subset. Maka, semua set dengan $n$ unsur mempunyai $2^n$ subset. / Set A with 2 elements has 4 subsets. Set B with 3 elements has 8 subsets. Thus, all sets with $n$ elements have $2^n$ subsets.",
+        "Luas bulatan ialah $\\pi j^2$ cm². Luas bulatan $M$ dengan jejari 7 cm ialah $49\\pi$ cm². / The area of a circle is $\\pi r^2$ cm². The area of circle $M$ with a radius of 7 cm is $49\\pi$ cm².",
+        "Hasil tambah sudut peluaran segi tiga ialah 360°. Maka, hasil tambah sudut peluaran setiap poligon ialah 360°. / The sum of the exterior angles of a triangle is 360°. Therefore, the sum of the exterior angles of each polygon is 360°."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Diberi bahawa set semesta, $\\xi = \\{x : x$ ialah integer, $30 \\le x \\le 40\\}$, set $J = \\{32, 34, 36, 38\\}$ dan set $K = \\{34, 35, 36, 37\\}$. Tentukan semua unsur bagi set $J \\cap K$.\nGiven that the universal set, $\\xi = \\{x : x$ is integer, $30 \\le x \\le 40\\}$, set $J = \\{32, 34, 36, 38\\}$ and set $K = \\{34, 35, 36, 37\\}$. Determine all the elements of set $J \\cap K$.",
+      "choices": [
+        "$\\{34, 36\\}$",
+        "$\\{32, 34, 36\\}$",
+        "$\\{30, 31, 33, 39, 40\\}$",
+        "$\\{32, 34, 35, 36, 37, 38\\}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Diberi set $P = \\{2, 4, 6, 8\\}$ dan set $Q = \\{6, 8, 10, 12\\}$. Antara gambar rajah Venn berikut, yang manakah mewakili set $P \\cup Q$?\nGiven set $P = \\{2, 4, 6, 8\\}$ and set $Q = \\{6, 8, 10, 12\\}$. Which of the following Venn diagrams represent set of $P \\cup Q$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Pada hujung minggu, terdapat 30 orang melakukan aktiviti berbasikal, 20 orang berkayak dan 10 orang melakukan kedua-dua aktiviti di sebuah taman rekreasi. Hitung bilangan orang yang melakukan sekurang-kurangnya satu daripada dua aktiviti tersebut.\nAt the weekend, there are 30 persons doing cycling activities, 20 persons doing kayaking activities, and 10 persons doing both activities in a recreational park. Calculate the number of persons doing at least one of the two activities.",
+      "choices": [
+        "$40$",
+        "$50$",
+        "$60$",
+        "$70$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 10 menunjukkan graf gelung dan berbilang tepi.\nDiagram 10 shows graph loop and multiple edges.\n\nTentukan bilangan darjah bagi graf itu.\nDetermine the number of degrees of the graph.",
+      "choices": [
+        "$22$",
+        "$20$",
+        "$11$",
+        "$10$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 11 menunjukkan satu graf terarah dan berpemberat untuk menghantar makanan ke rumah Alice.\nDiagram 11 shows a directed weighted graph to deliver food to Alice's house.\n\nBarney dan Danny telah menerima pesanan makanan daripada Alice. Diberi kos petrol adalah RM2.05 seliter. Hitung beza, dalam RM, kos petrol bagi jarak terpendek yang digunakan oleh mereka.\nBarney and Danny have received a food order from Alice. Given the cost of petrol is RM2.05 per litre. Calculate the difference, in RM, the petrol costs for the shortest distance used by them.",
+      "choices": [
+        "$1.85$",
+        "$1.43$",
+        "$1.23$",
+        "$1.03$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Antara berikut, yang manakah **bukan** kunci komponen dalam konsep SMART semasa menetapkan matlamat?\nWhich of the following is **not** a key component in the SMART concept for goal setting?",
+      "choices": [
+        "Boleh diukur / Measurable",
+        "Tempoh masa / Time-bound",
+        "Khusus / Specific",
+        "Matlamat / Goal"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Diberi bahawa $F$ berubah secara langsung dengan kuasa tiga $G$ dan punca kuasa dua $H$. Jika $F = -8$ apabila $G = 2$ dan $H = 25$, tentukan nilai $G$ apabila $F = 80$ dan $H = 16$.\nIt is given that $F$ varies directly as the cube of $G$ and the square root of $H$. If $F = -8$ when $G = 2$ and $H = 25$, determine the value of $G$ when $F = 80$ and $H = 16$.",
+      "choices": [
+        "$4.64$",
+        "$4.46$",
+        "$-4.46$",
+        "$-4.64$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 30,
+      "stem": "$p$ berubah secara langsung dengan punca kuasa tiga $q$ dan secara songsang dengan $r$. Hubungan antara $p$, $q$ dan $r$ ialah\n$p$ varies directly as the cube root of $q$ and inversely as $r$. The relation between $p$, $q$ and $r$ is",
+      "choices": [
+        "$p \\propto \\dfrac{r^2}{\\sqrt[3]{q}}$",
+        "$p \\propto \\dfrac{q^3}{r}$",
+        "$p \\propto \\dfrac{\\sqrt[3]{q}}{r}$",
+        "$p \\propto \\dfrac{\\sqrt[3]{r}}{q}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Diberi bahawa matriks $A = \\begin{bmatrix} 3 & 1 & -2 \\\\ -4 & 2 & 6 \\end{bmatrix}$. Tentukan peringkat bagi matriks $A$.\nGiven that matrix $A = \\begin{bmatrix} 3 & 1 & -2 \\\\ -4 & 2 & 6 \\end{bmatrix}$. Determine the order of matrix $A$.",
+      "choices": [
+        "$1 \\times 3$",
+        "$2 \\times 3$",
+        "$3 \\times 1$",
+        "$3 \\times 2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Diberi bahawa matriks $P = \\begin{bmatrix} 2h + 1 \\\\ 5h - 8k \\end{bmatrix}$ dan matriks $Q = \\begin{bmatrix} 15 \\\\ 31 \\end{bmatrix}$. Hitung nilai $h$ dan $k$ jika $P = Q$.\nGiven that matrix $P = \\begin{bmatrix} 2h + 1 \\\\ 5h - 8k \\end{bmatrix}$ and matrix $Q = \\begin{bmatrix} 15 \\\\ 31 \\end{bmatrix}$. Calculate the value of $h$ and $k$ if $P = Q$.",
+      "choices": [
+        "$h = 7,\\ k = \\dfrac{1}{2}$",
+        "$h = 7,\\ k = \\dfrac{1}{4}$",
+        "$h = 8,\\ k = \\dfrac{9}{8}$",
+        "$h = 8,\\ k = \\dfrac{3}{8}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "$\\begin{bmatrix} -11 & 9 \\\\ 10 & 4 \\end{bmatrix} + \\begin{bmatrix} 11 & 8 \\\\ -7 & -5 \\end{bmatrix} =$",
+      "choices": [
+        "$\\begin{bmatrix} 0 & 16 \\\\ 3 & 9 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 0 & 17 \\\\ 17 & 9 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 0 & 17 \\\\ 3 & -1 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 22 & 17 \\\\ 3 & -1 \\end{bmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Jika $\\begin{bmatrix} 2 & 1 \\\\ 4 & -6 \\end{bmatrix} - M = \\begin{bmatrix} 2 & 3 \\\\ -1 & 6 \\end{bmatrix}$, maka matriks $M$ ialah\nIf $\\begin{bmatrix} 2 & 1 \\\\ 4 & -6 \\end{bmatrix} - M = \\begin{bmatrix} 2 & 3 \\\\ -1 & 6 \\end{bmatrix}$, then matrix $M$ is",
+      "choices": [
+        "$\\begin{bmatrix} 0 & -2 \\\\ 3 & -12 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 0 & 2 \\\\ -5 & 5 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 0 & -2 \\\\ 5 & -12 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 4 & 4 \\\\ 3 & 0 \\end{bmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Maryam bersarapan di sebuah restoran. Dia makan sepinggan mee goreng, dua ketul ayam goreng dan minum dua cawan teh. Harga sepinggan mee goreng ialah RM8.00, seketul ayam goreng ialah RM5.00, manakala secawan teh ialah RM4.00. Restoran tersebut mengenakan cukai perkhidmatan 6%. Hitung cukai perkhidmatan yang perlu dibayar oleh Maryam.\nMaryam had breakfast at a restaurant. She had eaten a plate of fried noodles, two pieces of fried chicken and drank two cups of tea. The price of a plate of fried noodles is RM8.00, a piece of fried chicken is RM5.00, while a cup of tea is RM4.00. The restaurant charges a service tax of 6%. Calculate the service tax that Maryam has to pay.",
+      "choices": [
+        "RM1.02",
+        "RM1.56",
+        "RM26.00",
+        "RM27.56"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 12 menunjukkan corak jubin pilihan Devi untuk dinding dapurnya. Corak tersebut menunjukkan suatu bentuk teselasi daripada heksagon sekata yang dihasilkan dengan transformasi isometri.\nDiagram 12 shows the tile pattern chosen by Devi for her kitchen wall. The pattern shows a tessellation of regular hexagons produced by isometric transformation.\n\nNyatakan transformasi yang terlibat untuk menghasilkan bentuk $P$ daripada bentuk $Q$.\nState the transformation involved to produce shape $P$ from shape $Q$.",
+      "choices": [
+        "Pantulan pada garis $MN$ / Reflection on line $MN$",
+        "Pantulan pada garis $KM$ / Reflection on line $KM$",
+        "Translasi $\\begin{pmatrix} 8 \\\\ 0 \\end{pmatrix}$ / Translation $\\begin{pmatrix} 8 \\\\ 0 \\end{pmatrix}$",
+        "Translasi $\\begin{pmatrix} 0 \\\\ 8 \\end{pmatrix}$ / Translation $\\begin{pmatrix} 0 \\\\ 8 \\end{pmatrix}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 13 menunjukkan satu histogram bagi bacaan gula dalam darah yang diambil daripada sekumpulan pesakit di sebuah klinik.\nDiagram 13 shows a histogram of blood sugar readings taken from a group of patients at a clinic.\n\nNyatakan bentuk taburan histogram itu.\nState the distribution shape of the histogram.",
+      "choices": [
+        "Bentuk loceng / Bell-shaped",
+        "Seragam / Uniform-shaped",
+        "Pencong ke kanan / Right-skewed",
+        "Pencong ke kiri / Left-skewed"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 14 ialah satu ogif yang menunjukkan bilangan buku yang dibaca oleh sekumpulan murid dalam bulan Jun.\nDiagram 14 is an ogive that shows the number of books read by a group of students in June.\n\nHitung julat antara kuartil bagi ogif tersebut.\nCalculate the interquartile range for the ogive.",
+      "choices": [
+        "$10$",
+        "$18$",
+        "$28$",
+        "$35$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 15 menunjukkan sebuah plot kotak.\nDiagram 15 shows a box plot.\n\nNyatakan nilai median.\nState the value of the median.",
+      "choices": [
+        "$15$",
+        "$25$",
+        "$49$",
+        "$55$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 16 menunjukkan dua segi tiga, $GHJ$ dan $PQR$, dilukis di atas satah Cartes. Segi tiga $GHJ$ ialah objek bagi segi tiga $PQR$ di bawah suatu pembesaran.\nDiagram 16 shows two triangles, $GHJ$ and $PQR$, drawn on a Cartesian plane. Triangle $GHJ$ is the object of triangle $PQR$ under an enlargement.\n\nTentukan pusat pembesaran dan faktor skala bagi pembesaran itu.\nDetermine the centre and the scale factor of the enlargement.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pahang-2025/q40.webp",
+        "alt": "Diagram for Question 40"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-pahang-2025/q40-2.webp",
+          "alt": "Diagram for Question 40"
+        }
+      ]
+    }
+  ]
+}

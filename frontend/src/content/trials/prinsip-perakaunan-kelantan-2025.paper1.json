@@ -1,0 +1,526 @@
+{
+  "id": "prinsip-perakaunan-kelantan-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Siapakah yang menjadi pengguna dalaman penyata kewangan?",
+      "choices": [
+        "Pembekal",
+        "Pihak bank",
+        "Pihak pengurusan",
+        "Pemegang saham"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Maklumat berikut berkenaan Kedai Runcit Sinar.\n\nApakah prinsip perakaunan yang dipatuhi?",
+      "choices": [
+        "Ketekalan",
+        "Kos manfaat",
+        "Entiti berasingan",
+        "Pengiktirafan hasil dan belanja"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Maklumat berikut merupakan urus niaga yang diperoleh daripada buku perniagaan Kedai Alat Tulis MYA.\n\nApakah kesan urus niaga tersebut ke atas persamaan perakaunan?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q3-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Manakah dokumen bukan sumber?",
+      "choices": [
+        "Penyata akaun",
+        "Slip daftar tunai",
+        "Folio pelanggan",
+        "Makluman kredit"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut yang manakah direkodkan dalam Jurnal Khas?",
+      "choices": [
+        "Menjual barang niaga secara kredit",
+        "Membeli barang niaga secara tunai",
+        "Memulangkan barang niaga kepada pembekal",
+        "Mengambil barang niaga untuk kegunaan keluarga A I dan Il B I dan Ill C Il dan IV D Ill dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Urus niaga yang manakah direkod dalam Buku Tunai Runcit?",
+      "choices": [
+        "Pembelian setem secara tunai",
+        "Pembelian perabot secara tunai",
+        "Pembayaran sewa kedai secara tunai",
+        "Penerimaan tunai daripada Akaun Belum Terima"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Urus niaga berikut berlaku kepada Kedai Dobi Wangi.\n\nCatatan bergu yang manakah betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q7-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Maklumat berikut diperoleh daripada buku perniagaan Sinaran Enterprise pada Mei 2025.\n\nApakah R dan S?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q8-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Maklumat berikut diperoleh daripada buku perniagaan Kedai Runcit Iman.\n\nApakah X dan Y?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q9-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Kad inventori berikut diperolehi daripada Pembekal Kerepek Ain.\n\nBerapakah nilai inventori akhir pada 30 Jun 2025?",
+      "choices": [
+        "RM13 100",
+        "RM13 400",
+        "RM13 600",
+        "RM13 900"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Dalam catatan penutupan, jualan yang diterima akan dipindahkan ke dalam...",
+      "choices": [
+        "Akaun Modal",
+        "Akaun Untung Rugi",
+        "Akaun Perdagangan",
+        "Penyata Kedudukan Kewangan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Untung kasar yang diperolehi oleh Bengkel Kereta Aizad ialah RM15 700. Berikut hasil dan belanja yang di tanggung oleh Bengkel Kereta Aizad. Berapakah untung bersih yang diperolehi pada akhir tempoh perakaunan itu?",
+      "choices": [
+        "RM8 520",
+        "RM11 680",
+        "RM19 720",
+        "RM22 800"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Nyatakan maksud perakaunan asas tunai.",
+      "choices": [
+        "Hasil dan belanja direkodkan apabila tunai diterima atau pembayaran tunai dibuat.",
+        "Hasil dan belanja direkodkan dalam tempoh diperoleh atau dalam tempoh dibelanjakan.",
+        "Hasil belum terima tidak akan diiktiraf sebagai hasil.",
+        "Belanja prabayar diiktiraf sebagai belanja."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Sewa tahunan yang ditetapkan bagi premis Perniagaan Kayla ialah RM8 400 setahun. Pada akhir tempoh perakaunan perniagaan telah menjelaskan RM7 700 sebagai bayaran sewa. Manakah catatan yang betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q14-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Berikut Imbangan Duga Perniagaan Hiasan Rumah Qistina.\n\nMaklumat Tambahan:\n1. Hutang lapuk dihapuskira RM800.\n2. Peruntukan hutang ragu diselaraskan kepada 4% atas Akaun Belum Terima Bersih.\n\nManakah catatan yang betul?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      },
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q15-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Pada 1 Julai 2023, sebuah kenderaan dibeli dengan harga RM126 000. Kadar susut nilai bagi kenderaan ialah 10% setahun mengikut kaedah baki berkurangan. Tempoh perakaunan berakhir 31 Disember setiap tahun. Hitung nilai buku kenderaan bagi tahun berakhir 31 Disember 2024.",
+      "choices": [
+        "RM101 430",
+        "RM107 100",
+        "RM107 730",
+        "RM113 400"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Pada 1 Mac 2022, Time Tech Sdn. Bhd. telah membeli sebuah mesin pembancuh simen pada harga RM60 000. Mesin tersebut disusut nilaikan pada kadar 15% setahun mengikut kaedah garis lurus. Pada 30 Jun 2024, mesin tersebut telah dijual dengan harga RM45 500. Tahun kewangan berakhir pada 30 Jun setiap tahun. Hitung untung atau rugi atas pelupusan mesin tersebut.",
+      "choices": [
+        "Untung RM5 600",
+        "Untung RM6 500",
+        "Rugi RM5 600",
+        "Rugi RM6 500"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Apakah yang dimaksudkan dengan hutang lapuk terpulih?",
+      "choices": [
+        "Hutang yang telah dihapuskan",
+        "Hutang yang tidak dapat dikutip",
+        "Anggaran hutang yang tidak dapat dikutip",
+        "Hutang yang telah diterima semula setelah dihapuskan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Tempoh perakaunan bagi Syarikat Setia Jaya Berhad berakhir ialah 30 September setiap tahun. Sewa RM62 400 diterima sehingga 31 Disember 2024. Apakah catatan yang dibuat di Penyata Kedudukan Kewangan pada 30 September 2024?",
+      "choices": [
+        "Sewa Prabayar",
+        "Sewa Belum Bayar",
+        "Sewa Belum Terima",
+        "Sewa Belum Terperoleh"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 20,
+      "stem": "Kesilapan berikut telah dikesan dalam buku Perniagaan Amira. Jualan secara tunai telah dikreditkan di Buku Tunai dan telah didebitkan dalam Akaun Jualan. Apakah jenis kesilapan tersebut?",
+      "choices": [
+        "Kesilapan prinsip",
+        "Kesilapan terbalik",
+        "Kesilapan komisen",
+        "Kesilapan saling mengimbangi"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Selepas pembetulan kesilapan, baki akhir akaun belanja susut nilai Lengkapan meningkat sebanyak RM1 500.\n\nApakah kesan pembetulan ini terhadap penyata kewangan?",
+      "choices": [
+        "Untung bersih bertambah",
+        "Untung bersih berkurang",
+        "Aset semasa berkurang",
+        "Aset bukan semasa bertambah"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Nisbah semasa dalam analisis kewangan menunjukkan...",
+      "choices": [
+        "berapa kali aset bukan semasa ditukar kepada tunai",
+        "keupayaan syarikat menjana keuntungan",
+        "keupayaan syarikat membayar hutang jangka panjang",
+        "keupayaan syarikat membayar liabiliti semasa dengan aset semasa"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Mengapakah kaedah perbandingan digunakan dalam rekod tak lengkap?",
+      "choices": [
+        "Menilai inventori akhir secara fizikal",
+        "Mencari jumlah aset semasa perniagaan",
+        "Mengira untung atau rugi apabila catatan lengkap tidak tersedia",
+        "Menganggarkan jumlah belian sepanjang tahun"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Pernyataan manakah yang menerangkan maksud kadar pusing ganti inventori yang tinggi?",
+      "choices": [
+        "Modal yang terikat pada inventori amat tinggi",
+        "Tukar ganti inventori terlalu kerap",
+        "Terlalu lama inventori disimpan dalam stor",
+        "Perniagaan tidak berupaya menjual barangannya"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Antara berikut, yang manakah merupakan aspek kawalan dalam pengendalian tunai?",
+      "choices": [
+        "Semua pekerja diberi akses peti tunai",
+        "Semua pembayaran dibuat secara tunai sahaja",
+        "Menyimpan wang hasil jualan selama seminggu sebelum didepositkan",
+        "Merekod semua transaksi tunai dalam buku tunai dengan bukti yang sah"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 26,
+      "stem": "Perniagaan mendapati bahawa deposit tunai RM2 300 telah direkodkan dalam buku tunai tetapi belum direkodkan dalam Penyata Bank. Bagaimanakah item ini dicatatkan dalam Penyata Penyesuaian Bank yang bermula dengan baki di Penyata Bank?",
+      "choices": [
+        "Ditolak daripada baki buku tunai",
+        "Ditambah kepada baki buku tunai",
+        "Ditambah kepada baki penyata bank",
+        "Ditolak daripada baki penyata bank"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Perniagaan menjangka jualan tunai RM15 000 dan jualan secara kredit RM10 000 bagi bulan Ogos. Hanya 40% jualan kredit dijangka di terima dalam bulan yang sama. Berapakah jumlah penerimaan tunai bulan Ogos?",
+      "choices": [
+        "RM25 000",
+        "RM19 000",
+        "RM15 000",
+        "RM4 000"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Apakah kadar pembahagian untung atau rugi antara rakan kongsi menurut Akta Perkongsian 1961?",
+      "choices": [
+        "Mengikut jumlah modal yang disumbangkan",
+        "Sama rata antara semua rakan kongsi",
+        "Mengikut pembahagian nisbah",
+        "Mengikut hierarki pengurusan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut diperoleh daripada buku Perkongsian AuReen. Berapakah untung perkongsian boleh agih dalam akaun pengasingan untung rugi?",
+      "choices": [
+        "RM31 330",
+        "RM32 830",
+        "RM34 330",
+        "RM43 170"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Butiran yang manakah terdapat dalam akaun semasa pekongsi?",
+      "choices": [
+        "Untung bersih",
+        "Pinjaman",
+        "Gaji pekongsi",
+        "Ambilan A I dan Il B I dan Ill C Il dan IV D Ill dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Rina, seorang rakan kongsi dalam Perkongsian R&J telah mengambil alih inventori berkos RM14 000 dengan nilai RM12 000 semasa pembubaran perkongsian.\n\nApakah catatan yang direkodkan dalam Jurnal Am bagi urus niaga tersebut?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q31-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Syer yang dimiliki oleh Puan Salina mempunyai ciri-ciri yang berikut:\n• Kadar dividen tidak tetap\n• Tidak menerima tunggakan dividen\n• Berhak mengundi dalam Mesyuarat Agung Tahunan\n\nApakah jenis syer tersebut?",
+      "choices": [
+        "Syer Khas",
+        "Syer Biasa",
+        "Syer Luar Biasa",
+        "Syer Keutamaan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Berikut adalah Penyata Kedudukan Kewangan Syarikat Nami Berhad pada 30 Jun 2024.\n\nBerapakah harga satu unit Syer Biasa?",
+      "choices": [
+        "RM0.25",
+        "RM0.50",
+        "RM1.20",
+        "RM2.50"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Syarikat Jameela Berhad telah menerbitkan 60 000 unit 8% Syer Keutamaan bernilai RM2.00 sesyer dan 500 000 unit Syer Biasa bernilai RM1.00 sesyer. Semua syer telah dilanggan dan dibayar penuh oleh orang ramai.\n\nJadual di bawah ini menunjukkan keuntungan syarikat yang diperuntukkan untuk pembayaran dividen bagi tahun 2022 hingga 2024.\n\nBerapakah jumlah dividen yang diterima oleh pemegang Syer Keutamaan pada tahun 2024?",
+      "choices": [
+        "RM6 000",
+        "RM9 600",
+        "RM13 200",
+        "RM20 000"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Apakah sumber pendapatan utama bagi kelab dan persatuan?",
+      "choices": [
+        "Yuran masuk",
+        "Yuran keahlian",
+        "Yuran pertandingan",
+        "Kutipan jualan pestaria"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Apakah butiran yang dicatatkan di bahagian kredit Akaun Penerimaan dan Pembayaran bagi kelab dan persatuan?\nI Honorarium\nII Yuran masuk\nIII Yuran pertandingan\nIV Penyelenggaraan gelanggang",
+      "choices": [
+        "I dan II",
+        "II dan III",
+        "III dan IV",
+        "I dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berkaitan aset dan liabiliti berikut adalah bagi Kelab Bola Sepak Kampung Setia pada 1 Jun 2025.\n\nBerapakah dana terkumpul pada 1 Jun 2025?",
+      "choices": [
+        "RM92 510",
+        "RM88 090",
+        "RM88 590",
+        "RM87 510"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Kilang Elektronik Alpha Berhad membayar gaji pengurus kilang sebanyak RM7 000 sebulan.\n\nApakah perbelanjaan tersebut?",
+      "choices": [
+        "Kos prima",
+        "Kos berubah",
+        "Kos overhed",
+        "Kos buruh langsung"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat yang berikut diperoleh daripada rekod perakaunan Kilang City Sdn. Bhd.\n\nMaklumat Tambahan:\ni. Inventori akhir bahan langsung terlebih nilai RM1 430.\nii. Buruh langsung termasuk gaji pengurus kilang RM6 000.\n\nBerapakah kos prima?",
+      "choices": [
+        "RM76 600",
+        "RM78 030",
+        "RM79 460",
+        "RM82 600"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-kelantan-2025/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut berkaitan dengan kerepek pisang yang dikeluarkan oleh Kerepek House.\nKos berubah seunit: RM1.70\nHarga jualan seunit: RM2.50\nTitik pulang modal: 3 000 unit\n\nBerdasarkan maklumat di atas, jika perniagaan ingin menjual 8 000 unit, berapakah untung yang akan diperolehi?",
+      "choices": [
+        "RM1 600",
+        "RM2 400",
+        "RM4 000",
+        "RM6 200"
+      ],
+      "answer": 2
+    }
+  ]
+}

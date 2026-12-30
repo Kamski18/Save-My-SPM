@@ -2,13 +2,14 @@ import { Link } from 'react-router-dom'
 import { ArrowLeft } from 'lucide-react'
 import { subjectVars } from '../../lib/subject-looks'
 import BookCover, { SubjectArt } from './subject-art'
+import { Cutout, hasCutout } from './cover-cutout'
 
 export function BackLink({ to, children, testId }) {
   return (
     <Link
       to={to}
       data-testid={testId}
-      className="tap-row -ml-1 inline-flex min-h-10 items-center gap-1.5 rounded-lg px-1 font-print text-[16px] opacity-80 hover:underline hover:opacity-100"
+      className="tap-row -ml-1 inline-flex min-h-11 items-center gap-1.5 rounded-lg px-1 font-print text-[16px] hover:underline"
     >
       <ArrowLeft className="h-4 w-4" aria-hidden="true" />
       {children}
@@ -18,23 +19,27 @@ export function BackLink({ to, children, testId }) {
 
 // The top of every page: a title, what you can do here, and at most one
 // graphic. With a `subject` the whole band takes that subject's colours.
+// `data-morph` marks the pieces that grow out of a card on the page before (see
+// lib/page-turn.js).
 export default function PageHeader({ title, subject = '', back = null, aside = null, children, id, narrow = false }) {
   const width = narrow ? 'page-container-narrow' : 'page-container'
   if (subject) {
     return (
-      <header className="band" style={subjectVars(subject)}>
-        <div className={`${width} relative py-5 sm:py-7`}>
+      <header className="band" data-morph="band" style={subjectVars(subject)}>
+        <div className={`${width} relative py-3 sm:py-7`}>
           {back}
-          <div className="mt-2 flex flex-wrap items-end justify-between gap-x-8 gap-y-5">
-            <div className="min-w-0 flex-1 basis-72">
-              <h1 id={id} className="title-page band-title">
+          {/* On a phone the graphic sits beside the title and the buttons get the
+              full width underneath, so the page itself starts sooner. */}
+          <div className="mt-1 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 sm:mt-2 sm:grid-rows-[1fr_auto] sm:items-end sm:gap-x-8">
+            <h1 id={id} className="title-page band-title lg:pr-[28rem]">
+              <span data-morph="title" className="inline-block">
                 {title}
-              </h1>
-              {children}
-            </div>
-            {aside}
+              </span>
+            </h1>
+            {aside && <div className="sm:row-span-2">{aside}</div>}
+            <div className="min-w-0 max-sm:col-span-full">{children}</div>
           </div>
-          <SubjectArt name={subject} className="band-art" />
+          {hasCutout(subject) ? <Cutout name={subject} bust className="band-cutout" /> : <SubjectArt name={subject} className="band-art" />}
         </div>
       </header>
     )

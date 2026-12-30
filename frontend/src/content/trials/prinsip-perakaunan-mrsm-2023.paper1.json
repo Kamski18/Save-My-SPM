@@ -99,7 +99,7 @@
         "Ambilan Belian",
         "Belian Ambilan"
       ],
-      "answer": null
+      "answer": 0
     },
     {
       "n": 10,
@@ -224,7 +224,7 @@
         "Ambilan barang niaga RM130 untuk tujuan derma telah didebitkan dalam Akaun Derma dan Akaun Belian.",
         "Bayaran promosi RM200 secara tunai telah didebitkan dalam Buku Tunai dan dikreditkan dalam Akaun Promosi."
       ],
-      "answer": null
+      "answer": 2
     },
     {
       "n": 21,
@@ -285,10 +285,10 @@
       "n": 26,
       "stem": "Maklumat berikut diambil daripada buku perniagaan Syamim Trading.\nBuku Tunai (petikan) Tarikh Butir No. Cek RM\n2023 Jan 9 Promosi 500032 255\nPenyata Bank (petikan) Tarikh Butir Debit Kredit Baki\n2023 RM RM RM Jan 12 Cek 500032 225 Apakah catatan dalam Buku Tunai dikemas kini?",
       "choices": [
-        "Buku Tunai (Dikemas kini)\n\nTarikh Butir RM\n\n2023 Jan 31 Promosi 30",
-        "Buku Tunai (Dikemas kini)\n\nTarikh Butir RM\n\n2023 Jan 31 Promosi 225",
-        "Buku Tunai (Dikemas kini)\n\nTarikh Butir RM\n\n2023 Jan 31 Promosi 225",
-        "Buku Tunai (Dikemas kini)\n\nTarikh Butir RM\n\n2023 Jan 31 Promosi 30"
+        "Buku Tunai (Dikemas kini)\n\n| Tarikh | Butir | RM | | | |\n| --- | --- | --- | --- | --- | --- |\n| 2023 Jan 31 | Promosi | 30 | | | |",
+        "Buku Tunai (Dikemas kini)\n\n| Tarikh | Butir | RM | | | |\n| --- | --- | --- | --- | --- | --- |\n| 2023 Jan 31 | Promosi | 225 | | | |",
+        "Buku Tunai (Dikemas kini)\n\n| | | | Tarikh | Butir | RM |\n| --- | --- | --- | --- | --- | --- |\n| | | | 2023 Jan 31 | Promosi | 225 |",
+        "Buku Tunai (Dikemas kini)\n\n| | | | Tarikh | Butir | RM |\n| --- | --- | --- | --- | --- | --- |\n| | | | 2023 Jan 31 | Promosi | 30 |"
       ],
       "answer": 0
     },

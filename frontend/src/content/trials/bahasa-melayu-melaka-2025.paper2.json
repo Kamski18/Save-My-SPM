@@ -1,0 +1,705 @@
+{
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti dan senaraikan empat kata bantu. Kemudian anda dikehendaki membina satu ayat anda sendiri daripada setiap perkataan yang dipilih untuk menunjukkan bahawa anda faham akan maksud dan penggunaan perkataan itu sebagai peribahasa atau nama khas.",
+              "marks": 8,
+              "text": "Petikan mengandungi beberapa kata bantu. Antaranya:\n\n1. {{1}} bermaksud perbuatan atau keadaan yang sudah berlaku (masa lampau).\n2. {{2}} bermaksud menunjukkan kebolehan, keizinan atau kemungkinan.\n3. {{3}} bermaksud perbuatan yang belum berlaku tetapi akan berlaku (masa depan).\n4. {{4}} bermaksud perbuatan atau pengalaman yang berlaku pada masa lalu sekurang-kurangnya sekali.\n5. {{5}} bermaksud tindakan yang berlaku ketika ini (masa kini).\n\nMana-mana empat kata bantu diterima. Bina satu ayat bagi setiap kata bantu yang dipilih.",
+              "answers": [
+                "telah",
+                "boleh",
+                "akan",
+                "pernah",
+                "sedang"
+              ],
+              "bank": [
+                "telah",
+                "boleh",
+                "akan",
+                "pernah",
+                "sedang",
+                "sudah",
+                "mesti",
+                "hendak",
+                "belum",
+                "jangan",
+                "mungkin"
+              ],
+              "scheme": [
+                "telah: perbuatan atau keadaan yang sudah berlaku (masa lampau)",
+                "boleh: menunjukkan kebolehan, keizinan atau kemungkinan",
+                "akan: menunjukkan perbuatan yang belum berlaku tetapi akan berlaku (masa depan)",
+                "pernah: menunjukkan perbuatan atau pengalaman yang berlaku pada masa lalu sekurang-kurangnya sekali",
+                "sedang: tindakan yang berlaku ketika ini (masa kini)"
+              ],
+              "schemeNote": "Mana-mana 4 kata bantu x 1 markah. Bina ayat x 1 markah setiap satu.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q1-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Nyatakan pola ayat-ayat yang bergaris dalam petikan di bawah sama ada ayat tersebut berpolakan Frasa Nama + Frasa Nama (FN + FN), Frasa Nama + Frasa Kerja (FN + FK), Frasa Nama + Frasa Adjektif (FN + FA) atau Frasa Nama + Frasa Sendi Nama (FN + FS). Anda dikehendaki menyalin ayat itu semula.",
+              "marks": 5,
+              "text": "Nyatakan pola bagi setiap ayat yang bergaris:\n\n(i) Teleskop ialah teropong yang digunakan untuk melihat objek yang jauh — {{1}}.\n(ii) Kubah Utama di Balai Cerap Telok Kemang — {{2}}.\n(iii) Teleskop ini begitu canggih binaannya. — {{3}}.\n(iv) Teleskop yang sangat moden ini membolehkan pelbagai objek langit diperhatikan. — {{4}}.\n(v) Di Kubah Matahari, teleskop khas digunakan untuk melihat dan merakam imej matahari. — {{5}}.",
+              "answers": [
+                "FN + FN",
+                "FN + FS",
+                "FN + FA",
+                "FN + FK",
+                "FN + FS"
+              ],
+              "bank": [
+                "FN + FN",
+                "FN + FS",
+                "FN + FA",
+                "FN + FK",
+                "FK + FN",
+                "FA + FN",
+                "FS + FN"
+              ],
+              "scheme": [
+                "i) Teleskop ialah teropong yang digunakan untuk melihat objek yang jauh – Frasa Nama + Frasa Nama (FN + FN)",
+                "ii) Kubah Utama di Balai Cerap Telok Kemang – Frasa Nama + Frasa Sendi Nama (FN + FS)",
+                "iii) Teleskop ini begitu canggih binaannya – Frasa Nama + Frasa Adjektif (FN + FA)",
+                "iv) Teleskop yang sangat moden ini membolehkan pelbagai objek langit diperhatikan – Frasa Nama + Frasa Kerja (FN + FK)",
+                "v) Di Kubah Matahari, teleskop khas digunakan untuk melihat dan merakam imej matahari – Frasa Nama + Frasa Sendi Nama (FN + FS)"
+              ],
+              "schemeNote": "[Maksimum: 5 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q2-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan-bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan itu. Anda perlu menulis kesalahan-kesalahan yang telah dikenal pasti dan membuat pembetulannya. Anda tidak perlu menyalin petikan-petikan tersebut.",
+              "marks": 11,
+              "text": "Bahan 1:\n1. Kapten, panggilan kecemasan diterima {{1}} Kedah!\n2. Pasukan Bomba dan Penyelamat telah pun {{2}} ke lokasi.\n3. PP5G3, bagaimana dengan sistem {{3}} dalam kes penggodaman kita semalam?\n4. Penggodam telah ditangkap dan {{4}} duga.\n5. Ada sebarang {{5}}?\n6. PP5G3, hubungi G-5AT. Minta bantuan mereka {{6}} mengenal pasti lokasi mereka.\n\nBahan 2:\nMedia baharu ialah media yang melalui proses peralihan {{7}} komunikasi digital yang berpaksikan Internet. Antara contoh media baharu ini termasuklah blog, media pelayar video, laman web, dan aplikasi bacaan secara dalam talian. Kemunculan media baharu ini menyebabkan golongan muda terdedah kepada pelbagai perkara yang diketengahkan oleh golongan pempengaruh (influencer) atau seseorang yang mempengaruhi orang lain.\n\nSeseorang itu mudah untuk menjadi terkenal kerana ekosistem {{8}} yang bersifat bebas. Mereka menjadi pempengaruh melalui {{9}} cara. Contohnya, seseorang yang mempunyai kemahiran memasak akan memanfaatkan kemahiran tersebut untuk menarik {{10}} mengikuti aktiviti mereka. Pempengaruh yang mempunyai {{11}} tertentu akan dapat menarik jumlah pengikut yang ramai.",
+              "answers": [
+                "dari",
+                "bersiap siaga",
+                "pengesan",
+                "siasat",
+                "masalah",
+                "untuk",
+                "teknologi",
+                "media sosial",
+                "pelbagai",
+                "warga maya",
+                "kelebihan"
+              ],
+              "bank": [
+                "dari",
+                "bersiap siaga",
+                "pengesan",
+                "siasat",
+                "masalah",
+                "untuk",
+                "teknologi",
+                "media sosial",
+                "pelbagai",
+                "warga maya",
+                "kelebihan",
+                "daripada",
+                "bersiapsiaga",
+                "mengesan",
+                "selidik",
+                "masaalah",
+                "supaya",
+                "teknoloji",
+                "sosial media",
+                "pelbagai-bagai",
+                "wargamaya",
+                "lebihan"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "1. daripada – dari",
+                "2. bersiapsiaga – bersiap siaga",
+                "3. mengesan – pengesan",
+                "4. selidik – siasat",
+                "5. masaalah – masalah",
+                "6. supaya – untuk",
+                "Bahan 2:",
+                "1. teknoloji – teknologi",
+                "2. sosial media – media sosial",
+                "3. pelbagai-bagai – pelbagai / berbagai-bagai",
+                "4. wargamaya – warga maya",
+                "5. lebihan – kelebihan"
+              ],
+              "schemeNote": "Bahan 1: 6 markah. Bahan 2: 5 markah. Jumlah 11 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q3-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2025/q3-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu Klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu Standard tanpa mengubah bentuk dan maksud asalnya.",
+              "marks": 5,
+              "text": "Titah baginda, \"Apakah sebabnya dapat dicurinya juga oleh {{1}} itu?\"\n\nBaginda murka sedikit terhadap Temenggung. Lalu baginda menyuruh orang {{2}} Laksamana; Laksamana segera datang lalu duduk menyembah.\n\nTitah baginda, \"{{3}} kekasihku Laksamana, telah datang {{4}} ke atas negeriku dan banyak orangku yang {{5}}; masing-masing mengadukan hal mereka kepada kita.\"",
+              "answers": [
+                "pencuri",
+                "memanggil",
+                "Wahai",
+                "bala",
+                "kecurian"
+              ],
+              "bank": [
+                "pencuri",
+                "memanggil",
+                "Wahai",
+                "bala",
+                "kecurian",
+                "penjurit",
+                "menyuruh",
+                "Hai",
+                "bencana",
+                "mencuri"
+              ],
+              "scheme": [
+                "Titah baginda, \"Apakah sebabnya dapat dicurinya juga oleh pencuri itu?\"",
+                "Baginda murka sedikit terhadap Temenggung. Lalu baginda menyuruh orang memanggil Laksamana; Laksamana segera datang lalu duduk menyembah.",
+                "Titah baginda, \"Wahai kekasihku Laksamana, telah datang bala ke atas negeriku dan banyak orangku yang kecurian; masing-masing mengadukan hal mereka kepada kita.\""
+              ],
+              "schemeNote": "[Maksimum: 5 markah] Ayat disalin bulat-bulat: 0 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q4-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan telitinya dan kemudian nyatakan tiga peribahasa yang sesuai dengan perenggan tersebut.",
+              "marks": 6,
+              "text": "Peribahasa yang sesuai dengan perenggan tersebut:\n\n1. {{1}} — bermaksud didikan anak-anak hendaklah bermula sejak kecil.\n2. {{2}} — bermaksud sifat anak mengikut teladan ibu bapanya.\n3. {{3}} — bermaksud melakukan dua perkara dalam satu masa.\n4. {{4}} — bermaksud sesuatu yang biasa dilakukan tidak terasa sukar.\n\nMana-mana tiga peribahasa diterima.",
+              "answers": [
+                "melentur buluh biarlah dari rebungnya",
+                "bapa borek anak rintik",
+                "sambil menyelam minum air",
+                "alah bisa tegal biasa"
+              ],
+              "bank": [
+                "melentur buluh biarlah dari rebungnya",
+                "bapa borek anak rintik",
+                "sambil menyelam minum air",
+                "alah bisa tegal biasa",
+                "bagai aur dengan tebing",
+                "seperti kacang lupakan kulit",
+                "air dicincang tidak bercerai",
+                "kecil jangan disangka anak"
+              ],
+              "scheme": [
+                "1) Melentur buluh biarlah dari rebungnya",
+                "2) Bapa borek anak rintik / ke mana tumpahnya kuah kalau tidak ke nasi / bagaimana acuan begitulah kuihnya",
+                "3) Sambil menyelam minum air / serampang dua mata",
+                "4) Alah bisa tegal biasa"
+              ],
+              "schemeNote": "[Maksimum: 6 markah] Mana-mana tiga peribahasa diterima.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q5-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, nyatakan manfaat pembangunan Gua Sireh kepada penduduk tempatan.",
+              "marks": 2,
+              "text": "Antara manfaat pembangunan Gua Sireh kepada penduduk tempatan ialah menjadi {{1}} baharu kepada penduduk kampung dan penduduk kampung turut menjadi {{2}} arah kepada pengunjung.",
+              "answers": [
+                "sumber pendapatan",
+                "pemandu"
+              ],
+              "bank": [
+                "sumber pendapatan",
+                "pemandu",
+                "sumber makanan",
+                "pengawal keselamatan",
+                "pelabur",
+                "kakitangan"
+              ],
+              "scheme": [
+                "P1 menjadi sumber pendapatan baharu kepada penduduk kampung",
+                "P2 penduduk kampung turut menjadi pemandu arah kepada pengunjung",
+                "[Maksimum: 2 markah] [Isi cukup: 2 isi]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah] [Isi cukup: 2 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q6-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2025/q6-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, nyatakan kemudahan-kemudahan yang dapat menarik kedatangan pelancong ke kedua-dua lokasi tersebut.",
+              "marks": 3,
+              "text": "Kemudahan yang dapat menarik kedatangan pelancong ke kedua-dua lokasi tersebut termasuklah {{1}} sepanjang 400 meter, {{2}} di dalam gua dan peralatan gua (Bahan 1), serta {{3}}, lampu dan tempat letak kenderaan (Bahan 2).",
+              "answers": [
+                "laluan pejalan kaki",
+                "pagar",
+                "platform"
+              ],
+              "bank": [
+                "laluan pejalan kaki",
+                "pagar",
+                "platform",
+                "titian",
+                "kerusi",
+                "pondok",
+                "jambatan"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "P1 laluan pejalan kaki sepanjang 400 meter",
+                "P2 pagar di dalam gua",
+                "P3 peralatan gua",
+                "Bahan 2:",
+                "P4 platform",
+                "P5 lampu",
+                "P6 tempat letak kenderaan",
+                "[Maksimum: 3 markah] [Isi cukup: 2 isi]"
+              ],
+              "schemeNote": "[Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Gua Tempurung sering menjadi tumpuan pengguna Lebuhraya Utara Selatan. Gua sepanjang tiga kilometer ini dahulunya merupakan tempat penduduk di sini melombong bijih timah semasa zaman perang.\n\nPada pendapat anda, apakah kelebihan-kelebihan beriadah di kawasan gua?",
+              "marks": 4,
+              "text": "Kelebihan beriadah di kawasan gua ialah dapat {{1}} kecergasan fizikal, {{2}} minda dan mengenali kehidupan gua seperti flora dan fauna, menikmati {{3}} alam semula jadi serta memperoleh pengalaman dan {{4}} baharu.",
+              "answers": [
+                "meningkatkan",
+                "menenangkan",
+                "keindahan",
+                "pengetahuan"
+              ],
+              "bank": [
+                "meningkatkan",
+                "menenangkan",
+                "keindahan",
+                "pengetahuan",
+                "menurunkan",
+                "menyusahkan",
+                "keburukan",
+                "kerugian"
+              ],
+              "scheme": [
+                "P1 meningkatkan kecergasan fizikal",
+                "P2 menenangkan minda / menghilangkan stres / keseronokan",
+                "P3 mengenali kehidupan gua / flora dan fauna di gua",
+                "P4 menikmati keindahan alam semula jadi / menghargai alam",
+                "P5 memperoleh pengalaman dan pengetahuan baharu",
+                "[Maksimum: 4 markah] [Isi cukup: 3 isi]"
+              ],
+              "schemeNote": "Kelebihan lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Fazura ingin menikmati keindahan di dalam Gua Tempurung tetapi dia berasa takut dan tidak mahu memasuki gua tersebut.\n\nJika anda ialah rakan Fazura, apakah cadangan yang dapat anda berikan untuk mengatasi masalah rakan anda itu?",
+              "marks": 4,
+              "text": "Sebagai rakan Fazura, saya akan {{1}} rakan saya masuk ke dalam gua, memberi {{2}} tentang keselamatan gua, menunjukkan {{3}} atau video keindahan gua dan menasihati untuk menyertai lawatan secara {{4}}.",
+              "answers": [
+                "menemani",
+                "maklumat",
+                "gambar",
+                "berkumpulan"
+              ],
+              "bank": [
+                "menemani",
+                "maklumat",
+                "gambar",
+                "berkumpulan",
+                "membiarkan",
+                "ugutan",
+                "novel",
+                "bersendirian"
+              ],
+              "scheme": [
+                "P1 menemani rakan saya masuk ke dalam gua",
+                "P2 memberi maklumat tentang keselamatan gua",
+                "P3 menunjukkan gambar atau video keindahan gua",
+                "P4 menasihati untuk menyertai lawatan secara berkumpulan",
+                "[Maksimum: 4 markah] [Isi cukup: 3 isi]"
+              ],
+              "schemeNote": "Cadangan lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, berikan sebab-sebab Aiman berbangga dengan nama sebenarnya.",
+              "marks": 2,
+              "text": "Aiman berbangga dengan nama sebenarnya kerana Aiman bermaksud insan yang {{1}} dan Aqil pula bermakna yang {{2}}.",
+              "answers": [
+                "beriman",
+                "berakal"
+              ],
+              "bank": [
+                "beriman",
+                "berakal",
+                "bijak",
+                "bertakwa",
+                "malas",
+                "jahil"
+              ],
+              "scheme": [
+                "P1 Aiman bermaksud insan yang beriman",
+                "P2 Aqil bermakna yang berakal",
+                "[Maksimum: 2 markah] [Isi cukup: 2 isi]"
+              ],
+              "schemeNote": "[Maksimum: 2 markah] [Isi cukup: 2 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q7-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2025/q7-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan semua bahan, nyatakan kesan-kesan jika tidak berfikir dahulu sebelum berkata-kata.",
+              "marks": 3,
+              "text": "Jika tidak berfikir dahulu sebelum berkata-kata, wajah Cikgu Faridah spontan {{1}} dan memercikkan darah {{2}} (Bahan 1), manakala dalam Bahan 2 kita boleh {{3}} hidup masyarakat dan hidup sentiasa dirundung masalah.",
+              "answers": [
+                "berubah",
+                "amarah",
+                "memudaratkan"
+              ],
+              "bank": [
+                "berubah",
+                "amarah",
+                "memudaratkan",
+                "tenang",
+                "kasih",
+                "menyenangkan",
+                "menggembirakan"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "P1 wajah Cikgu Faridah spontan berubah",
+                "P2 memercikkan darah amarah",
+                "Bahan 2:",
+                "P3 memudaratkan hidup masyarakat (ibarat beringin, racun dan upas)",
+                "P4 hidupnya sentiasa dirundung masalah (boleh ditimpa bahaya besar)",
+                "[Maksimum: 3 markah] [Isi cukup: 2 isi]"
+              ],
+              "schemeNote": "[Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Lidah lebih tajam daripada mata pedang. Peribahasa tersebut jelas menunjukkan kata-kata seseorang boleh menggores perasaan orang lain.\n\nPada pendapat anda, apakah kepentingan menjaga tutur kata ketika berbicara?",
+              "marks": 3,
+              "text": "Kepentingan menjaga tutur kata ketika berbicara ialah kita perlu {{1}} dahulu sebelum berkata-kata, menggunakan bahasa yang {{2}} dan menghormati {{3}} orang lain.",
+              "answers": [
+                "berfikir",
+                "sopan",
+                "perasaan"
+              ],
+              "bank": [
+                "berfikir",
+                "sopan",
+                "perasaan",
+                "bertindak",
+                "kasar",
+                "harta",
+                "marah"
+              ],
+              "scheme": [
+                "P1 berfikir dahulu sebelum berkata-kata",
+                "P2 menggunakan bahasa yang sopan",
+                "P3 elak bercakap ketika marah",
+                "P4 hormati perasaan",
+                "[Maksimum: 3 markah] [Isi cukup: 2 isi]"
+              ],
+              "schemeNote": "Cara lain boleh diterima sekiranya sesuai. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Dalam Bahan 1, Aiman digambarkan seorang murid yang pintar dan mempunyai IQ yang tinggi.\n\nSebagai sahabat baik Aiman, nyatakan cadangan-cadangan anda untuk memastikan potensi murid genius seperti Aiman berkembang dengan baik.",
+              "marks": 4,
+              "text": "Sebagai sahabat baik Aiman, saya akan memberikan {{1}} kepadanya, mengadakan aktiviti {{2}} berkumpulan, menyuruhnya menjadi {{3}} kumpulan perbincangan dan menggalakkan rakan menyertai {{4}} atau bengkel.",
+              "answers": [
+                "sokongan",
+                "perbincangan",
+                "ketua",
+                "pertandingan"
+              ],
+              "bank": [
+                "sokongan",
+                "perbincangan",
+                "ketua",
+                "pertandingan",
+                "tekanan",
+                "pertengkaran",
+                "pengikut",
+                "perbalahan"
+              ],
+              "scheme": [
+                "P1 memberikan sokongan / motivasi",
+                "P2 mengadakan aktiviti perbincangan berkumpulan",
+                "P3 menyuruhnya menjadi ketua kumpulan perbincangan",
+                "P4 menggalakkan rakan menyertai pertandingan / bengkel / kursus",
+                "[Maksimum: 4 markah] [Isi cukup: 3 isi]"
+              ],
+              "schemeNote": "Cadangan lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Baca petikan novel di bawah dengan teliti, kemudian jawab soalan yang berikutnya dengan menggunakan ayat anda sendiri.\n\nNyatakan cadangan-cadangan yang diutarakan oleh Muhammad Taufik berdasarkan petikan.",
+              "marks": 4,
+              "text": "Cadangan Muhammad Taufik berdasarkan petikan ialah Majlis Daerah Kuala Selangor perlu melakukan {{1}} semula terhadap pelan pencahayaan bandar ini, merancang semula setiap pelan pencahayaan di bandar ini dan {{2}} dalam tahun kewangan yang akan datang. Premis-premis komersial juga perlu dialihkan dari Balai Cerap Sultan Salahuddin di tebing Sungai Selangor, sekurang-kurangnya {{3}} kilometer, serta mewartakan Kuala Selangor sebagai {{4}} Simpan Langit Gelap.",
+              "answers": [
+                "penilaian",
+                "melaksanakannya",
+                "10",
+                "Kawasan"
+              ],
+              "bank": [
+                "penilaian",
+                "melaksanakannya",
+                "10",
+                "Kawasan",
+                "penambahbaikan",
+                "membatalkannya",
+                "5",
+                "Taman"
+              ],
+              "scheme": [
+                "P1 penilaian semula terhadap pelan pencahayaan bandar ini",
+                "P2 merancang semula setiap pelan pencahayaan di bandar ini",
+                "P3 melaksanakannya dalam tahun kewangan yang akan datang",
+                "P4 premis-premis komersial perlu dialihkan dari Balai Cerap Sultan Salahuddin di tebing Sungai Selangor, sekurang-kurangnya 10 kilometer",
+                "P5 mewartakan Kuala Selangor sebagai Kawasan Simpan Langit Gelap",
+                "[Maksimum: 4 markah] [Isi cukup: 3 isi]"
+              ],
+              "schemeNote": "[Maksimum: 4 markah] [Isi cukup: 3 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q8-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang telah anda pelajari, huraikan satu peristiwa yang menggambarkan kepentingan kerjasama dalam menjayakan sesuatu perkara.",
+              "marks": 6,
+              "text": "Novel Pantai Kasih: Doktor Raiha dan Doktor Alex Ng {{1}} dalam menjalankan pembedahan kecemasan terhadap Doktor Uwang yang kritikal setelah terlibat dalam kemalangan. Huraian: Peristiwa ini menggambarkan kepentingan kerjasama iaitu dapat memastikan pesakit dapat {{2}} dengan kadar yang segera.\n\nNovel Bimasakti Menari: Budiman dan Muhammad Taufik bekerjasama dengan {{3}} untuk mengembalikan kegelapan di Kuala Selangor dengan membuat Projek Kawasan Simpan Langit Gelap. Huraian: Peristiwa ini menggambarkan kepentingan kerjasama iaitu dapat memastikan {{4}} kembali terpelihara.",
+              "answers": [
+                "bekerjasama",
+                "dibedah",
+                "Nurul Hafsa",
+                "alam sekitar"
+              ],
+              "bank": [
+                "bekerjasama",
+                "dibedah",
+                "Nurul Hafsa",
+                "alam sekitar",
+                "bersaing",
+                "dirawat",
+                "Farisha",
+                "kewangan"
+              ],
+              "scheme": [
+                "Novel Pantai Kasih: Doktor Raiha dan Doktor Alex Ng bekerjasama dalam menjalankan pembedahan kecemasan terhadap Doktor Uwang yang kritikal setelah terlibat dalam kemalangan. Huraian: Peristiwa ini menggambarkan kepentingan kerjasama iaitu dapat memastikan pesakit dapat dibedah dengan kadar yang segera.",
+                "Novel Bimasakti Menari: Budiman dan Muhammad Taufik bekerjasama dengan Nurul Hafsa untuk mengembalikan kegelapan di Kuala Selangor dengan membuat Projek Kawasan Simpan Langit Gelap. Huraian: Peristiwa ini menggambarkan kepentingan kerjasama iaitu dapat memastikan alam sekitar kembali terpelihara."
+              ],
+              "schemeNote": "Markah isi maksimum 4 markah (2 markah bagi setiap peristiwa dan huraian). Markah bahasa maksimum 2 markah secara impression.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q8-bahan2.webp",
+                "alt": "Senarai novel",
+                "caption": "Senarai novel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan bahan grafik di bawah dengan teliti, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal petikan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal petikan.",
+              "marks": 30,
+              "text": "Teknologi Kecerdasan Buatan (AI) semakin {{1}} dalam pelbagai bidang. Antara {{2}} AI ialah dapat meningkatkan {{3}} operasi dan kualiti perkhidmatan kepada orang awam, membantu mengurangkan {{4}} operasi kerajaan dan meminimumkan {{5}} sumber (Bahan 1). AI juga tersedia dalam {{6}} bahasa, serasi dengan aplikasi cakap balik dan {{7}} sepenuhnya oleh orang kurang upaya penglihatan (Bahan 2), serta dapat meniru {{8}} otak manusia (Bahan 3).\n\nWalau bagaimanapun, AI memberi {{9}} terhadap pekerjaan. Oleh itu, majikan perlu menyusun program {{10}} khusus tentang konsep AI dan meningkatkan kemahiran {{11}} dalam kalangan pekerja (Bahan 1). Selain itu, {{12}} pembelajaran kendiri dalam talian boleh memberi {{13}} tentang AI kepada semua lapisan masyarakat (Bahan 2).\n\nKesimpulannya, AI perlulah {{14}} dan {{15}} dengan baik agar negara menjadi lebih {{16}}.",
+              "answers": [
+                "popular",
+                "kelebihan",
+                "kecekapan",
+                "kos",
+                "pembaziran",
+                "4",
+                "diakses",
+                "kepintaran",
+                "ancaman",
+                "latihan",
+                "inovatif",
+                "program",
+                "penjelasan",
+                "diteroka",
+                "dimanfaatkan",
+                "maju"
+              ],
+              "bank": [
+                "popular",
+                "kelebihan",
+                "kecekapan",
+                "kos",
+                "pembaziran",
+                "4",
+                "diakses",
+                "kepintaran",
+                "ancaman",
+                "latihan",
+                "inovatif",
+                "program",
+                "penjelasan",
+                "diteroka",
+                "dimanfaatkan",
+                "maju",
+                "kelemahan",
+                "kekurangan",
+                "perbelanjaan",
+                "2",
+                "disekat",
+                "kekuatan",
+                "peluang",
+                "tradisional",
+                "pengabaian",
+                "ditinggalkan",
+                "mundur"
+              ],
+              "scheme": [
+                "Pendahuluan: membincangkan kelebihan / manfaat Teknologi Kecerdasan Buatan (AI) dan langkah menghadapi ancaman AI dalam sektor pekerjaan (2 markah).",
+                "Fokus 1 (kelebihan AI): meningkatkan kecekapan operasi dan kualiti perkhidmatan kepada orang awam; mengurangkan kos operasi kerajaan; meminimumkan pembaziran sumber; memperketat keselamatan dan keamanan negara; menjadi lebih mudah dan efektif (Bahan 1); tersedia dalam 4 bahasa; serasi dengan pelbagai aplikasi cakap balik; boleh diakses sepenuhnya oleh orang kurang upaya penglihatan; konsisten dan teliti; tepat dan efektif; tidak bias; tiada kesalahan manusia (Bahan 2); menjanjikan potensi yang besar untuk mengubah dunia; dapat meniru kepintaran otak manusia; masyarakat dapat meningkatkan kemahiran (Bahan 3).",
+                "Fokus 2 (langkah menghadapi ancaman AI dalam sektor pekerjaan): menyusun program latihan khusus tentang konsep AI; latihan teknikal; kemahiran inovatif dalam kalangan pekerja; mempertimbangkan penggunaan AI untuk memantapkan pengurusan sumber manusia (Bahan 1); program pembelajaran kendiri dalam talian; memberikan penjelasan tentang AI kepada semua lapisan masyarakat (Bahan 2).",
+                "Penutup: Teknologi Kecerdasan Buatan (AI) perlulah diteroka / dipelajari / diperluaskan / dimajukan / ditingkatkan agar masyarakat mapan dapat direalisasikan / negara lebih maju."
+              ],
+              "schemeNote": "Markah Isi: 20 markah (8 isi lengkap). Markah Bahasa: 10 markah. Jumlah 30 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-melaka-2025/q9-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2025/q9-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-melaka-2025/q9-bahan3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "id": "bahasa-melayu-melaka-2025",
+  "paperId": "paper-2"
+}

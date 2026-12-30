@@ -1,0 +1,568 @@
+{
+  "id": "sains-kelantan-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Berikut adalah peralatan perlindungan diri yang terdapat dalam makmal sains kecuali\n\nThe following are personal protective equipment found in science laboratories except",
+      "choices": [
+        "- Pembilas mata\n\nEyewash station",
+        "Penyiram kecemasan\n\nSafety shower",
+        "Kebuk pengalir udara\n\nVentilation chamber",
+        "Kabinet aliran laminar\n\nLaminar flow cabinet"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Mengapakah alat pemadam kebakaran jenis serbuk kering dipilih untuk diletakkan di dalam kawasan sekolah?\n\nWhy was a dry powder type fire extinguisher chosen to be placed in the school grounds?",
+      "choices": [
+        "- Paling murah\n\nCheapest",
+        "Paling mudah untuk digunakan\n\nEasiest to use",
+        "Mempunyai tong yang mudah untuk diangkat\n\nHas a barrel that is easy to lift",
+        "Paling sesuai untuk memadamkan pelbagai jenis kebakaran\n\nMost suitable for extinguishing various types of fires"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Antara berikut, yang manakah perlu dilakukan untuk menyelamatkan mangsa yang tercekik?\n\nWhich of the following should be done to save a choking victim?",
+      "choices": [
+        "- Heimlich Manoeuvre\n\nHeimlich Manoeuvre",
+        "Teknik tekanan dada\n\nChest compression technique",
+        "Resusitasi kardiopulmonari\n\nCardiopulmonary resuscitation",
+        "Teknik hembusan ke dalam mulut\n\nBreathing technique into the mouth"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Mengapakah tekanan dada perlu dilakukan apabila melakukan kaedah CPR?\n\nWhy is chest compression necessary when doing CPR?",
+      "choices": [
+        "Membantu mangsa supaya sedarkan diri\n\nHelp the victim to become aware",
+        "Membantu mangsa untuk mengeluarkan objek yang tersekat\n\nHelp the victim to remove the stuck object",
+        "Membantu jantung mangsa untuk mengepam darah secara buatan\n\nHelp the victim's heart to pump blood artificially",
+        "Membantu mangsa untuk mendapatkan oksigen secara berterusan\n\nHelp the victim to get oxygen continuously"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan sejenis termometer. Nyatakan jenis termometer tersebut.\n\nDiagram 1 shows a type of thermometer. State the type of the thermometer.",
+      "choices": [
+        "- Termometer Klinik\n\nClinical thermometer",
+        "Termometer rektal\n\nRectal thermometer",
+        "Termometer makmal\n\nLaboratory thermometer",
+        "Termometer inframerah\n\nInfrared thermometer"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, bacaan tekanan darah yang manakah berisiko untuk mendapat penyakit tekanan darah tinggi?\n\nWhich of the following blood pressure reading is at risk of getting high blood pressure disease?",
+      "choices": [
+        "118/76 mmHg",
+        "122/84 mmHg",
+        "138/87 mmHg",
+        "160/95 mmHg"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Seorang lelaki mempunyai jisim badan 73 kilogram dan tinggi 1.6 meter. Kirakan Indeks Jisim Badan lelaki tersebut.\n\nA man has a body mass of 73 kilograms and a height of 1.6 meters. Calculate the man's Body Mass Index.",
+      "choices": [
+        "21.6 kg m?",
+        "25.8kg m?",
+        "28.5kg m?",
+        "45.6 kg m2"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Pembakaran hutan dalam aktiviti pertanian menyebabkan peningkatan gas rumah hijau dan seterusnya mengakibatkan pemanasan global. Apakah contoh gas rumah hijau yang menyumbang kepada situasi di atas?\n\nForest burning in agricultural activities causes in greenhouse gases and in turn results in global warning. What is the example of greenhouse gases that contribute to the above situation?",
+      "choices": [
+        "Oksigen\n\nOxygen",
+        "Hidrogen\n\nHydrogen",
+        "Nitrogen dioksida\n\nNitrogen dioxide",
+        "Karbon dioksida\n\nCarbon dioxide"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 2 menunjukkan longgokan sisa yang tidak diuruskan dengan betul. Longgokan ini menjadi tempat pembiakan vektor dan membawa penyakit kepada manusia. Apakah kaedah terbaik untuk pengurusan sisa di atas?\n\nDiagram 2 shows a pile of waste that is not properly managed. This pile will become a breeding ground for vectors and bring disease to humans. What is the best method to manage the above waste?",
+      "choices": [
+        "Kitar semula\n\nRecycle",
+        "Bakar sampah\n\nBurn the rubbish",
+        "Sebagai makanan ternakan\n\nChange them into animal feed",
+        "Diproses dan dijadikan baja kompos\n\nProcess and made into compost"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Kaji pernyataan berikut. Apakah alasan yang terbaik untuk menyokong pernyataan di atas?\n\nStudy the following statement. What is the best reason to support the above statement?",
+      "choices": [
+        "Hutan adalah habitat bagi banyak haiwan\n\nForests are the habitat for many animals",
+        "Hutan merupakan kawasan tadahan hujan\n\nThe forest is a rainfall area",
+        "Tumbuhan hijau menjalankan proses fotosintesis\n\nGreen plant facilitates the process of photosynthesis",
+        "Banyak sumber semulajadi yang oleh diperolehi daripada hutan\n\nThere are many natural resources available from the forest"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 3 menunjukkan salah satu peringkat dalam mitosis.\n\nDiagram 3 shows one of the stages in mitosis.\n\nApakah peringkat yang ditunjukkan?\n\nWhat is the stage shown?",
+      "choices": [
+        "Profasa\n\nProphase",
+        "Metafasa\n\nMetaphase",
+        "Anafasa\n\nAnaphase",
+        "Telofasa\n\nTelophase"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 4 menunjukkan rajah skema kacukan monohibrid bagi pokok kacang pea generasi filial pertama (F1). Apakah nisbah genotip tinggi kepada rendah generasi filial kedua (F2) jika generasi pertama (F1) dikacuk sesama sendiri?\n\nDiagram 4 shows a schematic diagram of a monohybrid hybrid of a pea plant of the first filial generation (F1). What is the genotype ratio high to low for the second filial generation (F2) if the first filial generation (F1) are mixed among themselves?",
+      "choices": [
+        "1:3",
+        "1:1",
+        "2:1",
+        "3:1"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Antara pernyataan berikut, yang manakah benar tentang sendi dan otot dalam pergerakan?\n\nWhich of the following statements is true about joints and muscles in movement?",
+      "choices": [
+        "Otot terdiri daripada gabungan gentian\n\nMuscle is made up of a combination of fibres",
+        "Tendon menyambungkan otot dan kulit\n\nTendons connect muscles and skin",
+        "Cecair sinovial membekalkan nutrien kepada rawan\n\nSynovial fluid supplies nutrients to the cartilage",
+        "Rawan menyambungkan ligamen dengan tulang ulna\n\nCartilage connects the ligaments with the ulna bone"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Apakah kesan pengambilan alkohol yang berlebihan kepada kesihatan?\n\nWhat are the effects of excessive alcohol consumption on health?",
+      "choices": [
+        "Sirosis hati\n\nLiver cirrhosis",
+        "Marasmus\n\nMarasmus",
+        "Kwasyiorkor\n\nKwashiorkor",
+        "Osteoporosis\n\nOsteoporosis"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan suatu kelenjar endokrin yang merembeskan sejenis bahan X. Antara berikut yang manakah benar tentang bahan X?\n\nDiagram 5 shows an endocrine gland that secrete substance X. Which of the following is true about substance X?",
+      "choices": [
+        "Dirembeskan dalam kuantiti yang banyak\n\nSecreted in a large quantity",
+        "Mempunyai gerak balas yang cepat\n\nHave a fast response",
+        "Kesannya adalah sekejap\n\nThe effect is momentary",
+        "Sejenis protein\n\nA type of protein"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 6 menunjukkan satu unsur J. Berapakah bilangan neutron bagi unsur ini?\n\nDiagram 6 shows an element of J. How many neutrons does this element have?",
+      "choices": [
+        "42",
+        "54",
+        "96",
+        "138"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 7 menunjukkan susunan elektron bagi suatu atom yang mempunyai bilangan elektron 16.\n\nDiagram 7 shows the electron arrangement of an atom that has 16 electrons.\n\nBerapakah bilangan elektron pada petala ketiga?\n\nHow many electrons in the third shell?",
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Apakah jenis kaca yang mempunyai ketahanan haba dan bahan kimia yang sangat tinggi?\n\nWhat type of glass has very high heat and chemical resistance?",
+      "choices": [
+        "Kaca plumbum\n\nLead crystal glass",
+        "Kaca borosilikat\n\nBorosilicate glass",
+        "Kaca soda kapur\n\nSoda-lime glass",
+        "Kaca silika terlakur\n\nFused silica glass"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 8 menunjukkan faktor dalaman yang menghasilkan radikal bebas dalam badan manusia. Apakah P?\n\nDiagram 8 shows the internal factors that produce free radicals in the human body. What is P?",
+      "choices": [
+        "Keradangan\n\nInflammation",
+        "Asap rokok\n\nCigarette smoke",
+        "Sisa toksik\n\nToxic waste",
+        "- Sinar ultra ungu\n\nUltraviolet rays"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Ahmad telah menyertai acara larian 200 m dengan catatan masa 25 s.\n\nAhmad has participated in the 200 m running event with a time record of 25 s.\n\nBerapakah laju purata lariannya?\n\nWhat is his average running speed?",
+      "choices": [
+        "800.0 m/s",
+        "80.0 m/s",
+        "8.0 m/s",
+        "0.8 m/s"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 9 menunjukkan graf halaju-masa yang mewakili pergerakan sebiji bola.\n\nDiagram 9 shows a velocity-time graph representing the motion of a ball.\n\nBerapakah pecutan bola tersebut dari masa 8 saat hingga masa 12 saat?\n\nWhat is the acceleration of the ball from the 8th to the 12th second?",
+      "choices": [
+        "0.75 m/s²",
+        "-0.75 m/s²",
+        "1.33 m/s²",
+        "-1.33 m/s²"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      },
+      "figures": [
+        {
+          "src": "/trials/sains-kelantan-2024/q21-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 21"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "stem": "Apakah fungsi perisai konkrit dalam stesen janakuasa tenaga nuklear?\n\nWhat is the function of concrete shields in a nuclear power station?",
+      "choices": [
+        "Memperlahankan neutron\n\nSlows down the neutrons",
+        "Menyerap haba hasil tindak balas nuklear\n\nAbsorbs heat produced by the nuclear reaction",
+        "Menyejuk dan mengkondensasikan stim menjadi air\n\nCools and condenses steam into water",
+        "Mengelakkan kebocoran sinar radioaktif daripada reaktor\n\nPrevents radioactive radiation leakage from the reactor"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Penyebaran radiasi daripada ujian nuklear boleh menyebabkan kesan somatik dan kesan genetik. Pilih padanan yang betul.\n\nThe spread of radiation from nuclear tests will cause somatic effects and genetic effects. Choose the correct match.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "optionFigure": {
+        "src": "/trials/sains-kelantan-2024/q23-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 10 menunjukkan dua mikroorganisma berbeza.\n\nDiagram 10 shows two different microorganisms.\n\nApakah kumpulan mikroorganisma yang diwakili oleh Rajah 9 di atas?\n\nWhich group of microorganism represents this Diagram 9?",
+      "choices": [
+        "Protozoa\n\nProtozoa",
+        "Bakteria\n\nBacteria",
+        "Kulat\n\nFungi",
+        "Virus\n\nVirus"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 11 menunjukkan empat piring petri K, L, M dan N yang telah disimpan selama dua hari pada suhu yang sama. Setiap piring petri diletakkan ceper antibiotik yang mempunyai kepekatan berbeza.\n\nDiagram 11 shows four petri dishes K, L, M and N that have been kept for two days at the same temperature. Each petri dish is filled with different concentrations of antibiotics.\n\nPiring petri manakah yang menunjukkan luas kawasan jernih paling besar?\n\nWhich petri dish shows the largest area of clear area?",
+      "choices": [
+        "K",
+        "L",
+        "M",
+        "N"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 12 menunjukkan satu eksperimen untuk mengkaji keperluan nutrien bagi pertumbuhan anak benih.\n\nDiagram 12 shows an experiment to study the requirement of nutrients for the growth of seedlings.\n\nApakah perubahan yang dapat diperhatikan pada anak benih selepas tiga minggu?\n\nWhat changes can be observed in the seedlings after three weeks?",
+      "choices": [
+        "Daun anak benih bertompok perang\n\nThe leaves of seedling have brown spot",
+        "Daun berwarna hijau pucat atau kuning\n\nThe leaves are pale green or yellow",
+        "Pertumbuhan tumbuhan lambat matang\n\nPlant growth is slow to mature",
+        "Pertumbuhan akar anak benih merosot\n\nThe growth roots of seedling deteriorates"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Jadual 1 menunjukkan nilai kalori bagi tiga jenis makanan.\n\nTable 1 shows the calorific value for three types of food.\n\nSeorang murid telah mengambil sarapan pagi yang terdiri daripada 20 g telur, 50g mee goreng, dan 120 g jus epal. Berapakah nilai kalori yang telah di ambil oleh murid tersebut?\n\nA student took breakfast consisting of 50 g fried noodle, 20 g of egg and 120 g of apple juice. What is the total calorific value take by student?",
+      "choices": [
+        "24k)",
+        "795kJ",
+        "1180 kJ",
+        "2437.5kJ"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Antara berikut, yang manakah kesan penggunaan baja kimia berlebihan terhadap alam sekitar?\n\nWhich of the following is the effect of excessive use of chemical fertilizers on the environment?",
+      "choices": [
+        "Eutrofikasi\n\nEutrofication",
+        "Hujan Asid\n\nAcid Rain",
+        "-_ Banjir Kilat\n\nFlash flood",
+        "Penipisan lapisan ozon\n\nThinning of the ozone layer"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Penggunaan mikroalga adalah salah satu kaedah untuk mengurangkan kandungan gas karbon dioksida di atmosfera. Apakah proses yang dijalankan oleh mikroalga ini yang membantu mengurangkan kandungan karbon dioksida di atmosfera?\n\nThe use of microalgae is one of the methods to reduce the content of carbon dioxide gas in the atmosphere. What process does this microalgae carry out that helps reduce the carbon dioxide content in the atmosphere?",
+      "choices": [
+        "Respirasi\n\nRespiration",
+        "Pereputan\n\nDecaying",
+        "Fotosintesis\n\nPhotosynthesis",
+        "Transpirasi\n\nTranspiration"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Jadual 2 menunjukkan keputusan bagi suatu tindak balas antara kalsium karbonat dan asid hidroklorik cair.\n\nTable 2 shows the results for a reaction between calcium carbonate and dilute hydrochloric acid.\n\nBerdasarkan Jadual 2, berapakah kadar tindak balas purata keseluruhan?\n\nBased on Table 2, what is the average rate of reaction for the whole reaction?",
+      "choices": [
+        "0.21 cm³ s⁻¹",
+        "0.25 cm³ s⁻¹",
+        "0.28 cm³ s⁻¹",
+        "1.12 cm³ s⁻¹"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      },
+      "figures": [
+        {
+          "src": "/trials/sains-kelantan-2024/q30-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 30"
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 13 menunjukkan proses Haber bagi menghasilkan ammonia.\n\nDiagram 13 shows Haber's process to produce ammonia.\n\nAntara berikut, yang manakah boleh menyebabkan kadar tindak balas bagi menghasilkan ammonia berlaku secara optimum?\n\nWhich of the following can cause the reaction rate to produce ammonia to occur optimally?",
+      "choices": [
+        "Suhu Q ialah 200 °C\n\nThe temperature of Q is 200 °C",
+        "Tekanan P ialah 200 atm\n\nPressure P is 200 atm",
+        "Mangkin R ialah serbuk sulfur\n\nCatalyst R is sulfur powder",
+        "Nisbah gas nitrogen dan hidrogen ialah 1:2\n\nThe ratio of nitrogen and hydrogen gas is 1:2"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Apakah bahan yang perlu dimasukkan ke dalam minyak kelapa sawit semasa membuat sabun?\n\nWhat is the substance that needs to be added to palm oil in order to make soap?",
+      "choices": [
+        "Etanol\n\nEthanol",
+        "Garam biasa\n\nOrdinary salt",
+        "Asid hidroklorik\n\nHydrochloric acid",
+        "Larutan natrium hidroksida\n\nSodium hydroxide solution"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 14 menunjukkan seorang remaja menghadapi masalah untuk menghilangkan pewarna kuku yang digunakan. Apakah bahan yang sesuai digunakan untuk membersihkan kuku remaja tersebut?\n\nDiagram 14 shows a teenager having trouble removing nail polish. What is the appropriate material to use to clean the nails of the teenager?",
+      "choices": [
+        "- Alkohol\n\nAlcohol",
+        "Butana\n\nButane",
+        "Sabun\n\nSoap",
+        "Propena\n\nPropene"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Pernyataan manakah benar tentang sel kimia ringkas?\n\nWhich statement is true about a simple chemical cell?",
+      "choices": [
+        "Tenaga elektrik ditukar kepada tenaga kimia\n\nElectrical energy converted into chemical energy",
+        "Pergerakan elektron dari terminal positif ke terminal negatif melalui litar luar\n\nThe movement of electron from positive terminal to negative terminal through outer circuit",
+        "Proses penguraian sebatian kimia kepada juzuk yang lebih kecil apabila arus melaluinya\n\nDecomposition process of chemical compound into smaller particles when current flow through",
+        "Terdiri daripada dua logam berlainan yang dicelup ke dalam suatu elektrolit dan disambung dengan litar luar\n\nConsisted of two different metal soaked in an electrolyte and connected to outer circuit"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 15 menunjukkan suatu sel kimia ringkas.\n\nDiagram 15 shows a simple chemical cell.\n\nPernyataan manakah benar menerangkan penghasilan tenaga elektrik bagi sel di atas?\n\nWhich statement true describes the production of electricity for the cell above?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      },
+      "optionFigure": {
+        "src": "/trials/sains-kelantan-2024/q35-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 16 menunjukkan pembentukan imej oleh kanta cembung. Cadangkan cara yang betul untuk mendapatkan imej yang sama saiz dengan objek.\n\nDiagram 16 shows the formation of image by a convex lens. Suggest the correct way to get the image same size as the object.",
+      "choices": [
+        "- Gerakkan objek kepada 2F\n\nMove the object to 2F",
+        "Menggunakan kanta cekung\n\nUse concave lens",
+        "Guna objek yang bersaiz lebih kecil\n\nUse smaller objects",
+        "Tukar kepada kanta cembung yang lebih tebal\n\nChange to a thicker convex lens"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Pilih susunan yang betul langkah-langkah untuk menentukan panjang fokus kanta cembung.\n\nChoose the correct way of steps to determine the focal length of a convex lens.\n\nP: Laraskan skrin putih (Adjust the white screen)\nQ: Imej yang tajam terbentuk pada skrin putih (A sharp image is formed on a white screen)\nR: Halakan kanta cembung ke arah objek jauh (Aim the convex lens at a distant object)\nS: Ukur jarak antara pusat kanta cembung dengan skrin putih (Measure the distance between the center of the convex lens and the white screen)",
+      "choices": [
+        "S-P-R-Q",
+        "R-P-Q-S",
+        "P-Q-S-R",
+        "Q-P-S-R"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 17 menunjukkan daya sebanyak 20 N dikenakan pada omboh P bagi mengangkat beban di omboh Q Berapakah beban yang diangkat pada omboh Q?\n\nDiagram 17 show a force of 20 N imposed onto piston P to lift load at piston Q How much is load lifted at piston Q",
+      "choices": [
+        "1N",
+        "4N",
+        "50N",
+        "100N"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      },
+      "figures": [
+        {
+          "src": "/trials/sains-kelantan-2024/q38-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 38"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 18 menunjukkan bentuk aerofoil sayap kapal terbang. Bahagian manakah mempunyai tekanan udara yang paling tinggi?\n\nDiagram 18 shows an aerofoil-shape wings of an aeroplane. Which part has the highest air pressure?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat manakah benar tentang koordinat GPS bagi suatu kawasan di bawah?\n\nWhich information is true about the GPS coordinates of an area below?",
+      "choices": [
+        "Latitud pada hemisfera timur\n\nLatitude in the eastern hemisphere",
+        "Latitud pada hemisfera utara\n\nLatitude in the northern hemisphere",
+        "Longitud ke barat Garisan Greenwich\n\nLongitude to the west Greenwich Meridian",
+        "- Longitud ke timur Garisan Greenwich\n\nLongitude to the east Greenwich Meridian"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-kelantan-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

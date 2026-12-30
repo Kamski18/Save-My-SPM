@@ -10,13 +10,14 @@ function SubjectCard({ to, name, done, total, line, testId }) {
   const { lang } = useT()
   const title = subjectName(name, lang)
   return (
-    <Link to={to} data-testid={testId} aria-label={`${title}, ${line}`} className="tap-card group block rounded-xl">
+    <Link to={to} data-morph-card data-testid={testId} className="tap-card group block rounded-xl">
       <BookCover
         name={name}
         title={title}
+        morph
         className="transition-transform duration-200 group-hover:-translate-y-1.5 motion-reduce:transition-none"
       />
-      <ProgressBar className="mt-3" size="sm" percent={percentOf(done, total)} label={title} />
+      <ProgressBar className="mt-3" size="sm" percent={percentOf(done, total)} />
       <span className="mt-1 block small-print">{line}</span>
     </Link>
   )

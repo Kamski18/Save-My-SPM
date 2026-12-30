@@ -1,0 +1,512 @@
+{
+  "id": "matematik-selangor-set-2-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Diberi $x = -1$ ialah paksi simetri bagi fungsi kuadratik $f(x) = 2x^2 + 4x + 1$. Tentukan koordinat titik minimum bagi fungsi kuadratik tersebut.\nGiven that $x = -1$ is the axis of symmetry for the quadratic function $f(x) = 2x^2 + 4x + 1$. Determine the coordinates of minimum point of the quadratic function.",
+      "choices": [
+        "$(-1, -1)$",
+        "$(-1, 1)$",
+        "$(-1, 2)$",
+        "$(2, -1)$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Permudahkan:\nSimplify:\n\n$$\\frac{p^{-2} \\times p \\times q^4 \\times q^{-1}}{\\sqrt{p^6 \\times q^2}}$$",
+      "choices": [
+        "$p^2q^2$",
+        "$p^2q^4$",
+        "$p^{-4}q^2$",
+        "$p^4q^4$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 1 menunjukkan sebuah tangga disandarkan pada dinding membentuk segi tiga bersudut tegak.\nDiagram 1 shows a ladder leaning against a wall, forming a right-angled triangle.\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "$4$",
+        "$3$",
+        "$2$",
+        "$-1$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q3.webp",
+        "alt": "Diagram for Question 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 menunjukkan suatu garis lurus $LM$.\nDiagram 2 shows a straight line $LM$.\n\nAntara berikut, yang manakah nilai yang mungkin bagi $p$?\nWhich of the following is the possible value of $p$?",
+      "choices": [
+        "$1$",
+        "$0$",
+        "$-1$",
+        "$-2$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q4.webp",
+        "alt": "Diagram for Question 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Diberi bahawa $y$ ialah satu integer. Antara berikut, ketaksamaan linear yang manakah mempunyai nilai $y = 5, 6, 7, \\dots$?\nIt is given that $y$ is an integer. Which of the following inequalities has the values $y = 5, 6, 7, \\dots$?",
+      "choices": [
+        "$y + 1 > 6$",
+        "$3y \\geq 15$",
+        "$y - 1 \\geq 5$",
+        "$2y - 1 > 9$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, yang manakah nombor terbesar dalam asas 5?\nWhich of the following is the largest number in base 5?",
+      "choices": [
+        "$44$",
+        "$55$",
+        "$66$",
+        "$77$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Diberi\nGiven\n\n$$4027_8 = 4 \\times 8^p + q \\times 8 + 7 \\times 8^0$$\n\nNyatakan nilai $p$ dan nilai $q$.\nState the value of $p$ and of $q$.",
+      "choices": [
+        "$p = 2$, $q = 3$",
+        "$p = 3$, $q = 2$",
+        "$p = 3$, $q = 0$",
+        "$p = 4$, $q = 0$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 3 menunjukkan kereta yang dimiliki oleh Encik Firdaus yang digunakan di Kuantan, Pahang. Jadual 1.1 menunjukkan sebahagian daripada pengkadaran premium bawah Tarif Motor bagi polisi motor di Semenanjung Malaysia. Jadual 1.2 menunjukkan rumus mengira premium asas polisi komprehensif.\nDiagram 3 shows the car owned by Encik Firdaus which is used in Kuantan, Pahang. Table 1.1 shows part of the premium rates under the Motor Tariff for motor policies in Peninsular Malaysia. Table 1.2 shows the formulae to calculate the basic premium of the comprehensive policy.\n\nHitung premium asas bagi kereta Encik Firdaus jika dia menginsuranskan keretanya RM80 000 di bawah polisi komprehensif.\nCalculate the basic premium for Encik Firdaus' car if he insures his car RM80 000 under comprehensive policy.",
+      "choices": [
+        "RM1 976.30",
+        "RM2 080.00",
+        "RM2 393.10",
+        "RM2 426.60"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 4 menunjukkan sebuah prisma tegak dengan tapak berbentuk segi empat sama $JKRS$ terletak pada suatu satah mengufuk. $JKLM$ ialah keratan rentas seragam prisma itu.\nDiagram 4 shows a right prism with a square base $JKRS$ on a horizontal plane. $JKLM$ is the uniform cross-section of the prism.\n\nAntara berikut, yang manakah merupakan pelan bagi objek tersebut?\nWhich of the following shows the plan of the object?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q9.webp",
+        "alt": "Diagram for Question 9"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-selangor-set-2-2026/q9-2.webp",
+          "alt": "Diagram for Question 9"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "stem": "Encik Danial bekerja sebagai seorang kerani di sebuah syarikat percetakan. Pada hujung minggu, dia membuat perkhidmatan penghantaran makanan. Encik Danial juga menyewakan 2 buah bilik di rumahnya kepada rakan-rakan sekerja. Jadual 2 menunjukkan pendapatan bulanan Encik Danial.\nEncik Danial works as a clerk in a printing company. On weekends, he does food delivery services. Encik Danial also rents out 2 rooms in his house to his colleagues. Table 2 shows Encik Danial's monthly income.\n\n| Pendapatan bulanan / *Monthly income* | RM |\n| --- | --- |\n| Gaji / *Salary* | 2 950 |\n| Komisen penghantaran makanan / *Delivery food commission* | 800 |\n| Sewa bilik / *Rooms rent* | 600 |\n| Dividen / *Dividen* | 120 |\n\nHitung jumlah pendapatan aktif Encik Danial.\nCalculate Encik Danial's total active income.",
+      "choices": [
+        "RM3 870",
+        "RM3 750",
+        "RM3 550",
+        "RM2 950"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Jumlah mata ganjaran yang dikumpul oleh Ali dinyatakan oleh rumus $T = 6n + 15$, di mana $n$ ialah bilangan minggu. Jika Ali ingin mengumpul sekurang-kurangnya 75 mata, berapakah bilangan minggu minimum yang diperlukan?\nThe total reward points collected by Ali is given by $T = 6n + 15$, where $n$ is the number of weeks. If Ali wants to collect at least 75 points, what is the minimum number of weeks required?",
+      "choices": [
+        "$8$",
+        "$9$",
+        "$10$",
+        "$11$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 5 menunjukkan poligon sekata yang tidak lengkap.\nDiagram 5 shows incomplete regular polygon.\n\nDiberi $\\angle ONP = 15°$, nyatakan bilangan sisi bagi poligon sekata tersebut.\nGiven $\\angle ONP = 15°$, state the number of sides of the regular polygon.",
+      "choices": [
+        "$10$",
+        "$11$",
+        "$12$",
+        "$13$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Puan Fatima membuat pinjaman peribadi sebanyak RM25 000 dari Bank Tenaga dengan kadar faedah 4.2% setahun. Dia memperuntukkan RM610 daripada pendapatan bulanannya untuk ansuran bulanan bagi bayaran balik. Hitung bilangan tahun minimum bagi bayaran balik pinjaman itu.\nPuan Fatima took a personal loan of RM25 000 from Bank Tenaga with an interest rate of 4.2% per annum. She allocates RM610 of her monthly income for the monthly instalment repayment. Calculate the minimum number of years required to repay the loan.",
+      "choices": [
+        "$6$",
+        "$5$",
+        "$4$",
+        "$3$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Encik Halim ingin membeli rumah teres di Selangor untuk disewakan. Dia memperuntukkan RM400 bagi bayaran tahunan cukai pintu. Antara berikut, lokasi rumah manakah dalam bajet Encik Halim?\nEncik Halim wants to buy a terraced house in Selangor to rent out. He allocates RM400 for the annual property assessment tax payment. Which of the following house locations is within Encik Halim's budget?",
+      "choices": [
+        "Subang: sewa bulanan / *monthly rent* RM1 200, kadar cukai / *tax rate* 3.00%",
+        "Shah Alam: sewa bulanan / *monthly rent* RM1 000, kadar cukai / *tax rate* 3.25%",
+        "Petaling Jaya: sewa bulanan / *monthly rent* RM1 000, kadar cukai / *tax rate* 4.00%",
+        "Ampang: sewa bulanan / *monthly rent* RM1 100, kadar cukai / *tax rate* 5.50%"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Encik Eddy telah menggunakan 823 kWj elektrik pada bulan Jun. Diberi bahawa penggunaan yang melebihi 600 kWj dalam sebulan akan dikenakan cukai perkhidmatan sebanyak 6%. Jadual 3 menunjukkan sebahagian maklumat bil elektrik rumah kediamannya pada bulan Jun.\nEncik Eddy used 823 kWh of electricity in month of June. It is given that the usage exceeding 600 kWh within a month will be subjected to service tax of 6%. Table 3 shows part of the electricity bill details for his residential house in June.\n\n| Blok tarif (kWj) / *Tariff block (kWh)* | Blok prorata (kWj) / *Prorated block (kWh)* | Kadar / *Rate* (RM) | Amaun / *Amount* (RM) |\n| --- | --- | --- | --- |\n| 200 | 200 | 0.218 | 43.60 |\n| 100 | 100 | 0.334 | 33.40 |\n| 300 | 300 | 0.516 | 154.80 |\n| 300 | $x$ | 0.546 | $y$ |\n\nHitung jumlah bil elektrik yang perlu dibayar oleh Encik Eddy.\nCalculate the total electricity bill that Encik Eddy needs to pay.",
+      "choices": [
+        "RM304.85",
+        "RM353.56",
+        "RM395.60",
+        "RM360.86"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 6 menunjukkan trapezium $PQRS$.\nDiagram 6 shows a trapezium $PQRS$.\n\nSuatu lukisan berskala bagi trapezium tersebut dilukis mengikut skala $1 : \\frac{1}{2}$. Hitung perimeter, dalam cm, bagi lukisan berskala itu.\nA $10$",
+      "choices": [
+        "scale drawing of the trapezium is drawn to a scale of $1 : \\frac{1}{2}$. Calculate the perimeter, in cm, of the scale drawing.",
+        "$18$",
+        "$20$",
+        "$72$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Diberi bahawa $p$ berubah secara langsung dengan kuasa dua $q$. Cari hubungan antara $p$ dan $q$.\nGiven that $p$ varies directly as the square of $q$. Find the relation between $p$ and $q$.",
+      "choices": [
+        "$p \\propto q^2$",
+        "$p \\propto q^{\\frac{1}{2}}$",
+        "$p \\propto \\dfrac{1}{q^2}$",
+        "$p \\propto 2q$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Diberi masa, $T$, yang diambil untuk mengecat sebuah tembok berubah secara langsung dengan luas tembok, $L$, dan secara songsang dengan bilangan orang, $P$, yang mengecat. 4 orang mengambil masa selama 2.5 jam untuk mengecat sebuah tembok seluas 2 000 m². Hitung bilangan orang, $P$, yang diperlukan untuk mengecat sebuah tembok seluas 2 400 m² dalam masa 1 jam 30 minit.\nThe time, $T$, taken to paint a wall varies directly with the area of the wall, $L$, and inversely with the number of people painting, $P$. 4 people take 2.5 hours to paint a wall with an area of 2 000 m². Calculate the number of people, $P$, required to paint a wall with an area of 2 400 m² in 1 hour 30 minutes.",
+      "choices": [
+        "$2$",
+        "$8$",
+        "$9$",
+        "$16$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Diberi bahawa matriks $P = \\begin{bmatrix} 3 & 2 & 6 \\\\ -1 & 4 & 5 \\end{bmatrix}$, tentukan $P_{23}$.\nIt is given that matrix $P = \\begin{bmatrix} 3 & 2 & 6 \\\\ -1 & 4 & 5 \\end{bmatrix}$, determine $P_{23}$.",
+      "choices": [
+        "$3$",
+        "$4$",
+        "$5$",
+        "$6$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Diberi bahawa penentu kepada matriks $\\begin{bmatrix} a & 5 \\\\ 10 & 5 \\end{bmatrix}$ ialah 20. Cari nilai $a$.\nGiven that the determinant of matrix $\\begin{bmatrix} a & 5 \\\\ 10 & 5 \\end{bmatrix}$ is 20. Find the value of $a$.",
+      "choices": [
+        "$-6$",
+        "$6$",
+        "$13$",
+        "$14$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 7 menunjukkan graf jarak-masa bagi gerakan suatu zarah untuk tempoh 14 saat.\nDiagram 7 shows the distance-time graph for the motion of a particle for a period of 14 seconds.\n\nDiberi laju zarah dalam tempoh 10 saat yang pertama ialah 36 m/min, hitung nilai $d$.\nGiven the speed of the particle in the first 10 seconds is 36 m/min, calculate the value of $d$.",
+      "choices": [
+        "$9$",
+        "$8$",
+        "$7$",
+        "$5$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 8 menunjukkan graf laju-masa bagi pergerakan zarah $E$ dalam tempoh 30 saat.\nDiagram 8 shows the speed-time graph for the movement of particle $E$ for a period of 30 seconds.\n\nDiberi jarak bagi zarah $E$ dalam tempoh 22 saat terakhir ialah 800 m. Hitung nilai $t$.\nGiven the distance of particle $E$ in the last 22 seconds is 800 m. Calculate the value of $t$.",
+      "choices": [
+        "$10$",
+        "$12$",
+        "$15$",
+        "$18$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 9 menunjukkan kedudukan beberapa buah rumah di Taman Sentosa.\nDiagram 9 shows the positions of some houses in Taman Sentosa.\n\nRumah Mandy terletak pada kedudukan $(2, 6)$. Mandy pergi ke rumah Fifi melalui suatu translasi $\\begin{pmatrix} 5 \\\\ -3 \\end{pmatrix}$. Tentukan kedudukan rumah Fifi.\nMandy's house is located at the position of $(2, 6)$. Mandy goes to Fifi's house with a translation $\\begin{pmatrix} 5 \\\\ -3 \\end{pmatrix}$. Determine the location of Fifi's house.",
+      "choices": [
+        "$(3, 7)$",
+        "$(7, 3)$",
+        "$(5, 1)$",
+        "$(1, 5)$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 10 menunjukkan titik $K(2, 3)$ yang dilukis pada satah Cartes.\nDiagram 10 shows a point $K(2, 3)$ drawn on a Cartesian plane.\n\nDiberi bahawa transformasi $\\mathbf{P}$ ialah satu translasi $\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}$ dan transformasi $\\mathbf{Q}$ ialah satu putaran $90°$ ikut arah jam pada pusat $(0, 2)$. Antara titik $A$, $B$, $C$ atau $D$, yang manakah merupakan objek bagi titik $K$ di bawah gabungan transformasi $\\mathbf{PQ}$?\nIt is given that transformation $\\mathbf{P}$ is a translation $\\begin{pmatrix} -2 \\\\ 3 \\end{pmatrix}$ and transformation $\\mathbf{Q}$ is a rotation of $90°$ clockwise at centre $(0, 2)$. Which of the following points, $A$, $B$, $C$ or $D$, is the object of the point $K$ under the combined transformation $\\mathbf{PQ}$?",
+      "choices": [
+        "$A$",
+        "$B$",
+        "$C$",
+        "$D$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Dalam Rajah 11, segi tiga $EFG$ ialah imej kepada segi tiga $JHG$ di bawah suatu pembesaran.\nIn Diagram 11, triangle $EFG$ is the image of triangle $JHG$ under an enlargement.\n\nDiberi jumlah luas segi tiga $EFG$ dan segi tiga $JHG$ ialah 65 cm². Hitungkan luas, dalam cm², bagi segi tiga $EFG$.\nGiven the sum of the area of triangle $EFG$ and triangle $JHG$ is 65 cm². Calculate the area, in cm², of triangle $EFG$.",
+      "choices": [
+        "$20$",
+        "$26$",
+        "$39$",
+        "$45$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Antara pernyataan majmuk berikut, yang manakah merupakan pernyataan palsu?\nWhich of the following compound statement is a false statement?",
+      "choices": [
+        "11 dan 81 ialah nombor ganjil / *11 and 81 are odd numbers*",
+        "$n \\times 1 = n$ atau / or $n \\times 0 = 0$",
+        "$-4$ lebih besar daripada 0 dan kurang daripada $-5$ / *$-4$ is larger than 0 and less than $-5$*",
+        "$80\\ 000$ m $= 8 \\times 10^4$ m atau / or $\\sqrt{81} = 8$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 12 menunjukkan satu hujah yang tidak lengkap.\nDiagram 12 shows an incomplete argument.\n\n> Premis 1 / *Premise 1* : ............\n>\n> Premis 2 / *Premise 2* : $m + 2 \\neq 7$\n>\n> Kesimpulan / *Conclusion* : $m \\neq 5$\n\nAntara berikut, yang manakah merupakan premis 1 yang menjadikan hujah tersebut sebagai hujah deduktif yang sah?\nWhich of the following is the premise 1 that makes the argument as a valid deductive argument?",
+      "choices": [
+        "Jika $m \\neq 5$, maka $m + 2 \\neq 7$ / *If $m \\neq 5$, then $m + 2 \\neq 7$*",
+        "Jika $m + 2 \\neq 7$, maka $m \\neq 5$ / *If $m + 2 \\neq 7$, then $m \\neq 5$*",
+        "Jika $m + 2 = 7$, maka $m = 5$ / *If $m + 2 = 7$, then $m = 5$*",
+        "Jika $m = 5$, maka $m + 2 = 7$ / *If $m = 5$, then $m + 2 = 7$*"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Diberi bahawa $\\xi = \\{x : 20 \\leq x \\leq 30\\}$, set $P = \\{x : x$ nombor gandaan $3\\}$, set $Q = \\{x : x$ nombor genap$\\}$ dan set $R = \\{x : x$ nombor gandaan $5\\}$. Senaraikan semua unsur bagi $(P \\cap R) \\cup Q$.\nGiven that $\\xi = \\{x : 20 \\leq x \\leq 30\\}$, set $P = \\{x : x$ is a multiple of $3\\}$, set $Q = \\{x : x$ is even number$\\}$ and set $R = \\{x : x$ is a multiple of $5\\}$. List all the elements of $(P \\cap R) \\cup Q$.",
+      "choices": [
+        "$\\{20, 24, 25, 30\\}$",
+        "$\\{20, 21, 24, 27, 30\\}$",
+        "$\\{20, 22, 24, 26, 28, 30\\}$",
+        "$\\{21, 22, 23, 24, 25, 26, 27, 28, 29\\}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 13 menunjukkan gambar rajah Venn dengan set semesta, $\\xi = J \\cup K \\cup L$.\nDiagram 13 shows a Venn diagram with the universal set $\\xi = J \\cup K \\cup L$.\n\nDiberi $n(J \\cap L)' = n(K \\cup L)$, hitung nilai $x$.\nGiven $n(J \\cap L)' = n(K \\cup L)$, calculate the value of $x$.",
+      "choices": [
+        "$1$",
+        "$6$",
+        "$10$",
+        "$22$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 14 menunjukkan rantau berlorek yang memuaskan sistem ketaksamaan linear.\nDiagram 14 shows a shaded region that satisfies the system of linear inequalities.\n\nTentukan semua ketaksamaan linear yang memuaskan rantau berlorek yang diberikan.\nDetermine all the linear inequalities that satisfy the shaded region given.",
+      "choices": [
+        "$y + x \\geq 5$, $y < x$ dan / and $y \\geq 1$",
+        "$y + x < 5$, $y \\geq x$ dan / and $y \\geq 1$",
+        "$y + x < 5$, $y \\leq x$ dan / and $y > 1$",
+        "$y + x \\leq 5$, $y < x$ dan / and $y > 1$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Antara berikut, bilangan darjah yang manakah boleh membentuk suatu graf mudah?\nWhich of the following degrees of vertices can be used to draw a simple graph?",
+      "choices": [
+        "$1, 2, 2, 3, 2$",
+        "$2, 2, 3, 2, 2$",
+        "$4, 1, 2, 3, 1$",
+        "$2, 3, 2, 1, 3$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Jika min bagi 5 nombor ialah 6, berapakah hasil tambah semua nombor tersebut?\nIf the mean of 5 numbers is 6, what is the sum of all the numbers?",
+      "choices": [
+        "$11$",
+        "$24$",
+        "$30$",
+        "$36$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Diberi set data berikut:\nGiven the following data set:\n\n> $9, 7, 13, 5, 11$\n\nHitungkan julat bagi set data tersebut.\nCalculate the range of the data set.",
+      "choices": [
+        "$6$",
+        "$8$",
+        "$9$",
+        "$11$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Sebuah syarikat menghasilkan dua jenis minuman dalam botol, iaitu produk $P$ dan produk $Q$. Jadual 4 menunjukkan varians bagi produk $P$ dan produk $Q$.\n\n| Produk / *Product* | $P$ | $Q$ |\n| --- | --- | --- |\n| Varians / *Variance* | 1.44 | 6.25 |\n\nProduk yang lebih berkualiti ialah\nA better-quality product is\nA produk $P$ kerana mempunyai sisihan piawai yang lebih besar. / *product $P$ because it has a larger standard deviation.*",
+      "choices": [
+        "company produces two types of bottled drinks, namely product $P$ and product $Q$. Table 4 shows the variance for product $P$ and product $Q$.",
+        "produk $P$ kerana mempunyai sisihan piawai yang lebih kecil. / *product $P$ because it has a smaller standard deviation.*",
+        "produk $Q$ kerana mempunyai sisihan piawai yang lebih besar. / *product $Q$ because it has a larger standard deviation.*",
+        "produk $Q$ kerana mempunyai sisihan piawai yang lebih kecil. / *product $Q$ because it has a smaller standard deviation.*"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Plot kotak di bawah menunjukkan markah ujian Matematik bagi empat kelas $A$, $B$, $C$ dan $D$. Merujuk kepada median dan julat antara kuartil, plot kotak yang manakah mewakili kelas yang berprestasi terbaik?\nThe box plots below show the marks of Mathematics test for four classes $A$, $B$, $C$ and $D$. Based on median and interquartile range, which box plot represent the class with the best performance?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Seorang pegawai SPM dipilih secara rawak daripada 20 orang perempuan dan 35 orang lelaki. Hitung kebarangkalian bahawa seorang perempuan dipilih.\nA $0.2727$",
+      "choices": [
+        "SPM officer is chosen at random from 20 females and 35 males. Calculate the probability that a female is chosen.",
+        "$0.3636$",
+        "$0.5714$",
+        "$0.6364$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Kelab Matematik telah menganjurkan satu pertandingan kuiz untuk memilih wakil sekolah ke pertandingan peringkat daerah. Sara dan Hana telah menyertai kuiz tersebut. Kebarangkalian Sara terpilih ialah $\\dfrac{4}{9}$ manakala kebarangkalian Hana tidak terpilih adalah $\\dfrac{2}{5}$. Hitung kebarangkalian bahawa hanya seorang dari mereka sahaja yang akan terpilih untuk mewakili sekolah.\nThe Mathematics Club has organized a quiz competition to select the school representative to the district level competition. Sara and Hana have participated in the quiz. The probability that Sara is selected is $\\dfrac{4}{9}$ while the probability that Hana is not selected is $\\dfrac{2}{5}$. Calculate the probability that only one of them will be selected to represent the school.",
+      "choices": [
+        "$\\dfrac{2}{15}$",
+        "$\\dfrac{2}{9}$",
+        "$\\dfrac{4}{15}$",
+        "$\\dfrac{23}{45}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Dalam sebuah kelas, 25 orang murid telah menyertai Kelab Matematik, 17 orang menyertai Kelab Sains dan 8 orang murid menyertai kedua-dua kelab. Jumlah murid dalam kelas tersebut adalah seramai 40 orang. Seorang murid dipilih secara rawak. Apakah kebarangkalian bahawa murid tersebut tidak menyertai mana-mana kelab?\nIn a class, 25 pupils joined the Mathematics Club, 17 joined the Science Club and 8 pupils joined both clubs. The total number of pupils in the class is 40. A pupil is selected at random. What is the probability that the pupil does not join any club?",
+      "choices": [
+        "$\\dfrac{3}{20}$",
+        "$\\dfrac{1}{5}$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{7}{20}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Diberi $\\cos \\theta = -0.6293$ dan $180° \\leq \\theta \\leq 360°$. Cari nilai $\\theta$.\nGiven $\\cos \\theta = -0.6293$ and $180° \\leq \\theta \\leq 360°$. Find the value of $\\theta$.",
+      "choices": [
+        "$219°$",
+        "$231°$",
+        "$309°$",
+        "$321°$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 15 menunjukkan graf fungsi trigonometri $y = a \\sin bx + c$.\nDiagram 15 shows the graph of the trigonometric function $y = a \\sin bx + c$.\n\nApakah persamaan yang mewakili graf fungsi trigonometri tersebut?\nWhat is the equation that represents the graph of the trigonometric function?",
+      "choices": [
+        "$y = 3 \\sin 2x - 1$",
+        "$y = 3 \\sin 2x + 1$",
+        "$y = 2 \\sin 6x + 1$",
+        "$y = 2 \\sin 6x + 3$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-2-2026/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

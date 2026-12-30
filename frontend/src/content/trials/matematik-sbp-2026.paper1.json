@@ -1,0 +1,524 @@
+{
+  "id": "matematik-sbp-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Hitung nilai bagi $750.83 - 2.469 \\times 10^2$ dan bundarkan jawapan betul kepada empat angka bererti.\nCalculate the value of $750.83 - 2.469 \\times 10^2$ and round off the answer correct to four significant figures.",
+      "choices": [
+        "$503.93$",
+        "$503.90$",
+        "$503.9$",
+        "$504.0$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "$$2.4 \\times 10^8 + 3.7 \\times 10^7 = 3.7 \\times 10^8 \\times 10^p + 2.4 \\times 10^8$$\n\nHitung nilai $p$.\nCalculate the value of $p$.",
+      "choices": [
+        "$-7$",
+        "$-1$",
+        "$1$",
+        "$7$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Diberi bahawa $16^{2x} \\div 256 = \\dfrac{1}{4^8}$, hitung nilai $x$.\nGiven that $16^{2x} \\div 256 = \\dfrac{1}{4^8}$, calculate the value of $x$.",
+      "choices": [
+        "$3$",
+        "$1$",
+        "$-1$",
+        "$-3$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Diberi bahawa $P$ berubah secara langsung dengan kuasa dua $Q$ dan secara songsang dengan punca kuasa tiga $R$. Jika $P = 9$ apabila $Q = 6$ dan $R = 27$, ungkapkan $P$ dalam sebutan $Q$ dan $R$.\nIt is given that $P$ varies directly as the square of $Q$ and inversely as the cube root of $R$. If $P = 9$ when $Q = 6$ and $R = 27$, express $P$ in terms of $Q$ and $R$.",
+      "choices": [
+        "$P = \\dfrac{Q^2}{\\sqrt[3]{R}}$",
+        "$P = \\dfrac{3Q^2}{4\\sqrt[3]{R}}$",
+        "$P = \\dfrac{4Q^2}{3\\sqrt[3]{R}}$",
+        "$P = \\dfrac{Q^2\\sqrt[3]{R}}{12}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Diberi $405_9 - x_9 = 233_9$, hitung nilai $x$.\nGiven $405_9 - x_9 = 233_9$, find the value of $x$.",
+      "choices": [
+        "$162$",
+        "$172$",
+        "$232$",
+        "$638$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Motosikal milik Hakim dilindungi oleh insurans motor yang mempunyai peruntukan deduktibel sebanyak RM250. Sepanjang tempoh insurans tersebut, Hakim telah mengalami empat kemalangan dengan jumlah kerugian masing-masing sebanyak RM180, RM350, RM1 250 dan RM210. Berapakah jumlah pampasan keseluruhan yang boleh dituntut oleh Hakim daripada syarikat insurans bagi kerugian tersebut?\nHakim's motorcycle is covered with a motor insurance policy with a deductible provision of RM250. During the insurance coverage period, Hakim was involved in four accidents with loss suffered of RM180, RM350, RM1 250 and RM210 respectively. What is the total amount of compensation that Hakim can claim from the insurance company for those losses?",
+      "choices": [
+        "RM1 990",
+        "RM1 740",
+        "RM1 600",
+        "RM1 100"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Jika $s = t\\left(\\dfrac{\\sqrt{u} + v}{3}\\right)$, maka $u =$\nIf $s = t\\left(\\dfrac{\\sqrt{u} + v}{3}\\right)$, then $u =$",
+      "choices": [
+        "$\\sqrt{\\dfrac{st - v}{3}}$",
+        "$\\sqrt{\\dfrac{3s}{t} - v}$",
+        "$\\left(\\dfrac{3s}{t} - v\\right)^2$",
+        "$\\left(\\dfrac{st - v}{3}\\right)^2$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Faktorkan selengkapnya:\nFactorise completely:\n\n$$12x^2 - 3$$",
+      "choices": [
+        "$(2x - 1)(2x + 1)$",
+        "$(2x - 1)(2x - 1)$",
+        "$3(2x + 1)(2x + 1)$",
+        "$3(2x - 1)(2x + 1)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Dalam satu acara larian amal, peserta mesti menamatkan larian dalam masa lebih daripada 30 minit tetapi kurang daripada 50 minit. Dev menamatkan larian dalam masa 42 minit. Berapakah bilangan minit maksimum yang boleh ditambah kepada masa Dev supaya dia masih memenuhi syarat acara tersebut?\nIn a charity run, participants must complete the race in more than 30 minutes but less than 50 minutes. Dev completed the race in 42 minutes. What is the maximum number of minutes that can be added to Dev's time so that he still satisfies the event requirement?",
+      "choices": [
+        "6 minit / minutes",
+        "7 minit / minutes",
+        "8 minit / minutes",
+        "9 minit / minutes"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Antara berikut, yang manakah mewakili rantau bagi ketaksamaan linear $2y - 4x \\geq -8$?\nWhich of the following represents the region of linear inequality $2y - 4x \\geq -8$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Sebuah syarikat kurier menggunakan dua pelekat berwarna pada permukaan atas sebuah kotak penghantaran. Pelekat pertama dan pelekat kedua masing-masing membentuk satu garisan lurus pada permukaan kotak tersebut. Seorang pekerja mendapati bahawa kedua-dua pelekat itu adalah selari. Rajah 1 menunjukkan pelekat pertama diwakili oleh persamaan $y = 2x + 5$ dan pelekat kedua melalui titik $P(4, 1)$.\n\nTentukan persamaan garis lurus yang mewakili pelekat kedua.\nDetermine the equation of the straight line representing the second sticker.\nA $y = 2x + 7$",
+      "choices": [
+        "courier company uses two coloured stickers on the top surface of a delivery box. The first sticker and the second sticker each form a straight line on the surface of the box. A worker finds that the two stickers are parallel. Diagram 1 shows the first sticker is represented by the equation $y = 2x + 5$ and the second sticker passes through point $P(4, 1)$.",
+        "$y = 2x - 7$",
+        "$y = 2x + 2$",
+        "$y = 2x - 2$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Diberi bahawa suatu fungsi kuadratik $y = px^2 - 2x + q$ dengan keadaan $p$ dan $q$ adalah pemalar. Graf manakah yang mewakili fungsi tersebut, jika $p = 1$ dan $q = -15$?\nIt is given that a quadratic function $y = px^2 - 2x + q$ such that $p$ and $q$ are constants. Which graph represents the function, if $p = 1$ and $q = -15$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Semasa kejohanan olahraga di sebuah sekolah, Adam menyertai acara lompat jauh. Rajah 2 menunjukkan lintasan lompatannya yang membentuk parabola. Pergerakan lompatan tersebut diwakili oleh fungsi $f(x) = -x^2 + 6x - 8$.\nDuring a school athletics tournament, Adam participated in the long jump event. Diagram 2 shows the path of his jump which forms a parabola. The motion of the jump is represented by the function $f(x) = -x^2 + 6x - 8$.\n\nHitung jarak lompatan Adam, dalam meter.\nCalculate the distance, in metre, of Adam's jump.",
+      "choices": [
+        "$9$",
+        "$7$",
+        "$6$",
+        "$2$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "$$\\begin{pmatrix} -3 & 8 \\\\ 2 & 4 \\end{pmatrix} - \\begin{pmatrix} -4 & 1 \\\\ 5 & -2 \\end{pmatrix} + \\begin{pmatrix} 4 & -1 \\\\ -2 & -3 \\end{pmatrix} =$$",
+      "choices": [
+        "$\\begin{pmatrix} -3 & 6 \\\\ 5 & -3 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 5 & 6 \\\\ -5 & 3 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -5 & -6 \\\\ -5 & 3 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 5 & 6 \\\\ 5 & -3 \\end{pmatrix}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Diberi bahawa $M$ ialah matriks $2 \\times 2$ dan songsangan bagi matriks $M$ ialah:\nGiven that $M$ is a $2 \\times 2$ matrix and the inverse of matrix $M$ is:\n\n$$M^{-1} = \\frac{1}{-1(3) - 2(-6)}\\begin{pmatrix} p & -2 \\\\ q & -1 \\end{pmatrix}$$\n\nTentukan nilai $p$ dan nilai $q$.\nDetermine the value of $p$ and of $q$.",
+      "choices": [
+        "$p = 3$, $q = 6$",
+        "$p = -3$, $q = 6$",
+        "$p = 3$, $q = -6$",
+        "$p = -3$, $q = -6$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Antara berikut, yang manakah betul mengenai kelayakan pengguna untuk memiliki kad kredit?\nWhich of the following is correct regarding a consumer's eligibility to own a credit card?",
+      "choices": [
+        "Berumur sekurang-kurangnya 18 tahun dan merupakan warganegara Malaysia. / At least 18 years old and a Malaysian citizen.",
+        "Mempunyai pekerjaan tetap dalam sektor awam atau swasta. / Has a permanent job in the public or private sector.",
+        "Berpendapatan minimum RM24 000 setahun dan memenuhi syarat yang ditetapkan oleh pihak bank. / Has a minimum annual income of RM24 000 and meets the requirements set by the bank.",
+        "Mempunyai akaun simpanan dan telah menjadi pelanggan bank sekurang-kurangnya 5 tahun. / Has a savings account and has been a customer of the bank for at least 5 years."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Puan Alina menyimpan RM30 000 di sebuah bank yang menawarkan kadar faedah 3.5% setahun. Hitung jumlah faedah yang akan diperolehnya selepas 3 tahun.\nPuan Alina deposited RM30 000 in a bank that offers an interest rate of 3.5% per annum. Calculate the total interest she will earn after 3 years.",
+      "choices": [
+        "RM1 050",
+        "RM3 150",
+        "RM31 050",
+        "RM33 150"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Jadual 1 menunjukkan maklumat pendapatan bulanan dan perbelanjaan bulanan Encik Fauzi dan isterinya. Mereka bercadang untuk membeli sebuah rumah teres dua tingkat dan perlu menyimpan RM75 000 untuk bayaran wang pendahuluan dalam tempoh 5 tahun.\nTable 1 shows Encik Fauzi and his wife monthly income and expenses. They intend to buy a double-storey terrace house and need to save RM75 000 for the down payment within 5 years period.\n\n| Maklumat Kewangan / *Financial Information* | Jumlah (RM) / *Amount (RM)* |\n| --- | --- |\n| Pendapatan / *Income* | 9 000 |\n| Perbelanjaan (tetap dan tidak tetap) / *Expenditure (fixed and varied)* | 5 400 |\n\nHitung aliran tunai bulanan Encik Fauzi selepas ditolak simpanan bulanan yang diperlukan untuk mencapai matlamat wang pendahuluan tersebut.\nCalculate Encik Fauzi's monthly cash flow after deducting the monthly savings required to achieve their down payment goal.",
+      "choices": [
+        "RM4 150",
+        "RM3 600",
+        "RM2 750",
+        "RM2 350"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Antara yang berikut, yang manakah **bukan** tujuan percukaian?\nWhich of the following is **not** a purpose of taxation?",
+      "choices": [
+        "Memberi keuntungan maksimum kepada syarikat swasta. / Gives maximum profits for private companies.",
+        "Menyediakan kemudahan awam seperti sekolah, hospital dan jalan raya. / Provide public facilities such as schools, hospitals, and roads.",
+        "Menjana hasil pendapatan negara untuk membiayai perbelanjaan kerajaan. / Generate national revenue to finance government expenditure.",
+        "Mengagihkan semula pendapatan bagi mengurangkan jurang ekonomi masyarakat. / Redistribute income and reduce economic inequality in society."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Pada tahun 2025, gaji bulanan Sofia berjumlah RM4 900 termasuk RM500 elaun tetap. Dia telah menerima bonus sebanyak RM4 400 pada tahun tersebut dan jumlah pelepasan yang dibenarkan ialah RM19 400. Selain itu, dia juga telah menderma RM1 000 kepada organisasi yang telah diluluskan oleh kerajaan. Hitung pendapatan bercukai Sofia.\nIn 2025, Sofia's monthly salary was RM4 900, including a fixed allowance of RM500. She received a bonus of RM4 400 during that year and the total tax reliefs allowed amounted to RM19 400. In addition, she donated RM1 000 to a government-approved organization. Calculate Sofia's chargeable income.",
+      "choices": [
+        "RM43 300",
+        "RM42 800",
+        "RM38 400",
+        "RM36 800"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 3 menunjukkan hujah deduktif yang tidak lengkap.\nDiagram 3 shows an incomplete deductive argument.\n\n> Premis 1 / *Premise 1* : ............\n>\n> Premis 2 / *Premise 2* : 42 ialah gandaan 6. / *42 is a multiple of 6.*\n>\n> Kesimpulan / *Conclusion* : 42 ialah nombor genap. / *42 is an even number.*\n\nAntara berikut, yang manakah merupakan Premis 1 yang sah?\nWhich of the following statements is a valid Premise 1?",
+      "choices": [
+        "Jika $x$ ialah gandaan 6, maka $x$ ialah nombor genap. / If $x$ is a multiple of 6, then $x$ is an even number.",
+        "Jika $x$ ialah nombor genap, maka $x$ ialah gandaan 6. / If $x$ is an even number, then $x$ is a multiple of 6.",
+        "Jika 42 ialah gandaan 6, maka 42 ialah nombor genap. / If 42 is a multiple of 6, then 42 is an even number.",
+        "Jika 42 bukan nombor genap, maka 42 bukan gandaan 6. / If 42 is not an even number, then 42 is not a multiple of 6."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 4 menunjukkan gabungan sebuah heksagon sekata, $PQRSTU$ dan sebuah poligon sekata yang mempunyai 16 sisi.\nDiagram 4 shows the combination of a regular hexagon, $PQRSTU$ and a regular polygon with 16 sides.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$82.5$",
+        "$72.0$",
+        "$71.3$",
+        "$41.3$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Dalam Rajah 5, $JKLM$ ialah tangen kepada bulatan $EFK$ di titik $K$. $FGK$ ialah garis lurus.\nIn Diagram 5, $JKLM$ is a tangent to circle $EFK$ at point $K$. $FGK$ is a straight line.\n\nCari nilai $y$.\nFind the value of $y$.",
+      "choices": [
+        "$100$",
+        "$105$",
+        "$115$",
+        "$120$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 6 menunjukkan graf tak terarah dan berpemberat.\nDiagram 6 shows an undirected weighted graph.\n\nAntara berikut, yang manakah subgraf bagi graf tersebut?\nWhich of the following is a subgraph of the graph?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q24.webp",
+        "alt": "Diagram for Question 24"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-sbp-2026/q24-2.webp",
+          "alt": "Diagram for Question 24"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 6 menunjukkan suatu graf yang mempunyai gelung dan berbilang tepi.\nDiagram 6 shows a graph with a loop and multiple edges.\n\nNyatakan bilangan darjah bagi graf tersebut.\nState the sum of degrees for the graph.",
+      "choices": [
+        "$10$",
+        "$16$",
+        "$18$",
+        "$20$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 7 menunjukkan graf jarak-masa bagi perjalanan sebuah motosikal dari satu bandar ke bandar yang lain.\nDiagram 7 shows the distance-time graph for the journey of a motorcycle from a town to another.\n\nAntara pernyataan berikut yang manakah betul tentang gerakan motosikal itu?\nWhich of the following statement is correct about the motion of the motorcycle?",
+      "choices": [
+        "Laju motosikal itu dalam tempoh 30 minit pertama ialah 90 km j⁻¹. / The speed of the motorcycle in the first 30 minutes is 90 km h⁻¹.",
+        "Motosikal itu berhenti selama $\\frac{1}{3}$ jam. / The motorcycle stopped for $\\frac{1}{3}$ hours.",
+        "Laju purata perjalanan motosikal tersebut ialah 54 km j⁻¹. / The average speed of the motorcycle for the journey is 54 km h⁻¹.",
+        "Jumlah jarak perjalanan motosikal itu ialah 120 km. / The total distance travelled by the motorcycle is 120 km."
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 8 ialah gambar rajah Venn yang menunjukkan set $P$, set $Q$ dan set $R$ dengan keadaan set semesta, $\\xi = P \\cup Q \\cup R$.\nDiagram 8 is a Venn diagram that shows set $P$, set $Q$ and set $R$ such that the universal set, $\\xi = P \\cup Q \\cup R$.\n\nSet manakah mewakili rantau berlorek?\nWhich set represents the shaded region?",
+      "choices": [
+        "$(P \\cup Q) \\cap R$",
+        "$P \\cup (Q \\cap R)$",
+        "$(P \\cap Q) \\cup R$",
+        "$P \\cap (Q \\cup R)$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 9 menunjukkan set $M$, set $B$ dan set $V$. Diberi bahawa set semesta, $\\xi = M \\cup B \\cup V$, set $M = \\{$murid yang suka memancing$\\}$, set $B = \\{$murid yang suka bermain bola sepak$\\}$, set $V = \\{$murid yang suka bermain permainan video$\\}$.\nDiagram 9 shows set $M$, set $B$ and set $V$. It is given that universal set, $\\xi = M \\cup B \\cup V$, set $M = \\{$pupils who like fishing$\\}$, set $B = \\{$pupils who like to play football$\\}$, set $V = \\{$pupils who like to play video games$\\}$.\n\nBilangan murid yang suka memancing, bermain bola sepak dan bermain permainan video masing-masing ialah 17 orang, 7 orang dan 26 orang. Diberi bilangan murid yang suka memancing atau bermain permainan video ialah lima kali ganda murid yang suka bermain bola sepak. Cari bilangan murid yang suka memancing sahaja.\nThe number of pupils who like fishing, playing football and playing video games are 17 pupils, 7 pupils and 26 pupils respectively. Given that the number of pupils who like fishing or playing video games is five times the number of pupils who like playing football. Find the number of pupils who like fishing only.",
+      "choices": [
+        "$2$",
+        "$8$",
+        "$10$",
+        "$18$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 10 menunjukkan sebuah trapezium $PQRS$.\nDiagram 10 shows a trapezium $PQRS$.\n\nHitung luas, dalam cm², imej bagi $PQRS$ di bawah suatu pembesaran dengan faktor skala 3.\nCalculate the area, in cm², the image of $PQRS$ under an enlargement with a scale factor of 3.",
+      "choices": [
+        "$990$",
+        "$495$",
+        "$420$",
+        "$165$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 11 menunjukkan lima sisi empat.\nDiagram 11 shows five quadrilateral.\n\nSisi empat $K'$ ialah imej bagi satu sisi empat di bawah gabungan transformasi $\\mathbf{MN}$. Diberi transformasi $\\mathbf{M}$ ialah suatu putaran $90°$ lawan arah jam pada pusat $(4, 4)$ dan transformasi $\\mathbf{N}$ ialah translasi $\\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix}$. Antara sisi empat $A$, $B$, $C$ atau $D$, yang manakah objek bagi sisi empat $K'$.\nQuadrilateral $K'$ is the image of a quadrilateral under a combined transformation $\\mathbf{MN}$. Given $\\mathbf{M}$ is a rotation of $90°$ anticlockwise at center $(4, 4)$ and transformation $\\mathbf{N}$ is translation $\\begin{pmatrix} 2 \\\\ -1 \\end{pmatrix}$. Which quadrilaterals $A$, $B$, $C$ or $D$, is an object of quadrilaterals $K'$.",
+      "choices": [
+        "$A$",
+        "$B$",
+        "$C$",
+        "$D$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 12 menunjukkan sebuah kuboid $PQRSTUVW$.\nDiagram 12 shows a cuboid $PQRSTUVW$.\n\nDiberi bahawa $\\tan \\angle UVR = \\dfrac{5}{12}$. Hitung nilai $\\angle WRV$.\nGiven that $\\tan \\angle UVR = \\dfrac{5}{12}$. Calculate the value of $\\angle WRV$.",
+      "choices": [
+        "$31.61°$",
+        "$35.84°$",
+        "$46.24°$",
+        "$50.91°$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 13 menunjukkan sebuah bulatan unit.\nDiagram 13 shows a unit circle.\n\nDiberi bahawa $\\tan \\theta = 0.6494$. Tentukan koordinat $Q$.\nGiven that $\\tan \\theta = 0.6494$. Determine the coordinate of $Q$.",
+      "choices": [
+        "$(0.5446, 0.8387)$",
+        "$(0.5446, -0.8387)$",
+        "$(0.8387, 0.5446)$",
+        "$(0.8387, -0.5446)$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 14 menunjukkan sebuah oktagon sekata yang dibahagi empat bahagian sekata.\nDiagram 14 shows a regular octagon divided by four equal sections.\n\nHitung nilai $\\cos \\theta$.\nCalculate the value of $\\cos \\theta$.",
+      "choices": [
+        "$-0.9239$",
+        "$-0.7071$",
+        "$0.7071$",
+        "$0.9239$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Diberi beza nilai digit 3 bagi nombor $4231_p$ dan $2132_q$ ialah 6. Manakala hasil darab nilai digit 1 bagi nombor $135_p$ dan $441_q$ ialah 49. Hitung nilai bagi $pq$.\nGiven the difference of digit value 3 for numbers $4231_p$ and $2132_q$ is 6. While the product of digit value 1 for numbers $135_p$ and $441_q$ is 49. Calculate the value of $pq$.",
+      "choices": [
+        "$20$",
+        "$25$",
+        "$30$",
+        "$35$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Sebuah pencetak 3D digunakan untuk mencetak sebuah cenderamata bermula pada pukul 7:30 a.m. Pada pukul 8:15 a.m., operator mendapati bahawa 30% daripada cenderamata tersebut telah berjaya dicetak. Pada pukul berapakah cenderamata itu akan siap dicetak sepenuhnya?\nA 8:14 a.m.",
+      "choices": [
+        "3D printer is used to print a souvenir starting at 7:30 a.m. At 8:15 a.m., the operator finds that 30% of the souvenir has been printed. At what time will the souvenir be completely printed?",
+        "8:57 a.m.",
+        "9:00 a.m.",
+        "10:00 a.m."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 15 ialah carta palang yang menunjukkan masa yang diambil, dalam minit, oleh sekumpulan murid untuk menjawab kuiz matematik.\nDiagram 15 shows a bar chart of the time taken, in minutes, of a group of pupils to answer a mathematics quiz.\n\nHitung nilai median.\nCalculate the value of median.",
+      "choices": [
+        "$25$",
+        "$30$",
+        "$40$",
+        "$50$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 16 menunjukkan suatu plot kotak.\nDiagram 16 shows a box-plot.\n\nTentukan julat antara kuartil.\nDetermine the interquartile range.",
+      "choices": [
+        "$9.0$",
+        "$9.5$",
+        "$22.5$",
+        "$23.0$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sbp-2026/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Jadual 2 menunjukkan rekod berat, dalam kg, bagi murid-murid kelas 5 Al-Fattah.\nTable 2 shows a record of weight, in kg, pupils of class 5 Al-Fattah.\n\n| Berat (kg) / *Weight (kg)* | Bilangan murid / *Number of pupils* | Titik Tengah / *Midpoint* |\n| --- | --- | --- |\n| 45 – 49 | 5 | 47 |\n| 50 – 54 | 7 | 52 |\n| 55 – 59 | 10 | 57 |\n| 60 – 64 | 8 | 62 |\n| 65 – 69 | 6 | 67 |\n\nDiberi min jisim ialah 57.4167. Hitung sisihan piawai rekod tersebut.\nGiven that the mean mass is 57.4167. Calculate the standard deviation of the records.",
+      "choices": [
+        "$6.38$",
+        "$6.65$",
+        "$6.94$",
+        "$7.07$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Kebarangkalian sebiji mentol rosak ialah $\\dfrac{1}{2}$. Dua biji mentol dipilih secara rawak. Jika ujian dilakukan sebanyak 100 kali, berapakah kali sekurang-kurangnya satu mentol rosak ditemui?\nThe probability of a bulb broken is $\\dfrac{1}{2}$. Two bulbs are chosen at random. If the test is repeated 100 times, how many times was at least one faulty bulb found?",
+      "choices": [
+        "$25$",
+        "$50$",
+        "$75$",
+        "$100$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Seorang penerjun negara perlu melakukan tiga terjunan pada pusingan kelayakan. Kebarangkalian penerjun membuat kesilapan teknikal semasa terjunan dalam mana-mana pusingan ialah 0.2. Jika kesilapan teknikal dilakukan, mata tidak diberikan dan penerjun tidak layak ke peringkat akhir. Kebarangkalian penerjun itu mendapat mata daripada juri ialah 0.85 dengan syarat kesemua tiga terjunannya sempurna tanpa kesilapan teknikal. Hitung kebarangkalian penerjun itu layak ke peringkat akhir.\nA $0.435$",
+      "choices": [
+        "national diver is required to perform three dives in the qualifying round. The probability of a diver makes a technical error in any round is 0.2. If a technical error is made, points will not be given and the diver will not qualify for the finals. The probability of a diver receiving points from the judges is 0.85, provided that all three of their qualifying dives are free from technical errors. Calculate the probability that the diver qualifies for the final round.",
+        "$0.512$",
+        "$0.544$",
+        "$0.612$"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -42,6 +42,26 @@ const MATEMATIK_2026 = [
 
 import { BACKLOG_TRIALS, BACKLOG_LOADERS } from './backlog.js'
 import { KIMIA_2026_TRIALS, KIMIA_2026_LOADERS } from './kimia-2026.js'
+import { SAINS_2026_TRIALS, SAINS_2026_LOADERS } from './sains-2026.js'
+import { SAINS_2025_TRIALS, SAINS_2025_LOADERS } from './sains-2025.js'
+import { SAINS_2024_TRIALS, SAINS_2024_LOADERS } from './sains-2024.js'
+import { PERAKAUNAN_2025_TRIALS, PERAKAUNAN_2025_LOADERS } from './prinsip-perakaunan-2025.js'
+import { PERAKAUNAN_2024_TRIALS, PERAKAUNAN_2024_LOADERS } from './prinsip-perakaunan-2024.js'
+import { PERNIAGAAN_2025_TRIALS, PERNIAGAAN_2025_LOADERS } from './perniagaan-2025.js'
+import { PERNIAGAAN_2024_TRIALS, PERNIAGAAN_2024_LOADERS } from './perniagaan-2024.js'
+import { MATEMATIK_2024_TRIALS, MATEMATIK_2024_LOADERS } from './matematik-2024.js'
+import { MATEMATIK_2025_TRIALS, MATEMATIK_2025_LOADERS } from './matematik-2025.js'
+import { PERAKAUNAN_2026_TRIALS, PERAKAUNAN_2026_LOADERS } from './prinsip-perakaunan-2026.js'
+import { PERNIAGAAN_2026_TRIALS, PERNIAGAAN_2026_LOADERS } from './perniagaan-2026.js'
+import { BAHASA_INGGERIS_2026_TRIALS, BAHASA_INGGERIS_2026_LOADERS } from './bahasa-inggeris-2026.js'
+import { BAHASA_INGGERIS_2025_TRIALS, BAHASA_INGGERIS_2025_LOADERS } from './bahasa-inggeris-2025.js'
+import { BAHASA_INGGERIS_2024_TRIALS, BAHASA_INGGERIS_2024_LOADERS } from './bahasa-inggeris-2024.js'
+import { MATEMATIK_2026_TRIALS, MATEMATIK_2026_LOADERS } from './matematik-2026.js'
+import { GEOGRAFI_2026_TRIALS, GEOGRAFI_2026_LOADERS } from './geografi-2026.js'
+import { GEOGRAFI_2025_TRIALS, GEOGRAFI_2025_LOADERS } from './geografi-2025.js'
+import { GEOGRAFI_2024_TRIALS, GEOGRAFI_2024_LOADERS } from './geografi-2024.js'
+import { KIMIA_2025_TRIALS, KIMIA_2025_LOADERS } from './kimia-2025.js'
+import { KIMIA_2024_TRIALS, KIMIA_2024_LOADERS } from './kimia-2024.js'
 import { BAHASA_MELAYU_TRIALS, BAHASA_MELAYU_LOADERS } from './bahasa-melayu.js'
 
 export const TRIALS = [
@@ -1496,6 +1516,26 @@ export const TRIALS = [
     ],
   },
   ...KIMIA_2026_TRIALS,
+  ...SAINS_2026_TRIALS,
+  ...PERAKAUNAN_2026_TRIALS,
+  ...PERNIAGAAN_2026_TRIALS,
+  ...BAHASA_INGGERIS_2026_TRIALS,
+  ...BAHASA_INGGERIS_2025_TRIALS,
+  ...SAINS_2025_TRIALS,
+  ...SAINS_2024_TRIALS,
+  ...PERAKAUNAN_2025_TRIALS,
+  ...PERAKAUNAN_2024_TRIALS,
+  ...PERNIAGAAN_2025_TRIALS,
+  ...PERNIAGAAN_2024_TRIALS,
+  ...MATEMATIK_2024_TRIALS,
+  ...MATEMATIK_2025_TRIALS,
+  ...MATEMATIK_2026_TRIALS,
+  ...GEOGRAFI_2026_TRIALS,
+  ...GEOGRAFI_2025_TRIALS,
+  ...GEOGRAFI_2024_TRIALS,
+  ...KIMIA_2025_TRIALS,
+  ...KIMIA_2024_TRIALS,
+  ...BAHASA_INGGERIS_2024_TRIALS,
   ...BACKLOG_TRIALS,
   ...BAHASA_MELAYU_TRIALS,
 ]
@@ -1552,11 +1592,22 @@ export function trialPlace(trial) {
   return trial.place || trial.district || trial.state || 'Other'
 }
 
+// "Set 2" or "MPP3": what tells two sets of one place and year apart. Some sets
+// only carry it in their id.
+export function trialSet(trial) {
+  const [, number] = /\bset[\s-]?(\d+)/i.exec(trial.source) || /\bset-?(\d+)/i.exec(trial.id) || []
+  if (number) return `Set ${number}`
+  return /\bMPP\d+/i.exec(trial.source)?.[0] || ''
+}
+
 // State-level sets have no district, so the state appears once — a cover line
 // that reads "Kedah · Kedah · 2026" is a data shape leaking into the page.
 export function trialEyebrow(trial) {
   return [...new Set([trial.state, trialPlace(trial), trial.year].filter(Boolean))].join(' · ')
 }
+
+// "Perak Set 1 2026": one set, named in a line.
+export const trialTitle = (trial) => [trialPlace(trial), trialSet(trial), trial.year].filter(Boolean).join(' ')
 
 // Archive order: subject, then newest year, then place. Sets sharing a place
 // (Sabah Set 1 and Set 2) stay in TRIALS order, since Array.sort is stable.
@@ -1653,10 +1704,10 @@ export function trialMatches(trial, query) {
   let rest = String(query || '').trim().toLowerCase()
   if (!rest) return true
 
-  // "paper 2" or "paper2" asks for that paper, so a set name like "Set 2"
-  // must not count as a Paper 2 match.
+  // "paper 2", "kertas 2" or "k2" asks for that paper, so a set name like
+  // "Set 2" must not count as a Paper 2 match.
   const paperNumbers = []
-  rest = rest.replace(/\bpaper\s*(\d+)\b/g, (_, number) => {
+  rest = rest.replace(/\b(?:paper|kertas|k)\s*(\d+)\b/g, (_, number) => {
     paperNumbers.push(number)
     return ' '
   })
@@ -1894,6 +1945,26 @@ const LOADERS = {
     'paper-2': () => import('./sejarah-sarawak-serian-2024.paper2.json'),
   },
   ...KIMIA_2026_LOADERS,
+  ...SAINS_2026_LOADERS,
+  ...PERAKAUNAN_2026_LOADERS,
+  ...PERNIAGAAN_2026_LOADERS,
+  ...BAHASA_INGGERIS_2026_LOADERS,
+  ...BAHASA_INGGERIS_2025_LOADERS,
+  ...SAINS_2025_LOADERS,
+  ...SAINS_2024_LOADERS,
+  ...PERAKAUNAN_2025_LOADERS,
+  ...PERAKAUNAN_2024_LOADERS,
+  ...PERNIAGAAN_2025_LOADERS,
+  ...PERNIAGAAN_2024_LOADERS,
+  ...MATEMATIK_2024_LOADERS,
+  ...MATEMATIK_2025_LOADERS,
+  ...MATEMATIK_2026_LOADERS,
+  ...GEOGRAFI_2026_LOADERS,
+  ...GEOGRAFI_2025_LOADERS,
+  ...GEOGRAFI_2024_LOADERS,
+  ...KIMIA_2025_LOADERS,
+  ...KIMIA_2024_LOADERS,
+  ...BAHASA_INGGERIS_2024_LOADERS,
   ...BACKLOG_LOADERS,
   ...BAHASA_MELAYU_LOADERS,
 }

@@ -1,0 +1,506 @@
+{
+  "id": "prinsip-perakaunan-negeri-sembilan-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Pernyataan berikut berkaitan dengan suatu amalan yang dipatuhi oleh sebuah perniagaan.\nSewa yang dibayar perlu diselaraskan dengan sewa belum bayar untuk sesuatu tempoh perakaunan sebelum dipindahkan ke Penyata Kewangan\n\nApakah andaian, prinsip atau batasan dalam perakaunan yang terlibat?",
+      "choices": [
+        "Ketekalan",
+        "Tempoh perakaunan",
+        "Wang sebagai ukuran",
+        "Pengiktirafan hasil dan belanja"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Antara berikut, yang manakah merupakan ciri berkaitan Klinik Fatehah?",
+      "choices": [
+        "Liabiliti terhad",
+        "Liabiliti tidak terhad",
+        "Modal disumbangkan oleh rakan kongsi",
+        "Modal disumbangkan oleh pemegang syer"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Pilih pasangan Catatan Kontra dan Akaun Berkaitan yang betul.",
+      "choices": [
+        "Akaun Ambilan: Akaun Modal",
+        "Akaun Kenderaan: Akaun Susut Nilai Terkumpul",
+        "Akaun Belum Terima: Akaun Peruntukan Hutang Ragu",
+        "Akaun Pulangan Keluar: Akaun Belum Terima"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Pemilik Kedai Runcit Hakimy telah membawa masuk kenderaan peribadinya ke dalam perniagaan. Apakah kesan urus niaga tersebut ke atas persamaan perakaunan?",
+      "choices": [
+        "Aset: Berkurang; Liabiliti: Berkurang; Ekuiti Pemilik: Tiada kesan",
+        "Aset: Bertambah; Liabiliti: Bertambah; Ekuiti Pemilik: Tiada kesan",
+        "Aset: Berkurang; Liabiliti: Tiada kesan; Ekuiti Pemilik: Berkurang",
+        "Aset: Bertambah; Liabiliti: Tiada kesan; Ekuiti Pemilik: Bertambah"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut yang manakah merupakan dokumen bukan sumber?",
+      "choices": [
+        "Memo",
+        "Bil Bayaran",
+        "Pesanan Belian",
+        "Slip Daftar Tunai"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Pada 5 Januari 2024, Puan Umaira membeli sebuah kabinet pejabat secara kredit bernilai RM45 000 daripada Kedai Perabot Nogori. Bagaimanakah urusniaga ini dicatatkan dalam buku Perniagaan Umaira?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q6-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Mengapakah Penyata Akaun dikeluarkan oleh peniaga kepada pelanggan?",
+      "choices": [
+        "menunjukkan baki tunai di bank",
+        "menunjukkan baki hutang pelanggan",
+        "menunjukkan hutang pelanggan telah berkurang",
+        "menunjukkan hutang pelanggan telah bertambah"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Antara dokumen berikut, yang manakah akan direkod dalam Jurnal Belian?\nI Invois asal\nII Invois salinan\nIII Nota debit asal\nIV Nota debit salinan",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 9,
+      "stem": "Antara berikut yang manakah merupakan Akaun Nominal?\nI Premis\nII Pinjaman\nIII Sewa Diterima\nIV Angkutan Keluar",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 10,
+      "stem": "Hidayah telah mengambil barang niaga bernilai RM860 untuk tujuan promosi. Apakah akaun yang akan dikreditkan?",
+      "choices": [
+        "Belian",
+        "Promosi",
+        "Ambilan",
+        "Inventori"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Akaun Kawalan Belum Terima berikut diambil daripada buku seorang peniaga. Butiran manakah yang tidak berkaitan dengan akaun-di atas?",
+      "choices": [
+        "Jualan",
+        "Hutang Ragu",
+        "Diskaun Diberi",
+        "Pulangan Masuk"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Berikut ialah Imbangan Duga Kedai Nasaruddin. Apakah yang mungkin untuk X dan Y?",
+      "choices": [
+        "X: Bank; Y: Perabot",
+        "X: Angkutan Masuk; Y: Angkutan Keluar",
+        "X: Sewa Dibayar; Y: Diskaun Diterima",
+        "X: Overdraf Bank; Y: Modal"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Akaun manakah yang dicatat dalam Penyata Pendapatan dan juga dalam Penyata Kedudukan Kewangan pada akhir tempoh perakaunan?",
+      "choices": [
+        "Modal",
+        "Ambilan",
+        "Inventori Awal",
+        "Inventori Akhir"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "stem": "Maklumat berikut diperoleh daripada buku Syarikat Afiqqah. Berapakah modal kerja?",
+      "choices": [
+        "RM9 000",
+        "RM16 560",
+        "RM17 560",
+        "RM38 720"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Berikut ialah petikan Imbangan Duga Perniagaan Maria pada 30 Jun 2023. Kenderaan disusutnilaikan 10% setahun mengikut kaedah baki berkurangan.\n\nKira susut nilai kenderaan yang akan direkod dalam Akaun Untung Rugi bagi tahun berakhir 30 Jun 2023.",
+      "choices": [
+        "RM920",
+        "RM1 840",
+        "RM2 000",
+        "RM3 440"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Syarikat Neeta telah membeli alat tulis bernilai RM420 pada tahun 2023. Pada akhir tahun kewangan sebanyak RM100 alat tulis belum digunakan. Pilih catatan yang betul dalam Penyata Kewangan.",
+      "choices": [
+        "Akaun Untung Rugi: Alat tulis RM420; Penyata Kedudukan Kewangan: Inventori Alat tulis RM320",
+        "Akaun Untung Rugi: Alat tulis RM420; Penyata Kedudukan Kewangan: Inventori Alat tulis RM100",
+        "Akaun Untung Rugi: Alat tulis RM320; Penyata Kedudukan Kewangan: Inventori Alat tulis RM520",
+        "Akaun Untung Rugi: Alat tulis RM320; Penyata Kedudukan Kewangan: Inventori Alat tulis RM100"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 17,
+      "stem": "Data berikut diperoleh daripada Perniagaan Mas Ayu pada 31 Disember 2023. Berapakah gaji belum bayar bagi tahun tersebut?",
+      "choices": [
+        "RM1 500",
+        "RM3 000",
+        "RM4 500",
+        "RM6 000"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Belian perabot RM300 secara tunai telah direkodkan sebagai RM3 000. Bagaimanakah kesilapan ini diperbetulkan dalam Jurnal Am?",
+      "choices": [
+        "Dt Belian RM2 700; Kt Perabot RM2 700",
+        "Dt Belian RM2 700; Kt Tunai RM2 700",
+        "Dt Tunai RM2 700; Kt Perabot RM2 700",
+        "Dt Perabot RM2 700; Kt Tunai RM2 700"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut diperoleh daripada Kedai Wardah.\nBelian lengkapan bernilai RM8 600 dengan cek telah didebit ke dalam Akaun Belian dan dikreditkan dalam Akaun Bank\n\nApakah jenis kesilapan di atas?",
+      "choices": [
+        "Kesilapan songsang",
+        "Kesilapan komisen",
+        "Kesilapan prinsip",
+        "Kesilapan amaun"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat berikut diperoleh daripada buku Perniagaan Encik Sulaiman bagi tahun berakhir 31 Disember 2023. Hitungkan nilai inventori akhir.",
+      "choices": [
+        "RM2 800",
+        "RM3 160",
+        "RM3 520",
+        "RM4 920"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Antara yang berikut manakah terlibat dalam nisbah kecekapan?\nI Nisbah semasa\nII Pulangan atas modal\nIII Tempoh kutipan hutang\nIV Kadar pusing ganti inventori",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Maklumat berikut dipetik daripada buku Syarikat Tyara. Hitung Untung Bersih.",
+      "choices": [
+        "RM4 900",
+        "RM6 400",
+        "RM8 900",
+        "RM10 400"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Apakah kelemahan rekod tak lengkap?\nI Kesilapan catatan sukar dikesan\nII Untung atau rugi tidak dapat ditentukan\nIII Perbandingan prestasi antara firma sukar dibuat\nIV Penyata Kedudukan Kewangan tidak dapat disediakan",
+      "choices": [
+        "I dan III",
+        "I dan IV",
+        "II dan III",
+        "II dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Penyata Penyesuaian Bank disediakan setiap bulan kerana terdapat perbezaan baki dalam Buku Tunai dan Penyata Bank. Berikut adalah perkara-perkara yang perlu dilaraskan dalam Buku Tunai kecuali",
+      "choices": [
+        "Caj bank",
+        "Cek tak layan",
+        "Kesilapan amaun",
+        "Cek yang belum dikemukakan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Penyata Penyesuaian Bank berikut telah disediakan oleh seorang peniaga. Apakah X?",
+      "choices": [
+        "Baki debit Buku Tunai",
+        "Baki kredit Buku Tunai",
+        "Baki debit Penyata Bank",
+        "Baki kredit Penyata Bank"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Jadual berikut menunjukkan anggaran jualan Kedai Perabot Hasnol bagi tempoh tiga bulan berakhir 31 Disember 2023.\n\nPelanggan diberi tempoh kredit sebulan.\n\nKirakan jumlah penerimaan bagi bulan Disember 2023.",
+      "choices": [
+        "RM6 000",
+        "RM13 000",
+        "RM15 000",
+        "RM22 000"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Antara berikut yang manakah merupakan butiran aliran masuk dalam penyediaan Belanjawan Tunai?",
+      "choices": [
+        "Diskaun diterima",
+        "Pinjaman bank",
+        "Susut nilai",
+        "Gaji"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Akta Perkongsian 1961 menyatakan.",
+      "choices": [
+        "Untung atau rugi perniagaan dibahagikan secara sama rata",
+        "Faedah atas modal pekongsi akan dibayar sebanyak 10% setahun",
+        "Untung atau rugi perniagaan dibahagikan mengikut nisbah modal",
+        "Faedah atas pinjaman pekongsi akan dibayar sebanyak 6% setahun"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Antara berikut yang manakah bukan sebab perniagaan perkongsian dibubarkan?",
+      "choices": [
+        "Pekongsi telah muflis",
+        "Mendapat perintah mahkamah",
+        "Perkongsian mengalami kerugian",
+        "Kematian salah seorang pekongsi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut menunjukkan ambilan yang telah dibuat oleh Kedai Perabot Ahmad dan Zahar.\n\nFaedah atas ambilan adalah 10% setahun dan tahun kewangan perniagaan perkongsian berakhir pada 31 Disember 2023. Hitungkan faedah atas ambilan yang dikenakan kepada Zahar.",
+      "choices": [
+        "RM75",
+        "RM90",
+        "RM150",
+        "RM165"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Pekongsi Adam telah mengambil alih kenderaan bernilai RM80 000 semasa perkongsian dibubarkan. Apakah catatan jurnal yang terlibat untuk menunjukkan urus niaga berikut?",
+      "choices": [
+        "Dt: Akaun Kenderaan RM80 000; Kt: Akaun Realisasi RM80 000",
+        "Dt: Akaun Realisasi RM80 000; Kt: Akaun Kenderaan RM80 000",
+        "Dt: Akaun Modal Adam RM80 000; Kt: Akaun Realisasi RM80 000",
+        "Dt: Akaun Realisasi RM80 000; Kt: Akaun Modal Adam RM80 000"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Pernyataan manakah benar tentang syer Syarikat Sendirian Berhad?\nI Boleh dipindah milik secara bebas\nII Boleh disenaraikan di Bursa Malaysia\nIII Tidak boleh dipindah milik secara bebas\nIV Tidak boleh disenaraikan di Bursa Malaysia",
+      "choices": [
+        "I dan II",
+        "I dan III",
+        "II dan IV",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Maklumat berikut diperoleh daripada Syarikat Nusa Berhad bagi tahun berakhir 31 Disember 2023. Modal diterbitkan dan berbayar penuh pada 1 Mac 2023 adalah seperti berikut:\n\nLembaga Pengarah telah mengisytiharkan Dividen Akhir bagi Syer Biasa sebanyak 20 sen sesyer. Hitungkan jumlah Dividen Akhir.",
+      "choices": [
+        "RM40 000",
+        "RM100 000",
+        "RM140 000",
+        "RM160 000"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Antara berikut yang manakah merupakan perbelanjaan hasil bagi Kelab Futsal Ace?",
+      "choices": [
+        "Honorarium",
+        "Belian alatan sukan",
+        "Belanja ubahsuai bangunan",
+        "Bayaran guaman pembelian premis"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Maklumat berikut diperoleh dari Kelab Remaja Taman Anggerik pada 1 Julai 2024. Hitungkan Dana Terkumpul.",
+      "choices": [
+        "RM9 330",
+        "RM10 230",
+        "RM47 330",
+        "RM47 430"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Antara berikut yang manakah merupakan item bagi Kos Buruh Langsung?",
+      "choices": [
+        "Gaji kerani kilang",
+        "Gaji pekerja kilang",
+        "Gaji penyelia kilang",
+        "Gaji pengurus kilang"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Kos pengeluaran adalah kos yang terlibat dalam proses pengeluaran sesuatu produk.\nKos Pengeluaran = Kos Prima + Kos Overhed + P − Q\n\nApakah P dan Q?",
+      "choices": [
+        "P: Kerja Dalam Proses Awal; Q: Kerja Dalam Proses Akhir",
+        "P: Kerja Dalam Proses Akhir; Q: Kerja Dalam Proses Awal",
+        "P: Belanja Langsung; Q: Kerja Dalam Proses Awal",
+        "P: Belanja Langsung; Q: Kerja Dalam Proses Akhir"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Kilang Beg Dinamik telah mengeluarkan 12 000 unit beg kulit bagi tahun berakhir 31 Julai 2024. Berikut adalah maklumat yang berkaitan dengan pengeluaran produk tersebut. Berapakah Titik Pulang Modal?",
+      "choices": [
+        "5 063 unit",
+        "8 100 unit",
+        "13 500 unit",
+        "20 250 unit"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Pernyataan manakah yang benar tentang konsep Titik Pulang Modal?",
+      "choices": [
+        "Paras pengeluaran dimana perniagaan memperoleh kerugian",
+        "Paras pengeluaran dimana perniagaan memperoleh keuntungan",
+        "Paras pengeluaran dimana perniagaan tidak memperoleh keuntungan",
+        "Paras pengeluaran dimana perniagaan tidak memperoleh keuntungan atau kerugian"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat berikut berkaitan dengan sejenis biskut yang dikeluarkan oleh Kilang Biskut Lazat. Berapakah untung sasaran yang diperoleh Kilang Biskut Lazat jika jumlah pengeluaran ialah 30 000 unit?",
+      "choices": [
+        "RM100 000",
+        "RM250 000",
+        "RM400 000",
+        "RM500 000"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/prinsip-perakaunan-negeri-sembilan-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

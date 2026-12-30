@@ -1,0 +1,494 @@
+{
+  "id": "perniagaan-kelantan-yik-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Apakah kepentingan perniagaan kepada sesebuah perniagaan?",
+      "choices": [
+        "Meningkatkan imej perniagaan",
+        "Mengukuhkan kedudukan perniagaan",
+        "Menambahkan pendapatan perniagaan",
+        "Meningkatkan taraf hidup masyarakat"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 2,
+      "stem": "Di antara berikut, manakah organisasi yang bermotifkan untung (OBU)?",
+      "choices": [
+        "Mercy Malaysia",
+        "Rumah Kebajikan Anak Yatim Darul Hikmah",
+        "Persatuan Pengguna Negeri Kelantan",
+        "Perniagaan Dobi Warisan Timur"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Maklumat di bawah berkaitan satu bentuk milikan perniagaan.\n\nPerniagaan Jejari Sulaman Enterprise memperoleh peningkatan jualan sebanyak 40% pada tahun 2023 berbanding tahun sebelumnya.\n\nAntara berikut, yang manakah kelebihan jenis milikan di atas?\nI Kebebasan membuat keputusan\nII Risiko perniagaan dapat disebarkan\nIII Perniagaan kekal berterusan\nIV Mudah ditubuhkan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 1 berkaitan dengan sektor perniagaan.\n\nApakah pekerjaan yang mewakili sektor X?",
+      "choices": [
+        "Jurutera",
+        "Buruh binaan",
+        "Penternak ayam",
+        "Pemborong sayur"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 2 menunjukkan skala perniagaan.\n\nPernyataan manakah berkaitan dengan Y?",
+      "choices": [
+        "Melibatkan penjualan produk bagi pasaran Malaysia dan Thailand",
+        "Menjual produk di antara Jeli dan Tumpat",
+        "Membekalkan barang dan perkhidmatan di Pasir Mas",
+        "Melibatkan penjualan suatu produk di Malaysia sahaja"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Gambar 1 menunjukkan logo sebuah agensi kerajaan.\n\nApakah peranan agensi tersebut?",
+      "choices": [
+        "Mempromosikan produk dan perkhidmatan kepada pengguna",
+        "Memastikan produk di pasaran menepati piawaian yang ditetapkan",
+        "Membiaya modal perniagaan untuk memulakan perniagaan",
+        "Meningkatkan nilai perkembangan keluaran berasaskan minyak sawit Malaysia"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Gambar 2 menunjukkan logo pihak berkuasa tempatan (PBT).\n\nApakah peranan pihak tersebut?",
+      "choices": [
+        "Mewujudkan kawasan industri di daerah Tumpat",
+        "Menyediakan lokasi strategik untuk projek pertanian",
+        "Menyediakan sumber pembiayaan kepada usahawan kecil",
+        "Mewujudkan pasar dan gerai menjual makanan dan buah-buahan di daerah Tumpat"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Maklumat berikut menunjukkan sejenis pengangguran.\n\nEncik Arif bekerja sebagai buruh binaan di kawasan perumahan yang baru dibina, projek pembinaan rumah tersebut dijangka siap sepenuhnya dalam tempoh dua tahun. Encik Arif terpaksa mencari pekerjaan baharu apabila projek tersebut tamat.\n\nPengangguran di atas dikenali sebagai",
+      "choices": [
+        "pengangguran bermusim",
+        "pengangguran struktur",
+        "pengangguran teknologi",
+        "pengangguran kitaran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Situasi di bawah berkaitan dengan satu masalah ekonomi.\n\nSatu fenomena kenaikan harga barang dan perkhidmatan secara berterusan.\n\nBagaimanakah pihak Bank Negara Malaysia mengatasi masalah tersebut?",
+      "choices": [
+        "Meningkatkan kadar faedah pinjaman kewangan",
+        "Menambah pengeluaran mata wang negara",
+        "Mengurangkan kadar faedah simpanan di bank",
+        "Menggalakkan pengeluaran produk secara besar-besaran"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 3 menunjukkan graf jualan sebuah perniagaan untuk suatu tempoh.\n\nApakah faktor-faktor yang mempengaruhi graf tersebut?\nI Berlaku bencana alam\nII Gaya pengurusan yang cekap dan sistematik\nIII Penyelidikan dan pembangunan sangat berjaya\nIV Aktiviti pemasaran yang dilaksanakan kurang berkesan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Maklumat di bawah berkaitan dengan gaya pengurusan.\n\nPekerja kurang bermotivasi.\nTahap disiplin yang rendah.\n\nApakah gaya pengurusan tersebut?",
+      "choices": [
+        "Gaya pengurusan autokratik",
+        "Gaya pengurusan demokratik",
+        "Gaya pengurusan sokongan",
+        "Gaya pengurusan laissez-faire"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Sumber manusia luaran merujuk kepada pengambilan pekerja dari luar organisasi. Keperluan tenaga ini memerlukan kos yang tinggi kerana",
+      "choices": [
+        "Kos upah yang mahal",
+        "Penyusunan semula dalam organisasi",
+        "Kos merekrut yang tinggi",
+        "Kos motivasi pekerja"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Maklumat berikut berkaitan dengan Puan Husna.\n\nPuan Husna telah menubuhkan perniagaan Kraftangan Eksklusif di Wakaf Bharu, Kelantan pada 1 Januari 2024.\n\nApakah visi yang sesuai bagi perniagaan Puan Husna?",
+      "choices": [
+        "Ingin mencapai sasaran jualan sebanyak 200 unit bakul rotan sebulan",
+        "Ingin melahirkan pekerja yang mahir dan cekap membuat bakul rotan",
+        "Untuk menjadi sebuah perniagaan kraf tangan pilihan pelanggan dan terkemuka",
+        "Untuk menjadi sebuah perniagaan yang berjaya menghasilkan pengeluaran sebanyak 300 unit sebulan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Maklumat berikut berkaitan pengeluaran Syarikat Berjasa Sendirian Berhad.\n\nSyarikat Berjasa Sendirian Berhad bercadang untuk menghasilkan baju sukan. Berikut ialah maklumat yang diberikan oleh pengurus kewangan syarikat.\nSewa kilang setahun: RM25 000\nJumlah gaji pekerja setahun: RM20 000\nKos berubah seunit baju sukan: RM20\nHarga jualan seunit baju sukan: RM50\n\nBerapakah unit baju sukan yang perlu dikeluarkan dan dijual sepanjang tahun untuk syarikat mencapai titik pulang modal (TPM)?",
+      "choices": [
+        "1 500",
+        "1 000",
+        "900",
+        "500"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 4 menunjukkan syer pasaran bagi tiga buah perniagaan.\n\nMaklumat yang manakah dapat menerangkan syer pasaran dalam rajah di atas?",
+      "choices": [
+        "Perniagaan Baba Fried Chicken dapat menguasai paling ramai pengguna",
+        "Perniagaan Ayam Goreng Cheese boleh menjadi pemimpin dalam pasaran",
+        "Sebarang tindakan yang dibuat oleh AFC Fried Chicken akan diikuti oleh peniaga lain",
+        "Keuntungan perniagaan Baba Fried Chicken mengalami kemerosotan sebanyak 20%"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Maklumat berikut berkaitan dengan salah satu bahagian fungsian dalam organisasi.\n\nMenyediakan dokumen syarikat.\nMengurus, menyimpan dan menerima rekod.\nMengendalikan mesyuarat syarikat.\n\nApakah bahagian fungsian tersebut?",
+      "choices": [
+        "Bahagian fungsian kewangan",
+        "Bahagian fungsian pentadbiran",
+        "Bahagian fungsian sumber manusia",
+        "Bahagian fungsian khidmat pelanggan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Antara tugas pengurus dalam bahagian pengeluaran adalah bertanggungjawab memastikan semua bahan input berada dalam keadaan baik. Perkara ini merujuk kepada",
+      "choices": [
+        "kawalan keselamatan",
+        "kawalan semasa",
+        "kawalan selepas",
+        "kawalan awalan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat berikut berkaitan dengan suatu aplikasi teknologi maklumat yang digunakan oleh sebuah syarikat perniagaan dalam talian.\n\nApakah Y?",
+      "choices": [
+        "e-banking",
+        "e-pemasaran",
+        "e-dagang",
+        "e-mail"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut berkaitan dengan unsur dalam proses komunikasi.\n\nPenting untuk mengukur tahap keberkesanan dalam proses komunikasi.\nBoleh terdiri daripada tulisan, kata atau isyarat badan.\n\nApakah unsur tersebut?",
+      "choices": [
+        "Enkod",
+        "Dekod",
+        "Maklum balas",
+        "Saluran"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Maklumat berikut berkaitan dengan aspek pengelolaan sumber manusia.\n\nEncik Hadi merupakan pengurus sumber manusia sebuah syarikat telekomunikasi. Beliau telah mengagihkan sumber manusia ke setiap jabatan iaitu kewangan, pengeluaran dan pemasaran. Semua jabatan menyediakan tempat kerja yang kondusif.\n\nApakah aspek tersebut?",
+      "choices": [
+        "Penyelesaian masalah",
+        "Peningkatan pengalaman",
+        "Penghargaan dan hukuman",
+        "Penempatan pekerja dan fasiliti"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Mengapakah kemahiran kebolehkerjaan penting kepada pekerja?",
+      "choices": [
+        "Pekerja dapat melaksanakan kerja dengan cekap",
+        "Memudahkan pekerja untuk naik pangkat",
+        "Pekerja akan dibayar dengan gaji yang tinggi",
+        "Pekerja tidak memerlukan tunjuk ajar"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Apakah kelebihan struktur organisasi berdasarkan geografi?",
+      "choices": [
+        "Mempunyai cawangan di seluruh negara",
+        "Menyediakan pelbagai perkhidmatan",
+        "Mengekalkan pekerja yang berpengalaman",
+        "Sangat sesuai digunakan oleh perniagaan yang baru dibuka"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Apakah faktor yang dipertimbangkan oleh seseorang majikan untuk menentukan pembayaran gaji kepada pekerjanya?\nI Bilangan pekerja tetap\nII Ganjaran yang dibayar oleh pesaing\nIII Peraturan dan undang-undang kerajaan\nIV Jumlah produk yang dikeluarkan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 24,
+      "stem": "Gambar 3 di bawah menunjukkan sejenis produk perniagaan.\n\nApakah tujuan utama perniagaan tersebut mengurus produk siap di atas?",
+      "choices": [
+        "Supaya produk sentiasa mencukupi",
+        "Supaya produk sentiasa disimpan secara sistematik",
+        "Supaya dapat mempercepatkan urusan perniagaan",
+        "Supaya kualiti produk berada dalam keadaan baik"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 5 di bawah menunjukkan proses pengeluaran yang melibatkan sebuah kilang pakaian.\n\nApakah sumber teknologi yang sesuai bagi perniagaan X?",
+      "choices": [
+        "Kain",
+        "Kilang",
+        "Mesin jahit",
+        "Kemahiran pekerja"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Berikut merupakan karya-karya yang layak mendapat perlindungan berdasarkan Akta Hak Cipta 1987.\nI Filem Mat Kilau\nII Lagu Keranamu Malaysia\nIII Resepi Cendol Durian King\nIV Label Biskut Cheese",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Pernyataan manakah yang benar mengenai rizab?",
+      "choices": [
+        "Pinjaman peribadi peniaga kepada perniagaan",
+        "Keuntungan yang diperoleh daripada hasil pelaburan",
+        "Modal yang diperoleh daripada bank atau institusi kewangan",
+        "Kemudahan kredit jangka pendek yang disediakan oleh bank"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Maklumat berikut berkaitan dengan kelemahan sejenis pembiayaan.\n\nBarang kemas milik Puan Azleeya yang dicagarkannya akan diambil oleh pembiaya jika beliau gagal menjelaskan pinjaman.\n\nApakah jenis pembiayaan tersebut?",
+      "choices": [
+        "Sewa beli",
+        "Pajakan",
+        "Gadaian",
+        "Overdraf"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Gambar 4 menunjukkan sebuah agensi kerajaan yang memberi bantuan kewangan kepada peniaga.\n\nAntara skim yang ditawarkan oleh agensi di atas ialah\nI Skim Pembiayaan Peningkatan Perniagaan (SPiM)\nII Skim Pembiayaan Kontrak-i\nIII Skim Pembiayaan Program Temannita\nIV Skim Pembiayaan Kontrak Ekspres (SPiKE)",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut berkaitan dengan perniagaan Puan Khadijah.\n\nPuan Khadijah merupakan seorang pengusaha butik pakaian. Beliau bercadang untuk membuka sebuah cawangan baharu dengan cara membuat pinjaman modal awal daripada pihak bank.\n\nApakah kekuatan jenis pembiayaan pilihan beliau?",
+      "choices": [
+        "Tidak dikenakan bayaran faedah",
+        "Bayaran balik pinjaman mengikut kemampuan",
+        "Tempoh masa yang segera dan ringkas",
+        "Pinjaman tidak memerlukan cagaran"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Maklumat berikut berkaitan dengan pihak berkepentingan terhadap penyata kewangan.\n\nPanduan untuk pengagihan sumber dengan berkesan.\nPertimbangan untuk pemberian ganjaran.\n\nSiapakah pihak yang terlibat?",
+      "choices": [
+        "Pemegang saham",
+        "Pembiaya",
+        "Pihak pengurusan",
+        "Pembekal"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Pernyataan manakah yang berkaitan dengan nisbah pusing ganti stok?",
+      "choices": [
+        "Perniagaan produk keperluan harian mempunyai kadar pusing ganti stok yang rendah berbanding dengan perniagaan emas",
+        "Peningkatan dalam nisbah pusing ganti stok menunjukkan pertambahan kecekapan dalam mengurus aset",
+        "Penurunan dalam pusing ganti stok menunjukkan stok tidak laku",
+        "Kadar pusing ganti stok yang rendah menunjukkan stok banyak terjual"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Dokumen berikut merupakan format penyata aliran tunai.\n\nApakah contoh butiran bagi W dan X?",
+      "choices": [
+        "W: Komisen diterima; X: Belian tunai",
+        "W: Gaji; X: Modal",
+        "W: Iklan; X: Belanja utiliti",
+        "W: Belanja utiliti; X: Jualan tunai"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Antara berikut, pernyataan manakah berkaitan dengan ciri-ciri usahawan yang bijak mengambil peluang perniagaan?",
+      "choices": [
+        "Encik Fidad mengadakan majlis perasmian kedainya di Kota Bharu",
+        "Puan Alina menggunakan wang simpanannya sendiri untuk membeli barang niaga",
+        "Encik Haris mencipta pelbagai jenis resepi masakan",
+        "Puan Afiah membuka kedai dobi di kawasan perumahan baharu"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 35,
+      "stem": "Antara berikut, yang manakah sumbangan usahawan kepada negara?",
+      "choices": [
+        "Menawarkan pelbagai produk",
+        "Menyediakan peluang pekerjaan",
+        "Mewujudkan ketenteraman dengan mengurangkan kadar jenayah",
+        "Menggalakkan pengaliran masuk modal asing"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Apakah bentuk perniagaan yang tertakluk di bawah Akta Pendaftaran Perniagaan 1956?\nI MZ Maju Enterprise\nII Deen dan Anas Sulaman Emas\nIII Koperasi Pertama Berhad\nIV Abraj Management Sendirian Berhad",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat yang berikut berkaitan dengan Puan Halimah.\n\nPuan Halimah menjalankan perniagaan menjual makanan haiwan peliharaan. Pada 1 Februari, beliau membeli 30 kampit makanan kucing secara kredit daripada pembekal. Pada 10 Februari, Puan Halimah membawa sekampit makanan kucing ke rumah untuk kucing peliharaan anaknya.\n\nApakah dokumen perniagaan yang terlibat dalam situasi di atas?\nI Memo\nII Resit rasmi\nIII Slip daftar tunai\nIV Invois",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Pernyataan berikut berkaitan dengan campuran pemasaran.\n\nSyarikat Tunjong Berhad telah menambah baik kotak pembungkusan agar lebih menarik dan memasukkan status halal bagi meningkatkan jualan.\n\nApakah elemen pemasaran tersebut?",
+      "choices": [
+        "Harga",
+        "Promosi",
+        "Pengedaran",
+        "Produk"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 39,
+      "stem": "Gambar 5 berkaitan dengan satu kaedah promosi.\n\nPernyataan manakah yang menerangkan gambar tersebut?",
+      "choices": [
+        "Memujuk dan mempengaruhi pelanggan untuk membeli sesuatu produk",
+        "Maklumat lebih diyakini oleh pelanggan",
+        "Pemberian pelbagai insentif untuk menarik minat pelanggan",
+        "Pertemuan secara bersemuka dengan bakal pelanggan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-kelantan-yik-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Antara berikut, butiran manakah yang dimasukkan dalam rancangan operasi sesebuah rancangan perniagaan?\nI Pesaing perniagaan\nII Carta alir proses\nIII Senarai keperluan bahan mentah\nIV Senarai keperluan pejabat",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    }
+  ]
+}

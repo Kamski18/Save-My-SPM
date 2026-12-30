@@ -42,7 +42,7 @@ export default function FriendsCard() {
       </h2>
 
       {!supabase || (ready && !user) ? (
-        <div className="mt-3 flex items-center gap-4">
+        <div className="mt-3 flex flex-wrap items-center gap-4">
           <span className="flex" aria-hidden="true">
             {['A', 'M', 'S'].map((letter) => (
               <span key={letter} className="-mr-2">
@@ -51,7 +51,7 @@ export default function FriendsCard() {
             ))}
           </span>
           {supabase ? (
-            <Link to="/account" className="tap btn btn-primary ml-2">
+            <Link to="/account" className="tap btn btn-quiet ml-2">
               {t('friends_signIn')}
             </Link>
           ) : (
@@ -83,7 +83,7 @@ export default function FriendsCard() {
             <button
               type="submit"
               disabled={busy || !user}
-              className="tap shrink-0 btn btn-primary"
+              className="tap shrink-0 btn btn-quiet"
             >
               <UserPlus className="h-4 w-4" aria-hidden="true" />
               {t('friends_add')}

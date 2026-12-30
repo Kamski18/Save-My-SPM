@@ -11,7 +11,7 @@
         "Wang sebagai ukuran",
         "Pengiktirafan hasil dan belanja"
       ],
-      "answer": null
+      "answer": 2
     },
     {
       "n": 2,
@@ -22,7 +22,7 @@
         "Diuruskan oleh Ahli Lembaga Pengarah",
         "Modal disumbangkan oleh rakan kongsi"
       ],
-      "answer": null
+      "answer": 2
     },
     {
       "n": 3,
@@ -44,7 +44,7 @@
         "Pemilik mengambil barang niaga untuk hadiah hari lahir isteri",
         "Pemilik membeli barang niaga secara kredit daripada Syarikat Daya Sdn Bhd"
       ],
-      "answer": null
+      "answer": 1
     },
     {
       "n": 5,
@@ -77,7 +77,7 @@
         "Sebutharga  Katalog  Invois  Resit",
         "Katalog  Sebutharga  Invois  Resit"
       ],
-      "answer": null
+      "answer": 3
     },
     {
       "n": 8,
@@ -88,7 +88,7 @@
         "Ambilan tunai oleh pemilik perniagaan",
         "Jualan barang niaga secara kredit"
       ],
-      "answer": 3
+      "answer": 1
     },
     {
       "n": 9,
@@ -121,7 +121,7 @@
         "Layla Enterprise menerima bayaran daripada Ikhlas Holding dengan cek",
         "Layla Enterprise membuat bayaran kepada Ikhlas Holding dengan cek"
       ],
-      "answer": null
+      "answer": 3
     },
     {
       "n": 12,
@@ -132,7 +132,7 @@
         "Kesilapan ketinggalan satu catatan",
         "Kesilapan merekod di bahagian yang sama"
       ],
-      "answer": null
+      "answer": 0
     },
     {
       "n": 13,
@@ -165,7 +165,7 @@
         "Pulangan Belian",
         "Diskaun Diterima"
       ],
-      "answer": null
+      "answer": 1
     },
     {
       "n": 16,
@@ -187,7 +187,7 @@
         "Akaun Belian\n\nRM RM\n\nBank 1 350 Ambilan 5 596 Akaun Belum Bayar 16 546 Akaun Perdagangan 12 300 17 896 17 896",
         "Akaun Belian\n\nRM RM\n\nAmbilan 5 596 Bank 1 350 Akaun Perdagangan 12 300 Akaun Belum Bayar 16 546 17 896 17 896"
       ],
-      "answer": null
+      "answer": 2
     },
     {
       "n": 18,
@@ -198,7 +198,7 @@
         "Kos penyelenggaraan semakin berkurang",
         "Hasil operasi perniagaan semakin bertambah"
       ],
-      "answer": null
+      "answer": 1
     },
     {
       "n": 19,
@@ -220,7 +220,7 @@
         "750 3 840",
         "750 270"
       ],
-      "answer": null
+      "answer": 2
     },
     {
       "n": 21,
@@ -231,18 +231,18 @@
         "II dan III",
         "II dan IV"
       ],
-      "answer": 2
+      "answer": 0
     },
     {
       "n": 22,
       "stem": "Maklumat berikut diperolehi daripada Aisha Enterprise.\nBuku Tunai (petikan)\nTarikh Butir No. Cek RM\n2022 April 15 Perabot 600031 435 Penyata Bank (petikan)\nTarikh Butir Debit Kredit\n2022 RM RM April 20 No. cek 600031 543 Apakah catatan yang betul dalam Buku Tunai dikemaskini ?",
       "choices": [
-        "Buku Tunai\n\nTarikh Butir RM\n\nApril 30 Perabot 108",
-        "Buku Tunai\n\nTarikh Butir RM\n\nApril 30 Perabot 543",
-        "Buku Tunai\n\nTarikh Butir RM\n\nApril 30 Perabot 108",
-        "Buku Tunai\n\nTarikh Butir RM\n\nApril 30 Perabot 543"
+        "Buku Tunai\n\n| | | | Tarikh | Butir | RM |\n| --- | --- | --- | --- | --- | --- |\n| | | | April 30 | Perabot | 108 |",
+        "Buku Tunai\n\n| | | | Tarikh | Butir | RM |\n| --- | --- | --- | --- | --- | --- |\n| | | | April 30 | Perabot | 543 |",
+        "Buku Tunai\n\n| Tarikh | Butir | RM | | | |\n| --- | --- | --- | --- | --- | --- |\n| April 30 | Perabot | 108 | | | |",
+        "Buku Tunai\n\n| Tarikh | Butir | RM | | | |\n| --- | --- | --- | --- | --- | --- |\n| April 30 | Perabot | 543 | | | |"
       ],
-      "answer": null
+      "answer": 0
     },
     {
       "n": 23,
@@ -264,7 +264,7 @@
         "RM17 300",
         "RM19 100"
       ],
-      "answer": null
+      "answer": 2
     },
     {
       "n": 25,
@@ -297,7 +297,7 @@
         "II dan III",
         "III dan IV"
       ],
-      "answer": 1
+      "answer": 2
     },
     {
       "n": 28,
@@ -308,7 +308,7 @@
         "RM348",
         "RM372"
       ],
-      "answer": null
+      "answer": 1
     },
     {
       "n": 29,
@@ -341,7 +341,7 @@
         "Kadar dividen ditentukan oleh ahli lembaga pengarah",
         "Kadar dividen berubah mengikut keuntungan syarikat"
       ],
-      "answer": null
+      "answer": 0
     },
     {
       "n": 32,
@@ -385,7 +385,7 @@
         "RM740",
         "RM760"
       ],
-      "answer": null
+      "answer": 3
     },
     {
       "n": 36,
@@ -407,7 +407,7 @@
         "II dan III",
         "III dan IV"
       ],
-      "answer": 1
+      "answer": 3
     },
     {
       "n": 38,
@@ -418,7 +418,7 @@
         "RM63 900",
         "RM67 400"
       ],
-      "answer": null
+      "answer": 1
     },
     {
       "n": 39,

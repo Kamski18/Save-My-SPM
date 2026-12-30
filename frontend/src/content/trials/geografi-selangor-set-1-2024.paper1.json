@@ -1,0 +1,502 @@
+{
+  "id": "geografi-selangor-set-1-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Struktur bumi yang manakah terdiri daripada besi dan nikel cair?",
+      "choices": [
+        "Mantel",
+        "Teras luar",
+        "Kerak Bumi",
+        "Teras Dalam"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Apakah bentuk muka bumi yang terbentuk di dasar laut sekiranya pencapahan plat berlaku?",
+      "choices": [
+        "Arka pulau",
+        "Jurang lautan",
+        "Banjaran gunung lipat",
+        "Permatang tengah lautan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Apakah proses X dalam rajah di atas?",
+      "choices": [
+        "Tekanan dan haba tinggi",
+        "Mendapan dan mampatan",
+        "Penyejukan dan pemendapan",
+        "Penyejukan dan pemejalan magma"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Maklumat berikut berkaitan kegunaan batuan.\n\nApakah batuan yang digunakan dalam pembinaan kemudahan infrastruktur di atas?",
+      "choices": [
+        "Syal",
+        "Granit",
+        "Kuarzit",
+        "(Pilihan D tiada dalam kertas sumber.)"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q4.webp",
+        "alt": "Rajah bagi Soalan 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Kombinasi yang manakah benar tentang luluh hawa dan prosesnya?",
+      "choices": [
+        "Fizikal: Pemecahan bongkah",
+        "Fizikal: Pengkarbonan",
+        "Kimia: Penyepaian berbutir",
+        "Biologi: Perubahan suhu ekstrem"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Apakah kesan luluh hawa kimia terhadap pandang darat di kawasan tropika lembab?",
+      "choices": [
+        "Tors",
+        "Karst",
+        "Kaolin",
+        "Bornhard"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Kombinasi manakah yang benar tentang gerakan jisim?",
+      "choices": [
+        "Kesotan tanih: Secara cepat; Aliran lumpur: Secara perlahan",
+        "Kesotan tanih: Bercerun curam; Aliran lumpur: Bercerun landai",
+        "Kesotan tanih: Kawasan alur; Aliran lumpur: Kawasan rata",
+        "Kesotan tanih: Pagar condong; Aliran lumpur: Banjir lumpur"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "Apakah langkah yang sesuai untuk mengurangkan pergerakan regolit bagi pertanian di kawasan beralun?",
+      "choices": [
+        "Teres bukit",
+        "Membina gabion",
+        "Penyimenan cerun",
+        "Membina perparitan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 9,
+      "stem": "Apakah bentuk muka bumi yang terhasil akibat hakisan sungai secara menegak?",
+      "choices": [
+        "Air terjun",
+        "Likuan sungai",
+        "Lurah berbentuk V",
+        "Susuh bukit berpanca"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Foto menunjukkan bentuk muka bumi hakisan ombak.\n\nApakah bentuk muka bumi yang terhasil akibat hakisan berterusan di X?",
+      "choices": [
+        "Gua",
+        "Gerbang laut",
+        "Batu tunggul",
+        "Tunggul sisa"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah di bawah menunjukkan bentuk muka bumi sungai.\n\nApakah proses yang mempengaruhi pembentukan bentuk muka bumi tersebut?\nI Hakisan\nII Mampatan\nIII Pengangkutan\nIV Pemendapan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Antara berikut yang manakah kawasan berpendudukan jarang?",
+      "choices": [
+        "Dataran Tinggi Korat",
+        "Lembangan Nil",
+        "Dataran Kanto",
+        "Banjaran Himalaya"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Antara berikut yang manakah merupakan kesan sosial taburan penduduk padat ?",
+      "choices": [
+        "Masalah setinggan",
+        "Infrastruktur terhad",
+        "Peluang pekerjaan terhad",
+        "Kekurangan sumber semula jadi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Maklumat berikut adalah berkaitan wabak penyakit.\n> • Covid-19\n> • Malaria\n\nApakah kesan penyakit ini terhadap pertumbuhan penduduk di sesebuah negara?",
+      "choices": [
+        "Kadar kelahiran berkurang",
+        "Migrasi dalaman berkurang",
+        "Peningkatan kadar kematian",
+        "Migrasi antarabangsa meningkat"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Maklumat berikut berkaitan kadar pertumbuhan penduduk di negara X.\nBerapakah kadar pertumbuhan penduduk semula jadi di negara X?",
+      "choices": [
+        "1.45%",
+        "2.01%",
+        "2.45%",
+        "2.89%"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah berikut menunjukkan piramid penduduk.\n\nApakah masalah yang dihadapi oleh kerajaan di negara tersebut?",
+      "choices": [
+        "Kos pengurusan warga tua meningkat",
+        "Kekurangan peluang pekerjaan",
+        "Kadar pengangguran tinggi",
+        "Taraf kesihatan rendah"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Taburan berpenduduk jarang di dunia terdapat di kawasan bertanda",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat di bawah berkaitan migrasi.\n> Ahmad seorang anak petani. Dia telah melanjutkan pelajaran ke Kota Kinabalu. Selepas tamat pengajian, Ahmad pulang ke tempat asalnya sebagai seorang polis.\n\nApakah jenis migrasi yang berlaku?\nI Bandar ke bandar\nII Bandar ke luar bandar\nIII Luar bandar ke bandar\nIV Luar bandar ke luar bandar",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Maklumat berikut berkaitan dengan populasi penduduk.\n\nApakah hierarki petempatan tersebut?",
+      "choices": [
+        "Bandar",
+        "Bandar raya",
+        "Metropolis",
+        "Megalopolis"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Apakah yang menyebabkan berlakunya migrasi ke kawasan berlorek X dalam peta berikut?",
+      "choices": [
+        "Penemuan sumber mineral",
+        "Pembukaan tanah rancangan",
+        "Pembukaan kawasan perindustrian",
+        "Pembukaan kawasan pelancongan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Kombinasi manakah yang benar tentang bandar dan fungsinya?",
+      "choices": [
+        "Kangar: Bandar Diraja",
+        "Sintok: Bandar sempadan",
+        "Tanjung Malim: Bandar pelabuhan",
+        "Cyberjaya: Bandar teknologi maklumat"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 22,
+      "stem": "Apakah sumbangan petempatan bandar kepada ekonomi petempatan luar bandar?",
+      "choices": [
+        "Menyediakan bahan mentah",
+        "Memberi peluang pekerjaan",
+        "Kawasan ekopelancongan",
+        "Perkhidmatan kerajaan"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 23,
+      "stem": "Pernyataan berikut tentang ciri sesebuah bandar.\n\nApakah fenomena yang akan berlaku?",
+      "choices": [
+        "Jerebu",
+        "Hujan asid",
+        "Pulau haba",
+        "Kesan rumah hijau"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Antara kombinasi berikut, yang manakah benar tentang masalah pembandaran dan langkah mengatasinya?",
+      "choices": [
+        "Banjir kilat: Membina bangunan bertingkat",
+        "Peningkatan suhu: Menghijaukan kawasan bandar",
+        "Pengangguran: Meningkatkan penggunaan teknologi",
+        "Kesesakan lalu lintas: Menambah lebih banyak lampu isyarat"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Maklumat berikut menunjukkan suhu tahunan Stesen M.\nBerapakah julat suhu tahunan di Stesen M?",
+      "choices": [
+        "4°C",
+        "8°C",
+        "12°C",
+        "16°C"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Kombinasi manakah benar tentang persediaan menghadapi bencana akibat fenomena cuaca dan iklim di Malaysia?",
+      "choices": [
+        "Agensi Pengurusan Bencana Negara (NADMA): Menguruskan kebajikan mangsa banjir",
+        "Jabatan Meteorologi Malaysia (MET): Mengeluarkan amaran tentang perubahan cuaca semasa",
+        "Pihak Berkuasa Tempatan (PBT): Membina benteng tebatan banjir",
+        "Angkatan Pertahanan Awam Malaysia (APM): Mengawal keselamatan harta benda penduduk"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat berikut berkaitan pengaruh kegiatan manusia terhadap cuaca dan iklim.\n> • Kenaikan aras laut\n> • Perluasan kawasan gurun\n\nApakah fenomena tersebut?",
+      "choices": [
+        "Jerebu",
+        "Pulau haba",
+        "Hujan asid",
+        "Kesan rumah hijau"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 28,
+      "stem": "Mengapakah kegiatan pelancongan boleh dijalankan sepanjang tahun di Malaysia?",
+      "choices": [
+        "Suhu yang sederhana",
+        "Kemudahan infrastruktur lengkap",
+        "Jaringan pengangkutan yang cekap",
+        "Menerima pancaran matahari sepanjang tahun"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Berikut adalah ciri-ciri tumbuh-tumbuhan semula jadi.\n> • Lantai hutan padat\n> • Daun pokoknya gugur pada musim kering\n> • Berakar tunjang\n\nKawasan berlorek manakah dalam peta berkaitan dengan ciri-ciri tumbuh-tumbuhan di atas?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Apakah kepentingan tumbuh-tumbuhan semula jadi dalam ekosistem?\nI Menjadi habitat hidupan liar\nII Melindungi haiwan daripada pengurai\nIII Melindungi kawasan terumbu karang\nIV Membekalkan makanan kepada pengguna primer",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 31,
+      "stem": "Pemuliharaan hidupan liar bagi mengekalkan keseimbangan ekosistem melibatkan",
+      "choices": [
+        "menggalakkan pembiakan",
+        "pengawalan pemburuan",
+        "mewartakan taman negara",
+        "kempen kesedaran alam sekitar"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Mengapakah usaha mewartakan Taman Negara perlu dilaksanakan di Malaysia?\nI Memajukan kawasan ekopelancongan\nII Mengekalkan keseimbangan ekosistem\nIII Memudahkan aktiviti pembalakan\nIV Memastikan bekalan kayu balak berterusan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Antara berikut yang manakah merupakan sumber tenaga boleh baharu?",
+      "choices": [
+        "Petroleum",
+        "Gas Asli",
+        "Biojisim",
+        "Arang batu"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Foto berikut menunjukkan sumber tenaga boleh baharu.\n\nApakah negara yang menggunakan sumber tenaga tersebut?",
+      "choices": [
+        "China",
+        "Iceland",
+        "Belanda",
+        "Perancis"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Apakah langkah yang boleh dilaksanakan bagi menjimatkan penggunaan sumber tenaga di Malaysia?",
+      "choices": [
+        "Mengimport sumber tenaga",
+        "Menggunakan kereta hibrid",
+        "Mengurangkan pengeluaran kenderaan",
+        "Mempelbagaikan kegunaan sumber tenaga"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Apakah kesan perlombongan petroleum dan gas asli terhadap alam sekitar ?\nI Fenomena hujan asid\nII Kejadian tanah runtuh\nIII Perubahan pandang darat\nIV Kepupusan hidupan akuatik",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Maklumat berikut adalah faktor yang menggalakkan pertanian di Indonesia.",
+      "choices": [
+        "Padi",
+        "Nenas",
+        "Tembakau",
+        "Kelapa sawit"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/geografi-selangor-set-1-2024/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Apakah kegiatan ekonomi yang tergolong dalam sektor primer?",
+      "choices": [
+        "Pembalakan",
+        "Perindustrian",
+        "Pelancongan",
+        "Pengangkutan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Apakah faktor utama yang menyebabkan berlakunya pencemaran sungai di bandar?",
+      "choices": [
+        "Pembalakan",
+        "Penternakan",
+        "Perindustrian",
+        "Pertanian"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Apakah usaha pihak kerajaan untuk memastikan kegiatan ekonomi penduduk menjamin kelestarian alam sekitar?",
+      "choices": [
+        "Menjalankan EIA",
+        "Melebarkan jalan raya",
+        "Mengurangkan aktiviti pembinaan",
+        "Menambah kawasan perlombongan"
+      ],
+      "answer": 0
+    }
+  ]
+}

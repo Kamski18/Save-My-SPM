@@ -1,11 +1,14 @@
 import { useEffect, useMemo, useState } from 'react'
 import { RotateCcw } from 'lucide-react'
 import Markdown from '../Markdown'
+import AskLink from './ask-link'
 import ClozePart from './cloze-part'
+import { KEEP_LINES, QuestionFigures } from './paper-figure'
+import { trialTitle } from './paper-header'
 import ProgressRing from '../ui/progress-ring'
 import { Choice, Explanation, markedState } from '../ui/question'
-import { getTrial, trialPlace } from '../../content/trials'
-import { partScore } from '../../lib/trials'
+import { getTrial, getTrialPaper } from '../../content/trials'
+import { isRightChoice, partScore } from '../../lib/trials'
 import { useT } from '../../lib/i18n'
 
 function questionMax(question) {
@@ -34,17 +37,24 @@ function QuestionHead({ question, tag, children }) {
   )
 }
 
+// Offered once the answer is out, so asking never spoils the question.
+function AskAbout({ question, paperId }) {
+  const paper = question.trial && getTrialPaper(question.trial.id, paperId)
+  return paper ? <AskLink trial={question.trial} paper={paper} n={question.n} className="mt-2" /> : null
+}
+
 function McqCard({ question, picked, onPick, onTryAgain }) {
   const { t } = useT()
   const checked = picked != null
-  const gotIt = checked && picked === question.answer
+  const gotIt = checked && isRightChoice(question, picked)
 
   return (
     <article data-testid={`topical-p1-${question.key}`} className="sheet card-inset-lg">
       <QuestionHead question={question} />
-      <div className="mt-4 text-[1.15rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.25rem]">
+      <div className={`mt-4 text-[1.15rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.25rem] ${KEEP_LINES}`}>
         <Markdown>{question.stem}</Markdown>
       </div>
+      <QuestionFigures question={question} />
 
       <div className="mt-5 space-y-2.5" role="group" aria-label={t('study_answerChoices')}>
         {question.choices.map((choice, index) => (
@@ -52,7 +62,7 @@ function McqCard({ question, picked, onPick, onTryAgain }) {
             key={index}
             index={index}
             done={checked}
-            state={checked ? markedState(index, picked, question.answer) : undefined}
+            state={checked ? markedState(index, picked, question) : undefined}
             onPick={() => onPick(index)}
           >
             {choice}
@@ -65,7 +75,7 @@ function McqCard({ question, picked, onPick, onTryAgain }) {
           {checked && t(gotIt ? 'correct' : 'wrong')}
         </p>
         {checked && (
-          <button type="button" onClick={onTryAgain} className="tap btn btn-sm btn-quiet">
+          <button type="button" onClick={onTryAgain} className="tap btn btn-quiet">
             <RotateCcw className="h-4 w-4" aria-hidden="true" />
             {t('tryAgain')}
           </button>
@@ -73,6 +83,7 @@ function McqCard({ question, picked, onPick, onTryAgain }) {
       </div>
 
       {checked && question.a && <Explanation className="mt-4">{question.a}</Explanation>}
+      {checked && <AskAbout question={question} paperId="paper-1" />}
     </article>
   )
 }
@@ -83,7 +94,9 @@ function ClozeCard({ question, values, checked, onChange, onCheck, onReset }) {
     <article data-testid={`topical-p2-${question.key}`} className="sheet card-inset-lg">
       <QuestionHead question={question} tag={<span className="tag">{t('marksCount', { n: questionMax(question) })}</span>}>
         {question.stimulus && (
-          <p className="mt-1 max-w-2xl text-[16px] leading-6 text-graphite-soft dark:text-paper/65">{question.stimulus}</p>
+          <div className={`mt-1 max-w-2xl text-[16px] leading-6 text-graphite-soft dark:text-paper/65 ${KEEP_LINES}`}>
+            <Markdown>{question.stimulus}</Markdown>
+          </div>
         )}
       </QuestionHead>
 
@@ -94,6 +107,7 @@ function ClozeCard({ question, values, checked, onChange, onCheck, onReset }) {
             <ClozePart
               key={partKey}
               part={part}
+              alone={question.parts.length === 1}
               values={values[partKey] || []}
               checked={Boolean(checked[partKey])}
               onChange={(next) => onChange(partKey, next)}
@@ -103,6 +117,7 @@ function ClozeCard({ question, values, checked, onChange, onCheck, onReset }) {
           )
         })}
       </div>
+      {question.parts.some((part) => checked[`${question.key}-${part.id}`]) && <AskAbout question={question} paperId="paper-2" />}
     </article>
   )
 }
@@ -128,7 +143,7 @@ export default function TopicalStudy({ topic, sources }) {
     () =>
       sources.flatMap((source) => {
         const trial = getTrial(source.trialId)
-        const trialLabel = trial ? `${trialPlace(trial)} ${trial.year}` : source.trialId
+        const trialLabel = trial ? trialTitle(trial) : source.trialId
 
         return source.paper1.questions
           .filter((question) => source.paper1Numbers.includes(question.n))
@@ -136,6 +151,7 @@ export default function TopicalStudy({ topic, sources }) {
           .map((question) => ({
             ...question,
             key: `${source.trialId}-${question.n}`,
+            trial,
             trialLabel,
           }))
       }),
@@ -146,7 +162,7 @@ export default function TopicalStudy({ topic, sources }) {
     () =>
       sources.flatMap((source) => {
         const trial = getTrial(source.trialId)
-        const trialLabel = trial ? `${trialPlace(trial)} ${trial.year}` : source.trialId
+        const trialLabel = trial ? trialTitle(trial) : source.trialId
 
         return (source.paper2?.sections ?? [])
           .flatMap((section) =>
@@ -157,6 +173,7 @@ export default function TopicalStudy({ topic, sources }) {
           .map((question) => ({
             ...question,
             key: `${source.trialId}-${question.n}`,
+            trial,
             trialLabel,
           }))
       }),
@@ -176,7 +193,7 @@ export default function TopicalStudy({ topic, sources }) {
   const allDone = totalItems > 0 && doneItems === totalItems
 
   const p1Correct = p1.reduce(
-    (total, question) => total + (p1Picks[question.key] === question.answer ? 1 : 0),
+    (total, question) => total + (isRightChoice(question, p1Picks[question.key]) ? 1 : 0),
     0,
   )
   const p2Marks = p2.reduce(

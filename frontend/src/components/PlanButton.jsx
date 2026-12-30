@@ -7,7 +7,8 @@ import { dateLocale, useT } from '../lib/i18n'
 
 // "Plan" on a chapter or a paper: pick a day and it joins the dashboard's plan.
 // Once planned the button says when, and opening it again moves or removes it.
-export default function PlanButton({ to, title, subject, compact = false, className = '' }) {
+// `iconOnPhone` leaves the words out where a phone needs the room for a title.
+export default function PlanButton({ to, title, subject, compact = false, iconOnPhone = false, className = '' }) {
   const { t, lang } = useT()
   const [plan, setPlan] = usePlan()
   const [open, setOpen] = useState(false)
@@ -89,7 +90,7 @@ export default function PlanButton({ to, title, subject, compact = false, classN
         className={`tap btn btn-quiet ${compact ? 'btn-sm' : ''} ${planned ? '!border-graphite !bg-highlight-green !text-graphite' : ''} ${className}`}
       >
         <Icon className="h-4 w-4" aria-hidden="true" />
-        {planned ? when : t('plan_add')}
+        <span className={iconOnPhone ? 'max-sm:sr-only' : undefined}>{planned ? when : t('plan_add')}</span>
       </button>
 
       {open &&
@@ -110,7 +111,7 @@ export default function PlanButton({ to, title, subject, compact = false, classN
                 className={`tap btn btn-sm btn-quiet !justify-between ${planned?.due === choice.due ? '!bg-highlight-yellow !text-graphite' : ''}`}
               >
                 {choice.label}
-                <span className="text-[14px] opacity-65">
+                <span className="text-[14px] opacity-80">
                   {parseDay(choice.due).toLocaleDateString(dateLocale(lang), { weekday: 'short', day: 'numeric' })}
                 </span>
               </button>

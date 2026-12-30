@@ -84,7 +84,7 @@
         {
           "q": "Which statement describes **nanochemistry**?",
           "choices": [
-            "Synthesising and studying particles at the nanoscale, about 10^-9 m",
+            "Synthesising and studying particles at the nanoscale, about 10⁻⁹ m",
             "Studying reactions that produce electricity in cells",
             "Studying carbon compounds obtained from living things",
             "Studying the composition of stars and planets"
@@ -263,7 +263,7 @@
         },
         {
           "front": "Nanochemistry",
-          "back": "Synthesis and properties of particles in nanoscale (10^-9 m); combines nanotech, biotech, chemistry, biology, physics, maths"
+          "back": "Synthesis and properties of particles in nanoscale (10⁻⁹ m); combines nanotech, biotech, chemistry, biology, physics, maths"
         },
         {
           "front": "Observation (scientific method)",
@@ -898,10 +898,10 @@
           "q": "State the Avogadro constant.",
           "a": "$6.02 \\times 10^{23}$ mol$^{-1}$.",
           "choices": [
-            "6.02 × 10^23 mol^-1",
-            "6.02 × 10^22 mol^-1",
-            "3.01 × 10^23 mol^-1",
-            "1.00 × 10^23 mol^-1"
+            "6.02 × 10²³ mol⁻¹",
+            "6.02 × 10²² mol⁻¹",
+            "3.01 × 10²³ mol⁻¹",
+            "1.00 × 10²³ mol⁻¹"
           ],
           "answer": 0
         },
@@ -909,10 +909,10 @@
           "q": "How many atoms are in 0.2 mol of Mg?",
           "a": "$1.204 \\times 10^{23}$ atoms.",
           "choices": [
-            "1.204 × 10^23 atoms",
-            "1.204 × 10^22 atoms",
-            "6.02 × 10^23 atoms",
-            "2.408 × 10^23 atoms"
+            "1.204 × 10²³ atoms",
+            "1.204 × 10²² atoms",
+            "6.02 × 10²³ atoms",
+            "2.408 × 10²³ atoms"
           ],
           "answer": 0
         },
@@ -920,10 +920,10 @@
           "q": "How many oxygen atoms are in 2 mol of O2?",
           "a": "$2.408 \\times 10^{24}$ atoms.",
           "choices": [
-            "2.408 × 10^24 atoms",
-            "1.204 × 10^24 atoms",
-            "2.408 × 10^23 atoms",
-            "6.02 × 10^23 atoms"
+            "2.408 × 10²⁴ atoms",
+            "1.204 × 10²⁴ atoms",
+            "2.408 × 10²³ atoms",
+            "6.02 × 10²³ atoms"
           ],
           "answer": 0
         },
@@ -931,9 +931,9 @@
           "q": "Define molar mass.",
           "a": "The mass of one mole of substance (g mol$^{-1}$).",
           "choices": [
-            "The mass of one mole of a substance in g mol^-1",
+            "The mass of one mole of a substance in g mol⁻¹",
             "The mass of one molecule of a substance in g",
-            "The volume of one mole of a gas in dm^3",
+            "The volume of one mole of a gas in dm³",
             "The number of particles in one mole of a substance"
           ],
           "answer": 0
@@ -964,10 +964,10 @@
           "q": "Define molar volume and give its values.",
           "a": "Volume of 1 mol of gas: 22.4 dm3/mol at STP, 24 dm3/mol at room conditions.",
           "choices": [
-            "22.4 dm^3/mol at STP and 24 dm^3/mol at room conditions",
-            "24 dm^3/mol at STP and 22.4 dm^3/mol at room conditions",
-            "22.4 dm^3/mol at both STP and room conditions",
-            "24 dm^3/mol at both STP and room conditions"
+            "22.4 dm³/mol at STP and 24 dm³/mol at room conditions",
+            "24 dm³/mol at STP and 22.4 dm³/mol at room conditions",
+            "22.4 dm³/mol at both STP and room conditions",
+            "24 dm³/mol at both STP and room conditions"
           ],
           "answer": 0
         },
@@ -986,10 +986,10 @@
           "q": "Find the volume of 26.4 g CO2 at room conditions.",
           "a": "14.4 dm3.",
           "choices": [
-            "14.4 dm^3",
-            "13.2 dm^3",
-            "22.4 dm^3",
-            "6.72 dm^3"
+            "14.4 dm³",
+            "13.2 dm³",
+            "22.4 dm³",
+            "6.72 dm³"
           ],
           "answer": 0
         },
@@ -997,10 +997,10 @@
           "q": "How many molecules are in 672 cm3 of H2 at STP?",
           "a": "$1.806 \\times 10^{22}$.",
           "choices": [
-            "1.806 × 10^22",
-            "1.806 × 10^23",
-            "6.02 × 10^22",
-            "3.01 × 10^22"
+            "1.806 × 10²²",
+            "1.806 × 10²³",
+            "6.02 × 10²²",
+            "3.01 × 10²²"
           ],
           "answer": 0
         },
@@ -1173,10 +1173,10 @@
           "q": "What volume of O2 is needed to burn 4.8 g Mg completely at room conditions?",
           "a": "2.4 dm3.",
           "choices": [
-            "2.4 dm^3",
-            "1.2 dm^3",
-            "4.8 dm^3",
-            "0.24 dm^3"
+            "2.4 dm³",
+            "1.2 dm³",
+            "4.8 dm³",
+            "0.24 dm³"
           ],
           "answer": 0
         }
@@ -1196,11 +1196,11 @@
         },
         {
           "front": "Mole",
-          "back": "Amount containing 6.02x10^23 particles (as in 12 g of C-12)"
+          "back": "Amount containing 6.02x10²³ particles (as in 12 g of C-12)"
         },
         {
           "front": "Avogadro constant",
-          "back": "6.02 x 10^23 mol^-1"
+          "back": "6.02 x 10²³ mol⁻¹"
         },
         {
           "front": "n from particles",
@@ -2620,10 +2620,10 @@
           "q": "Convert 0.5 mol dm-3 HNO3 to g dm-3.",
           "a": "31.5 g dm-3.",
           "choices": [
-            "31.5 g dm^-3",
-            "63.0 g dm^-3",
-            "15.75 g dm^-3",
-            "0.5 g dm^-3"
+            "31.5 g dm⁻³",
+            "63.0 g dm⁻³",
+            "15.75 g dm⁻³",
+            "0.5 g dm⁻³"
           ],
           "answer": 0
         },
@@ -2631,10 +2631,10 @@
           "q": "18 g NaOH is dissolved to make 750 cm3 of solution. Find its molarity (M = 40).",
           "a": "24 g dm-3 = 0.6 mol dm-3.",
           "choices": [
-            "0.6 mol dm^-3",
-            "0.3 mol dm^-3",
-            "0.9 mol dm^-3",
-            "1.2 mol dm^-3"
+            "0.6 mol dm⁻³",
+            "0.3 mol dm⁻³",
+            "0.9 mol dm⁻³",
+            "1.2 mol dm⁻³"
           ],
           "answer": 0
         },
@@ -2642,10 +2642,10 @@
           "q": "How do you prepare 500 cm3 of 0.1 mol dm-3 CuSO4 from 2.0 mol dm-3 stock?",
           "a": "Pipette 25 cm3 stock into a 500 cm3 volumetric flask and add distilled water to the mark.",
           "choices": [
-            "Pipette 25 cm^3 of the stock into a 500 cm^3 volumetric flask and add distilled water to the mark",
-            "Pipette 50 cm^3 of the stock into a 500 cm^3 volumetric flask and add distilled water to the mark",
-            "Pipette 100 cm^3 of the stock into a 500 cm^3 volumetric flask and add distilled water to the mark",
-            "Pipette 250 cm^3 of the stock into a 500 cm^3 volumetric flask and add distilled water to the mark"
+            "Pipette 25 cm³ of the stock into a 500 cm³ volumetric flask and add distilled water to the mark",
+            "Pipette 50 cm³ of the stock into a 500 cm³ volumetric flask and add distilled water to the mark",
+            "Pipette 100 cm³ of the stock into a 500 cm³ volumetric flask and add distilled water to the mark",
+            "Pipette 250 cm³ of the stock into a 500 cm³ volumetric flask and add distilled water to the mark"
           ],
           "answer": 0
         },
@@ -2686,10 +2686,10 @@
           "q": "25 cm3 of 0.2 M NaOH is neutralised by 0.1 M H2SO4. Find the volume of acid.",
           "a": "25 cm3.",
           "choices": [
-            "25 cm^3",
-            "50 cm^3",
-            "12.5 cm^3",
-            "100 cm^3"
+            "25 cm³",
+            "50 cm³",
+            "12.5 cm³",
+            "100 cm³"
           ],
           "answer": 0
         },
@@ -2785,9 +2785,9 @@
           "q": "How is BaSO4 prepared and what is its ionic equation?",
           "a": "Mix $\\ce{BaCl2}$ and $\\ce{Na2SO4}$ solutions, filter and rinse; $\\ce{Ba2+ + SO4^2- -> BaSO4}$.",
           "choices": [
-            "Mix BaCl2 and Na2SO4 solutions, filter and rinse; Ba2+ + SO4^2- -> BaSO4",
+            "Mix BaCl2 and Na2SO4 solutions, filter and rinse; Ba2+ + SO4²⁻ -> BaSO4",
             "Mix BaCl2 and NaCl solutions, filter and rinse; Ba2+ + Cl- -> BaCl2",
-            "Mix Ba(NO3)2 and Na2SO4 solutions, then evaporate to dryness; Ba2+ + SO4^2- -> BaSO4",
+            "Mix Ba(NO3)2 and Na2SO4 solutions, then evaporate to dryness; Ba2+ + SO4²⁻ -> BaSO4",
             "Heat BaSO4 powder until it dissolves, then cool it"
           ],
           "answer": 0
@@ -2863,9 +2863,9 @@
           "a": "Nitrate (NO2 gas).",
           "choices": [
             "Nitrate ion, NO3-",
-            "Sulphate ion, SO4^2-",
+            "Sulphate ion, SO4²⁻",
             "Chloride ion, Cl-",
-            "Carbonate ion, CO3^2-"
+            "Carbonate ion, CO3²-"
           ],
           "answer": 0
         },
@@ -3269,8 +3269,8 @@
           "q": "State three common units of rate of reaction.",
           "a": "g s-1, cm3 s-1, mol dm-3 s-1 (or per minute).",
           "choices": [
-            "g s^-1, cm^3 s^-1 and mol dm^-3 s^-1",
-            "g, cm^3 and mol",
+            "g s⁻¹, cm³ s⁻¹ and mol dm⁻³ s⁻¹",
+            "g, cm³ and mol",
             "s, min and hour",
             "J, kJ and cal"
           ],
@@ -3313,10 +3313,10 @@
           "q": "Calculate the overall average rate if 70 cm3 of gas is collected in 7 minutes.",
           "a": "10 cm3 min-1.",
           "choices": [
-            "10 cm^3 min^-1",
-            "7 cm^3 min^-1",
-            "70 cm^3 min^-1",
-            "0.1 cm^3 min^-1"
+            "10 cm³ min⁻¹",
+            "7 cm³ min⁻¹",
+            "70 cm³ min⁻¹",
+            "0.1 cm³ min⁻¹"
           ],
           "answer": 0
         },
@@ -3370,8 +3370,8 @@
           "choices": [
             "Rate = 1/time",
             "Rate = time",
-            "Rate = time^2",
-            "Rate = 1/time^2"
+            "Rate = time²",
+            "Rate = 1/time²"
           ],
           "answer": 0
         },

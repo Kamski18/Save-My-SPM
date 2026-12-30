@@ -28,6 +28,15 @@ export function isSubject(text) {
   return NAMES.has(subjectId(text))
 }
 
+// "Chemistry · Paper 1", as stored with a score or a challenge, in the reader's
+// language. `paperWord` is "Paper" or "Kertas".
+export function setLabelIn(label, lang, paperWord) {
+  return String(label || '')
+    .split(' · ')
+    .map((part, index) => (index === 0 ? subjectName(part, lang) : part.replace(/^Paper(?= \d)/, paperWord)))
+    .join(' · ')
+}
+
 export function subjectName(text, lang) {
   const name = NAMES.get(subjectId(text))
   return name ? localized(name, lang) : text

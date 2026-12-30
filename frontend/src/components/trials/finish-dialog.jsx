@@ -1,9 +1,10 @@
-import { useEffect, useRef } from 'react'
 import { createPortal } from 'react-dom'
 import { useT } from '../../lib/i18n'
+import { useDialog } from './use-dialog'
 
 // A small, deliberate confirmation before something irreversible — scoring a
-// paper with blanks, or deleting an upload. Cancelling is the default action.
+// paper with blanks, or deleting an upload. Cancelling is the default action;
+// `onBack` lets that button also go somewhere, such as the first blank question.
 export default function FinishDialog({
   open,
   title,
@@ -12,51 +13,13 @@ export default function FinishDialog({
   cancelLabel: cancelProp,
   tone = 'default',
   onCancel,
+  onBack = onCancel,
   onConfirm,
 }) {
   const { t } = useT()
   const confirmLabel = confirmProp ?? t('finishAndScore')
   const cancelLabel = cancelProp ?? t('keepGoing')
-  const panelRef = useRef(null)
-  const previousFocus = useRef(null)
-
-  useEffect(() => {
-    if (!open) return undefined
-    previousFocus.current = document.activeElement
-    const onKeyDown = (event) => {
-      if (event.key === 'Escape') {
-        onCancel()
-        return
-      }
-      if (event.key !== 'Tab') return
-
-      const focusable = [
-        ...(panelRef.current?.querySelectorAll(
-          'button:not(:disabled), [href], input:not(:disabled), select:not(:disabled), textarea:not(:disabled), [tabindex]:not([tabindex="-1"])',
-        ) || []),
-      ]
-      if (focusable.length === 0) return
-
-      const first = focusable[0]
-      const last = focusable[focusable.length - 1]
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault()
-        last.focus()
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault()
-        first.focus()
-      }
-    }
-    document.addEventListener('keydown', onKeyDown)
-    const frame = requestAnimationFrame(() => {
-      panelRef.current?.querySelector('[data-autofocus]')?.focus()
-    })
-    return () => {
-      cancelAnimationFrame(frame)
-      document.removeEventListener('keydown', onKeyDown)
-      previousFocus.current?.focus?.()
-    }
-  }, [open, onCancel])
+  const panelRef = useDialog(open, onCancel)
 
   if (!open) return null
 
@@ -82,7 +45,7 @@ export default function FinishDialog({
         <div className="mt-5 flex flex-wrap justify-end gap-2">
           <button
             type="button"
-            onClick={onCancel}
+            onClick={onBack}
             data-autofocus
             className="tap btn btn-quiet"
           >

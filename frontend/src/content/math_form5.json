@@ -137,7 +137,8 @@
                   "12.00 tonnes",
                   "13.50 tonnes"
                 ],
-                "answer": 0
+                "answer": 0,
+                "hold": "k = 0.01 gives 9.00 tonnes, the key says 6.75"
               }
             ]
           }
@@ -2292,7 +2293,8 @@
                   "3",
                   "4"
                 ],
-                "answer": 1
+                "answer": 1,
+                "hold": "135 + 135 + 90 = 360, so one square, the key says two"
               }
             ]
           }
@@ -3793,7 +3795,8 @@
                   "A, by RM2",
                   "They are equal"
                 ],
-                "answer": 1
+                "answer": 1,
+                "hold": "the difference at 20 km is RM7, the key says RM4"
               }
             ]
           }

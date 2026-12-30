@@ -1,0 +1,554 @@
+{
+  "id": "sains-smka-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Rajah 1 menunjukkan bahan sisa yang terdapat di dalam makmal Sains.\nAntara bahan sisa yang terdapat dalam Rajah 1, yang manakah boleh dibuang ke dalam sinki makmal dengan selamat?\n\nDiagram 1 shows the waste materials found in the Science laboratory.\nWhich of the waste materials in Diagram 1 can be safely disposed of in the laboratory sink?",
+      "choices": [
+        "Kepingan kertas terbakar\n\nBurning pieces of paper",
+        "Asid lemah\n\nWeak acid",
+        "Pelarut organik\n\nOrganic solvent",
+        "Cebisan kaca pecah\n\nBroken glass pieces"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q1.webp",
+        "alt": "Rajah bagi Soalan 1"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Apakah jenis pemadam kebakaran yang paling sesuai digunakan untuk memadam kebakaran seperti yang ditunjukkan dalam Rajah 2 di bawah?\n\nWhich type of fire extinguisher is most suitable to extinguish this type of fire as in the Diagram 2?",
+      "choices": [
+        "Pemadam api jenis serbuk kering\n\nDry powder type fire extinguisher",
+        "Pemadam api jenis buih\n\nFoam type fire extinguisher",
+        "Pemadam api jenis karbon dioksida\n\nCarbon dioxide type fire extinguisher",
+        "Pemadam api jenis air\n\nWater type fire extinguisher"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 3 menunjukkan seorang murid tiba-tiba tercekik ketika makan roti semasa waktu rehat di kantin sekolah. Murid itu menunjukkan isyarat tangan ke lehernya dan kelihatan tidak boleh bercakap atau batuk.\nApakah tindakan yang paling sesuai dilakukan oleh rakan mangsa dalam situasi ini?\n\nDiagram 3 shows a student suddenly chokes while eating bread during recess at the school canteen. The student gestures toward their neck and seems unable to speak or cough.\nWhat is the most appropriate action the victim's friend should take in this situation?",
+      "choices": [
+        "Menepuk belakang mangsa dengan kuat beberapa kali\n\nSlap the victim's back firmly several times.",
+        "Memberi air untuk ditelan bagi menolak keluar roti\n\nOffer water to help push the bread down.",
+        "Menarik tangan mangsa ke atas dan menepuk dadanya.\n\nPull the victim's arms up and pat the chest.",
+        "Berdiri di belakang mangsa dan melakukan Heimlich Maneuver.\n\nStand behind the victim and perform the Heimlich Maneuver."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Antara berikut, yang manakah alat terbaik untuk digunakan mengukur suhu badan murid dalam situasi pandemik?\n\nWhich of the following is the best instrument to measure students' body temperature during a pandemic situation?",
+      "choices": [
+        "Termometer klinikal\n\nClinical thermometer",
+        "Termometer inframerah\n\nInfrared thermometer",
+        "Termometer makmal\n\nLaboratory thermometer",
+        "Termometer rektum\n\nRectal thermometer"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Jadual 1 di bawah menunjukkan data BMI bagi dua orang murid.\nApakah dapatan yang paling tepat berdasarkan analisis data BMI bagi Aminah dan Sarah?\n\nTable 1 below shows the BMI data of two students.\nWhat is the most accurate finding based on the analysis of BMI data for Aminah and Sarah?",
+      "choices": [
+        "Aminah berada dalam julat BMI yang normal, manakala Sarah dalam kategori obes.\n\nAminah is in the normal BMI range, while Sarah is in the obese category.",
+        "Aminah berada dalam kategori obes, manakala Sarah kategori normal.\n\nAminah is in the obese category, while Sarah is in the normal category.",
+        "Kedua-duanya berada dalam kategori normal.\n\nBoth are in the normal category.",
+        "Aminah perlu menambah berat badan untuk mencapai kategori normal seperti Sarah.\n\nAminah needs to gain weight to reach the normal category like Sarah."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, yang manakah merupakan contoh bagi teknologi hijau dalam sektor pengangkutan?\n\nWhich of the following is an example of green technology in the transportation sector?",
+      "choices": [
+        "Motosikal lumba menggunakan petrol berplumbum.\n\nA racing motorcycle that uses leaded petrol.",
+        "Kereta elektrik yang tidak menggunakan bahan api fosil.\n\nAn electric car that does not use fossil fuels.",
+        "Lori mengangkut barang menggunakan diesel.\n\nA lorry transporting goods using diesel.",
+        "Cenderung menggunakan kenderaan individu\n\nTend to use single occupant vehicles."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 4 menunjukkan satu peringkat dalam proses mitosis.\nApakah yang berlaku dalam peringkat yang ditunjukkan dalam Rajah 4?\n\nDiagram 4 shows a stage in the process of mitosis.\nWhat occurs during the stage shown in Diagram 4?",
+      "choices": [
+        "Setiap kromosom tersusun di satah khatulistiwa.\n\nEach chromosome is arranged at the equatorial plane.",
+        "Kromosom menjadi pendek dan tebal.\n\nChromosomes become short and thick.",
+        "Setiap kromatid berpisah dan bergerak ke kutub bertentangan.\n\nEach chromatid separates and moves to opposite poles.",
+        "Dua nukleus baru terbentuk\n\nTwo new nuclei are formed."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Antara berikut, yang manakah merupakan contoh mutasi kromosom?\n\nWhich of the following is an example of a chromosomal mutation?",
+      "choices": [
+        "Albinisme\n\nAlbinism",
+        "Talasemia\n\nThalassemia",
+        "Buta warna\n\nColour blindness",
+        "Sindrom Turner\n\nTurner Syndrome"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 5 menunjukkan contoh hasil kejuruteraan genetik.\nPenyelidikan genetik dalam pertanian menghasilkan baka tumbuhan dengan ciri-ciri tertentu yang diingini.\nAntara yang berikut, yang manakah merupakan salah satu ciri-ciri yang diingini?\n\nDiagram 5 shows an example of the product of genetic engineering.\nGenetic research in agriculture produces breed of plant with certain desired characteristics.\nWhich of the following is one of the desired characteristic?",
+      "choices": [
+        "Mempunyai nilai nutrisi yang lebih tinggi\n\nHas higher nutritional value",
+        "Kurang rintangan kepada serangan perosak dan penyakit\n\nLess resistance to pests and diseases",
+        "Buah lambat matang dan saiz besar\n\nFruits mature slowly and large in size",
+        "Buah kecil dan isi yang manis\n\nSmall fruit and sweet flesh"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Trait manusia yang manakah menunjukkan variasi tak selanjar?\n\nWhich human trait shows discontinuous variation?",
+      "choices": [
+        "Kepintaran\n\nIntelligence",
+        "Berat badan\n\nBody weight",
+        "Kumpulan darah\n\nBlood group",
+        "Warna kulit\n\nSkin colour"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 6 menunjukkan seekor zirafah bergerak daripada posisi R ke posisi S.\n\nDiagram 6 shows a giraffe from position R to position S.",
+      "choices": [
+        "Ketinggian pusat graviti: Bertambah; Kestabilan: Bertambah\n\nHeight of centre of gravity: Increases; Stability: Increases",
+        "Ketinggian pusat graviti: Bertambah; Kestabilan: Berkurang\n\nHeight of centre of gravity: Increases; Stability: Decreases",
+        "Ketinggian pusat graviti: Berkurang; Kestabilan: Bertambah\n\nHeight of centre of gravity: Decreases; Stability: Increases",
+        "Ketinggian pusat graviti: Berkurang; Kestabilan: Berkurang\n\nHeight of centre of gravity: Decreases; Stability: Decreases"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Antara yang berikut, yang manakah fungsi tendon yang betul?\n\nWhich of the following is the correct function of tendon?",
+      "choices": [
+        "Bertindak sebagai pelincir kepada sendi\n\nActs as a lubricant to joints",
+        "Bertindak sebagai kusyen dan pelindung terhadap sendi\n\nActs as a cushion and gives protection to joints",
+        "Untuk menghubungkan otot dengan tulang\n\nTo connect muscles to bone",
+        "Untuk menghubungkan tulang dengan tulang\n\nTo connect bones to bones"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 7 menunjukkan pokok bakau dan pokok timun.\nAntara berikut, yang manakah padanan yang betul bagi struktur P dan struktur Q serta fungsinya?\n\nDiagram 7 shows a mangrove tree and a cucumber tree.\nWhich of the following is the correct match for structure P and structure Q and their functions?",
+      "choices": [
+        "Struktur P: Akar banir, menyokong pokok bakau hidup dalam kawasan paya; Struktur Q: Akar cengkam, sokongan untuk memperoleh cahaya matahari\n\nStructure P: Buttress roots, supporting the survival of pakau trees in swampy areas; Structure Q: Clasping roots, support for obtaining sunlight",
+        "Struktur P: Akar jangkang, menyokong pokok bakau hidup dalam kawasan paya; Struktur Q: Sulur paut, sokongan untuk memperoleh cahaya matahari\n\nStructure P: Stilt root, supporting the survival of pakau trees in swampy areas; Structure Q: Tendrils, support for gaining sunlight",
+        "Struktur P: Akar sokong, menyokong pokok bakau untuk mendapatkan cahaya matahari; Struktur Q: Sulur paut, sokongan untuk memperoleh cahaya matahari\n\nStructure P: Prop roots, support the pakau tree to get sunlight; Structure Q: Tendrils, support for gaining sunlight",
+        "Struktur P: Akar jangkang, menyokong pokok bakau hidup dalam kawasan paya; Struktur Q: Akar cengkam, sokongan untuk memperoleh cahaya matahari\n\nStructure P: Stilt root, supporting the survival of pakau trees in swampy areas; Structure Q: Clasping roots, support for obtaining sunlight"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 8 menunjukkan kelenjar endokrin X.\nApakah hormon yang dirembeskan oleh kelenjar endokrin X?\n\nDiagram 8 shows an X endocrine gland.\nWhat is the hormone secreted by the X gland?",
+      "choices": [
+        "Insulin\n\nInsulin",
+        "Tiroksina\n\nThyroxine",
+        "Adrenalina\n\nAdrenaline",
+        "Estrogen\n\nEstrogen"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 9 menunjukkan satu kesan pengambilan alkohol kepada manusia.\nBagaimanakah hal demikian terjadi akibat pengambilan alkohol berlebihan?\n\nDiagram 9 shows one effect of alcohol consumption on humans.\nHow does this happen as a result of excessive alcohol consumption?",
+      "choices": [
+        "Alkohol memberikan kesan buruk kepada bahagian serebrum dalam otak.\n\nAlcohol has a negative effect on the cerebrum part of the brain.",
+        "Alkohol menyebabkan ketidakseimbangan hormon berlaku\n\nAlcohol causes hormonal imbalances.",
+        "Alkohol melambatkan gerak balas sistem saraf terhadap rangsangan\n\nAlcohol slows down the nervous system's response to stimuli.",
+        "Alkohol menyebabkan koordinasi otot lemah dan hilang keseimbangan badan\n\nAlcohol causes poor muscle coordination and loss of body balance"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 10 menunjukkan satu unsur yang terdapat dalam Jadual Berkala Unsur Moden.\nAntara padanan berikut, yang manakah betul kedudukan kumpulan dan kala bagi unsur S?\n\nDiagram 10 shows an element found in the Modern Periodic Table of Elements.\nAmong the following matches, which is the correct group and period position for the element S?",
+      "choices": [
+        "Kala: 2; Kumpulan: 2\n\nPeriod: 2; Group: 2",
+        "Kala: 3; Kumpulan: 2\n\nPeriod: 3; Group: 2",
+        "Kala: 3; Kumpulan: 1\n\nPeriod: 3; Group: 1",
+        "Kala: 2; Kumpulan: 1\n\nPeriod: 2; Group: 1"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Jadual 2 menunjukkan maklumat tentang dua isotop bromin.\nAntara berikut, yang manakah X, Y dan Z?\n\nTable 2 shows the information of two bromine isotopes.\nWhich of the following are X, Y and Z?",
+      "choices": [
+        "X: 33, Y: 46, Z: 35",
+        "X: 35, Y: 44, Z: 33",
+        "X: 33, Y: 44, Z: 46",
+        "X: 35, Y: 44, Z: 46"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Maklumat di bawah menunjukkan sifat dua contoh aloi.\nAntara yang berikut, manakah yang betul tentang kegunaan aloi A dan aloi B?\n\nThe information below shows the properties of two examples of alloys.\nWhich of the following is correct about the uses of alloy A and alloy B?",
+      "choices": [
+        "Aloi A: Membuat badan kapal terbang; Aloi B: Bahan membina bangunan\n\nAlloy A: To make frame of aircrafts; Alloy B: Construction materials for building",
+        "Aloi A: Barangan perhiasan; Aloi B: Bahan membina jambatan\n\nAlloy A: To make decorative items; Alloy B: Construction materials for bridges",
+        "Aloi A: Membuat tugu; Aloi B: Membuat badan kapal terbang\n\nAlloy A: To make monuments; Alloy B: To make frame of aircrafts",
+        "Aloi A: Membuat kunci; Aloi B: Membuat pingat\n\nAlloy A: To make keys; Alloy B: To make medals"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Antara jenis kaca berikut, yang manakah sesuai digunakan untuk membuat alat radas di makmal seperti tabung didih?\n\nAmong the following types of glass, which is suitable for making laboratory apparatus such as boiling tubes?",
+      "choices": [
+        "Kaca plumbum\n\nLead crystal glass",
+        "Kaca soda kapur\n\nSoda lime glass",
+        "Kaca borosilikat\n\nBorosilicate glass",
+        "Kaca silika terlakur\n\nFused silica glass"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 11 menunjukkan satu situasi yang dihadapi oleh seorang lelaki.\nApakah bahan S?\n\nDiagram 11 shows a situation faced by a man.\nWhat is material S?",
+      "choices": [
+        "Bahan antioksidan\n\nAntioxidants",
+        "Radikal bebas\n\nFree radicals",
+        "Ammonia\n\nAmmonia",
+        "Sulfur\n\nSulphur"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 12 menunjukkan keadaan epal yang terdedah pada udara selepas dipotong dan mengalami proses X.\nAntara berikut padanan yang manakah betul bagi mewakili proses X dan larutan yang boleh melambatkan proses X pada epal?\n\nDiagram 12 shows the condition of an apple exposed to air after being cut and undergoing process X.\nWhich of the following is the correct match to represent process X and the solution that can slow down process X in apples?",
+      "choices": [
+        "Proses X: Peneutralan; Larutan: Larutan gula\n\nProcess X: Neutralization; Solution: Sugar solution",
+        "Proses X: Pengoksidaan; Larutan: Air suling\n\nProcess X: Oxidation process; Solution: Distilled water",
+        "Proses X: Peneutralan; Larutan: Larutan natrium bikarbonat\n\nProcess X: Neutralization; Solution: Sodium bicarbonate solution",
+        "Proses X: Pengoksidaan; Larutan: Larutan garam\n\nProcess X: Oxidation process; Solution: Salt solution"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 13 menunjukkan graf gerakan sebuah motosikal.\nBerdasarkan graf di atas, tentukan jumlah sesaran yang dilalui oleh motosikal tersebut.\nSesaran = luas di bawah graf halaju-masa\n\nDiagram 13 shows the motion graph of a motorcycle.\nBased on the graph above, determine the total displacement traveled by the motorcycle.\nDisplacement = area under the velocity-time graph",
+      "choices": [
+        "1100 m",
+        "1350 m",
+        "1500 m",
+        "2700 m"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 14 menunjukkan bulu pelepah dijatuhkan di dalam dua tiub silinder A dan B.\nAntara berikut, yang manakah benar tentang situasi tersebut?\n\nDiagram 14 shows feathers being dropped into two cylindrical tubes A and B.\nWhich of the following is true about the situation?",
+      "choices": [
+        "A: dipengaruhi oleh daya graviti dan tiada rintangan udara; B: dipengaruhi oleh daya graviti dan tiada rintangan udara\n\nA: affected by gravitational force and no air resistance; B: affected by gravitational force and no air resistance",
+        "A: dipengaruhi oleh daya graviti dan rintangan udara; B: tidak dipengaruhi oleh daya graviti dan rintangan udara\n\nA: affected by gravitational force and air resistance; B: not affected by gravitational force and air resistance",
+        "A: dipengaruhi oleh daya graviti dan rintangan udara; B: dipengaruhi oleh daya graviti dan tiada rintangan udara\n\nA: affected by gravitational force and air resistance; B: affected by gravitational force and no air resistance",
+        "A: dipengaruhi oleh daya graviti dan tiada rintangan udara; B: dipengaruhi oleh daya graviti dan rintangan udara\n\nA: affected by gravitational force and no air resistance; B: affected by gravitational force and air resistance"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Loji tenaga nuklear membekalkan tenaga elektrik kepada kawasan bandar. Namun begitu, penggunaannya masih menjadi perdebatan dari segi keselamatan dan kesan terhadap alam sekitar. Apakah langkah yang boleh diambil untuk mengurangkan kesan negatif penggunaan tenaga nuklear terhadap alam sekitar?\n\nNuclear power plants supply electricity to urban areas. However, their use is still debated in terms of safety and environmental impact. Which method can be taken to reduce the negative effects of nuclear energy use on the environment?",
+      "choices": [
+        "Pengurusan sisa radioaktif secara selamat\n\nSafe management of radioactive waste",
+        "Membuang sisa radioaktif ke dalam sungai\n\nDispose radioactive waste into the river",
+        "Menyimpan sisa radioaktif di dalam tong besi\n\nKeep radioactive waste in iron barrel",
+        "Guna semula sisa radioaktif\n\nReuse radioactive waste"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 15 menunjukkan sebuah loji janakuasa nuklear.\nBerdasarkan Rajah 15, apakah proses utama yang berlaku dalam loji janakuasa nuklear?\n\nDiagram 15 shows one nuclear power plant.\nBased on Diagram 15, what are the main process that occur in a nuclear power plant?",
+      "choices": [
+        "Penyejatan air untuk menghasilkan stim\n\nEvaporation of water to produce steam",
+        "Pembakaran uranium menghasilkan haba\n\nCombustion of uranium to produce heat",
+        "Penukaran haba kepada tenaga kinetik\n\nConversion of heat to kinetic energy",
+        "Pembelahan nukleus uranium membebaskan tenaga\n\nFission of uranium nuclei releases energy"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Antara berikut mikroorganisma yang manakah digunakan dalam proses penapaian?\n\nWhich microorganism is used in the fermentation?",
+      "choices": [
+        "Virus\n\nVirus",
+        "Yis\n\nYeast",
+        "Alga\n\nAlgae",
+        "Bakteria\n\nBacteria"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 27,
+      "stem": "Maklumat di bawah menunjukkan kegunaan bahan S.\n• Menyingkirkan bau busuk\n• Menghasilkan enzim\n• Memajukan industri perikanan\nApakah bahan S?\n\nThe information below shows the uses of material S.\n• Remove odour\n• Produces enzyme\n• Improves the fishing industry\nWhat is material S?",
+      "choices": [
+        "Larutan pembersih ekoenzim\n\nEco enzyme cleaning solution",
+        "Larutan pembersih kimia\n\nChemical cleaning solution",
+        "Serum bakteria Lactobacillus sp\n\nLactobacillus sp bacterial serum",
+        "Larutan pembersih hijau\n\nGreen cleaning solution"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 28,
+      "stem": "Jadual 3 menunjukkan keadaan tiga jenis pokok A, B dan C.\nAntara berikut, pernyataan manakah yang betul?\n\nTable 3 shows the condition of three types of plants A, B and C.\nWhich of the following statements is correct?",
+      "choices": [
+        "Kesemua pokok kekurangan unsur karbon\n\nAll plants lack the element carbon",
+        "Pokok C kekurangan kalium\n\nPlant C lacks potassium",
+        "Pokok B kekurangan nitrogen\n\nPlant B lacks nitrogen",
+        "Pokok A kekurangan fosforus\n\nPlant A lacks phosphorus"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 16 menunjukkan sebahagian daripada Kitar Nitrogen.\nAntara berikut, yang manakah betul mewakili bakteria Q dan bakteria P?\n\nDiagram 16 shows part of the Nitrogen Cycle.\nWhich of the following correctly represents bacteria Q and bacteria P?",
+      "choices": [
+        "Bakteria Q: Bakteria pengurai; Bakteria P: Bakteria pengikat nitrogen\n\nBacteria Q: Decomposing bacteria; Bacteria P: Nitrogen-fixing bacteria",
+        "Bakteria Q: Bakteria pengikat nitrogen; Bakteria P: Bakteria pendenitritan\n\nBacteria Q: Nitrogen-fixing bacteria; Bacteria P: Denitrifying bacteria",
+        "Bakteria Q: Bakteria pengurai; Bakteria P: Bakteria penitritan\n\nBacteria Q: Decomposing bacteria; Bacteria P: Nitrifying bacteria",
+        "Bakteria Q: Bakteria pendenitritan; Bakteria P: Bakteria penitritan\n\nBacteria Q: Denitrifying bacteria; Bacteria P: Nitrifying bacteria"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 17 menunjukkan sejenis makanan.\nApakah teknologi pemprosesan yang paling sesuai digunakan agar makanan dalam Rajah 17 lebih tahan lama?\n\nDiagram 17 shows a type of food.\nWhat is the most suitable processing technology to use so that the food in Diagram 17 lasts longer?",
+      "choices": [
+        "Penyinaran\n\nIrradiation",
+        "Pempasteuran\n\nPasteurization",
+        "Pendehidratan\n\nDehydration",
+        "Pembungkusan vakum\n\nVacuum packaging"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Maklumat di bawah menunjukkan punca-punca bagi salah satu jenis pencemaran alam sekitar P.\n• Penyahhutanan\n• Aktiviti perindustrian\n• Pembakaran bahan api dalam kenderaan atau mesin\nAntara berikut, yang manakah jenis pencemaran alam sekitar P?\n\nThe information below shows the causes of one type of environmental pollution P.\n• Deforestation\n• Industrial activities\n• Combustion of fuels in vehicles or machines\nWhich of the following is the type of the environmental pollution P?",
+      "choices": [
+        "Pencemaran terma\n\nThermal pollution",
+        "Pencemaran udara\n\nAir pollution",
+        "Pencemaran air\n\nWater pollution",
+        "Pencemaran tanah\n\nSoil pollution"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Antara pasangan bahan tindak balas dalam Jadual 4, yang manakah dapat menghasilkan kadar tindak balas yang tinggi?\nR: 1.0 mol dm⁻³ asid hidroklorik\nS: 0.001 mol dm⁻³ asid hidroklorik\nT: Serbuk marmar\nU: Ketulan marmar\n\nAmong the reactant pairs in Table 4, which one can produce a high reaction rate?\nR: 1.0 mol dm⁻³ hydrochloric acid\nS: 0.001 mol dm⁻³ hydrochloric acid\nT: Marble powder\nU: Marble chips",
+      "choices": [
+        "R dan T\n\nR and T",
+        "T dan U\n\nT and U",
+        "S dan U\n\nS and U",
+        "S dan T\n\nS and T"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 18 menunjukkan eksperimen yang dijalankan di makmal.\nApakah faktor yang mempengaruhi kadar tindak balas di atas?\n\nDiagram 18 shows an experiment carried out in the laboratory.\nWhat factors affect the rate of the reaction above?",
+      "choices": [
+        "Saiz ketulan marmar\n\nSize of marble",
+        "Kepekatan asid hidroklorik\n\nConcentration of hydrochloric acid",
+        "Suhu persekitaran\n\nSurrounding temperature",
+        "Tekanan\n\nPressure"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Maklumat di bawah merupakan kesan berlebihan mengambil bahan X.\n• Penglihatan kabur\n• Kerengsaan pada dinding perut menyebabkan pendarahan dan ulser\n• Kerosakan sel hati\nApakah bahan X?\n\nThe information below is an effect of taking excessive amounts of substance X.\n• Blurred vision\n• Irritation to stomach wall causes bleeding and ulcers\n• Damage to liver cells\nWhat is substance X?",
+      "choices": [
+        "Suplemen kesihatan\n\nHealth supplements",
+        "Makanan berlemak\n\nFatty foods",
+        "Alkohol\n\nAlcohol",
+        "Antibiotik\n\nAntibiotics"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 19 menunjukkan keratan rentas arteri kesan daripada aterosklerosis.\nMakanan yang manakah jika diambil secara berlebihan boleh menyebabkan mendapan bahan S pada dinding arteri?\n\nDiagram 19 shows a cross-section of an artery affected by atherosclerosis.\nWhich food, if consumed in excess, can cause the deposition of substance S on the artery walls?",
+      "choices": [
+        "Minyak kelapa\n\nCoconut oil",
+        "Kacang tanah\n\nGroundnut",
+        "Susu\n\nMilk",
+        "Mentega\n\nButter"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 20 di bawah menunjukkan keratan rentas buah kelapa sawit.\nAntara struktur buah kelapa sawit berikut, bahagian manakah yang menghasilkan minyak kelapa sawit yang berkualiti tinggi?\n\nDiagram 20 shows a cross section of a palm oil fruit.\nAmong the following structures of the oil palm fruit, which part produces high quality palm oil?",
+      "choices": [
+        "U",
+        "S",
+        "T",
+        "R"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 21 menunjukkan radas bagi proses pengolahan air sisa menggunakan kaedah elektro-penggumpalan.\nPernyataan manakah yang benar tentang proses elektrolisis air sisa dalam Rajah 21?\n\nDiagram 21 shows the apparatus for the wastewater treatment process using the electrocoagulation method.\nWhich statement is true about the electrolysis of wastewater process shown in Diagram 21?",
+      "choices": [
+        "Gelembung gas hidrogen terbebas dari katod dan naik ke permukaan air.\n\nHydrogen gas bubbles are released from the cathode and rise to the surface of the water.",
+        "Gelembung gas hidrogen terbebas dari anod dan naik ke permukaan air.\n\nHydrogen gas bubbles are released from the anode and rise to the surface of the water.",
+        "Aluminium dijadikan katod dan mengion menghasilkan ion aluminium, Al³⁺.\n\nAluminium is used as the cathode and ionizes to produce aluminium ions, Al³⁺.",
+        "Aluminium dijadikan katod dan menghasilkan gas hidrogen.\n\nAluminium is used as the cathode and produces hydrogen gas."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 22 menunjukkan beberapa gambar rajah sinar cahaya.\nAntara semua gambar rajah sinar cahaya dalam Rajah 22, yang manakah betul?\n\nDiagram 22 shows several ray diagrams.\nAmong all the light ray diagrams in Diagram 22, which one is correct?",
+      "choices": [
+        "E dan G\n\nE and G",
+        "F dan H\n\nF and H",
+        "E dan H\n\nE and H",
+        "F dan G\n\nF and G"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Antara pernyataan berikut, yang manakah betul tentang prinsip Pascal?\n\nWhich of the following statements is correct about Pascal's principle?",
+      "choices": [
+        "Halaju cecair akan dipindahkan secara seragam ke seluruh cecair tersebut.\n\nThe velocity of the fluid will be transmitted uniformly throughout the entire fluid.",
+        "Jisim cecair akan dipindahkan secara seragam ke seluruh cecair tersebut.\n\nThe mass of the fluid will be transmitted uniformly throughout the entire fluid.",
+        "Daya yang dikenakan pada cecair dipindahkan secara seragam ke seluruh cecair tersebut.\n\nThe force applied to the fluid is transmitted uniformly throughout the entire fluid.",
+        "Tekanan yang dikenakan pada cecair dipindahkan secara seragam ke seluruh cecair tersebut.\n\nThe pressure applied to the fluid is transmitted uniformly throughout the entire fluid."
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 23 menunjukkan jenis orbit satelit yang mengelilingi Bumi.\nAntara A, B, C dan D dalam Rajah 23, orbit yang manakah mewakili orbit Tinggi Bumi (HEO)?\n\nDiagram 23 shows the types of satellite orbits that surround the Earth.\nAmong A, B, C and D in Diagram 23, which orbit represents High Earth Orbit (HEO)?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-smka-2025/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

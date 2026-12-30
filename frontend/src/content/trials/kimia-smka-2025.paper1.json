@@ -1,0 +1,517 @@
+{
+  "id": "kimia-smka-2025",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Namakan proses penyediaan sabun.\n\nName the process of soap preparation.",
+      "choices": [
+        "Pengesteran\n\nEsterification",
+        "Pengoksidaan\n\nOxidation",
+        "Saponifikasi\n\nSaponification",
+        "Pengsulfonan\n\nSulphonation"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Apakah formula kimia ammonium fosfat?\n\nWhat is the chemical formula of ammonium phosphate?",
+      "choices": [
+        "NH₃PO₄",
+        "NH₄PO₄",
+        "(NH₃)₃PO₄",
+        "(NH₄)₃PO₄"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Manakah antara sebatian berikut adalah sebatian kovalen?\n\nWhich of the following substances is a covalent compound?",
+      "choices": [
+        "Merkuri\n\nMercury",
+        "Silikon dioksida\n\nSilicon dioxide",
+        "Natrium tiosulfat\n\nSodium thiosulphate",
+        "Plumbum(II) klorida\n\nLead(II) chloride"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 4,
+      "stem": "Antara yang berikut, yang manakah unit bagi kadar tindak balas?\n\nWhich of the following is the unit for the rate of reaction?",
+      "choices": [
+        "g s⁻¹",
+        "kg cm⁻³",
+        "cm³ mol⁻¹",
+        "mol dm⁻³ //"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 5,
+      "stem": "Rajah 1 menunjukkan ciri-ciri bagi suatu tindak balas. Antara yang berikut, yang manakah betul tentang X?\n\nDiagram 1 shows the characteristics of a reaction. Which of the following statements is correct about X?",
+      "choices": [
+        "Bekas menjadi panas\n\nContainer becomes hot",
+        "Suhu persekitaran meningkat\n\nTemperature of surroundings increases",
+        "Membebaskan haba ke persekitaran\n\nReleases heat to surroundings",
+        "Contoh tindak balas ialah fotosintesis\n\nExample of the reaction is photosynthesis"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, yang manakah merupakan tindak balas redoks?\n\nWhich of the following is a redox reaction?",
+      "choices": [
+        "Menyalakan dapur gas\n\nIgniting the gas stove",
+        "Tindak balas asid ke atas lateks\n\nA reaction of acid on latex",
+        "Menggunakan pek sejuk untuk meredakan sakit kaki\n\nUsing cold pack to relieve muscle pain",
+        "Mencuci kotoran yang terkena kotoran berminyak dengan sabun\n\nWashing oil-stained clothes using soap"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 2 menunjukkan peralatan keselamatan di dalam makmal. Apakah fungsi peralatan itu?\n\nDiagram 2 shows the safety equipment in the laboratory. What is the function of the equipment?",
+      "choices": [
+        "Memadamkan api semasa kebakaran\n\nExtinguishing fire in the laboratory",
+        "Membasuh dan membersihkan mata apabila kemalangan berlaku\n\nWashing and cleaning the eye when accidents occur",
+        "Menanggalkan bahan kimia, minyak, kotoran dan mikroorganisma pada tangan\n\nRemoving chemical substances, oil, dirt and microorganisms from the hands",
+        "Menjalankan eskperimen yang membebaskan wasap beracun, mudah terbakar dan berbau sengit\n\nEquipment to carry out experiments that release toxic vapours, cause combustions or produce pungent smells"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Jadual 1 di bawah menunjukkan bilangan proton dan bilangan neutron bagi unsur P, Q dan R. Apakah nombor nukleon atom R?\n\nTable 1 below shows the number of protons and the number of neutrons for elements P, Q and R. What is the nucleon number of atom R?",
+      "choices": [
+        "19",
+        "20",
+        "23",
+        "39 //"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 3 menunjukkan pembakaran unsur Y dengan oksigen. Apakah unsur Y?\n\nDiagram 3 shows the combustion of element Y with oxygen. What is element Y?",
+      "choices": [
+        "Zink\n\nZinc",
+        "Litium\n\nLithium",
+        "Kalsium\n\nCalcium",
+        "Kalium\n\nPotassium"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Skala pH menunjukkan darjah keasidan atau kealkalian sesuatu larutan. Antara yang berikut, yang manakah nilai pH bagi larutan alkali kuat?\n\nThe pH scale indicates the degree of acidity or alkalinity of a solution. Which of the following pH values is for strong alkaline solution?",
+      "choices": [
+        "13",
+        "10",
+        "8",
+        "2 //"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 11,
+      "stem": "Aloi X mempunyai komposisi berikut: Apakah aloi X?\n\nAlloy X has the following composition: What is alloy X?",
+      "choices": [
+        "Piuter\n\nPewter",
+        "Loyang\n\nBrass",
+        "Duralumin\n\nDuralumin",
+        "Keluli nirkarat\n\nStainless steel"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Apakah siri homolog bagi metil etanoat?\n\nWhat is the homologous series of methyl ethanoate?",
+      "choices": [
+        "Ester\n\nEster",
+        "Alkuna\n\nAlkyne",
+        "Alkohol\n\nAlcohol",
+        "Asid karboksilik Carboxylic acid"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 4 menunjukkan formula struktur suatu monomer. Antara yang berikut, yang manakah persamaan antara monomer tersebut dengan polimernya?\n\nDiagram 4 shows a structural formula of a monomer. Which of the following is the similarity between the monomer and its polymer?",
+      "choices": [
+        "Formula molekul ialah C₂H₃Cl\n\nMolecular formula is C₂H₃Cl",
+        "Bilangan atom karbon dalam molekul\n\nNumber of carbon atoms in the molecule",
+        "Mempunyai ikatan ganda dua antara atom-atom karbon\n\nHave double bond between carbon atoms",
+        "Mempunyai atom karbon, atom hidrogen dan atom klorin\n\nContain carbon atom, hydrogen atom and chlorine atom"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 5 menunjukkan unsur-unsur dalam Kala 4 dalam Jadual Berkala Unsur. Antara berikut, yang manakah benar tentang sifat unsur-unsur itu?\n\nDiagram 5 shows elements in Period 4 of the Periodic Table of elements. Which of the following is the characteristic of the elements?",
+      "choices": [
+        "Boleh menunjukkan nombor pengoksidanan yang berlainan dalam sebatiannya\n\nAble to show different oxidation numbers in the compounds",
+        "Tidak boleh membentuk sebatian yang berwarna\n\nThey are not able to form coloured compounds",
+        "Tidak boleh mengkonduksi elektrik\n\nCannot conduct electricity",
+        "Mempunyai takat lebur yang rendah\n\nHave low melting point"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Puan Aisyah didapati menghidapi penyakit kanser tulang. Apakah isotop yang mungkin digunakan untuk merawat Puan Aisyah?\n\nMadam Aisyah was diagnosed with bone cancer. What isotope is used to treat Madam Aisyah?",
+      "choices": [
+        "Fosforus-32\n\nPhosphorus-32",
+        "Natrium-24\n\nSodium-24",
+        "Karbon-14\n\nCarbon-14",
+        "Kobalt-60\n\nCobalt-60"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Antara yang berikut, yang manakah merupakan alkali lemah?\n\nWhich of the following is a weak alkali?",
+      "choices": [
+        "Ammonia\n\nAmmonia",
+        "Natrium hidroksida\n\nSodium hydroxide",
+        "Barium hidroksida\n\nBarium hydroxide",
+        "Kalium hidroksida Potassium hydroxide"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Antara berikut, yang manakah dipadankan dengan betul?\n\nWhich of the following is matched correctly?",
+      "choices": [
+        "Bahan komposit / Composite material: Gentian optik / Optical fibre\nKegunaan / Uses: Topi keledar / Helmet",
+        "Bahan komposit / Composite material: Kaca gentian / Fibre glass\nKegunaan / Uses: Jambatan / Bridge",
+        "Bahan komposit / Composite material: Kaca fotokromik / Photochromic glass\nKegunaan / Uses: Tingkap bangunan / Building window",
+        "Bahan komposit / Composite material: Konkrit diperkukuhkan / Reinforced concrete\nKegunaan / Uses: Kamera video / Video camera"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 18,
+      "stem": "Apakah mangkin yang digunakan dalam tindak balas penghidrogenan alkena?\n\nWhat is the catalyst used in the hydrogenation reaction of alkenes?",
+      "choices": [
+        "Ferum\n\nIron",
+        "Nikel\n\nNickel",
+        "Air klorin\n\nChlorine water",
+        "Asid fosforik\n\nPhosphoric acid"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 19,
+      "stem": "Bahan manakah mempercepatkan penggumpalan lateks?\n\nWhich substance speeds up the coagulation of latex?",
+      "choices": [
+        "Air\n\nWater",
+        "Metanol\n\nMethanol",
+        "Asid metanoik\n\nMethanoic acid",
+        "Larutan ammonia\n\nAmmonia solution"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Amni mengutip cangkerang di pantai seperti yang ditunjukkan dalam Rajah 6. Cangkerang mengandungi sebatian ion semula jadi. Apakah unsur-unsur yang terkandung dalam sebatian ion itu?\n\nAmni collected seashells at the beach as shown in Diagram 6. The seashells contain a natural ionic compound. What elements are contained in this ionic compound?",
+      "choices": [
+        "Natrium, sulfur dan oksigen\n\nSodium, sulphur and oxygen",
+        "Kalsium, karbon dan oksigen\n\nCalcium, carbon and oxygen",
+        "Kuprum, karbon dan oksigen\n\nCopper, carbon and oxygen",
+        "Kalsium, oksigen dan hidrogen\n\nCalcium, oxygen and hydrogen"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 7 menunjukkan tindak balas antara wul besi panas dan gas klorin menghasilkan pepejal X. Nyatakan formula kimia bagi pepejal X.\n\nDiagram 7 shows the reaction between hot iron wool and chlorine gas to produce solid X. State the chemical formula of solid X.",
+      "choices": [
+        "FeCl₃",
+        "ZnCl₂",
+        "FeCl₂",
+        "MgCl₂"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 8 menunjukkan suatu sel kimia dengan elektrod yang mempunyai nilai keupayaan berbeza. Diberi nilai keupayaan elektrod berikut.\nAg⁺ + e⁻ → Ag E° = +0.80 V\nFe²⁺ + 2e⁻ → Fe E° = −0.40 V\nApakah notasi sel untuk sel kimia tersebut?\n\nDiagram 8 shows a chemical cell with electrodes of different electrode potential values. Given the following electrode potential values.\nAg⁺ + e⁻ → Ag E° = +0.80 V\nFe²⁺ + 2e⁻ → Fe E° = −0.40 V\nWhat is the cell notation of the chemical cell?",
+      "choices": [
+        "Fe(p) | Fe²⁺(ak) || Ag⁺(ak) | Ag(p)\n\nFe(s) | Fe²⁺(aq) || Ag⁺(aq) | Ag(s)",
+        "Ag(p) | Ag⁺(ak) || Fe²⁺(ak) | Fe(p)\n\nAg(s) | Ag⁺(aq) || Fe²⁺(aq) | Fe(s)",
+        "Ag⁺(ak) | Ag(p) || Fe(p) | Fe²⁺(ak)\n\nAg⁺(aq) | Ag(s) || Fe(s) | Fe²⁺(aq)",
+        "Fe(p) | Fe²⁺(ak) || Ag(p) | Ag⁺(ak)\n\nFe(s) | Fe²⁺(aq) || Ag(s) | Ag⁺(aq)"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q22.webp",
+        "alt": "Rajah bagi Soalan 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Persamaan berikut mewakili satu tindak balas antara asid hidroklorik dan zink.\n2HCl + Zn → ZnCl₂ + H₂\nAntara berikut, yang manakah akan meningkatkan kadar tindak balas?\n\nThe following equation represents a reaction between hydrochloric acid and zinc.\n2HCl + Zn → ZnCl₂ + H₂\nWhich of the following will increase the rate of reaction?",
+      "choices": [
+        "Menggunakan serbuk zink\n\nUse zinc powder",
+        "Mengurangkan jisim zink\n\nReduce the mass of zinc",
+        "Mengurangkan isi padu asid hidroklorik\n\nReduce the volume of hydrochloric acid",
+        "Mengurangkan kepekatan asid hidroklorik\n\nReduce the concentration of hydrochloric acid"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Antara berikut, yang manakah mengandungi 6.02 × 10²³ atom?\n\nWhich of the following contains 6.02 × 10²³ atoms?",
+      "choices": [
+        "1 mol air\n\n1 mol of water",
+        "1 mol argon\n\n1 mol of argon",
+        "1 mol gas hidrogen\n\n1 mol of hydrogen gas",
+        "1 mol gas sulfur dioksida\n\n1 mol of sulphur dioxide"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Apakah tujuan utama rawatan larut lesapan dalam proses pelupusan sisa pepejal?\nI Untuk menghasilkan enapcemar yang boleh digunakan sebagai baja jika dirawat\nII Untuk menghasilkan efluen yang boleh digunakan sebagai baja\nIII Mengurangkan risiko kesihatan\nIV Mencegah pencemaran udara\n\nWhat is the main purpose of leachate treatment in the solid waste disposal process?\nI To produce sludge that can be used as fertilisers if treated\nII To produce effluent that can be used as fertilisers\nIII Reducing health risks\nIV Preventing air pollution",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 9 menunjukkan susunan radas bagi menentukan formula empirik oksida X. Antara yang berikut, yang manakah oksida X?\n\nDiagram 9 shows the apparatus set-up to determine the empirical formula of X oxide. Which of the following is X oxide?",
+      "choices": [
+        "Kalsium oksida\n\nCalcium oxide",
+        "Magnesium oksida\n\nMagnesium oxide",
+        "Kuprum(II) oksida\n\nCopper(II) oxide",
+        "Aluminium oksida Aluminium oxide"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 9 menunjukkan komposisi asid askorbik dalam vitamin C. Apakah formula empirik bagi asid askorbik?\n[Jisim atom relatif: H = 1, C = 12, O = 16]\n\nDiagram 9 shows the composition of ascorbic acid in vitamin C. What is the empirical formula of ascorbic acid?\n[Relative atomic mass: H = 1, C = 12, O = 16]",
+      "choices": [
+        "CHO",
+        "C₃H₅O₃",
+        "C₃H₄O₃",
+        "C₆H₄O₃ //"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Seorang tukang masak perlu menyediakan masakan daging kambing dalam masa yang singkat. Pilih perubahan yang perlu dilakukan oleh chef itu dalam penyediaan daging kambing tersebut sebelum dimasak.\n\nA chef has to prepare a mutton dish in a short time. Select the changes that the chef needs to make in the preparation of the lamb meat before it cooks.",
+      "choices": [
+        "Rebus daging kambing terlebih dahulu\n\nBoil the lamb meat first",
+        "Potong daging kambing dengan saiz kecil\n\nCut the lamb meat into small pieces",
+        "Cuci daging kambing di dalam larutan cuka\n\nWash lamb in vinegar solution",
+        "Perap daging kambing menggunakan rempah\n\nMarinate lamb meat with spices"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 30,
+      "stem": "Maklumat berikut menunjukkan keputusan bagi suatu eksperimen untuk menentukan haba pembakaran bahan api X.\nJisim bahan api X yang terbakar = 18.0 g\nIsi padu air dalam bekas kuprum = 200.0 cm³\nPeningkatan suhu = 18.0 °C\nBerapakah haba pembakaran bahan api X?\n[Jisim molar bahan api X = 180 g mol⁻¹; Muatan haba tentu air = 4.2 J g⁻¹ °C⁻¹; ketumpatan air = 1.0 g cm⁻³]\n\nThe following information shows the results of an experiment to determine the heat of combustion of fuel X.\nMass of fuel X burnt = 18.0 g\nVolume of water in the copper container = 200.0 cm³\nIncrease in temperature = 18.0 °C\nWhat is the heat of combustion of fuel X?\n[Molar mass of fuel X = 180 g mol⁻¹; Specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹; Density of water = 1.0 g cm⁻³]",
+      "choices": [
+        "−1512 kJ mol⁻¹",
+        "−756.0 kJ mol⁻¹",
+        "−151.2 kJ mol⁻¹",
+        "−75.6 kJ mol⁻¹"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Persamaan menunjukkan penguraian garam nitrat.\n2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂\nHitung isi padu nitrogen dioksida yang terhasil jika 82.75 g garam Pb(NO₃)₂ dipanaskan pada suhu bilik.\n[Jisim atom relatif: Pb = 207, N = 14, O = 16; 1 mol gas = 24 dm³ pada keadaan bilik]\n\nThe equation shows the decomposition of a nitrate salt.\n2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂\nCalculate the volume of nitrogen dioxide gas produced if 82.75 g of Pb(NO₃)₂ salt is heated at room condition.\n[Relative atomic mass: Pb = 207, N = 14, O = 16; 1 mol gas = 24 dm³ at room condition]",
+      "choices": [
+        "3.0 dm³",
+        "6.0 dm³",
+        "12.0 dm³",
+        "24.0 dm³"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 10 menunjukkan graf isi padu gas melawan masa apabila 25 cm³ asid hidroklorik bertindak balas dengan serbuk magnesium berlebihan. Kira bilangan mol asid hidroklorik yang digunakan.\n[Jisim atom relatif: H = 1, Cl = 35.5, Mg = 24; Isi padu molar gas: 24 dm³ mol⁻¹ pada keadaan bilik]\n\nDiagram 10 shows a graph of volume of hydrogen gas against time when 25 cm³ of hydrochloric acid reacts with excess magnesium powder. Calculate the number of moles of hydrochloric acid used.\n[Relative atomic mass: H = 1, Cl = 35.5, Mg = 24; Molar volume of gas: 24 dm³ mol⁻¹ at room conditions]",
+      "choices": [
+        "0.001",
+        "0.005",
+        "0.010",
+        "0.020"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 11 menunjukkan pelbagai barangan yang dihasilkan daripada polimer. Antara yang berikut, yang manakah merupakan sumber polimer semulajadi?\n\nFigure 11 shows various items made from polymers. Which of the following is a source of natural polymer?",
+      "choices": [
+        "Nilon\n\nNylon",
+        "Selulosa\n\nCellulose",
+        "Polietena\n\nPolyethene",
+        "Polipropena\n\nPolypropene"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Yang manakah antara berikut adalah kegunaan bagi alkohol?\n\nWhich of the following is the use of alcohol?",
+      "choices": [
+        "Membuat cuka\n\nTo make vinegar",
+        "Membuat plastik\n\nTo make plastic",
+        "Membuat detergen\n\nTo make detergents",
+        "Penghasilan getah sintetik\n\nProduction of synthetic rubber"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Rajah manakah menunjukkan susunan elektron bagi molekul oksigen, O₂?\n[Nombor proton: O = 8]\n\nWhich diagram shows the electron arrangement for oxygen molecules, O₂?\n[Proton number: O = 8]",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "optionFigure": {
+        "src": "/trials/kimia-smka-2025/q35-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Apabila asid hidroklorik ditambah ke dalam kelalang kon yang mengandungi larutan kalium hidroksida, warna merah jambu fenolftalein bertukar kepada tanpa warna. Apakah tujuan menambahkan fenolftalein ke dalam kelalang kon sebelum takat akhir?\n\nWhen hydrochloric acid is added into a conical flask containing potassium hydroxide solution, pink colour of phenolphthalein turns colourless. What is the purpose of adding phenolphthalein into the conical flask before the end point?",
+      "choices": [
+        "Untuk mengesan kehadiran ion hidrogen, H⁺\n\nTo detect the present of hydrogen ion, H⁺",
+        "Untuk mengesan kehadiran ion hidroksida, OH⁻\n\nTo detect the present of hydroxide ion, OH⁻",
+        "Untuk mengesan kehadiran ion natrium, Na⁺\n\nTo detect the present of sodium ion, Na⁺",
+        "Untuk mengesan kehadiran ion klorida, Cl⁻\n\nTo detect the present of chloride ion, Cl⁻"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 12 menunjukkan formula molekul bagi dua sebatian hidrokarbon. Antara berikut, yang manakah benar tentang sebatian P dan Q?\n\nDiagram 12 shows the molecular formula of two hydrocarbon compounds. Which of the following is true about compounds P and Q?",
+      "choices": [
+        "Sebatian P menghasilkan lebih jelaga apabila terbakar dalam udara\n\nCompound P produces more soot when burnt in air",
+        "Sebatian Q menyahwarnakan warna perang air bromin, sebatian P tidak\n\nCompound Q decolourises brown bromine water, compound does not",
+        "Sebatian P adalah hidrokarbon tepu, sebatian Q adalah hidrokarbon tak tepu\n\nCompound P is a saturated hydrocarbon, compound Q is an unsaturated hydrocarbon",
+        "Sebatian P mengalami tindak balas penukargantian, sebatian Q mengalami tindak balas penambahan\n\nCompound P undergoes substitution reaction, compound Q undergoes additional reaction"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 13 menunjukkan susunan radas untuk mengkaji elektrolisis larutan natrium klorida menggunakan elektrod karbon. Namakan gas X dan gas Y.\n\nDiagram 13 shows the set-up of the apparatus to study the electrolysis of sodium chloride solution using carbon electrodes. Name gas X and gas Y.",
+      "choices": [
+        "Gas X: Gas hidrogen / Hydrogen gas\nGas Y: Gas klorin / Chlorine gas",
+        "Gas X: Gas oksigen / Oxygen gas\nGas Y: Gas hidrogen / Hydrogen gas",
+        "Gas X: Gas klorin / Chlorine gas\nGas Y: Gas hidrogen / Hydrogen gas",
+        "Gas X: Gas hidrogen / Hydrogen gas\nGas Y: Gas oksigen / Oxygen gas"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 14 menunjukkan carta alir beberapa siri tindak balas ke atas sebatian P. Antara berikut, pernyataan manakah yang betul mengenai Q, R dan S?\n\nDiagram 14 shows a flow chart for a series of reactions on compound P. Which of the following is correct about Q, R and S?",
+      "choices": [
+        "Q: Menyahwarnakan warna perang air bromin / Decolourises the brown colour of bromine water\nR: Bertindak balas dengan logam reaktif menghasilkan garam dan air / Reacts with reactive metal to form salt and water\nS: CO₂",
+        "Q: Terbakar dengan nyalaan biru dan tidak menghasilkan jelaga / Burns with a blue flame without soot\nR: Bau manis buah-buahan / Sweet and fruity smell\nS: H₂O",
+        "Q: Menyahwarnakan warna perang air bromin / Decolourises the brown colour of bromine water\nR: Bertindak balas dengan logam reaktif menghasilkan garam dan gas hidrogen / Reacts with reactive metal to form salt and hydrogen gas\nS: CO₂",
+        "Q: Terbakar dengan nyalaan biru dan tidak menghasilkan jelaga / Burns with a blue flame without soot\nR: Bau manis buah-buahan / Sweet and fruity smell\nS: H₂"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 15 menunjukkan profil tenaga bagi suatu tindak balas. Maklumat berikut adalah mengenai tenaga ikatan kimia bagi bahan tindak balas dan hasil tindak balas. Antara yang berikut, yang manakah betul tentang Rajah 15?\n\nDiagram 15 shows the energy profile of a reaction. The following information is about the chemical bond energy of the reactants and products of the reaction. Which of the following is correct about Diagram 15?",
+      "choices": [
+        "Jumlah tenaga haba diserap untuk pemutusan ikatan / Total heat energy absorbed for bond breaking: 218\nJumlah tenaga haba dibebaskan untuk pembentukan ikatan / Total heat energy released for bond formation: 216\nQ: +434",
+        "Jumlah tenaga haba diserap untuk pemutusan ikatan / Total heat energy absorbed for bond breaking: 679\nJumlah tenaga haba dibebaskan untuk pembentukan ikatan / Total heat energy released for bond formation: 864\nQ: −185",
+        "Jumlah tenaga haba diserap untuk pemutusan ikatan / Total heat energy absorbed for bond breaking: 193\nJumlah tenaga haba dibebaskan untuk pembentukan ikatan / Total heat energy released for bond formation: 432\nQ: −239",
+        "Jumlah tenaga haba diserap untuk pemutusan ikatan / Total heat energy absorbed for bond breaking: 1340\nJumlah tenaga haba dibebaskan untuk pembentukan ikatan / Total heat energy released for bond formation: 432\nQ: +908"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-smka-2025/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      },
+      "figures": [
+        {
+          "src": "/trials/kimia-smka-2025/q40-2.webp",
+          "alt": "Rajah tambahan 2 bagi Soalan 40"
+        }
+      ]
+    }
+  ]
+}

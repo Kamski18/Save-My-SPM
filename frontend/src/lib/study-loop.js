@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { addDays, dayKey } from './assignments.js'
+import { addDays, dayKey, sortAssignments } from './assignments.js'
 import { breakdownOf } from './insights.js'
 import { finishPlanned } from './plan.js'
 
@@ -92,8 +92,10 @@ const WEAK = 60
 
 // What to do today, worked out from everything the site knows: the chapter
 // left half-read, the subtopics that went worst last time, a paper left
-// unfinished (`papers`, already worked out) and the next deadline. Pure, so it can be tested; at most `limit`,
-// and nothing already on the plan.
+// unfinished (`papers`, already worked out) and the next deadline, then something
+// new from the subjects the student chose (`fresh`, already worked out too).
+// `mine` is the slugs of those subjects: their weak spots come first. Pure, so
+// it can be tested; at most `limit`, and nothing already on the plan.
 export function suggestionsFor({
   rows = [],
   papers = [],
@@ -103,12 +105,16 @@ export function suggestionsFor({
   plan = [],
   dismissed = [],
   names = {},
+  mine = [],
+  fresh = [],
   limit = 4,
 }) {
   const planned = new Set(plan.filter((item) => !item.done).map((item) => (item.to || '').split('#')[0]))
   const out = []
+  // A chapter's notes and its practice are one suggestion, not two.
+  const page = (to) => to.split(/[?#]/)[0]
   const push = (item) => {
-    if (dismissed.includes(item.id) || planned.has(item.to.split('#')[0]) || out.some((row) => row.to === item.to)) return
+    if (dismissed.includes(item.id) || planned.has(item.to.split('#')[0]) || out.some((row) => page(row.to) === page(item.to))) return
     out.push(item)
   }
 
@@ -134,7 +140,8 @@ export function suggestionsFor({
       }
     }
   }
-  weak.sort((a, b) => (a.topic?.percentage ?? a.percentage) - (b.topic?.percentage ?? b.percentage))
+  const others = (item) => (mine.length && !mine.includes(item.subject) ? 1 : 0)
+  weak.sort((a, b) => others(a) - others(b) || (a.topic?.percentage ?? a.percentage) - (b.topic?.percentage ?? b.percentage))
   for (const item of weak.slice(0, 2)) {
     const percent = item.topic?.percentage ?? item.percentage
     push({
@@ -161,7 +168,39 @@ export function suggestionsFor({
     })
   }
 
+  fresh.forEach(push)
+
   return out.slice(0, limit)
+}
+
+// The one thing to do now, for the top of the dashboard. Whatever is planned for
+// today (or late) comes first, then the best suggestion, then getting ahead on
+// the plan, then a past paper: there is always exactly one.
+export function nextAction({ plan = [], today, suggestions = [], paper = null }) {
+  const open = sortAssignments(plan.filter((item) => !item.done))
+  if (open[0]?.due && open[0].due <= today) return { source: 'plan', item: open[0] }
+  if (suggestions[0]) return { source: 'suggestion', item: suggestions[0] }
+  if (open[0]) return { source: 'ahead', item: open[0] }
+  return { source: 'paper', item: paper }
+}
+
+// Where to go after a practice set. Under WEAK the same notes again, otherwise
+// the next topic, the next chapter, and past papers after the last one.
+// `chapters` is the subject's list, `topics` the topics of this chapter.
+export function nextAfterSet({ place, percentage, chapters = [], topics = [] }) {
+  const index = chapters.findIndex((chapter) => chapter.slug === place?.chapter)
+  if (index < 0) return null
+  const at = topics.findIndex((topic) => String(topic.id) === String(place.topic))
+  const notes = (kind, topic) => ({
+    kind,
+    title: topic?.title || chapters[index].title,
+    to: topic ? revisePath(place.subject, place.chapter, topic.id) : chapterPath(place.subject, place.chapter),
+  })
+  if (percentage < WEAK) return notes('reread', topics[at])
+  if (at >= 0 && topics[at + 1]) return notes('topic', topics[at + 1])
+  const next = chapters[index + 1]
+  if (next) return { kind: 'chapter', title: next.title, to: chapterPath(place.subject, next.slug) }
+  return { kind: 'papers', title: '', to: '/trials' }
 }
 
 // The day a "revise this" next step is planned for.

@@ -1,0 +1,542 @@
+{
+  "id": "matematik-selangor-set-1-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Rajah 1 menunjukkan sebuah silinder. Tinggi silinder tersebut ialah 21 cm.\nDiagram 1 shows a cylinder. The height of the cylinder is 21 cm.\n\nDiberi bahawa isi padu silinder adalah 12 936 cm³. Menggunakan $\\pi = \\frac{22}{7}$, hitung panjang, dalam cm, lilitan tapak silinder tersebut.\nGiven that volume of cylinder is 12 936 cm³. Using $\\pi = \\frac{22}{7}$, calculate the length, in cm, of circumference of the base of the cylinder.",
+      "choices": [
+        "88",
+        "196",
+        "616",
+        "4 116"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q1.webp",
+        "alt": "Diagram for Question 1"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Majlis Bandaraya Diraja Klang bercadang untuk membina sebuah dewan orang ramai. Kontraktor yang dilantik menggunakan jubin berbentuk segi empat sama dengan panjang sisi 60 cm bagi menutup ruang lantai dalam dewan utama. Setelah membuat pengiraan, kontraktor menyatakan bahawa mereka memerlukan 2 160 keping jubin. Hitung luas, dalam m², lantai dewan utama yang akan ditutupi dengan jubin.\nThe Klang Royal City Council plans to build a community hall. The appointed contractor uses square tiles with sides of 60 cm to cover the floor of the main hall. After doing the calculation, the contractor states that they need 2 160 tiles. Calculate the area, in m², of the main hall floor that will be covered with tiles.",
+      "choices": [
+        "$7.776 \\times 10^2$",
+        "$7.776 \\times 10^3$",
+        "$1.296 \\times 10^5$",
+        "$7.776 \\times 10^6$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Ungkapkan $\\frac{st + tu}{4t^2 - 1} \\div \\frac{s^2 - u^2}{4t^2 - 4t + 1}$ sebagai satu pecahan tunggal dalam sebutan termudah.\nExpress $\\frac{st + tu}{4t^2 - 1} \\div \\frac{s^2 - u^2}{4t^2 - 4t + 1}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\frac{t(2t - 1)}{(2t + 1)(s - u)}$",
+        "$\\frac{t(2t + 1)}{(2t + 1)(s - u)}$",
+        "$\\frac{t(2t + 1)(2t - 1)}{(4t^2 - 1)(s - u)}$",
+        "$\\frac{(st + tu)(s^2 - u^2)}{(4t^2 - 1)(4t^2 + 4t + 1)}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Jadual 1 menunjukkan kos tenaga elektrik bagi setiap kilowatt-jam.\nTable 1 shows the cost of electricity for each kilowatt-hour.\n\nHitung kos yang perlu dibayar oleh Encik Fahmi, jika penggunaan tenaga elektrik beliau pada bulan April adalah 304 kWj.\nCalculate the cost Encik Fahmi has to pay if his electricity usage in April is 304 kWh.",
+      "choices": [
+        "RM43.60",
+        "RM74.37",
+        "RM78.34",
+        "RM79.06"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q4.webp",
+        "alt": "Diagram for Question 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut, manakah merupakan suatu jujukan?\nWhich of the following is a sequence?",
+      "choices": [
+        "$-9, -18, 0, 18, 9, \\dots$",
+        "$4, 7, 12, 18, 19, \\dots$",
+        "$5, 1.5, 0.45, 0.135, 0.0405, \\dots$",
+        "$28, 23, 18, 12, 8, \\dots$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Ringkaskan:\nSimplify:\n\n$$\\frac{(p^3 q^{-2})^3}{4pq} \\times 12p^2 q^3$$",
+      "choices": [
+        "$3p^{10} q^4$",
+        "$\\frac{3}{p^{10} q^4}$",
+        "$\\frac{3p^{10}}{q^4}$",
+        "$\\frac{3q^4}{p^{10}}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 7,
+      "stem": "Diberi bahawa $\\sqrt{9m} = \\frac{4p + r}{p}$. Ungkapkan $p$ dalam sebutan $m$ dan $r$.\nGiven that $\\sqrt{9m} = \\frac{4p + r}{p}$. Express $p$ in terms of $m$ and $r$.",
+      "choices": [
+        "$p = \\frac{r}{3\\sqrt{m} + 4}$",
+        "$p = \\frac{r}{3\\sqrt{m} - 4}$",
+        "$p = \\frac{3\\sqrt{m} - 4}{r}$",
+        "$p = \\frac{3\\sqrt{m} + 4}{r}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "$S$ merupakan pendapatan bulanan Encik Johan, dalam RM. Pendapatan bulanan Encik Johan lebih daripada RM8 300. Ketaksamaan linear yang manakah mewakili situasi di atas?\n$S$ is the monthly income of Encik Johan, in RM. Encik Johan's monthly income is more than RM8 300. Which linear inequality represents the situation above?",
+      "choices": [
+        "$S < 8\\,300$",
+        "$S \\le 8\\,300$",
+        "$S > 8\\,300$",
+        "$S \\ge 8\\,300$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Isi padu, $V$, gas berubah secara langsung dengan suhu, $T$ dan secara songsang dengan tekanan, $P$. Diberi isi padu gas ialah 225 cm³ apabila suhu dan tekanan gas masing-masing ialah 300 K dan 100 N cm⁻². Hitung isi padu gas, dalam cm³, apabila suhu menurun ke 270 K dan tekanan gas ialah 150 N cm⁻².\nThe volume, $V$, of a gas varies directly as the temperature, $T$ and inversely as the pressure, $P$. Given that the volume of the gas is 225 cm³ when the temperature and pressure of the gas are 300 K and 100 N cm⁻² respectively. Calculate the volume of the gas, in cm³, when the temperature drops to 270 K and the pressure of the gas is 150 N cm⁻².",
+      "choices": [
+        "166.67",
+        "135.00",
+        "303.75",
+        "375.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 2 menunjukkan sebuah segi tiga sama sisi, $QRU$ dan dua buah segi empat sama, $PQUV$ dan $RSTU$.\nDiagram 2 shows an equilateral triangle, $QRU$ and two squares, $PQUV$ and $RSTU$.\n\nDiberi luas $PQUV$ ialah 36 cm², hitung perbezaan luas antara segi empat sama, $RSTU$ dan segi tiga sama sisi $QRU$.\nGiven area of $PQUV$ is 36 cm², calculate the difference in area between square, $RSTU$ and equilateral triangle, $QRU$.",
+      "choices": [
+        "5.20",
+        "18.00",
+        "20.41",
+        "27.51"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Dalam Rajah 3, garis $QST$ adalah garis lurus manakala $PQ$ dan $RS$ adalah garis selari. Diberi bahawa $\\angle PQR$ dan $\\angle RQS$ adalah kongruen.\nIn Diagram 3, line $QST$ is a straight line while $PQ$ and $RS$ are parallel lines. Given that $\\angle PQR$ and $\\angle RQS$ are congruent.\n\nHitung nilai $x + y + z$.\nCalculate the value of $x + y + z$.",
+      "choices": [
+        "78",
+        "112",
+        "136",
+        "204"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Diberi harga sebuah kamera sebelum cukai jualan 10% dikenakan ialah RM5 490. Hitung harga jualan kamera selepas dikenakan cukai tersebut.\nGiven the price of a camera before 10% sales tax is RM5 490. Calculate the selling price of camera after the tax is imposed.",
+      "choices": [
+        "RM6 039",
+        "RM6 093",
+        "RM6 390",
+        "RM6 930"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Diberi persamaan linear serentak $mx + 12y = 9$ dan $nx = 5 + 4y$ tidak mempunyai penyelesaian. Ungkapkan $m$ dalam sebutan $n$.\nGiven that the simultaneous linear equations $mx + 12y = 9$ and $nx = 5 + 4y$ have no solution. Express $m$ in terms of $n$.",
+      "choices": [
+        "$m = -3n$",
+        "$m = -\\frac{1}{3}n$",
+        "$m = 3n$",
+        "$m = 48n$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 14,
+      "stem": "Dalam Rajah 4, $ABCD$ dan $EAF$ ialah garis lurus.\nIn Diagram 4, $ABCD$ and $EAF$ are straight lines.\n\nDiberi bahawa $AB = 2AF$, $AF = GC = 10$ cm dan $\\sin m° = \\frac{12}{13}$. Cari nilai bagi $\\cos n°$.\nGiven that $AB = 2AF$, $AF = GC = 10$ cm and $\\sin m° = \\frac{12}{13}$. Find the value of $\\cos n°$.",
+      "choices": [
+        "$-\\frac{4}{5}$",
+        "$-\\frac{3}{5}$",
+        "$\\frac{3}{5}$",
+        "$\\frac{4}{5}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan dua bulatan yang sama saiz. $PJR$ ialah tangen sepunya kepada kedua-dua bulatan itu. $HJN$ dan $LJK$ ialah garis lurus.\nDiagram 5 shows two circles with same size. $PJR$ is a common tangent for both circles. $HJN$ and $LJK$ are straight lines.\n\nDiberi $\\angle JLM = 32°$, cari nilai $x$.\nGiven that $\\angle JLM = 32°$, find the value of $x$.",
+      "choices": [
+        "60",
+        "64",
+        "92",
+        "120"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Tinggi Shimi, Aien dan Midah masing-masing ialah $10100001_2$ cm, $231_8$ cm dan $1123_5$ cm. Hitung purata ketinggian mereka, dalam cm.\nHeight of Shimi, Aien and Midah are $10100001_2$ cm, $231_8$ cm and $1123_5$ cm respectively. Calculate the average height of them, in cm.",
+      "choices": [
+        "153",
+        "159",
+        "161",
+        "163"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 6 menunjukkan corak bagi kertas dinding yang akan ditampal di sebuah dinding.\nDiagram 6 shows the pattern for wallpaper that will be pasted on a wall.\n\nApakah yang dapat anda simpulkan berdasarkan kepada corak kertas dinding tersebut?\nWhat can you conclude based on the pattern of the wallpaper?",
+      "choices": [
+        "Isometri / Isometry",
+        "Kongruen / Congruent",
+        "Serupa / Similar",
+        "Teselasi / Tessellation"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 7 ialah sebuah gambar rajah Venn yang menunjukkan bilangan murid bagi set semesta, $\\xi = \\{$murid-murid Tingkatan 5A$\\}$, set $H = \\{$ahli Persatuan Sejarah$\\}$ dan set $M = \\{$ahli Persatuan Matematik$\\}$.\nDiagram 7 is a Venn diagram showing the number of pupils for the universal set, $\\xi = \\{$Form 5A pupils$\\}$, set $H = \\{$History Society members$\\}$ and set $M = \\{$Mathematics Society members$\\}$.\n\nDiberi $n(\\xi) = 32$, 8 orang murid adalah ahli bagi kedua-dua Persatuan Sejarah dan Persatuan Matematik. Bilangan ahli Persatuan Matematik adalah dua kali ganda bilangan ahli Persatuan Sejarah. Jika 4 orang murid bukan ahli daripada kedua-dua persatuan, cari bilangan murid yang menjadi ahli Persatuan Sejarah sahaja.\nGiven $n(\\xi) = 32$, 8 pupils are members of both the History Society and the Mathematics Society. The number of Mathematics Society members is twice the number of History Society members. If 4 pupils are not members of either society, find the number of pupils who are members of the History Society only.",
+      "choices": [
+        "4",
+        "8",
+        "12",
+        "16"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Jadual 2 ialah jadual kekerapan longgokan yang menunjukkan bilangan pen yang dimiliki oleh murid tingkatan 5 Amanah.\nTable 2 is a cumulative frequency table which shows the number of pens owned by students of 5 Amanah.\n\nJika mod ialah 1, nyatakan satu nilai yang mungkin bagi $x$.\nIf the mode is 1, state one possible value of $x$.",
+      "choices": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Sara menyimpan sebanyak RM10 000 pada 1 Disember 2018 di sebuah bank dengan kadar faedah 4% setahun. Selepas $n$ tahun, jumlah simpanannya ialah $10\\,000(1.04)^n$. Hitung jumlah simpanannya, dalam RM terdekat, pada 1 Disember 2024.\nSara deposited RM10 000 in a bank on 1st December 2018 with an interest rate of 4% per annum. After $n$ years, the total amount of her savings is $10\\,000(1.04)^n$. Calculate the total amount of her savings, to the nearest RM, on 1st December 2024.",
+      "choices": [
+        "12 166",
+        "12 167",
+        "12 653",
+        "12 654"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 8 menunjukkan plot batang-dan-daun bagi markah ujian Matematik yang diambil oleh sekumpulan murid kelas 4S2.\nDiagram 8 shows a stem-and-leaf plot of the Mathematics test marks of a group of pupils in class 4S2.\n\nMurid yang mendapat selebih-lebihnya 80 markah perlu menghadiri kelas pemulihan. Hitung peratus murid yang tidak perlu menghadiri kelas pemulihan.\nPupils who score at most 80 marks need to attend remedial classes. Calculate the percentage of pupils who do not need to attend the remedial classes.",
+      "choices": [
+        "44%",
+        "48%",
+        "52%",
+        "56%"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Rajah 9 menunjukkan garis lurus $OP$ selari dengan garis lurus $QR$.\nDiagram 9 shows straight line $OP$ is parallel to straight line $QR$.\n\nTentukan pintasan-$x$ bagi garis $QR$.\nDetermine the $x$-intercept of line $QR$.",
+      "choices": [
+        "$-9$",
+        "$-6$",
+        "$-3$",
+        "3"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Diberi bahawa $\\begin{pmatrix} 4 \\\\ m \\end{pmatrix}\\begin{pmatrix} n & -2 \\end{pmatrix} = \\begin{pmatrix} 20 & -8 \\\\ -15 & 6 \\end{pmatrix}$, cari nilai $m + n$.\nGiven that $\\begin{pmatrix} 4 \\\\ m \\end{pmatrix}\\begin{pmatrix} n & -2 \\end{pmatrix} = \\begin{pmatrix} 20 & -8 \\\\ -15 & 6 \\end{pmatrix}$, find the value of $m + n$.",
+      "choices": [
+        "$-2$",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 10 menunjukkan sebuah graf jarak-masa bagi perjalanan Azman dari rumah ke tempat kerjanya.\nDiagram 10 shows a distance-time graph of the route from Azman's house to his working place.\n\nSetiap pagi, Azman akan berhenti selama setengah jam di sebuah gerai makan untuk bersarapan. Jika laju purata perjalanan Azman ke tempat kerja ialah 60 km j⁻¹, tentukan nilai $t$.\nEvery morning, Azman stops for half an hour at a food stall for breakfast. If the average speed of Azman's journey to work is 60 km h⁻¹, determine the value of $t$.",
+      "choices": [
+        "0710",
+        "0720",
+        "0730",
+        "0740"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 11 menunjukkan dua garis lurus $x = 2y$ dan $y = -\\frac{2}{5}x + 4$ yang dilukis pada suatu satah Cartes.\nDiagram 11 shows two straight lines $x = 2y$ and $y = -\\frac{2}{5}x + 4$ which are drawn on a Cartesian plane.\n\nRantau manakah yang memuaskan ketaksamaan $x \\ge 2y$ dan $y > -\\frac{2}{5}x + 4$?\nWhich region satisfies the inequalities $x \\ge 2y$ and $y > -\\frac{2}{5}x + 4$?",
+      "choices": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Diberi bahawa $y$ berubah secara langsung dengan kuasa tiga $x$. Antara jadual berikut, yang manakah mewakili hubungan antara $x$ dan $y$?\nIt is given that $y$ varies directly as the cube of $x$. Which of the following table, represents the relationship between $x$ and $y$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Satu set data mengandungi 20 nombor positif. Diberi bahawa $\\sum(x - \\bar{x})^2 = 800$ dan $\\sum x^2 = 3\\,220$, hitungkan min bagi data tersebut.\nA 11",
+      "choices": [
+        "set of data consists of 20 positive numbers. Given that $\\sum(x - \\bar{x})^2 = 800$ and $\\sum x^2 = 3\\,220$, calculate the mean of the data.",
+        "10",
+        "161",
+        "201"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 12 menunjukkan sebahagian daripada graf bagi suatu fungsi trigonometri.\nDiagram 12 shows parts of the graph of a trigonometric function.\n\nFungsi trigonometri manakah yang mewakili graf di Rajah 12?\nWhich trigonometric function represent the graph in Diagram 12?",
+      "choices": [
+        "$y = 2 \\sin 2x + 1$",
+        "$y = 3 \\sin 2x + 1$",
+        "$y = 2 \\sin 3x + 1$",
+        "$y = 3 \\sin 3x + 1$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 13 menunjukkan sehelai tudung bawal berbentuk segi empat sama $ABCD$ yang dibeli oleh Rosnah. Terdapat dua bulatan, $P$ dan $Q$ yang dilukis pada tudung bawal tersebut.\nDiagram 13 shows a square hijab $ABCD$ purchased by Rosnah. There are two circles, $P$ and $Q$ painted on the hijab.\n\nDiberi luas bulatan $P$ dan bulatan $Q$, masing-masing ialah 1 386 cm² dan 154 cm². Hitung luas, dalam cm², kawasan tidak berlorek.\nGiven that the areas of circle $P$ and circle $Q$ are 1 386 cm² and 154 cm² respectively. Calculate the area, in cm², of the unshaded region.",
+      "choices": [
+        "770",
+        "2 060",
+        "2 830",
+        "3 600"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 14 menunjukkan pelan lantai sebuah tanah yang hendak dijadikan kawasan parkir, dilukis dengan skala 1 : 200. Kawasan berwarna putih merupakan kawasan laluan iaitu kawasan larangan parkir.\nDiagram 14 shows the floor plan of a piece of land to be made into a parking area, drawn to a scale of 1 : 200. The white area is a lane where parking is not allowed.\n\nPemilik tanah berhasrat membuat kotak parkir dengan dimensi 2.5 m × 5 m per kotak dan akan mengenakan bayaran parkir sebanyak RM3.00 per jam bagi setiap kenderaan. Hitung kutipan bayaran parkir maksimum, dalam RM, yang boleh diperoleh dalam satu jam.\nThe landowner wants to make parking bays measuring 2.5 m × 5 m each and will charge RM3.00 per hour for each vehicle. Calculate the maximum parking collection, in RM, that can be obtained in one hour.",
+      "choices": [
+        "39",
+        "42",
+        "78",
+        "102"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 15 menunjukkan sebuah heksagon sekata $RSTUVW$.\nDiagram 15 shows a regular hexagon $RSTUVW$.\n\nLokus $J$ ialah satu titik yang bergerak dengan jarak sentiasa sama dari garis $RS$ dan garis $RW$. Lokus $K$ ialah satu titik yang bergerak dengan jarak sentiasa sama dari titik $S$ dan titik $U$. Antara yang berikut, yang manakah benar bagi lokus $J$ dan lokus $K$?\nThe locus $J$ is a point that moves such that it is always equidistant from line $RS$ and line $RW$. The locus $K$ is a point that moves such that it is always equidistant from point $S$ and point $U$. Which of the following is true for locus $J$ and locus $K$?",
+      "choices": [
+        "Lokus / Locus $J$: garis / line $RU$; Lokus / Locus $K$: garis / line $TR$",
+        "Lokus / Locus $J$: garis / line $RU$; Lokus / Locus $K$: garis / line $TW$",
+        "Lokus / Locus $J$: garis / line $TV$; Lokus / Locus $K$: garis / line $UW$",
+        "Lokus / Locus $J$: garis / line $TW$; Lokus / Locus $K$: garis / line $ST$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 16 ialah gambar rajah Venn yang menunjukkan set $P$, set $Q$ dan set $R$ dengan keadaan set semesta, $\\xi = P \\cup Q \\cup R$.\nDiagram 16 is a Venn diagram showing set $P$, set $Q$ and set $R$ such that the universal set, $\\xi = P \\cup Q \\cup R$.\n\nAntara yang berikut, yang manakah mewakili kawasan berlorek?\nWhich of the following represents the shaded area?",
+      "choices": [
+        "$P \\cap R \\cup Q$",
+        "$P \\cap R \\cap Q'$",
+        "$P \\cap Q' \\cup R$",
+        "$Q' \\cap R \\cup P$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Ridwan membeli sebuah kereta bernilai RM70 000 secara kredit. Dia telah membuat bayaran wang pendahuluan sebanyak RM7 000 dan bayaran ansuran bulanan bagi pinjamannya ialah RM793.33. Jika kadar faedah yang dikenakan oleh bank ialah 4% setahun, berapa tahunkah Ridwan perlukan untuk membuat bayaran balik kepada bank?\nRidwan bought a car worth RM70 000 on credit. He has paid RM7 000 as down payment and the monthly instalment for his loan is RM793.33. If the interest rate charged by the bank is 4% per annum, how many years does Ridwan need to make the payment to the bank?",
+      "choices": [
+        "3",
+        "7",
+        "9",
+        "10"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 34,
+      "stem": "Suzie bekerja sebagai jururawat di sebuah klinik. Gaji bersihnya sebulan ialah RM $X$. Dia menyimpan 10% daripada gaji bersihnya setiap bulan sebagai simpanan tetap bulanan. Anggaran perbelanjaan bulanannya adalah seperti dalam Jadual 3.\nSuzie works as a nurse at a clinic. Her monthly net salary is RM $X$. She saves 10% of her monthly net salary as a fixed monthly saving. Her estimated monthly expenses are as in Table 3.\n\nCari nilai $X$ jika lebihan pendapatan ialah RM2 030.\nFind the value of $X$ if the surplus of income is RM2 030.",
+      "choices": [
+        "3 500",
+        "4 000",
+        "6 000",
+        "5 500"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Satu huruf dipilih secara rawak daripada perkataan \"BIOLOGI\". Hitung kebarangkalian memilih satu huruf vokal atau satu huruf G.\nA $\\frac{4}{3}$",
+      "choices": [
+        "letter is chosen at random from the word \"BIOLOGI\". Calculate the probability of choosing a vowel or a letter G.",
+        "$\\frac{1}{4}$",
+        "$\\frac{4}{7}$",
+        "$\\frac{5}{7}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 17 menunjukkan pelan, dongakan depan dan dongakan sisi sebuah pepejal $Z$.\nDiagram 17 shows a plan, front and side elevations of a solid $Z$.\n\nDiberi luas bulatan ialah 38.5 cm². Menggunakan $\\pi = \\frac{22}{7}$, hitung jumlah luas permukaan, dalam cm², pepejal $Z$.\nGiven that the area of the circle is 38.5 cm². Using $\\pi = \\frac{22}{7}$, calculate the total surface area, in cm², of solid $Z$.",
+      "choices": [
+        "368.5",
+        "407.0",
+        "577.5",
+        "654.5"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 18 menunjukkan dua batang tiang tegak $AB$ dan $EDC$ yang terletak pada suatu permukaan mengufuk. Jarak di antara titik $B$ dan $C$ ialah 4 cm.\nDiagram 18 shows two vertical poles $AB$ and $EDC$ on a horizontal plane. The distance between point $B$ and $C$ is 4 cm.\n\nDiberi sudut dongak $D$ dan $E$ dari $A$ masing-masing ialah 30° dan 60°. Hitung panjang $AE$, dalam cm.\nGiven the angle of elevation of $D$ and $E$ from $A$ are 30° and 60° respectively. Calculate the length of $AE$, in cm.",
+      "choices": [
+        "$\\frac{4}{\\sqrt{3}}$",
+        "$4\\sqrt{3}$",
+        "5",
+        "8"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 19 menunjukkan sebuah oktagon sekata $PQRSTUVW$. Sisi empat $QRSO$ adalah imej kepada sisi empat $VWPO$ di bawah suatu transformasi $\\mathbf{M}$.\nDiagram 19 shows a regular octagon $PQRSTUVW$. Quadrilateral $QRSO$ is the image of quadrilateral $VWPO$ under a transformation $\\mathbf{M}$.\n\nNyatakan transformasi $\\mathbf{M}$.\nState the transformation of $\\mathbf{M}$.",
+      "choices": [
+        "Pantulan pada garis $QOU$ / Reflection on the line $QOU$",
+        "Pantulan pada garis $POT$ / Reflection on the line $POT$",
+        "Putaran 45° ikut arah jam pada pusat $O$ / A rotation of 45° clockwise at centre $O$",
+        "Putaran 135° ikut arah jam pada pusat $O$ / A rotation of 135° clockwise at centre $O$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Diberi $P(-2, 5)$, $Q$ dan $R(7, 2)$ adalah segaris dengan keadaan $PQ : PR = 1 : 2$. Cari koordinat $Q$.\nGiven $P(-2, 5)$, $Q$ and $R(7, 2)$ are collinear such that $PQ : PR = 1 : 2$. Find the coordinate of $Q$.",
+      "choices": [
+        "$(0, 6)$",
+        "$\\left(\\frac{5}{2}, \\frac{7}{2}\\right)$",
+        "$\\left(\\frac{7}{2}, \\frac{5}{2}\\right)$",
+        "$(5, 3)$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 40,
+      "stem": "Jadual 4 menunjukkan taburan kekerapan longgokan bagi markah sekumpulan murid dalam suatu ujian Matematik. Diberi bahawa markah yang diperoleh sekurang-kurangnya 20 markah.\nTable 4 shows the cumulative frequency distribution of marks for a group of students in a Mathematics test. Given that the marks obtained are at least 20 marks.\n\nHitung min.\nCalculate the mean.",
+      "choices": [
+        "56.25",
+        "56.52",
+        "72.58",
+        "281.25"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-selangor-set-1-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

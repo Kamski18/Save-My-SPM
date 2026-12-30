@@ -124,6 +124,7 @@ export default function NoteActions({ rootRef, subjectSlug, chapterSlug, topic, 
       chapter: chapterSlug,
       topic: topic.id,
       title: topic.title,
+      titleBm: topic.titleBm,
       text: menu.text,
       occurrence: menu.occurrence,
     })

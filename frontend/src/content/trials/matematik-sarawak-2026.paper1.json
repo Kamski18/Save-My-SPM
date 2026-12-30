@@ -1,0 +1,532 @@
+{
+  "id": "matematik-sarawak-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Harga tiket dewasa untuk menyaksikan perlawanan badminton antara Pasukan $A$ dan Pasukan $B$ ialah $1043_5$. Apakah nilai harga tiket tersebut dalam asas 10?\nThe price of an adult ticket to watch the badminton match between Team $A$ and Team $B$ is $1043_5$. What is the value of the ticket price in base 10?",
+      "choices": [
+        "$143$",
+        "$146$",
+        "$148$",
+        "$155$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Ungkapkan $\\dfrac{2^6 \\times 4^3}{8^2}$ dalam bentuk $2^n$.\nExpress $\\dfrac{2^6 \\times 4^3}{8^2}$ in the form of $2^n$.",
+      "choices": [
+        "$2^4$",
+        "$2^5$",
+        "$2^6$",
+        "$2^7$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 3 menunjukkan sebuah bulatan dengan lengkok $AB$, $BC$ dan $AC$.\nDiagram 3 shows a circle with arcs $AB$, $BC$ and $AC$.\n\nDiberi panjang lilitan bulatan ialah $188500 \\times 10^{-5}$ cm. Hitung panjang lengkok $AC$, dalam m.\nGiven the circumference of the circle is $188500 \\times 10^{-5}$ cm. Calculate the length of arc $AC$, in m.",
+      "choices": [
+        "$10.15 \\times 10^{-1}$",
+        "$9.61 \\times 10^{-1}$",
+        "$8.15 \\times 10^{-3}$",
+        "$7.20 \\times 10^{-3}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q3.webp",
+        "alt": "Diagram for Question 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Sebuah taman rekreasi berbentuk segi empat tepat mempunyai panjang $(x + 3)$ m dan lebar $(x - 1)$ m. Jika luas taman itu ialah 60 m², cari nilai $x$.\nA $5$",
+      "choices": [
+        "rectangular recreation park has length $(x + 3)$ m and width $(x - 1)$ m. If the area of the park is 60 m², find the value of $x$.",
+        "$7$",
+        "$9$",
+        "$12$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Diberi satu fungsi kuadratik $f(x) = 2x^2 - 8x + 5$, tentukan titik minimum bagi fungsi tersebut.\nGiven a quadratic function $f(x) = 2x^2 - 8x + 5$, determine the minimum point of the function.",
+      "choices": [
+        "$(-2, -3)$",
+        "$(-2, 3)$",
+        "$(2, -5)$",
+        "$(2, -3)$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 6,
+      "stem": "Antara pernyataan majmuk berikut, yang manakah adalah **benar**?\nWhich of the following compound statements is **true**?",
+      "choices": [
+        "$2^3 = 6$ atau / or $\\sqrt{81} = 9$.",
+        "$5^0 = 0$ atau / or $\\sqrt[3]{-8} = 2$.",
+        "$2^{-3} = -8$ atau / or $3^2 = 6$.",
+        "$\\sqrt{2}$ ialah nombor nisbah atau $5^2 = 10$. / $\\sqrt{2}$ is a rational number or $5^2 = 10$."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Diberi satu implikasi berikut:\nGiven an implication as follow:\n\n> Jika $x$ ialah nombor perdana, maka $x$ hanya mempunyai dua faktor.\n> *If $x$ is a prime number, then $x$ has only two factors.*\n\nTentukan akas bagi implikasi seperti berikut.\nDetermine the converse of the implication.",
+      "choices": [
+        "Jika $x$ tidak mempunyai dua faktor, maka $x$ bukan nombor perdana. / If $x$ does not have two factors, then $x$ is not a prime number.",
+        "Jika $x$ hanya mempunyai dua faktor, maka $x$ ialah nombor perdana. / If $x$ has only two factors, then $x$ is a prime number.",
+        "Jika $x$ bukan nombor perdana, maka $x$ tidak mempunyai dua faktor. / If $x$ is not a prime number, then $x$ does not have two factors.",
+        "Jika $x$ hanya mempunyai dua faktor, maka $x$ bukan nombor perdana. / If $x$ has only two factors, then $x$ is not a prime number."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 8 menunjukkan jarak bagi pergerakan Susan dari Bandar A ke Bandar C. Susan bergerak dengan kadar 45 km dalam masa setengah jam. Diberi nisbah kelajuan Susan kepada kelajuan John ialah $3 : 4$.\nDiagram 8 shows the distance travelled by Susan from Town A to Town C. Susan travels at a rate of 45 km in half an hour. Given that the ratio of Susan's speed to John's speed is $3 : 4$.\n\nHitung masa yang diperlukan untuk John bergerak dari Bandar A ke Bandar C.\nCalculate the time required for John to travel from Town A to Town C.",
+      "choices": [
+        "1 jam 3 minit / 1 hour 3 minutes",
+        "1 jam 8 minit / 1 hour 8 minutes",
+        "1 jam 18 minit / 1 hour 18 minutes",
+        "1 jam 30 minit / 1 hour 30 minutes"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Diberi set semesta, $\\xi = P \\cup Q \\cup R$. Antara yang berikut, yang manakah mewakili kawasan berlorek $(P \\cup Q) \\cap R'$?\nGiven the universal set, $\\xi = P \\cup Q \\cup R$. Which of the following represents the shaded region $(P \\cup Q) \\cap R'$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 10 menunjukkan gambar rajah Venn dengan set semesta, $\\xi = \\{$murid tingkatan lima$\\}$, set $M = \\{$murid mengambil Matematik$\\}$ dan set $S = \\{$murid mengambil Sains$\\}$.\nDiagram 10 shows a Venn diagram with universal set, $\\xi = \\{$form five students$\\}$, set $M = \\{$students taking Mathematics$\\}$ and set $S = \\{$students taking Science$\\}$.\n\nDiberi $n(\\xi) = 50$, $n(M) = 30$, $n(S) = 25$ dan $n(M \\cap S) = 12$. Cari bilangan murid yang **tidak** mengambil mana-mana mata pelajaran tersebut.\nGiven $n(\\xi) = 50$, $n(M) = 30$, $n(S) = 25$ and $n(M \\cap S) = 12$. Find the number of students who **do not** take any of those subjects.",
+      "choices": [
+        "$7$",
+        "$13$",
+        "$18$",
+        "$43$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Satu rangkaian paip bekalan air yang menyambungkan lima kawasan perumahan $P$, $Q$, $R$, $S$, dan $T$ dimodelkan. Graf tersebut mempunyai ciri-ciri berikut:\n\n- Satu gelung di kawasan $P$. / *A loop at area $P$.*\n- Berbilang tepi yang menyambungkan kawasan $Q$ dan $R$. / *Multiple edges connecting area $Q$ and $R$.*\n- Tepi yang menyambungkan $P$ ke $Q$, $R$ ke $S$, $S$ ke $T$ dan $T$ ke $P$. / *Edges connecting $P$ to $Q$, $R$ to $S$, $S$ to $T$ and $T$ to $P$.*\n\nBerdasarkan maklumat di atas, tentukan bilangan tepi, $n(E)$ dan jumlah darjah, $\\sum d(v)$, bagi graf rangkaian paip tersebut?\nBased on the information above, determine the number of edges, $n(E)$ and the sum of degrees, $\\sum d(v)$, for the pipe network graph?\nA $n(E) = 6$, $\\sum d(v) = 12$",
+      "choices": [
+        "water supply pipe network connecting five residential areas $P$, $Q$, $R$, $S$, and $T$ is modelled. The graph has the following characteristics:",
+        "$n(E) = 7$, $\\sum d(v) = 14$",
+        "$n(E) = 7$, $\\sum d(v) = 7$",
+        "$n(E) = 8$, $\\sum d(v) = 14$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 12 menunjukkan rangkaian kabel elektrik yang menghubungkan lima sub-stesen, $P$, $Q$, $R$, $S$ dan $T$. Pemberat pada setiap tepi mewakili kos pemasangan kabel, dalam RM.\nDiagram 12 shows an electrical cable network connecting five sub-stations, $P$, $Q$, $R$, $S$, and $T$. The weight on each edge represents the installation cost, in RM.\n\nHitung kos minimum untuk menyalurkan elektrik ke semua sub-stesen.\nCalculate the minimum cost to supply electric to all sub-stations.",
+      "choices": [
+        "RM43 000",
+        "RM45 000",
+        "RM48 000",
+        "RM50 000"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 13 menunjukkan kawasan berlorek yang dibatasi oleh dua garis sempadan pada satah Cartes. Kawasan tersebut mewakili had bilangan tiket dewasa, $x$, dan tiket kanak-kanak, $y$, bagi sebuah konsert.\nDiagram 13 shows a shaded region bounded by two boundary lines on a Cartesian plane. The region represents the limit of the number of adult tickets $x$, and child tickets, $y$, for a concert.\n\nAntara sistem ketaksamaan berikut, yang manakah mewakili kawasan berlorek tersebut?\nWhich of the following systems of inequalities represents the shaded region?",
+      "choices": [
+        "$x + y \\leq 100$, $y \\geq 30$",
+        "$x + y \\geq 100$, $y \\geq 30$",
+        "$x + y \\leq 100$, $y > 30$",
+        "$x + y \\geq 100$, $y \\leq 30$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 14 menunjukkan rantau berlorek yang memuaskan tiga ketaksamaan linear bagi pengeluaran $x$ unit Produk A dan $y$ unit Produk B di sebuah kilang.\nDiagram 14 shows the shaded region that satisfies three linear inequalities for the production of $x$ units of Product A and $y$ units of Product B in a factory.\n\nBerdasarkan graf, jika kilang tersebut mengeluarkan 30 unit Produk B, berapakah bilangan maksimum Produk A yang boleh dikeluarkan?\nBased on the graph, if the factory produces 30 units of Product B, what is the maximum number of Product A that can be produced?",
+      "choices": [
+        "$10$",
+        "$50$",
+        "$60$",
+        "$80$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q14.webp",
+        "alt": "Diagram for Question 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 15 menunjukkan graf jarak-masa bagi perjalanan seorang penghantar makanan bermotosikal dari jam 0800 sehingga jam 1145.\nDiagram 15 shows the distance-time graph for the journey of a food delivery rider on a motorcycle from 0800 hour until 1145 hour.\n\nHitung purata laju, dalam km/j, untuk motosikal tersebut bagi keseluruhan perjalanan.\nCalculate the average speed, in km/h, of the motorcycle for the whole journey.",
+      "choices": [
+        "34.8 km/j / 34.8 km/h",
+        "69.6 km/j / 69.6 km/h",
+        "32.0 km/j / 32.0 km/h",
+        "64.0 km/j / 64.0 km/h"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 16 menunjukkan graf laju-masa bagi gerakan sebuah teksi dalam tempoh 60 minit.\nDiagram 16 shows the speed-time graph of the motion of a taxi for a period of 60 minutes.\n\nAntara berikut, yang manakah benar?\nWhich of the following is true?",
+      "choices": [
+        "Nyahpecutan / *Deceleration* $= 100$ km h⁻², jarak dalam 30 minit terakhir / *distance travelled in the last 30 minutes* $= 25$ km",
+        "Nyahpecutan / *Deceleration* $= 100$ km h⁻², jarak dalam 30 minit terakhir / *distance travelled in the last 30 minutes* $= 50$ km",
+        "Nyahpecutan / *Deceleration* $= 200$ km h⁻², jarak dalam 30 minit terakhir / *distance travelled in the last 30 minutes* $= 25$ km",
+        "Nyahpecutan / *Deceleration* $= 200$ km h⁻², jarak dalam 30 minit terakhir / *distance travelled in the last 30 minutes* $= 50$ km"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Diberi satu fungsi kuadratik $f(x) = \\frac{1}{2}x^2 + 3x - 3$, hitung nilai-nilai yang mungkin bagi $x$ apabila $y = 10.5$.\nGiven a quadratic function $y = \\frac{1}{2}x^2 + 3x - 3$, calculate the possible values of $x$ when $y = 10.5$.",
+      "choices": [
+        "$x = 0.8$, $x = -6.8$",
+        "$x = 3$, $x = -9$",
+        "$x = 3.4$, $x = -2.4$",
+        "$x = 4$, $x = -5$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Diberi satu set data mengandungi lima nombor, iaitu $2x$, $4x$, $6x$, $8x$ dan $10x$. Min bagi set data tersebut ialah 6. Hitung sisihan piawai bagi set data tersebut.\nGiven that a set of data consisting five numbers, that are $2x$, $4x$, $6x$, $8x$ and $10x$. The mean for the set of data is 6. Calculate the standard deviation for the set of data.",
+      "choices": [
+        "$2.828$",
+        "$2.882$",
+        "$6.164$",
+        "$6.557$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Sebiji dadu adil dilambung dua kali berturut-turut. Jika hasil tambah skor yang diperoleh daripada kedua-dua dadu tersebut diwakili oleh $X$, hitung kebarangkalian bahawa $X \\leq 3$ atau $X \\geq 10$.\nTwo fair dices are rolled consecutively. If the sum of the scores obtained from the two dices is represented by $X$, calculate the probability that $X \\leq 3$ or $X \\geq 10$.",
+      "choices": [
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{1}{3}$",
+        "$\\dfrac{1}{2}$",
+        "$\\dfrac{3}{4}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 20,
+      "stem": "Sebuah kotak mengandungi 4 biji guli merah, 2 biji guli kuning dan 3 biji guli biru. Dua biji guli dipilih secara rawak daripada kotak itu, satu demi satu tanpa pemulangan. Hitung kebarangkalian bahawa kedua-dua guli yang dipilih berwarna merah.\nA $\\dfrac{1}{36}$",
+      "choices": [
+        "box contains 4 red marbles, 2 yellow marbles and 3 blue marbles. Two marbles are chosen at random from the box, one by one without replacement. Calculate the probability that both marbles selected are red.",
+        "$\\dfrac{1}{12}$",
+        "$\\dfrac{1}{9}$",
+        "$\\dfrac{1}{6}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Bank OBBOR menawarkan kadar faedah 5% setahun untuk simpanan dalam akaun simpanan tetap. Koperasi SK Tobovon menyimpan RM20 000 pada awal tahun 2024. Hitung jumlah faedah yang diperolehi oleh Koperasi SK Tobovon pada akhir tahun 2026 jika faedah dikompaun tiga bulan sekali.\nBank OBBOR offers an interest rate of 5% per annum for savings in a fixed deposit account. Koperasi SK Tobovon deposits RM20 000 at the beginning of the year 2024. Calculate the total interest earned by the Koperasi SK Tobovon at the end of the year 2026 if the interest is compounded every three months.",
+      "choices": [
+        "RM3 207.98",
+        "RM3 215.09",
+        "RM8 225.50",
+        "RM9 000.01"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 22,
+      "stem": "Pendapatan bercukai Rusydi pada tahun 2025 ialah RM35 850. Beliau telah membayar zakat sebanyak RM200 pada tahun tersebut. Jadual 22 menunjukkan kadar cukai pendapatan individu untuk pendapatan bercukai antara RM35 001 dengan RM50 000.\nThe chargeable income of Rusydi in year 2025 was RM35 850. He paid zakat amounting to RM200 in that year. Table 22 shows individual income tax rate for chargeable income between RM35 001 and RM50 000.\n\nHitung cukai pendapatan yang perlu dibayar oleh Rusydi.\nCalculate the income tax to be paid by Rusydi.",
+      "choices": [
+        "RM468.00",
+        "RM652.00",
+        "RM668.00",
+        "RM868.00"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q22.webp",
+        "alt": "Diagram for Question 22"
+      }
+    },
+    {
+      "n": 23,
+      "stem": "Venice ingin mengambil perlindungan insurans untuk keluarganya dan aset peribadinya. Beliau telah memilih tiga jenis polisi dengan manfaat yang berbeza seperti berikut:\nVenice wants to take out insurance coverage for her family and personal assets. She has chosen three types of policies with different benefits as follows:\n\nAntara berikut, yang manakah padanan yang betul bagi jenis insurans yang dipilih Venice?\nWhich of the following is the correct match for the type of insurance purchased by Venice?",
+      "choices": [
+        "Polisi $X$: Insurans hayat / *Life insurance*; Polisi $Y$: Insurans motor / *Motor insurance*; Polisi $Z$: Insurans perubatan dan kesihatan / *Medical and health insurance*",
+        "Polisi $X$: Insurans perubatan dan kesihatan / *Medical and health insurance*; Polisi $Y$: Insurans hayat / *Life insurance*; Polisi $Z$: Insurans motor / *Motor insurance*",
+        "Polisi $X$: Insurans motor / *Motor insurance*; Polisi $Y$: Insurans perubatan dan kesihatan / *Medical and health insurance*; Polisi $Z$: Insurans hayat / *Life insurance*",
+        "Polisi $X$: Insurans hayat / *Life insurance*; Polisi $Y$: Insurans perubatan dan kesihatan / *Medical and health insurance*; Polisi $Z$: Insurans motor / *Motor insurance*"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 24 menunjukkan satu pola nombor.\nDiagram 24 shows a number pattern.\n\n> $0.35, \\ 1.05, \\ 3.15, \\ x, \\ y, \\ 85.05, \\dots$\n\nHitung $1.05 + 3.15 + x + y$.\nCalculate $1.05 + 3.15 + x + y$.",
+      "choices": [
+        "$37.80$",
+        "$42.00$",
+        "$42.35$",
+        "$89.60$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Dalam sebuah kilang pemprosesan makanan, Itamar mendapati bahawa bilangan kotak makanan, $P$ berubah secara songsang dengan punca kuasa dua bilangan pekerja, $Q$ dan secara langsung dengan kuasa dua bahan mentah, $R$. Cari hubungan antara $P$, $Q$ dan $R$.\nIn a food processing factory, Itamar found that the number of food boxes, $P$, varies inversely with the square root of the number of workers, $Q$, and directly with the square of the raw materials, $R$. Find the relationship between $P$, $Q$ and $R$.",
+      "choices": [
+        "$P \\propto \\dfrac{Q^2}{\\sqrt{R}}$",
+        "$P \\propto \\dfrac{\\sqrt{R}}{Q^2}$",
+        "$P \\propto \\dfrac{R^2}{\\sqrt{Q}}$",
+        "$P \\propto \\dfrac{\\sqrt{Q}}{R^2}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 26,
+      "stem": "Diberi bahawa matriks $P$ dengan peringkat $m \\times 3$ dan matriks $Q$ dengan peringkat $3 \\times n$. Jika peringkat hasil darab matriks $P$ dan matriks $Q$ ialah $1 \\times 2$. Tentukan nilai $m$ dan $n$.\nGiven that the matrix $P$ is of order $m \\times 3$ and matrix $Q$ is of order $3 \\times n$. If the order of the product of matrix $P$ and matrix $Q$ is $1 \\times 2$. Determine the values of $m$ and $n$.",
+      "choices": [
+        "$m = 1$, $n = 2$",
+        "$m = 1$, $n = 3$",
+        "$m = 2$, $n = 1$",
+        "$m = 2$, $n = 3$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 27 menunjukkan graf fungsi $y = a \\cos bx + c$.\nDiagram 27 shows the graph of function $y = a \\cos bx + c$.\n\nCari nilai $a$, $b$ dan $c$.\nFind the values of $a$, $b$ and $c$.",
+      "choices": [
+        "$a = 3$, $b = 24$, $c = 9$",
+        "$a = 3$, $b = 30$, $c = 9$",
+        "$a = 4$, $b = 24$, $c = 12$",
+        "$a = 4$, $b = 30$, $c = 12$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Jadual 28 menunjukkan bilangan meja dan kerusi yang dihasilkan oleh Kilang Perabot Berjaya pada bulan Januari dan Februari.\nTable 28 shows the number of tables and chairs produced by Kilang Perabot Berjaya in January and February.\n\n| Bulan / *Month* | Bilangan meja yang dihasilkan / *Number of tables produced* | Bilangan kerusi yang dihasilkan / *Number of chairs produced* |\n| --- | --- | --- |\n| Januari / *January* | 4 100 | 5 000 |\n| Februari / *February* | 4 750 | 4 300 |\n\nJumlah kos penghasilan meja dan kerusi pada Januari dan Februari masing-masing ialah RM428 000 dan RM466 000. Maklumat bilangan dan kos penghasilan tersebut diwakili oleh persamaan matriks berikut, di mana $x$ mewakili kos penghasilan sebuah meja dan $y$ mewakili kos penghasilan sebuah kerusi.\nThe total production cost of tables and chairs in January and February is RM428 000 and RM466 000 respectively. The information regarding the number and production costs is represented by the following matrix equation, where $x$ represents the production cost of a table and $y$ represents the production cost of a chair.\n\n$$\\begin{bmatrix} 4100 & 5000 \\\\ 4750 & 4300 \\end{bmatrix}\\begin{bmatrix} x \\\\ y \\end{bmatrix} = \\begin{bmatrix} 428\\ 000 \\\\ 466\\ 000 \\end{bmatrix}$$\n\nHitung nilai $x$ dan nilai $y$.\nCalculate the values of $x$ and $y$.",
+      "choices": [
+        "$x = 24$, $y = 75$",
+        "$x = 75$, $y = 24$",
+        "$x = 20$, $y = 80$",
+        "$x = 80$, $y = 20$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 29 menunjukkan sebuah bulatan, berpusat di $O$ yang mengandungi sebuah heksagon sekata $ABCDEF$ dan sebuah segi tiga sama sisi $BDF$, dengan semua bucu terletak pada lilitan bulatan tersebut.\nDiagram 29 shows a circle, centered at $O$ containing a regular hexagon $ABCDEF$ and an equilateral triangle $BDF$, where all the vertices lie on the circumference of the circle.\n\nHitungkan nilai untuk $\\angle BFO + \\angle CDF$.\nCalculate the value of $\\angle BFO + \\angle CDF$.",
+      "choices": [
+        "$100°$",
+        "$120°$",
+        "$150°$",
+        "$190°$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 30 menunjukkan dua garis lurus $CD$ dan $EF$ yang dilukis pada suatu satah Cartes. Garis lurus $CD$ melalui titik $(-1, 2)$ dan selari dengan garis lurus $EF$. Diberi persamaan garis lurus $EF$ ialah $y - x = -1$.\nDiagram 30 shows two straight lines $CD$ and $EF$, drawn on a Cartesian plane. The straight line $CD$ passes through the point $(-1, 2)$ and parallel to line $EF$. Given that the equation of the straight line $EF$ is $y - x = -1$.\n\nCari persamaan garis lurus $CD$.\nFind the equation of the straight line $CD$.",
+      "choices": [
+        "$y = -x + 3$",
+        "$y = -x - 3$",
+        "$y = x + 3$",
+        "$y = x - 3$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Ringkaskan:\nSimplify:\n\n$$(3q^3 + pq^2) \\times \\frac{p^2}{q^2(p + 3q)}$$",
+      "choices": [
+        "$\\dfrac{p}{q}$",
+        "$p^2$",
+        "$\\dfrac{p^2}{q}$",
+        "$\\dfrac{p}{q^2}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 32,
+      "stem": "Sofia membeli saham yang bernilai RM25 000. Selepas 3 tahun, dia menjual semua saham tersebut pada harga RM30 000. Jumlah dividen yang diterimanya sepanjang 3 tahun itu ialah RM1 200. Hitung nilai pulangan pelaburan bagi Sofia.\nSofia bought shares worth RM25 000. After 3 years, she sold all the shares at RM30 000. The total dividends she received throughout 3 years is RM1 200. Calculate the return on investment for Sofia.",
+      "choices": [
+        "15.0%",
+        "20.0%",
+        "20.7%",
+        "24.8%"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 33 menunjukkan dua buah pentagon, $J$ dan $L$ yang dilukis pada satah Cartes. Pentagon $L$ ialah imej bagi pentagon $J$ di bawah suatu pembesaran.\nDiagram 33 shows two pentagons, $L$ and $J$ drawn on square grids. Pentagon $L$ is the image of pentagon $J$ under an enlargement.\n\nHitung faktor skala bagi pembesaran tersebut.\nCalculate the scale factor of the enlargement.",
+      "choices": [
+        "$\\dfrac{1}{2}$",
+        "$2$",
+        "$-2$",
+        "$-\\dfrac{1}{2}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Rajah 34 menunjukkan titik $B$ yang dilukis pada satah Cartes.\nDiagram 34 shows point $B$ that is drawn on a Cartesian plane.\n\nDiberi bahawa:\nGiven that:\n\n- $\\mathbf{P}$ = Putaran $90°$ ikut arah jam pada pusat $(3, 4)$ / *Clockwise rotation of $90°$ about the centre $(3, 4)$*\n- $\\mathbf{Q}$ = Pantulan pada garis $y = 3$ / *Reflection in the line $y = 3$*\n\nHuraikan selengkapnya satu penjelmaan tunggal yang memetakan titik $B$ kepada imejnya, setara dengan gabungan transformasi $\\mathbf{QP}$.\nDescribe in full a single transformation which mapped point $B$ to its image, equivalent to the combined transformation $\\mathbf{QP}$.",
+      "choices": [
+        "Translasi / Translation $\\begin{pmatrix} 5 \\\\ -7 \\end{pmatrix}$",
+        "Translasi / Translation $\\begin{pmatrix} -7 \\\\ 5 \\end{pmatrix}$",
+        "Translasi / Translation $\\begin{pmatrix} -3 \\\\ -1 \\end{pmatrix}$",
+        "Translasi / Translation $\\begin{pmatrix} -1 \\\\ -3 \\end{pmatrix}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Dalam Rajah 35, $PQR$ ialah tangen kepada bulatan $TQS$ berpusat $O$, di $Q$.\nIn Diagram 35, $PQR$ is the tangent to the circle $TQS$ with centre $O$, at $Q$.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$15°$",
+        "$25°$",
+        "$35°$",
+        "$75°$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Peter ingin memasang sebuah tangki air di halaman rumahnya untuk menyimpan air bagi tujuan kecemasan. Tangki air tersebut adalah gabungan silinder dan hemisfera seperti yang ditunjukkan pada Rajah 36.\nPeter wants to install a water tank in his yard to store water for emergency purposes. The water tank is a combination of cylinder and hemisphere as shown in Diagram 36.\n\nDiberi bahawa jejari tangki air, $r = 7$ cm dan tinggi bahagian silinder ialah 20 cm. Hitung jumlah isipadu tangki air tersebut. $\\left[\\text{Gunakan } \\pi = \\frac{22}{7}\\right]$\nGiven that the radius of the water tank, $r = 7$ cm and the height of the cylinder part is 20 cm. Calculate the total volume of the water tank. $\\left[\\text{Use } \\pi = \\frac{22}{7}\\right]$",
+      "choices": [
+        "$3\\ 080.67$ cm³",
+        "$3\\ 590.67$ cm³",
+        "$3\\ 798.67$ cm³",
+        "$4\\ 312.67$ cm³"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 37 menunjukkan maklumat bagi lokus $E$ dan lokus $F$. Diberi bahawa lokus $E$ ialah satu titik yang bergerak dengan keadaan $EP = EQ$ dan lokus $F$ ialah satu titik yang bergerak dengan jarak tetap 5 unit dari titik $R$.\nDiagram 37 shows information for locus $E$ and locus $F$. Given that locus $E$ is a point that moves with the condition $EP = EQ$ and locus $F$ is a point that moves at a constant distance of 5 units from point $R$.\n\nAntara berikut, yang manakah merupakan titik persilangan bagi lokus $E$ dan lokus $F$?\nWhich of the following is the point of intersection of locus $E$ and locus $F$?",
+      "choices": [
+        "$W$",
+        "$X$",
+        "$Y$",
+        "$Z$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 38 menunjukkan pelan, dongakan hadapan dan dongakan sisi bagi sebuah pepejal.\nDiagram 38 shows the plan, front elevation and side elevation of a solid.\n\nAntara berikut, yang manakah menunjukkan pepejal yang betul berdasarkan Rajah 38?\nWhich of the following shows the correct solid based on Diagram 38?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-sarawak-2026/q38.webp",
+        "alt": "Diagram for Question 38"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-sarawak-2026/q38-2.webp",
+          "alt": "Diagram for Question 38"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "stem": "Sebuah pelan bilik darjah yang berbentuk segi empat tepat dilukis dengan menggunakan skala $1 : 500$. Panjang bilik darjah tersebut pada pelan itu ialah 4 cm. Hitung panjang sebenar bilik darjah tersebut.\nA 1 600 cm",
+      "choices": [
+        "rectangular classroom plan is drawn using a scale of $1 : 500$. The length of the classroom on the plan is 4 cm. Calculate the actual length of the classroom.",
+        "1 800 cm",
+        "2 000 cm",
+        "2 300 cm"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Diberi bahawa $t = 2\\pi\\sqrt{\\dfrac{h}{g}}$. Ungkapkan $h$ dalam sebutan $t$, $\\pi$ dan $g$.\nGiven that $t = 2\\pi\\sqrt{\\dfrac{h}{g}}$. Express $h$ in terms of $t$, $\\pi$ and $g$.",
+      "choices": [
+        "$h = \\dfrac{t^2 g}{4\\pi^2}$",
+        "$h = \\dfrac{tg}{2\\pi}$",
+        "$h = \\dfrac{t^2 g}{2\\pi}$",
+        "$h = \\left(\\dfrac{tg}{2\\pi}\\right)^2$"
+      ],
+      "answer": 0
+    }
+  ]
+}

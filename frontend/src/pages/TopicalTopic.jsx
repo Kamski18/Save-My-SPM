@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { BookOpen, RotateCw } from 'lucide-react'
 import TopicalStudy from '../components/trials/topical-study'
-import { formLabelOf } from '../components/trials/topic-form'
+import { loadFigureSizes } from '../components/trials/paper-figure'
+import { formLabelOf, topicName } from '../components/trials/topic-form'
 import PageHeader, { BackLink, PageMessage } from '../components/ui/page-header'
 import { getTrial, loadTrialPaper, trialSubjectName } from '../content/trials'
 import {
@@ -33,7 +34,7 @@ export default function TopicalTopic() {
     setData(null)
     setError(false)
 
-    Promise.all(
+    const papers = Promise.all(
       topic.sources.map((source) =>
         Promise.all([
           loadTrialPaper(source.trialId, 'paper-1'),
@@ -47,7 +48,8 @@ export default function TopicalTopic() {
         })),
       ),
     )
-      .then((sources) => {
+    Promise.all([papers, loadFigureSizes()])
+      .then(([sources]) => {
         if (alive) setData(sources)
       })
       .catch(() => {
@@ -72,18 +74,18 @@ export default function TopicalTopic() {
     )
   }
 
-  const subject = trialSubjectName(getTrial(topic.sources[0].trialId).subject)
-  const papers = `/trials?subject=${encodeURIComponent(subject)}&view=topic`
+  const raw = getTrial(topic.sources[0].trialId).subject
+  const papers = `/trials?subject=${encodeURIComponent(trialSubjectName(raw))}&view=topic`
   const total = topicQuestionCount(topic)
 
   return (
     <div className="page-in">
       <PageHeader
-        subject={subjectId(subject)}
-        title={topic.title}
+        subject={subjectId(raw)}
+        title={topicName(topic, lang)}
         back={
           <BackLink to={papers}>
-            {subjectName(subject, lang)}, {formLabelOf(topic.form, lang)}
+            {subjectName(raw, lang)}, {formLabelOf(topic.form, lang)}
           </BackLink>
         }
       >
@@ -98,7 +100,7 @@ export default function TopicalTopic() {
         </div>
       </PageHeader>
 
-      <main id="topical-start" className="page-container-narrow pb-14 pt-6 sm:pt-8">
+      <div id="topical-start" className="page-container-narrow pb-14 pt-6 sm:pt-8">
         {error ? (
           <div role="alert">
             <h2 className="title-section">{t('topical_loadFailed')}</h2>
@@ -120,7 +122,7 @@ export default function TopicalTopic() {
             <TopicalStudy topic={topic} sources={data} />
           </div>
         )}
-      </main>
+      </div>
     </div>
   )
 }

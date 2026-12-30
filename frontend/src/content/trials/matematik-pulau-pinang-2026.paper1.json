@@ -1,0 +1,504 @@
+{
+  "id": "matematik-pulau-pinang-2026",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Rajah 1 menunjukkan rajah anak panah antara set $A$ dan set $B$.\nDiagram 1 shows an arrow diagram between set $A$ and set $B$.\n\nAntara berikut, pasangan tertib manakah mewakili Rajah 1?\nWhich of the following ordered pairs represent Diagram 1?",
+      "choices": [
+        "$\\{(0, 1), (1, 2), (2, 3), (3, 4)\\}$",
+        "$\\{(0, 0), (1, 2), (2, 4), (3, 6)\\}$",
+        "$\\{(0, 1), (1, 2), (2, 3)\\}$",
+        "$\\{(0, 0), (1, 2), (2, 4)\\}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q1.webp",
+        "alt": "Diagram for Question 1"
+      }
+    },
+    {
+      "n": 2,
+      "stem": "Faktorkan selengkapnya $(2w - 3)^2 + 17w - 18$.\nFactorise completely $(2w - 3)^2 + 17w - 18$.",
+      "choices": [
+        "$(4w + 9)(w + 1)$",
+        "$(4w + 9)(w - 1)$",
+        "$(4w - 9)(w + 1)$",
+        "$(4w - 9)(w - 1)$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Sebuah kolam renang mudah alih berukuran $305$ cm $\\times$ $183$ cm $\\times$ $56$ cm. Hitung isi padu maksimum air yang boleh diisi, dalam m$\\ell$, betul kepada empat angka bererti.\nA $3\\ 120\\ 000$",
+      "choices": [
+        "portable swimming pool measures $305$ cm $\\times$ $183$ cm $\\times$ $56$ cm. Calculate the maximum volume of water that can be filled, in m$\\ell$, correct to four significant figures.",
+        "$3\\ 125\\ 000$",
+        "$3\\ 125\\ 600$",
+        "$3\\ 126\\ 000$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 4,
+      "stem": "Apakah tiga pandangan utama dalam unjuran ortogon?\nWhat are the three main views in orthogonal projection?",
+      "choices": [
+        "Pandangan atas, pandangan bawah, pandangan condong / Top view, bottom view, oblique view",
+        "Pandangan hadapan, pandangan belakang, pandangan bawah / Front view, back view, bottom view",
+        "Pandangan hadapan, pandangan pelan, pandangan sisi / Front view, plan view, side view",
+        "Pandangan pelan, pandangan condong, pandangan sisi / Plan view, oblique view, side view"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Antara berikut, yang manakah benar?\nWhich of the following is true?",
+      "choices": [
+        "$(0.25)^5 = \\dfrac{1}{1\\ 022}$",
+        "$\\left(\\dfrac{2}{4}\\right)^4 = \\dfrac{32}{81}$",
+        "$\\left(1\\dfrac{1}{3}\\right)^3 = \\dfrac{64}{27}$",
+        "$(-5)^4 = 626$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Rajah 2 menunjukkan sebuah segi empat selari $ABCD$ di atas suatu satah Cartes.\nDiagram 2 shows a parallelogram $ABCD$ on a Cartesian plane.\n\nDiberi koordinat titik $B(4, 5)$ dan titik $C(3, 1)$, hitung jarak $D$ dari $B$.\nGiven the coordinates of point $B(4, 5)$ and point $C(3, 1)$, calculate the distance of $D$ from $B$.",
+      "choices": [
+        "$4.11$",
+        "$4.12$",
+        "$5.66$",
+        "$5.67$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Permudahkan ungkapan di bawah.\nSimplify the expression below.\n\n$$\\frac{f}{f + 2} - \\frac{3f - 6}{f^2 - 4}$$",
+      "choices": [
+        "$\\dfrac{f - 3}{f + 2}$",
+        "$\\dfrac{f - 3}{f - 2}$",
+        "$\\dfrac{f + 3}{f + 2}$",
+        "$\\dfrac{f + 3}{f - 2}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 3 menunjukkan dua segi tiga bersudut tegak dengan keadaan $\\triangle ABC$ ialah imej bagi $\\triangle CDE$ di bawah suatu pembesaran. Diberi bahawa $CD = 2DE$ dan faktor skala bagi pembesaran ini ialah $-\\frac{1}{2}$.\nDiagram 3 shows two right-angled triangles where $\\triangle ABC$ is the image of $\\triangle CDE$ under an enlargement. Given that $CD = 2DE$ and the scale factor of the enlargement is $-\\frac{1}{2}$.\n\nHitung luas, bagi $\\triangle ABC$.\nCalculate the area of $\\triangle ABC$.",
+      "choices": [
+        "$3.125$ cm²",
+        "$6.25$ cm²",
+        "$12.5$ cm²",
+        "$25$ cm²"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Marissa membeli kain batik, $x$ dan kain songket, $y$ masing-masing pada harga RM15 dan RM34 setiap helai daripada pemborong. Dia menjual semula kain batik dan kain songket itu secara dalam talian dan mendapat keuntungan 45% daripada setiap helai. Marissa mensasarkan keuntungan tidak kurang daripada RM2 000 setiap minggu. Nyatakan ketaksamaan linear bagi situasi tersebut.\nMarissa bought batik cloth, $x$ and songket cloth, $y$ at the price of RM15 and RM34 each respectively from a wholesaler. He resells the batik cloth and songket cloth online and gets the profit of 45% each. Marissa sets the profit of not less than RM2 000 every week. State the linear inequalities that represents the situation.",
+      "choices": [
+        "$15x + 34y \\geq 2\\ 000$",
+        "$15x + 34y \\leq 2\\ 000$",
+        "$6.75x + 15.3y \\geq 2\\ 000$",
+        "$6.75x + 15.3y \\leq 2\\ 000$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Tentukan jenis hubungan antara masa menyiapkan kerja dengan bilangan pekerja.\nDetermine the type of relationship between the time taken to complete a task and the number of workers.",
+      "choices": [
+        "ubahan bergabung / combined variation",
+        "ubahan langsung / direct variation",
+        "ubahan songsang / inverse variation",
+        "ubahan tercantum / joint variation"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 11,
+      "stem": "Sebuah bot bertolak dari jeti $P$ dan belayar sejauh 12 km ke arah utara. Kemudian, bot itu membelok dan belayar sejauh 5 km ke arah timur sehingga tiba di lokasi $Q$. Berapakah jarak terpendek, dalam km, di antara jeti $P$ dan lokasi $Q$?\nA $7$",
+      "choices": [
+        "boat departs from jetty $P$ and sails 12 km due north. Then, the boat turns and sails 5 km due east until it arrives at location $Q$. What is the shortest distance, in km, between jetty $P$ and location $Q$?",
+        "$13$",
+        "$17$",
+        "$60$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Diberi bahawa $3 - 2m = \\dfrac{1 + m}{n}$. Ungkapkan $m$ dalam sebutan $n$.\nGiven that $3 - 2m = \\dfrac{1 + m}{n}$. Express $m$ in terms of $n$.",
+      "choices": [
+        "$m = \\dfrac{3n + 1}{3}$",
+        "$m = \\dfrac{3n + 1}{1 + 2n}$",
+        "$m = \\dfrac{3n - 1}{1 + 2n}$",
+        "$m = \\dfrac{3n - 1}{3}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 4 menunjukkan graf laju-masa bagi satu zarah dalam tempoh 8 saat.\nDiagram 4 shows a speed-time graph of a particle for a period of 8 seconds.\n\nCari laju purata zarah itu, dalam m s⁻¹, bagi seluruh perjalanan itu.\nFind the average speed, in m s⁻¹, of the particle for the whole journey.",
+      "choices": [
+        "$18$",
+        "$24.75$",
+        "$29.25$",
+        "$36$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Sebuah premis jualan mencatatkan jualan 18 unit jenis $R$, 27 unit jenis $S$ dan 15 unit jenis $T$ yang terjual dalam suatu tempoh. Jika satu unit dipilih secara rawak daripada semua unit tersebut, hitung kebarangkalian bahawa unit yang dipilih **bukan** daripada jenis $R$.\nA $\\dfrac{1}{4}$",
+      "choices": [
+        "sales premises records 18 units of type $R$, 27 units of type $S$ and 15 units of type $T$ sold in a certain period. If one unit of goods is randomly selected from all the units, calculate the probability that the selected unit is **not** of type $R$.",
+        "$\\dfrac{3}{10}$",
+        "$\\dfrac{9}{20}$",
+        "$\\dfrac{7}{10}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan markah bagi sekumpulan murid yang mengambil kuiz Matematik.\nDiagram 5 shows the marks for a group of pupils who took a Mathematics quiz.\n\n> 40, 42, 45, 45, 50, 54, 57, 60, 61, 63, 65\n\nCari median.\nFind the median.",
+      "choices": [
+        "$54$",
+        "$55$",
+        "$62$",
+        "$66$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Irfan bekerja sebagai seorang tukang masak di sebuah hotel terkemuka. Gaji bersihnya ialah RM10 800 sebulan. Dia juga menerima dividen sebanyak RM850 sebulan daripada pelaburannya. Diberi perbelanjaan tetap dan tidak tetapnya masing-masing ialah RM5 820 dan RM3 440 sebulan. Jika dia menyimpan 15% daripada gajinya sebagai simpanan tetap bulanan, hitung aliran tunai bulanan Irfan.\nIrfan works as a chef in a hotel. His net salary is RM10 800 per month. He also receives dividend of RM850 per month from his investment. Given his fixed and variable expenses are RM5 820 and RM3 440 per month respectively. If he saves 15% of his salary as fixed monthly savings, calculate Irfan's monthly cash flow.",
+      "choices": [
+        "RM410",
+        "RM770",
+        "RM930",
+        "RM2 390"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Seorang murid telah membina satu fungsi linear bagi mewakili pertumbuhan pokok dalam masa setahun. Selepas melakukan pemerhatian lanjut, dia mendapati ketinggian sebenar pokok tersebut adalah jauh lebih rendah daripada nilai yang diramalkan oleh modelnya. Dia kemudiannya menyemak semula anggapan yang dibuat. Apakah komponen proses pemodelan matematik yang sedang dilakukan oleh murid tersebut?\nA Melaporkan dapatan / Reporting findings",
+      "choices": [
+        "pupil developed a linear function to represent the growth of a tree over a year. After further observation, he found that the actual height of the tree was significantly lower than the value predicted by his model. He then re-examined the assumptions he had made. Which component of the mathematical modelling process is the pupil performing?",
+        "Memurnikan model matematik / Refining the mathematical model",
+        "Menentusahkan dan mengulas ketepatan model / Verifying and reviewing the accuracy of the model",
+        "Mengenal pasti dan mendefinisikan masalah / Identifying and defining the problem"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 18,
+      "stem": "Encik Azwan telah membuat pinjaman peribadi sebanyak RM100 000 daripada sebuah bank dengan kadar faedah 4.18% setahun. Tempoh bayaran balik adalah selama 8 tahun. Berapakah ansuran bulanan yang akan dibayar oleh Encik Azwan?\nEncik Azwan obtained a personal loan of RM100 000 from a bank with an interest rate of 4.18% per annum. The repayment period is 8 years. What is the monthly instalment that Encik Azwan has to pay?",
+      "choices": [
+        "RM1 077",
+        "RM1 085",
+        "RM1 390",
+        "RM1 564"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 6 menunjukkan suatu segi empat selari $PQRS$. Diberi bahawa $O$ ialah asalan dan titik $S$ berada pada paksi-$x$. Diberi persamaan garis lurus $PQ$ ialah $2y = -x + 20$.\nDiagram 6 shows a parallelogram $PQRS$. It is given that $O$ is the origin and point $S$ lies on the $x$-axis. The equation of the straight line $PQ$ is $2y = -x + 20$.\n\nTentukan pintasan-$y$ garis lurus $RS$.\nDetermine the $y$-intercept of the straight line $RS$.",
+      "choices": [
+        "$-7$",
+        "$-2$",
+        "$2$",
+        "$7$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Diberi set semesta, $\\xi = \\{x : 12 \\leq x \\leq 25, x$ ialah integer$\\}$, set $A = \\{x : x$ ialah nombor perdana$\\}$ dan set $B = \\{x : x$ ialah nombor ganjil$\\}$. Pernyataan manakah yang **tidak** benar?\nGiven $\\xi = \\{x : 12 \\leq x \\leq 25, x$ is an integer$\\}$, set $A = \\{x : x$ is a prime number$\\}$ and set $B = \\{x : x$ is an odd number$\\}$. Which of the following statements is **not** true?",
+      "choices": [
+        "$(A \\cap B) \\subset A$",
+        "$(A \\cap B) \\subset B$",
+        "$A \\subset B$",
+        "$B \\subset A$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 7 menunjukkan dua buah bulatan, $QNJR$ ialah tangen sepunya kepada kedua-dua bulatan itu di titik $N$ dan titik $J$. $KLM$ dan $LPN$ ialah garis lurus.\nDiagram 7 shows two circles, $QNJR$ is the common tangent to both circles at point $N$ and point $J$. $KLM$ and $LPN$ are straight lines.\n\nCari nilai $y$.\nFind the value of $y$.",
+      "choices": [
+        "$72$",
+        "$63$",
+        "$54$",
+        "$36$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Cari senarai semua integer $x$ yang memuaskan kedua-dua ketaksamaan linear serentak berikut.\nFind the list of all integers $x$ that satisfy both of the following simultaneous linear inequalities.\n\n$$\\frac{x}{2} + 3 \\leq 5 \\quad \\text{dan / and} \\quad 2x - 1 > -3$$",
+      "choices": [
+        "$1, 2, 3, 4$",
+        "$0, 1, 2, 3, 4, 5, 6$",
+        "$0, 1, 2, 3, 4$",
+        "$0, 1, 2$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Jadual 1 menunjukkan pengkadaran premium bawah Tarif Motor bagi polisi motor yang dikeluarkan di Semenanjung Malaysia, Sabah dan Sarawak.\nTable 1 shows the premium rates under the Motor Tariff for motor policies issued in Peninsular Malaysia, Sabah and Sarawak.\n\nJamilah menetap di Alor Setar. Dia ingin membeli satu polisi insurans motor untuk keretanya. Rajah 8 ialah maklumat kenderaan yang ingin diinsuranskan.\nJamilah lives in Alor Setar. She wants to buy a motor insurance policy for her car. Diagram 8 shows the information regarding the vehicle she wants to insure.\n\nHitung premium kasar bagi polisi pihak ketiga, kebakaran dan kecurian.\nCalculate the gross premium under the third party, fire and theft policy.",
+      "choices": [
+        "RM1 329.25",
+        "RM1 379.23",
+        "RM1 410.47",
+        "RM1 970.33"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q23.webp",
+        "alt": "Diagram for Question 23"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-pulau-pinang-2026/q23-2.webp",
+          "alt": "Diagram for Question 23"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "stem": "Didapati setiap sebutan dalam jujukan pada Rajah 9 diperoleh daripada suatu pola yang melibatkan dua sebutan sebelumnya.\nIt is found that each term in the sequence in Diagram 9 is obtained from a pattern involving the two consecutive terms.\n\n> $1, 3, x, y, 11$\n\nHitung nilai $x + y$.\nCalculate the value of $x + y$.",
+      "choices": [
+        "$3$",
+        "$4$",
+        "$7$",
+        "$11$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Apakah tujuan utama menilai kedudukan kewangan?\nWhat is the main purpose of evaluating financial status?",
+      "choices": [
+        "Untuk mengetahui jumlah aset dan liabiliti semasa / To know the current total of assets and liabilities",
+        "Untuk meminjam lebih banyak wang daripada bank / To borrow more money from the bank",
+        "Untuk membeli barangan bukan keperluan dengan kad kredit / To buy non-essential items using credit card",
+        "Untuk menunjuk-nunjuk kekayaan kepada rakan / To show off wealth to friends"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 10 menunjukkan sebuah carta pai bilangan murid yang menyertai suatu bengkel STEM anjuran sebuah yayasan. 60 orang murid menyertai bengkel tersebut. Jadual 2 menunjukkan yuran bagi mata pelajaran yang terlibat. Setiap murid mendaftar untuk satu mata pelajaran sahaja.\nDiagram 10 shows a pie chart of the number of pupils who attended a STEM workshop organized by a foundation. 60 pupils attended the workshop. Table 2 shows the fee for the related subjects. Each pupil registered for one subject only.\n\n| Mata pelajaran / *Subject* | Yuran (RM) / *Fee (RM)* |\n| --- | --- |\n| Matematik / *Mathematics* | 4 |\n| Matematik Tambahan / *Additional Mathematics* | 6 |\n| Sains / *Science* | 3 |\n| Fizik / *Physics* | 5 |\n| Biologi / *Biology* | 5 |\n| Kimia / *Chemistry* | 5 |\n\nDiberi nisbah bilangan murid yang menyertai bengkel Matematik kepada Matematik Tambahan ialah $2 : 1$. Hitung jumlah yuran yang akan diterima oleh pihak penganjur daripada semua murid.\nGiven the ratio of the number of pupils who attended Mathematics workshop to the number of pupils who attended Additional Mathematics workshop is $2 : 1$. Calculate the total collection fee received by the organiser from the pupils.",
+      "choices": [
+        "$277$",
+        "$284$",
+        "$291$",
+        "$389$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Antara berikut, manakah fungsi yang mewakili graf kosinus di bawah yang mempunyai nilai maksimum $3$, nilai minimum $-1$ dan tempoh $180°$?\nWhich of the following functions represents a cosine graph that has a maximum value of $3$, a minimum value of $-1$ and a period of $180°$?",
+      "choices": [
+        "$y = 2 \\cos 2x + 1$",
+        "$y = 2 \\cos x + 1$",
+        "$y = 3 \\cos 2x - 1$",
+        "$y = \\cos 2x + 2$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Tinggi sebuah pepejal berubah secara langsung dengan isi padunya dan secara songsang dengan kuasa dua jejarinya. Diberi tinggi pepejal itu ialah 14 cm apabila isi padunya ialah $2\\ 156$ cm³ dan jejari ialah 7 cm. Hitung jejari, dalam cm, bagi pepejal yang mempunyai tinggi 35 cm dan isi padu $15\\ 840$ cm³.\nThe height of solid varies directly as its volume and inversely as the square of its radius. It is given that the height of the solid is 14 cm when the volume is $2\\ 156$ cm³ and its radius is 7 cm. Calculate the radius, in cm, of a solid which has a height of 35 cm and a volume of $15\\ 840$ cm³.",
+      "choices": [
+        "$9$",
+        "$10$",
+        "$12$",
+        "$14$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 11 menunjukkan sebuah pentagon tidak sekata.\nDiagram 11 shows an irregular pentagon.\n\nHitung nilai $x$.\nCalculate the value of $x$.",
+      "choices": [
+        "$216°$",
+        "$144°$",
+        "$72°$",
+        "$50°$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 12 menunjukkan sebuah segi tiga bersudut tegak $JKL$.\nDiagram 12 shows a right-angled triangle $JKL$.\n\nHitung luas $JKL$, dalam cm².\nCalculate the area of $JKL$, in cm².",
+      "choices": [
+        "$1.01 \\times 10^6$",
+        "$1.30 \\times 10^6$",
+        "$1.34 \\times 10^6$",
+        "$5.04 \\times 10^6$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 13 menunjukkan tiga jenis gulung tali $J$, $K$ dan $L$.\nDiagram 13 shows three rolls of ropes $J$, $K$ and $L$.\n\nNyatakan nisbah $J$, $K$ dan $L$ dalam bentuk $j : k : l$.\nState the ratio of $J$, $K$ and $L$ in the form of $j : k : l$.",
+      "choices": [
+        "$1 : 0.3 : 70$",
+        "$1 : 3 : 70$",
+        "$1 : 3 : 700$",
+        "$1 : 30 : 70$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Sebuah lukisan bendera mempunyai ukuran 30 cm $\\times$ 20 cm. Jika skala lukisan bendera ialah $1 : 5$, cari ukuran sebenar bendera itu.\nA 3 m $\\times$ 10 m",
+      "choices": [
+        "flag drawing has a size of 30 cm $\\times$ 20 cm. If the drawing scale of the flag is $1 : 5$, find the actual size of the flag.",
+        "1.5 m $\\times$ 10 m",
+        "1.5 m $\\times$ 1 m",
+        "0.3 m $\\times$ 1 m"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 33,
+      "stem": "Diberi $P + \\begin{bmatrix} 3 & 5 \\\\ -4 & -18 \\end{bmatrix} = \\begin{bmatrix} 15 & -12 \\\\ 7 & -8 \\end{bmatrix}$, cari matriks $P$.\nGiven that $P + \\begin{bmatrix} 3 & 5 \\\\ -4 & -18 \\end{bmatrix} = \\begin{bmatrix} 15 & -12 \\\\ 7 & -8 \\end{bmatrix}$, find matrix $P$.",
+      "choices": [
+        "$\\begin{bmatrix} 12 & -17 \\\\ 11 & 10 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 12 & -7 \\\\ 3 & -26 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 12 & 17 \\\\ 11 & -10 \\end{bmatrix}$",
+        "$\\begin{bmatrix} 18 & 7 \\\\ -3 & -26 \\end{bmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 34,
+      "stem": "Sebuah sistem komputer lama menyimpan saiz fail dalam pelbagai asas nombor untuk menjimatkan memori. Fail $P$ bersaiz $345_8$ bait dan fail $Q$ bersaiz $124_5$ bait. Sistem pemindahan baharu memerlukan jumlah saiz kedua-dua fail ini digabungkan dan dipancarkan dalam bentuk kod binari (asas 2). Berapakah jumlah saiz tersebut yang akan dipancarkan oleh sistem baharu itu?\nAn old computer system stores file sizes in various number bases to save memory. File $P$ has a size of $345_8$ bytes and file $Q$ has a size of $124_5$ bytes. The new transfer system requires the total size of both files to be combined and transmitted in binary code (base 2). What is the total size that will be transmitted by the new system?",
+      "choices": [
+        "$100011100_2$",
+        "$100001100_2$",
+        "$101001100_2$",
+        "$110001101_2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Diberi set $L = \\{B, E, R, N, A, S\\}$ dan set $M = \\{3, 4, 5\\}$. Satu unsur dipilih secara rawak daripada setiap set itu. Hitung kebarangkalian memilih satu huruf vokal dan satu nombor ganjil.\nGiven that set $L = \\{B, E, R, N, A, S\\}$ and set $M = \\{3, 4, 5\\}$. An element is chosen at random from each set. Calculate the probability of choosing a vowel and an odd number.",
+      "choices": [
+        "$\\dfrac{1}{6}$",
+        "$\\dfrac{2}{9}$",
+        "$\\dfrac{4}{5}$",
+        "$\\dfrac{2}{3}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 14 menunjukkan plot batang-dan-daun berikut menunjukkan markah ujian Matematik bagi sekumpulan murid.\nThe following stem-and-leaf plot showing the Mathematics test marks for a group of pupils.\n\nAntara pernyataan berikut, yang manakah paling tepat tentang taburan data tersebut?\nWhich of the following statements is most accurate regarding the distribution of the data?",
+      "choices": [
+        "Ketiadaan nilai mod menjadikan bacaan ukuran kecenderungan memusat bagi kelas ini tidak sah untuk dinilai. / The absence of a mode value makes the reading of central tendency measures for this class invalid for evaluation.",
+        "Majoriti murid memperoleh markah di bawah nilai purata kelas tersebut. / The majority of pupils obtained marks below the class average value.",
+        "Taburan data ini pencong ke kanan kerana markah tertinggi ialah 69. / The data distribution is skewed to the right because the highest mark is 69.",
+        "Taburan pencapaian murid adalah seimbang secara simetri dibuktikan oleh nilai min dan median (54.5) yang sama bagi data ini. / The distribution of pupils' achievements is symmetrically balanced proved by the exact value of mean and median (54.5) for this data."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Titik $P(2, 4)$ dipetakan di bawah gabungan transformasi $\\mathbf{AB}$. Transformasi $\\mathbf{B}$ ialah translasi $\\begin{pmatrix} -1 \\\\ 2 \\end{pmatrix}$ dan transformasi $\\mathbf{A}$ ialah pantulan pada paksi-$x$. Nyatakan koordinat imej bagi titik $P$.\nPoint $P(2, 4)$ is mapped under the combined transformation $\\mathbf{AB}$. Transformation $\\mathbf{B}$ is a translation $\\begin{pmatrix} -1 \\\\ 2 \\end{pmatrix}$ and transformation $\\mathbf{A}$ is a reflection in the $x$-axis. State the coordinates of the image of point $P$.",
+      "choices": [
+        "$(-1, -6)$",
+        "$(1, -6)$",
+        "$(1, 6)$",
+        "$(3, 2)$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 15 menunjukkan satu graf terarah dan berpemberat yang mewakili bayaran tiket bagi laluan penerbangan dari $P$ ke $S$.\nDiagram 15 shows a directed and weighted graph representing the ticket fares for flight routes from $P$ to $S$.\n\nAntara laluan berikut, yang manakah laluan paling murah?\nWhich of the following routes is the cheapest?",
+      "choices": [
+        "$P \\to S$",
+        "$P \\to Q \\to S$",
+        "$P \\to R \\to S$",
+        "$P \\to Q \\to R \\to S$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2026/q38.webp",
+        "alt": "Diagram for Question 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Jadual 3 menunjukkan skor jaringan gol bagi 20 pasukan bola sepak sekolah dalam suatu liga bola sepak antara negeri.\nTable 3 shows the goals score of 20 schools football team in a football league between state.\n\n| Skor / *Score* | 0 | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- | --- |\n| Bilangan pasukan / *Number of team* | 2 | 5 | 5 | 7 | 1 |\n\nHitung julat antara kuartil.\nCalculate interquartile range.",
+      "choices": [
+        "$4$",
+        "$3$",
+        "$2$",
+        "$1$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 40,
+      "stem": "Diberi harga sebuah telefon pintar ialah RM5 621 selepas dikenakan cukai jualan sebanyak 10%. Hitung harga jualan telefon pintar itu sebelum dikenakan cukai.\nGiven the price of a smart phone is RM5 621 after imposed with 10% sales tax. Calculate the selling price of the smart phone before the tax is imposed.",
+      "choices": [
+        "RM562.10",
+        "RM5 110",
+        "RM5 621",
+        "RM6 183"
+      ],
+      "answer": 1
+    }
+  ]
+}

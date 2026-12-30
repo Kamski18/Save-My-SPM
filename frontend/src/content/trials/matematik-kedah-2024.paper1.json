@@ -1,0 +1,540 @@
+{
+  "id": "matematik-kedah-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Diberi $177_{10} = m53_6$, cari nilai $m$.\nGiven $177_{10} = m53_6$, find the value of $m$.",
+      "choices": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Berikut merupakan suatu jujukan nombor.\nThe following is a number sequence.\n\n$$8,\\ 24,\\ x,\\ 216,\\ y,\\ 1944,\\ \\dots$$\n\nHitung nilai $x + y$.\nCalculate the value of $x + y$.",
+      "choices": [
+        "718",
+        "720",
+        "248",
+        "246"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 3,
+      "stem": "Ungkapkan 259.78 dalam bentuk piawai dan betul kepada dua angka bererti.\nExpress 259.78 in standard form and correct to two significant figures.",
+      "choices": [
+        "$2.5 \\times 10^2$",
+        "$2.59 \\times 10^2$",
+        "$2.6 \\times 10^2$",
+        "$2.60 \\times 10^2$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Permudahkan\nSimplify\n\n$$\\frac{4mn^7 \\times 2m^4 n}{3m^{-2} \\times 6mn^5}$$",
+      "choices": [
+        "$\\frac{m^6 n^3}{2}$",
+        "$\\frac{2m^3 n^2}{9}$",
+        "$\\frac{4m^4 n^3}{9}$",
+        "$\\frac{8m^5 n^3}{3}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 5,
+      "stem": "Diberi bahawa $p$ berubah secara langsung dengan $\\sqrt{q}$ dan $p = \\frac{1}{2}$ apabila $q = 36$. Ungkapkan $p$ dalam sebutan $q$.\nGiven that $p$ varies directly with $\\sqrt{q}$ and $p = \\frac{1}{2}$ when $q = 36$. Express $p$ in terms of $q$.",
+      "choices": [
+        "$p = \\frac{\\sqrt{q}}{3}$",
+        "$p = \\frac{\\sqrt{q}}{12}$",
+        "$p = 3\\sqrt{q}$",
+        "$p = 12\\sqrt{q}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "stem": "Jadual 6 menunjukkan perubahan tiga kuantiti.\nTable 6 shows the change of three quantities.\n\nDiberi bahawa $p \\propto \\frac{q}{r^2}$. Tentukan nilai $x$.\nGiven that $p \\propto \\frac{q}{r^2}$. Determine the value of $x$.",
+      "choices": [
+        "2",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q6.webp",
+        "alt": "Diagram for Question 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 7 menunjukkan suatu graf mudah.\nDiagram 7 shows a simple graph.\n\nBerdasarkan Rajah 7, bucu yang manakah menunjukkan bilangan darjah yang paling banyak?\nBased on Diagram 7, which vertex shows the highest number of degrees?",
+      "choices": [
+        "$K$",
+        "$L$",
+        "$P$",
+        "$Q$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q7.webp",
+        "alt": "Diagram for Question 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Jadual 8 menunjukkan bilangan mata yang dikumpul oleh sekumpulan pelajar dalam satu pertandingan.\nTable 8 shows the number of points collected by a group of students in a competition.\n\nHitung min bagi bilangan mata yang diperolehi kumpulan itu.\nCalculate the mean of the number of points obtained by the group.",
+      "choices": [
+        "31.57",
+        "32.57",
+        "145.20",
+        "149.80"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 9 menunjukkan graf laju-masa bagi pergerakan suatu zarah dalam tempoh 32 saat.\nDiagram 9 shows a speed-time graph for the movement of a particle for a period of 32 seconds.\n\nHitung jarak, dalam m, bagi tempoh 32 saat.\nCalculate the distance, in m, for the duration of 32 seconds.",
+      "choices": [
+        "120",
+        "400",
+        "520",
+        "640"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Huda mempunyai wang sebanyak RM1 200. Dia menderma $\\frac{3}{8}$ daripada wangnya kepada Yayasan Bakti dan dia juga membeli sebuah beg tangan berharga RM256. Hitung baki wang Huda.\nHuda has RM1 200. She donated $\\frac{3}{8}$ of her money to Yayasan Bakti and she also bought a handbag worth RM256. Calculate Huda's remaining money.",
+      "choices": [
+        "RM450.00",
+        "RM494.00",
+        "RM706.00",
+        "RM944.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Pilih satu kesimpulan induktif yang kuat bagi jujukan nombor berikut $1, 7, 17, 31, \\dots$\nChoose a strong inductive conclusion for the following number sequence $1, 7, 17, 31, \\dots$\n\n$$\\begin{aligned} 1 &= 2(1)^2 - 1 \\\\ 7 &= 2(2)^2 - 1 \\\\ 17 &= 2(3)^2 - 1 \\\\ 31 &= 2(4)^2 - 1 \\\\ &\\ \\ \\vdots \\end{aligned}$$",
+      "choices": [
+        "$2(1)^n - 1$, $n = 1, 2, 3, 4, \\dots$",
+        "$2(1)^n - n$, $n = 1, 2, 3, 4, \\dots$",
+        "$2(n)^2 - n$, $n = 1, 2, 3, 4, \\dots$",
+        "$2(n)^2 - 1$, $n = 1, 2, 3, 4, \\dots$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 12 menunjukkan suatu garis lurus $JKL$, $RKMU$ dan $JMN$.\nDiagram 12 shows straight lines $JKL$, $RKMU$ and $JMN$.\n\nHitung nilai bagi $x + y$.\nCalculate the value of $x + y$.",
+      "choices": [
+        "45°",
+        "62°",
+        "107°",
+        "197°"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q12.webp",
+        "alt": "Diagram for Question 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 13 menunjukkan sebuah heksagon sekata $EFGHIJ$ dengan pusat $O$ dan sebuah rombus $OKLM$.\nDiagram 13 shows a regular hexagon $EFGHIJ$ with centre $O$ and a rhombus $OKLM$.\n\nHitung nilai bagi $x°$.\nCalculate the value of $x°$.",
+      "choices": [
+        "60",
+        "72",
+        "108",
+        "120"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Suatu zarah bergerak dengan laju $(x + 2)$ ms⁻¹ dalam masa $x$ saat untuk jarak 120 meter. Hitung laju sebenar zarah tersebut.\nA 8",
+      "choices": [
+        "particle moves at a speed of $(x + 2)$ ms⁻¹ in $x$ seconds for a distance of 120 metres. Calculate the actual speed of the particle.",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 15 menunjukkan segi tiga bersudut tegak $PQR$ dan segi tiga sama kaki $QRS$.\nDiagram 15 shows a right-angled triangle $PQR$ and an isosceles triangle $QRS$.\n\nDiberi panjang $QS$ ialah 5 cm, cari nilai bagi $\\sin x$.\nGiven the length of $QS$ is 5 cm, find the value of $\\sin x$.",
+      "choices": [
+        "$\\frac{5}{12}$",
+        "$\\frac{12}{13}$",
+        "$-\\frac{5}{12}$",
+        "$-\\frac{12}{13}$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Diberi $\\frac{2}{M} + \\frac{R + 1}{5} = 1$, ungkapkan $M$ sebagai perkara rumus.\nGiven $\\frac{2}{M} + \\frac{R + 1}{5} = 1$, express $M$ as the subject of the formula.",
+      "choices": [
+        "$M = \\frac{10}{4 + R}$",
+        "$M = \\frac{10}{4 - R}$",
+        "$M = 4 + R$",
+        "$M = 4 - R$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 17 menunjukkan lukisan berskala bagi sebuah gelanggang bola jaring yang berbentuk segi empat tepat.\nDiagram 17 shows a scaled drawing of a rectangular netball court.\n\nDiberi luas sebenar gelanggang itu ialah 465.125 m², nyatakan skala yang digunakan dalam lukisan berskala itu.\nGiven the actual area of the court is 465.125 m², state the scale used in the scale drawing.",
+      "choices": [
+        "1 : 5",
+        "1 : 40",
+        "1 : 400",
+        "1 : 500"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Naim hendak menjual beberapa ekor kambing dan lembunya untuk mengumpul modal bagi membina kandang ternakan yang lebih moden. Harga bagi seekor kambing ialah RM1 000 dan harga bagi seekor lembu RM6 000. Naim perlu mengumpul sekurang-kurangnya RM120 000. Naim yakin beliau mampu untuk menjual lebih daripada 55 ekor kambingnya. Antara kawasan berlorek berikut, yang manakah mewakili penyelesaian yang memuaskan situasi Naim itu?\nNaim wants to sell some of his goats and cattle to raise capital to build a more modern livestock enclosure. The price for a goat is RM1 000 and the price for a cow is RM6 000. Naim needs to collect at least RM120 000. Naim believes he can afford to sell more than 55 of his goats. Which of the following shaded areas represents a satisfactory solution to Naim's situation?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 19, $PQR$ ialah tangen kepada bulatan $QSTU$ dengan pusat $O$ di $Q$. $\\angle SQP = x° - 20$.\nIn Diagram 19, $PQR$ is the tangent to the circle $QSTU$ with centre $O$ at $Q$. $\\angle SQP = x° - 20$.\n\nDiberi panjang lengkok $TU$ adalah sama dengan panjang lengkok $SQ$. Nyatakan $\\angle TUO$.\nGiven the length of the arc $TU$ is equal to the length of the arc $SQ$. State $\\angle TUO$.",
+      "choices": [
+        "$70 - x$",
+        "$90 - x$",
+        "$110 - x$",
+        "$160 - x$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Perimeter sebuah bilik makmal yang berbentuk segi empat tepat ialah 64 m. Jika panjang bilik makmal itu ialah 23 m, cari lebar bilik makmal itu.\nThe perimeter of a rectangular laboratory room is 64 m. If the length of the laboratory room is 23 m, find the width of the laboratory room.",
+      "choices": [
+        "9",
+        "18",
+        "20.5",
+        "43.5"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 21,
+      "stem": "Jadual 21 menunjukkan bilangan denyutan nadi seminit, bagi 4 pesakit covid-19 yang direkodkan dalam selang masa setengah jam.\nTable 21 shows the number of pulses per minute, for 4 covid-19 patients recorded in half-hour intervals.\n\nTentukan pesakit yang menunjukkan denyutan nadi yang paling konsisten.\nDetermine which patient shows the most consistent pulse.",
+      "choices": [
+        "$P$",
+        "$Q$",
+        "$R$",
+        "$S$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Suatu set data mengandungi 20 nombor. Min dan sisihan piawai bagi nombor-nombor ini ialah 9 dan 2 masing-masing. Hitung nilai $\\Sigma x^2$.\nA 121",
+      "choices": [
+        "set of data contains 20 numbers. The mean and standard deviation of the numbers are 9 and 2 respectively. Calculate the value of $\\Sigma x^2$.",
+        "161",
+        "1 660",
+        "1 700"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 23 menunjukkan sebuah kuboid dengan sebahagian pepejal $VTJKU$ dan $VSMJT$ dikeluarkan dari kedua belah tepi kiri dan hadapannya. Diberi sudut $VLM$ dan $VLK$ adalah merupakan sudut tegak.\nDiagram 23 shows a cuboid with solid parts $VTJKU$ and $VSMJT$ removed from both its left and front edges. Given that angles $VLM$ and $VLK$ are right angles.\n\nTentukan pelan yang mungkin bagi pepejal yang tinggal.\nDetermine the possible plan for the remaining solid.",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q23.webp",
+        "alt": "Diagram for Question 23"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-kedah-2024/q23-2.webp",
+          "alt": "Diagram for Question 23"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 24 menunjukkan suatu garis lurus $EF$.\nDiagram 24 shows a straight line $EF$.\n\nAntara titik A, B, C dan D, yang manakah imej bagi titik $R$ di bawah pantulan pada garis $EF$?\nWhich of points A, B, C or D is the image of point $R$ under the reflection on the line $EF$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 25 menunjukkan beberapa keping kad dalam sebuah kotak.\nDiagram 25 shows several cards in a box.\n\nSekeping kad dipilih secara rawak daripada kotak itu. $M$ ialah peristiwa memilih nombor perdana. Hitung kebarangkalian peristiwa pelengkap bagi $M$.\nA $\\frac{2}{9}$",
+      "choices": [
+        "card is randomly selected from the box. $M$ is the event of choosing a prime number. Calculate the probability of the complement of event $M$.",
+        "$\\frac{4}{9}$",
+        "$\\frac{5}{9}$",
+        "$\\frac{7}{9}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 26 menunjukkan lima segi tiga, $M$, A, B, C dan D, yang dilukis pada grid segi empat sama.\nDiagram 26 shows five triangles, $M$, A, B, C and D, drawn on a square grid.\n\nDi antara segi tiga A, B, C dan D, yang manakah imej bagi segi tiga $M$ di bawah translasi $\\begin{pmatrix} -3 \\\\ 3 \\end{pmatrix}$?\nWhich of the triangles A, B, C or D is the image of triangle $M$ under a translation $\\begin{pmatrix} -3 \\\\ 3 \\end{pmatrix}$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Rajah 27 menunjukkan dua bulatan yang berpusat di $P$ dan $Q$, diberi masing-masing berjejari 8 cm dan 5 cm. $KLO$ dan $NMO$ ialah tangen sepunya kepada kedua-dua bulatan tersebut.\nDiagram 27 shows two circles centred at $P$ and $Q$, with radii 8 cm and 5 cm respectively. $KLO$ and $NMO$ are common tangents to the two circles.\n\nHitung luas $KLMN$.\nCalculate the area of $KLMN$.",
+      "choices": [
+        "84.5",
+        "119.4",
+        "145.6",
+        "150.7"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q27.webp",
+        "alt": "Diagram for Question 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Rajah 28 ialah gambar rajah Venn yang mewakili set semesta $\\xi$, set $P$, set $Q$ dan set $R$.\nDiagram 28 is a Venn diagram representing the universal set $\\xi$, set $P$, set $Q$ and set $R$.\n\nAntara berikut yang manakah merupakan unsur bagi set $P'$?\nWhich of the following are elements of the set $P'$?",
+      "choices": [
+        "6, 7, 8, 9, 10, 11, 12",
+        "13, 14, 15, 16, 17",
+        "6, 7, 8, 9, 10",
+        "2, 3, 4, 5"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 29 menunjukkan gambar rajah Venn yang mewakili bilangan unsur yang terdapat di dalam set semesta $\\xi$, set $K$, set $L$ dan set $M$.\nDiagram 29 shows a Venn diagram representing the number of elements in the universal set $\\xi$, set $K$, set $L$ and set $M$.\n\nDiberi $n(M) = n(K \\cup L)'$, cari $n(\\xi)$.\nGiven $n(M) = n(K \\cup L)'$, find $n(\\xi)$.",
+      "choices": [
+        "38",
+        "39",
+        "47",
+        "48"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Aaron memiliki sebuah rumah di Alor Setar. Nilai tahunannya ialah RM6 250. Setiap setengah tahun, dia membayar RM312.50 cukai pintu kepada Majlis Bandaraya Alor Setar. Hitung kadar cukai pintu yang dikenakan?\nAaron owns a house in Alor Setar. Its annual value is RM6 250. Each half year, Aaron pays RM312.50 to Majlis Bandaraya Alor Setar for the property assessment tax. Calculate the applicable property assessment tax rate.",
+      "choices": [
+        "3",
+        "5",
+        "6",
+        "10"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 31 menunjukkan sebuah segi tiga bersudut tegak $EFG$.\nDiagram 31 shows a right-angled triangle $EFG$.\n\nDiberi $\\sin \\angle GEF = \\frac{5}{13}$. Hitung panjang $EF$ dalam cm.\nGiven $\\sin \\angle GEF = \\frac{5}{13}$. Calculate the length of $EF$ in cm.",
+      "choices": [
+        "39",
+        "36",
+        "26",
+        "24"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Pada 1 Januari 2023, Encik Juraidi melabur dalam Amanah Saham Bumiputera (ASB) sebanyak 20 000 unit bernilai RM1 seunit. Bagi tahun kewangan berakhir 31 Disember 2023, ASB membayar dividen sebanyak 5.25%. Berapakah dividen yang diterima oleh Encik Juraidi pada tahun tersebut?\nOn 1 January 2023, Encik Juraidi invested 20 000 units of Amanah Saham Bumiputera (ASB) shares valued at RM1 per unit. For the financial year ending 31 December 2023, ASB paid a dividend of 5.25%. How much is the dividend received by Encik Juraidi for that year?",
+      "choices": [
+        "RM3 809.52",
+        "RM1 050.00",
+        "RM1 000.52",
+        "RM525.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 33,
+      "stem": "Puan Saffiya bekerja sebagai seorang guru di sebuah sekolah dengan gaji bersih RM8 500. Dia juga menerima RM550 setiap bulan hasil sewa rumahnya. Perbelanjaan tetap bulanan dan perbelanjaan tidak tetap bulanannya masing-masing ialah RM3 050 dan RM2 250. Jika Puan Saffiya menetapkan 10% daripada gajinya sebagai simpanan tetap bulanan, hitung aliran tunai bulanannya.\nPuan Saffiya works as a teacher in a school with a monthly salary of RM8 500. She also receives RM550 monthly from her house rental. Her monthly fixed expenses and monthly variable expenses are RM3 050 and RM2 250 respectively. If Puan Saffiya sets aside 10% of her salary as fixed monthly savings, calculate her monthly cash flow.",
+      "choices": [
+        "RM1 800",
+        "RM2 900",
+        "RM3 750",
+        "RM4 600"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 34,
+      "stem": "Terdapat 40 buah buku Matematik dan beberapa buah buku Sains di sebuah rak buku. Kebarangkalian bahawa sebuah buku Sains dipilih secara rawak daripada rak itu ialah $\\frac{3}{8}$. Berapakah buku Sains yang ada di rak itu?\nThere are 40 Mathematics books and a number of Science books on a book rack. The probability a Science book is chosen at random from the rack is $\\frac{3}{8}$. How many Science books are there on the rack?",
+      "choices": [
+        "65",
+        "55",
+        "24",
+        "15"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 35,
+      "stem": "Jadual 35 menunjukkan bilangan ahli Persatuan STEM di SMK Taman Avenue.\nTable 35 shows the number of the STEM society members in SMK Taman Avenue.\n\nDua orang ahli dipilih secara rawak daripada ahli lelaki, hitung kebarangkalian kedua-dua orang ahli dipilih ialah murid sesi pagi.\nTwo members are selected randomly from the male members, calculate the probability that both members chosen are from the morning session.",
+      "choices": [
+        "0.317",
+        "0.267",
+        "0.211",
+        "0.210"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q35.webp",
+        "alt": "Diagram for Question 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Puan Aziah berpendapatan RM45 000 pada tahun 2022. Jadual 36 menunjukkan maklumat yang berkaitan dengan pengiraan cukai pendapatan Puan Aziah.\nPuan Aziah earned RM45 000 in 2022. Table 36 shows information that relates to the calculation of Puan Aziah's income tax.\n\nAntara berikut, yang manakah pengiraan pendapatan bercukai yang betul?\nWhich of the following is the correct calculation step of chargeable income?",
+      "choices": [
+        "RM45 000 – RM11 500 – RM1 200",
+        "RM45 000 – RM11 800 – RM1 200",
+        "RM45 000 – RM11 800",
+        "RM45 000 – RM11 500"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Jadual 37 menunjukkan Encik Yab menginsuranskan kedainya dengan insurans kebakaran.\nTable 37 shows Encik Yab insured his shop with fire insurance.\n\nDia menginsuranskan kedainya dengan jumlah RM450 000. Dalam satu kejadian kebakaran, kedainya telah mengalami kerugian menyeluruh. Hitung bayaran pampasan yang diterima.\nHe insured his shop for a sum of RM450 000. In a fire incident, his shop suffered a total loss. Calculate the amount of compensation he will receive.",
+      "choices": [
+        "RM382 500",
+        "RM444 000",
+        "RM450 000",
+        "RM546 500"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-kedah-2024/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Encik Mahfiz membeli polisi insurans perubatan dengan fasal penyertaan peratusan ko-insurans 80/20 dan peruntukan deduktibel sebanyak RM2 000. Dia telah menjalani suatu pembedahan di hospital dan kos rawatannya berjumlah RM35 000. Hitung jumlah kos yang perlu ditanggung oleh Encik Mahfiz.\nEncik Mahfiz bought a medical insurance policy with an 80/20 co-insurance percentage participation clause and a deductible provision of RM2 000. He underwent a surgery at a hospital and his treatment cost was RM35 000. Calculate the total cost borne by Encik Mahfiz.",
+      "choices": [
+        "RM6 600",
+        "RM7 000",
+        "RM8 600",
+        "RM9 000"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 39,
+      "stem": "Tulis persamaan linear serentak berikut dalam bentuk matriks.\nWrite the following simultaneous linear equations in matrix form.\n\n$$x = 2y$$\n$$y = 2x - 6$$",
+      "choices": [
+        "$\\begin{pmatrix} 1 & -2 \\\\ 2 & -1 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ 6 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & -2 \\\\ 2 & -1 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ -6 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & 2 \\\\ 1 & 2 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ 6 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & 2 \\\\ 1 & 2 \\end{pmatrix}\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 0 \\\\ -6 \\end{pmatrix}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 40,
+      "stem": "Diberi $\\begin{pmatrix} 6 & -3 \\\\ 5 & 4 \\end{pmatrix}\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} - \\begin{pmatrix} x \\\\ 8 \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 6 \\end{pmatrix}$, cari nilai $x$.\nGiven $\\begin{pmatrix} 6 & -3 \\\\ 5 & 4 \\end{pmatrix}\\begin{pmatrix} 2 \\\\ 1 \\end{pmatrix} - \\begin{pmatrix} x \\\\ 8 \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 6 \\end{pmatrix}$, find the value of $x$.",
+      "choices": [
+        "0",
+        "2",
+        "5",
+        "6"
+      ],
+      "answer": 2
+    }
+  ]
+}

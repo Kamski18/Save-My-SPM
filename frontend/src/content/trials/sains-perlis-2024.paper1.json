@@ -1,0 +1,578 @@
+{
+  "id": "sains-perlis-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Antara berikut yang manakah menunjukkan bahan sisa yang boleh dibuang ke dalam sinki?\n\nWhich of the following shows a waste material that can be thrown into the sink?",
+      "choices": [
+        "Gris\n\nGrease",
+        "Minyak\n\nOil",
+        "Asid lemah\n\nWeak acid",
+        "Hidrogen peroksida\n\nHydrogen peroxide"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan satu alat yang digunakan untuk memadamkan kebakaran.\n\nDiagram 1 shows a tool for extinguishing fires.\n\nAntara berikut, yang manakah pernyataan yang benar bagi alat di atas?\n\nWhich of the following is the correct statement for the tool above?",
+      "choices": [
+        "Boleh memadamkan api pada badan mangsa\n\nCan put out the fire on the victim's body",
+        "Boleh digunakan untuk memadam semua jenis kebakaran\n\nCan be used to extinguish all types of fires",
+        "Memadam kebakaran yang melibatkan peralatan elektrik\n\nExtinguishing fires involving electrical equipment",
+        "Memadam kebakaran melibatkan lemak dan minyak masak\n\nExtinguishing fires involving fat and cooking oil"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q2.webp",
+        "alt": "Rajah bagi Soalan 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Rajah 2 menunjukkan satu langkah dalam melakukan CPR.\n\nDiagram 2 shows a step of CPR.\n\nApakah yang patut dilakukan sekiranya mangsa sudah mula bernafas tetapi masih tidak sedar?\n\nWhat should be done if the victim starts breathing but still unconscious?",
+      "choices": [
+        "Longgarkan pakaian mangsa\n\nLoosen the victim's clothing",
+        "Lakukan hembusan nafas berulang kali\n\nRepeat blows into the mouth",
+        "Tambahkan tekanan pada dada mangsa\n\nAdd pressure to victim's chest",
+        "Ubah kedudukan badan mangsa dalam keadaan mengiring\n\nAdjust the victim's body on his side"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q3.webp",
+        "alt": "Rajah bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Seorang datuk sedang makan rambutan di rumah seorang diri. Tiba-tiba dia tertelan biji rambutan dan tercekik. Apakah yang perlu dilakukannya pada ketika itu?\n\nA grandfather is eating rambutan at home alone. Suddenly he swallowed a rambutan seed and choked. What should he do?",
+      "choices": [
+        "Segera menelefon 911\n\nImmediately call 911",
+        "Memasukkan jari ke dalam mulut untuk mengeluarkan semula biji rambutan\n\nUse fingers to push out the rambutan seed from the mouth",
+        "Baring dengan dada menghadap ke atas permukaan rata dan dongakkan kepala untuk membuka saluran pernafasan\n\nLying down on a flat surface with the chest facing upwards and tilt the head back and lift the chin to open up the airways",
+        "Menggunakan objek separas pinggang seperti kerusi dan bongkokkan badan seterusnya tolak badan dengan seluruh tenaga kepada objek tersebut\n\nUse an object at waist level such as a chair and bend the body then push the body with all the energy towards the object"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Jadual 1 menunjukkan Amir melakukan dua jenis aktiviti dan denyutan nadi diambil 30 saat bagi setiap aktiviti.\n\nTable 1 shows Amir doing two types of activities and his pulse was taken 30 seconds for each activity.\n\nBerdasarkan data di atas, kirakan kadar denyutan nadi (bpm) bagi setiap jenis aktiviti tersebut.\n\nBased on the data above, calculate the pulse rate (bpm) for each type of activity.",
+      "choices": [
+        "Rehat: 40, Berlari: 60\n\nRest: 40, Running: 60",
+        "Rehat: 70, Berlari: 90\n\nRest: 70, Running: 90",
+        "Rehat: 80, Berlari: 120\n\nRest: 80, Running: 120",
+        "Rehat: 120, Berlari: 180\n\nRest: 120, Running: 180"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q5.webp",
+        "alt": "Rajah bagi Soalan 5"
+      }
+    },
+    {
+      "n": 6,
+      "stem": "Berikut merupakan maklumat yang diperolehi oleh seorang individu yang telah menjalani pemeriksaan kesihatan di sebuah klinik.\n\nThe following is information obtained by an individual who wants to have a health checkup at a clinic.\n\nBerdasarkan pengiraan Indeks Jisim Badan, individu tersebut turut mengalami masalah jisim badan. Apakah penyakit yang mungkin dihadapi oleh individu ini?\n\nBased on the calculation of the Body Mass Index, the individual also experiences body mass problems. What diseases might this individual have?",
+      "choices": [
+        "Anemia\n\nAnemia",
+        "Serangan jantung\n\nHeart attack",
+        "Diabetes melitus\n\nDiabetes mellitus",
+        "Komplikasi sendi dan tulang\n\nJoint and bone complications"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Rajah 3 menunjukkan sebuah kereta kepunyaan Nabil. Bagi menyahut seruan kerajaan untuk mengaplikasikan Teknologi Hijau dalam melestarikan alam sekitar, dia telah menggantikan bahan bakar bagi kenderaannya dengan bahan X.\n\nDiagram 3 shows a car belonging to Nabil. To respond to the government's call to apply Green Technology in preserving the environment, he has replaced the fuel for his vehicle with X.\n\nApakah kebaikan menggunakan bahan X?\n\nWhat are the benefits of using substance X?",
+      "choices": [
+        "Dapat menambahkan jejak kaki karbon\n\nCan increase carbon footprint",
+        "Kos pemasangan yang murah\n\nLow installation cost",
+        "Kenderaan lebih laju\n\nThe vehicle is faster",
+        "Mesra alam\n\nEnvironmentally friendly"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q7.webp",
+        "alt": "Rajah bagi Soalan 7"
+      }
+    },
+    {
+      "n": 8,
+      "stem": "Antara yang berikut, di manakah berlakunya proses mitosis pada tumbuhan?\n\nWhich of the following, where does mitosis process occur in plants?",
+      "choices": [
+        "Buah\n\nFruit",
+        "Bunga\n\nFlower",
+        "Anter\n\nAnther",
+        "Hujung pucuk\n\nThe tip of the shoot"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 4 menunjukkan kariotip seorang individu yang mengalami masalah genetik.\n\nDiagram 4 shows the karyotype of an individual suffering a genetic problem.\n\nApakah kecacatan genetik individu tersebut?\n\nWhat is the genetic disorder of that individual?",
+      "choices": [
+        "Sindrom Down\n\nDown syndrome",
+        "Sindrom Turner\n\nTurner syndrome",
+        "Sindrom Klinefelter\n\nKlinefelter syndrome",
+        "Sindrom Edward\n\nEdward syndrome"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q9.webp",
+        "alt": "Rajah bagi Soalan 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 5 menunjukkan rajah skema mekanisma perwarisan buta warna di dalam keluarga.\n\nDiagram 5 shows a schematic diagram of the inheritance mechanism of colour blindness in family.\n\nBerdasarkan Rajah 5, apakah kebarangkalian mendapat anak yang buta warna?\n\nBased on Diagram 5, what is the probability to have an offspring that is colour blindness?",
+      "choices": [
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 6 menunjukkan sebuah carta palang yang mewakili sejenis variasi. Antara pernyataan berikut, yang manakah benar mengenai variasi tersebut?\n\nDiagram 6 shows a bar chart representing a type of variation. Which of the following statement is true about the variation?",
+      "choices": [
+        "Graf berbentuk taburan normal\n\nThe graph is in the form of a normal distribution",
+        "Boleh dipengaruhi oleh faktor persekitaran\n\nCan be influenced by environmental factor",
+        "Menunjukkan perbezaan yang tidak ketara antara individu\n\nShows the differences that are not distinct between individual",
+        "Boleh diwarisi daripada satu generasi ke generasi berikutnya\n\nCan be inherited from one generation to the next generation"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Rajah 7 menunjukkan dua jenis haiwan yang mempunyai sistem sokongan yang sama.\n\nDiagram 7 shows two types of animals that have the same type of support system.\n\nAntara pernyataan berikut, yang manakah benar mengenai sistem sokongan haiwan tersebut?\n\nWhich of the following statement is true about the support system of the animals?",
+      "choices": [
+        "Rangka hidrostatik yang membantu pergerakan haiwan\n\nHydrostatic skeleton that assist the movement of the animal",
+        "Rangka dalam yang berperanan untuk melindungi organ dalaman haiwan\n\nEndoskeleton protects the internal organs of the animal",
+        "Rangka hidrostatik yang menggunakan bendalir badan untuk menyokong berat badan haiwan\n\nHydrostatic skeleton uses the fluid inside the body to support the body weight of the animal",
+        "Rangka luar yang terdiri daripada lapisan keras kitin berlilin bagi melindungi organ dalaman haiwan\n\nExoskeleton consists of waxy chitin to protect the internal organs of the animal"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q12.webp",
+        "alt": "Rajah bagi Soalan 12"
+      }
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 8 menunjukkan struktur yang terdapat pada sendi lutut. Apakah fungsi struktur berlabel R?\n\nDiagram 8 shows the structure found in the knee joint. What is the structural function labelled R?",
+      "choices": [
+        "Menyerap hentakan\n\nAbsorb shocks",
+        "Menyambungkan otot dengan otot\n\nConnect the muscles to the muscles",
+        "Menyambungkan otot dengan tulang\n\nConnect the muscles to the bones",
+        "Melindungi sendi\n\nProtect the joint"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q13.webp",
+        "alt": "Rajah bagi Soalan 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 9 menunjukkan satu kelenjar endokrin.\n\nDiagram 9 shows an endocrine gland.\n\nApakah fungsi hormon yang dirembeskan oleh kelenjar P di atas?\n\nWhat is the function of the hormones released by gland P above?",
+      "choices": [
+        "Menurunkan tekanan darah\n\nDecreases the blood pressure",
+        "Meningkatkan kadar metabolisme\n\nIncrease the metabolic rate",
+        "Mengawal aras glukosa dalam darah\n\nRegulates the blood's glucose level",
+        "Mengurangkan kadar denyutan jantung\n\nDecreases the rate of heartbeat"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 10 menunjukkan satu organ badan manusia. Pengambilan bahan Q secara berlebihan menyebabkan masalah kesihatan seperti yang ditunjukkan dalam rajah tersebut.\n\nDiagram 10 shows an organ of the human body. Excessive consumption of substance Q causes health problems as shown in the diagram.\n\nApakah Q?\n\nWhat is Q?",
+      "choices": [
+        "Dadah\n\nDrugs",
+        "Alkohol\n\nAlcohol",
+        "Analgesik\n\nAnalgesics",
+        "Antibiotik\n\nAntibiotics"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q15.webp",
+        "alt": "Rajah bagi Soalan 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 11 menunjukkan struktur bagi bahan P.\n\nDiagram 11 shows the structure of substance P.\n\nApakah bahan P?\n\nWhat is substance P?",
+      "choices": [
+        "Air\n\nWater",
+        "Emas\n\nGold",
+        "Garam\n\nSalt",
+        "Oksigen\n\nOxygen"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q16.webp",
+        "alt": "Rajah bagi Soalan 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 12 menunjukkan simbol bagi atom Q. Mengapakah atom Q adalah lengai secara kimia dan tidak mengalami sebarang tindak balas kimia?\n\nDiagram 12 shows the symbol for atom Q. Why is the Q atom chemically inert and does not undergo any chemical reaction?",
+      "choices": [
+        "Atom Q mempunyai 8 elektron\n\nAtom Q have 8 electrons",
+        "Atom Q mempunyai 40 neutron\n\nAtom Q have 40 neutrons",
+        "Atom Q mempunyai bilangan proton dan elektron yang sama\n\nAtom Q have same number of protons and electrons",
+        "Atom Q mempunyai susunan elektron oktet\n\nAtom Q have octet electron arrangement"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 13 menunjukkan anak pokok tomato yang disembur dengan baja yang mengandungi unsur X bagi mengesan kadar penyerapan baja tersebut.\n\nDiagram 13 shows tomato seedlings sprayed with fertilizer containing element X to detect the absorption rate of the fertilizer.\n\nApakah unsur X?\n\nWhat is element X?",
+      "choices": [
+        "Kobalt-60\n\nCobalt-60",
+        "Iodin-131\n\nIodine-131",
+        "Karbon-14\n\nCarbon-14",
+        "Fosforus-32\n\nPhosphorus-32"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q18.webp",
+        "alt": "Rajah bagi Soalan 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 14 menunjukkan suatu produk yang diperbuat daripada aloi.\n\nDiagram 14 shows a product made up of an alloy.\n\nNamakan aloi yang paling sesuai digunakan untuk menghasilkan produk ini.\n\nName the alloy that is most suitable to produce this product.",
+      "choices": [
+        "Keluli\n\nSteel",
+        "Loyang\n\nBrass",
+        "Gangsa\n\nBronze",
+        "Duralumin\n\nDuralumin"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Berikut merupakan ciri-ciri bahan T.\n\nThe following are the characteristics of substance T.\n\nAntara produk berikut, yang manakah diperbuat daripada bahan T?\n\nWhich of the following products is made of the substance T?",
+      "choices": [
+        "Pasu tembikar\n\nPottery vase",
+        "Sudu besi\n\nIron spoon",
+        "Gelas kaca\n\nGlass",
+        "Pinggan plastik\n\nPlastic plate"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 15 menunjukkan struktur polimer getah tervulkan.\n\nDiagram 15 shows the structure of vulcanized rubber polymer.\n\nApakah atom X?\n\nWhat is atom X?",
+      "choices": [
+        "Sulfur\n\nSulphur",
+        "Oksigen\n\nOxygen",
+        "Nitrogen\n\nNitrogen",
+        "Hidrogen\n\nHydrogen"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q21.webp",
+        "alt": "Rajah bagi Soalan 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Manakah antara yang berikut disebabkan oleh radikal bebas?\n\nWhich of the following is cause by free radicals?",
+      "choices": [
+        "Strok\n\nStroke",
+        "Asma\n\nAsthma",
+        "Kanser\n\nCancer",
+        "Obesiti\n\nObesity"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 16 menunjukkan graf halaju-masa suatu objek.\n\nDiagram 16 shows a velocity-time graph of an object.\n\nBerapakah pecutan objek tersebut dari 10 saat hingga 14 saat?\n\nWhat is the acceleration of the object at 10 seconds to 14 seconds?",
+      "choices": [
+        "-1.25 m s⁻²",
+        "-0.50 m s⁻²",
+        "0.50 m s⁻²",
+        "1.25 m s⁻²"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 17 menunjukkan keadaan penumpang-penumpang di dalam sebuah bas apabila pemandu menekan brek dengan tiba-tiba.\n\nDiagram 17 shows the condition of the passengers in a bus when the driver suddenly brakes.\n\nApakah yang menyebabkan keadaan di atas berlaku?\n\nWhat is the cause of the condition above occur?",
+      "choices": [
+        "Daya\n\nForce",
+        "Inersia\n\nInertia",
+        "Momentum\n\nMomentum",
+        "Pecutan\n\nAcceleration"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q24.webp",
+        "alt": "Rajah bagi Soalan 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Kesan penyebaran radiasi daripada ujian nuklear boleh menyebabkan kesan somatik dan genetik. Antara berikut, yang manakah kesan somatik?\n\nThe spread of radiation from nuclear testing can cause somatic and genetic effects. Which of the following is a somatic effect?",
+      "choices": [
+        "Kanser\n\nCancer",
+        "Leukemia\n\nLeukemia",
+        "Mutasi sel\n\nCell mutation",
+        "Kecacatan pada fetus\n\nDefects in the fetus"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 18 menunjukkan beberapa jenis mikroorganisma.\n\nDiagram 18 shows a few types of microorganisms.\n\nAntara mikroorganisma berikut, yang manakah alga?\n\nWhich of the following microorganisms are algae?",
+      "choices": [
+        "P dan Q\n\nP and Q",
+        "Q dan R\n\nQ and R",
+        "P dan R\n\nP and R",
+        "R dan S\n\nR and S"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Ali menghidap pneumonia. Dia dirawat dengan menggunakan antibiotik. Doktor mendapati Ali mengalami kerintangan antibiotik. Apakah punca kerintangan tersebut?\n\nAli has pneumonia. He was treated with antibiotics. The doctor found that Ali had antibiotic resistance. What is the cause of the resistance?",
+      "choices": [
+        "Menggandakan pengambilan dos antibiotik tanpa keperluan\n\nDoubling the dose of antibiotics unnecessarily",
+        "Mengambil antibiotik dalam tempoh yang ditetapkan\n\nTake antibiotics for the prescribed period",
+        "Penggunaan antibiotik yang tepat\n\nAppropriate use of antibiotics",
+        "Mengambil antibiotik mengikut dos yang disarankan\n\nTake antibiotics according to the recommended dose"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Jadual 2 menunjukkan keputusan suatu eksperimen untuk menentukan nilai kalori bagi suatu sampel makanan.\n\nTable 2 shows the results of an experiment to determine the calorific value of a food sample.\n\nBerapakah nilai kalori bagi sampel makanan tersebut?\n\nWhat is the calorific value of the food sample?",
+      "choices": [
+        "5.628 kJ g⁻¹",
+        "3.192 kJ g⁻¹",
+        "2.436 kJ g⁻¹",
+        "1.596 kJ g⁻¹"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q28.webp",
+        "alt": "Rajah bagi Soalan 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 19 menunjukkan makanan yang diproses melalui proses M.\n\nDiagram 19 shows food processed through process M.\n\nAntara makanan berikut yang manakah menggunakan kaedah pemprosesan yang sama dengan proses M?\n\nWhich of the following foods uses the same processing method as process M?",
+      "choices": [
+        "Buah-buahan kering\n\nDried fruits",
+        "Jus buah-buahan\n\nFruit juice",
+        "Ikan sardin\n\nSardines",
+        "Kicap\n\nSoy sauce"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 20 menunjukkan sebuah sungai yang mengalami pencemaran akibat pertumbuhan alga yang pesat.\n\nDiagram 20 shows a river that is polluted due to the rapid growth of algae.\n\nApakah punca pencemaran ini?\n\nWhat is the cause of this pollution?",
+      "choices": [
+        "Pembuangan sisa radioaktif\n\nDisposal of radioactive waste",
+        "Pembuangan sisa toksik dari kilang\n\nRemoval of toxic waste from factory",
+        "Pembuangan sampah dan bahan cemar ke dalam sungai\n\nDisposal of garbage and pollutants into the river",
+        "Penggunaan baja fosfat yang berlebihan dalam sektor pertanian\n\nExcessive use of phosphate fertilizers in the agricultural sector"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q30.webp",
+        "alt": "Rajah bagi Soalan 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Pemindahan mikroplastik antara pelbagai jenis organisma berlaku melalui pemakanan dalam siratan makanan. Antara organisma berikut, yang manakah pengguna primer dalam siratan makanan?\n\nThe transfer of microplastics between different types of organisms occurs through feeding in the food web. Which of the following organisms was the primary consumer in the food web?",
+      "choices": [
+        "Larva\n\nLarvae",
+        "Manusia\n\nHumans",
+        "Mamalia marin\n\nMarine mammals",
+        "Organisma dwicengkerang\n\nBivalve organisms"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 32,
+      "stem": "Rajah 21 menunjukkan graf isi padu gas hidrogen melawan masa.\n\nDiagram 21 shows the graph of the volume of hydrogen gas against time.\n\nBerapakah kadar tindak balas purata dalam minit ketiga?\n\nWhat is the average rate of reaction in the third minute?",
+      "choices": [
+        "0.03 cm³ s⁻¹",
+        "0.08 cm³ s⁻¹",
+        "0.19 cm³ s⁻¹",
+        "0.58 cm³ s⁻¹"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 22 menunjukkan perubahan dalam lumen arteri.\n\nDiagram 22 shows the changes in the lumen of an artery.\n\nMakanan yang manakah jika diambil secara berlebihan boleh menyebabkan mendapan bahan X pada dinding arteri?\n\nWhich food is taken in excess can cause the deposition of substance X on the artery walls?",
+      "choices": [
+        "Keju\n\nCheese",
+        "Nasi\n\nRice",
+        "Pisang\n\nBanana",
+        "Kentang\n\nPotatoes"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Maklumat berikut menunjukkan langkah-langkah dalam proses pengekstrakan minyak kelapa sawit.\n\nThe following information shows the steps in the extraction of palm oil.\n\nUrutan yang manakah betul dalam proses itu?\n\nWhich is the correct sequence in the process?",
+      "choices": [
+        "Q, P, S, R",
+        "Q, S, P, R",
+        "R, Q, P, S",
+        "R, S, P, Q"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q34.webp",
+        "alt": "Rajah bagi Soalan 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 23 menunjukkan susunan radas bagi satu proses elektrolisis.\n\nDiagram 23 shows the apparatus arrangement for an electrolysis process.\n\nApakah yang perlu dilakukan supaya gas klorin dihasilkan dari eksperimen ini?\n\nWhat needs to be done for chlorine gas to be produced from this experiment?",
+      "choices": [
+        "Kuasa bateri ditambahkan\n\nBattery power is added",
+        "Isipadu asid hidroklorik dikurangkan\n\nThe volume of hydrochloric acid is reduced",
+        "Isipadu asid hidroklorik dikurangkan\n\nThe volume of hydrochloric acid is reduced",
+        "Kepekatan asid hidroklorik ditambah\n\nConcentrated hydrochloric acid is added"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 24 menunjukkan satu sel kimia ringkas.\n\nDiagram 24 shows a simple chemical cell.\n\nAntara pasangan elektrod P dan Q berikut, manakah yang menyebabkan mentol menyala?\n\nWhich of the following pairs of electrodes P and Q causes the bulb to light?",
+      "choices": [
+        "P: Magnesium, Q: Magnesium\n\nP: Magnesium, Q: Magnesium",
+        "P: Kuprum, Q: Kuprum\n\nP: Copper, Q: Copper",
+        "P: Magnesium, Q: Kuprum\n\nP: Magnesium, Q: Copper",
+        "P: Karbon, Q: Karbon\n\nP: Carbon, Q: Carbon"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q36.webp",
+        "alt": "Rajah bagi Soalan 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 25 menunjukkan dua foto yang diambil menggunakan sebuah kamera DSLR.\n\nDiagram 25 shows two photos taken using a DSLR camera.\n\nAntara pernyataan berikut, yang manakah betul berdasarkan Rajah 25?\n\nWhich of the following statement is correct based on Diagram 25?",
+      "choices": [
+        "Medan penglihatan kanta X lebih luas daripada kanta Y\n\nThe field of view of the X lens is wider than the Y lens",
+        "Bukaan kanta kamera di X lebih kecil daripada bukaan kamera di Y\n\nThe camera opening at X is smaller than the camera opening at Y",
+        "Panjang fokus kanta di X lebih panjang daripada panjang fokus kanta di Y\n\nThe focal length of the lens in X is longer than that of in Y",
+        "Ketebalan kanta yang digunakan di X adalah lebih tebal daripada ketebalan kanta yang digunakan di Y\n\nThe thickness of the lens used in X is thicker than the thickness of the lens used in Y"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Rajah 26 menunjukkan satu tiub Venturi.\n\nDiagram 26 shows a Venturi tube.\n\nAntara titik A, B, C atau D, yang manakah tekanan udaranya adalah paling tinggi?\n\nWhich of the points, A, B, C or D, experiences the highest air pressure?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q38.webp",
+        "alt": "Rajah bagi Soalan 38"
+      }
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 27 menunjukkan sebuah kenderaan di udara.\n\nDiagram 27 shows a vehicle in the air.\n\nApakah daya yang menyebabkan kenderaan tersebut terbang ke atas?\n\nWhat is the force that causes the vehicle to fly over?",
+      "choices": [
+        "Daya angkat\n\nLift",
+        "Daya seretan\n\nDrag",
+        "Daya tujahan\n\nThrust",
+        "Daya graviti\n\nGravitational force"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 28 menunjukkan satu orbit bagi satelit Z di angkasa lepas.\n\nDiagram 28 shows one orbit of the Z satellite in outer space.\n\nNamakan jenis orbit satelit Z.\n\nName the type of orbit of the Z satellite.",
+      "choices": [
+        "Orbit Geopegun\n\nGeostationary Orbit",
+        "Orbit Geosegerak\n\nGeosynchronous Orbit",
+        "Orbit Rendah Bumi\n\nLow Earth Orbit",
+        "Orbit Tinggi Bumi\n\nHigh Earth Orbit"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/sains-perlis-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

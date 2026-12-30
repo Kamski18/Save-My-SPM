@@ -7,10 +7,17 @@ import {
   normalizeAnswer,
   partScore,
   shuffleWithSeed,
+  usedChips,
 } from '../../lib/trials'
 import { useT } from '../../lib/i18n'
+import Markdown from '../Markdown'
+import { Figure, KEEP_LINES } from './paper-figure'
 
 const PLACEHOLDER = /(\{\{\d+\}\})/g
+
+// A title in the text is marked "*Utusan Melayu*". The blanks keep the text from
+// being read as Markdown, so this is the one mark it knows.
+const withItalics = (text) => text.split(/\*([^*\n]+)\*/).map((piece, index) => (index % 2 ? <em key={index}>{piece}</em> : piece))
 
 function Blank({ index, value, answer, checked, active, disabled, typed, onTap, onType }) {
   const { t } = useT()
@@ -47,7 +54,7 @@ function Blank({ index, value, answer, checked, active, disabled, typed, onTap, 
           autoComplete="off"
           autoCapitalize="off"
           spellCheck={false}
-          className={`mx-0.5 min-h-[2.1rem] w-[8.5rem] max-w-full translate-y-[2px] border-b-2 bg-transparent px-2 text-[16.5px] font-semibold leading-tight outline-none transition-colors placeholder:font-normal placeholder:text-graphite-muted/60 focus:border-school dark:placeholder:text-paper/30 dark:focus:border-school-light ${tone}`}
+          className={`mx-0.5 min-h-11 w-[8.5rem] scroll-mb-24 scroll-mt-24 max-w-full translate-y-[2px] border-b-2 bg-transparent px-2 text-[16.5px] font-semibold leading-tight outline-none transition-colors placeholder:font-normal placeholder:text-graphite-muted/60 focus:border-school dark:placeholder:text-paper/30 dark:focus:border-school-light ${tone}`}
         />
       ) : (
         <button
@@ -57,7 +64,7 @@ function Blank({ index, value, answer, checked, active, disabled, typed, onTap, 
           data-blank={index}
           data-active={active || undefined}
           aria-label={`${t('cloze_blank', { n: index + 1 })}${value ? `: ${value}` : ''}`}
-          className={`mx-0.5 inline-flex min-h-[2.1rem] min-w-[6rem] max-w-full translate-y-[2px] items-center justify-center border-b-2 px-2 text-[16.5px] font-semibold leading-tight transition-colors ${tone} ${
+          className={`mx-0.5 inline-flex min-h-11 min-w-[6rem] scroll-mb-24 scroll-mt-24 max-w-full translate-y-[2px] items-center justify-center border-b-2 px-2 text-[16.5px] font-semibold leading-tight transition-colors ${tone} ${
             disabled ? 'cursor-default' : 'cursor-pointer'
           }`}
         >
@@ -80,37 +87,50 @@ function Blank({ index, value, answer, checked, active, disabled, typed, onTap, 
   )
 }
 
+// The label and marks of a part, then its prompt across the full width. A
+// question with one part has already said both.
+function PartHead({ part, alone }) {
+  const { t } = useT()
+  return (
+    <>
+      {!alone && (
+        <div className="mb-1.5 flex items-center justify-between gap-4">
+          <h4 className="title-card !font-hand">{part.label}</h4>
+          <span className="tag">
+            {part.marks} {t(part.marks === 1 ? 'markLabel' : 'marksLabel')}
+          </span>
+        </div>
+      )}
+      {/* Read, not sketched: the prompt in the body face, like question text. */}
+      <div className={`font-sans text-[1.15rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.3rem] ${KEEP_LINES}`}>
+        <Markdown>{part.prompt}</Markdown>
+      </div>
+    </>
+  )
+}
+
+// The extract, slogan or poster text a part is about. It is Markdown, like a
+// question's stem; two spaces before a line end would break the line twice.
+function PartContext({ text }) {
+  if (!text) return null
+  return (
+    <div className={`mt-3 rounded-xl bg-graphite/5 callout-inset text-[16px] leading-6 text-graphite-soft dark:bg-white/5 dark:text-paper/60 ${KEEP_LINES}`}>
+      <Markdown>{text.replace(/ +\n/g, '\n')}</Markdown>
+    </div>
+  )
+}
+
 // A part with no word bank is an essay part. It shows the question, a place to
 // write, and the marking scheme. It never shows a score.
-function WrittenPart({ part, locked, value, onChange }) {
+function WrittenPart({ part, alone, locked, value, onChange }) {
   const { t } = useT()
   const answer = typeof value === 'string' ? value : ''
 
   return (
-    <div className="py-6 first:pt-0 last:pb-0">
-      <div className="flex items-start justify-between gap-4">
-        <div className="min-w-0">
-          <div className="title-card">
-            {part.label}
-          </div>
-          <p className="mt-1 font-sans text-[1.2rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.3rem]">
-            {part.prompt}
-          </p>
-        </div>
-        <span className="mt-0.5 shrink-0 tag">
-          {part.marks} {t(part.marks === 1 ? 'markLabel' : 'marksLabel')}
-        </span>
-      </div>
+    <div className="py-6 [overflow-wrap:anywhere] first:pt-0 last:pb-0">
+      <PartHead part={part} alone={alone} />
 
-      {part.context && (
-        <div className="mt-3 rounded-xl bg-graphite/5 callout-inset text-[15px] leading-6 text-graphite-soft dark:bg-white/5 dark:text-paper/60">
-          {part.context.split('\n').map((line, index) => (
-            <p key={index} className={index > 0 ? 'mt-1' : ''}>
-              {line.replace(/^>\s?/, '')}
-            </p>
-          ))}
-        </div>
-      )}
+      <PartContext text={part.context} />
 
       <textarea
         rows={4}
@@ -119,7 +139,7 @@ function WrittenPart({ part, locked, value, onChange }) {
         disabled={locked}
         placeholder={t('cloze_writeHere')}
         aria-label={t('cloze_writtenFor', { label: part.label })}
-        className="mt-4 field"
+        className="mt-4 min-h-[8rem] [field-sizing:content] field"
       />
 
       <details className="sheet-quiet mt-3">
@@ -131,7 +151,7 @@ function WrittenPart({ part, locked, value, onChange }) {
             {part.scheme.map((point, index) => (
               <li
                 key={`${index}-${point}`}
-                className="flex gap-2 text-[14.5px] leading-5 text-graphite-soft dark:text-paper/60"
+                className="flex gap-2 text-[16px] leading-6 text-graphite-soft dark:text-paper/60"
               >
                 <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-doodle-green" />
                 <span>{point}</span>
@@ -149,23 +169,9 @@ function WrittenPart({ part, locked, value, onChange }) {
   )
 }
 
-function Figure({ figure }) {
-  return (
-    <figure className="mt-4 border border-rule bg-paper-warm/40 p-2 dark:border-rule-dark dark:bg-white/[0.02]">
-      {figure.caption && (
-        <figcaption className="mb-2 text-[14.5px] font-print font-semibold uppercase tracking-[0.12em] text-graphite-muted dark:text-paper/50">
-          {figure.caption}
-        </figcaption>
-      )}
-      <img
-        src={figure.src}
-        alt={figure.alt || figure.caption || 'Bahan'}
-        loading="lazy"
-        className="mx-auto block h-auto max-h-[30rem] w-auto max-w-full"
-      />
-    </figure>
-  )
-}
+const PartFigure = ({ figure }) => (
+  <Figure src={figure.src} alt={figure.alt || figure.caption || 'Bahan'} caption={figure.caption} className="mt-4" />
+)
 
 export default function ClozePart({
   part,
@@ -174,6 +180,7 @@ export default function ClozePart({
   locked = false,
   hideRetry = false,
   typed = false,
+  alone = false,
   onChange,
   onCheck,
   onReset,
@@ -189,6 +196,7 @@ export default function ClozePart({
     () => (written ? [] : shuffleWithSeed(part.bank, `${part.id}-bank`)),
     [part, written],
   )
+  const chipsUsed = written ? [] : usedChips(part, bank, values)
   const disabled = checked || locked
 
   // Keep the active blank in view when a tap advances to a blank that is
@@ -199,8 +207,9 @@ export default function ClozePart({
     const el = rootRef.current?.querySelector(`[data-blank="${active}"]`)
     if (!el) return
     const rect = el.getBoundingClientRect()
-    const top = 88
-    const bottom = window.innerHeight - 24
+    // Clear of the bar above and the one below.
+    const top = 150
+    const bottom = window.innerHeight - 84
     if (rect.top < top || rect.bottom > bottom) {
       const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
       el.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' })
@@ -251,6 +260,7 @@ export default function ClozePart({
     return (
       <WrittenPart
         part={part}
+        alone={alone}
         locked={locked}
         value={typeof values === 'string' ? values : ''}
         onChange={(text) => onChange(text)}
@@ -264,42 +274,21 @@ export default function ClozePart({
   let blankIndex = -1
 
   return (
-    <div ref={rootRef} className="py-6 first:pt-0 last:pb-0">
-      <div className="flex items-start justify-between gap-4">
-        <div className="min-w-0">
-          <div className="title-card">
-            {part.label}
-          </div>
-          {/* Read, not sketched: the prompt in the body face, like question text. */}
-          <p className="mt-1 font-sans text-[1.25rem] leading-relaxed text-graphite dark:text-paper sm:text-[1.35rem]">
-            {part.prompt}
-          </p>
-        </div>
-        <span className="mt-0.5 tag">
-          {part.marks} {t(part.marks === 1 ? 'markLabel' : 'marksLabel')}
-        </span>
-      </div>
+    <div ref={rootRef} className="py-6 [overflow-wrap:anywhere] first:pt-0 last:pb-0">
+      <PartHead part={part} alone={alone} />
 
-      {leadFigure && <Figure figure={leadFigure} />}
+      {leadFigure && <PartFigure figure={leadFigure} />}
 
-      {part.context && (
-        <div className="mt-3 rounded-xl bg-graphite/5 callout-inset text-[15.5px] leading-6 text-graphite-soft dark:bg-white/5 dark:text-paper/60">
-          {part.context.split('\n').map((line, index) => (
-            <p key={index} className={index > 0 ? 'mt-1' : ''}>
-              {line.replace(/^>\s?/, '')}
-            </p>
-          ))}
-        </div>
-      )}
+      <PartContext text={part.context} />
 
       {figures.map((item, index) => (
-        <Figure key={`${item.src}-${index}`} figure={item} />
+        <PartFigure key={`${item.src}-${index}`} figure={item} />
       ))}
 
-      <div className="mt-4 text-[17.5px] leading-[2.3] text-graphite-soft dark:text-paper/75">
+      <div className="mt-4 whitespace-pre-line text-[17.5px] leading-[2.3] text-graphite-soft dark:text-paper/75">
         {tokens.map((token, index) => {
           const match = token.match(/^\{\{(\d+)\}\}$/)
-          if (!match) return <span key={index}>{token}</span>
+          if (!match) return <span key={index}>{withItalics(token)}</span>
 
           blankIndex += 1
           const position = blankIndex
@@ -320,19 +309,19 @@ export default function ClozePart({
         })}
       </div>
 
-      {!typed && (
-        <div className="mt-4 ">
+      {!typed && !locked && (
+        <div className="mt-4">
           <span className="sr-only">{t('cloze_wordBank')}</span>
-          <div className="flex flex-wrap gap-1.5">
-          {bank.map((word) => {
-            const used = current.includes(word)
+          <div className="flex flex-wrap gap-2">
+          {bank.map((word, chip) => {
+            const used = chipsUsed[chip]
             return (
               <button
-                key={word}
+                key={chip}
                 type="button"
                 onClick={() => place(word)}
                 disabled={used || disabled}
-                className={`tap inline-flex min-h-10 items-center rounded-xl border-2 px-3 font-print text-[17px] leading-5 transition-colors ${
+                className={`tap inline-flex min-h-11 items-center rounded-xl border-2 px-3 font-print text-[17px] leading-5 transition-colors ${
                   used
                     ? 'border-graphite/10 text-graphite/30 dark:border-paper/10 dark:text-paper/25'
                     : 'border-graphite/30 bg-paper text-graphite enabled:hover:border-graphite enabled:hover:bg-highlight-yellow/40 dark:border-paper/25 dark:bg-paper-dark dark:text-paper/85 dark:enabled:hover:border-paper/60 dark:enabled:hover:bg-white/5'
@@ -383,7 +372,7 @@ export default function ClozePart({
               type="button"
               onClick={reset}
               disabled={locked}
-              className="tap btn btn-sm btn-quiet"
+              className="tap btn btn-quiet"
             >
               <RotateCcw className="h-4 w-4" aria-hidden="true" />
               {t('cloze_tryPart')}
@@ -412,10 +401,10 @@ export default function ClozePart({
           </summary>
           <div className="px-3.5 pb-3.5">
             <ul className="space-y-1.5">
-              {part.scheme.map((point) => (
+              {part.scheme.map((point, index) => (
                 <li
-                  key={point}
-                  className="flex gap-2 text-[15.5px] leading-5 text-graphite-soft dark:text-paper/60"
+                  key={index}
+                  className="flex gap-2 text-[16px] leading-6 text-graphite-soft dark:text-paper/60"
                 >
                   <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-doodle-green" />
                   <span>{point}</span>

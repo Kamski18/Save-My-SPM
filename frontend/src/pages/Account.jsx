@@ -1,5 +1,5 @@
-import { useRef, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
 import { Camera, ChartNoAxesColumn, Heart, LogOut, MonitorSmartphone, ShieldCheck, Swords, Users } from 'lucide-react'
 import {
   avatarUrl,
@@ -14,8 +14,10 @@ import {
   useAccount,
 } from '../lib/account'
 import { AVATAR_ACCEPT } from '../lib/avatar'
+import { feedDraftWaiting } from '../lib/draft'
+import { errorText } from '../lib/said-error'
 import { passwordStrength } from '../lib/password'
-import { hasSupabase } from '../lib/supabase'
+import { hasSupabase, loadSupabase } from '../lib/supabase'
 import FriendsCard from '../components/community/friends-card'
 import AccountGate from '../components/ui/account-gate'
 import Avatar from '../components/ui/avatar'
@@ -89,9 +91,34 @@ function Row({ label, children, action }) {
   )
 }
 
+// A student who came here to ask the community something goes back to it once
+// signed in. The note outlives the trip to Google.
+const RETURN_KEY = 'sms-ask-return'
+function askWaiting(user) {
+  try {
+    if (!user) {
+      if (sessionStorage.getItem('sms-ask') || feedDraftWaiting()) sessionStorage.setItem(RETURN_KEY, '1')
+      return false
+    }
+    const waiting = sessionStorage.getItem(RETURN_KEY) && (sessionStorage.getItem('sms-ask') || feedDraftWaiting())
+    sessionStorage.removeItem(RETURN_KEY)
+    return Boolean(waiting)
+  } catch {
+    return false
+  }
+}
+
 export default function Account() {
   const { t } = useT()
   const { ready, user, username, avatar } = useAccount()
+  const navigate = useNavigate()
+  useEffect(() => {
+    if (ready && askWaiting(user)) navigate('/community', { replace: true })
+  }, [ready, user, navigate])
+  // Ready before the form is sent.
+  useEffect(() => {
+    if (hasSupabase) loadSupabase().catch(() => {})
+  }, [])
   const photoInput = useRef(null)
   const [mode, setMode] = useState('signin')
   const [form, setForm] = useState({ username: '', password: '' })
@@ -103,6 +130,7 @@ export default function Account() {
   const [newPassword, setNewPassword] = useState('')
   const [confirmPassword, setConfirmPassword] = useState('')
   const [passwordNotice, setPasswordNotice] = useState('')
+  const [keptHere, setKeptHere] = useState(false)
 
   async function google() {
     setBusy(true)
@@ -111,7 +139,7 @@ export default function Account() {
       // On success the browser navigates to Google, so the button stays busy.
       await signInWithGoogle()
     } catch (err) {
-      setError(err.message)
+      setError(errorText(err, t))
       setBusy(false)
     }
   }
@@ -124,10 +152,24 @@ export default function Account() {
       if (mode === 'signup') await signUp(form.username, form.password)
       else await signIn(form.username, form.password)
       setForm({ username: '', password: '' })
+      setKeptHere(false)
     } catch (err) {
-      setError(err.message)
+      setError(errorText(err, t))
     } finally {
       setBusy(false)
+    }
+  }
+
+  async function leave() {
+    setBusy(true)
+    setError('')
+    try {
+      setKeptHere(!(await signOut()))
+    } finally {
+      setBusy(false)
+      setPasswordNotice('')
+      setEditing(false)
+      setEditingPassword(false)
     }
   }
 
@@ -139,7 +181,7 @@ export default function Account() {
       await updateUsername(draft)
       setEditing(false)
     } catch (err) {
-      setError(err.message)
+      setError(errorText(err, t))
     } finally {
       setBusy(false)
     }
@@ -155,7 +197,7 @@ export default function Account() {
     try {
       await setAvatar(file)
     } catch (err) {
-      setError(err.message)
+      setError(errorText(err, t))
     } finally {
       setBusy(false)
     }
@@ -167,7 +209,7 @@ export default function Account() {
     try {
       await removeAvatar()
     } catch (err) {
-      setError(err.message)
+      setError(errorText(err, t))
     } finally {
       setBusy(false)
     }
@@ -198,7 +240,7 @@ export default function Account() {
       setEditingPassword(false)
       setPasswordNotice(t('account_passwordSaved'))
     } catch (err) {
-      setError(err.message)
+      setError(errorText(err, t))
     } finally {
       setBusy(false)
     }
@@ -236,6 +278,11 @@ export default function Account() {
         </div>
 
         <div className="sheet order-1 p-5 sm:p-6 lg:order-2">
+          {keptHere && (
+            <p role="status" className="mb-4 rounded-xl bg-highlight-yellow/50 px-3.5 py-2.5 font-print text-[16.5px] leading-6 text-graphite dark:bg-highlight-yellow/15 dark:text-paper">
+              {t('account_keptHere')}
+            </p>
+          )}
           <button type="button" onClick={google} disabled={busy} data-testid="google-auth" className="tap btn btn-quiet w-full">
             <GoogleIcon />
             {t('account_google')}
@@ -477,9 +524,9 @@ export default function Account() {
           )}
 
           <div className="p-5">
-            <button type="button" onClick={() => signOut()} className="tap btn btn-sm btn-quiet btn-danger">
+            <button type="button" onClick={leave} disabled={busy} className="tap btn btn-sm btn-quiet btn-danger">
               <LogOut className="h-4 w-4" aria-hidden="true" />
-              {t('account_signOut')}
+              {t(busy ? 'account_working' : 'account_signOut')}
             </button>
           </div>
         </section>

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { SUBJECTS, formLabel } from '../../content/subjects'
 import { useT, localized } from '../../lib/i18n'
+import { preloadPage } from '../../lib/route-preload'
 import { pullBook } from './pull-book'
 import { subjectLook } from '../../lib/subject-looks'
 import { CATALOG } from 'virtual:content-catalog'
@@ -11,8 +12,6 @@ import './bookshelf.css'
 // newest form; the subject page has the tabs for the other one. Every book is a
 // plain link, so keyboard, middle-click and "open in new tab" keep working; an
 // ordinary click plays the pull-out first and navigates at the end of it.
-
-const loadSubjectPage = () => import('../../pages/Subject')
 
 // Sizes are in shelf units (see --u in bookshelf.css). `lean` is in degrees:
 // a negative book rests on its left neighbour, a positive one on its right.
@@ -80,11 +79,13 @@ function Book({ book }) {
     if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     event.preventDefault()
+    const from = window.location.href
     pullBook({
       spine: spineRef.current,
       book: { ...book, name, form, chapters },
-      ready: loadSubjectPage(),
-      onOpen: () => navigate(`/subject/${book.slug}`),
+      ready: preloadPage(`/subject/${book.slug}`),
+      // Back, or another link, pressed while the book was opening wins.
+      onOpen: () => window.location.href === from && navigate(`/subject/${book.slug}`),
     })
   }
 
@@ -110,8 +111,6 @@ function Book({ book }) {
         data-testid={`shelf-book-${book.slug}`}
         aria-label={`${name}, ${form}, ${chapters}`}
         onClick={open}
-        onPointerEnter={loadSubjectPage}
-        onFocus={loadSubjectPage}
         draggable={false}
       >
         <span className="shelf-idle" aria-hidden="true">

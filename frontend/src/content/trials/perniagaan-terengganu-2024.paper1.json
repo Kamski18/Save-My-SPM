@@ -1,0 +1,494 @@
+{
+  "id": "perniagaan-terengganu-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Pernyataan manakah menerangkan tujuan utama sebuah perniagaan?",
+      "choices": [
+        "Membina imej perniagaan",
+        "Memberi keselesaan kepada pelanggan",
+        "Memenuhi keperluan dan kehendak pelanggan",
+        "Menawarkan barang dan perkhidmatan kepada pelanggan"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 2,
+      "stem": "Apakah kaedah jualan yang digunakan untuk melaksanakan dasar pemberian subsidi kerajaan?",
+      "choices": [
+        "Jualan pada harga kos",
+        "Jualan secara percuma",
+        "Jualan pada harga di atas kos",
+        "Jualan pada harga di bawah kos"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 3,
+      "stem": "Apakah contoh aktiviti yang menyokong perkembangan sektor primer dan sekunder?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/perniagaan-terengganu-2024/q3-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Apakah peranan kerajaan negeri?",
+      "choices": [
+        "Menyediakan gerai untuk peniaga",
+        "Menarik kemasukan pelabur tempatan",
+        "Menggubal undang-undang perniagaan",
+        "Memastikan pembinaan pembangunan selamat"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Pernyataan manakah menunjukkan gaya pengurusan sokongan?",
+      "choices": [
+        "Majikan bertindak tegas dengan pekerja",
+        "Majikan memberi kebebasan kepada pekerja",
+        "Majikan menjaga hubungan baik antara pekerja",
+        "Majikan mengamalkan toleransi dengan pekerja"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Graf 1 berkaitan dengan kitaran ekonomi. Situasi manakah yang menggambarkan keadaan O?",
+      "choices": [
+        "Peningkatan pengangguran dalam negara",
+        "Peningkatan kuantiti pengeluaran produk",
+        "Peningkatan dalam perbelanjaan kerajaan",
+        "Peningkatan dalam tabungan pengguna"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q6.webp",
+        "alt": "Rajah bagi Soalan 6"
+      }
+    },
+    {
+      "n": 7,
+      "stem": "Antara yang berikut, yang manakah berkaitan objektif perniagaan?\nI Sasaran boleh diukur\nII Pembentukan maklumat secara khusus\nIII Matlamat utama sebuah perniagaan\nIV Perancangan jangka masa panjang",
+      "choices": [
+        "I dan II",
+        "II dan III",
+        "I dan IV",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 8,
+      "stem": "Rajah 1 menunjukkan faktor luaran yang boleh mempengaruhi perubahan visi, misi dan objektif.\n\nApakah M?",
+      "choices": [
+        "Politik",
+        "Kewangan",
+        "Teknologi",
+        "Ekologi"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q8.webp",
+        "alt": "Rajah bagi Soalan 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Apakah kesan kejatuhan harga barang secara berterusan?",
+      "choices": [
+        "Kerajaan akan meningkatkan kadar cukai",
+        "Kuasa beli pengguna bertambah",
+        "Penduduk kehilangan pekerjaan",
+        "Kadar faedah dinaikkan"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Maklumat berikut berkaitan ciri objektif sebuah syarikat.\n\nPenetapan objektif menjurus kepada peluang yang tidak mustahil untuk dicapai.\n\nApakah ciri tersebut?",
+      "choices": [
+        "Spesifik (Specific)",
+        "Munasabah (Realistic)",
+        "Boleh dicapai (Attainable)",
+        "Boleh diukur (Measurable)"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Maklumat berikut diperoleh daripada kilang membuat kerepek.\n\nHitung titik pulang modal bagi kilang tersebut.",
+      "choices": [
+        "2000 unit",
+        "1385 unit",
+        "818 unit",
+        "514 unit"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q11.webp",
+        "alt": "Rajah bagi Soalan 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Pasangan manakah betul tentang faktor yang mempengaruhi trend persekitaran perniagaan?",
+      "choices": [
+        "Faktor Dalaman: Ekonomi; Faktor Luaran: Kewangan",
+        "Faktor Dalaman: Gaya pengurusan; Faktor Luaran: Teknologi maklumat",
+        "Faktor Dalaman: Sosiobudaya; Faktor Luaran: Ekologi",
+        "Faktor Dalaman: Pemasaran; Faktor Luaran: Undang-undang"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "stem": "Apakah peranan fungsian pengeluaran pada peringkat kawalan semasa?",
+      "choices": [
+        "Memeriksa kualiti produk",
+        "Memastikan pekerja lebih fokus",
+        "Memastikan bahan mentah mencukupi",
+        "Memeriksa produk supaya mengikut standard yang betul"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 2 adalah jenis saluran agihan\n\nApakah jenis barang yang sesuai menggunakan saluran agihan ini?",
+      "choices": [
+        "Barang yang tidak tahan lama",
+        "Barang yang berjenama",
+        "Barang tempahan khas",
+        "Barang keperluan harian"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Pernyataan manakah menerangkan tujuan bahagian fungsian pentadbiran?",
+      "choices": [
+        "Merancang kewangan organisasi",
+        "Menjalankan aktiviti sokongan",
+        "Mencetak katalog",
+        "Merekrut pekerja"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 16,
+      "stem": "Maklumat di bawah berkaitan dengan bahagian fungsian dalam organisasi perniagaan.\n\nMembeli bahan mentah\nMenyediakan sebut harga\n\nApakah bahagian fungsian yang terlibat?",
+      "choices": [
+        "Pembelian",
+        "Pengeluaran",
+        "Pemasaran",
+        "Pengagihan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 17,
+      "stem": "Maklumat berikut berkaitan pembangunan produk baharu.\n\nPrototaip digunakan untuk mengenal pasti penerimaan pengguna terhadap produk yang dibangunkan.\n\nApakah peringkat pembangunan produk tersebut?",
+      "choices": [
+        "Ujian pemasaran",
+        "Penyaringan idea",
+        "Analisis perniagaan",
+        "Pengujian konsep"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 18,
+      "stem": "Antara yang berikut, organisasi luar yang manakah mempunyai hubungan dan interaksi dengan sesebuah organisasi?\nI Bank\nII Agensi kerajaan\nIII Perunding insurans\nIV Peguam",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 3 merupakan proses komunikasi.\n\nApakah X dan Y?",
+      "choices": [
+        "X: Saluran; Y: Gangguan",
+        "X: Gangguan; Y: Maklum balas",
+        "X: Maklum balas; Y: Saluran",
+        "X: Saluran; Y: Maklum balas"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Antara yang berikut, yang manakah merupakan kemahiran kebolehkerjaan yang dimiliki oleh seorang pekerja?\nI Kelayakan yang bersesuaian\nII Kecekapan menjalankan tugas\nIII Tempat pengajian\nIV Berpengetahuan tentang produk dan perkhidmatan",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 21,
+      "stem": "Maklumat berikut berkaitan peranan pengurusan sumber manusia.\n\nMemberikan perkhidmatan terbaik kepada pelanggan\nAmalan kerja yang beretika\n\nApakah aplikasi yang sesuai digunakan?",
+      "choices": [
+        "Pemantapan budaya profesional",
+        "Latihan peningkatan kemahiran",
+        "Menggalakkan inovasi",
+        "Prestasi pasukan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 22,
+      "stem": "Antara yang berikut, manakah bentuk hukuman yang boleh dikenakan kepada pekerja yang selalu datang lambat ke tempat kerja?\nI Sesi kaunseling\nII Potongan gaji\nIII Amaran lisan\nIV Dihantar kursus",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 4 berkaitan peringkat pengurusan dalam organisasi.\n\nSiapakah Y dan Z?",
+      "choices": [
+        "Y: Pengarah urusan; Z: Pengurus pembelian",
+        "Y: Penyelia operasi; Z: Pengurus jualan",
+        "Y: Pengurus pemasaran; Z: Penyelia ICT",
+        "Y: Pengurus sumber manusia; Z: Pengurus besar"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q23.webp",
+        "alt": "Rajah bagi Soalan 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Apakah contoh jenis sumber fizikal?",
+      "choices": [
+        "Reka bentuk KLCC",
+        "Kamera litar tertutup",
+        "Video animasi",
+        "Nota muzik"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 25,
+      "stem": "Gambar 1 menunjukkan reka cipta sebuah kereta.\n\nApakah prosedur mengurus bagi reka cipta tersebut?",
+      "choices": [
+        "Hak cipta terpelihara",
+        "Harta intelek",
+        "Lesen perisian",
+        "Paten"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q25.webp",
+        "alt": "Rajah bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Antara yang berikut, manakah yang merupakan modal perniagaan?\nI Wang tunai\nII Inventori\nIII Insurans\nIV Gaji",
+      "choices": [
+        "I dan II",
+        "I dan IV",
+        "II dan III",
+        "III dan IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 27,
+      "stem": "Gambar 2 berkaitan sumber pembiayaan.\n\nApakah jenis pembiayaan yang sesuai dengan gambar tersebut?",
+      "choices": [
+        "Pajakan",
+        "Overdraf",
+        "Sewa beli",
+        "Pemfaktoran"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q27.webp",
+        "alt": "Rajah bagi Soalan 27"
+      }
+    },
+    {
+      "n": 28,
+      "stem": "Apakah kelemahan utama sumber pembiayaan daripada agensi kerajaan?",
+      "choices": [
+        "Pinjaman terhad",
+        "Memerlukan penjamin",
+        "Memerlukan cagaran",
+        "Kerenah birokrasi"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Maklumat berikut diambil daripada penyata kewangan Syarikat Juara Sdn Bhd.\n\nHitung pusing ganti stok syarikat tersebut.",
+      "choices": [
+        "2.38 kali",
+        "3.33 kali",
+        "3.81 kali",
+        "4.76 kali"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q29.webp",
+        "alt": "Rajah bagi Soalan 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Apakah analisis nisbah asas yang digunakan oleh seorang usahawan apabila membuat keputusan untuk melabur?",
+      "choices": [
+        "Pulangan atas modal",
+        "Margin untung kasar",
+        "Pusing ganti aset",
+        "Untung tokokan"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 31,
+      "stem": "Maklumat berikut diperoleh daripada Kunci Kira-Kira Mouna Enterprise.\n\nApakah X?",
+      "choices": [
+        "Ambilan",
+        "Tunai",
+        "Pinjaman",
+        "Kenderaan"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Apakah tanggungjawab peniaga setelah memperoleh borang D?",
+      "choices": [
+        "Menggantung sijil",
+        "Memulakan perniagaan",
+        "Mencetak kad perniagaan",
+        "Mencari pembekal bahan mentah"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Maklumat yang berikut berkaitan ciri-ciri keperibadian usahawan.\n\nBerkebolehan untuk menukar strategi sesuai dengan perubahan ekonomi.\n\nApakah ciri keperibadian usahawan tersebut?",
+      "choices": [
+        "Fleksibel",
+        "Berinisiatif",
+        "Bertanggungjawab",
+        "Kreatif"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 34,
+      "stem": "Maklumat berikut berkaitan dengan kekuatan diri usahawan.\n\nMempunyai kebolehan bekerja dalam kumpulan\nKemahiran membuat keputusan\n\nApakah kekuatan yang dimiliki usahawan tersebut?",
+      "choices": [
+        "Perhubungan yang baik dengan pasangan",
+        "Pembangunan karakter diri",
+        "Fokus tenaga dan tumpuan",
+        "Keupayaan membina jenama"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Pernyataan manakah benar tentang stok bergerak perlahan?",
+      "choices": [
+        "Stok yang perlu ditempah dengan kerap",
+        "Mudah dijual kerana stok berharga murah",
+        "Stok berisiko ketinggalan zaman jika tidak laku",
+        "Permintaan stok oleh pelanggan adalah tinggi"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 36,
+      "stem": "Perniagaan manakah yang tertakluk di bawah Akta Pendaftaran Perniagaan 1956?",
+      "choices": [
+        "Koperasi Berjaya Felda",
+        "Syarikat Kekaboo Berhad",
+        "Perniagaan Mercu PLT",
+        "Klinik Aina & Abdul"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 37,
+      "stem": "Antara yang berikut, manakah susunan prosedur pendaftaran perniagaan yang betul?\nI Membayar RM 60 menggunakan nama tred\nII Mengisi borang PNA.42\nIII Memperoleh borang D\nIV Menghantar borang ke SSM",
+      "choices": [
+        "II, IV, I dan III",
+        "I, II, III dan IV",
+        "IV, III, II dan I",
+        "III, I, IV dan II"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 38,
+      "stem": "Apakah dokumen bagi belian secara kredit?",
+      "choices": [
+        "Resit",
+        "Invois",
+        "Nota debit",
+        "Penyata bank"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Maklumat berikut berkaitan kaedah promosi.\n\nApakah L?",
+      "choices": [
+        "Publisiti",
+        "Pemasaran",
+        "Pengiklanan",
+        "Promosi jualan"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/perniagaan-terengganu-2024/q39.webp",
+        "alt": "Rajah bagi Soalan 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Maklumat manakah yang terdapat dalam rancangan operasi?",
+      "choices": [
+        "Susun atur ruang bangunan",
+        "Senarai alatan pejabat",
+        "Carta organisasi",
+        "Promosi"
+      ],
+      "answer": 0
+    }
+  ]
+}

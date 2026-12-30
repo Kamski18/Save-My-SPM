@@ -1,0 +1,659 @@
+{
+  "id": "bahasa-melayu-selangor-set-1-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan empat kata kerja tak transitif. Kemudian bina satu ayat anda sendiri daripada setiap kata kerja tak transitif tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Empat kata kerja tak transitif dalam petikan ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Ayat-ayatnya ialah: 1. Murid {{5}} kepada guru. 2. Perahu itu {{6}} di tengah laut. 3. Dia {{7}} doktor di hospital itu. 4. Pendiriannya {{8}} nilai murni.",
+              "answers": [
+                "bertanya",
+                "hanyut",
+                "menjadi",
+                "bertunjangkan",
+                "bertanya",
+                "hanyut",
+                "menjadi",
+                "bertunjangkan"
+              ],
+              "bank": [
+                "bertanya",
+                "hanyut",
+                "berkenaan",
+                "bertanyakan",
+                "menjadi",
+                "bertunjangkan",
+                "kelihatan",
+                "berjalan",
+                "berlari",
+                "duduk",
+                "pulang"
+              ],
+              "scheme": [
+                "bertanya",
+                "hanyut",
+                "menjadi",
+                "bertunjangkan"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-1-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Berdasarkan ayat yang bergaris, kenal pasti subjek dan predikat yang lengkap bagi ayat-ayat tersebut.",
+              "marks": 6,
+              "text": "Subjek ayat pertama ialah {{1}} dan predikatnya ialah {{2}}. Subjek ayat kedua ialah {{3}} dan predikatnya ialah {{4}}. Subjek ayat ketiga ialah {{5}} dan predikatnya ialah {{6}}.",
+              "answers": [
+                "seluruh negara",
+                "digemparkan dengan insiden yang menyayat hati",
+                "Anak gajah jantan",
+                "tersepit di bawah lori muatan ayam",
+                "paparan kejadian tragis ini",
+                "telah disiarkan secara meluas"
+              ],
+              "bank": [
+                "seluruh negara",
+                "digemparkan dengan insiden yang menyayat hati",
+                "Anak gajah jantan",
+                "tersepit di bawah lori muatan ayam",
+                "paparan kejadian tragis ini",
+                "telah disiarkan secara meluas",
+                "ibu gajah",
+                "lori muatan",
+                "media sosial",
+                "dada akhbar"
+              ],
+              "scheme": [
+                "Subjek: seluruh negara, Predikat: digemparkan dengan insiden yang menyayat hati",
+                "Subjek: Anak gajah jantan, Predikat: tersepit di bawah lori muatan ayam",
+                "Subjek: paparan kejadian tragis ini, Predikat: telah disiarkan secara meluas"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-1-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 12,
+              "text": "(i) ceburi - {{1}} (ii) pengembangan - {{2}} (iii) keistimewaan-keistimewaan - {{3}} (iv) di kalangan - {{4}} (v) terus - {{5}} (vi) permohonan - {{6}} (vii) mapan - {{7}} (viii) adalah - {{8}} (ix) menyakinkan - {{9}} (x) relaven - {{10}} (xi) di antara - {{11}} (xii) ceburi - {{12}}.",
+              "answers": [
+                "diceburi",
+                "perkembangan",
+                "keistimewaan",
+                "dalam kalangan",
+                "langsung",
+                "permintaan",
+                "mampan",
+                "ialah",
+                "meyakinkan",
+                "relevan",
+                "antara",
+                "diceburi"
+              ],
+              "bank": [
+                "diceburi",
+                "perkembangan",
+                "keistimewaan",
+                "dalam kalangan",
+                "langsung",
+                "permintaan",
+                "mampan",
+                "ialah",
+                "meyakinkan",
+                "relevan",
+                "antara",
+                "ceburi",
+                "pengembangan",
+                "keistimewaan-keistimewaan",
+                "di kalangan",
+                "terus",
+                "permohonan",
+                "mapan",
+                "adalah",
+                "menyakinkan",
+                "relaven",
+                "di antara"
+              ],
+              "scheme": [
+                "ceburi -> diceburi",
+                "pengembangan -> perkembangan",
+                "keistimewaan-keistimewaan -> keistimewaan",
+                "di kalangan -> dalam kalangan",
+                "terus -> langsung",
+                "permohonan -> permintaan",
+                "mapan -> mampan",
+                "adalah -> ialah",
+                "menyakinkan -> meyakinkan",
+                "relaven -> relevan",
+                "di antara -> antara",
+                "ceburi -> diceburi"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-1-2026/3-1.webp",
+                "alt": "Rencana",
+                "caption": "Rencana"
+              }
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu Klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu Standard tanpa mengubah struktur dan maksud asalnya.",
+              "marks": 5,
+              "text": "Paduka Bubunnya sangat {{1}}. Baginda mahu {{2}} Melaka. Cau Pandan memberitahu bahawa dia mahu {{3}} Melaka. Baginda {{4}} Pra Kelong bersiap sedia dengan lapan ratus buah perahu. Mereka {{5}} tibanya musim untuk berlayar.",
+              "answers": [
+                "marah",
+                "menyerang",
+                "mengalahkan",
+                "menyuruh",
+                "menunggu"
+              ],
+              "bank": [
+                "marah",
+                "menyerang",
+                "mengalahkan",
+                "menyuruh",
+                "menunggu",
+                "gembira",
+                "berlayar",
+                "memerintah",
+                "menanti",
+                "suka"
+              ],
+              "scheme": [
+                "Paduka Bubunnya sangat marah.",
+                "Baginda mahu menyerang Melaka.",
+                "Cau Pandan mahu mengalahkan Melaka.",
+                "Baginda menyuruh Pra Kelong bersiap sedia.",
+                "Mereka menunggu tibanya musim untuk berlayar."
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-1-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan peribahasa yang terdapat dalam petikan tersebut. Kemudian, berikan peribahasa lain yang sama maksud dengan peribahasa tersebut.",
+              "marks": 4,
+              "text": "Peribahasa dalam petikan ialah {{1}} dan {{2}}. Peribahasa lain yang sama maksud ialah {{3}} dan {{4}}.",
+              "answers": [
+                "menepuk air di dulang terpercik ke muka sendiri",
+                "bukit sama didaki, lurah sama dituruni",
+                "membuka pekung di dada",
+                "berat sama dipikul, ringan sama dijinjing"
+              ],
+              "bank": [
+                "menepuk air di dulang terpercik ke muka sendiri",
+                "membuka pekung di dada",
+                "bukit sama didaki, lurah sama dituruni",
+                "berat sama dipikul, ringan sama dijinjing",
+                "air dicencang tiada putus",
+                "bagai aur dengan tebing"
+              ],
+              "scheme": [
+                "menepuk air di dulang terpercik ke muka sendiri - membuka pekung di dada",
+                "bukit sama didaki, lurah sama dituruni - berat sama dipikul, ringan sama dijinjing"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-1-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 1, nyatakan maksud rangkai kata tumpuan yang melampau.",
+              "marks": 2,
+              "text": "Maksudnya ialah {{1}} atau {{2}}.",
+              "answers": [
+                "perhatian yang berlebihan",
+                "sasaran yang keterlaluan"
+              ],
+              "bank": [
+                "perhatian yang berlebihan",
+                "sasaran yang keterlaluan",
+                "tumpuan yang sedikit",
+                "minat yang kurang"
+              ],
+              "scheme": [
+                "perhatian yang berlebihan",
+                "sasaran yang keterlaluan"
+              ],
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-1-2026/6i-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-1-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk Bahan 1, Bahan 2 dan Bahan 3, berikan akibat-akibat ketagihan permainan dalam talian.",
+              "marks": 3,
+              "text": "Akibatnya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "menjejaskan kesihatan",
+                "prestasi akademik merosot",
+                "bil telefon meningkat"
+              ],
+              "bank": [
+                "menjejaskan kesihatan",
+                "prestasi akademik merosot",
+                "bil telefon meningkat",
+                "menambah ilmu",
+                "meningkatkan kemahiran"
+              ],
+              "scheme": [
+                "menjejaskan kesihatan",
+                "prestasi akademik merosot",
+                "bil telefon meningkat"
+              ]
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Tingkah laku negatif seperti buli siber sering berlaku semasa bermain permainan dalam talian. Pada pendapat anda, apakah peranan ibu bapa untuk mengatasi masalah ini?",
+              "marks": 3,
+              "text": "Peranan ibu bapa ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "memantau aktiviti anak",
+                "menetapkan had masa",
+                "memberi pendidikan etika"
+              ],
+              "bank": [
+                "memantau aktiviti anak",
+                "menetapkan had masa",
+                "memberi pendidikan etika",
+                "membiarkan anak",
+                "membeli peranti"
+              ],
+              "scheme": [
+                "memantau aktiviti anak",
+                "menetapkan had masa",
+                "memberi pendidikan etika"
+              ]
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Sekiranya anda ialah Kumar, bagaimanakah anda mengatasi masalah tersebut?",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "menyusun jadual harian",
+                "menetapkan had masa skrin",
+                "mendahulukan kerja sekolah",
+                "memastikan waktu tidur cukup"
+              ],
+              "bank": [
+                "menyusun jadual harian",
+                "menetapkan had masa skrin",
+                "mendahulukan kerja sekolah",
+                "memastikan waktu tidur cukup",
+                "bermain sepanjang malam",
+                "mengabaikan pelajaran"
+              ],
+              "scheme": [
+                "menyusun jadual harian",
+                "menetapkan had masa skrin",
+                "mendahulukan kerja sekolah",
+                "memastikan waktu tidur cukup"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 2, apakah harapan Pak Itam terhadap anak-anaknya?",
+              "marks": 2,
+              "text": "Harapannya ialah {{1}} dan {{2}}.",
+              "answers": [
+                "menjadi srikandi bertakwa",
+                "menjadi anak soleh"
+              ],
+              "bank": [
+                "menjadi srikandi bertakwa",
+                "menjadi anak soleh",
+                "menjadi kaya",
+                "menjadi terkenal"
+              ],
+              "scheme": [
+                "menjadi srikandi bertakwa",
+                "menjadi anak soleh"
+              ],
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-1-2026/7i-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-1-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Dengan merujuk semua bahan, nyatakan penderitaan yang dihadapi oleh seorang bapa apabila diabaikan dan ditinggalkan oleh anak-anak.",
+              "marks": 4,
+              "text": "Penderitaannya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "kemeja kotor",
+                "menunggu sisa makanan",
+                "air mata jatuh",
+                "rindu tidak luak"
+              ],
+              "bank": [
+                "kemeja kotor",
+                "menunggu sisa makanan",
+                "air mata jatuh",
+                "rindu tidak luak",
+                "hidup mewah",
+                "anak berbakti"
+              ],
+              "scheme": [
+                "kemeja kotor",
+                "menunggu sisa makanan",
+                "air mata jatuh",
+                "rindu tidak luak"
+              ]
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pada pendapat anda, bagaimanakah anak-anak dapat menjaga perasaan mereka?",
+              "marks": 3,
+              "text": "Caranya ialah {{1}}, {{2}}, dan {{3}}.",
+              "answers": [
+                "bertutur sopan",
+                "menghormati nasihat",
+                "meluangkan masa"
+              ],
+              "bank": [
+                "bertutur sopan",
+                "menghormati nasihat",
+                "meluangkan masa",
+                "meninggikan suara",
+                "mengabaikan ibu bapa"
+              ],
+              "scheme": [
+                "bertutur sopan",
+                "menghormati nasihat",
+                "meluangkan masa"
+              ]
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Sekiranya anda pernah mengecewakan ibu bapa, apakah langkah-langkah yang boleh anda lakukan untuk memulihkan hubungan tersebut?",
+              "marks": 4,
+              "text": "Langkah saya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "mengakui kesalahan",
+                "memohon maaf",
+                "mengubah sikap",
+                "mendengar nasihat"
+              ],
+              "bank": [
+                "mengakui kesalahan",
+                "memohon maaf",
+                "mengubah sikap",
+                "mendengar nasihat",
+                "melarikan diri",
+                "berdiam diri"
+              ],
+              "scheme": [
+                "mengakui kesalahan",
+                "memohon maaf",
+                "mengubah sikap",
+                "mendengar nasihat"
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan keistimewaan-keistimewaan Bandar Raya Kuching.",
+              "marks": 4,
+              "text": "Keistimewaannya ialah {{1}}, {{2}}, {{3}}, dan {{4}}.",
+              "answers": [
+                "bandar dalam taman",
+                "bersih",
+                "cantik",
+                "aman"
+              ],
+              "bank": [
+                "bandar dalam taman",
+                "bersih",
+                "cantik",
+                "aman",
+                "sesak",
+                "bising"
+              ],
+              "scheme": [
+                "bandar dalam taman",
+                "bersih",
+                "cantik",
+                "aman"
+              ],
+              "figure": {
+                "src": "/trials/bahasa-melayu-selangor-set-1-2026/8i-1.webp",
+                "alt": "Petikan novel",
+                "caption": "Petikan novel"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa menyedihkan dan sebab-sebab peristiwa tersebut boleh menimbulkan perasaan simpati pembaca bagi setiap novel.",
+              "marks": 6,
+              "text": "Dalam novel Tirani, Waheeda {{1}} kerana {{2}}. Peristiwa ini {{3}}. Dalam novel Pantai Kasih, Dr Raiha {{4}} kerana {{5}}. Peristiwa ini {{6}}.",
+              "answers": [
+                "dihina rakan",
+                "wajah tidak menarik",
+                "menimbulkan simpati",
+                "menghadapi konflik",
+                "anak pesakit kritikal",
+                "menyentuh perasaan"
+              ],
+              "bank": [
+                "dihina rakan",
+                "wajah tidak menarik",
+                "menimbulkan simpati",
+                "menghadapi konflik",
+                "anak pesakit kritikal",
+                "menyentuh perasaan",
+                "berjaya",
+                "bahagia"
+              ],
+              "scheme": [
+                "Tirani: Waheeda dihina rakan kerana wajah tidak menarik.",
+                "Pantai Kasih: Dr Raiha menghadapi konflik kerana anak pesakit kritikal."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+              "marks": 30,
+              "text": "Rumusan ini {{1}} punca {{2}} menjadi {{3}} pelancongan {{4}} dan {{5}} untuk {{6}} sektor ini. Antara {{7}} Malaysia menjadi {{8}} ialah {{9}} rawatan {{10}} rendah, {{11}} perkhidmatan {{12}} berkualiti, {{13}} doktor {{14}} terlatih, {{15}} teknologi {{16}} moden, {{17}} sokongan {{18}} efisien, {{19}} politik {{20}}, serta {{21}} mesra {{22}}. Selain itu, {{23}} memajukan {{24}} ini termasuklah {{25}} mutu {{26}}, {{27}} latihan {{28}}, dan {{29}} promosi {{30}}.",
+              "answers": [
+                "membincangkan",
+                "Malaysia",
+                "destinasi",
+                "kesihatan",
+                "langkah",
+                "memajukan",
+                "faktor",
+                "destinasi",
+                "kos",
+                "perubatan",
+                "perkhidmatan",
+                "kesihatan",
+                "doktor",
+                "pakar",
+                "teknologi",
+                "perubatan",
+                "sokongan",
+                "efisien",
+                "politik",
+                "stabil",
+                "masyarakat",
+                "pelancong",
+                "usaha",
+                "sektor",
+                "menambah",
+                "perkhidmatan",
+                "program",
+                "berterusan",
+                "mempergiat",
+                "antarabangsa"
+              ],
+              "bank": [
+                "membincangkan",
+                "Malaysia",
+                "destinasi",
+                "kesihatan",
+                "langkah",
+                "memajukan",
+                "faktor",
+                "kos",
+                "perubatan",
+                "perkhidmatan",
+                "doktor",
+                "pakar",
+                "teknologi",
+                "sokongan",
+                "efisien",
+                "politik",
+                "stabil",
+                "masyarakat",
+                "pelancong",
+                "usaha",
+                "sektor",
+                "menambah",
+                "program",
+                "berterusan",
+                "mempergiat",
+                "antarabangsa",
+                "ekonomi",
+                "negara",
+                "hospital",
+                "rawatan"
+              ],
+              "scheme": [
+                "Fokus 1: Punca (kos rendah, perkhidmatan berkualiti, doktor pakar, teknologi moden, sokongan efisien, politik stabil, masyarakat mesra)",
+                "Fokus 2: Langkah (tambah baik mutu perkhidmatan, program latihan, mempergiat promosi)"
+              ],
+              "schemeNote": "Isi cukup: 8 isi",
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-1-2026/9-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-1-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-selangor-set-1-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

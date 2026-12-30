@@ -1,0 +1,546 @@
+{
+  "id": "matematik-pulau-pinang-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Diberi $a^m \\times a^n = b^m \\times b^n$. Antara yang berikut, yang manakah benar?\nGiven $a^m \\times a^n = b^m \\times b^n$. Which of the following is true?",
+      "choices": [
+        "$a \\ne b$",
+        "$a = b$",
+        "$a = m$",
+        "$a = n$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 2,
+      "stem": "Rajah 1 menunjukkan suatu jujukan nombor.\nDiagram 1 shows a number sequence.\n\nNyatakan pola bagi jujukan itu.\nState the pattern of the sequence.",
+      "choices": [
+        "Menambah / Add $\\frac{3}{8}$",
+        "Menambah / Add $\\frac{1}{2}$",
+        "Mendarab / Multiply $\\frac{1}{2}$",
+        "Mendarab / Multiply $\\frac{3}{2}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q2.webp",
+        "alt": "Diagram for Question 2"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Gandaan sepunya terkecil boleh dikenal pasti melalui kaedah yang berikut **kecuali**\nLowest common multiple can be determined by using the following method **except**",
+      "choices": [
+        "menyenaraikan gandaan sepunya / listing the common multiples",
+        "pembahagian berulang / repeated division",
+        "pemfaktoran / factorisation",
+        "pemfaktoran perdana / prime factorisation"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "stem": "Rajah 2 menunjukkan suatu garis nombor.\nDiagram 2 shows a number line.\n\nCari nilai bagi $T$ dalam bentuk piawai tepat kepada tiga angka bererti.\nFind the value of $T$ in standard form correct to three significant figures.",
+      "choices": [
+        "$3.35 \\times 10^3$",
+        "$33.5 \\times 10^2$",
+        "$3.36 \\times 10^3$",
+        "$33.6 \\times 10^2$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q4.webp",
+        "alt": "Diagram for Question 4"
+      }
+    },
+    {
+      "n": 5,
+      "stem": "Firdaus membuat penyimpanan RM 10 500 ke dalam akaun simpanan dengan kadar faedah 3.2% setahun dan dikompaunkan setiap suku tahun. Hitung jumlah simpanannya selepas tiga tahun.\nFirdaus saves RM 10 500 in the savings account with an interest rate of 3.2% per annum and compounded quarterly. Calculate his total savings after 3 years.",
+      "choices": [
+        "RM 11 553.56",
+        "RM 16 502.99",
+        "RM 16 505.08",
+        "RM 26 440.79"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut yang manakah jenis insurans am?\nWhich of the following are the type of general insurance?\n\nI Insurans Hayat / Life insurance\nII Insurans perjalanan / Travel insurance\nIII Insurans kebakaran / Fire insurance\nIV Insurans berkelompok / Group insurance",
+      "choices": [
+        "I dan II / I and II",
+        "II dan III / II and III",
+        "II dan IV / II and IV",
+        "III dan IV / III and IV"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 7,
+      "stem": "Tukarkan $4 \\times 5^3 + 2 \\times 5^1 + 3$ kepada satu nombor dalam asas lima.\nConvert $4 \\times 5^3 + 2 \\times 5^1 + 3$ to a number in base five.",
+      "choices": [
+        "$423_5$",
+        "$4020_5$",
+        "$4023_5$",
+        "$40203_5$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Jadual 2 menunjukkan sebahagian daripada nilai-nilai bagi pemboleh ubah $w$, $x$ dan $y$, yang memuaskan hubungan $w \\propto \\frac{x}{y^2}$.\nTable 2 shows some values for the variables $w$, $x$, and $y$, which satisfy the relationship $w \\propto \\frac{x}{y^2}$.\n\nHitung nilai $r$.\nCalculate the value of $r$.",
+      "choices": [
+        "12",
+        "18",
+        "27",
+        "36"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q8.webp",
+        "alt": "Diagram for Question 8"
+      }
+    },
+    {
+      "n": 9,
+      "stem": "Encik Wan ingin membuat kejutan kepada isterinya dengan membeli beg tangan berjenama yang berharga RM 1 500 dalam masa enam bulan. Beliau meletakkan sasaran untuk menyimpan sebanyak 10% daripada gaji bulanannya yang berjumlah RM 2 500. Pilih komponen SMART yang bersesuaian dengan matlamat kewangan Encik Wan.\nEncik Wan wants to surprise his wife by buying a designer handbag that costs RM 1 500 within six months. He set a target to save 10% of his monthly salary of RM 2 500. Select the SMART component that matches Encik Wan's financial goals.",
+      "choices": [
+        "Boleh didapati / Available",
+        "Boleh dicapai / Attainable",
+        "Boleh diterima / Acceptable",
+        "Boleh digapai / Reachable"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "stem": "Dua matriks boleh didarab sekiranya\nTwo matrices can be multiplied if",
+      "choices": [
+        "bilangan lajur matriks pertama dan matriks kedua adalah sama. / the number of columns for the first matrix and the second matrix is equal.",
+        "bilangan lajur matriks pertama dan baris matriks kedua adalah sama. / the number of columns for the first matrix and rows for the second matrix is equal.",
+        "bilangan baris matriks pertama dan matriks kedua adalah sama. / the number of rows for the first matrix and the second matrix is equal.",
+        "bilangan baris matriks pertama dan lajur matriks kedua adalah sama. / the number of rows for the first matrix and columns for the second matrix is equal."
+      ],
+      "answer": 1
+    },
+    {
+      "n": 11,
+      "stem": "Suatu garis lurus mempunyai persamaan $3x + 4y + 7 = 0$. Pilih persamaan yang setara dalam bentuk pintasan.\nA $-\\frac{3}{7}x - \\frac{4}{7}y = -1$",
+      "choices": [
+        "straight line has the equation $3x + 4y + 7 = 0$. Choose the equivalent equation in the intercept form.",
+        "$-\\frac{3}{7}x + \\frac{4}{7}y = -1$",
+        "$-\\frac{3}{7}x - \\frac{4}{7}y = 1$",
+        "$-\\frac{3}{7}x + \\frac{4}{7}y = 1$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 12,
+      "stem": "Kerajaan negeri bertanggungjawab memungut hasil daripada sektor-sektor yang berikut **kecuali**\nThe state government is responsible for collecting revenue from the following sectors **except**",
+      "choices": [
+        "pertanian / agriculture",
+        "perlombongan / mining",
+        "perhutanan / forestry",
+        "majlis perbandaran / city council"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 13,
+      "stem": "Jadual 3 menunjukkan pergerakan sebuah objek.\nTable 3 shows movements of an object.\n\nJika jarak yang dilalui oleh objek dalam masa 4 saat pertama ialah 16 meter, graf jarak-masa yang manakah mewakili maklumat itu?\nIf the distance travelled by the object in the first 4 seconds is 16 meters, which distance-time graph represents the information?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q13.webp",
+        "alt": "Diagram for Question 13"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-pulau-pinang-2024/q13-2.webp",
+          "alt": "Diagram for Question 13"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "stem": "Hitung jumlah luas permukaan tangki air berbentuk kubus dengan isi padu 125 m³.\nCalculate the total surface area of a cube-shaped water tank with a volume of 125 m³.",
+      "choices": [
+        "100 m²",
+        "150 m²",
+        "200 m²",
+        "250 m²"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 15,
+      "stem": "Sulaiman mempunyai sekeping coklat berukuran $(k^2 - 16)$ cm panjang. Dia membahagikan coklat tersebut kepada rakan-rakannya seramai $(k - 4)$ orang. Berapakah ukuran panjang coklat yang akan diterima oleh setiap rakannya?\nSulaiman has a piece of chocolate measuring $(k^2 - 16)$ cm in length. He distributed the chocolate to his friends as many as $(k - 4)$ people. What is the length of chocolate will each friend receive?",
+      "choices": [
+        "$(k - 16)$ cm",
+        "$(k - 4)$ cm",
+        "$(k - 2)$ cm",
+        "$(k + 4)$ cm"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 16,
+      "stem": "Panjang sebuah bilik dalam lukisan pelan rumah ialah 2 cm. Jika panjang sebenar bilik tersebut ialah 4 m, nyatakan faktor skala pelan tersebut.\nThe length of a room in a house plan drawing is 2 cm. If the actual length of the room is 4 m, state the scale factor of the plan.",
+      "choices": [
+        "$\\frac{1}{50}$",
+        "$\\frac{1}{100}$",
+        "$\\frac{1}{200}$",
+        "$\\frac{1}{400}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Ungkapkan fungsi kuadratik bagi lakaran graf fungsi berikut.\nExpress the quadratic function of the graph of the following function.",
+      "choices": [
+        "$f(x) = 2x^2 + 4x - 1$",
+        "$f(x) = 2x^2 + 3x - 1$",
+        "$f(x) = 2x^2 - x + 3$",
+        "$f(x) = 2x^2 - 4x - 6$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Rajah 4 menunjukkan dua segi tiga pada satah Cartes. Segi tiga $P'Q'R'$ ialah imej bagi segi tiga $PQR$ di bawah satu pantulan pada suatu garis lurus.\nDiagram 4 shows two triangles on a Cartesian plane. Triangle $P'Q'R'$ is an image of triangle $PQR$ under a reflection on a straight line.\n\nTentukan paksi pantulan tersebut.\nDetermine the axis of reflection.",
+      "choices": [
+        "$y = 2x$",
+        "$y = -2x$",
+        "$-y = 2x$",
+        "$-y = -2x$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 5 menunjukkan satu bentuk hujah deduktif.\nDiagram 5 shows a form of deductive argument.\n\nPremis 1 / Premise 1: Jika / If $3x = 2z$, maka / then $x : y = 3 : 2$.\nPremis 2 / Premise 2: $x : y \\ne 3 : 2$.\nKesimpulan / Conclusion: ............\n\nAntara berikut, apakah kesimpulan yang paling sesuai untuk hujah tersebut?\nWhich of the following is the most appropriate conclusion for the argument?",
+      "choices": [
+        "Jika $x : y \\ne 3 : 2$, maka $3x \\ne 2z$. / If $x : y \\ne 3 : 2$, then $3x \\ne 2z$.",
+        "Jika $x : y = 3 : 2$, maka $3x = 2z$. / If $x : y = 3 : 2$, then $3x = 2z$.",
+        "$3x \\ne 2z$",
+        "$3x = 2z$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 6 menunjukkan sebuah pentagon sekata $PQRST$ dan sebuah segi tiga sama kaki $PTU$. $WRSTUV$ ialah sebahagian daripada sebuah poligon sekata.\nDiagram 6 shows a regular pentagon $PQRST$ and an isosceles triangle $PTU$. $WRSTUV$ is a part of a regular polygon.\n\nCari bilangan sisi bagi poligon sekata yang tidak lengkap itu.\nFind the number of sides of the incomplete regular polygon.",
+      "choices": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Rajah 5 menunjukkan dua buah bulatan, $R$ dan $S$ yang dilukis dengan skala $1 : m$.\nDiagram 5 shows two circles, $R$ and $S$ drawn with the scale $1 : m$.\n\nDiberi luas bulatan $R$ dan bulatan $S$, masing-masing ialah 241 cm² dan 2169 cm². Hitung nilai $m$.\nGiven the area of circle $R$ and $S$ is 241 cm² and 2169 cm² respectively. Calculate the value of $m$.",
+      "choices": [
+        "$\\frac{1}{9}$",
+        "$\\frac{1}{3}$",
+        "3",
+        "9"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Farid mempunyai satu set nombor iaitu $\\{2, 4, 6, 8\\}$. Dia ingin mengetahui berapakah bilangan subset yang boleh dihasilkan daripada set tersebut. Berapakah bilangan subset bagi set nombor Farid?\nFarid has a set of numbers which are $\\{2, 4, 6, 8\\}$. He wants to know how many subsets can be produced from the set. How many subsets of Farid's set of numbers?",
+      "choices": [
+        "4",
+        "8",
+        "16",
+        "24"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 23,
+      "stem": "Rajah 6 menunjukkan sebuah gambar rajah Venn dengan set $P$, $Q$ dan $R$ di dalamnya.\nDiagram 6 shows a Venn diagram with sets $P$, $Q$ and $R$ in it.\n\nAntara berikut, yang manakah **PALSU** tentang gambar rajah Venn tersebut.\nWhich of the following is **FALSE** about the Venn diagram.",
+      "choices": [
+        "$n(Q') = 5$",
+        "$P' = \\{7, 10\\}$",
+        "$Q \\subset P$",
+        "$Q \\cap R = \\{3\\}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 7 menunjukkan graf terarah dari rumah Ameera di $P$, ke pejabatnya di $S$.\nDiagram 7 shows a directed graph from Ameera's house at $P$, to her office at $S$.\n\nTentukan laluan terbaik yang dipilih oleh Ameera untuk ke pejabat dengan mengambil kira jarak terpendek.\nDetermine the best route chosen by Ameera to go to her office by taking the shortest distance.",
+      "choices": [
+        "$P \\to Q \\to S$",
+        "$P \\to T \\to S$",
+        "$P \\to Q \\to R \\to S$",
+        "$P \\to T \\to R \\to S$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Jadual 4 menunjukkan wang saku bagi sekumpulan murid.\nTable 4 shows the pocket money for a group of pupils.\n\nDiberi mod ialah RM 4, tentukan nilai maksimum bagi $x$.\nGiven the mode is RM 4, specify the maximum value of $x$.",
+      "choices": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 8 menunjukkan graf $y = \\sin \\beta$ dan $y = \\cos \\alpha$.\nDiagram 8 shows the graphs of $y = \\sin \\beta$ and $y = \\cos \\alpha$.\n\nTitik $G$ dan titik $H$ masing-masing adalah titik persilangan bagi kedua-dua graf tersebut. Nyatakan koordinat bagi titik $G$ dan titik $H$.\nPoints $G$ and point $H$ are the intersection points for both graphs respectively. State the coordinates for point $G$ and point $H$.",
+      "choices": [
+        "$G(25°, 0.9063)$, $H(205°, -0.9063)$",
+        "$G(30°, 0.8660)$, $H(210°, -0.8660)$",
+        "$G(45°, 0.7071)$, $H(225°, -0.7071)$",
+        "$G(50°, 0.7660)$, $H(230°, -0.7660)$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Sarah ingin membeli $x$ buah buku tulis dan $y$ buah buku lukisan. Sebuah buku tulis dan sebuah buku lukisan masing-masing berharga RM 3 dan RM 7. Dia ingin berbelanja tidak melebihi wangnya yang berjumlah RM 30 dan mempunyai baki wang selebih-lebihnya RM 4. Dia juga memerlukan sekurang-kurangnya dua buah buku lukisan. Nyatakan sistem ketaksamaan linear bagi situasi tersebut.\nSarah wants to buy $x$ notebooks and $y$ drawing books. The prices of a notebook and a drawing book are RM 3 and RM 7 respectively. She wants to spend not more than her amount of money, which is RM 30 and has the balance of at most RM 4. She also needs at least two drawing books. State the system of linear inequalities for the situation.",
+      "choices": [
+        "$3x + 7y \\le 30$, $3x + 7y \\ge 4$, $y \\le 2$",
+        "$3x + 7y \\le 30$, $3x + 7y \\ge 26$, $y \\ge 2$",
+        "$3x + 7y \\le 30$, $3x + 7y \\le 26$, $y \\ge 2$",
+        "$3x + 7y < 30$, $3x + 7y > 26$, $y \\ge 2$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Jadual kekerapan di bawah menunjukkan mata yang diperolehi sekumpulan murid dalam suatu peperiksaan Matematik.\nThe frequency table below shows the points of a Mathematics examination obtained by a group of pupils.\n\nHitung $y - x$.\nCalculate $y - x$.",
+      "choices": [
+        "23",
+        "25",
+        "27",
+        "34"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q28.webp",
+        "alt": "Diagram for Question 28"
+      }
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 9 menunjukkan dua garis lurus, $PQR$ dan $SQT$.\nDiagram 9 shows two straight lines, $PQR$ and $SQT$.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$23°$",
+        "$34°$",
+        "$45°$",
+        "$67°$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 10 menunjukkan sebuah bulatan berpusat $O$ dan satu garis lurus $PQR$.\nDiagram 10 shows a circle with centre $O$ and a straight line $PQR$.\n\nCari nilai $y$.\nFind the value of $y$.",
+      "choices": [
+        "$25°$",
+        "$45°$",
+        "$55°$",
+        "$65°$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 11 menunjukkan sebuah segi tiga sama yang bersisi 5 cm. $JGK$ ialah satu lengkok bulatan berpusat di $G$.\nDiagram 11 shows an equilateral triangle with sides 5 cm. $JGK$ is an arc of a circle at centre $G$.\n\nAntara titik-titik **A**, **B**, **C** dan **D**, manakah sama jarak dari $E$ dan $G$ dan tidak melebihi 3 cm daripada $F$?\nWhich of the points **A**, **B**, **C** and **D** is equidistant from $E$ and $G$ and not more than 3 cm from $F$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Jadual 6 menunjukkan pencapaian 4 orang murid dalam Kuiz Kimia yang dijalankan pada minggu lepas.\nTable 6 shows the achievements of 4 students in a Chemistry Quiz conducted last week.\n\nSalah seorang murid akan dipilih untuk mewakili sekolah dalam Pertandingan Kuiz Kimia pada dua minggu akan datang. Tentukan siapakah yang layak dipilih.\nOne of the students will be selected to represent the school in the Chemistry Quiz Competition in the next two weeks. Determine who is eligible to be selected.",
+      "choices": [
+        "Azrina",
+        "Faizal",
+        "Chew Ting",
+        "Pravin"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q32.webp",
+        "alt": "Diagram for Question 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Antara berikut yang manakah imej bagi trapezium $K$ di bawah satu putaran $180°$ pada pusat $(0, 2)$?\nWhich of the following is the image of trapezium $K$ under a rotation $180°$ at centre $(0, 2)$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Data dalam Jadual 7 menunjukkan skor bagi suatu permainan bagi sekumpulan murid.\nThe data in Table 7 shows the score of a game of a group of pupils.\n\nApakah nilai yang mungkin bagi $k$, bagi data ini supaya mempunyai mod skor 2?\nWhat is the possible value of $k$ for the data to have mode score 2?",
+      "choices": [
+        "2",
+        "8",
+        "10",
+        "11"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q34.webp",
+        "alt": "Diagram for Question 34"
+      }
+    },
+    {
+      "n": 35,
+      "stem": "Sebuah kotak mengandungi guli biru, guli merah dan guli hijau. Sebiji guli dipilih secara rawak daripada kotak itu. Kebarangkalian memilih sebiji guli biru dan sebiji guli merah masing-masing ialah $\\frac{1}{3}$ dan $\\frac{5}{12}$. Diberi jumlah bilangan guli di dalam kotak itu ialah 240 biji guli, hitung bilangan guli hijau.\nA 60",
+      "choices": [
+        "box contains blue marbles, red marbles and green marbles. A marble is chosen at random from the box. The probability of choosing a blue marble and a red marble is $\\frac{1}{3}$ and $\\frac{5}{12}$ respectively. Given the total number of marbles in the box is 240 marbles, calculate the number of green marbles.",
+        "80",
+        "100",
+        "180"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 13 menunjukkan pelan, dongakan depan dan dongakan sisi bagi gabungan sebuah kuboid dan prisma tegak. Yang manakah gabungan objek tersebut?\nDiagram 13 below shows the plan, front elevation and side elevation of a combination of a cuboid and a right prism. Which is the combination of objects?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q36.webp",
+        "alt": "Diagram for Question 36"
+      },
+      "figures": [
+        {
+          "src": "/trials/matematik-pulau-pinang-2024/q36-2.webp",
+          "alt": "Diagram for Question 36"
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "stem": "Sebuah bakul mengandungi bola biru dan bola hijau. Sebiji bola dipilih secara rawak daripada bakul itu. Kebarangkalian memilih sebiji bola biru ialah $\\frac{5}{17}$. Jika terdapat 60 biji bola hijau dalam bakul tersebut, berapa biji bola biru ada dalam bakul itu?\nA 85",
+      "choices": [
+        "basket contains blue balls and green balls. A ball is randomly selected from the basket. The probability of picking a blue ball is $\\frac{5}{17}$. If there are 60 green balls in the basket, how many blue balls are in the basket?",
+        "65",
+        "45",
+        "25"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 38,
+      "stem": "Diberi $Q = 7m - 9$. Antara berikut, yang manakah mengungkapkan $m$ sebagai perkara rumus dengan betul?\nGiven $Q = 7m - 9$. Which of the following express $m$ as the subject of formula correctly?",
+      "choices": [
+        "$m = \\frac{Q + 9}{7}$",
+        "$m = \\frac{Q - 9}{7}$",
+        "$m = Q + \\frac{9}{7}$",
+        "$m = Q - \\frac{9}{7}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Rajah 14 menunjukkan dua buah segi tiga, $KLM$ dan $KMN$. Garis lurus $KL$ dan $MN$ adalah selari.\nDiagram 14 shows two triangles, $KLM$ and $KMN$. Straight lines $KL$ and $MN$ are parallel.\n\nLuas segi tiga $KLM$ ialah 39 cm². Hitungkan luas bagi seluruh rajah, dalam cm².\nThe area of triangle $KLM$ is 39 cm². Calculate the area of whole diagram, in cm².",
+      "choices": [
+        "63",
+        "72",
+        "111",
+        "312"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q39.webp",
+        "alt": "Diagram for Question 39"
+      }
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 15 menunjukkan sebuah segi empat selari $KNMP$. $MP$ dan $NK$ selari dengan paksi-$y$. Diberi jarak bagi $MZ$ ialah 4 unit.\nDiagram 15 shows a parallelogram $KNMP$. $MP$ and $NK$ are parallel to the $y$-axis. Given the distance for $MZ$ is 4 units.\n\nCari koordinat $K$.\nFind coordinates of $K$.",
+      "choices": [
+        "$(0, 2)$",
+        "$(2, 2)$",
+        "$(2, 3)$",
+        "$(3, 2)$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-pulau-pinang-2024/q40.webp",
+        "alt": "Diagram for Question 40"
+      }
+    }
+  ]
+}

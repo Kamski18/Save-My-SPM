@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { topicQuestionCount } from '../../content/trials/topics'
-import { formLabelOf } from './topic-form'
+import { formLabelOf, topicName } from './topic-form'
 import { useT } from '../../lib/i18n'
 
 // Every chapter with its questions pulled out of all the papers, in the order
@@ -22,7 +22,7 @@ export default function TopicalIndex({ forms }) {
               >
                 {topic.chapter != null && <span className="num num-lg">{topic.chapter}</span>}
                 <span className="min-w-0">
-                  <span className="block font-print text-[18px] leading-6 text-graphite dark:text-paper">{topic.title}</span>
+                  <span className="block font-print text-[18px] leading-6 text-graphite dark:text-paper">{topicName(topic, lang)}</span>
                   <span className="block small-print">
                     {t(count === 1 ? 'questionCountOne' : 'trials_questionsCount', { n: count })}
                   </span>

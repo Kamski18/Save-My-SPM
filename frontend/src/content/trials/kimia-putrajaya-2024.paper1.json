@@ -1,0 +1,488 @@
+{
+  "id": "kimia-putrajaya-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Rajah 1 menunjukkan perwakilan piawai bagi unsur A. Nombor 23 merujuk kepada\n\nDiagram 1 shows the standard representation of element A. The number 23 refers to the",
+      "choices": [
+        "Nombor proton\n\nProton number",
+        "Nombor nukleon\n\nNucleon number",
+        "Bilangan elektron\n\nNumber of electrons",
+        "Bilangan neutron\n\nNumber of neutrons"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q1.webp",
+        "alt": "Rajah bagi Soalan 1"
+      }
+    },
+    {
+      "n": 3,
+      "stem": "Mengapakah atom karbon-12 dipilih sebagai atom piawai?\nI Wujud sebagai pepejal pada suhu bilik\nII Mudah bergabung dengan unsur lain\nIII Wujud sebagai unsur bukan logam\nIV Boleh mengkonduksi elektrik\n\nWhy is the carbon-12 atom used as the standard atom?\nI Exists as a solid at room temperature\nII Combines easily with other elements\nIII Exists as a non-metal element\nIV Can conduct electricity",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan III\n\nII and III",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 4,
+      "stem": "Hitung bilangan ion positif dalam 1.5 mol aluminium oksida.\n\nCalculate the number of positive ions in 1.5 mol of aluminium oxide.",
+      "choices": [
+        "6.02 × 10²³",
+        "6.02 × 10²³ × 1.5",
+        "6.02 × 10²³ × 1.5 × 3",
+        "6.02 × 10²³ × 1.5 × 2"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 5,
+      "stem": "Dalam Jadual Berkala Moden, unsur-unsur disusun mengikut\n\nIn the Modern Periodic Table, the elements are arranged in order of",
+      "choices": [
+        "Nombor nukleon\n\nNucleon number",
+        "Bilangan neutron\n\nNumber of neutrons",
+        "Nombor proton\n\nProton number",
+        "Elektron valens\n\nValence electrons"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 6,
+      "stem": "Antara berikut, yang manakah sebatian ion?\n\nWhich of the following is an ionic compound?",
+      "choices": [
+        "NaCl",
+        "NH₃",
+        "HCl",
+        "CO₂"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 7,
+      "stem": "Pasangan manakah yang dipadankan dengan betul?\n\nWhich pair is matched correctly?",
+      "choices": [
+        "Asid hidroklorik: pH 4\n\nHydrochloric acid: pH 4",
+        "Natrium hidroksida: pH 8\n\nSodium hydroxide: pH 8",
+        "Asid etanoik: pH 6\n\nEthanoic acid: pH 6",
+        "Ammonia: pH 14\n\nAmmonia: pH 14"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "stem": "Apabila suhu campuran bahan tindak balas meningkat, kadar tindak balas meningkat. Pernyataan manakah yang menerangkan mengapa kadar tindak balas meningkat?\n\nWhen the temperature of a reacting mixture increases, the rate of reaction increases. Which statement explains why the rate of reaction increases?",
+      "choices": [
+        "Jumlah luas permukaan zarah-zarah bahan tindak balas bertambah.\n\nThe total surface area of the reactant particles increases.",
+        "Jumlah bilangan zarah-zarah bahan tindak balas per unit isi padu bertambah.\n\nThe total number of the reactant particles per unit volume increases.",
+        "Zarah-zarah bahan tindak balas bergerak lebih cepat dan berlanggar lebih kerap antara satu sama lain.\n\nThe reactant particles move faster and collide more often with one another.",
+        "Zarah-zarah bahan tindak balas yang berlanggar lebih kerap boleh mengatasi tenaga pengaktifan yang lebih rendah.\n\nThe reactant particles which collide more often are able to overcome the lower activation energy."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Bahan komposit yang manakah mengandungi campuran kaca dan argentum klorida?\n\nWhich composite material contains a mixture of glass and silver chloride?",
+      "choices": [
+        "Gentian kaca\n\nFibre glass",
+        "Gentian optik\n\nFibre optic",
+        "Kaca fotokromik\n\nPhotochromic glass",
+        "Kaca borosilikat\n\nBorosilicate glass"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 10,
+      "stem": "Rajah 10 menunjukkan sifat-sifat bahan X. Bahan X mungkin sejenis…\n\nDiagram 10 shows the properties of substance X. Substance X is probably a type of…",
+      "choices": [
+        "Aloi\n\nAlloy",
+        "Kaca\n\nGlass",
+        "Seramik\n\nCeramic",
+        "Logam\n\nMetal"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q10.webp",
+        "alt": "Rajah bagi Soalan 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Antara yang berikut, yang manakah tindak balas redoks?\n\nWhich of the following is a redox reaction?",
+      "choices": [
+        "Pendidihan\n\nBoiling",
+        "Pengaratan\n\nRusting",
+        "Pemendakan\n\nPrecipitation",
+        "Peneutralan\n\nNeutralisation"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 12,
+      "stem": "Antara berikut, yang manakah benar apabila gas alkena dialirkan melalui kalium manganat(VII) berasid?\n\nWhich of the following is observed when an alkene gas is passed through an acidified potassium manganate (VII) solution?",
+      "choices": [
+        "Tiada perubahan kelihatan.\n\nNo change is observed.",
+        "Gelembung gas tak berwarna terhasil.\n\nColourless gas bubbles are produced.",
+        "Warna ungu kalium manganat(VII) berasid dinyahwarnakan.\n\nThe purple acidified potassium manganate(VII) solution is decolourised.",
+        "Satu cecair berbau harum dihasilkan.\n\nA sweet smelling liquid is formed."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Antara yang berikut, yang manakah garam yang tidak larut dalam air?\n\nWhich of the following is a salt that does not dissolve in water?",
+      "choices": [
+        "Magnesium nitrat\n\nMagnesium nitrate",
+        "Aluminium klorida\n\nAluminium chloride",
+        "Barium sulfat\n\nBarium sulphate",
+        "Natrium karbonat\n\nSodium carbonate"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 14,
+      "stem": "Rajah 14 menunjukkan barang perhiasan yang diperbuat daripada bakelit. Antara yang berikut, yang manakah adalah betul tentang bakelit?\n\nDiagram 14 shows jewellery made of bakelite. Which of the following is true about bakelite?",
+      "choices": [
+        "Bakelit menjadi lembut apabila dipanaskan.\n\nBakelite becomes soft when heated.",
+        "Bakelit merupakan polimer termoset.\n\nBakelite is a thermoset polymer.",
+        "Bakelit merupakan polimer elastomer.\n\nBakelite is an elastomer polymer.",
+        "Bakelit boleh diregangkan apabila daya dikenakan.\n\nBakelite can be stretched when force is applied."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q14.webp",
+        "alt": "Rajah bagi Soalan 14"
+      }
+    },
+    {
+      "n": 15,
+      "stem": "Antara yang berikut, yang manakah adalah betul tentang lemak dan minyak?\n\nWhich of the following is true about fats and oils?",
+      "choices": [
+        "Minyak dan lemak terdiri daripada unsur karbon, hidrogen dan oksigen secara strukturnya.\n\nOils and fats are structurally composed of carbon, hydrogen and oxygen.",
+        "Lemak dan minyak adalah daripada kumpulan hidroksil.\n\nFats and oils are from the hydroxyl group.",
+        "Lemak dan minyak tidak penting kerana boleh menyebabkan masalah kesihatan.\n\nFats and oils are not important because they can cause health problems.",
+        "Lemak adalah cecair dan minyak adalah pepejal pada suhu bilik.\n\nFats are liquids and oils are solids at room temperature."
+      ],
+      "answer": 0
+    },
+    {
+      "n": 16,
+      "stem": "Berapakah jisim bagi satu mol molekul ammonia? [Jisim atom relatif: H = 1, N = 14]\n\nWhat is the mass of one mole of ammonia molecules? [Relative atomic mass: H = 1, N = 14]",
+      "choices": [
+        "15 g",
+        "16 g",
+        "17 g",
+        "18 g"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 17 menunjukkan susunan elektron bagi atom P. Yang manakah antara berikut betul untuk menerangkan tentang atom P?\n\nDiagram 17 shows the electron arrangement of atom P. Which of the following correctly describes atom P?",
+      "choices": [
+        "Nombor proton ialah 7.\n\nThe proton number is 7.",
+        "Bilangan elektron valens ialah 7.\n\nThe number of valence electrons is 7.",
+        "Jumlah bilangan elektron ialah 7.\n\nThe total number of electrons is 7.",
+        "Nombor nukleon ialah 7.\n\nThe nucleon number is 7."
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q17.webp",
+        "alt": "Rajah bagi Soalan 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Antara berikut, yang manakah ciri pelet natrium hidroksida yang membolehkan sifat kealkalian dapat ditunjukkan?\n\nWhich of the following characteristics of sodium hydroxide pellets enables their alkaline properties to be shown?",
+      "choices": [
+        "Mengion dalam air\n\nIonises in water",
+        "Larut dalam air\n\nDissolves in water",
+        "Mengandungi ion hidroksida dalam molekul\n\nContains hydroxide ions in its molecule",
+        "Mengion dalam air dan menghasilkan ion hidroksida\n\nIonises in water and produces hydroxide ions"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 19 menunjukkan susunan elektron bagi sebatian yang terbentuk antara atom W dan atom X. Atom X juga membentuk suatu sebatian dengan atom Z. Antara yang berikut, yang manakah susunan elektron bagi sebatian yang terbentuk? [Nombor proton Z = 11]\n\nDiagram 19 shows the electron arrangement of a compound formed between atom W and atom X. Atom X also forms a compound with atom Z. Which of the following is the electron arrangement of the compound formed? [Proton number of Z = 11]",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q19.webp",
+        "alt": "Rajah bagi Soalan 19"
+      },
+      "optionFigure": {
+        "src": "/trials/kimia-putrajaya-2024/q19-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 20 menunjukkan Merqeen cuba memadam tulisan di atas papan putih menggunakan pelarut X. Apakah pelarut X?\n\nDiagram 20 shows Merqeen trying to erase writing on a whiteboard using solvent X. What is solvent X?",
+      "choices": [
+        "Klorofom\n\nChloroform",
+        "Propanon\n\nPropanone",
+        "Etanol\n\nEthanol",
+        "Air\n\nWater"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q20.webp",
+        "alt": "Rajah bagi Soalan 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Yang manakah antara gas adi berikut digunakan dalam tangki oksigen penyelam?\n\nWhich of the inert gases below is used in a diver's oxygen tank?",
+      "choices": [
+        "Neon\n\nNeon",
+        "Argon\n\nArgon",
+        "Helium\n\nHelium",
+        "Kripton\n\nKrypton"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 22,
+      "stem": "Apakah nombor pengoksidaan fluorin dalam gas fluorin, F₂?\n\nWhat is the oxidation number of fluorine in fluorine gas, F₂?",
+      "choices": [
+        "0",
+        "−1",
+        "+1",
+        "−2"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 24,
+      "stem": "Antara logam berikut, manakah yang dapat mencegah pengaratan apabila bersentuh dengan besi?\n\nWhich of the following metals can prevent rusting when it is in contact with iron?",
+      "choices": [
+        "Plumbum\n\nLead",
+        "Argentum\n\nSilver",
+        "Kuprum\n\nCopper",
+        "Aluminium\n\nAluminium"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 25,
+      "stem": "Duralumin digunakan untuk membuat badan kapal terbang. Antara berikut, yang manakah menunjukkan susunan zarah dalam duralumin?\n\nDuralumin is used to make the bodies of aeroplanes. Which of the following shows the arrangement of the particles in duralumin?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "optionFigure": {
+        "src": "/trials/kimia-putrajaya-2024/q25-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Rajah 26 menunjukkan proses penghasilan sebatian Z. Antara berikut, yang manakah struktur bagi sebatian Z?\n\nDiagram 26 shows the process of producing compound Z. Which of the following is the structure of compound Z?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q26.webp",
+        "alt": "Rajah bagi Soalan 26"
+      },
+      "optionFigure": {
+        "src": "/trials/kimia-putrajaya-2024/q26-options.webp",
+        "alt": "Empat pilihan bergambar bagi Soalan 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Pelupusan 'Silicone Rubber' (SiR) yang tidak terkawal boleh mengakibatkan pencemaran alam sekitar. Antara ciri-ciri SiR berikut, yang manakah boleh mengakibatkan pencemaran alam sekitar?\nI Membebaskan gas beracun apabila dibakar.\nII Tidak terbiodegradasi.\nIII Menggalakkan pertumbuhan kehidupan akuatik yang berlebihan.\nIV Peningkatan nilai pH air.\n\nUncontrolled disposal of silicone rubber (SiR) can result in environmental pollution. Which of the following characteristics of SiR can result in environmental pollution?\nI Releases poisonous gas when burned.\nII Not biodegradable.\nIII Encourages excessive growth of aquatic life.\nIV Increases the pH value of the water.",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 28,
+      "stem": "Antara yang berikut, yang manakah benar tentang tindak balas endotermik dan tindak balas eksotermik?\n\nWhich of the following is true about endothermic and exothermic reactions?",
+      "choices": [
+        "Endotermik: Membebaskan tenaga haba; Eksotermik: Menyerap tenaga haba\n\nEndothermic: Releases heat energy; Exothermic: Absorbs heat energy",
+        "Endotermik: Suhu persekitaran meningkat; Eksotermik: Suhu persekitaran menurun\n\nEndothermic: The surrounding temperature increases; Exothermic: The surrounding temperature decreases",
+        "Endotermik: Jumlah kandungan tenaga bahan tindak balas lebih tinggi berbanding jumlah kandungan tenaga hasil tindak balas; Eksotermik: Jumlah kandungan tenaga bahan tindak balas lebih rendah berbanding jumlah kandungan tenaga hasil tindak balas\n\nEndothermic: Total energy content of reactants is higher than that of products; Exothermic: Total energy content of reactants is lower than that of products",
+        "Endotermik: Tenaga haba yang diserap semasa pemecahan ikatan lebih banyak berbanding tenaga haba yang dibebaskan semasa pembentukan ikatan; Eksotermik: Tenaga haba yang diserap semasa pemecahan ikatan kurang berbanding tenaga haba yang dibebaskan semasa pembentukan ikatan\n\nEndothermic: Heat energy absorbed during bond breaking is more than heat energy released during bond formation; Exothermic: Heat energy absorbed during bond breaking is less than heat energy released during bond formation"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 29,
+      "stem": "Farhan disengat penyengat ketika berada di kebun datuknya. Antara berikut, bahan manakah yang sesuai untuk mengurangkan kesakitan yang dialami oleh Farhan?\n\nFarhan was stung by a wasp while he was in his grandfather's orchard. Which of the following substances is suitable to reduce Farhan's pain?",
+      "choices": [
+        "Minuman ringan (pH 2)\n\nSoft drink (pH 2)",
+        "Cuka makan (pH 5)\n\nVinegar (pH 5)",
+        "Serbuk penaik (pH 6)\n\nBaking soda (pH 6)",
+        "Serbuk kopi (pH 8)\n\nGround coffee (pH 8)"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 30,
+      "stem": "Garam dan gula digunakan sebagai pengawet kerana mempunyai ciri X. Apakah X?\n\nSalt and sugar are used as preservatives because they have property X. What is X?",
+      "choices": [
+        "Masin dan manis.\n\nSalty and sweet.",
+        "Menambah rasa.\n\nAdd flavour.",
+        "Sifat penyahhidratan.\n\nDehydrating properties.",
+        "Kehadiran ion di dalam sebatian.\n\nThe presence of ions in the compound."
+      ],
+      "answer": 2
+    },
+    {
+      "n": 31,
+      "stem": "Jadual 31 menunjukkan kelimpahan semulajadi bagi tiga isotop unsur R. Hitung jisim atom relatif R.\n\nTable 31 shows the natural abundance of three isotopes of element R. Calculate the relative atomic mass of R.",
+      "choices": [
+        "24",
+        "24.32",
+        "243.2",
+        "2432"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q31.webp",
+        "alt": "Rajah bagi Soalan 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Jadual 32 menunjukkan jisim unsur P dan unsur Q yang bertindak balas menghasilkan sebatian dengan formula empirik PQ. Apakah jisim atom relatif bagi unsur P? [Jisim atom relatif: Q = 16]\n\nTable 32 shows the masses of element P and element Q that reacted to form a compound with the empirical formula PQ. What is the relative atomic mass of element P? [Relative atomic mass: Q = 16]",
+      "choices": [
+        "14.00",
+        "12.00",
+        "24.00",
+        "9.00"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q32.webp",
+        "alt": "Rajah bagi Soalan 32"
+      }
+    },
+    {
+      "n": 33,
+      "stem": "Rajah 33 menunjukkan susunan radas bagi eksperimen yang dijalankan oleh murid-murid Tingkatan 5 Sains untuk menentukan formula empirik bagi oksida kuprum. Bahan manakah yang boleh menggunakan kaedah yang sama untuk menentukan formula empirik?\n\nDiagram 33 shows the set-up of apparatus for an experiment carried out by Form 5 Science students to determine the empirical formula of copper oxide. Which substance can use the same method to determine its empirical formula?",
+      "choices": [
+        "Plumbum\n\nLead",
+        "Magnesium\n\nMagnesium",
+        "Aluminium\n\nAluminium",
+        "Zink\n\nZinc"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q33.webp",
+        "alt": "Rajah bagi Soalan 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "X g natrium klorida dilarutkan ke dalam 500 cm³ air suling untuk menghasilkan larutan natrium klorida 0.01 mol dm⁻³. Berapakah X? [Jisim atom relatif: Na = 23, Cl = 35.5]\n\nX g of sodium chloride is dissolved in 500 cm³ of distilled water to produce 0.01 mol dm⁻³ sodium chloride solution. What is X? [Relative atomic mass: Na = 23, Cl = 35.5]",
+      "choices": [
+        "0.29 g",
+        "0.09 g",
+        "1.03 g",
+        "1.50 g"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 35,
+      "stem": "Rajah 35 menunjukkan satu sel elektrokimia. Antara yang berikut, manakah yang benar tentang sel di atas?\n\nDiagram 35 shows an electrochemical cell. Which of the following is true about the cell?",
+      "choices": [
+        "Asid sulfurik membenarkan elektron melaluinya.\n\nThe sulphuric acid allows electrons to pass through it.",
+        "Elektron mengalir dari rod karbon Y ke rod karbon X melalui wayar luar.\n\nElectrons flow from carbon rod Y to carbon rod X through the external wire.",
+        "Molekul bromin membebaskan elektron.\n\nThe bromine molecules give out electrons.",
+        "Rod karbon X adalah terminal negatif.\n\nCarbon rod X is the negative terminal."
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q35.webp",
+        "alt": "Rajah bagi Soalan 35"
+      }
+    },
+    {
+      "n": 36,
+      "stem": "Kepingan marmar bertindak balas dengan asid hidroklorik untuk menghasilkan karbon dioksida. Persamaan untuk tindak balas adalah seperti berikut:\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\nAntara berikut, yang manakah akan menurunkan kadar tindak balas ini?\n\nMarble chips react with hydrochloric acid to produce carbon dioxide. The equation for the reaction is as follows:\nCaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂\nWhich of the following will lower the rate of the reaction?",
+      "choices": [
+        "Menggunakan kepingan marmar bersaiz lebih kecil\n\nUse smaller marble chips",
+        "Menggunakan asid hidroklorik yang lebih cair\n\nUse more dilute hydrochloric acid",
+        "Menggunakan kepingan marmar yang mempunyai luas permukaan yang lebih besar\n\nUse marble chips that have a larger surface area",
+        "Menggunakan isi padu asid hidroklorik yang lebih besar\n\nUse a larger volume of hydrochloric acid"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 37 menunjukkan bacaan termometer apabila serbuk magnesium berlebihan ditambah kepada 50 cm³ larutan kuprum(II) klorida 0.5 mol dm⁻³ dalam cawan polistirena. Berapakah haba penyesaran bagi tindak balas ini? [Muatan haba tentu air = 4.2 J g⁻¹ °C⁻¹; ketumpatan air = 1.0 g cm⁻³]\n\nDiagram 37 shows the thermometer readings when excess magnesium powder is added to 50 cm³ of 0.5 mol dm⁻³ copper(II) chloride solution in a polystyrene cup. What is the heat of displacement for the reaction? [Specific heat capacity of water = 4.2 J g⁻¹ °C⁻¹; density of water = 1.0 g cm⁻³]",
+      "choices": [
+        "−226.8 kJ mol⁻¹",
+        "−243.6 kJ mol⁻¹",
+        "−470.4 kJ mol⁻¹",
+        "−5670.0 kJ mol⁻¹"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q37.webp",
+        "alt": "Rajah bagi Soalan 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Satu eksperimen dilakukan untuk menentukan haba peneutralan antara asid sulfurik dengan larutan kalium hidroksida. Apakah maklumat yang perlu diperoleh daripada eksperimen ini?\nI Kenaikan suhu campuran\nII Isi padu kedua-dua larutan yang digunakan\nIII Nilai pH bagi kedua-dua asid dan alkali yang digunakan\nIV Saiz cawan polistirena yang digunakan\n\nAn experiment is conducted to determine the heat of neutralisation for the reaction between sulphuric acid and potassium hydroxide solution. What information has to be gathered from the experiment?\nI The increase in temperature of the mixture\nII The volume of both solutions used\nIII The pH value of both the acid and alkali used\nIV The size of the polystyrene cup used",
+      "choices": [
+        "I dan II\n\nI and II",
+        "I dan III\n\nI and III",
+        "II dan IV\n\nII and IV",
+        "III dan IV\n\nIII and IV"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 39,
+      "stem": "Anna menjalankan tindak balas asid hidroklorik dan kalium hidroksida melalui kaedah pentitratan. Berapakah kepekatan bagi 25 cm³ asid hidroklorik yang diperlukan untuk meneutralkan 50 cm³ larutan kalium hidroksida 1.0 mol dm⁻³?\n\nAnna carries out a reaction between hydrochloric acid and potassium hydroxide by the titration method. What is the concentration of 25 cm³ of hydrochloric acid required to neutralise 50 cm³ of 1.0 mol dm⁻³ potassium hydroxide solution?",
+      "choices": [
+        "0.5 mol dm⁻³",
+        "1.0 mol dm⁻³",
+        "0.1 mol dm⁻³",
+        "2.0 mol dm⁻³"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Rajah 40 menunjukkan dua graf yang diperoleh daripada tindak balas antara asid hidroklorik dengan pita zink. Apakah X dan Y?\n\nDiagram 40 shows two graphs obtained from a reaction between hydrochloric acid and zinc ribbon. What are X and Y?",
+      "choices": [
+        "X: Kepekatan asid hidroklorik; Y: Isi padu gas hidrogen\n\nX: Concentration of hydrochloric acid; Y: Volume of hydrogen gas",
+        "X: Jisim pita zink; Y: Kepekatan asid hidroklorik\n\nX: Mass of zinc ribbon; Y: Concentration of hydrochloric acid",
+        "X: Kepekatan asid hidroklorik; Y: Jisim pita zink\n\nX: Concentration of hydrochloric acid; Y: Mass of zinc ribbon",
+        "X: Isi padu gas hidrogen; Y: Kepekatan asid hidroklorik\n\nX: Volume of hydrogen gas; Y: Concentration of hydrochloric acid"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/kimia-putrajaya-2024/q40.webp",
+        "alt": "Rajah bagi Soalan 40"
+      }
+    }
+  ]
+}

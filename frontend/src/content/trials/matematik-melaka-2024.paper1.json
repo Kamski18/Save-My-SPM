@@ -1,0 +1,534 @@
+{
+  "id": "matematik-melaka-2024",
+  "paperId": "paper-1",
+  "questions": [
+    {
+      "n": 1,
+      "stem": "Diberi bahawa ketinggian satu himpunan kertas ialah 510 mm dan ketebalan sehelai kertas ini dianggarkan $1.0 \\times 10^{-1}$ mm. Anggarkan bilangan helaian kertas dalam himpunan itu.\nIt is given that the height of a stack of paper is 510 mm and the thickness of a sheet of paper is approximately $1.0 \\times 10^{-1}$ mm. Estimate the number of sheets of papers in the stack.",
+      "choices": [
+        "$5.1 \\times 10^{1}$",
+        "$5.1 \\times 10^{2}$",
+        "$5.1 \\times 10^{3}$",
+        "$5.1 \\times 10^{4}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 2,
+      "stem": "Permudahkan:\nSimplify:\n\n$$\\frac{(r^6 s^3)^{\\frac{1}{3}}}{r^4}$$",
+      "choices": [
+        "$r^{-2}s$",
+        "$r^{2}s^{9}$",
+        "$r^{-2}s^{9}$",
+        "$r^{2}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 3,
+      "stem": "Jadual 1 menunjukkan nilai bagi pemboleh ubah $j$ dan $m$.\nTable 1 shows the value of variables $j$ and $m$.\n\nDiberi bahawa $j$ berubah secara songsang dengan $m$ dan nilai $p \\times r$ ialah 24. Hitung nilai $q$.\nGiven that $j$ varies inversely with $m$ and the value of $p \\times r$ is 24. Calculate the value of $q$.",
+      "choices": [
+        "$-4$",
+        "$-\\frac{1}{4}$",
+        "$4$",
+        "$\\frac{1}{4}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q3.webp",
+        "alt": "Diagram for Question 3"
+      }
+    },
+    {
+      "n": 4,
+      "stem": "Jarak, $d$ yang dilalui oleh sebuah basikal berubah secara langsung dengan kuasa dua laju, $v$ dan secara songsang dengan pecutan, $a$. Diberi bahawa $d = 1600$ m, $v = 40\\text{ ms}^{-1}$ dan $a = 0.5\\text{ ms}^{-2}$. Hitung nilai $a$ apabila $d = 4500$ m dan $v = 50\\text{ ms}^{-1}$.\nThe distance, $d$ travelled by a bicycle varies directly with the square of the speed, $v$ and inversely with the acceleration, $a$. Given that $d = 1600$ m, $v = 40\\text{ ms}^{-1}$ and $a = 0.5\\text{ ms}^{-2}$. Calculate the value of $a$ when $d = 4500$ m and $v = 50\\text{ ms}^{-1}$.",
+      "choices": [
+        "$\\frac{1}{2}$",
+        "$\\frac{5}{18}$",
+        "$\\frac{14}{18}$",
+        "$\\frac{10}{18}$"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "stem": "Selesaikan:\nSolve:\n\n$$3x - 2 < -5 - \\frac{3}{4}x$$",
+      "choices": [
+        "$x < -\\frac{4}{5}$",
+        "$x > -\\frac{4}{5}$",
+        "$x < -\\frac{2}{3}$",
+        "$x > -\\frac{2}{3}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 6,
+      "stem": "Diberi matriks $K = \\begin{pmatrix} 5 & 0 & 2 \\\\ 7 & 4 & -3 \\end{pmatrix}$, matriks $L = \\begin{pmatrix} 14 & -2 & 1 \\\\ 13 & 18 & 10 \\end{pmatrix}$ dan matriks $M = \\begin{pmatrix} 10 & -8 & 4 \\\\ 6 & -11 & 7 \\end{pmatrix}$. Hitung nilai $2K + L - M$.\nGiven matrix $K = \\begin{pmatrix} 5 & 0 & 2 \\\\ 7 & 4 & -3 \\end{pmatrix}$, matrix $L = \\begin{pmatrix} 14 & -2 & 1 \\\\ 13 & 18 & 10 \\end{pmatrix}$ and matrix $M = \\begin{pmatrix} 10 & -8 & 4 \\\\ 6 & -11 & 7 \\end{pmatrix}$. Calculate the value of $2K + L - M$.",
+      "choices": [
+        "$\\begin{pmatrix} 9 & 6 & -1 \\\\ 14 & 33 & 0 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 14 & -10 & -1 \\\\ 21 & -37 & -3 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 9 & -6 & 1 \\\\ 14 & 11 & 0 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 14 & 6 & 1 \\\\ 21 & 37 & -3 \\end{pmatrix}$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "stem": "Diberi $B = \\begin{pmatrix} 5 & -2 \\\\ 1 & 6 \\end{pmatrix}$ dan $BY = \\begin{pmatrix} 11 \\\\ 15 \\end{pmatrix}$.\nGiven $B = \\begin{pmatrix} 5 & -2 \\\\ 1 & 6 \\end{pmatrix}$ and $BY = \\begin{pmatrix} 11 \\\\ 15 \\end{pmatrix}$.\n\nAntara berikut, yang manakah **benar**?\nWhich of the following is **true**?",
+      "choices": [
+        "Peringkat matriks $Y$ / Order of matrix $Y$: $2 \\times 1$; Unsur / Element $y_{11}$: $-3$",
+        "Peringkat matriks $Y$ / Order of matrix $Y$: $2 \\times 2$; Unsur / Element $y_{11}$: $2$",
+        "Peringkat matriks $Y$ / Order of matrix $Y$: $2 \\times 2$; Unsur / Element $y_{11}$: $-2$",
+        "Peringkat matriks $Y$ / Order of matrix $Y$: $2 \\times 1$; Unsur / Element $y_{11}$: $3$"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 8,
+      "stem": "$$\\begin{pmatrix} 5 & 1 \\\\ 3 & 4 \\end{pmatrix}\\begin{pmatrix} -2 \\\\ 4 \\end{pmatrix} =$$",
+      "choices": [
+        "$\\begin{pmatrix} -10 & 4 \\\\ -6 & 16 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -10 & -2 \\\\ 12 & 16 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -6 \\\\ 10 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 14 \\\\ 22 \\end{pmatrix}$"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "stem": "Rajah 1 menunjukkan sebuah silinder yang kosong dengan ketinggian 90 cm dan diameter 28 cm. Raziq memasukkan air ke dalam silinder itu sehingga penuh.\nDiagram 1 shows an empty cylinder with the height is 90 cm and the diameter 28 cm. Raziq fills up the cylinder full with water.\n\nHitungkan isipadu air, dalam cm³, yang perlu dimasukkan ke dalam tiga bekas silinder yang sama saiz.\nCalculate the volume of water, in cm³, needed to fill up three cylinders of the same size.\n(Guna / Use $\\pi = \\frac{22}{7}$)",
+      "choices": [
+        "$55\\,440$",
+        "$166\\,320$",
+        "$221\\,760$",
+        "$665\\,280$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q9.webp",
+        "alt": "Diagram for Question 9"
+      }
+    },
+    {
+      "n": 10,
+      "stem": "Dalam Rajah 2, $QR$ ialah sebatang tiang bendera. $SPTQ$ ialah satu garis lurus.\nIn Diagram 2, $QR$ is a flag pole. $SPTQ$ is a straight line.\n\nJika $T$ ialah titik tengah bagi $PQ$, cari $\\cos x$.\nIf $T$ is a midpoint of $PQ$, find $\\cos x$.",
+      "choices": [
+        "$\\frac{3}{4}$",
+        "$-\\frac{3}{5}$",
+        "$-\\frac{3}{4}$",
+        "$-\\frac{4}{5}$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q10.webp",
+        "alt": "Diagram for Question 10"
+      }
+    },
+    {
+      "n": 11,
+      "stem": "Rajah 3 menunjukkan graf jarak-masa bagi suatu zarah.\nDiagram 3 shows the distance-time graph of a particle.\n\nGraf menunjukkan bahawa\nThe graph indicates that",
+      "choices": [
+        "zarah bergerak dengan laju seragam. / the particle moves at a constant speed.",
+        "zarah berada dalam keadaan pegun. / the particle is stationary.",
+        "zarah bergerak dengan kelajuan semakin bertambah. / the particle moves with increasing speed.",
+        "zarah bergerak dengan kelajuan berkurang. / the particle moves with decreasing speed."
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q11.webp",
+        "alt": "Diagram for Question 11"
+      }
+    },
+    {
+      "n": 12,
+      "stem": "Sebuah kotak mengandungi 50 biji buah mangga. 15 daripadanya didapati sudah rosak. Apakah peratusan buah mangga rosak dalam kotak itu.\nA 10 %",
+      "choices": [
+        "box contains 50 mangoes. 15 of them were found to be damaged. What percentage of mangoes are spoiled in the box.",
+        "15 %",
+        "30 %",
+        "35 %"
+      ],
+      "answer": 2
+    },
+    {
+      "n": 13,
+      "stem": "Rajah 4 menunjukkan $JLM$ adalah sebahagian daripada poligon sekata. $KLM$ ialah garis lurus.\nDiagram 4 shows $JLM$ is part of a regular polygon. $KLM$ is a straight line.\n\nCari bilangan sisi poligon tersebut.\nFind the number of sides of the polygon.",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q13.webp",
+        "alt": "Diagram for Question 13"
+      }
+    },
+    {
+      "n": 14,
+      "stem": "Tentukan punca bagi persamaan kuadratik $2x^2 - x = 6$.\nFind the root for the following quadratic equation $2x^2 - x = 6$.",
+      "choices": [
+        "$-\\frac{3}{2}$",
+        "$-2$",
+        "$\\frac{3}{2}$",
+        "$-3$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 15,
+      "stem": "Rajah 5 menunjukkan set sofa dan set meja makan yang dibeli oleh Puan Intan.\nDiagram 5 shows the sofa set and dining table set purchased by Puan Intan.\n\nDiberi bahawa jumlah harga kedua-dua set tersebut ialah RM1 364. Hitung nilai $W$.\nGiven that the total price of the two sets is RM1 364. Calculate the value of $W$.",
+      "choices": [
+        "$43\\,344$",
+        "$34\\,320$",
+        "$20\\,242$",
+        "$10\\,340$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q15.webp",
+        "alt": "Diagram for Question 15"
+      }
+    },
+    {
+      "n": 16,
+      "stem": "Rajah 6 menunjukkan tiga garis selari iaitu $RS$, $TU$ dan $VW$. $KL$ dan $MN$ ialah garis lurus.\nDiagram 6 shows three parallel lines, $RS$, $TU$ and $VW$. $KL$ and $MN$ is a straight line.\n\nHitung nilai $x + y$.\nCalculate the value of $x + y$.",
+      "choices": [
+        "114",
+        "140",
+        "172",
+        "188"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q16.webp",
+        "alt": "Diagram for Question 16"
+      }
+    },
+    {
+      "n": 17,
+      "stem": "Rajah 7 menunjukkan harga bagi dua jenis makanan di sebuah kedai makan. Seorang pelanggan membayar RM30 untuk 3 set burger dan 4 set nasi ayam.\nDiagram 7 shows the prices of two types of food at a restaurant. A customer pays RM30 for 3 sets of burgers and 4 sets of chicken rice.\n\nUngkapkan $y$ dalam sebutan $x$.\nExpress $y$ in terms of $x$.",
+      "choices": [
+        "$y = \\frac{30 - 3x}{4}$",
+        "$y = \\frac{3x - 30}{4}$",
+        "$y = \\frac{30 - 4x}{3}$",
+        "$y = \\frac{4x - 30}{3}$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q17.webp",
+        "alt": "Diagram for Question 17"
+      }
+    },
+    {
+      "n": 18,
+      "stem": "Diberi bahawa set semesta, $\\xi = \\{2, 3, 4, 5, 6, 7, 8, 9, 10, 11\\}$, set $P = \\{$nombor genap$\\}$ dan set $Q = \\{$nombor perdana$\\}$. Antara gambar rajah Venn berikut, yang manakah mewakili hubungan untuk set-set tersebut?\nGiven that universal set, $\\xi = \\{2, 3, 4, 5, 6, 7, 8, 9, 10, 11\\}$, set $P = \\{$even numbers$\\}$ and set $Q = \\{$prime numbers$\\}$. Which of the following Venn diagrams represents the relationship for the sets?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q18.webp",
+        "alt": "Diagram for Question 18"
+      }
+    },
+    {
+      "n": 19,
+      "stem": "Rajah 8 menunjukkan graf terarah dan berpemberat yang menghubungkan 7 buah kilang.\nDiagram 8 shows a directed and weighted graph connecting 7 factories.\n\nAizam memandu van untuk menghantar barang dari kilang $R$ ke kilang $X$. Tentukan laluan van Aizam, jika dia ingin menggunakan laluan yang terpendek untuk sampai ke kilang $X$.\nAizam drives a van to deliver goods from factory $R$ to factory $X$. Determine the route of Aizam's van, if he wants to take the shortest route to reach factory $X$.",
+      "choices": [
+        "$R \\to S \\to W \\to X$",
+        "$R \\to T \\to W \\to X$",
+        "$R \\to U \\to V \\to X$",
+        "$R \\to T \\to X$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q19.webp",
+        "alt": "Diagram for Question 19"
+      }
+    },
+    {
+      "n": 20,
+      "stem": "Rajah 9 menunjukkan objek $M$ dipetakan kepada kedudukan $N$ di bawah suatu translasi.\nDiagram 9 shows object $M$ is mapped onto position $N$ under a translation.\n\nTentukan kedudukan imej bagi $H$ di bawah translasi yang sama.\nDetermine the position of image $H$ under the same translation.",
+      "choices": [
+        "$(4, -1)$",
+        "$(1, -4)$",
+        "$(-1, 4)$",
+        "$(-4, 1)$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q20.webp",
+        "alt": "Diagram for Question 20"
+      }
+    },
+    {
+      "n": 21,
+      "stem": "Dalam Rajah 10, $MN$ ialah garis lurus.\nIn Diagram 10, $MN$ is a straight line.\n\nAntara titik **A**, **B**, **C** dan **D**, yang manakah ialah objek bagi imej $P'$ di bawah pantulan pada garis $MN$?\nAmong points **A**, **B**, **C** and **D**, which is the object for image $P'$ under a reflection on line $MN$?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q21.webp",
+        "alt": "Diagram for Question 21"
+      }
+    },
+    {
+      "n": 22,
+      "stem": "Berikut menunjukkan sebahagian daripada suatu hujah.\nThe following shows part of an argument.\n\nPremis 1: Hasil tambah sudut pedalaman poligon $n$ sisi ialah $(n - 2) \\times 180°$.\nPremise 1: The sum of interior angles of a $n$-sided polygon is $(n - 2) \\times 180°$.\nPremis 2: $W$ ialah sebuah poligon 7 sisi.\nPremise 2: $W$ is a 7-sided polygon.\n\nTentukan hasil tambah sudut pedalaman poligon $W$.\nDetermine the sum of interior angles of polygon $W$.",
+      "choices": [
+        "$900°$",
+        "$720°$",
+        "$540°$",
+        "$360°$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 23,
+      "stem": "Julat antara kuartil yang diperolehi daripada satu ogif ialah 1.6. Seorang murid melukis satu plot kotak berdasarkan ogif tersebut. Antara berikut, yang manakah plot kotak yang betul dilukis oleh murid itu?\nThe interquartile range obtained from an ogive is 1.6. A student draws a box plot based on the ogive. Which of the following is the correct box plot drawn by the student?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q23.webp",
+        "alt": "Diagram for Question 23"
+      }
+    },
+    {
+      "n": 24,
+      "stem": "Rajah 11 menunjukkan sebuah bulatan berpusat di $O$. $LMN$ ialah tangen kepada bulatan. Diberi $\\angle LKM = 20.3°$ dan $KOL$ ialah garis lurus.\nDiagram 11 shows a circle centered at $O$. $LMN$ is tangent to the circle. Given that $\\angle LKM = 20.3°$ and $KOL$ is a straight line.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$49° \\, 24'$",
+        "$59° \\, 42'$",
+        "$49° \\, 42'$",
+        "$59° \\, 24'$"
+      ],
+      "answer": 0,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q24.webp",
+        "alt": "Diagram for Question 24"
+      }
+    },
+    {
+      "n": 25,
+      "stem": "Rajah 12 menunjukkan sebuah bulatan $PQRST$.\nDiagram 12 shows a circle $PQRST$.\n\nHitung nilai $x + y$.\nCalculate the value of $x + y$.",
+      "choices": [
+        "$87°$",
+        "$104°$",
+        "$136°$",
+        "$164°$"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q25.webp",
+        "alt": "Diagram for Question 25"
+      }
+    },
+    {
+      "n": 26,
+      "stem": "Jadual 2 menunjukkan kadar premium tahunan per RM1 000 nilai muka insurans hayat boleh baharu yang ditawarkan oleh sebuah syarikat insurans.\nTable 2 shows the annual premium rate per RM1 000 face value of renewable life insurance offered by an insurance company.\n\nDengan nilai muka RM150 000. Hitung premium tahunan bagi seorang perempuan berumur 26 tahun yang merokok.\nBased on the face value of RM150 000. Calculate the annual premium for a 26 years old woman who does smoke.",
+      "choices": [
+        "RM205.00",
+        "RM205.50",
+        "RM405.00",
+        "RM405.50"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q26.webp",
+        "alt": "Diagram for Question 26"
+      }
+    },
+    {
+      "n": 27,
+      "stem": "Encik Rashid telah membuat pinjaman peribadi sebanyak RM50 000 daripada sebuah bank. Pihak bank telah mengenakan kadar faedah 5% setahun. Hitung bayaran ansuran bulanan jika tempoh pinjaman ialah 9 tahun.\nEncik Rashid has made a personal loan of RM50 000 from a bank. The bank has charged an interest rate of 5% per annum. Calculate the monthly installment if the loan period is 9 years.",
+      "choices": [
+        "RM208.33",
+        "RM671.30",
+        "RM1 875.00",
+        "RM2 500.00"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 28,
+      "stem": "Ungkapkan $\\frac{2x + 6}{y - 3} \\div \\frac{2(x + 3)^2}{y^2 - 9}$ sebagai pecahan tunggal dalam bentuk termudah.\nExpress $\\frac{2x + 6}{y - 3} \\div \\frac{2(x + 3)^2}{y^2 - 9}$ as a single fraction in its simplest form.",
+      "choices": [
+        "$\\frac{y + 3}{x + 3}$",
+        "$\\frac{x + 3}{y + 3}$",
+        "$\\frac{y - 3}{x + 3}$",
+        "$\\frac{y - 3}{x - 3}$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 29,
+      "stem": "Rajah 13 menunjukkan sebuah sektor $OPRQ$ bagi bulatan yang berpusat di $O$ dan $OQS$ ialah sebuah semibulatan.\nDiagram 13 shows a sector $OPRQ$ of a circle with centre $O$ and $OQS$ is a semicircle.\n\nHitung luas kawasan yang berlorek.\nCalculate the area of the shaded region.",
+      "choices": [
+        "$21\\frac{1}{3}$",
+        "$57\\frac{1}{3}$",
+        "$128\\frac{1}{3}$",
+        "$205\\frac{1}{3}$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q29.webp",
+        "alt": "Diagram for Question 29"
+      }
+    },
+    {
+      "n": 30,
+      "stem": "Rajah 14 menunjukkan satu lelayang.\nDiagram 14 shows a kite.\n\nCari nilai $x$.\nFind the value of $x$.",
+      "choices": [
+        "$84°$",
+        "$88°$",
+        "$96°$",
+        "$104°$"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q30.webp",
+        "alt": "Diagram for Question 30"
+      }
+    },
+    {
+      "n": 31,
+      "stem": "Rajah 15 menunjukkan suatu graf fungsi trigonometri yang mewakili tinggi pedal basikal daripada tanah, $H$ dengan masa, $t$.\nDiagram 15 shows a trigonometric function that represents the height of the bicycle pedal from the ground, $H$ and with, $t$.\n\nApakah fungsi trigonometri yang mewakili graf itu?\nWhat is the trigonometric function that represents the graph?",
+      "choices": [
+        "$H = 20 \\cos 60t + 10$",
+        "$H = 10 \\cos 24t + 20$",
+        "$H = 20 \\sin 60t + 10$",
+        "$H = 10 \\sin 24t + 20$"
+      ],
+      "answer": 1,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q31.webp",
+        "alt": "Diagram for Question 31"
+      }
+    },
+    {
+      "n": 32,
+      "stem": "Diberi $\\sin x = 0.7071$ dan $0° \\le x \\le 360°$. Hitung nilai $x$.\nGiven $\\sin x = 0.7071$ and $0° \\le x \\le 360°$. Calculate the value of $x$.",
+      "choices": [
+        "$45°, 135°$",
+        "$45°, 225°$",
+        "$135°, 225°$",
+        "$135°, 315°$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 33,
+      "stem": "Jadual 3 menunjukkan skor bagi sekumpulan murid dalam satu kuiz matematik.\nTable 3 shows the scores of a group of pupils in a mathematics quiz.\n\nCari skor median.\nFind the median score.",
+      "choices": [
+        "6",
+        "7",
+        "7.5",
+        "8"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q33.webp",
+        "alt": "Diagram for Question 33"
+      }
+    },
+    {
+      "n": 34,
+      "stem": "Sebuah peta dilukis dengan skala 1 : 30 000. Jika panjang sebenar sebatang sungai ialah 4.2 km, hitung panjang sungai itu, dalam cm, pada peta tersebut.\nA 12.6",
+      "choices": [
+        "map is drawn to a scale of 1 : 30 000. If the actual length of a river is 4.2 km, calculate the length of the river, in cm, on the map.",
+        "14.0",
+        "25.2",
+        "28.0"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 35,
+      "stem": "Tentukan persamaan garis lurus yang melalui titik $(6, -1)$ dan selari dengan garis lurus $4x + 7y = 28$.\nDetermine the equation of a straight line parallel to the straight line $4x + 7y = 28$ and passes through point $(6, -1)$.",
+      "choices": [
+        "$7y = -4x + 17$",
+        "$y = -\\frac{4}{7}x + 25$",
+        "$7y = -4x + 25$",
+        "$y = -\\frac{4}{7}x + 17$"
+      ],
+      "answer": 0
+    },
+    {
+      "n": 36,
+      "stem": "Rajah 16 menunjukkan dua buah segi tiga bersudut tegak $SPQ$ dan $SQR$.\nDiagram 16 shows two right-angled triangles $SPQ$ and $SQR$.\n\nHitung panjang $PR$.\nCalculate the length of $PR$.",
+      "choices": [
+        "12 cm",
+        "16 cm",
+        "21 cm",
+        "32 cm"
+      ],
+      "answer": 2,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q36.webp",
+        "alt": "Diagram for Question 36"
+      }
+    },
+    {
+      "n": 37,
+      "stem": "Rajah 17 menunjukkan sebuah plot kotak.\nDiagram 17 shows a box plot.\n\nNyatakan nilai kuartil ketiga.\nState the value of third quartile.",
+      "choices": [
+        "25",
+        "40",
+        "55",
+        "65"
+      ],
+      "answer": 3,
+      "figure": {
+        "src": "/trials/matematik-melaka-2024/q37.webp",
+        "alt": "Diagram for Question 37"
+      }
+    },
+    {
+      "n": 38,
+      "stem": "Antara berikut, yang manakah merupakan pendapatan pasif?\nWhich of the following are passive income?\n\nI Gaji / Salaries\nII Dividen / Dividends\nIII Komisen / Commissions\nIV Sewa yang diterima / Rental received\nV Elaun / Allowances",
+      "choices": [
+        "II, IV dan V / II, IV and V",
+        "II dan IV / II and IV",
+        "I, III dan V / I, III and V",
+        "II, III, IV dan V / II, III, IV and V"
+      ],
+      "answer": 1
+    },
+    {
+      "n": 39,
+      "stem": "Encik Mamat memiliki sebidang tanah seluas 0.3 km² iaitu tiga kali ganda luasnya berbanding dengan tanah yang dimiliki oleh Encik Harun. Diberi kadar cukai tanah mereka adalah sama iaitu RM0.25/m², kira perbezaan cukai yang dibayar oleh mereka.\nEncik Mamat owns a piece of land of 0.3 km² which is three times the land area that's of Encik Harun. It is given that they have the same quit rent of RM0.25/m², calculate the difference of the quit rent paid by them.",
+      "choices": [
+        "75",
+        "50",
+        "0.075",
+        "50 000"
+      ],
+      "answer": 3
+    },
+    {
+      "n": 40,
+      "stem": "Manakah antara julat nilai faktor skala, $k$ yang akan menghasilkan bentuk objek dan imej yang kongruen?\nWhich of the range of values of the scale factor, $k$ will produce a congruent of shape of the object and the image?\n\nI $k > 1$\nII $k = 1$\nIII $0 < k < 1$\nIV $-1 < k < 0$\nV $k = -1$\nVI $k < -1$",
+      "choices": [
+        "II dan V / II and V",
+        "III dan IV / III and IV",
+        "I dan VI / I and VI",
+        "I, II, III, IV, V dan VI / I, II, III, IV, V and VI"
+      ],
+      "answer": 0
+    }
+  ]
+}

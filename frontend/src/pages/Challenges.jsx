@@ -1,16 +1,22 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { ArrowLeft, Target, Timer, Trophy } from 'lucide-react'
 import Markdown from '../components/Markdown'
 import MathText from '../components/MathText'
 import NewChallenge from '../components/NewChallenge'
+import FinishDialog from '../components/trials/finish-dialog'
+import { KEEP_LINES, QuestionFigures } from '../components/trials/paper-figure'
 import AccountGate from '../components/ui/account-gate'
 import Avatar from '../components/ui/avatar'
 import PageHeader, { BackLink } from '../components/ui/page-header'
 import { Choice } from '../components/ui/question'
 import { useAccount } from '../lib/account'
-import { challengeVerdict, formatSeconds } from '../lib/challenge'
+import { challengeVerdict, formatSeconds, readPassage } from '../lib/challenge'
+import { useDraft } from '../lib/draft'
+import { feedError } from '../lib/feed'
 import { dateLocale, useT } from '../lib/i18n'
-import { scoreSet } from '../lib/scoring'
+import { marksOf, scoreSet } from '../lib/scoring'
+import { setLabelIn } from '../lib/subject-name'
+import { send } from '../lib/send'
 import { supabase } from '../lib/supabase'
 
 // One player's side of a challenge: who, and how many they got right.
@@ -31,7 +37,7 @@ function Player({ name, correct, total, won, end = false }) {
         <span className="block truncate font-print text-[16.5px] leading-5 text-graphite dark:text-paper">{name}</span>
         <span className={`title-section tabular-nums ${won ? 'good' : ''}`}>
           {correct ?? '?'}
-          <span className="text-[1.3rem] opacity-50">/{total}</span>
+          <span className="text-[1.3rem] opacity-75">/{total}</span>
         </span>
       </span>
     </div>
@@ -44,13 +50,13 @@ function ScoreLine({ challenge, children = null }) {
   const total = (challenge.questions || []).length
   const facts = [
     challenge.seconds_limit && { icon: Timer, label: t('challenges_limit'), value: formatSeconds(challenge.seconds_limit) },
-    challenge.target_marks && { icon: Target, label: t('targetMarks'), value: `${challenge.target_marks}/${total}` },
+    challenge.target_marks && { icon: Target, label: t('targetMarks'), value: `${challenge.target_marks}/${(challenge.questions || []).reduce((sum, question) => sum + marksOf(question), 0)}` },
   ].filter(Boolean)
 
   return (
     <div className="sheet flex h-full flex-col gap-4 p-4">
       <div className="flex items-baseline justify-between gap-3">
-        <span className="min-w-0 truncate font-print text-[16.5px] text-graphite dark:text-paper">{challenge.set_label}</span>
+        <span className="min-w-0 truncate font-print text-[16.5px] text-graphite dark:text-paper">{shownLabel(challenge, lang, t)}</span>
         <span className="shrink-0 small-print">
           {new Date(challenge.created_at).toLocaleDateString(dateLocale(lang), { day: 'numeric', month: 'short' })}
         </span>
@@ -58,7 +64,7 @@ function ScoreLine({ challenge, children = null }) {
 
       <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-3">
         <Player name={challenge.challenger_name} correct={challenge.challenger_correct} total={total} won={verdict.state === 'challenger'} />
-        <span className="title-card opacity-50">{t(verdict.state === 'draw' ? 'challenges_draw' : 'challenges_vs')}</span>
+        <span className="title-card opacity-75">{t(verdict.state === 'draw' ? 'challenges_draw' : 'challenges_vs')}</span>
         <Player end name={challenge.opponent_name} correct={challenge.opponent_correct} total={total} won={verdict.state === 'opponent'} />
       </div>
 
@@ -95,14 +101,10 @@ function CancelButton({ challenge, onCancelled }) {
   async function remove() {
     setBusy(true)
     setError('')
-    const { error: deleteError } = await supabase
-      .from('challenges')
-      .delete()
-      .eq('id', challenge.id)
-      .eq('challenger', challenge.challenger)
+    const { error: deleteError } = await send(() => supabase.from('challenges').delete().eq('id', challenge.id).eq('challenger', challenge.challenger))
     setBusy(false)
     if (deleteError) {
-      setError(deleteError.message)
+      setError(t(feedError(deleteError)))
       setConfirming(false)
       return
     }
@@ -135,20 +137,61 @@ function CancelButton({ challenge, onCancelled }) {
   )
 }
 
+// A reader's own title is left as written.
+const shownLabel = (challenge, lang, t) =>
+  String(challenge.set_key || '').startsWith('community/') ? challenge.set_label : setLabelIn(challenge.set_label, lang, t('paperWord'))
+
+const withoutMarker = (text) => String(text ?? '').replaceAll('\u0000', '')
+
+// The site's own diagrams only, never a picture from somewhere else.
+const ours = (figure) => (String(figure?.src || '').startsWith('/trials/') ? figure : undefined)
+const siteFigures = ({ figure, figures, optionFigure }, index) => ({
+  n: index + 1,
+  figure: ours(figure),
+  figures: Array.isArray(figures) ? figures.filter(ours) : [],
+  optionFigure: ours(optionFigure),
+})
+
+// The text a question asks about: open where it is first needed, folded after.
+function Passage({ passage }) {
+  if (!passage) return null
+  return (
+    <details open={passage.first} className="mb-4 rounded-[14px] border-2 border-graphite/20 dark:border-paper/15">
+      <summary className="min-h-11 cursor-pointer px-3.5 py-2.5 font-print text-[17px] text-graphite dark:text-paper">{withoutMarker(passage.title)}</summary>
+      <div className={`border-t-2 border-graphite/10 px-3.5 py-3 text-[16.5px] leading-7 text-graphite dark:border-paper/10 dark:text-paper/85 ${KEEP_LINES}`}>
+        <Markdown untrusted>{withoutMarker(passage.text)}</Markdown>
+      </div>
+    </details>
+  )
+}
+
+const NOT_STARTED = { answers: {}, startedAt: 0 }
+
 // An answer sheet rather than a question-at-a-time runner: the opponent has one
 // job here and a single submit keeps the state small. The clock runs from the
 // first render; a limit caps the attempt and submits what is on the sheet.
 function PlayChallenge({ challenge, onSubmitted }) {
   const { t } = useT()
   const { user } = useAccount()
-  const [answers, setAnswers] = useState({})
+  // Kept through a reload, the clock too: starting again would be free extra time.
+  const [sheet, setSheet, forget] = useDraft(`challenge-${challenge.id}`, NOT_STARTED)
+  const { answers } = sheet
   const [busy, setBusy] = useState(false)
   const [done, setDone] = useState(false)
+  const [confirming, setConfirming] = useState(false)
   const [expired, setExpired] = useState(false)
   const [error, setError] = useState('')
-  const [elapsed, setElapsed] = useState(0)
-  const startedAt = useRef(Date.now())
-  const questions = challenge.questions || []
+  const [elapsed, setElapsed] = useState(() => (sheet.startedAt ? Math.round((Date.now() - sheet.startedAt) / 1000) : 0))
+  const startedAt = useRef(sheet.startedAt || Date.now())
+  useEffect(() => {
+    if (!sheet.startedAt) setSheet((now) => ({ ...now, startedAt: startedAt.current }))
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
+  // The marker for ready-made note HTML is never trusted from another account.
+  const questions = useMemo(
+    () => (challenge.questions || []).map((question) => ({ ...question, q: withoutMarker(question.q), choices: (question.choices || []).map(withoutMarker) })),
+    [challenge.questions],
+  )
   // Chapter and trial questions carry LaTeX baked into HTML at build time, so
   // they go straight through Markdown. A paper uploaded by a reader does not:
   // MathText escapes its HTML and renders its formulas in the browser.
@@ -186,14 +229,15 @@ function PlayChallenge({ challenge, onSubmitted }) {
           opponent_correct: score.correct,
           opponent_seconds: seconds,
         }
-    const { error: updateError } = await supabase.from('challenges').update(patch).eq('id', challenge.id)
+    const { error: updateError } = await send(() => supabase.from('challenges').update(patch).eq('id', challenge.id))
 
     setBusy(false)
     if (updateError) {
-      setError(updateError.message)
+      setError(t(feedError(updateError, 'feed_failed')))
       return
     }
     setDone(true)
+    forget()
     onSubmitted({ ...challenge, ...patch })
   }
 
@@ -202,6 +246,7 @@ function PlayChallenge({ challenge, onSubmitted }) {
   useEffect(() => {
     if (left !== 0) return
     setExpired(true)
+    setConfirming(false)
     submit()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [left])
@@ -212,7 +257,7 @@ function PlayChallenge({ challenge, onSubmitted }) {
         <div className="flex h-14 items-center gap-4">
           <span className="title-card inline-flex items-center gap-2 tabular-nums">
             <Timer className="h-5 w-5" aria-hidden="true" />
-            <span className="sr-only">{t(limit ? 'challenges_limit' : 'tools_timerTitle')} </span>
+            <span className="sr-only">{t(limit ? 'challenges_limit' : 'pp_time')} </span>
             {formatSeconds(limit ? left : elapsed)}
           </span>
           <span className="h-2 flex-1 overflow-hidden rounded-full bg-graphite/10 dark:bg-paper/15" role="presentation">
@@ -229,24 +274,26 @@ function PlayChallenge({ challenge, onSubmitted }) {
 
       {questions.map((question, index) => (
         <div key={index} className="sheet card-inset-lg">
+          <Passage passage={readPassage(questions, index)} />
           <div className="flex items-start gap-3">
             <span className="num num-lg">
               <span className="sr-only">{t('questionWord')} </span>
               {index + 1}
             </span>
-            <div className="min-w-0 flex-1 pt-1.5 text-[1.1rem] leading-relaxed text-graphite dark:text-paper">
-              {fromCommunity ? <MathText>{question.q}</MathText> : <Markdown>{question.q}</Markdown>}
+            <div className={`min-w-0 flex-1 pt-1.5 text-[1.1rem] leading-relaxed text-graphite dark:text-paper ${KEEP_LINES}`}>
+              {fromCommunity ? <MathText>{question.q}</MathText> : <Markdown untrusted>{question.q}</Markdown>}
             </div>
           </div>
+          <QuestionFigures question={siteFigures(question, index)} />
           <div className="mt-4 grid gap-2.5">
             {(question.choices || []).map((choice, choiceIndex) => (
               <Choice
                 key={choiceIndex}
                 index={choiceIndex}
                 state={answers[index] === choiceIndex ? 'picked' : undefined}
-                onPick={() => setAnswers((prev) => ({ ...prev, [index]: choiceIndex }))}
+                onPick={() => setSheet((now) => ({ ...now, answers: { ...now.answers, [index]: choiceIndex } }))}
               >
-                {fromCommunity ? <MathText>{choice}</MathText> : choice}
+                {fromCommunity ? <MathText>{choice}</MathText> : <Markdown untrusted className="!my-0">{choice}</Markdown>}
               </Choice>
             ))}
           </div>
@@ -259,28 +306,41 @@ function PlayChallenge({ challenge, onSubmitted }) {
         </p>
       )}
 
-      <button type="button" onClick={submit} disabled={busy || done} className="tap btn btn-primary">
+      <button type="button" onClick={() => (answered < questions.length && !expired ? setConfirming(true) : submit())} disabled={busy || done} className="tap btn btn-primary">
         {t(busy ? 'sending' : 'challenges_submit')}
       </button>
+
+      <FinishDialog
+        open={confirming}
+        title={t(questions.length - answered === 1 ? 'mcq_confirmTitleOne' : 'mcq_confirmTitle', { n: questions.length - answered })}
+        body={t('mcq_confirmBody')}
+        onCancel={() => setConfirming(false)}
+        onConfirm={() => {
+          setConfirming(false)
+          submit()
+        }}
+      />
     </div>
   )
 }
 
 export default function Challenges() {
-  const { t } = useT()
+  const { t, lang } = useT()
+  const [failed, setFailed] = useState(false)
   const { ready, user, username } = useAccount()
   const [rows, setRows] = useState(null)
   const [playing, setPlaying] = useState(null)
 
   const load = useCallback(async () => {
     if (!supabase || !user) return
-    const { data } = await supabase
+    const { data, error } = await supabase
       .from('challenges')
       .select('*')
       .or(`challenger.eq.${user.id},opponent.eq.${user.id},opponent_name.eq.${username}`)
       .order('created_at', { ascending: false })
       .limit(50)
-    setRows(data || [])
+    setFailed(Boolean(error))
+    setRows((shown) => data || shown || [])
   }, [user, username])
 
   useEffect(() => {
@@ -329,7 +389,7 @@ export default function Challenges() {
     return (
       <div className="page-in">
         <PageHeader
-          title={playing.set_label}
+          title={shownLabel(playing, lang, t)}
           back={
             <button
               type="button"
@@ -377,7 +437,16 @@ export default function Challenges() {
           </section>
         ))}
 
-        {!groups.length && (
+        {failed && (
+          <div role="alert" className="flex flex-wrap items-center gap-3">
+            <p className="font-print text-[17px] bad">{t('challenges_failed')}</p>
+            <button type="button" onClick={load} className="tap btn btn-sm btn-quiet max-sm:!h-11">
+              {t('cm_retry')}
+            </button>
+          </div>
+        )}
+
+        {!failed && !groups.length && (
           <div className="grid justify-items-center gap-5 py-8 text-center">
             {art}
             <p className="title-card">{t('challenges_none')}</p>

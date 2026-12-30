@@ -1,0 +1,745 @@
+{
+  "id": "bahasa-melayu-kedah-2025",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah ini dengan teliti. Kenal pasti dan senaraikan empat kata bilangan. Kemudian, bina satu ayat anda sendiri daripada setiap kata bilangan tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya. Anda tidak boleh menambahkan imbuhan atau menggunakan perkataan itu sebagai peribahasa, kata ganda atau nama khas.",
+              "marks": 8,
+              "text": "Petikan mengandungi beberapa kata bilangan. Antaranya:\n\n1. {{1}} bermaksud tidak sedikit; dalam jumlah yang besar atau lebih daripada biasa.\n2. {{2}} bermaksud separuh atau sebahagian daripada sesuatu kumpulan.\n3. {{3}} bermaksud sebahagian kecil daripada sesuatu kumpulan; sedikit sahaja.\n4. {{4}} bermaksud seluruhnya; tidak ada yang terkecuali.\n5. {{5}} bermaksud satu demi satu dalam kumpulan; masing-masing dalam kumpulan yang sama.\n\nMana-mana empat kata bilangan diterima. Bina satu ayat bagi setiap kata bilangan yang dipilih.",
+              "answers": [
+                "banyak",
+                "sesetengah",
+                "segelintir",
+                "semua",
+                "setiap"
+              ],
+              "bank": [
+                "banyak",
+                "sesetengah",
+                "segelintir",
+                "semua",
+                "setiap",
+                "beberapa",
+                "seluruh",
+                "sebahagian",
+                "kebanyakan",
+                "hanya",
+                "semua sekali"
+              ],
+              "scheme": [
+                "1. banyak: tidak sedikit; dalam jumlah yang besar atau lebih daripada biasa.",
+                "2. sesetengah: separuh atau sebahagian daripada sesuatu kumpulan.",
+                "3. segelintir: sebahagian kecil daripada sesuatu kumpulan; sedikit sahaja.",
+                "4. semua: seluruhnya; tidak ada yang terkecuali.",
+                "5. setiap: satu demi satu dalam kumpulan; masing-masing dalam kumpulan yang sama."
+              ],
+              "schemeNote": "Mana-mana 4 kata bilangan x 1 markah. Bina ayat x 1 markah setiap satu.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q1-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian nyatakan jenis-jenis ayat perintah yang bergaris di bawah sama ada ayat larangan, ayat suruhan, ayat permintaan atau ayat silaan.",
+              "marks": 6,
+              "text": "Nyatakan jenis ayat perintah bagi setiap ayat yang bergaris:\n\n(i) \"Luqman, tolong ambilkan buku di bilik ibu.\" — ayat {{1}}.\n(ii) \"jangan biar lampu terpasang selepas ambil buku itu.\" — ayat {{2}}.\n(iii) \"mari duduk bersama-sama ibu di sini.\" — ayat {{3}}.\n(iv) \"usah lama sangat.\" — ayat {{4}}.\n(v) \"berhati-hati ketika berada di luar.\" — ayat {{5}}.\n(vi) \"pastikan ibu makan ubat dahulu sebelum tidur.\" — ayat {{6}}.",
+              "answers": [
+                "permintaan",
+                "larangan",
+                "silaan",
+                "larangan",
+                "suruhan",
+                "suruhan"
+              ],
+              "bank": [
+                "permintaan",
+                "larangan",
+                "silaan",
+                "suruhan",
+                "tanya",
+                "seru",
+                "tegahan",
+                "nafi"
+              ],
+              "scheme": [
+                "i. ayat permintaan – \"Luqman, tolong ambilkan buku di bilik ibu.\"",
+                "ii. ayat larangan – \"jangan biar lampu terpasang selepas ambil buku itu.\"",
+                "iii. ayat silaan – \"Mari duduk bersama ibu di sini.\"",
+                "iv. ayat larangan – usah lama sangat.",
+                "v. ayat suruhan – \"berhati-hati ketika berada di luar.\"",
+                "vi. ayat suruhan – pastikan ibu makan ubat dahulu sebelum tidur."
+              ],
+              "schemeNote": "[Maksimum: 6 markah]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q2-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Petikan di bawah mengandungi beberapa kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut. Anda perlu menulis kesalahan-kesalahan yang dikenal pasti dan membuat pembetulannya. Anda tidak perlu menyalin petikan-petikan tersebut.",
+              "marks": 11,
+              "text": "Bahan 1:\n1. Saya {{1}} diabetes.\n2. Hajah Rasidah binti Baharom, {{2}}, Kelantan.\n3. Memang terdapat lambakan produk makanan tambahan yang semakin popular {{3}} pasaran.\n4. Tambahan pula, pelbagai medium telah digunakan untuk {{4}} produk tersebut termasuk radio, televisyen dan {{5}}.\n5. Ada yang mendakwa bahawa makanan tambahan ini lebih baik {{6}} ubat.\n6. Semasa membeli bahan ini, pengguna perlu {{7}}.\n7. Hal ini dikatakan demikian kerana banyak makanan tambahan yang tidak diuji secara menyeluruh {{8}} segi keselamatannya.\n8. Anak saya telah {{9}} makanan tambahan untuk mengubati penyakit saya.\n\nBahan 2:\n01 VITAMIN B KOMPLEKS\nVitamin ini menyokong sistem {{10}} tubuh, fungsi organ dan saraf. Kekurangan vitamin B boleh menyebabkan anemia dan masalah neurologi. Makanan yang {{11}} dengan vitamin B termasuklah {{12}}, sayuran hijau, daging lembu dan telur.\n02 VITAMIN C\nVitamin C dikenali sebagai {{13}} yang kuat, melindungi sel daripada kerosakan dan menyokong sistem imun. Kekurangan vitamin C boleh menyebabkan skurvi. Sumber vitamin C {{14}} buah jambu merah, kiwi, betik, strawberi, sayur brokoli dan paprika.\n03 VITAMIN D\nMembantu untuk meningkatkan sistem imun dan penting untuk kesihatan tulang. Kekurangan vitamin D boleh menyebabkan kerapuhan tulang dan meningkatkan risiko jangkitan. Sumber vitamin D termasuklah ikan {{15}} dan telur.",
+              "answers": [
+                "penghidap",
+                "Kota Bharu",
+                "di",
+                "mempromosikan",
+                "media sosial",
+                "berbanding",
+                "berhati-hati",
+                "dari",
+                "membeli",
+                "metabolisme",
+                "kaya",
+                "kekacangan",
+                "antioksida",
+                "ialah",
+                "salmon"
+              ],
+              "bank": [
+                "penghidap",
+                "Kota Bharu",
+                "di",
+                "mempromosikan",
+                "media sosial",
+                "berbanding",
+                "berhati-hati",
+                "dari",
+                "membeli",
+                "metabolisme",
+                "kaya",
+                "kekacangan",
+                "antioksida",
+                "ialah",
+                "salmon",
+                "pengidap",
+                "Kota Baru",
+                "di dalam",
+                "mendokumentasikan",
+                "sosial media",
+                "banding",
+                "hati-hati",
+                "daripada",
+                "membelikan",
+                "metabolisma",
+                "penuh",
+                "kekacang",
+                "anti-oksida",
+                "adalah",
+                "salmun"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "1. pengidap – penghidap (ejaan)",
+                "2. Kota Baru – Kota Bharu (ejaan)",
+                "3. di dalam – di / dalam (bahasa)",
+                "4. mendokumentasikan – mempromosikan (istilah)",
+                "5. sosial media – media sosial (bahasa)",
+                "6. banding – berbanding (imbuhan)",
+                "7. hati-hati – berhati-hati (imbuhan)",
+                "8. daripada – dari (tatabahasa)",
+                "9. membelikan – membeli (imbuhan)",
+                "Bahan 2:",
+                "1. metabolisma – metabolisme (ejaan)",
+                "2. penuh – kaya (istilah)",
+                "3. kekacang – kekacangan (imbuhan)",
+                "4. anti-oksida – antioksida (ejaan)",
+                "5. adalah – ialah (bahasa)",
+                "6. salmun – salmon (ejaan)"
+              ],
+              "schemeNote": "Bahan 1: 6 markah. Bahan 2: 5 markah. Jumlah 11 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q3-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2025/q3-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah struktur dan maksud asalnya.",
+              "marks": 4,
+              "text": "Laksamana {{1}} harta itu kepada tiga bahagian, dan Laksamana mengambil sebahagian harta tersebut. Satu bahagian harta yang diambil Laksamana {{2}} pula kepada tiga bahagian; sebahagian didermakan kepada semua fakir miskin dan sebahagian lagi diberikan kepada semua pegawai yang tidak {{3}} kuasa dan sebahagian lagi harta diberikan kepada semua orang bawahannya. Harta itu telah habis, satu pun tidak diambil oleh Laksamana.\n\nBaginda sangat {{4}} akan Laksamana; sekiranya tiada Laksamana, sebarang perbincangan tidak dapat diputuskan. Lalu negeri Melaka {{5}}.",
+              "answers": [
+                "membahagikan",
+                "dibahagikan",
+                "mempunyai",
+                "berbangga",
+                "aman sejahtera"
+              ],
+              "bank": [
+                "membahagikan",
+                "dibahagikan",
+                "mempunyai",
+                "berbangga",
+                "aman sejahtera",
+                "membahagi",
+                "dibahagi",
+                "berkuasa",
+                "bersedih",
+                "kacau bilau",
+                "dikuasai"
+              ],
+              "scheme": [
+                "Laksamana membahagikan harta itu kepada tiga bahagian, dan Laksamana mengambil sebahagian harta tersebut. Satu bahagian harta yang diambil Laksamana dibahagikan pula kepada tiga bahagian; sebahagian didermakan kepada semua fakir miskin dan sebahagian lagi diberikan kepada semua pegawai yang tidak mempunyai kuasa dan sebahagian lagi harta diberikan kepada semua orang bawahannya. Harta itu telah habis, satu pun tidak diambil oleh Laksamana.",
+                "Baginda sangat berbangga akan Laksamana; sekiranya tiada Laksamana, sebarang perbincangan tidak dapat diputuskan. Lalu negeri Melaka aman sejahtera."
+              ],
+              "schemeNote": "Isi cukup dan lengkap, mengikut urutan dan ayat gramatis: 3–4 markah. Ayat disalin bulat-bulat: 0 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q4-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Petikan di bawah mengandungi beberapa peribahasa. Baca petikan dengan teliti, dan senaraikan peribahasa tersebut. Kemudian, anda dikehendaki menyenaraikan peribahasa yang sama atau hampir sama maksud dengan peribahasa yang anda senaraikan.",
+              "marks": 6,
+              "text": "Petikan mengandungi beberapa peribahasa. Antaranya:\n\n1. {{1}} — sama maksud dengan ilmu pelita hidup.\n2. {{2}} — sama maksud dengan usaha tangga kejayaan.\n3. {{3}} — sama maksud dengan pendek akal.\n4. {{4}} — sama maksud dengan alah bisa kerana biasa.\n5. {{5}} — sama maksud dengan tajam akal.",
+              "answers": [
+                "ibarat pelita dalam kegelapan",
+                "di mana ada kemahuan di situ ada jalan",
+                "seperti katak di bawah tempurung",
+                "alah bisa tegal biasa",
+                "terang hati"
+              ],
+              "bank": [
+                "ibarat pelita dalam kegelapan",
+                "di mana ada kemahuan di situ ada jalan",
+                "seperti katak di bawah tempurung",
+                "alah bisa tegal biasa",
+                "terang hati",
+                "bagai aur dengan tebing",
+                "seperti kacang lupakan kulit",
+                "air dicincang tidak bercerai",
+                "kecil jangan disangka anak",
+                "sedap dahulu pahit kemudian"
+              ],
+              "scheme": [
+                "ibarat pelita dalam kegelapan — ilmu pelita hidup / ilmu penyuluh hidup",
+                "di mana ada kemahuan, di situ ada jalan — usaha tangga kejayaan / hendak seribu daya tak hendak seribu dalih",
+                "seperti katak di bawah tempurung — pendek akal / tidak ilmu suluh padam",
+                "alah bisa tegal biasa — alah bisa kerana biasa",
+                "terang hati — tajam akal / otak cair"
+              ],
+              "schemeNote": "Peribahasa dalam petikan (1m) dan peribahasa hampir sama maksud (1m). Maksimum 6 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q5-petikan.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 2, nyatakan dua contoh kekurangan infrastruktur yang menjadi penghalang utama bagi kebanyakan industri.",
+              "marks": 2,
+              "text": "Antara contoh kekurangan infrastruktur yang menjadi penghalang utama bagi kebanyakan industri ialah {{1}} dan {{2}}.",
+              "answers": [
+                "jalan raya",
+                "sistem pengangkutan moden"
+              ],
+              "bank": [
+                "jalan raya",
+                "sistem pengangkutan moden",
+                "bekalan elektrik stabil",
+                "kemudahan internet",
+                "lapangan terbang",
+                "hospital awam",
+                "sistem perparitan"
+              ],
+              "scheme": [
+                "P1 jalan raya",
+                "P2 sistem pengangkutan moden",
+                "P3 bekalan elektrik stabil",
+                "[maksimum 2 markah]"
+              ],
+              "schemeNote": "[Isi cukup: 2 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q6-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2025/q6-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2025/q6-bahan3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk semua bahan, jelaskan cabaran utama yang dihadapi oleh syarikat tempatan untuk bersaing pada peringkat antarabangsa.",
+              "marks": 4,
+              "text": "Antara cabaran utama yang dihadapi oleh syarikat tempatan untuk bersaing pada peringkat antarabangsa ialah {{1}} yang semakin sengit dan kos pengeluaran yang {{2}} (Bahan 1), {{3}} dalam kalangan syarikat kecil dan sederhana serta kekurangan infrastruktur yang efisien (Bahan 2), manakala kos bahan mentah semakin {{4}} dan teknologi pula cepat berubah (Bahan 3).",
+              "answers": [
+                "persaingan global",
+                "meningkat",
+                "kekurangan inovasi",
+                "naik"
+              ],
+              "bank": [
+                "persaingan global",
+                "meningkat",
+                "kekurangan inovasi",
+                "naik",
+                "persaingan domestik",
+                "menurun",
+                "kelebihan inovasi",
+                "turun",
+                "kekurangan tenaga kerja",
+                "stabil"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "P1 persaingan global yang semakin sengit",
+                "P2 kos pengeluaran yang meningkat",
+                "Bahan 2:",
+                "P3 kekurangan inovasi dalam kalangan syarikat kecil dan sederhana",
+                "P4 kekurangan infrastruktur yang efisien",
+                "Bahan 3:",
+                "P5 kos bahan mentah semakin naik",
+                "P6 teknologi pun cepat berubah"
+              ],
+              "schemeNote": "Jawapan calon mestilah berdasarkan semua bahan. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Beberapa syarikat perindustrian telah mengambil langkah untuk mengurangkan pencemaran alam sekitar yang disebabkan oleh aktiviti pengeluaran mereka.\n\nPada pendapat anda, apakah sebab-sebab syarikat perindustrian perlu bertindak sedemikian?",
+              "marks": 3,
+              "text": "Pada pendapat saya, syarikat perindustrian perlu bertindak sedemikian untuk {{1}} kesihatan masyarakat awam, {{2}} undang-undang dan peraturan, serta menjaga {{3}} syarikat.",
+              "answers": [
+                "menjaga",
+                "mematuhi",
+                "imej"
+              ],
+              "bank": [
+                "menjaga",
+                "mematuhi",
+                "imej",
+                "mengabaikan",
+                "melanggar",
+                "rahsia",
+                "nama baik",
+                "menambah"
+              ],
+              "scheme": [
+                "P1 menjaga kesihatan masyarakat awam / mengelakkan penyakit",
+                "P2 mematuhi undang-undang / peraturan",
+                "P3 menjaga imej syarikat / nama baik / reputasi",
+                "P4 memelihara keseimbangan ekosistem / melestarikan / menjaga alam sekitar",
+                "P5 menarik pelabur asing",
+                "P6 meningkatkan daya saing syarikat"
+              ],
+              "schemeNote": "Sebab lain boleh diterima sekiranya sesuai. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Sebuah syarikat perindustrian tempatan menghadapi kenaikan kos bahan mentah akibat perubahan harga pasaran global. Pengurus syarikat berasa bimbang kerana kenaikan ini akan menjejaskan keuntungan syarikat. Beliau mula merancang langkah-langkah untuk mengatasi masalah ini.\n\nJika anda ialah pengurus syarikat tersebut, apakah langkah-langkah yang akan anda ambil untuk memastikan syarikat dapat mengekalkan keuntungan?",
+              "marks": 4,
+              "text": "Sebagai pengurus, saya akan {{1}} pembaziran bahan mentah, menggunakan {{2}} moden, mencari {{3}} alternatif dan melaksanakan penyelidikan serta {{4}} (R&D).",
+              "answers": [
+                "mengurangkan",
+                "teknologi",
+                "pembekal",
+                "pembangunan"
+              ],
+              "bank": [
+                "mengurangkan",
+                "teknologi",
+                "pembekal",
+                "pembangunan",
+                "menambah",
+                "kaedah lama",
+                "pelanggan",
+                "pemasaran"
+              ],
+              "scheme": [
+                "P1 mengurangkan pembaziran bahan mentah",
+                "P2 menggunakan teknologi moden",
+                "P3 mencari pembekal alternatif / bekerjasama dengan syarikat lain",
+                "P4 meningkatkan produktiviti pekerja",
+                "P5 melaksanakan penggunaan tenaga boleh diperbaharui",
+                "P6 melaksanakan penyelidikan dan pembangunan (R&D)"
+              ],
+              "schemeNote": "Langkah lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1 berikan maksud rangkai kata mencipta pendirian.",
+              "marks": 2,
+              "text": "Rangkai kata \"mencipta pendirian\" bermaksud {{1}} atau {{2}} dalam sesuatu perkara.",
+              "answers": [
+                "mewujudkan",
+                "prinsip"
+              ],
+              "bank": [
+                "mewujudkan",
+                "prinsip",
+                "membuat",
+                "pendirian",
+                "menghasilkan",
+                "dasar",
+                "pegangan",
+                "menolak",
+                "pendapat",
+                "mengubah"
+              ],
+              "scheme": [
+                "mewujudkan / membuat / menghasilkan / mereka pegangan / prinsip / pandangan / dasar (2 markah)",
+                "mewujudkan / membuat / menghasilkan / mereka pendirian (1 markah)",
+                "mencipta pegangan / prinsip / pandangan / dasar (1 markah)"
+              ],
+              "schemeNote": "[maksimum 2 markah] [Isi cukup: 2 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q7-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2025/q7-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, nyatakan sifat-sifat yang seharusnya dimiliki oleh seorang pemimpin.",
+              "marks": 3,
+              "text": "Seorang pemimpin seharusnya mempunyai sifat-sifat yang boleh {{1}}, menarik perhatian dan membawa kejayaan (Bahan 1). Dalam pantun pula, pemimpin digambarkan sebagai pemimpin yang {{2}}, amanah, bijak, jujur, ikhlas dan {{3}} (Bahan 2).",
+              "answers": [
+                "dihormati",
+                "adil",
+                "cekal"
+              ],
+              "bank": [
+                "dihormati",
+                "adil",
+                "cekal",
+                "ditakuti",
+                "zalim",
+                "lemah",
+                "bijak",
+                "jujur"
+              ],
+              "scheme": [
+                "Bahan 1:",
+                "P1 mempunyai sifat-sifat yang boleh dihormati, yang menarik perhatian dan yang membawa kejayaan",
+                "Bahan 2:",
+                "P2 pemimpin adil / amanah terjaga",
+                "P3 pemimpin yang bijak",
+                "P4 baik pekerti jujur ikhlas",
+                "P5 pemimpin yang cekal"
+              ],
+              "schemeNote": "[maksimum 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pemimpin yang adil perlu memastikan rakyat hidup dalam keadaan aman dan sejahtera seperti yang digambarkan dalam pantun.\n\nPada pendapat anda, apakah perkara yang patut dilakukan oleh seseorang pemimpin agar dapat mencapai hasrat tersebut?",
+              "marks": 3,
+              "text": "Seorang pemimpin patut {{1}} untuk mengetahui masalah rakyat, {{2}} aduan rakyat dengan segera dan menyalurkan bantuan secara {{3}} dan saksama.",
+              "answers": [
+                "turun padang",
+                "menyelesaikan",
+                "adil"
+              ],
+              "bank": [
+                "turun padang",
+                "menyelesaikan",
+                "adil",
+                "berdiam diri",
+                "mengabaikan",
+                "pilih kasih",
+                "cepat marah"
+              ],
+              "scheme": [
+                "P1 turun padang mengambil tahu masalah rakyat / sentiasa melawat rakyat",
+                "P2 menyelesaikan aduan / masalah rakyat dengan segera",
+                "P3 menyalurkan bantuan secara adil dan saksama",
+                "P4 meningkatkan ekonomi"
+              ],
+              "schemeNote": "Perkara lain boleh diterima sekiranya sesuai. [Maksimum: 3 markah] [Isi cukup: 2 isi]"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Semasa aktiviti perkhemahan unit beruniform, anda telah dilantik sebagai ketua kumpulan. Kumpulan anda perlu melaksanakan tugas menjaga keselamatan kawasan perkhemahan. Namun, beberapa ahli kumpulan anda tidak memberikan kerjasama.\n\nSebagai ketua kumpulan, apakah tindakan-tindakan yang patut anda ambil agar semua ahli kumpulan anda bersama-sama menjalankan tugas yang diberikan?",
+              "marks": 4,
+              "text": "Sebagai ketua kumpulan, saya akan {{1}} rakan supaya bekerjasama, memberitahu mereka bahawa setiap tugas {{2}} sebagai markah kumpulan, {{3}} jadual tugas yang sesuai dan meminta bantuan {{4}} untuk menasihati rakan.",
+              "answers": [
+                "menasihati",
+                "dinilai",
+                "menyediakan",
+                "guru"
+              ],
+              "bank": [
+                "menasihati",
+                "dinilai",
+                "menyediakan",
+                "guru",
+                "memarahi",
+                "diabaikan",
+                "membatalkan",
+                "ibu bapa"
+              ],
+              "scheme": [
+                "P1 memujuk / menegur / menasihat rakan untuk bekerjasama",
+                "P2 memberitahu rakan bahawa setiap tugas dinilai sebagai markah kumpulan",
+                "P3 berbincang / menyediakan jadual tugas yang sesuai",
+                "P4 meminta bantuan guru untuk menasihati rakan berkenaan"
+              ],
+              "schemeNote": "Tindakan lain boleh diterima sekiranya sesuai. [Maksimum: 4 markah] [Isi cukup: 3 isi]"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Baca petikan novel di bawah dengan teliti, kemudian jawab soalan berikutnya dengan menggunakan ayat anda sendiri.\n\nApakah maksud bagi setiap benda di dalam tepak sirih?",
+              "marks": 4,
+              "text": "Dalam tepak sirih, sirih membawa maksud sifat {{1}} dan berani, kapur berwarna putih bermaksud hati yang {{2}}, gambir bermaksud hati yang {{3}}, manakala pinang bermaksud daripada keturunan yang {{4}} dan suka membuat sesuatu dengan hati yang terbuka.",
+              "answers": [
+                "merendah diri",
+                "bersih",
+                "cekal",
+                "baik-baik"
+              ],
+              "bank": [
+                "merendah diri",
+                "bersih",
+                "cekal",
+                "baik-baik",
+                "angkuh",
+                "kotor",
+                "lemah",
+                "buruk"
+              ],
+              "scheme": [
+                "P1 Sirih ini membawa maksud sifat merendah diri dan berani",
+                "P2 Kapur berwarna putih pula bermaksud hati yang bersih",
+                "P3 Gambir dikatakan membawa maksud hati yang cekal",
+                "P4 Pinang ini bermaksud daripada keturunan yang baik-baik, malah suka membuat sesuatu dengan hati yang terbuka dan bersungguh-sungguh"
+              ],
+              "schemeNote": "[Maksimum: 4 markah] [Isi cukup: 3 isi]",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q8-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang menunjukkan semangat bekerjasama.",
+              "marks": 6,
+              "text": "Novel Jendela Menghadap Jalan: Abang Rashid, Danel, datuk dan beberapa orang kampung membawa {{1}} Che Jah yang berjaya ditangkap di belakang pondok dusun ke {{2}} polis. Huraian: Masyarakat kampung {{3}} menyelesaikan masalah yang mereka hadapi.\n\nNovel Songket Berbenang Emas: Dahlia bersepakat dengan adiknya, {{4}}, untuk saling membantu menjaga adik mereka yang masih kecil, iaitu {{5}}. Huraian: Peristiwa ini menunjukkan semangat bekerjasama anak-anak Embong untuk menjaga adik semasa kedua-dua ibu bapa mereka dirawat di hospital.",
+              "answers": [
+                "suami",
+                "balai",
+                "bekerjasama",
+                "Melati",
+                "Anggerik"
+              ],
+              "bank": [
+                "suami",
+                "balai",
+                "bekerjasama",
+                "Melati",
+                "Anggerik",
+                "isteri",
+                "kantin",
+                "Dahlia",
+                "Saleha",
+                "bersaing"
+              ],
+              "scheme": [
+                "Jendela Menghadap Jalan (Ruhaini Matdarin): Abang Rashid, Danel, datuk dan beberapa orang kampung membawa suami Che Jah yang berjaya ditangkap di belakang pondok dusun ke balai polis. Huraian: Masyarakat kampung bekerjasama menyelesaikan masalah yang mereka hadapi.",
+                "Songket Berbenang Emas (Khairuddin Ayip): Dahlia bersepakat dengan adiknya, Melati, untuk saling membantu menjaga adik mereka yang masih kecil iaitu Anggerik. Huraian: Menunjukkan semangat bekerjasama anak-anak Embong untuk menjaga adik semasa kedua-dua ibu bapa mereka dirawat di hospital."
+              ],
+              "schemeNote": "Markah isi maksimum 4 markah (2 markah bagi setiap peristiwa dan huraian). Markah bahasa maksimum 2 markah secara kesan menyeluruh.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q8-bahan2.webp",
+                "alt": "Senarai novel",
+                "caption": "Senarai novel"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca dan teliti setiap bahan yang diberikan. Kemudian, buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal setiap bahan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan. Anda digalakkan supaya menggunakan ayat anda sendiri tanpa mengubah maksud asal setiap bahan.",
+              "marks": 30,
+              "text": "Kecerdasan buatan (AI) semakin {{1}} dalam kalangan masyarakat. Antara {{2}} kecerdasan buatan ialah dapat meningkatkan {{3}} sesuatu proses, {{4}} kualiti kerja dalam pelbagai bidang dan meningkatkan {{5}} secara signifikan (Bahan 1). Selain itu, AI dapat {{6}} kaedah pembelajaran dan {{7}} diagnosis pelbagai jenis penyakit (Bahan 2).\n\nWalau bagaimanapun, penggunaan AI mempunyai {{8}} negatif. Antaranya, isu {{9}} pekerjaan akibat automasi dan boleh mengakibatkan {{10}} maklumat peribadi (Bahan 1), serta {{11}} maklumat palsu (Bahan 3).\n\nOleh itu, syarikat dan institusi pendidikan harus {{12}} teknologi ini sejak awal dan {{13}} serta etika dalam penggunaan AI perlu diberi perhatian oleh pihak kerajaan (Bahan 1). Kita juga perlu lebih {{14}} ketika menggunakan kecerdasan buatan (Bahan 3).\n\nKesimpulannya, kecerdasan buatan mestilah {{15}} agar negara bertambah {{16}}.",
+              "answers": [
+                "popular",
+                "kelebihan",
+                "kecekapan",
+                "mengoptimumkan",
+                "produktiviti",
+                "mempelbagaikan",
+                "memudahkan",
+                "kesan",
+                "kehilangan",
+                "kebocoran",
+                "penyebaran",
+                "mengaplikasikan",
+                "pengawalseliaan",
+                "berdisiplin",
+                "dipraktikkan",
+                "maju"
+              ],
+              "bank": [
+                "popular",
+                "kelebihan",
+                "kecekapan",
+                "mengoptimumkan",
+                "produktiviti",
+                "mempelbagaikan",
+                "memudahkan",
+                "kesan",
+                "kehilangan",
+                "kebocoran",
+                "penyebaran",
+                "mengaplikasikan",
+                "pengawalseliaan",
+                "berdisiplin",
+                "dipraktikkan",
+                "maju",
+                "kelemahan",
+                "kemahiran",
+                "merosakkan",
+                "menurunkan",
+                "merekrut",
+                "menjejaskan",
+                "penambahbaikan",
+                "mengabaikan",
+                "longgar",
+                "mundur",
+                "keuntungan",
+                "meningkatkan"
+              ],
+              "scheme": [
+                "Pendahuluan: membincangkan kelebihan / manfaat kecerdasan buatan, kesan negatif dan langkah mengaplikasikannya (2 markah).",
+                "Fokus 1 (kelebihan): meningkatkan kecekapan sesuatu proses; mengoptimumkan kualiti kerja dalam pelbagai bidang; meningkatkan produktiviti secara signifikan (Bahan 1); mempelbagaikan kaedah pembelajaran; memudahkan diagnosis pelbagai jenis penyakit (Bahan 2).",
+                "Fokus 2 (kesan negatif): isu kehilangan pekerjaan akibat automasi; kebocoran maklumat peribadi (Bahan 1); penyebaran maklumat palsu (Bahan 3).",
+                "Fokus 3 (langkah): syarikat dan institusi pendidikan harus mengaplikasikan teknologi ini sejak awal; pengawalseliaan dan etika dalam penggunaan kecerdasan buatan perlu diberi perhatian oleh pihak kerajaan (Bahan 1); kita perlu lebih berdisiplin ketika menggunakan kecerdasan buatan (Bahan 3).",
+                "Penutup: kecerdasan buatan mestilah dipraktikkan / diaplikasikan / digunakan agar negara bertambah maju."
+              ],
+              "schemeNote": "Markah Isi: 20 markah (8 isi lengkap). Markah Bahasa: 10 markah. Jumlah 30 markah.",
+              "figure": {
+                "src": "/trials/bahasa-melayu-kedah-2025/q9-bahan1.webp",
+                "alt": "Bahan 1",
+                "caption": "Bahan 1"
+              },
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2025/q9-bahan2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-kedah-2025/q9-bahan3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

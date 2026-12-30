@@ -1,0 +1,696 @@
+{
+  "id": "bahasa-melayu-terengganu-2026",
+  "paperId": "paper-2",
+  "intro": "Lengkapkan setiap jawapan dengan perkataan daripada bank. Setiap tempat kosong bernilai satu markah.",
+  "sections": [
+    {
+      "id": "A",
+      "title": "Bahagian A: Sistem dan Aplikasi Bahasa",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 1,
+          "parts": [
+            {
+              "id": "1",
+              "label": "1",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan empat kata kerja pasif. Kemudian bina satu ayat anda sendiri daripada setiap kata kerja pasif tersebut untuk menunjukkan bahawa anda faham akan maksud dan penggunaannya.",
+              "marks": 8,
+              "text": "Empat kata kerja pasif dalam petikan ialah {{1}}, {{2}}, {{3}}, dan {{4}}. Ayat-ayatnya ialah: 1. Setiap manusia {{5}} dengan kelebihan. 2. Amin mengulangkaji pelajaran yang {{6}}. 3. Adlan sangat {{7}} oleh masyarakat. 4. Buah oren {{8}} kaya dengan vitamin C.",
+              "answers": [
+                "dilahirkan",
+                "dipelajari",
+                "disegani",
+                "dikatakan",
+                "dilahirkan",
+                "dipelajari",
+                "disegani",
+                "dikatakan"
+              ],
+              "bank": [
+                "dilahirkan",
+                "dipelajari",
+                "disegani",
+                "dikatakan",
+                "ditangkap",
+                "dibuat",
+                "dilihat",
+                "dijaga",
+                "dihormati",
+                "dikenali",
+                "dijumpai"
+              ],
+              "scheme": [
+                "dilahirkan",
+                "dipelajari",
+                "disegani",
+                "dikatakan"
+              ],
+              "schemeNote": "Maksimum: 8 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-terengganu-2026/1-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "parts": [
+            {
+              "id": "2",
+              "label": "2",
+              "prompt": "Baca petikan di bawah dengan teliti. Kemudian gabungkan ayat-ayat tunggal yang terdapat dalam petikan tersebut menjadi ayat majmuk tanpa mengubah maksud asalnya.",
+              "marks": 6,
+              "text": "Ayat majmuk yang dibina ialah: (i) Seorang pesara guru bergelar jutawan {{1}} {{2}} Cabutan Al-Islah. (ii) Sebahagian hasil kemenangan itu akan disedekahkan kepada sekolah agama {{3}} {{4}} kepada golongan yang memerlukan. (iii) Beliau terkilan kerana hadiah ini tidak dapat dikongsi bersama isterinya {{5}} {{6}} pada minggu lalu.",
+              "answers": [
+                "apabila",
+                "memenangi",
+                "dan",
+                "diagihkan",
+                "yang",
+                "meninggal"
+              ],
+              "bank": [
+                "apabila",
+                "memenangi",
+                "dan",
+                "diagihkan",
+                "yang",
+                "meninggal",
+                "kerana",
+                "serta",
+                "tetapi",
+                "setelah",
+                "sebab"
+              ],
+              "scheme": [
+                "Seorang pesara guru bergelar jutawan apabila memenangi Cabutan Al-Islah.",
+                "Sebahagian hasil kemenangan itu akan disedekahkan kepada sekolah agama dan diagihkan kepada golongan yang memerlukan.",
+                "Beliau terkilan kerana hadiah ini tidak dapat dikongsi bersama isterinya yang meninggal pada minggu lalu."
+              ],
+              "schemeNote": "Maksimum: 6 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-terengganu-2026/2-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "parts": [
+            {
+              "id": "3",
+              "label": "3",
+              "prompt": "Bahan-bahan di bawah mengandungi pelbagai kesalahan bahasa. Kenal pasti, senaraikan dan betulkan kesalahan-kesalahan tersebut.",
+              "marks": 12,
+              "text": "Bahan 1: (i) dishtiharkan - {{1}} (ii) May - {{2}} (iii) di dalam - {{3}} (iv) kuat - {{4}} (v) adalah - {{5}} (vi) mempatuhi - {{6}}. Bahan 2: (i) membawakan - {{7}} (ii) kerja same - {{8}} (iii) sejak dari kecil - {{9}} (iv) merasmikan - {{10}} (v) demi untuk - {{11}} (vi) cintakan negara - {{12}}.",
+              "answers": [
+                "diisytiharkan",
+                "Mei",
+                "dalam",
+                "kukuh",
+                "ialah",
+                "mematuhi",
+                "membawa",
+                "kerjasama",
+                "sejak kecil",
+                "meraikan",
+                "demi",
+                "cinta akan negara"
+              ],
+              "bank": [
+                "diisytiharkan",
+                "Mei",
+                "dalam",
+                "kukuh",
+                "ialah",
+                "mematuhi",
+                "membawa",
+                "kerjasama",
+                "sejak kecil",
+                "meraikan",
+                "demi",
+                "cinta akan negara",
+                "dihantar",
+                "Jun",
+                "pada",
+                "kuat",
+                "adalah",
+                "mempatuhi",
+                "membawakan",
+                "kerja same",
+                "dari kecil",
+                "merasmikan",
+                "untuk",
+                "cintakan"
+              ],
+              "scheme": [
+                "Bahan 1: dishtiharkan->diisytiharkan, May->Mei, di dalam->dalam, kuat->kukuh, adalah->ialah, mempatuhi->mematuhi",
+                "Bahan 2: membawakan->membawa, kerja same->kerjasama, sejak dari kecil->sejak kecil, merasmikan->meraikan, demi untuk->demi, cintakan negara->cinta akan negara"
+              ],
+              "schemeNote": "Maksimum: 12 markah",
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/3-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/3-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "parts": [
+            {
+              "id": "4",
+              "label": "4",
+              "prompt": "Baca petikan bahasa Melayu klasik di bawah dengan teliti. Kemudian, tulis semula petikan tersebut dalam bahasa Melayu standard tanpa mengubah struktur dan maksud asalnya.",
+              "marks": 5,
+              "text": "Seri Betara {{1}} supaya Patih Gajah Mada segera {{2}} ke Melaka. Patih Gajah Mada {{3}} lalu pergi dengan pengikutnya. Setelah bersedia, Kertala Sari {{4}}. Setelah beberapa lama, Kertala Sari pun {{5}} ke Melaka.",
+              "answers": [
+                "bertitah",
+                "pergi",
+                "bersiap",
+                "berlayar",
+                "sampai"
+              ],
+              "bank": [
+                "bertitah",
+                "pergi",
+                "bersiap",
+                "berlayar",
+                "sampai",
+                "berkata",
+                "datang",
+                "berjalan",
+                "berhenti",
+                "tiba"
+              ],
+              "scheme": [
+                "Seri Betara bertitah, Wahai Patih Gajah Mada, pergi segera ke Melaka.",
+                "Patih Gajah Mada bersiap lalu pergi dengan pengikutnya.",
+                "Setelah bersedia, Kertala Sari berlayar.",
+                "Setelah beberapa lama, Kertala Sari pun sampai ke Melaka."
+              ],
+              "schemeNote": "Maksimum: 5 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-terengganu-2026/4-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "parts": [
+            {
+              "id": "5",
+              "label": "5",
+              "prompt": "Baca petikan di bawah dengan teliti. Kenal pasti dan senaraikan peribahasa yang terdapat dalam petikan tersebut. Kemudian, berikan peribahasa lain yang sama maksud dengan peribahasa tersebut.",
+              "marks": 4,
+              "text": "Peribahasa dalam petikan ialah {{1}} dan {{2}}. Peribahasa lain yang sama maksud ialah {{3}} dan {{4}}.",
+              "answers": [
+                "keras hati",
+                "menepuk air di dulang",
+                "hati batu",
+                "membuka pekung di dada"
+              ],
+              "bank": [
+                "keras hati",
+                "degil",
+                "menepuk air di dulang",
+                "membuka pekung di dada",
+                "hati batu",
+                "membuka aib",
+                "bagai kaca terhempas ke batu",
+                "putus harapan"
+              ],
+              "scheme": [
+                "keras hati - hati batu",
+                "menepuk air di dulang - membuka pekung di dada",
+                "bagai kaca terhempas ke batu - bagai kaca retak seribu"
+              ],
+              "schemeNote": "Maksimum: 4 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-terengganu-2026/5-1.webp",
+                "alt": "Petikan",
+                "caption": "Petikan"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Bahagian B: Pemahaman",
+      "instruction": "Jawab semua soalan.",
+      "marks": 35,
+      "questions": [
+        {
+          "n": 6,
+          "parts": [
+            {
+              "id": "6i",
+              "label": "6 (i)",
+              "prompt": "Berdasarkan Bahan 2, berikan maksud rangkai kata meningkatkan mutu.",
+              "marks": 2,
+              "text": "Maksudnya ialah {{1}} {{2}}.",
+              "answers": [
+                "meninggikan",
+                "kualiti"
+              ],
+              "bank": [
+                "meninggikan",
+                "kualiti",
+                "menurunkan",
+                "harga",
+                "menambah",
+                "kuantiti"
+              ],
+              "scheme": [
+                "meninggikan kualiti"
+              ],
+              "schemeNote": "Maksimum: 2 markah",
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/6i-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/6i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/6i-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            },
+            {
+              "id": "6ii",
+              "label": "6 (ii)",
+              "prompt": "Dengan merujuk semua bahan, nyatakan masalah yang dihadapi oleh persatuan sukan untuk meningkatkan mutu sukan negara.",
+              "marks": 3,
+              "text": "Masalahnya ialah {{1}} kewangan, {{2}} jurulatih, dan {{3}} infrastruktur.",
+              "answers": [
+                "kekangan",
+                "kekurangan",
+                "kekurangan"
+              ],
+              "bank": [
+                "kekangan",
+                "kekurangan",
+                "masalah",
+                "birokrasi",
+                "bantuan",
+                "fasiliti"
+              ],
+              "scheme": [
+                "kekangan kewangan",
+                "kekurangan jurulatih",
+                "kekurangan infrastruktur"
+              ],
+              "schemeNote": "Maksimum: 3 markah"
+            },
+            {
+              "id": "6iii",
+              "label": "6 (iii)",
+              "prompt": "Pihak kerajaan telah melaksanakan pelbagai program bagi menarik minat masyarakat untuk bersukan, namun masih belum mendapat sambutan yang memberangsangkan. Pada pendapat anda, apakah punca-punca yang menyebabkan keadaan ini berlaku?",
+              "marks": 3,
+              "text": "Puncanya ialah {{1}} masyarakat, {{2}} masa, dan {{3}} kemudahan.",
+              "answers": [
+                "sikap",
+                "kekangan",
+                "kekurangan"
+              ],
+              "bank": [
+                "sikap",
+                "kekangan",
+                "kekurangan",
+                "minat",
+                "teknologi",
+                "kesedaran"
+              ],
+              "scheme": [
+                "sikap masyarakat",
+                "kekangan masa",
+                "kekurangan kemudahan"
+              ],
+              "schemeNote": "Maksimum: 3 markah"
+            },
+            {
+              "id": "6iv",
+              "label": "6 (iv)",
+              "prompt": "Sebagai seorang yang aktif dalam bidang sukan, berikan tindakan-tindakan anda untuk menarik minat rakan anda bersukan.",
+              "marks": 4,
+              "text": "Tindakan saya ialah {{1}} rakan, {{2}} peralatan sukan, {{3}} perlawanan, dan {{4}} kelebihan bersukan.",
+              "answers": [
+                "menasihati",
+                "membeli",
+                "menonton",
+                "menerangkan"
+              ],
+              "bank": [
+                "menasihati",
+                "membeli",
+                "menonton",
+                "menerangkan",
+                "membiarkan",
+                "mengejek",
+                "mengajak",
+                "meninggalkan"
+              ],
+              "scheme": [
+                "menasihati rakan",
+                "membeli peralatan",
+                "menonton perlawanan",
+                "menerangkan kelebihan"
+              ],
+              "schemeNote": "Maksimum: 4 markah"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "parts": [
+            {
+              "id": "7i",
+              "label": "7 (i)",
+              "prompt": "Berdasarkan Bahan 1, apakah ketakutan yang sentiasa membayangi kehidupan Hadi?",
+              "marks": 2,
+              "text": "Ketakutannya ialah {{1}} dan {{2}}.",
+              "answers": [
+                "ditangkap PGA",
+                "diserbu polis"
+              ],
+              "bank": [
+                "ditangkap PGA",
+                "diserbu polis",
+                "tauke marah",
+                "kehilangan wang",
+                "dihukum Tuhan"
+              ],
+              "scheme": [
+                "takut ditangkap PGA",
+                "takut diserbu polis"
+              ],
+              "schemeNote": "Maksimum: 2 markah",
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/7i-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/7i-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                }
+              ]
+            },
+            {
+              "id": "7ii",
+              "label": "7 (ii)",
+              "prompt": "Berdasarkan Bahan 1 dan Bahan 2, nyatakan akibat yang timbul jika seseorang itu melibatkan diri dalam pekerjaan atau perbuatan yang tidak berintegriti.",
+              "marks": 4,
+              "text": "Akibatnya ialah {{1}} keberkatan, {{2}} kesihatan, {{3}} ketenangan, dan {{4}} diri.",
+              "answers": [
+                "tiada",
+                "menjejaskan",
+                "kehilangan",
+                "memudaratkan"
+              ],
+              "bank": [
+                "tiada",
+                "menjejaskan",
+                "kehilangan",
+                "memudaratkan",
+                "kaya",
+                "bahagia",
+                "aman",
+                "tenang"
+              ],
+              "scheme": [
+                "tiada keberkatan",
+                "menjejaskan kesihatan",
+                "kehilangan ketenangan",
+                "memudaratkan diri"
+              ],
+              "schemeNote": "Maksimum: 4 markah"
+            },
+            {
+              "id": "7iii",
+              "label": "7 (iii)",
+              "prompt": "Pada pendapat anda, mengapakah perkara ini terjadi?",
+              "marks": 3,
+              "text": "Perkara ini terjadi kerana {{1}} hidup, {{2}} kemewahan, dan {{3}} pegangan agama.",
+              "answers": [
+                "tekanan",
+                "inginkan",
+                "kurang"
+              ],
+              "bank": [
+                "tekanan",
+                "inginkan",
+                "kurang",
+                "masalah",
+                "pengaruh",
+                "peluang"
+              ],
+              "scheme": [
+                "tekanan hidup",
+                "inginkan kemewahan",
+                "kurang pegangan agama"
+              ],
+              "schemeNote": "Maksimum: 3 markah"
+            },
+            {
+              "id": "7iv",
+              "label": "7 (iv)",
+              "prompt": "Sebagai ahli keluarga yang bertanggungjawab, nyatakan cadangan-cadangan anda untuk menangani kemelut ini tanpa menjejaskan hubungan kekeluargaan.",
+              "marks": 4,
+              "text": "Cadangannya ialah {{1}} diri, {{2}} pekerjaan halal, {{3}} sokongan keluarga, dan {{4}} ilmu agama.",
+              "answers": [
+                "bertaubat",
+                "mencari",
+                "mendapatkan",
+                "meningkatkan"
+              ],
+              "bank": [
+                "bertaubat",
+                "mencari",
+                "mendapatkan",
+                "meningkatkan",
+                "membiarkan",
+                "melaporkan",
+                "menjauhi",
+                "menegur"
+              ],
+              "scheme": [
+                "bertaubat",
+                "mencari pekerjaan halal",
+                "mendapatkan sokongan keluarga",
+                "meningkatkan ilmu agama"
+              ],
+              "schemeNote": "Maksimum: 4 markah"
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "parts": [
+            {
+              "id": "8i",
+              "label": "8 (i)",
+              "prompt": "Nyatakan kesan-kesan penjajahan Inggeris.",
+              "marks": 4,
+              "text": "Kesan penjajahan ialah {{1}} miskin, {{2}} hasil negara, orang putih {{3}} pelombong emas, dan {{4}} menjadi penoreh getah.",
+              "answers": [
+                "orang Melayu",
+                "mengaut",
+                "menjadi",
+                "orang Melayu"
+              ],
+              "bank": [
+                "orang Melayu",
+                "mengaut",
+                "menjadi",
+                "kaya",
+                "membina",
+                "menjaga",
+                "menanam"
+              ],
+              "scheme": [
+                "orang Melayu miskin di tanah air sendiri",
+                "mereka mengaut hasil kekayaan negara",
+                "orang putih menjadi pelombong emas",
+                "orang Melayu menjadi penanam padi dan penoreh getah"
+              ],
+              "schemeNote": "Maksimum: 4 markah",
+              "figure": {
+                "src": "/trials/bahasa-melayu-terengganu-2026/8i-1.webp",
+                "alt": "Petikan novel",
+                "caption": "Petikan novel"
+              }
+            },
+            {
+              "id": "8ii",
+              "label": "8 (ii)",
+              "prompt": "Berdasarkan dua buah novel yang anda pelajari, huraikan satu peristiwa yang menyentuh hati pembaca bagi setiap novel tersebut.",
+              "marks": 6,
+              "text": "Dalam novel Pantai Kasih, peristiwa {{1}} menyentuh hati pembaca kerana {{2}}. Dalam novel Bimasakti Menari, peristiwa {{3}} menyentuh hati pembaca kerana {{4}}. Kedua-dua peristiwa ini {{5}} pembaca dan {{6}} nilai kemanusiaan.",
+              "answers": [
+                "Dr Raiha mempertahankan kandungannya",
+                "kasih sayang mendalam terhadap zuriatnya",
+                "Nurul Hafsa kecewa kerana pencerap cilik tidak dapat melihat bintang",
+                "kekecewaan petugas yang tidak dapat menjalankan tugas",
+                "menimbulkan simpati",
+                "menanamkan"
+              ],
+              "bank": [
+                "Dr Raiha mempertahankan kandungannya",
+                "kasih sayang mendalam terhadap zuriatnya",
+                "Nurul Hafsa kecewa kerana pencerap cilik tidak dapat melihat bintang",
+                "kekecewaan petugas yang tidak dapat menjalankan tugas",
+                "menimbulkan simpati",
+                "menanamkan",
+                "kegigihan seorang doktor",
+                "ketabahan seorang pesakit",
+                "kecanggihan teknologi",
+                "keberanian seorang anak"
+              ],
+              "scheme": [
+                "Pantai Kasih: Dr Raiha mempertahankan kandungannya walaupun dipaksa suaminya, Doktor Sadiz, menggugurkannya kerana bayi mengalami kecacatan Sindrom Down (kasih sayang mendalam terhadap zuriatnya)",
+                "Bimasakti Menari: Nurul Hafsa kecewa kerana pencerap cilik amatur dari Jepun tidak dapat melihat bintang akibat pencemaran cahaya (kekecewaan petugas yang tidak dapat menjalankan tugas dengan baik)"
+              ],
+              "schemeNote": "Maksimum: 6 markah"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Bahagian C: Rumusan",
+      "instruction": "Baca petikan dan teliti setiap bahan yang diberikan, kemudian buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+      "marks": 30,
+      "questions": [
+        {
+          "n": 9,
+          "parts": [
+            {
+              "id": "9",
+              "label": "9",
+              "prompt": "Buat satu rumusan yang panjangnya tidak melebihi 120 patah perkataan.",
+              "marks": 30,
+              "text": "Rumusan ini {{1}} peranan guru dan {{2}} memartabatkan profesion guru. Guru berperanan sebagai {{3}} agenda pendidikan, {{4}} modal insan, {{5}} cara berfikir, dan {{6}} pemikiran murid. Selain itu, guru juga {{7}} jati diri dan {{8}} perpaduan murid. Langkah memartabatkan guru termasuklah {{9}} kebajikan, {{10}} laluan kenaikan pangkat, {{11}} program media massa, dan {{12}} kursus GCE. Seterusnya, kerajaan {{13}} peruntukan bilik guru, {{14}} program HLP, dan {{15}} penghargaan. Guru juga perlu {{16}} ilmu baharu. Kepentingan memartabatkan guru ialah {{17}} motivasi, {{18}} kualiti pendidikan, {{19}} pembangunan negara, dan {{20}} daya saing. Kesimpulannya, profesion guru {{21}} diperkasakan agar {{22}} pendidikan {{23}} cemerlang. Kita harus {{24}} jasa guru, {{25}} kebajikan, {{26}} ilmu, {{27}} perpaduan, {{28}} modal insan, {{29}} aspirasi, dan {{30}} negara.",
+              "answers": [
+                "membincangkan",
+                "langkah",
+                "pelaksana",
+                "pembina",
+                "membentuk",
+                "mengasah",
+                "membentuk",
+                "memupuk",
+                "meningkatkan",
+                "menyediakan",
+                "menyiarkan",
+                "mengadakan",
+                "menambah",
+                "melaksanakan",
+                "memberikan",
+                "melengkapkan",
+                "meningkatkan",
+                "menjamin",
+                "memajukan",
+                "meningkatkan",
+                "perlu",
+                "sistem",
+                "lebih",
+                "menghargai",
+                "menjaga",
+                "menambah",
+                "memupuk",
+                "melahirkan",
+                "mencapai",
+                "memajukan"
+              ],
+              "bank": [
+                "membincangkan",
+                "langkah",
+                "pelaksana",
+                "pembina",
+                "membentuk",
+                "mengasah",
+                "memupuk",
+                "meningkatkan",
+                "menyediakan",
+                "menyiarkan",
+                "mengadakan",
+                "menambah",
+                "melaksanakan",
+                "memberikan",
+                "melengkapkan",
+                "menjamin",
+                "memajukan",
+                "perlu",
+                "sistem",
+                "lebih",
+                "menghargai",
+                "menjaga",
+                "mencapai",
+                "aspirasi",
+                "negara",
+                "profesion",
+                "kerjaya",
+                "pendidikan",
+                "murid",
+                "guru",
+                "melahirkan"
+              ],
+              "scheme": [
+                "Fokus 1: Peranan guru (pelaksana agenda, pembina modal insan, bentuk cara berfikir, asah pemikiran, bentuk jati diri, pupuk perpaduan)",
+                "Fokus 2: Langkah memartabatkan guru (tingkat kebajikan, laluan kenaikan pangkat, program media massa, kursus GCE, tambah peruntukan, program HLP, beri penghargaan, lengkap ilmu)"
+              ],
+              "schemeNote": "Maksimum: 30 markah",
+              "figures": [
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/9-1.webp",
+                  "alt": "Bahan 1",
+                  "caption": "Bahan 1"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/9-2.webp",
+                  "alt": "Bahan 2",
+                  "caption": "Bahan 2"
+                },
+                {
+                  "src": "/trials/bahasa-melayu-terengganu-2026/9-3.webp",
+                  "alt": "Bahan 3",
+                  "caption": "Bahan 3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

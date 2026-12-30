@@ -18,7 +18,7 @@ export default function StreakCard({ userId }) {
 
   return (
     <section aria-labelledby="streak-title" className="sheet p-5">
-      <div className="flex items-center gap-3">
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
         <span
           className={`grid h-14 w-14 shrink-0 place-items-center rounded-full border-2 ${
             current > 0
@@ -28,10 +28,10 @@ export default function StreakCard({ userId }) {
         >
           <Flame className="h-7 w-7" aria-hidden="true" />
         </span>
-        <h2 id="streak-title" className="flex items-baseline gap-2" data-testid="streak-current">
+        <h2 id="streak-title" className="flex min-w-0 items-baseline gap-3" data-testid="streak-current">
           <span className="sr-only">{t('streak_title')}: </span>
           <span className="font-hand text-[3.4rem] font-bold leading-none tabular-nums text-graphite dark:text-paper">{current}</span>
-          <span className="font-print text-[17px] text-graphite-soft dark:text-paper/70">
+          <span className="whitespace-nowrap font-print text-[17px] text-graphite-soft dark:text-paper/70">
             {t(current === 1 ? 'streak_day' : 'streak_days')}
           </span>
         </h2>
