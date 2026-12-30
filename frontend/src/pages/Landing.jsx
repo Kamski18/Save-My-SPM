@@ -9,9 +9,7 @@ import BookCover from '../components/ui/subject-art'
 import Trail from '../components/ui/trail'
 import { addDays, dayKey, parseDay } from '../lib/assignments'
 import { dateLocale, useT } from '../lib/i18n'
-import { CATALOG } from 'virtual:content-catalog'
 import { ABOUT } from '../content/about'
-import Avatar from '../components/ui/avatar'
 
 // The way in: what this is, one button, the subjects on a shelf, the past papers
 // in their piles, the community's notes, and the four things a student does here,
@@ -174,56 +172,21 @@ const STEPS = [
 
 // Who made the site and why. The words live in content/about.js.
 function About() {
-  const { t, lang } = useT()
+  const { lang } = useT()
   const copy = ABOUT[lang] || ABOUT.en
-  const books = Object.values(CATALOG)
-  const stats = [
-    { n: books.length, label: t('about_subjects') },
-    { n: books.reduce((sum, subject) => sum + (subject.chapters?.length || 0), 0), label: t('about_chapters') },
-    { n: 'RM0', label: t('about_free') },
-  ]
   return (
     <section id="about">
-      <div className="page-container grid gap-10 pb-16 pt-12 sm:pb-24 sm:pt-16 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-14">
-        <div>
+      <div className="page-container pb-16 pt-12 sm:pb-24 sm:pt-16">
+        <div className="max-w-xl reveal">
           <h2 className="title-page">{copy.title}</h2>
-          <p className="mt-4 max-w-xl font-print text-[20px] leading-8 text-graphite-soft dark:text-paper/75">{copy.lead}</p>
-          <div className="mt-8 grid gap-6 sm:grid-cols-2">
-            {copy.blocks.map((block, index) => (
-              <div key={index} className={`reveal ${index === 0 ? 'sm:col-span-2' : ''}`}>
-                <h3 className="title-section">{block.heading}</h3>
-                <p className="mt-2 font-print text-[18px] leading-7 text-graphite-soft dark:text-paper/75">{block.body}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="reveal sheet relative self-start overflow-hidden p-6 sm:p-7">
-          <span aria-hidden="true" className="absolute inset-y-0 left-10 w-px bg-[#F7A8A8]/70" />
-          <ul className="relative grid grid-cols-3 gap-3 pl-8">
-            {stats.map((stat) => (
-              <li key={stat.label} className="grid gap-1">
-                <span className="font-hand text-[2.6rem] font-bold leading-none tabular-nums">{stat.n}</span>
-                <span className="font-print text-[15px] leading-5 text-graphite-soft dark:text-paper/70">{stat.label}</span>
-              </li>
+          <p className="mt-4 font-print text-[20px] leading-8 text-graphite-soft dark:text-paper/75">{copy.intro}</p>
+          <ul className="mt-4 grid list-disc gap-2 pl-6 font-print text-[18px] leading-7 text-graphite-soft dark:text-paper/75">
+            {copy.purposes.map((item, index) => (
+              <li key={index}>{item}</li>
             ))}
           </ul>
-          {copy.team.length > 0 && (
-            <>
-              <h3 className="relative mt-8 pl-8 title-card">{t('about_team')}</h3>
-              <ul className="relative mt-3 grid gap-2.5 pl-8">
-                {copy.team.map((person, index) => (
-                  <li key={index} className="flex items-center gap-3">
-                    <Avatar name={person.name} className="h-10 w-10 text-[20px]" />
-                    <span className="min-w-0">
-                      <span className="block font-print text-[18px] leading-5">{person.name}</span>
-                      <span className="small-print">{person.role}</span>
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </>
-          )}
+          <p className="mt-4 font-print text-[18px] leading-7 text-graphite-soft dark:text-paper/75">{copy.outro}</p>
+          <p className="mt-4 font-print text-[18px] leading-7 text-graphite-soft dark:text-paper/75">{copy.thanks}</p>
         </div>
       </div>
     </section>
