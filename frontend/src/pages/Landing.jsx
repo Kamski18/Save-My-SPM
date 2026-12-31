@@ -8,6 +8,7 @@ import PaperPiles from '../components/ui/paper-piles'
 import BookCover from '../components/ui/subject-art'
 import Trail from '../components/ui/trail'
 import { addDays, dayKey, parseDay } from '../lib/assignments'
+import { TELEGRAM_INVITE } from '../lib/contact'
 import { dateLocale, useT } from '../lib/i18n'
 import { ABOUT } from '../content/about'
 
@@ -170,6 +171,19 @@ const STEPS = [
   { title: 'landing_track', Art: TrackArt, span: 'lg:col-span-3' },
 ]
 
+// Words in [square brackets] are links, as content/about.js explains.
+function withLinks(text) {
+  return text.split(/\[([^\]]+)\]/).map((part, index) => {
+    if (index % 2 === 0) return part
+    const link = part.includes('@') ? { href: `mailto:${part}` } : { href: TELEGRAM_INVITE, target: '_blank', rel: 'noreferrer' }
+    return (
+      <a key={index} {...link} className="font-bold text-graphite underline underline-offset-4 dark:text-paper">
+        {part}
+      </a>
+    )
+  })
+}
+
 // Who made the site and why. The words live in content/about.js.
 function About() {
   const { lang } = useT()
@@ -182,11 +196,14 @@ function About() {
           <p className="mt-4 font-print text-[20px] leading-8 text-graphite-soft dark:text-paper/75">{copy.intro}</p>
           <ul className="mt-4 grid list-disc gap-2 pl-6 font-print text-[18px] leading-7 text-graphite-soft dark:text-paper/75">
             {copy.purposes.map((item, index) => (
-              <li key={index}>{item}</li>
+              <li key={index}>{withLinks(item)}</li>
             ))}
           </ul>
-          <p className="mt-4 font-print text-[18px] leading-7 text-graphite-soft dark:text-paper/75">{copy.outro}</p>
-          <p className="mt-4 font-print text-[18px] leading-7 text-graphite-soft dark:text-paper/75">{copy.thanks}</p>
+          {copy.closing.map((paragraph, index) => (
+            <p key={index} className="mt-4 font-print text-[18px] leading-7 text-graphite-soft dark:text-paper/75">
+              {withLinks(paragraph)}
+            </p>
+          ))}
         </div>
       </div>
     </section>

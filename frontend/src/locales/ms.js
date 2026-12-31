@@ -296,6 +296,7 @@ export default {
   trials_progress: 'Kemajuan',
   trials_searchPlaceholder: 'Subjek, tahun atau negeri',
   trials_searchLabel: 'Cari kertas percubaan',
+  trials_copyright: 'Semua kertas peperiksaan lepas dikongsi untuk tujuan pendidikan dan kami tidak mendakwa sebagai pemilik hak cipta kertas-kertas tersebut. Jika pemilik hak cipta ingin meminta kertas dikeluarkan, sila hubungi kami di',
   trials_noMatch: 'Tiada hasil untuk “{query}”.',
   trials_questionsCount: '{n} soalan',
   trial_notFound: 'Kertas percubaan tidak dijumpai',
