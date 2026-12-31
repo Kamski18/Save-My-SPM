@@ -1,10 +1,8 @@
 import { Link } from 'react-router-dom'
 import { Send } from 'lucide-react'
+import { TELEGRAM_INVITE } from '../lib/contact'
 import { useT } from '../lib/i18n'
 import BrandMark from './BrandMark'
-
-// The official group invite. The footer has no other Telegram URL.
-const TELEGRAM_INVITE = 'https://t.me/+gNiqcFtfTxAxMmQ1'
 
 const LINKS = [
   { to: '/dashboard', label: 'navDashboard' },
