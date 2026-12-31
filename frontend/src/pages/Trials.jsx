@@ -12,6 +12,7 @@ import BookCover from '../components/ui/subject-art'
 import { SUBJECTS } from '../content/subjects'
 import { TRIALS, trialSubjectName } from '../content/trials'
 import { getCombinedTopicSubjects } from '../content/trials/topics'
+import { CONTACT_EMAIL } from '../lib/contact'
 import { useT } from '../lib/i18n'
 import { subjectId, subjectName } from '../lib/subject-name'
 import {
@@ -138,6 +139,19 @@ function FoundLists({ sets, records, filters }) {
   })
 }
 
+// Whose papers these are, and who to write to about taking one down.
+function CopyrightNotice() {
+  const { t } = useT()
+  return (
+    <p className="mt-10 max-w-3xl small-print" data-testid="papers-copyright">
+      {t('trials_copyright')}{' '}
+      <a href={`mailto:${CONTACT_EMAIL}`} className="underline underline-offset-4">
+        {CONTACT_EMAIL}
+      </a>
+    </p>
+  )
+}
+
 // Every subject's papers: what to carry on with, the shelf, or what was found.
 function AllSubjects({ records, filters, onFilters }) {
   const { t } = useT()
@@ -196,6 +210,7 @@ function AllSubjects({ records, filters, onFilters }) {
             <NothingFound filters={filters} onClear={() => onFilters(NO_FILTERS)} />
           )}
         </div>
+        <CopyrightNotice />
       </div>
     </div>
   )
@@ -271,6 +286,7 @@ function OneSubject({ subject, records, filters, onFilters, byTopic, onView }) {
             {sets.length ? <YearLists sets={sets} records={records} /> : <NothingFound filters={here} onClear={() => onFilters(NO_FILTERS)} />}
           </>
         )}
+        <CopyrightNotice />
       </div>
     </div>
   )

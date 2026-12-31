@@ -297,6 +297,7 @@ export default {
   trials_progress: 'Progress',
   trials_searchPlaceholder: 'Subject, year or state',
   trials_searchLabel: 'Search trial papers',
+  trials_copyright: 'All past papers are shared for educational purposes and we do not claim to be the copyright owner of the past papers. If copyright owners intend on asking for removal, please contact us at',
   trials_noMatch: 'Nothing found for “{query}”.',
   trials_questionsCount: '{n} questions',
   trial_notFound: 'Trial not found',
